@@ -591,7 +591,7 @@ def main():
     parser.add_argument("canticles", nargs="+", choices=["inferno", "purgatorio", "paradiso"],
                         help="Cantica name(s)")
     parser.add_argument("-c", "--canto", help=dante_corpus.api.CANTO_SPEC_HELP)
-    parser.add_argument("-m", "--model", default="ollama:ministral-3:14b", help="LLM model to use")
+    parser.add_argument("-m", "--model", default="ollama:qwen3.6", help="LLM model to use")
     parser.add_argument("--temperature", type=float, default=1.0, help="LLM temperature (default: 1.0)")
     parser.add_argument("--think", action="store_true", help="Enable LLM thinking (disabled by default)")
     parser.add_argument("-b", "--block-size", type=int, default=DEFAULT_BLOCK_SIZE,
