@@ -1,0 +1,20 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	4	1	4	inferno	proper	PLACE	Inferno
+1	6	1	6	Malebolge	proper	PLACE	Malebolge
+20	2	20	2	Gerïon	proper	CREATURE	Gerione
+28	3	28	3	Roman	demonym	GROUP	Romani
+32	7	32	8	Santo Pietro	proper	PERSON	San Pietro
+50	1	50	1	Venedico	proper	PERSON	Venedico
+50	4	50	4	Caccianemico	proper	PERSON	Caccianemico
+55	6	55	6	Ghisolabella	proper	PERSON	Ghisolabella
+58	7	58	7	bolognese	demonym	GROUP	Bolognesi
+61	5	61	5	Sàvena	proper	PLACE	Savena
+61	7	61	7	Reno	proper	PLACE	Reno
+86	3	86	3	Iasón	proper	PERSON	Giasone
+87	2	87	2	Colchi	demonym	GROUP	Colchi
+88	7	88	7	Lenno	proper	PLACE	Lemno
+92	1	92	1	Isifile	proper	PERSON	Isifile
+96	4	96	4	Medea	proper	PERSON	Medea
+122	3	122	4	Alessio Interminei	proper	PERSON	Alessio Interminei
+122	6	122	6	Lucca	proper	PLACE	Lucca
+133	1	133	1	Taïde	proper	PERSON	Taide

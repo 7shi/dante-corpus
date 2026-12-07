@@ -1,0 +1,25 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+28	2	28	2	Brïareo	proper	CREATURE	Briareo
+31	2	31	2	Timbreo	proper	DEITY	Apollo
+31	4	31	4	Pallade	proper	DEITY	Pallade Atena
+31	6	31	6	Marte	proper	DEITY	Marte
+33	6	33	6	Giganti	proper	CREATURE	Giganti
+34	2	34	2	Nembròt	proper	PERSON	Nembrotto
+36	3	36	3	Sennaàr	proper	PLACE	Sennaar
+37	2	37	2	Nïobè	proper	PERSON	Niobe
+40	2	40	2	Saùl	proper	PERSON	Saul
+41	5	41	5	Gelboè	proper	PLACE	Gelboe
+43	3	43	3	Aragne	proper	PERSON	Aragne
+46	2	46	2	Roboàm	proper	PERSON	Roboamo
+50	2	50	2	Almeon	proper	PERSON	Alcmeone
+53	2	53	2	Sennacherìb	proper	PERSON	Sennacherib
+56	3	56	3	Tamiri	proper	PERSON	Tamiri
+56	7	56	7	Ciro	proper	PERSON	Ciro
+59	2	59	2	Assiri	demonym	GROUP	Assiri
+59	7	59	7	Oloferne	proper	PERSON	Oloferne
+61	2	61	2	Troia	proper	PLACE	Troia
+62	2	62	2	Ilïón	proper	PLACE	Ilio (Troia)
+71	1	71	3	figliuoli d'Eva	periphrasis	GROUP	Umanità (figli d'Eva)
+71	3	71	3	Eva	proper	PERSON	Eva
+91	5	91	5	indi	demonym	GROUP	Indiani
+102	5	102	5	Rubaconte	proper	PLACE	Ponte Rubaconte

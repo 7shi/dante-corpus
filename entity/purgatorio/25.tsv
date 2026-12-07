@@ -1,0 +1,16 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+3	3	3	3	Tauro	proper	ASTRONOMY	Toro
+3	9	3	9	Scorpio	proper	ASTRONOMY	Scorpione
+22	5	22	5	Meleagro	proper	PERSON	Meleagro
+29	3	29	3	Stazio	proper	PERSON	Stazio
+32	2	32	2	Stazio	proper	PERSON	Stazio
+56	5	56	5	indi	demonym	GROUP	Indiani
+79	2	79	2	Làchesis	proper	DEITY	Lachesi
+121	1	121	3	Summae Deus clementïae	proper	WORK	Summae Deus clementiae
+129	1	129	1	indi	demonym	GROUP	Indiani
+131	3	131	3	Diana	proper	DEITY	Diana
+131	5	131	5	Elice	proper	ASTRONOMY	Elice (Orsa Maggiore)
+132	3	132	3	Venere	proper	DEITY	Venere
+132	7	132	7	tòsco	demonym	GROUP	Toscani
+133	1	133	1	Indi	demonym	GROUP	Indiani
+133	5	133	5	indi	demonym	GROUP	Indiani

@@ -1,0 +1,14 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+4	5	4	5	Dio	proper	DEITY	Dio
+10	2	10	2	Beatrice	proper	PERSON	Beatrice
+22	6	22	6	Beatrice	proper	PERSON	Beatrice
+52	3	52	3	Cristiano	demonym	GROUP	Cristiani
+55	5	55	5	Beatrice	proper	PERSON	Beatrice
+63	4	63	4	Roma	proper	PLACE	Roma
+83	1	83	1	indi	demonym	GROUP	Indiani
+92	3	92	4	Spirito Santo	proper	DEITY	Spirito Santo
+113	6	113	6	Dio	proper	DEITY	Dio
+130	8	130	8	Dio	proper	DEITY	Dio
+136	2	136	2	Moïsè	proper	PERSON	Mosè
+137	3	137	3	Evangelio	proper	WORK	Vangelo
+149	2	149	2	indi	demonym	GROUP	Indiani

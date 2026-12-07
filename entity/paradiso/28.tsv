@@ -1,0 +1,17 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+12	5	12	5	Amor	proper	DEITY	Amore
+32	8	32	8	Iuno	proper	DEITY	Giunone
+81	1	81	1	Borea	proper	DEITY	Borea
+99	4	99	4	Serafi	proper	DEITY	Serafini
+99	6	99	6	Cherubi	proper	DEITY	Cherubini
+104	3	104	3	Troni	proper	DEITY	Troni
+117	3	117	3	Arïete	proper	ASTRONOMY	Ariete
+122	2	122	2	Dominazioni	proper	DEITY	Dominazioni
+122	5	122	5	Virtudi	proper	DEITY	Virtù (coro angelico)
+123	5	123	5	Podestadi	proper	DEITY	Potestà
+125	1	125	1	Principati	proper	DEITY	Principati
+125	3	125	3	Arcangeli	proper	DEITY	Arcangeli
+126	6	126	6	Angelici	proper	DEITY	Angeli
+128	8	128	8	Dio	proper	DEITY	Dio
+130	2	130	2	Dïonisio	proper	PERSON	Dionigi l'Areopagita
+133	2	133	2	Gregorio	proper	PERSON	Gregorio

@@ -1,0 +1,32 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+3	1	3	1	Sordel	proper	PERSON	Sordello
+5	7	5	7	Dio	proper	DEITY	Dio
+6	6	6	6	Ottavian	proper	PERSON	Augusto
+7	3	7	3	Virgilio	proper	PERSON	Virgilio
+16	4	16	4	Latin	demonym	GROUP	Latini (Italiani)
+21	5	21	5	inferno	proper	PLACE	Inferno
+26	5	26	5	Sol	proper	ASTRONOMY	Sole
+39	3	39	3	purgatorio	proper	PLACE	Purgatorio
+52	4	52	4	Sordello	proper	PERSON	Sordello
+82	1	82	2	Salve, Regina	proper	WORK	Salve Regina
+86	3	86	3	Mantoan	demonym	GROUP	Mantovani
+94	1	94	1	Rodolfo	proper	PERSON	Rodolfo
+95	6	95	6	Italia	proper	PLACE	Italia
+99	2	99	2	Molta	proper	PLACE	Moldava
+99	4	99	4	Albia	proper	PLACE	Elba (fiume)
+100	1	100	1	Ottacchero	proper	PERSON	Ottocaro II di Boemia
+101	5	101	5	Vincislao	proper	PERSON	Venceslao II di Boemia
+109	8	109	8	Francia	proper	PLACE	Francia
+119	1	119	1	Iacomo	proper	PERSON	San Giacomo
+119	3	119	3	Federigo	proper	PERSON	Federigo
+125	7	125	7	Pier	proper	PERSON	Pier
+126	2	126	2	Puglia	proper	PLACE	Puglia
+126	4	126	4	Proenza	proper	PLACE	Provenza
+128	4	128	4	Beatrice	proper	PERSON	Beatrice
+128	6	128	6	Margherita	proper	PERSON	Margherita
+129	1	129	1	Costanza	proper	PERSON	Costanza
+131	4	131	6	Arrigo d'Inghilterra	proper	PERSON	Arrigo d'Inghilterra
+134	5	134	5	Guiglielmo	proper	PERSON	Guiglielmo
+135	4	135	4	Alessandria	proper	PLACE	Alessandria
+136	3	136	3	Monferrato	proper	PLACE	Monferrato
+136	5	136	5	Canavese	proper	PLACE	Canavese

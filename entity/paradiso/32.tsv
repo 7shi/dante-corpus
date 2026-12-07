@@ -1,0 +1,33 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+4	4	4	4	Maria	proper	DEITY	Maria Vergine
+8	2	8	2	Rachel	proper	PERSON	Rachele
+9	2	9	2	Bëatrice	proper	PERSON	Beatrice
+10	1	10	1	Sarra	proper	PERSON	Sara
+10	3	10	3	Rebecca	proper	PERSON	Rebecca
+10	4	10	4	Iudìt	proper	PERSON	Giuditta
+12	4	12	5	Miserere mei	proper	WORK	Miserere (Salmo 50)
+17	5	17	5	Ebree	demonym	GROUP	Ebrei
+20	4	20	4	Cristo	proper	DEITY	Gesù Cristo
+24	5	24	5	Cristo	proper	DEITY	Gesù Cristo
+27	4	27	4	Cristo	proper	DEITY	Gesù Cristo
+31	7	31	7	Giovanni	proper	PERSON	Giovanni
+33	5	33	5	inferno	proper	PLACE	Inferno
+35	1	35	1	Francesco	proper	PERSON	Francesco
+35	2	35	2	Benedetto	proper	PERSON	Benedetto
+35	4	35	4	Augustino	proper	PERSON	Sant'Agostino
+68	3	68	4	Scrittura santa	proper	WORK	Sacra Scrittura
+83	5	83	5	Cristo	proper	DEITY	Gesù Cristo
+85	8	85	8	Cristo	proper	DEITY	Gesù Cristo
+87	7	87	7	Cristo	proper	DEITY	Gesù Cristo
+93	5	93	5	Dio	proper	DEITY	Dio
+95	3	95	3	Maria	proper	DEITY	Maria Vergine
+107	6	107	6	Maria	proper	DEITY	Maria Vergine
+113	3	113	3	Maria	proper	DEITY	Maria Vergine
+113	5	113	8	'l Figliuol di Dio	periphrasis	DEITY	Gesù Cristo
+113	8	113	8	Dio	proper	DEITY	Dio
+119	5	119	5	Agusta	proper	PERSON	Agusta
+125	2	125	3	Santa Chiesa	proper	GROUP	Chiesa
+125	6	125	6	Cristo	proper	DEITY	Gesù Cristo
+133	4	133	4	Pietro	proper	PERSON	Pietro
+133	7	133	7	Anna	proper	PERSON	Anna
+137	2	137	2	Lucia	proper	PERSON	Santa Lucia

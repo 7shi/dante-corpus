@@ -26,8 +26,14 @@ np:
 dep:
 	$(MAKE) -C dep
 
+skel:
+	$(MAKE) -C skel
+
+entity:
+	$(MAKE) -C entity
+
 clean:
 	$(MAKE) -C src clean
 	$(MAKE) -C quotes clean
 
-.PHONY: all download split quotes morph np dep clean
+.PHONY: all download split quotes morph np dep skel entity clean

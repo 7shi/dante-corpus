@@ -1,0 +1,19 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+4	8	4	8	Isopo	proper	PERSON	Esopo
+23	3	23	3	Malebranche	proper	CREATURE	Malebranche
+57	4	57	4	indi	demonym	GROUP	Indiani
+63	3	63	3	Clugnì	proper	PLACE	Cluny
+66	2	66	2	Federigo	proper	PERSON	Federigo
+76	7	76	7	tosca	demonym	GROUP	Toscani
+91	5	91	5	Tosco	demonym	GROUP	Toscani
+95	6	95	6	Arno	proper	PLACE	Arno
+103	1	103	2	Frati godenti	proper	GROUP	Frati Gaudenti
+103	5	103	5	bolognesi	demonym	GROUP	Bolognesi
+104	2	104	2	Catalano	proper	PERSON	Catalano
+104	5	104	5	Loderingo	proper	PERSON	Loderingo
+108	7	108	7	Gardingo	proper	PLACE	Gardingo
+114	4	114	4	Catalan	proper	PERSON	Catalan
+116	3	116	3	Farisei	demonym	GROUP	Farisei
+123	5	123	5	Giudei	demonym	GROUP	Giudei
+124	5	124	5	Virgilio	proper	PERSON	Virgilio
+142	9	142	9	Bologna	proper	PLACE	Bologna

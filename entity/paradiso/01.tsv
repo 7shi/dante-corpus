@@ -1,0 +1,16 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	4	1	7	colui che tutto move	periphrasis	DEITY	Dio
+13	3	13	3	Appollo	proper	DEITY	Apollo
+16	8	16	8	Parnaso	proper	PLACE	Parnaso
+20	4	20	4	Marsïa	proper	PERSON	Marsïa
+36	4	36	4	Cirra	proper	PLACE	Cirra
+46	2	46	2	Beatrice	proper	PERSON	Beatrice
+47	6	47	6	sole	proper	ASTRONOMY	Sole
+54	6	54	6	sole	proper	ASTRONOMY	Sole
+64	1	64	1	Beatrice	proper	PERSON	Beatrice
+68	4	68	4	Glauco	proper	PERSON	Glauco
+91	5	91	5	terra	proper	ASTRONOMY	Terra
+105	5	105	5	Dio	proper	DEITY	Dio
+107	3	107	4	etterno valore	periphrasis	DEITY	Dio
+115	8	115	8	luna	proper	ASTRONOMY	Luna
+117	3	117	3	terra	proper	ASTRONOMY	Terra

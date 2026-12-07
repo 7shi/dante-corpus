@@ -1,0 +1,27 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+10	8	10	8	Piccarda	proper	PERSON	Piccarda
+15	4	15	4	Olimpo	proper	PLACE	Olimpo
+19	7	19	7	Bonagiunta	proper	PERSON	Bonagiunta Orbicciani
+20	1	20	3	Bonagiunta da Lucca	proper	PERSON	Bonagiunta Orbicciani
+22	3	22	4	Santa Chiesa	proper	GROUP	Chiesa
+23	2	23	2	Torso	proper	PLACE	Tours
+24	4	24	4	Bolsena	proper	PLACE	Lago di Bolsena
+29	1	29	4	Ubaldin da la Pila	proper	PERSON	Ubaldin da la Pila
+29	6	29	6	Bonifazio	proper	PERSON	Bonifacio VIII
+31	3	31	3	Marchese	proper	PERSON	Marchese
+32	5	32	5	Forlì	proper	PLACE	Forlì
+35	11	35	11	Lucca	proper	PLACE	Lucca
+37	7	37	7	Gentucca	proper	PERSON	Gentucca
+51	1	51	6	Donne ch'avete intelletto d'amore	proper	WORK	Donne ch'avete intelletto d'amore
+53	1	53	1	Amor	proper	DEITY	Amore
+56	3	56	3	Notaro	proper	PERSON	Giacomo da Lentini
+56	5	56	5	Guittone	proper	PERSON	Guittone
+64	8	64	8	Nilo	proper	PLACE	Nilo
+74	1	74	1	Forese	proper	PERSON	Forese
+116	9	116	9	Eva	proper	PERSON	Eva
+119	3	119	3	Virgilio	proper	PERSON	Virgilio
+119	5	119	5	Stazio	proper	PERSON	Stazio
+123	1	123	1	Tesëo	proper	PERSON	Teseo
+124	4	124	4	Ebrei	demonym	GROUP	Ebrei
+125	6	125	6	Gedeon	proper	PERSON	Gedeon
+126	3	126	3	Madïan	proper	PLACE	Madian

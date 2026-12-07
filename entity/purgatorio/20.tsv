@@ -1,0 +1,43 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+19	6	19	6	Maria	proper	DEITY	Maria Vergine
+25	5	25	5	Fabrizio	proper	PERSON	Fabrizio
+32	3	32	3	Niccolò	proper	PERSON	Niccolò
+44	4	44	4	cristiana	demonym	GROUP	Cristiani
+46	3	46	3	Doagio	proper	PLACE	Douai
+46	4	46	4	Lilla	proper	PLACE	Lilla
+46	5	46	5	Guanto	proper	PLACE	Gand
+46	7	46	7	Bruggia	proper	PLACE	Bruges
+49	5	49	6	Ugo Ciappetta	proper	PERSON	Ugo Capeto
+50	6	50	6	Filippi	proper	GROUP	Filippi
+50	9	50	9	Luigi	proper	PERSON	Luigi
+51	5	51	5	Francia	proper	PLACE	Francia
+52	8	52	8	Parigi	proper	PLACE	Parigi
+66	1	66	1	Pontì	proper	PLACE	Ponthieu
+66	3	66	3	Normandia	proper	PLACE	Normandia
+66	6	66	6	Guascogna	proper	PLACE	Guascogna
+67	1	67	1	Carlo	proper	PERSON	Carlo
+67	4	67	4	Italia	proper	PLACE	Italia
+68	4	68	4	Curradino	proper	PERSON	Corradino di Svevia
+69	4	69	4	Tommaso	proper	PERSON	Tommaso d'Aquino
+71	5	71	5	Carlo	proper	PERSON	Carlo
+71	8	71	8	Francia	proper	PLACE	Francia
+74	5	74	5	Giuda	proper	PERSON	Giuda Iscariota
+75	4	75	4	Fiorenza	proper	PLACE	Firenze
+86	3	86	3	Alagna	proper	PLACE	Anagni
+87	5	87	5	Cristo	proper	DEITY	Gesù Cristo
+91	4	91	4	Pilato	proper	PERSON	Pilato
+97	6	98	4	quell' unica sposa de lo Spirito Santo	periphrasis	DEITY	Maria Vergine
+98	3	98	4	Spirito Santo	proper	DEITY	Spirito Santo
+103	3	103	3	Pigmalïon	proper	PERSON	Pigmalione
+106	7	106	7	Mida	proper	PERSON	Mida
+109	3	109	3	Acàn	proper	PERSON	Acan
+111	2	111	2	Iosüè	proper	PERSON	Giosuè
+112	1	112	1	Indi	demonym	GROUP	Indiani
+112	5	112	5	Saffira	proper	PERSON	Saffira
+113	6	113	6	Elïodoro	proper	PERSON	Eliodoro
+115	1	115	1	Polinestòr	proper	PERSON	Polimnestore
+115	4	115	4	Polidoro	proper	PERSON	Polidoro
+116	5	116	5	Crasso	proper	PERSON	Crasso
+130	7	130	7	Delo	proper	PLACE	Delo
+131	3	131	3	Latona	proper	DEITY	Latona
+136	5	136	5	Deo	proper	DEITY	Dio

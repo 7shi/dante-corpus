@@ -6,6 +6,7 @@ from functools import cached_property
 
 from . import case as _case
 from . import dep as _dep
+from . import entity as _entity
 from . import hashes as _hashes
 from . import morph as _morph
 from . import np as _np
@@ -19,6 +20,7 @@ NPSpan = _np.NPSpan
 DepRow = _dep.DepRow
 SkelArg = _skel.SkelArg
 SkelTuple = _skel.SkelTuple
+EntityMention = _entity.EntityMention
 
 VALID_CANTICLES = ("inferno", "purgatorio", "paradiso")
 REF_RE = re.compile(
@@ -131,6 +133,11 @@ class Canto:
         """Frozen Layer-5 predicate-argument skeleton: grouped, identified tuples, ordered by
         (line, token) (no model call)."""
         return _skel.tuples_canto(self.canticle, self.number)
+
+    def entities(self) -> tuple[EntityMention, ...]:
+        """Frozen Entity Mention Layer: single- and multi-line proper nouns, periphrases, and
+        demonyms ordered by (start_line, start_token, end_line, end_token) (no model call)."""
+        return _entity.load_entities(self.canticle, self.number)
 
     def hashes(self) -> dict[str, str]:
         """Content hash (sha256) of every layer artifact that exists for this canto, keyed by

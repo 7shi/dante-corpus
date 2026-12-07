@@ -1,0 +1,30 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+11	6	11	6	fiorentino	demonym	GROUP	Fiorentini
+13	8	13	8	Ugolino	proper	PERSON	Ugolino
+14	6	14	6	Ruggieri	proper	PERSON	Ruggieri
+22	6	22	6	Muda	proper	PLACE	Torre della Muda
+30	4	30	4	Pisan	demonym	GROUP	Pisani
+30	6	30	6	Lucca	proper	PLACE	Lucca
+32	1	32	1	Gualandi	proper	GROUP	Gualandi
+32	3	32	3	Sismondi	proper	GROUP	Sismondi
+32	6	32	6	Lanfranchi	proper	GROUP	Lanfranchi
+50	4	50	4	Anselmuccio	proper	PERSON	Anselmuccio
+68	1	68	1	Gaddo	proper	PERSON	Gaddo
+79	2	79	2	Pisa	proper	PLACE	Pisa
+82	3	82	3	Capraia	proper	PLACE	Capraia
+82	6	82	6	Gorgona	proper	PLACE	Gorgona
+83	5	83	5	Arno	proper	PLACE	Arno
+85	5	85	5	Ugolino	proper	PERSON	Ugolino
+89	2	89	2	Tebe	proper	PLACE	Tebe
+89	3	89	3	Uguiccione	proper	PERSON	Uguiccione
+89	6	89	6	Brigata	proper	PERSON	Brigata
+118	6	118	6	Alberigo	proper	PERSON	Alberigo
+124	5	124	5	Tolomea	proper	PLACE	Tolomea
+126	3	126	3	Atropòs	proper	DEITY	Atropo
+137	4	137	5	Branca Doria	proper	PERSON	Branca Doria
+140	2	140	3	Branca Doria	proper	PERSON	Branca Doria
+142	7	142	7	Malebranche	proper	CREATURE	Malebranche
+144	5	144	6	Michel Zanche	proper	PERSON	Michel Zanche
+151	2	151	2	Genovesi	demonym	GROUP	Genovesi
+154	6	154	6	Romagna	proper	PLACE	Romagna
+156	4	156	4	Cocito	proper	PLACE	Cocito

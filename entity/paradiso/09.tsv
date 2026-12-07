@@ -1,0 +1,44 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	4	1	4	Carlo	proper	PERSON	Carlo
+1	7	1	7	Clemenza	proper	PERSON	Clemenza
+8	5	8	5	Sol	proper	ASTRONOMY	Sole
+16	4	16	4	Bëatrice	proper	PERSON	Beatrice
+26	5	26	5	Rïalto	proper	PLACE	Rialto (Venezia)
+27	5	27	5	Brenta	proper	PLACE	Brenta
+27	8	27	8	Piava	proper	PLACE	Piave
+32	1	32	1	Cunizza	proper	PERSON	Cunizza
+44	2	44	2	Tagliamento	proper	PLACE	Tagliamento
+44	4	44	4	Adice	proper	PLACE	Adige
+46	5	46	5	Padova	proper	PLACE	Padova
+47	5	47	5	Vincenza	proper	PLACE	Vicenza
+49	3	49	3	Sile	proper	PLACE	Sile
+49	5	49	5	Cagnan	proper	PLACE	Botteniga (Cagnano)
+52	2	52	2	Feltro	proper	PLACE	Feltre
+56	5	56	5	ferrarese	demonym	GROUP	Ferraresi
+61	6	61	6	Troni	proper	DEITY	Troni
+62	5	62	5	Dio	proper	DEITY	Dio
+73	1	73	1	Dio	proper	DEITY	Dio
+89	2	89	2	Ebro	proper	PLACE	Ebro
+89	4	89	4	Macra	proper	PLACE	Magra
+90	3	90	3	Genovese	demonym	GROUP	Genovesi
+90	5	90	5	Toscano	demonym	GROUP	Toscani
+92	1	92	1	Buggea	proper	PLACE	Bugia (Béjaïa)
+94	1	94	1	Folco	proper	PERSON	Folco
+97	5	97	8	la figlia di Belo	periphrasis	PERSON	Didone
+97	8	97	8	Belo	proper	PERSON	Belo
+98	4	98	4	Sicheo	proper	PERSON	Sicheo
+98	7	98	7	Creusa	proper	PERSON	Creusa
+101	3	101	3	Demofoonte	proper	PERSON	Demofoonte
+101	5	101	5	Alcide	proper	PERSON	Ercole
+102	2	102	2	Iole	proper	PERSON	Iole
+116	1	116	1	Raab	proper	PERSON	Raab
+120	4	120	4	Cristo	proper	DEITY	Gesù Cristo
+125	2	125	2	Iosüè	proper	PERSON	Giosuè
+125	6	125	7	Terra Santa	proper	PLACE	Terra Santa
+133	4	133	4	Evangelio	proper	WORK	Vangelo
+134	6	134	6	Decretali	proper	WORK	Decretali
+137	7	137	7	Nazarette	proper	PLACE	Nazareth
+138	3	138	3	Gabrïello	proper	DEITY	Arcangelo Gabriele
+139	2	139	2	Vaticano	proper	PLACE	Vaticano
+140	2	140	2	Roma	proper	PLACE	Roma
+141	5	141	5	Pietro	proper	PERSON	Pietro

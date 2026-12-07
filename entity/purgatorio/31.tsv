@@ -1,0 +1,10 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+72	9	72	9	Iarba	proper	PERSON	Iarba
+80	2	80	2	Beatrice	proper	PERSON	Beatrice
+98	1	98	2	Asperges me	proper	WORK	Asperges me
+103	1	103	1	Indi	demonym	GROUP	Indiani
+107	3	107	3	Beatrice	proper	PERSON	Beatrice
+114	2	114	2	Beatrice	proper	PERSON	Beatrice
+117	2	117	2	Amor	proper	DEITY	Amore
+133	2	133	2	Beatrice	proper	PERSON	Beatrice
+141	3	141	3	Parnaso	proper	PLACE	Parnaso

@@ -1,0 +1,24 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+20	5	20	6	antico avversaro	periphrasis	CREATURE	Lucifero
+44	5	44	5	Adamo	proper	PERSON	Adamo
+58	9	58	9	Tosco	demonym	GROUP	Toscani
+59	1	59	2	Guiglielmo Aldobrandesco	proper	PERSON	Guiglielmo Aldobrandesco
+65	7	65	7	Sanesi	demonym	GROUP	Senesi
+66	4	66	4	Campagnatico	proper	PLACE	Campagnatico
+67	3	67	3	Omberto	proper	PERSON	Omberto
+71	6	71	6	Dio	proper	DEITY	Dio
+79	8	79	8	Oderisi	proper	PERSON	Oderisi
+80	4	80	4	Agobbio	proper	PLACE	Gubbio
+81	6	81	6	Parisi	proper	PLACE	Parigi
+83	3	83	4	Franco Bolognese	proper	PERSON	Franco Bolognese
+90	7	90	7	Dio	proper	DEITY	Dio
+94	2	94	2	Cimabue	proper	PERSON	Cimabue
+95	7	95	7	Giotto	proper	PERSON	Giotto
+97	9	97	9	Guido	proper	PERSON	Guido
+110	4	110	4	Toscana	proper	PLACE	Toscana
+111	6	111	6	Siena	proper	PLACE	Siena
+113	3	113	3	fiorentina	demonym	GROUP	Fiorentini
+121	4	121	5	Provenzan Salvani	proper	PERSON	Provenzan Salvani
+123	3	123	3	Siena	proper	PLACE	Siena
+134	3	134	5	Campo di Siena	proper	PLACE	Piazza del Campo (Siena)
+137	8	137	8	Carlo	proper	PERSON	Carlo

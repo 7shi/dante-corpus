@@ -1,0 +1,13 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	3	1	3	Deus	proper	DEITY	Dio
+16	5	16	5	Beatrice	proper	PERSON	Beatrice
+30	6	30	6	Dio	proper	DEITY	Dio
+38	2	38	2	paradiso	proper	PLACE	Paradiso
+47	3	47	3	Dio	proper	DEITY	Dio
+47	6	47	6	Giudei	demonym	GROUP	Giudei
+56	3	56	3	Dio	proper	DEITY	Dio
+91	3	91	3	Dio	proper	DEITY	Dio
+103	3	103	3	Dio	proper	DEITY	Dio
+115	5	115	5	Dio	proper	DEITY	Dio
+119	5	119	8	'l Figliuol di Dio	periphrasis	DEITY	Gesù Cristo
+119	8	119	8	Dio	proper	DEITY	Dio

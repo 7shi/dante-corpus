@@ -1,0 +1,23 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+37	5	37	5	Cassino	proper	PLACE	Montecassino
+49	3	49	3	Maccario	proper	PERSON	Maccario
+49	6	49	6	Romoaldo	proper	PERSON	Romoaldo
+71	1	71	1	Iacobbe	proper	PERSON	Giacobbe
+80	5	80	5	Dio	proper	DEITY	Dio
+82	4	82	4	Chiesa	proper	GROUP	Chiesa
+83	7	83	7	Dio	proper	DEITY	Dio
+88	1	88	1	Pier	proper	PERSON	Pier
+90	2	90	2	Francesco	proper	PERSON	Francesco
+94	2	94	2	Iordan	proper	PLACE	Giordano
+95	8	95	8	Dio	proper	DEITY	Dio
+97	5	97	5	indi	demonym	GROUP	Indiani
+111	4	111	4	Tauro	proper	ASTRONOMY	Toro
+117	8	117	8	tosco	demonym	GROUP	Toscani
+125	2	125	2	Bëatrice	proper	PERSON	Beatrice
+139	2	139	5	la figlia di Latona	periphrasis	DEITY	Diana
+139	5	139	5	Latona	proper	DEITY	Latona
+142	6	142	6	Iperïone	proper	DEITY	Iperione
+144	6	144	6	Maia	proper	DEITY	Maia
+144	8	144	8	Dïone	proper	DEITY	Dione
+145	7	145	7	Giove	proper	DEITY	Giove
+152	6	152	6	Gemelli	proper	ASTRONOMY	Gemelli

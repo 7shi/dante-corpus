@@ -1,0 +1,11 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+17	5	17	5	Tartari	demonym	GROUP	Tartari
+17	7	17	7	Turchi	demonym	GROUP	Turchi
+18	6	18	6	Aragne	proper	PERSON	Aragne
+21	6	21	6	Tedeschi	demonym	GROUP	Tedeschi
+68	6	68	6	Vitalïano	proper	PERSON	Vitalïano
+70	3	70	3	Fiorentin	demonym	GROUP	Fiorentini
+97	3	97	3	Gerïon	proper	CREATURE	Gerione
+107	2	107	2	Fetonte	proper	PERSON	Fetonte
+109	3	109	3	Icaro	proper	PERSON	Icaro
+133	6	133	6	Gerïone	proper	CREATURE	Gerione

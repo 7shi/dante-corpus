@@ -1,0 +1,24 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+4	2	4	2	Virgilio	proper	PERSON	Virgilio
+27	5	27	7	Geri del Bello	proper	PERSON	Geri del Bello
+29	6	29	6	Altaforte	proper	PLACE	Hautefort
+41	2	41	2	Malebolge	proper	PLACE	Malebolge
+47	2	47	2	Valdichiana	proper	PLACE	Valdichiana
+48	3	48	3	Maremma	proper	PLACE	Maremma
+48	6	48	6	Sardigna	proper	PLACE	Sardegna
+59	3	59	3	Egina	proper	PLACE	Egina
+88	4	88	4	Latino	demonym	GROUP	Latini (Italiani)
+91	1	91	1	Latin	demonym	GROUP	Latini (Italiani)
+109	4	109	4	Arezzo	proper	PLACE	Arezzo
+109	6	109	6	Albero	proper	PERSON	Albero
+109	8	109	8	Siena	proper	PLACE	Siena
+116	5	116	5	Dedalo	proper	PERSON	Dedalo
+120	2	120	2	Minòs	proper	CREATURE	Minosse
+122	6	122	6	sanese	demonym	GROUP	Senesi
+123	4	123	4	francesca	proper	PERSON	Francesca da Rimini
+125	7	125	7	Stricca	proper	PERSON	Stricca
+127	2	127	2	Niccolò	proper	PERSON	Niccolò
+131	1	131	3	Caccia d'Ascian	proper	PERSON	Caccia d'Ascian
+132	3	132	3	Abbagliato	proper	PERSON	Abbagliato
+134	3	134	3	Sanesi	demonym	GROUP	Senesi
+136	9	136	9	Capocchio	proper	PERSON	Capocchio

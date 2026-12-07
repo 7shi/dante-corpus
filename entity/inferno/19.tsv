@@ -1,0 +1,15 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	2	1	2	Simon	proper	PERSON	Simon
+2	5	2	5	Dio	proper	DEITY	Dio
+17	8	17	9	San Giovanni	proper	PERSON	San Giovanni
+53	6	53	6	Bonifazio	proper	PERSON	Bonifacio VIII
+61	2	61	2	Virgilio	proper	PERSON	Virgilio
+85	2	85	2	Iasón	proper	PERSON	Giasone
+86	2	86	2	Maccabei	proper	GROUP	Maccabei
+87	7	87	7	Francia	proper	PLACE	Francia
+91	6	91	7	san Pietro	proper	PERSON	San Pietro
+94	2	94	2	Pier	proper	PERSON	Pier
+94	8	94	8	Matia	proper	PERSON	Matia
+99	6	99	6	Carlo	proper	PERSON	Carlo
+115	2	115	2	Costantin	proper	PERSON	Costantino
+133	1	133	1	Indi	demonym	GROUP	Indiani

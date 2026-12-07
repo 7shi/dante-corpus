@@ -1,0 +1,21 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+7	7	7	7	Luca	proper	PERSON	Luca
+8	2	8	2	Cristo	proper	DEITY	Gesù Cristo
+13	5	13	5	Dio	proper	DEITY	Dio
+14	6	14	6	Virgilio	proper	PERSON	Virgilio
+20	6	20	6	Dio	proper	DEITY	Dio
+27	2	27	2	Cloto	proper	DEITY	Cloto
+32	2	32	2	inferno	proper	PLACE	Inferno
+50	4	50	6	figlia di Taumante	periphrasis	DEITY	Iride
+50	6	50	6	Taumante	proper	PERSON	Taumante
+54	6	54	6	Pietro	proper	PERSON	Pietro
+82	6	82	6	Tito	proper	PERSON	Tito
+84	6	84	6	Giuda	proper	PERSON	Giuda Iscariota
+89	7	89	7	Roma	proper	PLACE	Roma
+91	1	91	1	Stazio	proper	PERSON	Stazio
+92	3	92	3	Tebe	proper	PLACE	Tebe
+92	8	92	8	Achille	proper	PERSON	Achille
+97	2	97	3	l'Eneïda	proper	WORK	Eneide
+101	2	101	2	Virgilio	proper	PERSON	Virgilio
+103	2	103	2	Virgilio	proper	PERSON	Virgilio
+125	3	125	3	Virgilio	proper	PERSON	Virgilio

@@ -1,0 +1,16 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+16	3	16	3	Beatrice	proper	PERSON	Beatrice
+19	5	19	5	Dio	proper	DEITY	Dio
+27	2	27	2	Dio	proper	DEITY	Dio
+28	5	28	5	Dio	proper	DEITY	Dio
+35	3	35	4	Santa Chiesa	proper	GROUP	Chiesa
+49	6	49	6	Ebrei	demonym	GROUP	Ebrei
+66	2	66	2	Ieptè	proper	PERSON	Iefte
+69	3	69	7	il gran duca de' Greci	periphrasis	PERSON	Agamennone
+69	7	69	7	Greci	demonym	GROUP	Greci
+70	3	70	3	Efigènia	proper	PERSON	Ifigenia
+73	2	73	2	Cristiani	demonym	GROUP	Cristiani
+76	7	76	7	Testamento	proper	WORK	Sacra Scrittura (Testamento)
+81	4	81	4	Giudeo	demonym	GROUP	Giudei
+85	2	85	2	Beatrice	proper	PERSON	Beatrice
+122	6	122	6	Beatrice	proper	PERSON	Beatrice

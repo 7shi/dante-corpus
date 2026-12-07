@@ -1,0 +1,11 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+20	2	20	2	Dite	proper	PLACE	Città di Dite / Lucifero
+45	6	45	6	Nilo	proper	PLACE	Nilo
+52	2	52	2	Cocito	proper	PLACE	Cocito
+62	5	62	6	Giuda Scarïotto	proper	PERSON	Giuda Iscariota
+65	8	65	8	Bruto	proper	PERSON	Bruto
+67	5	67	5	Cassio	proper	PERSON	Cassio
+81	4	81	4	inferno	proper	PLACE	Inferno
+89	1	89	1	Lucifero	proper	CREATURE	Lucifero
+117	8	117	8	Giudecca	proper	PLACE	Giudecca
+127	6	127	6	Belzebù	proper	CREATURE	Lucifero (Belzebù)

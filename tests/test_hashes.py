@@ -26,6 +26,7 @@ def test_artifact_hash_and_canto_hashes(tmp_path, monkeypatch):
     monkeypatch.setattr(hashes._dep, "DEP_DIR", tmp_path / "dep")
     monkeypatch.setattr(hashes._skel, "SKEL_DIR", tmp_path / "skel")
     monkeypatch.setattr(hashes._case, "CASE_DIR", tmp_path / "case")
+    monkeypatch.setattr(hashes._entity, "ENTITY_DIR", tmp_path / "entity")
 
     text_path = src_dir / "inferno" / "01.txt"
     text_path.parent.mkdir(parents=True)

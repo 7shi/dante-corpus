@@ -18,14 +18,14 @@ from pathlib import Path
 
 from . import case as _case
 from . import dep as _dep
+from . import entity as _entity
 from . import morph as _morph
 from . import np as _np
 from . import skel as _skel
 from ._paths import SRC_DIR
 
-# `case` is appended, not inserted: adding a key moves no existing artifact's hash, which is
-# the whole reason the pronoun case annex is a sibling directory (see case/PLAN.md).
-LAYERS = ("text", "morph", "np", "dep", "skel", "case")
+# `case` and `entity` are appended, not inserted: adding keys moves no existing artifact's hash.
+LAYERS = ("text", "morph", "np", "dep", "skel", "case", "entity")
 
 _ARTIFACT_PATH = {
     "morph": _morph.artifact_path,
@@ -33,6 +33,7 @@ _ARTIFACT_PATH = {
     "np": _np.artifact_path,
     "dep": _dep.artifact_path,
     "skel": _skel.artifact_path,
+    "entity": _entity.artifact_path,
 }
 
 

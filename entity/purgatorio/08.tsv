@@ -1,0 +1,20 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+12	4	12	4	Dio	proper	DEITY	Dio
+13	1	13	3	Te lucis ante	proper	WORK	Te lucis ante terminum
+37	6	37	6	Maria	proper	DEITY	Maria Vergine
+38	2	38	2	Sordello	proper	PERSON	Sordello
+43	2	43	2	Sordello	proper	PERSON	Sordello
+53	2	53	2	Nin	proper	PERSON	Nino
+62	1	62	1	Sordello	proper	PERSON	Sordello
+64	4	64	4	Virgilio	proper	PERSON	Virgilio
+65	6	65	6	Currado	proper	PERSON	Currado
+66	5	66	5	Dio	proper	DEITY	Dio
+71	3	71	3	Giovanna	proper	PERSON	Giovanna
+80	4	80	4	Melanesi	demonym	GROUP	Milanesi
+81	7	81	7	Gallura	proper	PLACE	Gallura
+94	5	94	5	Sordello	proper	PERSON	Sordello
+99	5	99	5	Eva	proper	PERSON	Eva
+116	2	116	4	Val di Magra	proper	PLACE	Val di Magra
+118	3	118	4	Currado Malaspina	proper	PERSON	Currado Malaspina
+123	3	123	3	Europa	proper	PLACE	Europa
+134	7	134	7	Montone	proper	PLACE	Montone

@@ -1,0 +1,16 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+11	4	11	4	Dio	proper	DEITY	Dio
+12	1	12	1	Pietro	proper	PERSON	Pietro
+13	1	13	1	Indi	demonym	GROUP	Indiani
+15	3	15	3	Cristo	proper	DEITY	Gesù Cristo
+18	7	18	7	Galizia	proper	PLACE	Galizia
+28	3	28	3	Bëatrice	proper	PERSON	Beatrice
+33	2	33	2	Iesù	proper	DEITY	Gesù Cristo
+55	7	55	7	Egitto	proper	PLACE	Egitto
+56	3	56	3	Ierusalemme	proper	PLACE	Gerusalemme
+63	5	63	5	Dio	proper	DEITY	Dio
+82	1	82	1	Indi	demonym	GROUP	Indiani
+90	5	90	5	Dio	proper	DEITY	Dio
+91	2	91	2	Isaia	proper	PERSON	Isaia
+101	5	101	5	Cancro	proper	ASTRONOMY	Cancro
+137	6	137	6	Beatrice	proper	PERSON	Beatrice

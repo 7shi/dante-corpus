@@ -1,0 +1,25 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+47	6	47	6	indi	demonym	GROUP	Indiani
+48	3	48	3	Beatrice	proper	PERSON	Beatrice
+73	4	73	4	Beatrice	proper	PERSON	Beatrice
+80	9	80	9	Roma	proper	PLACE	Roma
+81	2	81	2	Sardi	demonym	GROUP	Sardi
+81	4	81	4	Corsi	demonym	GROUP	Corsi
+83	1	83	1	Pietola	proper	PLACE	Pietole
+83	5	83	5	mantoana	demonym	GROUP	Mantovani
+91	3	91	3	Ismeno	proper	PLACE	Ismeno
+91	7	91	7	Asopo	proper	PLACE	Asopo
+93	4	93	4	Teban	demonym	GROUP	Tebani
+93	6	93	6	Bacco	proper	DEITY	Bacco
+100	1	100	1	Maria	proper	DEITY	Maria Vergine
+101	2	101	2	Cesare	proper	PERSON	Giulio Cesare
+101	5	101	5	Ilerda	proper	PLACE	Lérida (Ilerda)
+102	2	102	2	Marsilia	proper	PLACE	Marsiglia
+102	7	102	7	Ispagna	proper	PLACE	Spagna
+118	5	118	6	San Zeno	proper	PLACE	San Zeno (Verona)
+118	8	118	8	Verona	proper	PLACE	Verona
+119	6	119	6	Barbarossa	proper	PERSON	Federico Barbarossa
+120	5	120	5	Milan	proper	PLACE	Milano
+135	3	135	3	Iordan	proper	PLACE	Giordano
+137	6	137	8	figlio d'Anchise	periphrasis	PERSON	Enea
+137	8	137	8	Anchise	proper	PERSON	Anchise

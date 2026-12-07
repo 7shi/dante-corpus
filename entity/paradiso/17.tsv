@@ -1,0 +1,17 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	4	1	4	Climenè	proper	PERSON	Climenè
+5	3	5	3	Beatrice	proper	PERSON	Beatrice
+19	6	19	6	Virgilio	proper	PERSON	Virgilio
+30	1	30	1	Beatrice	proper	PERSON	Beatrice
+33	1	33	4	l'Agnel di Dio	periphrasis	DEITY	Gesù Cristo
+33	4	33	4	Dio	proper	DEITY	Dio
+35	1	35	1	latin	demonym	GROUP	Latini (Italiani)
+43	2	43	2	indi	demonym	GROUP	Indiani
+46	4	46	4	Ipolito	proper	PERSON	Ippolito
+46	6	46	6	Atene	proper	PLACE	Atene
+48	3	48	3	Fiorenza	proper	PLACE	Firenze
+51	3	51	3	Cristo	proper	DEITY	Gesù Cristo
+71	6	71	6	Lombardo	demonym	GROUP	Lombardi
+82	5	82	5	Guasco	demonym	GROUP	Guasconi
+82	8	82	8	Arrigo	proper	PERSON	Enrico VII
+124	1	124	1	indi	demonym	GROUP	Indiani

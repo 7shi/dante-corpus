@@ -1,0 +1,16 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+13	4	13	7	di Silvïo il parente	periphrasis	PERSON	Enea
+13	5	13	5	Silvïo	proper	PERSON	Silvïo
+20	7	20	7	Roma	proper	PLACE	Roma
+24	7	24	7	Piero	proper	PERSON	Piero
+32	3	32	3	Enëa	proper	PERSON	Enea
+32	6	32	6	Paulo	proper	PERSON	San Paolo
+58	4	58	4	mantoana	demonym	GROUP	Mantovani
+70	3	70	3	Beatrice	proper	PERSON	Beatrice
+76	2	76	4	donna di virtù	periphrasis	PERSON	Beatrice
+91	5	91	5	Dio	proper	DEITY	Dio
+97	3	97	3	Lucia	proper	PERSON	Santa Lucia
+100	1	100	1	Lucia	proper	PERSON	Santa Lucia
+102	7	102	7	Rachele	proper	PERSON	Rachele
+103	2	103	2	Beatrice	proper	PERSON	Beatrice
+103	5	103	5	Dio	proper	DEITY	Dio

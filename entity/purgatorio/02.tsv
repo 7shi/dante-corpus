@@ -1,0 +1,16 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+3	1	3	1	Ierusalèm	proper	PLACE	Gerusalemme
+5	3	5	3	Gange	proper	PLACE	Gange
+5	7	5	7	Bilance	proper	ASTRONOMY	Bilancia
+8	8	8	8	Aurora	proper	DEITY	Aurora
+14	5	14	5	Marte	proper	DEITY	Marte
+29	5	29	5	Dio	proper	DEITY	Dio
+46	3	46	3	Isräel	proper	PLACE	Israele
+46	5	46	5	Aegypto	proper	PLACE	Egitto
+57	6	57	6	Capricorno	proper	ASTRONOMY	Capricorno
+61	2	61	2	Virgilio	proper	PERSON	Virgilio
+91	1	91	1	Casella	proper	PERSON	Casella
+101	5	101	5	Tevero	proper	PLACE	Tevere
+105	3	105	3	Acheronte	proper	PLACE	Acheronte
+112	1	112	7	Amor che ne la mente mi ragiona	proper	WORK	Amor che ne la mente mi ragiona
+123	7	123	7	Dio	proper	DEITY	Dio

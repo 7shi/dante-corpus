@@ -1,0 +1,22 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	6	1	6	Latona	proper	DEITY	Latona
+2	3	2	3	Montone	proper	PLACE	Montone
+2	7	2	7	Libra	proper	ASTRONOMY	Bilancia
+8	3	8	3	Bëatrice	proper	PERSON	Beatrice
+21	4	21	4	Dio	proper	DEITY	Dio
+37	1	37	1	Ieronimo	proper	PERSON	San Girolamo
+41	6	41	7	Spirito Santo	proper	DEITY	Spirito Santo
+77	5	77	5	Dio	proper	DEITY	Dio
+90	3	90	3	Scrittura	proper	WORK	Sacra Scrittura
+96	5	96	5	Vangelio	proper	WORK	Vangelo
+98	5	98	5	Cristo	proper	DEITY	Gesù Cristo
+101	6	101	6	Spani	demonym	GROUP	Spagnoli
+101	10	101	10	Indi	demonym	GROUP	Indiani
+102	3	102	3	Giudei	demonym	GROUP	Giudei
+103	3	103	3	Fiorenza	proper	PLACE	Firenze
+103	5	103	5	Lapi	proper	GROUP	Lapi
+103	7	103	7	Bindi	proper	GROUP	Bindi
+109	3	109	3	Cristo	proper	DEITY	Gesù Cristo
+114	3	114	3	Evangelio	proper	WORK	Vangelo
+124	6	124	7	sant' Antonio	proper	PERSON	Sant'Antonio Abate
+134	2	134	2	Danïel	proper	PERSON	Daniele

@@ -1,0 +1,8 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	2	1	2	Satàn	proper	CREATURE	Lucifero (Satana)
+2	2	2	2	Pluto	proper	DEITY	Pluto
+3	2	3	4	quel savio gentil	periphrasis	PERSON	Virgilio
+11	7	11	7	Michele	proper	DEITY	Arcangelo Michele
+19	4	19	4	Dio	proper	DEITY	Dio
+22	7	22	7	Cariddi	proper	CREATURE	Cariddi
+106	8	106	8	Stige	proper	PLACE	Stige

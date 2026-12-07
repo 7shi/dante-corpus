@@ -1,0 +1,305 @@
+"""Entity Mention Layer for Dante's Divina Commedia.
+
+Serves token-addressed, multi-line capable entity mentions across all 100 cantos,
+covering literal proper nouns (`proper`), epithets and periphrases (`periphrasis`,
+e.g. "quel giusto / figliuol d'Anchise" -> "Enea"), and demonyms/factions (`demonym`,
+e.g. "lombardi", "mantoani").
+
+Like `morph.py`, `np.py`, `dep.py`, and `case.py`, this module stays free of `api`
+and `dante_corpus.harness` so it can be imported directly by `api.py` and `hashes.py`.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, replace
+from pathlib import Path
+
+from ._paths import ENTITY_DIR
+from .morph import Violation
+from .tokenizer import has_alpha, tokenize
+
+MENTION_TYPES = frozenset({"proper", "periphrasis", "demonym"})
+ENTITY_CATEGORIES = frozenset({
+    "PERSON",
+    "DEITY",
+    "CREATURE",
+    "PLACE",
+    "GROUP",
+    "ASTRONOMY",
+    "WORK",
+    "OTHER",
+})
+
+_TSV_HEADER = (
+    "start_line",
+    "start_token",
+    "end_line",
+    "end_token",
+    "text",
+    "mention_type",
+    "category",
+    "canonical",
+)
+
+
+@dataclass(frozen=True)
+class EntityMention:
+    """One token-addressed entity mention (single-line or multi-line)."""
+
+    start_line: int
+    start_token: int
+    end_line: int
+    end_token: int
+    text: str
+    mention_type: str
+    category: str
+    canonical: str = ""
+    entity_id: str = ""
+
+    def span_key(self) -> tuple[int, int, int, int]:
+        return (self.start_line, self.start_token, self.end_line, self.end_token)
+
+    def to_dict(self) -> dict[str, object]:
+        return {
+            "id": self.entity_id,
+            "start_line": self.start_line,
+            "start_token": self.start_token,
+            "end_line": self.end_line,
+            "end_token": self.end_token,
+            "text": self.text,
+            "mention_type": self.mention_type,
+            "category": self.category,
+            "canonical": self.canonical,
+        }
+
+
+def alpha_token_offsets(line_text: str) -> list[tuple[str, int, int]]:
+    """Return 0-based character `(token, start_char, end_char)` for every alpha token in `line_text`."""
+    spans: list[tuple[str, int, int]] = []
+    cursor = 0
+    for tok in tokenize(line_text):
+        end = cursor + len(tok)
+        if has_alpha(tok):
+            spans.append((tok, cursor, end))
+        cursor = end
+    return spans
+
+
+def expected_span_text(
+    text_by_line: dict[int, str],
+    start_line: int,
+    start_token: int,
+    end_line: int,
+    end_token: int,
+) -> str | None:
+    """Compute the deterministic verbatim substring spanning `(start_line, start_token)..(end_line, end_token)`.
+
+    Single-line spans slice the exact substring of that line between the two alpha tokens;
+    multi-line spans slice from `start_token` through the last alpha token of `start_line`,
+    the alpha-token span of any intermediate lines, and the first alpha token through `end_token`
+    of `end_line`, joining lines with a single space.
+    """
+    if start_line > end_line:
+        return None
+    for no in range(start_line, end_line + 1):
+        if no not in text_by_line:
+            return None
+
+    if start_line == end_line:
+        offsets = alpha_token_offsets(text_by_line[start_line])
+        if not (1 <= start_token <= end_token <= len(offsets)):
+            return None
+        c0 = offsets[start_token - 1][1]
+        c1 = offsets[end_token - 1][2]
+        return text_by_line[start_line][c0:c1]
+
+    parts: list[str] = []
+    for no in range(start_line, end_line + 1):
+        offsets = alpha_token_offsets(text_by_line[no])
+        if not offsets:
+            return None
+        if no == start_line:
+            if not (1 <= start_token <= len(offsets)):
+                return None
+            c0, c1 = offsets[start_token - 1][1], offsets[-1][2]
+        elif no == end_line:
+            if not (1 <= end_token <= len(offsets)):
+                return None
+            c0, c1 = offsets[0][1], offsets[end_token - 1][2]
+        else:
+            c0, c1 = offsets[0][1], offsets[-1][2]
+        parts.append(text_by_line[no][c0:c1])
+    return " ".join(parts)
+
+
+def align_line_substring(
+    line_text: str,
+    surface: str,
+    min_token: int = 1,
+) -> tuple[int, int, str] | None:
+    """Align a verbatim surface string within a single line to 1-based `(start_token, end_token, exact_text)`."""
+    offsets = alpha_token_offsets(line_text)
+    if not offsets:
+        return None
+    norm_line = line_text.translate(str.maketrans("’‘`´", "''''")).lower()
+    norm_surf = surface.strip().translate(str.maketrans("’‘`´", "''''")).lower()
+    if not norm_surf:
+        return None
+
+    search_from = offsets[min_token - 1][1] if 1 <= min_token <= len(offsets) else 0
+    idx = norm_line.find(norm_surf, search_from)
+    if idx < 0 and search_from > 0:
+        idx = norm_line.find(norm_surf)
+    if idx < 0:
+        return None
+    end_idx = idx + len(norm_surf)
+
+    overlapping = [
+        i + 1
+        for i, (_, c0, c1) in enumerate(offsets)
+        if c1 > idx and c0 < end_idx
+    ]
+    if not overlapping:
+        return None
+    s_tok, e_tok = overlapping[0], overlapping[-1]
+    exact = line_text[offsets[s_tok - 1][1] : offsets[e_tok - 1][2]]
+    return s_tok, e_tok, exact
+
+
+def assign_ids(mentions: list[EntityMention] | tuple[EntityMention, ...]) -> tuple[EntityMention, ...]:
+    """Sort mentions canonically and assign stable `<start_line>.<ordinal>` IDs."""
+    sorted_mentions = sorted(
+        mentions,
+        key=lambda m: (m.start_line, m.start_token, m.end_line, m.end_token),
+    )
+    ordinals: dict[int, int] = {}
+    out: list[EntityMention] = []
+    for m in sorted_mentions:
+        ord_no = ordinals.get(m.start_line, 0) + 1
+        ordinals[m.start_line] = ord_no
+        out.append(replace(m, entity_id=f"{m.start_line}.{ord_no}"))
+    return tuple(out)
+
+
+def validate_entities(
+    nos: list[int],
+    texts: list[str],
+    mentions: list[EntityMention] | tuple[EntityMention, ...],
+) -> list[Violation]:
+    """Validate all `EntityMention` rows of a canto or line range (hard and soft checks)."""
+    text_by_line = dict(zip(nos, texts))
+    violations: list[Violation] = []
+    seen_spans: set[tuple[int, int, int, int]] = set()
+
+    for m in mentions:
+        span = m.span_key()
+        if span in seen_spans:
+            violations.append(Violation(m.start_line, "dup", f"duplicate entity span {span}"))
+        seen_spans.add(span)
+
+        expected = expected_span_text(
+            text_by_line, m.start_line, m.start_token, m.end_line, m.end_token
+        )
+        if expected is None:
+            violations.append(
+                Violation(m.start_line, "position", f"invalid entity span coordinates {span}")
+            )
+        elif m.text != expected:
+            violations.append(
+                Violation(
+                    m.start_line,
+                    "word",
+                    f"entity span {span} text {m.text!r} != expected {expected!r}",
+                )
+            )
+
+        if m.mention_type not in MENTION_TYPES:
+            violations.append(
+                Violation(
+                    m.start_line,
+                    "type",
+                    f"invalid mention_type {m.mention_type!r} (expected one of {sorted(MENTION_TYPES)})",
+                )
+            )
+        if m.category not in ENTITY_CATEGORIES:
+            violations.append(
+                Violation(
+                    m.start_line,
+                    "category",
+                    f"invalid category {m.category!r} (expected one of {sorted(ENTITY_CATEGORIES)})",
+                )
+            )
+        if not m.canonical.strip():
+            violations.append(
+                Violation(m.start_line, "tag", f"empty canonical name for {m.text!r} at {span}")
+            )
+
+    return violations
+
+
+def _artifact_path(canticle: str, number: int, base_dir: Path | None = None) -> Path:
+    root = base_dir if base_dir is not None else ENTITY_DIR
+    return root / canticle / f"{number:02d}.tsv"
+
+
+artifact_path = _artifact_path
+
+
+def has_entities(canticle: str, number: int, base_dir: Path | None = None) -> bool:
+    return _artifact_path(canticle, number, base_dir).exists()
+
+
+def write_entities(
+    canticle: str,
+    number: int,
+    mentions: list[EntityMention] | tuple[EntityMention, ...],
+    base_dir: Path | None = None,
+) -> Path:
+    path = _artifact_path(canticle, number, base_dir)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    ordered = assign_ids(mentions)
+    out = ["\t".join(_TSV_HEADER)]
+    for m in ordered:
+        out.append(
+            "\t".join([
+                str(m.start_line),
+                str(m.start_token),
+                str(m.end_line),
+                str(m.end_token),
+                m.text,
+                m.mention_type,
+                m.category,
+                m.canonical,
+            ])
+        )
+    path.write_text("\n".join(out) + "\n", encoding="utf-8")
+    return path
+
+
+def load_entities(
+    canticle: str,
+    number: int,
+    base_dir: Path | None = None,
+) -> tuple[EntityMention, ...]:
+    path = _artifact_path(canticle, number, base_dir)
+    if not path.exists():
+        raise FileNotFoundError(path)
+    raw: list[EntityMention] = []
+    for lineno, line in enumerate(path.read_text(encoding="utf-8").splitlines()):
+        if lineno == 0 or not line.strip():
+            continue
+        cells = line.split("\t")
+        cells += [""] * (len(_TSV_HEADER) - len(cells))
+        raw.append(
+            EntityMention(
+                start_line=int(cells[0]),
+                start_token=int(cells[1]),
+                end_line=int(cells[2]),
+                end_token=int(cells[3]),
+                text=cells[4],
+                mention_type=cells[5],
+                category=cells[6],
+                canonical=cells[7],
+            )
+        )
+    return assign_ids(raw)

@@ -1,0 +1,6 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+44	7	44	7	Romagna	proper	PLACE	Romagna
+72	5	72	6	etterno valore	periphrasis	DEITY	Dio
+77	2	77	2	Beatrice	proper	PERSON	Beatrice
+94	1	94	1	Indi	demonym	GROUP	Indiani
+101	6	101	6	Pisistràto	proper	PERSON	Pisistrato

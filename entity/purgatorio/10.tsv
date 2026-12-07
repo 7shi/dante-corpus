@@ -1,0 +1,13 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+14	8	14	8	luna	proper	ASTRONOMY	Luna
+32	7	32	7	Policleto	proper	PERSON	Policleto
+44	3	44	3	Deï	proper	DEITY	Dèi pagani
+50	4	50	4	Maria	proper	DEITY	Maria Vergine
+53	5	53	5	Virgilio	proper	PERSON	Virgilio
+68	5	68	5	Micòl	proper	PERSON	Micol
+72	5	72	5	Micòl	proper	PERSON	Micol
+74	2	74	2	roman	demonym	GROUP	Romani
+75	2	75	2	Gregorio	proper	PERSON	Gregorio
+76	4	76	4	Traiano	proper	PERSON	Traiano
+108	2	108	2	Dio	proper	DEITY	Dio
+121	3	121	3	cristian	demonym	GROUP	Cristiani

@@ -1,0 +1,20 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+4	2	4	2	Fiamminghi	demonym	GROUP	Fiamminghi
+4	4	4	4	Guizzante	proper	PLACE	Wissant
+4	6	4	6	Bruggia	proper	PLACE	Bruges
+7	3	7	3	Padoan	demonym	GROUP	Padovani
+7	6	7	6	Brenta	proper	PLACE	Brenta
+9	3	9	3	Carentana	proper	PLACE	Carinzia
+30	6	30	6	Brunetto	proper	PERSON	Brunetto Latini
+32	2	32	3	Brunetto Latino	proper	PERSON	Brunetto Latini
+62	4	62	4	Fiesole	proper	PLACE	Fiesole
+77	3	77	3	Roman	demonym	GROUP	Romani
+93	4	93	4	Fortuna	proper	DEITY	Fortuna
+95	3	95	3	Fortuna	proper	DEITY	Fortuna
+101	3	101	3	Brunetto	proper	PERSON	Brunetto Latini
+109	1	109	1	Priscian	proper	PERSON	Prisciano
+110	2	110	4	Francesco d'Accorso	proper	PERSON	Francesco d'Accorso
+113	4	113	4	Arno	proper	PLACE	Arno
+113	6	113	6	Bacchiglione	proper	PLACE	Bacchiglione
+119	5	119	5	Tesoro	proper	WORK	Tresor (Brunetto Latini)
+122	4	122	4	Verona	proper	PLACE	Verona

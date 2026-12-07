@@ -1,0 +1,40 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+19	2	19	2	Dio	proper	DEITY	Dio
+32	8	32	8	Teban	demonym	GROUP	Tebani
+34	1	34	1	Anfïarao	proper	PERSON	Anfiarao
+36	3	36	3	Minòs	proper	CREATURE	Minosse
+40	2	40	2	Tiresia	proper	PERSON	Tiresia
+46	1	46	1	Aronta	proper	PERSON	Aronta
+47	5	47	5	Luni	proper	PLACE	Luni
+48	2	48	2	Carrarese	demonym	GROUP	Carraresi
+55	1	55	1	Manto	proper	PERSON	Manto
+59	7	59	7	Baco	proper	DEITY	Bacco
+61	3	61	3	Italia	proper	PLACE	Italia
+62	5	62	5	Alpe	proper	PLACE	Alpi
+62	8	62	8	Lamagna	proper	PLACE	Germania (Lamagna)
+63	2	63	2	Tiralli	proper	PLACE	Tirolo
+63	6	63	6	Benaco	proper	PLACE	Lago di Garda (Benaco)
+65	2	65	2	Garda	proper	PLACE	Garda
+65	4	65	5	Val Camonica	proper	PLACE	Val Camonica
+65	7	65	7	Pennino	proper	PLACE	Appennino
+68	5	68	5	Brescia	proper	PLACE	Brescia
+70	2	70	2	Peschiera	proper	PLACE	Peschiera del Garda
+71	3	71	3	Bresciani	demonym	GROUP	Bresciani
+71	5	71	5	Bergamaschi	demonym	GROUP	Bergamaschi
+74	6	74	6	Benaco	proper	PLACE	Lago di Garda (Benaco)
+77	3	77	3	Benaco	proper	PLACE	Lago di Garda (Benaco)
+77	5	77	5	Mencio	proper	PLACE	Mincio
+78	3	78	3	Governol	proper	PLACE	Governolo
+78	7	78	7	Po	proper	PLACE	Po
+93	1	93	1	Mantüa	proper	PLACE	Mantova
+95	6	95	6	Casalodi	proper	GROUP	Casalodi
+96	2	96	2	Pinamonte	proper	PERSON	Pinamonte
+108	3	108	3	Grecia	proper	PLACE	Grecia
+110	7	110	7	Calcanta	proper	PERSON	Calcante
+111	2	111	2	Aulide	proper	PLACE	Aulide
+112	1	112	1	Euripilo	proper	PERSON	Euripilo
+116	1	116	2	Michele Scotto	proper	PERSON	Michele Scotto
+118	2	118	3	Guido Bonatti	proper	PERSON	Guido Bonatti
+118	5	118	5	Asdente	proper	PERSON	Asdente
+126	2	126	2	Sobilia	proper	PLACE	Siviglia
+126	3	126	3	Caino	proper	PERSON	Caino

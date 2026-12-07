@@ -1,0 +1,29 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+11	2	11	2	Bëatrice	proper	PERSON	Beatrice
+43	2	43	2	Tupino	proper	PLACE	Topino
+44	6	44	6	Ubaldo	proper	PERSON	Ubaldo
+46	2	46	2	Perugia	proper	PLACE	Perugia
+47	2	47	3	Porta Sole	proper	PLACE	Porta Sole (Perugia)
+48	4	48	4	Nocera	proper	PLACE	Nocera Umbra
+48	6	48	6	Gualdo	proper	PLACE	Gualdo Tadino
+51	6	51	6	Gange	proper	PLACE	Gange
+53	3	53	3	Ascesi	proper	PLACE	Assisi
+54	2	54	2	Orïente	proper	PLACE	Oriente
+68	2	68	2	Amiclate	proper	PERSON	Amiclate
+71	4	71	4	Maria	proper	DEITY	Maria Vergine
+72	3	72	3	Cristo	proper	DEITY	Gesù Cristo
+74	1	74	1	Francesco	proper	PERSON	Francesco
+74	3	74	3	Povertà	proper	DEITY	Madonna Povertà
+79	5	79	5	Bernardo	proper	PERSON	Bernardo
+83	2	83	2	Egidio	proper	PERSON	Egidio
+83	4	83	4	Silvestro	proper	PERSON	Silvestro
+85	1	85	1	Indi	demonym	GROUP	Indiani
+89	3	89	6	fi' di Pietro Bernardone	periphrasis	PERSON	San Francesco d'Assisi
+89	5	89	6	Pietro Bernardone	proper	PERSON	Pietro Bernardone
+92	2	92	2	Innocenzio	proper	PERSON	Innocenzio
+98	3	98	3	Onorio	proper	PERSON	Onorio
+102	2	102	2	Cristo	proper	DEITY	Gesù Cristo
+106	5	106	5	Tevero	proper	PLACE	Tevere
+106	7	106	7	Arno	proper	PLACE	Arno
+107	2	107	2	Cristo	proper	DEITY	Gesù Cristo
+120	2	120	2	Pietro	proper	PERSON	Pietro

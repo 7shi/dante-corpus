@@ -1,0 +1,72 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+10	6	10	6	Roma	proper	PLACE	Roma
+13	2	13	2	Beatrice	proper	PERSON	Beatrice
+15	6	15	6	Ginevra	proper	PERSON	Ginevra
+25	6	25	7	San Giovanni	proper	PERSON	San Giovanni
+37	3	37	3	Leon	proper	ASTRONOMY	Leone (costellazione)
+47	5	47	5	Marte	proper	DEITY	Marte
+47	8	47	8	Batista	proper	PERSON	San Giovanni Battista
+50	2	50	2	Campi	proper	PLACE	Campi Bisenzio
+50	4	50	4	Certaldo	proper	PLACE	Certaldo
+50	7	50	7	Fegghine	proper	PLACE	Figline Valdarno
+53	8	53	8	Galluzzo	proper	PLACE	Galluzzo
+54	3	54	3	Trespiano	proper	PLACE	Trespiano
+56	4	56	4	Aguglion	proper	PLACE	Aguglione
+56	8	56	8	Signa	proper	PLACE	Signa
+59	5	59	5	Cesare	proper	PERSON	Giulio Cesare
+61	4	61	4	fiorentino	demonym	GROUP	Fiorentini
+62	6	62	6	Simifonti	proper	PLACE	Semifonte
+64	2	64	2	Montemurlo	proper	PLACE	Montemurlo
+64	5	64	5	Conti	proper	GROUP	Conti Guidi
+65	3	65	3	Cerchi	proper	GROUP	Cerchi
+65	7	65	7	Acone	proper	PLACE	Acone
+66	4	66	4	Valdigrieve	proper	PLACE	Valdigreve
+66	6	66	6	Buondelmonti	proper	GROUP	Buondelmonti
+73	4	73	4	Luni	proper	PLACE	Luni
+73	6	73	6	Orbisaglia	proper	PLACE	Urbisaglia
+75	5	75	5	Chiusi	proper	PLACE	Chiusi
+75	7	75	7	Sinigaglia	proper	PLACE	Senigallia
+84	4	84	4	Fiorenza	proper	PLACE	Firenze
+84	6	84	6	Fortuna	proper	DEITY	Fortuna
+86	8	86	8	Fiorentini	demonym	GROUP	Fiorentini
+88	4	88	4	Ughi	proper	GROUP	Ughi
+88	8	88	8	Catellini	proper	GROUP	Catellini
+89	1	89	1	Filippi	proper	GROUP	Filippi
+89	2	89	2	Greci	demonym	GROUP	Greci
+89	3	89	3	Ormanni	proper	GROUP	Ormanni
+89	5	89	5	Alberichi	proper	GROUP	Alberichi
+92	5	92	5	Sannella	proper	GROUP	Della Sannella
+92	9	92	9	Arca	proper	PLACE	Arca dell'Alleanza
+93	2	93	2	Soldanieri	proper	GROUP	Soldanieri
+93	4	93	4	Ardinghi	proper	GROUP	Ardinghi
+93	6	93	6	Bostichi	proper	GROUP	Bostichi
+97	3	97	3	Ravignani	proper	GROUP	Ravignani
+98	3	98	3	Guido	proper	PERSON	Guido
+99	4	99	4	Bellincione	proper	PERSON	Bellincion Berti
+100	4	100	4	Pressa	proper	GROUP	Della Pressa
+101	6	101	6	Galigaio	proper	GROUP	Galigai
+103	7	103	7	Vaio	proper	PERSON	Vaio
+104	1	104	1	Sacchetti	proper	GROUP	Sacchetti
+104	2	104	2	Giuochi	proper	GROUP	Giuochi
+104	3	104	3	Fifanti	proper	GROUP	Fifanti
+104	5	104	5	Barucci	proper	GROUP	Barucci
+105	2	105	2	Galli	demonym	GROUP	Galli
+106	7	106	7	Calfucci	proper	GROUP	Calfucci
+108	4	108	4	Sizii	proper	GROUP	Sizii
+108	6	108	6	Arrigucci	proper	GROUP	Arrigucci
+111	2	111	2	Fiorenza	proper	PLACE	Firenze
+119	6	119	7	Ubertin Donato	proper	PERSON	Ubertin Donato
+121	4	121	4	Caponsacco	proper	PERSON	Caponsacco
+122	4	122	4	Fiesole	proper	PLACE	Fiesole
+123	3	123	3	Giuda	proper	PERSON	Giuda Iscariota
+123	5	123	5	Infangato	proper	PERSON	Infangato
+126	8	126	8	Pera	proper	PLACE	Porta Peruzza
+129	4	129	4	Tommaso	proper	PERSON	Tommaso d'Aquino
+133	3	133	3	Gualterotti	proper	GROUP	Gualterotti
+133	5	133	5	Importuni	proper	GROUP	Importuni
+134	4	134	4	Borgo	proper	PLACE	Borgo Santi Apostoli
+140	2	140	2	Buondelmonte	proper	PERSON	Buondelmonte
+143	2	143	2	Dio	proper	DEITY	Dio
+143	7	143	7	Ema	proper	PLACE	Ema
+146	6	146	6	Fiorenza	proper	PLACE	Firenze
+149	3	149	3	Fiorenza	proper	PLACE	Firenze

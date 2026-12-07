@@ -1,0 +1,16 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+2	7	2	7	luna	proper	ASTRONOMY	Luna
+3	7	3	7	Saturno	proper	DEITY	Saturno
+4	5	4	6	Maggior Fortuna	proper	ASTRONOMY	Maggior Fortuna
+10	7	10	7	sol	proper	ASTRONOMY	Sole
+22	3	22	3	Ulisse	proper	PERSON	Ulisse
+28	2	28	2	Virgilio	proper	PERSON	Virgilio
+65	1	65	1	indi	demonym	GROUP	Indiani
+76	4	76	4	Dio	proper	DEITY	Dio
+92	6	92	6	Dio	proper	DEITY	Dio
+99	6	99	6	Petri	proper	PERSON	San Pietro
+100	2	100	2	Sïestri	proper	PLACE	Sestri Levante
+100	4	100	4	Chiaveri	proper	PLACE	Chiavari
+107	5	107	5	roman	demonym	GROUP	Romani
+113	2	113	2	Dio	proper	DEITY	Dio
+142	9	142	9	Alagia	proper	PERSON	Alagia

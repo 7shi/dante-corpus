@@ -1,0 +1,25 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+5	2	5	2	Aretini	demonym	GROUP	Aretini
+29	5	29	5	Barbariccia	proper	CREATURE	Barbariccia
+34	2	34	2	Graffiacan	proper	CREATURE	Graffiacane
+40	2	40	2	Rubicante	proper	CREATURE	Rubicante
+48	6	48	6	Navarra	proper	PLACE	Navarra
+52	7	52	7	Tebaldo	proper	PERSON	Tebaldo
+55	2	55	2	Cirïatto	proper	CREATURE	Ciriatto
+59	2	59	2	Barbariccia	proper	CREATURE	Barbariccia
+70	2	70	2	Libicocco	proper	CREATURE	Libicocco
+73	1	73	1	Draghignazzo	proper	CREATURE	Draghignazzo
+81	6	81	6	Gomita	proper	PERSON	Gomita
+82	3	82	3	Gallura	proper	PLACE	Gallura
+88	5	88	6	Michel Zanche	proper	PERSON	Michel Zanche
+89	2	89	2	Logodoro	proper	PLACE	Logudoro
+89	7	89	7	Sardigna	proper	PLACE	Sardegna
+94	7	94	7	Farfarello	proper	CREATURE	Farfarello
+99	1	99	1	Toschi	demonym	GROUP	Toscani
+99	3	99	3	Lombardi	demonym	GROUP	Lombardi
+100	4	100	4	Malebranche	proper	CREATURE	Malebranche
+106	1	106	1	Cagnazzo	proper	CREATURE	Cagnazzo
+112	1	112	1	Alichin	proper	CREATURE	Alichino
+121	2	121	2	Navarrese	demonym	GROUP	Navarresi
+133	2	133	2	Calcabrina	proper	CREATURE	Calcabrina
+145	1	145	1	Barbariccia	proper	CREATURE	Barbariccia

@@ -1,0 +1,15 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+11	4	11	4	Libano	proper	PLACE	Libano
+25	5	25	5	sol	proper	ASTRONOMY	Sole
+46	4	46	4	Virgilio	proper	PERSON	Virgilio
+49	2	49	2	Virgilio	proper	PERSON	Virgilio
+50	3	50	3	Virgilio	proper	PERSON	Virgilio
+51	1	51	1	Virgilio	proper	PERSON	Virgilio
+55	1	55	1	Dante	proper	PERSON	Dante
+55	3	55	3	Virgilio	proper	PERSON	Virgilio
+68	6	68	6	Minerva	proper	DEITY	Minerva
+73	7	73	7	Beatrice	proper	PERSON	Beatrice
+83	5	83	5	Domine	proper	DEITY	Dio
+86	5	86	5	Italia	proper	PLACE	Italia
+142	4	142	4	Dio	proper	DEITY	Dio
+143	2	143	2	Letè	proper	PLACE	Lete

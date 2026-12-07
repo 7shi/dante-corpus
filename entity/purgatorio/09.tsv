@@ -1,0 +1,16 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	4	1	4	Titone	proper	PERSON	Titone
+10	9	10	9	Adamo	proper	PERSON	Adamo
+23	5	23	5	Ganimede	proper	PERSON	Ganimede
+34	3	34	3	Achille	proper	PERSON	Achille
+37	5	37	5	Chirón	proper	CREATURE	Chirone
+37	7	37	7	Schiro	proper	PLACE	Sciro
+39	5	39	5	Greci	demonym	GROUP	Greci
+49	5	49	5	purgatorio	proper	PLACE	Purgatorio
+55	8	55	8	Lucia	proper	PERSON	Santa Lucia
+58	1	58	1	Sordel	proper	PERSON	Sordello
+104	4	104	4	Dio	proper	DEITY	Dio
+127	2	127	2	Pier	proper	PERSON	Pier
+137	1	137	1	Tarpëa	proper	PLACE	Rupe Tarpea
+138	1	138	1	Metello	proper	PERSON	Metello
+140	2	140	4	Te Deum laudamus	proper	WORK	Te Deum

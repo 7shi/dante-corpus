@@ -1,0 +1,14 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+12	8	12	8	Anania	proper	PERSON	Anania
+41	4	41	4	Moïsè	proper	PERSON	Mosè
+48	6	48	6	Dio	proper	DEITY	Dio
+53	5	53	5	Cristo	proper	DEITY	Gesù Cristo
+56	8	56	8	Dio	proper	DEITY	Dio
+77	2	77	2	Beatrice	proper	PERSON	Beatrice
+84	3	84	4	prima virtù	periphrasis	DEITY	Dio
+103	1	103	1	Indi	demonym	GROUP	Indiani
+109	7	109	7	Dio	proper	DEITY	Dio
+118	6	118	6	Virgilio	proper	PERSON	Virgilio
+126	5	126	5	Nembròt	proper	PERSON	Nembrotto
+134	1	134	1	I	proper	DEITY	Dio (I)
+136	2	136	2	El	proper	DEITY	Dio (El)

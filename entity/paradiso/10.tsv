@@ -1,0 +1,29 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+13	4	13	4	indi	demonym	GROUP	Indiani
+37	2	37	2	Bëatrice	proper	PERSON	Beatrice
+52	2	52	2	Bëatrice	proper	PERSON	Beatrice
+53	3	53	3	Sol	proper	ASTRONOMY	Sole
+56	7	56	7	Dio	proper	DEITY	Dio
+60	2	60	2	Bëatrice	proper	PERSON	Beatrice
+67	3	67	6	la figlia di Latona	periphrasis	DEITY	Diana
+67	6	67	6	Latona	proper	DEITY	Latona
+95	2	95	2	Domenico	proper	PERSON	Domenico
+98	7	98	7	Alberto	proper	PERSON	Alberto
+99	3	99	3	Cologna	proper	PLACE	Colonia
+99	6	99	8	Thomas d'Aquino	proper	PERSON	Tommaso d'Aquino
+104	2	104	2	Grazïan	proper	PERSON	Graziano
+105	6	105	6	paradiso	proper	PLACE	Paradiso
+107	2	107	2	Pietro	proper	PERSON	Pietro
+108	3	108	4	Santa Chiesa	proper	GROUP	Chiesa
+119	5	119	5	cristiani	demonym	GROUP	Cristiani
+120	3	120	3	latino	demonym	GROUP	Latini (Italiani)
+120	4	120	4	Augustin	proper	PERSON	Sant'Agostino
+128	3	128	3	Cieldauro	proper	PLACE	San Pietro in Ciel d'Oro
+131	2	131	2	Isidoro	proper	PERSON	Isidoro
+131	4	131	4	Beda	proper	PERSON	Beda
+131	7	131	7	Riccardo	proper	PERSON	Riccardo
+136	7	136	7	Sigieri	proper	PERSON	Sigieri
+137	4	137	7	Vico de li Strami	proper	PLACE	Rue du Fouarre (Vico degli Strami)
+139	1	139	1	Indi	demonym	GROUP	Indiani
+140	5	140	8	la sposa di Dio	periphrasis	GROUP	Chiesa
+140	8	140	8	Dio	proper	DEITY	Dio

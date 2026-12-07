@@ -1,0 +1,12 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+14	8	14	8	Bëatrice	proper	PERSON	Beatrice
+44	2	44	2	paradiso	proper	PLACE	Paradiso
+97	4	97	4	Dio	proper	DEITY	Dio
+105	3	105	3	sol	proper	ASTRONOMY	Sole
+122	3	122	3	Dio	proper	DEITY	Dio
+128	3	128	3	Bëatrice	proper	PERSON	Beatrice
+137	4	137	4	Arrigo	proper	PERSON	Enrico VII
+137	8	137	8	Italia	proper	PLACE	Italia
+145	6	145	6	Dio	proper	DEITY	Dio
+147	3	147	4	Simon mago	proper	PERSON	Simon Mago
+148	5	148	5	Alagna	proper	PLACE	Anagni

@@ -1,0 +1,30 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+25	6	25	6	Anchise	proper	PERSON	Anchise
+26	4	26	6	nostra maggior musa	periphrasis	PERSON	Virgilio
+27	3	27	3	Eliso	proper	PLACE	Campi Elisi
+29	2	29	2	Deï	proper	DEITY	Dèi pagani
+37	1	37	1	Indi	demonym	GROUP	Indiani
+70	5	70	5	Beatrice	proper	PERSON	Beatrice
+97	1	97	1	Fiorenza	proper	PLACE	Firenze
+107	6	107	6	Sardanapalo	proper	PERSON	Sardanapalo
+109	5	109	5	Montemalo	proper	PLACE	Monte Mario
+110	3	110	3	Uccellatoio	proper	PLACE	Uccellatoio
+112	1	112	2	Bellincion Berti	proper	PERSON	Bellincion Berti
+115	6	115	6	Nerli	proper	GROUP	Nerli
+115	10	115	10	Vecchio	proper	PERSON	Vecchio
+120	3	120	3	Francia	proper	PLACE	Francia
+126	3	126	3	Troiani	demonym	GROUP	Troiani
+126	5	126	5	Fiesole	proper	PLACE	Fiesole
+126	8	126	8	Roma	proper	PLACE	Roma
+128	2	128	2	Cianghella	proper	PERSON	Cianghella
+128	4	128	5	Lapo Salterello	proper	PERSON	Lapo Salterello
+129	4	129	4	Cincinnato	proper	PERSON	Cincinnato
+129	6	129	6	Corniglia	proper	PERSON	Cornelia
+133	1	133	1	Maria	proper	DEITY	Maria Vergine
+134	6	134	6	Batisteo	proper	PLACE	Battistero di San Giovanni
+135	3	135	3	cristiano	demonym	GROUP	Cristiani
+135	5	135	5	Cacciaguida	proper	PERSON	Cacciaguida
+136	1	136	1	Moronto	proper	PERSON	Moronto
+136	6	136	6	Eliseo	proper	PERSON	Eliseo
+137	9	137	9	Pado	proper	PLACE	Po
+139	5	139	5	Currado	proper	PERSON	Currado

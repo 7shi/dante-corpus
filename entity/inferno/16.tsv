@@ -1,0 +1,16 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+33	5	33	5	'nferno	proper	PLACE	Inferno
+37	6	37	6	Gualdrada	proper	PERSON	Gualdrada
+38	1	38	2	Guido Guerra	proper	PERSON	Guido Guerra
+41	2	41	3	Tegghiaio Aldobrandi	proper	PERSON	Tegghiaio Aldobrandi
+44	1	44	2	Iacopo Rusticucci	proper	PERSON	Iacopo Rusticucci
+70	2	70	3	Guiglielmo Borsiere	proper	PERSON	Guiglielmo Borsiere
+75	1	75	1	Fiorenza	proper	PLACE	Firenze
+86	1	86	1	Indi	demonym	GROUP	Indiani
+95	3	95	4	Monte Viso	proper	PLACE	Monviso
+96	6	96	6	Apennino	proper	PLACE	Appennino
+97	4	97	4	Acquacheta	proper	PLACE	Acquacheta
+99	3	99	3	Forlì	proper	PLACE	Forlì
+100	4	100	5	San Benedetto	proper	PERSON	San Benedetto
+101	3	101	3	Alpe	proper	PLACE	Alpi
+128	3	128	3	comedìa	proper	WORK	Commedia

@@ -1,0 +1,35 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+9	2	9	2	Puglia	proper	PLACE	Puglia
+10	3	10	3	Troiani	demonym	GROUP	Troiani
+12	2	12	2	Livïo	proper	PERSON	Tito Livio
+14	4	14	5	Ruberto Guiscardo	proper	PERSON	Roberto il Guiscardo
+16	2	16	2	Ceperan	proper	PLACE	Ceprano
+17	2	17	2	Pugliese	demonym	GROUP	Pugliesi
+17	6	17	6	Tagliacozzo	proper	PLACE	Tagliacozzo
+18	7	18	7	Alardo	proper	PERSON	Alardo
+31	5	31	5	Mäometto	proper	PERSON	Maometto
+32	7	32	7	Alì	proper	PERSON	Alì
+50	3	50	3	'nferno	proper	PLACE	Inferno
+55	5	55	5	Dolcin	proper	PERSON	Fra Dolcino
+59	6	59	6	Noarese	demonym	GROUP	Novaresi
+62	1	62	1	Mäometto	proper	PERSON	Maometto
+63	1	63	1	indi	demonym	GROUP	Indiani
+73	3	73	5	Pier da Medicina	proper	PERSON	Pier da Medicina
+75	3	75	3	Vercelli	proper	PLACE	Vercelli
+75	5	75	5	Marcabò	proper	PLACE	Marcabò
+76	8	76	8	Fano	proper	PLACE	Fano
+77	3	77	3	Guido	proper	PERSON	Guido
+77	7	77	7	Angiolello	proper	PERSON	Angiolello
+80	6	80	6	Cattolica	proper	PLACE	Cattolica
+82	5	82	5	Cipri	proper	PLACE	Cipro
+82	8	82	8	Maiolica	proper	PLACE	Maiorca
+83	7	83	7	Nettuno	proper	DEITY	Nettuno
+89	8	89	8	Focara	proper	PLACE	Focara
+98	2	98	2	Cesare	proper	PERSON	Giulio Cesare
+102	1	102	1	Curïo	proper	PERSON	Curione
+106	6	106	6	Mosca	proper	PERSON	Mosca
+108	8	108	8	tosca	demonym	GROUP	Toscani
+134	5	134	7	Bertram dal Bornio	proper	PERSON	Bertran de Born
+137	1	137	1	Achitofèl	proper	PERSON	Achitofel
+137	6	137	6	Absalone	proper	PERSON	Assalonne
+138	3	138	3	Davìd	proper	PERSON	Davide

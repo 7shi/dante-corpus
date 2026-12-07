@@ -1,0 +1,27 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+4	1	4	1	Indi	demonym	GROUP	Indiani
+15	6	15	6	Caton	proper	PERSON	Catone l'Uticense
+16	4	16	4	Dio	proper	DEITY	Dio
+31	2	31	2	Alessandro	proper	PERSON	Alessandro
+32	2	32	2	Indïa	proper	PLACE	India
+52	2	52	2	Giove	proper	DEITY	Giove
+56	2	56	2	Mongibello	proper	PLACE	Etna (Mongibello)
+57	3	57	3	Vulcano	proper	DEITY	Vulcano
+58	9	58	9	Flegra	proper	PLACE	Flegra
+63	2	63	2	Capaneo	proper	PERSON	Capaneo
+69	3	69	3	Tebe	proper	PLACE	Tebe
+70	1	70	1	Dio	proper	DEITY	Dio
+79	3	79	3	Bulicame	proper	PLACE	Bulicame
+95	7	95	7	Creta	proper	PLACE	Creta
+98	9	98	9	Ida	proper	PLACE	Monte Ida
+100	1	100	1	Rëa	proper	DEITY	Rea
+104	7	104	7	Dammiata	proper	PLACE	Damietta
+105	2	105	2	Roma	proper	PLACE	Roma
+109	2	109	2	indi	demonym	GROUP	Indiani
+116	2	116	2	Acheronte	proper	PLACE	Acheronte
+116	3	116	3	Stige	proper	PLACE	Stige
+116	5	116	5	Flegetonta	proper	PLACE	Flegetonte
+119	2	119	2	Cocito	proper	PLACE	Cocito
+131	1	131	1	Flegetonta	proper	PLACE	Flegetonte
+131	3	131	3	Letè	proper	PLACE	Lete
+136	1	136	1	Letè	proper	PLACE	Lete

@@ -1,0 +1,10 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	1	1	2	Vergine Madre	periphrasis	DEITY	Maria Vergine
+38	2	38	2	Beatrice	proper	PERSON	Beatrice
+40	4	40	4	Dio	proper	DEITY	Dio
+43	1	43	1	indi	demonym	GROUP	Indiani
+49	1	49	1	Bernardo	proper	PERSON	Bernardo
+66	6	66	6	Sibilla	proper	PERSON	Sibilla
+96	3	96	3	Nettuno	proper	DEITY	Nettuno
+96	8	96	8	Argo	proper	CREATURE	Argo
+145	1	145	10	l'amor che move il sole e l'altre stelle	periphrasis	DEITY	Dio

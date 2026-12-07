@@ -1,0 +1,18 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+2	3	2	3	sole	proper	ASTRONOMY	Sole
+2	8	2	8	Aquario	proper	ASTRONOMY	Acquario
+37	3	37	3	Malebolge	proper	PLACE	Malebolge
+85	5	85	5	Libia	proper	PLACE	Libia
+89	7	89	7	Etïopia	proper	PLACE	Etiopia
+90	8	90	9	Mar Rosso	proper	PLACE	Mar Rosso
+119	4	119	4	Dio	proper	DEITY	Dio
+122	8	122	8	Toscana	proper	PLACE	Toscana
+125	9	125	10	Vanni Fucci	proper	PERSON	Vanni Fucci
+126	3	126	3	Pistoia	proper	PLACE	Pistoia
+143	1	143	1	Pistoia	proper	PLACE	Pistoia
+143	6	143	6	Neri	demonym	GROUP	Guelfi Neri
+144	2	144	2	Fiorenza	proper	PLACE	Firenze
+145	2	145	2	Marte	proper	DEITY	Marte
+145	5	145	7	Val di Magra	proper	PLACE	Val di Magra
+148	2	148	3	Campo Picen	proper	PLACE	Campo Piceno
+150	4	150	4	Bianco	demonym	GROUP	Guelfi Bianchi

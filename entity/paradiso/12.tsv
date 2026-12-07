@@ -1,0 +1,39 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+12	2	12	2	Iunone	proper	DEITY	Giunone
+17	5	17	5	Dio	proper	DEITY	Dio
+17	7	17	7	Noè	proper	PERSON	Noè
+37	4	37	4	Cristo	proper	DEITY	Gesù Cristo
+47	1	47	1	Zefiro	proper	DEITY	Zefiro
+48	5	48	5	Europa	proper	PLACE	Europa
+52	4	52	4	Calaroga	proper	PLACE	Caleruega
+56	4	56	4	cristiana	demonym	GROUP	Cristiani
+70	1	70	1	Domenico	proper	PERSON	Domenico
+71	7	71	7	Cristo	proper	DEITY	Gesù Cristo
+73	7	73	7	Cristo	proper	DEITY	Gesù Cristo
+75	7	75	7	Cristo	proper	DEITY	Gesù Cristo
+79	5	79	5	Felice	proper	PERSON	Felice
+80	5	80	5	Giovanna	proper	PERSON	Giovanna
+83	4	83	4	Ostïense	proper	PERSON	Enrico di Susa (Ostiense)
+83	7	83	7	Taddeo	proper	PERSON	Taddeo
+93	6	93	6	Dei	proper	DEITY	Dèi pagani
+107	4	107	5	Santa Chiesa	proper	GROUP	Chiesa
+110	8	110	8	Tomma	proper	PERSON	Tommaso d'Aquino
+124	5	124	5	Casal	proper	PLACE	Casale Monferrato
+124	8	124	8	Acquasparta	proper	PLACE	Acquasparta
+127	6	127	6	Bonaventura	proper	PERSON	Bonaventura
+128	2	128	2	Bagnoregio	proper	PLACE	Bagnoregio
+130	1	130	1	Illuminato	proper	PERSON	Illuminato
+130	3	130	3	Augustin	proper	PERSON	Sant'Agostino
+132	5	132	5	Dio	proper	DEITY	Dio
+133	1	133	1	Ugo	proper	PERSON	Ugo
+133	3	133	4	San Vittore	proper	PLACE	San Vittore
+134	2	134	3	Pietro Mangiadore	proper	PERSON	Pietro Mangiadore
+134	5	134	6	Pietro Spano	proper	PERSON	Pietro Spano
+136	1	136	1	Natàn	proper	PERSON	Natàn
+137	1	137	1	Crisostomo	proper	PERSON	Crisostomo
+137	3	137	3	Anselmo	proper	PERSON	Anselmo
+137	6	137	6	Donato	proper	PERSON	Donato
+139	1	139	1	Rabano	proper	PERSON	Rabano
+140	4	140	4	Giovacchino	proper	PERSON	Giovacchino
+144	3	144	3	Tommaso	proper	PERSON	Tommaso d'Aquino
+144	7	144	7	latino	demonym	GROUP	Latini (Italiani)

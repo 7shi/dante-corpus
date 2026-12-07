@@ -1,0 +1,30 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+71	3	71	3	Indo	proper	PLACE	Indo
+72	2	72	2	Cristo	proper	DEITY	Gesù Cristo
+83	3	83	3	Scrittura	proper	WORK	Sacra Scrittura
+101	3	101	4	Spirito Santo	proper	DEITY	Spirito Santo
+102	4	102	4	Romani	demonym	GROUP	Romani
+104	8	104	8	Cristo	proper	DEITY	Gesù Cristo
+106	5	106	5	Cristo	proper	DEITY	Gesù Cristo
+108	8	108	8	Cristo	proper	DEITY	Gesù Cristo
+109	3	109	3	Cristian	demonym	GROUP	Cristiani
+109	6	109	6	Etïòpe	demonym	GROUP	Etiopi
+112	5	112	5	Perse	demonym	GROUP	Persiani
+115	8	115	8	Alberto	proper	PERSON	Alberto
+117	6	117	6	Praga	proper	PLACE	Praga
+118	8	118	8	Senna	proper	PLACE	Senna
+122	4	122	4	Scotto	proper	PERSON	Scotto
+122	7	122	7	Inghilese	demonym	GROUP	Inglesi
+125	4	125	4	Spagna	proper	PLACE	Spagna
+125	9	125	9	Boemme	proper	PLACE	Boemia
+127	3	127	3	Ciotto	proper	PERSON	Ciotto
+127	5	127	5	Ierusalemme	proper	PLACE	Gerusalemme
+132	2	132	2	Anchise	proper	PERSON	Anchise
+139	4	139	4	Portogallo	proper	PLACE	Portogallo
+139	7	139	7	Norvegia	proper	PLACE	Norvegia
+140	7	140	7	Rascia	proper	PLACE	Rascia (Serbia)
+141	8	141	8	Vinegia	proper	PLACE	Venezia
+142	3	142	3	Ungheria	proper	PLACE	Ungheria
+143	5	143	5	Navarra	proper	PLACE	Navarra
+146	3	146	3	Niccosïa	proper	PLACE	Nicosia
+146	5	146	5	Famagosta	proper	PLACE	Famagosta

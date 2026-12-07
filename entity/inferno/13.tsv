@@ -1,0 +1,20 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	6	1	6	Nesso	proper	CREATURE	Nesso
+6	8	6	8	tòsco	demonym	GROUP	Toscani
+9	2	9	2	Cecina	proper	PLACE	Cecina
+9	4	9	4	Corneto	proper	PLACE	Corneto (Tarquinia)
+10	4	10	4	Arpie	proper	CREATURE	Arpie
+11	5	11	5	Strofade	proper	PLACE	Strofadi
+11	7	11	7	Troiani	demonym	GROUP	Troiani
+59	4	59	4	Federigo	proper	PERSON	Federigo
+65	2	65	2	Cesare	proper	PERSON	Giulio Cesare
+68	6	68	6	Augusto	proper	PERSON	Augusto
+96	1	96	1	Minòs	proper	CREATURE	Minosse
+101	2	101	2	Arpie	proper	CREATURE	Arpie
+120	2	120	2	Lano	proper	PERSON	Lano
+121	8	121	8	Toppo	proper	PLACE	Pieve al Toppo
+133	2	133	2	Iacopo	proper	PERSON	Iacopo
+133	5	133	6	Santo Andrea	proper	PERSON	Sant'Andrea
+143	8	143	8	Batista	proper	PERSON	San Giovanni Battista
+146	10	146	10	Arno	proper	PLACE	Arno
+149	6	149	6	Attila	proper	PERSON	Attila

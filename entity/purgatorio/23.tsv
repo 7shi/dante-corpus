@@ -1,0 +1,22 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+11	3	11	3	Domine	proper	DEITY	Dio
+26	1	26	1	Erisittone	proper	PERSON	Erisittone
+29	5	29	5	Ierusalemme	proper	PLACE	Gerusalemme
+30	2	30	2	Maria	proper	DEITY	Maria Vergine
+48	6	48	6	Forese	proper	PERSON	Forese
+58	5	58	5	Dio	proper	DEITY	Dio
+74	3	74	3	Cristo	proper	DEITY	Gesù Cristo
+74	7	74	7	Elì	proper	DEITY	Dio (Elì)
+76	5	76	5	Forese	proper	PERSON	Forese
+81	6	81	6	Dio	proper	DEITY	Dio
+87	2	87	2	Nella	proper	PERSON	Nella
+91	4	91	4	Dio	proper	DEITY	Dio
+94	3	94	3	Barbagia	proper	PLACE	Barbagia
+94	5	94	5	Sardigna	proper	PLACE	Sardegna
+96	3	96	3	Barbagia	proper	PLACE	Barbagia
+101	5	101	5	fiorentine	demonym	GROUP	Fiorentini
+103	6	103	6	saracine	demonym	GROUP	Saraceni
+114	6	114	6	sol	proper	ASTRONOMY	Sole
+124	1	124	1	Indi	demonym	GROUP	Indiani
+128	7	128	7	Beatrice	proper	PERSON	Beatrice
+130	1	130	1	Virgilio	proper	PERSON	Virgilio

@@ -1,0 +1,30 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+24	2	24	2	Miserere	proper	WORK	Miserere (Salmo 50)
+56	5	56	5	Dio	proper	DEITY	Dio
+69	4	69	4	Romagna	proper	PLACE	Romagna
+69	8	69	8	Carlo	proper	PERSON	Carlo
+71	2	71	2	Fano	proper	PLACE	Fano
+75	8	75	8	Antenori	demonym	GROUP	Antenori (Padovani)
+77	3	77	3	Esti	proper	PLACE	Este
+79	8	79	8	Mira	proper	PLACE	Mira
+80	5	80	5	Orïaco	proper	PLACE	Oriago
+82	1	82	1	Corsi	demonym	GROUP	Corsi
+88	4	88	4	Montefeltro	proper	PLACE	Montefeltro
+88	7	88	7	Bonconte	proper	PERSON	Bonconte
+89	1	89	1	Giovanna	proper	PERSON	Giovanna
+92	6	92	6	Campaldino	proper	PLACE	Campaldino
+94	7	94	7	Casentino	proper	PLACE	Casentino
+95	8	95	8	Archiano	proper	PLACE	Archiano
+96	4	96	4	Ermo	proper	PLACE	Eremo di Camaldoli
+96	7	96	7	Apennino	proper	PLACE	Appennino
+101	4	101	4	Maria	proper	DEITY	Maria Vergine
+104	4	104	4	Dio	proper	DEITY	Dio
+104	10	104	10	inferno	proper	PLACE	Inferno
+105	5	105	5	ciel	proper	PLACE	Cielo (Paradiso)
+115	1	115	1	Indi	demonym	GROUP	Indiani
+116	2	116	2	Pratomagno	proper	PLACE	Pratomagno
+125	3	125	3	Archian	proper	PLACE	Archiano
+126	3	126	3	Arno	proper	PLACE	Arno
+133	7	133	7	Pia	proper	PERSON	Pia
+134	1	134	1	Siena	proper	PLACE	Siena
+134	5	134	5	Maremma	proper	PLACE	Maremma

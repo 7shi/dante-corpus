@@ -1,0 +1,21 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+68	6	68	6	lombardi	demonym	GROUP	Lombardi
+69	1	69	1	mantoani	demonym	GROUP	Mantovani
+70	3	70	3	Iulio	proper	PERSON	Giulio Cesare
+71	4	71	4	Roma	proper	PLACE	Roma
+71	8	71	8	Augusto	proper	PERSON	Augusto
+73	6	74	3	quel giusto figliuol d'Anchise	periphrasis	PERSON	Enea
+74	3	74	3	Anchise	proper	PERSON	Anchise
+74	7	74	7	Troia	proper	PLACE	Troia
+75	5	75	5	Ilïón	proper	PLACE	Ilio (Troia)
+79	5	79	5	Virgilio	proper	PERSON	Virgilio
+89	4	89	5	famoso saggio	periphrasis	PERSON	Virgilio
+106	4	106	4	Italia	proper	PLACE	Italia
+107	6	107	6	Cammilla	proper	PERSON	Camilla
+108	1	108	1	Eurialo	proper	PERSON	Eurialo
+108	3	108	3	Turno	proper	PERSON	Turno
+108	5	108	5	Niso	proper	PERSON	Niso
+110	8	110	8	'nferno	proper	PLACE	Inferno
+124	2	124	7	quello imperador che là sù regna	periphrasis	DEITY	Dio
+131	3	131	3	Dio	proper	DEITY	Dio
+134	8	134	9	san Pietro	proper	PERSON	San Pietro

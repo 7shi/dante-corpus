@@ -1,0 +1,30 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	2	1	2	Padre	proper	DEITY	Dio Padre
+1	4	1	4	Figlio	proper	DEITY	Gesù Cristo (Figlio)
+1	7	1	8	Spirito Santo	proper	DEITY	Spirito Santo
+2	5	2	5	paradiso	proper	PLACE	Paradiso
+14	3	14	3	Iove	proper	DEITY	Giove
+14	7	14	7	Marte	proper	DEITY	Marte
+24	5	24	7	Figliuol di Dio	proper	DEITY	Gesù Cristo
+34	2	34	2	Beatrice	proper	PERSON	Beatrice
+40	6	40	6	Cristo	proper	DEITY	Gesù Cristo
+41	5	41	5	Lin	proper	PERSON	Lin
+41	9	41	9	Cleto	proper	PERSON	Cleto
+44	2	44	2	Sisto	proper	PERSON	Sisto
+44	4	44	4	Pïo	proper	PERSON	Papa Pio I
+44	6	44	6	Calisto	proper	PERSON	Calisto
+44	8	44	8	Urbano	proper	PERSON	Urbano
+48	7	48	7	cristiano	demonym	GROUP	Cristiani
+57	4	57	4	Dio	proper	DEITY	Dio
+58	4	58	4	Caorsini	demonym	GROUP	Caorsini
+58	6	58	6	Guaschi	demonym	GROUP	Guasconi
+61	7	61	7	Scipio	proper	PERSON	Scipione
+62	3	62	3	Roma	proper	PLACE	Roma
+69	7	69	7	sol	proper	ASTRONOMY	Sole
+82	8	82	8	Gade	proper	PLACE	Cadice
+83	3	83	3	Ulisse	proper	PERSON	Ulisse
+84	5	84	5	Europa	proper	PLACE	Europa
+86	6	86	6	sol	proper	ASTRONOMY	Sole
+98	5	98	5	Leda	proper	PERSON	Leda
+102	2	102	2	Bëatrice	proper	PERSON	Beatrice
+105	2	105	2	Dio	proper	DEITY	Dio

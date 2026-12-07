@@ -1,0 +1,11 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+17	9	17	9	corsi	demonym	GROUP	Corsi
+49	6	49	6	Piccarda	proper	PERSON	Piccarda
+53	6	53	7	Spirito Santo	proper	DEITY	Spirito Santo
+68	2	68	2	indi	demonym	GROUP	Indiani
+108	1	108	1	Iddio	proper	DEITY	Dio
+118	8	118	8	Costanza	proper	PERSON	Costanza
+119	6	119	6	Soave	proper	PLACE	Svevia
+122	1	122	1	Maria	proper	DEITY	Maria Vergine
+125	7	125	7	perse	demonym	GROUP	Persiani
+127	3	127	3	Beatrice	proper	PERSON	Beatrice

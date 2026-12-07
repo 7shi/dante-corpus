@@ -1,0 +1,18 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+4	6	4	6	Dio	proper	DEITY	Dio
+17	3	17	3	Bëatrice	proper	PERSON	Beatrice
+38	3	38	3	Iosuè	proper	PERSON	Giosuè
+40	7	40	7	Macabeo	proper	PERSON	Giuda Maccabeo
+43	3	43	4	Carlo Magno	proper	PERSON	Carlo Magno
+43	7	43	7	Orlando	proper	PERSON	Orlando
+46	3	46	3	Guiglielmo	proper	PERSON	Guiglielmo
+46	5	46	5	Rinoardo	proper	PERSON	Rinoardo
+47	4	47	4	Gottifredi	proper	PERSON	Goffredo di Buglione
+48	5	48	6	Ruberto Guiscardo	proper	PERSON	Roberto il Guiscardo
+49	1	49	1	Indi	demonym	GROUP	Indiani
+53	4	53	4	Beatrice	proper	PERSON	Beatrice
+82	3	82	3	Pegasëa	proper	DEITY	Musa (Pegasea)
+95	5	95	5	Giove	proper	DEITY	Giove
+131	3	131	3	Pietro	proper	PERSON	Pietro
+131	5	131	5	Paulo	proper	PERSON	San Paolo
+136	8	136	8	Polo	proper	ASTRONOMY	Polo celeste

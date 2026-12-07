@@ -1,0 +1,69 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	3	1	3	Costantin	proper	PERSON	Costantino
+3	6	3	6	Lavina	proper	PERSON	Lavinia
+4	7	4	10	l'uccel di Dio	periphrasis	OTHER	Aquila imperiale
+4	10	4	10	Dio	proper	DEITY	Dio
+5	5	5	5	Europa	proper	PLACE	Europa
+10	1	10	1	Cesare	proper	PERSON	Giulio Cesare
+10	5	10	5	Iustinïano	proper	PERSON	Giustiniano
+14	4	14	4	Cristo	proper	DEITY	Gesù Cristo
+16	4	16	4	Agapito	proper	PERSON	Agapito
+22	5	22	5	Chiesa	proper	GROUP	Chiesa
+23	2	23	2	Dio	proper	DEITY	Dio
+25	4	25	4	Belisar	proper	PERSON	Belisario
+36	2	36	2	Pallante	proper	PERSON	Pallante
+37	7	37	7	Alba	proper	PLACE	Alba Longa
+40	10	40	10	Sabine	demonym	GROUP	Sabini
+41	4	41	4	Lucrezia	proper	PERSON	Lucrezia
+44	1	44	1	Romani	demonym	GROUP	Romani
+44	4	44	4	Brenno	proper	PERSON	Brenno
+44	7	44	7	Pirro	proper	PERSON	Pirro
+46	2	46	2	Torquato	proper	PERSON	Torquato
+46	4	46	4	Quinzio	proper	PERSON	Quinzio
+47	5	47	5	Deci	proper	GROUP	Deci
+47	7	47	7	Fabi	proper	GROUP	Fabi
+49	7	49	7	Aràbi	demonym	GROUP	Arabi
+50	5	50	5	Anibale	proper	PERSON	Annibale
+51	4	51	4	Po	proper	PLACE	Po
+53	1	53	1	Scipïone	proper	PERSON	Scipione
+53	3	53	3	Pompeo	proper	PERSON	Pompeo
+57	1	57	1	Cesare	proper	PERSON	Giulio Cesare
+57	5	57	5	Roma	proper	PLACE	Roma
+58	6	58	6	Varo	proper	PLACE	Varo
+58	9	58	9	Reno	proper	PLACE	Reno
+59	1	59	1	Isara	proper	PLACE	Isère
+59	4	59	4	Era	proper	PLACE	Loira (Era)
+59	7	59	7	Senna	proper	PLACE	Senna
+60	5	60	5	Rodano	proper	PLACE	Rodano
+61	9	61	9	Ravenna	proper	PLACE	Ravenna
+62	3	62	3	Rubicon	proper	PLACE	Rubicone
+64	3	64	3	Spagna	proper	PLACE	Spagna
+65	3	65	3	Durazzo	proper	PLACE	Durazzo
+65	5	65	5	Farsalia	proper	WORK	Farsaglia
+66	4	66	4	Nil	proper	PLACE	Nilo
+67	1	67	1	Antandro	proper	PLACE	Antandro
+67	3	67	3	Simeonta	proper	PLACE	Simoenta
+68	5	68	5	Ettore	proper	PERSON	Ettore
+69	4	69	4	Tolomeo	proper	PERSON	Tolomeo
+70	2	70	2	indi	demonym	GROUP	Indiani
+70	6	70	6	Iuba	proper	PERSON	Iuba
+74	1	74	1	Bruto	proper	PERSON	Bruto
+74	3	74	3	Cassio	proper	PERSON	Cassio
+74	6	74	6	inferno	proper	PLACE	Inferno
+75	2	75	2	Modena	proper	PLACE	Modena
+75	4	75	4	Perugia	proper	PLACE	Perugia
+76	5	76	5	Cleopatra	proper	PERSON	Cleopatra
+81	5	81	5	Giano	proper	DEITY	Giano
+86	6	86	6	Cesare	proper	PERSON	Giulio Cesare
+92	3	92	3	Tito	proper	PERSON	Tito
+95	2	95	3	Santa Chiesa	proper	GROUP	Chiesa
+96	1	96	2	Carlo Magno	proper	PERSON	Carlo Magno
+103	3	103	3	Ghibellin	demonym	GROUP	Ghibellini
+106	6	106	6	Carlo	proper	PERSON	Carlo
+107	2	107	2	Guelfi	demonym	GROUP	Guelfi
+111	2	111	2	Dio	proper	DEITY	Dio
+128	5	128	5	Romeo	proper	PERSON	Romeo
+130	3	130	3	Provenzai	demonym	GROUP	Provenzali
+134	1	134	2	Ramondo Beringhiere	proper	PERSON	Raimondo Berengario IV
+135	1	135	1	Romeo	proper	PERSON	Romeo
+139	1	139	1	indi	demonym	GROUP	Indiani

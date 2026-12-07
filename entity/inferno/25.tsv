@@ -1,0 +1,22 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+3	3	3	3	Dio	proper	DEITY	Dio
+4	2	4	2	indi	demonym	GROUP	Indiani
+10	2	10	2	Pistoia	proper	PLACE	Pistoia
+13	7	13	7	'nferno	proper	PLACE	Inferno
+14	5	14	5	Dio	proper	DEITY	Dio
+15	6	15	6	Tebe	proper	PLACE	Tebe
+19	1	19	1	Maremma	proper	PLACE	Maremma
+25	7	25	7	Caco	proper	CREATURE	Caco
+26	7	26	7	Aventino	proper	PLACE	Aventino
+32	5	32	5	Ercule	proper	PERSON	Ercole
+43	2	43	2	Cianfa	proper	PERSON	Cianfa
+68	3	68	3	Agnel	proper	PERSON	Agnel
+94	2	94	2	Lucano	proper	PERSON	Lucano
+95	3	95	3	Sabello	proper	PERSON	Sabello
+95	6	95	6	Nasidio	proper	PERSON	Nasidio
+97	3	97	3	Cadmo	proper	PERSON	Cadmo
+97	6	97	6	Aretusa	proper	PERSON	Aretusa
+97	7	97	7	Ovidio	proper	PERSON	Ovidio
+140	9	140	9	Buoso	proper	PERSON	Buoso
+148	6	148	7	Puccio Sciancato	proper	PERSON	Puccio Sciancato
+151	7	151	7	Gaville	proper	PLACE	Gaville

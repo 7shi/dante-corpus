@@ -1,0 +1,16 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+21	5	21	5	Indo	proper	PLACE	Indo
+21	7	21	7	Etïopo	demonym	GROUP	Etiopi
+40	4	40	4	Soddoma	proper	PLACE	Sodoma
+40	6	40	6	Gomorra	proper	PLACE	Gomorra
+41	8	41	8	Pasife	proper	PERSON	Pasife
+43	8	43	8	Rife	proper	PLACE	Monti Rifei
+77	6	77	6	Cesar	proper	PERSON	Giulio Cesare
+79	4	79	4	Soddoma	proper	PLACE	Sodoma
+92	2	92	3	Guido Guinizzelli	proper	PERSON	Guido Guinizzelli
+94	6	94	6	Ligurgo	proper	PERSON	Licurgo
+108	2	108	2	Letè	proper	PLACE	Lete
+120	4	120	4	Lemosì	proper	PLACE	Limosino
+124	6	124	6	Guittone	proper	PERSON	Guittone
+129	4	129	4	Cristo	proper	DEITY	Gesù Cristo
+142	3	142	3	Arnaut	proper	PERSON	Arnaut Daniel

@@ -1,0 +1,14 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+4	5	4	6	alto fattore	periphrasis	DEITY	Dio
+39	5	39	5	Dio	proper	DEITY	Dio
+41	4	41	4	inferno	proper	PLACE	Inferno
+59	7	60	7	colui che fece per viltade il gran rifiuto	periphrasis	PERSON	Celestino V
+63	2	63	2	Dio	proper	DEITY	Dio
+78	6	78	6	Acheronte	proper	PLACE	Acheronte
+94	5	94	5	Caron	proper	CREATURE	Caronte
+103	2	103	2	Dio	proper	DEITY	Dio
+108	6	108	6	Dio	proper	DEITY	Dio
+109	1	109	1	Caron	proper	CREATURE	Caronte
+115	6	115	6	Adamo	proper	PERSON	Adamo
+122	8	122	8	Dio	proper	DEITY	Dio
+128	4	128	4	Caron	proper	CREATURE	Caronte

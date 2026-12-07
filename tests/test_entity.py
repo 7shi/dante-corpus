@@ -1,0 +1,116 @@
+"""Tests for the Entity Mention Layer (`dante_corpus/entity.py`, API, CLI, and 100-canto corpus)."""
+
+from __future__ import annotations
+
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+from dante_corpus import EntityMention, api, entity
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_expected_span_text_single_and_multiline():
+    lines = {
+        73: "Poeta fui, e cantai di quel giusto",
+        74: "figliuol d'Anchise che venne di Troia,",
+    }
+    assert entity.expected_span_text(lines, 74, 3, 74, 3) == "Anchise"
+    assert entity.expected_span_text(lines, 73, 6, 74, 3) == "quel giusto figliuol d'Anchise"
+    assert entity.expected_span_text(lines, 74, 1, 73, 1) is None
+    assert entity.expected_span_text(lines, 73, 1, 73, 99) is None
+
+
+def test_align_line_substring_preserves_exact_spelling():
+    line = "e vissi a Roma sotto 'l buono Augusto"
+    assert entity.align_line_substring(line, "Roma") == (4, 4, "Roma")
+    assert entity.align_line_substring(line, "augusto") == (8, 8, "Augusto")
+    assert entity.align_line_substring(line, "NotInLine") is None
+
+
+def test_validate_entities_flags_structural_and_vocabulary_errors():
+    nos = [1, 2]
+    texts = ["Poeta fui, e cantai di quel giusto", "figliuol d'Anchise che venne di Troia,"]
+    bad = [
+        EntityMention(1, 6, 2, 3, "WRONG TEXT", "periphrasis", "PERSON", "Enea"),
+        EntityMention(2, 3, 2, 3, "Anchise", "proper", "PERSON", "Anchise"),
+        EntityMention(2, 3, 2, 3, "Anchise", "proper", "PERSON", "Anchise"),  # dup
+        EntityMention(2, 7, 2, 7, "Troia", "bad_type", "BAD_CAT", ""),
+        EntityMention(2, 99, 2, 99, "x", "proper", "PLACE", "Troia"),
+    ]
+    violations = entity.validate_entities(nos, texts, bad)
+    kinds = {v.kind for v in violations}
+    assert {"word", "dup", "type", "category", "tag", "position"} <= kinds
+
+
+def test_write_and_load_entities_round_trip(tmp_path):
+    mentions = [
+        EntityMention(74, 7, 74, 7, "Troia", "proper", "PLACE", "Troia"),
+        EntityMention(73, 6, 74, 3, "quel giusto figliuol d'Anchise", "periphrasis", "PERSON", "Enea"),
+    ]
+    entity.write_entities("inferno", 1, mentions, base_dir=tmp_path)
+    loaded = entity.load_entities("inferno", 1, base_dir=tmp_path)
+    assert len(loaded) == 2
+    assert loaded[0].entity_id == "73.1"
+    assert loaded[0].canonical == "Enea"
+    assert loaded[1].entity_id == "74.1"
+    assert loaded[1].canonical == "Troia"
+
+
+def test_canto_entities_and_hashes_inferno_1():
+    c = api.canto("inferno", 1)
+    mentions = c.entities()
+    assert len(mentions) >= 15
+    assert "entity" in c.hashes()
+
+    by_span = {m.span_key(): m for m in mentions}
+    # Demonyms (lines 68-69)
+    assert by_span[(68, 6, 68, 6)].mention_type == "demonym"
+    assert by_span[(68, 6, 68, 6)].canonical == "Lombardi"
+    assert by_span[(69, 1, 69, 1)].canonical == "Mantovani"
+    # Archaic proper noun normalization (line 70)
+    assert by_span[(70, 3, 70, 3)].canonical == "Giulio Cesare"
+    # Multi-line periphrasis (lines 73-74)
+    enea = by_span[(73, 6, 74, 3)]
+    assert enea.mention_type == "periphrasis"
+    assert enea.category == "PERSON"
+    assert enea.canonical == "Enea"
+
+
+def test_cli_text_entity_text_and_json_formats():
+    proc_txt = subprocess.run(
+        [sys.executable, "-m", "dante_corpus", "text", "entity", "inferno", "1:73-74"],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    assert "[quel giusto figliuol d'Anchise] (73.1) 73.6-74.3 periphrasis PERSON -> Enea" in proc_txt.stdout
+    assert "[Anchise] (74.1) 74.3 proper PERSON -> Anchise" in proc_txt.stdout
+
+    # Querying line 74 alone still surfaces the multi-line mention ending on line 74
+    proc_json = subprocess.run(
+        [sys.executable, "-m", "dante_corpus", "text", "entity", "inferno", "1:74", "--format", "json"],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    payload = json.loads(proc_json.stdout)
+    assert any(item["canonical"] == "Enea" and item["start_line"] == 73 for item in payload)
+
+
+def test_all_100_cantos_entity_layer_zero_violations():
+    cantos_checked = 0
+    for canticle in api.canticles():
+        for number in api.cantos(canticle):
+            c = api.canto(canticle, number)
+            lines = c.lines()
+            nos = [line.no for line in lines]
+            texts = [line.text for line in lines]
+            mentions = c.entities()
+            violations = entity.validate_entities(nos, texts, mentions)
+            assert not violations, f"{canticle} {number}: {violations}"
+            cantos_checked += 1
+    assert cantos_checked == 100
+    assert (REPO_ROOT / "entity" / "index.tsv").exists()

@@ -1,0 +1,36 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+16	5	16	5	Toscana	proper	PLACE	Toscana
+17	6	17	6	Falterona	proper	PLACE	Monte Falterona
+24	8	24	8	Arno	proper	PLACE	Arno
+32	7	32	7	Peloro	proper	PLACE	Capo Peloro
+42	4	42	4	Circe	proper	PERSON	Circe
+79	4	79	4	Dio	proper	DEITY	Dio
+81	6	81	8	Guido del Duca	proper	PERSON	Guido del Duca
+88	3	88	3	Rinier	proper	PERSON	Rinier
+89	5	89	5	Calboli	proper	PLACE	Calboli
+92	3	92	3	Po	proper	PLACE	Po
+92	12	92	12	Reno	proper	PLACE	Reno
+97	5	97	5	Lizio	proper	PERSON	Lizio
+97	7	97	8	Arrigo Mainardi	proper	PERSON	Arrigo Mainardi
+98	1	98	2	Pier Traversaro	proper	PERSON	Pier Traversaro
+98	4	98	6	Guido di Carpigna	proper	PERSON	Guido di Carpigna
+99	2	99	2	Romagnuoli	demonym	GROUP	Romagnoli
+100	3	100	3	Bologna	proper	PLACE	Bologna
+100	5	100	5	Fabbro	proper	PERSON	Fabbro
+101	3	101	3	Faenza	proper	PLACE	Faenza
+101	5	101	7	Bernardin di Fosco	proper	PERSON	Bernardin di Fosco
+103	7	103	7	Tosco	demonym	GROUP	Toscani
+104	4	104	6	Guido da Prata	proper	PERSON	Guido da Prata
+105	1	105	3	Ugolin d'Azzo	proper	PERSON	Ugolin d'Azzo
+106	1	106	2	Federigo Tignoso	proper	PERSON	Federigo Tignoso
+107	3	107	3	Traversara	proper	GROUP	Traversari
+107	6	107	6	Anastagi	proper	GROUP	Anastagi
+112	2	112	2	Bretinoro	proper	PLACE	Bertinoro
+115	3	115	3	Bagnacaval	proper	PLACE	Bagnacavallo
+116	4	116	4	Castrocaro	proper	PLACE	Castrocaro
+116	7	116	7	Conio	proper	PLACE	Cunio
+118	4	118	4	Pagan	demonym	GROUP	Pagani
+121	2	121	4	Ugolin de' Fantolin	proper	PERSON	Ugolin de' Fantolin
+124	4	124	4	Tosco	demonym	GROUP	Toscani
+139	3	139	3	Aglauro	proper	PERSON	Aglauro
+146	3	146	4	antico avversaro	periphrasis	CREATURE	Lucifero

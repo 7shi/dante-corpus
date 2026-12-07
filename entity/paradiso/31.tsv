@@ -1,0 +1,18 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+3	5	3	5	Cristo	proper	DEITY	Gesù Cristo
+32	5	32	5	Elice	proper	ASTRONOMY	Elice (Orsa Maggiore)
+34	2	34	2	Roma	proper	PLACE	Roma
+35	3	35	3	Laterano	proper	PLACE	Laterano
+39	3	39	3	Fiorenza	proper	PLACE	Firenze
+52	5	52	5	paradiso	proper	PLACE	Paradiso
+59	3	59	3	Beatrice	proper	PERSON	Beatrice
+66	2	66	2	Beatrice	proper	PERSON	Beatrice
+76	4	76	4	Beatrice	proper	PERSON	Beatrice
+81	2	81	2	inferno	proper	PLACE	Inferno
+102	8	102	8	Bernardo	proper	PERSON	Bernardo
+103	7	103	7	Croazia	proper	PLACE	Croazia
+104	5	104	5	Veronica	proper	PERSON	Veronica
+107	3	107	4	Iesù Cristo	proper	DEITY	Gesù Cristo
+107	5	107	5	Dio	proper	DEITY	Dio
+125	4	125	4	Fetonte	proper	PERSON	Fetonte
+139	1	139	1	Bernardo	proper	PERSON	Bernardo

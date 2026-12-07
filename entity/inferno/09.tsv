@@ -1,0 +1,18 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+23	4	23	4	Eritón	proper	PERSON	Eritón
+27	8	27	8	Giuda	proper	PERSON	Giuda Iscariota
+45	6	45	6	Erine	proper	CREATURE	Erinni
+46	3	46	3	Megera	proper	CREATURE	Megera
+47	7	47	7	Aletto	proper	CREATURE	Aletto
+48	1	48	1	Tesifón	proper	CREATURE	Tisifone
+52	2	52	2	Medusa	proper	CREATURE	Medusa
+54	5	54	5	Tesëo	proper	PERSON	Teseo
+56	4	56	4	Gorgón	proper	CREATURE	Medusa (Gorgone)
+75	2	75	2	indi	demonym	GROUP	Indiani
+81	2	81	2	Stige	proper	PLACE	Stige
+98	1	98	1	Cerbero	proper	CREATURE	Cerbero
+112	4	112	4	Arli	proper	PLACE	Arles
+112	6	112	6	Rodano	proper	PLACE	Rodano
+113	4	113	4	Pola	proper	PLACE	Pola
+113	7	113	7	Carnaro	proper	PLACE	Quarnaro
+114	2	114	2	Italia	proper	PLACE	Italia

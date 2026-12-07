@@ -1,0 +1,23 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+25	1	25	1	Vespero	proper	ASTRONOMY	Venere (Vespero)
+27	1	27	1	Napoli	proper	PLACE	Napoli
+27	6	27	6	Brandizio	proper	PLACE	Brindisi
+39	5	39	5	Maria	proper	DEITY	Maria Vergine
+43	4	43	4	Aristotile	proper	PERSON	Aristotele
+43	7	43	7	Plato	proper	PERSON	Platone
+49	2	49	2	Lerice	proper	PLACE	Lerici
+49	4	49	4	Turbìa	proper	PLACE	La Turbie
+74	1	74	1	Virgilio	proper	PERSON	Virgilio
+112	6	112	6	Manfredi	proper	PERSON	Manfredi
+113	1	113	3	nepote di Costanza	periphrasis	PERSON	Manfredi
+113	3	113	3	Costanza	proper	PERSON	Costanza
+116	5	116	5	Cicilia	proper	PLACE	Sicilia
+116	8	116	8	Aragona	proper	PLACE	Aragona
+124	2	124	5	'l pastor di Cosenza	periphrasis	PERSON	Bartolomeo Pignatelli
+124	5	124	5	Cosenza	proper	PLACE	Cosenza
+125	6	125	6	Clemente	proper	PERSON	Clemente
+126	3	126	3	Dio	proper	DEITY	Dio
+128	7	128	7	Benevento	proper	PLACE	Benevento
+131	8	131	8	Verde	proper	PLACE	Liri (Verde)
+137	2	137	3	Santa Chiesa	proper	GROUP	Chiesa
+143	6	143	6	Costanza	proper	PERSON	Costanza

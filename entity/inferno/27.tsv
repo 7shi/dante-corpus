@@ -1,0 +1,30 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+20	7	20	7	lombardo	demonym	GROUP	Lombardi
+21	2	21	2	Istra	proper	PLACE	Istria
+28	3	28	3	Romagnuoli	demonym	GROUP	Romagnoli
+29	9	29	9	Orbino	proper	PLACE	Urbino
+30	6	30	6	Tever	proper	PLACE	Tevere
+37	1	37	1	Romagna	proper	PLACE	Romagna
+40	1	40	1	Ravenna	proper	PLACE	Ravenna
+41	4	41	4	Polenta	proper	PLACE	Polenta
+42	3	42	3	Cervia	proper	PLACE	Cervia
+44	3	44	3	Franceschi	demonym	GROUP	Francesi
+46	9	46	9	Verrucchio	proper	PLACE	Verucchio
+47	4	47	4	Montagna	proper	PERSON	Montagna
+49	4	49	4	Lamone	proper	PLACE	Lamone
+49	7	49	7	Santerno	proper	PLACE	Santerno
+52	5	52	5	Savio	proper	PLACE	Savio (fiume)
+85	1	85	6	Lo principe d'i novi Farisei	periphrasis	PERSON	Bonifacio VIII
+85	6	85	6	Farisei	demonym	GROUP	Farisei
+86	5	86	5	Laterano	proper	PLACE	Laterano
+87	4	87	4	Saracin	demonym	GROUP	Saraceni
+87	7	87	7	Giudei	demonym	GROUP	Giudei
+88	6	88	6	cristiano	demonym	GROUP	Cristiani
+89	7	89	7	Acri	proper	PLACE	San Giovanni d'Acri
+90	6	90	6	Soldano	proper	PERSON	Saladino / Sultano d'Egitto
+94	3	94	3	Costantin	proper	PERSON	Costantino
+94	5	94	5	Silvestro	proper	PERSON	Silvestro
+95	3	95	3	Siratti	proper	PLACE	Monte Soratte
+102	3	102	3	Penestrino	proper	PLACE	Palestrina
+112	1	112	1	Francesco	proper	PERSON	Francesco
+124	2	124	2	Minòs	proper	CREATURE	Minosse

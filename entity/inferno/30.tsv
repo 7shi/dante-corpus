@@ -1,0 +1,34 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	4	1	4	Iunone	proper	DEITY	Giunone
+2	2	2	2	Semelè	proper	PERSON	Semele
+2	6	2	6	tebano	demonym	GROUP	Tebani
+4	1	4	1	Atamante	proper	PERSON	Atamante
+10	7	10	7	Learco	proper	PERSON	Learco
+14	4	14	4	Troian	demonym	GROUP	Troiani
+16	1	16	1	Ecuba	proper	PERSON	Ecuba
+17	4	17	4	Polissena	proper	PERSON	Polissena
+18	4	18	4	Polidoro	proper	PERSON	Polidoro
+22	4	22	4	Tebe	proper	PLACE	Tebe
+22	7	22	7	troiane	demonym	GROUP	Troiani
+28	5	28	5	Capocchio	proper	PERSON	Capocchio
+31	3	31	3	Aretin	demonym	GROUP	Aretini
+32	6	32	7	Gianni Schicchi	proper	PERSON	Gianni Schicchi
+38	2	38	2	Mirra	proper	PERSON	Mirra
+44	4	44	5	Buoso Donati	proper	PERSON	Buoso Donati
+61	6	61	6	Adamo	proper	PERSON	Adamo
+65	2	65	2	Casentin	proper	PLACE	Casentino
+65	6	65	6	Arno	proper	PLACE	Arno
+73	3	73	3	Romena	proper	PLACE	Romena
+74	5	74	5	Batista	proper	PERSON	San Giovanni Battista
+77	2	77	2	Guido	proper	PERSON	Guido
+77	5	77	5	Alessandro	proper	PERSON	Alessandro
+78	2	78	3	Fonte Branda	proper	PLACE	Fonte Branda
+97	8	97	8	Gioseppo	proper	PERSON	Giuseppe
+98	6	98	6	Sinon	proper	PERSON	Sinone
+98	7	98	7	greco	demonym	GROUP	Greci
+98	9	98	9	Troia	proper	PLACE	Troia
+104	3	104	3	Adamo	proper	PERSON	Adamo
+114	7	114	7	Troia	proper	PLACE	Troia
+116	2	116	2	Sinon	proper	PERSON	Sinone
+122	3	122	3	Greco	demonym	GROUP	Greci
+128	7	128	7	Narcisso	proper	PERSON	Narcisso

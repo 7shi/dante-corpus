@@ -1,0 +1,18 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+32	7	32	7	Oreste	proper	PERSON	Oreste
+50	3	50	3	Maria	proper	DEITY	Maria Vergine
+51	2	51	2	Michele	proper	DEITY	Arcangelo Michele
+51	4	51	4	Pietro	proper	PERSON	Pietro
+79	1	79	1	Virgilio	proper	PERSON	Virgilio
+96	4	96	4	Italia	proper	PLACE	Italia
+106	3	106	3	sanese	demonym	GROUP	Senesi
+109	6	109	6	Sapìa	proper	PERSON	Sapìa
+115	7	115	7	Colle	proper	PLACE	Colle di Val d'Elsa
+117	4	117	4	Iddio	proper	DEITY	Dio
+122	3	122	3	Dio	proper	DEITY	Dio
+124	4	124	4	Dio	proper	DEITY	Dio
+128	1	128	2	Pier Pettinaio	proper	PERSON	Pier Pettinaio
+146	7	146	7	Dio	proper	DEITY	Dio
+149	7	149	7	Toscana	proper	PLACE	Toscana
+152	4	152	4	Talamone	proper	PLACE	Talamone
+153	8	153	8	Diana	proper	DEITY	Diana

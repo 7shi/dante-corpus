@@ -1,0 +1,9 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+7	6	7	10	mar di tutto 'l senno	periphrasis	PERSON	Virgilio
+19	1	19	1	Flegïàs	proper	CREATURE	Flegias
+24	2	24	2	Flegïàs	proper	CREATURE	Flegias
+60	2	60	2	Dio	proper	DEITY	Dio
+61	4	61	5	Filippo Argenti	proper	PERSON	Filippo Argenti
+62	3	62	3	fiorentino	demonym	GROUP	Fiorentini
+68	8	68	8	Dite	proper	PLACE	Città di Dite / Lucifero
+75	7	75	7	inferno	proper	PLACE	Inferno

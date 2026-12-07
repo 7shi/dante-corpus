@@ -187,6 +187,47 @@ def _skel_tuple_to_dict(
     return data
 
 
+def _entity_coord_str(m: api.EntityMention) -> str:
+    if m.start_line == m.end_line:
+        if m.start_token == m.end_token:
+            return f"{m.start_line}.{m.start_token}"
+        return f"{m.start_line}.{m.start_token}-{m.end_token}"
+    return f"{m.start_line}.{m.start_token}-{m.end_line}.{m.end_token}"
+
+
+def _entity_rows(
+    lines: tuple[api.Line, ...],
+    mentions: tuple[api.EntityMention, ...],
+) -> str:
+    by_start: dict[int, list[api.EntityMention]] = {}
+    for m in mentions:
+        by_start.setdefault(m.start_line, []).append(m)
+
+    shown_ids: set[str] = set()
+    out: list[str] = []
+    line_nos = {line.no for line in lines}
+    # Include multi-line mentions that started before `lines[0]` but end inside `line_nos`
+    leading = [m for m in mentions if m.start_line not in line_nos and m.end_line in line_nos]
+    for line in lines:
+        out.append(f"{line.no}: {line.text}")
+        if line == lines[0]:
+            for m in leading:
+                shown_ids.add(m.entity_id)
+                out.append(
+                    f"    [{m.text}] ({m.entity_id}) {_entity_coord_str(m)} "
+                    f"{m.mention_type} {m.category} -> {m.canonical}"
+                )
+        for m in by_start.get(line.no, ()):
+            if m.entity_id in shown_ids:
+                continue
+            shown_ids.add(m.entity_id)
+            out.append(
+                f"    [{m.text}] ({m.entity_id}) {_entity_coord_str(m)} "
+                f"{m.mention_type} {m.category} -> {m.canonical}"
+            )
+    return "\n".join(out)
+
+
 def _dump_json(data: object) -> None:
     json.dump(data, sys.stdout, ensure_ascii=False, indent=2)
     sys.stdout.write("\n")
@@ -236,6 +277,10 @@ def build_parser() -> argparse.ArgumentParser:
     text_skel.add_argument("canticle")
     text_skel.add_argument("reference", help="canto or canto:start-end")
     _add_format_argument(text_skel, "text", "json", default="text")
+    text_entity = text_sub.add_parser("entity")
+    text_entity.add_argument("canticle")
+    text_entity.add_argument("reference", help="canto or canto:start-end")
+    _add_format_argument(text_entity, "text", "json", default="text")
 
     hash_parser = roots.add_parser("hash")
     hash_parser.add_argument("canticle")
@@ -360,6 +405,20 @@ def _handle_text(args: argparse.Namespace) -> int:
             ])
         else:
             print(_skel_rows(lines, tuples, np_idx, dep_idx, morph_idx, children_idx))
+        return 0
+
+    if args.action == "entity":
+        canto_no = int(str(args.reference).split(":")[0])
+        canto = api.canto(args.canticle, canto_no)
+        lo, hi = lines[0].no, lines[-1].no
+        mentions = tuple(
+            m for m in canto.entities()
+            if m.start_line <= hi and m.end_line >= lo
+        )
+        if args.format == "json":
+            _dump_json([m.to_dict() for m in mentions])
+        else:
+            print(_entity_rows(lines, mentions))
         return 0
 
     raise ValueError(f"unknown text action: {args.action}")

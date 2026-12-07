@@ -1,0 +1,15 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+13	1	13	1	Cerbero	proper	CREATURE	Cerbero
+22	4	22	4	Cerbero	proper	CREATURE	Cerbero
+22	6	22	7	gran vermo	periphrasis	CREATURE	Lucifero
+32	4	32	4	Cerbero	proper	CREATURE	Cerbero
+40	7	40	7	'nferno	proper	PLACE	Inferno
+52	5	52	5	Ciacco	proper	PERSON	Ciacco
+58	4	58	4	Ciacco	proper	PERSON	Ciacco
+79	1	79	1	Farinata	proper	PERSON	Farinata degli Uberti
+79	4	79	4	Tegghiaio	proper	PERSON	Tegghiaio
+80	1	80	2	Iacopo Rusticucci	proper	PERSON	Iacopo Rusticucci
+80	3	80	3	Arrigo	proper	PERSON	Enrico VII
+80	6	80	6	Mosca	proper	PERSON	Mosca
+84	8	84	8	'nferno	proper	PLACE	Inferno
+115	3	115	3	Pluto	proper	DEITY	Pluto

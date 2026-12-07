@@ -1,0 +1,24 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+2	4	2	4	comedìa	proper	WORK	Commedia
+5	2	5	2	Malebolge	proper	PLACE	Malebolge
+7	6	7	6	Viniziani	demonym	GROUP	Veneziani
+37	6	37	6	Malebranche	proper	CREATURE	Malebranche
+38	7	38	8	Santa Zita	proper	PERSON	Santa Zita
+41	8	41	8	Bonturo	proper	PERSON	Bonturo
+48	7	48	8	Santo Volto	proper	DEITY	Santo Volto
+49	7	49	7	Serchio	proper	PLACE	Serchio
+57	8	57	8	galli	demonym	GROUP	Galli
+76	4	76	4	Malacoda	proper	CREATURE	Malacoda
+79	3	79	3	Malacoda	proper	CREATURE	Malacoda
+95	5	95	5	Caprona	proper	PLACE	Caprona
+105	5	105	5	Scarmiglione	proper	CREATURE	Scarmiglione
+118	4	118	4	Alichino	proper	CREATURE	Alichino
+118	6	118	6	Calcabrina	proper	CREATURE	Calcabrina
+119	7	119	7	Cagnazzo	proper	CREATURE	Cagnazzo
+120	2	120	2	Barbariccia	proper	CREATURE	Barbariccia
+121	1	121	1	Libicocco	proper	CREATURE	Libicocco
+121	5	121	5	Draghignazzo	proper	CREATURE	Draghignazzo
+122	1	122	1	Cirïatto	proper	CREATURE	Ciriatto
+122	4	122	4	Graffiacane	proper	CREATURE	Graffiacane
+123	2	123	2	Farfarello	proper	CREATURE	Farfarello
+123	4	123	4	Rubicante	proper	CREATURE	Rubicante

@@ -1,0 +1,19 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+38	2	38	7	il cantor de lo Spirito Santo	periphrasis	PERSON	Davide
+38	6	38	7	Spirito Santo	proper	DEITY	Spirito Santo
+47	3	47	3	Cristo	proper	DEITY	Gesù Cristo
+57	7	57	7	greco	demonym	GROUP	Greci
+60	6	60	6	indi	demonym	GROUP	Indiani
+62	1	62	1	Guiglielmo	proper	PERSON	Guiglielmo
+63	3	63	3	Carlo	proper	PERSON	Carlo
+63	5	63	5	Federigo	proper	PERSON	Federigo
+68	2	68	3	Rifëo Troiano	proper	PERSON	Rifeo
+94	1	94	2	Regnum celorum	proper	WORK	Regnum Caelorum
+104	1	104	1	Gentili	demonym	GROUP	Gentili (Pagani)
+104	3	104	3	Cristiani	demonym	GROUP	Cristiani
+106	6	106	6	'nferno	proper	PLACE	Inferno
+110	5	110	5	Dio	proper	DEITY	Dio
+122	7	122	7	Dio	proper	DEITY	Dio
+125	2	125	2	indi	demonym	GROUP	Indiani
+134	6	134	6	Dio	proper	DEITY	Dio
+138	5	138	5	Iddio	proper	DEITY	Dio

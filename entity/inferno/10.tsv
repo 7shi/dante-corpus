@@ -1,0 +1,11 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+11	3	11	3	Iosafàt	proper	PLACE	Valle di Giosafat
+14	2	14	2	Epicuro	proper	PERSON	Epicuro
+22	2	22	2	Tosco	demonym	GROUP	Toscani
+32	3	32	3	Farinata	proper	PERSON	Farinata degli Uberti
+36	4	36	4	inferno	proper	PLACE	Inferno
+63	3	63	3	Guido	proper	PERSON	Guido
+86	4	86	4	Arbia	proper	PLACE	Arbia
+92	7	92	7	Fiorenza	proper	PLACE	Firenze
+119	6	119	6	Federico	proper	PERSON	Federico
+121	1	121	1	Indi	demonym	GROUP	Indiani

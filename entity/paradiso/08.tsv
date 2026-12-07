@@ -1,0 +1,35 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+7	2	7	2	Dïone	proper	DEITY	Dione
+7	5	7	5	Cupido	proper	DEITY	Cupido
+9	9	9	9	Dido	proper	PERSON	Didone
+27	6	27	6	Serafini	proper	DEITY	Serafini
+31	1	31	1	Indi	demonym	GROUP	Indiani
+37	1	37	7	Voi che 'ntendendo il terzo ciel movete	proper	WORK	Voi che 'ntendendo il terzo ciel movete
+59	2	59	2	Rodano	proper	PLACE	Rodano
+59	8	59	8	Sorga	proper	PLACE	Sorgue
+61	5	61	5	Ausonia	proper	PLACE	Italia (Ausonia)
+62	2	62	2	Bari	proper	PLACE	Bari
+62	5	62	5	Gaeta	proper	PLACE	Gaeta
+62	8	62	8	Catona	proper	PLACE	Catona
+63	3	63	3	Tronto	proper	PLACE	Tronto
+63	5	63	5	Verde	proper	PLACE	Liri (Verde)
+65	6	65	6	Danubio	proper	PLACE	Danubio
+66	5	66	5	tedesche	demonym	GROUP	Tedeschi
+67	4	67	4	Trinacria	proper	PLACE	Sicilia (Trinacria)
+68	2	68	2	Pachino	proper	PLACE	Capo Passero (Pachino)
+68	4	68	4	Peloro	proper	PLACE	Capo Peloro
+69	4	69	4	Euro	proper	DEITY	Euro
+70	3	70	3	Tifeo	proper	CREATURE	Tifeo
+72	5	72	5	Carlo	proper	PERSON	Carlo
+72	8	72	8	Ridolfo	proper	PERSON	Ridolfo
+75	2	75	2	Palermo	proper	PLACE	Palermo
+77	5	77	5	Catalogna	proper	PLACE	Catalogna
+90	6	90	6	Dio	proper	DEITY	Dio
+124	5	124	5	Solone	proper	PERSON	Solone
+124	8	124	8	Serse	proper	PERSON	Serse
+125	2	125	2	Melchisedèch	proper	PERSON	Melchisedèch
+126	8	126	8	perse	demonym	GROUP	Persiani
+130	4	130	4	Esaù	proper	PERSON	Esaù
+131	4	131	4	Iacòb	proper	PERSON	Giacobbe
+131	7	131	7	Quirino	proper	DEITY	Quirino
+132	9	132	9	Marte	proper	DEITY	Marte

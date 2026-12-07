@@ -1,0 +1,21 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+24	7	24	7	Eva	proper	PERSON	Eva
+40	4	40	4	Elicona	proper	PLACE	Elicona
+41	2	41	2	Uranìe	proper	DEITY	Urania
+56	3	56	3	Virgilio	proper	PERSON	Virgilio
+58	1	58	1	Indi	demonym	GROUP	Indiani
+78	6	78	6	Sole	proper	ASTRONOMY	Sole
+78	8	78	8	Delia	proper	DEITY	Diana
+86	2	86	5	le figlie d'Adamo	periphrasis	GROUP	Umanità (figli d'Adamo)
+86	5	86	5	Adamo	proper	PERSON	Adamo
+95	10	95	10	Argo	proper	CREATURE	Argo
+100	3	100	3	Ezechïel	proper	PERSON	Ezechiele
+105	1	105	1	Giovanni	proper	PERSON	Giovanni
+115	3	115	3	Roma	proper	PLACE	Roma
+116	2	116	2	Affricano	proper	PERSON	Scipione l'Africano
+116	5	116	5	Augusto	proper	PERSON	Augusto
+117	4	117	4	Sol	proper	ASTRONOMY	Sole
+118	3	118	3	Sol	proper	ASTRONOMY	Sole
+119	6	119	6	Terra	proper	ASTRONOMY	Terra
+120	3	120	3	Giove	proper	DEITY	Giove
+137	4	137	4	Ipocràte	proper	PERSON	Ippocrate

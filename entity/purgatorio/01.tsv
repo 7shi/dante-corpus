@@ -1,0 +1,15 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+8	3	8	3	Muse	proper	DEITY	Muse
+9	3	9	3	Calïopè	proper	DEITY	Calliope
+11	4	11	4	Piche	proper	GROUP	Pieridi (Piche)
+21	3	21	3	Pesci	proper	ASTRONOMY	Pesci
+30	4	30	4	Carro	proper	ASTRONOMY	Carro (Orsa Maggiore)
+74	2	74	2	Utica	proper	PLACE	Utica
+77	5	77	5	Minòs	proper	CREATURE	Minosse
+79	2	79	2	Marzia	proper	PERSON	Marzia
+85	1	85	1	Marzïa	proper	PERSON	Marzia
+91	3	91	5	donna del ciel	periphrasis	DEITY	Maria Vergine
+91	5	91	5	ciel	proper	PLACE	Cielo (Paradiso)
+99	7	99	7	paradiso	proper	PLACE	Paradiso
+107	2	107	2	sol	proper	ASTRONOMY	Sole
+129	5	129	5	inferno	proper	PLACE	Inferno

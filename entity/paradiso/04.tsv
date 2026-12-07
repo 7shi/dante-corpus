@@ -1,0 +1,27 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+13	3	13	3	Beatrice	proper	PERSON	Beatrice
+13	6	13	6	Danïello	proper	PERSON	Daniele
+14	1	14	1	Nabuccodonosor	proper	PERSON	Nabuccodonosor
+24	5	24	5	Platone	proper	PERSON	Platone
+28	3	28	3	Serafin	proper	DEITY	Serafini
+29	1	29	1	Moïsè	proper	PERSON	Mosè
+29	2	29	2	Samuel	proper	PERSON	Samuel
+29	5	29	5	Giovanni	proper	PERSON	Giovanni
+30	7	30	7	Maria	proper	DEITY	Maria Vergine
+43	4	43	4	Scrittura	proper	WORK	Sacra Scrittura
+45	3	45	3	Dio	proper	DEITY	Dio
+46	2	46	3	Santa Chiesa	proper	GROUP	Chiesa
+47	1	47	1	Gabrïel	proper	DEITY	Arcangelo Gabriele
+47	3	47	3	Michel	proper	DEITY	Arcangelo Michele
+48	5	48	5	Tobia	proper	PERSON	Tobia
+49	3	49	3	Timeo	proper	WORK	Timeo (Platone)
+62	8	62	8	Giove	proper	DEITY	Giove
+63	1	63	1	Mercurio	proper	DEITY	Mercurio
+63	3	63	3	Marte	proper	DEITY	Marte
+83	3	83	3	Lorenzo	proper	PERSON	Lorenzo
+84	3	84	3	Muzio	proper	PERSON	Muzio
+97	5	97	5	Piccarda	proper	PERSON	Piccarda
+98	6	98	6	Costanza	proper	PERSON	Costanza
+103	2	103	2	Almeone	proper	PERSON	Alcmeone
+112	3	112	3	Piccarda	proper	PERSON	Piccarda
+139	1	139	1	Beatrice	proper	PERSON	Beatrice

@@ -1,0 +1,18 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+19	2	19	2	Bëatrice	proper	PERSON	Beatrice
+20	4	20	4	Cristo	proper	DEITY	Gesù Cristo
+26	1	26	1	Trivïa	proper	DEITY	Diana
+34	2	34	2	Bëatrice	proper	PERSON	Beatrice
+56	2	56	2	Polimnïa	proper	DEITY	Polimnia
+61	5	61	5	paradiso	proper	PLACE	Paradiso
+72	6	72	6	Cristo	proper	DEITY	Gesù Cristo
+76	2	76	2	Beatrice	proper	PERSON	Beatrice
+111	6	111	6	Maria	proper	DEITY	Maria Vergine
+114	5	114	5	Dio	proper	DEITY	Dio
+126	5	126	5	Maria	proper	DEITY	Maria Vergine
+127	1	127	1	Indi	demonym	GROUP	Indiani
+128	1	128	2	Regina celi	proper	WORK	Regina Caeli
+135	2	135	2	Babillòn	proper	PLACE	Babilonia
+136	4	137	2	l'alto Filio di Dio	periphrasis	DEITY	Gesù Cristo
+137	2	137	2	Dio	proper	DEITY	Dio
+137	5	137	5	Maria	proper	DEITY	Maria Vergine

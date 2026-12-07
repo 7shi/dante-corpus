@@ -1,0 +1,30 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+11	3	11	3	Anfïone	proper	PERSON	Anfione
+11	6	11	6	Tebe	proper	PLACE	Tebe
+26	4	26	4	Danoia	proper	PLACE	Danubio
+26	6	26	6	Osterlicchi	proper	PLACE	Austria
+27	2	27	2	Tanaï	proper	PLACE	Don (Tanai)
+28	6	28	6	Tambernicchi	proper	PLACE	Tambura (Tambernicchi)
+29	6	29	6	Pietrapana	proper	PLACE	Pania della Croce (Pietrapana)
+56	4	56	4	Bisenzo	proper	PLACE	Bisenzio
+57	4	57	4	Alberto	proper	PERSON	Alberto
+58	8	58	8	Caina	proper	PLACE	Caina
+62	9	62	9	Artù	proper	PERSON	Artù
+63	2	63	2	Focaccia	proper	PERSON	Focaccia
+65	4	65	5	Sassol Mascheroni	proper	PERSON	Sassol Mascheroni
+66	2	66	2	tosco	demonym	GROUP	Toscani
+68	6	68	8	Camiscion de' Pazzi	proper	PERSON	Camiscion de' Pazzi
+69	3	69	3	Carlin	proper	PERSON	Carlin
+81	2	81	2	Montaperti	proper	PLACE	Montaperti
+88	9	88	9	Antenora	proper	PLACE	Antenora
+106	8	106	8	Bocca	proper	PERSON	Bocca
+115	7	115	7	Franceschi	demonym	GROUP	Francesi
+116	7	116	7	Duera	proper	PERSON	Duera
+119	6	119	6	Beccheria	proper	PERSON	Beccheria
+120	4	120	4	Fiorenza	proper	PLACE	Firenze
+121	1	121	3	Gianni de' Soldanier	proper	PERSON	Gianni de' Soldanier
+122	4	122	4	Ganellone	proper	PERSON	Ganellone
+122	6	122	6	Tebaldello	proper	PERSON	Tebaldello
+123	3	123	3	Faenza	proper	PLACE	Faenza
+130	3	130	3	Tidëo	proper	PERSON	Tideo
+131	4	131	4	Menalippo	proper	PERSON	Menalippo

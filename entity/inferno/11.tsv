@@ -1,0 +1,18 @@
+start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+8	3	8	3	Anastasio	proper	PERSON	Anastasio
+9	4	9	4	Fotin	proper	PERSON	Fotin
+26	4	26	4	Dio	proper	DEITY	Dio
+31	2	31	2	Dio	proper	DEITY	Dio
+50	5	50	5	Soddoma	proper	PLACE	Sodoma
+50	7	50	7	Caorsa	proper	PLACE	Cahors
+51	4	51	4	Dio	proper	DEITY	Dio
+65	7	65	7	Dite	proper	PLACE	Città di Dite / Lucifero
+74	5	74	5	Dio	proper	DEITY	Dio
+80	6	80	6	Etica	proper	WORK	Etica Nicomachea
+84	2	84	2	Dio	proper	DEITY	Dio
+101	7	101	7	Fisica	proper	WORK	Fisica (Aristotele)
+105	6	105	6	Dio	proper	DEITY	Dio
+107	2	107	2	Genesì	proper	WORK	Genesi
+113	3	113	3	Pesci	proper	ASTRONOMY	Pesci
+114	3	114	3	Carro	proper	ASTRONOMY	Carro (Orsa Maggiore)
+114	7	114	7	Coro	proper	DEITY	Coro (vento)
