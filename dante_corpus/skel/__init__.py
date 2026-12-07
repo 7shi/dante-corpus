@@ -43,6 +43,7 @@ from .derive import (
     _np_head_equivalent,
     _prep_lemma,
     _prep_stack_nominal,
+    canonicalize_unit,
     derive_unit,
     is_verb_pos,
 )
@@ -176,6 +177,7 @@ __all__ = [
     "is_verb_pos",
     "CLAUSE_HEAD_DEPRELS",
     "ARG_DEPRELS",
+    "canonicalize_unit",
     "derive_unit",
     "validate_unit",
     "resolve_chunk",

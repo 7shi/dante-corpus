@@ -126,10 +126,10 @@ def test_derive_unit_inferno_1_1_9():
     assert derived.get(5, []) == []
     # rinova (6.4): relative pronoun subj, obj, oblique.
     assert role_args(6, 4) == [("obj", 6, 6), ("obl:in", 6, 3), ("subj", 6, 1)]
-    # amara (7.3): finite via cop child, pro-drop subj.
-    assert role_args(7, 3) == [("subj", 0, 0)]
-    # morte (7.8): subj = poco (7.5).
-    assert role_args(7, 8) == [("subj", 7, 5)]
+    # è (7.2): canonical copular verb promoted over amara (7.3), pro-drop subj + attr.
+    assert role_args(7, 2) == [("attr", 7, 3), ("subj", 0, 0)]
+    # è (7.6): canonical copular verb promoted over morte (7.8), subj = poco (7.5) + attr.
+    assert role_args(7, 6) == [("attr", 7, 8), ("subj", 7, 5)]
     # trattar (8.3): non-finite, oblique only, no pro-drop subj.
     assert role_args(8, 3) == [("obl:di", 8, 5)]
     # trovai (8.9): acl:relcl predicate with subj/obj/bare obl.
@@ -2190,15 +2190,15 @@ def _cop_stranded_fixture(on_cop=True):
 def test_derive_unit_rule_am_lifts_arguments_off_a_copula():
     dep_rows, morph_rows = _cop_stranded_fixture()
     derived = skel.derive_unit([1], dep_rows, morph_rows)
-    roles = {(r.role, r.arg_line, r.arg_token) for r in derived[1] if r.token == 5}
-    assert ("obl", 1, 2) in roles and ("iobj", 1, 3) in roles
+    roles = {(r.role, r.arg_line, r.arg_token) for r in derived[1] if r.token == 4}
+    assert ("obl", 1, 2) in roles and ("iobj", 1, 3) in roles and ("attr", 1, 5) in roles
 
 
 def test_derive_unit_rule_am_leaves_a_predicates_own_children_alone():
-    # Same tree with the arguments already on the lexical predicate: one row each, not two.
+    # Same tree with the arguments on the adjectival complement: collected once onto canonical copula `è` (1.4).
     dep_rows, morph_rows = _cop_stranded_fixture(on_cop=False)
     derived = skel.derive_unit([1], dep_rows, morph_rows)
-    obliques = [r for r in derived[1] if r.token == 5 and r.role == "obl"]
+    obliques = [r for r in derived[1] if r.token == 4 and r.role == "obl"]
     assert len(obliques) == 1
 
 

@@ -1,4 +1,4 @@
-"""Layer-5 Rule Registry and rule metadata."""
+"""Layer-5 Canonical Rule Registry and live firing metrics."""
 
 from __future__ import annotations
 
@@ -9,31 +9,68 @@ from dataclasses import dataclass
 
 @dataclass(frozen=True)
 class Rule:
-    """A registered Layer-5 skeleton derivation or verification rule."""
+    """A registered Layer-5 canonical derivation, normalization, or integrity rule."""
 
     id: str
     name: str
     kind: str
     description: str
+    branch: str = ""
+    ud_formulation: str = ""
+    ja_name: str = ""
+    ja_description: str = ""
 
 
 class RuleRegistry:
-    """Registry managing Layer-5 rules and their active status / execution metrics."""
+    """Registry managing Layer-5 rules, active status, firing counts, and corpus samples."""
 
-    def __init__(self) -> None:
+    def __init__(self, max_samples: int = 12) -> None:
         self._rules: dict[str, Rule] = {}
         self._disabled: set[str] = set()
         self._hits: Counter[str] = Counter()
+        self._samples: dict[str, list[tuple[str, int, int, int]]] = {}
+        self._context: tuple[str, int] | None = None
+        self._max_samples = max_samples
 
-    def register(self, id: str, name: str, kind: str, description: str) -> Rule:
-        rule = Rule(id=id, name=name, kind=kind, description=description)
+    def register(
+        self,
+        id: str,
+        name: str,
+        kind: str,
+        description: str,
+        *,
+        branch: str = "",
+        ud_formulation: str = "",
+        ja_name: str = "",
+        ja_description: str = "",
+    ) -> Rule:
+        rule = Rule(
+            id=id,
+            name=name,
+            kind=kind,
+            description=description,
+            branch=branch,
+            ud_formulation=ud_formulation,
+            ja_name=ja_name,
+            ja_description=ja_description,
+        )
         self._rules[id] = rule
         return rule
 
+    def set_context(self, canticle: str, canto: int) -> None:
+        self._context = (canticle, canto)
+
+    def clear_context(self) -> None:
+        self._context = None
+
     def is_enabled(self, id: str) -> bool:
+        if id not in self._rules:
+            raise KeyError(f"unregistered rule id: {id!r}")
         return id not in self._disabled
 
     def disable(self, id: str) -> None:
+        if id not in self._rules:
+            raise KeyError(f"unregistered rule id: {id!r}")
         self._disabled.add(id)
 
     def enable(self, id: str) -> None:
@@ -42,14 +79,26 @@ class RuleRegistry:
     def reset_disabled(self) -> None:
         self._disabled.clear()
 
-    def record_hit(self, id: str) -> None:
+    def record_hit(self, id: str, pos: tuple[int, int] | None = None) -> None:
+        if id not in self._rules:
+            raise KeyError(f"unregistered rule id: {id!r}")
         self._hits[id] += 1
+        if self._context is not None and pos is not None and pos != (0, 0):
+            bucket = self._samples.setdefault(id, [])
+            if len(bucket) < self._max_samples:
+                entry = (self._context[0], self._context[1], pos[0], pos[1])
+                if entry not in bucket:
+                    bucket.append(entry)
 
     def hit_count(self, id: str) -> int:
         return self._hits[id]
 
+    def samples(self, id: str) -> list[tuple[str, int, int, int]]:
+        return list(self._samples.get(id, ()))
+
     def reset_hits(self) -> None:
         self._hits.clear()
+        self._samples.clear()
 
     def get(self, id: str) -> Rule | None:
         return self._rules.get(id)
@@ -71,146 +120,309 @@ class RuleRegistry:
 RULES = RuleRegistry()
 
 
-def rule_active(id: str) -> bool:
-    """Check if rule is enabled and record a hit for census metrics."""
+def rule_active(id: str, pos: tuple[int, int] | None = None) -> bool:
+    """Check if rule `id` is enabled and record an actual firing event at `pos`."""
     if not RULES.is_enabled(id):
         return False
-    RULES.record_hit(id)
+    RULES.record_hit(id, pos)
     return True
 
 
-# Populate rule registry with all Layer-5 rules (A through EI, plus 1 and 2)
-_RULES_CATALOG: list[tuple[str, str, str, str]] = [
-    ("1", "clause_head_predicate", "derivation", "Clause head token is a predicate"),
-    ("2", "verb_with_dependent_predicate", "derivation", "Non-auxiliary verb carrying argument dependent is a predicate"),
-    ("A", "coordination_collapse_base", "normalization", "Basic coordination argument mapping onto coordination head"),
-    ("C", "coordination_collapse", "normalization", "Map argument citations across conj edges onto coordination head"),
-    ("D", "drop_nmod_obliques", "normalization", "Drop nmod obliques whose parent nominal is cited as argument"),
-    ("I", "auxiliary_host_head", "extra_tuple", "Lexical head attached by aux/cop is the predicate head"),
-    ("J", "adverbial_oblique", "extra_arg", "Adverbial oblique in locative/directional slot"),
-    ("L", "oblique_lemma_refinement", "role_mismatch", "Refinement between bare obl and lemma-qualified obl:<prep>"),
-    ("M", "predicative_complement", "role_mismatch", "Predicative complement xcomp against derived obj/subj"),
-    ("N", "case_marked_object", "role_mismatch", "Case-marked oblique against direct object/subject"),
-    ("O", "co_present_preposition", "role_mismatch", "Co-present prepositional variants for one argument"),
-    ("P", "clausal_complement_flavor", "role_mismatch", "Flavor mismatch between ccomp and xcomp"),
-    ("Q", "clausal_object", "role_mismatch", "Clausal ccomp against derived direct object/subject"),
-    ("R", "predicative_advmod", "extra_arg", "Predicative adjective or adverb attached as advmod or secondary predicate"),
-    ("S", "nmod_complement_of_predicate", "extra_arg", "Prepositional nmod attached directly to predicate"),
-    ("T", "marked_adverbial_clause", "extra_arg", "Prepositional infinitive adverbial clause attached as advcl"),
-    ("U", "case_corroborated_role", "role_mismatch", "Role mismatch corroborated by Layer-2 case annex"),
-    ("V", "control_subject_inheritance", "subject_authority", "Non-finite verb control subject inheritance along head chain"),
-    ("W", "case_corroborated_swap", "role_mismatch", "Swap partner of a case-corroborated role assignment"),
-    ("X", "copular_hosted_argument", "extra_arg", "Argument cited on copula complement vs matrix predicate"),
-    ("Y", "copular_nominal_predication", "extra_tuple", "Copular nominal clause head attached under nominal deprel"),
-    ("Z", "verb_in_argument_slot", "extra_tuple", "Verb in argument/adjunct slot proposed as predicate"),
-    ("AA", "perception_depictive_small_clause", "extra_arg", "Perception or depictive small clause secondary predicate"),
-    ("AB", "reflexive_clitic_argument", "extra_arg", "Reflexive clitic argument of pronominal verb"),
-    ("AC", "inherited_subject_not_independent", "subject_authority", "Inherited subject across conj is not an independent assertion"),
-    ("AD", "copular_adverb_complement", "extra_arg", "Copular adverb complement accepted as predicative modifier"),
-    ("AE", "free_relative_head", "extra_arg", "Free relative clause cited by verb rather than relative pronoun"),
-    ("AF", "dep_argument_membership", "membership", "Layer-4 argument deprel position admissible as Layer-5 argument"),
-    ("AG", "conj_subject_person_mismatch", "subject_authority", "Drop conj-inherited subject when person/number disagrees"),
-    ("AH", "silent_derivation_after_subject_drop", "subject_authority", "Derivation remains silent when inherited subject is dropped"),
-    ("AI", "np_head_equivalence", "normalization", "Re-key given citation onto derived citation for same Layer-3 NP"),
-    ("AJ", "conj_shared_argument", "extra_arg", "Argument shared across coordinate conjuncts"),
-    ("AK", "comparative_come_complement", "role_mismatch", "Comparative come phrase as predicative complement"),
-    ("AL", "fused_clitic_dual_role", "role_mismatch", "Fused clitic pronoun legitimately filling two argument slots"),
-    ("AM", "cop_aux_stranded_arguments", "derivation", "Collect arguments stranded on cop/aux dependents"),
-    ("AN", "gapped_conjunct_remnant", "derivation", "Gapped conjunct carrying orphan fills predicate slots as remnants"),
-    ("AP", "coordination_head_walk", "normalization", "Walk conj chain to find coordination head"),
-    ("AQ", "auxiliary_citation_merge", "normalization", "Map argument citations landing on aux/cop onto lexical head"),
-    ("AR", "comparative_come_adjunct", "missing_arg", "Verbless comparative clause nominal in adjunct slot"),
-    ("AS", "fused_clitic_role_widening", "role_mismatch", "Widen role gate for fused clitic combinations"),
-    ("AT", "verb_only_conj_subject_inheritance", "derivation", "Only verbs inherit subjects across conj chains"),
-    ("AU", "adjective_secondary_predicate", "extra_arg", "Adjective attached amod to argument acting as secondary predicate"),
-    ("AV", "named_by_its_auxiliary", "missing_tuple", "Derived predicate named by auxiliary in LLM output"),
-    ("AW", "pronominal_verb_clitic_omitted", "missing_arg", "Pronominal verb clitic omitted in LLM reading"),
-    ("AX", "xcomp_control_partner_hosted", "extra_arg", "Argument hung on opposite end of xcomp edge"),
-    ("AY", "complemented_adjective_phrase", "extra_tuple", "Adjective phrase governing an argument proposed as predicate"),
-    ("AZ", "depictive_bare_oblique", "role_mismatch", "Depictive adjective attached as bare obl vs attr/xcomp"),
-    ("BA", "undecided_subject_slot", "missing_arg", "Derivation produced two subjects without disambiguating"),
-    ("BB", "coordinate_control_subjects", "subject_authority", "Accept all conjuncts of a coordinate controller"),
-    ("BC", "adverbial_oblique_pos_filter", "extra_arg", "Filter adverbial obliques by Layer-2 POS"),
-    ("BD", "pronominal_verb_clitic_mismatch", "role_mismatch", "Reflexive clitics in pronominal verbs with minor role discrepancy"),
-    ("BE", "coordination_head_cycle_guard", "normalization", "Cycle protection in coordination head walk"),
-    ("BF", "inverted_copula_complement", "extra_arg", "Inverted copula dependency structure"),
-    ("BH", "displaced_subject_pro_drop", "extra_arg", "Displaced pro-drop subject when subject is expressed elsewhere"),
-    ("BI", "accusative_and_infinitive", "extra_arg", "Accusative-and-infinitive subject/object sharing"),
-    ("BJ", "adverb_preposition_cluster", "normalization", "Merge multi-word adverb-preposition cluster citations"),
-    ("BK", "comparative_che_marker", "missing_arg", "Verbless comparative clause marked by che"),
-    ("BL", "comparative_si_come_marker", "missing_arg", "Verbless comparative clause marked by sì come"),
-    ("BM", "conjunction_oblique", "missing_arg", "Connective conjunction parked by Layer 4 in adjunct slot"),
-    ("BN", "conjunction_clause_head_predicate", "derivation", "Filter out conjunctions attached as clause heads without arguments"),
-    ("BO", "ordering_ai_before_d", "normalization", "Ordering gate: rule AI runs before rule D"),
-    ("BP", "hosts_child_aux_normalization", "normalization", "Normalize aux/cop dependencies in child host checks"),
-    ("BQ", "adverb_cluster_orders", "normalization", "Support alternative word orders in adverb-preposition clusters"),
-    ("BR", "nested_in_named_phrase", "missing_arg", "Argument nested inside a larger Layer-3 noun phrase named by LLM"),
-    ("BS", "copular_predication_via_aux", "extra_tuple", "Copular predication named by copula token"),
-    ("BT", "free_relative_matrix_head", "extra_arg", "Free relative clause attached under matrix predicate"),
-    ("BU", "coordination_last_conjunct_subject", "subject_authority", "Subject supplied by the last conjunct of a coordination"),
-    ("BV", "prep_stack_nominal", "normalization", "Normalize multi-word preposition fixed/case tokens onto nominal head"),
-    ("BW", "marker_slot_argument", "extra_arg", "Interrogative or relative marker token filling an argument slot"),
-    ("BX", "depictive_bare_oblique_omitted", "missing_arg", "Depictive bare oblique omitted in LLM reading"),
-    ("BY", "auxiliary_host_argument", "missing_arg", "Argument hung on this predicate's own aux/cop periphrasis"),
-    ("BZ", "finite_verb_conj_chain_walk", "derivation", "Conj chain subject propagation restricted to finite verbs"),
-    ("CA", "non_verb_conj_argument_test", "derivation", "Non-verb conjunct promoted only if it carries argument child"),
-    ("CB", "stranded_on_underived_complement", "extra_arg", "Argument attached to predicative complement underived in Layer 5"),
-    ("CC", "promoted_conjunct_argument", "extra_arg", "Coordinate nominal promoted to conj on predicate without slot"),
-    ("CD", "coordination_head_termination", "normalization", "Coordination head search termination condition"),
-    ("CE", "relative_pronoun_antecedent", "subject_authority", "Relative pronoun and antecedent co-indexing in control chain"),
-    ("CF", "fused_clitic_controller", "subject_authority", "Extract controller hidden inside fused clitic pronoun"),
-    ("CG", "gapped_coordinate_oblique", "extra_arg", "Elided coordinate oblique citable only by modifier"),
-    ("CH", "verb_in_adnominal_slot", "extra_tuple", "Participle or verb in amod/acl slot acting as reduced relative"),
-    ("CI", "host_position_coordination_resolution", "extra_arg", "Resolve host positions through coordination collapse"),
-    ("CJ", "oblique_controller", "subject_authority", "Controller in Layer 4 obl slot in control candidate walk"),
-    ("CK", "clause_named_by_marker", "missing_arg", "Subordinate clause cited by its marker/complementizer"),
-    ("CL", "fallback_control_subject_after_ag", "subject_authority", "Fall back to control subject when rule AG drops inherited subject"),
-    ("CM", "clitic_case_slot_mapping", "role_mismatch", "Map clitic pronoun to case annex slot"),
-    ("CN", "pro_drop_queue_back", "derivation", "Pro-drop null subject slot placed at back of queue"),
-    ("CP", "nominal_pos_classification", "extra_arg", "Identify adjective and noun POS for secondary predication"),
-    ("CQ", "marked_complement_clause", "role_mismatch", "Prepositional infinitive complement clause as xcomp"),
-    ("CS", "empty_derived_tuple", "missing_tuple", "Role-less empty derived tuple treated as non-asserting"),
-    ("CT", "copula_under_its_complement", "extra_arg", "Copula attached under its own predicate complement"),
-    ("CU", "pro_drop_and_concrete_double_listing", "subject_authority", "Accept double listing of pro-drop ∅ and concrete subject"),
-    ("CW", "gapped_second_term_argument", "missing_arg", "Second term of gapped comparison clause"),
-    ("CX", "wh_word_of_derived_clause", "extra_arg", "Interrogative wh-word opening a subordinate clause"),
-    ("CY", "clausal_complement_aux_double_listing", "missing_arg", "Clausal complement double-listed under auxiliary"),
-    ("CZ", "gapped_remnant_case_annex_slot", "derivation", "Gapped remnant case assignment via Layer-2 case annex"),
-    ("DA", "empty_derived_predicate_non_subj", "extra_arg", "Empty derived predicate cannot contradict non-subject arguments"),
-    ("DB", "prepositional_copular_complement", "role_mismatch", "Copular complement carrying prepositional marker"),
-    ("DC", "host_position_relative_resolution", "extra_arg", "Resolve host position through relative pronoun identity"),
-    ("DD", "relative_locative_adverb", "extra_arg", "Relative locative adverb attached as case on clause"),
-    ("DE", "head_names_own_role", "normalization", "Coordination head names its own role independently"),
-    ("DF", "control_candidate_np_normalization", "subject_authority", "Apply rule AI NP-head normalization to control candidates"),
-    ("DG", "membership_coordination_normalization", "membership", "Apply coordination collapse in raw membership check"),
-    ("DH", "gapped_first_term_argument", "missing_arg", "First term of gapped comparison clause"),
-    ("DI", "gapped_clause_read_as_predicate", "missing_arg", "Gapped clause headed on remnant read as predicate"),
-    ("DJ", "wh_word_identical_role", "extra_arg", "Wh-word opening clause with identical role"),
-    ("DK", "antecedent_for_relative_pronoun", "extra_arg", "Antecedent cited where derivation names relative pronoun"),
-    ("DL", "prepositional_copular_gate_pruning", "role_mismatch", "Pruned redundant gate in prepositional copular complement"),
-    ("DM", "comparative_particles_in_case_slot", "role_mismatch", "Comparison markers in Layer-4 case slot"),
-    ("DN", "raised_infinitive_subject", "missing_arg", "Subject written inside periphrasis by Layer 4"),
-    ("DO", "donor_predicate_disagrees", "subject_authority", "Donor predicate disagrees in person/number with target"),
-    ("DP", "relative_clause_relativizer_gate", "extra_arg", "Negative gate: clause relativized by non-pronoun particle"),
-    ("DQ", "impersonal_clausal_subject", "missing_arg", "Impersonal verb whose subject is its own che-clause"),
-    ("DR", "comparative_quasi_marker", "missing_arg", "Verbless comparison marked by quasi"),
-    ("DS", "membership_marker_slot_normalization", "membership", "Marker slot argument normalization in raw membership check"),
-    ("DT", "ordering_constraint_audit", "normalization", "Ordering constraint between classification rules"),
-    ("DU", "conj_subject_chain_cut_by_pro_drop", "derivation", "Conj subject chain cut by explicit pro-drop ∅"),
-    ("DV", "stranded_underived_via_au_host", "extra_arg", "Stranded complement read through rule AU adjective host"),
-    ("DW", "depictive_attr_omitted", "missing_arg", "Depictive attr omitted in LLM reading"),
-    ("DX", "predicative_advmod_adjective", "extra_arg", "Predicative adjective attached as advmod"),
-    ("DY", "relative_locative_lemmas", "extra_arg", "Relative locative markers identified by Layer-2 lemma"),
-    ("DZ", "conjunct_named_by_phrase_head", "extra_arg", "Rule AI NP-head equivalence read through rule C coordination collapse"),
-    ("EA", "speech_act_nominal", "extra_arg", "Elided speech verb parataxis on pronoun asserts lone ∅ subject"),
-    ("EB", "comparative_come_phrase_boundary", "missing_arg", "Boundary check for comparative come phrases"),
-    ("EC", "comparative_come_correlative", "missing_arg", "Correlative comparison marker in comparative come phrases"),
-    ("ED", "comparison_clause_host", "extra_arg", "Comparison clause headed on come with adjunct on matrix verb"),
-    ("EE", "prep_stack_fixed_child", "normalization", "Fixed child in multiword preposition stack"),
-    ("EF", "conj_subject_sibling_cut", "derivation", "Conj subject inheritance walk stops at sibling with subject"),
-    ("EG", "dual_role_artifact_contradiction", "dual_role", "One token filling two incompatible roles of one predicate"),
-    ("EH", "fused_clitic_lemma_alignment", "role_mismatch", "Positionally aligned lemma components for fused clitics"),
-    ("EI", "floating_quantifier_citation_merge", "normalization", "Re-key given floating quantifier citation onto derived nominal head"),
+# Canonical Layer-5 Rule Catalog (28 rules across 3 Parts / 7 Sub-branches)
+_RULES_CATALOG: list[dict[str, str]] = [
+    # --- Part 1: Canonical Skeleton Schema & Derivation (1.1 - 1.3) ---
+    {
+        "id": "D1",
+        "name": "clause_head_predicate",
+        "kind": "derivation",
+        "branch": "1.1",
+        "ud_formulation": "deprel in {root, ccomp, xcomp, csubj, csubj:pass, advcl, acl, acl:relcl, parataxis}",
+        "description": "Clause-head token initiates a predicate tuple unless filtered or redirected to an overt copula verb.",
+        "ja_name": "節主要部の述語認定",
+        "ja_description": "節主要部ラベル（root, ccomp, xcomp, csubj, advcl, acl, acl:relcl, parataxis）を持つトークンを述語として認定する。",
+    },
+    {
+        "id": "D2",
+        "name": "verb_with_argument_predicate",
+        "kind": "derivation",
+        "branch": "1.1",
+        "ud_formulation": "is_verb_pos(pos) and deprel not in {aux, aux:pass, cop} and has child in ARG_DEPRELS",
+        "description": "Non-auxiliary verb outside clause-head deprels that governs at least one core or oblique argument is promoted as a predicate.",
+        "ja_name": "項を支配する非助動詞の述語昇格",
+        "ja_description": "節主要部ラベルを持たない動詞であっても、助動詞・繋辞以外で中核項または斜格項を支配する場合は述語に昇格する。",
+    },
+    {
+        "id": "D3",
+        "name": "copular_verb_promotion",
+        "kind": "derivation",
+        "branch": "1.1",
+        "ud_formulation": "not is_verb_pos(head) and child.deprel == 'cop' and is_verb_pos(child) -> pred=child, attr=head",
+        "description": "When a non-verbal predicate head carries an overt verbal copula (`cop`), the copula verb becomes the canonical predicate and takes the nominal/adjectival head as `attr`.",
+        "ja_name": "繋辞動詞の正規述語昇格（コピュラ構文統一）",
+        "ja_description": "名詞・形容詞等の非動詞主要部が動詞の繋辞（cop）を伴う場合、繋辞動詞を正規述語に昇格させ、補語を attr 項として統一表現する。",
+    },
+    {
+        "id": "D4",
+        "name": "secondary_xcomp_filter",
+        "kind": "derivation",
+        "branch": "1.1",
+        "ud_formulation": "deprel == 'xcomp' and not is_verb_pos(pos) and no ARG_DEPRELS / _AUX_DEPRELS children",
+        "description": "Bare non-verbal `xcomp` complements (`parea fioco`) remain predicative complements of their matrix verb rather than minting redundant empty predicate tuples.",
+        "ja_name": "二次述語形容詞・名詞（裸の xcomp）の重複述語抑止",
+        "ja_description": "独自の項や助動詞を持たない非動詞の xcomp 補語（parea fioco の fioco 等）は主節動詞の補語に留め、空の重複述語タプルを生成しない。",
+    },
+    {
+        "id": "D5",
+        "name": "connective_and_orphan_filter",
+        "kind": "derivation",
+        "branch": "1.1",
+        "ud_formulation": "(pos == conjunction without args) or (non-verb head of 'orphan' child)",
+        "description": "Argument-less conjunctions attached in clause-head slots and non-verbal heads of gapped `orphan` clauses are excluded from false predicate promotion.",
+        "ja_name": "無項接続詞・空所化残余主要部の述語除外",
+        "ja_description": "節主要部位置に置かれた項を持たない接続詞や、動詞省略節（orphan）の非動詞主要部が誤って述語化されるのを防ぐ。",
+    },
+    {
+        "id": "D6",
+        "name": "coordinate_predicate_promotion",
+        "kind": "derivation",
+        "branch": "1.1",
+        "ud_formulation": "deprel == 'conj' resolving to predicate and (is_verb_pos or has arg/aux child)",
+        "description": "Coordinate `conj` dependents resolving to a clause predicate are promoted when verbal (including pass-2 finite verb conjuncts) or when governing arguments/auxiliaries.",
+        "ja_name": "等位接続された述語の昇格",
+        "ja_description": "述語に連なる等位要素（conj）のうち、動詞（第2パスの定形動詞を含む）または独自の項・繋辞を持つ要素を述語として昇格させる。",
+    },
+    {
+        "id": "D7",
+        "name": "core_and_clausal_arguments",
+        "kind": "derivation",
+        "branch": "1.2",
+        "ud_formulation": "nsubj/csubj -> subj; obj -> obj; iobj -> iobj; attr -> attr; xcomp -> xcomp; ccomp -> ccomp",
+        "description": "Direct UD core and clausal dependents map onto canonical skeleton roles, redirecting clausal targets through `D3` copula promotion.",
+        "ja_name": "中核項および節補部のロール導出",
+        "ja_description": "UDの中核項（nsubj/csubj→subj, obj, iobj, attr）および節補部（xcomp, ccomp）を正規ロールへ写像し、節補部の参照先は D3 の繋辞昇格に連動させる。",
+    },
+    {
+        "id": "D8",
+        "name": "prepositional_oblique_qualification",
+        "kind": "derivation",
+        "branch": "1.2",
+        "ud_formulation": "deprel in {obl, obl:agent} -> obl:<prep_lemma> (via case child) or bare obl",
+        "description": "Oblique dependents (`obl`, `obl:agent`) carry `obl:<prep>` qualified by their governing preposition lemma, or bare `obl` when preposition-less.",
+        "ja_name": "前置詞斜格のレンマ修飾と裸斜格の導出",
+        "ja_description": "斜格項（obl, obl:agent）に前置詞（case 子ノード）がある場合は正規化レンマ付きの obl:<prep> とし、前置詞がない場合は裸の obl とする。",
+    },
+    {
+        "id": "D9",
+        "name": "auxiliary_stranded_arguments",
+        "kind": "derivation",
+        "branch": "1.2",
+        "ud_formulation": "non-subj ARG_DEPRELS attached to aux/cop child (or inverted non-verb cop child)",
+        "description": "Arguments attached to an auxiliary/copula token in periphrasis (and inverted non-verbal `cop` complements) are collected onto the governing predicate.",
+        "ja_name": "助動詞・繋辞側に付着した項の回収",
+        "ja_description": "迂言形の助動詞・繋辞トークンに付着した非主語項（および逆向きに cop 付与された名詞・形容詞補語）を述語本体へ回収する。",
+    },
+    {
+        "id": "D10",
+        "name": "fused_enclitic_arguments",
+        "kind": "derivation",
+        "branch": "1.2",
+        "ud_formulation": "verb+pronoun with case in {accusative->obj, dative->iobj, ablative/locative->obl}",
+        "description": "Distinct-participant enclitic pronouns fused onto a verb (`Rispuosemi`, `dipartilla`, `faccel`) are derived as self-positioned arguments from the `case/` annex, excluding `reflexive` voice markers.",
+        "ja_name": "動詞接合代名詞（エンクリティック）項の導出",
+        "ja_description": "動詞に融合した接合代名詞（Rispuosemi, dipartilla, faccel 等）について、case アネックスの格に基づき独立参与者の項（obj, iobj, obl）を導出する（再帰態マーカー reflexive は除外）。",
+    },
+    {
+        "id": "D11",
+        "name": "expletive_clitic_participants",
+        "kind": "derivation",
+        "branch": "1.2",
+        "ud_formulation": "deprel == 'expl' with non-reflexive case in {dative->iobj, accusative->obj, ablative/locative->obl}",
+        "description": "Separate `expl`-tagged clitics that `case/` identifies as distinct participants (`sen`, ethical dative `mi`, locative `ci`/`vi`) become arguments, while inherent `reflexive` clitics (`mi ritrovai`) are excluded.",
+        "ja_name": "分離接語（expl）における独立参与者の抽出と再帰接語の統一除外",
+        "ja_description": "Layer 4 で expl とされた接語のうち、case アネックスが独立参加者（与格・対格・奪格・処格）と判定したものを項として復元し、純粋な再帰マーカー（reflexive）は一貫して除外する。",
+    },
+    {
+        "id": "D12",
+        "name": "case_corroborated_clitic_role",
+        "kind": "derivation",
+        "branch": "1.2",
+        "ud_formulation": "pronoun in {obj, iobj} disambiguated by case/ in {accusative->obj, dative->iobj}",
+        "description": "Single-slot pronoun arguments attached as `obj` or `iobj` take their definitive `obj`/`iobj` role from `case/` when Layer 4's accusative/dative label disagrees.",
+        "ja_name": "代名詞格アネックスによる直接・間接目的語ロールの確定",
+        "ja_description": "代名詞の obj / iobj について、Layer 4 の依存ラベルと case アネックスの単一格（accusative / dative）が食い違う場合、格アネックスに従ってロールを確定する。",
+    },
+    {
+        "id": "D13",
+        "name": "coordinate_subject_inheritance",
+        "kind": "derivation",
+        "branch": "1.3",
+        "ud_formulation": "unsubordinated verbal conj walks conj-ancestors for overt subj (cut at nearer subj sibling or mark)",
+        "description": "An unsubordinated verbal `conj` predicate without its own subject inherits the nearest `conj`-ancestor's overt subject, stopping at any intervening subject-bearing sibling or subordinated clause.",
+        "ja_name": "等位動詞間の主語継承と境界遮断",
+        "ja_description": "主語を持たない非従属の等位動詞（conj）は上位の等位動詞から顕在主語を継承する。ただし途中に独自主語を持つ兄弟節や従属接続詞（mark）がある場合は継承を遮断する。",
+    },
+    {
+        "id": "D14",
+        "name": "finite_pro_drop_subject",
+        "kind": "derivation",
+        "branch": "1.3",
+        "ud_formulation": "finite verb (own person or finite aux/cop) without overt/inherited subj -> subj=(0, 0)",
+        "description": "Every finite predicate still lacking an overt or inherited subject receives an explicit pro-drop null subject `subj = (0, 0)` (`∅`).",
+        "ja_name": "定形述語におけるゼロ主語（Pro-Drop ∅）の付与",
+        "ja_description": "顕在主語も継承主語も持たない定形述語（自身の活用または定形助動詞により人称を持つもの）に対し、明示的なゼロ主語 subj = (0, 0)（∅）を付与する。",
+    },
+    {
+        "id": "D15",
+        "name": "gapped_conjunct_remnants",
+        "kind": "derivation",
+        "branch": "1.3",
+        "ud_formulation": "gapped conj + orphan children paired onto matrix argument slots (pro-drop ∅ queued last)",
+        "description": "Coordinate gapped clauses (`conj` governing `orphan` remnants) fill the matrix predicate's argument slots a second time, matching prepositional slots first and placing `∅` behind overt slots.",
+        "ja_name": "動詞省略（Gapping）等位節の残余項スロット割り当て",
+        "ja_description": "動詞が省略された等位節（orphan 子ノードを持つ conj）の残余要素を主節述語の項スロットへ再割り当てする（前置詞一致を優先し、ゼロ主語スロットは末尾に回す）。",
+    },
+    {
+        "id": "D16",
+        "name": "gapped_remnant_case_claim",
+        "kind": "derivation",
+        "branch": "1.3",
+        "ud_formulation": "gapped remnant with case/ in {nominative->subj, accusative->obj, dative->iobj}",
+        "description": "Before positional slot pairing in `D15`, any gapped remnant with a pronoun `case/` value claims its matching core slot regardless of surface word order.",
+        "ja_name": "格アネックスによる省略節残余項のスロット優先確定",
+        "ja_description": "交差配列や倒置を含む動詞省略節において、語順による割り当ての前に case アネックスの格（主格・対格・与格）を用いて残余代名詞のスロットを確定する。",
+    },
+    # --- Part 2: Subject Resolution & Cross-Layer Normalization (2.1 - 2.2) ---
+    {
+        "id": "S1",
+        "name": "pro_drop_referent_resolution",
+        "kind": "subject_authority",
+        "branch": "2.1",
+        "ud_formulation": "derived subj == (0, 0) licensed to resolve to concrete in-unit nominal/pronoun",
+        "description": "Where mechanical derivation yields only pro-drop `∅`, the skeleton licenses a concrete in-unit subject token when grammatically resolved.",
+        "ja_name": "ゼロ主語（∅）の文内具体主語への解決認可",
+        "ja_description": "機械導出がゼロ主語（0, 0）となる箇所において、同一ユニット内に文脈・統語上特定可能な具体主語トークンがある場合はその解決値を認可する。",
+    },
+    {
+        "id": "S2",
+        "name": "non_finite_control_resolution",
+        "kind": "subject_authority",
+        "branch": "2.1",
+        "ud_formulation": "non-finite xcomp/advcl/ccomp inherits controller from matrix {subj, obj, iobj, obl, +pronoun}",
+        "description": "Non-finite predicates (infinitives, gerunds, participles) lacking a local `nsubj` resolve their subject along the governing control/raising chain (including fused-clitic controllers).",
+        "ja_name": "非定形述語のコントロール・繰り上げ主語解決",
+        "ja_description": "局所主語を持たない不定詞・ジェルンディオ・分詞について、主節側のコントロール連鎖（主語・目的語・斜格・接合代名詞）から主語を解決する。",
+    },
+    {
+        "id": "S3",
+        "name": "adnominal_participle_subject",
+        "kind": "subject_authority",
+        "branch": "2.1",
+        "ud_formulation": "deprel in {acl, acl:relcl} -> modified head nominal or co-indexed relative pronoun",
+        "description": "Adnominal participles and reduced relative predicates (`acl`, `acl:relcl`) resolve their subject to the modified head nominal or its co-indexed relative pronoun.",
+        "ja_name": "連体分詞・縮約関係節の被修飾名詞主語解決",
+        "ja_description": "名詞を修飾する分詞節・関係節（acl, acl:relcl）において、被修飾主要部名詞（または同一指標の関係代名詞）を主語として解決する。",
+    },
+    {
+        "id": "S4",
+        "name": "coordinate_agreement_override",
+        "kind": "subject_authority",
+        "branch": "2.1",
+        "ud_formulation": "subject_agreement == 'disagree' or donor_predicate_disagrees -> drop D13 inherited subj",
+        "description": "When a coordinate inherited subject (`D13`) clashes in person or number with the target verb or donor verb, the clashing subject is dropped in favor of `∅` or control resolution.",
+        "ja_name": "人称・数不一致による等位継承主語の棄却と再解決",
+        "ja_description": "等位継承された主語（D13）が対象動詞または供給元動詞と人称・数で矛盾する場合、誤った継承主語を棄却してゼロ主語（∅）またはコントロール主語へ切り替える。",
+    },
+    {
+        "id": "N1",
+        "name": "coordination_head_collapse",
+        "kind": "normalization",
+        "branch": "2.2",
+        "ud_formulation": "walk {conj, appos, flat, compound} within nominal domain to coordination head",
+        "description": "Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains.",
+        "ja_name": "等位項・同格・複合固有名詞の主要部正規化",
+        "ja_description": "等位接続された名詞項（conj）、同格（appos）、複数語固有名詞（flat）への引用を、節境界を越えない範囲で等位構造の先頭主要部へ正規化する。",
+    },
+    {
+        "id": "N2",
+        "name": "np_head_equivalence",
+        "kind": "normalization",
+        "branch": "2.2",
+        "ud_formulation": "Layer-3 NPSpan(start..end, head) unifies modifier/determiner attachment with NP head",
+        "description": "When Layer 4's dependency edge and Layer 3's `NPSpan.head` land on different tokens of the same noun phrase, citations normalize onto a single canonical head.",
+        "ja_name": "Layer 3 名詞句主要部と Layer 4 依存付着点の等価正規化",
+        "ja_description": "同一の名詞句スパン内で Layer 3 の句主要部（head）と Layer 4 の依存付着トークンが異なる場合、同一項への引用として正規化する。",
+    },
+    {
+        "id": "N3",
+        "name": "multiword_preposition_stack",
+        "kind": "normalization",
+        "branch": "2.2",
+        "ud_formulation": "case head with fixed child (e.g. dinanzi a, in su, dietro a) -> governing nominal & head lemma",
+        "description": "Complex multi-word prepositions connected via `fixed` edges resolve through the preposition stack to the governing nominal argument and primary preposition lemma.",
+        "ja_name": "複合前置詞スタック（fixed 連鎖）の正規化",
+        "ja_description": "fixed 関係で結ばれた複合前置詞（dinanzi a, in su, dietro a 等）を束ね、支配される名詞主要部と先頭前置詞レンマへ正規化する。",
+    },
+    {
+        "id": "N4",
+        "name": "preposition_lemma_canonicalization",
+        "kind": "normalization",
+        "branch": "2.2",
+        "ud_formulation": "articulated/archaic prepositions (nel->in, pel->per, sanza->senza, fra->tra, inver'->verso)",
+        "description": "Articulated contractions and archaic poetic preposition spellings normalize onto a closed canonical `obl:<prep>` lemma vocabulary.",
+        "ja_name": "冠詞融合・古語前置詞レンマの標準形正規化",
+        "ja_description": "冠詞融合形（nel→in, del→di, pel→per）や詩的異表記（sanza→senza, inver'→verso, fra→tra）を統一された標準 obl:<prep> ロール名へ正規化する。",
+    },
+    # --- Part 3: Structural Integrity & Admissibility Gates (3.1) ---
+    {
+        "id": "V1",
+        "name": "token_and_clausal_integrity",
+        "kind": "integrity",
+        "branch": "3.1",
+        "ud_formulation": "in-unit bounds & word match; (0,0) only for subj/empty; arg==pred only for verb+pronoun; ccomp/xcomp in preds",
+        "description": "Hard structural gate verifying token coordinates, surface word anchors, `(0, 0)` sentinel placement, fused-verb-only self-citation, and clausal target existence.",
+        "ja_name": "トークン座標・語形一致・節補部参照先のハード整合性検証",
+        "ja_description": "ユニット内のトークン範囲、表層語形の一致、ゼロ番地 (0,0) の主語限定、自己参照の接合代名詞動詞への限定、および ccomp/xcomp 参照先の述語実在性を厳格に検証する。",
+    },
+    {
+        "id": "V2",
+        "name": "nominal_and_adverbial_admissibility",
+        "kind": "membership",
+        "branch": "3.1",
+        "ud_formulation": "arg in NP_heads | pronouns | predicates | adverbial_obl | ARG_DEPRELS",
+        "description": "Every non-null core or oblique argument must head a Layer-3 NP, be a pronoun/relativizer, be an in-unit predicate, or occupy a licensed adverbial/UD argument position.",
+        "ja_name": "項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート",
+        "ja_description": "すべての非ゼロ項が、Layer 3 名詞句主要部・代名詞・ユニット内述語・副詞的斜格・UD項位置のいずれかとして文法的に認容される位置にあることを検証する。",
+    },
+    {
+        "id": "V3",
+        "name": "single_role_per_argument_gate",
+        "kind": "dual_role",
+        "branch": "3.1",
+        "ud_formulation": "|roles(pred, arg)| <= 1 unless licensed by V4 multi-slot fused clitic",
+        "description": "Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`.",
+        "ja_name": "同一述語における同一トークンの二重ロール禁止ゲート",
+        "ja_description": "V4 で認可される複数代名詞融合形を除き、1つのトークンが同一述語に対して複数の異なる役割（subj と obj 等）を同時に担う自己矛盾を禁止する。",
+    },
+    {
+        "id": "V4",
+        "name": "multi_slot_fused_clitic_license",
+        "kind": "dual_role",
+        "branch": "3.1",
+        "ud_formulation": "pos.count('pronoun') >= 2 with distinct supporting case/ slots (e.g. dative+accusative)",
+        "description": "Tokens fusing two distinct-participant pronouns (`gliel'`, `faccel`, `dammelo`) corroborated by multi-slot `case/` values legitimately fill two argument roles on one predicate.",
+        "ja_name": "複数代名詞融合トークン（二重接語）の複数ロール認可",
+        "ja_description": "2つの代名詞が融合したトークン（gliel', faccel 等）について、case アネックスの複数スロット（dative+accusative 等）が裏付ける場合に限り同一述語での2ロール充足を認可する。",
+    },
 ]
-for _rid, _rname, _rkind, _rdesc in _RULES_CATALOG:
-    RULES.register(_rid, _rname, _rkind, _rdesc)
+
+for _entry in _RULES_CATALOG:
+    RULES.register(
+        _entry["id"],
+        _entry["name"],
+        _entry["kind"],
+        _entry["description"],
+        branch=_entry["branch"],
+        ud_formulation=_entry["ud_formulation"],
+        ja_name=_entry["ja_name"],
+        ja_description=_entry["ja_description"],
+    )

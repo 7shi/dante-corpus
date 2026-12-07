@@ -9,13 +9,14 @@ from ..dep import DepRow, subject_agreement
 from ..morph import MorphRow
 from ..np import NPSpan
 from .models import (
+    _PREP_LEMMA_NORM,
     _RELATIVE_PRONOUNS,
     SkelRow,
     _normalize_prep_lemma,
     _role_rank,
     _row_sort_key,
 )
-from .registry import rule_active
+from .registry import RULES, rule_active
 
 
 def is_verb_pos(pos: str) -> bool:
@@ -71,23 +72,30 @@ def _case_supports_role(case_value: str, role: str) -> bool:
     return False
 
 
+def _clitic_case_roles(case_value: str) -> list[str]:
+    """Map distinct-participant pronoun `case/` slots onto canonical Layer-5 roles.
+
+    `reflexive` and `vocative` introduce no distinct argument participant (see `case/README.md`)
+    and therefore yield no argument row.
+    """
+    roles: list[str] = []
+    for slot in (case_value or "").split(SLOT_SEP):
+        if slot == "accusative":
+            roles.append("obj")
+        elif slot == "dative":
+            roles.append("iobj")
+        elif slot in ("ablative", "locative"):
+            roles.append("obl")
+    return roles
+
+
 def derive_unit(
     nos: list[int],
     dep_rows_by_line: dict[int, "list[DepRow] | tuple[DepRow, ...]"],
     morph_rows_by_line: dict[int, "list[MorphRow] | tuple[MorphRow, ...]"],
     case_rows_by_line: "dict[int, list[CaseRow] | tuple[CaseRow, ...]] | None" = None,
 ) -> dict[int, list[SkelRow]]:
-    """Mechanically derive the expected skeleton for one parse unit from Layers 2 and 4.
-
-    This is the *checker*, not the artifact's author (see module docstring): its output is
-    compared against the LLM's rows by `validate_unit`'s divergence check, never written to
-    the artifact itself.
-
-    `case_rows_by_line` is the Layer-2 `case` annex, optional and read at exactly one place —
-    rule CZ's slot claim for a gapped-clause remnant. Everywhere else the derivation stays a
-    function of Layers 2 and 4 alone, and the annex stays what rule U made it: a third opinion
-    consulted only where the other two layers leave the role genuinely undetermined.
-    """
+    """Mechanically derive the canonical Layer-5 skeleton for one parse unit from Layers 2, 4, and `case/`."""
     all_rows = [row for no in nos for row in dep_rows_by_line.get(no, ())]
     index = {(row.line, row.token): row for row in all_rows}
     children: dict[tuple[int, int], list[DepRow]] = {}
@@ -106,22 +114,27 @@ def derive_unit(
         for rows in (case_rows_by_line or {}).values() for row in rows
     }
 
-    # 1. clause-head predicates, plus conj chains that resolve to one.
-    #
-    # Rule BN: a token Layer 2 calls a **conjunction** that Layer 4 put in a clause-head deprel
-    # with no arguments of its own is a connective, not an elided predicate. "**Onde** l'altro
-    # lebbroso … rispuose" (inferno 29:124) is `advcl` on `rispuose`, so the derivation minted a
-    # predicate at the connective and reported the LLM for not proposing it — a tuple with no
-    # arguments in it, which no reading of the line can supply. The `conj` branch below already
-    # refuses to promote a coordinating conjunction for the same reason; this is that refusal
-    # applied to the clause-head deprels, and the argument test keeps a genuinely gapped clause
-    # (a `come` with the compared phrase hanging on it) promoted.
-    #
-    # Rule AN's clause-head leg: the same reasoning applies to a *non*-conjunct head. "come
-    # coltel [fa] le scaglie di scardova" (inferno 29:83) is a gapped comparison hanging on the
-    # main clause as `advcl`, with `coltel` promoted and `le scaglie` its `orphan` remnant; there
-    # is no elided verb to mint a tuple for, and unlike the `conj` case there is no coordination
-    # head whose slots the remnants could fill a second time.
+    # Rule D3: unify nominal/adjectival heads carrying a verbal `cop` child onto the copula verb.
+    cop_redirect: dict[tuple[int, int], tuple[int, int]] = {}
+    cop_host_of: dict[tuple[int, int], tuple[int, int]] = {}
+    cops_by_host: dict[tuple[int, int], list[DepRow]] = {}
+    if RULES.is_enabled("D3"):
+        for row in all_rows:
+            if row.deprel != "cop":
+                continue
+            cm = morph_at(row.line, row.token)
+            hp = (row.head_line, row.head_token)
+            hm = morph_at(*hp)
+            if hp in index and cm is not None and is_verb_pos(cm.pos) and (hm is None or not is_verb_pos(hm.pos)):
+                cops_by_host.setdefault(hp, []).append(row)
+        for hp, cops in cops_by_host.items():
+            cops.sort(key=lambda r: (r.line, r.token))
+            cop_redirect[hp] = (cops[-1].line, cops[-1].token)
+            for c in cops:
+                cop_pos = (c.line, c.token)
+                cop_host_of[cop_pos] = hp
+                RULES.record_hit("D3", cop_pos)
+
     orphan_heads = {
         (row.head_line, row.head_token)
         for row in all_rows
@@ -135,29 +148,35 @@ def derive_unit(
         morph = morph_at(row.line, row.token)
         if (morph is not None and "conjunction" in morph.pos.lower()
                 and not any(c.deprel in ARG_DEPRELS for c in children.get(pos, ()))
-                and rule_active("BN")):
+                and rule_active("D5", pos)):
             continue
-        if pos in orphan_heads and (morph is None or not is_verb_pos(morph.pos)) and rule_active("AN"):
+        if pos in orphan_heads and (morph is None or not is_verb_pos(morph.pos)) and rule_active("D5", pos):
             continue
-        predicate_positions.add(pos)
+        if (row.deprel == "xcomp" and (morph is None or not is_verb_pos(morph.pos))
+                and not any(c.deprel in ARG_DEPRELS or c.deprel in _AUX_DEPRELS
+                            for c in children.get(pos, ()))
+                and rule_active("D4", pos)):
+            continue
+        if not rule_active("D1", pos):
+            continue
+        if pos in cops_by_host:
+            for c in cops_by_host[pos]:
+                predicate_positions.add((c.line, c.token))
+        else:
+            predicate_positions.add(pos)
 
     def conj_resolves(row: DepRow, seen: set[tuple[int, int]]) -> bool:
         seen.add((row.line, row.token))
-        head = index.get((row.head_line, row.head_token))
+        hp = (row.head_line, row.head_token)
+        head = index.get(hp)
         if head is None:
             return False
-        if (head.line, head.token) in predicate_positions or head.deprel in CLAUSE_HEAD_DEPRELS:
+        if hp in predicate_positions or hp in cop_redirect or head.deprel in CLAUSE_HEAD_DEPRELS:
             return True
-        if head.deprel == "conj" and (head.line, head.token) not in seen:
+        if head.deprel == "conj" and hp not in seen:
             return conj_resolves(head, seen)
         return False
 
-    # Rule AN: a conjunct carrying an `orphan` child heads a *gapped* clause, not a predicate.
-    # "però giri Fortuna la sua rota …, e 'l villan la sua marra" (inferno 15:96): UD promotes
-    # `villan` to `conj` and hangs `marra` on it as `orphan`, precisely because the verb that
-    # would govern them is elided. Promoting `villan` to a predicate invents one and then hands
-    # it the coordination head's subject; the remnants are instead a second set of fillers for
-    # the head's own slots, which is what the LLM lists.
     gapped_conjuncts = {
         (row.head_line, row.head_token)
         for row in all_rows
@@ -165,294 +184,400 @@ def derive_unit(
     }
 
     def promote_conjuncts(verbs_only: bool) -> None:
+        if not RULES.is_enabled("D6"):
+            return
         for row in all_rows:
             pos = (row.line, row.token)
-            if row.deprel != "conj" or pos in predicate_positions:
+            if row.deprel != "conj" or pos in predicate_positions or pos in cop_redirect:
                 continue
             if not conj_resolves(row, set()):
                 continue
-            # A coordinating conjunction is a function word, never a predicate: Layer 4 routinely
-            # attaches a line-initial "E"/"Ed"/"Ma" to the previous clause head with deprel `conj`
-            # ("E 'l mio buon duca, che già li er' al petto"), which this rule would otherwise
-            # promote. Gapped/elided predicates of other POS stay promoted — those are real.
             conj_morph = morph_at(row.line, row.token)
             if conj_morph is not None and "conjunction" in conj_morph.pos.lower():
                 continue
             if verbs_only and (conj_morph is None or not is_verb_pos(conj_morph.pos)
                                or not conj_morph.person):
                 continue
-            # Rule CA: rule BN's argument test, applied to the `conj` branch. A **non-verb**
-            # conjunct with no argument child of its own is not an elided clause: "Sordel rimase
-            # e **l'altre genti** forme" (purgatorio 9:58) and "sen venne suso; e **io** per le
-            # sue orme" (9:60) promote a noun and a pronoun whose remnants Layer 4 left on the
-            # coordination head, so the minted tuple is empty — or, worse, a lone pro-drop `subj`
-            # ∅ asserting that the conjunct has a subject other than itself. The reading no
-            # tuple can express is the one rules AN and BN already refuse elsewhere; a nominal
-            # conjunct that *does* carry arguments ("Ed **elli**: «Vedi …»", inferno 11:15, whose
-            # `ccomp` is the elided speech) is a real gapped clause and stays promoted.
-            #
-            # A `cop`/`aux` child is the tree's own assertion that the conjunct heads a
-            # predication ("Tant' **è amara**", inferno 1:7, an adjective conjunct whose subject
-            # is pro-drop), so the test is for arguments *or* a copula — the same both-readings
-            # evidence rule Y reads on the acceptance side.
             if ((conj_morph is None or not is_verb_pos(conj_morph.pos))
                     and not any(c.deprel in ARG_DEPRELS or c.deprel in _AUX_DEPRELS
-                                for c in children.get(pos, ()))
-                    and rule_active("CA")):
+                                for c in children.get(pos, ()))):
                 continue
             if pos in gapped_conjuncts:
                 continue
-            predicate_positions.add(pos)
+            RULES.record_hit("D6", pos)
+            if pos in cops_by_host:
+                for c in cops_by_host[pos]:
+                    predicate_positions.add((c.line, c.token))
+            else:
+                predicate_positions.add(pos)
 
     promote_conjuncts(verbs_only=False)
 
-    # 2. argument-bearing non-auxiliary verbs.
+    # Rule D2: argument-bearing non-auxiliary verbs outside clause-head deprels.
     for row in all_rows:
         pos = (row.line, row.token)
-        if pos in predicate_positions:
+        if pos in predicate_positions or pos in cop_host_of:
             continue
         morph = morph_at(row.line, row.token)
         if morph is None or not is_verb_pos(morph.pos) or row.deprel in _AUX_DEPRELS:
             continue
-        if any(c.deprel in ARG_DEPRELS for c in children.get(pos, ())):
+        if any(c.deprel in ARG_DEPRELS for c in children.get(pos, ())) and rule_active("D2", pos):
             predicate_positions.add(pos)
 
-    # Rule BZ: the `conj` chain resolves against the predicate census, so it has to be walked
-    # again once pass 2 has added to it. A conjunct is promoted when the chain it hangs on
-    # resolves to a predicate, and a predicate reached only by pass 2 — a verb Layer 4 attached
-    # with an argument deprel of its own, "com' io rimango sol, **se non restai**" (purgatorio
-    # 4:45), where `rimango` is the `obj` of `rimira` and `restai` its `conj` — was not in
-    # `predicate_positions` when the chain was first walked. The conjunct was therefore dropped,
-    # and a finite verb whose only argument is a pro-drop subject (the one shape pass 2 cannot
-    # rescue either, since it has no argument child to be found by) went underived while the LLM
-    # proposed it. The 21-25 and 31-34 batches' ordering finding once more, between two passes of
-    # the derivation's own predicate census rather than between two acceptance rules.
-    #
-    # This second walk is restricted to **finite verbs**, and the restriction is rule BN's own
-    # test — would the promoted position carry a tuple at all? The first walk promotes a conjunct
-    # of any POS, because a nominal conjoined to a clause head is a gapped clause of its own; but
-    # a nominal conjoined to something pass 2 promoted is an ordinary coordinate *argument* of
-    # that predicate ("addimandò **licenza** di combatter", paradiso 12:95, where `licenza` is the
-    # object), and a non-finite conjunct with no argument child of its own ("del comperare e
-    # **vender** dentro al templo", paradiso 18:122) yields an empty tuple no reading can fill —
-    # the two shapes rules AN and BN stop elsewhere. A *finite* conjunct always has a subject,
-    # overt or pro-drop, so its tuple is never empty.
-    if rule_active("BZ"):
-        promote_conjuncts(verbs_only=True)
+    promote_conjuncts(verbs_only=True)
 
-    def argument_children(pos: tuple[int, int]) -> list[DepRow]:
-        """Rule AM: a predicate's own argument children, plus any stranded on its `cop`/`aux`.
+    # Ensure any remaining D3 copula verbs (e.g. under adnominal or nominal slots) are promoted.
+    for cops in cops_by_host.values():
+        for c in cops:
+            predicate_positions.add((c.line, c.token))
 
-        UD attaches a clause's arguments to its lexical predicate, not to the copula or auxiliary
-        that carries the tense — but Layer 4 does not do so consistently: "'n la mente m'è fitta"
-        (inferno 15:82) hangs both `la mente` and the dative `m'` on the copula `è`, leaving the
-        adjective `fitta` with a bare subject. Reading only the predicate's own children then
-        loses arguments the tree does record, and the LLM (which reads the line, not the tree) is
-        flagged for naming them. Rule I already walks the same edge in the other direction, from
-        an auxiliary up to its lexical head; this is that walk applied to the argument slots.
-        """
+    def argument_children(pos: tuple[int, int]) -> tuple[list[DepRow], list[DepRow]]:
+        """Return `(direct_and_stranded_children, inverted_nominal_cops)` for `pos`."""
+        if pos in cop_host_of:
+            hp = cop_host_of[pos]
+            own = list(children.get(pos, ()))
+            if cop_redirect.get(hp) == pos:
+                taken_subj = any(c.deprel in _SUBJ_DEPRELS for c in own)
+                for c in children.get(hp, ()):
+                    if (c.line, c.token) == pos:
+                        continue
+                    if taken_subj and c.deprel in _SUBJ_DEPRELS:
+                        continue
+                    own.append(c)
+            return own, []
         own = list(children.get(pos, ()))
+        inverted_cops: list[DepRow] = []
         taken = {c.deprel for c in own}
-        if rule_active("AM"):
+        if RULES.is_enabled("D9"):
             for aux in children.get(pos, ()):
                 if aux.deprel not in _AUX_DEPRELS:
+                    continue
+                am = morph_at(aux.line, aux.token)
+                if aux.deprel == "cop" and am is not None and not is_verb_pos(am.pos):
+                    inverted_cops.append(aux)
+                    RULES.record_hit("D9", (aux.line, aux.token))
                     continue
                 for stranded in children.get((aux.line, aux.token), ()):
                     if (stranded.deprel in ARG_DEPRELS and stranded.deprel not in _SUBJ_DEPRELS
                             and stranded.deprel not in taken):
                         own.append(stranded)
-        return own
+                        RULES.record_hit("D9", (stranded.line, stranded.token))
+        return own, inverted_cops
 
     def _oblique_role_of(child: DepRow) -> str:
         """`obl:<preposition lemma>` for a token carrying a `case` child, else plain `obl`."""
+        child_pos = (child.line, child.token)
         case_children = sorted(
-            (c for c in children.get((child.line, child.token), ()) if c.deprel == "case"),
+            (c for c in children.get(child_pos, ()) if c.deprel == "case"),
             key=lambda c: c.token,
         )
         if case_children:
-            prep_morph = morph_at(case_children[0].line, case_children[0].token)
-            lemma = _prep_lemma(prep_morph) if prep_morph else ""
-            if lemma:
-                return f"obl:{_normalize_prep_lemma(lemma)}"
+            first_case = case_children[0]
+            if any(gc.deprel == "fixed" for gc in children.get((first_case.line, first_case.token), ())):
+                rule_active("N3", (first_case.line, first_case.token))
+            prep_morph = morph_at(first_case.line, first_case.token)
+            raw_lemma = _prep_lemma(prep_morph) if prep_morph else ""
+            if raw_lemma:
+                norm_lemma = _normalize_prep_lemma(raw_lemma)
+                if (raw_lemma in _PREP_LEMMA_NORM and norm_lemma != raw_lemma
+                        or (prep_morph is not None and "+" in prep_morph.lemma)):
+                    if RULES.is_enabled("N4"):
+                        RULES.record_hit("N4", (first_case.line, first_case.token))
+                    else:
+                        norm_lemma = raw_lemma
+                return f"obl:{norm_lemma}"
         return "obl"
 
     result: dict[int, list[SkelRow]] = {no: [] for no in nos}
-    for line, token in predicate_positions:
-        pred_row = index[(line, token)]
+    for line, token in sorted(predicate_positions):
+        pos = (line, token)
+        pred_row = index[pos]
+        clause_pos = cop_host_of.get(pos, pos)
+        clause_row = index[clause_pos]
         pred_args: list[SkelRow] = []
         has_subj = False
-        for child in argument_children((line, token)):
-            if child.deprel in _SUBJ_DEPRELS:
-                pred_args.append(SkelRow(line, token, pred_row.word, "subj", child.line, child.token))
-                has_subj = True
-            elif child.deprel in _DIRECT_ROLE_MAP:
-                role = _DIRECT_ROLE_MAP[child.deprel]
-                pred_args.append(SkelRow(line, token, pred_row.word, role, child.line, child.token))
-            elif child.deprel in ("obl", "obl:agent"):
-                role = _oblique_role_of(child)
-                pred_args.append(SkelRow(line, token, pred_row.word, role, child.line, child.token))
 
-        # 3. conj shared-subject propagation: inherit the nearest conj-ancestor's subject.
-        # Rule AT: only a verb inherits. A *nominal* promoted to predicate is an elided clause of
-        # its own — "Così 'l maestro; e io «Alcun compenso», dissi lui … Ed **elli**: «Vedi …»"
-        # (inferno 11:13–15), where `elli` is `conj` of `dissi` and is the speaker of the elided
-        # second verb of speech, not a second subject of `dissi`'s own. Handing it the head's
-        # subject asserts that Dante said what Virgil says; leaving it pro-drop is what the
-        # root-position twin of the same frame ("E io: «Maestro, …»", 11:67) already derives.
-        own_is_verb = is_verb_pos((morph_at(line, token) or MorphRow("")).pos)
-        _subordinated = any(c.deprel == "mark" for c in children.get((line, token), ()))
-        if not has_subj and pred_row.deprel == "conj" and (own_is_verb or not rule_active("AT")) and not _subordinated:
-            seen = {(line, token)}
-            cur = index.get((pred_row.head_line, pred_row.head_token))
+        if pos in cop_host_of:
+            hp = cop_host_of[pos]
+            pred_args.append(SkelRow(line, token, pred_row.word, "attr", hp[0], hp[1]))
+
+        arg_kids, inverted_cops = argument_children(pos)
+        for inv in inverted_cops:
+            pred_args.append(SkelRow(line, token, pred_row.word, "attr", inv.line, inv.token))
+
+        for child in arg_kids:
+            cp = (child.line, child.token)
+            target = (
+                cop_redirect.get(cp, cp)
+                if child.deprel in ("ccomp", "xcomp", "csubj", "csubj:pass")
+                else cp
+            )
+            if child.deprel in _SUBJ_DEPRELS:
+                if rule_active("D7", target):
+                    pred_args.append(SkelRow(line, token, pred_row.word, "subj", target[0], target[1]))
+                    has_subj = True
+            elif child.deprel in _DIRECT_ROLE_MAP:
+                if rule_active("D7", target):
+                    role = _DIRECT_ROLE_MAP[child.deprel]
+                    if role == "xcomp" and target not in predicate_positions:
+                        role = "attr"
+                    elif role == "ccomp" and target not in predicate_positions:
+                        role = "obj"
+                    if role in ("obj", "iobj") and cp in case_by_pos and SLOT_SEP not in case_by_pos[cp]:
+                        croles = _clitic_case_roles(case_by_pos[cp])
+                        if len(croles) == 1 and croles[0] in ("obj", "iobj") and croles[0] != role:
+                            if rule_active("D12", cp):
+                                role = croles[0]
+                    pred_args.append(SkelRow(line, token, pred_row.word, role, target[0], target[1]))
+            elif child.deprel in ("obl", "obl:agent"):
+                if rule_active("D8", target):
+                    role = _oblique_role_of(child)
+                    pred_args.append(SkelRow(line, token, pred_row.word, role, target[0], target[1]))
+            elif child.deprel == "expl" and cp in case_by_pos:
+                croles = _clitic_case_roles(case_by_pos[cp])
+                if croles and rule_active("D11", cp):
+                    for cr in croles:
+                        pred_args.append(SkelRow(line, token, pred_row.word, cr, cp[0], cp[1]))
+
+        # Rule D10: fused enclitic pronouns on verb+pronoun tokens (e.g. Rispuosemi, dipartilla, faccel).
+        own_morph = morph_at(line, token)
+        if (own_morph is not None and is_verb_pos(own_morph.pos)
+                and "pronoun" in own_morph.pos.lower() and pos in case_by_pos):
+            croles = _clitic_case_roles(case_by_pos[pos])
+            if croles and rule_active("D10", pos):
+                for cr in croles:
+                    pred_args.append(SkelRow(line, token, pred_row.word, cr, line, token))
+
+        # Rule D13: coordinate shared-subject propagation across unsubordinated verbal conjuncts.
+        own_is_verb = is_verb_pos((own_morph or MorphRow("")).pos)
+        _subordinated = any(c.deprel == "mark" for c in children.get(clause_pos, ()))
+        if (not has_subj and clause_row.deprel == "conj" and own_is_verb
+                and not _subordinated and RULES.is_enabled("D13")):
+            seen = {clause_pos, pos}
+            cur = index.get((clause_row.head_line, clause_row.head_token))
             while cur is not None and (cur.line, cur.token) not in seen:
-                seen.add((cur.line, cur.token))
-                # Rule EF: the walk stops at a **sibling** that has already supplied a subject.
-                # Rule AT decides who may inherit and rule DU where the chain is cut by a
-                # subordinator; this is about the chain head no longer being the nearest
-                # antecedent. "Concreato fu **ordine** … **pura potenza** tenne la parte ima; /
-                # nel mezzo **strinse** potenza con atto" (paradiso 29:31-35): five conjuncts
-                # hang off `Concreato`, the fourth brings its own subject, and the fifth was
-                # still being handed the first one's. Italian shares a subject forward across a
-                # coordination, and an intervening conjunct that states its own ends the sharing
-                # — "ed **ei** … di sùbito levorsi / e **disser**" (inferno 33:59-61), where the
-                # sons say it and the derivation was reaching past them to `io`.
-                #
-                # It is a **refusal, not a re-assignment**: step 4 then fills the slot with
-                # pro-drop ∅ and the authority model decides it, which is rule DA's boundary
-                # ("an empty subject slot is a decision procedure having declined"). Handing the
-                # conjunct the nearer sibling's subject instead was measured and rejected at
-                # **+8/−2** — it is right at paradiso 29:35 and wrong at six other places, where
-                # the nearer subject belongs to a clause the coordination does not continue.
-                # Censused at 23 subject-less `conj` predicates, of 3658.
-                nearer = [c for c in children.get((cur.line, cur.token), ())
-                          if c.deprel == "conj" and (c.line, c.token) < (line, token)
+                cur_pos = (cur.line, cur.token)
+                seen.add(cur_pos)
+                nearer = [c for c in children.get(cur_pos, ())
+                          if c.deprel == "conj" and (c.line, c.token) < clause_pos
                           and any(x.deprel in _SUBJ_DEPRELS
                                   for x in children.get((c.line, c.token), ()))]
-                if nearer and rule_active("EF"):
+                if nearer:
                     break
                 inherited = next(
-                    (c for c in children.get((cur.line, cur.token), ()) if c.deprel in _SUBJ_DEPRELS),
+                    (c for c in children.get(cur_pos, ()) if c.deprel in _SUBJ_DEPRELS),
                     None,
                 )
                 if inherited is not None:
+                    inh_target = cop_redirect.get((inherited.line, inherited.token),
+                                                  (inherited.line, inherited.token)) if inherited.deprel in ("csubj", "csubj:pass") else (inherited.line, inherited.token)
                     pred_args.append(
-                        SkelRow(line, token, pred_row.word, "subj", inherited.line, inherited.token)
+                        SkelRow(line, token, pred_row.word, "subj", inh_target[0], inh_target[1])
                     )
                     has_subj = True
+                    RULES.record_hit("D13", pos)
                     break
-                if cur.deprel != "conj" or (any(
-                    c.deprel == "mark" for c in children.get((cur.line, cur.token), ())
-                ) and rule_active("DU")):
+                if cur.deprel != "conj" or any(
+                    c.deprel == "mark" for c in children.get(cur_pos, ())
+                ):
                     break
                 cur = index.get((cur.head_line, cur.head_token))
 
-        # 4. pro-drop: a finite predicate with still no subject gets an explicit ∅ row.
-        if not has_subj:
-            own_morph = morph_at(line, token)
+        # Rule D14: finite pro-drop ∅ subject.
+        if not has_subj and RULES.is_enabled("D14"):
             finite = bool(own_morph and own_morph.person)
             if not finite:
-                for c in children.get((line, token), ()):
-                    if c.deprel in _AUX_DEPRELS:
-                        cm = morph_at(c.line, c.token)
-                        if cm and cm.person:
-                            finite = True
-                            break
+                check_nodes = [pos] + ([clause_pos] if clause_pos != pos else [])
+                for cn in check_nodes:
+                    for c in children.get(cn, ()):
+                        if c.deprel in _AUX_DEPRELS:
+                            cm = morph_at(c.line, c.token)
+                            if cm and cm.person:
+                                finite = True
+                                break
+                    if finite:
+                        break
             if finite:
                 pred_args.append(SkelRow(line, token, pred_row.word, "subj", 0, 0))
+                RULES.record_hit("D14", pos)
 
-        # 5. rule AN: the remnants of a gapped conjunct fill this predicate's slots a second
-        # time. A remnant carrying its own preposition claims the matching oblique slot ("'l
-        # sole avëa il cerchio … lasciato al Tauro e la notte *a lo Scorpio*", purgatorio 25:3);
-        # the rest take the remaining slots in the order the predicate's own arguments stand in
-        # the line ("lei lo vedere, e me l'ovrare appaga", purgatorio 27:108, where the object
-        # precedes the subject in both halves). Run after the subject steps so a gapped clause
-        # whose head takes its subject by propagation still has a `subj` slot to fill.
-        for conjunct in sorted(
-            (c for c in children.get((line, token), ())
-             if c.deprel == "conj" and (c.line, c.token) in gapped_conjuncts),
-            key=lambda c: (c.line, c.token),
-        ):
-            # Rule CN: a slot the head clause fills with ∅ goes to the **back** of the queue.
-            # The remnants of a gapped clause pair off against the head clause's arguments by
-            # the order they stand in the line, and a pro-drop subject stands nowhere — but
-            # ∅ = (0, 0) sorts before every real position, so that empty slot was taking the
-            # *first* remnant of every gapped clause under a pro-drop predicate. "molti di vita
-            # e **sé** di pregio priva" (purgatorio 14:63) was derived with `sé` as the subject
-            # of `priva`, against two overt objects in the line and the `case` annex's
-            # accusative. A ∅ slot is still offered — "tu … intende de la voglia assoluta, e
-            # **io** de l'altra" (paradiso 4:113) is a genuine contrastive subject remnant under
-            # a pro-drop head — but only once the overt slots are spoken for.
-            slots: list[str] = []
-            null_slots: list[str] = []
-            for row_ in sorted(pred_args, key=_row_sort_key):
-                if not row_.role:
-                    continue
-                bucket = (null_slots if (row_.arg_line, row_.arg_token) == (0, 0) else slots)
-                if row_.role not in slots and row_.role not in null_slots:
-                    bucket.append(row_.role)
-            if rule_active("CN"):
-                slots += null_slots
-            else:
-                slots = null_slots + slots
-            remnants = [conjunct] + sorted(
-                (c for c in children.get((conjunct.line, conjunct.token), ())
-                 if c.deprel == "orphan"),
+        # Rule D15 & D16: remnants of gapped conjuncts fill matrix predicate slots.
+        if RULES.is_enabled("D15"):
+            for conjunct in sorted(
+                (c for c in children.get(clause_pos, ())
+                 if c.deprel == "conj" and (c.line, c.token) in gapped_conjuncts),
                 key=lambda c: (c.line, c.token),
-            )
-            # A promoted conjunct that carries its own preposition is an oblique, so the subject
-            # is shared with the head clause rather than gapped: "come il tempo tegna in cotal
-            # testo le sue radici e *ne li altri* le fronde" (paradiso 27:118).
-            if any(c.deprel == "case" for c in children.get((conjunct.line, conjunct.token), ())):
-                slots = [s for s in slots if s != "subj"]
-            assigned: list[tuple[str, DepRow]] = []
-            for remnant in list(remnants):
-                if not any(c.deprel == "case"
-                           for c in children.get((remnant.line, remnant.token), ())):
-                    continue
-                label = _oblique_role_of(remnant)
-                if label in slots:
-                    slots.remove(label)
-                    remnants.remove(remnant)
-                    assigned.append((label, remnant))
-            # Rule CZ: a remnant the `case` annex assigns a case to claims the slot that case
-            # names, before the queue below hands out what is left. What the queue does is pair
-            # remnants against slots in **role-rank** order — subject, then object, then the
-            # obliques — which reads Dante as always putting the gapped clause's remnants in the
-            # canonical order. He does not. "lei lo vedere, e me l'ovrare appaga"
-            # (purgatorio 27:108) puts the object first in both halves, and the rank queue gave
-            # `lei` the subject slot: *she* satisfies the seeing, the reverse of the line. The
-            # annex reads `lei` as `accusative`, which settles it, and settles it without
-            # assuming an order — "onde fa l'arco il Sole e Delia il cinto" (paradiso 29:78)
-            # inverts the two halves chiastically, so pairing the remnants by where they stand
-            # would get *that* line wrong, and there the annex holds no value for either proper
-            # noun and the rank queue is left to decide, correctly. This is rule U's third
-            # opinion moved to the one place in `derive_unit` that is openly guessing; unlike
-            # rule U it runs in both directions, because here the annex is not overruling a
-            # Layer-4 label — Layer 4 assigns a gapped remnant no role at all.
-            if rule_active("CZ"):
-                for remnant in list(remnants):
-                    value = case_by_pos.get((remnant.line, remnant.token))
-                    if not value or SLOT_SEP in value:
+            ):
+                RULES.record_hit("D15", (conjunct.line, conjunct.token))
+                slots: list[str] = []
+                null_slots: list[str] = []
+                for row_ in sorted(pred_args, key=_row_sort_key):
+                    if not row_.role:
                         continue
-                    claimed = [s for s in slots if s in ("subj", "obj", "iobj")
-                               and _case_supports_role(value, s)]
-                    if len(claimed) == 1:
-                        slots.remove(claimed[0])
-                        remnants.remove(remnant)
-                        assigned.append((claimed[0], remnant))
-            assigned.extend(zip(slots, remnants))
-            for role, remnant in assigned:
-                pred_args.append(
-                    SkelRow(line, token, pred_row.word, role, remnant.line, remnant.token)
+                    bucket = (null_slots if (row_.arg_line, row_.arg_token) == (0, 0) else slots)
+                    if row_.role not in slots and row_.role not in null_slots:
+                        bucket.append(row_.role)
+                slots += null_slots
+                remnants = [conjunct] + sorted(
+                    (c for c in children.get((conjunct.line, conjunct.token), ())
+                     if c.deprel == "orphan"),
+                    key=lambda c: (c.line, c.token),
                 )
+                if any(c.deprel == "case" for c in children.get((conjunct.line, conjunct.token), ())):
+                    slots = [s for s in slots if s != "subj"]
+                assigned: list[tuple[str, DepRow]] = []
+                for remnant in list(remnants):
+                    if not any(c.deprel == "case"
+                               for c in children.get((remnant.line, remnant.token), ())):
+                        continue
+                    label = _oblique_role_of(remnant)
+                    if label in slots:
+                        slots.remove(label)
+                        remnants.remove(remnant)
+                        assigned.append((label, remnant))
+                if RULES.is_enabled("D16"):
+                    for remnant in list(remnants):
+                        rem_pos = (remnant.line, remnant.token)
+                        value = case_by_pos.get(rem_pos)
+                        if not value or SLOT_SEP in value:
+                            continue
+                        claimed = [s for s in slots if s in ("subj", "obj", "iobj")
+                                   and _case_supports_role(value, s)]
+                        if len(claimed) == 1:
+                            slots.remove(claimed[0])
+                            remnants.remove(remnant)
+                            assigned.append((claimed[0], remnant))
+                            RULES.record_hit("D16", rem_pos)
+                assigned.extend(zip(slots, remnants))
+                for role, remnant in assigned:
+                    pred_args.append(
+                        SkelRow(line, token, pred_row.word, role, remnant.line, remnant.token)
+                    )
 
         if not pred_args:
             pred_args.append(SkelRow(line, token, pred_row.word, "", 0, 0))
-        result.setdefault(line, []).extend(pred_args)
+
+        deduped: list[SkelRow] = []
+        seen_keys: set[tuple[int, int, str, int, int]] = set()
+        for r in sorted(pred_args, key=_row_sort_key):
+            k = (r.line, r.token, r.role, r.arg_line, r.arg_token)
+            if k not in seen_keys:
+                seen_keys.add(k)
+                deduped.append(r)
+        result.setdefault(line, []).extend(deduped)
 
     for rows in result.values():
         rows.sort(key=_row_sort_key)
     return result
+
+
+def canonicalize_unit(
+    nos: list[int],
+    texts: list[str],
+    existing_rows_by_line: dict[int, "list[SkelRow] | tuple[SkelRow, ...]"],
+    dep_rows_by_line: dict[int, "list[DepRow] | tuple[DepRow, ...]"],
+    morph_rows_by_line: dict[int, "list[MorphRow] | tuple[MorphRow, ...]"],
+    np_rows_by_line: "dict[int, list[NPSpan] | tuple[NPSpan, ...]] | None" = None,
+    case_rows_by_line: "dict[int, list[CaseRow] | tuple[CaseRow, ...]] | None" = None,
+) -> dict[int, list[SkelRow]]:
+    """Build the canonical Layer-5 rows for one parse unit.
+
+    Combines deterministic canonical derivation (`derive_unit`, including unified verb-headed
+    copulas, complete `ccomp`/`xcomp` clausal complements, and `case/`-corroborated fused and
+    expletive participant clitics) with validated concrete subject resolutions from
+    `existing_rows_by_line`.
+    """
+    from .validate import validate_unit
+
+    morph_list = {k: list(v) for k, v in morph_rows_by_line.items()}
+    dep_list = {k: list(v) for k, v in dep_rows_by_line.items()}
+    np_list = {k: list(v) for k, v in np_rows_by_line.items()} if np_rows_by_line is not None else None
+    case_list = {k: list(v) for k, v in case_rows_by_line.items()} if case_rows_by_line is not None else None
+
+    derived = derive_unit(nos, dep_list, morph_list, case_list)
+    all_dep = [r for no in nos for r in dep_list.get(no, ())]
+    dep_idx = {(r.line, r.token): r for r in all_dep}
+    children_by_pos: dict[tuple[int, int], list[DepRow]] = {}
+    for r in all_dep:
+        if (r.head_line, r.head_token) != (0, 0):
+            children_by_pos.setdefault((r.head_line, r.head_token), []).append(r)
+
+    old_subjs: dict[tuple[int, int], tuple[int, int]] = {}
+    for no in nos:
+        for r in existing_rows_by_line.get(no, ()):
+            if r.token > 0 and r.role == "subj":
+                pos = (r.line, r.token)
+                arg = (r.arg_line, r.arg_token)
+                if pos not in old_subjs or old_subjs[pos] == (0, 0):
+                    old_subjs[pos] = arg
+
+    derived_by_pred: dict[tuple[int, int], list[SkelRow]] = {}
+    for no in nos:
+        for r in derived.get(no, ()):
+            if r.token > 0:
+                derived_by_pred.setdefault((r.line, r.token), []).append(r)
+
+    # First resolve agreement-clashing coordinate inherited subjects (`S4`) in baseline
+    candidate_by_pred: dict[tuple[int, int], list[SkelRow]] = {}
+    for pos, rows in derived_by_pred.items():
+        new_rows = list(rows)
+        subj_rows = [r for r in new_rows if r.role == "subj"]
+        if len(subj_rows) == 1:
+            d_subj = (subj_rows[0].arg_line, subj_rows[0].arg_token)
+            if (d_subj != (0, 0) and _inherited_subject(pos, dep_idx)
+                    and (subject_agreement(d_subj, _finite_head_of(pos, children_by_pos, morph_list),
+                                           morph_list, children_by_pos)[0] == "disagree"
+                         or _donor_predicate_disagrees(pos, d_subj, dep_idx, children_by_pos, morph_list))):
+                new_rows = [r for r in new_rows if not (r.role == "subj" and (r.arg_line, r.arg_token) == d_subj)]
+                new_rows.append(SkelRow(pos[0], pos[1], rows[0].word, "subj", 0, 0))
+        candidate_by_pred[pos] = new_rows
+
+    def _assemble(by_pred: dict[tuple[int, int], list[SkelRow]]) -> dict[int, list[SkelRow]]:
+        out: dict[int, list[SkelRow]] = {no: [] for no in nos}
+        for pos, rows in sorted(by_pred.items()):
+            out[pos[0]].extend(sorted(rows, key=_row_sort_key))
+        for no in nos:
+            out[no].sort(key=_row_sort_key)
+        return out
+
+    # Graft validated concrete subjects from existing TSV onto pro-drop or non-finite slots
+    for pos, rows in list(candidate_by_pred.items()):
+        dep_row = dep_idx.get(pos)
+        lookup_keys = [pos]
+        if dep_row is not None and dep_row.deprel == "cop":
+            lookup_keys.append((dep_row.head_line, dep_row.head_token))
+        old_subj = next((old_subjs[k] for k in lookup_keys if k in old_subjs), None)
+        if old_subj is None:
+            continue
+
+        subj_rows = [r for r in rows if r.role == "subj"]
+        non_subj_args = {(r.arg_line, r.arg_token) for r in rows if r.role and r.role != "subj"}
+        if old_subj != (0, 0) and (old_subj == pos or old_subj in non_subj_args):
+            continue
+
+        trial_rows: list[SkelRow] | None = None
+        if len(subj_rows) == 1 and (subj_rows[0].arg_line, subj_rows[0].arg_token) == (0, 0) and old_subj != (0, 0):
+            trial_rows = [r for r in rows if r.role != "subj"] + [
+                SkelRow(pos[0], pos[1], rows[0].word, "subj", old_subj[0], old_subj[1])
+            ]
+        elif not subj_rows:
+            base = [r for r in rows if r.role != ""]
+            trial_rows = base + [
+                SkelRow(pos[0], pos[1], rows[0].word, "subj", old_subj[0], old_subj[1])
+            ]
+
+        if trial_rows is not None:
+            prev = candidate_by_pred[pos]
+            candidate_by_pred[pos] = trial_rows
+            v = validate_unit(nos, texts, _assemble(candidate_by_pred), morph_list, np_list, dep_list, case_list)
+            if v:
+                candidate_by_pred[pos] = prev
+
+    final_rows = _assemble(candidate_by_pred)
+    for no in nos:
+        if not final_rows[no]:
+            final_rows[no] = [SkelRow(no, 0, "", "", 0, 0)]
+    return final_rows
 
 
 _CONTROL_CHAIN_LIMIT = 8
@@ -489,7 +614,11 @@ def _control_subject_candidates(
     """
     candidates: set[tuple[int, int]] = set()
     cur = dep_index_by_pos.get(pos)
+    if cur is not None and cur.deprel == "cop":
+        cur = dep_index_by_pos.get((cur.head_line, cur.head_token))
     seen = {pos}
+    if cur is not None:
+        seen.add((cur.line, cur.token))
     for _ in range(_CONTROL_CHAIN_LIMIT):
         if cur is None:
             break
@@ -561,10 +690,14 @@ def _inherited_subject(
     """Whether `derive_unit` could only have given `pos` a subject by conj propagation (step 3):
     the predicate is a `conj` and has no subject child of its own."""
     row = dep_index_by_pos.get(pos)
+    clause_pos = pos
+    if row is not None and row.deprel == "cop":
+        clause_pos = (row.head_line, row.head_token)
+        row = dep_index_by_pos.get(clause_pos)
     if row is None or row.deprel != "conj":
         return False
     return not any(
-        r.deprel in _SUBJ_DEPRELS and (r.head_line, r.head_token) == pos
+        r.deprel in _SUBJ_DEPRELS and (r.head_line, r.head_token) in (pos, clause_pos)
         for r in dep_index_by_pos.values()
     )
 
@@ -646,42 +779,35 @@ def _accept_control_subjects(
     morph_rows: dict[int, list[MorphRow]] | None,
     np_spans_by_line: "dict[int, list[NPSpan]] | None" = None,
 ) -> None:
-    if not rule_active("V"):
-        return
-    """Rule V's acceptance, applied to every `subj` citation `g` holds for `pos`.
-
-    Used where the derivation asserts **no** subject for a predicate: either because it is
-    non-finite (rule V's own case) or because rule AG has just dropped an inherited subject that
-    contradicts it (rule CL). Each citation is validated against the control/raising candidate
-    set rather than accepted outright, and rule BB's plural: a slot rule V accepts it accepts for
-    every citation that fills it.
-    """
+    """Subject resolution for non-finite / subjectless predicates (`S2` control, `S3` adnominal participle)."""
     g_subjs = [a for a, role in g.items() if role == "subj"]
     if not g_subjs:
+        return
+    row = dep_index_by_pos.get(pos)
+    if row is not None and row.deprel == "cop":
+        row = dep_index_by_pos.get((row.head_line, row.head_token))
+    is_adnominal = row is not None and row.deprel in ("acl", "acl:relcl")
+    rule_id = "S3" if is_adnominal else "S2"
+    if not RULES.is_enabled(rule_id):
         return
     reachable, unresolved = _control_subject_candidates(pos, derived_by_pred,
                                                         dep_index_by_pos, morph_rows)
     candidates = None if unresolved else {(0, 0)} | reachable
     for g_subj in g_subjs:
-        # …and the citation is tested through rule C's normalization too, since the collapse
-        # runs after this and would otherwise rewrite an unaccepted conjunct/`flat` member
-        # onto the very position rule V does accept ("Bellincion **Berti** vid' io andar",
-        # paradiso 15:112, where the matrix object is cited by the name's second word).
-        # Rule DF: …and through rule AI's normalization too, for the same reason. Rule V's
-        # candidates are Layer 4's attachment points; the LLM is told to cite a noun phrase by
-        # its Layer-3 head, and the two do not always land on the same token of one phrase —
-        # "l'altre tre si fero avanti, **danzando**" (purgatorio 31:132), where Layer 4 makes
-        # `altre` the subject of `fero` and Layer 3 heads `[l'altre tre]` on `tre`. Rule AI
-        # already reads that pair as one argument named twice, but it runs downstream of this
-        # and only pairs citations of a role the derivation *has* — which for a gerund's
-        # inherited subject is exactly the role it does not. The ordering finding again, in the
-        # form the Purgatorio 6-10 batch named: ask which normalization has already run on the
-        # citation a gate compares.
-        if (candidates is None or g_subj in candidates
-                or _coordination_head(g_subj, dep_index_by_pos) in candidates
-                or (np_spans_by_line is not None
-                    and any(_np_head_equivalent(g_subj, c, np_spans_by_line)
-                            for c in candidates))):
+        direct_ok = candidates is None or g_subj in candidates
+        coord_ok = (not direct_ok and RULES.is_enabled("N1")
+                    and _coordination_head(g_subj, dep_index_by_pos) in (candidates or ()))
+        np_ok = (not direct_ok and not coord_ok and np_spans_by_line is not None
+                 and RULES.is_enabled("N2")
+                 and any(_np_head_equivalent(g_subj, c, np_spans_by_line)
+                         for c in (candidates or ())))
+        if direct_ok or coord_ok or np_ok:
+            if coord_ok:
+                RULES.record_hit("N1", g_subj)
+            if np_ok:
+                RULES.record_hit("N2", g_subj)
+            if g_subj != (0, 0):
+                RULES.record_hit(rule_id, pos)
             g.pop(g_subj, None)
 
 
@@ -781,6 +907,8 @@ def _collapse_coordination(
     l'altro raggio non ingombra", purgatorio 3:30, where the LLM's role for the `appos` is the
     right one), and rank is the better answer there.
     """
+    if not RULES.is_enabled("N1"):
+        return dict(by_arg)
     out: dict[tuple[int, int], str] = {}
     from_head: dict[tuple[int, int], bool] = {}
     for arg, role in by_arg.items():
@@ -790,6 +918,8 @@ def _collapse_coordination(
             if head != pos:  # never collapse an argument onto its own predicate
                 key = head
         uncollapsed = key == arg
+        if not uncollapsed:
+            RULES.record_hit("N1", arg)
         if key not in out:
             out[key], from_head[key] = role, uncollapsed
             continue
@@ -897,20 +1027,13 @@ def _np_head_equivalent(
 def _merge_auxiliary_citations(
     by_arg: dict[tuple[int, int], str], pos: tuple[int, int],
     dep_index_by_pos: dict[tuple[int, int], DepRow],
+    keep_positions: "set[tuple[int, int]] | frozenset[tuple[int, int]]" = frozenset(),
 ) -> dict[tuple[int, int], str]:
-    """Rule AQ: map an argument citation landing on an `aux`/`cop` onto its lexical head.
-
-    "credendo ch'altro ne **volesse** dire" (inferno 13:110): the complement clause is headed by
-    `dire`, and `volesse` is its `aux`; the LLM cites the finite word it can see carrying the
-    tense, the derivation cites the lexical verb Layer 4 made the head. The two name one clause.
-    Rule I already treats the same edge as identity when the *predicate* of a tuple lands on an
-    auxiliary; this is that identity applied to the argument slot, and roles are preserved so a
-    genuine role disagreement on the merged position still surfaces.
-    """
+    """Map an argument citation landing on an `aux`/`cop` onto its lexical head unless already matched."""
     out: dict[tuple[int, int], str] = {}
     for arg, role in by_arg.items():
         key = arg
-        if arg != (0, 0):
+        if arg != (0, 0) and arg not in keep_positions:
             row = dep_index_by_pos.get(arg)
             if row is not None and row.deprel in _AUX_DEPRELS:
                 head = _aux_head(arg, dep_index_by_pos)
@@ -965,8 +1088,10 @@ def _merge_np_head_citations(
     g: dict[tuple[int, int], str], d: dict[tuple[int, int], str],
     np_spans_by_line: dict[int, list[NPSpan]],
 ) -> None:
-    """Rule AI: re-key a given citation onto the derived one when `_np_head_equivalent` says the
+    """Rule N2: re-key a given citation onto the derived one when `_np_head_equivalent` says the
     two name one NP in the same role. Mutates `g` in place."""
+    if not RULES.is_enabled("N2"):
+        return
     roles = {role for arg, role in d.items() if arg not in g}
     for role in sorted(roles):
         unmatched_d = sorted(a for a, r in d.items() if r == role and a not in g)
@@ -976,6 +1101,7 @@ def _merge_np_head_citations(
                          None)
             if match is None:
                 continue
+            RULES.record_hit("N2", match)
             unmatched_g.remove(match)
             del g[match]
             g[a_d] = role

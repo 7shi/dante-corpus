@@ -115,6 +115,8 @@ def arg_np(arg: SkelArg, idx: dict[tuple[int, int], NPSpan]) -> NPSpan | None:
 def antecedent(pred: SkelTuple, idx: dict[tuple[int, int], DepRow]) -> tuple[int, int] | None:
     """A relative-clause predicate's antecedent: the `acl:relcl` head position, or None."""
     row = idx.get((pred.line, pred.token))
+    if row is not None and row.deprel == "cop":
+        row = idx.get((row.head_line, row.head_token))
     if row is not None and row.deprel == "acl:relcl":
         return (row.head_line, row.head_token)
     return None
@@ -145,6 +147,15 @@ def pro_drop_features(
             cm = morph_idx.get((child.line, child.token))
             if cm and cm.person:
                 return " ".join(f for f in (cm.person, cm.number) if f)
+    # Compound copula fallback (e.g. `fosse stato intero`, where `stato` is `cop` and `fosse` is `aux` on `intero`)
+    for host, kids in children_idx.items():
+        if any(k.deprel == "cop" and (k.line, k.token) == (pred.line, pred.token) for k in kids):
+            for sib in kids:
+                if sib.deprel in _AUX_DEPRELS:
+                    cm = morph_idx.get((sib.line, sib.token))
+                    if cm and cm.person:
+                        return " ".join(f for f in (cm.person, cm.number) if f)
+            break
     return ""
 
 

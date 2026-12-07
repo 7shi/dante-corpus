@@ -13,25 +13,24 @@ line	token	word	role	arg_line	arg_token
 6	6	allenta	subj	6	3
 6	6	allenta	obj	6	1
 6	8	tira	subj	6	3
-6	8	tira	obj	6	1
-7	6	sorde	subj	8	2
-7	6	sorde	obl:a	7	5
+7	2	saranno	subj	8	2
+7	2	saranno	attr	7	6
+7	2	saranno	obl:a	7	5
 8	5	darmi	subj	8	3
 8	5	darmi	obj	8	6
+8	5	darmi	iobj	8	5
 9	4	pregassi	subj	9	2
 9	4	pregassi	obj	9	3
-9	6	tacer	subj	0	0
-9	8	concorde	subj	8	3
-9	8	concorde	obl:a	9	6
-10	1	Bene	subj	10	3
-10	2	è	attr	10	1
+9	7	fur	subj	8	3
+9	7	fur	attr	9	8
+9	7	fur	obl:a	9	6
+10	2	è	subj	10	7
 10	7	doglia	subj	11	1
 10	7	doglia	obj	10	6
-10	7	doglia	obl:sanza	10	5
+10	7	doglia	obl:senza	10	5
 11	8	duri	subj	11	6
 12	5	spoglia	subj	11	1
 12	5	spoglia	obj	12	3
-12	5	spoglia	obj	12	4
 12	5	spoglia	obl:per	11	3
 13	0			0	0
 14	1	discorre	subj	14	7
@@ -40,11 +39,11 @@ line	token	word	role	arg_line	arg_token
 15	1	movendo	obj	15	3
 15	5	stavan	subj	15	4
 15	5	stavan	attr	15	6
-15	6	sicuri	subj	15	4
 16	2	pare	subj	14	7
-16	2	pare	attr	16	3
+16	2	pare	obj	16	3
 16	5	tramuti	subj	16	4
 16	5	tramuti	obj	16	6
+17	10	accende	subj	0	0
 17	10	accende	obl	17	7
 18	3	perde	subj	18	1
 18	3	perde	obj	18	2
@@ -61,8 +60,8 @@ line	token	word	role	arg_line	arg_token
 23	6	trascorse	subj	20	8
 23	6	trascorse	obl:per	23	4
 24	2	parve	subj	24	1
-24	2	parve	attr	24	3
-24	2	parve	obl:a	24	6
+24	2	parve	obj	24	3
+24	2	parve	obl:dietro	24	6
 25	8	porse	subj	25	4
 26	3	merta	subj	26	6
 26	3	merta	obj	26	2
@@ -75,20 +74,18 @@ line	token	word	role	arg_line	arg_token
 30	5	reclusa	obl	29	4
 30	5	reclusa	obl	29	5
 31	7	attesi	subj	31	5
-31	7	attesi	obl:da	31	4
+31	7	attesi	obl	31	4
 31	7	attesi	obl:a	31	9
 32	2	rivolsi	subj	0	0
 32	2	rivolsi	obj	32	8
 32	2	rivolsi	obl	31	3
 32	2	rivolsi	obl:a	32	6
-33	5	stupefatto	subj	0	0
 33	6	fui	subj	0	0
 33	6	fui	attr	33	5
 34	7	ardeva	subj	34	9
 34	7	ardeva	obl:dentro	34	5
 35	4	pensai	subj	35	3
 35	4	pensai	xcomp	35	7
-35	7	toccar	subj	0	0
 35	7	toccar	obj	35	9
 35	7	toccar	obl:con	35	6
 36	0			0	0
@@ -100,9 +97,8 @@ line	token	word	role	arg_line	arg_token
 39	5	'ntesi	obj	39	4
 39	7	parlò	subj	0	0
 40	6	nascose	subj	38	3
-40	6	nascose	obj	40	5
-40	6	nascose	iobj	40	4
 40	6	nascose	obl:per	40	3
+40	6	nascose	obl	40	4
 40	6	nascose	obl:per	41	3
 41	0			0	0
 42	7	soprapuose	subj	41	7
@@ -115,22 +111,19 @@ line	token	word	role	arg_line	arg_token
 45	0			0	0
 46	8	intese	subj	46	4
 46	8	intese	obl:per	46	6
-47	1	Benedetto	subj	47	3
 47	2	sia	subj	47	3
 47	2	sia	attr	47	1
 47	4	fu	subj	46	3
-47	5	trino	subj	47	3
-47	7	uno	subj	47	3
+47	4	fu	ccomp	47	2
 48	5	se'	subj	48	1
 48	5	se'	attr	48	7
 48	5	se'	obl:in	48	4
-48	7	cortese	subj	48	1
-48	7	cortese	obl:in	48	4
 49	2	seguì	subj	0	0
+49	2	seguì	ccomp	52	1
 50	2	leggendo	subj	0	0
+50	2	leggendo	ccomp	51	4
 50	2	leggendo	obl:di	50	5
-51	4	muta	attr	51	6
-51	4	muta	attr	51	8
+51	4	muta	subj	51	6
 52	1	solvuto	subj	0	0
 52	1	solvuto	obl:dentro	52	7
 52	1	solvuto	obl	53	6
@@ -141,22 +134,24 @@ line	token	word	role	arg_line	arg_token
 54	7	vestì	iobj	54	6
 54	7	vestì	obl:a	54	5
 55	2	credi	subj	55	1
+55	2	credi	ccomp	55	8
 55	8	mei	subj	55	7
 55	8	mei	obl:a	55	5
 55	8	mei	obl:da	56	2
-56	5	primo	subj	56	3
+56	4	è	subj	56	3
+56	4	è	attr	56	5
 56	8	raia	subj	55	7
 56	8	raia	obl:da	57	3
 57	6	conosce	subj	57	5
 57	6	conosce	obj	57	8
 58	6	sia	subj	58	4
-58	6	sia	attr	59	2
 58	10	paia	subj	58	9
-58	10	paia	attr	59	2
+58	10	paia	xcomp	59	2
 59	2	gaudïoso	subj	58	9
 59	2	gaudïoso	obl:a	59	4
+59	2	gaudïoso	obl	60	3
 59	7	domandi	subj	55	1
-59	7	domandi	iobj	59	6
+59	7	domandi	obj	59	6
 60	0			0	0
 61	2	credi	subj	61	1
 61	2	credi	obj	61	4
@@ -189,6 +184,7 @@ line	token	word	role	arg_line	arg_token
 72	3	crescer	obj	72	5
 72	3	crescer	obl:a	72	7
 73	2	cominciai	subj	0	0
+73	2	cominciai	ccomp	75	9
 74	6	apparse	subj	74	4
 74	6	apparse	obl	74	5
 75	9	fenno	subj	73	5
@@ -200,21 +196,20 @@ line	token	word	role	arg_line	arg_token
 77	7	è	attr	77	9
 77	7	è	obl:con	77	2
 77	7	è	obl:con	77	6
-77	9	iguali	subj	76	4
-77	9	iguali	obl:con	77	2
-77	9	iguali	obl:con	77	6
 78	4	sono	subj	78	3
 78	4	sono	attr	78	5
-78	5	scarse	subj	78	3
 79	0			0	0
-80	8	manifesta	subj	80	4
-80	8	manifesta	obl:a	80	6
-81	3	pennuti	subj	79	2
-81	3	pennuti	obl:per	80	3
-81	3	pennuti	obl:in	81	5
-82	5	mortal	subj	82	3
+80	7	è	subj	80	4
+80	7	è	attr	80	8
+80	7	è	obl:a	80	6
+81	2	son	subj	79	2
+81	2	son	subj	79	4
+81	2	son	attr	81	3
+81	2	son	obl:per	80	3
+81	2	son	obl:in	81	5
+82	4	son	subj	82	3
+82	4	son	attr	82	5
 82	7	sento	subj	82	2
-82	7	sento	obj	82	6
 82	7	sento	obl:in	83	1
 83	5	ringrazio	subj	82	2
 83	5	ringrazio	obl:con	84	4
@@ -227,8 +222,6 @@ line	token	word	role	arg_line	arg_token
 87	3	facci	subj	0	0
 87	3	facci	obj	87	2
 87	3	facci	attr	87	7
-87	3	facci	obl:di	87	6
-87	7	sazio	subj	87	2
 88	7	compiacemmi	subj	88	6
 88	7	compiacemmi	obl:in	88	5
 89	2	aspettando		0	0
@@ -239,8 +232,9 @@ line	token	word	role	arg_line	arg_token
 90	4	femmi	obj	90	2
 91	3	disse	subj	0	0
 91	3	disse	iobj	91	2
+91	3	disse	ccomp	94	3
 91	8	dice	subj	92	2
-91	8	dice	obl:da	91	6
+91	8	dice	obl	91	6
 92	0			0	0
 93	1	girato	subj	92	4
 93	1	girato	obj	93	4
@@ -254,30 +248,24 @@ line	token	word	role	arg_line	arg_token
 95	3	convien	ccomp	96	3
 96	3	raccorci	subj	96	1
 96	3	raccorci	obj	95	7
-96	3	raccorci	obj	96	2
+96	3	raccorci	iobj	96	2
 96	3	raccorci	obl:con	96	6
 97	0			0	0
 98	3	toglie	subj	98	2
 98	3	toglie	obj	98	6
-98	3	toglie	obj	98	8
-98	3	toglie	obl:da	98	1
+98	3	toglie	obl	98	1
 99	2	stava	subj	97	1
-99	2	stava	attr	99	5
 99	2	stava	obl:da	97	5
 99	2	stava	obl:in	99	4
-99	7	pudica	subj	97	1
 100	2	avea	subj	0	0
 100	2	avea	obj	100	3
-100	2	avea	obj	100	5
-100	2	avea	obj	101	2
-100	2	avea	obj	101	5
 101	0			0	0
 102	2	fosse	subj	102	1
 102	2	fosse	xcomp	102	4
 102	4	veder	obl:che	102	8
 103	2	faceva	subj	104	2
 103	2	faceva	obj	103	5
-103	2	faceva	iobj	104	4
+103	2	faceva	obl:a	104	4
 103	3	nascendo		0	0
 104	0			0	0
 105	2	fuggien	subj	104	7
@@ -285,6 +273,7 @@ line	token	word	role	arg_line	arg_token
 106	2	avea	subj	0	0
 106	2	avea	obj	106	3
 107	4	giunto	subj	107	6
+107	4	giunto	xcomp	108	2
 107	4	giunto	obl	107	2
 108	2	mostrar	subj	107	6
 108	2	mostrar	obj	108	3
@@ -297,12 +286,11 @@ line	token	word	role	arg_line	arg_token
 111	5	sarà	subj	110	4
 111	5	sarà	obl:in	111	7
 112	3	vid'	subj	112	4
-112	3	vid'	obj	112	2
-112	3	vid'	obj	114	2
+112	3	vid'	obj	112	1
 112	3	vid'	xcomp	112	5
 112	3	vid'	xcomp	113	7
 112	5	andar	subj	112	2
-112	5	andar	attr	112	6
+112	5	andar	xcomp	112	6
 112	6	cinto	subj	112	2
 112	6	cinto	obl:di	113	2
 112	6	cinto	obl:di	113	5
@@ -311,25 +299,19 @@ line	token	word	role	arg_line	arg_token
 114	0			0	0
 115	2	vidi	subj	112	4
 115	2	vidi	obj	115	3
-115	2	vidi	obj	117	4
 115	2	vidi	xcomp	116	1
 115	2	vidi	obl:a	117	6
 115	2	vidi	obl:a	117	9
 116	1	esser	subj	115	3
 116	1	esser	attr	116	2
-116	2	contenti	subj	115	3
-116	2	contenti	obl:a	116	5
 117	0			0	0
-118	5	certa	subj	118	3
-118	5	certa	obl:di	119	4
+118	4	era	subj	118	3
+118	4	era	attr	118	5
+118	4	era	obl:di	119	4
 119	0			0	0
 120	1	era	subj	119	7
-120	1	era	attr	120	6
 120	1	era	obl:per	120	3
 120	1	era	obl:in	120	5
-120	6	diserta	subj	119	7
-120	6	diserta	obl:per	120	3
-120	6	diserta	obl:in	120	5
 121	3	vegghiava	subj	121	2
 121	3	vegghiava	obl:a	121	5
 122	2	consolando		0	0
@@ -343,7 +325,6 @@ line	token	word	role	arg_line	arg_token
 125	1	favoleggiava	obl:con	125	5
 126	0			0	0
 127	2	tenuta	subj	128	2
-127	2	tenuta	subj	128	4
 127	2	tenuta	obl	127	5
 128	0			0	0
 129	3	saria	subj	129	4
@@ -353,19 +334,12 @@ line	token	word	role	arg_line	arg_token
 132	0			0	0
 133	3	diè	subj	133	1
 133	3	diè	iobj	133	2
-133	3	diè	obl:a	130	3
 133	3	diè	obl:a	131	1
-133	3	diè	obl:a	132	1
-133	3	diè	obl:a	132	5
-133	4	chiamata	subj	133	1
 133	4	chiamata	obl:in	133	7
 134	0			0	0
-135	2	fui	subj	133	1
+135	2	fui	subj	0	0
 135	2	fui	attr	135	3
-135	2	fui	attr	135	5
 135	2	fui	obl:in	134	6
-135	3	cristiano	subj	0	0
-135	5	Cacciaguida	subj	0	0
 136	2	fu	subj	136	1
 136	2	fu	subj	136	6
 136	2	fu	attr	136	4
@@ -376,11 +350,11 @@ line	token	word	role	arg_line	arg_token
 139	2	seguitai	subj	0	0
 139	2	seguitai	obj	139	4
 140	4	cinse	subj	140	2
-140	4	cinse	iobj	140	3
-140	4	cinse	obl:de	140	8
+140	4	cinse	obj	140	3
+140	4	cinse	obl:di	140	8
 141	4	ovrar	subj	0	0
 141	6	venni	subj	0	0
-141	6	venni	iobj	141	5
+141	6	venni	obl	141	5
 141	6	venni	obl:in	141	8
 142	3	andai	subj	0	0
 142	3	andai	obl:dietro	142	2

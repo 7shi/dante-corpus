@@ -134,7 +134,7 @@ def make_inferno_5_arg_slot_fixture() -> SkelCantoFixture:
         88: [],
         89: [SkelRow(line=89, token=3, word='vai', role='subj', arg_line=89, arg_token=1), SkelRow(line=89, token=3, word='vai', role='obl:per', arg_line=89, arg_token=6)],
         90: [SkelRow(line=90, token=3, word='tignemmo', role='subj', arg_line=90, arg_token=2), SkelRow(line=90, token=3, word='tignemmo', role='obj', arg_line=90, arg_token=5), SkelRow(line=90, token=3, word='tignemmo', role='obl:di', arg_line=90, arg_token=7)],
-        91: [SkelRow(line=91, token=3, word='amico', role='subj', arg_line=91, arg_token=5)],
+        91: [SkelRow(line=91, token=2, word='fosse', role='subj', arg_line=91, arg_token=5), SkelRow(line=91, token=2, word='fosse', role='attr', arg_line=91, arg_token=3)],
         92: [SkelRow(line=92, token=2, word='pregheremmo', role='subj', arg_line=92, arg_token=1), SkelRow(line=92, token=2, word='pregheremmo', role='obj', arg_line=92, arg_token=3), SkelRow(line=92, token=2, word='pregheremmo', role='obl:de', arg_line=92, arg_token=7)],
         93: [SkelRow(line=93, token=3, word='hai', role='subj', arg_line=0, arg_token=0), SkelRow(line=93, token=3, word='hai', role='obj', arg_line=93, arg_token=4), SkelRow(line=93, token=3, word='hai', role='iobj', arg_line=93, arg_token=2)],
         94: [SkelRow(line=94, token=4, word='udire', role='obj', arg_line=94, arg_token=3), SkelRow(line=94, token=7, word='parlar', role='obj', arg_line=94, arg_token=6), SkelRow(line=94, token=9, word='piace', role='subj', arg_line=94, arg_token=4), SkelRow(line=94, token=9, word='piace', role='subj', arg_line=94, arg_token=7), SkelRow(line=94, token=9, word='piace', role='iobj', arg_line=94, arg_token=8)],

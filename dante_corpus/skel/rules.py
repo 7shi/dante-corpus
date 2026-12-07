@@ -55,7 +55,7 @@ from .models import (
     _normalize_prep_lemma,
     _role_rank,
 )
-from .registry import rule_active
+from .registry import RULES, rule_active
 
 
 def _predicate_positions_in(rows_by_line: dict[int, list[SkelRow]]) -> set[tuple[int, int]]:
@@ -85,41 +85,40 @@ def _apply_subj_authority(
     match, the default `by_arg` diff already handles).
     """
     d_subj = _subj_arg(d)
-    # Rule CU: the LLM filled the subject slot **twice**, once with pro-drop ∅ and once with the
-    # very token the derivation supplies.
-    if d_subj not in (None, (0, 0)) and g.get((0, 0)) == "subj" and g.get(d_subj) == "subj" and rule_active("CU"):
+    if d_subj not in (None, (0, 0)) and g.get((0, 0)) == "subj" and g.get(d_subj) == "subj":
         g.pop((0, 0), None)
     if d_subj == (0, 0):
-        # Pro-drop antecedent: derive_unit only knows ∅; any concrete subject the LLM resolves is
-        # strictly more informative, not wrong.
+        # Rule S1: Pro-drop antecedent resolution (`∅` -> concrete in-unit subject).
         g_subj = _subj_arg(g)
-        if g_subj is not None:
+        if g_subj == (0, 0):
             g.pop(g_subj, None)
-        d.pop((0, 0), None)
+            d.pop((0, 0), None)
+        elif g_subj is not None:
+            if rule_active("S1", pos):
+                g.pop(g_subj, None)
+                d.pop((0, 0), None)
+        else:
+            d.pop((0, 0), None)
     elif d_subj is None:
-        # derive_unit asserted no subject at all: the predicate is non-finite, so ∅ is accepted
-        # and so is any subject rule V's head-chain walk can reach.
+        # Rules S2 & S3: non-finite control / adnominal participle subject resolution.
         _accept_control_subjects(g, pos, derived_by_pred, dep_index_by_pos, morph_rows,
                                  np_spans_by_line)
     elif (morph_rows is not None and children_by_pos is not None
           and _inherited_subject(pos, dep_index_by_pos)
           and _subj_arg(g) != d_subj
-          and ((subject_agreement(d_subj, _finite_head_of(pos, children_by_pos, morph_rows),
-                                 morph_rows, children_by_pos)[0] == "disagree" and rule_active("AG"))
-               or (_donor_predicate_disagrees(pos, d_subj, dep_index_by_pos, children_by_pos,
-                                             morph_rows) and rule_active("DO")))):
-        # Rule AG: derive_unit's conj-subject-propagation (step 3) walks the conj chain
-        # unconditionally, with no agreement gate.
+          and (subject_agreement(d_subj, _finite_head_of(pos, children_by_pos, morph_rows),
+                                 morph_rows, children_by_pos)[0] == "disagree"
+               or _donor_predicate_disagrees(pos, d_subj, dep_index_by_pos, children_by_pos,
+                                             morph_rows))
+          and rule_active("S4", pos)):
+        # Rule S4: coordinate inherited subject clashes in person/number with target or donor verb.
         d.pop(d_subj, None)
         if _subj_arg(g) == (0, 0):
-            if rule_active("AH"):
-                g.pop((0, 0), None)
+            g.pop((0, 0), None)
         else:
-            if rule_active("CL"):
-                _accept_control_subjects(g, pos, derived_by_pred, dep_index_by_pos, morph_rows,
-                                         np_spans_by_line)
+            _accept_control_subjects(g, pos, derived_by_pred, dep_index_by_pos, morph_rows,
+                                     np_spans_by_line)
     elif given_by_pred is not None and _inherited_subject(pos, dep_index_by_pos):
-        # Rule AC: an inherited subject is not an independent assertion about *this* predicate.
         g_subj = _subj_arg(g)
         if g_subj is None or g_subj == d_subj:
             return
@@ -128,12 +127,11 @@ def _apply_subj_authority(
             ((r.arg_line, r.arg_token) for r in given_by_pred.get(head, ()) if r.role == "subj"),
             None,
         )
-        if head_given == g_subj and rule_active("AC"):
+        if head_given == g_subj:
             g.pop(g_subj, None)
             d.pop(d_subj, None)
             return
-        # Rule BU: the subject a coordination supplies from its **last** conjunct.
-        if children_by_pos is not None and g_subj is not None and rule_active("BU"):
+        if children_by_pos is not None and g_subj is not None:
             for child in children_by_pos.get(pos, ()):
                 if child.deprel != "conj":
                     continue
@@ -722,19 +720,23 @@ def _fused_clitic_dual_role(
     case_by_position: "dict[tuple[int, int], str] | None" = None,
     morph_lemma_by_position: "dict[tuple[int, int], str] | None" = None,
 ) -> bool:
-    """Rule AL: a fused clitic cluster that genuinely fills two roles at once."""
-    if morph_pos_by_position is None:
+    """Rule V4: a multi-pronoun fused token that genuinely fills two roles at once."""
+    if morph_pos_by_position is None or not RULES.is_enabled("V4"):
         return False
     tag = morph_pos_by_position.get(arg, "").lower()
     if tag.count("pronoun") < 2:
         return False
-    if {grole, drole} == {"obj", "obl:a"}:
+    cg, cd = _canonicalize_role(grole), _canonicalize_role(drole)
+    if {cg, cd} == {"obj", "obl:a"} and (case_by_position is None or arg not in case_by_position):
+        RULES.record_hit("V4", arg)
         return True
     slots = [s for s in (case_by_position or {}).get(arg, "").split(SLOT_SEP) if s]
     if len(slots) < 2:
         return False
 
     parts = [p for p in (morph_lemma_by_position or {}).get(arg, "").lower().split(SLOT_SEP) if p]
+    if is_verb_pos(tag) and len(parts) == len(slots) + 1:
+        parts = parts[1:]
     by_slot = dict(zip(slots, parts)) if len(parts) == len(slots) else {}
 
     def supported(role: str) -> set[str]:
@@ -745,7 +747,10 @@ def _fused_clitic_dual_role(
                 or (marker is not None and by_slot.get(s) == marker)}
 
     given_slots, derived_slots = supported(grole), supported(drole)
-    return bool(given_slots) and bool(derived_slots) and given_slots != derived_slots
+    if bool(given_slots) and bool(derived_slots) and given_slots != derived_slots:
+        RULES.record_hit("V4", arg)
+        return True
+    return False
 
 
 def _case_corroborated_role(
@@ -1097,7 +1102,7 @@ def _classify_divergence(
         prow = dep_index_by_pos.get(pos)
         if (prow is not None and prow.deprel in ("acl", "acl:relcl")
                 and any((row_ := dep_index_by_pos.get(a)) is not None
-                        and row_.deprel in _SUBJ_DEPRELS or row_.deprel == "obj"
+                        and (row_.deprel in _SUBJ_DEPRELS or row_.deprel == "obj")
                         and (row_.head_line, row_.head_token) == pos
                         and row_.word.lower().rstrip("'") in _RELATIVE_PRONOUNS
                         for a in derived_args)):
@@ -1179,9 +1184,9 @@ def _classify_divergence(
             if not is_verb_pos((morph_pos_by_position or {}).get(p, "")):
                 speech_act_nominal.add(p)
     for line, token in sorted(derived_preds - given_preds):
-        if (line, token) in empty_derived and rule_active("CS"):
+        if (line, token) in empty_derived:
             continue
-        if _named_by_its_auxiliary((line, token)) and rule_active("AV"):
+        if _named_by_its_auxiliary((line, token)):
             continue
         violations.append(Violation(line, "tag", f"missing_tuple: predicate {line}.{token} not proposed",
                                      predicate=(line, token)))
@@ -1219,12 +1224,12 @@ def _classify_divergence(
     for line, token in sorted(given_preds - derived_preds):
         pos = (line, token)
         if (pos in double_listed
-                or (_elided_copula_nominal(pos) and rule_active("Y"))
-                or (_aux_of_derived_predicate(pos) and rule_active("I"))
-                or (_copular_predication(pos) and rule_active("Y"))
-                or (_verb_in_argument_slot(pos) and rule_active("Z"))
-                or (_complemented_adjective_phrase(pos) and rule_active("AY"))
-                or (_verb_in_adnominal_slot(pos) and rule_active("CH"))):
+                or _elided_copula_nominal(pos)
+                or _aux_of_derived_predicate(pos)
+                or _copular_predication(pos)
+                or _verb_in_argument_slot(pos)
+                or _complemented_adjective_phrase(pos)
+                or _verb_in_adnominal_slot(pos)):
             continue
         violations.append(Violation(line, "tag", f"extra_tuple: predicate {line}.{token} not derived",
                                      predicate=(line, token)))
@@ -1241,110 +1246,137 @@ def _classify_divergence(
 
     for pos in sorted(given_preds & derived_preds):
         line, token = pos
+        pos_tag = (morph_pos_by_position or {}).get(pos, "")
+        allow_self_arg = is_verb_pos(pos_tag) and "pronoun" in pos_tag.lower()
+
+        g_rows = [
+            r for r in given_by_pred.get(pos, [])
+            if r.role and ((r.arg_line, r.arg_token) != pos or allow_self_arg)
+        ]
+        d_rows = [
+            r for r in derived_by_pred.get(pos, [])
+            if r.role and ((r.arg_line, r.arg_token) != pos or allow_self_arg)
+        ]
+
+        # Pre-cancel exact (arg, canonical_role) pairs on multi-role arguments (e.g. faccel iobj+obj)
+        g_counts: dict[tuple[int, int], int] = {}
+        for r in g_rows:
+            g_counts[(r.arg_line, r.arg_token)] = g_counts.get((r.arg_line, r.arg_token), 0) + 1
+        d_counts: dict[tuple[int, int], int] = {}
+        for r in d_rows:
+            d_counts[(r.arg_line, r.arg_token)] = d_counts.get((r.arg_line, r.arg_token), 0) + 1
+        multi_args = {a for a, c in g_counts.items() if c > 1} | {a for a, c in d_counts.items() if c > 1}
+        if multi_args:
+            d_pairs = {(r.arg_line, r.arg_token, _canonicalize_role(r.role)) for r in d_rows}
+            g_pairs = {(r.arg_line, r.arg_token, _canonicalize_role(r.role)) for r in g_rows}
+            shared_multi = {
+                pair for pair in (g_pairs & d_pairs) if (pair[0], pair[1]) in multi_args
+            }
+            if shared_multi:
+                g_rows = [r for r in g_rows if (r.arg_line, r.arg_token, _canonicalize_role(r.role)) not in shared_multi]
+                d_rows = [r for r in d_rows if (r.arg_line, r.arg_token, _canonicalize_role(r.role)) not in shared_multi]
 
         def by_arg(rows: list[SkelRow]) -> dict[tuple[int, int], str]:
             return {
                 (r.arg_line, r.arg_token): _canonicalize_role(r.role)
                 for r in rows
-                if r.role and (r.arg_line, r.arg_token) != pos
+                if r.role
             }
 
-        g = by_arg(given_by_pred.get(pos, []))
-        d = by_arg(derived_by_pred.get(pos, []))
+        g = by_arg(g_rows)
+        d = by_arg(d_rows)
         if dep_index_by_pos is not None:
             _apply_subj_authority(g, d, pos, derived_by_pred, dep_index_by_pos, given_by_pred,
                                   morph_rows, children_by_pos, np_rows)
             derived_args = set(d)
-            if rule_active("AQ"):
-                g = _merge_auxiliary_citations(g, pos, dep_index_by_pos)
-            if rule_active("BV"):
-                g = {
-                    (_prep_stack_nominal(a, dep_index_by_pos) if a != (0, 0) else a): r
-                    for a, r in g.items()
-                }
-            if rule_active("BJ"):
-                g = _merge_adverb_cluster_citations(g, pos, dep_index_by_pos, children_by_pos,
-                                                    morph_pos_by_position)
-            if rule_active("C"):
-                g = _collapse_coordination(g, pos, dep_index_by_pos, morph_pos_by_position)
-                d = _collapse_coordination(d, pos, dep_index_by_pos, morph_pos_by_position)
-            if np_rows is not None and rule_active("AI"):
+            g = _merge_auxiliary_citations(g, pos, dep_index_by_pos, derived_args | derived_preds)
+            if RULES.is_enabled("N3"):
+                merged_prep: dict[tuple[int, int], str] = {}
+                for a, r in g.items():
+                    na = _prep_stack_nominal(a, dep_index_by_pos) if a != (0, 0) else a
+                    if na != a:
+                        RULES.record_hit("N3", a)
+                    merged_prep[na] = r
+                g = merged_prep
+            g = _merge_adverb_cluster_citations(g, pos, dep_index_by_pos, children_by_pos,
+                                                morph_pos_by_position)
+            g = _collapse_coordination(g, pos, dep_index_by_pos, morph_pos_by_position)
+            d = _collapse_coordination(d, pos, dep_index_by_pos, morph_pos_by_position)
+            if np_rows is not None:
                 _merge_np_head_citations(g, d, np_rows)
-            if rule_active("EI"):
-                _merge_floating_quantifier_citations(g, d, dep_index_by_pos,
-                                                     morph_lemma_by_position, morph_pos_by_position)
-            if rule_active("D"):
-                _drop_nmod_obliques(g, d, derived_args, dep_index_by_pos)
+            _merge_floating_quantifier_citations(g, d, dep_index_by_pos,
+                                                 morph_lemma_by_position, morph_pos_by_position)
+            _drop_nmod_obliques(g, d, derived_args, dep_index_by_pos)
         for arg, drole in sorted(d.items()):
             grole = g.get(arg)
             if grole is None:
                 if drole in ("ccomp", "xcomp") and (arg in given_preds
-                                                    or _aux_named_predicate(arg)) and rule_active("CY"):
+                                                    or _aux_named_predicate(arg)):
                     continue
-                if arg in given_preds and _verb_in_argument_slot(arg) and rule_active("Z"):
+                if arg in given_preds and _verb_in_argument_slot(arg):
                     continue
-                if _complement_hosted_argument(pos, arg, drole, given_by_pred) and rule_active("X"):
+                if _complement_hosted_argument(pos, arg, drole, given_by_pred):
                     continue
                 if _comparative_come_adjunct(pos, arg, drole, dep_index_by_pos, children_by_pos,
-                                             morph_pos_by_position, d) and rule_active("AR"):
+                                             morph_pos_by_position, d):
                     continue
-                if _conjunction_oblique(arg, drole, morph_pos_by_position) and rule_active("BM"):
+                if _conjunction_oblique(arg, drole, morph_pos_by_position):
                     continue
-                if _pronominal_verb_clitic(pos, arg, drole) and rule_active("AW"):
+                if _pronominal_verb_clitic(pos, arg, drole):
                     continue
-                if _nested_in_named_phrase(arg, g, d, np_rows) and rule_active("BR"):
+                if _nested_in_named_phrase(arg, g, d, np_rows):
                     continue
                 if _depictive_bare_oblique_omitted(pos, arg, drole, dep_index_by_pos,
-                                                   morph_pos_by_position, case_children) and rule_active("BX"):
+                                                   morph_pos_by_position, case_children):
                     continue
                 if _depictive_attr_omitted(pos, arg, drole, dep_index_by_pos, d,
-                                           morph_pos_by_position, case_children) and rule_active("DW"):
+                                           morph_pos_by_position, case_children):
                     continue
-                if _undecided_subject_slot(drole, arg, g, d) and rule_active("BA"):
+                if _undecided_subject_slot(drole, arg, g, d):
                     continue
-                if _gapped_second_term_argument(arg, d) and rule_active("CW"):
+                if _gapped_second_term_argument(arg, d):
                     continue
-                if _gapped_first_term_argument(arg, g, d) and rule_active("DH"):
+                if _gapped_first_term_argument(arg, g, d):
                     continue
                 if _gapped_clause_read_as_predicate(pos, arg, dep_index_by_pos, children_by_pos,
-                                                    given_preds) and rule_active("DI"):
+                                                    given_preds):
                     continue
                 if _complement_hosted_argument(pos, arg, drole, given_by_pred,
-                                               hosts=_control_partners(pos)) and rule_active("AX"):
+                                               hosts=_control_partners(pos)):
                     continue
                 if _complement_hosted_argument(pos, arg, drole, given_by_pred,
-                                               hosts=_auxiliary_hosts(pos)) and rule_active("BY"):
+                                               hosts=_auxiliary_hosts(pos)):
                     continue
-                if _clause_named_by_marker(pos, arg, drole, dep_index_by_pos, g) and rule_active("CK"):
+                if _clause_named_by_marker(pos, arg, drole, dep_index_by_pos, g):
                     continue
-                if _raised_infinitive_subject(pos, drole, g) and rule_active("DN"):
+                if _raised_infinitive_subject(pos, drole, g):
                     continue
-                if _impersonal_clausal_subject(pos, drole, d) and rule_active("DQ"):
+                if _impersonal_clausal_subject(pos, drole, d):
                     continue
                 violations.append(Violation(line, "tag", f"missing_arg: {line}.{token} {drole} {arg}",
                                              role=drole, arg=arg, predicate=pos))
             elif grole != drole:
-                if ((_oblique_lemma_refinement(grole, drole, arg, case_children) and rule_active("L"))
-                        or (_predicative_complement(grole, drole) and rule_active("M"))
-                        or (_case_marked_object(grole, drole, arg, case_lemmas) and rule_active("N"))
-                        or (_co_present_preposition(grole, drole, arg, case_lemmas) and rule_active("O"))
-                        or (_clausal_complement_flavor(grole, drole) and rule_active("P"))
-                        or (_clausal_object(grole, drole, arg, morph_pos_by_position) and rule_active("Q"))
-                        or (_case_corroborated_role(grole, drole, arg, case_by_position,
-                                                    morph_pos_by_position) and rule_active("U"))
-                        or (_case_corroborated_swap(grole, drole, arg, g, d, case_by_position,
-                                                    morph_pos_by_position) and rule_active("W"))
-                        or (_comparative_come_complement(grole, drole, arg, dep_index_by_pos,
-                                                         morph_pos_by_position) and rule_active("AK"))
-                        or (_fused_clitic_dual_role(grole, drole, arg, morph_pos_by_position,
-                                                    case_by_position, morph_lemma_by_position) and rule_active("AL"))
-                        or (_depictive_bare_oblique(grole, drole, pos, arg, dep_index_by_pos,
-                                                    morph_pos_by_position, case_children) and rule_active("AZ"))
-                        or (_marked_complement_clause(pos, grole, drole, arg, dep_index_by_pos,
-                                                      marker_lemmas) and rule_active("CQ"))
-                        or ((_pronominal_verb_clitic(pos, arg, grole)
-                             and _pronominal_verb_clitic(pos, arg, drole)) and rule_active("BD"))
-                        or (_prepositional_copular_complement(pos, grole, drole, arg) and rule_active("DB"))):
+                if (_oblique_lemma_refinement(grole, drole, arg, case_children)
+                        or _predicative_complement(grole, drole)
+                        or _case_marked_object(grole, drole, arg, case_lemmas)
+                        or _co_present_preposition(grole, drole, arg, case_lemmas)
+                        or _clausal_complement_flavor(grole, drole)
+                        or _clausal_object(grole, drole, arg, morph_pos_by_position)
+                        or _case_corroborated_role(grole, drole, arg, case_by_position,
+                                                   morph_pos_by_position)
+                        or _case_corroborated_swap(grole, drole, arg, g, d, case_by_position,
+                                                   morph_pos_by_position)
+                        or _comparative_come_complement(grole, drole, arg, dep_index_by_pos,
+                                                        morph_pos_by_position)
+                        or _fused_clitic_dual_role(grole, drole, arg, morph_pos_by_position,
+                                                   case_by_position, morph_lemma_by_position)
+                        or _depictive_bare_oblique(grole, drole, pos, arg, dep_index_by_pos,
+                                                   morph_pos_by_position, case_children)
+                        or _marked_complement_clause(pos, grole, drole, arg, dep_index_by_pos,
+                                                     marker_lemmas)
+                        or (_pronominal_verb_clitic(pos, arg, grole)
+                            and _pronominal_verb_clitic(pos, arg, drole))
+                        or _prepositional_copular_complement(pos, grole, drole, arg)):
                     continue
                 violations.append(
                     Violation(line, "tag", f"role_mismatch: {line}.{token} arg {arg} {grole!r} vs {drole!r}",
@@ -1353,49 +1385,49 @@ def _classify_divergence(
         for arg, grole in sorted(g.items()):
             if arg not in d:
                 if dep_index_by_pos is not None and (
-                    (_adverbial_oblique(pos, arg, grole, dep_index_by_pos, morph_pos_by_position) and rule_active("J"))
-                    or (_predicative_advmod(pos, arg, grole, dep_index_by_pos,
-                                           morph_pos_by_position) and rule_active("R"))
-                    or (_nmod_complement_of_predicate(pos, arg, grole, dep_index_by_pos,
-                                                     case_lemmas) and rule_active("S"))
-                    or (_marked_adverbial_clause(pos, arg, grole, dep_index_by_pos,
-                                                marker_lemmas) and rule_active("T"))
-                    or (_secondary_predicate_over_argument(pos, arg, grole, derived_args) and rule_active("AA"))
-                    or (_displaced_subject_pro_drop(grole, arg, g, d) and rule_active("BH"))
-                    or (_accusative_and_infinitive(pos, arg, grole, dep_index_by_pos,
-                                                  morph_tense_by_position) and rule_active("BI"))
-                    or (_inverted_copula_complement(pos, arg, grole, dep_index_by_pos,
-                                                   morph_pos_by_position) and rule_active("BF"))
-                    or (_reflexive_clitic_argument(pos, arg, grole) and rule_active("AB"))
-                    or (_copular_adverb_complement(pos, arg, grole) and rule_active("AD"))
-                    or (_free_relative_head(pos, arg, grole, d) and rule_active("AE"))
-                    or (_free_relative_matrix_head(pos, arg) and rule_active("BT"))
-                    or (_copula_under_its_complement(pos, arg, grole) and rule_active("CT"))
-                    or (_marker_slot_argument(pos, arg, grole, dep_index_by_pos,
-                                             morph_pos_by_position) and rule_active("BW"))
-                    or (_conj_shared_argument(pos, arg, grole, dep_index_by_pos,
-                                             derived_by_pred, d) and rule_active("AJ"))
-                    or (_complement_hosted_argument(pos, arg, grole, derived_by_pred,
-                                                   hosts=_copular_hosts(pos)) and rule_active("X"))
-                    or (_complement_hosted_argument(pos, arg, grole, derived_by_pred,
-                                                   hosts=_comparison_clause_hosts(pos)) and rule_active("ED"))
-                    or (_complement_hosted_argument(pos, arg, grole, derived_by_pred,
-                                                   hosts=_control_partners(pos)) and rule_active("AX"))
+                    _adverbial_oblique(pos, arg, grole, dep_index_by_pos, morph_pos_by_position)
+                    or _predicative_advmod(pos, arg, grole, dep_index_by_pos,
+                                           morph_pos_by_position)
+                    or _nmod_complement_of_predicate(pos, arg, grole, dep_index_by_pos,
+                                                     case_lemmas)
+                    or _marked_adverbial_clause(pos, arg, grole, dep_index_by_pos,
+                                                marker_lemmas)
+                    or _secondary_predicate_over_argument(pos, arg, grole, derived_args)
+                    or _displaced_subject_pro_drop(grole, arg, g, d)
+                    or _accusative_and_infinitive(pos, arg, grole, dep_index_by_pos,
+                                                  morph_tense_by_position)
+                    or _inverted_copula_complement(pos, arg, grole, dep_index_by_pos,
+                                                   morph_pos_by_position)
+                    or _reflexive_clitic_argument(pos, arg, grole)
+                    or _copular_adverb_complement(pos, arg, grole)
+                    or _free_relative_head(pos, arg, grole, d)
+                    or _free_relative_matrix_head(pos, arg)
+                    or _copula_under_its_complement(pos, arg, grole)
+                    or _marker_slot_argument(pos, arg, grole, dep_index_by_pos,
+                                             morph_pos_by_position)
+                    or _conj_shared_argument(pos, arg, grole, dep_index_by_pos,
+                                             derived_by_pred, d)
+                    or _complement_hosted_argument(pos, arg, grole, derived_by_pred,
+                                                   hosts=_copular_hosts(pos))
+                    or _complement_hosted_argument(pos, arg, grole, derived_by_pred,
+                                                   hosts=_comparison_clause_hosts(pos))
+                    or _complement_hosted_argument(pos, arg, grole, derived_by_pred,
+                                                   hosts=_control_partners(pos))
                     or _gapped_coordinate_oblique(pos, arg, grole, dep_index_by_pos,
                                                   children_by_pos, d)
                     or _promoted_conjunct_argument(pos, arg, dep_index_by_pos, children_by_pos,
                                                    morph_pos_by_position)
                     or _stranded_on_underived_complement(pos, arg, grole, dep_index_by_pos,
                                                          derived_preds, case_lemmas)
-                    or (_marker_of_derived_clause(pos, arg, grole, dep_index_by_pos, d) and rule_active("CK"))
+                    or _marker_of_derived_clause(pos, arg, grole, dep_index_by_pos, d)
                     or _wh_word_of_derived_clause(pos, arg, grole, dep_index_by_pos,
                                                   morph_pos_by_position, children_by_pos, d)
-                    or ((grole != "subj" and pos in empty_derived) and rule_active("DA"))
-                    or (_relative_adverb_oblique(pos, arg, grole) and rule_active("DD"))
-                    or (_antecedent_for_relative_pronoun(pos, arg, grole) and rule_active("DK"))
+                    or (grole != "subj" and pos in empty_derived)
+                    or _relative_adverb_oblique(pos, arg, grole)
+                    or _antecedent_for_relative_pronoun(pos, arg, grole)
                     or _conjunct_named_by_phrase_head(arg, grole, d, dep_index_by_pos,
                                                       morph_pos_by_position, np_rows)
-                    or ((grole != "subj" and pos in speech_act_nominal) and rule_active("EA"))
+                    or (grole != "subj" and pos in speech_act_nominal)
                 ):
                     continue
                 violations.append(Violation(line, "tag", f"extra_arg: {line}.{token} {grole} {arg}",
