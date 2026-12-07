@@ -15,9 +15,10 @@ canon-neutral.
 
 - **Portability & Architecture**:
   - [`PORTABILITY.md`](PORTABILITY.md): Architectural roadmap and long-term design guide for Layer-5 portability across languages and corpora.
-- **Rule Reference & Correction History**:
-  - [`RULES.md`](RULES.md) / [`RULES-ja.md`](RULES-ja.md): Formal Grammar Handbook & Rule Specification (all 130 rules systematized into a 6-branch hierarchical tree taxonomy with live census metrics and textual examples; Japanese edition with translated citations).
-  - [`CORRECTIONS.md`](CORRECTIONS.md): Permanent record of hand corrections, checker rules (Rules A through EI), and verified structural exceptions.
+- **Rule Reference & Restructuring Report**:
+  - [`REPORT.md`](REPORT.md): Comprehensive work report covering the Layer-5 canonicalization, the 130-to-28 rule specification overhaul, and Entity Mention Layer integration.
+  - [`RULES.md`](RULES.md) / [`RULES-ja.md`](RULES-ja.md): Canonical Layer-5 Grammar & Skeleton Specification (all 28 active derivation, normalization, and integrity rules organized into 3 parts with live corpus firing counts and auto-extracted *Divina Commedia* citations; bilingual English & Japanese editions).
+  - [`CORRECTIONS.md`](CORRECTIONS.md): Historical record of manual corrections, upstream cross-layer retags, and structural outlier audits from Phases 5–7.
 - **Phase Retrospectives (Closed Records)**:
   - [`PHASE8.md`](PHASE8.md): Phase 8 Retrospective — Codebase Restructuring & Modular Decomposition (Rule Registry & Census, Fixture Decoupling, `ItalianLanguagePack`, `GrammarContext`, modular `dante_corpus/skel/` and `skel/driver_*.py`).
   - [`PHASE7.md`](PHASE7.md): Phase 7 Retrospective — driving soft violations from 160 to 0 (refusal census, outlier resolution, §P1–§P15).
@@ -93,7 +94,7 @@ The Layer-5 checker (`validate_unit` in `dante_corpus/skel/validate.py`) evaluat
 
 1. **Language Pack Isolation (`LanguagePack` / `ItalianLanguagePack`)**: Isolates the 7 language-specific constants (preposition normalizations, relative pronouns, comparative particles) from UD syntax logic.
 2. **Grammatical Layer Stack Interface (`GrammarContext`)**: Encapsulates multi-layer token queries (Layers 1–4) behind a unified, queryable interface.
-3. **Rule Registry (`RuleRegistry`, `@rule`)**: Introspectable catalog of all 130 rules with live in-memory census capabilities (`skel/census_rules.py`).
+3. **Canonical Rule Registry (`RuleRegistry`, `RULES`)**: Introspectable catalog of all 28 canonical rules (`D1`–`D16`, `S1`–`S4`, `N1`–`N4`, `V1`–`V4`) with live firing-site census and corpus sample extraction (`skel/census_rules.py`, `skel/generate_rules_doc.py`).
 4. **Normalization Layer (`_canonicalize_role`/`_normalize_prep_lemma`)**: Canonicalizes orthographic variants (`sanza` → `senza`), labeling conventions (`attr` ≡ `xcomp`, `iobj` ≡ `obl:a`), and multiword preposition clusters.
 5. **Authority Model (`_apply_subj_authority`)**: Delegates mechanically underdetermined subject slots to the LLM within candidate sets (pro-drop antecedents, non-finite null subjects, and control/participial propagation via Rule V).
 6. **Deterministic Auto-Repairs (`--repair` / Stage 1 of `--fix`)**:
@@ -102,12 +103,12 @@ The Layer-5 checker (`validate_unit` in `dante_corpus/skel/validate.py`) evaluat
 7. **Third-Opinion Case Annex Integration (`_case_corroborated_role`)**: Adjudicates disputed clitic roles by reading the frozen `case/` annex as a third arbiter (Phase 5r, Rule U).
 8. **Artifact-Internal Contradiction Checks (`dual_role`, Rule EG)**: Validates that one token does not fill two conflicting roles on the same predicate unless licensed as a fused clitic (Rule AL/CM).
 
-### Rule Catalogue & Chronological Evolution
+### Rule Catalogue & Canonical Specification
 
-Over the course of Phases 4–8, **84 rule letters (A through EI) and 130 total rules** were incrementally censused, measured by violation diff, tested, systematized into the `@rule` registry, and modularized into `dante_corpus/skel/`.
+Following Phases 4–8, the historical 130-entry tolerance catalog was consolidated into **28 canonical rules** (`D1`–`D16` Derivation, `S1`–`S4` Subject Resolution, `N1`–`N4` Normalization, `V1`–`V4` Structural Integrity), and all 100 `skel/<canticle>/NN.tsv` files were canonicalized (`skel.canonicalize_unit`) to eliminate duplicate copula+complement tuples, unify verb-headed copular predications, restore all clausal complements, and derive all distinct-participant bound/expletive clitic arguments via `case/`.
 
-For the complete evidence, rationale, and per-rule documentation:
-- **Grammar Handbook & Tree Taxonomy**: See [`RULES.md`](RULES.md) (or [`RULES-ja.md`](RULES-ja.md) for the Japanese edition) for the complete 6-branch hierarchical specification of all 130 rules with UD formulations and corpus examples.
+For complete rule specifications and historical phase records:
+- **Canonical Grammar Specification**: See [`RULES.md`](RULES.md) (English) and [`RULES-ja.md`](RULES-ja.md) (Japanese).
 - **Full Rule Catalogue & History**: See [`CORRECTIONS.md`](CORRECTIONS.md).
 - **Phase 5 Evolution (5,919 → 2,084 soft)**: Rules C–AF and the adoption of deterministic checker rules — see [`PHASE5.md`](PHASE5.md).
 - **Phase 6 Evolution (2,084 → 160 soft)**: Rules AG–EH and the 19-batch full-corpus read series — see [`PHASE6.md`](PHASE6.md).
