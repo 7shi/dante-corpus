@@ -17,21 +17,19 @@ This project uses the following Italian text source:
   whom, embedded reported speech). Generated from the guillemet spans in `src/` by
   `quotes/quotes.py` (see [`quotes/README.md`](quotes/README.md)); consumed by dante-analyze for
   speaker/edge attribution.
-- `morph/`, `case/`, `np/`, `dep/`, `skel/` — frozen grammatical layers (morphology, pronoun case, noun phrases, dependency trees, and predicate-argument skeletons; see [`skel/README.md`](skel/README.md)).
-- `proper_noun/` — independent of the layer stack above: a standalone sample of processing Dante's Italian text with an LLM, extracting proper nouns line by line (see [`proper_noun/README.md`](proper_noun/README.md)).
-- `harness/` — Autonomous Grammar Agent Harness for Local LLMs (see [`harness/README.md`](harness/README.md) and [`harness/PLAN.md`](harness/PLAN.md)). Closed 2026-09-08; the generic apparatus now ships as `dante_corpus/harness/`.
-- `layers/` — review of the layer structure itself: what each layer can and cannot express, and what the description ought to say. The active work (see [`layers/README.md`](layers/README.md) and [`layers/PLAN.md`](layers/PLAN.md)).
+- `morph/`, `case/`, `np/`, `dep/`, `skel/` — frozen grammatical layers (morphology, pronoun case, noun phrases, dependency trees, and canonicalized predicate-argument skeletons; see [`skel/README.md`](skel/README.md) and [`skel/RULES.md`](skel/RULES.md)).
+- `entity/` — entity mention layer (proper nouns, epithets/periphrases, demonyms with multi-line token spans, categories, and canonical names; see [`entity/README.md`](entity/README.md)).
+- `proper_noun/` — standalone line-by-line proper-noun extraction seed used to bootstrap `entity/` (see [`proper_noun/README.md`](proper_noun/README.md)).
 
 ## Plan
 
-[PLAN.md](PLAN.md) lays out the roadmap to extend the corpus from tokens and quotes into a
-shared, canon-neutral **grammatical-analysis stack** (morphology, noun phrases, dependency, and a
-predicate-argument skeleton) and the post-zero Grammar Agent Harness (`harness/`).
+[PLAN.md](PLAN.md) lays out the architecture of the corpus package: normalized Italian source text,
+nested speech quotes, the **canonicalized grammatical-analysis stack** (`morph`, `case`, `np`, `dep`,
+`skel`), and the **entity mention layer** (`entity`) built to support translation and interpretation.
 
 [ARCHITECTURE.md](ARCHITECTURE.md) collects the cross-cutting design patterns shared by the layer
-build drivers (`skel/`, `dep/`) and `harness/` — model access via llm7shi, wire protocol,
-live-run observability, the streaming JSONL log contract, testing discipline — binding guidance
-for any new LLM-in-the-loop entry point.
+build drivers and `dante_corpus/harness/` — model access via llm7shi, live-run observability,
+the streaming JSONL log contract, and testing discipline.
 
 ## Usage
 

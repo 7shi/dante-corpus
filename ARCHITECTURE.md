@@ -1,11 +1,10 @@
 # Architecture: Standing Design Patterns
 
 Cross-cutting design patterns shared by this repo's LLM-in-the-loop tooling —
-the layer build drivers (`skel/`, `dep/`) and the Grammar Agent Harness
-(`harness/`). This document is the **single source for those patterns**: stage
-plans (e.g. [`harness/PLAN.md`](harness/PLAN.md)) reference it instead of
-restating them. Everything here is binding guidance for new entry points
-unless a plan explicitly overrides it.
+the layer build drivers (`skel/`, `dep/`, `entity/`) and the generic
+reconstruction apparatus (`dante_corpus/harness/`). This document is the
+**single source for those patterns**. Everything here is binding guidance for
+new entry points unless a plan explicitly overrides it.
 
 Patterns labelled **Standard** are the current common specification. Variants
 labelled **Legacy** exist only as records of the trial-and-error process that

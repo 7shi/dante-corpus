@@ -32,6 +32,7 @@ dante-corpus text case   <canticle> <reference> [--format text|json]
 dante-corpus text np     <canticle> <reference> [--format text|json]
 dante-corpus text dep    <canticle> <reference> [--format text|json]
 dante-corpus text skel   <canticle> <reference> [--format text|json]
+dante-corpus text entity <canticle> <reference> [--format text|json]
 ```
 
 Prints source lines, tokens, or a grammatical layer (morphology, pronoun case, noun phrases,
@@ -181,8 +182,10 @@ quotes/    <canticle>.xml       Speech-quote tree (built by dante-build-quotes)
 morph/     <canticle>/NN.tsv    Layer 2: per-token morphology + lemma (see morph/README.md)
 case/      <canticle>/NN.tsv    Layer-2 annex: pronoun case, sparse (see case/README.md)
 np/        <canticle>/NN.tsv    Layer 3: noun phrases (see np/README.md)
+```
 dep/       <canticle>/NN.tsv    Layer 4: dependency relations (see dep/README.md)
 skel/      <canticle>/NN.tsv    Layer 5: predicate-argument skeleton (see skel/README.md)
+entity/    <canticle>/NN.tsv    Entity Mention Layer: proper nouns, periphrases & demonyms (see entity/README.md)
 ```
 
 ### XML format (`quotes/<canticle>.xml`)
@@ -239,7 +242,7 @@ CANTO_SPEC_HELP: str
 ```
 
 The one `-c` help string every build driver shows (`morph.py`, `np.py`,
-`dep.py`, `skel.py`, `case.py`, `layers/gen2/*.py`), so the selection syntax is
+`dep.py`, `skel.py`, `case.py`), so the selection syntax is
 documented identically in each driver's `--help`.
 
 ```python
@@ -328,9 +331,10 @@ canto.quotes() -> tuple[QuoteSpan, ...]
 canto.morph() -> dict[int, tuple[MorphRow, ...]]   # Layer 2, line no -> per-token rows
 canto.case()  -> dict[int, tuple[CaseRow, ...]]    # Layer-2 annex, sparse: pronouns only
 canto.np()    -> tuple[NPSpan, ...]                # Layer 3, nested forest
-canto.dep()   -> dict[int, tuple[DepRow, ...]]     # Layer 4, line no -> per-token rows
-canto.skel()  -> tuple[SkelTuple, ...]             # Layer 5, grouped tuples by (line, token)
-canto.hashes() -> dict[str, str]                   # layer name -> sha256 of its artifact
+canto.dep()      -> dict[int, tuple[DepRow, ...]]        # Layer 4, line no -> per-token rows
+canto.skel()     -> tuple[SkelTuple, ...]                # Layer 5, grouped tuples by (line, token)
+canto.entities() -> tuple[EntityMention, ...]            # Entity mentions (single- & multi-line)
+canto.hashes()   -> dict[str, str]                       # layer name -> sha256 of its artifact
 ```
 
 `morph`/`case`/`np`/`dep`/`skel` load the frozen build-time artifacts (see
@@ -450,7 +454,7 @@ served artifact is always the frozen, LLM-authored table (see [`skel/README.md`]
 ### Content hashes (`hashes.py`)
 
 ```python
-LAYERS = ("text", "morph", "np", "dep", "skel", "case")
+LAYERS = ("text", "morph", "np", "dep", "skel", "case", "entity")
 
 artifact_path(layer: str, canticle: str, number: int) -> Path
 artifact_hash(layer: str, canticle: str, number: int) -> str        # sha256 of the file bytes
@@ -508,7 +512,5 @@ cannot know it asks a subject for, through four seams:
 | `Criteria` | which findings each repair level names |
 | `Observer` | what the frozen layers raise against the rows on record |
 
-Layer 5's implementations of all four, and everything else that is Layer 5's —
-the toolset, the skill files, the CLI, the committed reconstruction — live in the
-repository's top-level `harness/`, which is not part of this distribution. See
-[`../harness/README.md`](../harness/README.md).
+See `dante_corpus/harness/__init__.py` and [`../ARCHITECTURE.md`](../ARCHITECTURE.md)
+for the seam protocols and execution contract.
