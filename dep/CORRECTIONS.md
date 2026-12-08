@@ -1085,7 +1085,7 @@ structural decides the case), and the 30 mirror-direction instances where Layer 
 and the LLM says `obj` (`mi bagna`, `mi tormenta`, `ti conforta`, `m'avean pregato` — several
 of which look like genuine Layer-4 datives over accusatives). Both need a Layer-2 case feature
 or a clitic lexicon; see the since-retired `skel/PLAN.md` §1 *The clitic-case question*
-(dropped when Phase 5 was summarized into [`../skel/PHASE5.md`](../skel/PHASE5.md)).
+(dropped when Phase 5 was summarized into [`../skel/HISTORY.md`](../skel/HISTORY.md)).
 
 **A wider finding, not acted on here**: enumerating the whole corpus, **231** predicates carry
 two or more `obj` children — 84 of them involving a clitic, 147 not. The non-clitic majority is

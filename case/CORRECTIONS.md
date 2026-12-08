@@ -109,8 +109,8 @@ All four match the state the plan was written at, so its counts still describe t
 ### Population
 
 Rebuilt with `case/population.py` (see *Harness* below) following
-[`../skel/PHASE5.md`](../skel/PHASE5.md) §7 *Measurement Methodology & Candidate Rule
-Harness* (then `skel/PLAN.md`'s *How to measure a candidate rule*) — the `stats()` loop
+[`../skel/HISTORY.md`](../skel/HISTORY.md) (originally Phase 5 §7 *Measurement Methodology & Candidate Rule
+Harness* / `skel/PLAN.md`'s *How to measure a candidate rule*) — the `stats()` loop
 with `dante_corpus.skel._classify_divergence` monkeypatched, run from `skel/`, positions read
 1-based over alpha-only tokens. The two disputed buckets come out at exactly the sizes
 the plan predicted:
@@ -1003,7 +1003,7 @@ The round's honest completion, and the one whose result was known in advance: **
 the plan offered two defensible outcomes here — run it, or stop after slice 2 and
 record the 325 as deliberately unspent. **Slice 3 was run**, because the deliverable is a more
 correct Layer 4 and because leaving a measured population with no verdict is the one shape
-[`../skel/PHASE5.md`](../skel/PHASE5.md)'s Phase 5 avoided for every route it opened. The count
+[`../skel/HISTORY.md`](../skel/HISTORY.md)'s Phase 5 avoided for every route it opened. The count
 movement is reported as expected, not as regression; the analysis is in
 [`../skel/CORRECTIONS.md`](../skel/CORRECTIONS.md).
 
