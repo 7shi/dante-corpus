@@ -2,6 +2,8 @@
 
 Token-addressed, multi-line capable entity mentions across all 100 cantos of Dante's *Divina Commedia*, built for downstream **translation** and **interpretation**.
 
+See [`ARCHITECTURE.md`](ARCHITECTURE.md) for the data model, the four-stage deterministic `--bootstrap` pipeline (`proper_noun/` + `morph/` + `dep/` + `gazetteer.py`), the optional `dante_corpus.harness` LLM refinement path, and module architecture.
+
 ## Scope & Schema
 
 Unlike plain surface proper-noun lists (which miss Dante's pervasive classical and theological epithets) and Layer-3 `np/` spans (which are restricted to single lines and over-inclusive), `entity/<canticle>/NN.tsv` captures referential entity mentions across verse line boundaries:
