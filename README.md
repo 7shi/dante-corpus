@@ -8,7 +8,7 @@ This project uses the following Italian text source:
 
 ## Layout
 
-- `dante_corpus/` — Python package (`api.py`, `models.py`, `tokenizer.py`, CLI)
+- `dante_corpus/` — Python package (`api.py`, `tokenizer.py`, layer modules, `skel/`, `cli.py`)
 - `src/` — normalized Italian source text, one `.txt` per canto. The normalization separates
   **quotation marks** (guillemets `«»` marking speech) from **elisions** (contractions like
   `l'altra`), and standardizes elision apostrophes to **U+0027** (ASCII `'`) throughout, so
@@ -40,6 +40,8 @@ uv run dante-corpus list canticles
 uv run dante-corpus list cantos inferno
 uv run dante-corpus text lines inferno 1:1-3
 uv run dante-corpus text tokens inferno 1
+uv run dante-corpus text skel inferno 1:67-78
+uv run dante-corpus text entity inferno 1:70-78
 uv run dante-corpus quote show inferno 1 --format xml
 uv run dante-corpus canto show inferno 1 --format json
 ```

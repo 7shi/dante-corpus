@@ -2,7 +2,7 @@
 
 This document summarizes the historical evolution of Layer 5 (`skel/`): how the initial 100-canto artifacts were built with a local LLM, how cross-layer audits calibrated Layers 2–4 and drove soft violations to zero, why the resulting 130-rule tolerance system had to be replaced, and how the December 2026 restructuring canonicalized the corpus into its current form.
 
-> **Note**: This is a historical overview and post-mortem. For the **current implementation design**, see [`ARCHITECTURE.md`](ARCHITECTURE.md). For the **current 28-rule grammar specification**, see [`RULES.md`](RULES.md) / [`RULES-ja.md`](RULES-ja.md). For the **detailed correction record**, see [`CORRECTIONS.md`](CORRECTIONS.md).
+> **Note**: This is a historical overview and post-mortem. For the **current implementation design**, see [`ARCHITECTURE.md`](ARCHITECTURE.md). For the **current 28-rule grammar specification**, see [`RULES.md`](RULES.md) / [`RULES-ja.md`](RULES-ja.md). For the **correction pattern summary**, see [`CORRECTIONS.md`](CORRECTIONS.md).
 
 ---
 
