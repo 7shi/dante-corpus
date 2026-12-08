@@ -26,46 +26,21 @@ exactly one row; words are verbatim; closed-tag membership) — the structural v
 import argparse
 import sys
 from pathlib import Path
+from typing import Sequence
 
 from dante_corpus import api, morph
-from llm7shi.statusline import StatusLine
+from dante_corpus.harness import (
+    CantoContext,
+    CorpusRunner,
+    UnitRunResult,
+    UnitSpec,
+    add_harness_args,
+    config_from_args,
+    load_prompts,
+)
 
-SYSTEM_PROMPT = """\
-You are a morphological analyzer for archaic Italian (Dante's Divine Comedy).
-For the given source lines, output ONLY a Markdown table, one row per word, with columns:
-| Word | Lemma | Part of Speech | Gender | Number | Person | Tense | Mood | Note |
-
-Rules:
-* Process words strictly left to right; emit exactly one row per word and copy Word verbatim
-  from the source (do not include the leading line number).
-* Decompose contractions in the Lemma (e.g. Nel -> in+il); keep the Word itself intact.
-* Separate words linked by an apostrophe into separate rows (e.g. ch' and i').
-* Exclude quotation marks. Apostrophes in contractions or elisions are not quotation marks.
-* Leave a cell blank when not applicable.
-* Keep Note brief (e.g. archaic, apocope, contraction, elision).
-* Output only the table, with no commentary before or after it.
-
-Example input:
-1 Nel mezzo del cammin di nostra vita
-2 mi ritrovai per una selva oscura,
-
-Example output:
-| Word | Lemma | Part of Speech | Gender | Number | Person | Tense | Mood | Note |
-|---|---|---|---|---|---|---|---|---|
-| Nel | in+il | preposition+article | m. | sg. | | | | contraction |
-| mezzo | mezzo | noun | m. | sg. | | | | |
-| del | di+il | preposition+article | m. | sg. | | | | contraction |
-| cammin | cammino | noun | m. | sg. | | | | apocope |
-| di | di | preposition | | | | | | |
-| nostra | nostro | adjective | f. | sg. | | | | |
-| vita | vita | noun | f. | sg. | | | | |
-| mi | mi | pronoun | | sg. | 1 | | | reflexive |
-| ritrovai | ritrovare | verb | | sg. | 1 | remote past | indicative | |
-| per | per | preposition | | | | | | |
-| una | uno | article | f. | sg. | | | | indefinite |
-| selva | selva | noun | f. | sg. | | | | |
-| oscura | oscuro | adjective | f. | sg. | | | | |
-"""
+PROMPTS = load_prompts(Path(__file__).resolve().parent)
+SYSTEM_PROMPT = PROMPTS["System Prompt"]
 
 RETRIES = 2
 
@@ -124,79 +99,6 @@ def _merge_tables(text: str) -> str:
     return "".join(out)
 
 
-def _continue_if_truncated(
-    client, nos: list[int], texts: list[str], table_text: str, ui: StatusLine
-) -> str:
-    """If any lines have fewer rows than tokens (genuine truncation), ask the client to continue."""
-    try:
-        partial = morph.align_chunk(nos, texts, table_text)
-    except ValueError:
-        return table_text
-    short = []
-    for no, text in zip(nos, texts):
-        rows = list(partial.get(no, []))
-        for v in morph.validate_line(no, text, rows):
-            if v.kind == "count":
-                parts = v.detail.split()  # "X rows vs Y tokens"
-                if len(parts) >= 4 and int(parts[0]) < int(parts[3]):
-                    short.append(no)
-                break
-    if not short:
-        return table_text
-    short_texts = [texts[nos.index(no)] for no in short]
-    cont_prompt = (
-        "The table was truncated. Please continue with the remaining rows for these lines:\n\n"
-        + "\n".join(f"{no} {text}" for no, text in zip(short, short_texts))
-    )
-    cont_text = client(cont_prompt).text
-    ui.stream.end()
-    return _merge_tables(table_text + "\n" + cont_text)
-
-
-def _try_align(nos: list[int], texts: list[str], model: str,
-               ui: StatusLine, label: str,
-               log_path: Path | None = None) -> dict | None:
-    """Call LLM and align; return aligned dict on success, None after all retries fail."""
-    from llm7shi import Client
-
-    prompt = "Create a word table for these lines:\n\n" + "\n".join(
-        f"{no} {text}" for no, text in zip(nos, texts)
-    )
-    for attempt in range(RETRIES + 1):
-        client = Client(model=model, file=ui.stream, show_params=False)
-        client.set_system_prompt(SYSTEM_PROMPT)
-        table_text = client(prompt).text
-        ui.stream.end()
-        table_text = _merge_tables(table_text)
-        table_text = _continue_if_truncated(client, nos, texts, table_text, ui)
-        try:
-            aligned = morph.align_chunk(nos, texts, table_text)
-            aligned, word_errors = morph.fix_aligned_words(nos, texts, aligned)
-            count_errors = [
-                f"{no}:{v.detail}"
-                for no, text in zip(nos, texts)
-                for v in morph.validate_line(no, text, list(aligned.get(no, [])))
-                if v.kind == "count"
-            ]
-            hard = word_errors + count_errors
-            if hard:
-                raise ValueError("; ".join(hard))
-            return aligned
-        except ValueError as exc:
-            msg = (f"  {label} lines {nos[0]}-{nos[-1]}: {exc} "
-                   f"(attempt {attempt + 1}/{RETRIES + 1})")
-            ui.stream.error(msg)
-            if log_path:
-                with log_path.open("a", encoding="utf-8") as f:
-                    f.write(f"=== {label} lines {nos[0]}-{nos[-1]} "
-                            f"attempt {attempt + 1}/{RETRIES + 1} ===\n")
-                    f.write(f"Error: {exc}\n")
-                    f.write("--- response ---\n")
-                    f.write(table_text.strip())
-                    f.write("\n\n")
-    return None
-
-
 def _classify_violations(
     line_no: int, text: str, rows: list[morph.MorphRow]
 ) -> tuple[list[morph.Violation], list[morph.Violation]]:
@@ -207,74 +109,134 @@ def _classify_violations(
     return hard, soft
 
 
-def _build_canto(canticle: str, number: int, n_cantos: int, model: str, size: int,
-                 force: bool, dry_run: bool, ui: StatusLine,
-                 log_path: Path | None = None) -> bool:
-    canto = api.canto(canticle, number)
-    lines = canto.lines()
-    out = [] if force else _load_committed(canticle, number)
-    done = {no for no, _ in out}
+class MorphAdapter:
+    """`dante_corpus.harness.LayerAdapter` for Layer 2 (morphology)."""
 
-    # Chunks are atomic — a chunk is written back only after all its lines validate — so a
-    # previously-finished chunk has every line in `done`. Re-request only the rest.
-    pending = [chunk for chunk in _chunks(lines, size)
-               if any(line.no not in done for line in chunk)]
-    label = f"{canticle} {number}/{n_cantos}"
-    if not pending:
-        ui.log(f"[dim]Skip (complete): morph/{canticle}/{number:02d}.tsv[/dim]")
-        return True
-    if done:
-        ui.log(f"Resume: morph/{canticle}/{number:02d}.tsv "
-               f"({len(done)} line(s) done, {len(pending)} chunk(s) left)")
+    name = "morph"
 
-    if dry_run:
-        for chunk in pending:
+    def __init__(self, *, chunk_size: int = 3, max_units: int | None = None):
+        self.chunk_size = chunk_size
+        self.max_units = max_units
+
+    def system_prompt(self) -> str:
+        return SYSTEM_PROMPT
+
+    def prompt_digest(self) -> str:
+        return PROMPTS.digest()
+
+    def load_canto(
+        self, canticle: str, canto: int, *, force: bool = False
+    ) -> CantoContext:
+        lines = api.canto(canticle, canto).lines()
+        nos_all = [line.no for line in lines]
+        committed: dict[int, list[morph.MorphRow]] = {}
+        if not force:
+            committed = {no: rows for no, rows in _load_committed(canticle, canto)}
+        done = set(committed)
+
+        units: list[UnitSpec] = []
+        settled: set[str] = set()
+        for chunk in _chunks(lines, self.chunk_size):
             nos = [line.no for line in chunk]
-            ui.log(f"  [dry-run] morph/{canticle}/{number:02d}.tsv "
-                   f"lines {nos[0]}-{nos[-1]} ({len(nos)} line(s))")
-        return True
-
-    with ui.progress(len(lines), start=pending[0][0].no, label=label) as prog:
-        for chunk in pending:
-            nos = [line.no for line in chunk]
-            prog.update(nos[0])
             texts = [line.text for line in chunk]
-            label = f"{canticle} {number}"
-            aligned = _try_align(nos, texts, model, ui, label, log_path)
-            if aligned is None and len(chunk) > 1:
-                ui.stream.error(f"  {label}: chunk failed, retrying line by line")
-                aligned = {}
-                for line in chunk:
-                    result = _try_align([line.no], [line.text], model, ui, label, log_path)
-                    if result is None:
-                        ui.stream.error(f"  {label}: giving up at line {line.no}; "
-                                        f"earlier lines saved for resume")
-                        return False
-                    aligned.update(result)
-            elif aligned is None:
-                ui.stream.error(f"  {label}: giving up at line {nos[0]}; "
-                                f"earlier lines saved for resume")
-                return False
-            chunk_nos = {line.no for line in chunk}
-            out = [(no, rows) for no, rows in out if no not in chunk_nos]
-            out.extend((line.no, aligned[line.no]) for line in chunk)
-            out.sort(key=lambda item: item[0])
-            morph.write_morph(canticle, number, out)
-    ui.log(f"Wrote: morph/{canticle}/{number:02d}.tsv")
-    return True
+            spec = UnitSpec(
+                canticle=canticle,
+                canto=canto,
+                line_start=nos[0],
+                line_end=nos[-1],
+                payload={"nos": nos, "texts": texts},
+            )
+            units.append(spec)
+            if all(no in done for no in nos):
+                settled.add(spec.unit_id)
+
+        if self.max_units is not None:
+            units = units[: self.max_units]
+
+        return CantoContext(
+            canticle=canticle,
+            canto=canto,
+            nos=nos_all,
+            units=units,
+            settled_units=settled,
+            state={"committed": committed},
+        )
+
+    def build_user_prompt(
+        self,
+        unit: UnitSpec,
+        current: dict[int, list[morph.MorphRow]] | None,
+        feedback: str | None,
+    ) -> str:
+        nos: list[int] = unit.payload["nos"]
+        texts: list[str] = unit.payload["texts"]
+        prompt = "Create a word table for these lines:\n\n" + "\n".join(
+            f"{no} {text}" for no, text in zip(nos, texts)
+        )
+        if feedback:
+            return prompt + "\n\n" + feedback
+        return prompt
+
+    def parse(
+        self, text: str, unit: UnitSpec
+    ) -> tuple[dict[int, list[morph.MorphRow]] | None, str]:
+        nos: list[int] = unit.payload["nos"]
+        texts: list[str] = unit.payload["texts"]
+        table_text = _merge_tables(text)
+        try:
+            aligned = morph.align_chunk(nos, texts, table_text)
+        except ValueError as exc:
+            return None, str(exc)
+        aligned, word_errors = morph.fix_aligned_words(nos, texts, aligned)
+        if word_errors:
+            return None, "; ".join(word_errors)
+        return aligned, ""
+
+    def validate(
+        self, value: dict[int, list[morph.MorphRow]], unit: UnitSpec
+    ) -> tuple[Sequence[morph.Violation], Sequence[morph.Violation]]:
+        hard: list[morph.Violation] = []
+        soft: list[morph.Violation] = []
+        for no, text in zip(unit.payload["nos"], unit.payload["texts"]):
+            h, s = _classify_violations(no, text, list(value.get(no, [])))
+            hard.extend(h)
+            soft.extend(s)
+        return hard, soft
+
+    def summarize_value(self, value: dict[int, list[morph.MorphRow]]) -> str:
+        n = sum(len(rows) for rows in value.values())
+        return f"{n} row(s)"
+
+    def save_unit(
+        self,
+        ctx: CantoContext,
+        unit: UnitSpec,
+        result: UnitRunResult[dict[int, list[morph.MorphRow]]],
+    ) -> None:
+        if not result.passed or result.value is None:
+            return
+        committed: dict[int, list[morph.MorphRow]] = ctx.state["committed"]
+        for no in unit.payload["nos"]:
+            committed[no] = list(result.value.get(no, []))
+        morph.write_morph(
+            ctx.canticle,
+            ctx.canto,
+            [(no, committed[no]) for no in sorted(committed)],
+        )
 
 
-def build(canticles: list[str], model: str, size: int, force: bool, dry_run: bool,
-          spec: str | None, log_path: Path | None = None) -> int:
-    if log_path:
-        log_path.write_text("", encoding="utf-8")
-    ui = StatusLine()
-    for canticle in canticles:
-        n_cantos = len(api.cantos(canticle))
-        numbers = api.select_cantos(canticle, spec)
-        for number in numbers:
-            _build_canto(canticle, number, n_cantos, model, size, force, dry_run, ui, log_path)
-    return 0
+def build(canticles: list[str], args: argparse.Namespace, *, generate=None) -> int:
+    targets = [
+        (canticle, number)
+        for canticle in canticles
+        for number in api.select_cantos(canticle, args.canto)
+    ]
+    config = config_from_args(args)
+    adapter = MorphAdapter(chunk_size=args.chunk)
+    report = CorpusRunner().run(
+        targets, adapter=adapter, config=config, generate=generate
+    )
+    return 0 if report.gate_passed else 1
 
 
 def check(canticles: list[str], spec: str | None) -> int:
@@ -366,17 +328,12 @@ def clean(canticles: list[str], size: int, spec: str | None) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(prog="morph.py")
     parser.add_argument("canticles", nargs="+", help="canticle names, e.g. inferno")
-    parser.add_argument("-m", "--model", help="LLM, e.g. ollama:gpt-oss (required unless --check)")
     parser.add_argument("--chunk", type=int, default=3, help="lines per LLM call (default 3)")
     parser.add_argument("-c", "--canto", metavar="SPEC", help=api.CANTO_SPEC_HELP)
-    parser.add_argument("--force", action="store_true", help="rebuild even if artifact exists")
     parser.add_argument("--check", action="store_true", help="validate artifacts, no model call")
     parser.add_argument("--clean", action="store_true",
                         help="remove chunks with count violations, then exit")
-    parser.add_argument("-n", "--dry-run", action="store_true",
-                        help="show pending chunks without calling the LLM")
-    parser.add_argument("--log", nargs="?", const="morph.log", metavar="FILE",
-                        help="append failed LLM responses to FILE (default: morph.log)")
+    add_harness_args(parser, default_model=None, default_max_turns=3)
     args = parser.parse_args()
 
     if err := api.check_canto_spec(args.canticles, args.canto):
@@ -387,12 +344,10 @@ def main() -> int:
     if args.clean:
         return clean(args.canticles, args.chunk, args.canto)
     if args.dry_run:
-        return build(args.canticles, args.model or "", args.chunk, args.force, True, args.canto)
+        return build(args.canticles, args)
     if not args.model:
         parser.error("--model is required for building (or pass --check / --dry-run)")
-    log_path = Path(args.log) if args.log else None
-    return build(args.canticles, args.model, args.chunk, args.force, False, args.canto,
-                 log_path)
+    return build(args.canticles, args)
 
 
 if __name__ == "__main__":

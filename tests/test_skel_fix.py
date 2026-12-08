@@ -522,14 +522,12 @@ class _FakeClient:
 
 
 def _stub_model(monkeypatch, reply, fixture=None):
-    """Point `_ask_class`'s `from llm7shi import Client` at a canned answer, and mount
-    self-contained test fixtures so driver tests never read live corpus TSV files."""
+    """Mount self-contained test fixtures and return `(written, StubGenerate)`."""
+    from dante_corpus.harness import StubGenerate
+
     if fixture is None:
         fixture = make_purgatorio_1_adverb_fixture()
-    import llm7shi
-    _FakeClient.seen = []
-    monkeypatch.setattr(llm7shi, "Client",
-                        lambda *a, **k: _FakeClient(reply), raising=False)
+    stub = StubGenerate(lambda _messages: reply)
     written: list = []
     monkeypatch.setattr(drv.skel, "write_skel", lambda *a, **k: written.append(a))
     monkeypatch.setattr(drv.skel, "has_skel", lambda c, n: True)
@@ -544,7 +542,7 @@ def _stub_model(monkeypatch, reply, fixture=None):
             return fixture.lines
 
     monkeypatch.setattr(drv.api, "canto", lambda c, n: FakeCanto())
-    return written
+    return written, stub
 
 
 # Purgatorio 1's `missing_arg` at 102.1 is the smallest real case for driving the whole stage-2
@@ -555,8 +553,8 @@ def _stub_model(monkeypatch, reply, fixture=None):
 # **Decoupled via fixtures**: the test uses a frozen snapshot fixture so `--fix` rounds on live data
 # never perturb test assertions.
 def test_fix_canto_asks_only_the_flagged_class_and_keeps_a_refusal_harmless(monkeypatch):
-    written = _stub_model(monkeypatch, "Q1: none")
-    stats = drv._fix_canto("purgatorio", 1, 34, "fake", _FakeUI(), None, whole=False)
+    written, stub = _stub_model(monkeypatch, "Q1: none")
+    stats = drv._fix_canto("purgatorio", 1, stub, whole=False)
     assert stats["units:flagged"] == 1
     # One question per flagged unit, keyed to that unit's own class and nothing else.
     assert stats["calls:missing_arg_adverb"] == 1
@@ -578,8 +576,8 @@ def test_fix_canto_records_an_unusable_response_apart_from_a_refusal(monkeypatch
 
 
 def _fix_canto_with(monkeypatch, answer):
-    _stub_model(monkeypatch, answer)
-    return drv._fix_canto("purgatorio", 1, 34, "fake", _FakeUI(), None, whole=False)
+    _, stub = _stub_model(monkeypatch, answer)
+    return drv._fix_canto("purgatorio", 1, stub, whole=False)
 
 
 # Inferno 5's same-slot pair fixture: `missing_arg subj (90,1)` and
@@ -587,30 +585,31 @@ def _fix_canto_with(monkeypatch, answer):
 # subject, which the driver must put to the model **once**.
 def test_fix_canto_asks_a_same_slot_pair_as_one_question(monkeypatch):
     fixture = make_inferno_5_arg_slot_fixture()
-    _stub_model(monkeypatch, "Q1: keep", fixture=fixture)
-    stats = drv._fix_canto("inferno", 5, 34, "fake", _FakeUI(), None, whole=False)
+    _, stub = _stub_model(monkeypatch, "Q1: keep", fixture=fixture)
+    stats = drv._fix_canto("inferno", 5, stub, whole=False)
     assert stats["units:flagged"] == 1
     assert stats["calls:arg_slot"] == 1
     assert sum(n for k, n in stats.items() if k.startswith("calls:")) == 1
-    system, question = _FakeClient.seen[0]
+    system = stub.calls[0][0]["content"]
+    question = stub.calls[0][1]["content"]
     assert system == drv._CLASS_PROMPTS["arg_slot"].system
     assert "90.1" not in question.split("Q1:", 1)[1]   # the derivation's filler stays hidden
 
 
 def test_fix_canto_accepts_a_class_answer_and_commits_it(monkeypatch):
-    written = _stub_model(monkeypatch, "Q1: 100.3")
-    stats = drv._fix_canto("purgatorio", 1, 34, "fake", _FakeUI(), None, whole=False)
+    written, stub = _stub_model(monkeypatch, "Q1: 100.3")
+    stats = drv._fix_canto("purgatorio", 1, stub, whole=False)
     assert stats["removed:missing_arg_adverb"] == 1
     assert stats["units:cleared"] == 1
     assert written, "an accepted splice must be written back"
 
 
 def test_fix_canto_sends_the_class_specific_system_prompt(monkeypatch):
-    _stub_model(monkeypatch, "Q1: none")
-    drv._fix_canto("purgatorio", 1, 34, "fake", _FakeUI(), None, whole=False)
+    _, stub = _stub_model(monkeypatch, "Q1: none")
+    drv._fix_canto("purgatorio", 1, stub, whole=False)
     system, question = next(
-        (s, q) for s, q in _FakeClient.seen
-        if s == drv._CLASS_PROMPTS["missing_arg_adverb"].system
+        (call[0]["content"], call[1]["content"]) for call in stub.calls
+        if call[0]["content"] == drv._CLASS_PROMPTS["missing_arg_adverb"].system
     )
     # The narrow prompt is a fraction of the monolithic build prompt it replaces — which is the
     # point of splitting it: the conventions that do not bear on this class are not competing
@@ -693,23 +692,27 @@ def test_log_field_notes_writes_one_tab_separated_line_per_note(tmp_path):
 def test_fix_canto_logs_a_field_note_against_its_own_position(monkeypatch, tmp_path):
     """End to end: an answer carrying a note files it under the class and predicate it came
     from, which is what makes the log a list of positions to read."""
-    log = tmp_path / "skel.log"
-    _stub_model(monkeypatch, "Q1: none\nN1: no locative in this sentence answers 'where'.")
-    drv._fix_canto("purgatorio", 1, 34, "fake", _FakeUI(), log, whole=False)
-    notes = [ln.split("\t") for ln in log.read_text(encoding="utf-8").splitlines()
-             if ln.startswith("NOTE")]
+    from dante_corpus.harness import JsonlLog, load_log
+
+    log_path = tmp_path / "skel.log"
+    _, stub = _stub_model(
+        monkeypatch, "Q1: none\nN1: no locative in this sentence answers 'where'."
+    )
+    with JsonlLog(log_path, resume=False) as log:
+        drv._fix_canto("purgatorio", 1, stub, whole=False, log=log)
+    notes = [r for r in load_log(log_path) if r.get("record") == "note"]
     assert notes, "the note must reach the log"
-    assert any(n[3] == "missing_arg_adverb" for n in notes)
-    assert all(n[5] == "no locative in this sentence answers 'where'." for n in notes)
+    assert any(n["class"] == "missing_arg_adverb" for n in notes)
+    assert all(n["text"] == "no locative in this sentence answers 'where'." for n in notes)
 
 
 def test_a_field_note_changes_nothing_about_the_splice(monkeypatch):
     """The instrument is inert by construction: the same answer with and without a note must
     produce the same stats, or a round stops being comparable with the six before it."""
-    _stub_model(monkeypatch, "Q1: 100.3")
-    plain = drv._fix_canto("purgatorio", 1, 34, "fake", _FakeUI(), None, whole=False)
-    _stub_model(monkeypatch, "Q1: 100.3\nN1: the antecedent is not obvious here.")
-    noted = drv._fix_canto("purgatorio", 1, 34, "fake", _FakeUI(), None, whole=False)
+    _, stub1 = _stub_model(monkeypatch, "Q1: 100.3")
+    plain = drv._fix_canto("purgatorio", 1, stub1, whole=False)
+    _, stub2 = _stub_model(monkeypatch, "Q1: 100.3\nN1: the antecedent is not obvious here.")
+    noted = drv._fix_canto("purgatorio", 1, stub2, whole=False)
     assert plain == noted
 
 

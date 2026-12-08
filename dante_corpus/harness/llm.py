@@ -5,7 +5,7 @@ was removed (2026-09-07): this is the half of that module the fixed-context
 loop actually uses — a `generate(messages) -> text` closure over
 `llm7shi.Client`, plus the request-level observability every live run records.
 
-The adapter policy is `../ARCHITECTURE.md` §2: one stateful `Client` per
+The adapter policy is `../HARNESS.md` §2: one stateful `Client` per
 session, reused across turns, reset at session boundaries with pacing state
 deliberately surviving (`../stages/03.md` §2.C).
 
@@ -18,6 +18,7 @@ key stays unique.
 
 from __future__ import annotations
 
+import contextlib
 import itertools
 import json
 import sys
@@ -28,6 +29,7 @@ from datetime import datetime, timezone
 __all__ = [
     "DEFAULT_MODEL",
     "llm7shi_generate",
+    "request_context",
     "token_usage",
 ]
 
@@ -39,6 +41,33 @@ _LLM_REQUEST_CONTEXT: ContextVar[dict | None] = ContextVar(
     "llm_request_context", default=None
 )
 _SESSION_SEQ = itertools.count(1)
+
+
+@contextlib.contextmanager
+def request_context(
+    *,
+    canticle: str | None = None,
+    canto: int | None = None,
+    line_start: int | None = None,
+    line_end: int | None = None,
+    session: int | None = None,
+    unit_id: str | None = None,
+):
+    """Bind per-call unit/session coordinates for `llm_request`/`llm_response` records."""
+    payload: dict = {
+        "session": next(_SESSION_SEQ) if session is None else session,
+        "canticle": canticle,
+        "canto": canto,
+        "line_start": line_start,
+        "line_end": line_end,
+    }
+    if unit_id is not None:
+        payload["unit_id"] = unit_id
+    token = _LLM_REQUEST_CONTEXT.set(payload)
+    try:
+        yield payload["session"]
+    finally:
+        _LLM_REQUEST_CONTEXT.reset(token)
 
 def token_usage(response) -> dict:
     """Provider-reported token counts for one backend call, best effort.

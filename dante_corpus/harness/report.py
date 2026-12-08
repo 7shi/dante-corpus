@@ -1,175 +1,162 @@
-"""Aggregate reporting: the run's two §6 faces, fed from streamed records.
+"""Aggregate reporting: machine-readable `metrics()` and human `summary()` (`HARNESS.md` §4, §6).
 
-Split out of `reconstruct.py` (S7.2). `ReconstructReport` consumes the same
-JSONL records the log carries (`add_unit` / `add_canto_complete`),
-so the machine-readable `metrics()` and the human-readable `summary()` are two
-renderings of one aggregate and cannot drift from each other or from the log.
-`load_log` reads a previous attempt's records back for offline analysis — the
-log itself is append-only and never read back by a run (`../stages/05.md` S5.5).
+`RunReport` consumes the exact JSONL records streamed by `CorpusRunner`
+(`add_unit` / `add_canto`), whether produced live or replayed from a prior log
+on resume. Keeping both faces backed by one accumulator guarantees `metrics()`
+(embedded in the log's `summary` record) and `summary()` (printed by the CLI)
+never drift.
+
+All timings are summed per-turn / per-canto durations — never a start-to-end
+wall span, so interrupted and resumed runs remain comparable.
 """
 
 from __future__ import annotations
 
-import json
 from collections import Counter
 from dataclasses import dataclass, field
-from pathlib import Path
 
+__all__ = [
+    "SLOW_TURN_SECONDS",
+    "RunReport",
+]
 
-__all__ = ["ReconstructReport", "load_log"]
+SLOW_TURN_SECONDS = 300.0
 
 
 @dataclass
-class ReconstructReport:
-    """Aggregates streamed records; ships both §6 reporting faces.
+class RunReport:
+    """Aggregates streamed unit and canto records and renders both §6 faces."""
 
-    Fed identically from live results and replayed resume records via
-    `add_unit` / `add_canto_complete`.
-    """
-
+    layer: str = ""
+    gate_pass_rate: float = 1.0
+    cantos: int = 0
+    cantos_passed: int = 0
     units: int = 0
     passed_units: int = 0
-    routes: Counter = field(default_factory=Counter)
-    reasons: Counter = field(default_factory=Counter)
-    token_assertion_errors: int = 0
+    resumed_units: int = 0
+    stop_reasons: Counter = field(default_factory=Counter)
     hard_violations: int = 0
     soft_violations: int = 0
     violation_kinds: Counter = field(default_factory=Counter)
-    fallback_seconds: list[float] = field(default_factory=list)
+    turn_seconds: list[float] = field(default_factory=list)
+    unit_seconds: list[float] = field(default_factory=list)
     canto_seconds: list[float] = field(default_factory=list)
     api_retries: list[int] = field(default_factory=list)
     api_retry_seconds: list[float] = field(default_factory=list)
-    cantos: int = 0
-    cantos_passed: int = 0
-    writes: list[dict] = field(default_factory=list)
 
     def add_unit(self, record: dict) -> None:
         self.units += 1
         self.passed_units += int(bool(record.get("passed")))
-        self.routes[record.get("route", "?")] += 1
-        self.reasons[record.get("reason", "?")] += 1
-        self.token_assertion_errors += int(record.get("token_assertion_errors") or 0)
+        if record.get("replayed"):
+            self.resumed_units += 1
+        reason = record.get("stop_reason") or ("replayed" if record.get("replayed") else "?")
+        self.stop_reasons[reason] += 1
         self.hard_violations += int(record.get("hard_violations") or 0)
         self.soft_violations += int(record.get("soft_violations") or 0)
         for kind, count in (record.get("violation_kinds") or {}).items():
-            self.violation_kinds[kind] += count
-        seconds = record.get("fallback_seconds")
-        if seconds is not None:
-            self.fallback_seconds.append(float(seconds))
+            self.violation_kinds[kind] += int(count)
+        turns = record.get("turn_seconds") or []
+        for s in turns:
+            self.turn_seconds.append(float(s))
+        elapsed = record.get("elapsed_seconds")
+        if elapsed is not None:
+            self.unit_seconds.append(float(elapsed))
 
-
-    def add_canto_complete(self, record: dict) -> None:
+    def add_canto(self, record: dict) -> None:
         self.cantos += 1
         self.cantos_passed += int(bool(record.get("passed")))
-        commit_rec = record.get("commit")
-        if commit_rec is not None:
-            self.writes.append(commit_rec)
-        # Wall clock rides the canto records (sum-the-records architecture):
-        # like the benchmark's per-case turn sums, resumed attempts fold in
-        # per canto and idle gaps between attempts never count.
         seconds = record.get("elapsed_seconds")
         if seconds is not None:
             self.canto_seconds.append(float(seconds))
-        # §4 make-the-invisible-measurable: per-canto api-retry deltas fold in
-        # only when the run tracked them (a status line owned the display).
         retries = record.get("api_retries")
         if retries is not None:
             self.api_retries.append(int(retries))
-            self.api_retry_seconds.append(
-                float(record.get("api_retry_seconds") or 0.0)
-            )
+            self.api_retry_seconds.append(float(record.get("api_retry_seconds") or 0.0))
+
+    @property
+    def pass_rate(self) -> float:
+        return (self.passed_units / self.units) if self.units else 1.0
+
+    @property
+    def gate_passed(self) -> bool:
+        return self.hard_violations == 0 and self.pass_rate >= self.gate_pass_rate
 
     def metrics(self) -> dict:
-        metrics = {
+        turn_total = round(sum(self.turn_seconds), 3) if self.turn_seconds else 0.0
+        turn_mean = (
+            round(sum(self.turn_seconds) / len(self.turn_seconds), 3)
+            if self.turn_seconds
+            else None
+        )
+        turn_max = round(max(self.turn_seconds), 3) if self.turn_seconds else None
+        slow_turns = sum(1 for s in self.turn_seconds if s >= SLOW_TURN_SECONDS)
+
+        return {
+            "layer": self.layer or None,
             "cantos": self.cantos,
             "cantos_passed": self.cantos_passed,
-            "written_cantos": sum(1 for w in self.writes if w.get("wrote")),
             "units": self.units,
             "passed_units": self.passed_units,
-            "blocked_units": self.units - self.passed_units,
-            "routes": dict(self.routes),
-            "reasons": dict(self.reasons),
-            "token_assertion_errors": self.token_assertion_errors,
+            "failed_units": self.units - self.passed_units,
+            "resumed_units": self.resumed_units,
+            "pass_rate": round(self.pass_rate, 4),
+            "gate_pass_rate": self.gate_pass_rate,
+            "gate_passed": self.gate_passed,
+            "stop_reasons": dict(self.stop_reasons),
             "hard_violations": self.hard_violations,
             "soft_violations": self.soft_violations,
             "violation_kinds": dict(self.violation_kinds),
-            "fallback_seconds_total": round(sum(self.fallback_seconds), 1),
-            "fallback_seconds_max": round(max(self.fallback_seconds), 1)
-            if self.fallback_seconds
-            else None,
-            "wall_clock_seconds": round(sum(self.canto_seconds), 1)
-            if self.canto_seconds
-            else None,
+            "turn_count": len(self.turn_seconds),
+            "turn_seconds_total": turn_total,
+            "turn_seconds_mean": turn_mean,
+            "turn_seconds_max": turn_max,
+            "slow_turns": slow_turns,
+            "unit_seconds_total": round(sum(self.unit_seconds), 3) if self.unit_seconds else 0.0,
+            "unit_seconds_max": round(max(self.unit_seconds), 3) if self.unit_seconds else None,
+            "wall_clock_seconds": round(sum(self.canto_seconds), 3) if self.canto_seconds else 0.0,
             "api_retries": sum(self.api_retries) if self.api_retries else None,
             "api_retry_seconds": (
-                round(sum(self.api_retry_seconds), 1)
-                if self.api_retry_seconds
-                else None
+                round(sum(self.api_retry_seconds), 3) if self.api_retry_seconds else None
             ),
         }
-        return metrics
 
     def summary(self) -> str:
+        gate_status = "PASS" if self.gate_passed else "FAIL"
+        header = f"layer: {self.layer}" if self.layer else "run summary"
         lines = [
-            f"cantos: {self.cantos} passing all gates "
-            f"{self.cantos_passed}/{self.cantos}"
-            + (
-                f", written {sum(1 for w in self.writes if w.get('wrote'))}"
-                if self.writes
-                else ""
-            ),
-            f"units: {self.units} passing {self.passed_units} "
-            f"(gate: every unit 0 hard / 0 soft)",
-            f"routing: "
-            + ", ".join(
-                f"{route}={count}" for route, count in sorted(self.routes.items())
-            ),
-            f"  reasons: "
-            + ", ".join(
-                f"{reason}={count}" for reason, count in sorted(self.reasons.items())
-            ),
-            f"violations: hard {self.hard_violations}, soft {self.soft_violations} "
-            f"(token assertions {self.token_assertion_errors})",
+            header,
+            f"cantos: {self.cantos_passed}/{self.cantos} passing",
+            f"units: {self.passed_units}/{self.units} passing "
+            f"(rate {self.pass_rate:.1%}, gate >= {self.gate_pass_rate:.0%} & 0 hard: {gate_status})"
+            + (f", resumed {self.resumed_units}" if self.resumed_units else ""),
+            f"violations: hard {self.hard_violations}, soft {self.soft_violations}",
         ]
+        if self.stop_reasons:
+            reasons = ", ".join(
+                f"{k}={v}" for k, v in sorted(self.stop_reasons.items())
+            )
+            lines.append(f"  stop reasons: {reasons}")
         if self.violation_kinds:
             top = ", ".join(
-                f"{kind}={count}"
-                for kind, count in sorted(
-                    self.violation_kinds.items(), key=lambda kv: -kv[1]
-                )[:6]
+                f"{k}={v}"
+                for k, v in sorted(self.violation_kinds.items(), key=lambda kv: -kv[1])[:6]
             )
-            lines.append(f"  top kinds: {top}")
-        if self.fallback_seconds:
-            total = sum(self.fallback_seconds)
+            lines.append(f"  top violation kinds: {top}")
+        if self.turn_seconds:
+            total = sum(self.turn_seconds)
+            mean = total / len(self.turn_seconds)
+            mx = max(self.turn_seconds)
+            slow = sum(1 for s in self.turn_seconds if s >= SLOW_TURN_SECONDS)
             lines.append(
-                f"fallback sessions: {len(self.fallback_seconds)} in {total:.0f}s "
-                f"(max {max(self.fallback_seconds):.1f}s)"
+                f"turns: {len(self.turn_seconds)} in {total:.1f}s "
+                f"(mean {mean:.1f}s, max {mx:.1f}s, slow >= {int(SLOW_TURN_SECONDS)}s: {slow})"
             )
         if self.canto_seconds:
             lines.append(
-                f"wall clock: {sum(self.canto_seconds):.0f}s across "
-                f"{len(self.canto_seconds)} canto(s)"
+                f"summed canto time: {sum(self.canto_seconds):.1f}s across {len(self.canto_seconds)} canto(s)"
             )
         if self.api_retries:
             lines.append(
-                f"api retries: {sum(self.api_retries)} "
-                f"(~{sum(self.api_retry_seconds):.0f}s backoff)"
+                f"api retries: {sum(self.api_retries)} (~{sum(self.api_retry_seconds):.1f}s backoff)"
             )
         return "\n".join(lines)
-
-
-def load_log(path: str | Path) -> list[dict]:
-    """Parse a previous attempt's log into records (torn tails skipped)."""
-    records: list[dict] = []
-    with open(path, encoding="utf-8") as fh:
-        for line in fh:
-            stripped = line.strip()
-            if not stripped:
-                continue
-            try:
-                record = json.loads(stripped)
-            except json.JSONDecodeError:
-                continue
-            if isinstance(record, dict):
-                records.append(record)
-    return records

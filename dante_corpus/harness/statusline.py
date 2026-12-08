@@ -1,22 +1,25 @@
-"""Rich status bar for live runner CLIs (`harness/PLAN.md` §4 item 5).
+"""Rich status bar and live-run progress markers (`HARNESS.md` §4).
 
 `llm7shi.statusline.StatusLine` renders a spinner + completed/total bar that
-coexists with streamed LLM output on one shared Rich console (the same wiring
-the `skel/` build driver uses). One adaptation keeps it useful for the harness:
-every backoff passes through the stream's `wait_retry`, so counting there is the
-only place the §4-item-5 measurement can see how much wall time went to retries.
+coexists with streamed LLM output on one shared Rich console. `HarnessStatusLine`
+adds two harness-wide conventions on top of it:
 
-The bar itself needs no subclassing. `run_started_at`, when the caller sets it
-(e.g. `reconstruct.py`'s `--started-at`, exported once by `harness/recon/
-Makefile` because it launches one process per canto), is handed to llm7shi as
-`progress(started_at=...)`, which puts a clock for the whole run beside the label
-alongside the per-process one at the far right.
+- **Retry accounting (`wait_retry`)**: llm7shi auto-retries transient API 429
+  backoffs silently; `_CountingConsoleStream` counts every retry and sums its
+  requested delay (`api_retries`, `api_retry_seconds`), exposed to runners via
+  `retry_snapshot` / `retry_delta`.
+- **Two elapsed clocks**: when an enclosing Makefile spans multiple processes
+  and passes `--started-at`, `run_started_at` is forwarded to
+  `progress(started_at=...)` so the run's cumulative clock appears beside the
+  label while the per-process clock stays at the far right.
 
-Import is guarded: without the `statusline` extra `HarnessStatusLine` is None
-and callers fall back to plain stderr lines.
+Import of `llm7shi.statusline` is guarded so the harness works even when the
+optional `statusline` extra is absent (falling back to plain stderr lines).
 """
 
 from __future__ import annotations
+
+import sys
 
 try:
     from llm7shi.statusline import StatusLine, StatusLineConsoleStream
@@ -29,11 +32,6 @@ else:
 
         def __init__(self, console, status_line):
             super().__init__(console, status_line)
-            # §4-item-5 measurement: llm7shi hides transient API failures (429
-            # RESOURCE_EXHAUSTED et al.) behind automatic retries, so backoff
-            # time would otherwise surface only inflated inside `turn_seconds`.
-            # Every backoff passes through wait_retry on this stream — count
-            # occurrences and accumulate the requested delays.
             self.api_retries = 0
             self.api_retry_seconds = 0.0
 
@@ -49,15 +47,52 @@ else:
         """StatusLine whose stream counts retries, and whose bar shows the
         enclosing run's elapsed time when the caller supplies its start."""
 
-        def __init__(self):
+        def __init__(self, *, run_started_at: float | None = None):
             super().__init__()
             self.stream = _CountingConsoleStream(self.console, self)
-            # Set by the caller (e.g. reconstruct.py's --started-at) when the
-            # enclosing run spans more than this process, so progress() can
-            # show the run's true cumulative time next to the label.
-            self.run_started_at: float | None = None
+            self.run_started_at: float | None = run_started_at
 
         def progress(self, total, start=0, label=None, started_at=None):
             return super().progress(total, start, label, started_at or self.run_started_at)
 
-__all__ = ["HarnessStatusLine"]
+
+def retry_snapshot(status_line) -> tuple[int, float] | None:
+    """`(count, seconds)` of API-retry backoffs seen so far, or None if untracked."""
+    stream = getattr(status_line, "stream", None)
+    count = getattr(stream, "api_retries", None)
+    if count is None:
+        return None
+    return count, getattr(stream, "api_retry_seconds", 0.0)
+
+
+def retry_delta(
+    snapshot: tuple[int, float] | None, status_line
+) -> tuple[int, float] | None:
+    """Backoff `(count, seconds)` accumulated since `snapshot`; None if untracked."""
+    if snapshot is None:
+        return None
+    now = retry_snapshot(status_line)
+    if now is None:
+        return 0, 0.0
+    return max(now[0] - snapshot[0], 0), max(now[1] - snapshot[1], 0.0)
+
+
+def progress_separator(label: str, index: int, total: int, stream=None) -> None:
+    """Announce a major unit (e.g. canto) with its `[index/total]` run position."""
+    stream = sys.stderr if stream is None else stream
+    print(f"\n===== [{index}/{total}] {label} =====", file=stream, flush=True)
+
+
+def progress_subseparator(label: str, stream=None) -> None:
+    """Divide named passes inside a session or canto."""
+    stream = sys.stderr if stream is None else stream
+    print(f"--- {label} ---", file=stream, flush=True)
+
+
+__all__ = [
+    "HarnessStatusLine",
+    "progress_separator",
+    "progress_subseparator",
+    "retry_delta",
+    "retry_snapshot",
+]

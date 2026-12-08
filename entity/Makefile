@@ -1,9 +1,13 @@
 include ../model.mk
 
 CANTICLES = inferno purgatorio paradiso
+STARTED_AT ?= $(shell date +%s)
+export STARTED_AT
+
+.PRECIOUS: %.log
 
 all:
-	uv run python3 entity.py $(CANTICLES) -m $(MODEL)
+	uv run python3 entity.py $(CANTICLES) -m $(MODEL) --log entity.log --started-at $(STARTED_AT)
 
 bootstrap:
 	uv run python3 entity.py $(CANTICLES) --bootstrap --force --index

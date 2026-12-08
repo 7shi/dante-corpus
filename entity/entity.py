@@ -8,7 +8,8 @@ Supports:
 - `--bootstrap`: deterministically build `entity/<canticle>/NN.tsv` from `proper_noun/`,
   Layer-2 `morph/`, Layer-4 `dep/`, and the scholarly Dante gazetteer (`entity/gazetteer.py`).
 - `-m MODEL`: run an LLM refinement/extraction pass over sentence units (`dep.sentence_groups`)
-  via `llm7shi`, mechanically gated by `dante_corpus.entity.validate_entities`.
+  via `dante_corpus.harness` (`CorpusRunner` + `EntityAdapter`), mechanically gated by
+  `dante_corpus.entity.validate_entities` with per-unit disk durability and JSONL logging.
 """
 
 from __future__ import annotations
@@ -17,6 +18,7 @@ import argparse
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+from typing import Sequence
 
 _ENTITY_DIR = Path(__file__).resolve().parent
 _ROOT_DIR = _ENTITY_DIR.parent
@@ -24,33 +26,23 @@ if str(_ENTITY_DIR) not in sys.path:
     sys.path.insert(0, str(_ENTITY_DIR))
 
 from dante_corpus import api, dep, entity, morph  # noqa: E402
+from dante_corpus.harness import (  # noqa: E402
+    CantoContext,
+    CorpusRunner,
+    RunConfig,
+    UnitRunResult,
+    UnitSpec,
+    add_harness_args,
+    config_from_args,
+    load_prompts,
+)
 from gazetteer import extract_canto_mentions_bootstrap  # noqa: E402
 
 PROPER_NOUN_DIR = _ROOT_DIR / "proper_noun"
 CANTICLE_ABBREV = {"inferno": "i", "purgatorio": "pu", "paradiso": "pa"}
 
-LLM_PROMPT_TEMPLATE = """Below is a consecutive sentence unit from Dante's Divine Comedy ({canticle} Canto {canto}),
-with 1-based line numbers and 1-based alpha tokens per line.
-
-Extract all entity mentions in this unit:
-1. `proper`: literal proper nouns (people, deities, creatures/demons, places/rivers/afterlife realms, noble families, stars/planets, titles of works).
-2. `periphrasis`: epithets, titles, or periphrases referring to a specific named entity (e.g. "quel giusto / figliuol d'Anchise" -> Enea, "il cantor de lo Spirito Santo" -> Davide, "re de l'universo" -> Dio). May span across a line break.
-3. `demonym`: peoples, civic demonyms, religious groups, or factions (e.g. "lombardi" -> Lombardi, "Guelfi" -> Guelfi).
-
-Do NOT extract ordinary common nouns or bare pronouns ("io", "tu", "lui").
-
-Categories (closed set): PERSON, DEITY, CREATURE, PLACE, GROUP, ASTRONOMY, WORK, OTHER.
-
-Lines and tokens:
-{token_listing}
-
-Existing seed mentions (keep or refine if accurate):
-{seed_listing}
-
-Output one TAB-separated row per mention (and NOTHING ELSE — no header, no markdown fence, no commentary):
-start_line<TAB>start_token<TAB>end_line<TAB>end_token<TAB>mention_type<TAB>category<TAB>canonical
-
-If the unit contains no entity mentions at all, output the single word: NONE"""
+PROMPTS = load_prompts(_ENTITY_DIR)
+SYSTEM_PROMPT = PROMPTS["System Prompt"]
 
 
 def load_proper_noun_seed(canticle: str, number: int) -> dict[int, list[str]]:
@@ -169,13 +161,15 @@ def parse_llm_unit_reply(
     unit_nos: list[int],
     text_by_no: dict[int, str],
 ) -> tuple[list[entity.EntityMention] | None, str]:
-    """Parse and mechanically validate an LLM reply for one sentence unit."""
+    """Parse an LLM reply for one sentence unit into `EntityMention` rows (no exceptions)."""
     unit_set = set(unit_nos)
     cleaned = [
         ln.strip()
         for ln in reply_text.strip().splitlines()
         if ln.strip() and not ln.strip().startswith("```")
     ]
+    if not cleaned:
+        return None, "empty response (expected TAB-separated rows or NONE)"
     if cleaned == ["NONE"]:
         return [], ""
 
@@ -204,125 +198,204 @@ def parse_llm_unit_reply(
                 canonical=parts[6],
             )
         )
-
-    unit_texts = [text_by_no[no] for no in unit_nos]
-    violations = entity.validate_entities(unit_nos, unit_texts, mentions)
-    if violations:
-        v0 = violations[0]
-        return None, f"line {v0.line} [{v0.kind}]: {v0.detail}"
     return mentions, ""
 
 
-def run_llm_extraction(canticles: list[str], args: argparse.Namespace) -> int:
-    """Lazy-import `llm7shi` and refine/extract entity mentions unit-by-unit."""
-    from llm7shi import Client
-    from llm7shi.statusline import StatusLine
+class EntityAdapter:
+    """`dante_corpus.harness.LayerAdapter` for the Entity Mention Layer."""
 
-    class UnitEntityClient(Client):
-        def __init__(self, **kwargs):
-            super().__init__(**kwargs)
-            self.unit_nos: list[int] = []
-            self.text_by_no: dict[int, str] = {}
-            self.parsed: list[entity.EntityMention] | None = None
-            self.problem: str = ""
+    name = "entity"
 
-        def should_retry(self, resp, schema=None) -> str | None:
-            self.parsed, self.problem = None, ""
-            reason = super().should_retry(resp, schema)
-            if reason is not None:
-                self.problem = reason
-                return reason
-            self.parsed, self.problem = parse_llm_unit_reply(
-                resp.text, self.unit_nos, self.text_by_no
+    def __init__(self, *, base_dir: Path | None = None, max_units: int | None = None):
+        self.base_dir = base_dir
+        self.max_units = max_units
+
+    def system_prompt(self) -> str:
+        return SYSTEM_PROMPT
+
+    def prompt_digest(self) -> str:
+        return PROMPTS.digest()
+
+    def load_canto(
+        self, canticle: str, canto: int, *, force: bool = False
+    ) -> CantoContext:
+        c = api.canto(canticle, canto)
+        lines = c.lines()
+        nos_all = [l.no for l in lines]
+        texts_all = [l.text for l in lines]
+        text_by_no = dict(zip(nos_all, texts_all))
+        seed_all = extract_canto_mentions_bootstrap(
+            nos_all,
+            texts_all,
+            load_proper_noun_seed(canticle, canto),
+            morph.load_morph(canticle, canto),
+            dep.load_dep(canticle, canto),
+        )
+        groups = dep.sentence_groups(nos_all, texts_all, dep.MAX_UNIT_LINES)
+        if self.max_units is not None:
+            groups = groups[: self.max_units]
+
+        existing: tuple[entity.EntityMention, ...] = ()
+        if not force and entity.has_entities(canticle, canto, base_dir=self.base_dir):
+            existing = entity.load_entities(canticle, canto, base_dir=self.base_dir)
+
+        units: list[UnitSpec] = []
+        mentions_by_unit: dict[str, list[entity.EntityMention]] = {}
+        settled: set[str] = set()
+
+        for group in groups:
+            gset = set(group)
+            unit_seeds = [
+                m for m in seed_all if m.start_line in gset and m.end_line in gset
+            ]
+            spec = UnitSpec(
+                canticle=canticle,
+                canto=canto,
+                line_start=group[0],
+                line_end=group[-1],
+                payload={"unit_nos": list(group), "text_by_no": text_by_no},
+                initial=unit_seeds,
             )
-            return self.problem or None
+            units.append(spec)
+            if existing:
+                unit_existing = [
+                    m for m in existing if m.start_line in gset and m.end_line in gset
+                ]
+                mentions_by_unit[spec.unit_id] = unit_existing
+                settled.add(spec.unit_id)
+            else:
+                mentions_by_unit[spec.unit_id] = list(unit_seeds)
 
-    ui = StatusLine()
-    client = UnitEntityClient(
-        model=args.model,
-        include_thoughts=args.think,
-        temperature=args.temperature,
-        file=ui.stream,
-        show_params=False,
-        keep_history=False,
+        return CantoContext(
+            canticle=canticle,
+            canto=canto,
+            nos=nos_all,
+            units=units,
+            settled_units=settled,
+            state={"mentions_by_unit": mentions_by_unit},
+        )
+
+    def build_user_prompt(
+        self,
+        unit: UnitSpec,
+        current: list[entity.EntityMention] | None,
+        feedback: str | None,
+    ) -> str:
+        unit_nos: list[int] = unit.payload["unit_nos"]
+        text_by_no: dict[int, str] = unit.payload["text_by_no"]
+        tok_lines = []
+        for no in unit_nos:
+            toks = " ".join(
+                f"{i}:{t}"
+                for i, (t, _, _) in enumerate(entity.alpha_token_offsets(text_by_no[no]), 1)
+            )
+            tok_lines.append(f"{no}: {text_by_no[no]}\n   tokens: {toks}")
+
+        seed_rows = current or []
+        seed_str = (
+            "\n".join(
+                f"{m.start_line}\t{m.start_token}\t{m.end_line}\t{m.end_token}\t"
+                f"{m.mention_type}\t{m.category}\t{m.canonical}\t({m.text})"
+                for m in seed_rows
+            )
+            if seed_rows
+            else "(none)"
+        )
+        parts = [
+            f"Passage: {unit.canticle.capitalize()} Canto {unit.canto} "
+            f"(lines {unit.line_start}-{unit.line_end})",
+            "Lines and tokens:\n" + "\n".join(tok_lines),
+            "Current / seed mentions (keep, refine, or add missing mentions):\n" + seed_str,
+        ]
+        if feedback:
+            parts.append(feedback)
+        return "\n\n".join(parts)
+
+    def parse(
+        self, text: str, unit: UnitSpec
+    ) -> tuple[list[entity.EntityMention] | None, str]:
+        return parse_llm_unit_reply(
+            text, unit.payload["unit_nos"], unit.payload["text_by_no"]
+        )
+
+    def validate(
+        self, value: list[entity.EntityMention], unit: UnitSpec
+    ) -> tuple[Sequence[morph.Violation], Sequence[morph.Violation]]:
+        unit_nos: list[int] = unit.payload["unit_nos"]
+        text_by_no: dict[int, str] = unit.payload["text_by_no"]
+        unit_texts = [text_by_no[no] for no in unit_nos]
+        violations = entity.validate_entities(unit_nos, unit_texts, value)
+        hard = [v for v in violations if v.kind != "tag"]
+        soft = [v for v in violations if v.kind == "tag"]
+        return hard, soft
+
+    def summarize_value(self, value: list[entity.EntityMention]) -> str:
+        return f"{len(value)} mention(s)"
+
+    def save_unit(
+        self,
+        ctx: CantoContext,
+        unit: UnitSpec,
+        result: UnitRunResult[list[entity.EntityMention]],
+    ) -> None:
+        mentions_by_unit: dict[str, list[entity.EntityMention]] = ctx.state[
+            "mentions_by_unit"
+        ]
+        mentions_by_unit[unit.unit_id] = list(result.value or [])
+        all_mentions = [
+            m for items in mentions_by_unit.values() for m in items
+        ]
+        entity.write_entities(
+            ctx.canticle, ctx.canto, all_mentions, base_dir=self.base_dir
+        )
+
+
+def run_llm_extraction(
+    canticles: list[str],
+    args: argparse.Namespace,
+    *,
+    generate=None,
+    base_dir: Path | None = None,
+) -> int:
+    """Drive `EntityAdapter` across the selected cantos via `CorpusRunner`."""
+    targets = [
+        (canticle, number)
+        for canticle in canticles
+        for number in api.select_cantos(canticle, args.canto)
+    ]
+    config: RunConfig = config_from_args(args)
+    adapter = EntityAdapter(base_dir=base_dir)
+    report = CorpusRunner().run(
+        targets, adapter=adapter, config=config, generate=generate
     )
-
-    for canticle in canticles:
-        all_cantos = api.cantos(canticle)
-        for number in api.select_cantos(canticle, args.canto):
-            if not args.force and entity.has_entities(canticle, number):
-                ui.log(f"✓ {canticle} {number}: skipped (exists; pass --force to regenerate)")
-                continue
-            c = api.canto(canticle, number)
-            lines = c.lines()
-            nos_all = [l.no for l in lines]
-            texts_all = [l.text for l in lines]
-            text_by_no = dict(zip(nos_all, texts_all))
-            seed_all = extract_canto_mentions_bootstrap(
-                nos_all,
-                texts_all,
-                load_proper_noun_seed(canticle, number),
-                morph.load_morph(canticle, number),
-                dep.load_dep(canticle, number),
-            )
-
-            collected: list[entity.EntityMention] = []
-            units = dep.sentence_groups(nos_all, texts_all, dep.MAX_UNIT_LINES)
-            label = f"{canticle.capitalize()} {number}/{len(all_cantos)}"
-            with ui.progress(len(lines), label=label, dual=True) as prog:
-                for unit in units:
-                    prog.update(unit[0])
-                    tok_lines = []
-                    for no in unit:
-                        toks = " ".join(
-                            f"{i}:{t}"
-                            for i, (t, _, _) in enumerate(entity.alpha_token_offsets(text_by_no[no]), 1)
-                        )
-                        tok_lines.append(f"{no}: {text_by_no[no]}\n   tokens: {toks}")
-                    unit_seeds = [m for m in seed_all if m.start_line in unit and m.end_line in unit]
-                    seed_str = (
-                        "\n".join(
-                            f"{m.start_line}\t{m.start_token}\t{m.end_line}\t{m.end_token}\t{m.mention_type}\t{m.category}\t{m.canonical}\t({m.text})"
-                            for m in unit_seeds
-                        )
-                        if unit_seeds
-                        else "(none)"
-                    )
-                    prompt = LLM_PROMPT_TEMPLATE.format(
-                        canticle=canticle.capitalize(),
-                        canto=number,
-                        token_listing="\n".join(tok_lines),
-                        seed_listing=seed_str,
-                    )
-                    client.unit_nos = unit
-                    client.text_by_no = text_by_no
-                    ui.log("")
-                    client(prompt)
-                    ui.stream.end()
-                    if client.parsed is not None:
-                        collected.extend(client.parsed)
-                    else:
-                        ui.stream.error(
-                            f"✗ {canticle} {number} lines {unit[0]}-{unit[-1]} fell back to seed: {client.problem}"
-                        )
-                        collected.extend(unit_seeds)
-            entity.write_entities(canticle, number, collected)
-            ui.log(f"✓ {canticle} {number}: wrote {len(collected)} entity mentions")
-    return 0
+    return 0 if report.gate_passed else 1
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Entity Mention Layer driver (check, stats, bootstrap, index, LLM build)")
+    parser = argparse.ArgumentParser(
+        description="Entity Mention Layer driver (check, stats, bootstrap, index, LLM build)"
+    )
     parser.add_argument("canticles", nargs="+", choices=["inferno", "purgatorio", "paradiso"])
     parser.add_argument("-c", "--canto", help=api.CANTO_SPEC_HELP)
     parser.add_argument("--check", action="store_true", help="Validate entity TSVs (no model call)")
     parser.add_argument("--stats", action="store_true", help="Validate and report mention statistics")
-    parser.add_argument("--bootstrap", action="store_true", help="Deterministically build entity TSVs from proper_noun + morph + dep + gazetteer")
-    parser.add_argument("--index", action="store_true", help="Aggregate entity/index.tsv across selected cantos")
-    parser.add_argument("--force", action="store_true", help="Overwrite existing canto TSVs during --bootstrap or -m build")
-    parser.add_argument("-m", "--model", help="LLM model for unit-level extraction/refinement via llm7shi")
-    parser.add_argument("--temperature", type=float, default=0.2)
-    parser.add_argument("--think", action="store_true")
+    parser.add_argument(
+        "--bootstrap",
+        action="store_true",
+        help="Deterministically build entity TSVs from proper_noun + morph + dep + gazetteer",
+    )
+    parser.add_argument(
+        "--index",
+        action="store_true",
+        help="Aggregate entity/index.tsv across selected cantos",
+    )
+    add_harness_args(
+        parser,
+        default_model=None,
+        default_max_turns=3,
+        expose_temperature=True,
+        default_temperature=0.2,
+    )
     args = parser.parse_args()
 
     if err := api.check_canto_spec(args.canticles, args.canto):
@@ -338,13 +411,13 @@ def main() -> int:
                 cantos_n += 1
         print(f"Bootstrapped {total} entity mentions across {cantos_n} canto(s).")
 
-    if args.model:
+    if args.model or args.dry_run:
         rc = run_llm_extraction(args.canticles, args)
 
     if args.index:
         build_index(args.canticles, args.canto)
 
-    if args.check or args.stats or not (args.bootstrap or args.model or args.index):
+    if args.check or args.stats or not (args.bootstrap or args.model or args.dry_run or args.index):
         rc = check_cantos(args.canticles, args.canto, show_stats=args.stats)
 
     return rc

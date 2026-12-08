@@ -1,135 +1,92 @@
-"""The reconstruction apparatus: the loop, the gates' shape, the artifact, the
-fix machinery — all indifferent to what a row means.
+"""Generic LLM-in-the-loop corpus processing framework (`HARNESS.md`).
 
-`harness/` was built to reconstruct Layer 5 and, measured after Stage 10 closed,
-turned out to be coupled to that layer by a *type* rather than by behaviour. This
-package is the half that is indifferent. A subject supplies four things and the
-apparatus supplies everything else:
+`dante_corpus.harness` implements the standing design patterns in
+`HARNESS.md` once so that every layer build driver (`entity/`, `case/`,
+`dep/`, `morph/`, `np/`, `skel/`, `proper_noun/`, ...) gets them automatically
+by plugging in a `LayerAdapter`:
 
-| the apparatus asks for | defined in | Layer 5's |
-|---|---|---|
-| `RowCodec` — its row type, order and columns | `rows.py` | `layers.SKEL_CODEC` |
-| `Subject` — its layers and gates 1-2 | `pipeline.py` | `layers.SKEL_SUBJECT` |
-| `Criteria` — its finding levels | `fixrun.py` | the `fixlevel` module |
-| `Observer` — its per-iteration verdict | `fixedcontext.py` | `observe.SkelObserver` |
+- `llm.py` — stateful `llm7shi.Client` adapter (`llm7shi_generate`), quality
+  retry, session-boundary spacing, pacing, `max_length` cap, and `token_usage`.
+- `loop.py` — layer-agnostic bounded `run_unit_loop` with non-raising error
+  discipline and structured `<verdict>` feedback.
+- `runner.py` — `CorpusRunner` driving cantos and units with per-unit immediate
+  persistence, `[index/total]` separators, status bar, and streaming JSONL logs.
+- `log.py` — `JsonlLog` enforcing append+flush durability, atomic summary
+  stripping on resume, and `summary` completion markers.
+- `report.py` — `RunReport` shipping both `metrics()` and `summary()` with gate
+  thresholds and summed per-turn/per-canto timings.
+- `statusline.py` — `HarnessStatusLine` with 429 retry accounting and two-clock
+  `--started-at` support.
+- `cli.py` — standard §9 CLI flags (`add_harness_args`, `config_from_args`).
+- `prompts.py` — `load_prompts()` for L1-heading-sectioned `PROMPT.md` files
+  with automatic SHA-256 `prompt_digest` recording.
+- `testing.py` — `StubGenerate` for deterministic, zero-network testing.
 
-All four of Layer 5's live in the repository's top-level `harness/`, which is
-the driver: the CLI, gate 3's write, the toolset, the skill files and the
-`recon/` artifact tree.
-
-The rule that keeps the two apart: **nothing under `dante_corpus/harness/` may
-import anything else from `dante_corpus`.** `tests/test_harness_boundary.py`
-enforces it, because the coupling grows back silently otherwise.
+Boundary rule: **nothing under `dante_corpus/harness/` may import anything else
+from `dante_corpus`** (`tests/test_harness_boundary.py` enforces this).
 """
 
 from __future__ import annotations
 
-from .artifact import TsvArtifact, render_tsv
-from .fixedcontext import (
-    MAX_ITERATIONS,
-    FixedUnitResult,
-    IterationRecord,
-    Observer,
-    fixed_fallback,
-    parse_rows,
-    render_sigma,
-    rows_from_skel,
-    run_unit_fixed,
-    unit_message,
-    verdict_block,
-)
-from .fixrun import (
-    Criteria,
-    FixPlan,
-    Span,
-    Validator,
-    fix_diagnosis,
-    fix_summary_line,
-    fix_verdict,
-    plan_fix,
-    refusal_note,
-    revert_outcome,
-    row_delta,
-    salvage_by_row,
-    salvage_outcome,
-    salvage_rows,
-)
-from .llm import DEFAULT_MODEL, llm7shi_generate, token_usage
-from .outcome import (
+from .cli import add_harness_args, config_from_args
+from .llm import DEFAULT_MODEL, llm7shi_generate, request_context, token_usage
+from .log import JsonlLog, is_log_complete, load_log
+from .loop import (
+    DEFAULT_MAX_TURNS,
     SAMPLE_VIOLATIONS,
-    CantoReconstruction,
-    UnitOutcome,
-    final_validation_errors,
-    replay_unit_outcome,
-    violation_record,
-)
-from .pipeline import AgentFallback, Subject, progress_separator, reconstruct_canto
-from .report import ReconstructReport, load_log
-from .rows import (
-    ROW_FIELDS,
-    PositionKey,
-    Row,
-    RowCodec,
-    RowKey,
+    AttemptRecord,
+    UnitRunResult,
+    UnitSpec,
     Violation,
-    position_key,
-    row_key,
+    format_feedback,
+    run_unit_loop,
+    violation_dict,
 )
-from .skills import Skill, SkillError
-from .statusline import HarnessStatusLine
+from .prompts import PromptError, PromptSet, load_prompts, prompt_digest
+from .report import SLOW_TURN_SECONDS, RunReport
+from .runner import CantoContext, CorpusRunner, LayerAdapter, RunConfig
+from .statusline import (
+    HarnessStatusLine,
+    progress_separator,
+    progress_subseparator,
+    retry_delta,
+    retry_snapshot,
+)
+from .testing import StubGenerate
 
 __all__ = [
+    "DEFAULT_MAX_TURNS",
     "DEFAULT_MODEL",
-    "MAX_ITERATIONS",
-    "ROW_FIELDS",
     "SAMPLE_VIOLATIONS",
-    "AgentFallback",
-    "CantoReconstruction",
-    "Criteria",
-    "FixPlan",
-    "FixedUnitResult",
+    "SLOW_TURN_SECONDS",
+    "AttemptRecord",
+    "CantoContext",
+    "CorpusRunner",
     "HarnessStatusLine",
-    "IterationRecord",
-    "Observer",
-    "PositionKey",
-    "ReconstructReport",
-    "Row",
-    "RowCodec",
-    "RowKey",
-    "Skill",
-    "SkillError",
-    "Span",
-    "Subject",
-    "TsvArtifact",
-    "UnitOutcome",
-    "Validator",
+    "JsonlLog",
+    "LayerAdapter",
+    "PromptError",
+    "PromptSet",
+    "RunConfig",
+    "RunReport",
+    "StubGenerate",
+    "UnitRunResult",
+    "UnitSpec",
     "Violation",
-    "final_validation_errors",
-    "fix_diagnosis",
-    "fix_summary_line",
-    "fix_verdict",
-    "fixed_fallback",
+    "add_harness_args",
+    "config_from_args",
+    "format_feedback",
+    "is_log_complete",
     "llm7shi_generate",
     "load_log",
-    "parse_rows",
-    "plan_fix",
-    "position_key",
+    "load_prompts",
     "progress_separator",
-    "reconstruct_canto",
-    "refusal_note",
-    "render_sigma",
-    "render_tsv",
-    "replay_unit_outcome",
-    "revert_outcome",
-    "row_delta",
-    "row_key",
-    "rows_from_skel",
-    "run_unit_fixed",
-    "salvage_by_row",
-    "salvage_outcome",
-    "salvage_rows",
+    "progress_subseparator",
+    "prompt_digest",
+    "request_context",
+    "retry_delta",
+    "retry_snapshot",
+    "run_unit_loop",
     "token_usage",
-    "unit_message",
-    "verdict_block",
-    "violation_record",
+    "violation_dict",
 ]

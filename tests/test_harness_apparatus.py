@@ -1,212 +1,392 @@
-"""The apparatus's own tests: what `dante_corpus/harness/` does with no subject.
+"""Deterministic tests for the generic `dante_corpus.harness` framework.
 
-`harness/` closed on 2026-09-08, and its tests went with it into
-`harness/tests/` — but the apparatus did not close: it is the library
-[`../layers/PLAN.md`](../layers/PLAN.md) drives, and a second subject will
-reach exactly the code below. These are the tests that never needed Layer 5 to
-say what they say, so they stay here, in the suite this repository maintains.
-
-The criterion is mechanical, and `test_harness_boundary.py` holds its mirror
-image for the source: **nothing here imports from top-level `harness/`.** Rows
-appear as `SkelRow` where a row is needed, because that is the corpus's own row
-type and the apparatus takes any row a codec can read — not because Layer 5 is
-under test.
-
-What is *not* here, deliberately: everything whose meaning comes from the
-subject. The canto loop over frozen layers, the gates' content, the `--fix`
-levels and their verdicts, the artifact's byte-exactness against `write_skel` —
-those are exercised through Layer 5's bindings in `harness/tests/`, which a
-bare `uv run pytest` no longer collects (`pyproject.toml`'s `testpaths`).
+Exercises skills, streaming JSONL logs & atomic resume, reporting (`metrics()`
+and `summary()`), bounded unit loops with structured error feedback,
+`CorpusRunner` per-unit durability & mid-run interruption recovery, and CLI
+argument wiring — all with `StubGenerate` and zero network/model access.
 """
 
 from __future__ import annotations
 
+import argparse
+import io
+import json
+from dataclasses import dataclass
+from pathlib import Path
+
 import pytest
 
-from dante_corpus.harness import fixedcontext as fx
-from dante_corpus.harness.fixrun import row_delta
-from dante_corpus.harness.report import ReconstructReport
-from dante_corpus.harness.skills import Skill, SkillError
-from dante_corpus.skel.models import SkelRow
-
-
-# --- the skill loader: `skills.py` ---------------------------------------------------------
-
-def write_skill(root, *, front: str, body: str = "Body.", **resources: str):
-    directory = root / "demo"
-    directory.mkdir()
-    (directory / "SKILL.md").write_text(f"---\n{front}\n---\n\n{body}\n", encoding="utf-8")
-    for name, text in resources.items():
-        (directory / f"{name}.md").write_text(text + "\n", encoding="utf-8")
-    return directory
-
-
-# --- the loader --------------------------------------------------------------------------
-
-
-def test_load_reads_frontmatter_body_and_declared_resources(tmp_path):
-    directory = write_skill(
-        tmp_path,
-        front="name: demo\ndescription: A demo skill.\nresources:\n  extra.md: Extra material.",
-        body="Line one.\n\nLine two.",
-        extra="Extra body.",
-    )
-    skill = Skill.load(directory)
-    assert (skill.name, skill.description) == ("demo", "A demo skill.")
-    assert skill.body == "Line one.\n\nLine two."
-    assert skill.resources == {"extra.md": "Extra material."}
-    assert skill.resource("extra.md") == "Extra body."
-
-
-def test_body_and_resources_drop_only_the_files_trailing_newline(tmp_path):
-    # Prompt text is stored exactly as the model receives it, so the only thing
-    # the loader may strip is the newline POSIX puts at the end of a file.
-    directory = write_skill(
-        tmp_path,
-        front="name: demo\ndescription: d\nresources:\n  extra.md: e",
-        body="  indented and  spaced  ",
-        extra="  padded  ",
-    )
-    skill = Skill.load(directory)
-    assert skill.body == "  indented and  spaced  "
-    assert skill.resource("extra.md") == "  padded  "
-
-
-@pytest.mark.parametrize(
-    "front, message",
-    [
-        ("description: d", "'name:'"),
-        ("name: demo", "'description:'"),
-        ("name: demo\ndescription: d\nresources:\n  missing.md: m", "missing resource"),
-    ],
+from dante_corpus.harness import (
+    SLOW_TURN_SECONDS,
+    CantoContext,
+    CorpusRunner,
+    JsonlLog,
+    PromptError,
+    RunConfig,
+    RunReport,
+    StubGenerate,
+    UnitSpec,
+    add_harness_args,
+    config_from_args,
+    is_log_complete,
+    load_log,
+    load_prompts,
+    run_unit_loop,
 )
-def test_load_refuses_an_incomplete_skill(tmp_path, front, message):
-    directory = write_skill(tmp_path, front=front)
-    with pytest.raises(SkillError, match=message):
-        Skill.load(directory)
 
 
-def test_load_refuses_a_document_without_frontmatter(tmp_path):
-    directory = tmp_path / "demo"
-    directory.mkdir()
-    (directory / "SKILL.md").write_text("No frontmatter here.\n", encoding="utf-8")
-    with pytest.raises(SkillError, match="frontmatter fence"):
-        Skill.load(directory)
+@dataclass(frozen=True)
+class _V:
+    line: int
+    kind: str
+    detail: str
 
 
-def test_load_refuses_a_missing_directory(tmp_path):
-    with pytest.raises(SkillError, match="no SKILL.md"):
-        Skill.load(tmp_path / "absent")
+# --- 1. Prompts (`prompts.py`) -----------------------------------------------------------
 
 
-def test_an_undeclared_resource_does_not_load(tmp_path):
-    # The frontmatter is the manifest: a stray file beside SKILL.md is a mistake,
-    # not an extension point that silently starts feeding the model.
-    directory = write_skill(tmp_path, front="name: demo\ndescription: d")
-    (directory / "stray.md").write_text("Stray.\n", encoding="utf-8")
-    skill = Skill.load(directory)
-    with pytest.raises(SkillError, match="not declared"):
-        skill.resource("stray.md")
-
-
-def test_digest_covers_every_file_and_changes_with_the_wording(tmp_path):
-    directory = write_skill(
-        tmp_path,
-        front="name: demo\ndescription: d\nresources:\n  extra.md: e",
-        extra="Extra body.",
+def test_load_prompts_parses_multiple_l1_sections_and_preserves_l2_and_fences(tmp_path):
+    md = tmp_path / "PROMPT.md"
+    md.write_text(
+        "# System Prompt\n\n"
+        "Main instructions.\n\n"
+        "## Rules\n\n"
+        "```python\n"
+        "# not a heading inside code fence\n"
+        "x = 1\n"
+        "```\n\n"
+        "# User Prompt Template\n\n"
+        "Solve: {input}\n",
+        encoding="utf-8",
     )
-    before = Skill.load(directory).digest()
-    assert Skill.load(directory).digest() == before  # stable across loads
-    (directory / "extra.md").write_text("Extra body, revised.\n", encoding="utf-8")
-    assert Skill.load(directory).digest() != before
+    prompts = load_prompts(tmp_path)
+    assert list(prompts) == ["System Prompt", "User Prompt Template"]
+    assert "## Rules" in prompts["System Prompt"]
+    assert "# not a heading inside code fence" in prompts["System Prompt"]
+    assert prompts["User Prompt Template"] == "Solve: {input}"
+
+    before = prompts.digest()
+    assert load_prompts(md).digest() == before
+    md.write_text(md.read_text("utf-8") + "\nExtra.\n", encoding="utf-8")
+    assert load_prompts(tmp_path).digest() != before
 
 
-# --- the bounded step's wire: $\Sigma$ in and out (`fixedcontext.py`) --------------------
+def test_load_prompts_errors(tmp_path):
+    with pytest.raises(PromptError, match="not found"):
+        load_prompts(tmp_path / "missing")
 
-def test_parse_rows_reads_the_block_and_skips_the_furniture():
-    text = (
-        "reasoning\n<rows>\n"
-        "line\ttoken\tword\trole\targ_line\targ_token\n"
-        "2\t2\tritrovai\tsubj\t0\t0\n"
-        "3\t0\t\t\t0\t0\n"  # the artifact's empty-line filler: not a row
-        "garbage line without fields\n"
-        "</rows>\ntrailing prose"
-    )
-    rows = fx.parse_rows(text)
-    assert rows == [
+    no_h1 = tmp_path / "no_h1.md"
+    no_h1.write_text("## Only L2\n\nBody.\n", encoding="utf-8")
+    with pytest.raises(PromptError, match="no L1 heading"):
+        load_prompts(no_h1)
+
+    dup = tmp_path / "dup.md"
+    dup.write_text("# System Prompt\nA\n# System Prompt\nB\n", encoding="utf-8")
+    with pytest.raises(PromptError, match="duplicate"):
+        load_prompts(dup)
+
+    ok = tmp_path / "ok.md"
+    ok.write_text("# System Prompt\nBody.\n", encoding="utf-8")
+    with pytest.raises(PromptError, match="missing prompt section"):
+        _ = load_prompts(ok)["Unknown"]
+
+
+# --- 2. Streaming JSONL log & atomic resume (`log.py`) -----------------------------------
+
+
+def test_jsonl_log_streaming_resume_strips_old_summary_and_torn_tail(tmp_path):
+    log_path = tmp_path / "run.log"
+    with JsonlLog(log_path, resume=True) as log:
+        log.append({"record": "unit", "unit_id": "inferno:1:1-3", "passed": True})
+        assert not is_log_complete(log_path)
+        log.write_summary({"units": 1})
+    assert is_log_complete(log_path)
+
+    # Simulate a torn trailing line from an interrupted run.
+    with log_path.open("a", encoding="utf-8") as fh:
+        fh.write('{"record": "unit", "unit_id": "trun')
+
+    with JsonlLog(log_path, resume=True) as log:
+        assert [r["unit_id"] for r in log.prior_records] == ["inferno:1:1-3"]
+        # Summary was stripped atomically on reopen.
+        assert not is_log_complete(log_path)
+        log.append({"record": "unit", "unit_id": "inferno:1:4-6", "passed": True})
+        log.write_summary({"units": 2})
+
+    records = load_log(log_path)
+    assert [r["record"] for r in records] == ["unit", "unit", "summary"]
+    assert is_log_complete(log_path)
+
+
+def test_jsonl_log_truncate_mode_starts_fresh(tmp_path):
+    log_path = tmp_path / "run.log"
+    with JsonlLog(log_path, resume=False) as log:
+        log.append({"record": "unit", "unit_id": "a"})
+    with JsonlLog(log_path, resume=False) as log:
+        assert log.prior_records == []
+        log.append({"record": "unit", "unit_id": "b"})
+    assert [r["unit_id"] for r in load_log(log_path)] == ["b"]
+
+
+# --- 3. Reporting (`report.py`) ----------------------------------------------------------
+
+
+def test_run_report_metrics_and_summary():
+    report = RunReport(layer="demo", gate_pass_rate=0.95)
+    report.add_unit(
         {
-            "line": 2,
-            "token": 2,
-            "word": "ritrovai",
-            "role": "subj",
-            "arg_line": 0,
-            "arg_token": 0,
+            "passed": True,
+            "stop_reason": "settled",
+            "hard_violations": 0,
+            "soft_violations": 0,
+            "turn_seconds": [1.5, SLOW_TURN_SECONDS + 5.0],
+            "elapsed_seconds": 306.5,
         }
+    )
+    report.add_canto(
+        {
+            "passed": True,
+            "elapsed_seconds": 310.0,
+            "api_retries": 2,
+            "api_retry_seconds": 12.5,
+        }
+    )
+
+    m = report.metrics()
+    assert m["units"] == 1
+    assert m["passed_units"] == 1
+    assert m["gate_passed"] is True
+    assert m["slow_turns"] == 1
+    assert m["turn_count"] == 2
+    assert m["api_retries"] == 2
+    assert m["api_retry_seconds"] == 12.5
+
+    text = report.summary()
+    assert "layer: demo" in text
+    assert "gate >= 95% & 0 hard: PASS" in text
+    assert "slow >= 300s: 1" in text
+    assert "api retries: 2" in text
+
+
+# --- 4. Generic unit loop (`loop.py`) ----------------------------------------------------
+
+
+def test_unit_loop_self_corrects_parse_and_hard_errors():
+    unit = UnitSpec(canticle="inferno", canto=1, line_start=1, line_end=3, initial=["seed"])
+    stub = StubGenerate(
+        [
+            "not valid json",
+            json.dumps(["bad"]),
+            json.dumps(["good"]),
+        ]
+    )
+
+    def build_prompt(u: UnitSpec, current, feedback: str | None) -> str:
+        return f"solve {u.unit_id}\n{feedback or ''}"
+
+    def parse(text: str, _u: UnitSpec):
+        data = json.loads(text)  # raises JSONDecodeError on turn 1 -> caught by loop (§7)
+        return data, ""
+
+    def validate(val: list[str], _u: UnitSpec):
+        if val == ["bad"]:
+            return [_V(1, "value", "bad value")], []
+        return [], []
+
+    stream = io.StringIO()
+    res = run_unit_loop(
+        unit=unit,
+        generate=stub,
+        system_prompt="SYS",
+        build_user_prompt=build_prompt,
+        parse=parse,
+        validate=validate,
+        max_turns=3,
+        reset_per_turn=True,
+        progress_stream=stream,
+    )
+    assert res.passed is True
+    assert res.stop_reason == "settled"
+    assert res.value == ["good"]
+    assert len(res.attempts) == 3
+    assert [a.reason for a in res.attempts] == ["parse_error", "hard_invalid", "accepted"]
+    # Fixed-context reset before every turn.
+    assert stub.resets == 3
+    assert all(len(call) == 2 for call in stub.calls)
+    assert "<verdict>" in stub.calls[1][1]["content"]
+    assert "bad value" in stub.calls[2][1]["content"]
+    assert "turn 3: accepted" in stream.getvalue()
+
+
+def test_unit_loop_refusal_preserves_initial_on_budget_exhaustion():
+    unit = UnitSpec(canticle="inferno", canto=1, line_start=1, line_end=3, initial=["seed"])
+    stub = StubGenerate(["bad", "still bad"])
+
+    res = run_unit_loop(
+        unit=unit,
+        generate=stub,
+        system_prompt="SYS",
+        build_user_prompt=lambda u, cur, fb: f"{u.unit_id} {fb or ''}",
+        parse=lambda text, u: (None, "bad format"),
+        max_turns=2,
+    )
+    assert res.passed is False
+    assert res.used_fallback is True
+    assert res.value == ["seed"]
+    assert res.stop_reason == "budget"
+
+
+def test_unit_loop_multi_turn_session_mode_keeps_history():
+    unit = UnitSpec(canticle="inferno", canto=1, line_start=1, line_end=3)
+    stub = StubGenerate(["nope", "ok"])
+
+    res = run_unit_loop(
+        unit=unit,
+        generate=stub,
+        system_prompt="SYS",
+        build_user_prompt=lambda u, cur, fb: f"task {u.unit_id}",
+        parse=lambda text, u: (text, "") if text == "ok" else (None, "try again"),
+        max_turns=2,
+        reset_per_turn=False,
+    )
+    assert res.passed is True
+    assert stub.resets == 1
+    assert len(stub.calls[0]) == 2  # [system, user]
+    assert len(stub.calls[1]) == 4  # [system, user, assistant, feedback-user]
+
+
+# --- 5. CorpusRunner: per-unit durability, interruption & resume (`runner.py`, `cli.py`) -
+
+
+class _DemoAdapter:
+    name = "demo"
+
+    def __init__(self, out_dir: Path, fail_on_unit: str | None = None):
+        self.out_dir = out_dir
+        self.fail_on_unit = fail_on_unit
+        self.saved_calls: list[str] = []
+
+    def _path(self, canticle: str, canto: int) -> Path:
+        return self.out_dir / f"{canticle}_{canto:02d}.json"
+
+    def system_prompt(self) -> str:
+        return "SYSTEM"
+
+    def load_canto(self, canticle: str, canto: int, *, force: bool = False) -> CantoContext:
+        path = self._path(canticle, canto)
+        data = {} if (force or not path.exists()) else json.loads(path.read_text("utf-8"))
+        units = [
+            UnitSpec(canticle=canticle, canto=canto, line_start=1, line_end=3),
+            UnitSpec(canticle=canticle, canto=canto, line_start=4, line_end=6),
+        ]
+        settled = {u.unit_id for u in units if u.unit_id in data}
+        return CantoContext(
+            canticle=canticle,
+            canto=canto,
+            nos=[1, 2, 3, 4, 5, 6],
+            units=units,
+            settled_units=settled,
+            state=data,
+        )
+
+    def build_user_prompt(self, unit: UnitSpec, current, feedback: str | None) -> str:
+        return f"{unit.unit_id}\n{feedback or ''}"
+
+    def parse(self, text: str, unit: UnitSpec):
+        if not text.startswith("OK:"):
+            return None, "missing OK prefix"
+        return text, ""
+
+    def validate(self, value: str, unit: UnitSpec):
+        return [], []
+
+    def save_unit(self, ctx: CantoContext, unit: UnitSpec, result) -> None:
+        if self.fail_on_unit == unit.unit_id:
+            raise KeyboardInterrupt("simulated mid-canto kill")
+        ctx.state[unit.unit_id] = result.value
+        path = self._path(ctx.canticle, ctx.canto)
+        path.write_text(json.dumps(ctx.state, sort_keys=True), encoding="utf-8")
+        self.saved_calls.append(unit.unit_id)
+
+
+def test_corpus_runner_mid_canto_interrupt_and_resume(tmp_path):
+    log_path = tmp_path / "demo.log"
+    out_dir = tmp_path / "out"
+    out_dir.mkdir()
+    runner = CorpusRunner()
+    config = RunConfig(
+        model="stub:test",
+        max_turns=2,
+        log_path=log_path,
+        resume=True,
+        use_statusline=False,
+    )
+
+    # First run: unit 1 settles and persists immediately; simulated kill on unit 2.
+    adapter1 = _DemoAdapter(out_dir, fail_on_unit="inferno:1:4-6")
+    stub1 = StubGenerate(["OK:u1", "OK:u2"])
+    with pytest.raises(KeyboardInterrupt):
+        runner.run(
+            [("inferno", 1)],
+            adapter=adapter1,
+            config=config,
+            generate=stub1,
+            stream=io.StringIO(),
+        )
+
+    # Unit 1 is already durable on disk AND in the JSONL log (without summary marker).
+    assert json.loads((out_dir / "inferno_01.json").read_text("utf-8")) == {
+        "inferno:1:1-3": "OK:u1"
+    }
+    assert not is_log_complete(log_path)
+    assert [r["unit_id"] for r in load_log(log_path) if r["record"] == "unit"] == [
+        "inferno:1:1-3"
     ]
 
-
-def test_parse_rows_accepts_space_separated_rows_and_refuses_no_block():
-    assert fx.parse_rows("<rows>\n2 2 ritrovai subj 0 0\n</rows>")[0]["role"] == "subj"
-    assert fx.parse_rows("I decline to answer") == []
-    assert fx.parse_rows("") == []
-
-
-def test_render_sigma_is_the_artifact_table():
-    assert "no rows on record" in fx.render_sigma([])
-    text = fx.render_sigma(
-        [{"line": 2, "token": 2, "word": "x", "role": "obj", "arg_line": 2, "arg_token": 5}]
+    # Second run: resumes automatically, skips unit 1, runs only unit 2, writes summary.
+    adapter2 = _DemoAdapter(out_dir)
+    stub2 = StubGenerate(["OK:u2"])
+    stream = io.StringIO()
+    report = runner.run(
+        [("inferno", 1)],
+        adapter=adapter2,
+        config=config,
+        generate=stub2,
+        stream=stream,
     )
-    assert text.splitlines()[0].split("\t") == list(fx._TSV_HEADER)
-    assert text.splitlines()[1] == "2\t2\tx\tobj\t2\t5"
+    assert len(stub2.calls) == 1
+    assert adapter2.saved_calls == ["inferno:1:4-6"]
+    assert report.units == 2
+    assert report.passed_units == 2
+    assert is_log_complete(log_path)
+    assert f"records written to {log_path}" in stream.getvalue()
 
 
-# --- the run report: `report.py` -----------------------------------------------------------
-
-def test_report_faces_aggregate_streamed_records():
-    report = ReconstructReport()
-    unit_record = {
-        "record": "unit", "canticle": "inferno", "canto": 1,
-        "line_start": 1, "line_end": 5, "route": "agent", "reason": "no_rows",
-        "passed": False, "token_assertion_errors": 1, "hard_violations": 1,
-        "soft_violations": 2, "violation_kinds": {"tag": 2}, "fallback_seconds": 3.5,
-    }
-    report.add_unit(unit_record)
-    report.add_unit({
-        **unit_record,
-        "passed": True,
-        "token_assertion_errors": 0,
-        "hard_violations": 0,
-        "soft_violations": 0,
-        "violation_kinds": {},
-        "fallback_seconds": None,
-    })
-    report.add_canto_complete(
-        {"record": "canto_complete", "canticle": "inferno", "canto": 1,
-         "units": 2, "passed": False}
+def test_corpus_runner_dry_run_makes_zero_model_calls(tmp_path):
+    adapter = _DemoAdapter(tmp_path)
+    stub = StubGenerate([])
+    stream = io.StringIO()
+    report = CorpusRunner().run(
+        [("inferno", 1)],
+        adapter=adapter,
+        config=RunConfig(dry_run=True, use_statusline=False),
+        generate=stub,
+        stream=stream,
     )
-    report.add_canto_complete(
-        {"record": "canto_complete", "canticle": "inferno", "canto": 2,
-         "units": 1, "passed": True,
-         "commit": {"wrote": True}}
+    assert stub.calls == []
+    assert report.units == 0
+    assert "[dry-run] inferno 1 L1-3" in stream.getvalue()
+
+
+def test_cli_harness_args_round_trip():
+    parser = argparse.ArgumentParser()
+    add_harness_args(parser, default_max_turns=4)
+    args = parser.parse_args(
+        ["-m", "ollama:test", "--max-turns", "5", "--log", "a.log", "--truncate", "--started-at", "1234.5"]
     )
-    metrics = report.metrics()
-    assert metrics["units"] == 2 and metrics["passed_units"] == 1
-    assert metrics["blocked_units"] == 1
-    assert metrics["cantos_passed"] == 1
-    assert metrics["written_cantos"] == 1
-    assert metrics["token_assertion_errors"] == 1
-    assert metrics["fallback_seconds_total"] == 3.5
-    text = report.summary()
-    assert "0 hard / 0 soft" in text
-    assert "written 1" in text
-
-
-# --- the fix machinery's row accounting: `fixrun.py` ---------------------------------------
-
-def test_row_delta_names_the_mechanism():
-    before = {1: [SkelRow(1, 2, "w", "obl", 1, 4), SkelRow(1, 2, "w", "subj", 0, 0)]}
-    after = {1: [SkelRow(1, 2, "w", "obl:di", 1, 4), SkelRow(1, 2, "w", "obj", 1, 5)]}
-    assert row_delta(before, after) == {
-        "rows_before": 2, "rows_after": 2,
-        "rows_added": 1, "rows_removed": 1, "rows_relabelled": 1,
-    }
+    cfg = config_from_args(args)
+    assert cfg.model == "ollama:test"
+    assert cfg.max_turns == 5
+    assert cfg.log_path == "a.log"
+    assert cfg.resume is False
+    assert cfg.started_at == 1234.5

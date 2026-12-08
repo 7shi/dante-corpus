@@ -32,56 +32,21 @@ import argparse
 import sys
 from collections import Counter
 from pathlib import Path
+from typing import Sequence
 
 from dante_corpus import api, case, dep, morph
-from llm7shi.statusline import StatusLine
+from dante_corpus.harness import (
+    CantoContext,
+    CorpusRunner,
+    UnitRunResult,
+    UnitSpec,
+    add_harness_args,
+    config_from_args,
+    load_prompts,
+)
 
-SYSTEM_PROMPT = """\
-You are a morphological analyzer for archaic Italian (Dante's Divine Comedy).
-For the given passage, name the grammatical case of every pronoun marked between ** and **.
-Output ONLY a Markdown table, one row per marked pronoun, with columns:
-| Line | Word | Case |
-
-Rules:
-* Process the marked pronouns strictly left to right, line by line; emit exactly one row per
-  marked pronoun, and none for any unmarked word.
-* Copy Word verbatim from the source, without the ** markers and without the line number.
-* Case must be exactly one of: nominative, accusative, dative, genitive, ablative, locative,
-  vocative, reflexive.
-* Use nominative for a subject, accusative for a direct object, dative for an indirect
-  object or the person something happens to, genitive for a possessor.
-* Use reflexive for a clitic that refers back to the subject or belongs to the verb itself,
-  introducing no participant distinct from the subject: "io **mi** volsi", "**si** mosse",
-  and impersonal or passive si ("**si** vede" = "one sees"). A clitic naming someone other
-  than the subject is accusative or dative as usual — in "**mi** si fu offerto" the si is
-  reflexive but the mi is dative, and in "aiuta**mi**" the mi is accusative.
-* Use ablative for a partitive or prepositional oblique (ne = "of it", "from there"), and
-  locative only where ci / vi means "here" / "there". Ablative also covers accompaniment and
-  means, including the archaic fused forms meco / teco / seco / nosco / vosco ("with me",
-  "with you", "with him"): there is no separate instrumental.
-* Use vocative for a pronoun addressing the hearer directly, not filling a slot of the verb
-  (e.g. "O **tu** che ..."). A pronoun that is the subject of the verb is nominative even
-  when the sentence is addressed to someone.
-* A word may fuse two pronouns (e.g. gliel'). Give one case per pronoun, in reading order,
-  joined with + (e.g. dative+accusative).
-* A word may fuse a verb and a pronoun (e.g. andarmi, dissemi). Give the case of the
-  pronoun only.
-* Output only the table, with no commentary before or after it.
-
-Example input:
-1 Nel mezzo del cammin di nostra vita
-2 **mi** ritrovai per una selva oscura,
-3 ché la diritta via era smarrita.
-4 Ahi quanto a dir qual era è cosa dura
-5 esta selva selvaggia e aspra e forte
-6 **che** nel pensier rinova la paura!
-
-Example output:
-| Line | Word | Case |
-|---|---|---|
-| 2 | mi | reflexive |
-| 6 | che | nominative |
-"""
+PROMPTS = load_prompts(Path(__file__).resolve().parent)
+SYSTEM_PROMPT = PROMPTS["System Prompt"]
 
 RETRIES = 2
 
@@ -136,154 +101,157 @@ def _prompt(nos: list[int], texts: dict[int, str], expected: list[case.Target]) 
     return "Name the case of every marked pronoun in this passage:\n\n" + body
 
 
-def _try_chunk(nos: list[int], texts: dict[int, str],
-               morph_rows: dict[int, tuple[morph.MorphRow, ...]],
-               model: str, ui: StatusLine, label: str,
-               log_path: Path | None = None) -> dict[int, list[case.CaseRow]] | None:
-    """Call the LLM for one chunk and align; None after all retries fail."""
-    from llm7shi import Client
+class CaseAdapter:
+    """`dante_corpus.harness.LayerAdapter` for the pronoun case annex."""
 
-    expected = case.unit_targets(nos, morph_rows)
-    if not expected:
-        return {}
-    prompt = _prompt(nos, texts, expected)
+    name = "case"
 
-    for attempt in range(RETRIES + 1):
-        client = Client(model=model, file=ui.stream, show_params=False)
-        client.set_system_prompt(SYSTEM_PROMPT)
-        table_text = client(prompt).text
-        ui.stream.end()
-        try:
-            rows = case.align_unit(expected, table_text)
-            grouped: dict[int, list[case.CaseRow]] = {}
-            for row in rows:
-                grouped.setdefault(row.line, []).append(row)
-            errors = [
-                f"{no}:{v.kind}:{v.detail}"
-                for no in nos
-                for v in case.validate_line(no, texts[no], morph_rows.get(no, ()),
-                                            grouped.get(no, []))
-            ]
-            if errors:
-                raise ValueError("; ".join(errors[:6]))
-            return grouped
-        except ValueError as exc:
-            msg = (f"  {label} lines {nos[0]}-{nos[-1]}: {exc} "
-                   f"(attempt {attempt + 1}/{RETRIES + 1})")
-            ui.stream.error(msg)
-            if log_path:
-                with log_path.open("a", encoding="utf-8") as f:
-                    f.write(f"=== {label} lines {nos[0]}-{nos[-1]} "
-                            f"attempt {attempt + 1}/{RETRIES + 1} ===\n")
-                    f.write(f"Error: {exc}\n")
-                    f.write("--- response ---\n")
-                    f.write(table_text.strip())
-                    f.write("\n\n")
-    return None
+    def __init__(self, *, chunk_size: int = 12, max_units: int | None = None):
+        self.chunk_size = chunk_size
+        self.max_units = max_units
 
+    def system_prompt(self) -> str:
+        return SYSTEM_PROMPT
 
-def _build_canto(canticle: str, number: int, n_cantos: int, model: str, size: int,
-                 force: bool, dry_run: bool, ui: StatusLine,
-                 log_path: Path | None = None) -> bool:
-    lines = api.canto(canticle, number).lines()
-    texts = {line.no: line.text for line in lines}
-    morph_rows = _morph_rows(canticle, number)
-    if not morph_rows:
-        ui.stream.error(f"  {canticle} {number}: no morph artifact; skipped")
-        return False
+    def prompt_digest(self) -> str:
+        return PROMPTS.digest()
 
-    committed: dict[int, list[case.CaseRow]] = {}
-    if not force and case.has_case(canticle, number):
-        committed = {no: list(rows)
-                     for no, rows in case.load_case(canticle, number).items()}
-    done = set(committed)
+    def load_canto(
+        self, canticle: str, canto: int, *, force: bool = False
+    ) -> CantoContext:
+        lines = api.canto(canticle, canto).lines()
+        nos_all = [line.no for line in lines]
+        texts = {line.no: line.text for line in lines}
+        morph_rows = _morph_rows(canticle, canto)
+        if not morph_rows:
+            return CantoContext(
+                canticle=canticle,
+                canto=canto,
+                nos=nos_all,
+                units=[],
+                state={"committed": {}},
+            )
 
-    units = _units(canticle, number)
-    all_chunks = _chunks(units, size)
-    # A chunk is pending when a line that *should* carry rows has none yet. Lines with no
-    # pronoun never appear in the artifact, so they can't be used as the resume marker.
-    pending = []
-    for chunk in all_chunks:
-        wanted = {t.line for t in case.unit_targets(chunk, morph_rows)}
-        if wanted and not wanted <= done:
-            pending.append(chunk)
+        committed: dict[int, list[case.CaseRow]] = {}
+        if not force and case.has_case(canticle, canto):
+            committed = {
+                no: list(rows)
+                for no, rows in case.load_case(canticle, canto).items()
+            }
+        done = set(committed)
 
-    label = f"{canticle} {number}/{n_cantos}"
-    if not pending:
-        ui.log(f"[dim]Skip (complete): case/{canticle}/{number:02d}.tsv[/dim]")
-        return True
-    if done:
-        ui.log(f"Resume: case/{canticle}/{number:02d}.tsv "
-               f"({len(done)} line(s) done, {len(pending)} chunk(s) left)")
-
-    if dry_run:
-        for chunk in pending:
-            n = len(case.unit_targets(chunk, morph_rows))
-            ui.log(f"  dry-run: case/{canticle}/{number:02d}.tsv "
-                   f"lines {chunk[0]}-{chunk[-1]} ({n} pronoun(s))")
-        return True
-
-    def flush() -> None:
-        case.write_case(canticle, number,
-                        [(no, committed[no]) for no in sorted(committed)])
-
-    # A chunk the model cannot get past is skipped, not fatal: it leaves its lines empty,
-    # `--check` reports them, and the next run re-requests exactly those. Aborting the canto
-    # instead makes one bad chunk cost every chunk after it — measured on the first corpus
-    # pass as 192 pending chunks from ~23 genuine failures (case/CORRECTIONS.md, *Step 3*).
-    failed: list[list[int]] = []
-
-    with ui.progress(len(lines), start=pending[0][0], label=label) as prog:
-        for chunk in pending:
-            prog.update(chunk[0])
-            short = f"{canticle} {number}"
-            covered = list(chunk)
-            grouped = _try_chunk(chunk, texts, morph_rows, model, ui, short, log_path)
-            if grouped is None and len(chunk) > 1:
-                ui.stream.error(f"  {short}: chunk failed, retrying unit by unit")
-                grouped, covered = {}, []
-                for unit in [u for u in units if u[0] in chunk]:
-                    result = _try_chunk(unit, texts, morph_rows, model, ui, short, log_path)
-                    if result is None:
-                        ui.stream.error(f"  {short}: skipping lines {unit[0]}-{unit[-1]}; "
-                                        f"left empty for the next run")
-                        failed.append(unit)
-                        continue
-                    covered.extend(unit)
-                    grouped.update(result)
-            elif grouped is None:
-                ui.stream.error(f"  {short}: skipping lines {chunk[0]}-{chunk[-1]}; "
-                                f"left empty for the next run")
-                failed.append(chunk)
+        all_chunks = _chunks(_units(canticle, canto), self.chunk_size)
+        units: list[UnitSpec] = []
+        settled: set[str] = set()
+        for chunk in all_chunks:
+            expected = case.unit_targets(chunk, morph_rows)
+            if not expected:
                 continue
-            for no in covered:
-                committed.pop(no, None)
-            committed.update({no: rows for no, rows in grouped.items() if rows})
-            flush()
-    if failed:
-        spans = ", ".join(f"{u[0]}-{u[-1]}" for u in failed)
-        ui.stream.error(f"  {canticle} {number}: {len(failed)} chunk(s) unresolved: {spans}")
-    ui.log(f"Wrote: case/{canticle}/{number:02d}.tsv")
-    return not failed
+            spec = UnitSpec(
+                canticle=canticle,
+                canto=canto,
+                line_start=chunk[0],
+                line_end=chunk[-1],
+                payload={
+                    "nos": list(chunk),
+                    "texts": {no: texts[no] for no in chunk},
+                    "morph_rows": {no: morph_rows.get(no, ()) for no in chunk},
+                    "expected": expected,
+                },
+            )
+            units.append(spec)
+            wanted = {t.line for t in expected}
+            if wanted <= done:
+                settled.add(spec.unit_id)
+
+        if self.max_units is not None:
+            units = units[: self.max_units]
+
+        return CantoContext(
+            canticle=canticle,
+            canto=canto,
+            nos=nos_all,
+            units=units,
+            settled_units=settled,
+            state={"committed": committed},
+        )
+
+    def build_user_prompt(
+        self,
+        unit: UnitSpec,
+        current: dict[int, list[case.CaseRow]] | None,
+        feedback: str | None,
+    ) -> str:
+        prompt = _prompt(
+            unit.payload["nos"],
+            unit.payload["texts"],
+            unit.payload["expected"],
+        )
+        if feedback:
+            return prompt + "\n\n" + feedback
+        return prompt
+
+    def parse(
+        self, text: str, unit: UnitSpec
+    ) -> tuple[dict[int, list[case.CaseRow]] | None, str]:
+        try:
+            rows = case.align_unit(unit.payload["expected"], text)
+        except ValueError as exc:
+            return None, str(exc)
+        grouped: dict[int, list[case.CaseRow]] = {}
+        for row in rows:
+            grouped.setdefault(row.line, []).append(row)
+        return grouped, ""
+
+    def validate(
+        self, value: dict[int, list[case.CaseRow]], unit: UnitSpec
+    ) -> tuple[Sequence[morph.Violation], Sequence[morph.Violation]]:
+        texts = unit.payload["texts"]
+        morph_rows = unit.payload["morph_rows"]
+        hard = [
+            v
+            for no in unit.payload["nos"]
+            for v in case.validate_line(
+                no, texts[no], morph_rows.get(no, ()), value.get(no, [])
+            )
+        ]
+        return hard, []
+
+    def summarize_value(self, value: dict[int, list[case.CaseRow]]) -> str:
+        n = sum(len(rows) for rows in value.values())
+        return f"{n} row(s)"
+
+    def save_unit(
+        self,
+        ctx: CantoContext,
+        unit: UnitSpec,
+        result: UnitRunResult[dict[int, list[case.CaseRow]]],
+    ) -> None:
+        if not result.passed or result.value is None:
+            return
+        committed: dict[int, list[case.CaseRow]] = ctx.state["committed"]
+        for no in unit.payload["nos"]:
+            committed.pop(no, None)
+        committed.update({no: rows for no, rows in result.value.items() if rows})
+        case.write_case(
+            ctx.canticle,
+            ctx.canto,
+            [(no, committed[no]) for no in sorted(committed)],
+        )
 
 
-def build(canticles: list[str], model: str, size: int, force: bool, dry_run: bool,
-          spec: str | None, log_path: Path | None = None) -> int:
-    if log_path:
-        log_path.write_text("", encoding="utf-8")
-    ui = StatusLine()
-    incomplete: list[str] = []
-    for canticle in canticles:
-        n_cantos = len(api.cantos(canticle))
-        numbers = api.select_cantos(canticle, spec)
-        for number in numbers:
-            if not _build_canto(canticle, number, n_cantos, model, size, force, dry_run,
-                                ui, log_path):
-                incomplete.append(f"{canticle} {number}")
-    if incomplete and not dry_run:
-        ui.log(f"[red]Incomplete ({len(incomplete)}): {', '.join(incomplete)}[/red]")
-        ui.log("Re-run to retry only those chunks; --check lists the empty lines.")
-    return 0
+def build(canticles: list[str], args: argparse.Namespace, *, generate=None) -> int:
+    targets = [
+        (canticle, number)
+        for canticle in canticles
+        for number in api.select_cantos(canticle, args.canto)
+    ]
+    config = config_from_args(args)
+    adapter = CaseAdapter(chunk_size=args.chunk)
+    report = CorpusRunner().run(
+        targets, adapter=adapter, config=config, generate=generate
+    )
+    return 0 if report.gate_passed else 1
 
 
 def check(canticles: list[str], spec: str | None) -> int:
@@ -482,11 +450,9 @@ def stats(canticles: list[str], spec: str | None, full: bool = False) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(prog="case.py")
     parser.add_argument("canticles", nargs="+", help="canticle names, e.g. inferno")
-    parser.add_argument("-m", "--model", help="LLM, e.g. google:gemma-4-31b-it")
     parser.add_argument("--chunk", type=int, default=12,
                         help="max lines per LLM call; parse units are never split (default 12)")
     parser.add_argument("-c", "--canto", metavar="SPEC", help=api.CANTO_SPEC_HELP)
-    parser.add_argument("--force", action="store_true", help="rebuild even if artifact exists")
     parser.add_argument("--check", action="store_true", help="validate artifacts, no model call")
     parser.add_argument("--clean", action="store_true",
                         help="remove chunks with violations, then exit")
@@ -494,10 +460,7 @@ def main() -> int:
                         help="census + the post-freeze dep adjudication, no model call")
     parser.add_argument("--full", action="store_true",
                         help="with --stats, list every candidate instead of the first 40/20")
-    parser.add_argument("-n", "--dry-run", action="store_true",
-                        help="show pending chunks without calling the LLM")
-    parser.add_argument("--log", nargs="?", const="case.log", metavar="FILE",
-                        help="append failed LLM responses to FILE (default: case.log)")
+    add_harness_args(parser, default_model=None, default_max_turns=3)
     args = parser.parse_args()
 
     if err := api.check_canto_spec(args.canticles, args.canto):
@@ -510,13 +473,10 @@ def main() -> int:
     if args.clean:
         return clean(args.canticles, args.chunk, args.canto)
     if args.dry_run:
-        return build(args.canticles, args.model or "", args.chunk, args.force, True,
-                     args.canto)
+        return build(args.canticles, args)
     if not args.model:
         parser.error("--model is required for building (or pass --check / --stats / --dry-run)")
-    log_path = Path(args.log) if args.log else None
-    return build(args.canticles, args.model, args.chunk, args.force, False, args.canto,
-                 log_path)
+    return build(args.canticles, args)
 
 
 if __name__ == "__main__":

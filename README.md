@@ -27,9 +27,9 @@ This project uses the following Italian text source:
 nested speech quotes, the **canonicalized grammatical-analysis stack** (`morph`, `case`, `np`, `dep`,
 `skel`), and the **entity mention layer** (`entity`) built to support translation and interpretation.
 
-[ARCHITECTURE.md](ARCHITECTURE.md) collects the cross-cutting design patterns shared by the layer
-build drivers and `dante_corpus/harness/` — model access via llm7shi, live-run observability,
-the streaming JSONL log contract, and testing discipline.
+[HARNESS.md](HARNESS.md) is the guide and design reference for writing harness-compliant layer
+build drivers on `dante_corpus/harness/` — `PROMPT.md` management, `LayerAdapter` / `CorpusRunner`,
+live-run observability, streaming JSONL logs & resume, and deterministic testing.
 
 ## Usage
 

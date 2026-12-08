@@ -34,52 +34,21 @@ picking one as a phrase's head, rather than only catching it after the fact in `
 import argparse
 import sys
 from pathlib import Path
+from typing import Sequence
 
 from dante_corpus import api, morph, np
-from llm7shi.statusline import StatusLine
+from dante_corpus.harness import (
+    CantoContext,
+    CorpusRunner,
+    UnitRunResult,
+    UnitSpec,
+    add_harness_args,
+    config_from_args,
+    load_prompts,
+)
 
-SYSTEM_PROMPT = """\
-You are a syntactic analyzer for archaic Italian (Dante's Divine Comedy).
-For the given numbered source lines, enumerate EVERY noun phrase, exhaustively and
-over-inclusively. Output ONLY a Markdown table with columns:
-| Line | Noun Phrase | Head |
-
-Rules:
-* List every noun phrase, including nested ones: emit the whole phrase AND each smaller noun
-  phrase inside it as separate rows (e.g. both "mezzo del cammin di nostra vita" and "nostra vita").
-* Copy the Noun Phrase verbatim from the source line (a contiguous run of words, no line number).
-* Head is the single head word of the phrase, copied verbatim from it.
-* Line is the source line number the phrase belongs to.
-* It is correct to over-include; do not decide whether a phrase is important.
-* Some input lines may be followed by a "Function words (never choose as Head):" list — words
-  in that list must never be a phrase's Head; if the only candidate head for what would be a
-  phrase is one of them, omit that phrase entirely.
-* Output only the table, with no commentary before or after it.
-
-Example input:
-1 Nel mezzo del cammin di nostra vita
-2 mi ritrovai per una selva oscura,
-3 ché la diritta via era smarrita.
-
-Example output:
-| Line | Noun Phrase | Head |
-|---|---|---|
-| 1 | mezzo del cammin di nostra vita | mezzo |
-| 1 | cammin di nostra vita | cammin |
-| 1 | nostra vita | vita |
-| 2 | una selva oscura | selva |
-| 3 | la diritta via | via |
-
-Example input with function-word hints:
-1 «Osanna, sanctus Deus sabaòth,
-Function words (never choose as Head):
-1: Osanna (interjection)
-
-Example output:
-| Line | Noun Phrase | Head |
-|---|---|---|
-| 1 | sanctus Deus sabaòth | Deus |
-"""
+PROMPTS = load_prompts(Path(__file__).resolve().parent)
+SYSTEM_PROMPT = PROMPTS["System Prompt"]
 
 RETRIES = 2
 
@@ -139,90 +108,6 @@ def _merge_tables(text: str) -> str:
     return "".join(out)
 
 
-def _continue_if_truncated(
-    client, nos: list[int], texts: list[str], table_text: str, ui: StatusLine
-) -> str:
-    """If the chunk's last line produced no NP rows (likely truncation), ask the client to continue."""
-    try:
-        partial, _ = np.align_chunk(nos, texts, table_text)
-    except ValueError:
-        return table_text
-    if partial.get(nos[-1]):  # last line has NPs → not truncated
-        return table_text
-    short = [no for no in nos if not partial.get(no)]
-    short_texts = [texts[nos.index(no)] for no in short]
-    cont_prompt = (
-        "The table was truncated. Please continue with the remaining noun phrases for these lines:\n\n"
-        + "\n".join(f"{no} {text}" for no, text in zip(short, short_texts))
-    )
-    cont_text = client(cont_prompt).text
-    ui.stream.end()
-    return _merge_tables(table_text + "\n" + cont_text)
-
-
-def _hard_violations(nos: list[int], texts: list[str],
-                     aligned: dict[int, list[np.NPSpan]], unaligned: int) -> list[str]:
-    hard: list[str] = []
-    if unaligned:
-        hard.append(f"{unaligned} unalignable NP row(s)")
-    for no, text in zip(nos, texts):
-        for v in np.validate_line(no, text, list(aligned.get(no, []))):
-            if v.kind != "tag":
-                hard.append(f"{no}:{v.detail}")
-    return hard
-
-
-def _try_align(nos: list[int], texts: list[str], model: str,
-               ui: StatusLine, label: str,
-               log_path: Path | None = None,
-               morph_rows: dict[int, list] | None = None) -> dict | None:
-    """Call LLM and align; return aligned dict on success, None after all retries fail."""
-    from llm7shi import Client
-
-    hints = []
-    if morph_rows is not None:
-        for no, text in zip(nos, texts):
-            rows = morph_rows.get(no)
-            if not rows:
-                continue
-            flagged = np.non_content_tokens(text, rows)
-            if flagged:
-                hints.append(
-                    f"{no}: " + ", ".join(f"{word} ({pos})" for word, pos in flagged)
-                )
-    prompt = "List the noun phrases for these lines:\n\n" + "\n".join(
-        f"{no} {text}" for no, text in zip(nos, texts)
-    )
-    if hints:
-        prompt += "\n\nFunction words (never choose as Head):\n" + "\n".join(hints)
-    for attempt in range(RETRIES + 1):
-        client = Client(model=model, file=ui.stream, show_params=False)
-        client.set_system_prompt(SYSTEM_PROMPT)
-        table_text = client(prompt).text
-        ui.stream.end()
-        table_text = _merge_tables(table_text)
-        table_text = _continue_if_truncated(client, nos, texts, table_text, ui)
-        try:
-            aligned, unaligned = np.align_chunk(nos, texts, table_text, morph_rows)
-            hard = _hard_violations(nos, texts, aligned, unaligned)
-            if hard:
-                raise ValueError("; ".join(hard))
-            return aligned
-        except ValueError as exc:
-            msg = (f"  {label} lines {nos[0]}-{nos[-1]}: {exc} "
-                   f"(attempt {attempt + 1}/{RETRIES + 1})")
-            ui.stream.error(msg)
-            if log_path:
-                with log_path.open("a", encoding="utf-8") as f:
-                    f.write(f"=== {label} lines {nos[0]}-{nos[-1]} "
-                            f"attempt {attempt + 1}/{RETRIES + 1} ===\n")
-                    f.write(f"Error: {exc}\n")
-                    f.write("--- response ---\n")
-                    f.write(table_text.strip())
-                    f.write("\n\n")
-    return None
-
-
 def _classify_violations(
     line_no: int, text: str, spans: list[np.NPSpan], morph_rows: list | None
 ) -> tuple[list[morph.Violation], list[morph.Violation]]:
@@ -240,82 +125,231 @@ def _morph_rows(canticle: str, number: int) -> dict[int, list]:
     return {no: list(rows) for no, rows in morph.load_morph(canticle, number).items()}
 
 
-def _build_canto(canticle: str, number: int, n_cantos: int, model: str, size: int,
-                 force: bool, dry_run: bool, ui: StatusLine,
-                 log_path: Path | None = None) -> bool:
-    canto = api.canto(canticle, number)
-    lines = canto.lines()
-    out = [] if force else _load_committed(canticle, number)
-    done = {no for no, _ in out}
-    morph_rows = _morph_rows(canticle, number)
+def _build_prompt(
+    nos: list[int], texts: list[str], morph_rows: dict[int, list] | None
+) -> str:
+    hints = []
+    if morph_rows is not None:
+        for no, text in zip(nos, texts):
+            rows = morph_rows.get(no)
+            if not rows:
+                continue
+            flagged = np.non_content_tokens(text, rows)
+            if flagged:
+                hints.append(
+                    f"{no}: " + ", ".join(f"{word} ({pos})" for word, pos in flagged)
+                )
+    prompt = "List the noun phrases for these lines:\n\n" + "\n".join(
+        f"{no} {text}" for no, text in zip(nos, texts)
+    )
+    if hints:
+        prompt += "\n\nFunction words (never choose as Head):\n" + "\n".join(hints)
+    return prompt
 
-    pending = [chunk for chunk in _chunks(lines, size)
-               if any(line.no not in done for line in chunk)]
-    label = f"{canticle} {number}/{n_cantos}"
-    if not pending:
-        ui.log(f"[dim]Skip (complete): np/{canticle}/{number:02d}.tsv[/dim]")
-        return True
-    if done:
-        ui.log(f"Resume: np/{canticle}/{number:02d}.tsv "
-               f"({len(done)} line(s) done, {len(pending)} chunk(s) left)")
 
-    if dry_run:
-        for chunk in pending:
+class NpAdapter:
+    """`dante_corpus.harness.LayerAdapter` for Layer 3 (noun phrases; build and --fix)."""
+
+    name = "np"
+
+    def __init__(
+        self,
+        *,
+        chunk_size: int = 3,
+        fix_only: bool = False,
+        max_units: int | None = None,
+    ):
+        self.chunk_size = chunk_size
+        self.fix_only = fix_only
+        self.max_units = max_units
+
+    def system_prompt(self) -> str:
+        return SYSTEM_PROMPT
+
+    def prompt_digest(self) -> str:
+        return PROMPTS.digest()
+
+    def load_canto(
+        self, canticle: str, canto: int, *, force: bool = False
+    ) -> CantoContext:
+        lines = api.canto(canticle, canto).lines()
+        nos_all = [line.no for line in lines]
+        lines_by_no = {line.no: line for line in lines}
+        morph_rows = _morph_rows(canticle, canto)
+
+        if self.fix_only:
+            if not np.has_np(canticle, canto) or not morph_rows:
+                return CantoContext(
+                    canticle=canticle,
+                    canto=canto,
+                    nos=nos_all,
+                    units=[],
+                    state={"committed": {}, "morph_rows": morph_rows, "lines_by_no": lines_by_no},
+                )
+            committed = {
+                no: list(spans) for no, spans in np.load_np(canticle, canto).items()
+            }
+            units: list[UnitSpec] = []
+            for no in sorted(committed):
+                line = lines_by_no[no]
+                _, soft_before = _classify_violations(
+                    no, line.text, committed[no], morph_rows.get(no)
+                )
+                tag_before = [v for v in soft_before if "clitic mention" not in v.detail]
+                if not tag_before:
+                    continue
+                units.append(
+                    UnitSpec(
+                        canticle=canticle,
+                        canto=canto,
+                        line_start=no,
+                        line_end=no,
+                        payload={
+                            "nos": [no],
+                            "texts": [line.text],
+                            "morph_rows": {no: morph_rows[no]} if no in morph_rows else {},
+                            "tag_before": len(tag_before),
+                        },
+                        initial={no: list(committed[no])},
+                    )
+                )
+            if self.max_units is not None:
+                units = units[: self.max_units]
+            return CantoContext(
+                canticle=canticle,
+                canto=canto,
+                nos=nos_all,
+                units=units,
+                state={"committed": committed, "morph_rows": morph_rows, "lines_by_no": lines_by_no},
+            )
+
+        committed = {} if force else {no: spans for no, spans in _load_committed(canticle, canto)}
+        done = set(committed)
+        units = []
+        settled: set[str] = set()
+        for chunk in _chunks(lines, self.chunk_size):
             nos = [line.no for line in chunk]
-            ui.log(f"  [dry-run] np/{canticle}/{number:02d}.tsv "
-                   f"lines {nos[0]}-{nos[-1]} ({len(nos)} line(s))")
-        return True
-
-    with ui.progress(len(lines), start=pending[0][0].no, label=label) as prog:
-        for chunk in pending:
-            nos = [line.no for line in chunk]
-            prog.update(nos[0])
             texts = [line.text for line in chunk]
-            label = f"{canticle} {number}"
-            aligned = _try_align(nos, texts, model, ui, label, log_path, morph_rows)
-            if aligned is None and len(chunk) > 1:
-                ui.stream.error(f"  {label}: chunk failed, retrying line by line")
-                aligned = {}
-                for line in chunk:
-                    result = _try_align(
-                        [line.no], [line.text], model, ui, label, log_path, morph_rows
-                    )
-                    if result is None:
-                        ui.stream.error(f"  {label}: giving up at line {line.no}; "
-                                        f"earlier lines saved for resume")
-                        return False
-                    aligned.update(result)
-            elif aligned is None:
-                ui.stream.error(f"  {label}: giving up at line {nos[0]}; "
-                                f"earlier lines saved for resume")
-                return False
-            for line in chunk:
-                rows = morph_rows.get(line.no)
-                if rows:
-                    tokens = [tok for tok, _, _ in np.token_spans(line.text)]
-                    aligned.setdefault(line.no, []).extend(
-                        np.clitic_mentions(line.no, tokens, rows)
-                    )
-            chunk_nos = {line.no for line in chunk}
-            out = [(no, spans) for no, spans in out if no not in chunk_nos]
-            out.extend((line.no, aligned.get(line.no, [])) for line in chunk)
-            out.sort(key=lambda item: item[0])
-            np.write_np(canticle, number, out)
-    ui.log(f"Wrote: np/{canticle}/{number:02d}.tsv")
-    return True
+            spec = UnitSpec(
+                canticle=canticle,
+                canto=canto,
+                line_start=nos[0],
+                line_end=nos[-1],
+                payload={
+                    "nos": nos,
+                    "texts": texts,
+                    "morph_rows": {no: morph_rows[no] for no in nos if no in morph_rows},
+                },
+            )
+            units.append(spec)
+            if all(no in done for no in nos):
+                settled.add(spec.unit_id)
+
+        if self.max_units is not None:
+            units = units[: self.max_units]
+
+        return CantoContext(
+            canticle=canticle,
+            canto=canto,
+            nos=nos_all,
+            units=units,
+            settled_units=settled,
+            state={"committed": committed, "morph_rows": morph_rows, "lines_by_no": lines_by_no},
+        )
+
+    def build_user_prompt(
+        self,
+        unit: UnitSpec,
+        current: dict[int, list[np.NPSpan]] | None,
+        feedback: str | None,
+    ) -> str:
+        prompt = _build_prompt(
+            unit.payload["nos"], unit.payload["texts"], unit.payload["morph_rows"]
+        )
+        if feedback:
+            return prompt + "\n\n" + feedback
+        return prompt
+
+    def parse(
+        self, text: str, unit: UnitSpec
+    ) -> tuple[dict[int, list[np.NPSpan]] | None, str]:
+        nos: list[int] = unit.payload["nos"]
+        texts: list[str] = unit.payload["texts"]
+        morph_rows: dict[int, list] = unit.payload["morph_rows"]
+        table_text = _merge_tables(text)
+        try:
+            aligned, unaligned = np.align_chunk(nos, texts, table_text, morph_rows)
+        except ValueError as exc:
+            return None, str(exc)
+        if unaligned:
+            return None, f"{unaligned} unalignable NP row(s)"
+        for no, line_text in zip(nos, texts):
+            rows = morph_rows.get(no)
+            if rows:
+                tokens = [tok for tok, _, _ in np.token_spans(line_text)]
+                aligned.setdefault(no, []).extend(
+                    np.clitic_mentions(no, tokens, rows)
+                )
+        return aligned, ""
+
+    def validate(
+        self, value: dict[int, list[np.NPSpan]], unit: UnitSpec
+    ) -> tuple[Sequence[morph.Violation], Sequence[morph.Violation]]:
+        morph_rows: dict[int, list] = unit.payload["morph_rows"]
+        hard: list[morph.Violation] = []
+        soft: list[morph.Violation] = []
+        for no, text in zip(unit.payload["nos"], unit.payload["texts"]):
+            h, s = _classify_violations(no, text, list(value.get(no, [])), morph_rows.get(no))
+            hard.extend(h)
+            soft.extend(s)
+        return hard, soft
+
+    def summarize_value(self, value: dict[int, list[np.NPSpan]]) -> str:
+        n = sum(len(spans) for spans in value.values())
+        return f"{n} span(s)"
+
+    def save_unit(
+        self,
+        ctx: CantoContext,
+        unit: UnitSpec,
+        result: UnitRunResult[dict[int, list[np.NPSpan]]],
+    ) -> None:
+        if not result.passed or result.value is None:
+            return
+        committed: dict[int, list[np.NPSpan]] = ctx.state["committed"]
+        if self.fix_only:
+            no = unit.payload["nos"][0]
+            text = unit.payload["texts"][0]
+            new_spans = list(result.value.get(no, []))
+            _, soft_after = _classify_violations(
+                no, text, new_spans, unit.payload["morph_rows"].get(no)
+            )
+            tag_after = [v for v in soft_after if "clitic mention" not in v.detail]
+            if len(tag_after) >= unit.payload["tag_before"]:
+                return
+            committed[no] = new_spans
+        else:
+            for no in unit.payload["nos"]:
+                committed[no] = list(result.value.get(no, []))
+        np.write_np(
+            ctx.canticle,
+            ctx.canto,
+            [(no, committed[no]) for no in sorted(committed)],
+        )
 
 
-def build(canticles: list[str], model: str, size: int, force: bool, dry_run: bool,
-          spec: str | None, log_path: Path | None = None) -> int:
-    if log_path:
-        log_path.write_text("", encoding="utf-8")
-    ui = StatusLine()
-    for canticle in canticles:
-        n_cantos = len(api.cantos(canticle))
-        numbers = api.select_cantos(canticle, spec)
-        for number in numbers:
-            _build_canto(canticle, number, n_cantos, model, size, force, dry_run, ui, log_path)
-    return 0
+def build(canticles: list[str], args: argparse.Namespace, *, generate=None) -> int:
+    targets = [
+        (canticle, number)
+        for canticle in canticles
+        for number in api.select_cantos(canticle, args.canto)
+    ]
+    config = config_from_args(args)
+    adapter = NpAdapter(chunk_size=args.chunk, fix_only=False)
+    report = CorpusRunner().run(
+        targets, adapter=adapter, config=config, generate=generate
+    )
+    return 0 if report.gate_passed else 1
 
 
 def check(canticles: list[str], spec: str | None) -> int:
@@ -440,92 +474,19 @@ def fix_repeats(canticles: list[str], spec: str | None) -> int:
     return 0
 
 
-def _fix_canto(canticle: str, number: int, n_cantos: int, model: str, ui: StatusLine,
-               log_path: Path | None = None) -> tuple[int, int]:
-    """Fix one canto's flagged lines under a progress bar; returns (fixed, attempted)."""
-    data = np.load_np(canticle, number)
-    morph_rows = _morph_rows(canticle, number)
-    if not morph_rows:
-        return 0, 0
-    lines = api.canto(canticle, number).lines()
-    lines_by_no = {line.no: line for line in lines}
-    out: list[tuple[int, list[np.NPSpan]]] = []
-    changed = False
-    fixed = 0
-    attempted = 0
-    label = f"{canticle} {number}/{n_cantos}"
-    with ui.progress(len(lines), label=label) as prog:
-        for no, spans in sorted(data.items()):
-            prog.update(no)
-            spans = list(spans)
-            line = lines_by_no[no]
-            _, soft_before = _classify_violations(no, line.text, spans, morph_rows.get(no))
-            tag_before = [v for v in soft_before if "clitic mention" not in v.detail]
-            if not tag_before:
-                out.append((no, spans))
-                continue
-            attempted += 1
-            result = _try_align([no], [line.text], model, ui, label, log_path, morph_rows)
-            if result is None:
-                out.append((no, spans))
-                continue
-            new_spans = list(result.get(no, []))
-            rows = morph_rows.get(no)
-            if rows:
-                tokens = [tok for tok, _, _ in np.token_spans(line.text)]
-                new_spans.extend(np.clitic_mentions(no, tokens, rows))
-            _, soft_after = _classify_violations(no, line.text, new_spans, morph_rows.get(no))
-            tag_after = [v for v in soft_after if "clitic mention" not in v.detail]
-            if len(tag_after) < len(tag_before):
-                out.append((no, new_spans))
-                fixed += 1
-                changed = True
-                ui.log(f"Fixed {canticle} {number}:{no} — "
-                       f"{len(tag_before)} -> {len(tag_after)} soft violation(s)")
-            else:
-                out.append((no, spans))
-                if log_path:
-                    with log_path.open("a", encoding="utf-8") as f:
-                        f.write(f"=== {label} line {no}: not improved "
-                                f"({len(tag_before)} -> {len(tag_after)}) ===\n")
-                        for v in tag_before:
-                            f.write(f"before: {v.detail}\n")
-                        for v in tag_after:
-                            f.write(f"after:  {v.detail}\n")
-                        f.write("\n")
-    if changed:
-        np.write_np(canticle, number, out)
-        ui.log(f"Wrote: np/{canticle}/{number:02d}.tsv")
-    return fixed, attempted
-
-
-def fix(canticles: list[str], model: str, spec: str | None, log_path: Path | None = None) -> int:
-    """Re-run the model on lines carrying soft ("tag") violations, keeping only real improvements.
-
-    A soft violation can reflect either a genuine Layer 3 omission/over-inclusion or a legitimate
-    reading (Dante substantivizing a function word) — the `che` mistag review (PLAN.md) found
-    both occur in the same population, and telling them apart needed hand review per case. This
-    regenerates each flagged line in isolation (same prompt as `build`) and swaps in the new spans
-    only if they carry strictly fewer tag violations than before, with no new hard violations —
-    a no-worse-off guarantee, not a promise every case clears. Clitic-coverage violations are
-    excluded since `--fix-clitics` already handles those deterministically.
-    """
-    if log_path:
-        log_path.write_text("", encoding="utf-8")
-    ui = StatusLine()
-    fixed = 0
-    attempted = 0
-    for canticle in canticles:
-        n_cantos = len(api.cantos(canticle))
-        numbers = api.select_cantos(canticle, spec)
-        for number in numbers:
-            if not np.has_np(canticle, number):
-                continue
-            f, a = _fix_canto(canticle, number, n_cantos, model, ui, log_path)
-            fixed += f
-            attempted += a
-    print(f"fix complete: {fixed}/{attempted} line(s) improved")
-    return 0
+def fix(canticles: list[str], args: argparse.Namespace, *, generate=None) -> int:
+    """Re-run the model on lines carrying soft ("tag") violations, keeping only real improvements."""
+    targets = [
+        (canticle, number)
+        for canticle in canticles
+        for number in api.select_cantos(canticle, args.canto)
+    ]
+    config = config_from_args(args)
+    adapter = NpAdapter(fix_only=True)
+    report = CorpusRunner().run(
+        targets, adapter=adapter, config=config, generate=generate
+    )
+    return 0 if report.gate_passed else 1
 
 
 def clean(canticles: list[str], size: int, spec: str | None) -> int:
@@ -563,10 +524,8 @@ def clean(canticles: list[str], size: int, spec: str | None) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(prog="np.py")
     parser.add_argument("canticles", nargs="+", help="canticle names, e.g. inferno")
-    parser.add_argument("-m", "--model", help="LLM, e.g. ollama:gpt-oss (required unless --check)")
     parser.add_argument("--chunk", type=int, default=3, help="lines per LLM call (default 3)")
     parser.add_argument("-c", "--canto", metavar="SPEC", help=api.CANTO_SPEC_HELP)
-    parser.add_argument("--force", action="store_true", help="rebuild even if artifact exists")
     parser.add_argument("--check", action="store_true", help="validate artifacts, no model call")
     parser.add_argument("--clean", action="store_true",
                         help="remove chunks with hard violations, then exit")
@@ -576,10 +535,7 @@ def main() -> int:
                         help="reassign duplicate repeated-word spans to distinct occurrences, no model call")
     parser.add_argument("--fix", action="store_true",
                         help="regenerate lines with soft violations, keep only improvements")
-    parser.add_argument("-n", "--dry-run", action="store_true",
-                        help="show pending chunks without calling the LLM")
-    parser.add_argument("--log", nargs="?", const="np.log", metavar="FILE",
-                        help="append failed LLM responses to FILE (default: np.log)")
+    add_harness_args(parser, default_model=None, default_max_turns=3)
     args = parser.parse_args()
 
     if err := api.check_canto_spec(args.canticles, args.canto):
@@ -593,17 +549,15 @@ def main() -> int:
         return fix_repeats(args.canticles, args.canto)
     if args.clean:
         return clean(args.canticles, args.chunk, args.canto)
-    if args.dry_run:
-        return build(args.canticles, args.model or "", args.chunk, args.force, True, args.canto)
-    log_path = Path(args.log) if args.log else None
     if args.fix:
-        if not args.model:
+        if not args.model and not args.dry_run:
             parser.error("--model is required for --fix")
-        return fix(args.canticles, args.model, args.canto, log_path)
+        return fix(args.canticles, args)
+    if args.dry_run:
+        return build(args.canticles, args)
     if not args.model:
         parser.error("--model is required for building (or pass --check / --dry-run)")
-    return build(args.canticles, args.model, args.chunk, args.force, False, args.canto,
-                 log_path)
+    return build(args.canticles, args)
 
 
 if __name__ == "__main__":

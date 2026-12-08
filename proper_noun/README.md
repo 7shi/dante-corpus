@@ -22,4 +22,4 @@ Options:
 - `-m`/`--model`: `llm7shi` model (`ollama:`, `google:`, or `openai:` prefix)
 - `-b`/`--block-size` (default `3`), `--temperature` (default `1.0`), `--think`, `--test`
 
-Requires `dante_corpus`, `llm7shi` (with `statusline` extra; see [`STATUSLINE.md`](STATUSLINE.md)), and a configured LLM backend. Standalone utility outside the [`../ARCHITECTURE.md`](../ARCHITECTURE.md) harness lineage.
+Requires `dante_corpus`, `llm7shi` (with `statusline` extra; see [`STATUSLINE.md`](STATUSLINE.md)), and a configured LLM backend. Runs on `dante_corpus.harness` (see [`../HARNESS.md`](../HARNESS.md)).

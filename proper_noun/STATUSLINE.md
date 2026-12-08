@@ -1,6 +1,6 @@
 # StatusLine: Progress Display in proper_noun.py
 
-`proper_noun.py`'s progress display follows dante-corpus's `ARCHITECTURE.md`
+`proper_noun.py`'s progress display follows dante-corpus's `HARNESS.md`
 §4 ("Live-run observability"), mirroring the pattern used by dante-corpus's
 `skel/skel.py` (specifically `skel/driver_build.py`). This note records the
 design so a future change (or a similar script elsewhere in this repo) can
@@ -54,7 +54,7 @@ this script needs fits inside that one override.
   even when invoked as `-c 5-10`. This folds the "which canto, out of how
   many" fact straight into the bar's label instead of a separate
   `[index/total]` separator line.
-- **The bar's numerator walks the canto's Italian lines** (ARCHITECTURE.md
+- **The bar's numerator walks the canto's Italian lines** (HARNESS.md
   §4's "Canticle Canto Line" convention): `run_canto` calls
   `prog.update(group[0].line_num)` with the first Italian line number of
   the group about to be extracted.
@@ -62,7 +62,7 @@ this script needs fits inside that one override.
   (`ProcessElapsedColumn`, beside the label) reads from this process's own
   start time (`_PROCESS_START`, a module-level constant), so it is the
   whole run's elapsed time end to end - unlike the driver pattern in
-  ARCHITECTURE.md §4, this script needs no `--started-at` threaded in from
+  HARNESS.md §4, this script needs no `--started-at` threaded in from
   a wrapping Makefile, since one process already handles every canticle and
   canto of the run. The right column (`ElapsedColumn(self._started_at,
   monotonic=True)`, after the bar) reads from `self._started_at`, which

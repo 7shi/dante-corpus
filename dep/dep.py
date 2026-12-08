@@ -37,85 +37,22 @@ import argparse
 import dataclasses
 import sys
 from pathlib import Path
+from typing import Sequence
 
 from dante_corpus import api, dep, morph
+from dante_corpus.harness import (
+    CantoContext,
+    CorpusRunner,
+    UnitRunResult,
+    UnitSpec,
+    add_harness_args,
+    config_from_args,
+    load_prompts,
+)
 from dante_corpus.tokenizer import has_alpha, tokenize
-from llm7shi.statusline import StatusLine
 
-SYSTEM_PROMPT = """\
-You are a dependency parser for archaic Italian (Dante's Divine Comedy), following Universal
-Dependencies (UD) relations as used for Italian.
-For the given sentence you receive numbered source lines and a numbered token list. Output
-ONLY a Markdown table with exactly one row per listed token, in order:
-| Line | Token | Word | Deprel | Head Line | Head Token | Head Word |
-
-Rules:
-* Line and Token are copied from the token list; Word is copied verbatim from it.
-* Deprel is a UD relation label (nsubj, obj, iobj, obl, det, amod, advmod, acl:relcl, aux, cop,
-  mark, case, cc, conj, expl, nmod, xcomp, ccomp, advcl, appos, vocative, ...).
-* Head Line / Head Token cite another listed token; Head Word is that token's word, copied
-  verbatim, so the citation can be checked.
-* The sentence's main predicate takes Deprel root with Head Line 0, Head Token 0, Head Word -.
-* Heads may be on a different line than the token — enjambment is common in this text.
-* A contracted preposition+article token (Nel, del, ...) acts as the preposition: case. A verb
-  with a fused enclitic pronoun keeps the verb's own relation.
-* In a stacked preposition ("in su", "per entro", "dietro a", "presso a") only the opening
-  word takes case on the nominal; each later word of the stack takes fixed on the opening word.
-* A relative clause's verb attaches to its antecedent noun with acl:relcl; the relative pronoun
-  (che, cui, qual, ...) takes its own role inside the clause (nsubj, obj, obl, ...).
-* Output only the table, with no commentary before or after it.
-
-Example input:
-Parse the dependencies for this sentence:
-
-1 Nel mezzo del cammin di nostra vita
-2 mi ritrovai per una selva oscura,
-3 ché la diritta via era smarrita.
-
-Tokens (Line.Token Word (POS)):
-1.1 Nel (preposition+article)
-1.2 mezzo (noun)
-1.3 del (preposition+article)
-1.4 cammin (noun)
-1.5 di (preposition)
-1.6 nostra (adjective)
-1.7 vita (noun)
-2.1 mi (pronoun)
-2.2 ritrovai (verb)
-2.3 per (preposition)
-2.4 una (article)
-2.5 selva (noun)
-2.6 oscura (adjective)
-3.1 ché (conjunction)
-3.2 la (article)
-3.3 diritta (adjective)
-3.4 via (noun)
-3.5 era (verb)
-3.6 smarrita (verb (past participle))
-
-Example output:
-| Line | Token | Word | Deprel | Head Line | Head Token | Head Word |
-|---|---|---|---|---|---|---|
-| 1 | 1 | Nel | case | 1 | 2 | mezzo |
-| 1 | 2 | mezzo | obl | 2 | 2 | ritrovai |
-| 1 | 3 | del | case | 1 | 4 | cammin |
-| 1 | 4 | cammin | nmod | 1 | 2 | mezzo |
-| 1 | 5 | di | case | 1 | 7 | vita |
-| 1 | 6 | nostra | det:poss | 1 | 7 | vita |
-| 1 | 7 | vita | nmod | 1 | 4 | cammin |
-| 2 | 1 | mi | expl | 2 | 2 | ritrovai |
-| 2 | 2 | ritrovai | root | 0 | 0 | - |
-| 2 | 3 | per | case | 2 | 5 | selva |
-| 2 | 4 | una | det | 2 | 5 | selva |
-| 2 | 5 | selva | obl | 2 | 2 | ritrovai |
-| 2 | 6 | oscura | amod | 2 | 5 | selva |
-| 3 | 1 | ché | mark | 3 | 6 | smarrita |
-| 3 | 2 | la | det | 3 | 4 | via |
-| 3 | 3 | diritta | amod | 3 | 4 | via |
-| 3 | 4 | via | nsubj | 3 | 6 | smarrita |
-| 3 | 5 | era | aux | 3 | 6 | smarrita |
-| 3 | 6 | smarrita | advcl | 2 | 2 | ritrovai |
-"""
+PROMPTS = load_prompts(Path(__file__).resolve().parent)
+SYSTEM_PROMPT = PROMPTS["System Prompt"]
 
 RETRIES = 2
 
@@ -203,79 +140,6 @@ def _prompt(nos: list[int], texts: list[str], morph_rows: dict[int, list]) -> st
     )
 
 
-def _continue_if_missing(
-    client, nos: list[int], texts: list[str], table_text: str, ui: StatusLine
-) -> str:
-    """If any listed token got no row (likely truncation), ask the client to continue."""
-    try:
-        partial, _ = dep.resolve_chunk(nos, texts, table_text)
-    except ValueError:
-        return table_text
-    missing: list[str] = []
-    for no, text in zip(nos, texts):
-        tokens = _alpha_tokens(text)
-        have = {row.token for row in partial.get(no, [])}
-        for i, tok in enumerate(tokens, start=1):
-            if i not in have:
-                missing.append(f"{no}.{i} {tok}")
-    if not missing:
-        return table_text
-    cont_prompt = (
-        "The table was truncated. Please continue with rows for these tokens:\n\n"
-        + "\n".join(missing)
-    )
-    cont_text = client(cont_prompt).text
-    ui.stream.end()
-    return _merge_tables(table_text + "\n" + cont_text)
-
-
-def _hard_violations(
-    nos: list[int], texts: list[str], rows_by_line: dict[int, list[dep.DepRow]],
-    mismatches: list[str], morph_rows: dict[int, list] | None,
-) -> list[str]:
-    hard = list(mismatches)
-    for v in dep.validate_unit(nos, texts, rows_by_line, morph_rows):
-        if v.kind != "tag":
-            hard.append(f"{v.line}:[{v.kind}] {v.detail}")
-    return hard
-
-
-def _try_parse(
-    nos: list[int], texts: list[str], model: str, ui: StatusLine, label: str,
-    log_path: Path | None = None, morph_rows: dict[int, list] | None = None,
-) -> dict[int, list[dep.DepRow]] | None:
-    """Call LLM and resolve; return rows-by-line on success, None after all retries fail."""
-    from llm7shi import Client
-
-    prompt = _prompt(nos, texts, morph_rows or {})
-    for attempt in range(RETRIES + 1):
-        client = Client(model=model, file=ui.stream, show_params=False)
-        client.set_system_prompt(SYSTEM_PROMPT)
-        table_text = client(prompt).text
-        ui.stream.end()
-        table_text = _merge_tables(table_text)
-        table_text = _continue_if_missing(client, nos, texts, table_text, ui)
-        try:
-            rows_by_line, mismatches = dep.resolve_chunk(nos, texts, table_text)
-            hard = _hard_violations(nos, texts, rows_by_line, mismatches, morph_rows)
-            if hard:
-                raise ValueError("; ".join(hard))
-            return rows_by_line
-        except ValueError as exc:
-            msg = (f"  {label} lines {nos[0]}-{nos[-1]}: {exc} "
-                   f"(attempt {attempt + 1}/{RETRIES + 1})")
-            ui.stream.error(msg)
-            if log_path:
-                with log_path.open("a", encoding="utf-8") as f:
-                    f.write(f"=== {label} lines {nos[0]}-{nos[-1]} "
-                            f"attempt {attempt + 1}/{RETRIES + 1} ===\n")
-                    f.write(f"Error: {exc}\n")
-                    f.write("--- response ---\n")
-                    f.write(table_text.strip())
-                    f.write("\n\n")
-    return None
-
-
 def _classify_violations(
     nos: list[int], texts: list[str], rows_by_line: dict[int, list[dep.DepRow]],
     morph_rows: dict[int, list] | None,
@@ -287,66 +151,201 @@ def _classify_violations(
     return hard, soft
 
 
-def _build_canto(
-    canticle: str, number: int, n_cantos: int, model: str, size: int,
-    force: bool, dry_run: bool, ui: StatusLine, log_path: Path | None = None,
-) -> bool:
-    canto = api.canto(canticle, number)
-    lines = canto.lines()
-    out = [] if force else _load_committed(canticle, number)
-    done = {no for no, _ in out}
-    morph_rows = _morph_rows(canticle, number)
+class DepAdapter:
+    """`dante_corpus.harness.LayerAdapter` for Layer 4 (dependency trees; build and --fix)."""
 
-    units = _units(lines, size)
-    pending = [unit for unit in units if any(line.no not in done for line in unit)]
-    label = f"{canticle} {number}/{n_cantos}"
-    if not pending:
-        ui.log(f"[dim]Skip (complete): dep/{canticle}/{number:02d}.tsv[/dim]")
-        return True
-    if done:
-        ui.log(f"Resume: dep/{canticle}/{number:02d}.tsv "
-               f"({len(done)} line(s) done, {len(pending)} unit(s) left)")
+    name = "dep"
 
-    if dry_run:
-        for unit in pending:
+    def __init__(
+        self,
+        *,
+        chunk_size: int = dep.MAX_UNIT_LINES,
+        fix_only: bool = False,
+        max_units: int | None = None,
+    ):
+        self.chunk_size = chunk_size
+        self.fix_only = fix_only
+        self.max_units = max_units
+
+    def system_prompt(self) -> str:
+        return SYSTEM_PROMPT
+
+    def prompt_digest(self) -> str:
+        return PROMPTS.digest()
+
+    def load_canto(
+        self, canticle: str, canto: int, *, force: bool = False
+    ) -> CantoContext:
+        lines = api.canto(canticle, canto).lines()
+        nos_all = [line.no for line in lines]
+        texts_all = [line.text for line in lines]
+        text_by_no = dict(zip(nos_all, texts_all))
+        morph_rows = _morph_rows(canticle, canto)
+
+        if self.fix_only:
+            if not dep.has_dep(canticle, canto):
+                return CantoContext(
+                    canticle=canticle,
+                    canto=canto,
+                    nos=nos_all,
+                    units=[],
+                    state={"committed": {}},
+                )
+            committed = {
+                no: list(rows) for no, rows in dep.load_dep(canticle, canto).items()
+            }
+            units: list[UnitSpec] = []
+            for group in dep.sentence_groups(nos_all, texts_all, dep.MAX_UNIT_LINES):
+                if any(no not in committed for no in group):
+                    continue
+                unit_texts = [text_by_no[no] for no in group]
+                rows_by_line = {no: list(committed[no]) for no in group}
+                _, soft_before = _classify_violations(
+                    group, unit_texts, rows_by_line, morph_rows
+                )
+                if not soft_before:
+                    continue
+                units.append(
+                    UnitSpec(
+                        canticle=canticle,
+                        canto=canto,
+                        line_start=group[0],
+                        line_end=group[-1],
+                        payload={
+                            "nos": list(group),
+                            "texts": unit_texts,
+                            "morph_rows": {
+                                no: morph_rows[no] for no in group if no in morph_rows
+                            },
+                            "soft_before": len(soft_before),
+                        },
+                        initial=rows_by_line,
+                    )
+                )
+            if self.max_units is not None:
+                units = units[: self.max_units]
+            return CantoContext(
+                canticle=canticle,
+                canto=canto,
+                nos=nos_all,
+                units=units,
+                state={"committed": committed},
+            )
+
+        committed = {} if force else {no: rows for no, rows in _load_committed(canticle, canto)}
+        done = set(committed)
+        units = []
+        settled: set[str] = set()
+        for unit in _units(lines, self.chunk_size):
             nos = [line.no for line in unit]
-            ui.log(f"  [dry-run] dep/{canticle}/{number:02d}.tsv "
-                   f"lines {nos[0]}-{nos[-1]} ({len(nos)} line(s))")
-        return True
-
-    with ui.progress(len(lines), start=pending[0][0].no, label=label) as prog:
-        for unit in pending:
-            nos = [line.no for line in unit]
-            prog.update(nos[0])
             texts = [line.text for line in unit]
-            label = f"{canticle} {number}"
-            rows_by_line = _try_parse(nos, texts, model, ui, label, log_path, morph_rows)
-            if rows_by_line is None:
-                # No per-line fallback: a lone line cannot host cross-line heads, so a parse
-                # unit is the smallest unit worth retrying.
-                ui.stream.error(f"  {label}: giving up at lines {nos[0]}-{nos[-1]}; "
-                                f"earlier units saved for resume")
-                return False
-            unit_nos = set(nos)
-            out = [(no, rows) for no, rows in out if no not in unit_nos]
-            out.extend((no, rows_by_line.get(no, [])) for no in nos)
-            out.sort(key=lambda item: item[0])
-            dep.write_dep(canticle, number, out)
-    ui.log(f"Wrote: dep/{canticle}/{number:02d}.tsv")
-    return True
+            spec = UnitSpec(
+                canticle=canticle,
+                canto=canto,
+                line_start=nos[0],
+                line_end=nos[-1],
+                payload={
+                    "nos": nos,
+                    "texts": texts,
+                    "morph_rows": {no: morph_rows[no] for no in nos if no in morph_rows},
+                },
+            )
+            units.append(spec)
+            if all(no in done for no in nos):
+                settled.add(spec.unit_id)
+
+        if self.max_units is not None:
+            units = units[: self.max_units]
+
+        return CantoContext(
+            canticle=canticle,
+            canto=canto,
+            nos=nos_all,
+            units=units,
+            settled_units=settled,
+            state={"committed": committed},
+        )
+
+    def build_user_prompt(
+        self,
+        unit: UnitSpec,
+        current: dict[int, list[dep.DepRow]] | None,
+        feedback: str | None,
+    ) -> str:
+        prompt = _prompt(
+            unit.payload["nos"], unit.payload["texts"], unit.payload["morph_rows"]
+        )
+        if feedback:
+            return prompt + "\n\n" + feedback
+        return prompt
+
+    def parse(
+        self, text: str, unit: UnitSpec
+    ) -> tuple[dict[int, list[dep.DepRow]] | None, str]:
+        nos: list[int] = unit.payload["nos"]
+        texts: list[str] = unit.payload["texts"]
+        table_text = _merge_tables(text)
+        try:
+            rows_by_line, mismatches = dep.resolve_chunk(nos, texts, table_text)
+        except ValueError as exc:
+            return None, str(exc)
+        if mismatches:
+            return None, "; ".join(mismatches)
+        return rows_by_line, ""
+
+    def validate(
+        self, value: dict[int, list[dep.DepRow]], unit: UnitSpec
+    ) -> tuple[Sequence[morph.Violation], Sequence[morph.Violation]]:
+        return _classify_violations(
+            unit.payload["nos"],
+            unit.payload["texts"],
+            value,
+            unit.payload["morph_rows"],
+        )
+
+    def summarize_value(self, value: dict[int, list[dep.DepRow]]) -> str:
+        n = sum(len(rows) for rows in value.values())
+        return f"{n} row(s)"
+
+    def save_unit(
+        self,
+        ctx: CantoContext,
+        unit: UnitSpec,
+        result: UnitRunResult[dict[int, list[dep.DepRow]]],
+    ) -> None:
+        if not result.passed or result.value is None:
+            return
+        committed: dict[int, list[dep.DepRow]] = ctx.state["committed"]
+        if self.fix_only:
+            _, soft_after = _classify_violations(
+                unit.payload["nos"],
+                unit.payload["texts"],
+                result.value,
+                unit.payload["morph_rows"],
+            )
+            if len(soft_after) >= unit.payload["soft_before"]:
+                return
+        for no in unit.payload["nos"]:
+            committed[no] = list(result.value.get(no, []))
+        dep.write_dep(
+            ctx.canticle,
+            ctx.canto,
+            [(no, committed[no]) for no in sorted(committed)],
+        )
 
 
-def build(canticles: list[str], model: str, size: int, force: bool, dry_run: bool,
-          spec: str | None, log_path: Path | None = None) -> int:
-    if log_path:
-        log_path.write_text("", encoding="utf-8")
-    ui = StatusLine()
-    for canticle in canticles:
-        n_cantos = len(api.cantos(canticle))
-        numbers = api.select_cantos(canticle, spec)
-        for number in numbers:
-            _build_canto(canticle, number, n_cantos, model, size, force, dry_run, ui, log_path)
-    return 0
+def build(canticles: list[str], args: argparse.Namespace, *, generate=None) -> int:
+    targets = [
+        (canticle, number)
+        for canticle in canticles
+        for number in api.select_cantos(canticle, args.canto)
+    ]
+    config = config_from_args(args)
+    adapter = DepAdapter(chunk_size=args.chunk, fix_only=False)
+    report = CorpusRunner().run(
+        targets, adapter=adapter, config=config, generate=generate
+    )
+    return 0 if report.gate_passed else 1
 
 
 def check(canticles: list[str], spec: str | None) -> int:
@@ -473,97 +472,27 @@ def fix_labels(canticles: list[str], spec: str | None) -> int:
     return 0
 
 
-def _fix_canto(
-    canticle: str, number: int, n_cantos: int, model: str, ui: StatusLine,
-    log_path: Path | None = None,
-) -> tuple[int, int]:
-    """Fix one canto's flagged parse units under a progress bar; returns (fixed, attempted)."""
-    data = dep.load_dep(canticle, number)
-    morph_rows = _morph_rows(canticle, number)
-    lines = api.canto(canticle, number).lines()
-    text_by_no = {line.no: line.text for line in lines}
-    nos_all = [line.no for line in lines]
-    texts_all = [line.text for line in lines]
-    out = dict(data)
-    changed = False
-    fixed = 0
-    attempted = 0
-    label = f"{canticle} {number}/{n_cantos}"
-    units = dep.sentence_groups(nos_all, texts_all, dep.MAX_UNIT_LINES)
-    with ui.progress(len(lines), label=label) as prog:
-        for unit in units:
-            prog.update(unit[0])
-            if any(no not in out for no in unit):
-                continue  # unit incomplete; leave it to `build`/resume
-            unit_texts = [text_by_no[no] for no in unit]
-            rows_by_line = {no: list(out[no]) for no in unit}
-            _, soft_before = _classify_violations(unit, unit_texts, rows_by_line, morph_rows)
-            if not soft_before:
-                continue
-            attempted += 1
-            new_rows = _try_parse(unit, unit_texts, model, ui, label, log_path, morph_rows)
-            if new_rows is None:
-                continue
-            _, soft_after = _classify_violations(unit, unit_texts, new_rows, morph_rows)
-            if len(soft_after) < len(soft_before):
-                for no in unit:
-                    out[no] = tuple(new_rows.get(no, []))
-                fixed += 1
-                changed = True
-                ui.log(f"Fixed {canticle} {number}:{unit[0]}-{unit[-1]} — "
-                       f"{len(soft_before)} -> {len(soft_after)} soft violation(s)")
-            elif log_path:
-                with log_path.open("a", encoding="utf-8") as f:
-                    f.write(f"=== {label} lines {unit[0]}-{unit[-1]}: not improved "
-                            f"({len(soft_before)} -> {len(soft_after)}) ===\n")
-                    for v in soft_before:
-                        f.write(f"before: {v.detail}\n")
-                    for v in soft_after:
-                        f.write(f"after:  {v.detail}\n")
-                    f.write("\n")
-    if changed:
-        dep.write_dep(canticle, number, [(no, list(rows)) for no, rows in sorted(out.items())])
-        ui.log(f"Wrote: dep/{canticle}/{number:02d}.tsv")
-    return fixed, attempted
-
-
-def fix(canticles: list[str], model: str, spec: str | None, log_path: Path | None = None) -> int:
-    """Re-run the model on parse units carrying soft ("tag") violations, keeping only real improvements.
-
-    Unlike Layer 3's per-line `--fix` (whose spans never cross lines), a dependency parse unit's
-    rows can head each other across its lines, so the smallest thing worth regenerating is the
-    whole unit, not a single line (mirrors `build`'s no-per-line-fallback rule). Swaps in the
-    regenerated rows only if the unit carries strictly fewer soft violations than before and no
-    new hard ones — `_try_parse` already guarantees zero hard violations in whatever it returns,
-    so the only check needed here is the soft-count improvement. A no-worse-off guarantee, not a
-    promise every case clears.
-    """
-    if log_path:
-        log_path.write_text("", encoding="utf-8")
-    ui = StatusLine()
-    fixed = 0
-    attempted = 0
-    for canticle in canticles:
-        n_cantos = len(api.cantos(canticle))
-        numbers = api.select_cantos(canticle, spec)
-        for number in numbers:
-            if not dep.has_dep(canticle, number):
-                continue
-            f, a = _fix_canto(canticle, number, n_cantos, model, ui, log_path)
-            fixed += f
-            attempted += a
-    print(f"fix complete: {fixed}/{attempted} unit(s) improved")
-    return 0
+def fix(canticles: list[str], args: argparse.Namespace, *, generate=None) -> int:
+    """Re-run the model on parse units carrying soft ("tag") violations, keeping only real improvements."""
+    targets = [
+        (canticle, number)
+        for canticle in canticles
+        for number in api.select_cantos(canticle, args.canto)
+    ]
+    config = config_from_args(args)
+    adapter = DepAdapter(fix_only=True)
+    report = CorpusRunner().run(
+        targets, adapter=adapter, config=config, generate=generate
+    )
+    return 0 if report.gate_passed else 1
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(prog="dep.py")
     parser.add_argument("canticles", nargs="+", help="canticle names, e.g. inferno")
-    parser.add_argument("-m", "--model", help="LLM, e.g. ollama:gpt-oss (required unless --check)")
     parser.add_argument("--chunk", type=int, default=dep.MAX_UNIT_LINES,
                         help=f"max lines per parse unit (default {dep.MAX_UNIT_LINES})")
     parser.add_argument("-c", "--canto", metavar="SPEC", help=api.CANTO_SPEC_HELP)
-    parser.add_argument("--force", action="store_true", help="rebuild even if artifact exists")
     parser.add_argument("--check", action="store_true", help="validate artifacts, no model call")
     parser.add_argument("--clean", action="store_true",
                         help="remove parse units with hard violations, then exit")
@@ -571,10 +500,7 @@ def main() -> int:
                         help="relabel off-vocabulary deprels that are pure respellings, no model call")
     parser.add_argument("--fix", action="store_true",
                         help="regenerate parse units carrying soft violations, keep only improvements")
-    parser.add_argument("-n", "--dry-run", action="store_true",
-                        help="show pending parse units without calling the LLM")
-    parser.add_argument("--log", nargs="?", const="dep.log", metavar="FILE",
-                        help="append failed LLM responses to FILE (default: dep.log)")
+    add_harness_args(parser, default_model=None, default_max_turns=3)
     args = parser.parse_args()
 
     if err := api.check_canto_spec(args.canticles, args.canto):
@@ -586,16 +512,15 @@ def main() -> int:
         return clean(args.canticles, args.chunk, args.canto)
     if args.fix_labels:
         return fix_labels(args.canticles, args.canto)
-    log_path = Path(args.log) if args.log else None
     if args.fix:
-        if not args.model:
+        if not args.model and not args.dry_run:
             parser.error("--model is required for --fix")
-        return fix(args.canticles, args.model, args.canto, log_path)
+        return fix(args.canticles, args)
     if args.dry_run:
-        return build(args.canticles, args.model or "", args.chunk, args.force, True, args.canto)
+        return build(args.canticles, args)
     if not args.model:
         parser.error("--model is required for building (or pass --check / --dry-run)")
-    return build(args.canticles, args.model, args.chunk, args.force, False, args.canto, log_path)
+    return build(args.canticles, args)
 
 
 if __name__ == "__main__":

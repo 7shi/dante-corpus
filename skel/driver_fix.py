@@ -2,18 +2,33 @@
 
 from __future__ import annotations
 
+import argparse
+import contextlib
 import dataclasses
 import re
+import sys
+import time
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable
 
 from dante_corpus import api, dep, morph, skel
-from llm7shi.statusline import StatusLine
+from dante_corpus.harness import (
+    HarnessStatusLine,
+    JsonlLog,
+    RunReport,
+    UnitSpec,
+    config_from_args,
+    progress_separator,
+    request_context,
+    retry_delta,
+    retry_snapshot,
+    run_unit_loop,
+)
 
 try:
-    from .driver_build import _merge_tables, _try_parse
+    from .driver_build import SYSTEM_PROMPT, _merge_tables, _parse_skel_reply, _prompt
     from .driver_ui import (
         _alpha_tokens,
         _apply_unit_repairs,
@@ -30,7 +45,7 @@ try:
         _violation_class,
     )
 except ImportError:
-    from driver_build import _merge_tables, _try_parse
+    from driver_build import SYSTEM_PROMPT, _merge_tables, _parse_skel_reply, _prompt
     from driver_ui import (
         _alpha_tokens,
         _apply_unit_repairs,
@@ -766,38 +781,67 @@ def _violation_subclass(v: morph.Violation, ctx: _UnitContext) -> str:
 
 
 def _ask_class(
-    cls: str, ctx: _UnitContext, vs: list[morph.Violation],
-    rows_by_line: dict[int, list[skel.SkelRow]], model: str, ui: StatusLine, label: str,
-    log_path: Path | None = None, stats: Counter[str] | None = None,
-) -> dict[int, list[skel.SkelRow]] | None:
-    from llm7shi import Client
-
+    cls: str,
+    ctx: _UnitContext,
+    vs: list[morph.Violation],
+    rows_by_line: dict[int, list[skel.SkelRow]],
+    generate: Callable[[list[dict]], str],
+    canticle: str,
+    canto: int,
+    stats: Counter[str] | None = None,
+    log: JsonlLog | None = None,
+) -> tuple[dict[int, list[skel.SkelRow]] | None, float]:
     prompt = _CLASS_PROMPTS[cls]
     question = prompt.ask(ctx, vs)
-    client = Client(model=model, file=ui.stream, show_params=False)
-    client.set_system_prompt(prompt.system)
-    ui.log("")
-    answer = client(question).text
-    ui.stream.end()
-    answer, notes = _split_field_notes(answer)
-    _log_field_notes(
-        log_path, label, ctx.nos, cls, notes,
-        {i: f"{ctx.cite(v.predicate)} {v.role or v.given_role or '-'}"
-         for i, v in enumerate(vs, start=1) if v.predicate is not None},
-        ctx.word,
-    )
+    reset = getattr(generate, "reset", None)
+    if callable(reset):
+        reset()
+    began = time.monotonic()
+    with request_context(
+        canticle=canticle,
+        canto=canto,
+        line_start=ctx.nos[0],
+        line_end=ctx.nos[-1],
+        unit_id=f"{canticle}:{canto}:{ctx.nos[0]}-{ctx.nos[-1]}:{cls}",
+    ):
+        answer = generate(
+            [
+                {"role": "system", "content": prompt.system},
+                {"role": "user", "content": question},
+            ]
+        )
+    seconds = time.monotonic() - began
+    answer, notes = _split_field_notes(str(answer or ""))
+    if log is not None and notes:
+        anchors = {
+            i: f"{ctx.cite(v.predicate)} {v.role or v.given_role or '-'}"
+            for i, v in enumerate(vs, start=1)
+            if v.predicate is not None
+        }
+        for note in notes:
+            if note.pos is not None:
+                anchor = f"{note.pos[0]}.{note.pos[1]} '{ctx.word(note.pos)}'"
+            else:
+                anchor = anchors.get(note.index, "-")
+            log.append(
+                {
+                    "record": "note",
+                    "canticle": canticle,
+                    "canto": canto,
+                    "line_start": ctx.nos[0],
+                    "line_end": ctx.nos[-1],
+                    "class": cls,
+                    "anchor": anchor,
+                    "text": note.text,
+                }
+            )
     trial = {no: list(rows) for no, rows in rows_by_line.items()}
     if not prompt.apply(ctx, vs, trial, answer):
         refused = _is_refusal(cls, vs, answer)
         if stats is not None:
             stats[f"{'refused' if refused else 'unusable'}:{cls}"] += 1
-        if log_path:
-            verdict = ("refused: the reading stands" if refused else "no usable answer")
-            with log_path.open("a", encoding="utf-8") as f:
-                f.write(f"=== {label} lines {ctx.nos[0]}-{ctx.nos[-1]} [{cls}]: "
-                        f"{verdict} ===\n{answer.strip()}\n\n")
-        return None
-    return trial
+        return None, seconds
+    return trial, seconds
 
 
 _CLASS_ORDER = (
@@ -835,8 +879,17 @@ def _split_slot_conflicts(
 
 
 def _fix_canto(
-    canticle: str, number: int, n_cantos: int, model: str, ui: StatusLine,
-    log_path: Path | None = None, whole: bool = True,
+    canticle: str,
+    number: int,
+    generate: Callable[[list[dict]], str] | None,
+    *,
+    max_turns: int = 3,
+    whole: bool = True,
+    dry_run: bool = False,
+    status_line=None,
+    out_stream=None,
+    log: JsonlLog | None = None,
+    report: RunReport | None = None,
 ) -> Counter[str]:
     data = skel.load_skel(canticle, number)
     morph_rows = _morph_rows(canticle, number)
@@ -849,118 +902,270 @@ def _fix_canto(
     texts_all = [line.text for line in lines]
     out = dict(data)
     stats: Counter[str] = Counter()
-    changed = False
-    label = f"{canticle} {number}/{n_cantos}"
+    stream = out_stream if out_stream is not None else sys.stderr
+    canto_started = time.monotonic()
+    snap = retry_snapshot(status_line)
+    canto_passed = True
 
     def commit(rows_by_line: dict[int, list[skel.SkelRow]]) -> None:
-        nonlocal changed
         for no, rows in rows_by_line.items():
             out[no] = tuple(rows)
-        changed = True
-        skel.write_skel(canticle, number,
-                        [(no, list(rows)) for no, rows in sorted(out.items())])
+        skel.write_skel(
+            canticle, number, [(no, list(rows)) for no, rows in sorted(out.items())]
+        )
 
-    with ui.progress(len(lines), label=label) as prog:
+    bar = (
+        status_line.progress(len(lines), label=f"{canticle} {number}")
+        if status_line is not None
+        else contextlib.nullcontext()
+    )
+    with bar as prog:
         for unit in dep.sentence_groups(nos_all, texts_all, dep.MAX_UNIT_LINES):
-            prog.update(unit[0])
+            if prog is not None:
+                prog.update(unit[0])
             if any(no not in out for no in unit):
                 continue
             unit_texts = [text_by_no[no] for no in unit]
             rows_by_line = {no: list(out[no]) for no in unit}
 
             def classify():
-                return _classify_violations(unit, unit_texts, rows_by_line, morph_rows,
-                                            np_rows, dep_rows, case_rows)
+                return _classify_violations(
+                    unit, unit_texts, rows_by_line, morph_rows, np_rows, dep_rows, case_rows
+                )
 
             _, soft = classify()
             if not soft:
                 continue
+            if dry_run:
+                print(
+                    f"  [dry-run] {canticle} {number} L{unit[0]}-{unit[-1]} ({len(soft)} soft)",
+                    file=stream,
+                    flush=True,
+                )
+                continue
+
             stats["units:flagged"] += 1
             opened = len(soft)
+            turn_seconds: list[float] = []
 
-            for r in _apply_unit_repairs(unit, unit_texts, rows_by_line, morph_rows, np_rows,
-                                         dep_rows, case_rows):
+            for r in _apply_unit_repairs(
+                unit, unit_texts, rows_by_line, morph_rows, np_rows, dep_rows, case_rows
+            ):
                 stats[f"repair:{r.kind}"] += 1
             _, after_det = classify()
             if len(after_det) < len(soft):
                 stats["removed:_deterministic"] += len(soft) - len(after_det)
                 commit(rows_by_line)
-                ui.log(f"Repaired {canticle} {number}:{unit[0]}-{unit[-1]} — "
-                       f"{len(soft)} -> {len(after_det)} soft, no model call")
+                print(
+                    f"[{canticle} {number} L{unit[0]}-{unit[-1]}] deterministic repair: "
+                    f"{len(soft)} -> {len(after_det)} soft",
+                    file=stream,
+                    flush=True,
+                )
             soft = after_det
             if not soft:
                 stats["units:cleared_deterministically"] += 1
-                continue
-
-            ctx = _UnitContext(unit, unit_texts, morph_rows, np_rows)
-            by_class: dict[str, list[morph.Violation]] = {}
-            for v in soft:
-                by_class.setdefault(_violation_subclass(v, ctx), []).append(v)
-            by_class = _split_slot_conflicts(by_class)
-            moved = False
-            for cls in _CLASS_ORDER:
-                vs = by_class.get(cls)
-                if not vs or cls not in _CLASS_PROMPTS:
-                    continue
-                stats[f"calls:{cls}"] += 1
-                trial = _ask_class(cls, ctx, vs, rows_by_line, model, ui, label, log_path,
-                                   stats)
-                if trial is None:
-                    continue
-                hard_after, soft_after = _classify_violations(
-                    unit, unit_texts, trial, morph_rows, np_rows, dep_rows, case_rows)
-                if hard_after or not _is_improvement(soft, soft_after):
-                    _log_rejection(log_path, label, unit, cls, soft, soft_after, hard_after)
-                    continue
-                stats[f"removed:{cls}"] += len(soft) - len(soft_after)
-                rows_by_line = trial
-                soft = soft_after
-                moved = True
-                commit(rows_by_line)
-                ui.log(f"Fixed {canticle} {number}:{unit[0]}-{unit[-1]} [{cls}] — "
-                       f"{len(soft_after)} soft left")
-                if not soft:
-                    break
-            if moved:
-                stats["units:improved_by_class"] += 1
-            if not soft:
-                stats["units:cleared"] += 1
-                continue
-
-            if not whole or moved:
-                continue
-            stats["calls:_whole"] += 1
-            hint = _fix_hint(unit, unit_texts, soft, morph_rows)
-            new_rows = _try_parse(unit, unit_texts, model, ui, label, log_path, morph_rows,
-                                  np_rows, dep_rows, hint, case_rows, "_whole")
-            if new_rows is None:
-                continue
-            _, soft_after = _classify_violations(
-                unit, unit_texts, new_rows, morph_rows, np_rows, dep_rows, case_rows)
-            if _is_improvement(soft, soft_after):
-                stats["removed:_whole"] += len(soft) - len(soft_after)
-                stats["units:improved_by_whole"] += 1
-                commit({no: list(new_rows.get(no, [])) for no in unit})
-                ui.log(f"Fixed {canticle} {number}:{unit[0]}-{unit[-1]} [whole] — "
-                       f"{opened} -> {len(soft_after)} soft violation(s)")
             else:
-                _log_rejection(log_path, label, unit, "whole", soft, soft_after, [])
-    if changed:
-        ui.log(f"Wrote: skel/{canticle}/{number:02d}.tsv")
+                ctx = _UnitContext(unit, unit_texts, morph_rows, np_rows)
+                by_class: dict[str, list[morph.Violation]] = {}
+                for v in soft:
+                    by_class.setdefault(_violation_subclass(v, ctx), []).append(v)
+                by_class = _split_slot_conflicts(by_class)
+                moved = False
+                assert generate is not None
+                for cls in _CLASS_ORDER:
+                    vs = by_class.get(cls)
+                    if not vs or cls not in _CLASS_PROMPTS:
+                        continue
+                    stats[f"calls:{cls}"] += 1
+                    trial, sec = _ask_class(
+                        cls, ctx, vs, rows_by_line, generate, canticle, number, stats, log
+                    )
+                    turn_seconds.append(sec)
+                    if trial is None:
+                        continue
+                    hard_after, soft_after = _classify_violations(
+                        unit, unit_texts, trial, morph_rows, np_rows, dep_rows, case_rows
+                    )
+                    if hard_after or not _is_improvement(soft, soft_after):
+                        continue
+                    stats[f"removed:{cls}"] += len(soft) - len(soft_after)
+                    rows_by_line = trial
+                    soft = soft_after
+                    moved = True
+                    commit(rows_by_line)
+                    print(
+                        f"[{canticle} {number} L{unit[0]}-{unit[-1]}] [{cls}] -> "
+                        f"{len(soft_after)} soft ({sec:.1f}s)",
+                        file=stream,
+                        flush=True,
+                    )
+                    if not soft:
+                        break
+                if moved:
+                    stats["units:improved_by_class"] += 1
+                if not soft:
+                    stats["units:cleared"] += 1
+                elif whole and not moved:
+                    stats["calls:_whole"] += 1
+                    hint = _fix_hint(unit, unit_texts, soft, morph_rows)
+                    spec = UnitSpec(
+                        canticle=canticle,
+                        canto=number,
+                        line_start=unit[0],
+                        line_end=unit[-1],
+                        payload={"nos": unit, "texts": unit_texts, "hint": hint},
+                    )
+                    res = run_unit_loop(
+                        unit=spec,
+                        generate=generate,
+                        system_prompt=SYSTEM_PROMPT,
+                        build_user_prompt=lambda u, cur, fb: (
+                            _prompt(unit, unit_texts, morph_rows, np_rows, hint)
+                            + (f"\n\n{fb}" if fb else "")
+                        ),
+                        parse=lambda text, u: _parse_skel_reply(text, unit, unit_texts),
+                        validate=lambda val, u: _classify_violations(
+                            unit, unit_texts, val, morph_rows, np_rows, dep_rows, case_rows
+                        ),
+                        max_turns=max_turns,
+                        progress_stream=stream,
+                    )
+                    turn_seconds.extend(res.turn_seconds)
+                    if res.passed and res.value is not None:
+                        _, soft_after = _classify_violations(
+                            unit, unit_texts, res.value, morph_rows, np_rows, dep_rows, case_rows
+                        )
+                        if _is_improvement(soft, soft_after):
+                            stats["removed:_whole"] += len(soft) - len(soft_after)
+                            stats["units:improved_by_whole"] += 1
+                            rows_by_line = {no: list(res.value.get(no, [])) for no in unit}
+                            soft = soft_after
+                            commit(rows_by_line)
+                            print(
+                                f"[{canticle} {number} L{unit[0]}-{unit[-1]}] [whole] "
+                                f"{opened} -> {len(soft_after)} soft",
+                                file=stream,
+                                flush=True,
+                            )
+
+            unit_passed = len(soft) == 0
+            if not unit_passed:
+                canto_passed = False
+            rec = {
+                "record": "unit",
+                "unit_id": f"{canticle}:{number}:{unit[0]}-{unit[-1]}",
+                "canticle": canticle,
+                "canto": number,
+                "line_start": unit[0],
+                "line_end": unit[-1],
+                "passed": unit_passed,
+                "stop_reason": "settled" if unit_passed else "budget",
+                "hard_violations": 0,
+                "soft_violations": len(soft),
+                "turn_seconds": [round(s, 3) for s in turn_seconds],
+                "elapsed_seconds": round(sum(turn_seconds), 3),
+            }
+            if log is not None:
+                log.append(rec)
+            if report is not None:
+                report.add_unit(rec)
+
+    if not dry_run:
+        canto_rec = {
+            "record": "canto_complete",
+            "canticle": canticle,
+            "canto": number,
+            "passed": canto_passed,
+            "elapsed_seconds": round(time.monotonic() - canto_started, 3),
+        }
+        r_delta = retry_delta(snap, status_line)
+        if r_delta is not None:
+            canto_rec["api_retries"] = r_delta[0]
+            canto_rec["api_retry_seconds"] = round(r_delta[1], 3)
+        if log is not None:
+            log.append(canto_rec)
+        if report is not None:
+            report.add_canto(canto_rec)
     return stats
 
 
-def fix(canticles: list[str], model: str, spec: str | None, log_path: Path | None = None,
-        whole: bool = True) -> int:
-    if log_path:
-        log_path.write_text("", encoding="utf-8")
-    ui = StatusLine()
+def fix(
+    canticles: list[str],
+    args: argparse.Namespace,
+    *,
+    generate: Callable[[list[dict]], str] | None = None,
+) -> int:
+    targets = [
+        (canticle, number)
+        for canticle in canticles
+        for number in api.select_cantos(canticle, args.canto)
+        if skel.has_skel(canticle, number)
+    ]
+    config = config_from_args(args)
+    status_line = (
+        HarnessStatusLine(run_started_at=config.started_at)
+        if (
+            config.use_statusline
+            and HarnessStatusLine is not None
+            and generate is None
+            and not config.dry_run
+        )
+        else None
+    )
+    out_stream = status_line.stream if status_line is not None else sys.stderr
+    report = RunReport(layer="skel-fix")
+    log = (
+        JsonlLog(config.log_path, resume=config.resume and not config.force)
+        if (config.log_path is not None and not config.dry_run)
+        else None
+    )
+
+    print(
+        f"=== skel-fix: {len(targets)} canto(s), model={config.model}, "
+        f"max_turns={config.max_turns} ===",
+        file=out_stream,
+        flush=True,
+    )
     totals: Counter[str] = Counter()
-    for canticle in canticles:
-        n_cantos = len(api.cantos(canticle))
-        for number in api.select_cantos(canticle, spec):
-            if not skel.has_skel(canticle, number):
-                continue
-            totals += _fix_canto(canticle, number, n_cantos, model, ui, log_path, whole)
-    _print_fix_summary(totals, log_path)
-    return 0
+    try:
+        if log is not None:
+            log.open()
+        live_generate = generate
+        if live_generate is None and not config.dry_run:
+            from dante_corpus.harness import llm7shi_generate
+
+            live_generate = llm7shi_generate(
+                model=config.model,
+                temperature=config.temperature,
+                quiet=not config.verbose,
+                file=out_stream,
+                request_log=log.stream if log is not None else None,
+                min_send_interval=config.min_send_interval,
+                max_length=config.max_length,
+            )
+        for index, (canticle, number) in enumerate(targets, start=1):
+            progress_separator(f"{canticle} {number}", index, len(targets), stream=out_stream)
+            totals += _fix_canto(
+                canticle,
+                number,
+                live_generate,
+                max_turns=config.max_turns,
+                whole=bool(getattr(args, "whole", True)),
+                dry_run=config.dry_run,
+                status_line=status_line,
+                out_stream=out_stream,
+                log=log,
+                report=report,
+            )
+        if log is not None and not config.dry_run:
+            log.write_summary(report.metrics(), model=config.model)
+    finally:
+        if log is not None:
+            log.close()
+
+    if log is not None and not config.dry_run:
+        print(f"records written to {log.path}", file=out_stream, flush=True)
+    print(report.summary(), file=out_stream, flush=True)
+    _print_fix_summary(totals, Path(config.log_path) if config.log_path else None)
+    return 0 if report.gate_passed else 1

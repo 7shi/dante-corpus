@@ -59,17 +59,15 @@ from collections import Counter
 from pathlib import Path
 
 from dante_corpus import api, dep, morph, skel
+from dante_corpus.harness import add_harness_args
 
 try:
     from .driver_build import (
         RETRIES,
         SYSTEM_PROMPT,
-        _build_canto,
-        _continue_if_missing,
-        _hard_violations,
+        SkelAdapter,
         _merge_tables,
         _prompt,
-        _try_parse,
         build,
     )
     from .driver_fix import (
@@ -155,12 +153,9 @@ except ImportError:
     from driver_build import (
         RETRIES,
         SYSTEM_PROMPT,
-        _build_canto,
-        _continue_if_missing,
-        _hard_violations,
+        SkelAdapter,
         _merge_tables,
         _prompt,
-        _try_parse,
         build,
     )
     from driver_fix import (
@@ -387,11 +382,9 @@ def repair(canticles: list[str], spec: str | None) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(prog="skel.py")
     parser.add_argument("canticles", nargs="+", help="canticle names, e.g. inferno")
-    parser.add_argument("-m", "--model", help="LLM, e.g. ollama:gpt-oss (required unless --check)")
     parser.add_argument("--chunk", type=int, default=dep.MAX_UNIT_LINES,
                         help=f"max lines per parse unit (default {dep.MAX_UNIT_LINES})")
     parser.add_argument("-c", "--canto", metavar="SPEC", help=api.CANTO_SPEC_HELP)
-    parser.add_argument("--force", action="store_true", help="rebuild even if artifact exists")
     parser.add_argument("--check", action="store_true", help="validate artifacts, no model call")
     parser.add_argument("--stats", action="store_true",
                         help="validate artifacts, no model call; print soft-violation counts by class")
@@ -406,11 +399,7 @@ def main() -> int:
     parser.add_argument("--whole", action=argparse.BooleanOptionalAction, default=True,
                         help="with --fix, fall back to whole-unit regeneration for units the "
                              "targeted questions did not move (default: enabled)")
-    parser.add_argument("-n", "--dry-run", action="store_true",
-                        help="show pending parse units without calling the LLM")
-    parser.add_argument("--log", nargs="?", const="skel.log", metavar="FILE",
-                        help="append failed LLM responses, and the model's own NOTE lines for "
-                             "questions it could not answer cleanly, to FILE (default: skel.log)")
+    add_harness_args(parser, default_model=None, default_max_turns=3)
     args = parser.parse_args()
 
     if err := api.check_canto_spec(args.canticles, args.canto):
@@ -424,16 +413,15 @@ def main() -> int:
         return clean(args.canticles, args.chunk, args.canto)
     if args.repair:
         return repair(args.canticles, args.canto)
-    log_path = Path(args.log) if args.log else None
     if args.fix:
-        if not args.model:
+        if not args.model and not args.dry_run:
             parser.error("--model is required for --fix")
-        return fix(args.canticles, args.model, args.canto, log_path, args.whole)
+        return fix(args.canticles, args)
     if args.dry_run:
-        return build(args.canticles, args.model or "", args.chunk, args.force, True, args.canto)
+        return build(args.canticles, args)
     if not args.model:
         parser.error("--model is required for building (or pass --check / --dry-run)")
-    return build(args.canticles, args.model, args.chunk, args.force, False, args.canto, log_path)
+    return build(args.canticles, args)
 
 
 if __name__ == "__main__":

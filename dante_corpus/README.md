@@ -91,6 +91,6 @@ c.hashes()   -> dict[str, str]            # layer -> sha256
 
 ---
 
-## Generic Reconstruction Apparatus (`harness/`)
+## Generic LLM Execution Framework (`harness/`)
 
-`dante_corpus.harness` is a self-contained, corpus-agnostic LLM reconstruction engine (enforced to import nothing else from `dante_corpus` by `tests/test_harness_boundary.py`). Subjects plug in via four protocols (`RowCodec`, `Subject`, `Criteria`, `Observer`); see `dante_corpus/harness/__init__.py` and [`../ARCHITECTURE.md`](../ARCHITECTURE.md).
+`dante_corpus.harness` is a self-contained, corpus-agnostic LLM-in-the-loop execution framework (enforced to import nothing else from `dante_corpus` by `tests/test_harness_boundary.py`). Layer build drivers declare prompts in `PROMPT.md`, plug in a `LayerAdapter`, and run through `CorpusRunner` + `add_harness_args` to inherit all standing patterns automatically (stateful `llm7shi` Client, structured `<verdict>` retry loop, `HarnessStatusLine`, per-unit durability, atomic JSONL resume, `RunReport`, and `StubGenerate` deterministic testing); see `dante_corpus/harness/__init__.py` and [`../HARNESS.md`](../HARNESS.md).
