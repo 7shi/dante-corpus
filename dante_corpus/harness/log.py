@@ -1,24 +1,19 @@
-"""Streaming JSONL log sink with atomic resume (`HARNESS.md` §5).
+"""Streaming JSONL log sink (`HARNESS.md` §5).
 
 Enforces the standing JSONL log contract automatically for every CLI built on
 `dante_corpus.harness`:
 
 - One JSON object appended and flushed per settled unit of work (durable on
   interrupt).
-- Final `{"record": "summary", ...}` record acts as the completion marker.
-- In `resume=True` mode, an existing log is read at startup: torn/unparsable
-  trailing lines are skipped (never fatal), any superseded `summary` records are
-  stripped atomically (`NamedTemporaryFile` + `os.replace`) so the completion
-  marker stays exact, and prior records are returned to the runner to rebuild
-  aggregates and skip completed work.
-- In `resume=False` mode (truncate), the file is opened fresh (`"w"`).
+- Final `{"record": "summary", ...}` record closes each run.
+- The log is a record only: the runner never reads it back, and resuming is
+  decided from each layer's own output. `append=True` (default) keeps earlier
+  runs' records and appends after them; `append=False` truncates (`--truncate`).
 """
 
 from __future__ import annotations
 
 import json
-import os
-import tempfile
 from pathlib import Path
 from typing import TextIO
 
@@ -55,59 +50,38 @@ def is_log_complete(path: str | Path) -> bool:
     return bool(records) and records[-1].get("record") == "summary"
 
 
-def _rewrite_without_summaries(path: Path, records: list[dict]) -> None:
-    """Atomically rewrite `path` keeping every non-summary record."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    fd, tmp_name = tempfile.mkstemp(
-        dir=str(path.parent),
-        prefix=f".{path.name}.",
-        suffix=".tmp",
-    )
-    try:
-        with os.fdopen(fd, "w", encoding="utf-8") as tmp:
-            for rec in records:
-                tmp.write(json.dumps(rec, ensure_ascii=False) + "\n")
-            tmp.flush()
-            os.fsync(tmp.fileno())
-        os.replace(tmp_name, path)
-    except BaseException:
-        try:
-            os.unlink(tmp_name)
-        except OSError:
-            pass
-        raise
-
-
 class JsonlLog:
-    """Streaming JSONL artifact file supporting both resume and truncate modes.
+    """Streaming JSONL artifact file, opened in append or truncate mode.
 
-    Also exposes `.write(str)` / `.flush()` compatibility if needed, though
-    structured callers should use `append(record)` and `write_summary(metrics)`.
-    A `.request_sink` text-stream view is provided for `llm7shi_generate(request_log=...)`
-    so `llm_request`/`llm_response` records share the same file handle cleanly.
+    Structured callers use `append(record)` and `write_summary(metrics)`. The
+    `.stream` text handle is shared with `llm7shi_generate(request_log=...)` so
+    `llm_request`/`llm_response` records land in the same file.
     """
 
-    def __init__(self, path: str | Path, *, resume: bool = True):
+    def __init__(self, path: str | Path, *, append: bool = True):
         self.path = Path(path)
-        self.resume = resume
-        self.prior_records: list[dict] = []
+        self.append_mode = append
         self._fh: TextIO | None = None
 
-    def open(self) -> list[dict]:
-        """Open the sink, loading prior records and stripping old summaries on resume."""
+    def open(self) -> None:
+        """Open the sink for writing; existing records are never read back.
+
+        In append mode a torn last line (a killed run) is closed with a newline so
+        the next record starts on a line of its own; `load_log` skips the torn one.
+        """
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        if self.resume and self.path.exists():
-            raw = load_log(self.path)
-            had_summary = any(r.get("record") == "summary" for r in raw)
-            kept = [r for r in raw if r.get("record") != "summary"]
-            if had_summary or len(kept) != len(raw):
-                _rewrite_without_summaries(self.path, kept)
-            self.prior_records = kept
-            self._fh = self.path.open("a", encoding="utf-8")
-        else:
-            self.prior_records = []
+        if not self.append_mode:
             self._fh = self.path.open("w", encoding="utf-8")
-        return list(self.prior_records)
+            return
+        torn = False
+        if self.path.exists() and self.path.stat().st_size > 0:
+            with self.path.open("rb") as fh:
+                fh.seek(-1, 2)
+                torn = fh.read(1) != b"\n"
+        self._fh = self.path.open("a", encoding="utf-8")
+        if torn:
+            self._fh.write("\n")
+            self._fh.flush()
 
     @property
     def stream(self) -> TextIO:

@@ -11,8 +11,8 @@ by plugging in a `LayerAdapter`:
   discipline and structured `<verdict>` feedback.
 - `runner.py` — `CorpusRunner` driving cantos and units with per-unit immediate
   persistence, `[index/total]` separators, status bar, and streaming JSONL logs.
-- `log.py` — `JsonlLog` enforcing append+flush durability, atomic summary
-  stripping on resume, and `summary` completion markers.
+- `log.py` — `JsonlLog` enforcing append+flush durability and a `summary`
+  record per run; write-only (resume is decided from layer artifacts).
 - `report.py` — `RunReport` shipping both `metrics()` and `summary()` with gate
   thresholds and summed per-turn/per-canto timings.
 - `statusline.py` — `HarnessStatusLine` with 429 retry accounting and a two-clock

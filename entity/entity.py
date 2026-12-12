@@ -59,6 +59,11 @@ def load_proper_noun_seed(canticle: str, number: int) -> dict[int, list[str]]:
     return out
 
 
+def unit_groups(nos: list[int], texts: list[str]) -> list[list[int]]:
+    """The canto's sentence units (`dep.sentence_groups`), shared by bootstrap and LLM runs."""
+    return [list(g) for g in dep.sentence_groups(nos, texts, dep.MAX_UNIT_LINES)]
+
+
 def bootstrap_canto(canticle: str, number: int, force: bool = False) -> int:
     if not force and entity.has_entities(canticle, number):
         return len(entity.load_entities(canticle, number))
@@ -70,7 +75,9 @@ def bootstrap_canto(canticle: str, number: int, force: bool = False) -> int:
     m_map = morph.load_morph(canticle, number)
     d_map = dep.load_dep(canticle, number)
     mentions = extract_canto_mentions_bootstrap(nos, texts, pn_seed, m_map, d_map)
-    entity.write_entities(canticle, number, mentions)
+    starts = {m.start_line for m in mentions}
+    empty_units = [g[0] for g in unit_groups(nos, texts) if not starts & set(g)]
+    entity.write_entities(canticle, number, mentions, empty_units=empty_units)
     return len(mentions)
 
 
@@ -231,15 +238,21 @@ class EntityAdapter:
             morph.load_morph(canticle, canto),
             dep.load_dep(canticle, canto),
         )
-        groups = dep.sentence_groups(nos_all, texts_all, dep.MAX_UNIT_LINES)
+        groups = unit_groups(nos_all, texts_all)
         if self.max_units is not None:
             groups = groups[: self.max_units]
 
+        # Resume checkpoint is the TSV itself: a unit is processed iff one of its lines holds
+        # a row (a mention or a zero-mention sentinel). The JSONL log is never consulted.
         existing: tuple[entity.EntityMention, ...] = ()
+        row_lines: frozenset[int] = frozenset()
         if not force and entity.has_entities(canticle, canto, base_dir=self.base_dir):
             existing = entity.load_entities(canticle, canto, base_dir=self.base_dir)
+            row_lines = entity.load_row_lines(canticle, canto, base_dir=self.base_dir)
 
         units: list[UnitSpec] = []
+        # Only processed units are kept here and written back: an unprocessed unit must leave
+        # no row in the TSV, or a resumed run would take it as done.
         mentions_by_unit: dict[str, list[entity.EntityMention]] = {}
         settled: set[str] = set()
 
@@ -257,14 +270,11 @@ class EntityAdapter:
                 initial=unit_seeds,
             )
             units.append(spec)
-            if existing:
-                unit_existing = [
-                    m for m in existing if m.start_line in gset and m.end_line in gset
+            if gset & row_lines:
+                mentions_by_unit[spec.unit_id] = [
+                    m for m in existing if m.start_line in gset
                 ]
-                mentions_by_unit[spec.unit_id] = unit_existing
                 settled.add(spec.unit_id)
-            else:
-                mentions_by_unit[spec.unit_id] = list(unit_seeds)
 
         return CantoContext(
             canticle=canticle,
@@ -272,7 +282,10 @@ class EntityAdapter:
             nos=nos_all,
             units=units,
             settled_units=settled,
-            state={"mentions_by_unit": mentions_by_unit},
+            state={
+                "mentions_by_unit": mentions_by_unit,
+                "unit_starts": {u.unit_id: u.line_start for u in units},
+            },
         )
 
     def build_user_prompt(
@@ -338,15 +351,24 @@ class EntityAdapter:
         unit: UnitSpec,
         result: UnitRunResult[list[entity.EntityMention]],
     ) -> None:
+        # A failed unit is not written, so it stays pending and is retried on the next run.
+        if not result.passed or result.value is None:
+            return
         mentions_by_unit: dict[str, list[entity.EntityMention]] = ctx.state[
             "mentions_by_unit"
         ]
-        mentions_by_unit[unit.unit_id] = list(result.value or [])
-        all_mentions = [
-            m for items in mentions_by_unit.values() for m in items
+        mentions_by_unit[unit.unit_id] = list(result.value)
+        unit_starts: dict[str, int] = ctx.state["unit_starts"]
+        all_mentions = [m for items in mentions_by_unit.values() for m in items]
+        empty_units = [
+            unit_starts[uid] for uid, items in mentions_by_unit.items() if not items
         ]
         entity.write_entities(
-            ctx.canticle, ctx.canto, all_mentions, base_dir=self.base_dir
+            ctx.canticle,
+            ctx.canto,
+            all_mentions,
+            base_dir=self.base_dir,
+            empty_units=empty_units,
         )
 
 

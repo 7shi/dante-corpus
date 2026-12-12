@@ -220,8 +220,7 @@ def llm7shi_generate(
     timestamp — except the answer-length cap's regenerations, counted as
     ``max_length_retries`` on the response record (S3.10). The
     reconstruct CLI points this at its own streaming `--log` sink, so the
-    cost records ride the same file as the unit records (canto-scoped,
-    resume-compacted with them).
+    cost records ride the same file as the unit records.
     """
     from llm7shi import Client
 

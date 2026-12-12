@@ -33,7 +33,7 @@ dependencies across all seven harness-using layers (`morph/`, `proper_noun/`, `c
 
 [HARNESS.md](HARNESS.md) is the guide and design reference for writing harness-compliant layer
 build drivers on `dante_corpus/harness/` — `PROMPT.md` management, `LayerAdapter` / `CorpusRunner`,
-live-run observability, streaming JSONL logs & resume, and deterministic testing.
+live-run observability, artifact-based resume, streaming JSONL logs, and deterministic testing.
 
 ## Usage
 

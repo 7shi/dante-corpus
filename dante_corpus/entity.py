@@ -13,6 +13,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, replace
 from pathlib import Path
+from typing import Iterable
 
 from ._paths import ENTITY_DIR
 from .morph import Violation
@@ -254,46 +255,61 @@ def write_entities(
     number: int,
     mentions: list[EntityMention] | tuple[EntityMention, ...],
     base_dir: Path | None = None,
+    *,
+    empty_units: Iterable[int] = (),
 ) -> Path:
+    """Write a canto's mentions; `empty_units` are first lines of processed zero-mention units.
+
+    Each such unit is stored as a sentinel row (`L 0 L 0` with empty text/tags), so resumption
+    can tell "processed, no mentions here" from "not yet processed" by reading the TSV alone.
+    """
     path = _artifact_path(canticle, number, base_dir)
     path.parent.mkdir(parents=True, exist_ok=True)
-    ordered = assign_ids(mentions)
-    out = ["\t".join(_TSV_HEADER)]
-    for m in ordered:
-        out.append(
-            "\t".join([
-                str(m.start_line),
-                str(m.start_token),
-                str(m.end_line),
-                str(m.end_token),
-                m.text,
-                m.mention_type,
-                m.category,
-                m.canonical,
-            ])
+    rows: list[tuple[tuple[int, int, int, int], list[str]]] = [
+        ((no, 0, no, 0), [str(no), "0", str(no), "0", "", "", "", ""])
+        for no in sorted(set(empty_units))
+    ]
+    for m in assign_ids(mentions):
+        rows.append(
+            (
+                m.span_key(),
+                [
+                    str(m.start_line),
+                    str(m.start_token),
+                    str(m.end_line),
+                    str(m.end_token),
+                    m.text,
+                    m.mention_type,
+                    m.category,
+                    m.canonical,
+                ],
+            )
         )
+    rows.sort(key=lambda r: r[0])
+    out = ["\t".join(_TSV_HEADER)] + ["\t".join(cells) for _, cells in rows]
     path.write_text("\n".join(out) + "\n", encoding="utf-8")
     return path
 
 
-def load_entities(
-    canticle: str,
-    number: int,
-    base_dir: Path | None = None,
-) -> tuple[EntityMention, ...]:
-    path = _artifact_path(canticle, number, base_dir)
-    if not path.exists():
-        raise FileNotFoundError(path)
-    raw: list[EntityMention] = []
+def _read_rows(path: Path) -> tuple[list[EntityMention], set[int]]:
+    """Parse a TSV into `(mentions, row_lines)`; `row_lines` holds every row's start line,
+    sentinels included. A row with `start_token == 0` is a zero-mention sentinel."""
+    mentions: list[EntityMention] = []
+    row_lines: set[int] = set()
     for lineno, line in enumerate(path.read_text(encoding="utf-8").splitlines()):
         if lineno == 0 or not line.strip():
             continue
         cells = line.split("\t")
         cells += [""] * (len(_TSV_HEADER) - len(cells))
-        raw.append(
+        start_line = int(cells[0])
+        start_token = int(cells[1])
+        row_lines.add(start_line)
+        if start_token == 0:
+            continue
+        mentions.append(
             EntityMention(
-                start_line=int(cells[0]),
-                start_token=int(cells[1]),
+                start_line=start_line,
+                start_token=start_token,
                 end_line=int(cells[2]),
                 end_token=int(cells[3]),
                 text=cells[4],
@@ -302,4 +318,34 @@ def load_entities(
                 canonical=cells[7],
             )
         )
-    return assign_ids(raw)
+    return mentions, row_lines
+
+
+def load_entities(
+    canticle: str,
+    number: int,
+    base_dir: Path | None = None,
+) -> tuple[EntityMention, ...]:
+    """Load a canto's mentions (zero-mention sentinel rows are skipped)."""
+    path = _artifact_path(canticle, number, base_dir)
+    if not path.exists():
+        raise FileNotFoundError(path)
+    mentions, _ = _read_rows(path)
+    return assign_ids(mentions)
+
+
+def load_row_lines(
+    canticle: str,
+    number: int,
+    base_dir: Path | None = None,
+) -> frozenset[int]:
+    """Start lines of every TSV row, sentinels included: the resume checkpoint.
+
+    A unit is processed iff one of its lines appears here (it holds a mention or a sentinel).
+    Returns an empty set when the artifact does not exist.
+    """
+    path = _artifact_path(canticle, number, base_dir)
+    if not path.exists():
+        return frozenset()
+    _, row_lines = _read_rows(path)
+    return frozenset(row_lines)

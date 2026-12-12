@@ -1116,7 +1116,7 @@ def fix(
     out_stream = status_line.stream if status_line is not None else sys.stderr
     report = RunReport(layer="skel-fix")
     log = (
-        JsonlLog(config.log_path, resume=config.resume and not config.force)
+        JsonlLog(config.log_path, append=config.log_append)
         if (config.log_path is not None and not config.dry_run)
         else None
     )

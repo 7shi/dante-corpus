@@ -91,12 +91,12 @@ def test_load_prompts_errors(tmp_path):
         _ = load_prompts(ok)["Unknown"]
 
 
-# --- 2. Streaming JSONL log & atomic resume (`log.py`) -----------------------------------
+# --- 2. Streaming JSONL log (`log.py`) ---------------------------------------------------
 
 
-def test_jsonl_log_streaming_resume_strips_old_summary_and_torn_tail(tmp_path):
+def test_jsonl_log_appends_runs_and_survives_torn_tail(tmp_path):
     log_path = tmp_path / "run.log"
-    with JsonlLog(log_path, resume=True) as log:
+    with JsonlLog(log_path) as log:
         log.append({"record": "unit", "unit_id": "inferno:1:1-3", "passed": True})
         assert not is_log_complete(log_path)
         log.write_summary({"units": 1})
@@ -106,24 +106,23 @@ def test_jsonl_log_streaming_resume_strips_old_summary_and_torn_tail(tmp_path):
     with log_path.open("a", encoding="utf-8") as fh:
         fh.write('{"record": "unit", "unit_id": "trun')
 
-    with JsonlLog(log_path, resume=True) as log:
-        assert [r["unit_id"] for r in log.prior_records] == ["inferno:1:1-3"]
-        # Summary was stripped atomically on reopen.
-        assert not is_log_complete(log_path)
+    # A new run appends after the earlier records (each run keeps its own summary);
+    # the torn line is closed off so the next record is not glued onto it.
+    with JsonlLog(log_path) as log:
         log.append({"record": "unit", "unit_id": "inferno:1:4-6", "passed": True})
-        log.write_summary({"units": 2})
+        log.write_summary({"units": 1})
 
     records = load_log(log_path)
-    assert [r["record"] for r in records] == ["unit", "unit", "summary"]
+    assert [r["record"] for r in records] == ["unit", "summary", "unit", "summary"]
+    assert records[2]["unit_id"] == "inferno:1:4-6"
     assert is_log_complete(log_path)
 
 
 def test_jsonl_log_truncate_mode_starts_fresh(tmp_path):
     log_path = tmp_path / "run.log"
-    with JsonlLog(log_path, resume=False) as log:
+    with JsonlLog(log_path, append=False) as log:
         log.append({"record": "unit", "unit_id": "a"})
-    with JsonlLog(log_path, resume=False) as log:
-        assert log.prior_records == []
+    with JsonlLog(log_path, append=False) as log:
         log.append({"record": "unit", "unit_id": "b"})
     assert [r["unit_id"] for r in load_log(log_path)] == ["b"]
 
@@ -318,7 +317,6 @@ def test_corpus_runner_mid_canto_interrupt_and_resume(tmp_path):
         model="stub:test",
         max_turns=2,
         log_path=log_path,
-        resume=True,
         use_statusline=False,
     )
 
@@ -343,7 +341,7 @@ def test_corpus_runner_mid_canto_interrupt_and_resume(tmp_path):
         "inferno:1:1-3"
     ]
 
-    # Second run: resumes automatically, skips unit 1, runs only unit 2, writes summary.
+    # Second run: resumes from the artifact, skips unit 1, runs only unit 2, writes summary.
     adapter2 = _DemoAdapter(out_dir)
     stub2 = StubGenerate(["OK:u2"])
     stream = io.StringIO()
@@ -360,6 +358,35 @@ def test_corpus_runner_mid_canto_interrupt_and_resume(tmp_path):
     assert report.passed_units == 2
     assert is_log_complete(log_path)
     assert f"records written to {log_path}" in stream.getvalue()
+
+
+def test_corpus_runner_ignores_log_when_deciding_what_to_run(tmp_path):
+    """The log is only a record: a unit logged as done but absent from the artifact reruns."""
+    log_path = tmp_path / "demo.log"
+    out_dir = tmp_path / "out"
+    out_dir.mkdir()
+    config = RunConfig(model="stub:test", log_path=log_path, use_statusline=False)
+
+    CorpusRunner().run(
+        [("inferno", 1)],
+        adapter=_DemoAdapter(out_dir),
+        config=config,
+        generate=StubGenerate(["OK:u1", "OK:u2"]),
+        stream=io.StringIO(),
+    )
+    assert len([r for r in load_log(log_path) if r["record"] == "unit"]) == 2
+
+    (out_dir / "inferno_01.json").unlink()
+    stub = StubGenerate(["OK:u1", "OK:u2"])
+    report = CorpusRunner().run(
+        [("inferno", 1)],
+        adapter=_DemoAdapter(out_dir),
+        config=config,
+        generate=stub,
+        stream=io.StringIO(),
+    )
+    assert len(stub.calls) == 2
+    assert report.resumed_units == 0
 
 
 def test_corpus_runner_dry_run_makes_zero_model_calls(tmp_path):
@@ -388,5 +415,5 @@ def test_cli_harness_args_round_trip():
     assert cfg.model == "ollama:test"
     assert cfg.max_turns == 5
     assert cfg.log_path == "a.log"
-    assert cfg.resume is False
+    assert cfg.log_append is False
     assert cfg.started_at == 1234.5

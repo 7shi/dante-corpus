@@ -11,8 +11,10 @@ everything `HARNESS.md` mandates:
   `api_retries` / `api_retry_seconds` tracking.
 - Per-unit settlement durability: `adapter.save_unit()` and `JsonlLog.append()`
   run immediately as each unit settles — never buffered to a canto boundary.
-- Atomic JSONL resume (`JsonlLog`) with `summary` completion marker and summed
-  (never wall-span) timings.
+- Resume from the layer's own output only: `adapter.load_canto()` reports
+  which units its artifact already holds (`CantoContext.settled_units`). The
+  JSONL log (`JsonlLog`) is an append-only record that never drives skipping.
+- `summary` record per run with summed (never wall-span) timings.
 - Standard CLI header, `try/finally` sink close, `records written to ...`, and
   `RunReport.summary()`.
 """
@@ -92,7 +94,7 @@ class RunConfig:
     temperature: float | None = None
     max_turns: int = DEFAULT_MAX_TURNS
     log_path: str | Path | None = None
-    resume: bool = True
+    log_append: bool = True
     verbose: bool = False
     started_at: float | None = None
     min_send_interval: float = 0.0
@@ -146,26 +148,13 @@ class CorpusRunner:
         )
 
         log: JsonlLog | None = None
-        logged_units: set[str] = set()
-        logged_cantos: set[tuple[str, int]] = set()
-
         if config.log_path is not None and not config.dry_run:
-            log = JsonlLog(config.log_path, resume=config.resume and not config.force)
+            # The log is write-only here: what to skip comes from the artifacts alone.
+            log = JsonlLog(config.log_path, append=config.log_append)
 
         try:
             if log is not None:
-                prior = log.open()
-                for rec in prior:
-                    kind = rec.get("record")
-                    if kind == "unit":
-                        uid = rec.get("unit_id")
-                        if uid:
-                            logged_units.add(str(uid))
-                        report.add_unit(rec)
-                    elif kind == "canto_complete":
-                        key = (str(rec.get("canticle", "")), int(rec.get("canto", 0)))
-                        logged_cantos.add(key)
-                        report.add_canto(rec)
+                log.open()
 
             live_generate = generate
             if live_generate is None and not config.dry_run:
@@ -206,21 +195,16 @@ class CorpusRunner:
                         if prog is not None:
                             prog.update(unit.line_start)
 
-                        already_in_log = not config.force and unit.unit_id in logged_units
-                        already_in_artifact = (
-                            not config.force and unit.unit_id in ctx.settled_units
-                        )
-                        if already_in_log or already_in_artifact:
-                            if not already_in_log:
-                                report.add_unit(
-                                    {
-                                        "record": "unit",
-                                        **unit.coords(),
-                                        "passed": True,
-                                        "stop_reason": "replayed",
-                                        "replayed": True,
-                                    }
-                                )
+                        if not config.force and unit.unit_id in ctx.settled_units:
+                            report.add_unit(
+                                {
+                                    "record": "unit",
+                                    **unit.coords(),
+                                    "passed": True,
+                                    "stop_reason": "replayed",
+                                    "replayed": True,
+                                }
+                            )
                             continue
 
                         if config.dry_run:
@@ -261,9 +245,7 @@ class CorpusRunner:
                 if ran_any and callable(finalize_fn):
                     finalize_fn(ctx)
 
-                if not config.dry_run and (
-                    ran_any or (canticle, canto) not in logged_cantos
-                ):
+                if not config.dry_run:
                     canto_elapsed = round(time.monotonic() - canto_started, 3)
                     canto_rec: dict[str, Any] = {
                         "record": "canto_complete",

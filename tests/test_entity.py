@@ -59,6 +59,20 @@ def test_write_and_load_entities_round_trip(tmp_path):
     assert loaded[1].canonical == "Troia"
 
 
+def test_zero_mention_sentinel_rows(tmp_path):
+    mentions = [EntityMention(74, 7, 74, 7, "Troia", "proper", "PLACE", "Troia")]
+    path = entity.write_entities("inferno", 1, mentions, base_dir=tmp_path, empty_units=[76, 1])
+    rows = path.read_text(encoding="utf-8").splitlines()[1:]
+    assert [r.split("\t")[:4] for r in rows] == [
+        ["1", "0", "1", "0"],
+        ["74", "7", "74", "7"],
+        ["76", "0", "76", "0"],
+    ]
+    assert [m.text for m in entity.load_entities("inferno", 1, base_dir=tmp_path)] == ["Troia"]
+    assert entity.load_row_lines("inferno", 1, base_dir=tmp_path) == {1, 74, 76}
+    assert entity.load_row_lines("inferno", 2, base_dir=tmp_path) == frozenset()
+
+
 def test_canto_entities_and_hashes_inferno_1():
     c = api.canto("inferno", 1)
     mentions = c.entities()
@@ -137,7 +151,6 @@ def test_entity_driver_runs_through_harness_with_stub_and_resume(tmp_path):
         model="stub:test",
         max_turns=3,
         log_path=log_path,
-        resume=True,
         use_statusline=False,
     )
     report = CorpusRunner().run(
@@ -158,7 +171,13 @@ def test_entity_driver_runs_through_harness_with_stub_and_resume(tmp_path):
     assert unit_recs[0]["attempts"] == 2
     assert unit_recs[1]["attempts"] == 1
 
-    # Re-running with resume=True skips already-settled units (0 model calls).
+    # Both units answered NONE: each leaves a sentinel row, which load_entities() skips.
+    assert entity.load_entities("inferno", 1, base_dir=tmp_path) == ()
+    assert len(entity.load_row_lines("inferno", 1, base_dir=tmp_path)) == 2
+
+    # Resume is decided from the TSV alone: with the log gone, settled units still cost
+    # 0 model calls.
+    log_path.unlink()
     stub2 = StubGenerate([])
     report2 = CorpusRunner().run(
         [("inferno", 1)],
@@ -169,4 +188,18 @@ def test_entity_driver_runs_through_harness_with_stub_and_resume(tmp_path):
     )
     assert stub2.calls == []
     assert report2.units == 2
-    assert is_log_complete(log_path)
+    assert report2.resumed_units == 2
+
+    # A unit beyond the processed ones is still pending, though the TSV exists.
+    adapter3 = driver.EntityAdapter(base_dir=tmp_path, max_units=3)
+    stub3 = StubGenerate(["NONE"])
+    report3 = CorpusRunner().run(
+        [("inferno", 1)],
+        adapter=adapter3,
+        config=cfg,
+        generate=stub3,
+        stream=io.StringIO(),
+    )
+    assert len(stub3.calls) == 1
+    assert report3.resumed_units == 2
+    assert len(entity.load_row_lines("inferno", 1, base_dir=tmp_path)) == 3

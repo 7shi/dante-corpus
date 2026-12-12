@@ -47,12 +47,12 @@ def add_harness_args(
         "--log",
         dest="log_path",
         default=None,
-        help="Streaming JSONL log file path (append+flush per unit, summary completion marker)",
+        help="Streaming JSONL log file path (append+flush per unit, summary per run; never read back)",
     )
     group.add_argument(
         "--truncate",
         action="store_true",
-        help="Truncate --log on startup instead of resuming from prior records",
+        help="Truncate --log on startup instead of appending to it",
     )
     group.add_argument(
         "--verbose",
@@ -103,7 +103,7 @@ def config_from_args(
         temperature=getattr(args, "temperature", None),
         max_turns=int(getattr(args, "max_turns", DEFAULT_MAX_TURNS)),
         log_path=getattr(args, "log_path", None),
-        resume=not bool(getattr(args, "truncate", False)),
+        log_append=not bool(getattr(args, "truncate", False)),
         verbose=bool(getattr(args, "verbose", False)),
         started_at=getattr(args, "started_at", None),
         min_send_interval=float(getattr(args, "min_send_interval", 0.0)),

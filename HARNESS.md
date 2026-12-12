@@ -374,20 +374,29 @@ instantiate `llm7shi.statusline.StatusLine` directly or write ad-hoc progress
   silent API backoff retries (`api_retries`, `api_retry_seconds`) per canto and
   roll them into `RunReport`.
 
-### Streaming JSONL logs & atomic resume (`log.py`)
+### Resume from the artifact, never from the log
+
+Whether a unit still needs work is decided **only from the layer's own output**:
+`LayerAdapter.load_canto()` reads the artifact (e.g. `<layer>/<canticle>/NN.tsv`)
+and reports the units it already holds in `CantoContext.settled_units`;
+`CorpusRunner` skips exactly those (unless `--force`). The artifact must
+therefore record every processed unit, including one whose result is empty —
+use a sentinel row where the layer's format would otherwise leave no trace
+(`np/`: `start == 0`; `entity/`: `start_token == 0`). A unit that failed its
+gate is not written, so the next run retries it.
+
+### Streaming JSONL logs (`log.py`)
 
 When `--log FILE` is passed:
 
 - Each settled unit appends a `{"record": "unit", ...}` line and flushes
   immediately; each canto appends `{"record": "canto_complete", ...}`.
-- Completion marker: a final `{"record": "summary", "model": ...,
-  "prompt_digest": ..., ...metrics}` line marks a complete run
-  (`is_log_complete(path)`).
-- Resume (default, unless `--truncate` or `--force`): `JsonlLog.open()` loads
-  prior records, skips torn/unparsable trailing lines from killed runs, strips
-  any superseded `summary` records atomically (`tempfile.mkstemp` +
-  `os.replace`), restores `RunReport` aggregates, and skips already-settled
-  units.
+- Each run ends with a `{"record": "summary", "model": ...,
+  "prompt_digest": ..., ...metrics}` line (`is_log_complete(path)` checks the
+  last record).
+- The log is a record, not state: the runner never reads it back. By default a
+  new run appends after earlier runs' records (`--truncate` starts the file
+  afresh); deleting or editing the log never changes what gets processed.
 - **Summed timings only**: summary timings sum per-turn and per-canto durations
   — never a start-to-end wall span, because interruptions make wall spans
   meaningless.
@@ -429,7 +438,7 @@ all:
 1. **`.PRECIOUS: %.log` (critical for durability)**: GNU Make deletes the target
    file a recipe was updating when Make itself receives SIGINT/SIGTERM (Ctrl+C).
    Without `.PRECIOUS`, interrupting `make` silently deletes the streamed JSONL
-   log before the CLI's resume logic ever gets to read it.
+   log, losing the record of the interrupted run.
 2. **`STARTED_AT ?= $(shell date +%s)` + `export STARTED_AT`**: computes the run
    start timestamp once and propagates it across recursive `$(MAKE)` calls so
    the status bar's cumulative run clock stays accurate across processes.
@@ -455,7 +464,6 @@ def test_my_layer_adapter_with_self_correction_and_resume(tmp_path):
         model="stub:test",
         max_turns=2,
         log_path=log_path,
-        resume=True,
         use_statusline=False,
     )
     report = CorpusRunner().run(
@@ -465,7 +473,7 @@ def test_my_layer_adapter_with_self_correction_and_resume(tmp_path):
     assert len(stub.calls) == 2
     assert is_log_complete(log_path)
 
-    # Second run resumes and makes zero model calls.
+    # Second run resumes from the artifact and makes zero model calls.
     stub2 = StubGenerate([])
     CorpusRunner().run(
         [("inferno", 1)], adapter=adapter, config=cfg, generate=stub2, stream=io.StringIO()
@@ -488,8 +496,8 @@ examples covering all seven drivers.
 - [x] Bounded `run_unit_loop` with `<verdict>` error feedback and refusal-is-identity.
 - [x] `[index/total]` separators, per-turn progress lines, `{canticle} {canto}`
       `HarnessStatusLine`, `--started-at` run/canto two-clock display, and 429 retry counts.
-- [x] Streaming JSONL log (`JsonlLog`) with per-unit flush, atomic summary
-      stripping on resume, torn-tail skipping, summed timings, and `prompt_digest`.
+- [x] Streaming JSONL log (`JsonlLog`) with per-unit flush, a per-run summary,
+      summed timings, and `prompt_digest`; never read back by the runner.
 - [x] `RunReport` shipping `metrics()` and `summary()` with gate thresholds and
       `slow_turns` tracking.
 - [x] Standard CLI flags, run header, `try/finally` sink close, and final summary.
@@ -501,7 +509,9 @@ examples covering all seven drivers.
 - [ ] `LayerAdapter.parse()` and `validate()` return structured errors/violations
       without raising across boundaries.
 - [ ] `LayerAdapter.save_unit()` writes settled work to disk immediately (never
-      buffered until canto end).
+      buffered until canto end), skips failed units, and leaves a trace for every
+      processed unit — even an empty one — so `load_canto()` can resume from the
+      artifact alone.
 - [ ] `<layer>/Makefile` defines `STARTED_AT`, exports it, passes `--log` and
       `--started-at`, and marks `.PRECIOUS: %.log`.
 - [ ] Deterministic `StubGenerate` tests cover the adapter over frozen corpus

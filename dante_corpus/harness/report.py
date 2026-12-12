@@ -1,8 +1,8 @@
 """Aggregate reporting: machine-readable `metrics()` and human `summary()` (`HARNESS.md` §4, §6).
 
 `RunReport` consumes the exact JSONL records streamed by `CorpusRunner`
-(`add_unit` / `add_canto`), whether produced live or replayed from a prior log
-on resume. Keeping both faces backed by one accumulator guarantees `metrics()`
+(`add_unit` / `add_canto`) for this run, plus `replayed` placeholders for units
+the layer's artifact already holds. Keeping both faces backed by one accumulator guarantees `metrics()`
 (embedded in the log's `summary` record) and `summary()` (printed by the CLI)
 never drift.
 

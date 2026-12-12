@@ -698,7 +698,7 @@ def test_fix_canto_logs_a_field_note_against_its_own_position(monkeypatch, tmp_p
     _, stub = _stub_model(
         monkeypatch, "Q1: none\nN1: no locative in this sentence answers 'where'."
     )
-    with JsonlLog(log_path, resume=False) as log:
+    with JsonlLog(log_path, append=False) as log:
         drv._fix_canto("purgatorio", 1, stub, whole=False, log=log)
     notes = [r for r in load_log(log_path) if r.get("record") == "note"]
     assert notes, "the note must reach the log"

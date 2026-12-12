@@ -33,7 +33,7 @@ The Entity Mention Layer captures token-addressed, multi-line capable entity men
 
 | Artifact / Type | Location | Role |
 | :--- | :--- | :--- |
-| **Per-canto TSV** | `entity/<canticle>/NN.tsv` | Frozen 8-column TSV: `start_line`, `start_token`, `end_line`, `end_token`, `text`, `mention_type`, `category`, `canonical`. |
+| **Per-canto TSV** | `entity/<canticle>/NN.tsv` | Frozen 8-column TSV: `start_line`, `start_token`, `end_line`, `end_token`, `text`, `mention_type`, `category`, `canonical`. A processed sentence unit with no mentions is stored as one sentinel row `L 0 L 0` (empty text and tags, `L` = the unit's first line); `load_entities()` skips it. |
 | **Canonical concordance** | `entity/index.tsv` | Corpus-wide index grouped by `(canonical, category)` with occurrence counts, mention types, surface variants, and `c:canto:line.tok` locations. |
 | **Runtime dataclass** | `dante_corpus.entity.EntityMention` | Frozen dataclass carrying span coordinates, verbatim `text`, `mention_type`, `category`, `canonical`, and serve-time `entity_id` (`<start_line>.<ordinal>`). |
 
@@ -108,7 +108,7 @@ flowchart LR
 
 - **Parse units**: Sentence groups from `dep.sentence_groups()` (aligned with Layer 4/5 units).
 - **Seeding**: `EntityAdapter.load_canto()` computes the deterministic bootstrap mentions as `UnitSpec.initial` and presents them in the user prompt alongside the numbered token stream so the model can keep, refine, or add mentions using [`PROMPT.md`](PROMPT.md).
-- **Resume behavior**: If `entity/<canticle>/NN.tsv` already exists and `--force` is not passed, all units in that canto are marked settled and skipped (0 LLM calls).
+- **Resume behavior**: Decided from the TSV alone (the `--log` file is never read). A unit is settled, and skipped without `--force`, iff one of its lines holds a row — a mention or a zero-mention sentinel (`dante_corpus.entity.load_row_lines()`). Only processed units are written back, and a unit that fails its gate is not written, so an interrupted or failed unit is retried on the next run.
 - **Mechanical gate**: Replies are parsed by `parse_llm_unit_reply()` (7-column TSV or `NONE`) and validated by `dante_corpus.entity.validate_entities()` inside the bounded harness retry loop before writing to disk.
 
 ### `--bootstrap` vs. LLM Output Differences
@@ -122,7 +122,7 @@ Both modes write the same 8-column `EntityMention` TSV schema and pass the same 
 | **Category & `canonical`** | Unlisted proper nouns fall back to `proper / PERSON`; canonical names are strictly uniform | Can correct categories/canonicals from context, but introduces risk of canonical drift, over-extraction, or dropped seed rows |
 | **Reproducibility** | 100% deterministic | Model- and sampling-dependent (still gated by `validate_entities()`) |
 
-> **Note**: Because existing `entity/<canticle>/NN.tsv` files mark all units as settled, running `-m MODEL` **without `--force`** performs zero LLM calls and leaves the bootstrap data unchanged; `--force` is required to invoke LLM refinement over already-bootstrapped cantos.
+> **Note**: `--bootstrap` writes a row (mention or sentinel) for every sentence unit, so running `-m MODEL` **without `--force`** over freshly bootstrapped cantos performs zero LLM calls; `--force` is required to invoke LLM refinement over them. Bootstrap TSVs written before sentinels existed leave their zero-mention units unmarked, and those units would be sent to the LLM.
 
 ---
 
