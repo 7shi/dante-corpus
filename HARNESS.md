@@ -365,10 +365,11 @@ instantiate `llm7shi.statusline.StatusLine` directly or write ad-hoc progress
   `{canticle} {canto}` whose numerator walks that canto's Dante line numbers
   (`1..len(nos)`) as each unit starts, rather than an opaque run-level counter.
   Whole-run positions stay on the `[index/total]` major separators.
-- **Two elapsed clocks (`--started-at`)**: the far-right column always shows the
-  current process's elapsed time; when a Makefile passes `--started-at`, the
-  label-side column shows the enclosing multi-canto run's cumulative elapsed
-  time.
+- **Two elapsed clocks (`--started-at`)**: the label-side column shows the
+  run's elapsed time — measured from `--started-at` when a Makefile passes it,
+  otherwise from the current process's start — and the far-right column shows
+  the current canto's elapsed time, restarting with each canto's bar
+  (`dual=True`).
 - **429 retry accounting**: `HarnessStatusLine` hooks `wait_retry` to count
   silent API backoff retries (`api_retries`, `api_retry_seconds`) per canto and
   roll them into `RunReport`.
@@ -486,7 +487,7 @@ examples covering all seven drivers.
       blank line, and `llm_request`/`llm_response` + `token_usage` logging.
 - [x] Bounded `run_unit_loop` with `<verdict>` error feedback and refusal-is-identity.
 - [x] `[index/total]` separators, per-turn progress lines, `{canticle} {canto}`
-      `HarnessStatusLine`, `--started-at` two-clock display, and 429 retry counts.
+      `HarnessStatusLine`, `--started-at` run/canto two-clock display, and 429 retry counts.
 - [x] Streaming JSONL log (`JsonlLog`) with per-unit flush, atomic summary
       stripping on resume, torn-tail skipping, summed timings, and `prompt_digest`.
 - [x] `RunReport` shipping `metrics()` and `summary()` with gate thresholds and

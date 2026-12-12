@@ -15,8 +15,9 @@ by plugging in a `LayerAdapter`:
   stripping on resume, and `summary` completion markers.
 - `report.py` — `RunReport` shipping both `metrics()` and `summary()` with gate
   thresholds and summed per-turn/per-canto timings.
-- `statusline.py` — `HarnessStatusLine` with 429 retry accounting and two-clock
-  `--started-at` support.
+- `statusline.py` — `HarnessStatusLine` with 429 retry accounting and a two-clock
+  display (run elapsed beside the label from `--started-at` or process start,
+  canto elapsed at the far right).
 - `cli.py` — standard §9 CLI flags (`add_harness_args`, `config_from_args`).
 - `prompts.py` — `load_prompts()` for L1-heading-sectioned `PROMPT.md` files
   with automatic SHA-256 `prompt_digest` recording.

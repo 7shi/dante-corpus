@@ -63,7 +63,7 @@ def add_harness_args(
         "--started-at",
         type=float,
         default=None,
-        help="Unix epoch start time of an enclosing Make run (enables two-clock status bar)",
+        help="Unix epoch start time of an enclosing Make run (origin of the status bar's run clock; default: process start)",
     )
     group.add_argument(
         "--min-send-interval",

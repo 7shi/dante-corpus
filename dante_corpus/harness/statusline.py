@@ -8,10 +8,11 @@ adds two harness-wide conventions on top of it:
   backoffs silently; `_CountingConsoleStream` counts every retry and sums its
   requested delay (`api_retries`, `api_retry_seconds`), exposed to runners via
   `retry_snapshot` / `retry_delta`.
-- **Two elapsed clocks**: when an enclosing Makefile spans multiple processes
-  and passes `--started-at`, `run_started_at` is forwarded to
-  `progress(started_at=...)` so the run's cumulative clock appears beside the
-  label while the per-process clock stays at the far right.
+- **Two elapsed clocks**: every bar is opened with `dual=True`. The column
+  beside the label shows the run's elapsed time: measured from `--started-at`
+  (`run_started_at`, a unix timestamp) when an enclosing Makefile passes one,
+  otherwise from this process's start. The far-right column shows the current
+  canto's elapsed time, restarting with each canto's bar.
 
 Import of `llm7shi.statusline` is guarded so the harness works even when the
 optional `statusline` extra is absent (falling back to plain stderr lines).
@@ -22,7 +23,13 @@ from __future__ import annotations
 import sys
 
 try:
-    from llm7shi.statusline import StatusLine, StatusLineConsoleStream
+    from llm7shi.statusline import (
+        ElapsedColumn,
+        ProcessElapsedColumn,
+        ProgressContext,
+        StatusLine,
+        StatusLineConsoleStream,
+    )
 except ImportError:  # pragma: no cover - rich ships via llm7shi[statusline]
     HarnessStatusLine = None
 else:
@@ -43,17 +50,35 @@ else:
                 pass
             super().wait_retry(delay, message)
 
+    class _HarnessProgressContext(ProgressContext):
+        """Dual-clock bar whose label-side clock honors `run_started_at`."""
+
+        def columns(self):
+            columns = super().columns()
+            run_started_at = getattr(self._status_line, "run_started_at", None)
+            if self._dual and run_started_at is not None:
+                # `--started-at` is a unix timestamp handed across processes, so
+                # it is read against wall-clock time, not the monotonic clock
+                i = self.index_of(columns, ProcessElapsedColumn)
+                columns[i] = ElapsedColumn(run_started_at, monotonic=False)
+            return columns
+
     class HarnessStatusLine(StatusLine):
-        """StatusLine whose stream counts retries, and whose bar shows the
-        enclosing run's elapsed time when the caller supplies its start."""
+        """StatusLine whose stream counts retries, and whose bar shows the run's
+        elapsed time beside the label (from `run_started_at` when given, else
+        from process start) and the canto's elapsed time at the far right."""
+
+        progress_context_class = _HarnessProgressContext
 
         def __init__(self, *, run_started_at: float | None = None):
             super().__init__()
             self.stream = _CountingConsoleStream(self.console, self)
             self.run_started_at: float | None = run_started_at
 
-        def progress(self, total, start=0, label=None, started_at=None):
-            return super().progress(total, start, label, started_at or self.run_started_at)
+        def progress(self, total, start=0, label=None, started_at=None, dual=True):
+            # dual: run clock beside the label; the trailing clock starts fresh
+            # (monotonic) when this bar opens, i.e. per canto
+            return super().progress(total, start, label, started_at, dual)
 
 
 def retry_snapshot(status_line) -> tuple[int, float] | None:

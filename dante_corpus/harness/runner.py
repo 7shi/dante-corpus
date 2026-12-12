@@ -7,7 +7,7 @@ everything `HARNESS.md` mandates:
 
 - Lazy `llm7shi_generate` wiring (model access never runs at import time).
 - `[index/total]` major separators, per-canto `{canticle} {canto}` Rich status
-  bar walking Dante line numbers, `--started-at` two-clock support, and 429
+  bar walking Dante line numbers, run/canto two-clock display (`--started-at`), and 429
   `api_retries` / `api_retry_seconds` tracking.
 - Per-unit settlement durability: `adapter.save_unit()` and `JsonlLog.append()`
   run immediately as each unit settles — never buffered to a canto boundary.
