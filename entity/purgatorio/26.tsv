@@ -26,7 +26,6 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 109	0	109	0				
 112	0	112	0				
 117	2	117	6	miglior fabbro del parlar materno	periphrasis	PERSON	Arnaut Daniel
-120	2	120	4	quel di Lemosì	periphrasis	PERSON	Giraut de Bornelh
 120	4	120	4	Lemosì	proper	PLACE	Limosino
 121	0	121	0				
 124	6	124	6	Guittone	proper	PERSON	Guittone

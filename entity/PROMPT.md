@@ -27,6 +27,9 @@ Scope rules:
 - Do NOT extract a demonym alone used for one person ("'l Mantoan", "quel Greco", "il Guasco"):
   like a role noun, it names any member of the people and needs the scene. With other words
   ("il gran Lombardo" -> Bartolomeo della Scala) it is a `periphrasis` with category PERSON.
+- Do NOT extract a demonstrative + one word for a person ("quel da Lucca", "quel di Spagna",
+  "quella Rodopëa"): `quel` stands for a noun of the scene (the king, the bishop). Extract the
+  place or family name inside it as usual.
 - Spans: `proper` and `demonym` cover the name only, without articles or prepositions;
   `periphrasis` covers the full noun phrase without a leading preposition.
 - Canonical names are in Italian, one entity per row (never "A e B" or "A, B").

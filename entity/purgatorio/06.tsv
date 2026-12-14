@@ -4,7 +4,6 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 13	4	13	4	Aretin	demonym	GROUP	Aretini
 14	3	14	5	Ghin di Tacco	proper	PERSON	Ghin di Tacco
 17	1	17	2	Federigo Novello	proper	PERSON	Federigo Novello
-17	4	17	6	quel da Pisa	periphrasis	PERSON	Farinata degli Scornigiani
 17	6	17	6	Pisa	proper	PLACE	Pisa
 18	6	18	6	Marzucco	proper	PERSON	Marzucco
 19	3	19	3	Orso	proper	PERSON	Orso

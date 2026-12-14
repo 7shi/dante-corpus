@@ -40,5 +40,4 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 142	0	142	0				
 145	6	145	6	Dio	proper	DEITY	Dio
 147	3	147	4	Simon mago	proper	PERSON	Simon mago
-148	3	148	5	quel d'Alagna	periphrasis	PERSON	Bonifacio VIII
 148	5	148	5	Alagna	proper	PLACE	Anagni

@@ -106,6 +106,8 @@ def test_is_role_noun_phrase():
         5: _rows(("Padre", "padre", "noun"), ("nostro", "nostro", "adjective")),
         6: _rows(("il", "il", "article"), ("Guasco", "guasco", "noun")),
         7: _rows(("gran", "grande", "adjective"), ("Lombardo", "lombardo", "noun")),
+        8: _rows(("quel", "quello", "pronoun"), ("di", "di", "preposition"),
+                 ("Spagna", "Spagna", "proper noun")),
     }
 
     def issues(line, end, text, category="PERSON"):
@@ -119,6 +121,7 @@ def test_is_role_noun_phrase():
     assert issues(5, 2, "Padre nostro", "DEITY") == []
     assert any("role noun" in i for i in issues(6, 2, "il Guasco"))  # a lone demonym
     assert issues(7, 2, "gran Lombardo") == []  # with an adjective, left to review
+    assert any("role noun" in i for i in issues(8, 3, "quel di Spagna"))  # elided noun
 
 
 def test_validate_entities_reports_scope_issues_as_soft_with_morph():

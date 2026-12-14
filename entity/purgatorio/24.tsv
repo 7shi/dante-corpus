@@ -14,7 +14,6 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 29	6	29	6	Bonifazio	proper	PERSON	Bonifacio VIII
 31	3	31	3	Marchese	proper	PERSON	Marchese
 32	5	32	5	Forlì	proper	PLACE	Forlì
-35	9	35	11	quel da Lucca	periphrasis	PERSON	Bonagiunta Orbicciani
 35	11	35	11	Lucca	proper	PLACE	Lucca
 37	7	37	7	Gentucca	proper	PERSON	Gentucca
 40	0	40	0				

@@ -41,7 +41,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 97	8	97	8	Belo	proper	PERSON	Belo
 98	4	98	4	Sicheo	proper	PERSON	Sicheo
 98	7	98	7	Creusa	proper	PERSON	Creusa
-100	2	100	3	quella Rodopëa	periphrasis	PERSON	Fillide
+100	0	100	0				
 101	3	101	3	Demofoonte	proper	PERSON	Demofoonte
 101	5	101	5	Alcide	proper	PERSON	Ercole
 102	2	102	2	Iole	proper	PERSON	Iole

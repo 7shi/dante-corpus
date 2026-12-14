@@ -303,7 +303,9 @@ def is_role_noun_phrase(m: EntityMention, rows: list[MorphRow]) -> bool:
     span names the referent only through the scene: `Lo buon maestro`, `santo padre`,
     `la benedetta fiamma`. An ordinal like `primo` keeps it (`primo padre` is Adam). A lone
     demonym (`_GENTILIC_LEMMAS`: `'l Greco`, `il Guasco`) counts as a role noun too; with an
-    adjective (`il gran Lombardo`) it is left to review.
+    adjective (`il gran Lombardo`) it is left to review. So does a demonstrative standing for
+    a noun of the scene before one word (`quel di Spagna` is the king, `quel di Brescia` the
+    bishop; `quel da Lucca`, `quella Rodopëa`).
     """
     if m.mention_type != "periphrasis" or m.category != "PERSON":
         return False
@@ -316,7 +318,9 @@ def is_role_noun_phrase(m: EntityMention, rows: list[MorphRow]) -> bool:
         if r.pos not in _PREPOSITION_POS | _ARTICLE_POS | {"conjunction"}
         and lemma not in _POSSESSIVE_LEMMAS | _DEMONSTRATIVE_LEMMAS
     ]
-    if len(content) == 1 and content[0][1] in _GENTILIC_LEMMAS:
+    if len(content) == 1 and (
+        content[0][1] in _GENTILIC_LEMMAS or lemmas[0] in _DEMONSTRATIVE_LEMMAS
+    ):
         return True
     nouns = [lemma for r, lemma in content if r.pos != "adjective"]
     return (

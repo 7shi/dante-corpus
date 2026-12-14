@@ -6,7 +6,7 @@ Every decision not made by a rule is a row of [`review.tsv`](review.tsv) with a 
 
 Merge result: **3,011 mentions** (seed 2,171; gemma4 3,856; qwen3.8fn 3,550), **1,249** distinct canonical entities, `0 hard / 0 soft`. Non-periphrasis surfaces mapped to more than one canonical: **11**, all real homographs (gemma4 29, qwen3.8fn 31).
 
-After the post-adoption review (§3): **2,910 mentions**, **1,250** distinct canonical entities, `0 hard / 0 soft`. Proper surfaces mapped to more than one canonical: **30**, because first names that had covered several people now name each one (`Carlo` → Carlo I d'Angiò, Carlo II d'Angiò, Carlo di Valois, Carlo Martello).
+After the post-adoption review (§3): **2,896 mentions**, **1,240** distinct canonical entities, `0 hard / 0 soft`. Proper surfaces mapped to more than one canonical: **30**, because first names that had covered several people now name each one (`Carlo` → Carlo I d'Angiò, Carlo II d'Angiò, Carlo di Valois, Carlo Martello).
 
 ---
 
@@ -59,7 +59,7 @@ Rules are code in `dante_corpus/entity.py` and apply to every candidate; `valida
 
 ## 3. Post-Adoption Review (December 2026)
 
-Claude checked the 566 `keep` rows of `review.tsv`, the 408 periphrases kept by default (seed and `A`), a 10% sample of the 448 `drop` rows, and every one-word `PERSON` canonical. `--merge` cannot be rerun (the comparison sets are gone), so the fixes are direct edits of the TSVs: 119 rows relabeled and 101 dropped. `review.tsv` is unchanged and records the merge only.
+Claude checked the 566 `keep` rows of `review.tsv`, the 408 periphrases kept by default (seed and `A`), a 10% sample of the 448 `drop` rows, and every one-word `PERSON` canonical. `--merge` cannot be rerun (the comparison sets are gone), so the fixes are direct edits of the TSVs: 121 rows relabeled and 115 dropped. `review.tsv` is unchanged and records the merge only.
 
 | Pattern | Rows | Examples |
 | :--- | ---: | :--- |
@@ -72,6 +72,8 @@ Claude checked the 566 `keep` rows of `review.tsv`, the 408 periphrases kept by 
 | **Role nouns (rule 1 extended)** | 94 dropped | `is_role_noun_phrase()`: a `PERSON` periphrasis of one role noun (`maestro`, `poeta`, `padre`, `donna`, `duca`, `anima`, `luce`, `fiamma` …) and adjectives, in any case, without `nostro` or `primo`. Rule 1 missed these because the word was capitalized (`Maestro` ×20, `Poeta` ×3) or had an adjective (`Lo buon maestro` ×7, `dolce padre`, `la bella donna` ×6, `santo padre`, `la benedetta fiamma`, `l'anima santa`). Also applied in gazetteer Pass 2 (`altissimo poeta`) |
 | **Lone demonyms (rule 1 extended)** | 4 dropped | `is_role_noun_phrase()` also reports a `PERSON` periphrasis whose only content word is a demonym (`_GENTILIC_LEMMAS`, the gazetteer's demonyms in the singular): *Inf.* 30:122 `Greco` (Sinone), *Purg.* 7:86 `'l Mantoan` (Sordello), *Purg.* 22:101 `Greco` (Omero), *Par.* 17:82 `il Guasco` (Clemente V). With an adjective it stays (`gran Lombardo` → Bartolomeo della Scala) |
 | **Title as predicate** | 1 dropped | *Par.* 6:10 `Cesare fui` (Giustiniano): the title is predicated, not used to refer; not a rule, since `Cesare` is also Julius Caesar's name |
+| **Demonstrative + one word** | 14 dropped | `is_role_noun_phrase()` also reports a `PERSON` periphrasis of a demonstrative and one content word: `quel` stands for a noun of the scene (`pastore e quel di Brescia` is the bishop; `quel di Spagna`, `quel di Boemme`, `quel di Portogallo`, `quel di Rascia` are kings). Also `quel di Gallura`, `quel da Duera`, `quel di Beccheria`, `quel da Esti`, `quel da Pisa`, `quel da Lucca`, `quel di Lemosì`, `quel d'Alagna`, `quella Rodopëa`. The place or family name inside stays a mention; ten people mentioned only this way (Azzo VIII d'Este, Buoso da Duera, Fillide …) leave `index.tsv` |
+| **Family names filed as persons** | 2 | *Inf.* 32:116 `Duera`, 32:119 `Beccheria` (`PERSON` → `GROUP`) |
 | **Not an entity** | 2 dropped | *Inf.* 31:92 `sommo Giove` (the `Giove` row covers it); *Par.* 30:9 `la più bella` (the brightest fading star) |
 
 The `keep` rows had one wrong referent (*Inf.* 6:96). In the `drop` sample, no real entity had been dropped; the vocative and deictic drops agree with the extended rule.
@@ -81,6 +83,5 @@ The `keep` rows had one wrong referent (*Inf.* 6:96). In the `drop` sample, no r
 - Three one-name canonicals stay bare because the referent is disputed: `Carlo` at *Par.* 8:72 (Carlo I or II d'Angiò), `Giovanni` at *Par.* 4:29 (the Baptist or the Evangelist), `Arrigo` at *Inf.* 6:80 (unidentified).
 - Unique one-word names (`Folco`, `Pia`, `Romeo`, `Sordello`) are kept as they are; only names shared by several people were expanded.
 - `'l Cardinale` (*Inf.* 10:120 → Ottaviano degli Ubaldini) stays: in Dante's time the title alone named him (antonomasia). Titles are judged row by row, not by rule.
-- `quel da Pisa`-type periphrases (`quel da Lucca`, `quel di Spagna`) remain; whether a demonstrative + place identifies its referent is not yet decided.
 - Generic canonicals (`Papa`, `Angelo`) remain where the span names an office or an unnamed angel.
 - The review decisions and the post-adoption review were made by Claude; a person's spot check is pending.

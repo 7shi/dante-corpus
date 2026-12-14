@@ -21,7 +21,6 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 69	8	69	8	Carlo	proper	PERSON	Carlo II d'Angiò
 71	2	71	2	Fano	proper	PLACE	Fano
 75	8	75	8	Antenori	demonym	GROUP	Antenori (Padovani)
-77	1	77	3	quel da Esti	periphrasis	PERSON	Azzo VIII d'Este
 77	3	77	3	Esti	proper	PLACE	Este
 79	8	79	8	Mira	proper	PLACE	Mira
 80	5	80	5	Orïaco	proper	PLACE	Oriago

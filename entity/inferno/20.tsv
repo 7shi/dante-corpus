@@ -29,7 +29,6 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 65	7	65	7	Pennino	proper	PLACE	Appennino
 66	6	66	7	detto laco	periphrasis	PLACE	Lago di Garda (Benaco)
 67	7	68	1	'l trentino pastore	periphrasis	PERSON	Vescovo di Trento
-68	3	68	5	quel di Brescia	periphrasis	PERSON	Vescovo di Brescia
 68	5	68	5	Brescia	proper	PLACE	Brescia
 70	2	70	2	Peschiera	proper	PLACE	Peschiera del Garda
 71	3	71	3	Bresciani	demonym	GROUP	Bresciani

@@ -42,10 +42,8 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 109	0	109	0				
 112	0	112	0				
 115	7	115	7	Franceschi	demonym	GROUP	Francesi
-116	5	116	7	quel da Duera	periphrasis	PERSON	Buoso da Duera
-116	7	116	7	Duera	proper	PERSON	Duera
-119	4	119	6	quel di Beccheria	periphrasis	PERSON	Tesauro dei Beccheria
-119	6	119	6	Beccheria	proper	PERSON	Beccheria
+116	7	116	7	Duera	proper	GROUP	Duera
+119	6	119	6	Beccheria	proper	GROUP	Beccheria
 120	4	120	4	Fiorenza	proper	PLACE	Firenze
 121	1	121	3	Gianni de' Soldanier	proper	PERSON	Gianni de' Soldanier
 122	4	122	4	Ganellone	proper	PERSON	Ganellone

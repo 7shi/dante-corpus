@@ -21,7 +21,6 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 73	1	73	1	Draghignazzo	proper	CREATURE	Draghignazzo
 76	0	76	0				
 81	6	81	6	Gomita	proper	PERSON	Gomita
-82	1	82	3	quel di Gallura	periphrasis	PERSON	Gomita
 82	3	82	3	Gallura	proper	PLACE	Gallura
 82	4	82	7	vasel d'ogne froda	periphrasis	PERSON	Gomita
 85	0	85	0				
