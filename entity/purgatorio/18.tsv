@@ -1,12 +1,29 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
-47	6	47	6	indi	demonym	GROUP	Indiani
+2	1	2	3	l'alto dottore	periphrasis	PERSON	Virgilio
+7	2	7	4	quel padre verace	periphrasis	PERSON	Virgilio
+10	3	10	3	Maestro	periphrasis	PERSON	Virgilio
+13	4	13	6	dolce padre caro	periphrasis	PERSON	Virgilio
+16	0	16	0				
+19	0	19	0				
+22	0	22	0				
+28	0	28	0				
+34	0	34	0				
+40	0	40	0				
 48	3	48	3	Beatrice	proper	PERSON	Beatrice
+49	0	49	0				
+55	0	55	0				
+61	0	61	0				
+64	0	64	0				
+67	0	67	0				
+70	0	70	0				
 73	4	73	4	Beatrice	proper	PERSON	Beatrice
 80	9	80	9	Roma	proper	PLACE	Roma
 81	2	81	2	Sardi	demonym	GROUP	Sardi
 81	4	81	4	Corsi	demonym	GROUP	Corsi
 83	1	83	1	Pietola	proper	PLACE	Pietole
+83	4	83	5	villa mantoana	periphrasis	PLACE	Mantova
 83	5	83	5	mantoana	demonym	GROUP	Mantovani
+88	0	88	0				
 91	3	91	3	Ismeno	proper	PLACE	Ismeno
 91	7	91	7	Asopo	proper	PLACE	Asopo
 93	4	93	4	Teban	demonym	GROUP	Tebani
@@ -16,10 +33,19 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 101	5	101	5	Ilerda	proper	PLACE	Lérida (Ilerda)
 102	2	102	2	Marsilia	proper	PLACE	Marsiglia
 102	7	102	7	Ispagna	proper	PLACE	Spagna
+103	0	103	0				
+106	0	106	0				
+112	0	112	0				
+115	0	115	0				
 118	5	118	6	San Zeno	proper	PLACE	San Zeno (Verona)
 118	8	118	8	Verona	proper	PLACE	Verona
 119	6	119	6	Barbarossa	proper	PERSON	Federico Barbarossa
 120	5	120	5	Milan	proper	PLACE	Milano
+121	0	121	0				
+127	0	127	0				
+130	2	130	9	quei che m'era ad ogne uopo soccorso	periphrasis	PERSON	Virgilio
+134	2	134	9	la gente a cui il mar s'aperse	periphrasis	GROUP	Ebrei
 135	3	135	3	Iordan	proper	PLACE	Giordano
 137	6	137	8	figlio d'Anchise	periphrasis	PERSON	Enea
 137	8	137	8	Anchise	proper	PERSON	Anchise
+139	0	139	0				

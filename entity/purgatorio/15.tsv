@@ -1,6 +1,39 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	0	1	0				
+7	0	7	0				
+16	0	16	0				
+25	4	25	5	dolce padre	periphrasis	PERSON	Virgilio
+29	1	29	4	la famiglia del cielo	periphrasis	GROUP	Angeli
+31	0	31	0				
+34	5	34	7	l'angel benedetto	periphrasis	CREATURE	Angelo della misericordia
+37	0	37	0				
+44	4	44	7	lo spirto di Romagna	periphrasis	PERSON	Guido del Duca
 44	7	44	7	Romagna	proper	PLACE	Romagna
+46	0	46	0				
+49	0	49	0				
+52	6	52	8	la spera supprema	periphrasis	PLACE	Empireo
+58	0	58	0				
+61	0	61	0				
+64	0	64	0				
+67	1	67	5	Quello infinito e ineffabil bene	periphrasis	DEITY	Dio
 72	5	72	6	etterno valore	periphrasis	DEITY	Dio
+73	0	73	0				
 77	2	77	2	Beatrice	proper	PERSON	Beatrice
-94	1	94	1	Indi	demonym	GROUP	Indiani
+79	0	79	0				
+82	0	82	0				
+85	0	85	0				
+91	0	91	0				
+97	8	99	5	la villa del cui nome ne' dèi fu tanta lite e onde ogne scïenza disfavilla	periphrasis	PLACE	Atene
+98	5	98	5	dèi	proper	DEITY	Dèi pagani
 101	6	101	6	Pisistràto	proper	PERSON	Pisistrato
+102	0	102	0				
+112	3	112	5	l'alto Sire	periphrasis	DEITY	Dio
+115	0	115	0				
+118	0	118	0				
+124	0	124	0				
+127	0	127	0				
+132	3	132	5	l'etterno fonte	periphrasis	DEITY	Dio
+133	0	133	0				
+139	0	139	0				
+142	0	142	0				
+145	0	145	0				

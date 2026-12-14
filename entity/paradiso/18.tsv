@@ -1,6 +1,14 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+2	1	2	3	quello specchio beato	periphrasis	PERSON	Cacciaguida
 4	6	4	6	Dio	proper	DEITY	Dio
+6	3	6	7	colui ch'ogne torto disgrava	periphrasis	DEITY	Dio
+7	0	7	0				
 17	3	17	3	Bëatrice	proper	PERSON	Beatrice
+19	0	19	0				
+22	0	22	0				
+28	4	28	6	questa quinta soglia	periphrasis	ASTRONOMY	Marte
+29	2	30	8	l'albero che vive de la cima e frutta sempre e mai non perde foglia	periphrasis	PLACE	Paradiso
+34	0	34	0				
 38	3	38	3	Iosuè	proper	PERSON	Giosuè
 40	7	40	7	Macabeo	proper	PERSON	Giuda Maccabeo
 43	3	43	4	Carlo Magno	proper	PERSON	Carlo Magno
@@ -9,10 +17,26 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 46	5	46	5	Rinoardo	proper	PERSON	Rinoardo
 47	4	47	4	Gottifredi	proper	PERSON	Goffredo di Buglione
 48	5	48	6	Ruberto Guiscardo	proper	PERSON	Roberto il Guiscardo
-49	1	49	1	Indi	demonym	GROUP	Indiani
+49	0	49	0				
 53	4	53	4	Beatrice	proper	PERSON	Beatrice
+58	0	58	0				
+68	5	69	1	la temprata stella sesta	periphrasis	ASTRONOMY	Giove
+70	0	70	0				
+73	0	73	0				
+79	0	79	0				
 82	3	82	3	Pegasëa	proper	DEITY	Musa (Pegasea)
+88	0	88	0				
+91	0	91	0				
 95	5	95	5	Giove	proper	DEITY	Giove
+97	0	97	0				
+100	0	100	0				
+109	1	109	4	Quei che dipinge lì	periphrasis	DEITY	Dio
+112	0	112	0				
+115	2	115	3	dolce stella	periphrasis	ASTRONOMY	Giove
+118	5	119	5	la mente in che s'inizia tuo moto e tua virtute	periphrasis	DEITY	Dio
+124	2	124	4	milizia del ciel	periphrasis	GROUP	Beati
+129	4	129	6	'l pïo Padre	periphrasis	DEITY	Dio
 131	3	131	3	Pietro	proper	PERSON	Pietro
 131	5	131	5	Paulo	proper	PERSON	San Paolo
-136	8	136	8	Polo	proper	ASTRONOMY	Polo celeste
+134	3	135	8	colui che volle viver solo e che per salti fu tratto al martiro	periphrasis	PERSON	San Giovanni Battista
+136	8	136	8	Polo	proper	PERSON	San Paolo

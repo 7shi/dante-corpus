@@ -1,13 +1,27 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 1	6	1	6	Latona	proper	DEITY	Latona
-2	3	2	3	Montone	proper	PLACE	Montone
+2	3	2	3	Montone	proper	ASTRONOMY	Ariete
 2	7	2	7	Libra	proper	ASTRONOMY	Bilancia
 8	3	8	3	Bëatrice	proper	PERSON	Beatrice
+10	0	10	0				
+18	6	18	8	l'etterno amore	periphrasis	DEITY	Dio
 21	4	21	4	Dio	proper	DEITY	Dio
+22	0	22	0				
+25	0	25	0				
+31	0	31	0				
 37	1	37	1	Ieronimo	proper	PERSON	San Girolamo
 41	6	41	7	Spirito Santo	proper	DEITY	Spirito Santo
+46	0	46	0				
+49	0	49	0				
+52	0	52	0				
+56	3	57	7	colui che tu vedesti da tutti i pesi del mondo costretto	periphrasis	CREATURE	Lucifero
+58	0	58	0				
+67	0	67	0				
+70	0	70	0				
 77	5	77	5	Dio	proper	DEITY	Dio
+85	0	85	0				
 90	3	90	3	Scrittura	proper	WORK	Sacra Scrittura
+91	0	91	0				
 96	5	96	5	Vangelio	proper	WORK	Vangelo
 98	5	98	5	Cristo	proper	DEITY	Gesù Cristo
 101	6	101	6	Spani	demonym	GROUP	Spagnoli
@@ -18,5 +32,11 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 103	7	103	7	Bindi	proper	GROUP	Bindi
 109	3	109	3	Cristo	proper	DEITY	Gesù Cristo
 114	3	114	3	Evangelio	proper	WORK	Vangelo
+115	0	115	0				
+118	0	118	0				
 124	6	124	7	sant' Antonio	proper	PERSON	Sant'Antonio Abate
+127	0	127	0				
 134	2	134	2	Danïel	proper	PERSON	Daniele
+136	1	136	3	La prima luce	periphrasis	DEITY	Dio
+139	0	139	0				
+143	2	143	4	l'etterno valor	periphrasis	DEITY	Dio

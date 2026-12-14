@@ -1,16 +1,39 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	0	1	0				
+8	5	8	7	l'etterna luce	periphrasis	DEITY	Dio
+13	0	13	0				
 16	3	16	3	Beatrice	proper	PERSON	Beatrice
 19	5	19	5	Dio	proper	DEITY	Dio
 27	2	27	2	Dio	proper	DEITY	Dio
 28	5	28	5	Dio	proper	DEITY	Dio
+31	0	31	0				
+32	0	32	0				
 35	3	35	4	Santa Chiesa	proper	GROUP	Chiesa
+40	0	40	0				
+43	0	43	0				
 49	6	49	6	Ebrei	demonym	GROUP	Ebrei
+52	0	52	0				
+55	0	55	0				
+61	0	61	0				
 66	2	66	2	Ieptè	proper	PERSON	Iefte
 69	3	69	7	il gran duca de' Greci	periphrasis	PERSON	Agamennone
 69	7	69	7	Greci	demonym	GROUP	Greci
 70	3	70	3	Efigènia	proper	PERSON	Ifigenia
 73	2	73	2	Cristiani	demonym	GROUP	Cristiani
-76	7	76	7	Testamento	proper	WORK	Sacra Scrittura (Testamento)
+76	7	76	7	Testamento	proper	WORK	Sacra Scrittura
+77	2	77	6	'l pastor de la Chiesa	periphrasis	PERSON	Papa
+77	6	77	6	Chiesa	proper	GROUP	Chiesa
 81	4	81	4	Giudeo	demonym	GROUP	Giudei
+82	0	82	0				
 85	2	85	2	Beatrice	proper	PERSON	Beatrice
+93	4	93	5	secondo regno	periphrasis	PLACE	Cielo di Mercurio
+94	0	94	0				
+97	0	97	0				
+100	0	100	0				
+106	0	106	0				
+109	0	109	0				
+118	2	118	9	lume che per tutto il ciel si spazia	periphrasis	DEITY	Dio
 122	6	122	6	Beatrice	proper	PERSON	Beatrice
+124	0	124	0				
+130	0	130	0				
+137	5	137	7	la figura santa	periphrasis	PERSON	Giustiniano

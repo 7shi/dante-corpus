@@ -13,6 +13,22 @@ extract all entity mentions in this unit:
    (e.g. "lombardi" -> Lombardi, "Guelfi" -> Guelfi).
 
 Do NOT extract ordinary common nouns or bare pronouns ("io", "tu", "lui").
+
+Scope rules:
+- A periphrasis must identify its referent by itself, without knowing who is speaking or who is
+  present in the scene. Do NOT extract role nouns or deictic/anaphoric descriptions such as
+  "'l duca mio", "lo mio maestro", "la mia donna", "'l poeta", "quel di mezzo", "questo giusto",
+  "l'idropico".
+- Do NOT extract the common nouns "sole"/"sol", "luna", "terra", "cielo"/"ciel", "mondo" unless
+  they are given as seed rows. Periphrases of the Sun, Moon, or Earth, and named planets,
+  constellations, and heavens are extracted as usual.
+- Do NOT extract expressions referring to two or more individuals ("tre donne benedette",
+  "li primi parenti"). Named peoples, families, orders, and groups remain `demonym`/`GROUP`.
+- A demonym that names one specific person ("'l Mantoan" -> Sordello, "quel Greco" -> Omero) is a
+  `periphrasis` with category PERSON and that person's canonical name.
+- Spans: `proper` and `demonym` cover the name only, without articles or prepositions;
+  `periphrasis` covers the full noun phrase without a leading preposition.
+- Canonical names are in Italian, one entity per row (never "A e B" or "A, B").
 Categories (closed set): PERSON, DEITY, CREATURE, PLACE, GROUP, ASTRONOMY, WORK, OTHER.
 
 Output one TAB-separated row per mention (and NOTHING ELSE — no header, no markdown fence,

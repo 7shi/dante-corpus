@@ -1,14 +1,31 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	0	1	0				
 4	2	4	2	Virgilio	proper	PERSON	Virgilio
+5	0	5	0				
+7	0	7	0				
+10	0	10	0				
+13	0	13	0				
+20	3	20	7	un spirto del mio sangue	periphrasis	PERSON	Geri del Bello
+22	0	22	0				
 27	5	27	7	Geri del Bello	proper	PERSON	Geri del Bello
+29	2	29	6	colui che già tenne Altaforte	periphrasis	PERSON	Bertran de Born
 29	6	29	6	Altaforte	proper	PLACE	Hautefort
+31	0	31	0				
+37	0	37	0				
 41	2	41	2	Malebolge	proper	PLACE	Malebolge
 47	2	47	2	Valdichiana	proper	PLACE	Valdichiana
 48	3	48	3	Maremma	proper	PLACE	Maremma
 48	6	48	6	Sardigna	proper	PLACE	Sardegna
+56	2	56	4	l'alto Sire	periphrasis	DEITY	Dio
 59	3	59	3	Egina	proper	PLACE	Egina
-88	4	88	4	Latino	demonym	GROUP	Latini (Italiani)
-91	1	91	1	Latin	demonym	GROUP	Latini (Italiani)
+67	0	67	0				
+70	0	70	0				
+73	0	73	0				
+88	4	88	4	Latino	demonym	GROUP	Latini
+91	1	91	1	Latin	demonym	GROUP	Latini
+96	5	96	5	'nferno	proper	PLACE	Inferno
+97	0	97	0				
+100	1	100	3	Lo buon maestro	periphrasis	PERSON	Virgilio
 109	4	109	4	Arezzo	proper	PLACE	Arezzo
 109	6	109	6	Albero	proper	PERSON	Albero
 109	8	109	8	Siena	proper	PLACE	Siena

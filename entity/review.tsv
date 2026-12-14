@@ -1,0 +1,1016 @@
+loc	class	text	action	mention_type	category	canonical	note
+inf01:5.2-7	1:gemma4	selva selvaggia e aspra e forte	keep	periphrasis	PLACE	Selva oscura	the dark wood
+inf01:17.6-18.7	1:gemma4	del pianeta che mena dritto altrui per ogne calle	keep	periphrasis	ASTRONOMY	Sole	the planet that leads
+inf01:32.2-2	1:gemma4	lonza	keep	proper	CREATURE	Lonza	the leopard
+inf01:42.2-7	1:qwen3.8fn	quella fiera a la gaetta pelle	keep	periphrasis	CREATURE	Lonza	the leopard
+inf01:58.5-7	C	la bestia sanza pace	keep	periphrasis	CREATURE	Lupa	the she-wolf (Inf. 1:49-60)
+inf01:60.3-7	1:qwen3.8fn	là dove 'l sol tace	drop				adverbial clause, not a noun phrase
+inf01:72.5-8	1:gemma4	dèi falsi e bugiardi	keep	periphrasis	DEITY	Dèi pagani	the pagan gods
+inf01:77.5-6	C	il dilettoso monte	drop				allegorical hill of Inf. 1, not a named entity
+inf01:79.7-80.7	1:gemma4	quella fonte che spandi di parlar sì largo fiume	keep	periphrasis	PERSON	Virgilio	Virgilio
+inf01:86.4-87.3	1:gemma4	colui da cu' io tolsi lo bello stilo	keep	periphrasis	PERSON	Virgilio	Virgilio
+inf01:116.3-5	1:gemma4	li antichi spiriti dolenti	drop				plural referent
+inf01:120.6-7	1:gemma4	le beate genti	keep	periphrasis	GROUP	Beati	the blessed
+inf01:128.8-9	1:gemma4	l'alto seggio	drop				God's seat, not an entity
+inf01:134.6-9	1:gemma4	la porta di san Pietro	keep	periphrasis	PLACE	Porta del Purgatorio	gate of Peter
+inf02:6.4-7	1:qwen3.8fn	la mente che non erra	drop				Dante's memory, not an entity
+inf02:7.2-2	C	muse	keep	proper	DEITY	Muse	Muse
+inf02:7.4-5	1:gemma4	alto ingegno	drop				Dante's genius, not an entity
+inf02:8.2-8	1:gemma4	mente che scrivesti ciò ch'io vidi	drop				memory, not an entity
+inf02:16.4-7	C	l'avversario d'ogne male	keep	periphrasis	DEITY	Dio	God, adversary of all evil
+inf02:20.6-7	1:gemma4	l'alma Roma	drop				variant of the seed row Roma
+inf02:23.5-6	1:gemma4	lo loco santo	keep	periphrasis	PLACE	Roma	seat of Peter's successor
+inf02:27.6-7	C	papale ammanto	drop				metonymy for the papacy, not a named entity
+inf02:28.4-6	C	lo Vas d'elezïone	keep	periphrasis	PERSON	San Paolo	San Paolo (Acts 9:15)
+inf02:58.2-4	1:qwen3.8fn	anima cortese mantoana	keep	periphrasis	PERSON	Virgilio	Virgilio
+inf02:94.1-3	1:gemma4	Donna è gentil	drop				span includes the verb
+inf02:94.1-5	1:qwen3.8fn	Donna è gentil nel ciel	drop				span includes the verb; the lady is Maria
+inf02:103.3-6	1:gemma4	loda di Dio vera	keep	periphrasis	PERSON	Beatrice	Beatrice
+inf02:120.3-4	C	bel monte	drop				the hill of Inf. 1, not Purgatory
+inf02:124.4-6	C	tre donne benedette	drop				plural referent
+inf02:125.6-8	C	la corte del cielo	keep	periphrasis	PLACE	Paradiso	Paradiso
+inf03:3.7-8	1:gemma4	la perduta gente	drop				plural referent
+inf03:37.4-6	1:qwen3.8fn	quel cattivo coro	keep	periphrasis	GROUP	Angeli neutrali	neutral angels
+inf03:83.2-6	1:qwen3.8fn	un vecchio, bianco per antico pelo	keep	periphrasis	CREATURE	Caronte	Caronte
+inf03:86.7-8	1:gemma4	l'altra riva	drop				the other shore, not an entity
+inf03:87.3-4	1:gemma4	le tenebre etterne	keep	periphrasis	PLACE	Inferno	Inferno
+inf03:88.6-7	1:gemma4	anima viva	drop				vocative
+inf03:95.3-96.4	1:gemma4	colà dove si puote ciò che si vuole	drop				adverbial clause
+inf03:98.5-6	1:gemma4	la livida palude	keep	periphrasis	PLACE	Acheronte	Acheronte
+inf03:107.5-6	1:gemma4	riva malvagia	drop				the shore, not an entity
+inf03:133.2-3	1:qwen3.8fn	La terra lagrimosa	keep	periphrasis	PLACE	Inferno	Inferno
+inf04:8.3-6	1:gemma4	valle d'abisso dolorosa	keep	periphrasis	PLACE	Inferno	Inferno
+inf04:37.7-7	1:gemma4	cristianesmo	keep	proper	GROUP	Cristianesimo	Christianity
+inf04:53.6-54.5	C	un possente con segno di vittoria coronato	keep	periphrasis	DEITY	Cristo	harrowing of hell
+inf04:57.3-5	1:qwen3.8fn	legista e ubidente	drop				adjectives, not a noun phrase
+inf04:59.1-1	B:kept	Israèl	keep	proper	PERSON	Giacobbe	Israel = Jacob
+inf04:88.4-5	1:gemma4	poeta sovrano	keep	periphrasis	PERSON	Omero	Omero (apposition)
+inf04:106.6-7	1:qwen3.8fn	nobile castello	keep	periphrasis	PLACE	Nobile castello	castle of Limbo
+inf04:108.5-6	1:qwen3.8fn	bel fiumicello	drop				unnamed stream
+inf04:125.7-8	1:gemma4	re Latino	drop				variant of the seed row Latino (corrected there)
+inf04:125.8-8	B:relabeled	Latino	keep	proper	PERSON	Latino	King Latinus
+inf04:139.4-5	1:gemma4	il buono accoglitor	drop				shorter variant of a kept row
+inf04:139.4-7	1:qwen3.8fn	il buono accoglitor del quale	keep	periphrasis	PERSON	Dioscoride	Dioscoride
+inf05:1.4-5	C	cerchio primaio	keep	periphrasis	PLACE	Limbo	Limbo, first circle
+inf05:54.2-5	C	imperadrice di molte favelle	keep	periphrasis	PERSON	Semiramide	Semiramide
+inf05:60.3-7	1:gemma4	la terra che 'l Soldan corregge	keep	periphrasis	PLACE	Egitto	land the Sultan rules
+inf05:60.6-6	A	'l Soldan	keep	periphrasis	PERSON	Sultano d'Egitto	the Sultan
+inf05:61.4-8	1:qwen3.8fn	colei che s'ancise amorosa	keep	periphrasis	PERSON	Didone	Didone
+inf05:61.4-62.7	1:gemma4	colei che s'ancise amorosa e ruppe fede al cener di Sicheo	drop				longer variant of a kept row
+inf05:97.3-6	1:qwen3.8fn	la terra dove nata fui	keep	periphrasis	PLACE	Ravenna	Ravenna
+inf05:101.5-6	1:gemma4	la bella persona	drop				Francesca's body, not a referring name
+inf06:7.4-5	C	terzo cerchio	keep	periphrasis	PLACE	Terzo cerchio	ordinal circle
+inf06:13.2-5	1:gemma4	fiera crudele e diversa	keep	periphrasis	CREATURE	Cerbero	Cerbero (apposition)
+inf06:22.6-7	B:relabeled	gran vermo	keep	periphrasis	CREATURE	Cerbero	named in the same line
+inf06:61.2-6	1:gemma4	li cittadin de la città partita	keep	periphrasis	GROUP	Fiorentini	Florentines
+inf06:61.5-6	1:qwen3.8fn	la città partita	keep	periphrasis	PLACE	Firenze	Firenze
+inf06:65.6-7	1:qwen3.8fn	la parte selvaggia	keep	periphrasis	GROUP	Bianchi	the rustic party = Whites
+inf06:80.3-3	B:relabeled	Arrigo	keep	proper	PERSON	Arrigo	a Florentine, not Henry VII
+inf06:88.6-7	C	dolce mondo	drop				common noun mondo (world of the living)
+inf06:96.4-5	C	la nimica podesta	keep	periphrasis	DEITY	Dio	God (Christ) as judge
+inf06:104.5-6	1:gemma4	la gran sentenza	keep	periphrasis	OTHER	Giudizio universale	the great sentence
+inf07:7.5-7	1:qwen3.8fn	quella 'nfiata labbia	keep	periphrasis	CREATURE	Pluto	Pluto
+inf07:8.4-5	C	maladetto lupo	keep	periphrasis	CREATURE	Pluto	Pluto
+inf07:15.6-7	C	la fiera crudele	keep	periphrasis	CREATURE	Pluto	Pluto
+inf07:16.5-6	1:gemma4	quarta lacca	keep	periphrasis	PLACE	Quarto cerchio	ordinal circle
+inf07:38.9-9	1:gemma4	cherci	drop				common noun (clerics)
+inf07:39.2-2	1:gemma4	chercuti	drop				common noun (tonsured)
+inf07:46.3-3	1:gemma4	cherci	drop				common noun (clerics)
+inf07:47.5-5	1:gemma4	papi	drop				common noun (popes)
+inf07:47.7-7	1:gemma4	cardinali	drop				common noun (cardinals)
+inf07:68.2-2	1:gemma4	fortuna	keep	proper	DEITY	Fortuna	Fortuna
+inf07:91.3-9	C	colei ch'è tanto posta in croce	keep	periphrasis	DEITY	Fortuna	Fortuna (Inf. 7:67-96)
+inf07:107.1-3	1:gemma4	questo tristo ruscel	drop				unnamed brook
+inf08:31.5-6	1:qwen3.8fn	la morta gora	keep	periphrasis	PLACE	Stige	Stige
+inf08:68.8-8	B:kept	Dite	keep	proper	PLACE	Dite	the city of Dis
+inf08:77.3-5	1:qwen3.8fn	quella terra sconsolata	keep	periphrasis	PLACE	Dite	city of Dis
+inf08:80.6-7	C	il nocchier forte	keep	periphrasis	PERSON	Flegias	Flegias
+inf08:120.6-7	1:qwen3.8fn	le dolenti case	keep	periphrasis	PLACE	Inferno	Inferno
+inf09:17.5-6	C	primo grado	keep	periphrasis	PLACE	Limbo	Limbo
+inf09:27.6-8	1:gemma4	cerchio di Giuda	keep	periphrasis	PLACE	Nono cerchio	circle of Judas
+inf09:29.6-9	C	ciel che tutto gira	keep	periphrasis	ASTRONOMY	Primo Mobile	Primo Mobile
+inf09:32.4-5	C	la città dolente	keep	periphrasis	PLACE	Dite	Dite
+inf09:44.3-7	C	la regina de l'etterno pianto	keep	periphrasis	DEITY	Proserpina	Proserpina
+inf09:47.1-5	1:qwen3.8fn	quella che piange dal destro	keep	periphrasis	CREATURE	Aletto	Aletto
+inf09:74.5-7	1:qwen3.8fn	quella schiuma antica	keep	periphrasis	PLACE	Stige	Stige
+inf09:91.2-4	1:qwen3.8fn	cacciati del ciel	keep	periphrasis	GROUP	Demoni	fallen angels
+inf09:91.2-6	1:gemma4	cacciati del ciel, gente dispetta	drop				longer variant of a kept row
+inf09:127.8-8	1:gemma4	eresïarche	drop				common noun (heresiarchs)
+inf10:22.6-8	C	città del foco	keep	periphrasis	PLACE	Dite	city of Dis
+inf10:26.2-4	1:qwen3.8fn	quella nobil patrïa	keep	periphrasis	PLACE	Firenze	Firenze
+inf10:26.2-5	1:gemma4	quella nobil patrïa natio	drop				variant of a kept row, wrong referent
+inf10:58.5-59.1	1:qwen3.8fn	questo cieco carcere	keep	periphrasis	PLACE	Inferno	Inferno
+inf10:62.1-4	1:qwen3.8fn	colui ch'attende là	drop				deictic description of Virgilio
+inf10:69.7-8	1:qwen3.8fn	lo dolce lume	drop				daylight, not God
+inf10:80.5-8	C	la donna che qui regge	keep	periphrasis	DEITY	Proserpina	Proserpina (as the Moon)
+inf10:116.6-8	1:gemma4	lo spirto più avaccio	drop				deictic description
+inf10:119.5-6	1:qwen3.8fn	secondo Federico	drop				variant of the seed row Federico (corrected there)
+inf10:119.6-6	B:kept-partly	Federico	keep	proper	PERSON	Federico II	il secondo Federico
+inf10:120.3-3	C	Cardinale	keep	periphrasis	PERSON	Ottaviano degli Ubaldini	Ottaviano degli Ubaldini
+inf10:130.5-131.8	1:gemma4	dolce raggio di quella il cui bell' occhio tutto vede	drop				wrong referent; Beatrice kept as the nested row
+inf10:131.2-8	1:qwen3.8fn	quella il cui bell' occhio tutto vede	keep	periphrasis	PERSON	Beatrice	Beatrice
+inf11:8.3-4	1:gemma4	Anastasio papa	drop				variant of the seed row Anastasio
+inf11:28.4-5	1:qwen3.8fn	primo cerchio	drop				ambiguous ordinal (seventh circle)
+inf11:39.2-3	C	lo giron primo	keep	periphrasis	PLACE	Primo girone	ordinal round
+inf11:57.3-4	C	cerchio secondo	keep	periphrasis	PLACE	Secondo cerchio	ordinal circle
+inf11:65.7-7	B:kept	Dite	keep	proper	CREATURE	Lucifero	Dis = Lucifer at the centre
+inf11:70.6-7	1:gemma4	la palude pingue	keep	periphrasis	PLACE	Stige	the fat marsh
+inf11:73.6-7	C	la città roggia	keep	periphrasis	PLACE	Dite	Dite
+inf11:90.2-3	1:gemma4	la divina vendetta	drop				abstract, not an entity
+inf11:91.2-7	1:qwen3.8fn	sol che sani ogne vista turbata	keep	periphrasis	PERSON	Virgilio	Virgilio
+inf12:13.6-7	1:gemma4	la falsa vacca	drop				Pasiphae's wooden cow, an object
+inf12:33.2-4	1:qwen3.8fn	quell' ira bestial	keep	periphrasis	CREATURE	Minotauro	Minotauro
+inf12:38.3-39.6	C	colui che la gran preda levò a Dite del cerchio superno	keep	periphrasis	DEITY	Cristo	harrowing of hell
+inf12:39.3-3	B:kept	Dite	keep	proper	CREATURE	Lucifero	Dis = Lucifer (harrowing of hell)
+inf12:86.6-7	1:gemma4	la valle buia	keep	periphrasis	PLACE	Inferno	the dark valley
+inf12:100.6-7	1:qwen3.8fn	la scorta fida	drop				role noun
+inf12:101.5-6	1:qwen3.8fn	bollor vermiglio	keep	periphrasis	PLACE	Flegetonte	Flegetonte
+inf12:104.3-4	C	'l gran centauro	keep	periphrasis	CREATURE	Nesso	Nesso (Inf. 12:98)
+inf12:107.5-5	B:relabeled	Dïonisio	keep	proper	PERSON	Dionisio I di Siracusa	tyrant in the river of blood
+inf12:109.2-9	1:qwen3.8fn	quella fronte c'ha 'l pel così nero	keep	periphrasis	PERSON	Ezzelino III da Romano	Ezzelino
+inf12:110.4-8	1:qwen3.8fn	quell' altro ch'è biondo	keep	periphrasis	PERSON	Obizzo II d'Este	Obizzo II d'Este
+inf12:134.5-7	1:gemma4	flagello in terra	drop				predicate, not a referring phrase
+inf13:6.8-8	B:dropped	tòsco	drop				poison (tòsco), not Tuscans
+inf13:58.3-59.4	1:gemma4	colui che tenni ambo le chiavi del cor di Federigo	keep	periphrasis	PERSON	Pier della Vigna	Pier della Vigna
+inf13:87.1-2	1:qwen3.8fn	spirito incarcerato	drop				vocative to Pier della Vigna
+inf13:96.6-7	1:qwen3.8fn	la settima foce	keep	periphrasis	PLACE	Settimo cerchio	ordinal circle
+inf13:143.5-144.4	1:gemma4	città che nel Batista mutò 'l primo padrone	keep	periphrasis	PLACE	Firenze	Firenze
+inf13:144.3-4	1:qwen3.8fn	primo padrone	keep	periphrasis	DEITY	Marte	Marte
+inf14:1.6-7	1:gemma4	natio loco	keep	periphrasis	PLACE	Firenze	Firenze
+inf14:5.2-3	1:qwen3.8fn	secondo giron	keep	proper	PLACE	Secondo girone	ordinal round
+inf14:5.5-5	1:qwen3.8fn	terzo	drop				elliptic ordinal
+inf14:30.5-5	1:qwen3.8fn	alpe	drop				common noun (mountains)
+inf14:68.5-9	1:qwen3.8fn	l'un d'i sette regi	keep	periphrasis	PERSON	Capaneo	Capaneo
+inf14:100.6-7	1:gemma4	cuna fida	drop				metaphor (cradle)
+inf15:2.5-7	1:gemma4	ruscel di sopra	keep	periphrasis	PLACE	Flegetonte	the stream above
+inf15:13.5-5	1:gemma4	selva	drop				common noun (the wood of suicides)
+inf15:30.5-6	1:gemma4	ser Brunetto	drop				variant of the seed row Brunetto
+inf15:49.7-8	1:qwen3.8fn	la vita serena	drop				the world of the living, not Paradiso
+inf15:61.2-5	1:qwen3.8fn	quello ingrato popolo maligno	keep	periphrasis	GROUP	Fiorentini	Florentines
+inf15:73.3-4	1:gemma4	le bestie fiesolane	drop				variant of a kept row
+inf15:73.4-4	1:qwen3.8fn	fiesolane	keep	demonym	GROUP	Fiesolani	Fiesolani
+inf15:78.4-6	1:qwen3.8fn	il nido di malizia	keep	periphrasis	PLACE	Firenze	nest of malice = Florence
+inf15:78.4-7	1:gemma4	il nido di malizia tanta	drop				variant of a kept row
+inf15:101.2-3	1:gemma4	ser Brunetto	drop				variant of the seed row Brunetto
+inf15:117.6-6	1:qwen3.8fn	sabbione	drop				common noun
+inf15:122.6-7	1:gemma4	il drappo verde	drop				the palio cloth, an object
+inf16:108.3-3	1:gemma4	la lonza	drop				variant of a kept row
+inf16:108.3-7	1:qwen3.8fn	la lonza a la pelle dipinta	keep	periphrasis	CREATURE	Lonza	the leopard
+inf17:3.2-7	C	colei che tutto 'l mondo appuzza	keep	periphrasis	CREATURE	Gerione	Geryon
+inf17:29.8-30.2	1:qwen3.8fn	quella bestia malvagia	keep	periphrasis	CREATURE	Gerione	Geryon
+inf17:30.1-2	1:gemma4	bestia malvagia	drop				variant of a kept row
+inf17:44.2-4	1:qwen3.8fn	quel settimo cerchio	keep	periphrasis	PLACE	Settimo cerchio	ordinal circle
+inf17:44.3-4	1:gemma4	settimo cerchio	drop				variant of a kept row
+inf17:64.2-65.6	1:qwen3.8fn	un che d'una scrofa azzurra e grossa segnato avea lo suo sacchetto bianco	keep	periphrasis	PERSON	Reginaldo degli Scrovegni	Reginaldo degli Scrovegni
+inf17:70.5-5	1:gemma4	padoano	keep	demonym	GROUP	Padovani	Paduan
+inf17:72.4-5	C	'l cavalier sovrano	keep	periphrasis	PERSON	Gianni Buiamonte	Giovanni di Buiamonte dei Becchi
+inf18:4.5-6	1:gemma4	campo maligno	keep	periphrasis	PLACE	Malebolge	Malebolge
+inf18:24.4-5	1:qwen3.8fn	la prima bolgia	keep	periphrasis	PLACE	Prima Bolgia	ordinal bolgia
+inf18:63.5-7	1:gemma4	nostro avaro seno	keep	periphrasis	PLACE	Bologna	Bologna
+inf18:94.1-1	1:gemma4	Lasciolla	drop				verb, not a name
+inf19:1.2-2	B:moved	Simon	keep	proper	PERSON	Simon mago	Simon Magus
+inf19:1.2-3	A	Simon mago	drop				variant of the seed row Simon (corrected there)
+inf19:11.9-10	C	mal mondo	keep	periphrasis	PLACE	Inferno	Inferno
+inf19:57.2-3	1:qwen3.8fn	la bella donna	keep	periphrasis	GROUP	Chiesa	the Church as bride
+inf19:70.4-7	C	figliuol de l'orsa	keep	periphrasis	PERSON	Niccolò III	Niccolò III
+inf19:71.6-6	C	li orsatti	keep	demonym	GROUP	Orsini	the bear cubs = Orsini family
+inf19:83.5-7	1:qwen3.8fn	un pastor sanza legge	keep	periphrasis	PERSON	Clemente V	lawless shepherd
+inf19:85.1-2	1:qwen3.8fn	Nuovo Iasón	keep	periphrasis	PERSON	Clemente V	Clemente V
+inf19:96.6-7	1:qwen3.8fn	l'anima ria	keep	periphrasis	PERSON	Giuda	Giuda
+inf19:101.5-6	C	le somme chiavi	drop				the papal keys, an object
+inf19:113.9-9	1:gemma4	idolatre	drop				common noun (idolaters)
+inf19:117.6-8	1:qwen3.8fn	il primo ricco patre	keep	periphrasis	PERSON	Silvestro	Silvestro I
+inf20:2.5-6	1:qwen3.8fn	ventesimo canto	drop				the canto itself, not an entity
+inf20:3.9-9	1:gemma4	sommersi	drop				common noun (the submerged)
+inf20:9.4-4	1:gemma4	le letane	drop				litanies, common noun
+inf20:46.3-9	1:gemma4	quel ch'al ventre li s'atterga	keep	periphrasis	PERSON	Aronta	named in the same line
+inf20:52.2-6	1:gemma4	quella che ricuopre le mammelle	keep	periphrasis	PERSON	Manto	Manto
+inf20:56.4-7	1:gemma4	là dove nacqu' io	drop				adverbial clause
+inf20:66.6-7	1:gemma4	detto laco	keep	periphrasis	PLACE	Lago di Garda	the said lake
+inf20:67.8-8	1:gemma4	'l trentino	drop				variant of a kept row
+inf20:67.8-68.1	1:qwen3.8fn	'l trentino pastore	keep	periphrasis	PERSON	Vescovo di Trento	unnamed bishop of Trento
+inf20:68.3-5	C	quel di Brescia	keep	periphrasis	PERSON	Vescovo di Brescia	unnamed bishop of Brescia
+inf20:82.4-5	C	la vergine cruda	keep	periphrasis	PERSON	Manto	Manto
+inf20:92.3-8	1:qwen3.8fn	colei che 'l loco prima elesse	keep	periphrasis	PERSON	Manto	Manto
+inf20:106.4-107.8	C	Quel che da la gota porge la barba in su le spalle brune	keep	periphrasis	PERSON	Euripilo	named at Inf. 20:112
+inf20:113.2-4	C	l'alta mia tragedìa	keep	periphrasis	WORK	Eneide	Virgil's Aeneid
+inf21:7.4-4	1:gemma4	arzanà	keep	proper	PLACE	Arsenale di Venezia	Arsenal of Venice
+inf21:53.2-2	1:gemma4	Coverto	drop				adjective, not a name
+inf21:82.2-3	1:gemma4	voler divino	drop				abstract, not an entity
+inf21:82.5-6	1:gemma4	fato destro	drop				abstract, not an entity
+inf21:89.3-5	1:gemma4	scheggion del ponte	drop				not a name
+inf22:65.6-6	C	latino	keep	demonym	GROUP	Latini	Latini (Italians)
+inf22:85.1-1	A	Danar	drop				not a name (money)
+inf22:94.3-4	1:qwen3.8fn	'l gran proposto	keep	periphrasis	CREATURE	Barbariccia	the decurion
+inf22:142.2-3	1:qwen3.8fn	Lo caldo sghermitor	drop				the heat, not a person
+inf23:95.9-10	1:qwen3.8fn	la gran villa	keep	periphrasis	PLACE	Firenze	Firenze
+inf23:111.2-7	1:qwen3.8fn	un, crucifisso in terra con tre pali	keep	periphrasis	PERSON	Caifa	Caifas
+inf23:125.2-7	1:qwen3.8fn	colui ch'era disteso in croce	keep	periphrasis	PERSON	Caifa	Caifas
+inf23:126.5-6	1:qwen3.8fn	l'etterno essilio	keep	periphrasis	PLACE	Inferno	Inferno
+inf23:131.5-6	1:gemma4	angeli neri	drop				plural referent
+inf23:141.1-7	C	colui che i peccator di qua uncina	keep	periphrasis	CREATURE	Malacoda	the demon who lied (Inf. 21:111)
+inf23:143.2-2	C	diavol	keep	proper	CREATURE	Lucifero	the Devil
+inf23:144.6-8	C	padre di menzogna	keep	periphrasis	CREATURE	Lucifero	the Devil (John 8:44)
+inf23:147.5-5	1:gemma4	li 'ncarcati	drop				common noun
+inf24:18.8-8	C	lo 'mpiastro	drop				the remedy (metaphor), not a person
+inf24:86.3-3	1:qwen3.8fn	chelidri	drop				serpent species, common noun
+inf24:86.4-4	1:qwen3.8fn	iaculi	drop				serpent species, common noun
+inf24:86.6-6	1:qwen3.8fn	faree	drop				serpent species, common noun
+inf24:87.3-3	1:qwen3.8fn	cencri	drop				serpent species, common noun
+inf24:87.5-5	1:qwen3.8fn	anfisibena	drop				serpent species, common noun
+inf24:90.3-9	1:qwen3.8fn	ciò che di sopra al Mar Rosso	drop				not a noun phrase naming an entity
+inf25:26.6-7	1:gemma4	monte Aventino	drop				variant of the seed row Aventino
+inf25:59.6-7	1:gemma4	l'orribil fiera	drop				unnamed serpent
+inf25:142.5-6	1:qwen3.8fn	la settima zavorra	keep	periphrasis	PLACE	Settima bolgia	the seventh ballast = bolgia
+inf25:149.3-150.6	1:qwen3.8fn	quel che sol, di tre compagni che venner prima, non era mutato	keep	periphrasis	PERSON	Puccio Sciancato	Puccio Sciancato
+inf25:151.4-8	1:qwen3.8fn	quel che tu, Gaville, piagni	keep	periphrasis	PERSON	Francesco de' Cavalcanti	mourned by Gaville
+inf26:34.3-9	C	colui che si vengiò con li orsi	keep	periphrasis	PERSON	Eliseo	Eliseo
+inf26:60.6-7	1:gemma4	il gentil seme	drop				redundant with the name Romani
+inf26:68.4-5	C	la fiamma cornuta	drop				plural referent (Ulisse and Diomede)
+inf26:85.2-7	1:qwen3.8fn	Lo maggior corno de la fiamma antica	keep	periphrasis	PERSON	Ulisse	Ulisse
+inf26:95.2-3	1:gemma4	vecchio padre	drop				role noun (Laertes, not Anchises)
+inf26:104.6-9	1:qwen3.8fn	l'isola d'i Sardi	keep	periphrasis	PLACE	Sardegna	Sardegna
+inf26:107.4-6	1:qwen3.8fn	quella foce stretta	keep	periphrasis	PLACE	Stretto di Gibilterra	Strait of Gibraltar
+inf26:113.6-6	1:gemma4	l'occidente	drop				compass direction
+inf26:127.7-8	1:gemma4	l'altro polo	keep	periphrasis	ASTRONOMY	Polo antartico	the other pole
+inf26:137.4-5	1:qwen3.8fn	la nova terra	keep	periphrasis	PLACE	Purgatorio	the mountain of Purgatory
+inf27:7.3-4	C	bue cicilian	keep	periphrasis	OTHER	Toro di Falaride	bull of Phalaris
+inf27:25.7-8	1:gemma4	mondo cieco	keep	periphrasis	PLACE	Inferno	Inferno
+inf27:26.5-27.1	1:gemma4	dolce terra latina	keep	periphrasis	PLACE	Italia	Italia
+inf27:33.6-6	C	latino	keep	demonym	GROUP	Latini	Latini (Italians)
+inf27:41.2-4	1:qwen3.8fn	l'aguglia da Polenta	keep	periphrasis	PERSON	Guido da Polenta	Guido da Polenta
+inf27:46.3-4	C	mastin vecchio	keep	periphrasis	PERSON	Malatesta da Verucchio	Malatesta da Verucchio
+inf27:50.3-6	1:qwen3.8fn	il lïoncel dal nido bianco	keep	periphrasis	PERSON	Maghinardo Pagani	Maghinardo Pagani da Susinana
+inf27:50.5-6	1:gemma4	nido bianco	drop				heraldic field
+inf27:67.9-9	C	cordigliero	keep	demonym	GROUP	Francescani	Franciscans
+inf27:70.5-6	C	il gran prete	keep	periphrasis	PERSON	Bonifacio VIII	Boniface VIII
+inf27:90.6-6	B:kept-partly	Soldano	keep	proper	PERSON	Sultano d'Egitto	the Sultan, not Saladin
+inf27:113.4-8	1:qwen3.8fn	un d'i neri cherubini	drop				unnamed devil
+inf28:55.4-5	1:gemma4	fra Dolcin	drop				variant of the seed row Dolcin
+inf28:71.7-8	C	terra latina	keep	periphrasis	PLACE	Italia	Italia
+inf28:74.7-8	1:qwen3.8fn	lo dolce piano	keep	periphrasis	PLACE	Pianura padana	the Po plain
+inf28:81.5-6	1:qwen3.8fn	tiranno fello	keep	periphrasis	PERSON	Malatestino	Malatestino
+inf28:84.6-7	C	gente argolica	keep	demonym	GROUP	Greci	Greeks
+inf28:85.1-8	1:gemma4	Quel traditor che vede pur con l'uno	keep	periphrasis	PERSON	Malatestino	one-eyed traitor
+inf28:93.3-7	1:qwen3.8fn	colui da la veduta amara	keep	periphrasis	PERSON	Curione	Curio (Inf. 28:94-102)
+inf28:107.4-4	1:gemma4	Capo	drop				proverb, not a name
+inf29:20.4-7	1:qwen3.8fn	un spirto del mio sangue	keep	periphrasis	PERSON	Geri del Bello	Geri del Bello
+inf29:29.2-6	C	colui che già tenne Altaforte	keep	periphrasis	PERSON	Bertran de Born	Bertran de Born
+inf30:22.5-5	1:qwen3.8fn	furie	drop				frenzies, common noun
+inf30:59.7-8	1:qwen3.8fn	mondo gramo	keep	periphrasis	PLACE	Inferno	Inferno
+inf30:61.5-6	1:gemma4	maestro Adamo	drop				variant of the seed row Adamo
+inf30:61.6-6	B:kept-partly	Adamo	keep	proper	PERSON	Maestro Adamo	the counterfeiter
+inf30:104.3-3	B:kept	Adamo	keep	proper	PERSON	Maestro Adamo	the counterfeiter
+inf30:119.2-7	1:qwen3.8fn	quel ch'avëa infiata l'epa	keep	periphrasis	PERSON	Maestro Adamo	Maestro Adamo
+inf30:122.3-3	B:kept	Greco	keep	periphrasis	PERSON	Sinone	the Greek = Sinon
+inf30:146.5-5	1:gemma4	fortuna	drop				chance, common noun
+inf31:31.7-7	1:gemma4	giganti	keep	proper	GROUP	Giganti	the giants
+inf31:49.1-1	1:gemma4	Natura	keep	proper	OTHER	Natura	personified Nature
+inf31:67.1-1	1:gemma4	Raphèl	drop				Nimrod's gibberish
+inf31:70.7-8	1:qwen3.8fn	Anima sciocca	drop				vocative to Nembrot
+inf31:74.6-7	1:qwen3.8fn	anima confusa	drop				vocative to Nembrot
+inf31:90.5-6	1:gemma4	giro quinto	drop				fifth coil of the chain
+inf31:115.6-116.6	1:gemma4	la fortunata valle che fece Scipïon di gloria reda	keep	periphrasis	PLACE	Zama	Zama
+inf31:121.5-8	C	i figli de la terra	keep	periphrasis	GROUP	Giganti	Giganti
+inf32:2.5-6	1:qwen3.8fn	tristo buco	keep	periphrasis	PLACE	Cocito	Cocito
+inf32:76.7-7	1:gemma4	fortuna	drop				chance, common noun
+inf32:116.5-7	1:qwen3.8fn	quel da Duera	keep	periphrasis	PERSON	Buoso da Duera	Buoso da Duera
+inf32:119.4-6	1:qwen3.8fn	quel di Beccheria	keep	periphrasis	PERSON	Tesauro dei Beccheria	abbot of Vallombrosa
+inf33:61.3-3	1:gemma4	Padre	drop				vocative
+inf33:79.3-6	1:gemma4	vituperio de le genti	keep	periphrasis	PLACE	Pisa	Pisa (apposition)
+inf33:80.2-8	C	bel paese là dove 'l sì suona	keep	periphrasis	PLACE	Italia	Italia
+inf33:85.4-5	1:gemma4	conte Ugolino	drop				variant of the seed row Ugolino
+inf33:88.1-1	1:gemma4	Innocenti	drop				adjective, not a name
+inf33:89.1-2	1:qwen3.8fn	novella Tebe	keep	periphrasis	PLACE	Pisa	Pisa
+inf33:137.3-5	1:gemma4	ser Branca Doria	drop				variant of the seed row Branca Doria
+inf33:154.3-6	C	peggiore spirto di Romagna	keep	periphrasis	PERSON	Frate Alberigo	Frate Alberigo
+inf34:1.2-4	1:gemma4	regis prodeunt inferni	drop				part of the hymn title
+inf34:1.4-4	1:qwen3.8fn	inferni	drop				part of the hymn title
+inf34:20.2-2	B:kept	Dite	keep	proper	CREATURE	Lucifero	Ecco Dite
+inf34:29.9-9	1:gemma4	la ghiaccia	drop				common noun (the ice)
+inf34:31.3-3	1:gemma4	i giganti	drop				generic giants
+inf34:61.1-8	1:qwen3.8fn	Quell' anima là sù c'ha maggior pena	keep	periphrasis	PERSON	Giuda Iscariota	Giuda
+inf34:92.2-3	1:gemma4	la gente grossa	drop				common people, not an entity
+inf34:110.8-111.9	1:qwen3.8fn	'l punto al qual si traggon d'ogne parte i pesi	keep	periphrasis	PLACE	Centro della Terra	centre of the Earth
+inf34:115.3-9	C	l'uom che nacque e visse sanza pecca	keep	periphrasis	DEITY	Gesù Cristo	Christ
+inf34:134.5-6	1:gemma4	chiaro mondo	drop				the world, common noun
+pur01:2.3-6	1:gemma4	la navicella del mio ingegno	drop				metaphor
+pur01:3.6-8	1:gemma4	mar sì crudele	drop				metaphor
+pur01:15.6-7	1:qwen3.8fn	primo giro	drop				ambiguous (horizon or lunar sphere)
+pur01:17.8-9	1:gemma4	aura morta	drop				metaphor
+pur01:23.3-4	1:qwen3.8fn	l'altro polo	keep	periphrasis	ASTRONOMY	Polo Antartico	South Pole
+pur01:24.8-9	1:gemma4	la prima gente	drop				plural referent
+pur01:26.2-4	1:qwen3.8fn	settentrïonal vedovo sito	keep	periphrasis	PLACE	Emisfero boreale	northern hemisphere
+pur01:37.5-7	C	le quattro luci sante	drop				plural referent (four stars / cardinal virtues)
+pur01:75.5-6	1:qwen3.8fn	gran dì	keep	periphrasis	OTHER	Giorno del Giudizio	Last Judgment
+pur01:82.6-7	1:gemma4	sette regni	keep	periphrasis	PLACE	Purgatorio	seven realms
+pur01:98.7-99.1	C	primo ministro	drop				unnamed angel, not identified by the span
+pur02:29.3-5	1:gemma4	l'angel di Dio	keep	periphrasis	CREATURE	Angelo nocchiero	the angel boatman
+pur02:38.2-3	C	l'uccel divino	keep	periphrasis	CREATURE	Angelo nocchiero	the angel boatman
+pur02:43.5-6	C	il celestial nocchiero	keep	periphrasis	CREATURE	Angelo nocchiero	the angel boatman
+pur02:49.7-8	1:gemma4	santa croce	drop				the sign of the cross
+pur02:119.8-9	C	il veglio onesto	keep	periphrasis	PERSON	Catone	Catone
+pur03:35.4-5	1:qwen3.8fn	la infinita via	drop				metaphor, not an entity
+pur03:78.5-7	1:gemma4	chi più sa	drop				deictic description
+pur03:113.1-4	1:gemma4	nepote di Costanza imperadrice	keep	periphrasis	PERSON	Manfredi	Manfredi (apposition)
+pur03:113.3-3	B:kept-partly	Costanza	keep	proper	PERSON	Costanza d'Altavilla	the empress
+pur03:113.3-4	1:gemma4	Costanza imperadrice	drop				variant of the seed row Costanza
+pur03:115.6-116.8	1:qwen3.8fn	genitrice de l'onor di Cicilia e d'Aragona	keep	periphrasis	PERSON	Costanza di Svevia	Manfredi's daughter, queen of Aragon
+pur03:143.6-6	B:kept	Costanza	keep	proper	PERSON	Costanza di Svevia	Manfredi's daughter
+pur04:53.3-3	1:gemma4	levante	drop				compass direction
+pur04:83.2-2	1:gemma4	settentrïon	drop				compass direction
+pur04:84.5-6	1:gemma4	la calda parte	drop				compass direction
+pur05:62.6-8	1:gemma4	sì fatta guida	drop				role noun
+pur05:77.1-3	1:qwen3.8fn	quel da Esti	keep	periphrasis	PERSON	Azzo VIII d'Este	ordered Iacopo's murder
+pur05:122.3-4	C	fiume real	keep	periphrasis	PLACE	Arno	Arno
+pur05:135.2-136.7	1:qwen3.8fn	colui che 'nnanellata pria disposando m'avea con la sua gemma	keep	periphrasis	PERSON	Nello della Pietra	Nello della Pietra
+pur06:17.4-6	C	quel da Pisa	keep	periphrasis	PERSON	Farinata degli Scornigiani	Gano/Farinata degli Scornigiani
+pur06:18.5-6	1:gemma4	lo buon Marzucco	drop				variant of the seed row Marzucco
+pur06:19.2-3	1:gemma4	conte Orso	drop				variant of the seed row Orso
+pur06:61.5-6	1:qwen3.8fn	anima lombarda	keep	periphrasis	PERSON	Sordello	Sordello
+pur06:76.5-6	1:gemma4	di dolore ostello	keep	periphrasis	PLACE	Italia	Italia (apostrophe)
+pur06:77.1-6	1:gemma4	nave sanza nocchiere in gran tempesta	keep	periphrasis	PLACE	Italia	Italia (apostrophe)
+pur06:78.2-4	1:gemma4	donna di province	keep	periphrasis	PLACE	Italia	Italia (apostrophe)
+pur06:79.1-3	1:qwen3.8fn	Quell' anima gentil	drop				deictic description
+pur06:84.2-9	1:gemma4	quei ch'un muro e una fossa serra	drop				citizens of one city, plural
+pur06:105.6-6	1:qwen3.8fn	lo 'mperio	keep	proper	PLACE	Impero	the Empire
+pur06:107.4-6	1:gemma4	uom sanza cura	drop				vocative
+pur07:18.5-8	1:gemma4	loco ond' io fui	keep	periphrasis	PLACE	Mantova	Mantova
+pur07:22.6-7	C	dolente regno	keep	periphrasis	PLACE	Inferno	Inferno
+pur07:24.1-3	1:gemma4	virtù del ciel	drop				abstract, not an entity
+pur07:26.4-5	1:qwen3.8fn	l'alto Sol	keep	periphrasis	DEITY	Dio	God
+pur07:86.3-3	B:relabeled	Mantoan	keep	periphrasis	PERSON	Sordello	the Mantuan = Sordello (Purg. 7:86)
+pur07:94.1-2	1:gemma4	Rodolfo imperador	drop				variant of the seed row Rodolfo
+pur07:104.3-8	1:qwen3.8fn	colui c'ha sì benigno aspetto	keep	periphrasis	PERSON	Enrico I di Navarra	Henry the Fat
+pur07:109.6-8	1:qwen3.8fn	mal di Francia	keep	periphrasis	PERSON	Filippo IV di Francia	Philip the Fair
+pur07:112.1-5	1:qwen3.8fn	Quel che par sì membruto	keep	periphrasis	PERSON	Pietro III d'Aragona	Peter III
+pur07:113.3-6	1:qwen3.8fn	colui dal maschio naso	keep	periphrasis	PERSON	Carlo I d'Angiò	Charles of Anjou
+pur07:116.2-7	1:qwen3.8fn	lo giovanetto che retro a lui siede	keep	periphrasis	PERSON	Alfonso III d'Aragona	Peter's eldest son
+pur07:119.1-1	B:kept-partly	Iacomo	keep	proper	PERSON	Giacomo II d'Aragona	king of Aragon
+pur07:123.1-4	1:qwen3.8fn	quei che la dà	keep	periphrasis	DEITY	Dio	God
+pur07:129.1-1	B:kept	Costanza	keep	proper	PERSON	Costanza di Svevia	wife of Peter III
+pur07:133.1-134.3	1:qwen3.8fn	Quel che più basso tra costor s'atterra guardando in suso	keep	periphrasis	PERSON	Guglielmo VII di Monferrato	named at Purg. 7:134
+pur08:11.6-6	1:gemma4	l'orïente	drop				compass direction
+pur08:18.6-7	C	superne rote	drop				the heavens, common cosmological noun
+pur08:22.3-5	1:gemma4	quello essercito gentile	drop				plural referent
+pur08:58.8-9	1:qwen3.8fn	i luoghi tristi	keep	periphrasis	PLACE	Inferno	Inferno
+pur08:68.5-69.4	1:qwen3.8fn	colui che sì nasconde lo suo primo perché	keep	periphrasis	DEITY	Dio	God
+pur08:72.1-5	1:gemma4	là dove a li 'nnocenti	drop				adverbial clause
+pur08:72.5-5	1:gemma4	li 'nnocenti	drop				common noun
+pur08:81.5-7	C	il gallo di Gallura	drop				heraldic emblem of Gallura
+pur08:88.5-5	1:gemma4	Figliuol	drop				vocative
+pur08:89.6-8	1:qwen3.8fn	quelle tre facelle	drop				plural referent
+pur08:90.4-6	1:gemma4	polo di qua	keep	periphrasis	ASTRONOMY	Polo antartico	the pole on this side
+pur08:91.6-8	1:qwen3.8fn	Le quattro chiare stelle	drop				plural referent
+pur08:100.8-9	1:qwen3.8fn	la mala striscia	keep	periphrasis	CREATURE	Serpente	the serpent
+pur08:104.4-5	1:qwen3.8fn	li astor celestïali	drop				plural referent
+pur08:114.6-7	1:qwen3.8fn	sommo smalto	keep	periphrasis	PLACE	Paradiso terrestre	summit of the mountain
+pur08:131.4-5	1:qwen3.8fn	il capo reo	drop				ambiguous referent
+pur08:134.7-7	B:kept	Montone	keep	proper	ASTRONOMY	Ariete	the Ram (Aries)
+pur09:2.7-7	1:gemma4	orïente	drop				compass direction
+pur09:5.5-6.7	1:qwen3.8fn	freddo animale che con la coda percuote la gente	keep	periphrasis	ASTRONOMY	Scorpione	Scorpio
+pur09:10.7-9	1:gemma4	quel d'Adamo	drop				the body, not a person
+pur09:24.5-6	C	sommo consistoro	keep	periphrasis	PLACE	Olimpo	Olympus (Ganymede)
+pur09:88.1-3	C	Donna del ciel	keep	periphrasis	PERSON	Lucia	Lucia
+pur09:104.2-4	1:gemma4	l'angel di Dio	keep	periphrasis	CREATURE	Angelo portiere	angel at the gate
+pur09:134.4-6	1:qwen3.8fn	quella regge sacra	keep	periphrasis	PLACE	Porta del Purgatorio	gate of Purgatory
+pur10:34.2-6	1:gemma4	L'angel che venne in terra	drop				shorter variant of a kept row
+pur10:34.2-36.8	1:qwen3.8fn	L'angel che venne in terra col decreto de la molt' anni lagrimata pace ch'aperse il ciel del suo lungo divieto	keep	periphrasis	CREATURE	Gabriele	Annunciation
+pur10:41.5-42.9	1:gemma4	quella ch'ad aprir l'alto amor volse la chiave	keep	periphrasis	DEITY	Maria Vergine	opened the high love
+pur10:42.5-6	1:qwen3.8fn	l'alto amor	keep	periphrasis	DEITY	Dio	God
+pur10:44.3-3	B:relabeled	Deï	keep	proper	DEITY	Dio	ancilla Dei
+pur10:51.4-7	1:qwen3.8fn	colui che mi movea	drop				deictic description of Virgilio
+pur10:83.3-3	1:qwen3.8fn	Segnor	drop				vocative
+pur11:6.6-7	1:gemma4	dolce vapore	drop				abstract, not an entity
+pur11:22.4-5	C	segnor caro	drop				vocative, not identified by the span
+pur11:29.6-7	C	la prima cornice	keep	periphrasis	PLACE	Prima cornice	ordinal terrace
+pur11:63.6-7	1:qwen3.8fn	la comune madre	drop				ambiguous (Earth or Eve)
+pur11:80.2-4	1:gemma4	l'onor d'Agobbio	keep	periphrasis	PERSON	Oderisi	Oderisi
+pur11:80.7-81.6	1:gemma4	l'onor di quell' arte ch'alluminar chiamata è in Parisi	keep	periphrasis	PERSON	Oderisi	Oderisi
+pur11:108.2-9	C	cerchio che più tardi in cielo è torto	keep	periphrasis	ASTRONOMY	Stelle fisse	slowest heaven = fixed stars
+pur11:109.1-110.3	1:qwen3.8fn	Colui che del cammin sì poco piglia dinanzi a me	keep	periphrasis	PERSON	Provenzan Salvani	Provenzan Salvani
+pur11:124.1-1	1:qwen3.8fn	Ito	drop				verb, not a name
+pur12:28.5-29.1	1:gemma4	telo celestïal	drop				thunderbolt, an object
+pur12:34.6-7	1:gemma4	gran lavoro	keep	periphrasis	PLACE	Torre di Babele	Tower of Babel
+pur12:44.2-3	1:gemma4	mezza ragna	drop				predicate
+pur12:76.2-6	1:gemma4	colui che sempre innanzi atteso	drop				deictic description
+pur12:76.2-77.1	1:qwen3.8fn	colui che sempre innanzi atteso andava	drop				deictic description of Virgilio
+pur12:81.6-7	C	l'ancella sesta	drop				the sixth hour, not an entity
+pur12:88.5-6	C	la creatura bella	keep	periphrasis	CREATURE	Angelo dell'umiltà	angel of humility
+pur12:102.2-3	1:qwen3.8fn	la ben guidata	keep	periphrasis	PLACE	Firenze	Firenze
+pur12:110.2-3	1:gemma4	pauperes spiritu	drop				quotation
+pur13:69.1-3	1:gemma4	luce del ciel	drop				sunlight, not the Sun
+pur13:92.9-9	C	latina	keep	demonym	GROUP	Latini	Latini (Italians)
+pur13:96.4-5	1:gemma4	Italia peregrina	drop				variant of the seed row Italia
+pur13:143.1-2	1:qwen3.8fn	spirito eletto	drop				vocative to Sapia
+pur14:46.1-1	1:gemma4	Botoli	keep	periphrasis	GROUP	Aretini	the curs
+pur14:51.2-5	1:qwen3.8fn	la maladetta e sventurata fossa	keep	periphrasis	PLACE	Arno	Arno
+pur14:60.2-3	C	fiero fiume	keep	periphrasis	PLACE	Arno	Fulcieri on the Arno
+pur14:64.5-6	C	la trista selva	keep	periphrasis	PLACE	Firenze	Florence as the sad wood
+pur14:70.5-6	1:qwen3.8fn	l'altr' anima	drop				deictic description
+pur14:88.7-89.5	1:gemma4	'l pregio e l'onore de la casa da Calboli	keep	periphrasis	PERSON	Rinieri da Calboli	honour of the Calboli
+pur14:89.3-5	1:gemma4	casa da Calboli	keep	proper	GROUP	Calboli	the Calboli family
+pur14:102.1-5	1:qwen3.8fn	verga gentil di picciola gramigna	keep	periphrasis	PERSON	Bernardin di Fosco	Bernardin di Fosco
+pur15:6.1-1	1:gemma4	vespero	drop				time of day
+pur15:9.7-7	1:gemma4	l'occaso	drop				compass direction
+pur15:34.6-7	C	l'angel benedetto	keep	periphrasis	CREATURE	Angelo della misericordia	angel of mercy
+pur15:44.5-7	C	lo spirto di Romagna	keep	periphrasis	PERSON	Guido del Duca	Guido del Duca
+pur15:52.7-8	C	la spera supprema	keep	periphrasis	PLACE	Empireo	Empireo
+pur15:66.2-3	1:qwen3.8fn	vera luce	drop				metaphor (truth), not an entity
+pur15:67.1-5	1:qwen3.8fn	Quello infinito e ineffabil bene	keep	periphrasis	DEITY	Dio	God
+pur15:67.1-68.4	1:gemma4	Quello infinito e ineffabil bene che là sù è	drop				longer variant of a kept row
+pur15:80.7-8	1:gemma4	le cinque piaghe	drop				the five P's, not Christ
+pur15:97.9-99.5	1:qwen3.8fn	la villa del cui nome ne' dèi fu tanta lite e onde ogne scïenza disfavilla	keep	periphrasis	PLACE	Atene	Atene
+pur15:98.5-5	1:gemma4	dèi	keep	proper	DEITY	Dèi pagani	the gods
+pur15:131.7-10	1:gemma4	l'acque de la pace	drop				metaphor
+pur15:132.4-5	C	l'etterno fonte	keep	periphrasis	DEITY	Dio	God
+pur16:89.5-6	1:qwen3.8fn	lieto fattore	keep	periphrasis	DEITY	Dio	God
+pur16:96.3-4	1:gemma4	la vera cittade	keep	periphrasis	PLACE	Città di Dio	the true city
+pur16:98.5-7	1:qwen3.8fn	'l pastor che procede	drop				generic pope
+pur16:126.3-4	1:qwen3.8fn	il semplice Lombardo	keep	periphrasis	PERSON	Guido da Castel	Guido da Castel
+pur16:126.4-4	B:kept	Lombardo	drop				part of the periphrasis il semplice Lombardo
+pur17:5.5-6.2	1:gemma4	la spera del sol	keep	periphrasis	ASTRONOMY	Sole	the sphere of the sun
+pur17:19.5-20.9	1:qwen3.8fn	lei che mutò forma ne l'uccel ch'a cantar più si diletta	keep	periphrasis	PERSON	Procne	Procne
+pur17:68.7-69.1	1:gemma4	Beati pacifici	drop				quotation
+pur18:73.2-3	1:gemma4	La nobile virtù	drop				free will, not a person
+pur18:82.2-4	1:qwen3.8fn	quell' ombra gentil	drop				deictic description
+pur18:83.4-5	1:gemma4	villa mantoana	keep	periphrasis	PLACE	Mantova	Mantuan town
+pur18:109.1-3	1:gemma4	questi che vive	drop				deictic description
+pur18:111.8-8	1:gemma4	il pertugio	drop				common noun
+pur18:126.6-8	1:gemma4	suo pastor vero	drop				the legitimate abbot, role noun
+pur18:134.3-9	C	la gente a cui il mar s'aperse	keep	periphrasis	GROUP	Ebrei	Ebrei
+pur19:5.3-3	1:gemma4	orïente	drop				compass direction
+pur19:19.6-7	1:qwen3.8fn	dolce serena	keep	periphrasis	CREATURE	Sirena	the Siren
+pur19:39.4-5	1:gemma4	sol novo	drop				common cosmological noun
+pur19:45.7-8	1:gemma4	mortal marca	drop				the mortal world, common noun
+pur19:58.3-5	C	quell'antica strega	keep	periphrasis	CREATURE	Sirena	the Siren of the dream
+pur19:70.4-5	1:qwen3.8fn	quinto giro	keep	periphrasis	PLACE	Quinto giro	ordinal terrace
+pur19:76.2-4	1:gemma4	eletti di Dio	drop				vocative plural
+pur19:99.5-6	C	successor Petri	drop				role noun (predicate of Adriano V)
+pur20:14.4-5	1:gemma4	qua giù	drop				adverb
+pur20:19.5-6	1:gemma4	Dolce Maria	drop				variant of the seed row Maria
+pur20:24.4-6	1:qwen3.8fn	il tuo portato santo	keep	periphrasis	DEITY	Gesù Cristo	Christ
+pur20:48.6-9	1:qwen3.8fn	lui che tutto giuggia	keep	periphrasis	DEITY	Dio	God
+pur20:58.4-5	1:gemma4	corona vedova	drop				the vacant crown, metaphor
+pur20:61.6-6	1:gemma4	provenzale	drop				attributive adjective
+pur20:136.1-3	1:qwen3.8fn	Glorïa in excelsis	keep	proper	WORK	Gloria in excelsis	hymn
+pur21:2.8-3.1	C	la femminetta samaritana	keep	periphrasis	PERSON	Samaritana	Samaritana
+pur21:16.4-5	C	beato concilio	keep	periphrasis	PLACE	Paradiso	Paradiso
+pur21:17.6-7	C	verace corte	keep	periphrasis	PLACE	Paradiso	Paradiso
+pur21:25.3-8	1:qwen3.8fn	lei che dì e notte fila	keep	periphrasis	DEITY	Lachesi	the Fate who spins
+pur21:54.4-6	C	vicario di Pietro	keep	periphrasis	CREATURE	Angelo portiere	angel at the gate of Purgatory
+pur21:65.2-3	1:gemma4	divina giustizia	drop				abstract, not an entity
+pur21:69.4-5	1:gemma4	miglior soglia	drop				metaphor
+pur21:85.2-8	1:qwen3.8fn	nome che più dura e più onora	drop				the name of poet, not an entity
+pur21:89.2-2	C	tolosano	keep	demonym	GROUP	Tolosani	Tolosani
+pur21:95.6-7	1:qwen3.8fn	la divina fiamma	keep	periphrasis	WORK	Eneide	Eneide
+pur21:122.1-2	1:qwen3.8fn	antico spirto	drop				vocative
+pur22:2.8-9	C	sesto giro	keep	periphrasis	PLACE	Sesto giro	ordinal terrace
+pur22:5.4-4	1:gemma4	beati	drop				quotation
+pur22:36.3-3	1:gemma4	lunari	drop				common noun (months)
+pur22:41.5-7	1:gemma4	l'appetito de' mortali	drop				abstract
+pur22:52.6-53.4	1:gemma4	quella gente stato che piange l'avarizia	drop				plural referent
+pur22:71.4-6	1:gemma4	primo tempo umano	keep	periphrasis	OTHER	Età dell'oro	the first human age
+pur22:78.3-7	1:gemma4	li messaggi de l'etterno regno	drop				plural referent
+pur22:80.4-5	1:gemma4	nuovi predicanti	drop				plural referent
+pur22:101.8-8	B:kept-partly	Greco	keep	periphrasis	PERSON	Omero	quel Greco = Homer
+pur22:103.5-6	1:qwen3.8fn	carcere cieco	keep	periphrasis	PLACE	Inferno	the blind prison
+pur22:118.4-5	1:gemma4	le quattro ancelle	drop				plural referent
+pur22:126.5-7	1:qwen3.8fn	quell' anima degna	drop				deictic description
+pur22:148.2-3	1:gemma4	Lo secol primo	keep	periphrasis	OTHER	Età dell'oro	the first age
+pur23:4.2-4	1:qwen3.8fn	lo più che padre	keep	periphrasis	PERSON	Virgilio	more than father
+pur23:4.7-7	1:gemma4	Figliuole	drop				vocative
+pur23:29.2-5	1:qwen3.8fn	la gente che perdé Ierusalemme	keep	periphrasis	GROUP	Ebrei	the people that lost Jerusalem
+pur23:61.7-8	1:gemma4	l'etterno consiglio	drop				abstract
+pur23:89.6-9	1:qwen3.8fn	la costa ove s'aspetta	keep	periphrasis	PLACE	Antipurgatorio	Antipurgatorio
+pur23:103.2-2	1:gemma4	barbare	drop				common adjective
+pur23:107.5-6	1:gemma4	'l ciel veloce	drop				the heavens, common noun
+pur24:35.9-11	1:qwen3.8fn	quel da Lucca	keep	periphrasis	PERSON	Bonagiunta Orbicciani	Bonagiunta
+pur24:49.7-50.4	C	colui che fore trasse le nove rime	keep	periphrasis	PERSON	Dante Alighieri	Dante
+pur24:73.5-6	1:gemma4	la santa greggia	drop				plural referent
+pur24:79.4-9	1:gemma4	'l loco u' fui a viver posto	keep	periphrasis	PLACE	Firenze	Firenze
+pur24:82.6-11	1:qwen3.8fn	quei che più n'ha colpa	keep	periphrasis	PERSON	Corso Donati	Corso Donati
+pur24:116.1-9	1:gemma4	legno è più sù che fu morso da Eva	drop				span includes the verb
+pur25:63.2-5	1:qwen3.8fn	più savio di te	keep	periphrasis	PERSON	Averroè	wiser than you
+pur25:132.7-7	B:kept-partly	tòsco	drop				poison (tòsco), not Tuscans
+pur26:5.6-6	1:gemma4	l'occidente	drop				compass direction
+pur26:43.7-8	1:gemma4	montagne Rife	keep	proper	PLACE	Monti Rifei	Riphean mountains
+pur26:74.2-6	C	colei che pria m'inchiese	keep	periphrasis	PERSON	Guido Guinizzelli	the soul who asked first
+pur26:78.1-1	1:qwen3.8fn	Regina	drop				quoted common noun
+pur26:86.6-87.7	1:qwen3.8fn	colei che s'imbestiò ne le 'mbestiate schegge	keep	periphrasis	PERSON	Pasifae	Pasifae
+pur26:120.2-4	C	quel di Lemosì	keep	periphrasis	PERSON	Giraut de Bornelh	contrasted with Arnaut
+pur26:129.5-7	1:gemma4	abate del collegio	drop				predicate of Cristo
+pur26:130.8-8	1:gemma4	paternostro	keep	proper	WORK	Pater noster	the Lord's Prayer
+pur27:63.4-4	1:gemma4	l'occidente	drop				compass direction
+pur27:115.1-3	1:qwen3.8fn	Quel dolce pome	drop				happiness, not God
+pur28:2.2-3	1:gemma4	la divina foresta	keep	periphrasis	PLACE	Paradiso terrestre	the divine forest
+pur28:12.7-8	C	il santo monte	keep	periphrasis	PLACE	Purgatorio	the mountain
+pur28:30.3-6	1:qwen3.8fn	quella, che nulla nasconde	keep	periphrasis	PLACE	Lete	Lete
+pur28:104.7-8	1:gemma4	la prima volta	keep	periphrasis	ASTRONOMY	Primo Mobile	the first revolution
+pur28:140.2-5	1:qwen3.8fn	l'età de l'oro	keep	proper	OTHER	Età dell'oro	golden age
+pur29:12.5-5	1:gemma4	levante	drop				compass direction
+pur29:26.1-6	1:gemma4	femmina, sola e pur testé formata	keep	periphrasis	PERSON	Eva	Eva
+pur29:37.2-3	C	sacrosante Vergini	keep	periphrasis	DEITY	Muse	Muses
+pur29:51.7-7	1:gemma4	Osanna	keep	proper	WORK	Osanna	hosanna
+pur29:83.1-2	C	ventiquattro seniori	keep	periphrasis	GROUP	Ventiquattro seniori	twenty-four elders
+pur29:90.5-6	1:gemma4	genti elette	drop				plural referent
+pur29:92.4-5	1:gemma4	quattro animali	drop				plural referent
+pur29:117.2-4	1:gemma4	quel del Sol	keep	periphrasis	OTHER	Carro del Sole	Phaethon's chariot
+pur29:118.1-3	1:gemma4	quel del Sol	keep	periphrasis	OTHER	Carro del Sole	Phaethon's chariot
+pur30:1.3-3	1:qwen3.8fn	settentrïon	drop				metaphor (candlesticks)
+pur30:1.3-6	1:gemma4	settentrïon del primo cielo	drop				the seven candlesticks, metaphor
+pur30:1.5-6	1:qwen3.8fn	primo cielo	drop				ambiguous (Empyrean)
+pur30:7.5-6	1:gemma4	gente verace	drop				plural referent
+pur30:17.6-7	1:qwen3.8fn	tanti senis	drop				not Catone; the elder of the procession
+pur30:41.2-3	1:gemma4	l'alta virtù	drop				abstract
+pur30:52.5-6	C	l'antica matre	keep	periphrasis	PERSON	Eva	Eva
+pur30:89.4-7	1:qwen3.8fn	la terra che perde ombra	keep	periphrasis	PLACE	Africa	land without shadow
+pur30:93.7-8	1:qwen3.8fn	li etterni giri	drop				the heavens, plural common noun
+pur30:101.6-7	1:gemma4	le sustanze pie	drop				plural referent
+pur30:103.5-6	C	l'etterno die	keep	periphrasis	PLACE	Paradiso	Paradiso
+pur30:107.4-8	1:qwen3.8fn	colui che di là piagne	drop				deictic description of Dante
+pur31:23.7-24.10	1:gemma4	lo bene di là dal qual non è a che s'aspiri	keep	periphrasis	DEITY	Dio	God
+pur31:72.7-9	1:gemma4	la terra di Iarba	keep	periphrasis	PLACE	Africa	land of Iarbas
+pur31:77.2-4	1:gemma4	quelle prime creature	drop				plural referent
+pur31:81.5-8	1:gemma4	una persona in due nature	drop				predicate of the griffin
+pur31:92.2-7	1:qwen3.8fn	la donna ch'io avea trovata sola	keep	periphrasis	PERSON	Matelda	Matelda
+pur31:97.6-7	1:gemma4	beata riva	drop				the shore, not an entity
+pur31:100.2-3	C	La bella donna	keep	periphrasis	PERSON	Matelda	Matelda
+pur31:104.7-8	1:qwen3.8fn	le quattro belle	drop				plural referent
+pur31:111.2-4	C	le tre di là	drop				plural referent
+pur31:122.2-3	C	la doppia fiera	keep	periphrasis	CREATURE	Grifone	Grifone
+pur31:131.5-6	1:qwen3.8fn	l'altre tre	drop				plural referent
+pur31:139.2-6	C	isplendor di viva luce etterna	keep	periphrasis	PERSON	Beatrice	Beatrice
+pur31:139.4-6	1:qwen3.8fn	viva luce etterna	keep	periphrasis	DEITY	Dio	God
+pur32:17.2-3	1:gemma4	lo glorïoso essercito	drop				plural referent
+pur32:22.1-5	1:qwen3.8fn	quella milizia del celeste regno	drop				plural referent (the procession)
+pur32:22.2-5	1:gemma4	milizia del celeste regno	drop				plural referent
+pur32:24.7-8	1:qwen3.8fn	il primo legno	drop				the chariot pole, an object
+pur32:26.6-7	1:gemma4	il benedetto carco	keep	periphrasis	PERSON	Beatrice	Beatrice
+pur32:28.2-3	C	La bella donna	keep	periphrasis	PERSON	Matelda	Matelda
+pur32:32.6-6	1:gemma4	serpente	keep	proper	CREATURE	Serpente	the serpent of Eden
+pur32:47.6-7	C	l'animal binato	keep	periphrasis	CREATURE	Grifone	Grifone
+pur32:54.6-7	C	la celeste lasca	keep	periphrasis	ASTRONOMY	Pesci	Pisces
+pur32:96.6-7	C	biforme fera	keep	periphrasis	CREATURE	Grifone	Grifone
+pur32:119.2-3	1:gemma4	trïunfal veiculo	keep	periphrasis	GROUP	Chiesa	the Church (chariot)
+pur32:142.4-5	1:gemma4	dificio santo	drop				the transformed chariot, not the Temple
+pur32:155.4-6	C	quel feroce drudo	keep	periphrasis	CREATURE	Gigante	the giant
+pur32:160.7-8	C	la nova belva	drop				unnamed allegorical beast
+pur33:23.2-2	1:gemma4	Frate	drop				vocative
+pur33:29.2-2	C	Madonna	drop				vocative role noun
+pur33:38.2-8	1:gemma4	l'aguglia che lasciò le penne al carro	keep	periphrasis	OTHER	Aquila imperiale	the eagle that left its feathers
+pur33:43.4-7	1:qwen3.8fn	un cinquecento diece e cinque	keep	periphrasis	PERSON	DXV	DXV
+pur33:44.1-3	C	messo di Dio	keep	periphrasis	PERSON	DXV	DXV
+pur33:90.4-8	1:qwen3.8fn	il ciel che più alto festina	keep	periphrasis	ASTRONOMY	Primo Mobile	Primo Mobile
+pur33:109.2-3	C	sette donne	drop				plural referent
+pur33:111.6-6	1:gemma4	alpe	drop				common noun (mountains)
+pur33:140.3-5	1:qwen3.8fn	questa cantica seconda	keep	periphrasis	WORK	Purgatorio	the canticle
+pur33:140.4-5	1:gemma4	cantica seconda	drop				variant of a kept row
+pur33:142.5-6	C	la santissima onda	keep	periphrasis	PLACE	Eunoè	Eunoè
+par01:22.2-3	C	divina virtù	keep	periphrasis	DEITY	Apollo	invocation of Apollo
+par01:25.7-8	1:gemma4	diletto legno	drop				the laurel, an object
+par01:29.4-4	A	cesare	drop				common noun (emperor)
+par01:40.6-7	1:gemma4	migliore stella	keep	periphrasis	ASTRONOMY	Ariete	the better star
+par01:62.4-6	1:qwen3.8fn	quei che puote	keep	periphrasis	DEITY	Dio	God
+par01:64.5-6	1:gemma4	l'etterne rote	drop				the heavens, plural common noun
+par01:76.6-77.1	1:gemma4	sempiterni desiderato	drop				not a noun phrase
+par01:123.5-9	C	quel c'ha maggior fretta	keep	periphrasis	ASTRONOMY	Primo Mobile	Primo Mobile
+par01:126.7-8	1:qwen3.8fn	segno lieto	drop				a target, not Gemini
+par02:11.7-7	1:gemma4	li angeli	drop				generic angels
+par02:16.1-2	1:qwen3.8fn	Que' glorïosi	keep	periphrasis	GROUP	Argonauti	Argonauti
+par02:20.2-3	C	deïforme regno	keep	periphrasis	PLACE	Paradiso	Paradiso
+par02:26.9-27.7	1:gemma4	quella cui non potea mia cura essere ascosa	keep	periphrasis	PERSON	Beatrice	Beatrice
+par02:34.5-6	C	l'etterna margarita	keep	periphrasis	ASTRONOMY	Luna	the Moon
+par02:45.4-5	1:qwen3.8fn	ver primo	drop				first truth (axiom), not God
+par02:64.2-3	C	spera ottava	keep	periphrasis	ASTRONOMY	Stelle fisse	eighth sphere
+par02:127.8-9	1:qwen3.8fn	i santi giri	drop				the heavens, plural common noun
+par02:129.2-3	C	beati motor	drop				plural referent
+par02:130.3-8	1:qwen3.8fn	'l ciel cui tanti lumi fanno bello	keep	periphrasis	ASTRONOMY	Stelle fisse	the starry heaven
+par03:3.5-6	1:gemma4	il dolce aspetto	drop				Beatrice's face, not a referring name
+par03:18.2-11	1:gemma4	quel ch'accese amor tra l'omo e 'l fonte	keep	periphrasis	PERSON	Narciso	love between man and spring
+par03:69.7-8	C	primo foco	keep	periphrasis	DEITY	Dio	God (Holy Spirit)
+par03:98.1-3	C	donna più sù	keep	periphrasis	PERSON	Santa Chiara	Santa Chiara
+par03:99.2-4	1:gemma4	vostro mondo giù	drop				the world, common noun
+par03:109.2-4	1:qwen3.8fn	quest' altro splendor	keep	periphrasis	PERSON	Costanza d'Altavilla	Costanza d'Altavilla
+par03:118.8-8	B:kept	Costanza	keep	proper	PERSON	Costanza d'Altavilla	the great Constance
+par03:119.3-6	1:qwen3.8fn	secondo vento di Soave	keep	periphrasis	PERSON	Enrico VI	Enrico VI
+par03:120.6-7	1:qwen3.8fn	l'ultima possanza	keep	periphrasis	PERSON	Federico II	Federico II
+par04:34.6-7	1:qwen3.8fn	il primo giro	keep	periphrasis	PLACE	Empireo	first circle = Empyrean
+par04:36.7-8	1:qwen3.8fn	l'etterno spiro	keep	periphrasis	DEITY	Dio	God
+par04:48.3-7	1:qwen3.8fn	l'altro che Tobia rifece sano	keep	periphrasis	CREATURE	Raffaele	healed Tobit
+par04:68.6-6	1:gemma4	mortali	drop				common noun
+par04:96.6-7	1:qwen3.8fn	primo vero	keep	periphrasis	DEITY	Dio	God
+par04:98.6-6	B:kept	Costanza	keep	proper	PERSON	Costanza d'Altavilla	the great Constance
+par04:109.1-2	1:gemma4	Voglia assoluta	drop				abstract
+par04:115.6-7	1:gemma4	santo rio	drop				metaphor (discourse)
+par04:116.4-8	1:gemma4	fonte ond' ogne ver deriva	keep	periphrasis	DEITY	Dio	God
+par04:118.4-5	1:qwen3.8fn	primo amante	keep	periphrasis	DEITY	Dio	God
+par05:51.5-5	1:gemma4	dei	drop				verb, not a name
+par05:57.4-9	1:qwen3.8fn	la chiave bianca e de la gialla	drop				the keys, objects
+par05:76.3-7	1:gemma4	il novo e 'l vecchio Testamento	keep	proper	WORK	Sacra Scrittura	both Testaments
+par05:77.6-6	1:gemma4	Chiesa	keep	proper	GROUP	Chiesa	the Church
+par05:87.2-9	1:gemma4	quella parte ove 'l mondo è più vivo	drop				not an entity
+par05:115.2-3	1:qwen3.8fn	bene nato	drop				vocative to Dante
+par05:115.8-116.3	1:gemma4	li troni del trïunfo etternal	drop				metaphor
+par05:118.2-9	1:gemma4	lume che per tutto il ciel si spazia	keep	periphrasis	DEITY	Dio	God
+par05:128.1-2	1:qwen3.8fn	anima degna	drop				vocative
+par05:128.7-7	1:gemma4	la spera	drop				common noun
+par05:129.5-5	1:gemma4	mortai	drop				common noun
+par05:137.6-7	C	la figura santa	keep	periphrasis	PERSON	Giustiniano	Justinian (Par. 5:115-139)
+par05:139.5-6	1:gemma4	'l seguente canto	drop				the next canto
+par06:7.7-8	1:gemma4	sacre penne	keep	periphrasis	OTHER	Aquila imperiale	the sacred wings
+par06:10.1-1	B:kept-partly	Cesare	keep	periphrasis	PERSON	Giustiniano	Caesar I was, Justinian I am
+par06:24.2-3	1:gemma4	l'alto lavoro	keep	periphrasis	WORK	Corpus iuris civilis	Justinian's high work
+par06:26.3-5	1:gemma4	la destra del ciel	drop				abstract
+par06:32.5-6	C	sacrosanto segno	keep	periphrasis	OTHER	Aquila imperiale	imperial eagle
+par06:55.6-8	1:gemma4	tutto 'l ciel	drop				abstract
+par06:65.5-5	B:kept-partly	Farsalia	keep	proper	PLACE	Farsalia	the battlefield, not Lucan's poem
+par06:72.4-5	1:gemma4	pompeana tuba	drop				metaphor
+par06:79.6-7	1:qwen3.8fn	lito rubro	keep	periphrasis	PLACE	Mar Rosso	Mar Rosso
+par06:86.5-6	C	terzo Cesare	keep	periphrasis	PERSON	Tiberio	third Caesar
+par06:86.6-6	B:moved	Cesare	drop				part of the periphrasis terzo Cesare
+par06:88.3-4	1:qwen3.8fn	la viva giustizia	keep	periphrasis	DEITY	Dio	God
+par06:94.4-5	1:qwen3.8fn	il dente longobardo	keep	periphrasis	GROUP	Longobardi	Longobardi
+par06:94.5-5	1:gemma4	longobardo	drop				variant of a kept row
+par06:100.7-8	1:gemma4	i gigli gialli	drop				heraldic emblem
+par06:106.6-7	1:gemma4	Carlo novello	drop				variant of the seed row Carlo
+par06:112.1-3	1:qwen3.8fn	Questa picciola stella	keep	periphrasis	ASTRONOMY	Mercurio	Mercurio
+par06:112.2-3	1:gemma4	picciola stella	drop				variant of a kept row, wrong referent
+par06:117.2-3	1:gemma4	vero amore	drop				abstract
+par06:127.5-6	1:qwen3.8fn	la presente margarita	keep	periphrasis	ASTRONOMY	Mercurio	Mercurio
+par07:3.4-4	1:gemma4	malacòth	drop				Hebrew word in a hymn
+par07:30.4-4	1:gemma4	Verbo	drop				shorter variant of a kept row
+par07:30.4-6	1:qwen3.8fn	Verbo di Dio	keep	periphrasis	DEITY	Cristo	Christ
+par07:41.4-5	1:gemma4	la natura assunta	drop				human nature, not an entity
+par07:64.2-3	1:gemma4	La divina bontà	drop				attribute of God, abstract
+par07:74.3-4	1:gemma4	l'ardor santo	drop				attribute of God, abstract
+par07:94.8-95.4	1:gemma4	l'abisso de l'etterno consiglio	drop				attribute of God, abstract
+par08:2.3-4	1:gemma4	la bella Ciprigna	drop				longer variant of a kept row
+par08:2.4-4	1:qwen3.8fn	Ciprigna	keep	proper	DEITY	Venere	Venere
+par08:34.5-6	1:gemma4	principi celesti	drop				plural referent
+par08:37.5-6	1:gemma4	terzo ciel	drop				part of a work title
+par08:61.2-5	C	quel corno d'Ausonia	keep	periphrasis	PLACE	Regno di Napoli	southern horn of Ausonia
+par08:97.6-9	1:qwen3.8fn	il regno che tu scandi	keep	periphrasis	PLACE	Paradiso	Paradiso
+par08:99.4-6	1:qwen3.8fn	questi corpi grandi	drop				plural referent
+par08:135.5-6	1:gemma4	il proveder divino	drop				attribute of God, abstract
+par08:139.4-4	1:gemma4	fortuna	drop				chance, common noun
+par09:7.6-8	C	quel lume santo	keep	periphrasis	PERSON	Carlo Martello	Carlo Martello
+par09:20.1-2	C	beato spirto	drop				vocative, not identified by the span
+par09:26.1-1	1:gemma4	italica	drop				attributive adjective
+par09:74.3-4	1:qwen3.8fn	beato spirto	drop				vocative
+par09:77.5-78.7	1:gemma4	quei fuochi pii che di sei ali facen la coculla	keep	periphrasis	GROUP	Serafini	six-winged fires
+par09:82.2-9	C	La maggior valle in che l'acqua si spanda	keep	periphrasis	PLACE	Mar Mediterraneo	Mediterranean
+par09:92.5-93.9	1:gemma4	la terra ond' io fui che fé del sangue suo già caldo il porto	keep	periphrasis	PLACE	Marsiglia	Folco's city
+par09:100.2-3	1:qwen3.8fn	quella Rodopëa	keep	periphrasis	PERSON	Fillide	Fillide
+par09:100.3-3	1:gemma4	Rodopëa	drop				shorter variant of a kept row
+par09:105.3-7	1:gemma4	valor ch'ordinò e provide	keep	periphrasis	DEITY	Dio	God
+par09:108.4-6	C	'l mondo di sù	drop				the heavens, common cosmological noun
+par09:127.6-128.8	1:gemma4	colui è pianta che pria volse le spalle al suo fattore	drop				span includes the verb
+par09:128.1-8	1:qwen3.8fn	che pria volse le spalle al suo fattore	drop				relative clause, not a noun phrase
+par09:141.3-6	1:gemma4	la milizia che Pietro seguette	drop				plural referent
+par10:1.3-4	1:qwen3.8fn	suo Figlio	keep	periphrasis	DEITY	Cristo	Christ
+par10:1.4-4	1:gemma4	Figlio	drop				shorter variant of a kept row
+par10:7.6-7	1:gemma4	l'alte rote	drop				the heavens, plural common noun
+par10:14.2-3	C	l'oblico cerchio	keep	periphrasis	ASTRONOMY	Zodiaco	zodiac
+par10:49.5-6	1:gemma4	la quarta famiglia	drop				plural referent
+par10:50.3-4	C	l'alto Padre	keep	periphrasis	DEITY	Dio	God the Father
+par10:53.3-3	B:moved	Sol	keep	periphrasis	DEITY	Dio	Sun of the angels
+par10:70.3-5	C	la corte del cielo	keep	periphrasis	PLACE	Paradiso	court of heaven
+par10:94.5-9	1:gemma4	li agni de la santa greggia	drop				longer variant of a kept row
+par10:94.8-9	1:qwen3.8fn	la santa greggia	keep	periphrasis	GROUP	Domenicani	Dominicans
+par10:109.2-3	C	La quinta luce	keep	periphrasis	PERSON	Salomone	Salomone
+par10:112.5-6	1:gemma4	l'alta mente	keep	periphrasis	PERSON	Salomone	the high mind
+par10:119.1-5	C	quello avvocato de' tempi cristiani	keep	periphrasis	PERSON	Paolo Orosio	advocate of Christian times
+par10:120.3-3	B:kept-partly	latino	drop				language (latino), not Latins
+par10:125.2-3	1:qwen3.8fn	l'anima santa	keep	periphrasis	PERSON	Boezio	Boethius
+par10:125.6-7	1:gemma4	'l mondo fallace	drop				the world, common noun
+par10:136.4-5	1:gemma4	la luce etterna	drop				redundant with the name Sigieri
+par11:20.5-6	1:qwen3.8fn	la luce etterna	keep	periphrasis	DEITY	Dio	God
+par11:39.2-3	1:gemma4	cherubica luce	drop				metaphor of wisdom
+par11:43.5-44.6	1:qwen3.8fn	l'acqua che discende del colle eletto dal beato Ubaldo	keep	periphrasis	PLACE	Chiascio	Chiascio
+par11:44.2-6	1:gemma4	colle eletto dal beato Ubaldo	keep	periphrasis	PLACE	Monte Ingino	hill chosen by St Ubaldo
+par11:45.4-5	1:gemma4	alto monte	keep	periphrasis	PLACE	Monte Subasio	Monte Subasio
+par11:64.4-5	1:qwen3.8fn	primo marito	keep	periphrasis	DEITY	Gesù Cristo	Christ
+par11:69.1-8	A	colui ch'a tutto 'l mondo fé paura	keep	periphrasis	PERSON	Giulio Cesare	feared by all the world (Lucan)
+par11:79.5-5	B:kept	Bernardo	keep	proper	PERSON	Bernardo di Quintavalle	first follower of Francis
+par11:85.4-8	1:qwen3.8fn	quel padre e quel maestro	keep	periphrasis	PERSON	San Francesco	San Francesco
+par11:94.4-5	1:qwen3.8fn	la gente poverella	keep	periphrasis	GROUP	Francescani	Franciscans
+par11:101.5-5	C	Soldan	keep	periphrasis	PERSON	Sultano d'Egitto	al-Malik al-Kamil
+par11:105.6-6	1:gemma4	italica	drop				attributive adjective
+par11:109.3-8	1:gemma4	colui ch'a tanto ben sortillo	keep	periphrasis	DEITY	Dio	God
+par11:113.3-6	1:qwen3.8fn	la donna sua più cara	keep	periphrasis	PERSON	Povertà	Poverty
+par11:115.6-7	1:gemma4	l'anima preclara	drop				deictic description
+par11:119.6-120.2	1:qwen3.8fn	la barca di Pietro	keep	periphrasis	GROUP	Chiesa	Chiesa
+par12:2.2-3	C	la benedetta fiamma	keep	periphrasis	PERSON	Tommaso d'Aquino	Tommaso d'Aquino
+par12:3.5-6	1:gemma4	la santa mola	drop				the ring of spirits, metaphor
+par12:8.1-2	C	nostre serene	drop				metaphor (singers), not an entity
+par12:9.2-3	1:qwen3.8fn	primo splendor	drop				direct light, not God
+par12:28.5-9	1:qwen3.8fn	l'una de le luci nove	keep	periphrasis	PERSON	Bonaventura	Bonaventura
+par12:28.8-9	1:gemma4	le luci nove	drop				plural referent
+par12:32.7-8	C	l'altro duca	keep	periphrasis	PERSON	San Domenico	San Domenico
+par12:37.2-4	1:gemma4	L'essercito di Cristo	keep	periphrasis	GROUP	Chiesa	the Church
+par12:45.2-3	1:gemma4	lo popol disvïato	drop				plural referent
+par12:55.5-6	C	l'amoroso drudo	keep	periphrasis	PERSON	San Domenico	San Domenico
+par12:56.6-7	C	il santo atleta	keep	periphrasis	PERSON	San Domenico	San Domenico
+par12:64.2-8	1:qwen3.8fn	la donna che per lui l'assenso diede	drop				Dominic's unnamed godmother
+par12:65.5-6	1:qwen3.8fn	il mirabile frutto	drop				metaphor
+par12:90.3-5	1:gemma4	colui che siede	drop				deictic description
+par12:93.6-6	B:relabeled	Dei	keep	proper	DEITY	Dio	pauperum Dei
+par12:94.5-6	1:gemma4	mondo errante	drop				the world, common noun
+par12:96.5-6	1:gemma4	ventiquattro piante	drop				plural referent
+par12:100.4-5	1:gemma4	sterpi eretici	drop				common noun
+par12:104.3-4	C	l'orto catolico	keep	periphrasis	GROUP	Chiesa	Chiesa
+par12:106.6-9	1:qwen3.8fn	l'una rota de la biga	keep	periphrasis	PERSON	San Domenico	one wheel of the chariot
+par12:131.4-6	1:gemma4	primi scalzi poverelli	drop				plural referent
+par12:133.1-1	B:kept-partly	Ugo	keep	proper	PERSON	Ugo da San Vittore	Hugh of Saint Victor
+par12:133.1-4	1:gemma4	Ugo da San Vittore	drop				variant of the seed row Ugo (corrected there)
+par12:140.2-2	1:gemma4	calavrese	drop				attributive adjective
+par12:140.2-3	1:gemma4	il calavrese abate	drop				apposition to the name Giovacchino
+par12:142.3-4	1:qwen3.8fn	cotanto paladino	keep	periphrasis	PERSON	San Domenico	San Domenico
+par12:144.6-7	1:qwen3.8fn	'l discreto latino	drop				speech (latino), not a person
+par12:144.7-7	B:kept-partly	latino	drop				speech (latino), not Latins
+par13:12.4-5	C	la prima rota	keep	periphrasis	ASTRONOMY	Primo Mobile	Primo Mobile
+par13:14.4-6	C	la figliuola di Minoi	keep	periphrasis	PERSON	Arianna	Arianna
+par13:24.4-9	1:gemma4	il ciel che tutti li altri avanza	keep	periphrasis	ASTRONOMY	Primo Mobile	the heaven that outruns all
+par13:26.2-6	1:gemma4	tre persone in divina natura	keep	periphrasis	DEITY	Trinità	three persons
+par13:27.4-8	1:gemma4	una persona essa e l'umana	drop				not a well-formed noun phrase
+par13:29.5-7	1:gemma4	quei santi lumi	drop				plural referent
+par13:33.2-4	C	poverel di Dio	keep	periphrasis	PERSON	San Francesco	San Francesco
+par13:37.5-38.2	1:gemma4	nel petto onde la costa si trasse	keep	periphrasis	PERSON	Adamo	breast whence the rib was drawn
+par13:38.6-7	1:qwen3.8fn	la bella guancia	keep	periphrasis	PERSON	Eva	Eva
+par13:38.6-39.8	1:gemma4	la bella guancia il cui palato a tutto 'l mondo costa	drop				longer variant of a kept row
+par13:45.2-10	1:gemma4	quel valor che l'uno e l'altro fece	keep	periphrasis	DEITY	Dio	God
+par13:48.6-7	C	la quinta luce	keep	periphrasis	PERSON	Salomone	Salomone
+par13:55.2-4	1:gemma4	quella viva luce	keep	periphrasis	DEITY	Cristo	the living light (the Son)
+par13:59.4-5	1:gemma4	nove sussistenze	drop				plural referent
+par13:84.5-5	1:qwen3.8fn	la Vergine	keep	periphrasis	DEITY	Maria Vergine	the Virgin
+par13:84.5-6	1:gemma4	la Vergine pregna	drop				longer variant of a kept row
+par13:98.2-5	1:gemma4	li motor di qua sù	drop				plural referent
+par13:100.5-6	1:gemma4	primum motum	drop				Latin concept
+par13:111.6-7	C	nostro Diletto	keep	periphrasis	DEITY	Cristo	Christ
+par13:121.4-4	1:gemma4	'ndarno	drop				adverb indarno
+par14:23.2-2	1:gemma4	li santi	drop				adjective
+par14:29.5-11	1:gemma4	tre e 'n due e 'n uno	drop				part of a kept row
+par14:101.5-6	1:gemma4	il venerabil segno	drop				the cross, an object
+par14:122.5-5	1:gemma4	la croce	drop				the cross, an object
+par15:1.1-2	1:gemma4	Benigna volontade	drop				abstract
+par15:4.4-6	1:qwen3.8fn	quella dolce lira	drop				the choir of spirits, metaphor
+par15:28.2-3	1:qwen3.8fn	sanguis meus	drop				vocative
+par15:29.2-2	B:relabeled	Deï	keep	proper	DEITY	Dio	gratia Dei
+par15:30.3-3	1:gemma4	celi	drop				Latin common noun
+par15:36.8-8	1:gemma4	paradiso	drop				metaphor
+par15:50.4-5	C	magno volume	drop				the book of God's mind, not a named work
+par15:64.4-5	1:gemma4	'l sacro amore	drop				abstract
+par15:74.3-4	1:qwen3.8fn	la prima equalità	keep	periphrasis	DEITY	Dio	God
+par15:85.6-7	C	vivo topazio	keep	periphrasis	PERSON	Cacciaguida	Cacciaguida
+par15:91.4-92.2	C	Quel da cui si dice tua cognazione	keep	periphrasis	PERSON	Alighiero	Alighiero I
+par15:93.4-4	1:gemma4	'l monte	drop				common noun
+par15:93.7-8	1:gemma4	la prima cornice	keep	periphrasis	PLACE	Prima cornice	ordinal terrace
+par16:5.2-7	1:gemma4	là dove appetito non si torce	drop				adverbial clause
+par16:25.4-7	1:qwen3.8fn	l'ovil di San Giovanni	keep	periphrasis	PLACE	Firenze	Firenze
+par16:42.2-8	1:gemma4	quei che corre il vostro annüal gioco	drop				the palio runner, not the Sun
+par16:51.5-6	1:qwen3.8fn	l'ultimo artista	drop				the humblest craftsman, not God
+par16:92.2-5	1:gemma4	quel de la Sannella	drop				variant of the seed row Sannella
+par16:92.6-9	1:gemma4	quel de l'Arca	drop				variant of the seed row Arca (corrected there)
+par16:92.9-9	B:relabeled	Arca	keep	proper	GROUP	Arca	the dell'Arca family
+par16:98.2-3	1:gemma4	conte Guido	drop				variant of the seed row Guido
+par16:105.4-9	C	quei ch'arrossan per lo staio	keep	periphrasis	GROUP	Chiaramontesi	salt-measure fraud
+par16:110.6-9	1:gemma4	le palle de l'oro	drop				heraldic emblem
+par16:115.2-3	C	L'oltracotata schiatta	keep	periphrasis	GROUP	Adimari	Adimari
+par16:123.3-3	B:relabeled	Giuda	keep	proper	GROUP	Giudi	the Giudi family
+par16:126.5-8	1:gemma4	quei de la Pera	drop				variant of the seed row Pera (corrected there)
+par16:126.8-8	B:kept-partly	Pera	keep	proper	GROUP	Peruzzi	the della Pera family
+par16:128.2-3	C	gran barone	keep	periphrasis	PERSON	Ugo di Toscana	Marquis Hugh
+par16:129.4-4	B:kept-partly	Tommaso	keep	proper	PERSON	San Tommaso apostolo	feast of St Thomas
+par16:145.4-146.4	1:qwen3.8fn	quella pietra scema che guarda 'l ponte	keep	periphrasis	OTHER	Statua di Marte	statue of Mars
+par17:3.1-9	1:gemma4	quei ch'ancor fa li padri ai figli scarsi	keep	periphrasis	PERSON	Fetonte	makes fathers wary
+par17:5.7-8	C	la santa lampa	keep	periphrasis	PERSON	Cacciaguida	Cacciaguida
+par17:20.4-8	1:gemma4	lo monte che l'anime cura	keep	periphrasis	PLACE	Purgatorio	Purgatorio
+par17:28.5-7	1:gemma4	quella luce stessa	drop				deictic description
+par17:35.1-1	B:kept-partly	latin	drop				language (latin), not Latins
+par17:35.3-5	C	quello amor paterno	keep	periphrasis	PERSON	Cacciaguida	Cacciaguida
+par17:39.5-6	1:gemma4	cospetto etterno	drop				abstract
+par17:71.5-6	C	gran Lombardo	keep	periphrasis	PERSON	Bartolomeo della Scala	first refuge in Verona
+par17:71.6-6	B:moved	Lombardo	drop				part of the periphrasis gran Lombardo
+par17:72.8-9	1:gemma4	il santo uccello	drop				heraldic emblem
+par17:77.4-6	C	questa stella forte	keep	periphrasis	ASTRONOMY	Marte	Marte
+par17:82.5-5	B:kept-partly	Guasco	keep	periphrasis	PERSON	Clemente V	the Gascon
+par17:101.2-3	C	l'anima santa	keep	periphrasis	PERSON	Cacciaguida	Cacciaguida
+par17:112.4-7	1:qwen3.8fn	lo mondo sanza fine amaro	keep	periphrasis	PLACE	Inferno	Inferno
+par17:113.4-8	1:qwen3.8fn	lo monte del cui bel cacume	keep	periphrasis	PLACE	Purgatorio	the mountain of Purgatory
+par17:137.6-7	C	valle dolorosa	keep	periphrasis	PLACE	Inferno	Inferno
+par18:2.1-3	1:qwen3.8fn	quello specchio beato	keep	periphrasis	PERSON	Cacciaguida	the blessed mirror (Par. 18:2)
+par18:9.3-4	1:gemma4	occhi santi	drop				Beatrice's eyes, not a referring name
+par18:21.8-8	1:gemma4	paradiso	drop				metaphor
+par18:25.5-6	1:gemma4	folgór santo	drop				metaphor
+par18:28.4-6	1:qwen3.8fn	questa quinta soglia	keep	periphrasis	ASTRONOMY	Marte	fifth threshold
+par18:28.5-6	1:gemma4	quinta soglia	drop				shorter variant of a kept row
+par18:29.3-30.8	1:gemma4	l'albero che vive de la cima e frutta sempre e mai non perde foglia	keep	periphrasis	PLACE	Paradiso	the tree that lives from its top
+par18:33.4-4	1:gemma4	musa	drop				generic muse
+par18:34.7-7	1:gemma4	croce	drop				the cross, an object
+par18:50.3-7	1:qwen3.8fn	l'alma che m'avea parlato	drop				deictic description
+par18:98.6-6	1:gemma4	l'emme	drop				the letter M
+par18:115.2-3	C	dolce stella	keep	periphrasis	ASTRONOMY	Giove	Giove
+par18:118.6-119.5	C	la mente in che s'inizia tuo moto e tua virtute	keep	periphrasis	DEITY	Dio	God
+par18:124.2-4	C	milizia del ciel	keep	periphrasis	GROUP	Beati	the blessed
+par18:134.3-135.8	C	colui che volle viver solo e che per salti fu tratto al martiro	keep	periphrasis	PERSON	San Giovanni Battista	the florin's saint
+par18:136.8-8	B:relabeled	Polo	keep	proper	PERSON	San Paolo	Polo = Paul
+par19:2.2-3	1:gemma4	la bella image	keep	periphrasis	CREATURE	Aquila	the beautiful image
+par19:22.5-23.4	1:gemma4	perpetüi fiori de l'etterna letizia	drop				plural vocative
+par19:29.2-3	1:gemma4	la divina giustizia	drop				attribute of God, abstract
+par19:40.3-7	1:qwen3.8fn	Colui che volse il sesto	keep	periphrasis	DEITY	Dio	God
+par19:40.3-41.5	1:gemma4	Colui che volse il sesto a lo stremo del mondo	drop				longer variant of a kept row
+par19:47.4-7	1:gemma4	la somma d'ogne creatura	drop				predicate in a relative clause
+par19:50.5-51.9	1:gemma4	quel bene che non ha fine e sé con sé misura	keep	periphrasis	DEITY	Dio	God
+par19:86.2-3	1:gemma4	La prima volontà	drop				attribute of God, abstract
+par19:95.2-3	C	la benedetta imagine	keep	periphrasis	CREATURE	Aquila	the eagle of Jupiter
+par19:117.4-6	1:gemma4	regno di Praga	keep	periphrasis	PLACE	Boemia	Boemia
+par19:120.1-7	1:qwen3.8fn	quel che morrà di colpo di cotenna	keep	periphrasis	PERSON	Filippo IV di Francia	Filippo IV di Francia
+par19:125.2-4	1:qwen3.8fn	quel di Spagna	keep	periphrasis	PERSON	Ferdinando IV di Castiglia	king of Spain (Par. 19:125)
+par19:125.7-9	1:qwen3.8fn	quel di Boemme	keep	periphrasis	PERSON	Venceslao II	Venceslao II
+par19:131.2-8	1:gemma4	quei che guarda l'isola del foco	keep	periphrasis	PERSON	Federico III d'Aragona	king of Sicily
+par19:131.6-8	C	l'isola del foco	keep	periphrasis	PLACE	Sicilia	Sicilia
+par19:139.2-4	C	quel di Portogallo	keep	periphrasis	PERSON	Dionigi di Portogallo	King Denis
+par19:140.5-7	C	quel di Rascia	keep	periphrasis	PERSON	Stefano Uroš II	King of Rascia
+par19:144.5-8	1:gemma4	monte che la fascia	keep	periphrasis	PLACE	Pirenei	Pirenei
+par20:4.4-4	1:qwen3.8fn	sol	drop				common cosmological noun
+par20:8.3-5	1:gemma4	segno del mondo	drop				part of a kept row
+par20:8.3-9	1:qwen3.8fn	'l segno del mondo e de' suoi duci	keep	periphrasis	CREATURE	Aquila	the eagle
+par20:9.2-3	1:gemma4	benedetto rostro	drop				the eagle's beak
+par20:14.6-6	1:gemma4	flailli	drop				not a name
+par20:17.6-7	C	il sesto lume	keep	periphrasis	ASTRONOMY	Giove	sixth light = Jupiter
+par20:44.1-8	1:qwen3.8fn	colui che più al becco mi s'accosta	keep	periphrasis	PERSON	Traiano	Traiano
+par20:49.2-50.7	1:qwen3.8fn	quel che segue in la circunferenza di che ragiono, per l'arco superno	keep	periphrasis	PERSON	Ezechia	Ezechia
+par20:77.3-4	1:qwen3.8fn	l'etterno piacere	keep	periphrasis	DEITY	Dio	God
+par20:100.2-5	1:qwen3.8fn	La prima vita del ciglio	keep	periphrasis	PERSON	Traiano	Traiano
+par20:102.2-5	1:gemma4	la regïon de li angeli	keep	periphrasis	PLACE	Empireo	the region of the angels
+par20:105.4-4	1:qwen3.8fn	passuri	drop				not a name (feet to suffer)
+par20:105.9-10	1:qwen3.8fn	passi piedi	drop				not a name (feet that suffered)
+par20:112.2-3	1:qwen3.8fn	L'anima glorïosa	keep	periphrasis	PERSON	Traiano	Traiano
+par20:139.4-5	1:gemma4	imagine divina	keep	periphrasis	CREATURE	Aquila	the divine image (the eagle)
+par21:8.3-4	C	l'etterno palazzo	keep	periphrasis	PLACE	Paradiso	Paradiso
+par21:13.5-6	C	settimo splendore	keep	periphrasis	ASTRONOMY	Saturno	seventh heaven
+par21:14.6-7	1:gemma4	Leone ardente	drop				variant of the seed row Leone
+par21:25.3-3	1:gemma4	cristallo	drop				role noun; the span alone does not identify Saturn
+par21:26.6-7	C	caro duce	keep	periphrasis	DEITY	Saturno	king of the golden age
+par21:55.1-2	1:qwen3.8fn	vita beata	drop				vocative
+par21:70.3-4	1:gemma4	l'alta carità	drop				abstract
+par21:71.3-7	1:gemma4	consiglio che 'l mondo governa	drop				attribute of God, abstract
+par21:73.6-7	1:qwen3.8fn	sacra lucerna	drop				vocative
+par21:75.5-6	1:gemma4	la provedenza etterna	drop				attribute of God, abstract
+par21:80.7-8	1:gemma4	il lume centro	drop				not an entity
+par21:83.1-2	1:gemma4	Luce divina	drop				abstract
+par21:91.2-9	1:gemma4	quell' alma nel ciel che più si schiara	drop				hypothetical, no referent
+par21:92.1-10	1:gemma4	quel serafin che 'n Dio più l'occhio ha fisso	drop				hypothetical, no referent
+par21:123.6-7	1:gemma4	lito adriano	keep	periphrasis	PLACE	Mar Adriatico	the Adriatic shore
+par22:45.3-8	1:gemma4	l'empio cólto che 'l mondo sedusse	drop				pagan worship, not a person
+par22:62.6-7	C	l'ultima spera	keep	periphrasis	PLACE	Empireo	Empireo
+par22:81.6-6	1:gemma4	monaci	drop				common noun
+par22:110.10-111.4	1:qwen3.8fn	'l segno che segue il Tauro	keep	periphrasis	ASTRONOMY	Gemelli	Gemini
+par22:112.2-3	1:gemma4	glorïose stelle	keep	periphrasis	ASTRONOMY	Gemelli	Dante's natal constellation
+par22:112.5-113.3	C	lume pregno di gran virtù	keep	periphrasis	ASTRONOMY	Gemelli	Dante's natal constellation
+par22:116.1-8	1:gemma4	quelli ch'è padre d'ogne mortal vita	drop				longer variant of a kept row
+par22:116.4-8	1:qwen3.8fn	padre d'ogne mortal vita	keep	periphrasis	ASTRONOMY	Sole	father of all mortal life
+par22:119.5-6	C	alta rota	keep	periphrasis	ASTRONOMY	Stelle fisse	starry sphere
+par22:131.5-6	1:gemma4	la turba trïunfante	keep	periphrasis	GROUP	Beati	the triumphant crowd
+par22:132.5-7	1:gemma4	questo etera tondo	drop				the sphere, not an entity
+par22:134.2-3	1:gemma4	le sette spere	drop				plural referent
+par22:154.7-8	1:gemma4	li occhi belli	drop				Beatrice's eyes, not a referring name
+par23:30.4-4	1:gemma4	'l nostro	drop				elliptic pronoun
+par23:37.4-7	C	la sapïenza e la possanza	keep	periphrasis	DEITY	Cristo	Christ
+par23:54.2-6	1:qwen3.8fn	libro che 'l preterito rassegna	drop				the book of memory, metaphor
+par23:71.7-8	1:qwen3.8fn	bel giardino	drop				the garden of the blessed, metaphor
+par23:90.6-7	C	lo maggior foco	keep	periphrasis	DEITY	Maria Vergine	the greatest fire
+par23:101.5-6	1:qwen3.8fn	il bel zaffiro	keep	periphrasis	DEITY	Maria Vergine	the sapphire = Mary
+par23:102.4-6	1:qwen3.8fn	il ciel più chiaro	drop				the heaven (common noun)
+par23:105.3-6	1:gemma4	albergo del nostro disiro	drop				Mary's womb, not a referring name
+par23:108.3-4	C	spera suprema	keep	periphrasis	PLACE	Empireo	Empireo
+par23:112.2-113.2	1:qwen3.8fn	Lo real manto di tutti i volumi del mondo	keep	periphrasis	ASTRONOMY	Primo Mobile	royal mantle of all the spheres
+par23:119.4-5	1:qwen3.8fn	la coronata fiamma	keep	periphrasis	DEITY	Maria Vergine	the crowned flame
+par23:131.2-4	1:qwen3.8fn	quelle arche ricchissime	drop				plural referent
+par24:30.3-4	1:gemma4	bella spera	drop				the ring of souls
+par24:31.4-5	1:qwen3.8fn	il foco benedetto	keep	periphrasis	PERSON	San Pietro	San Pietro
+par24:34.4-5	1:qwen3.8fn	luce etterna	drop				vocative
+par24:34.4-8	1:gemma4	luce etterna del gran viro	drop				longer variant of a kept row
+par24:34.7-8	1:qwen3.8fn	gran viro	keep	periphrasis	PERSON	San Pietro	San Pietro
+par24:35.3-4	C	Nostro Segnor	keep	periphrasis	DEITY	Cristo	Christ
+par24:59.5-6	1:qwen3.8fn	l'alto primipilo	keep	periphrasis	PERSON	San Pietro	San Pietro
+par24:61.5-6	C	'l verace stilo	keep	periphrasis	PERSON	San Paolo	Hebrews 11:1
+par24:93.4-10	1:gemma4	vecchie e 'n su le nuove cuoia	drop				plural referent
+par24:93.9-10	1:gemma4	nuove cuoia	drop				plural referent
+par24:112.4-6	C	l'alta corte santa	keep	periphrasis	GROUP	Beati	the blessed
+par24:113.6-7	1:qwen3.8fn	Dio laudamo	keep	proper	WORK	Te Deum	Te Deum laudamus
+par24:118.3-3	1:gemma4	La Grazia	drop				grace, common noun
+par24:124.5-7	1:qwen3.8fn	spirito che vedi	drop				vocative
+par24:140.3-8	1:gemma4	una essenza sì una e sì trina	keep	periphrasis	DEITY	Trinità	Trinity
+par24:144.4-5	1:gemma4	l'evangelica dottrina	keep	periphrasis	WORK	Vangelo	the evangelical doctrine
+par25:5.2-3	1:qwen3.8fn	bello ovile	keep	periphrasis	PLACE	Firenze	Firenze
+par25:29.1-2	C	Inclita vita	keep	periphrasis	PERSON	San Giacomo	addressed by Beatrice
+par25:35.8-9	1:gemma4	mortal mondo	drop				the world, common noun
+par25:42.3-5	1:gemma4	l'aula più secreta	keep	periphrasis	PLACE	Empireo	Empireo
+par25:48.4-5	1:qwen3.8fn	'l secondo lume	drop				ordinal light (deictic)
+par25:67.1-1	1:qwen3.8fn	Spene	drop				the virtue defined, common noun
+par25:72.3-4	1:gemma4	sommo cantor	drop				shorter variant of a kept row
+par25:72.3-7	1:qwen3.8fn	sommo cantor del sommo duce	keep	periphrasis	PERSON	Davide	Davide
+par25:111.3-6	1:gemma4	sposa tacita e immota	drop				simile
+par25:112.3-113.3	1:qwen3.8fn	colui che giacque sopra 'l petto del nostro pellicano	keep	periphrasis	PERSON	San Giovanni Evangelista	San Giovanni Evangelista
+par25:121.6-8	1:qwen3.8fn	quell' ultimo foco	drop				deictic description
+par25:121.7-8	1:gemma4	ultimo foco	drop				variant of a dropped row
+par25:127.6-7	C	beato chiostro	keep	periphrasis	PLACE	Paradiso	Paradiso
+par25:132.7-8	1:gemma4	trino spiro	drop				the three spirits, plural
+par26:18.3-3	C	Amore	keep	proper	DEITY	Dio	God
+par26:38.6-7	1:qwen3.8fn	il primo amore	keep	periphrasis	DEITY	Dio	God
+par26:38.6-39.5	1:gemma4	il primo amore di tutte le sustanze sempiterne	drop				longer variant of a kept row
+par26:53.3-5	1:qwen3.8fn	l'aguglia di Cristo	keep	periphrasis	PERSON	San Giovanni Evangelista	the eagle of Christ
+par26:83.6-7	C	l'anima prima	keep	periphrasis	PERSON	Adamo	Adamo
+par26:91.4-92.3	1:qwen3.8fn	pomo che maturo solo prodotto fosti	keep	periphrasis	PERSON	Adamo	Adamo
+par26:100.4-5	1:qwen3.8fn	l'anima primaia	keep	periphrasis	PERSON	Adamo	Adamo
+par26:106.6-7	1:qwen3.8fn	verace speglio	keep	periphrasis	DEITY	Dio	God
+par26:110.3-4	C	l'eccelso giardino	keep	periphrasis	PLACE	Paradiso terrestre	Eden
+par26:126.3-5	C	gente di Nembròt	drop				description, not a named collective
+par26:139.2-9	1:qwen3.8fn	monte che si leva più da l'onda	keep	periphrasis	PLACE	Purgatorio	the mountain of Purgatory
+par27:26.9-27.5	1:gemma4	'l perverso che cadde di qua sù	keep	periphrasis	CREATURE	Lucifero	Lucifero
+par27:48.6-7	1:gemma4	popol cristiano	keep	periphrasis	GROUP	Cristiani	the Christian people
+par27:51.3-3	1:gemma4	battezzati	drop				common noun
+par27:70.7-8	1:qwen3.8fn	l'etera addorno	drop				the air, not the Empyrean
+par27:95.3-4	1:gemma4	lo piacer divin	drop				abstract
+par27:98.2-5	1:qwen3.8fn	bel nido di Leda	keep	periphrasis	ASTRONOMY	Gemelli	Gemini
+par27:99.3-4	1:qwen3.8fn	ciel velocissimo	keep	periphrasis	ASTRONOMY	Primo Mobile	the swiftest heaven
+par27:106.2-4	1:gemma4	La natura del mondo	drop				abstract
+par27:114.1-4	1:gemma4	colui che 'l cinge	keep	periphrasis	DEITY	Dio	God
+par27:137.6-7	1:gemma4	la bella figlia	drop				ambiguous referent
+par27:137.6-138.8	1:qwen3.8fn	la bella figlia di quel ch'apporta mane e lascia sera	drop				ambiguous (humanity or Circe)
+par27:145.3-3	1:gemma4	la fortuna	drop				chance, common noun
+par28:32.6-8	C	'l messo di Iuno	keep	periphrasis	DEITY	Iride	Juno's messenger
+par28:38.5-6	1:gemma4	la favilla pura	keep	periphrasis	DEITY	Dio	God
+par28:53.2-6	1:qwen3.8fn	questo miro e angelico templo	keep	periphrasis	ASTRONOMY	Primo Mobile	the angelic temple
+par28:53.3-6	1:gemma4	miro e angelico templo	drop				shorter variant of a kept row
+par28:70.2-71.4	1:gemma4	costui che tutto quanto rape l'altro universo seco	keep	periphrasis	ASTRONOMY	Primo Mobile	sweeps the universe
+par28:95.2-3	1:qwen3.8fn	punto fisso	keep	periphrasis	DEITY	Dio	God
+par28:104.5-6	1:gemma4	divino aspetto	drop				abstract
+par28:105.4-5	1:gemma4	primo ternaro	drop				plural referent
+par29:2.3-3	B:relabeled	Montone	keep	proper	ASTRONOMY	Ariete	the Ram (Aries)
+par29:24.3-4	1:qwen3.8fn	arco tricordo	drop				simile, not an entity
+par29:28.3-4	1:gemma4	triforme effetto	drop				creation, not an entity
+par29:33.5-6	1:gemma4	puro atto	drop				plural referent (angels)
+par29:105.2-2	1:gemma4	pergamo	drop				common noun (pulpit)
+par30:7.5-8.2	C	la chiarissima ancella del sol	keep	periphrasis	DEITY	Aurora	handmaid of the sun
+par30:37.6-7	1:qwen3.8fn	spedito duce	drop				role noun
+par30:39.2-3	C	maggior corpo	keep	periphrasis	PLACE	Primo Mobile	Primo Mobile
+par30:40.1-2	1:gemma4	luce intellettüal	keep	periphrasis	PLACE	Empireo	Empireo
+par30:41.3-4	1:qwen3.8fn	vero ben	keep	periphrasis	DEITY	Dio	God
+par30:96.3-5	1:gemma4	corti del ciel	drop				plural referent
+par30:98.5-6	1:gemma4	regno verace	keep	periphrasis	PLACE	Paradiso	Paradiso
+par30:107.5-6	C	mobile primo	keep	proper	ASTRONOMY	Primo Mobile	Primo Mobile
+par30:115.4-5	1:gemma4	l'infimo grado	drop				not an entity
+par30:124.5-6	C	rosa sempiterna	keep	periphrasis	PLACE	Candida rosa	the rose
+par30:137.3-4	1:gemma4	l'alto Arrigo	drop				variant of the seed row Arrigo
+par30:142.5-6	1:gemma4	foro divino	drop				the papal curia, metaphor
+par31:1.5-6	C	candida rosa	keep	periphrasis	PLACE	Candida rosa	the rose
+par31:2.5-6	C	la milizia santa	keep	periphrasis	GROUP	Beati	the saints
+par31:5.4-7	1:gemma4	colui che la 'nnamora	keep	periphrasis	DEITY	Dio	God
+par31:10.2-3	C	gran fior	keep	periphrasis	PLACE	Candida rosa	the rose
+par31:22.3-4	1:gemma4	la luce divina	drop				abstract
+par31:23.3-3	1:gemma4	l'universo	drop				common noun
+par31:25.1-5	1:gemma4	Questo sicuro e gaudïoso regno	keep	periphrasis	PLACE	Paradiso	the secure and joyful realm
+par31:28.2-3	C	trina luce	keep	periphrasis	DEITY	Trinità	Trinity
+par31:28.6-7	1:gemma4	unica stella	drop				metaphor
+par31:39.5-8	1:gemma4	popol giusto e sano	drop				plural referent
+par31:46.4-5	1:gemma4	la viva luce	drop				abstract
+par31:60.4-5	1:gemma4	le genti glorïose	drop				plural referent
+par31:63.3-4	1:gemma4	tenero padre	drop				simile
+par31:73.2-7	C	quella regïon che più sù tona	keep	periphrasis	PLACE	Empireo	Empyrean
+par31:94.3-4	1:qwen3.8fn	'l santo sene	keep	periphrasis	PERSON	San Bernardo	San Bernardo
+par31:96.5-6	1:gemma4	amor santo	drop				abstract
+par31:99.6-7	1:gemma4	lo raggio divino	drop				abstract
+par31:127.2-4	1:qwen3.8fn	quella pacifica oriafiamma	keep	periphrasis	DEITY	Maria Vergine	the peaceful oriflamme
+par32:5.1-8	1:qwen3.8fn	quella ch'è tanto bella da' suoi piedi	keep	periphrasis	PERSON	Eva	Eva
+par32:10.6-11.5	1:gemma4	colei che fu bisava al cantor	keep	periphrasis	PERSON	Rut	Rut
+par32:31.6-7	A	gran Giovanni	drop				variant of the seed row Giovanni (corrected there)
+par32:31.7-7	B:moved	Giovanni	keep	proper	PERSON	San Giovanni Battista	gran Giovanni
+par32:37.4-6	1:gemma4	l'alto proveder divino	drop				attribute of God, abstract
+par32:94.2-7	1:qwen3.8fn	quello amor che primo lì discese	keep	periphrasis	CREATURE	Gabriele	first to descend
+par32:98.5-6	C	la beata corte	keep	periphrasis	GROUP	Beati	heavenly court
+par32:100.2-3	C	santo padre	keep	periphrasis	PERSON	San Bernardo	San Bernardo
+par32:101.7-8	1:gemma4	il dolce loco	drop				deictic place
+par32:107.2-6	1:qwen3.8fn	colui ch'abbelliva di Maria	keep	periphrasis	PERSON	San Bernardo	San Bernardo
+par32:108.4-5	C	stella mattutina	keep	periphrasis	ASTRONOMY	Venere	Venus (simile)
+par32:112.4-8	1:qwen3.8fn	quelli che portò la palma	keep	periphrasis	CREATURE	Gabriele	bore the palm to Mary
+par32:117.3-6	1:gemma4	imperio giustissimo e pio	drop				metaphor
+par32:119.5-5	B:kept-partly	Agusta	keep	periphrasis	DEITY	Maria Vergine	Augusta = the Empress, Mary
+par32:120.4-4	1:gemma4	rosa	keep	proper	PLACE	Candida rosa	the rose
+par32:126.3-5	1:gemma4	questo fior venusto	keep	periphrasis	PLACE	Candida rosa	the lovely flower
+par32:127.2-8	1:qwen3.8fn	quei che vide tutti i tempi gravi	keep	periphrasis	PERSON	Giovanni Evangelista	San Giovanni Evangelista
+par32:127.2-129.9	1:gemma4	quei che vide tutti i tempi gravi pria che morisse, de la bella sposa che s'acquistò con la lancia e coi clavi	drop				longer variant, wrong referent
+par32:128.6-7	1:qwen3.8fn	la bella sposa	keep	periphrasis	GROUP	Chiesa	the Church as bride
+par32:128.6-129.9	1:gemma4	la bella sposa che s'acquistò con la lancia e coi clavi	drop				longer variant of a kept row
+par32:136.4-7	C	maggior padre di famiglia	keep	periphrasis	PERSON	Adamo	Adamo
+par33:2.1-6	1:gemma4	umile e alta più che creatura	keep	periphrasis	DEITY	Maria Vergine	humble and exalted
+par33:10.5-11.2	1:qwen3.8fn	meridïana face di caritate	keep	periphrasis	DEITY	Maria Vergine	noonday torch
+par33:12.3-5	1:qwen3.8fn	di speranza fontana vivace	keep	periphrasis	DEITY	Maria Vergine	fountain of hope
+par33:22.6-23.3	1:qwen3.8fn	l'infima lacuna de l'universo	keep	periphrasis	PLACE	Inferno	Inferno
+par33:27.5-6	1:qwen3.8fn	l'ultima salute	keep	periphrasis	DEITY	Dio	God
+par33:33.4-5	1:gemma4	'l sommo piacer	drop				abstract
+par33:54.3-4	1:qwen3.8fn	l'alta luce	keep	periphrasis	DEITY	Dio	God
+par33:54.3-9	1:gemma4	l'alta luce che da sé è vera	drop				longer variant of a kept row
+par33:81.5-6	1:gemma4	valore infinito	keep	periphrasis	DEITY	Dio	God

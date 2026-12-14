@@ -1,26 +1,59 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	0	1	0				
+8	3	8	6	valle d'abisso dolorosa	periphrasis	PLACE	Inferno
+10	0	10	0				
+13	6	13	7	cieco mondo	periphrasis	PLACE	Inferno
+15	0	15	0				
+16	0	16	0				
+19	0	19	0				
+22	0	22	0				
+24	2	24	3	primo cerchio	periphrasis	PLACE	Limbo
+25	0	25	0				
+31	1	31	3	Lo buon maestro	periphrasis	PERSON	Virgilio
+37	7	37	7	cristianesmo	proper	GROUP	Cristianesimo
 38	5	38	5	Dio	proper	DEITY	Dio
+40	0	40	0				
 45	5	45	5	limbo	proper	PLACE	Limbo
+46	0	46	0				
+53	5	54	5	un possente con segno di vittoria coronato	periphrasis	DEITY	Gesù Cristo
 55	5	55	6	primo parente	periphrasis	PERSON	Adamo
 56	2	56	2	Abèl	proper	PERSON	Abele
 56	8	56	8	Noè	proper	PERSON	Noè
 57	2	57	2	Moïsè	proper	PERSON	Mosè
 58	1	58	1	Abraàm	proper	PERSON	Abramo
 58	4	58	4	Davìd	proper	PERSON	Davide
-59	1	59	1	Israèl	proper	PLACE	Israele
+59	1	59	1	Israèl	proper	PERSON	Giacobbe
 60	3	60	3	Rachele	proper	PERSON	Rachele
+62	0	62	0				
+64	0	64	0				
+67	0	67	0				
+70	0	70	0				
+73	0	73	0				
+76	0	76	0				
 80	3	80	4	altissimo poeta	periphrasis	PERSON	Virgilio
+82	0	82	0				
+85	1	85	3	Lo buon maestro	periphrasis	PERSON	Virgilio
 88	3	88	3	Omero	proper	PERSON	Omero
+88	4	88	5	poeta sovrano	periphrasis	PERSON	Omero
 89	4	89	4	Orazio	proper	PERSON	Orazio
 90	1	90	1	Ovidio	proper	PERSON	Ovidio
 90	8	90	8	Lucano	proper	PERSON	Lucano
+91	0	91	0				
+95	2	95	7	quel segnor de l'altissimo canto	periphrasis	PERSON	Omero
+97	0	97	0				
+103	0	103	0				
+106	6	106	7	nobile castello	periphrasis	PLACE	Nobile castello
+109	0	109	0				
+112	0	112	0				
+115	0	115	0				
+118	0	118	0				
 121	3	121	3	Eletra	proper	PERSON	Elettra
 122	4	122	4	Ettòr	proper	PERSON	Ettore
 122	6	122	6	Enea	proper	PERSON	Enea
 123	1	123	1	Cesare	proper	PERSON	Giulio Cesare
 124	2	124	2	Cammilla	proper	PERSON	Camilla
 124	5	124	5	Pantasilea	proper	PERSON	Pantasilea
-125	8	125	8	Latino	demonym	GROUP	Latini (Italiani)
+125	8	125	8	Latino	proper	PERSON	Latino
 126	3	126	3	Lavina	proper	PERSON	Lavinia
 127	3	127	3	Bruto	proper	PERSON	Bruto
 127	6	127	6	Tarquino	proper	PERSON	Tarquino
@@ -29,6 +62,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 128	3	128	3	Marzïa	proper	PERSON	Marzia
 128	5	128	5	Corniglia	proper	PERSON	Cornelia
 129	7	129	7	Saladino	proper	PERSON	Saladino
+131	2	131	7	'l maestro di color che sanno	periphrasis	PERSON	Aristotele
 134	4	134	4	Socrate	proper	PERSON	Socrate
 134	6	134	6	Platone	proper	PERSON	Platone
 136	1	136	1	Democrito	proper	PERSON	Democrito
@@ -38,6 +72,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 138	1	138	1	Empedoclès	proper	PERSON	Empedocle
 138	2	138	2	Eraclito	proper	PERSON	Eraclito
 138	4	138	4	Zenone	proper	PERSON	Zenone
+139	3	139	7	il buono accoglitor del quale	periphrasis	PERSON	Dioscoride
 140	1	140	1	Dïascoride	proper	PERSON	Dioscoride
 140	5	140	5	Orfeo	proper	PERSON	Orfeo
 141	1	141	1	Tulïo	proper	PERSON	Cicerone
@@ -49,3 +84,6 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 143	2	143	2	Avicenna	proper	PERSON	Avicenna
 143	4	143	4	Galïeno	proper	PERSON	Galïeno
 144	1	144	1	Averoìs	proper	PERSON	Averroè
+145	0	145	0				
+149	6	149	8	il savio duca	periphrasis	PERSON	Virgilio
+151	0	151	0				

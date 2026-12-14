@@ -2,21 +2,46 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 1	1	1	1	Deus	proper	DEITY	Dio
 4	2	4	2	Bëatrice	proper	PERSON	Beatrice
 6	7	6	7	Maria	proper	DEITY	Maria Vergine
+7	0	7	0				
+13	0	13	0				
+16	0	16	0				
+22	0	22	0				
+25	0	25	0				
+31	0	31	0				
 36	4	36	4	Dio	proper	DEITY	Dio
+38	1	38	8	l'aguglia che lasciò le penne al carro	periphrasis	OTHER	Aquila imperiale
+43	3	43	7	un cinquecento diece e cinque	periphrasis	PERSON	DXV
+44	1	44	3	messo di Dio	periphrasis	PERSON	DXV
 44	3	44	3	Dio	proper	DEITY	Dio
 47	2	47	2	Temi	proper	DEITY	Temi
 47	4	47	4	Sfinge	proper	CREATURE	Sfinge
 49	7	49	7	Naiade	proper	DEITY	Naiadi
+52	0	52	0				
+55	0	55	0				
 59	7	59	7	Dio	proper	DEITY	Dio
+62	5	62	7	l'anima prima	periphrasis	PERSON	Adamo
+63	2	63	8	colui che 'l morso in sé punio	periphrasis	DEITY	Gesù Cristo
+64	0	64	0				
 67	8	67	8	Elsa	proper	PLACE	Elsa
 69	6	69	6	Piramo	proper	PERSON	Piramo
 71	4	71	4	Dio	proper	DEITY	Dio
+77	10	78	8	quello che si reca il bordon di palma cinto	periphrasis	PERSON	Dante
+79	0	79	0				
+82	0	82	0				
+90	3	90	8	il ciel che più alto festina	periphrasis	ASTRONOMY	Primo Mobile
+91	0	91	0				
 96	4	96	4	Letè	proper	PLACE	Lete
+100	0	100	0				
 104	3	104	3	sole	proper	ASTRONOMY	Sole
 112	4	112	4	Ëufratès	proper	PLACE	Eufrate
 112	6	112	6	Tigri	proper	PLACE	Tigri
+115	4	115	8	gloria de la gente umana	periphrasis	PERSON	Beatrice
 119	1	119	1	Matelda	proper	PERSON	Matelda
+121	1	121	3	la bella donna	periphrasis	PERSON	Matelda
 123	5	123	5	Letè	proper	PLACE	Lete
 124	2	124	2	Bëatrice	proper	PERSON	Beatrice
 127	3	127	3	Eünoè	proper	PLACE	Eunoè
+134	1	134	3	la bella donna	periphrasis	PERSON	Beatrice
 134	7	134	7	Stazio	proper	PERSON	Stazio
+140	3	140	5	questa cantica seconda	periphrasis	WORK	Purgatorio
+142	4	142	6	la santissima onda	periphrasis	PLACE	Eunoè

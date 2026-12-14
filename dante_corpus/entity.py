@@ -11,12 +11,13 @@ and `dante_corpus.harness` so it can be imported directly by `api.py` and `hashe
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Iterable
 
 from ._paths import ENTITY_DIR
-from .morph import Violation
+from .morph import MorphRow, Violation
 from .tokenizer import has_alpha, tokenize
 
 MENTION_TYPES = frozenset({"proper", "periphrasis", "demonym"})
@@ -182,12 +183,149 @@ def assign_ids(mentions: list[EntityMention] | tuple[EntityMention, ...]) -> tup
     return tuple(out)
 
 
+# --- Form and scope rules (ARCHITECTURE.md §1 "Scope Rules") -------------------------
+#
+# Shared by `validate_entities` (soft checks), the LLM driver, and the merge that built the
+# committed data. They need the `morph/` rows of the span's lines (`MorphRow`).
+
+_PREPOSITION_POS = frozenset({"preposition", "preposition+article"})
+_ARTICLE_POS = frozenset({"article"})
+_POSSESSIVE_LEMMAS = frozenset({"mio", "tuo", "suo", "nostro", "vostro", "loro"})
+# Possessives whose referent depends on the speaker or scene (`nostro` is often generic:
+# `nostra maggior musa`, `Nostro Segnore`).
+_DEICTIC_POSSESSIVE_LEMMAS = _POSSESSIVE_LEMMAS - {"nostro"}
+_DEMONSTRATIVE_LEMMAS = frozenset(
+    {"quello", "questo", "colui", "costui", "colei", "costei", "cotale", "tale"}
+)
+_NAME_WORD_POS = frozenset({"noun", "proper noun", "adjective"})
+COSMOLOGICAL_LEMMAS = frozenset({"sole", "luna", "terra", "cielo", "mondo"})
+_JOINED = re.compile(r"\s(?:e|ed)\s+[A-ZÀ-Ý]")
+
+
+def _leading_strip_pos(mention_type: str) -> frozenset[str]:
+    """POS values that may not open a span: prepositions always, articles for names."""
+    if mention_type == "periphrasis":
+        return _PREPOSITION_POS
+    return _PREPOSITION_POS | _ARTICLE_POS
+
+
+def span_morph_rows(
+    m: EntityMention, morph_by_line: dict[int, tuple[MorphRow, ...]]
+) -> list[MorphRow] | None:
+    """`MorphRow`s of the span's tokens in order, or None if a line is missing or short."""
+    out: list[MorphRow] = []
+    for no in range(m.start_line, m.end_line + 1):
+        rows = morph_by_line.get(no)
+        if rows is None:
+            return None
+        a = m.start_token if no == m.start_line else 1
+        b = m.end_token if no == m.end_line else len(rows)
+        if not (1 <= a <= b <= len(rows)):
+            return None
+        out.extend(rows[a - 1 : b])
+    return out
+
+
+def trim_span(
+    m: EntityMention,
+    text_by_line: dict[int, str],
+    morph_by_line: dict[int, tuple[MorphRow, ...]],
+) -> EntityMention:
+    """Drop leading prepositions (and, for `proper`/`demonym`, articles) from the start line.
+
+    At least one token of the start line is kept. Returns `m` unchanged if nothing is dropped
+    or the span cannot be aligned with `morph/`.
+    """
+    rows = morph_by_line.get(m.start_line, ())
+    last = m.end_token if m.start_line == m.end_line else len(rows)
+    strip = _leading_strip_pos(m.mention_type)
+    st = m.start_token
+    while st < last and st <= len(rows) and rows[st - 1].pos in strip:
+        st += 1
+    if st == m.start_token:
+        return m
+    text = expected_span_text(text_by_line, m.start_line, st, m.end_line, m.end_token)
+    if text is None:
+        return m
+    return replace(m, start_token=st, text=text)
+
+
+def is_non_name_group(
+    m: EntityMention, morph_by_line: dict[int, tuple[MorphRow, ...]]
+) -> bool:
+    """A one-word `GROUP` name that `morph/` tags as an adverb or verb (`indi`, `perse`).
+
+    Only `GROUP`: the gazetteer's demonym lookup matches such surfaces; names tagged as verbs
+    elsewhere (`Forese`, `Delectasti`) are real.
+    """
+    if m.category != "GROUP" or m.mention_type == "periphrasis":
+        return False
+    rows = span_morph_rows(m, morph_by_line)
+    return (
+        rows is not None
+        and len(rows) == 1
+        and (rows[0].pos == "adverb" or "verb" in rows[0].pos.split("+"))
+    )
+
+
+def mention_issues(
+    m: EntityMention, morph_by_line: dict[int, tuple[MorphRow, ...]]
+) -> list[str]:
+    """Form and scope problems of one mention (empty if none); each item is a short reason.
+
+    - span opens with a preposition (or, for a name, an article);
+    - a one-word `GROUP` name that `morph/` tags as an adverb or verb (`indi`, `perse`);
+    - a role noun or deictic description: a `periphrasis` whose only content word is a
+      lowercase noun (`'l duca`, `la donna`), or a `PERSON` periphrasis of a possessive other
+      than `nostro` + one noun and adjectives (`Maestro mio`, `'l mio buon duca`);
+    - a canonical naming more than one entity (`A / B`, `A e B`) or starting in lowercase.
+    """
+    issues: list[str] = []
+    canon = m.canonical.strip()
+    if " / " in canon or (m.category != "WORK" and _JOINED.search(canon)):
+        issues.append(f"canonical {canon!r} names more than one entity")
+    if canon[:1].islower():
+        issues.append(f"canonical {canon!r} starts in lowercase")
+
+    rows = span_morph_rows(m, morph_by_line)
+    if not rows:
+        return issues
+    if rows[0].pos in _leading_strip_pos(m.mention_type):
+        issues.append(f"span {m.text!r} starts with {rows[0].pos} {rows[0].word!r}")
+    if m.mention_type in ("proper", "demonym"):
+        if is_non_name_group(m, morph_by_line):
+            issues.append(f"{m.text!r} is tagged {rows[0].pos} in morph/, not a name")
+    else:
+        lemmas = [r.lemma.strip().lower() for r in rows]
+        content = [
+            r
+            for r, lemma in zip(rows, lemmas)
+            if r.pos not in _PREPOSITION_POS | _ARTICLE_POS
+            and lemma not in _POSSESSIVE_LEMMAS | _DEMONSTRATIVE_LEMMAS
+        ]
+        if len(content) == 1 and content[0].word[:1].islower():
+            issues.append(f"role noun or deictic description {m.text!r}")
+        elif (
+            m.category == "PERSON"
+            and any(lemma in _DEICTIC_POSSESSIVE_LEMMAS for lemma in lemmas)
+            and content
+            and all(r.pos in _NAME_WORD_POS for r in content)
+            and sum(r.pos != "adjective" for r in content) == 1
+        ):
+            issues.append(f"role noun with possessive {m.text!r}")
+    return issues
+
+
 def validate_entities(
     nos: list[int],
     texts: list[str],
     mentions: list[EntityMention] | tuple[EntityMention, ...],
+    morph_by_line: dict[int, tuple[MorphRow, ...]] | None = None,
 ) -> list[Violation]:
-    """Validate all `EntityMention` rows of a canto or line range (hard and soft checks)."""
+    """Validate all `EntityMention` rows of a canto or line range (hard and soft checks).
+
+    With `morph_by_line`, `mention_issues` are reported as soft (`tag`) violations.
+    """
     text_by_line = dict(zip(nos, texts))
     violations: list[Violation] = []
     seen_spans: set[tuple[int, int, int, int]] = set()
@@ -234,6 +372,9 @@ def validate_entities(
             violations.append(
                 Violation(m.start_line, "tag", f"empty canonical name for {m.text!r} at {span}")
             )
+        elif morph_by_line is not None:
+            for issue in mention_issues(m, morph_by_line):
+                violations.append(Violation(m.start_line, "tag", f"{issue} at {span}"))
 
     return violations
 

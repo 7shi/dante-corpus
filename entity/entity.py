@@ -5,6 +5,11 @@ Supports:
 - `--check`: mechanically validate `entity/<canticle>/NN.tsv` (0 model calls).
 - `--stats`: print corpus-wide mention counts by `mention_type` and `category` (0 model calls).
 - `--index`: aggregate `entity/<canticle>/NN.tsv` into `entity/index.tsv` by canonical entity.
+- `--compare DIR [DIR ...]`: compare entity sets laid out like `entity/` (first = baseline) after
+  span/canonical normalization (`entity/compare.py`); `--compare-out` writes a row-level TSV.
+- `--merge SEED MODEL [MODEL ...]`: build the adopted data from a seed set and model sets with
+  scope rules and the review file `entity/review.tsv` (`entity/merge.py`); writes
+  `entity/<canticle>/NN.tsv` once no row awaits review, `--merge-draft` lists those rows.
 - `--bootstrap`: deterministically build `entity/<canticle>/NN.tsv` from `proper_noun/`,
   Layer-2 `morph/`, Layer-4 `dep/`, and the scholarly Dante gazetteer (`entity/gazetteer.py`).
 - `-m MODEL`: run an LLM refinement/extraction pass over sentence units (`dep.sentence_groups`)
@@ -36,6 +41,8 @@ from dante_corpus.harness import (  # noqa: E402
     config_from_args,
     load_prompts,
 )
+import compare  # noqa: E402
+import merge  # noqa: E402
 from gazetteer import extract_canto_mentions_bootstrap  # noqa: E402
 
 PROPER_NOUN_DIR = _ROOT_DIR / "proper_noun"
@@ -108,7 +115,9 @@ def check_cantos(canticles: list[str], spec: str | None, show_stats: bool = Fals
                 distinct_canonicals.add((m.category, m.canonical))
                 if m.start_line != m.end_line:
                     multi_line += 1
-            violations = entity.validate_entities(nos, texts, mentions)
+            violations = entity.validate_entities(
+                nos, texts, mentions, morph.load_morph(canticle, number)
+            )
             for v in violations:
                 if v.kind == "tag":
                     soft += 1
@@ -231,11 +240,12 @@ class EntityAdapter:
         nos_all = [l.no for l in lines]
         texts_all = [l.text for l in lines]
         text_by_no = dict(zip(nos_all, texts_all))
+        morph_by_no = morph.load_morph(canticle, canto)
         seed_all = extract_canto_mentions_bootstrap(
             nos_all,
             texts_all,
             load_proper_noun_seed(canticle, canto),
-            morph.load_morph(canticle, canto),
+            morph_by_no,
             dep.load_dep(canticle, canto),
         )
         groups = unit_groups(nos_all, texts_all)
@@ -266,7 +276,11 @@ class EntityAdapter:
                 canto=canto,
                 line_start=group[0],
                 line_end=group[-1],
-                payload={"unit_nos": list(group), "text_by_no": text_by_no},
+                payload={
+                    "unit_nos": list(group),
+                    "text_by_no": text_by_no,
+                    "morph_by_no": morph_by_no,
+                },
                 initial=unit_seeds,
             )
             units.append(spec)
@@ -337,7 +351,9 @@ class EntityAdapter:
         unit_nos: list[int] = unit.payload["unit_nos"]
         text_by_no: dict[int, str] = unit.payload["text_by_no"]
         unit_texts = [text_by_no[no] for no in unit_nos]
-        violations = entity.validate_entities(unit_nos, unit_texts, value)
+        violations = entity.validate_entities(
+            unit_nos, unit_texts, value, unit.payload.get("morph_by_no")
+        )
         hard = [v for v in violations if v.kind != "tag"]
         soft = [v for v in violations if v.kind == "tag"]
         return hard, soft
@@ -411,6 +427,42 @@ def main() -> int:
         action="store_true",
         help="Aggregate entity/index.tsv across selected cantos",
     )
+    parser.add_argument(
+        "--compare",
+        nargs="+",
+        metavar="DIR",
+        help="Compare entity sets (directories laid out like entity/); the first is the baseline",
+    )
+    parser.add_argument(
+        "--compare-out",
+        type=Path,
+        metavar="TSV",
+        help="With --compare: write the row-level comparison to this TSV",
+    )
+    parser.add_argument(
+        "--merge",
+        nargs="+",
+        metavar="DIR",
+        help="Build entity/<canticle>/ from a seed set and model sets (first = seed, last = preferred)",
+    )
+    parser.add_argument(
+        "--review",
+        type=Path,
+        default=_ENTITY_DIR / "review.tsv",
+        metavar="TSV",
+        help="With --merge: review decisions (default: entity/review.tsv)",
+    )
+    parser.add_argument(
+        "--merge-draft",
+        type=Path,
+        metavar="TSV",
+        help="With --merge: write the rows awaiting review, with defaults and context",
+    )
+    parser.add_argument(
+        "--merge-dry-run",
+        action="store_true",
+        help="With --merge: report only, do not write entity/<canticle>/",
+    )
     add_harness_args(
         parser,
         default_model=None,
@@ -422,6 +474,31 @@ def main() -> int:
 
     if err := api.check_canto_spec(args.canticles, args.canto):
         parser.error(err)
+
+    for opt in ("compare", "merge"):
+        names = getattr(args, opt)
+        if not names:
+            continue
+        if len(names) < 2:
+            parser.error(f"--{opt} needs at least two directories")
+        dirs: dict[str, Path] = {}
+        for d in names:
+            path = Path(d)
+            label = path.name or str(path)
+            if label in dirs:
+                parser.error(f"--{opt}: duplicate directory name {label!r}")
+            dirs[label] = path
+        if opt == "compare":
+            return compare.compare(dirs, args.canticles, args.canto, args.compare_out)
+        return merge.merge(
+            dirs,
+            args.canticles,
+            args.canto,
+            args.review,
+            None if args.merge_dry_run else entity.ENTITY_DIR,
+            args.merge_draft,
+            unit_groups,
+        )
 
     rc = 0
     if args.bootstrap:

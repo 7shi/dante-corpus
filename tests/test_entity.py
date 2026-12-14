@@ -7,7 +7,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-from dante_corpus import EntityMention, api, entity
+from dante_corpus import EntityMention, api, entity, morph
+from dante_corpus.morph import MorphRow
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -43,6 +44,66 @@ def test_validate_entities_flags_structural_and_vocabulary_errors():
     violations = entity.validate_entities(nos, texts, bad)
     kinds = {v.kind for v in violations}
     assert {"word", "dup", "type", "category", "tag", "position"} <= kinds
+
+
+def _rows(*items: tuple[str, str, str]) -> tuple[MorphRow, ...]:
+    return tuple(MorphRow(word=w, lemma=l, pos=p) for w, l, p in items)
+
+
+def test_trim_span_drops_leading_prepositions_and_name_articles():
+    texts = {1: "nel mezzo del cammin di nostra vita", 2: "venimmo al piè d'un nobile castello"}
+    morph_map = {
+        1: _rows(("nel", "in+il", "preposition+article"), ("mezzo", "mezzo", "noun"),
+                 ("del", "di+il", "preposition+article"), ("cammin", "cammino", "noun"),
+                 ("di", "di", "preposition"), ("nostra", "nostro", "adjective"),
+                 ("vita", "vita", "noun")),
+        2: _rows(("venimmo", "venire", "verb"), ("al", "a+il", "preposition+article"),
+                 ("piè", "piede", "noun"), ("d'", "di", "preposition"),
+                 ("un", "uno", "article"), ("nobile", "nobile", "adjective"),
+                 ("castello", "castello", "noun")),
+    }
+    peri = EntityMention(2, 4, 2, 7, "d'un nobile castello", "periphrasis", "PLACE", "Nobile castello")
+    trimmed = entity.trim_span(peri, texts, morph_map)
+    assert (trimmed.start_token, trimmed.text) == (5, "un nobile castello")  # article kept
+    name = EntityMention(2, 4, 2, 7, "d'un nobile castello", "proper", "PLACE", "Nobile castello")
+    assert entity.trim_span(name, texts, morph_map).text == "nobile castello"
+    single = EntityMention(1, 5, 1, 5, "di", "proper", "PLACE", "X")
+    assert entity.trim_span(single, texts, morph_map) == single  # one token is always kept
+
+
+def test_mention_issues_scope_rules():
+    morph_map = {
+        1: _rows(("Lo", "il", "article"), ("duca", "duca", "noun"), ("mio", "mio", "adjective")),
+        2: _rows(("nostra", "nostro", "adjective"), ("maggior", "maggiore", "adjective"),
+                 ("musa", "musa", "noun")),
+        3: _rows(("indi", "indi", "adverb")),
+        4: _rows(("Forese", "Forese", "verb")),
+    }
+    role = EntityMention(1, 1, 1, 2, "Lo duca", "periphrasis", "PERSON", "Virgilio")
+    assert any("role noun" in i for i in entity.mention_issues(role, morph_map))
+    poss = EntityMention(1, 2, 1, 3, "duca mio", "periphrasis", "PERSON", "Virgilio")
+    assert any("role noun" in i for i in entity.mention_issues(poss, morph_map))
+    generic = EntityMention(2, 1, 2, 3, "nostra maggior musa", "periphrasis", "PERSON", "Virgilio")
+    assert entity.mention_issues(generic, morph_map) == []
+    adverb = EntityMention(3, 1, 3, 1, "indi", "demonym", "GROUP", "Indiani")
+    assert entity.is_non_name_group(adverb, morph_map)
+    person = EntityMention(4, 1, 4, 1, "Forese", "proper", "PERSON", "Forese")
+    assert not entity.is_non_name_group(person, morph_map)
+    composite = EntityMention(4, 1, 4, 1, "Forese", "proper", "PERSON", "Paolo e Francesca")
+    assert any("more than one" in i for i in entity.mention_issues(composite, morph_map))
+    lower = EntityMention(4, 1, 4, 1, "Forese", "proper", "PERSON", "forese")
+    assert any("lowercase" in i for i in entity.mention_issues(lower, morph_map))
+
+
+def test_validate_entities_reports_scope_issues_as_soft_with_morph():
+    nos, texts = [1], ["Lo duca mio"]
+    morph_map = {
+        1: _rows(("Lo", "il", "article"), ("duca", "duca", "noun"), ("mio", "mio", "adjective"))
+    }
+    rows = [EntityMention(1, 1, 1, 2, "Lo duca", "periphrasis", "PERSON", "Virgilio")]
+    assert entity.validate_entities(nos, texts, rows) == []
+    soft = entity.validate_entities(nos, texts, rows, morph_map)
+    assert [v.kind for v in soft] == ["tag"]
 
 
 def test_write_and_load_entities_round_trip(tmp_path):
@@ -123,7 +184,9 @@ def test_all_100_cantos_entity_layer_zero_violations():
             nos = [line.no for line in lines]
             texts = [line.text for line in lines]
             mentions = c.entities()
-            violations = entity.validate_entities(nos, texts, mentions)
+            violations = entity.validate_entities(
+                nos, texts, mentions, morph.load_morph(canticle, number)
+            )
             assert not violations, f"{canticle} {number}: {violations}"
             cantos_checked += 1
     assert cantos_checked == 100

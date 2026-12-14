@@ -1,17 +1,51 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	0	1	0				
+4	0	4	0				
+7	0	7	0				
+10	0	10	0				
+13	0	13	0				
+16	2	16	3	dolce lume	periphrasis	PERSON	Virgilio
+19	0	19	0				
+22	0	22	0				
+28	0	28	0				
 32	7	32	7	Oreste	proper	PERSON	Oreste
+34	0	34	0				
+35	0	35	0				
+37	2	37	4	'l buon maestro	periphrasis	PERSON	Virgilio
+40	0	40	0				
+43	0	43	0				
+46	0	46	0				
 50	3	50	3	Maria	proper	DEITY	Maria Vergine
 51	2	51	2	Michele	proper	DEITY	Arcangelo Michele
 51	4	51	4	Pietro	proper	PERSON	Pietro
+51	6	51	7	Tutti santi	demonym	GROUP	Tutti i santi
+52	0	52	0				
+58	0	58	0				
+61	0	61	0				
+67	0	67	0				
+73	0	73	0				
+76	0	76	0				
 79	1	79	1	Virgilio	proper	PERSON	Virgilio
+86	4	86	6	l'alto lume	periphrasis	DEITY	Dio
+92	9	92	9	latina	demonym	GROUP	Latini
 96	4	96	4	Italia	proper	PLACE	Italia
+97	0	97	0				
+100	0	100	0				
+103	0	103	0				
 106	3	106	3	sanese	demonym	GROUP	Senesi
 109	6	109	6	Sapìa	proper	PERSON	Sapìa
+112	0	112	0				
 115	7	115	7	Colle	proper	PLACE	Colle di Val d'Elsa
 117	4	117	4	Iddio	proper	DEITY	Dio
 122	3	122	3	Dio	proper	DEITY	Dio
 124	4	124	4	Dio	proper	DEITY	Dio
 128	1	128	2	Pier Pettinaio	proper	PERSON	Pier Pettinaio
+130	0	130	0				
+133	0	133	0				
+136	0	136	0				
+139	0	139	0				
+141	0	141	0				
+142	0	142	0				
 146	7	146	7	Dio	proper	DEITY	Dio
 149	7	149	7	Toscana	proper	PLACE	Toscana
 152	4	152	4	Talamone	proper	PLACE	Talamone

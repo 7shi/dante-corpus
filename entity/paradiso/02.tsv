@@ -1,12 +1,49 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	0	1	0				
 8	1	8	1	Minerva	proper	DEITY	Minerva
 8	5	8	5	Appollo	proper	DEITY	Apollo
 9	3	9	3	Muse	proper	DEITY	Muse
 9	7	9	7	Orse	proper	ASTRONOMY	Orse
+10	0	10	0				
+16	1	16	2	Que' glorïosi	periphrasis	GROUP	Argonauti
 16	6	16	6	Colco	proper	PLACE	Colchide
 18	2	18	2	Iasón	proper	PERSON	Giasone
+20	2	20	3	deïforme regno	periphrasis	PLACE	Paradiso
 22	1	22	1	Beatrice	proper	PERSON	Beatrice
+26	9	27	7	quella cui non potea mia cura essere ascosa	periphrasis	PERSON	Beatrice
 29	5	29	5	Dio	proper	DEITY	Dio
+30	6	30	8	la prima stella	periphrasis	ASTRONOMY	Luna
+31	0	31	0				
+34	4	34	6	l'etterna margarita	periphrasis	ASTRONOMY	Luna
 42	5	42	5	Dio	proper	DEITY	Dio
+43	0	43	0				
+46	3	46	3	Madonna	periphrasis	PERSON	Beatrice
 51	3	51	3	Cain	proper	PERSON	Caino
-88	2	88	2	indi	demonym	GROUP	Indiani
+52	0	52	0				
+58	0	58	0				
+59	0	59	0				
+61	0	61	0				
+64	1	64	3	La spera ottava	periphrasis	ASTRONOMY	Stelle fisse
+67	0	67	0				
+70	0	70	0				
+73	0	73	0				
+79	0	79	0				
+82	0	82	0				
+85	0	85	0				
+91	0	91	0				
+94	0	94	0				
+97	0	97	0				
+100	0	100	0				
+103	0	103	0				
+106	0	106	0				
+112	3	112	7	ciel de la divina pace	periphrasis	PLACE	Empireo
+115	0	115	0				
+118	0	118	0				
+121	0	121	0				
+124	0	124	0				
+130	2	130	8	'l ciel cui tanti lumi fanno bello	periphrasis	ASTRONOMY	Stelle fisse
+131	2	131	4	la mente profonda	periphrasis	DEITY	Dio
+133	0	133	0				
+139	0	139	0				
+142	0	142	0				
+145	0	145	0				

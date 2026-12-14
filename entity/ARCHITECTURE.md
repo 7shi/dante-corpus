@@ -1,10 +1,11 @@
 # entity — Entity Mention Layer Architecture & Design
 
-This document describes the **purpose, data model, deterministic bootstrap pipeline, optional LLM refinement path, and module architecture** of the Entity Mention Layer (`entity/`).
+This document describes the **purpose, data model, how the committed data was built (deterministic seed, two LLM runs, rule-based merge with a review table), the LLM path, and module architecture** of the Entity Mention Layer (`entity/`).
 
 For related documents:
 - **Quick reference, schema, and CLI usage**: [`README.md`](README.md)
 - **LLM prompt specification**: [`PROMPT.md`](PROMPT.md)
+- **Corrections applied when adopting the data**: [`CORRECTIONS.md`](CORRECTIONS.md)
 - **Proper-noun extraction seed**: [`../proper_noun/README.md`](../proper_noun/README.md)
 - **Repository-wide architecture & dependencies**: [`../ARCHITECTURE.md`](../ARCHITECTURE.md)
 - **Harness framework guide**: [`../HARNESS.md`](../HARNESS.md)
@@ -13,7 +14,7 @@ For related documents:
 
 ## 1. Purpose & Design Boundaries
 
-The Entity Mention Layer captures token-addressed, multi-line capable entity mentions across all 100 cantos of Dante's *Divina Commedia* (**2,171 verified mentions** across **1,092 distinct canonical entities**, `0 hard / 0 soft` violations), served with **zero model calls at query time**.
+The Entity Mention Layer captures token-addressed, multi-line capable entity mentions across all 100 cantos of Dante's *Divina Commedia* (**3,011 verified mentions** across **1,249 distinct canonical entities**, `0 hard / 0 soft` violations), served with **zero model calls at query time**.
 
 ### Why `entity/` Exists Alongside `proper_noun/` and `np/`
 - **`proper_noun/`** is a standalone, line-by-line LLM extraction of literal proper nouns. It stores raw surface strings without token coordinates, excludes periphrases/epithets, and has no runtime reader in `dante_corpus/`.
@@ -26,6 +27,19 @@ The Entity Mention Layer captures token-addressed, multi-line capable entity men
 ### Explicit Non-Goals
 - `entity/` does **not** perform general noun-phrase linking (`np/` is not consumed) or open-ended discourse coreference resolution (e.g., linking bare pronouns `io`/`tu`/`lui` or pro-drop subjects across scenes). Those remain downstream responsibilities (see [`../PLAN.md`](../PLAN.md)).
 - `entity/` is independent of Layer 5 (`skel/`): neither layer imports or reads the other.
+
+### Scope Rules
+These rules decide what counts as a mention; the LLM prompt ([`PROMPT.md`](PROMPT.md)) states the same rules. The mechanical ones are code in `dante_corpus/entity.py`: `trim_span()` (span boundaries), `mention_issues()` (role/deictic periphrases, composite or lowercase canonicals, spans opening with a preposition), and `is_non_name_group()`. `validate_entities()` reports `mention_issues()` as soft violations (`tag`) when given `morph/` rows, as `--check` and the LLM gate do.
+
+| Case | Rule |
+| :--- | :--- |
+| Role nouns and deictic/anaphoric descriptions (`'l duca mio`, `la mia donna`, `'l poeta`, `quel di mezzo`, `l'idropico`) | Excluded: a periphrasis is a mention only if the span alone identifies its referent, without knowing the speaker or the scene (the coreference non-goal above) |
+| Common cosmological nouns (`sole`, `luna`, `terra`, `cielo`, `mondo`) | `proper` / `ASTRONOMY` only where the `proper_noun/` seed has them; periphrases of the Sun, Moon, or Earth and named planets, constellations, and heavens are mentions |
+| Expressions referring to two or more individuals (`tre donne benedette`, `li primi parenti`) | Excluded; named peoples, families, orders, and groups remain `GROUP` |
+| A demonym naming one person (`'l Mantoan` → Sordello, `quel Greco` → Omero, `il Guasco` → Clemente V) | `periphrasis` / `PERSON` with that person's canonical |
+| Span boundaries | `proper` / `demonym`: the name only, without articles or prepositions; `periphrasis`: the full noun phrase without a leading preposition |
+| Words that are not names here (`indi` adverb, `perse`/`corsi` verbs) | Excluded: a one-word `GROUP` name that `morph/` tags as an adverb or verb |
+| Canonical names | Italian form; one entity per row (no composites such as `A e B`, `A / B`) |
 
 ---
 
@@ -42,9 +56,19 @@ Every mention's `text` must match `dante_corpus.entity.expected_span_text()` det
 
 ---
 
-## 3. How the Committed Data Is Built (`--bootstrap`)
+## 3. How the Committed Data Was Built
 
-All 100 committed `entity/<canticle>/NN.tsv` files are generated **deterministically with zero LLM calls** by `make -C entity bootstrap` (`entity/entity.py --bootstrap`), which invokes `extract_canto_mentions_bootstrap()` in [`gazetteer.py`](gazetteer.py).
+The committed `entity/<canticle>/NN.tsv` files (December 2026) were built in three steps:
+
+1. **Seed**: the deterministic `--bootstrap` pipeline (§3.1; 2,116 mentions after the Pass 2 POS filter).
+2. **Two independent LLM runs** over all 100 cantos through `EntityAdapter` (§4), each seeded with the bootstrap rows: `gemma-4-31b-it` (3,856 mentions) and `Qwen3.8-Flash-Next` (3,550).
+3. **Merge** (§3.2): `entity.py --merge` aligns the three sets, applies the scope rules, and settles the remaining rows with the review table `entity/review.tsv`.
+
+The comparison sets were working copies and are not kept in the repository; `review.tsv` and [`CORRECTIONS.md`](CORRECTIONS.md) record every decision. Rerunning `make -C entity bootstrap` therefore **replaces the adopted data with the seed only**.
+
+### 3.1 The Seed (`--bootstrap`)
+
+`make -C entity bootstrap` (`entity/entity.py --bootstrap`) generates mentions **deterministically with zero LLM calls** via `extract_canto_mentions_bootstrap()` in [`gazetteer.py`](gazetteer.py).
 
 ```mermaid
 flowchart LR
@@ -68,12 +92,12 @@ flowchart LR
     G4["gazetteer.py<br/>CLASSIC_TOKEN_PERIPHRASES"] --> P4
     P4["Pass 4: Fixed multi-token<br/>periphrasis matching"] --> MERGE
 
-    MERGE --> TSV["entity/<canticle>/NN.tsv<br/>(2,171 mentions, 100 cantos)"]
+    MERGE --> TSV["entity/<canticle>/NN.tsv<br/>(seed, 100 cantos)"]
     TSV --> IDX["entity/index.tsv<br/>(--index)"]
     TSV --> VAL["validate_entities()<br/>(--check / --stats)"]
 ```
 
-### The Four Deterministic Passes (`gazetteer.py`)
+#### The Four Deterministic Passes (`gazetteer.py`)
 
 1. **Pass 1 — Proper-Noun Anchor Alignment & Classification**
    - Reads `proper_noun/<canticle>/NN.tsv` line by line via `load_proper_noun_seed()` (falls back gracefully to `{}` if absent).
@@ -86,6 +110,7 @@ flowchart LR
 2. **Pass 2 — Lowercase & Adjectival Demonyms from Layer 2 (`morph/`)**
    - Scans tokens not already covered by Pass 1 using Layer-2 `morph/` rows (`word` and `lemma`).
    - Matches against `demonym` entries in `GROUPS` (filtering ambiguous common adjectives such as `bianco`, `nero`, `corso`, `franco`, singular adjectival `latino`, and personal name `francesco`), emitting `demonym` / `GROUP` mentions.
+   - Drops one-word matches that `morph/` tags as an adverb or verb (`entity.is_non_name_group()`: `indi`, `perse`, `corsi`, `galli`).
 
 3. **Pass 3 — Syntactic Relational Periphrases via Layer 4 (`dep/`)**
    - Uses Pass 1's proper-noun tokens as anchors and inspects their Layer-4 dependency edge.
@@ -95,27 +120,40 @@ flowchart LR
 4. **Pass 4 — Classic Multi-Token Theological & Poetic Periphrases**
    - Flattens the canto's alpha-token stream across line boundaries and matches fixed token sequences in `CLASSIC_TOKEN_PERIPHRASES` (21 curated phrases without literal proper-noun anchors, e.g., `imperador del doloroso regno` → `Lucifero`, `sommo Giove` → `Dio`).
 
+### 3.2 The Merge (`--merge`, [`merge.py`](merge.py))
+
+```bash
+uv run entity/entity.py inferno purgatorio paradiso --merge bootstrap gemma4 qwen3.8fn [--merge-dry-run] [--merge-draft draft.tsv]
+```
+
+- **Alignment** ([`compare.py`](compare.py)): rows of the three sets are clustered by overlapping spans and classified: `B:*` (seed row and what the models did with it), `A` (both models agree), `C` (both found it but disagree), `1:<model>` (one model only).
+- **Rules** on every candidate: `trim_span()`; canonical first letter capitalized; model rows dropped when `mention_issues()` reports anything or when they are a bare cosmological common noun absent from the seed; seed rows dropped when `is_non_name_group()`.
+- **Defaults**: seed rows and `A` rows kept; `C` rows (preferring the Qwen row) and single-model rows go to the review table.
+- **Review table** (`entity/review.tsv`: `loc`, `class`, `text`, `action` keep/drop, `mention_type`, `category`, `canonical`, `note`): overrides the default of the candidate at `loc`; non-empty cells replace the row's values. The merge refuses to write while any row awaits review; `--merge-draft` writes those rows, with the alternatives and context, for drafting decisions.
+- **Canonical unification** (`unify_canonicals()`): an entity is the folded canonical without parentheticals, mapped through `FORM_ALIASES` (`Geryon` → `Gerione`, `Gesù Cristo`/`Cristo`); it gets one category (majority, except homonym pairs such as the god and the planet `Giove`) and one written form (most frequent form without issues, then the shortest, unless `PREFERRED_FORMS` fixes it).
+- **Overlaps** (`resolve_overlaps()`): of identical spans, or overlapping rows of one entity, the best-ranked row is kept (seed, then `A`, `C`, single-model; reviewed rows first; then the shorter).
+
 ### Corpus Breakdown (Current Frozen State)
-- **Total**: 2,171 mentions (4 multi-line), 1,092 distinct canonical entities
-- **By `mention_type`**: `proper` (1,911), `demonym` (208), `periphrasis` (52)
-- **By `category`**: `PERSON` (828), `PLACE` (547), `DEITY` (349), `GROUP` (265), `CREATURE` (91), `ASTRONOMY` (54), `WORK` (35), `OTHER` (2)
+- **Total**: 3,011 mentions (76 multi-line), 1,249 distinct canonical entities
+- **By `mention_type`**: `proper` (1,972), `periphrasis` (885), `demonym` (154)
+- **By `category`**: `PERSON` (1,122), `PLACE` (741), `DEITY` (549), `GROUP` (256), `CREATURE` (165), `ASTRONOMY` (110), `WORK` (49), `OTHER` (19)
 
 ---
 
-## 4. Optional LLM Refinement Path (`dante_corpus.harness`)
+## 4. LLM Refinement Path (`dante_corpus.harness`)
 
-[`entity.py`](entity.py) also implements `EntityAdapter` on top of `dante_corpus.harness.CorpusRunner` for optional LLM extraction/refinement (`uv run entity/entity.py <canticle> -m <model>`):
+[`entity.py`](entity.py) also implements `EntityAdapter` on top of `dante_corpus.harness.CorpusRunner` for LLM extraction/refinement (used for the two runs in §3) (`uv run entity/entity.py <canticle> -m <model>`):
 
 - **Parse units**: Sentence groups from `dep.sentence_groups()` (aligned with Layer 4/5 units).
 - **Seeding**: `EntityAdapter.load_canto()` computes the deterministic bootstrap mentions as `UnitSpec.initial` and presents them in the user prompt alongside the numbered token stream so the model can keep, refine, or add mentions using [`PROMPT.md`](PROMPT.md).
 - **Resume behavior**: Decided from the TSV alone (the `--log` file is never read). A unit is settled, and skipped without `--force`, iff one of its lines holds a row — a mention or a zero-mention sentinel (`dante_corpus.entity.load_row_lines()`). Only processed units are written back, and a unit that fails its gate is not written, so an interrupted or failed unit is retried on the next run.
-- **Mechanical gate**: Replies are parsed by `parse_llm_unit_reply()` (7-column TSV or `NONE`) and validated by `dante_corpus.entity.validate_entities()` inside the bounded harness retry loop before writing to disk.
+- **Mechanical gate**: Replies are parsed by `parse_llm_unit_reply()` (7-column TSV or `NONE`) and validated by `dante_corpus.entity.validate_entities()` (with `morph/` rows, so scope-rule issues come back as soft violations) inside the bounded harness retry loop before writing to disk.
 
 ### `--bootstrap` vs. LLM Output Differences
 
 Both modes write the same 8-column `EntityMention` TSV schema and pass the same `validate_entities()` checks, but the extracted mentions differ:
 
-| Aspect | `--bootstrap` (current committed data) | LLM pass (`-m MODEL --force`) |
+| Aspect | `--bootstrap` (seed) | LLM pass (`-m MODEL --force`) |
 | :--- | :--- | :--- |
 | **Mechanism** | Deterministic generation from `proper_noun/`, `morph/`, `dep/`, and `gazetteer.py` | Presents `--bootstrap` mentions as `UnitSpec.initial` seed and asks the LLM to keep, refine, or add missing mentions (`PROMPT.md`) |
 | **Periphrases (`periphrasis`)** | Limited to fixed dictionary patterns (28 relational + 21 classic phrases; 52 mentions across 100 cantos) | Can discover context-dependent epithets, titles, and periphrases not listed in `gazetteer.py` |
@@ -130,8 +168,11 @@ Both modes write the same 8-column `EntityMention` TSV schema and pass the same 
 
 | Module | Responsibility |
 | :--- | :--- |
-| [`dante_corpus/entity.py`](../dante_corpus/entity.py) | Pure runtime library (free of `api` and `harness`): `EntityMention`, closed vocabularies, `alpha_token_offsets()`, `expected_span_text()`, `align_line_substring()`, `validate_entities()`, `load_entities()`, `write_entities()`. |
+| [`dante_corpus/entity.py`](../dante_corpus/entity.py) | Pure runtime library (free of `api` and `harness`): `EntityMention`, closed vocabularies, `alpha_token_offsets()`, `expected_span_text()`, `align_line_substring()`, scope rules (`trim_span()`, `mention_issues()`, `is_non_name_group()`), `validate_entities()`, `load_entities()`, `write_entities()`. |
 | [`entity/gazetteer.py`](gazetteer.py) | Curated Dante entity dictionaries, relational/classic periphrasis tables, `classify_proper_surface()`, and `extract_canto_mentions_bootstrap()`. |
-| [`entity/entity.py`](entity.py) | CLI driver (`--bootstrap`, `--check`, `--stats`, `--index`, and `-m MODEL` harness runs) plus `EntityAdapter` and `load_proper_noun_seed()`. |
+| [`entity/entity.py`](entity.py) | CLI driver (`--bootstrap`, `--check`, `--stats`, `--index`, `--compare`, `--merge`, and `-m MODEL` harness runs) plus `EntityAdapter` and `load_proper_noun_seed()`. |
+| [`entity/compare.py`](compare.py) | Aligns several entity sets by span and classifies the clusters (`--compare` report; input to the merge). |
+| [`entity/merge.py`](merge.py) | Builds the adopted data from the seed, the model sets, and `review.tsv` (§3.2). |
+| [`entity/review.tsv`](review.tsv) | Review decisions applied by the merge (one row per decided candidate, with a note). |
 | [`entity/PROMPT.md`](PROMPT.md) | System prompt for the optional LLM refinement pass (loaded via `dante_corpus.harness.load_prompts`). |
 | [`entity/Makefile`](Makefile) | Build targets (`all`, `bootstrap`, `check`, `stats`, `index`), including `../model.mk`. |

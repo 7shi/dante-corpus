@@ -1,5 +1,37 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+5	4	6	2	la spera del sol	periphrasis	ASTRONOMY	Sole
+10	0	10	0				
+13	0	13	0				
+17	0	17	0				
+19	5	20	9	lei che mutò forma ne l'uccel ch'a cantar più si diletta	periphrasis	PERSON	Procne
 28	7	28	7	Assüero	proper	PERSON	Assuero
 29	1	29	1	Estèr	proper	PERSON	Estèr
 29	7	29	7	Mardoceo	proper	PERSON	Mardoceo
+31	0	31	0				
 37	7	37	7	Lavina	proper	PERSON	Lavinia
+40	0	40	0				
+46	0	46	0				
+52	0	52	0				
+55	3	55	4	divino spirito	periphrasis	CREATURE	Angelo
+58	0	58	0				
+61	0	61	0				
+64	0	64	0				
+70	0	70	0				
+73	0	73	0				
+76	0	76	0				
+79	0	79	0				
+84	0	84	0				
+85	0	85	0				
+88	0	88	0				
+91	0	91	0				
+94	0	94	0				
+97	6	97	7	primo ben	periphrasis	DEITY	Dio
+103	0	103	0				
+106	0	106	0				
+112	0	112	0				
+115	0	115	0				
+124	0	124	0				
+127	0	127	0				
+130	0	130	0				
+133	0	133	0				
+136	0	136	0				

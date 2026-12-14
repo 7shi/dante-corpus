@@ -1,14 +1,51 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	6	1	8	la città dolente	periphrasis	PLACE	Inferno
+2	6	2	8	l'etterno dolore	periphrasis	PLACE	Inferno
 4	5	4	6	alto fattore	periphrasis	DEITY	Dio
+5	3	5	4	divina podestate	periphrasis	DEITY	Dio
+6	2	6	3	somma sapïenza	periphrasis	DEITY	Dio
+6	6	6	7	primo amore	periphrasis	DEITY	Dio
+7	0	7	0				
+9	0	9	0				
+12	4	12	4	Maestro	periphrasis	PERSON	Virgilio
+13	0	13	0				
+16	0	16	0				
+19	0	19	0				
+22	0	22	0				
+25	0	25	0				
+32	2	32	2	Maestro	periphrasis	PERSON	Virgilio
+33	0	33	0				
+34	0	34	0				
+37	4	37	6	quel cattivo coro	periphrasis	GROUP	Angeli neutrali
 39	5	39	5	Dio	proper	DEITY	Dio
 41	4	41	4	inferno	proper	PLACE	Inferno
+43	3	43	3	Maestro	periphrasis	PERSON	Virgilio
+45	0	45	0				
+46	0	46	0				
+49	0	49	0				
+52	0	52	0				
 59	7	60	7	colui che fece per viltade il gran rifiuto	periphrasis	PERSON	Celestino V
 63	2	63	2	Dio	proper	DEITY	Dio
+64	0	64	0				
+67	0	67	0				
+72	5	72	5	Maestro	periphrasis	PERSON	Virgilio
 78	6	78	6	Acheronte	proper	PLACE	Acheronte
+79	0	79	0				
+83	1	83	6	un vecchio, bianco per antico pelo	periphrasis	CREATURE	Caronte
+87	2	87	4	le tenebre etterne	periphrasis	PLACE	Inferno
+88	0	88	0				
+90	0	90	0				
 94	5	94	5	Caron	proper	CREATURE	Caronte
+98	2	98	6	nocchier de la livida palude	periphrasis	CREATURE	Caronte
+98	4	98	6	la livida palude	periphrasis	PLACE	Acheronte
+100	0	100	0				
 103	2	103	2	Dio	proper	DEITY	Dio
 108	6	108	6	Dio	proper	DEITY	Dio
 109	1	109	1	Caron	proper	CREATURE	Caronte
 115	6	115	6	Adamo	proper	PERSON	Adamo
+118	0	118	0				
+121	5	121	6	maestro cortese	periphrasis	PERSON	Virgilio
 122	8	122	8	Dio	proper	DEITY	Dio
 128	4	128	4	Caron	proper	CREATURE	Caronte
+130	0	130	0				
+133	1	133	3	La terra lagrimosa	periphrasis	PLACE	Inferno

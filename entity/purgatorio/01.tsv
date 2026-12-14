@@ -1,15 +1,46 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+4	4	4	6	quel secondo regno	periphrasis	PLACE	Purgatorio
 8	3	8	3	Muse	proper	DEITY	Muse
 9	3	9	3	Calïopè	proper	DEITY	Calliope
 11	4	11	4	Piche	proper	GROUP	Pieridi (Piche)
+13	0	13	0				
+19	1	19	3	Lo bel pianeto	periphrasis	ASTRONOMY	Venere
 21	3	21	3	Pesci	proper	ASTRONOMY	Pesci
+23	2	23	4	l'altro polo	periphrasis	ASTRONOMY	Polo antartico
+26	2	26	4	settentrïonal vedovo sito	periphrasis	PLACE	Emisfero boreale
 30	4	30	4	Carro	proper	ASTRONOMY	Carro (Orsa Maggiore)
+34	0	34	0				
+37	0	37	0				
+40	7	40	8	cieco fiume	periphrasis	PLACE	Acheronte
+41	3	41	5	la pregione etterna	periphrasis	PLACE	Inferno
+45	5	45	7	la valle inferna	periphrasis	PLACE	Inferno
+46	0	46	0				
+47	0	47	0				
+49	0	49	0				
+52	0	52	0				
+55	0	55	0				
+58	0	58	0				
+61	0	61	0				
+64	0	64	0				
+67	0	67	0				
+70	0	70	0				
 74	2	74	2	Utica	proper	PLACE	Utica
+75	5	75	6	gran dì	periphrasis	OTHER	Giudizio universale
 77	5	77	5	Minòs	proper	CREATURE	Minosse
 79	2	79	2	Marzia	proper	PERSON	Marzia
+80	2	80	3	santo petto	periphrasis	PERSON	Catone
+82	6	82	7	sette regni	periphrasis	PLACE	Purgatorio
 85	1	85	1	Marzïa	proper	PERSON	Marzia
+88	6	88	7	mal fiume	periphrasis	PLACE	Acheronte
 91	3	91	5	donna del ciel	periphrasis	DEITY	Maria Vergine
 91	5	91	5	ciel	proper	PLACE	Cielo (Paradiso)
 99	7	99	7	paradiso	proper	PLACE	Paradiso
+100	0	100	0				
 107	2	107	2	sol	proper	ASTRONOMY	Sole
+109	0	109	0				
+112	0	112	0				
+115	0	115	0				
+118	0	118	0				
 129	5	129	5	inferno	proper	PLACE	Inferno
+130	0	130	0				
+133	0	133	0				

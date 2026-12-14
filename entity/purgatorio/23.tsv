@@ -1,22 +1,43 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+4	1	4	4	lo più che padre	periphrasis	PERSON	Virgilio
+7	0	7	0				
 11	3	11	3	Domine	proper	DEITY	Dio
+13	2	13	3	dolce padre	periphrasis	PERSON	Virgilio
+16	0	16	0				
+22	0	22	0				
 26	1	26	1	Erisittone	proper	PERSON	Erisittone
+29	1	29	5	la gente che perdé Ierusalemme	periphrasis	GROUP	Ebrei
 29	5	29	5	Ierusalemme	proper	PLACE	Gerusalemme
 30	2	30	2	Maria	proper	DEITY	Maria Vergine
+34	0	34	0				
+37	0	37	0				
+43	0	43	0				
 48	6	48	6	Forese	proper	PERSON	Forese
+49	0	49	0				
+55	0	55	0				
 58	5	58	5	Dio	proper	DEITY	Dio
+61	0	61	0				
+64	0	64	0				
+67	0	67	0				
 74	3	74	3	Cristo	proper	DEITY	Gesù Cristo
-74	7	74	7	Elì	proper	DEITY	Dio (Elì)
+74	7	74	7	Elì	proper	DEITY	Dio
 76	5	76	5	Forese	proper	PERSON	Forese
 81	6	81	6	Dio	proper	DEITY	Dio
+83	0	83	0				
 87	2	87	2	Nella	proper	PERSON	Nella
+89	5	89	9	la costa ove s'aspetta	periphrasis	PLACE	Antipurgatorio
 91	4	91	4	Dio	proper	DEITY	Dio
 94	3	94	3	Barbagia	proper	PLACE	Barbagia
 94	5	94	5	Sardigna	proper	PLACE	Sardegna
 96	3	96	3	Barbagia	proper	PLACE	Barbagia
+97	0	97	0				
 101	5	101	5	fiorentine	demonym	GROUP	Fiorentini
 103	6	103	6	saracine	demonym	GROUP	Saraceni
+106	0	106	0				
+112	0	112	0				
 114	6	114	6	sol	proper	ASTRONOMY	Sole
-124	1	124	1	Indi	demonym	GROUP	Indiani
+115	0	115	0				
+118	0	118	0				
+124	0	124	0				
 128	7	128	7	Beatrice	proper	PERSON	Beatrice
 130	1	130	1	Virgilio	proper	PERSON	Virgilio

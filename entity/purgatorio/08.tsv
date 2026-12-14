@@ -1,20 +1,46 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	0	1	0				
 12	4	12	4	Dio	proper	DEITY	Dio
 13	1	13	3	Te lucis ante	proper	WORK	Te lucis ante terminum
+19	0	19	0				
+22	0	22	0				
+28	0	28	0				
+31	0	31	0				
+34	0	34	0				
 37	6	37	6	Maria	proper	DEITY	Maria Vergine
 38	2	38	2	Sordello	proper	PERSON	Sordello
+42	4	42	6	le fidate spalle	periphrasis	PERSON	Virgilio
 43	2	43	2	Sordello	proper	PERSON	Sordello
+46	0	46	0				
+49	0	49	0				
 53	2	53	2	Nin	proper	PERSON	Nino
+55	0	55	0				
+58	7	58	9	i luoghi tristi	periphrasis	PLACE	Inferno
 62	1	62	1	Sordello	proper	PERSON	Sordello
 64	4	64	4	Virgilio	proper	PERSON	Virgilio
 65	6	65	6	Currado	proper	PERSON	Currado
 66	5	66	5	Dio	proper	DEITY	Dio
+68	5	69	4	colui che sì nasconde lo suo primo perché	periphrasis	DEITY	Dio
 71	3	71	3	Giovanna	proper	PERSON	Giovanna
+73	0	73	0				
+76	0	76	0				
 80	4	80	4	Melanesi	demonym	GROUP	Milanesi
 81	7	81	7	Gallura	proper	PLACE	Gallura
+82	0	82	0				
+85	0	85	0				
+88	0	88	0				
+90	4	90	6	polo di qua	periphrasis	ASTRONOMY	Polo antartico
+91	0	91	0				
 94	5	94	5	Sordello	proper	PERSON	Sordello
 99	5	99	5	Eva	proper	PERSON	Eva
+100	7	100	9	la mala striscia	periphrasis	CREATURE	Serpente
+103	0	103	0				
+106	0	106	0				
+109	0	109	0				
+114	6	114	7	sommo smalto	periphrasis	PLACE	Paradiso terrestre
 116	2	116	4	Val di Magra	proper	PLACE	Val di Magra
 118	3	118	4	Currado Malaspina	proper	PERSON	Currado Malaspina
 123	3	123	3	Europa	proper	PLACE	Europa
-134	7	134	7	Montone	proper	PLACE	Montone
+124	0	124	0				
+130	0	130	0				
+134	7	134	7	Montone	proper	ASTRONOMY	Ariete

@@ -1,16 +1,40 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	0	1	0				
+9	4	9	6	nostra terra prava	periphrasis	PLACE	Firenze
+10	0	10	0				
+12	0	12	0				
+13	0	13	0				
+16	0	16	0				
+19	0	19	0				
+22	0	22	0				
 33	5	33	5	'nferno	proper	PLACE	Inferno
 37	6	37	6	Gualdrada	proper	PERSON	Gualdrada
 38	1	38	2	Guido Guerra	proper	PERSON	Guido Guerra
 41	2	41	3	Tegghiaio Aldobrandi	proper	PERSON	Tegghiaio Aldobrandi
 44	1	44	2	Iacopo Rusticucci	proper	PERSON	Iacopo Rusticucci
+46	0	46	0				
+52	0	52	0				
+58	0	58	0				
+62	5	62	7	lo verace duca	periphrasis	PERSON	Virgilio
 70	2	70	3	Guiglielmo Borsiere	proper	PERSON	Guiglielmo Borsiere
 75	1	75	1	Fiorenza	proper	PLACE	Firenze
-86	1	86	1	Indi	demonym	GROUP	Indiani
+76	0	76	0				
+79	0	79	0				
+82	0	82	0				
+86	0	86	0				
+88	0	88	0				
+91	0	91	0				
 95	3	95	4	Monte Viso	proper	PLACE	Monviso
 96	6	96	6	Apennino	proper	PLACE	Appennino
 97	4	97	4	Acquacheta	proper	PLACE	Acquacheta
 99	3	99	3	Forlì	proper	PLACE	Forlì
 100	4	100	5	San Benedetto	proper	PERSON	San Benedetto
 101	3	101	3	Alpe	proper	PLACE	Alpi
+108	2	108	7	la lonza a la pelle dipinta	periphrasis	CREATURE	Lonza
+109	0	109	0				
+112	0	112	0				
+115	0	115	0				
+118	0	118	0				
+121	0	121	0				
+124	0	124	0				
 128	3	128	3	comedìa	proper	WORK	Commedia

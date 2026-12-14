@@ -3,14 +3,40 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 5	3	5	3	Gange	proper	PLACE	Gange
 5	7	5	7	Bilance	proper	ASTRONOMY	Bilancia
 8	8	8	8	Aurora	proper	DEITY	Aurora
+10	0	10	0				
 14	5	14	5	Marte	proper	DEITY	Marte
+19	0	19	0				
+22	0	22	0				
+25	0	25	0				
+29	2	29	5	l'angel di Dio	periphrasis	CREATURE	Angelo nocchiero
 29	5	29	5	Dio	proper	DEITY	Dio
+31	0	31	0				
+34	0	34	0				
+38	1	38	3	l'uccel divino	periphrasis	CREATURE	Angelo nocchiero
+43	4	43	6	il celestial nocchiero	periphrasis	CREATURE	Angelo nocchiero
 46	3	46	3	Isräel	proper	PLACE	Israele
 46	5	46	5	Aegypto	proper	PLACE	Egitto
+49	0	49	0				
+52	0	52	0				
 57	6	57	6	Capricorno	proper	ASTRONOMY	Capricorno
 61	2	61	2	Virgilio	proper	PERSON	Virgilio
+64	0	64	0				
+67	0	67	0				
+70	0	70	0				
+76	0	76	0				
+79	0	79	0				
+80	0	80	0				
+82	0	82	0				
+85	0	85	0				
+88	0	88	0				
 91	1	91	1	Casella	proper	PERSON	Casella
+95	2	95	9	quei che leva quando e cui li piace	periphrasis	DEITY	Dio
 101	5	101	5	Tevero	proper	PLACE	Tevere
 105	3	105	3	Acheronte	proper	PLACE	Acheronte
+106	0	106	0				
 112	1	112	7	Amor che ne la mente mi ragiona	proper	WORK	Amor che ne la mente mi ragiona
+115	0	115	0				
+119	7	119	9	il veglio onesto	periphrasis	PERSON	Catone
+121	0	121	0				
 123	7	123	7	Dio	proper	DEITY	Dio
+124	0	124	0				

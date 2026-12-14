@@ -1,11 +1,28 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+6	2	6	5	la destra del cielo	periphrasis	DEITY	Dio
+7	0	7	0				
+10	0	10	0				
+13	0	13	0				
 25	6	25	6	Anchise	proper	PERSON	Anchise
 26	4	26	6	nostra maggior musa	periphrasis	PERSON	Virgilio
 27	3	27	3	Eliso	proper	PLACE	Campi Elisi
-29	2	29	2	Deï	proper	DEITY	Dèi pagani
-37	1	37	1	Indi	demonym	GROUP	Indiani
+29	2	29	2	Deï	proper	DEITY	Dio
+31	0	31	0				
+37	0	37	0				
+47	5	47	7	trino e uno	periphrasis	DEITY	Dio
+53	8	54	9	colei ch'a l'alto volo ti vestì le piume	periphrasis	PERSON	Beatrice
+56	2	56	5	quel ch'è primo	periphrasis	DEITY	Dio
+61	0	61	0				
 70	5	70	5	Beatrice	proper	PERSON	Beatrice
+74	2	74	4	la prima equalità	periphrasis	DEITY	Dio
+79	0	79	0				
+85	6	85	7	vivo topazio	periphrasis	PERSON	Cacciaguida
+88	0	88	0				
+91	4	92	2	Quel da cui si dice tua cognazione	periphrasis	PERSON	Alighiero
+93	7	93	8	prima cornice	periphrasis	PLACE	Prima cornice
 97	1	97	1	Fiorenza	proper	PLACE	Firenze
+100	0	100	0				
+103	0	103	0				
 107	6	107	6	Sardanapalo	proper	PERSON	Sardanapalo
 109	5	109	5	Montemalo	proper	PLACE	Monte Mario
 110	3	110	3	Uccellatoio	proper	PLACE	Uccellatoio
@@ -28,3 +45,5 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 136	6	136	6	Eliseo	proper	PERSON	Eliseo
 137	9	137	9	Pado	proper	PLACE	Po
 139	5	139	5	Currado	proper	PERSON	Currado
+142	0	142	0				
+145	0	145	0				

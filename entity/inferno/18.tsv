@@ -1,20 +1,48 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 1	4	1	4	inferno	proper	PLACE	Inferno
 1	6	1	6	Malebolge	proper	PLACE	Malebolge
+4	5	4	6	campo maligno	periphrasis	PLACE	Malebolge
+7	0	7	0				
+10	0	10	0				
 20	2	20	2	Gerïon	proper	CREATURE	Gerione
+24	3	24	5	la prima bolgia	periphrasis	PLACE	Prima Bolgia
 28	3	28	3	Roman	demonym	GROUP	Romani
 32	7	32	8	Santo Pietro	proper	PERSON	San Pietro
+34	0	34	0				
+37	0	37	0				
+40	0	40	0				
+44	2	44	4	'l dolce duca	periphrasis	PERSON	Virgilio
 50	1	50	1	Venedico	proper	PERSON	Venedico
 50	4	50	4	Caccianemico	proper	PERSON	Caccianemico
+51	0	51	0				
+52	0	52	0				
 55	6	55	6	Ghisolabella	proper	PERSON	Ghisolabella
 58	7	58	7	bolognese	demonym	GROUP	Bolognesi
 61	5	61	5	Sàvena	proper	PLACE	Savena
 61	7	61	7	Reno	proper	PLACE	Reno
+63	5	63	7	nostro avaro seno	periphrasis	PLACE	Bologna
+64	0	64	0				
+67	0	67	0				
+70	0	70	0				
+73	0	73	0				
+79	0	79	0				
+82	2	82	4	'l buon maestro	periphrasis	PERSON	Virgilio
 86	3	86	3	Iasón	proper	PERSON	Giasone
 87	2	87	2	Colchi	demonym	GROUP	Colchi
 88	7	88	7	Lenno	proper	PLACE	Lemno
 92	1	92	1	Isifile	proper	PERSON	Isifile
 96	4	96	4	Medea	proper	PERSON	Medea
+97	0	97	0				
+100	0	100	0				
+103	0	103	0				
+106	0	106	0				
+109	0	109	0				
+112	0	112	0				
+115	0	115	0				
+118	0	118	0				
 122	3	122	4	Alessio Interminei	proper	PERSON	Alessio Interminei
 122	6	122	6	Lucca	proper	PLACE	Lucca
+124	0	124	0				
+127	0	127	0				
 133	1	133	1	Taïde	proper	PERSON	Taide
+136	0	136	0				

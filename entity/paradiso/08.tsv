@@ -1,13 +1,22 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+2	4	2	4	Ciprigna	proper	DEITY	Venere
 7	2	7	2	Dïone	proper	DEITY	Dione
 7	5	7	5	Cupido	proper	DEITY	Cupido
 9	9	9	9	Dido	proper	PERSON	Didone
+13	0	13	0				
+16	0	16	0				
 27	6	27	6	Serafini	proper	DEITY	Serafini
-31	1	31	1	Indi	demonym	GROUP	Indiani
+31	0	31	0				
 37	1	37	7	Voi che 'ntendendo il terzo ciel movete	proper	WORK	Voi che 'ntendendo il terzo ciel movete
+40	0	40	0				
+46	0	46	0				
+49	0	49	0				
+52	0	52	0				
+55	0	55	0				
 59	2	59	2	Rodano	proper	PLACE	Rodano
 59	8	59	8	Sorga	proper	PLACE	Sorgue
-61	5	61	5	Ausonia	proper	PLACE	Italia (Ausonia)
+61	2	61	5	quel corno d'Ausonia	periphrasis	PLACE	Regno di Napoli
+61	5	61	5	Ausonia	proper	PLACE	Italia
 62	2	62	2	Bari	proper	PLACE	Bari
 62	5	62	5	Gaeta	proper	PLACE	Gaeta
 62	8	62	8	Catona	proper	PLACE	Catona
@@ -15,7 +24,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 63	5	63	5	Verde	proper	PLACE	Liri (Verde)
 65	6	65	6	Danubio	proper	PLACE	Danubio
 66	5	66	5	tedesche	demonym	GROUP	Tedeschi
-67	4	67	4	Trinacria	proper	PLACE	Sicilia (Trinacria)
+67	4	67	4	Trinacria	proper	PLACE	Sicilia
 68	2	68	2	Pachino	proper	PLACE	Capo Passero (Pachino)
 68	4	68	4	Peloro	proper	PLACE	Capo Peloro
 69	4	69	4	Euro	proper	DEITY	Euro
@@ -24,12 +33,30 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 72	8	72	8	Ridolfo	proper	PERSON	Ridolfo
 75	2	75	2	Palermo	proper	PLACE	Palermo
 77	5	77	5	Catalogna	proper	PLACE	Catalogna
+82	0	82	0				
 90	6	90	6	Dio	proper	DEITY	Dio
+91	0	91	0				
+94	0	94	0				
+97	5	97	9	il regno che tu scandi	periphrasis	PLACE	Paradiso
+101	3	101	9	la mente ch'è da sé perfetta	periphrasis	DEITY	Dio
+106	0	106	0				
+112	0	112	0				
+113	0	113	0				
+115	0	115	0				
+117	0	117	0				
+118	0	118	0				
+120	0	120	0				
 124	5	124	5	Solone	proper	PERSON	Solone
 124	8	124	8	Serse	proper	PERSON	Serse
 125	2	125	2	Melchisedèch	proper	PERSON	Melchisedèch
-126	8	126	8	perse	demonym	GROUP	Persiani
+125	5	126	8	quello che, volando per l'aere, il figlio perse	periphrasis	PERSON	Dedalo
+127	0	127	0				
 130	4	130	4	Esaù	proper	PERSON	Esaù
 131	4	131	4	Iacòb	proper	PERSON	Giacobbe
 131	7	131	7	Quirino	proper	DEITY	Quirino
 132	9	132	9	Marte	proper	DEITY	Marte
+133	0	133	0				
+136	0	136	0				
+139	0	139	0				
+142	0	142	0				
+145	0	145	0				

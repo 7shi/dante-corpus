@@ -1,20 +1,45 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+2	5	2	7	ruscel di sopra	periphrasis	PLACE	Flegetonte
 4	2	4	2	Fiamminghi	demonym	GROUP	Fiamminghi
 4	4	4	4	Guizzante	proper	PLACE	Wissant
 4	6	4	6	Bruggia	proper	PLACE	Bruges
 7	3	7	3	Padoan	demonym	GROUP	Padovani
 7	6	7	6	Brenta	proper	PLACE	Brenta
 9	3	9	3	Carentana	proper	PLACE	Carinzia
+13	0	13	0				
+22	0	22	0				
 30	6	30	6	Brunetto	proper	PERSON	Brunetto Latini
 32	2	32	3	Brunetto Latino	proper	PERSON	Brunetto Latini
+34	0	34	0				
+37	0	37	0				
+40	0	40	0				
+43	0	43	0				
+46	0	46	0				
+48	0	48	0				
+49	0	49	0				
+52	0	52	0				
+55	0	55	0				
+61	2	61	5	quello ingrato popolo maligno	periphrasis	GROUP	Fiorentini
 62	4	62	4	Fiesole	proper	PLACE	Fiesole
+67	0	67	0				
+70	0	70	0				
+73	4	73	4	fiesolane	demonym	GROUP	Fiesolani
 77	3	77	3	Roman	demonym	GROUP	Romani
+78	3	78	6	il nido di malizia	periphrasis	PLACE	Firenze
+79	0	79	0				
+88	0	88	0				
 93	4	93	4	Fortuna	proper	DEITY	Fortuna
 95	3	95	3	Fortuna	proper	DEITY	Fortuna
+97	0	97	0				
 101	3	101	3	Brunetto	proper	PERSON	Brunetto Latini
+103	0	103	0				
+106	0	106	0				
 109	1	109	1	Priscian	proper	PERSON	Prisciano
 110	2	110	4	Francesco d'Accorso	proper	PERSON	Francesco d'Accorso
+112	5	112	7	servo de' servi	periphrasis	PERSON	Papa
 113	4	113	4	Arno	proper	PLACE	Arno
 113	6	113	6	Bacchiglione	proper	PLACE	Bacchiglione
+115	0	115	0				
+118	0	118	0				
 119	5	119	5	Tesoro	proper	WORK	Tresor (Brunetto Latini)
 122	4	122	4	Verona	proper	PLACE	Verona

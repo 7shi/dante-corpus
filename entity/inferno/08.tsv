@@ -1,9 +1,47 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+1	0	1	0				
 7	6	7	10	mar di tutto 'l senno	periphrasis	PERSON	Virgilio
+10	0	10	0				
+13	0	13	0				
 19	1	19	1	Flegïàs	proper	CREATURE	Flegias
+19	2	19	2	Flegïàs	proper	CREATURE	Flegias
 24	2	24	2	Flegïàs	proper	CREATURE	Flegias
+25	0	25	0				
+28	0	28	0				
+31	4	31	6	la morta gora	periphrasis	PLACE	Stige
+34	0	34	0				
+36	0	36	0				
+38	1	38	2	spirito maladetto	periphrasis	PERSON	Filippo Argenti
+41	3	41	5	'l maestro accorto	periphrasis	PERSON	Virgilio
+44	6	44	7	Alma sdegnosa	periphrasis	PERSON	Dante
+46	0	46	0				
+49	0	49	0				
+52	3	52	3	Maestro	periphrasis	PERSON	Virgilio
+55	0	55	0				
 60	2	60	2	Dio	proper	DEITY	Dio
 61	4	61	5	Filippo Argenti	proper	PERSON	Filippo Argenti
 62	3	62	3	fiorentino	demonym	GROUP	Fiorentini
-68	8	68	8	Dite	proper	PLACE	Città di Dite / Lucifero
+62	3	62	5	fiorentino spirito bizzarro	periphrasis	PERSON	Filippo Argenti
+64	0	64	0				
+67	1	67	3	Lo buon maestro	periphrasis	PERSON	Virgilio
+68	8	68	8	Dite	proper	PLACE	Dite
+70	3	70	3	Maestro	periphrasis	PERSON	Virgilio
 75	7	75	7	inferno	proper	PLACE	Inferno
+77	3	77	5	quella terra sconsolata	periphrasis	PLACE	Dite
+80	5	80	7	il nocchier forte	periphrasis	CREATURE	Flegias
+85	3	85	8	lo regno de la morta gente	periphrasis	PLACE	Inferno
+86	0	86	0				
+88	0	88	0				
+91	0	91	0				
+94	0	94	0				
+97	0	97	0				
+103	0	103	0				
+106	6	106	8	lo spirito lasso	periphrasis	PERSON	Dante
+108	7	108	8	mondo basso	periphrasis	PLACE	Inferno
+110	1	110	3	lo dolce padre	periphrasis	PERSON	Virgilio
+112	0	112	0				
+115	0	115	0				
+120	5	120	7	le dolenti case	periphrasis	PLACE	Inferno
+121	0	121	0				
+124	0	124	0				
+127	0	127	0				

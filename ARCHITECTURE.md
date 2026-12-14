@@ -62,7 +62,7 @@ flowchart TD
 - **`case/` is blind to `dep/` at build time**: `case/case.py` reuses `dep.sentence_groups()` (a pure function of source punctuation) to form parse units, but never reads `dep/` TSVs during generation. `dep/` TSVs are joined only post-freeze in `--stats` for adjudication.
 - **`skel/` is blind to `dep/` in LLM prompts**: During initial generation (`skel/driver_build.py`), the LLM receives `src/`, `morph/`, and `np/` only; `dep/` and `case/` are used exclusively by the deterministic derivation (`skel.derive_unit()`) and validation/canonicalization gates.
 - **`skel/` and `entity/` are independent**: Neither layer imports or consumes the other.
-- **`entity/` does not consume `np/`**: Its committed data is built deterministically (`--bootstrap`) from `proper_noun/`, `morph/`, `dep/`, and `entity/gazetteer.py` (see [`entity/ARCHITECTURE.md`](entity/ARCHITECTURE.md)).
+- **`entity/` does not consume `np/`**: Its committed data was built from a deterministic seed (`--bootstrap`: `proper_noun/`, `morph/`, `dep/`, `entity/gazetteer.py`), two LLM runs, and a rule-based merge with a review table (see [`entity/ARCHITECTURE.md`](entity/ARCHITECTURE.md)).
 
 ---
 
@@ -115,7 +115,7 @@ flowchart LR
 | **`np/`** | [`np/np.py`](np/np.py) | `src/`, `morph/` *(optional)* | `--check`/`--fix-clitics`: `src/`, `morph/`<br>`--fix`: `morph/` *(required)* | `api`, `morph`, `np`, `harness` | `CorpusRunner` + `NpAdapter` |
 | **`dep/`** | [`dep/dep.py`](dep/dep.py) | `src/`, `morph/` *(optional)* | `src/`, `morph/` *(optional)* | `api`, `dep`, `morph`, `tokenizer`, `harness` | `CorpusRunner` + `DepAdapter` |
 | **`skel/`** | [`skel/skel.py`](skel/skel.py), [`driver_build.py`](skel/driver_build.py), [`driver_fix.py`](skel/driver_fix.py), [`driver_ui.py`](skel/driver_ui.py) | Prompt: `src/`, `morph/`, `np/`<br>Validation: + `dep/`, `case/` | `src/`, `morph/`, `np/`, `dep/`, `case/` | `api`, `case`, `dep`, `morph`, `np`, `skel`, `tokenizer`, `harness` | Build: `CorpusRunner` + `SkelAdapter`<br>`--fix`: low-level harness primitives directly |
-| **`entity/`** | [`entity/entity.py`](entity/entity.py), [`gazetteer.py`](entity/gazetteer.py) | `src/`, `proper_noun/`, `morph/`, `dep/` *(required for bootstrap/seed)* | `--check`/`--stats`: `src/`, `entity/`<br>`--index`: `entity/` | `api`, `dep`, `entity`, `morph`, `harness` | `CorpusRunner` + `EntityAdapter` (optional LLM pass; committed data is `--bootstrap`) |
+| **`entity/`** | [`entity/entity.py`](entity/entity.py), [`gazetteer.py`](entity/gazetteer.py) | `src/`, `proper_noun/`, `morph/`, `dep/` *(required for bootstrap/seed)* | `--check`/`--stats`: `src/`, `morph/`, `entity/`<br>`--index`: `entity/` | `api`, `dep`, `entity`, `morph`, `harness` | `CorpusRunner` + `EntityAdapter` (LLM pass; committed data is the `--merge` of the seed and two LLM runs) |
 
 ### Notable Auxiliary Scripts
 - [`proper_noun/aggregate.py`](proper_noun/aggregate.py): Standard-library-only aggregator (`proper_noun/<canticle>/*.tsv` → `proper_noun/proper_noun.tsv`).

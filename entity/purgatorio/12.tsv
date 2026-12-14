@@ -1,10 +1,16 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
+3	5	3	7	il dolce pedagogo	periphrasis	PERSON	Virgilio
+4	0	4	0				
+10	0	10	0				
+16	0	16	0				
+25	2	26	4	colui che fu nobil creato più ch'altra creatura	periphrasis	CREATURE	Lucifero
 28	2	28	2	Brïareo	proper	CREATURE	Briareo
 31	2	31	2	Timbreo	proper	DEITY	Apollo
 31	4	31	4	Pallade	proper	DEITY	Pallade Atena
 31	6	31	6	Marte	proper	DEITY	Marte
-33	6	33	6	Giganti	proper	CREATURE	Giganti
+33	6	33	6	Giganti	proper	GROUP	Giganti
 34	2	34	2	Nembròt	proper	PERSON	Nembrotto
+34	6	34	7	gran lavoro	periphrasis	PLACE	Torre di Babele
 36	3	36	3	Sennaàr	proper	PLACE	Sennaar
 37	2	37	2	Nïobè	proper	PERSON	Niobe
 40	2	40	2	Saùl	proper	PERSON	Saul
@@ -18,8 +24,25 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 59	2	59	2	Assiri	demonym	GROUP	Assiri
 59	7	59	7	Oloferne	proper	PERSON	Oloferne
 61	2	61	2	Troia	proper	PLACE	Troia
-62	2	62	2	Ilïón	proper	PLACE	Ilio (Troia)
+62	2	62	2	Ilïón	proper	PLACE	Troia
+64	0	64	0				
+67	0	67	0				
 71	1	71	3	figliuoli d'Eva	periphrasis	GROUP	Umanità (figli d'Eva)
 71	3	71	3	Eva	proper	PERSON	Eva
-91	5	91	5	indi	demonym	GROUP	Indiani
+73	0	73	0				
+79	0	79	0				
+82	0	82	0				
+85	0	85	0				
+88	4	88	6	la creatura bella	periphrasis	CREATURE	Angelo dell'umiltà
+90	3	90	4	mattutina stella	periphrasis	ASTRONOMY	Venere
+91	0	91	0				
+94	0	94	0				
+97	0	97	0				
+102	1	102	3	la ben guidata	periphrasis	PLACE	Firenze
 102	5	102	5	Rubaconte	proper	PLACE	Ponte Rubaconte
+109	0	109	0				
+112	0	112	0				
+115	0	115	0				
+118	3	118	3	Maestro	periphrasis	PERSON	Virgilio
+121	0	121	0				
+127	0	127	0				

@@ -1,8 +1,19 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 1	2	1	2	Fiorenza	proper	PLACE	Firenze
 3	4	3	4	'nferno	proper	PLACE	Inferno
+4	0	4	0				
 9	4	9	4	Prato	proper	PLACE	Prato
+10	0	10	0				
+11	0	11	0				
+12	0	12	0				
+13	0	13	0				
+19	0	19	0				
+26	4	26	8	colui che 'l mondo schiara	periphrasis	ASTRONOMY	Sole
+32	2	32	3	ottava bolgia	proper	PLACE	Ottava Bolgia
+34	3	34	9	colui che si vengiò con li orsi	periphrasis	PERSON	Eliseo
 35	5	35	5	Elia	proper	PERSON	Elia
+43	0	43	0				
+46	0	46	0				
 54	2	54	2	Eteòcle	proper	PERSON	Eteocle
 56	1	56	1	Ulisse	proper	PERSON	Ulisse
 56	3	56	3	Dïomede	proper	PERSON	Diomede
@@ -10,16 +21,28 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 62	1	62	1	Deïdamìa	proper	PERSON	Deidamia
 62	6	62	6	Achille	proper	PERSON	Achille
 63	3	63	3	Palladio	proper	DEITY	Palladio
+64	0	64	0				
+70	0	70	0				
 75	4	75	4	greci	demonym	GROUP	Greci
-88	1	88	1	indi	demonym	GROUP	Indiani
+76	0	76	0				
+85	1	85	7	Lo maggior corno de la fiamma antica	periphrasis	PERSON	Ulisse
 91	4	91	4	Circe	proper	PERSON	Circe
 92	9	92	9	Gaeta	proper	PLACE	Gaeta
 93	4	93	4	Enëa	proper	PERSON	Enea
 96	4	96	4	Penelopè	proper	PERSON	Penelope
+100	0	100	0				
 103	10	103	10	Spagna	proper	PLACE	Spagna
 104	3	104	3	Morrocco	proper	PLACE	Marocco
+104	5	104	9	l'isola d'i Sardi	periphrasis	PLACE	Sardegna
 104	9	104	9	Sardi	demonym	GROUP	Sardi
+107	4	107	6	quella foce stretta	periphrasis	PLACE	Stretto di Gibilterra
 108	2	108	2	Ercule	proper	PERSON	Ercole
 110	7	110	7	Sibilia	proper	PLACE	Siviglia
 111	8	111	8	Setta	proper	PLACE	Ceuta
+112	0	112	0				
+118	0	118	0				
+121	0	121	0				
+127	6	127	8	l'altro polo	periphrasis	ASTRONOMY	Polo antartico
 131	8	131	8	luna	proper	ASTRONOMY	Luna
+137	3	137	5	la nova terra	periphrasis	PLACE	Purgatorio
+139	0	139	0				
