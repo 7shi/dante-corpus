@@ -209,6 +209,21 @@ _ROLE_NOUN_LEMMAS = frozenset(
         "fiamma", "lampada", "fuoco", "splendore",
     }
 )
+# Singular demonyms (lemmas, lowercase; the gazetteer's demonym surfaces) that name any member
+# of a people or faction. Alone as a `PERSON` periphrasis (`'l Greco`, `il Guasco`,
+# `'l Mantoan`) they reach the person only through the scene, like a role noun.
+_GENTILIC_LEMMAS = frozenset(
+    {
+        "aretino", "arabo", "assiro", "bergamasco", "bolognese", "bresciano", "caorsino",
+        "carrarese", "colco", "corso", "cristiano", "ebreo", "etiopo", "etiope", "fariseo",
+        "ferrarese", "fiammingo", "fiorentino", "francese", "frisone", "genovese",
+        "ghibellino", "giudeo", "greco", "guasco", "guelfo", "inglese", "latino", "lombardo",
+        "lucchese", "mantoano", "mantovano", "navarrese", "novarese", "padovano", "pagano",
+        "pisano", "pugliese", "romagnolo", "romano", "sanese", "senese", "saracino", "sardo",
+        "tartaro", "tebano", "tedesco", "toscano", "tosco", "troiano", "turco", "veneziano",
+        "viniziano",
+    }
+)
 # Adjectives that make such a noun identify its referent (`primo padre`, `l'anima primaia`).
 _IDENTIFYING_ADJ_LEMMAS = frozenset({"primo", "primario"})
 COSMOLOGICAL_LEMMAS = frozenset({"sole", "luna", "terra", "cielo", "mondo"})
@@ -286,7 +301,9 @@ def is_role_noun_phrase(m: EntityMention, rows: list[MorphRow]) -> bool:
 
     The head is one of `_ROLE_NOUN_LEMMAS` in any case (`Maestro` opens a vocative), so the
     span names the referent only through the scene: `Lo buon maestro`, `santo padre`,
-    `la benedetta fiamma`. An ordinal like `primo` keeps it (`primo padre` is Adam).
+    `la benedetta fiamma`. An ordinal like `primo` keeps it (`primo padre` is Adam). A lone
+    demonym (`_GENTILIC_LEMMAS`: `'l Greco`, `il Guasco`) counts as a role noun too; with an
+    adjective (`il gran Lombardo`) it is left to review.
     """
     if m.mention_type != "periphrasis" or m.category != "PERSON":
         return False
@@ -299,6 +316,8 @@ def is_role_noun_phrase(m: EntityMention, rows: list[MorphRow]) -> bool:
         if r.pos not in _PREPOSITION_POS | _ARTICLE_POS | {"conjunction"}
         and lemma not in _POSSESSIVE_LEMMAS | _DEMONSTRATIVE_LEMMAS
     ]
+    if len(content) == 1 and content[0][1] in _GENTILIC_LEMMAS:
+        return True
     nouns = [lemma for r, lemma in content if r.pos != "adjective"]
     return (
         len(nouns) == 1

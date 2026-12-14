@@ -323,5 +323,6 @@ Built by `entity.py inferno purgatorio paradiso --merge bootstrap gemma4 qwen3.8
 
 - Claude checked the `keep` rows of `review.tsv`, the periphrases kept by default, a 10% sample of the `drop` rows, and every one-word `PERSON` canonical. The fixes are direct TSV edits (`--merge` can no longer run): 119 rows relabeled, 96 dropped; patterns and counts in [`CORRECTIONS.md`](CORRECTIONS.md) §3.
 - Rule 1 extended: `is_role_noun_phrase()` in `dante_corpus/entity.py` reports `PERSON` role nouns that were capitalized or had adjectives (`Maestro`, `Lo buon maestro`, `santo padre`); `mention_issues()` and gazetteer Pass 2 use it, and the 94 rows it reported were dropped.
-- Result: 2,915 mentions, 1,250 entities, `0 hard / 0 soft`; `uv run pytest`: 597 passed. Proper surfaces with more than one canonical: 30 (first names now split by person).
+- Lone demonyms: `is_role_noun_phrase()` also reports a `PERSON` periphrasis that is a demonym alone (`'l Mantoan`, `Greco`, `il Guasco`); the 4 rows were dropped, with *Par.* 6:10 `Cesare` (a predicated title). `'l Cardinale` stays (antonomasia).
+- Result: 2,910 mentions, 1,250 entities, `0 hard / 0 soft`; `uv run pytest`: 597 passed. Proper surfaces with more than one canonical: 30 (first names now split by person).
 - Open: a person's spot check; three disputed one-name canonicals (`Carlo` *Par.* 8:72, `Giovanni` *Par.* 4:29, `Arrigo` *Inf.* 6:80).

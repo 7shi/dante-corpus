@@ -104,6 +104,8 @@ def test_is_role_noun_phrase():
         4: _rows(("l'", "il", "article"), ("alto", "alto", "adjective"),
                  ("lume", "lume", "noun")),
         5: _rows(("Padre", "padre", "noun"), ("nostro", "nostro", "adjective")),
+        6: _rows(("il", "il", "article"), ("Guasco", "guasco", "noun")),
+        7: _rows(("gran", "grande", "adjective"), ("Lombardo", "lombardo", "noun")),
     }
 
     def issues(line, end, text, category="PERSON"):
@@ -115,6 +117,8 @@ def test_is_role_noun_phrase():
     assert issues(3, 2, "primo padre") == []  # an ordinal identifies Adam
     assert issues(4, 3, "l'alto lume", "DEITY") == []  # a standing name of God
     assert issues(5, 2, "Padre nostro", "DEITY") == []
+    assert any("role noun" in i for i in issues(6, 2, "il Guasco"))  # a lone demonym
+    assert issues(7, 2, "gran Lombardo") == []  # with an adjective, left to review
 
 
 def test_validate_entities_reports_scope_issues_as_soft_with_morph():

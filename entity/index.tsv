@@ -299,7 +299,7 @@ Città di Dio	PLACE	1	periphrasis	la vera cittade	pu:16:96.2-4
 Classe (Ravenna)	PLACE	1	proper	Chiassi	pu:28:20.9
 Claudio Tolomeo	PERSON	1	proper	Tolomeo	i:4:142.4
 Clemente IV	PERSON	1	proper	Clemente	pu:3:125.6
-Clemente V	PERSON	3	periphrasis	Guasco | Nuovo Iasón | un pastor sanza legge	i:19:83.4-7 i:19:85.1-2 pa:17:82.5
+Clemente V	PERSON	2	periphrasis	Nuovo Iasón | un pastor sanza legge	i:19:83.4-7 i:19:85.1-2
 Clemenza	PERSON	1	proper	Clemenza	pa:9:1.7
 Cleopatra	PERSON	2	proper	Cleopatra | Cleopatràs	i:5:63.3 pa:6:76.5
 Cleto	PERSON	1	proper	Cleto	pa:27:41.9
@@ -576,7 +576,7 @@ Giulio Cesare	PERSON	11	periphrasis,proper	Cesar | Cesare | Iulio | colui ch'a t
 Giunone	DEITY	3	proper	Iuno | Iunone	i:30:1.4 pa:12:12.2 pa:28:32.8
 Giuochi	GROUP	1	proper	Giuochi	pa:16:104.2
 Giuseppe	PERSON	1	proper	Gioseppo	i:30:97.8
-Giustiniano	PERSON	4	periphrasis,proper	Cesare | Iustinïano | la figura santa	pu:6:89.1 pa:5:137.5-7 pa:6:10.1 pa:6:10.5
+Giustiniano	PERSON	3	periphrasis,proper	Iustinïano | la figura santa	pu:6:89.1 pa:5:137.5-7 pa:6:10.5
 Glauco	PERSON	1	proper	Glauco	pa:1:68.4
 Gloria in excelsis	WORK	1	proper	Glorïa in excelsis	pu:20:136.1-3
 Goffredo di Buglione	PERSON	1	proper	Gottifredi	pa:18:47.4
@@ -839,7 +839,7 @@ Oderisi	PERSON	3	periphrasis,proper	Oderisi | l'onor d'Agobbio | l'onor di quell
 Olimpo	PLACE	2	periphrasis,proper	Olimpo | sommo consistoro	pu:9:24.5-6 pu:24:15.4
 Oloferne	PERSON	1	proper	Oloferne	pu:12:59.7
 Omberto	PERSON	1	proper	Omberto	pu:11:67.3
-Omero	PERSON	3	periphrasis,proper	Greco | Omero | quel segnor de l'altissimo canto	i:4:88.3 i:4:95.2-7 pu:22:101.8
+Omero	PERSON	2	periphrasis,proper	Omero | quel segnor de l'altissimo canto	i:4:88.3 i:4:95.2-7
 Onorio III	PERSON	1	proper	Onorio	pa:11:98.3
 Orazio	PERSON	1	proper	Orazio	i:4:89.4
 Oreste	PERSON	1	proper	Oreste	pu:13:32.7
@@ -1089,7 +1089,7 @@ Silvïo	PERSON	1	proper	Silvïo	i:2:13.5
 Simoenta	PLACE	1	proper	Simeonta	pa:6:67.3
 Simon mago	PERSON	2	proper	Simon | Simon mago	i:19:1.2 pa:30:147.3-4
 Simonide	PERSON	1	proper	Simonide	pu:22:107.1
-Sinone	PERSON	3	periphrasis,proper	Greco | Sinon	i:30:98.6 i:30:116.2 i:30:122.3
+Sinone	PERSON	2	proper	Sinon	i:30:98.6 i:30:116.2
 Sirena	CREATURE	2	periphrasis	dolce serena | quell'antica strega	pu:19:19.6-7 pu:19:58.3-5
 Siringa	CREATURE	1	proper	Siringa	pu:32:65.6
 Sismondi	GROUP	1	proper	Sismondi	i:33:32.3
@@ -1101,7 +1101,7 @@ Sodoma	PLACE	3	proper	Soddoma	i:11:50.5 pu:26:40.4 pu:26:79.4
 Soldanieri	GROUP	1	proper	Soldanieri	pa:16:93.2
 Sole	ASTRONOMY	30	periphrasis,proper	Lo ministro maggior de la natura | Sol | Sole | carro de la luce | colui che 'l mondo schiara | colui che già si cuopre de la costa | colui che tutto 'l mondo alluma | la gran luce | la lucerna del mondo | la spera del sol | padre d'ogne mortal vita | pianeta che mena dritto altrui per ogne calle | quel ch'apporta mane e lascia sera | sol | sole	i:1:17.6-18.7 i:24:2.3 i:26:26.4-8 pu:1:107.2 pu:4:16.2 pu:4:59.4-7 pu:4:81.7 pu:4:119.7 pu:6:56.1-8 pu:7:26.5 pu:17:5.4-6.2 pu:19:10.7 pu:23:114.6 pu:29:78.6 pu:29:117.4 pu:29:118.3 pu:30:25.5 pu:32:53.2-4 pu:33:104.3 pa:1:38.1-4 pa:1:47.6 pa:1:54.6 pa:9:8.5 pa:10:28.1-6 pa:20:1.2-7 pa:22:116.4-8 pa:27:69.7 pa:27:86.6 pa:27:138.2-8 pa:30:105.3
 Solone	PERSON	1	proper	Solone	pa:8:124.5
-Sordello	PERSON	9	periphrasis,proper	Mantoan | Sordel | Sordello	pu:6:74.6 pu:7:3.1 pu:7:52.4 pu:7:86.3 pu:8:38.2 pu:8:43.2 pu:8:62.1 pu:8:94.5 pu:9:58.1
+Sordello	PERSON	8	proper	Sordel | Sordello	pu:6:74.6 pu:7:3.1 pu:7:52.4 pu:8:38.2 pu:8:43.2 pu:8:62.1 pu:8:94.5 pu:9:58.1
 Sorgue	PLACE	1	proper	Sorga	pa:8:59.8
 Spagna	PLACE	4	proper	Ispagna | Spagna	i:26:103.10 pu:18:102.7 pa:6:64.3 pa:19:125.4
 Spagnoli	GROUP	1	demonym	Spani	pa:29:101.6

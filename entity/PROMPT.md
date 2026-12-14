@@ -24,8 +24,9 @@ Scope rules:
   constellations, and heavens are extracted as usual.
 - Do NOT extract expressions referring to two or more individuals ("tre donne benedette",
   "li primi parenti"). Named peoples, families, orders, and groups remain `demonym`/`GROUP`.
-- A demonym that names one specific person ("'l Mantoan" -> Sordello, "quel Greco" -> Omero) is a
-  `periphrasis` with category PERSON and that person's canonical name.
+- Do NOT extract a demonym alone used for one person ("'l Mantoan", "quel Greco", "il Guasco"):
+  like a role noun, it names any member of the people and needs the scene. With other words
+  ("il gran Lombardo" -> Bartolomeo della Scala) it is a `periphrasis` with category PERSON.
 - Spans: `proper` and `demonym` cover the name only, without articles or prepositions;
   `periphrasis` covers the full noun phrase without a leading preposition.
 - Canonical names are in Italian, one entity per row (never "A e B" or "A, B").

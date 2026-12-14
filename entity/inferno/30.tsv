@@ -44,7 +44,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 114	7	114	7	Troia	proper	PLACE	Troia
 116	2	116	2	Sinon	proper	PERSON	Sinone
 119	2	119	7	quel ch'avëa infiata l'epa	periphrasis	PERSON	Maestro Adamo
-122	3	122	3	Greco	periphrasis	PERSON	Sinone
+122	0	122	0				
 128	7	128	7	Narcisso	proper	PERSON	Narciso
 130	0	130	0				
 133	0	133	0				
