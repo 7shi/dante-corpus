@@ -39,7 +39,7 @@ These rules decide what counts as a mention; the LLM prompt ([`PROMPT.md`](PROMP
 | A demonym naming one person | Alone (`'l Mantoan`, `quel Greco`, `il Guasco`): excluded as a role noun. With other words (`gran Lombardo` → Bartolomeo della Scala): `periphrasis` / `PERSON` with that person's canonical |
 | Span boundaries | `proper` / `demonym`: the name only, without articles or prepositions; `periphrasis`: the full noun phrase without a leading preposition |
 | Words that are not names here (`indi` adverb, `perse`/`corsi` verbs) | Excluded: a one-word `GROUP` name that `morph/` tags as an adverb or verb |
-| Canonical names | Italian form; one entity per row (no composites such as `A e B`, `A / B`) |
+| Canonical names | Italian form; one entity per row (no composites such as `A e B`, `A / B`). When scholars dispute the referent, the bare name stays as the canonical rather than a guessed full name (`Carlo` *Par.* 8:72, `Giovanni` *Par.* 4:29, `Arrigo` *Inf.* 6:80) |
 
 ---
 
