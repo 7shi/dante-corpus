@@ -7,7 +7,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 16	0	16	0				
 19	0	19	0				
 25	3	25	7	l'ovil di San Giovanni	periphrasis	PLACE	Firenze
-25	6	25	7	San Giovanni	proper	PERSON	San Giovanni
+25	6	25	7	San Giovanni	proper	PERSON	San Giovanni Battista
 37	3	37	3	Leon	proper	ASTRONOMY	Leone (costellazione)
 40	0	40	0				
 43	0	43	0				
@@ -50,7 +50,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 93	4	93	4	Ardinghi	proper	GROUP	Ardinghi
 93	6	93	6	Bostichi	proper	GROUP	Bostichi
 97	3	97	3	Ravignani	proper	GROUP	Ravignani
-98	3	98	3	Guido	proper	PERSON	Guido
+98	3	98	3	Guido	proper	PERSON	Guido Guerra il Vecchio
 99	4	99	4	Bellincione	proper	PERSON	Bellincion Berti
 100	4	100	4	Pressa	proper	GROUP	Della Pressa
 101	6	101	6	Galigaio	proper	GROUP	Galigai

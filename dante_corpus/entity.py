@@ -198,6 +198,19 @@ _DEMONSTRATIVE_LEMMAS = frozenset(
     {"quello", "questo", "colui", "costui", "colei", "costei", "cotale", "tale"}
 )
 _NAME_WORD_POS = frozenset({"noun", "proper noun", "adjective"})
+# Head nouns (lemmas, lowercase) that name a role in the scene or a soul as it appears there,
+# not a person: `Maestro`, `lo buon maestro`, `dolce padre`, `la bella donna`, `l'anima santa`,
+# `la benedetta fiamma`. Only for `PERSON`: elsewhere `luce etterna` (God) or `la gran luce`
+# (the Sun) is a standing name or a description, not a role.
+_ROLE_NOUN_LEMMAS = frozenset(
+    {
+        "maestro", "poeta", "padre", "signore", "donna", "madonna", "duca", "guida",
+        "figlio", "figliuolo", "frate", "anima", "spirito", "ombra", "luce", "lume",
+        "fiamma", "lampada", "fuoco", "splendore",
+    }
+)
+# Adjectives that make such a noun identify its referent (`primo padre`, `l'anima primaia`).
+_IDENTIFYING_ADJ_LEMMAS = frozenset({"primo", "primario"})
 COSMOLOGICAL_LEMMAS = frozenset({"sole", "luna", "terra", "cielo", "mondo"})
 _JOINED = re.compile(r"\s(?:e|ed)\s+[A-ZÀ-Ý]")
 
@@ -268,6 +281,32 @@ def is_non_name_group(
     )
 
 
+def is_role_noun_phrase(m: EntityMention, rows: list[MorphRow]) -> bool:
+    """A `PERSON` periphrasis of one role noun and adjectives, with no `nostro`.
+
+    The head is one of `_ROLE_NOUN_LEMMAS` in any case (`Maestro` opens a vocative), so the
+    span names the referent only through the scene: `Lo buon maestro`, `santo padre`,
+    `la benedetta fiamma`. An ordinal like `primo` keeps it (`primo padre` is Adam).
+    """
+    if m.mention_type != "periphrasis" or m.category != "PERSON":
+        return False
+    lemmas = [r.lemma.strip().lower() for r in rows]
+    if "nostro" in lemmas or any(lemma in _IDENTIFYING_ADJ_LEMMAS for lemma in lemmas):
+        return False
+    content = [
+        (r, lemma)
+        for r, lemma in zip(rows, lemmas)
+        if r.pos not in _PREPOSITION_POS | _ARTICLE_POS | {"conjunction"}
+        and lemma not in _POSSESSIVE_LEMMAS | _DEMONSTRATIVE_LEMMAS
+    ]
+    nouns = [lemma for r, lemma in content if r.pos != "adjective"]
+    return (
+        len(nouns) == 1
+        and nouns[0] in _ROLE_NOUN_LEMMAS
+        and all(r.pos in ("noun", "adjective") for r, _ in content)
+    )
+
+
 def mention_issues(
     m: EntityMention, morph_by_line: dict[int, tuple[MorphRow, ...]]
 ) -> list[str]:
@@ -277,7 +316,9 @@ def mention_issues(
     - a one-word `GROUP` name that `morph/` tags as an adverb or verb (`indi`, `perse`);
     - a role noun or deictic description: a `periphrasis` whose only content word is a
       lowercase noun (`'l duca`, `la donna`), or a `PERSON` periphrasis of a possessive other
-      than `nostro` + one noun and adjectives (`Maestro mio`, `'l mio buon duca`);
+      than `nostro` + one noun and adjectives (`Maestro mio`, `'l mio buon duca`), or a
+      `PERSON` role noun with adjectives in any case (`Maestro`, `Lo buon maestro`;
+      `is_role_noun_phrase`);
     - a canonical naming more than one entity (`A / B`, `A e B`) or starting in lowercase.
     """
     issues: list[str] = []
@@ -304,6 +345,8 @@ def mention_issues(
             and lemma not in _POSSESSIVE_LEMMAS | _DEMONSTRATIVE_LEMMAS
         ]
         if len(content) == 1 and content[0].word[:1].islower():
+            issues.append(f"role noun or deictic description {m.text!r}")
+        elif is_role_noun_phrase(m, rows):
             issues.append(f"role noun or deictic description {m.text!r}")
         elif (
             m.category == "PERSON"

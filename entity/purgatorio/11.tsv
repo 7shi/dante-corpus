@@ -32,7 +32,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 92	0	92	0				
 94	2	94	2	Cimabue	proper	PERSON	Cimabue
 95	7	95	7	Giotto	proper	PERSON	Giotto
-97	9	97	9	Guido	proper	PERSON	Guido
+97	9	97	9	Guido	proper	PERSON	Guido Guinizzelli
 100	0	100	0				
 108	2	108	9	cerchio che più tardi in cielo è torto	periphrasis	ASTRONOMY	Stelle fisse
 109	1	110	3	Colui che del cammin sì poco piglia dinanzi a me	periphrasis	PERSON	Provenzan Salvani
@@ -46,6 +46,6 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 124	0	124	0				
 127	0	127	0				
 134	3	134	5	Campo di Siena	proper	PLACE	Piazza del Campo (Siena)
-137	8	137	8	Carlo	proper	PERSON	Carlo
+137	8	137	8	Carlo	proper	PERSON	Carlo I d'Angiò
 139	0	139	0				
 142	0	142	0				

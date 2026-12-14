@@ -35,7 +35,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 98	4	98	4	Nesso	proper	CREATURE	Nesso
 101	5	101	6	bollor vermiglio	periphrasis	PLACE	Flegetonte
 104	2	104	4	'l gran centauro	periphrasis	CREATURE	Nesso
-107	3	107	3	Alessandro	proper	PERSON	Alessandro
+107	3	107	3	Alessandro	proper	PERSON	Alessandro Magno
 107	5	107	5	Dïonisio	proper	PERSON	Dionisio I di Siracusa
 108	3	108	3	Cicilia	proper	PLACE	Sicilia
 109	2	109	9	quella fronte c'ha 'l pel così nero	periphrasis	PERSON	Ezzelino III da Romano

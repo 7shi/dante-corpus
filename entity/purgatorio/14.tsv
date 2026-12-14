@@ -23,7 +23,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 81	6	81	8	Guido del Duca	proper	PERSON	Guido del Duca
 82	0	82	0				
 85	0	85	0				
-88	3	88	3	Rinier	proper	PERSON	Rinier
+88	3	88	3	Rinier	proper	PERSON	Rinieri da Calboli
 88	6	89	5	'l pregio e l'onore de la casa da Calboli	periphrasis	PERSON	Rinieri da Calboli
 89	5	89	5	Calboli	proper	PLACE	Calboli
 92	3	92	3	Po	proper	PLACE	Po

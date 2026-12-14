@@ -23,7 +23,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 84	3	84	4	prima virtù	periphrasis	DEITY	Dio
 85	0	85	0				
 91	4	92	3	pomo che maturo solo prodotto fosti	periphrasis	PERSON	Adamo
-92	5	92	6	padre antico	periphrasis	PERSON	Adamo
+92	0	92	0				
 100	3	100	5	l'anima primaia	periphrasis	PERSON	Adamo
 106	6	106	7	verace speglio	periphrasis	DEITY	Dio
 109	7	109	7	Dio	proper	DEITY	Dio

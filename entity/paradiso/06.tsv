@@ -31,7 +31,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 49	7	49	7	Aràbi	demonym	GROUP	Arabi
 50	5	50	5	Anibale	proper	PERSON	Annibale
 51	4	51	4	Po	proper	PLACE	Po
-53	1	53	1	Scipïone	proper	PERSON	Scipione
+53	1	53	1	Scipïone	proper	PERSON	Scipione l'Africano
 53	3	53	3	Pompeo	proper	PERSON	Pompeo
 57	1	57	1	Cesare	proper	PERSON	Giulio Cesare
 57	5	57	5	Roma	proper	PLACE	Roma
@@ -50,9 +50,9 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 67	1	67	1	Antandro	proper	PLACE	Antandro
 67	3	67	3	Simeonta	proper	PLACE	Simoenta
 68	5	68	5	Ettore	proper	PERSON	Ettore
-69	4	69	4	Tolomeo	proper	PERSON	Tolomeo
+69	4	69	4	Tolomeo	proper	PERSON	Tolomeo XIII
 70	6	70	6	Iuba	proper	PERSON	Iuba
-74	1	74	1	Bruto	proper	PERSON	Bruto
+74	1	74	1	Bruto	proper	PERSON	Marco Giunio Bruto
 74	3	74	3	Cassio	proper	PERSON	Cassio
 74	6	74	6	inferno	proper	PLACE	Inferno
 75	2	75	2	Modena	proper	PLACE	Modena
@@ -69,7 +69,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 97	0	97	0				
 100	0	100	0				
 103	3	103	3	Ghibellin	demonym	GROUP	Ghibellini
-106	6	106	6	Carlo	proper	PERSON	Carlo
+106	6	106	6	Carlo	proper	PERSON	Carlo II d'Angiò
 107	2	107	2	Guelfi	demonym	GROUP	Guelfi
 111	2	111	2	Dio	proper	DEITY	Dio
 112	1	112	3	Questa picciola stella	periphrasis	ASTRONOMY	Mercurio

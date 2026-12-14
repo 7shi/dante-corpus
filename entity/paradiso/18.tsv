@@ -13,7 +13,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 40	7	40	7	Macabeo	proper	PERSON	Giuda Maccabeo
 43	3	43	4	Carlo Magno	proper	PERSON	Carlo Magno
 43	7	43	7	Orlando	proper	PERSON	Orlando
-46	3	46	3	Guiglielmo	proper	PERSON	Guiglielmo
+46	3	46	3	Guiglielmo	proper	PERSON	Guglielmo d'Orange
 46	5	46	5	Rinoardo	proper	PERSON	Rinoardo
 47	4	47	4	Gottifredi	proper	PERSON	Goffredo di Buglione
 48	5	48	6	Ruberto Guiscardo	proper	PERSON	Roberto il Guiscardo
@@ -27,7 +27,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 82	3	82	3	Pegasëa	proper	DEITY	Musa (Pegasea)
 88	0	88	0				
 91	0	91	0				
-95	5	95	5	Giove	proper	DEITY	Giove
+95	5	95	5	Giove	proper	ASTRONOMY	Giove
 97	0	97	0				
 100	0	100	0				
 109	1	109	4	Quei che dipinge lì	periphrasis	DEITY	Dio
@@ -36,7 +36,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 118	5	119	5	la mente in che s'inizia tuo moto e tua virtute	periphrasis	DEITY	Dio
 124	2	124	4	milizia del ciel	periphrasis	GROUP	Beati
 129	4	129	6	'l pïo Padre	periphrasis	DEITY	Dio
-131	3	131	3	Pietro	proper	PERSON	Pietro
+131	3	131	3	Pietro	proper	PERSON	San Pietro
 131	5	131	5	Paulo	proper	PERSON	San Paolo
 134	3	135	8	colui che volle viver solo e che per salti fu tratto al martiro	periphrasis	PERSON	San Giovanni Battista
 136	8	136	8	Polo	proper	PERSON	San Paolo

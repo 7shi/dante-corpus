@@ -35,4 +35,4 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 140	2	140	5	età de l'oro	proper	OTHER	Età dell'oro
 141	3	141	3	Parnaso	proper	PLACE	Parnaso
 142	4	142	6	l'umana radice	periphrasis	PERSON	Adamo
-148	3	148	5	la bella donna	periphrasis	PERSON	Matelda
+148	0	148	0				

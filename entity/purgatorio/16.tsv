@@ -36,7 +36,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 109	0	109	0				
 115	5	115	5	Adice	proper	PLACE	Adige
 115	7	115	7	Po	proper	PLACE	Po
-117	3	117	3	Federigo	proper	PERSON	Federigo
+117	3	117	3	Federigo	proper	PERSON	Federico II
 123	2	123	2	Dio	proper	DEITY	Dio
 124	1	124	3	Currado da Palazzo	proper	PERSON	Currado da Palazzo
 124	7	124	7	Gherardo	proper	PERSON	Gherardo

@@ -20,7 +20,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 52	0	52	0				
 55	0	55	0				
 61	0	61	0				
-66	6	66	7	dolce figlio	periphrasis	PERSON	Dante
+66	0	66	0				
 67	0	67	0				
 74	1	74	1	Virgilio	proper	PERSON	Virgilio
 79	0	79	0				
@@ -41,7 +41,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 122	2	122	4	la bontà infinita	periphrasis	DEITY	Dio
 124	2	124	5	'l pastor di Cosenza	periphrasis	PERSON	Bartolomeo Pignatelli
 124	5	124	5	Cosenza	proper	PLACE	Cosenza
-125	6	125	6	Clemente	proper	PERSON	Clemente
+125	6	125	6	Clemente	proper	PERSON	Clemente IV
 126	3	126	3	Dio	proper	DEITY	Dio
 128	7	128	7	Benevento	proper	PLACE	Benevento
 131	8	131	8	Verde	proper	PLACE	Liri (Verde)

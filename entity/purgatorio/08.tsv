@@ -13,15 +13,15 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 43	2	43	2	Sordello	proper	PERSON	Sordello
 46	0	46	0				
 49	0	49	0				
-53	2	53	2	Nin	proper	PERSON	Nino
+53	2	53	2	Nin	proper	PERSON	Nino Visconti
 55	0	55	0				
 58	7	58	9	i luoghi tristi	periphrasis	PLACE	Inferno
 62	1	62	1	Sordello	proper	PERSON	Sordello
 64	4	64	4	Virgilio	proper	PERSON	Virgilio
-65	6	65	6	Currado	proper	PERSON	Currado
+65	6	65	6	Currado	proper	PERSON	Currado Malaspina
 66	5	66	5	Dio	proper	DEITY	Dio
 68	5	69	4	colui che sì nasconde lo suo primo perché	periphrasis	DEITY	Dio
-71	3	71	3	Giovanna	proper	PERSON	Giovanna
+71	3	71	3	Giovanna	proper	PERSON	Giovanna Visconti
 73	0	73	0				
 76	0	76	0				
 80	4	80	4	Melanesi	demonym	GROUP	Milanesi

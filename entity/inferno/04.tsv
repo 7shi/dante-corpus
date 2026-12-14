@@ -9,7 +9,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 22	0	22	0				
 24	2	24	3	primo cerchio	periphrasis	PLACE	Limbo
 25	0	25	0				
-31	1	31	3	Lo buon maestro	periphrasis	PERSON	Virgilio
+31	0	31	0				
 37	7	37	7	cristianesmo	proper	GROUP	Cristianesimo
 38	5	38	5	Dio	proper	DEITY	Dio
 40	0	40	0				
@@ -30,11 +30,10 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 70	0	70	0				
 73	0	73	0				
 76	0	76	0				
-80	3	80	4	altissimo poeta	periphrasis	PERSON	Virgilio
+80	0	80	0				
 82	0	82	0				
-85	1	85	3	Lo buon maestro	periphrasis	PERSON	Virgilio
+85	0	85	0				
 88	3	88	3	Omero	proper	PERSON	Omero
-88	4	88	5	poeta sovrano	periphrasis	PERSON	Omero
 89	4	89	4	Orazio	proper	PERSON	Orazio
 90	1	90	1	Ovidio	proper	PERSON	Ovidio
 90	8	90	8	Lucano	proper	PERSON	Lucano
@@ -55,7 +54,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 124	5	124	5	Pantasilea	proper	PERSON	Pantasilea
 125	8	125	8	Latino	proper	PERSON	Latino
 126	3	126	3	Lavina	proper	PERSON	Lavinia
-127	3	127	3	Bruto	proper	PERSON	Bruto
+127	3	127	3	Bruto	proper	PERSON	Lucio Giunio Bruto
 127	6	127	6	Tarquino	proper	PERSON	Tarquino
 128	1	128	1	Lucrezia	proper	PERSON	Lucrezia
 128	2	128	2	Iulia	proper	PERSON	Giulia
@@ -79,11 +78,11 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 141	3	141	3	Lino	proper	PERSON	Lino
 141	5	141	5	Seneca	proper	PERSON	Seneca
 142	1	142	1	Euclide	proper	PERSON	Euclide
-142	4	142	4	Tolomeo	proper	PERSON	Tolomeo
+142	4	142	4	Tolomeo	proper	PERSON	Claudio Tolomeo
 143	1	143	1	Ipocràte	proper	PERSON	Ippocrate
 143	2	143	2	Avicenna	proper	PERSON	Avicenna
 143	4	143	4	Galïeno	proper	PERSON	Galïeno
 144	1	144	1	Averoìs	proper	PERSON	Averroè
 145	0	145	0				
-149	6	149	8	il savio duca	periphrasis	PERSON	Virgilio
+149	0	149	0				
 151	0	151	0				

@@ -38,7 +38,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 118	0	118	0				
 121	0	121	0				
 124	0	124	0				
-127	2	127	2	Pier	proper	PERSON	Pier
+127	2	127	2	Pier	proper	PERSON	San Pietro
 130	0	130	0				
 134	4	134	6	quella regge sacra	periphrasis	PLACE	Porta del Purgatorio
 137	1	137	1	Tarpëa	proper	PLACE	Rupe Tarpea

@@ -29,7 +29,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 75	3	75	3	Vercelli	proper	PLACE	Vercelli
 75	5	75	5	Marcabò	proper	PLACE	Marcabò
 76	8	76	8	Fano	proper	PLACE	Fano
-77	3	77	3	Guido	proper	PERSON	Guido
+77	3	77	3	Guido	proper	PERSON	Guido del Cassero
 77	7	77	7	Angiolello	proper	PERSON	Angiolello
 80	6	80	6	Cattolica	proper	PLACE	Cattolica
 81	5	81	6	tiranno fello	periphrasis	PERSON	Malatestino

@@ -37,11 +37,10 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 112	6	112	6	Tigri	proper	PLACE	Tigri
 115	4	115	8	gloria de la gente umana	periphrasis	PERSON	Beatrice
 119	1	119	1	Matelda	proper	PERSON	Matelda
-121	1	121	3	la bella donna	periphrasis	PERSON	Matelda
+121	0	121	0				
 123	5	123	5	Letè	proper	PLACE	Lete
 124	2	124	2	Bëatrice	proper	PERSON	Beatrice
 127	3	127	3	Eünoè	proper	PLACE	Eunoè
-134	1	134	3	la bella donna	periphrasis	PERSON	Beatrice
 134	7	134	7	Stazio	proper	PERSON	Stazio
 140	3	140	5	questa cantica seconda	periphrasis	WORK	Purgatorio
 142	4	142	6	la santissima onda	periphrasis	PLACE	Eunoè

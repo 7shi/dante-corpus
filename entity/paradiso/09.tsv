@@ -1,7 +1,7 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
-1	4	1	4	Carlo	proper	PERSON	Carlo
+1	4	1	4	Carlo	proper	PERSON	Carlo Martello
 1	7	1	7	Clemenza	proper	PERSON	Clemenza
-7	6	7	8	quel lume santo	periphrasis	PERSON	Carlo Martello
+7	0	7	0				
 8	5	8	5	Sol	proper	ASTRONOMY	Sole
 10	0	10	0				
 13	0	13	0				
@@ -60,4 +60,4 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 138	3	138	3	Gabrïello	proper	DEITY	Arcangelo Gabriele
 139	2	139	2	Vaticano	proper	PLACE	Vaticano
 140	2	140	2	Roma	proper	PLACE	Roma
-141	5	141	5	Pietro	proper	PERSON	Pietro
+141	5	141	5	Pietro	proper	PERSON	San Pietro

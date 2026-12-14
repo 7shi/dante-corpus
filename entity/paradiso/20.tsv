@@ -12,9 +12,9 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 47	3	47	3	Cristo	proper	DEITY	Gesù Cristo
 49	2	50	7	quel che segue in la circunferenza di che ragiono, per l'arco superno	periphrasis	PERSON	Ezechia
 57	7	57	7	greco	demonym	GROUP	Greci
-62	1	62	1	Guiglielmo	proper	PERSON	Guiglielmo
-63	3	63	3	Carlo	proper	PERSON	Carlo
-63	5	63	5	Federigo	proper	PERSON	Federigo
+62	1	62	1	Guiglielmo	proper	PERSON	Guglielmo II di Sicilia
+63	3	63	3	Carlo	proper	PERSON	Carlo II d'Angiò
+63	5	63	5	Federigo	proper	PERSON	Federico III d'Aragona
 65	4	65	5	giusto rege	periphrasis	DEITY	Dio
 67	5	67	6	mondo errante	periphrasis	ASTRONOMY	Terra
 68	2	68	3	Rifëo Troiano	proper	PERSON	Rifeo
@@ -30,7 +30,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 104	3	104	3	Cristiani	demonym	GROUP	Cristiani
 106	6	106	6	'nferno	proper	PLACE	Inferno
 110	5	110	5	Dio	proper	DEITY	Dio
-112	1	112	3	L'anima glorïosa	periphrasis	PERSON	Traiano
+112	0	112	0				
 122	7	122	7	Dio	proper	DEITY	Dio
 127	0	127	0				
 132	2	132	4	la prima cagion	periphrasis	DEITY	Dio

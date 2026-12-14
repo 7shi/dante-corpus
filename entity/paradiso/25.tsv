@@ -1,9 +1,9 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 1	6	1	7	poema sacro	periphrasis	WORK	Divina Commedia
 5	2	5	3	bello ovile	periphrasis	PLACE	Firenze
-8	6	9	3	fonte del mio battesmo	periphrasis	PLACE	Battistero di Firenze
+8	6	9	3	fonte del mio battesmo	periphrasis	PLACE	Battistero di San Giovanni
 11	4	11	4	Dio	proper	DEITY	Dio
-12	1	12	1	Pietro	proper	PERSON	Pietro
+12	1	12	1	Pietro	proper	PERSON	San Pietro
 15	3	15	3	Cristo	proper	DEITY	Gesù Cristo
 18	7	18	7	Galizia	proper	PLACE	Galizia
 19	0	19	0				

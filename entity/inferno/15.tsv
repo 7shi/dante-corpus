@@ -36,7 +36,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 106	0	106	0				
 109	1	109	1	Priscian	proper	PERSON	Prisciano
 110	2	110	4	Francesco d'Accorso	proper	PERSON	Francesco d'Accorso
-112	5	112	7	servo de' servi	periphrasis	PERSON	Papa
+112	5	112	7	servo de' servi	periphrasis	PERSON	Bonifacio VIII
 113	4	113	4	Arno	proper	PLACE	Arno
 113	6	113	6	Bacchiglione	proper	PLACE	Bacchiglione
 115	0	115	0				

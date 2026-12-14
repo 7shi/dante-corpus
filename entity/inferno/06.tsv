@@ -36,8 +36,8 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 85	0	85	0				
 88	0	88	0				
 91	0	91	0				
-96	3	96	5	la nimica podesta	periphrasis	DEITY	Dio
-103	5	103	5	Maestro	periphrasis	PERSON	Virgilio
+96	3	96	5	la nimica podesta	periphrasis	DEITY	Gesù Cristo
+103	0	103	0				
 104	4	104	6	la gran sentenza	periphrasis	OTHER	Giudizio universale
 106	0	106	0				
 109	0	109	0				

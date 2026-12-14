@@ -21,7 +21,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 89	7	89	7	Dio	proper	DEITY	Dio
 96	5	96	5	Elïòs	proper	DEITY	Dio
 99	1	99	1	Galassia	proper	ASTRONOMY	Via Lattea
-101	1	101	1	Marte	proper	DEITY	Marte
+101	1	101	1	Marte	proper	ASTRONOMY	Marte
 104	5	104	5	Cristo	proper	DEITY	Gesù Cristo
 106	8	106	8	Cristo	proper	DEITY	Gesù Cristo
 108	6	108	6	Cristo	proper	DEITY	Gesù Cristo

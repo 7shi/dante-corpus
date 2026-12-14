@@ -1121,6 +1121,12 @@ def extract_canto_mentions_bootstrap(
                             sl, st, el, et, span_txt, "periphrasis", cat, canon
                         )
 
-    # Surfaces that match a demonym but are adverbs or verbs here (`indi`, `perse`, `corsi`).
-    kept = [m for m in mentions_by_span.values() if not entity.is_non_name_group(m, morph_by_line)]
+    # Surfaces that match a demonym but are adverbs or verbs here (`indi`, `perse`, `corsi`),
+    # and role nouns that a classic periphrasis table names (`altissimo poeta`).
+    kept = [
+        m
+        for m in mentions_by_span.values()
+        if not entity.is_non_name_group(m, morph_by_line)
+        and not entity.is_role_noun_phrase(m, entity.span_morph_rows(m, morph_by_line) or [])
+    ]
     return list(entity.assign_ids(kept))

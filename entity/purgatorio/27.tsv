@@ -16,7 +16,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 36	2	36	2	Bëatrice	proper	PERSON	Beatrice
 37	5	37	5	Tisbe	proper	PERSON	Tisbe
 38	1	38	1	Piramo	proper	PERSON	Piramo
-41	4	41	5	savio duca	periphrasis	PERSON	Virgilio
+41	0	41	0				
 43	0	43	0				
 44	0	44	0				
 47	2	47	2	Stazio	proper	PERSON	Stazio
@@ -31,7 +31,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 76	0	76	0				
 88	0	88	0				
 91	0	91	0				
-95	5	95	5	Citerea	proper	DEITY	Venere
+95	5	95	5	Citerea	proper	ASTRONOMY	Venere
 101	5	101	5	Lia	proper	PERSON	Lia
 104	4	104	4	Rachel	proper	PERSON	Rachele
 106	0	106	0				

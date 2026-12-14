@@ -1,7 +1,7 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 1	0	1	0				
 7	2	7	2	muse	proper	DEITY	Muse
-10	3	10	3	Poeta	periphrasis	PERSON	Virgilio
+10	0	10	0				
 13	5	13	5	Silvïo	proper	PERSON	Silvïo
 13	5	13	7	Silvïo il parente	periphrasis	PERSON	Enea
 16	4	16	7	avversario d'ogne male	periphrasis	DEITY	Dio
@@ -9,7 +9,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 21	3	21	4	empireo ciel	proper	PLACE	Empireo
 23	4	23	6	lo loco santo	periphrasis	PLACE	Roma
 24	4	24	7	successor del maggior Piero	periphrasis	PERSON	Papa
-24	7	24	7	Piero	proper	PERSON	Piero
+24	7	24	7	Piero	proper	PERSON	San Pietro
 25	0	25	0				
 28	3	28	6	lo Vas d'elezïone	periphrasis	PERSON	San Paolo
 31	0	31	0				
@@ -21,7 +21,6 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 44	3	44	5	magnanimo quell' ombra	periphrasis	PERSON	Virgilio
 49	0	49	0				
 52	0	52	0				
-58	2	58	4	anima cortese mantoana	periphrasis	PERSON	Virgilio
 58	4	58	4	mantoana	demonym	GROUP	Mantovani
 67	0	67	0				
 70	3	70	3	Beatrice	proper	PERSON	Beatrice

@@ -1,5 +1,5 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
-3	5	3	6	dolce poeta	periphrasis	PERSON	Virgilio
+3	0	3	0				
 7	2	7	4	'l bue cicilian	periphrasis	OTHER	Toro di Falaride
 20	7	20	7	lombardo	demonym	GROUP	Lombardi
 21	2	21	2	Istra	proper	PLACE	Istria
@@ -38,11 +38,11 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 89	7	89	7	Acri	proper	PLACE	San Giovanni d'Acri
 90	6	90	6	Soldano	proper	PERSON	Sultano d'Egitto
 94	3	94	3	Costantin	proper	PERSON	Costantino
-94	5	94	5	Silvestro	proper	PERSON	Silvestro
+94	5	94	5	Silvestro	proper	PERSON	Silvestro I
 95	3	95	3	Siratti	proper	PLACE	Monte Soratte
 102	3	102	3	Penestrino	proper	PLACE	Palestrina
 103	0	103	0				
-108	3	108	3	Padre	periphrasis	PERSON	Virgilio
+108	0	108	0				
 111	5	111	7	l'alto seggio	periphrasis	PLACE	Paradiso
 112	1	112	1	Francesco	proper	PERSON	San Francesco
 115	0	115	0				

@@ -6,7 +6,6 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 22	0	22	0				
 26	1	26	1	Trivïa	proper	DEITY	Diana
 34	2	34	2	Bëatrice	proper	PERSON	Beatrice
-34	3	34	6	dolce guida e cara	periphrasis	PERSON	Beatrice
 35	0	35	0				
 37	3	37	7	la sapïenza e la possanza	periphrasis	DEITY	Gesù Cristo
 40	0	40	0				

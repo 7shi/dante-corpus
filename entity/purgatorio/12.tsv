@@ -43,6 +43,6 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 109	0	109	0				
 112	0	112	0				
 115	0	115	0				
-118	3	118	3	Maestro	periphrasis	PERSON	Virgilio
+118	0	118	0				
 121	0	121	0				
 127	0	127	0				

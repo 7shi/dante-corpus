@@ -7,7 +7,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 11	5	11	5	Strofade	proper	PLACE	Strofadi
 11	7	11	7	Troiani	demonym	GROUP	Troiani
 13	0	13	0				
-16	2	16	4	'l buon maestro	periphrasis	PERSON	Virgilio
+16	0	16	0				
 17	5	17	6	secondo girone	proper	PLACE	Secondo girone
 19	6	19	7	orribil sabbione	proper	PLACE	Sabbione
 20	0	20	0				
@@ -23,9 +23,9 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 52	0	52	0				
 55	0	55	0				
 58	3	59	4	colui che tenni ambo le chiavi del cor di Federigo	periphrasis	PERSON	Pier della Vigna
-59	4	59	4	Federigo	proper	PERSON	Federigo
+59	4	59	4	Federigo	proper	PERSON	Federico II
 65	2	65	2	Cesare	proper	PERSON	Giulio Cesare
-68	6	68	6	Augusto	proper	PERSON	Augusto
+68	6	68	6	Augusto	proper	PERSON	Federico II
 70	0	70	0				
 73	0	73	0				
 76	0	76	0				
@@ -48,7 +48,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 124	0	124	0				
 127	0	127	0				
 130	0	130	0				
-133	2	133	2	Iacopo	proper	PERSON	Iacopo
+133	2	133	2	Iacopo	proper	PERSON	Iacopo da Santo Andrea
 133	5	133	6	Santo Andrea	proper	PERSON	Sant'Andrea
 135	0	135	0				
 136	0	136	0				

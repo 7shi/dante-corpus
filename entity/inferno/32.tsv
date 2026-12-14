@@ -17,7 +17,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 49	0	49	0				
 52	0	52	0				
 56	4	56	4	Bisenzo	proper	PLACE	Bisenzio
-57	4	57	4	Alberto	proper	PERSON	Alberto
+57	4	57	4	Alberto	proper	PERSON	Alberto degli Alberti
 58	8	58	8	Caina	proper	PLACE	Caina
 62	9	62	9	Artù	proper	PERSON	Artù
 63	2	63	2	Focaccia	proper	PERSON	Focaccia

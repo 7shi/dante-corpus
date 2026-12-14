@@ -4,7 +4,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 5	7	5	7	Bilance	proper	ASTRONOMY	Bilancia
 8	8	8	8	Aurora	proper	DEITY	Aurora
 10	0	10	0				
-14	5	14	5	Marte	proper	DEITY	Marte
+14	5	14	5	Marte	proper	ASTRONOMY	Marte
 19	0	19	0				
 22	0	22	0				
 25	0	25	0				

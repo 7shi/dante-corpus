@@ -44,7 +44,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 113	7	113	7	Carnaro	proper	PLACE	Quarnaro
 114	2	114	2	Italia	proper	PLACE	Italia
 121	0	121	0				
-124	3	124	3	Maestro	periphrasis	PERSON	Virgilio
+124	0	124	0				
 127	0	127	0				
 130	0	130	0				
 132	0	132	0				

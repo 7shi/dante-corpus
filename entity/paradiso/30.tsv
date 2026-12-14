@@ -1,6 +1,6 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 7	4	8	2	la chiarissima ancella del sol	periphrasis	DEITY	Aurora
-9	7	9	9	la più bella	periphrasis	PLACE	Empireo
+9	0	9	0				
 14	8	14	8	Bëatrice	proper	PERSON	Beatrice
 16	0	16	0				
 19	0	19	0				

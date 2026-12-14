@@ -2,7 +2,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 4	1	4	4	lo più che padre	periphrasis	PERSON	Virgilio
 7	0	7	0				
 11	3	11	3	Domine	proper	DEITY	Dio
-13	2	13	3	dolce padre	periphrasis	PERSON	Virgilio
+13	0	13	0				
 16	0	16	0				
 22	0	22	0				
 26	1	26	1	Erisittone	proper	PERSON	Erisittone

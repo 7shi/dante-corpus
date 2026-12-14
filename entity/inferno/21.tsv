@@ -18,7 +18,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 50	0	50	0				
 52	0	52	0				
 55	0	55	0				
-58	1	58	3	Lo buon maestro	periphrasis	PERSON	Virgilio
+58	0	58	0				
 64	0	64	0				
 67	0	67	0				
 73	0	73	0				

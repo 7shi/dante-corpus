@@ -7,7 +7,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 24	3	24	6	il tuo portato santo	periphrasis	DEITY	Gesù Cristo
 25	5	25	5	Fabrizio	proper	PERSON	Fabrizio
 28	0	28	0				
-32	3	32	3	Niccolò	proper	PERSON	Niccolò
+32	3	32	3	Niccolò	proper	PERSON	San Nicola di Bari
 34	0	34	0				
 37	0	37	0				
 40	0	40	0				
@@ -26,11 +26,11 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 66	1	66	1	Pontì	proper	PLACE	Ponthieu
 66	3	66	3	Normandia	proper	PLACE	Normandia
 66	6	66	6	Guascogna	proper	PLACE	Guascogna
-67	1	67	1	Carlo	proper	PERSON	Carlo
+67	1	67	1	Carlo	proper	PERSON	Carlo I d'Angiò
 67	4	67	4	Italia	proper	PLACE	Italia
 68	4	68	4	Curradino	proper	PERSON	Corradino di Svevia
 69	4	69	4	Tommaso	proper	PERSON	Tommaso d'Aquino
-71	5	71	5	Carlo	proper	PERSON	Carlo
+71	5	71	5	Carlo	proper	PERSON	Carlo di Valois
 71	8	71	8	Francia	proper	PLACE	Francia
 74	5	74	5	Giuda	proper	PERSON	Giuda Iscariota
 75	4	75	4	Fiorenza	proper	PLACE	Firenze

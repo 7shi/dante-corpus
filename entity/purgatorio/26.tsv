@@ -1,5 +1,5 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
-2	6	2	8	il buon maestro	periphrasis	PERSON	Virgilio
+2	0	2	0				
 10	0	10	0				
 16	0	16	0				
 21	5	21	5	Indo	proper	PLACE	Indo
@@ -9,7 +9,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 31	0	31	0				
 40	4	40	4	Soddoma	proper	PLACE	Sodoma
 40	6	40	6	Gomorra	proper	PLACE	Gomorra
-41	8	41	8	Pasife	proper	PERSON	Pasife
+41	8	41	8	Pasife	proper	PERSON	Pasifae
 43	8	43	8	Rife	proper	PLACE	Monti Rifei
 52	0	52	0				
 58	0	58	0				

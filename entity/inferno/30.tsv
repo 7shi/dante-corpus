@@ -26,8 +26,8 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 70	0	70	0				
 73	3	73	3	Romena	proper	PLACE	Romena
 74	5	74	5	Batista	proper	PERSON	San Giovanni Battista
-77	2	77	2	Guido	proper	PERSON	Guido
-77	5	77	5	Alessandro	proper	PERSON	Alessandro
+77	2	77	2	Guido	proper	PERSON	Guido II da Romena
+77	5	77	5	Alessandro	proper	PERSON	Alessandro da Romena
 78	2	78	3	Fonte Branda	proper	PLACE	Fonte Branda
 79	0	79	0				
 82	0	82	0				
@@ -45,7 +45,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 116	2	116	2	Sinon	proper	PERSON	Sinone
 119	2	119	7	quel ch'avëa infiata l'epa	periphrasis	PERSON	Maestro Adamo
 122	3	122	3	Greco	periphrasis	PERSON	Sinone
-128	7	128	7	Narcisso	proper	PERSON	Narcisso
+128	7	128	7	Narcisso	proper	PERSON	Narciso
 130	0	130	0				
 133	0	133	0				
 136	0	136	0				

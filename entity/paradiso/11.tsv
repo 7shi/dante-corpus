@@ -30,13 +30,13 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 79	5	79	5	Bernardo	proper	PERSON	Bernardo di Quintavalle
 82	0	82	0				
 83	2	83	2	Egidio	proper	PERSON	Egidio
-83	4	83	4	Silvestro	proper	PERSON	Silvestro
+83	4	83	4	Silvestro	proper	PERSON	Frate Silvestro
 85	4	85	8	quel padre e quel maestro	periphrasis	PERSON	San Francesco
 89	3	89	6	fi' di Pietro Bernardone	periphrasis	PERSON	San Francesco
 89	5	89	6	Pietro Bernardone	proper	PERSON	Pietro Bernardone
-92	2	92	2	Innocenzio	proper	PERSON	Innocenzio
+92	2	92	2	Innocenzio	proper	PERSON	Innocenzo III
 94	3	94	5	la gente poverella	periphrasis	GROUP	Francescani
-98	3	98	3	Onorio	proper	PERSON	Onorio
+98	3	98	3	Onorio	proper	PERSON	Onorio III
 98	5	98	7	l'Etterno Spiro	periphrasis	DEITY	Spirito Santo
 101	5	101	5	Soldan	periphrasis	PERSON	Sultano d'Egitto
 102	2	102	2	Cristo	proper	DEITY	Gesù Cristo
@@ -44,9 +44,9 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 106	7	106	7	Arno	proper	PLACE	Arno
 107	2	107	2	Cristo	proper	DEITY	Gesù Cristo
 109	3	109	8	colui ch'a tanto ben sortillo	periphrasis	DEITY	Dio
-113	2	113	6	la donna sua più cara	periphrasis	PERSON	Povertà
+113	2	113	6	la donna sua più cara	periphrasis	DEITY	Madonna Povertà
 119	5	120	2	la barca di Pietro	periphrasis	GROUP	Chiesa
-120	2	120	2	Pietro	proper	PERSON	Pietro
+120	2	120	2	Pietro	proper	PERSON	San Pietro
 124	0	124	0				
 130	0	130	0				
 133	0	133	0				

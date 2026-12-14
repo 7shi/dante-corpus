@@ -6,7 +6,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 10	2	10	3	somma sapïenza	periphrasis	DEITY	Dio
 11	9	11	10	mal mondo	periphrasis	PLACE	Inferno
 13	0	13	0				
-17	8	17	9	San Giovanni	proper	PERSON	San Giovanni
+17	8	17	9	San Giovanni	proper	PLACE	Battistero di San Giovanni
 22	0	22	0				
 25	0	25	0				
 28	0	28	0				
@@ -14,7 +14,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 34	0	34	0				
 37	0	37	0				
 40	0	40	0				
-43	1	43	3	Lo buon maestro	periphrasis	PERSON	Virgilio
+43	0	43	0				
 46	0	46	0				
 49	0	49	0				
 53	6	53	6	Bonifazio	proper	PERSON	Bonifacio VIII
@@ -33,20 +33,20 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 86	2	86	2	Maccabei	proper	GROUP	Maccabei
 87	6	87	8	chi Francia regge	periphrasis	PERSON	Filippo IV di Francia
 87	7	87	7	Francia	proper	PLACE	Francia
-91	1	91	2	Nostro Segnore	periphrasis	DEITY	Dio
+91	1	91	2	Nostro Segnore	periphrasis	DEITY	Gesù Cristo
 91	6	91	7	san Pietro	proper	PERSON	San Pietro
 93	0	93	0				
-94	2	94	2	Pier	proper	PERSON	Pier
+94	2	94	2	Pier	proper	PERSON	San Pietro
 94	8	94	8	Matia	proper	PERSON	Matia
-96	5	96	7	l'anima ria	periphrasis	PERSON	Giuda Iscariota
-99	6	99	6	Carlo	proper	PERSON	Carlo
+96	0	96	0				
+99	6	99	6	Carlo	proper	PERSON	Carlo I d'Angiò
 100	0	100	0				
 106	7	106	7	Vangelista	proper	PERSON	Giovanni Evangelista
 107	2	107	7	colei che siede sopra l'acque	periphrasis	PERSON	Meretrice di Babilonia
 109	1	110	7	quella che con le sette teste nacque e da le diece corna ebbe argomento	periphrasis	PERSON	Meretrice di Babilonia
 112	0	112	0				
 115	2	115	2	Costantin	proper	PERSON	Costantino
-117	5	117	8	il primo ricco patre	periphrasis	PERSON	Silvestro
+117	5	117	8	il primo ricco patre	periphrasis	PERSON	Silvestro I
 118	0	118	0				
 121	0	121	0				
 124	0	124	0				

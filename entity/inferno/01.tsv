@@ -46,7 +46,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 120	5	120	7	le beate genti	periphrasis	GROUP	Beati
 124	2	124	7	quello imperador che là sù regna	periphrasis	DEITY	Dio
 127	0	127	0				
-130	5	130	5	Poeta	periphrasis	PERSON	Virgilio
+130	0	130	0				
 131	3	131	3	Dio	proper	DEITY	Dio
 134	5	134	9	la porta di san Pietro	periphrasis	PLACE	Porta del Purgatorio
 134	8	134	9	san Pietro	proper	PERSON	San Pietro

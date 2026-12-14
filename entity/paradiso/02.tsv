@@ -17,7 +17,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 34	4	34	6	l'etterna margarita	periphrasis	ASTRONOMY	Luna
 42	5	42	5	Dio	proper	DEITY	Dio
 43	0	43	0				
-46	3	46	3	Madonna	periphrasis	PERSON	Beatrice
+46	0	46	0				
 51	3	51	3	Cain	proper	PERSON	Caino
 52	0	52	0				
 58	0	58	0				

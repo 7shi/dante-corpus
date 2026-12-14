@@ -1,5 +1,5 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
-8	3	8	3	Anastasio	proper	PERSON	Anastasio
+8	3	8	3	Anastasio	proper	PERSON	Anastasio II
 9	4	9	4	Fotin	proper	PERSON	Fotin
 10	0	10	0				
 13	0	13	0				
@@ -17,7 +17,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 52	0	52	0				
 57	3	57	4	cerchio secondo	periphrasis	PLACE	Secondo cerchio
 65	7	65	7	Dite	proper	CREATURE	Lucifero
-67	3	67	3	Maestro	periphrasis	PERSON	Virgilio
+67	0	67	0				
 70	5	70	7	la palude pingue	periphrasis	PLACE	Stige
 73	5	73	7	la città roggia	periphrasis	PLACE	Dite
 74	5	74	5	Dio	proper	DEITY	Dio

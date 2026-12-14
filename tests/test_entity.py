@@ -95,6 +95,28 @@ def test_mention_issues_scope_rules():
     assert any("lowercase" in i for i in entity.mention_issues(lower, morph_map))
 
 
+def test_is_role_noun_phrase():
+    morph_map = {
+        1: _rows(("Lo", "il", "article"), ("buon", "buono", "adjective"),
+                 ("maestro", "maestro", "noun")),
+        2: _rows(("Maestro", "maestro", "noun")),
+        3: _rows(("primo", "primo", "adjective"), ("padre", "padre", "noun")),
+        4: _rows(("l'", "il", "article"), ("alto", "alto", "adjective"),
+                 ("lume", "lume", "noun")),
+        5: _rows(("Padre", "padre", "noun"), ("nostro", "nostro", "adjective")),
+    }
+
+    def issues(line, end, text, category="PERSON"):
+        m = EntityMention(line, 1, line, end, text, "periphrasis", category, "X")
+        return entity.mention_issues(m, morph_map)
+
+    assert any("role noun" in i for i in issues(1, 3, "Lo buon maestro"))
+    assert any("role noun" in i for i in issues(2, 1, "Maestro"))  # capitalized vocative
+    assert issues(3, 2, "primo padre") == []  # an ordinal identifies Adam
+    assert issues(4, 3, "l'alto lume", "DEITY") == []  # a standing name of God
+    assert issues(5, 2, "Padre nostro", "DEITY") == []
+
+
 def test_validate_entities_reports_scope_issues_as_soft_with_morph():
     nos, texts = [1], ["Lo duca mio"]
     morph_map = {

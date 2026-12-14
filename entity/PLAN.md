@@ -318,3 +318,10 @@ Built by `entity.py inferno purgatorio paradiso --merge bootstrap gemma4 qwen3.8
 - `index.tsv` regenerated (1,249 entities); [`ARCHITECTURE.md`](ARCHITECTURE.md) §1, §3 (now "How the Committed Data Was Built": seed, two LLM runs, `--merge`), §4, §5 and [`README.md`](README.md) updated; root `ARCHITECTURE.md` updated (`README.md` and `PLAN.md` at the root cite no entity counts); [`CORRECTIONS.md`](CORRECTIONS.md) created; `PREFERRED_FORMS` added so the bare `Francesco` rows read `San Francesco`.
 - Adopted data committed in `58350e8`; `bootstrap/`, `gemma4/`, `qwen3.8fn/` then removed. `--merge` can no longer be rerun; `review.tsv` and `CORRECTIONS.md` keep the decisions, and `make bootstrap` replaces the adopted data with the seed.
 - Open: a person's spot check of `review.tsv`; first-name canonicals from the seed (`Carlo`, `Pietro`, `Giovanni`, `Federico`) are not disambiguated.
+
+### Post-adoption review (done)
+
+- Claude checked the `keep` rows of `review.tsv`, the periphrases kept by default, a 10% sample of the `drop` rows, and every one-word `PERSON` canonical. The fixes are direct TSV edits (`--merge` can no longer run): 119 rows relabeled, 96 dropped; patterns and counts in [`CORRECTIONS.md`](CORRECTIONS.md) §3.
+- Rule 1 extended: `is_role_noun_phrase()` in `dante_corpus/entity.py` reports `PERSON` role nouns that were capitalized or had adjectives (`Maestro`, `Lo buon maestro`, `santo padre`); `mention_issues()` and gazetteer Pass 2 use it, and the 94 rows it reported were dropped.
+- Result: 2,915 mentions, 1,250 entities, `0 hard / 0 soft`; `uv run pytest`: 597 passed. Proper surfaces with more than one canonical: 30 (first names now split by person).
+- Open: a person's spot check; three disputed one-name canonicals (`Carlo` *Par.* 8:72, `Giovanni` *Par.* 4:29, `Arrigo` *Inf.* 6:80).

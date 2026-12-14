@@ -16,7 +16,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 31	7	31	7	Giovanni	proper	PERSON	San Giovanni Battista
 33	5	33	5	inferno	proper	PLACE	Inferno
 35	1	35	1	Francesco	proper	PERSON	San Francesco
-35	2	35	2	Benedetto	proper	PERSON	Benedetto
+35	2	35	2	Benedetto	proper	PERSON	San Benedetto
 35	4	35	4	Augustino	proper	PERSON	Sant'Agostino
 37	0	37	0				
 40	0	40	0				
@@ -31,28 +31,28 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 85	8	85	8	Cristo	proper	DEITY	Gesù Cristo
 87	7	87	7	Cristo	proper	DEITY	Gesù Cristo
 93	5	93	5	Dio	proper	DEITY	Dio
-94	2	94	7	quello amor che primo lì discese	periphrasis	CREATURE	Gabriele
+94	2	94	7	quello amor che primo lì discese	periphrasis	DEITY	Arcangelo Gabriele
 95	3	95	3	Maria	proper	DEITY	Maria Vergine
 98	4	98	6	la beata corte	periphrasis	GROUP	Beati
-100	2	100	3	santo padre	periphrasis	PERSON	Bernardo
-107	2	107	6	colui ch'abbelliva di Maria	periphrasis	PERSON	Bernardo
+100	0	100	0				
+107	2	107	6	colui ch'abbelliva di Maria	periphrasis	PERSON	San Bernardo
 107	6	107	6	Maria	proper	DEITY	Maria Vergine
 108	4	108	5	stella mattutina	periphrasis	ASTRONOMY	Venere
-112	4	112	8	quelli che portò la palma	periphrasis	CREATURE	Gabriele
+112	4	112	8	quelli che portò la palma	periphrasis	DEITY	Arcangelo Gabriele
 113	3	113	3	Maria	proper	DEITY	Maria Vergine
 113	5	113	8	'l Figliuol di Dio	periphrasis	DEITY	Gesù Cristo
 113	8	113	8	Dio	proper	DEITY	Dio
 115	0	115	0				
 119	5	119	5	Agusta	periphrasis	DEITY	Maria Vergine
 120	4	120	4	rosa	proper	PLACE	Candida rosa
-124	4	124	6	quel padre vetusto	periphrasis	PERSON	San Pietro
+124	0	124	0				
 125	2	125	3	Santa Chiesa	proper	GROUP	Chiesa
 125	6	125	6	Cristo	proper	DEITY	Gesù Cristo
 126	3	126	5	questo fior venusto	periphrasis	PLACE	Candida rosa
 127	2	127	8	quei che vide tutti i tempi gravi	periphrasis	PERSON	Giovanni Evangelista
 128	5	128	7	la bella sposa	periphrasis	GROUP	Chiesa
 132	1	132	6	la gente ingrata, mobile e retrosa	periphrasis	GROUP	Ebrei
-133	4	133	4	Pietro	proper	PERSON	Pietro
+133	4	133	4	Pietro	proper	PERSON	San Pietro
 133	7	133	7	Anna	proper	PERSON	Anna
 136	4	136	7	maggior padre di famiglia	periphrasis	PERSON	Adamo
 137	2	137	2	Lucia	proper	PERSON	Santa Lucia

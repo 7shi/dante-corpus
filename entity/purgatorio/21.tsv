@@ -18,14 +18,14 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 50	4	50	6	figlia di Taumante	periphrasis	DEITY	Iride
 50	6	50	6	Taumante	proper	PERSON	Taumante
 54	4	54	6	vicario di Pietro	periphrasis	CREATURE	Angelo portiere
-54	6	54	6	Pietro	proper	PERSON	Pietro
+54	6	54	6	Pietro	proper	PERSON	San Pietro
 55	0	55	0				
 58	0	58	0				
 61	0	61	0				
 64	0	64	0				
 72	2	72	3	quel Segnor	periphrasis	DEITY	Dio
 73	0	73	0				
-76	2	76	4	'l savio duca	periphrasis	PERSON	Virgilio
+76	0	76	0				
 79	0	79	0				
 82	6	82	6	Tito	proper	PERSON	Tito
 83	2	83	3	sommo rege	periphrasis	DEITY	Dio

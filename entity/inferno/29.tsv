@@ -25,7 +25,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 91	1	91	1	Latin	demonym	GROUP	Latini
 96	5	96	5	'nferno	proper	PLACE	Inferno
 97	0	97	0				
-100	1	100	3	Lo buon maestro	periphrasis	PERSON	Virgilio
+100	0	100	0				
 109	4	109	4	Arezzo	proper	PLACE	Arezzo
 109	6	109	6	Albero	proper	PERSON	Albero
 109	8	109	8	Siena	proper	PLACE	Siena
@@ -34,7 +34,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 122	6	122	6	sanese	demonym	GROUP	Senesi
 123	4	123	4	francesca	proper	PERSON	Francesca da Rimini
 125	7	125	7	Stricca	proper	PERSON	Stricca
-127	2	127	2	Niccolò	proper	PERSON	Niccolò
+127	2	127	2	Niccolò	proper	PERSON	Niccolò de' Salimbeni
 131	1	131	3	Caccia d'Ascian	proper	PERSON	Caccia d'Ascian
 132	3	132	3	Abbagliato	proper	PERSON	Abbagliato
 134	3	134	3	Sanesi	demonym	GROUP	Senesi

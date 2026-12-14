@@ -6,7 +6,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 22	6	22	6	Beatrice	proper	PERSON	Beatrice
 25	0	25	0				
 28	0	28	0				
-31	3	31	5	il foco benedetto	periphrasis	PERSON	San Pietro
+31	0	31	0				
 34	7	34	8	gran viro	periphrasis	PERSON	San Pietro
 35	3	35	4	Nostro Segnor	periphrasis	DEITY	Gesù Cristo
 40	0	40	0				
@@ -31,7 +31,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 113	6	113	6	Dio	proper	DEITY	Dio
 113	6	113	7	Dio laudamo	proper	WORK	Te Deum
 115	0	115	0				
-124	2	124	3	santo padre	periphrasis	PERSON	Pietro
+124	0	124	0				
 130	8	130	8	Dio	proper	DEITY	Dio
 136	2	136	2	Moïsè	proper	PERSON	Mosè
 136	7	136	7	salmi	proper	WORK	Salmi
@@ -41,4 +41,4 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 140	2	140	8	una essenza sì una e sì trina	periphrasis	DEITY	Trinità
 144	3	144	5	l'evangelica dottrina	periphrasis	WORK	Vangelo
 145	0	145	0				
-153	1	153	3	l'appostolico lume	periphrasis	PERSON	Pietro
+153	0	153	0				

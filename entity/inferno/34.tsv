@@ -18,7 +18,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 58	0	58	0				
 61	1	61	8	Quell' anima là sù c'ha maggior pena	periphrasis	PERSON	Giuda Iscariota
 62	5	62	6	Giuda Scarïotto	proper	PERSON	Giuda Iscariota
-65	8	65	8	Bruto	proper	PERSON	Bruto
+65	8	65	8	Bruto	proper	PERSON	Marco Giunio Bruto
 67	5	67	5	Cassio	proper	PERSON	Cassio
 68	0	68	0				
 70	0	70	0				

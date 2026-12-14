@@ -2,7 +2,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 1	0	1	0				
 7	0	7	0				
 16	0	16	0				
-25	4	25	5	dolce padre	periphrasis	PERSON	Virgilio
+25	0	25	0				
 29	1	29	4	la famiglia del cielo	periphrasis	GROUP	Angeli
 31	0	31	0				
 34	5	34	7	l'angel benedetto	periphrasis	CREATURE	Angelo della misericordia

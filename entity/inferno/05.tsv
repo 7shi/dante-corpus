@@ -14,11 +14,11 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 36	3	36	5	la virtù divina	periphrasis	DEITY	Dio
 37	0	37	0				
 40	0	40	0				
-50	5	50	5	Maestro	periphrasis	PERSON	Virgilio
+50	0	50	0				
 54	2	54	5	imperadrice di molte favelle	periphrasis	PERSON	Semiramide
 55	0	55	0				
 58	3	58	3	Semiramìs	proper	PERSON	Semiramide
-59	4	59	4	Nino	proper	PERSON	Nino
+59	4	59	4	Nino	proper	PERSON	Nino re d'Assiria
 60	2	60	7	la terra che 'l Soldan corregge	periphrasis	PLACE	Egitto
 60	5	60	6	'l Soldan	periphrasis	PERSON	Sultano d'Egitto
 61	4	61	8	colei che s'ancise amorosa	periphrasis	PERSON	Didone
@@ -29,7 +29,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 67	2	67	2	Parìs	proper	PERSON	Paride
 67	3	67	3	Tristano	proper	PERSON	Tristano
 70	0	70	0				
-73	3	73	3	Poeta	periphrasis	PERSON	Virgilio
+73	0	73	0				
 76	0	76	0				
 79	0	79	0				
 85	8	85	8	Dido	proper	PERSON	Didone

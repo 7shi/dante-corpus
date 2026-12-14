@@ -48,7 +48,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 95	6	95	6	Casalodi	proper	GROUP	Casalodi
 96	2	96	2	Pinamonte	proper	PERSON	Pinamonte
 97	0	97	0				
-100	3	100	3	Maestro	periphrasis	PERSON	Virgilio
+100	0	100	0				
 103	0	103	0				
 106	4	107	8	Quel che da la gota porge la barba in su le spalle brune	periphrasis	PERSON	Euripilo
 108	3	108	3	Grecia	proper	PLACE	Grecia

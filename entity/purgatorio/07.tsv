@@ -31,7 +31,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 82	1	82	2	Salve, Regina	proper	WORK	Salve Regina
 86	3	86	3	Mantoan	periphrasis	PERSON	Sordello
 88	0	88	0				
-94	1	94	1	Rodolfo	proper	PERSON	Rodolfo
+94	1	94	1	Rodolfo	proper	PERSON	Rodolfo I d'Asburgo
 95	6	95	6	Italia	proper	PLACE	Italia
 99	2	99	2	Molta	proper	PLACE	Moldava
 99	4	99	4	Albia	proper	PLACE	Elba (fiume)
@@ -46,18 +46,18 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 113	3	113	6	colui dal maschio naso	periphrasis	PERSON	Carlo I d'Angiò
 116	1	116	7	lo giovanetto che retro a lui siede	periphrasis	PERSON	Alfonso III d'Aragona
 119	1	119	1	Iacomo	proper	PERSON	Giacomo II d'Aragona
-119	3	119	3	Federigo	proper	PERSON	Federigo
+119	3	119	3	Federigo	proper	PERSON	Federico III d'Aragona
 123	1	123	4	quei che la dà	periphrasis	DEITY	Dio
-125	7	125	7	Pier	proper	PERSON	Pier
+125	7	125	7	Pier	proper	PERSON	Pietro III d'Aragona
 126	2	126	2	Puglia	proper	PLACE	Puglia
 126	4	126	4	Proenza	proper	PLACE	Provenza
-128	4	128	4	Beatrice	proper	PERSON	Beatrice
+128	4	128	4	Beatrice	proper	PERSON	Beatrice di Provenza
 128	6	128	6	Margherita	proper	PERSON	Margherita
 129	1	129	1	Costanza	proper	PERSON	Costanza di Svevia
 130	2	130	7	il re de la semplice vita	periphrasis	PERSON	Arrigo d'Inghilterra
 131	4	131	6	Arrigo d'Inghilterra	proper	PERSON	Arrigo d'Inghilterra
 133	1	134	3	Quel che più basso tra costor s'atterra guardando in suso	periphrasis	PERSON	Guglielmo VII di Monferrato
-134	5	134	5	Guiglielmo	proper	PERSON	Guiglielmo
+134	5	134	5	Guiglielmo	proper	PERSON	Guglielmo VII di Monferrato
 135	4	135	4	Alessandria	proper	PLACE	Alessandria
 136	3	136	3	Monferrato	proper	PLACE	Monferrato
 136	5	136	5	Canavese	proper	PLACE	Canavese

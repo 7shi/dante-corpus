@@ -21,7 +21,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 46	2	46	3	Santa Chiesa	proper	GROUP	Chiesa
 47	1	47	1	Gabrïel	proper	DEITY	Arcangelo Gabriele
 47	3	47	3	Michel	proper	DEITY	Arcangelo Michele
-48	2	48	7	l'altro che Tobia rifece sano	periphrasis	CREATURE	Raffaele
+48	2	48	7	l'altro che Tobia rifece sano	periphrasis	DEITY	Arcangelo Raffaele
 48	5	48	5	Tobia	proper	PERSON	Tobia
 49	3	49	3	Timeo	proper	WORK	Timeo (Platone)
 52	0	52	0				

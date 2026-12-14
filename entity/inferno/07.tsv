@@ -19,7 +19,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 40	0	40	0				
 43	0	43	0				
 46	0	46	0				
-49	3	49	3	Maestro	periphrasis	PERSON	Virgilio
+49	0	49	0				
 52	0	52	0				
 55	0	55	0				
 58	0	58	0				
@@ -38,7 +38,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 106	8	106	8	Stige	proper	PLACE	Stige
 109	0	109	0				
 112	0	112	0				
-115	1	115	3	Lo buon maestro	periphrasis	PERSON	Virgilio
+115	0	115	0				
 121	0	121	0				
 125	0	125	0				
 127	0	127	0				

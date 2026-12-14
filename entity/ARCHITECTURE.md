@@ -14,7 +14,7 @@ For related documents:
 
 ## 1. Purpose & Design Boundaries
 
-The Entity Mention Layer captures token-addressed, multi-line capable entity mentions across all 100 cantos of Dante's *Divina Commedia* (**3,011 verified mentions** across **1,249 distinct canonical entities**, `0 hard / 0 soft` violations), served with **zero model calls at query time**.
+The Entity Mention Layer captures token-addressed, multi-line capable entity mentions across all 100 cantos of Dante's *Divina Commedia* (**2,915 verified mentions** across **1,250 distinct canonical entities**, `0 hard / 0 soft` violations), served with **zero model calls at query time**.
 
 ### Why `entity/` Exists Alongside `proper_noun/` and `np/`
 - **`proper_noun/`** is a standalone, line-by-line LLM extraction of literal proper nouns. It stores raw surface strings without token coordinates, excludes periphrases/epithets, and has no runtime reader in `dante_corpus/`.
@@ -29,11 +29,11 @@ The Entity Mention Layer captures token-addressed, multi-line capable entity men
 - `entity/` is independent of Layer 5 (`skel/`): neither layer imports or reads the other.
 
 ### Scope Rules
-These rules decide what counts as a mention; the LLM prompt ([`PROMPT.md`](PROMPT.md)) states the same rules. The mechanical ones are code in `dante_corpus/entity.py`: `trim_span()` (span boundaries), `mention_issues()` (role/deictic periphrases, composite or lowercase canonicals, spans opening with a preposition), and `is_non_name_group()`. `validate_entities()` reports `mention_issues()` as soft violations (`tag`) when given `morph/` rows, as `--check` and the LLM gate do.
+These rules decide what counts as a mention; the LLM prompt ([`PROMPT.md`](PROMPT.md)) states the same rules. The mechanical ones are code in `dante_corpus/entity.py`: `trim_span()` (span boundaries), `mention_issues()` (role/deictic periphrases, composite or lowercase canonicals, spans opening with a preposition), `is_role_noun_phrase()` (a `PERSON` role noun with adjectives, in any case), and `is_non_name_group()`. `validate_entities()` reports `mention_issues()` as soft violations (`tag`) when given `morph/` rows, as `--check` and the LLM gate do.
 
 | Case | Rule |
 | :--- | :--- |
-| Role nouns and deictic/anaphoric descriptions (`'l duca mio`, `la mia donna`, `'l poeta`, `quel di mezzo`, `l'idropico`) | Excluded: a periphrasis is a mention only if the span alone identifies its referent, without knowing the speaker or the scene (the coreference non-goal above) |
+| Role nouns and deictic/anaphoric descriptions (`'l duca mio`, `la mia donna`, `'l poeta`, `quel di mezzo`, `l'idropico`; also capitalized vocatives and adjective phrases such as `Maestro`, `Lo buon maestro`, `santo padre`, `la benedetta fiamma`) | Excluded: a periphrasis is a mention only if the span alone identifies its referent, without knowing the speaker or the scene (the coreference non-goal above) |
 | Common cosmological nouns (`sole`, `luna`, `terra`, `cielo`, `mondo`) | `proper` / `ASTRONOMY` only where the `proper_noun/` seed has them; periphrases of the Sun, Moon, or Earth and named planets, constellations, and heavens are mentions |
 | Expressions referring to two or more individuals (`tre donne benedette`, `li primi parenti`) | Excluded; named peoples, families, orders, and groups remain `GROUP` |
 | A demonym naming one person (`'l Mantoan` → Sordello, `quel Greco` → Omero, `il Guasco` → Clemente V) | `periphrasis` / `PERSON` with that person's canonical |
@@ -58,11 +58,12 @@ Every mention's `text` must match `dante_corpus.entity.expected_span_text()` det
 
 ## 3. How the Committed Data Was Built
 
-The committed `entity/<canticle>/NN.tsv` files (December 2026) were built in three steps:
+The committed `entity/<canticle>/NN.tsv` files (December 2026) were built in four steps:
 
 1. **Seed**: the deterministic `--bootstrap` pipeline (§3.1; 2,116 mentions after the Pass 2 POS filter).
 2. **Two independent LLM runs** over all 100 cantos through `EntityAdapter` (§4), each seeded with the bootstrap rows: `gemma-4-31b-it` (3,856 mentions) and `Qwen3.8-Flash-Next` (3,550).
-3. **Merge** (§3.2): `entity.py --merge` aligns the three sets, applies the scope rules, and settles the remaining rows with the review table `entity/review.tsv`.
+3. **Merge** (§3.2): `entity.py --merge` aligns the three sets, applies the scope rules, and settles the remaining rows with the review table `entity/review.tsv` (3,011 mentions).
+4. **Post-adoption review**: direct edits of the TSVs that give one-name canonicals the person they denote, fix referents and planet/god categories, and drop the role nouns that the extended `is_role_noun_phrase()` rule reports (2,915 mentions; [`CORRECTIONS.md`](CORRECTIONS.md) §3).
 
 The comparison sets were working copies and are not kept in the repository; `review.tsv` and [`CORRECTIONS.md`](CORRECTIONS.md) record every decision. Rerunning `make -C entity bootstrap` therefore **replaces the adopted data with the seed only**.
 
@@ -134,9 +135,9 @@ uv run entity/entity.py inferno purgatorio paradiso --merge bootstrap gemma4 qwe
 - **Overlaps** (`resolve_overlaps()`): of identical spans, or overlapping rows of one entity, the best-ranked row is kept (seed, then `A`, `C`, single-model; reviewed rows first; then the shorter).
 
 ### Corpus Breakdown (Current Frozen State)
-- **Total**: 3,011 mentions (76 multi-line), 1,249 distinct canonical entities
-- **By `mention_type`**: `proper` (1,972), `periphrasis` (885), `demonym` (154)
-- **By `category`**: `PERSON` (1,122), `PLACE` (741), `DEITY` (549), `GROUP` (256), `CREATURE` (165), `ASTRONOMY` (110), `WORK` (49), `OTHER` (19)
+- **Total**: 2,915 mentions (75 multi-line), 1,250 distinct canonical entities
+- **By `mention_type`**: `proper` (1,972), `periphrasis` (789), `demonym` (154)
+- **By `category`**: `PERSON` (1,022), `PLACE` (743), `DEITY` (546), `GROUP` (256), `CREATURE` (161), `ASTRONOMY` (119), `WORK` (49), `OTHER` (19)
 
 ---
 

@@ -42,8 +42,8 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 106	0	106	0				
 109	6	109	8	la fredda crosta	periphrasis	PLACE	Cocito
 115	0	115	0				
-118	6	118	6	Alberigo	proper	PERSON	Alberigo
-119	3	119	9	quel da le frutta del mal orto	periphrasis	PERSON	Alberigo
+118	6	118	6	Alberigo	proper	PERSON	Frate Alberigo
+119	3	119	9	quel da le frutta del mal orto	periphrasis	PERSON	Frate Alberigo
 121	0	121	0				
 122	0	122	0				
 124	5	124	5	Tolomea	proper	PLACE	Tolomea

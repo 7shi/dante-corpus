@@ -24,12 +24,12 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 82	4	82	4	Chiesa	proper	GROUP	Chiesa
 83	7	83	7	Dio	proper	DEITY	Dio
 85	0	85	0				
-88	1	88	1	Pier	proper	PERSON	Pier
+88	1	88	1	Pier	proper	PERSON	San Pietro
 90	2	90	2	Francesco	proper	PERSON	San Francesco
 94	2	94	2	Iordan	proper	PLACE	Giordano
 95	8	95	8	Dio	proper	DEITY	Dio
 97	0	97	0				
-100	1	100	3	La dolce donna	periphrasis	PERSON	Beatrice
+100	0	100	0				
 110	9	111	4	'l segno che segue il Tauro	periphrasis	ASTRONOMY	Gemelli
 111	4	111	4	Tauro	proper	ASTRONOMY	Toro
 112	2	112	3	glorïose stelle	periphrasis	ASTRONOMY	Gemelli
@@ -46,5 +46,5 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 142	6	142	6	Iperïone	proper	DEITY	Iperione
 144	6	144	6	Maia	proper	DEITY	Maia
 144	8	144	8	Dïone	proper	DEITY	Dione
-145	7	145	7	Giove	proper	DEITY	Giove
+145	7	145	7	Giove	proper	ASTRONOMY	Giove
 152	6	152	6	Gemelli	proper	ASTRONOMY	Gemelli

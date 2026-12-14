@@ -11,7 +11,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 34	0	34	0				
 37	0	37	0				
 40	0	40	0				
-44	2	44	3	dolce padre	periphrasis	PERSON	Virgilio
+44	0	44	0				
 46	0	46	0				
 49	0	49	0				
 52	0	52	0				

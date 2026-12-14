@@ -15,7 +15,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 38	5	38	7	la bella guancia	periphrasis	PERSON	Eva
 40	3	40	8	quel che, forato da la lancia	periphrasis	DEITY	Gesù Cristo
 45	2	45	10	quel valor che l'uno e l'altro fece	periphrasis	DEITY	Dio
-48	5	48	7	la quinta luce	periphrasis	PERSON	Salomone
+48	0	48	0				
 49	0	49	0				
 54	4	54	6	il nostro Sire	periphrasis	DEITY	Dio
 55	2	55	4	quella viva luce	periphrasis	DEITY	Gesù Cristo

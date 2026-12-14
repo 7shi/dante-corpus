@@ -1,11 +1,11 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
-2	1	2	3	la benedetta fiamma	periphrasis	PERSON	Tommaso d'Aquino
+2	0	2	0				
 7	5	7	6	nostre muse	proper	DEITY	Muse
 12	2	12	2	Iunone	proper	DEITY	Giunone
 17	5	17	5	Dio	proper	DEITY	Dio
 17	7	17	7	Noè	proper	PERSON	Noè
 28	4	28	9	l'una de le luci nove	periphrasis	PERSON	Bonaventura
-32	6	32	8	l'altro duca	periphrasis	PERSON	San Domenico
+32	0	32	0				
 34	0	34	0				
 37	1	37	4	L'essercito di Cristo	periphrasis	GROUP	Chiesa
 37	4	37	4	Cristo	proper	DEITY	Gesù Cristo
@@ -17,14 +17,14 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 56	4	56	4	cristiana	demonym	GROUP	Cristiani
 56	5	56	7	il santo atleta	periphrasis	PERSON	San Domenico
 58	0	58	0				
-62	8	62	8	Fede	proper	PERSON	Fede
+62	8	62	8	Fede	proper	DEITY	Fede
 70	1	70	1	Domenico	proper	PERSON	San Domenico
 71	7	71	7	Cristo	proper	DEITY	Gesù Cristo
 73	7	73	7	Cristo	proper	DEITY	Gesù Cristo
 75	7	75	7	Cristo	proper	DEITY	Gesù Cristo
 76	0	76	0				
 79	5	79	5	Felice	proper	PERSON	Felice
-80	5	80	5	Giovanna	proper	PERSON	Giovanna
+80	5	80	5	Giovanna	proper	PERSON	Giovanna d'Aza
 83	4	83	4	Ostïense	proper	PERSON	Enrico di Susa (Ostiense)
 83	7	83	7	Taddeo	proper	PERSON	Taddeo
 93	6	93	6	Dei	proper	DEITY	Dio

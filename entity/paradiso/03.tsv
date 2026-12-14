@@ -1,7 +1,7 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 1	0	1	0				
 18	2	18	11	quel ch'accese amor tra l'omo e 'l fonte	periphrasis	PERSON	Narciso
-23	5	23	7	la dolce guida	periphrasis	PERSON	Beatrice
+23	0	23	0				
 25	0	25	0				
 32	2	32	4	la verace luce	periphrasis	DEITY	Dio
 37	2	37	4	ben creato spirito	periphrasis	PERSON	Piccarda
@@ -22,7 +22,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 98	1	98	3	donna più sù	periphrasis	PERSON	Santa Chiara
 103	0	103	0				
 108	1	108	1	Iddio	proper	DEITY	Dio
-109	2	109	4	quest' altro splendor	periphrasis	PERSON	Costanza d'Altavilla
+109	0	109	0				
 115	0	115	0				
 118	8	118	8	Costanza	proper	PERSON	Costanza d'Altavilla
 119	3	119	6	secondo vento di Soave	periphrasis	PERSON	Enrico VI

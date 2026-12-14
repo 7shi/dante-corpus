@@ -5,7 +5,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 22	4	22	5	celeste regno	periphrasis	PLACE	Paradiso
 26	3	26	3	grifon	proper	CREATURE	Grifone
 26	5	26	7	il benedetto carco	periphrasis	PERSON	Beatrice
-28	1	28	3	La bella donna	periphrasis	PERSON	Matelda
+28	0	28	0				
 29	2	29	2	Stazio	proper	PERSON	Stazio
 32	3	32	7	quella ch'al serpente crese	periphrasis	PERSON	Eva
 32	6	32	6	serpente	proper	CREATURE	Serpente
@@ -20,9 +20,9 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 61	0	61	0				
 65	6	65	6	Siringa	proper	CREATURE	Siringa
 70	0	70	0				
-76	1	76	1	Pietro	proper	PERSON	Pietro
-76	3	76	3	Giovanni	proper	PERSON	Giovanni
-76	5	76	5	Iacopo	proper	PERSON	Iacopo
+76	1	76	1	Pietro	proper	PERSON	San Pietro
+76	3	76	3	Giovanni	proper	PERSON	Giovanni Evangelista
+76	5	76	5	Iacopo	proper	PERSON	San Giacomo
 80	3	80	3	Moïsè	proper	PERSON	Mosè
 80	6	80	6	Elia	proper	PERSON	Elia
 85	8	85	8	Beatrice	proper	PERSON	Beatrice

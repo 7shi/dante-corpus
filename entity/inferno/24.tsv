@@ -17,7 +17,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 61	0	61	0				
 64	0	64	0				
 67	0	67	0				
-72	4	72	4	Maestro	periphrasis	PERSON	Virgilio
+72	0	72	0				
 76	0	76	0				
 79	0	79	0				
 85	5	85	5	Libia	proper	PLACE	Libia

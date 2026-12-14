@@ -30,7 +30,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 69	4	69	4	Euro	proper	DEITY	Euro
 70	3	70	3	Tifeo	proper	CREATURE	Tifeo
 72	5	72	5	Carlo	proper	PERSON	Carlo
-72	8	72	8	Ridolfo	proper	PERSON	Ridolfo
+72	8	72	8	Ridolfo	proper	PERSON	Rodolfo I d'Asburgo
 75	2	75	2	Palermo	proper	PLACE	Palermo
 77	5	77	5	Catalogna	proper	PLACE	Catalogna
 82	0	82	0				

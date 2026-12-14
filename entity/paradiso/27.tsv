@@ -7,8 +7,8 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 7	0	7	0				
 8	0	8	0				
 9	0	9	0				
-14	3	14	3	Iove	proper	DEITY	Giove
-14	7	14	7	Marte	proper	DEITY	Marte
+14	3	14	3	Iove	proper	ASTRONOMY	Giove
+14	7	14	7	Marte	proper	ASTRONOMY	Marte
 16	0	16	0				
 24	5	24	7	Figliuol di Dio	proper	DEITY	Gesù Cristo
 26	8	27	5	'l perverso che cadde di qua sù	periphrasis	CREATURE	Lucifero
@@ -17,7 +17,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 36	3	36	5	la supprema possanza	periphrasis	DEITY	Dio
 40	3	40	6	la sposa di Cristo	periphrasis	GROUP	Chiesa
 40	6	40	6	Cristo	proper	DEITY	Gesù Cristo
-41	5	41	5	Lin	proper	PERSON	Lin
+41	5	41	5	Lin	proper	PERSON	Papa Lino
 41	9	41	9	Cleto	proper	PERSON	Cleto
 44	2	44	2	Sisto	proper	PERSON	Sisto
 44	4	44	4	Pïo	proper	PERSON	Papa Pio I
@@ -29,7 +29,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 58	4	58	4	Caorsini	demonym	GROUP	Caorsini
 58	6	58	6	Guaschi	demonym	GROUP	Guasconi
 61	2	61	4	l'alta provedenza	periphrasis	DEITY	Dio
-61	7	61	7	Scipio	proper	PERSON	Scipione
+61	7	61	7	Scipio	proper	PERSON	Scipione l'Africano
 62	3	62	3	Roma	proper	PLACE	Roma
 69	2	69	5	la capra del ciel	periphrasis	ASTRONOMY	Capricorno
 69	7	69	7	sol	proper	ASTRONOMY	Sole

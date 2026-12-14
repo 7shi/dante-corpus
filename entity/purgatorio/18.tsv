@@ -1,8 +1,8 @@
 start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 2	1	2	3	l'alto dottore	periphrasis	PERSON	Virgilio
-7	2	7	4	quel padre verace	periphrasis	PERSON	Virgilio
-10	3	10	3	Maestro	periphrasis	PERSON	Virgilio
-13	4	13	6	dolce padre caro	periphrasis	PERSON	Virgilio
+7	0	7	0				
+10	0	10	0				
+13	0	13	0				
 16	0	16	0				
 19	0	19	0				
 22	0	22	0				
