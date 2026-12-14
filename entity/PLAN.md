@@ -313,7 +313,8 @@ Built by `entity.py inferno purgatorio paradiso --merge bootstrap gemma4 qwen3.8
 - Create `entity/CORRECTIONS.md` with pattern summaries (rule pass with counts; review-table decisions by pattern), in the format of `../skel/CORRECTIONS.md`.
 - Remove `entity/bootstrap/`, `entity/gemma4/`, and `entity/qwen3.8fn/` after the adopted data is committed.
 
-#### Phase 6 status
+#### Phase 6 result (done)
 
-- Done: `index.tsv` regenerated (1,249 entities); [`ARCHITECTURE.md`](ARCHITECTURE.md) §1, §3 (now "How the Committed Data Was Built": seed, two LLM runs, `--merge`), §4, §5 and [`README.md`](README.md) updated; root `ARCHITECTURE.md` updated (`README.md` and `PLAN.md` at the root cite no entity counts); [`CORRECTIONS.md`](CORRECTIONS.md) created; `PREFERRED_FORMS` added so the bare `Francesco` rows read `San Francesco`.
-- Pending: a person's spot check of `review.tsv`; commit; then removal of `bootstrap/`, `gemma4/`, `qwen3.8fn/` (after that, `--merge` can no longer be rerun; `make bootstrap` replaces the adopted data with the seed).
+- `index.tsv` regenerated (1,249 entities); [`ARCHITECTURE.md`](ARCHITECTURE.md) §1, §3 (now "How the Committed Data Was Built": seed, two LLM runs, `--merge`), §4, §5 and [`README.md`](README.md) updated; root `ARCHITECTURE.md` updated (`README.md` and `PLAN.md` at the root cite no entity counts); [`CORRECTIONS.md`](CORRECTIONS.md) created; `PREFERRED_FORMS` added so the bare `Francesco` rows read `San Francesco`.
+- Adopted data committed in `58350e8`; `bootstrap/`, `gemma4/`, `qwen3.8fn/` then removed. `--merge` can no longer be rerun; `review.tsv` and `CORRECTIONS.md` keep the decisions, and `make bootstrap` replaces the adopted data with the seed.
+- Open: a person's spot check of `review.tsv`; first-name canonicals from the seed (`Carlo`, `Pietro`, `Giovanni`, `Federico`) are not disambiguated.
