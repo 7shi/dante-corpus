@@ -2,7 +2,6 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 3	0	3	0				
 7	2	7	4	'l bue cicilian	periphrasis	OTHER	Toro di Falaride
 20	7	20	7	lombardo	demonym	GROUP	Lombardi
-21	2	21	2	Istra	proper	PLACE	Istria
 25	7	25	8	mondo cieco	periphrasis	PLACE	Inferno
 26	5	27	1	dolce terra latina	periphrasis	PLACE	Italia
 28	3	28	3	Romagnuoli	demonym	GROUP	Romagnoli

@@ -14,7 +14,7 @@ For related documents:
 
 ## 1. Purpose & Design Boundaries
 
-The Entity Mention Layer captures token-addressed, multi-line capable entity mentions across all 100 cantos of Dante's *Divina Commedia* (**2,896 verified mentions** across **1,240 distinct canonical entities**, `0 hard / 0 soft` violations), served with **zero model calls at query time**.
+The Entity Mention Layer captures token-addressed, multi-line capable entity mentions across all 100 cantos of Dante's *Divina Commedia* (**2,894 verified mentions** across **1,239 distinct canonical entities**, `0 hard / 0 soft` violations), served with **zero model calls at query time**.
 
 ### Why `entity/` Exists Alongside `proper_noun/` and `np/`
 - **`proper_noun/`** is a standalone, line-by-line LLM extraction of literal proper nouns. It stores raw surface strings without token coordinates, excludes periphrases/epithets, and has no runtime reader in `dante_corpus/`.
@@ -34,7 +34,7 @@ These rules decide what counts as a mention; the LLM prompt ([`PROMPT.md`](PROMP
 | Case | Rule |
 | :--- | :--- |
 | Role nouns and deictic/anaphoric descriptions (`'l duca mio`, `la mia donna`, `'l poeta`, `quel di mezzo`, `l'idropico`; also capitalized vocatives and adjective phrases such as `Maestro`, `Lo buon maestro`, `santo padre`, `la benedetta fiamma`; a demonstrative + one word such as `quel da Lucca`, `quel di Spagna`) | Excluded: a periphrasis is a mention only if the span alone identifies its referent, without knowing the speaker or the scene (the coreference non-goal above) |
-| Common cosmological nouns (`sole`, `luna`, `terra`, `cielo`, `mondo`) | `proper` / `ASTRONOMY` only where the `proper_noun/` seed has them; periphrases of the Sun, Moon, or Earth and named planets, constellations, and heavens are mentions |
+| Common cosmological nouns (`sole`, `luna`, `terra`, `cielo`, `mondo`) | `proper` / `ASTRONOMY` (or `PLACE` for `cielo`) only where the adopted data has them, which follows the `proper_noun/` seed the merge used; the current `proper_noun/` excludes these lowercase nouns (and `inferno`, `paradiso`, `purgatorio`, `limbo`), so a new `--bootstrap` would not seed them; periphrases of the Sun, Moon, or Earth and named planets, constellations, and heavens are mentions |
 | Expressions referring to two or more individuals (`tre donne benedette`, `li primi parenti`) | Excluded; named peoples, families, orders, and groups remain `GROUP` |
 | A demonym naming one person | Alone (`'l Mantoan`, `quel Greco`, `il Guasco`): excluded as a role noun. With other words (`gran Lombardo` → Bartolomeo della Scala): `periphrasis` / `PERSON` with that person's canonical |
 | Span boundaries | `proper` / `demonym`: the name only, without articles or prepositions; `periphrasis`: the full noun phrase without a leading preposition |
@@ -63,7 +63,7 @@ The committed `entity/<canticle>/NN.tsv` files (December 2026) were built in fou
 1. **Seed**: the deterministic `--bootstrap` pipeline (§3.1; 2,115 mentions after the Pass 2 POS filter).
 2. **Two independent LLM runs** over all 100 cantos through `EntityAdapter` (§4), each seeded with the bootstrap rows: `gemma-4-31b-it` (3,856 mentions) and `Qwen3.8-Flash-Next` (3,550).
 3. **Merge** (§3.2): `entity.py --merge` aligns the three sets, applies the scope rules, and settles the remaining rows with the review table `entity/review.tsv` (3,011 mentions).
-4. **Post-adoption review**: direct edits of the TSVs that give one-name canonicals the person they denote, fix referents and planet/god categories, and drop the role nouns, lone demonyms, and `quel di X` descriptions that the extended `is_role_noun_phrase()` rule reports (2,896 mentions; [`CORRECTIONS.md`](CORRECTIONS.md) §3).
+4. **Post-adoption review**: direct edits of the TSVs that give one-name canonicals the person they denote, fix referents and planet/god categories, and drop the role nouns, lone demonyms, and `quel di X` descriptions that the extended `is_role_noun_phrase()` rule reports (2,894 mentions; [`CORRECTIONS.md`](CORRECTIONS.md) §3).
 
 The comparison sets were working copies and are not kept in the repository; `review.tsv` and [`CORRECTIONS.md`](CORRECTIONS.md) record every decision. Rerunning `make -C entity bootstrap` therefore **replaces the adopted data with the seed only**.
 
@@ -135,9 +135,9 @@ uv run entity/entity.py inferno purgatorio paradiso --merge bootstrap gemma4 qwe
 - **Overlaps** (`resolve_overlaps()`): of identical spans, or overlapping rows of one entity, the best-ranked row is kept (seed, then `A`, `C`, single-model; reviewed rows first; then the shorter).
 
 ### Corpus Breakdown (Current Frozen State)
-- **Total**: 2,896 mentions (75 multi-line), 1,240 distinct canonical entities
-- **By `mention_type`**: `proper` (1,972), `periphrasis` (770), `demonym` (154)
-- **By `category`**: `PERSON` (1,001), `PLACE` (743), `DEITY` (546), `GROUP` (258), `CREATURE` (161), `ASTRONOMY` (119), `WORK` (49), `OTHER` (19)
+- **Total**: 2,894 mentions (75 multi-line), 1,239 distinct canonical entities
+- **By `mention_type`**: `proper` (1,970), `periphrasis` (770), `demonym` (154)
+- **By `category`**: `PERSON` (1,001), `PLACE` (742), `DEITY` (546), `GROUP` (258), `CREATURE` (161), `ASTRONOMY` (118), `WORK` (49), `OTHER` (19)
 
 ---
 
