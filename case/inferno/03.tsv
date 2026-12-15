@@ -50,7 +50,6 @@ line	token	word	case
 43	2	io	nominative
 43	4	che	nominative
 44	2	lor	ablative
-44	3	che	nominative
 44	5	li	accusative
 45	2	Dicerolti	dative
 46	1	Questi	nominative
@@ -58,6 +57,7 @@ line	token	word	case
 50	4	li	accusative
 51	4	lor	ablative
 52	2	io	nominative
+52	3	che	nominative
 53	1	che	nominative
 54	5	mi	dative
 55	3	le	ablative

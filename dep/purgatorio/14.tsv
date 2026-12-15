@@ -888,11 +888,11 @@ line	token	word	deprel	head_line	head_token
 122	3	nome	nsubj	121	5
 122	4	tuo	det:poss	122	3
 122	5	da	case	122	6
-122	6	che	obl	122	10
+122	6	che	mark	122	10
 122	7	più	advmod	122	10
 122	8	non	advmod	122	10
 122	9	s'	expl	122	10
-122	10	aspetta	acl:relcl	122	3
+122	10	aspetta	advcl	121	5
 123	1	chi	obj	122	10
 123	2	far	xcomp	123	4
 123	3	lo	obj	123	2

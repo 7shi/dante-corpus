@@ -100,8 +100,9 @@ line	token	word	role	arg_line	arg_token
 35	7	farò	subj	35	5
 35	7	farò	obj	35	8
 35	7	farò	iobj	35	6
-36	8	riguarde	subj	36	5
+36	8	riguarde	subj	0	0
 36	8	riguarde	obj	36	7
+36	8	riguarde	obl:da	36	5
 37	6	è	subj	37	5
 37	6	è	obl:a	37	4
 37	6	è	obl:in	37	9

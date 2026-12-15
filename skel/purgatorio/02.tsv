@@ -174,10 +174,10 @@ line	token	word	role	arg_line	arg_token
 66	6	parrà	attr	66	7
 66	6	parrà	obl	66	5
 67	8	accorte	subj	67	3
+67	8	accorte	ccomp	68	6
 67	8	accorte	obl	67	5
 68	6	era	subj	68	5
 68	6	era	attr	68	8
-68	6	era	obl	68	4
 69	1	maravigliando		0	0
 69	2	diventaro	subj	67	2
 69	2	diventaro	attr	69	3

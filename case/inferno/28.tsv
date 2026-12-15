@@ -1,5 +1,6 @@
 line	token	word	case
 1	1	Chi	nominative
+3	1	ch'	accusative
 3	2	i'	nominative
 6	1	c'	nominative
 7	2	el	nominative
@@ -44,6 +45,7 @@ line	token	word	case
 47	6	tormentarlo	accusative
 48	4	lui	dative
 49	2	me	dative
+49	3	che	nominative
 49	7	menarlo	accusative
 51	2	quest'	nominative
 51	7	io	nominative

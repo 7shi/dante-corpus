@@ -31,6 +31,7 @@ line	token	word	role	arg_line	arg_token
 11	6	accese	obj	11	5
 12	6	paresse	subj	12	4
 13	8	discese	subj	14	6
+13	8	discese	obl	13	5
 13	8	discese	obl:tra	13	7
 13	8	discese	obl:in	14	2
 14	0			0	0

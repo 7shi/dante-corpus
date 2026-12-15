@@ -397,9 +397,9 @@ line	token	word	deprel	head_line	head_token
 54	5	d'	case	54	7
 54	6	altra	amod	54	7
 54	7	forma	conj	52	2
-54	8	che	nsubj	54	10
+54	8	che	mark	54	10
 54	9	non	advmod	54	10
-54	10	stanzi	acl:relcl	54	7
+54	10	stanzi	advcl	54	7
 55	1	Prima	advmod	55	3
 55	2	che	mark	55	3
 55	3	sie	advcl	55	7

@@ -14,6 +14,7 @@ line	token	word	case
 21	5	Che	nominative
 21	8	questa	nominative
 24	1	mi	dative
+25	1	che	nominative
 28	3	qual	ablative
 28	4	se	reflexive
 31	2	io	nominative
@@ -71,6 +72,7 @@ line	token	word	case
 105	6	lui	ablative
 105	7	si	reflexive
 106	5	lor	ablative
+108	1	ch'	nominative
 109	1	Esso	nominative
 111	4	nulla	dative
 113	6	quant'	nominative
@@ -84,6 +86,7 @@ line	token	word	case
 136	2	un	nominative
 136	3	si	reflexive
 136	5	alcun	nominative
+137	5	che	accusative
 138	6	ell'	nominative
 139	3	altro	nominative
 141	7	mi	dative

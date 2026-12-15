@@ -50,6 +50,7 @@ line	token	word	case
 50	6	s'	reflexive
 51	3	ridurlasi	accusative+dative
 52	2	io	nominative
+53	4	che	nominative
 53	7	si	reflexive
 54	3	che	accusative
 56	1	che	accusative
@@ -86,6 +87,7 @@ line	token	word	case
 86	5	largirmi	dative
 87	5	che	nominative
 87	7	t'	dative
+88	6	ch'	accusative
 88	7	io	nominative
 89	6	mi	dative
 91	6	mi	dative
@@ -118,6 +120,7 @@ line	token	word	case
 123	8	s'	reflexive
 124	1	ciascun	nominative
 124	7	si	reflexive
+126	1	ch'	accusative
 126	2	elli	nominative
 126	6	mi	dative
 129	4	me	ablative

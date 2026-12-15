@@ -132,6 +132,7 @@ line	token	word	case
 104	4	quei	accusative
 104	5	che	nominative
 104	6	t'	accusative
+105	1	ch'	nominative
 105	4	te	ablative
 106	3	tu	nominative
 107	3	tu	nominative
@@ -147,7 +148,6 @@ line	token	word	case
 114	8	l'	accusative
 115	3	m'	dative
 115	6	questo	nominative
-117	2	che	ablative
 117	3	mi	accusative
 118	4	te	ablative
 118	7	ella	nominative

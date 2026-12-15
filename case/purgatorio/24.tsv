@@ -11,7 +11,7 @@ line	token	word	case
 11	3	io	nominative
 12	4	che	nominative
 12	6	mi	accusative
-13	4	che	nominative
+13	4	che	ablative
 14	3	qual	nominative
 16	8	si	reflexive
 17	3	ciascun	accusative
@@ -20,6 +20,7 @@ line	token	word	case
 25	3	mi	dative
 27	3	io	nominative
 30	1	che	nominative
+31	4	ch'	nominative
 33	7	si	reflexive
 34	4	chi	nominative
 34	8	s'	reflexive
@@ -68,6 +69,7 @@ line	token	word	case
 57	8	i'	nominative
 58	1	Io	nominative
 59	5	sen	reflexive+ablative
+60	1	che	nominative
 61	2	qual	nominative
 61	7	si	reflexive
 63	4	si	reflexive
@@ -150,7 +152,6 @@ line	token	word	case
 143	3	io	nominative
 143	4	mi	reflexive
 144	3	che	nominative
-144	6	ch'	accusative
 144	7	elli	nominative
 148	2	mi	dative
 151	5	cui	dative

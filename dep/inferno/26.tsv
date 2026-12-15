@@ -80,7 +80,7 @@ line	token	word	deprel	head_line	head_token
 11	2	foss'	root	0	0
 11	3	ei	nsubj	11	2
 11	4	da	case	11	8
-11	5	che	nsubj	11	8
+11	5	che	mark	11	8
 11	6	pur	advmod	11	8
 11	7	esser	xcomp	11	8
 11	8	dee	advcl	11	2

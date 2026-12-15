@@ -55,6 +55,7 @@ line	token	word	case
 51	7	t'	reflexive
 52	1	Noi	nominative
 54	5	ne	ablative
+57	1	che	nominative
 57	5	sé	genitive
 57	7	n'	accusative
 58	2	io	nominative
@@ -143,6 +144,7 @@ line	token	word	case
 123	4	nulla	nominative
 123	5	la	accusative
 125	6	quel	nominative
+127	1	ch'	accusative
 127	2	i'	nominative
 127	5	me	ablative
 127	9	mi	accusative

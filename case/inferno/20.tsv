@@ -29,7 +29,6 @@ line	token	word	case
 33	3	ei	nominative
 36	4	che	accusative
 36	5	ciascheduno	nominative
-37	2	c'	locative
 40	3	che	nominative
 42	1	cangiandosi	reflexive
 43	5	li	dative
@@ -39,6 +38,7 @@ line	token	word	case
 46	8	s'	reflexive
 47	1	che	nominative
 48	3	che	nominative
+50	4	onde	ablative
 51	5	li	dative
 52	2	quella	nominative
 52	3	che	nominative
@@ -64,6 +64,7 @@ line	token	word	case
 79	6	el	nominative
 80	4	si	reflexive
 80	7	la	accusative
+88	4	che	nominative
 89	1	s'	reflexive
 89	6	ch'	nominative
 90	4	ch'	nominative
@@ -90,6 +91,7 @@ line	token	word	case
 114	6	la	accusative
 115	1	Quell'	nominative
 115	3	che	nominative
+119	1	ch'	nominative
 120	5	si	reflexive
 121	4	che	nominative
 122	7	fecersi	reflexive

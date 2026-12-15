@@ -43,7 +43,7 @@ line	token	word	deprel	head_line	head_token
 6	7	due	det	6	8
 6	8	dame	obl	6	3
 7	1	per	case	7	2
-7	2	che	obl	7	9
+7	2	che	mark	7	9
 7	3	s'	mark	7	6
 7	4	i'	nsubj	7	6
 7	5	mi	expl	7	6

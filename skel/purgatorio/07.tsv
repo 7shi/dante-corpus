@@ -342,7 +342,6 @@ line	token	word	role	arg_line	arg_token
 107	3	vedete	ccomp	107	6
 107	6	fatto	subj	107	2
 107	6	fatto	obj	108	4
-107	6	fatto	obl	107	4
 107	6	fatto	obl:a	107	9
 108	5	sospirando	subj	107	2
 109	4	son	subj	109	1

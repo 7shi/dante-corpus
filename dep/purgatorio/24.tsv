@@ -923,7 +923,7 @@ line	token	word	deprel	head_line	head_token
 124	9	mostrar	acl:relcl	124	4
 124	10	molli	xcomp	124	9
 125	1	per	case	125	2
-125	2	che	obl	125	5
+125	2	che	mark	125	5
 125	3	no	advmod	125	5
 125	4	i	obj	125	5
 125	5	volle	advcl	124	9

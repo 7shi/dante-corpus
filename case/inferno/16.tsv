@@ -36,6 +36,7 @@ line	token	word	case
 32	2	dirne	ablative
 32	3	chi	nominative
 32	4	tu	nominative
+32	6	che	nominative
 34	1	Questi	nominative
 34	5	cui	genitive
 34	7	mi	accusative
@@ -113,6 +114,7 @@ line	token	word	case
 112	3	si	reflexive
 114	1	la	accusative
 116	3	me	ablative
+117	1	che	accusative
 119	3	color	ablative
 119	4	che	nominative
 121	1	El	nominative

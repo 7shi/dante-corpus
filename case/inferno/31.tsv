@@ -67,6 +67,7 @@ line	token	word	case
 79	1	Lasciànlo	accusative
 80	5	lui	ablative
 81	5	altrui	ablative
+81	6	ch'	nominative
 81	8	nullo	ablative
 85	3	lui	accusative
 86	3	io	nominative
@@ -97,6 +98,7 @@ line	token	word	case
 115	2	tu	vocative
 115	3	che	nominative
 116	1	che	nominative
+119	2	che	nominative
 120	7	si	reflexive
 122	1	mettine	ablative
 124	2	ci	accusative
@@ -120,6 +122,7 @@ line	token	word	case
 138	2	essa	ablative
 138	5	ella	nominative
 139	5	me	dative
+139	6	che	nominative
 140	2	vederlo	accusative
 141	2	i'	nominative
 142	5	che	nominative

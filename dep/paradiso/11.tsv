@@ -131,7 +131,7 @@ line	token	word	deprel	head_line	head_token
 21	1	li	det	21	3
 21	2	tuoi	det:poss	21	3
 21	3	pensieri	obl	21	6
-21	4	onde	case	21	3
+21	4	onde	obl	21	3
 21	5	cagioni	obj	21	6
 21	6	apprendo	ccomp	18	1
 22	1	Tu	nsubj	22	2

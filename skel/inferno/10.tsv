@@ -307,7 +307,8 @@ line	token	word	role	arg_line	arg_token
 99	4	tenete	obl:in	99	3
 100	2	veggiam	subj	100	1
 100	2	veggiam	obj	101	2
-100	6	ha	subj	100	4
+100	2	veggiam	obl:come	100	4
+100	6	ha	subj	100	5
 100	6	ha	obj	100	8
 101	3	disse	subj	0	0
 101	3	disse	ccomp	100	2

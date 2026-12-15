@@ -252,7 +252,7 @@ line	token	word	deprel	head_line	head_token
 36	2	al	case	36	3
 36	3	pensier	nmod	35	8
 36	4	da	case	36	5
-36	5	che	nsubj	36	8
+36	5	che	obl	36	8
 36	6	sì	advmod	36	8
 36	7	ti	obj	36	8
 36	8	riguarde	acl:relcl	36	3

@@ -31,6 +31,7 @@ line	token	word	case
 45	4	si	reflexive
 47	3	altri	nominative
 48	2	si	reflexive
+49	5	ch'	accusative
 49	6	elli	nominative
 50	1	trasselo	accusative
 51	2	quel	accusative
@@ -40,7 +41,6 @@ line	token	word	case
 54	1	che	nominative
 55	5	si	reflexive
 56	4	ciascuna	nominative
-58	2	che	nominative
 59	3	s'	reflexive
 60	1	che	nominative
 61	1	Io	nominative

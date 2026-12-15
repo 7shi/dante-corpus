@@ -39,6 +39,7 @@ line	token	word	case
 38	7	essa	nominative
 38	8	che	nominative
 40	2	si	reflexive
+42	1	che	nominative
 44	6	mi	dative
 45	4	quel	nominative
 45	5	ch'	nominative
@@ -49,6 +50,7 @@ line	token	word	case
 48	1	che	nominative
 48	6	mi	accusative
 50	3	chi	nominative
+50	5	che	nominative
 51	7	si	reflexive
 52	5	che	nominative
 55	1	Questo	nominative
@@ -121,6 +123,7 @@ line	token	word	case
 131	3	lui	ablative
 132	4	ve	accusative
 132	5	ne	ablative
+133	4	che	nominative
 136	3	ch'	nominative
 136	5	esso	ablative
 136	7	s'	reflexive

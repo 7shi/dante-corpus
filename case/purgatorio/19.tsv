@@ -56,6 +56,7 @@ line	token	word	case
 54	2	amendue	nominative
 55	2	io	nominative
 55	7	irmi	reflexive
+56	3	ch'	nominative
 56	5	sé	dative
 56	6	mi	accusative
 57	3	io	nominative
@@ -125,6 +126,7 @@ line	token	word	case
 115	6	si	reflexive
 118	7	s'	reflexive
 120	6	il	accusative
+122	4	onde	ablative
 123	5	ne	ablative
 127	1	Io	nominative
 127	2	m'	reflexive

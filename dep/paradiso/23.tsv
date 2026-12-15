@@ -31,11 +31,11 @@ line	token	word	deprel	head_line	head_token
 5	3	trovar	advcl	7	1
 5	4	lo	det	5	5
 5	5	cibo	obj	5	3
-5	6	onde	case	5	8
+5	6	onde	obl	5	8
 5	7	li	obj	5	8
 5	8	pasca	acl:relcl	5	5
 6	1	in	case	6	4
-6	2	che	det	6	4
+6	2	che	obl	6	7
 6	3	gravi	amod	6	4
 6	4	labor	nsubj	6	6
 6	5	li	iobj	6	6
@@ -317,10 +317,10 @@ line	token	word	deprel	head_line	head_token
 47	2	hai	aux	47	3
 47	3	vedute	parataxis	46	1
 47	4	cose	obj	47	3
-47	5	che	nsubj:pass	48	2
+47	5	che	mark	48	2
 47	6	possente	xcomp	48	2
 48	1	se'	aux:pass	48	2
-48	2	fatto	acl:relcl	47	4
+48	2	fatto	advcl	47	3
 48	3	a	case	48	4
 48	4	sostener	advcl	48	2
 48	5	lo	det	48	6

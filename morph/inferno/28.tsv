@@ -15,7 +15,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 2	piaghe	piaga	noun	f.	pl.				
 2	a	a	preposition						
 2	pieno	pieno	adjective	m.	sg.				
-3	ch'	che	conjunction						elision
+3	ch'	che	relative pronoun						elision
 3	i'	io	pronoun		sg.	1			apocope
 3	ora	ora	adverb						
 3	vidi	vedere	verb		sg.	1	remote past	indicative	
@@ -37,7 +37,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 5	per	per	preposition						
 5	la	la	article	f.	sg.				
 5	mente	mente	noun	f.	sg.				
-6	c'	che	pronoun						elision
+6	c'	che	relative pronoun						elision
 6	hanno	avere	verb		pl.	3	present	indicative	
 6	a	a	preposition						
 6	tanto	tanto	adverb						
@@ -52,7 +52,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 7	tutta	tutto	adjective	f.	sg.				
 7	la	il	article	f.	sg.				
 7	gente	gente	noun	f.	sg.				
-8	che	che	pronoun	f.	sg.				
+8	che	che	relative pronoun	f.	sg.				
 8	già	già	adverb						
 8	in	in	preposition						
 8	su	su	preposition						
@@ -74,7 +74,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 10	la	la	article	f.	sg.				
 10	lunga	lungo	adjective	f.	sg.				
 10	guerra	guerra	noun	f.	sg.				
-11	che	che	pronoun		sg.				
+11	che	che	relative pronoun		sg.				
 11	de	di	preposition						archaic
 11	l'	la	article	f.	sg.				elision
 11	anella	anella	noun	f.	sg.				
@@ -90,7 +90,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 12	erra	errare	verb		sg.	3	present	indicative	
 13	con	con	preposition						
 13	quella	quello	pronoun	f.	sg.				
-13	che	che	pronoun		sg.				
+13	che	che	relative pronoun		sg.				
 13	sentio	sentire	verb		sg.	3	remote past	indicative	archaic
 13	di	di	preposition						
 13	colpi	colpo	noun	m.	pl.				
@@ -183,12 +183,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 26	'l	il	article	m.	sg.				elision
 26	tristo	tristo	adjective	m.	sg.				
 26	sacco	sacco	noun	m.	sg.				
-27	che	che	pronoun		sg.				relative
+27	che	che	relative pronoun		sg.				
 27	merda	merda	noun	f.	sg.				
 27	fa	fare	verb		sg.	3	present	indicative	
 27	di	di	preposition						
 27	quel	quello	pronoun	m.	sg.				
-27	che	che	pronoun		sg.				relative
+27	che	che	relative pronoun		sg.				
 27	si	si	pronoun		sg.				reflexive
 27	trangugia	trangugiare	verb		sg.	3	present	indicative	
 28	Mentre	mentre	conjunction						
@@ -238,7 +238,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 34	tutti	tutto	adjective	m.	pl.				
 34	li	lo	article	m.	pl.				archaic
 34	altri	altro	adjective	m.	pl.				RELCL_HEAD
-34	che	che	pronoun						relative
+34	che	che	relative pronoun						
 34	tu	tu	pronoun		sg.	2			
 34	vedi	vedere	verb		sg.	2	present	indicative	
 34	qui	qui	adverb						
@@ -260,7 +260,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	è	essere	verb		sg.	3	present	indicative	
 37	qua	qua	adverb						
 37	dietro	dietro	adverb						
-37	che	che	pronoun		sg.				relative
+37	che	che	relative pronoun		sg.				
 37	n'	ne	pronoun		sg.				elision
 37	accisma	accisare	verb		sg.	3	present	indicative	
 38	sì	sì	adverb						
@@ -297,7 +297,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	tu	tu	pronoun		sg.	2			
 43	chi	chi	pronoun		sg.				
 43	se'	essere	verb		sg.	2	present	indicative	archaic
-43	che	che	pronoun		sg.				
+43	che	che	relative pronoun		sg.				
 43	'n	in	preposition						elision
 43	su	su	preposition						
 43	lo	lo	article	m.	sg.				
@@ -311,7 +311,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 44	a	a	preposition						
 44	la	la	article	f.	sg.				
 44	pena	pena	noun	f.	sg.				
-45	ch'	che	pronoun		sg.				elision
+45	ch'	che	relative pronoun		sg.				elision
 45	è	essere	verb		sg.	3	present	indicative	
 45	giudicata	giudicare	verb	f.	sg.		past	participle	
 45	in	in	preposition						
@@ -342,7 +342,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 48	piena	pieno	adjective	f.	sg.				
 49	a	a	preposition						
 49	me	me	pronoun		sg.	1			
-49	che	che	conjunction						
+49	che	che	relative pronoun						
 49	morto	morto	adjective	m.	sg.				
 49	son	essere	verb		sg.	1	present	indicative	apocope
 49	convien	convenire	verb		sg.	3	present	indicative	archaic
@@ -369,7 +369,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	fuor	essere	verb		pl.	3	remote past	indicative	apocope
 52	di	di	preposition						
 52	cento	cento	numeral		pl.				RELCL_HEAD
-52	che	che	pronoun						relative
+52	che	che	relative pronoun						
 52	quando	quando	conjunction						
 52	l'	lo	pronoun	m.	sg.				elision
 52	udiro	udire	verb		pl.	3	remote past	indicative	
@@ -394,7 +394,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	s'	si	pronoun		sg.	3			elision
 55	armi	armare	verb		sg.	3	present	subjunctive	
 56	tu	tu	pronoun		sg.	2			
-56	che	che	pronoun		sg.	3			
+56	che	che	relative pronoun		sg.	3			
 56	forse	forse	adverb						
 56	vedra'	vedere	verb		sg.	3	future	indicative	apocope
 56	il	il	article	m.	sg.				
@@ -449,7 +449,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	distese	distendere	verb		sg.	3	remote past	indicative	
 64	Un	uno	article	m.	sg.				indefinite
 64	altro	altro	pronoun	m.	sg.				
-64	che	che	pronoun	m.	sg.				relative
+64	che	che	relative pronoun	m.	sg.				
 64	forata	forare	verb	f.	sg.		past	participle	
 64	avea	avere	verb		sg.	3	imperfect	indicative	apocope
 64	la	il	article	f.	sg.				
@@ -485,7 +485,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 68	aprì	aprire	verb		sg.	3	remote past	indicative	
 68	la	la	article	f.	sg.				
 68	canna	canna	noun	f.	sg.				
-69	ch'	che	pronoun						elision
+69	ch'	che	relative pronoun						elision
 69	era	essere	verb		sg.	3	imperfect	indicative	
 69	di	di	preposition						
 69	fuor	fuori	adverb						apocope
@@ -528,7 +528,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	lo	lo	article	m.	sg.				
 74	dolce	dolce	adjective	m.	sg.				
 74	piano	piano	noun	m.	sg.				
-75	che	che	pronoun		sg.				
+75	che	che	relative pronoun		sg.				
 75	da	da	preposition						
 75	Vercelli	Vercelli	noun	m.	sg.				
 75	a	a	preposition						
@@ -599,7 +599,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 84	argolica	argolico	adjective	f.	sg.				
 85	Quel	quello	adjective	m.	sg.				
 85	traditor	traditore	noun	m.	sg.				apocope
-85	che	che	pronoun		sg.				
+85	che	che	relative pronoun		sg.				
 85	vede	vedere	verb		sg.	3	present	indicative	
 85	pur	pur	adverb						
 85	con	con	preposition						
@@ -609,7 +609,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	tien	tenere	verb		sg.	3	present	indicative	apocope
 86	la	la	article	f.	sg.				
 86	terra	terra	noun	f.	sg.				
-86	che	che	pronoun		sg.				
+86	che	che	relative pronoun		sg.				
 86	tale	tale	adjective		sg.				
 86	qui	qui	adverb						
 86	meco	me+con	pronoun+preposition		sg.	1			archaic
@@ -714,7 +714,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	la	la	article	f.	sg.				
 101	strozza	strozza	noun	f.	sg.				
 102	Curïo	Curio	noun	m.	sg.				proper name
-102	ch'	che	pronoun		sg.				elision
+102	ch'	che	relative pronoun		sg.				elision
 102	a	a	preposition						
 102	dir	dire	verb					infinitive	apocope
 102	fu	essere	verb		sg.	3	remote past	indicative	
@@ -722,7 +722,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	ardito	ardito	adjective	m.	sg.				
 103	E	e	conjunction						
 103	un	uno	pronoun	m.	sg.				
-103	ch'	che	pronoun		sg.	3			elision
+103	ch'	che	relative pronoun		sg.	3			elision
 103	avea	avere	verb		sg.	3	imperfect	indicative	archaic
 103	l'	la	article	f.	sg.				elision
 103	una	uno	adjective	f.	sg.				
@@ -752,14 +752,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 106	anche	anche	adverb						
 106	del	di+il	preposition+article	m.	sg.				contraction
 106	Mosca	Mosca	noun	m.	sg.				
-107	che	che	pronoun		sg.				
+107	che	che	relative pronoun		sg.				
 107	disse	dire	verb		sg.	3	remote past	indicative	
 107	lasso	lasso	adjective	m.	sg.				
 107	Capo	capo	noun	m.	sg.				
 107	ha	avere	verb		sg.	3	present	indicative	
 107	cosa	cosa	noun	f.	sg.				
 107	fatta	fare	adjective	f.	sg.				
-108	che	che	pronoun		sg.				
+108	che	che	relative pronoun		sg.				
 108	fu	essere	verb		sg.	3	remote past	indicative	
 108	mal	male	adjective	m.	sg.				apocope
 108	seme	seme	noun	m.	sg.				
@@ -819,7 +819,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	la	la	article	f.	sg.				
 116	buona	buono	adjective	f.	sg.				
 116	compagnia	compagnia	noun	f.	sg.				
-116	che	che	pronoun	f.	sg.				relative
+116	che	che	relative pronoun	f.	sg.				
 116	l'	lo	article	m.	sg.				elision
 116	uom	uomo	noun	m.	sg.				apocope
 116	francheggia	francheggiare	verb		sg.	3	present	indicative	
@@ -897,7 +897,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 126	può	potere	verb		sg.	3	present	indicative	
 126	quei	colui	pronoun	m.	sg.				archaic
 126	sa	sapere	verb		sg.	3	present	indicative	
-126	che	che	pronoun		sg.				relative
+126	che	che	relative pronoun		sg.				
 126	sì	così	adverb						archaic
 126	governa	governare	verb		sg.	3	present	indicative	
 127	Quando	quando	adverb						
@@ -920,7 +920,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 129	le	il	article	f.	pl.				
 129	parole	parola	noun	f.	pl.				
 129	sue	suo	adjective	f.	pl.				
-130	che	che	pronoun						
+130	che	che	relative pronoun						
 130	fuoro	essere	verb		pl.	3	remote past	indicative	archaic
 130	Or	ora	adverb						apocope
 130	vedi	vedere	verb		sg.	2	present	indicative	
@@ -928,7 +928,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 130	pena	pena	noun	f.	sg.				
 130	molesta	molesto	adjective	f.	sg.				
 131	tu	tu	pronoun		sg.	2			
-131	che	che	pronoun						
+131	che	che	relative pronoun						
 131	spirando	spirare	verb					gerund	
 131	vai	andare	verb		sg.	2	present	indicative	
 131	veggendo	vedere	verb					gerund	
@@ -956,7 +956,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 134	dal	da+il	preposition+article	m.	sg.				contraction
 134	Bornio	Bornio	proper noun	m.	sg.				
 134	quelli	quello	pronoun	m.	pl.				
-135	che	che	pronoun						relative
+135	che	che	relative pronoun						
 135	diedi	dare	verb		sg.	1	remote past	indicative	
 135	al	a+il	preposition+article	m.	sg.				contraction
 135	re	re	noun	m.	sg.				
@@ -1001,7 +1001,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 141	dal	da+il	preposition+article	m.	sg.				contraction
 141	suo	suo	adjective	m.	sg.				
 141	principio	principio	noun	m.	sg.				
-141	ch'	che	pronoun		sg.	3			elision
+141	ch'	che	relative pronoun		sg.	3			elision
 141	è	essere	verb		sg.	3	present	indicative	
 141	in	in	preposition						
 141	questo	questo	adjective	m.	sg.				

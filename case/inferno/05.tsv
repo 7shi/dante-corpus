@@ -55,6 +55,7 @@ line	token	word	case
 66	1	che	nominative
 68	2	mostrommi	dative
 68	4	nominommi	dative
+69	1	ch'	accusative
 70	3	io	nominative
 72	2	mi	dative
 73	1	I'	nominative

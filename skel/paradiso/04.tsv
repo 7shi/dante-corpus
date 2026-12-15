@@ -14,7 +14,6 @@ line	token	word	role	arg_line	arg_token
 7	6	tacea	subj	7	4
 7	9	riprendo	subj	0	0
 7	9	riprendo	obj	7	7
-7	9	riprendo	obl:per	7	2
 8	8	sospinto	subj	7	4
 8	8	sospinto	obl:da	8	4
 8	8	sospinto	obl:di	8	7

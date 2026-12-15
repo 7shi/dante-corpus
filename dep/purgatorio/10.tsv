@@ -964,7 +964,7 @@ line	token	word	deprel	head_line	head_token
 136	7	eran	cop	136	8
 136	8	contratti	ccomp	136	2
 137	1	secondo	mark	137	3
-137	2	ch'	nsubj	137	3
+137	2	ch'	mark	137	3
 137	3	avien	advcl	136	8
 137	4	più	obj	137	3
 137	5	e	cc	137	6

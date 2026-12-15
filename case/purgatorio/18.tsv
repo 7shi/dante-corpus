@@ -2,6 +2,7 @@ line	token	word	case
 3	6	io	nominative
 4	2	io	nominative
 4	3	cui	accusative
+6	4	ch'	accusative
 6	5	io	nominative
 6	7	li	accusative
 7	5	che	nominative
@@ -30,6 +31,7 @@ line	token	word	case
 27	7	voi	ablative
 27	8	si	reflexive
 29	5	ch'	nominative
+32	1	ch'	nominative
 33	6	il	accusative
 34	2	ti	dative
 35	6	ch'	nominative
@@ -52,6 +54,7 @@ line	token	word	case
 51	5	sé	ablative
 52	2	qual	nominative
 53	2	si	reflexive
+58	1	che	nominative
 58	4	voi	ablative
 61	4	questa	ablative
 61	7	si	reflexive

@@ -100,6 +100,7 @@ line	token	word	case
 79	7	tu	nominative
 81	1	ch'	nominative
 82	3	elli	nominative
+83	1	che	accusative
 85	4	io	nominative
 86	3	io	nominative
 88	5	si	reflexive
@@ -138,6 +139,7 @@ line	token	word	case
 121	1	Quelli	nominative
 126	3	chi	nominative
 127	2	io	nominative
+127	6	ch'	nominative
 128	3	si	reflexive
 130	4	lui	dative
 132	5	lui	dative

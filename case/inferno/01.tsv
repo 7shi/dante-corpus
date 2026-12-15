@@ -1,8 +1,10 @@
 line	token	word	case
 2	1	mi	reflexive
 6	1	che	nominative
+8	6	ch'	accusative
 8	7	i'	nominative
 8	8	vi	locative
+9	6	ch'	accusative
 9	7	i'	nominative
 9	8	v'	locative
 10	1	Io	nominative
@@ -13,6 +15,7 @@ line	token	word	case
 15	2	m'	dative
 18	1	che	nominative
 18	4	altrui	accusative
+20	1	che	nominative
 20	6	m'	dative
 21	3	ch'	accusative
 21	4	i'	nominative
@@ -44,6 +47,7 @@ line	token	word	case
 55	5	che	nominative
 56	5	che	nominative
 56	7	lo	accusative
+57	1	che	nominative
 57	8	s'	reflexive
 58	2	mi	accusative
 59	2	venendomi	dative
@@ -89,6 +93,7 @@ line	token	word	case
 96	6	l'	accusative
 100	6	cui	dative
 100	7	s'	reflexive
+102	2	che	nominative
 102	3	la	accusative
 103	1	Questi	nominative
 107	2	cui	ablative

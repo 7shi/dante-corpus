@@ -31,6 +31,7 @@ line	token	word	case
 32	1	chi	nominative
 34	1	Chi	nominative
 36	2	quel	nominative
+37	5	che	nominative
 37	7	li	accusative
 39	2	lor	genitive
 39	6	lor	genitive
@@ -46,6 +47,7 @@ line	token	word	case
 46	4	mi	dative
 50	1	che	nominative
 50	2	mi	dative
+51	6	ch'	accusative
 51	7	io	nominative
 52	2	dimmi	dative
 52	6	te	ablative
@@ -137,7 +139,7 @@ line	token	word	case
 124	2	m'	accusative
 126	1	che	nominative
 126	3	voi	accusative
-126	4	che	nominative
+126	4	che	accusative
 127	4	farmi	accusative
 128	2	io	nominative
 129	5	lui	ablative

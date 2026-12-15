@@ -87,7 +87,7 @@ line	token	word	deprel	head_line	head_token
 13	2	da	case	13	4
 13	3	l'	det	13	4
 13	4	ora	obl	16	5
-13	5	che	mark	13	8
+13	5	che	obl	13	8
 13	6	tra	case	13	7
 13	7	noi	obl	13	8
 13	8	discese	acl:relcl	13	4

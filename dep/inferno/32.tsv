@@ -962,7 +962,7 @@ line	token	word	deprel	head_line	head_token
 131	6	disdegno	obl	130	5
 132	1	che	mark	132	3
 132	2	quei	nsubj	132	3
-132	3	faceva	acl:relcl	131	6
+132	3	faceva	advcl	130	5
 132	4	il	det	132	5
 132	5	teschio	obj	132	3
 132	6	e	cc	132	9

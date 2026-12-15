@@ -100,7 +100,7 @@ line	token	word	deprel	head_line	head_token
 14	3	la	det	14	4
 14	4	cagion	obl	14	1
 14	5	per	case	14	6
-14	6	ch'	obj	14	8
+14	6	ch'	obl	14	8
 14	7	io	nsubj	14	8
 14	8	guardava	acl:relcl	14	4
 15	1	forse	advmod	15	3

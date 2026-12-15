@@ -32,6 +32,7 @@ line	token	word	role	arg_line	arg_token
 12	7	sedavamo	obl	12	1
 13	5	comincia	subj	14	2
 13	5	comincia	obj	13	8
+13	5	comincia	obl	13	4
 13	5	comincia	obl:presso	14	6
 13	5	comincia	obl:a	15	3
 14	0			0	0

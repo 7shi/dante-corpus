@@ -31,7 +31,7 @@ line	token	word	deprel	head_line	head_token
 5	2	l'	det	5	3
 5	3	universo	nmod	4	8
 5	4	per	case	5	5
-5	5	che	obl	6	1
+5	5	che	mark	6	1
 5	6	mia	det:poss	5	7
 5	7	ebbrezza	nsubj	6	1
 6	1	intrava	advcl	4	6

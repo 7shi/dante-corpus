@@ -3,7 +3,6 @@ line	token	word	case
 3	6	tutto	accusative
 4	3	confortarmi	accusative
 4	5	ti	dative
-5	6	ch'	accusative
 5	7	elli	nominative
 6	2	ci	dative
 7	2	si	reflexive
@@ -26,6 +25,7 @@ line	token	word	case
 34	2	si	reflexive
 34	4	ciascun	nominative
 36	2	io	nominative
+36	3	ch'	nominative
 37	5	mi	dative
 38	1	che	nominative
 38	4	questa	nominative
@@ -111,10 +111,8 @@ line	token	word	case
 116	4	color	ablative
 116	5	cui	accusative
 117	5	tu	nominative
-118	1	che	accusative
 118	7	che	nominative
 120	4	ti	dative
-120	7	che	nominative
 120	8	s'	reflexive
 122	5	che	nominative
 122	8	s'	reflexive

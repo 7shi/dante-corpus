@@ -123,7 +123,9 @@ line	token	word	case
 120	4	ciò	nominative
 121	6	questo	nominative
 122	5	spogliarvi	reflexive
+123	1	ch'	accusative
 123	6	voi	dative
+127	4	ond'	ablative
 127	5	elli	nominative
 130	3	io	nominative
 132	3	che	nominative

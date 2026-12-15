@@ -15,6 +15,7 @@ line	token	word	case
 14	1	Noi	nominative
 14	2	ci	reflexive
 15	1	rendéli	dative
+15	4	ch'	nominative
 15	6	ciò	ablative
 15	7	si	reflexive
 17	1	ti	accusative
@@ -26,13 +27,16 @@ line	token	word	case
 21	1	chi	nominative
 21	2	v'	accusative
 22	6	tu	nominative
+23	1	che	accusative
 23	2	questi	nominative
+23	5	che	accusative
 24	8	e'	nominative
 25	3	lei	nominative
 25	4	che	nominative
 26	2	li	accusative
 27	1	che	accusative
 27	5	ciascuno	dative
+28	4	ch'	nominative
 31	2	io	nominative
 32	4	mostrarli	accusative
 32	6	mosterrolli	accusative
@@ -56,7 +60,9 @@ line	token	word	case
 58	1	Tremaci	locative
 59	1	sentesi	reflexive
 59	7	si	reflexive
+62	1	che	nominative
 63	7	le	dative
+65	1	che	accusative
 67	2	io	nominative
 67	3	che	nominative
 72	4	che	nominative

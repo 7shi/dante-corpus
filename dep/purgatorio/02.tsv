@@ -472,11 +472,11 @@ line	token	word	deprel	head_line	head_token
 68	1	per	case	68	3
 68	2	lo	det	68	3
 68	3	spirare	obl	69	2
-68	4	ch'	obl	68	8
+68	4	ch'	mark	68	8
 68	5	i'	nsubj	68	8
 68	6	era	cop	68	8
 68	7	ancor	advmod	68	8
-68	8	vivo	acl:relcl	68	3
+68	8	vivo	ccomp	67	8
 69	1	maravigliando	advcl	69	2
 69	2	diventaro	root	0	0
 69	3	smorte	xcomp	69	2

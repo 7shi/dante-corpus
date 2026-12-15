@@ -2,7 +2,7 @@
 
 Grammatical case for every pronoun and fused clitic component in the *Divina Commedia* — the one morphological feature omitted by [`morph/`](../morph/README.md). Kept as a permanent sibling extension rather than merged into `morph/*.tsv` so provenance stays clear and `morph/` content hashes remain untouched.
 
-**Status**: Complete across all 100 cantos (`13,254` in-scope tokens / `13,325` case values), verified offline at **0 hard** (`make -C case check`). See [`CORRECTIONS.md`](CORRECTIONS.md) for correction patterns and verified structural residue against `dep/`.
+**Status**: Complete across all 100 cantos (`13,434` in-scope tokens / `13,505` case values), verified offline at **0 hard** (`make -C case check`). See [`CORRECTIONS.md`](CORRECTIONS.md) for correction patterns and verified structural residue against `dep/`.
 
 ## Scope & Vocabulary
 

@@ -7,6 +7,7 @@ line	token	word	case
 8	6	altro	ablative
 8	10	s'	reflexive
 11	4	quello	genitive
+12	1	che	nominative
 12	5	mi	dative
 13	1	Io	nominative
 13	4	Questi	nominative
@@ -16,6 +17,7 @@ line	token	word	case
 16	8	s'	reflexive
 17	1	ei	nominative
 17	2	ne	ablative
+18	7	ch'	accusative
 18	8	elli	nominative
 19	2	mi	dative
 21	2	io	nominative
@@ -87,6 +89,7 @@ line	token	word	case
 88	1	Costui	nominative
 89	3	e'	nominative
 91	3	me	dative
+91	6	ch'	nominative
 93	2	chi	accusative
 93	3	tu	nominative
 94	2	io	nominative

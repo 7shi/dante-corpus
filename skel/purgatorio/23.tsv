@@ -374,8 +374,8 @@ line	token	word	role	arg_line	arg_token
 126	2	drizza	subj	126	1
 126	2	drizza	obj	126	3
 126	7	fece	subj	126	6
-126	7	fece	obj	126	8
-126	7	fece	obl	126	4
+126	7	fece	obj	126	4
+126	7	fece	attr	126	8
 127	2	dice	subj	0	0
 127	2	dice	xcomp	127	4
 127	4	farmi	subj	0	0

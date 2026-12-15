@@ -9,7 +9,6 @@ line	token	word	role	arg_line	arg_token
 3	1	lasciato	obj	2	6
 3	1	lasciato	obl:a	3	3
 3	1	lasciato	obl:a	3	9
-4	2	che		0	0
 4	4	fa	subj	4	6
 4	10	affigge	subj	4	7
 5	2	vassi	subj	4	6

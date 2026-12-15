@@ -770,7 +770,7 @@ line	token	word	deprel	head_line	head_token
 107	1	L'	det	107	2
 107	2	altro	nsubj	107	6
 107	3	vedete	root	0	0
-107	4	c'	obl	107	6
+107	4	c'	mark	107	6
 107	5	ha	aux	107	6
 107	6	fatto	ccomp	107	3
 107	7	a	case	107	9

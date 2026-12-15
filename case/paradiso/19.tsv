@@ -86,12 +86,12 @@ line	token	word	case
 90	2	essa	nominative
 90	4	lui	accusative
 91	5	si	reflexive
-92	2	c'	accusative
 93	4	ch'	nominative
 93	7	la	accusative
 94	2	si	reflexive
 95	4	che	nominative
 98	6	te	dative
+98	7	che	nominative
 98	9	le	accusative
 99	7	voi	dative
 100	2	si	reflexive
@@ -100,8 +100,9 @@ line	token	word	case
 104	4	chi	nominative
 105	6	el	nominative
 105	7	si	reflexive
+107	1	che	nominative
 108	2	lui	ablative
-108	3	che	nominative
+108	5	che	nominative
 110	2	si	reflexive
 111	2	uno	nominative
 111	8	altro	nominative

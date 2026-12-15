@@ -465,7 +465,7 @@ line	token	word	deprel	head_line	head_token
 68	1	questa	det	68	2
 68	2	fortuna	nsubj	69	2
 68	3	di	case	68	4
-68	4	che	obj	68	7
+68	4	che	obl	68	7
 68	5	tu	nsubj	68	7
 68	6	mi	iobj	68	7
 68	7	tocche	acl:relcl	68	2
@@ -840,7 +840,7 @@ line	token	word	deprel	head_line	head_token
 120	4	ti	iobj	120	5
 120	5	dice	advcl	119	2
 120	6	u'	obl	120	9
-120	7	che	nsubj	120	9
+120	7	che	mark	120	9
 120	8	s'	expl	120	9
 120	9	aggira	ccomp	120	5
 121	1	Fitti	advcl	121	4

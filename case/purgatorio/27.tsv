@@ -32,8 +32,10 @@ line	token	word	case
 42	6	mi	dative
 43	2	ei	nominative
 45	4	si	reflexive
+45	6	ch'	nominative
 46	6	mi	dative
 46	7	si	reflexive
+48	1	che	nominative
 48	6	ci	accusative
 50	2	mi	reflexive
 50	5	rinfrescarmi	reflexive
@@ -50,6 +52,7 @@ line	token	word	case
 61	3	sen	reflexive+ablative
 62	2	v'	locative
 63	6	si	reflexive
+65	4	ch'	ablative
 65	5	io	nominative
 66	3	me	ablative
 66	6	ch'	nominative

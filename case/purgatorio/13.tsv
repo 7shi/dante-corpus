@@ -3,6 +3,7 @@ line	token	word	case
 2	3	si	reflexive
 3	3	che	nominative
 3	5	altrui	accusative
+7	7	che	nominative
 7	8	si	reflexive
 10	6	s'	reflexive
 11	4	io	nominative
@@ -73,6 +74,7 @@ line	token	word	case
 91	1	ditemi	dative
 91	3	mi	dative
 92	6	voi	ablative
+92	7	che	nominative
 93	3	lei	nominative
 93	7	i'	nominative
 93	8	l'	accusative
@@ -81,7 +83,6 @@ line	token	word	case
 97	1	Questo	accusative
 97	2	mi	dative
 98	7	io	nominative
-99	1	ond'	ablative
 99	2	io	nominative
 99	3	mi	reflexive
 100	7	ch'	nominative

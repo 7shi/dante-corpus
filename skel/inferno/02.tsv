@@ -355,7 +355,6 @@ line	token	word	role	arg_line	arg_token
 117	4	fece	subj	0	0
 117	4	fece	obj	117	3
 117	4	fece	xcomp	117	6
-117	4	fece	obl:per	117	2
 117	6	venir	subj	117	3
 118	2	venni	subj	0	0
 118	2	venni	obl:a	118	4

@@ -587,7 +587,7 @@ line	token	word	deprel	head_line	head_token
 86	3	un	det	86	4
 86	4	termine	nsubj	86	1
 86	5	da	case	86	6
-86	6	onde	nsubj	87	7
+86	6	onde	obl	87	7
 87	1	lo	det	87	3
 87	2	suo	det:poss	87	3
 87	3	contrario	nsubj	87	5

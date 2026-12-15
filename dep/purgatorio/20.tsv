@@ -567,7 +567,7 @@ line	token	word	deprel	head_line	head_token
 81	8	schiave	obl	81	2
 82	1	O	vocative	82	2
 82	2	avarizia	vocative	82	4
-82	3	che	nsubj	82	4
+82	3	che	obj	82	7
 82	4	puoi	root	0	0
 82	5	tu	nsubj	82	4
 82	6	più	advmod	82	7

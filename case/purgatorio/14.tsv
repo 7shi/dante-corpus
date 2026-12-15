@@ -62,6 +62,7 @@ line	token	word	case
 56	4	costui	nominative
 56	7	s'	reflexive
 57	2	ciò	ablative
+57	3	che	accusative
 57	6	mi	dative
 58	1	Io	nominative
 58	5	che	nominative
@@ -111,11 +112,12 @@ line	token	word	case
 110	2	ne	ablative
 113	4	se	reflexive
 113	5	n'	ablative
+115	4	che	nominative
+117	1	che	nominative
 117	7	s'	reflexive
 119	1	lor	dative
 119	2	sen	reflexive+ablative
 120	5	essi	ablative
-122	6	che	ablative
 122	9	s'	reflexive
 123	1	chi	nominative
 123	3	lo	accusative
@@ -132,6 +134,7 @@ line	token	word	case
 134	6	si	reflexive
 136	3	lei	ablative
 137	4	altra	nominative
+138	4	che	nominative
 139	1	Io	nominative
 139	4	che	nominative
 140	4	ristrignermi	reflexive

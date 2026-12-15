@@ -679,8 +679,8 @@ line	token	word	deprel	head_line	head_token
 98	6	mondo	nmod	98	4
 99	1	Galassia	nsubj	98	2
 99	2	sì	advmod	99	4
-99	3	che	nsubj	99	4
-99	4	fa	acl:relcl	99	1
+99	3	che	mark	99	4
+99	4	fa	advcl	98	2
 99	5	dubbiar	xcomp	99	4
 99	6	ben	advmod	99	5
 99	7	saggi	nsubj	99	5

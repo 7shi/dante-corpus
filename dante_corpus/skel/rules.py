@@ -948,15 +948,20 @@ def _classify_divergence(
             return False
         if (morph_lemma_by_position or {}).get(arg, "").lower() not in ("chi", "che", "quale"):
             return False
-        if "relative" in morph_note_by_position.get(arg, "").lower():
+        if _marked_relative(arg):
             return False
         kids = children_by_pos.get(arg, ())
         if any(k.deprel in ("det", "amod") for k in kids):
             return False
         return not any(
-            "relative" in morph_note_by_position.get((k.line, k.token), "").lower()
-            for k in children_by_pos.get(pos, ())
+            _marked_relative((k.line, k.token)) for k in children_by_pos.get(pos, ())
         )
+
+    def _marked_relative(p: tuple[int, int]) -> bool:
+        # Layer 2 marks a relative by `pos` `relative pronoun`, or on older rows by a
+        # `relative` note on a plain `pronoun`/`adverb`.
+        return ("relative" in (morph_pos_by_position or {}).get(p, "").lower()
+                or "relative" in morph_note_by_position.get(p, "").lower())
 
     def _copula_under_its_complement(
         pos: tuple[int, int], arg: tuple[int, int], role: str

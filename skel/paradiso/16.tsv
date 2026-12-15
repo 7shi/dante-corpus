@@ -104,6 +104,7 @@ line	token	word	role	arg_line	arg_token
 36	2	allevïò	obl:di	36	4
 36	6	era	subj	0	0
 36	6	era	attr	36	7
+36	6	era	obl	36	5
 37	0			0	0
 38	4	venne	subj	38	6
 38	4	venne	xcomp	39	2
@@ -384,6 +385,7 @@ line	token	word	role	arg_line	arg_token
 146	2	guarda	obj	146	4
 146	7	fesse	subj	146	6
 146	7	fesse	obj	147	1
+146	7	fesse	obl	146	5
 146	7	fesse	obl:in	147	5
 147	0			0	0
 148	0			0	0

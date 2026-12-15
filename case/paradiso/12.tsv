@@ -2,12 +2,14 @@ line	token	word	case
 4	7	si	reflexive
 5	7	la	accusative
 7	2	che	nominative
-9	5	ch'	nominative
+9	4	quel	accusative
+9	5	ch'	accusative
 9	6	e'	nominative
 10	2	si	reflexive
 13	3	quel	ablative
 13	6	quel	ablative
 14	6	quella	genitive
+15	1	ch'	accusative
 17	4	che	accusative
 18	3	che	nominative
 18	8	s'	reflexive
@@ -19,6 +21,7 @@ line	token	word	case
 26	9	i	accusative
 27	5	levarsi	reflexive
 29	1	si	reflexive
+29	4	che	nominative
 30	2	mi	dative
 30	5	volgermi	reflexive
 31	5	che	nominative
@@ -71,6 +74,7 @@ line	token	word	case
 82	8	s'	reflexive
 85	6	si	reflexive
 86	3	si	reflexive
+87	1	che	nominative
 88	5	che	nominative
 89	7	lei	ablative
 90	3	colui	ablative
@@ -83,6 +87,7 @@ line	token	word	case
 99	3	ch'	accusative
 103	2	lui	ablative
 103	3	si	reflexive
+104	1	onde	ablative
 104	5	si	reflexive
 107	2	che	ablative
 107	6	si	reflexive

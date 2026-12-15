@@ -390,7 +390,6 @@ line	token	word	role	arg_line	arg_token
 125	5	volle	subj	125	6
 125	5	volle	obj	125	4
 125	5	volle	attr	125	7
-125	5	volle	obl:per	125	2
 126	4	discese	subj	0	0
 126	4	discese	obj	126	6
 126	4	discese	obl:in	126	3

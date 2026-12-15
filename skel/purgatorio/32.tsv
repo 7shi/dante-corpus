@@ -320,8 +320,9 @@ line	token	word	role	arg_line	arg_token
 122	5	volse	obj	122	4
 122	5	volse	obl:in	122	8
 123	2	sofferser	subj	123	4
-124	7	venuta	subj	124	4
+124	7	venuta	subj	0	0
 124	7	venuta	obl:per	124	3
+124	7	venuta	obl	124	4
 125	3	vidi	subj	0	0
 125	3	vidi	obj	125	2
 125	3	vidi	xcomp	125	4

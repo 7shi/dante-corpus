@@ -13,6 +13,7 @@ line	token	word	case
 12	3	che	accusative
 13	1	Noi	nominative
 14	1	che	nominative
+18	1	che	nominative
 18	5	ti	dative
 19	1	Qual	nominative
 19	3	qual	nominative
@@ -128,7 +129,6 @@ line	token	word	case
 111	1	che	nominative
 112	2	ricominciommi	reflexive
 114	5	mi	accusative
-115	1	che	nominative
 120	6	si	reflexive
 121	5	io	nominative
 124	4	m'	dative

@@ -290,9 +290,8 @@ line	token	word	role	arg_line	arg_token
 94	6	tolsero	obl:a	94	8
 95	6	sortito	subj	0	0
 95	6	sortito	obl:a	96	2
-96	4	perdé	subj	0	0
-96	4	perdé	obj	96	6
-96	4	perdé	obl	96	3
+96	4	perdé	subj	96	6
+96	4	perdé	obj	96	3
 97	3	sta	subj	0	0
 97	3	sta	iobj	97	2
 97	6	se'	subj	97	5

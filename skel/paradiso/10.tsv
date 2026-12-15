@@ -216,7 +216,6 @@ line	token	word	role	arg_line	arg_token
 79	3	parver	subj	76	6
 79	3	parver	attr	79	1
 79	3	parver	obl	79	2
-80	4	arrestin	subj	80	2
 80	6	ascoltando		0	0
 81	7	ricolte	subj	0	0
 81	7	ricolte	obj	81	5

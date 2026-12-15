@@ -90,7 +90,7 @@ line	token	word	deprel	head_line	head_token
 13	1	Ne	case	13	3
 13	2	l'	det	13	3
 13	3	ora	obl	19	4
-13	4	che	mark	13	5
+13	4	che	obl	13	5
 13	5	comincia	acl:relcl	13	3
 13	6	i	det	13	8
 13	7	tristi	amod	13	8

@@ -152,7 +152,7 @@ line	token	word	deprel	head_line	head_token
 21	8	ch'	obj	21	10
 21	9	io	nsubj	21	10
 21	10	penso	acl:relcl	21	7
-22	1	Onde	obl	24	1
+22	1	Onde	advmod	24	1
 22	2	la	det	22	3
 22	3	luce	nsubj	24	1
 22	4	che	nsubj	22	8
@@ -897,7 +897,7 @@ line	token	word	deprel	head_line	head_token
 125	5	la	det	125	6
 125	6	Terra	obl	124	3
 125	7	Santa	amod	125	6
-126	1	che	mark	126	3
+126	1	che	obj	126	3
 126	2	poco	advmod	126	3
 126	3	tocca	advcl	121	3
 126	4	al	case	126	5

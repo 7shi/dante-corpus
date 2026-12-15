@@ -17,8 +17,8 @@ line	token	word	role	arg_line	arg_token
 7	4	vince	subj	7	2
 7	4	vince	obj	7	6
 8	0			0	0
-9	7	refuse	subj	9	5
-9	7	refuse	obj	9	3
+9	7	refuse	subj	9	6
+9	7	refuse	obj	9	5
 10	3	volgon	subj	11	2
 10	3	volgon	obl:per	10	6
 10	3	volgon	obl:a	14	2

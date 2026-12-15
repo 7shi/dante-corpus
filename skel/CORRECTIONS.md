@@ -85,3 +85,13 @@ The `dep/` voice pass ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 
 - **New copulas (`D3`, 973 → 989)**: under real adjectives and the nouns that were mis-tagged verbs, the predicate moves from the adjective to `essere`, which takes the adjective as `attr` (*Inf.* 10:112 *fui muto*, *Inf.* 34:129 *è noto*, *Par.* 17:18 *son presenti*, *Par.* 7:127 *furon creature*, *Inf.* 22:139 *fu ... sparvier*, *Inf.* 33:7 *esser dien seme*).
 - **Participles promoted to `verb`**: they now head their own predicate where they have arguments (*Inf.* 10:111 *è co' vivi ancor congiunto*, *Inf.* 22:124 *ciascun di colpa fu compunto*).
 - **`e'` as a subject pronoun**: the pro-drop `∅` resolves to `e'` (*Inf.* 25:94, *Purg.* 3:55, 3:132, 6:21, *Par.* 13:122, 15:17); *Purg.* 9:43 *Dallato m'era*: the arguments move to `era`.
+
+## 6. Relative `che`/`onde` Sync (2026-12-16)
+
+The relative pass ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 12) changes no derivation for the 232 retagged tokens, because `ItalianLanguagePack` already recognizes `che`/`onde` by word form. Only the 12 conjunctions whose `dep/` attachment was fixed ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 11) changed `derive_unit()`, in 5 units, and `canonicalize_unit()` was re-applied to each: *Inf.* 34:60 `rimanea` takes `schiena` as `subj`; *Purg.* 2:68 `era` becomes the `ccomp` of `accorte`; the `obl`/`subj` that the conjunction filled is dropped in *Purg.* 31:73, *Par.* 9:24 and *Par.* 10:80.
+
+## 7. Relative `che`/`onde` Unification Sync (2026-12-16)
+
+The unification ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 13) left 32 soft violations, all from the `dep/` fixes that came with it ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 12). `canonicalize_unit()` was re-applied to the 26 units involved (32 files). Conjunctions no longer fill a slot (*Inf.* 2:117, *Purg.* 7:107, 13:99, 14:122, 24:125, *Par.* 4:7, 27:6) or become a pro-drop subject (*Inf.* 20:37); relatives now filed as `obl` gain that argument (*Purg.* 9:13, 22:13, *Par.* 16:36, 16:146, 23:5, 23:6, 33:135); subject, object and oblique swap where the relation was fixed (*Inf.* 10:100, 19:96, *Purg.* 20:82, 23:126 with `torti` `attr`, 32:124, *Par.* 2:87, 12:9, 22:36, 28:81); *Purg.* 25:4 drops the predicate minted on `per che`.
+
+Rule BT (`_free_relative_matrix_head` in `dante_corpus/skel/rules.py`) recognized a relative by the note `relative`, which pattern 13 drops. It now also reads `pos` `relative pronoun` (`_marked_relative`), with a test; the census is unchanged by this.

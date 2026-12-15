@@ -869,7 +869,7 @@ line	token	word	deprel	head_line	head_token
 124	1	Poscia	advmod	125	3
 124	2	per	case	124	3
 124	3	indi	obl	124	7
-124	4	ond'	nsubj	124	7
+124	4	ond'	obl	124	7
 124	5	era	aux	124	7
 124	6	pria	advmod	124	7
 124	7	venuta	advcl	125	3

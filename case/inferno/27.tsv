@@ -31,7 +31,7 @@ line	token	word	case
 27	3	io	nominative
 28	1	dimmi	dative
 29	2	io	nominative
-30	5	che	genitive
+30	5	che	ablative
 30	7	si	reflexive
 31	1	Io	nominative
 32	5	mi	accusative
@@ -64,6 +64,7 @@ line	token	word	case
 67	1	Io	nominative
 68	1	credendomi	reflexive
 70	8	cui	ablative
+71	1	che	nominative
 71	2	mi	accusative
 72	7	m'	accusative
 73	3	io	nominative
@@ -93,7 +94,6 @@ line	token	word	case
 105	1	che	accusative
 106	2	mi	dative
 107	5	mi	dative
-108	5	che	ablative
 108	6	tu	nominative
 108	7	mi	accusative
 109	5	io	nominative

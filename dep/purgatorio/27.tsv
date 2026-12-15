@@ -556,10 +556,10 @@ line	token	word	deprel	head_line	head_token
 78	1	sovra	case	78	3
 78	2	le	det	78	3
 78	3	cime	obl	77	3
-78	4	avante	amod	78	3
-78	5	che	nsubj	78	7
+78	4	avante	advmod	78	7
+78	5	che	mark	78	7
 78	6	sien	aux	78	7
-78	7	pranse	acl:relcl	78	3
+78	7	pranse	advcl	77	3
 79	1	tacite	amod	77	2
 79	2	a	case	79	4
 79	3	l'	det	79	4

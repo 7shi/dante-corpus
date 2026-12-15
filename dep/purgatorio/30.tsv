@@ -16,7 +16,7 @@ line	token	word	deprel	head_line	head_token
 3	2	d'	case	3	4
 3	3	altra	amod	3	4
 3	4	nebbia	nmod	3	8
-3	5	che	nsubj	3	8
+3	5	che	case	3	7
 3	6	di	case	3	7
 3	7	colpa	nmod	3	8
 3	8	velo	conj	2	3

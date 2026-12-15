@@ -255,7 +255,7 @@ line	token	word	deprel	head_line	head_token
 36	2	allevïò	acl:relcl	35	2
 36	3	di	case	36	4
 36	4	me	obl	36	2
-36	5	ond'	mark	36	6
+36	5	ond'	obl	36	6
 36	6	era	advcl	36	2
 36	7	grave	xcomp	36	6
 37	1	al	case	37	3
@@ -1018,7 +1018,7 @@ line	token	word	deprel	head_line	head_token
 146	2	guarda	acl:relcl	145	5
 146	3	'l	det	146	4
 146	4	ponte	obj	146	2
-146	5	che	mark	146	7
+146	5	che	obl	146	7
 146	6	Fiorenza	nsubj	146	7
 146	7	fesse	acl:relcl	146	4
 147	1	vittima	obj	146	7

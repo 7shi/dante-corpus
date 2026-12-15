@@ -14,6 +14,7 @@ line	token	word	case
 15	5	questa	nominative
 16	1	Noi	nominative
 17	2	io	nominative
+17	7	ch'	accusative
 17	8	i'	nominative
 20	3	noi	ablative
 21	4	che	nominative
@@ -33,6 +34,7 @@ line	token	word	case
 40	2	elli	nominative
 40	3	Io	nominative
 40	4	ti	dative
+41	1	ch'	accusative
 41	2	io	nominative
 42	3	te	ablative
 43	1	Io	nominative
@@ -51,13 +53,14 @@ line	token	word	case
 59	8	quale	ablative
 60	3	costor	genitive
 70	3	io	nominative
+71	1	che	nominative
 72	6	sé	accusative
 73	3	n'	ablative
 74	3	qual	ablative
 77	3	sé	ablative
 79	3	che	nominative
 80	6	patteggiarne	ablative
-82	3	che	nominative
+82	3	che	accusative
 82	5	tu	nominative
 82	7	farne	ablative
 83	8	te	ablative
@@ -70,6 +73,7 @@ line	token	word	case
 97	1	Ciò	nominative
 97	2	ch'	accusative
 97	3	io	nominative
+98	6	che	nominative
 98	7	ti	accusative
 99	2	me	ablative
 101	7	el	nominative

@@ -9,6 +9,7 @@ line	token	word	case
 10	7	sé	ablative
 11	4	e'	nominative
 11	5	si	reflexive
+12	1	che	nominative
 12	6	Ella	nominative
 13	3	quelli	nominative
 14	5	lui	ablative
@@ -96,7 +97,6 @@ line	token	word	case
 104	3	colui	ablative
 104	4	c'	nominative
 106	4	si	reflexive
-107	4	c'	nominative
 111	6	che	nominative
 111	8	li	accusative
 112	1	Quel	nominative

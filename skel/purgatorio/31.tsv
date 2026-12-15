@@ -196,7 +196,6 @@ line	token	word	role	arg_line	arg_token
 72	0			0	0
 73	4	levai	subj	73	2
 73	4	levai	obj	73	9
-73	4	levai	obl	73	1
 73	4	levai	obl:a	73	7
 74	8	chiese	subj	0	0
 74	8	chiese	obj	74	7

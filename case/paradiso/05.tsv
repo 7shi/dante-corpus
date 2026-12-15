@@ -27,10 +27,13 @@ line	token	word	case
 32	6	c'	accusative
 34	1	Tu	nominative
 35	6	ciò	ablative
+36	1	che	nominative
+36	6	ch'	accusative
 36	7	i'	nominative
 36	8	t'	dative
 37	1	convienti	dative
 38	6	c'	accusative
+40	6	ch'	accusative
 40	7	io	nominative
 40	8	ti	dative
 41	2	fermalvi	accusative+locative
@@ -53,6 +56,7 @@ line	token	word	case
 65	5	ciò	ablative
 67	1	cui	dative
 67	3	si	reflexive
+70	1	onde	ablative
 71	5	sé	genitive
 72	1	ch'	nominative
 73	4	muovervi	reflexive
@@ -71,6 +75,7 @@ line	token	word	case
 85	6	ïo	nominative
 86	2	si	reflexive
 90	1	che	nominative
+91	5	che	nominative
 94	6	io	nominative
 95	7	si	reflexive
 96	4	se	reflexive
@@ -79,6 +84,7 @@ line	token	word	case
 98	1	qual	accusative
 98	2	mi	reflexive
 98	4	io	nominative
+100	4	ch'	nominative
 101	1	traggonsi	reflexive
 101	5	ciò	ablative
 101	6	che	nominative
@@ -129,6 +135,7 @@ line	token	word	case
 131	3	m'	dative
 131	7	ella	nominative
 132	5	quel	ablative
+132	6	ch'	nominative
 132	7	ell'	nominative
 133	5	che	nominative
 133	6	si	reflexive

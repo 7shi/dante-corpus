@@ -11,6 +11,7 @@ line	token	word	case
 10	6	dille	dative
 11	2	me	ablative
 11	3	dille	dative
+12	1	che	nominative
 12	2	mi	accusative
 13	4	che	nominative
 13	5	s'	reflexive
@@ -19,6 +20,7 @@ line	token	word	case
 15	6	ch'	nominative
 16	3	me	accusative
 17	3	raggiandomi	accusative
+18	2	che	nominative
 21	3	t'	accusative
 22	2	io	nominative
 22	3	ti	dative
@@ -52,6 +54,7 @@ line	token	word	case
 54	7	s'	reflexive
 55	1	Tu	nominative
 55	5	ciò	accusative
+55	6	ch'	accusative
 55	7	i'	nominative
 56	5	m'	dative
 59	5	ciascuno	genitive
@@ -79,7 +82,6 @@ line	token	word	case
 79	6	che	nominative
 79	7	la	accusative
 80	2	falla	accusative
-81	2	che	nominative
 81	7	s'	reflexive
 88	5	tu	nominative
 90	4	un	ablative

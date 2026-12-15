@@ -90,10 +90,12 @@ line	token	word	case
 74	7	i'	nominative
 74	8	'l	accusative
 75	2	v'	dative
+76	4	che	nominative
 78	3	tutto	accusative
 78	6	si	reflexive
 80	4	quella	nominative
 81	4	voi	ablative
+81	5	che	accusative
 83	2	voi	ablative
 83	7	voi	ablative
 83	8	si	reflexive

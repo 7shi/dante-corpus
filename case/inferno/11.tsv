@@ -22,7 +22,6 @@ line	token	word	case
 31	7	si	reflexive
 32	5	loro	ablative
 35	3	si	reflexive
-37	1	onde	ablative
 37	4	ciascun	nominative
 37	5	che	nominative
 38	4	tutti	accusative
@@ -46,7 +45,6 @@ line	token	word	case
 62	6	ch'	nominative
 63	2	che	ablative
 63	6	si	reflexive
-64	1	onde	ablative
 65	6	che	ablative
 67	2	io	nominative
 69	6	ch'	nominative

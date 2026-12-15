@@ -18,11 +18,10 @@ line	token	word	case
 23	1	che	nominative
 23	2	ti	accusative
 24	4	qual	ablative
-24	8	che	dative
+24	8	che	ablative
 24	9	s'	reflexive
 25	1	quai	nominative
 25	5	quai	accusative
-26	3	che	ablative
 27	1	dovessiti	reflexive
 29	7	si	reflexive
 30	4	lor	accusative
@@ -41,6 +40,7 @@ line	token	word	case
 54	4	te	accusative
 55	2	ti	reflexive
 57	4	me	ablative
+57	5	che	nominative
 58	2	ti	accusative
 63	2	si	reflexive
 63	6	si	reflexive

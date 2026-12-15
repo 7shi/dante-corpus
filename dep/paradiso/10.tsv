@@ -590,9 +590,9 @@ line	token	word	deprel	head_line	head_token
 79	6	ballo	obl	79	7
 79	7	sciolte	amod	79	1
 80	1	ma	cc	80	4
-80	2	che	nsubj	80	4
+80	2	che	mark	80	4
 80	3	s'	expl	80	4
-80	4	arrestin	acl:relcl	79	1
+80	4	arrestin	conj	79	7
 80	5	tacite	advmod	80	4
 80	6	ascoltando	advcl	80	4
 81	1	fin	mark	81	7

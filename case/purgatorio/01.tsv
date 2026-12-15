@@ -45,7 +45,6 @@ line	token	word	case
 61	3	io	nominative
 61	8	esso	dative
 62	2	lui	ablative
-63	1	che	nominative
 63	2	questa	nominative
 63	5	quale	ablative
 63	6	i'	nominative
@@ -131,4 +130,5 @@ line	token	word	case
 133	6	altrui	dative
 134	5	elli	nominative
 135	5	si	reflexive
+136	3	onde	ablative
 136	4	l'	accusative

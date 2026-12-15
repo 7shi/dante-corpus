@@ -283,7 +283,6 @@ line	token	word	role	arg_line	arg_token
 98	8	stava	subj	98	7
 99	4	feci	subj	99	2
 99	4	feci	xcomp	99	8
-99	4	feci	obl	99	1
 99	8	sentire	subj	0	0
 99	8	sentire	obj	99	3
 100	4	vidi	subj	0	0

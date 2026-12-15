@@ -11,7 +11,6 @@ line	token	word	role	arg_line	arg_token
 4	6	sembiava	attr	4	8
 5	0			0	0
 6	1	intrava	subj	5	7
-6	1	intrava	obl:per	5	5
 6	1	intrava	obl:per	6	4
 7	2	gioia		0	0
 8	2	vita		0	0

@@ -54,13 +54,13 @@ line	token	word	deprel	head_line	head_token
 8	4	quelle	det	8	6
 8	5	dolci	amod	8	6
 8	6	tube	obl	8	2
-9	1	quanto	advmod	9	7
+9	1	quanto	advmod	9	3
 9	2	primo	amod	9	3
-9	3	splendor	obj	9	7
-9	4	quel	det	9	5
-9	5	ch'	nsubj	9	7
+9	3	splendor	advcl	7	4
+9	4	quel	orphan	9	3
+9	5	ch'	obj	9	7
 9	6	e'	nsubj	9	7
-9	7	refuse	advcl	7	4
+9	7	refuse	acl:relcl	9	4
 10	1	Come	advmod	10	3
 10	2	si	expl	10	3
 10	3	volgon	advcl	20	1
@@ -337,7 +337,7 @@ line	token	word	deprel	head_line	head_token
 47	4	novelle	amod	47	5
 47	5	fronde	obj	46	7
 48	1	di	case	48	2
-48	2	che	obj	48	6
+48	2	che	obl	48	6
 48	3	si	expl	48	4
 48	4	vede	acl:relcl	47	5
 48	5	Europa	nsubj	48	4

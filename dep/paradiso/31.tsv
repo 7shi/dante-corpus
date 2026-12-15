@@ -155,7 +155,7 @@ line	token	word	deprel	head_line	head_token
 23	2	l'	det	23	3
 23	3	universo	obl	22	6
 23	4	secondo	mark	23	7
-23	5	ch'	nsubj	23	6
+23	5	ch'	mark	23	6
 23	6	è	cop	23	7
 23	7	degno	advcl	22	6
 24	1	sì	advmod	24	7
@@ -639,7 +639,7 @@ line	token	word	deprel	head_line	head_token
 95	4	tuo	det:poss	95	5
 95	5	cammino	obj	94	8
 96	1	a	case	96	2
-96	2	che	obj	96	7
+96	2	che	obl	96	7
 96	3	priego	nsubj	96	7
 96	4	e	cc	96	3
 96	5	amor	conj	96	3

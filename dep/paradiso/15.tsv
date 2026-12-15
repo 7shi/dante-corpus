@@ -443,7 +443,7 @@ line	token	word	deprel	head_line	head_token
 62	6	lo	det	62	7
 62	7	speglio	obl	62	4
 63	1	in	case	63	2
-63	2	che	obj	63	8
+63	2	che	obl	63	8
 63	3	prima	advmod	63	5
 63	4	che	mark	63	5
 63	5	pensi	advcl	63	8

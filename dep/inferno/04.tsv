@@ -811,7 +811,7 @@ line	token	word	deprel	head_line	head_token
 119	4	li	det	119	5
 119	5	spiriti	nsubj:pass	119	3
 119	6	magni	amod	119	5
-120	1	che	nmod	120	3
+120	1	che	obj	120	3
 120	2	del	case	120	3
 120	3	vedere	obl	120	8
 120	4	in	case	120	5

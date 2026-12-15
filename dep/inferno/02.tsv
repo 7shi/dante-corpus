@@ -847,7 +847,7 @@ line	token	word	deprel	head_line	head_token
 116	4	lagrimando	advcl	116	5
 116	5	volse	root	0	0
 117	1	per	case	117	2
-117	2	che	obl	117	4
+117	2	che	mark	117	4
 117	3	mi	obj	117	4
 117	4	fece	advcl	116	5
 117	5	del	case	117	6

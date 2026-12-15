@@ -74,6 +74,7 @@ line	token	word	case
 68	2	elli	nominative
 68	6	elli	nominative
 70	2	s'	reflexive
+71	1	ch'	accusative
 71	2	io	nominative
 73	6	cui	dative
 74	2	m'	dative
@@ -113,6 +114,7 @@ line	token	word	case
 104	5	altri	nominative
 104	7	ci	dative
 105	1	nulla	accusative
+108	1	che	ablative
 112	3	i'	nominative
 113	2	i	dative
 113	5	'l	accusative

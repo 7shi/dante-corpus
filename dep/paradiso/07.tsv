@@ -546,7 +546,7 @@ line	token	word	deprel	head_line	head_token
 80	5	sommo	amod	80	6
 80	6	bene	obl	80	3
 81	1	per	mark	81	8
-81	2	che	nsubj	81	8
+81	2	che	mark	81	8
 81	3	del	case	81	4
 81	4	lume	obl	81	8
 81	5	suo	det:poss	81	4

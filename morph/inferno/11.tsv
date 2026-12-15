@@ -7,7 +7,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 1	un'	uno	article	f.	sg.				elision
 1	alta	alto	adjective	f.	sg.				
 1	ripa	ripa	noun	f.	sg.				
-2	che	che	pronoun		pl.				relative
+2	che	che	relative pronoun		pl.				
 2	facevan	fare	verb		pl.	3	imperfect	indicative	apocope
 2	gran	grande	adjective	f.	pl.				apocope
 2	pietre	pietra	noun	f.	pl.				
@@ -27,7 +27,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 4	soperchio	soperchio	noun	m.	sg.				
 5	del	di+il	preposition+article	m.	sg.				contraction
 5	puzzo	puzzo	noun	m.	sg.				
-5	che	che	pronoun		sg.				
+5	che	che	relative pronoun		sg.				
 5	'l	lo	article	m.	sg.				elision
 5	profondo	profondo	adjective	m.	sg.				
 5	abisso	abisso	noun	m.	sg.				
@@ -48,7 +48,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 7	vidi	vedere	verb		sg.	1	remote past	indicative	
 7	una	uno	article	f.	sg.				indefinite
 7	scritta	scritta	noun	f.	sg.				
-8	che	che	pronoun	f.	sg.				relative
+8	che	che	relative pronoun	f.	sg.				
 8	dicea	dire	verb		sg.	3	imperfect	indicative	archaic
 8	Anastasio	Anastasio	noun	m.	sg.				proper noun
 8	papa	papa	noun	m.	sg.				
@@ -128,7 +128,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	grado	grado	noun	m.	sg.				
 18	come	come	conjunction						
 18	que'	quello	adjective	m.	pl.				apocope, RELCL_HEAD
-18	che	che	pronoun						
+18	che	che	relative pronoun						
 18	lassi	lasciare	verb		sg.	2	present	subjunctive	
 19	Tutti	tutto	pronoun	m.	pl.				
 19	son	essere	verb		pl.	3	present	indicative	apocope
@@ -153,7 +153,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 22	D'	di	preposition						elision
 22	ogne	ogni	adjective		sg.				archaic
 22	malizia	malizia	noun	f.	sg.				
-22	ch'	che	pronoun		sg.				elision
+22	ch'	che	relative pronoun		sg.				elision
 22	odio	odio	noun	m.	sg.				
 22	in	in	preposition						
 22	cielo	cielo	noun	m.	sg.				
@@ -262,11 +262,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	e	e	conjunction						
 36	tollette	tolletta	noun	f.	pl.				
 36	dannose	dannoso	adjective	f.	pl.				
-37	onde	onde	pronoun						
+37	onde	onde	conjunction						
 37	omicide	omicida	noun	m.	pl.				
 37	e	e	conjunction						
 37	ciascun	ciascuno	pronoun	m.	sg.				apocope
-37	che	che	pronoun						
+37	che	che	relative pronoun						
 37	mal	male	adverb						apocope
 37	fiere	fierire	verb		sg.	3	present	indicative	archaic
 38	guastatori	guastatore	noun	m.	pl.				
@@ -395,7 +395,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 56	vinco	vincolo	noun	m.	sg.				apocope
 56	d'	di	preposition						elision
 56	amor	amore	noun	m.	sg.				apocope
-56	che	che	pronoun	m.	sg.				
+56	che	che	relative pronoun	m.	sg.				
 56	fa	fare	verb		sg.	3	present	indicative	
 56	natura	natura	noun	f.	sg.				
 57	onde	onde	conjunction						
@@ -426,23 +426,23 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	amor	amore	noun	m.	sg.				apocope
 61	s'	si	pronoun		sg.	3			elision
 61	oblia	obliare	verb		sg.	3	present	indicative	
-62	che	che	pronoun						relative
+62	che	che	relative pronoun						
 62	fa	fare	verb		sg.	3	present	indicative	
 62	natura	natura	noun	f.	sg.				
 62	e	e	conjunction						
 62	quel	quello	adjective	m.	sg.				RELCL_HEAD
-62	ch'	che	pronoun						elision
+62	ch'	che	relative pronoun						elision
 62	è	essere	verb		sg.	3	present	indicative	
 62	poi	poi	adverb						
 62	aggiunto	aggiungere	verb	m.	sg.		past	participle	
 63	di	di	preposition						
-63	che	che	pronoun						relative
+63	che	che	relative pronoun						
 63	la	la	article	f.	sg.				
 63	fede	fede	noun	f.	sg.				
 63	spezïal	speciale	adjective	f.	sg.				apocope
 63	si	si	pronoun		sg.	3			reflexive
 63	cria	creare	verb		sg.	3	present	indicative	archaic
-64	onde	onde	pronoun		sg.				relative
+64	onde	onde	conjunction		sg.				
 64	nel	in+il	preposition+article	m.	sg.				contraction
 64	cerchio	cerchio	noun	m.	sg.				
 64	minore	minore	adjective	m.	sg.				
@@ -455,7 +455,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 65	universo	universo	noun	m.	sg.				
 65	in	in	preposition						
 65	su	su	adverb						
-65	che	che	pronoun						relative
+65	che	che	relative pronoun						
 65	Dite	Dite	noun	m.	sg.				proper name
 65	siede	sedere	verb		sg.	3	present	indicative	
 66	qualunque	qualunque	adjective	m.	sg.				
@@ -482,7 +482,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 69	e	e	conjunction						
 69	'l	lo	article	m.	sg.				elision
 69	popol	popolo	noun	m.	sg.				apocope
-69	ch'	che	pronoun						elision
+69	ch'	che	relative pronoun						elision
 69	e'	esso	pronoun	m.	sg.	3			elision
 69	possiede	possedere	verb		sg.	3	present	indicative	
 70	Ma	ma	conjunction						
@@ -492,17 +492,17 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 70	la	la	article	f.	sg.				
 70	palude	palude	noun	f.	sg.				
 70	pingue	pingue	adjective	f.	sg.				
-71	che	che	pronoun		sg.				relative
+71	che	che	relative pronoun		sg.				
 71	mena	menare	verb		sg.	3	present	indicative	
 71	il	il	article	m.	sg.				
 71	vento	vento	noun	m.	sg.				
 71	e	e	conjunction						
-71	che	che	pronoun		sg.				relative
+71	che	che	relative pronoun		sg.				
 71	batte	battere	verb		sg.	3	present	indicative	
 71	la	la	article	f.	sg.				
 71	pioggia	pioggia	noun	f.	sg.				
 72	e	e	conjunction						
-72	che	che	pronoun		pl.				relative
+72	che	che	relative pronoun		pl.				
 72	s'	si	pronoun		pl.	3			elision
 72	incontran	incontrare	verb		pl.	3	present	indicative	apocope
 72	con	con	preposition						
@@ -548,7 +548,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 77	tuo	tuo	adjective	m.	sg.				
 77	da	da	preposition						
 77	quel	quello	pronoun	m.	sg.				
-77	che	che	pronoun						
+77	che	che	relative pronoun						
 77	sòle	solere	verb		sg.	3	present	indicative	archaic
 78	o	o	conjunction						
 78	ver	vero	adverb						apocope
@@ -573,7 +573,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 81	le	il	article	f.	pl.				
 81	tre	tre	numeral						
 81	disposizion	disposizione	noun	f.	pl.				apocope
-81	che	che	pronoun						
+81	che	che	relative pronoun						
 81	'l	il	article	m.	sg.				elision
 81	ciel	cielo	noun	m.	sg.				apocope
 81	non	non	adverb						
@@ -608,7 +608,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	chi	chi	pronoun						
 86	son	essere	verb		pl.	3	present	indicative	apocope
 86	quelli	quello	pronoun	m.	pl.				
-87	che	che	pronoun						
+87	che	che	relative pronoun						
 87	sù	su	adverb						
 87	di	di	preposition						
 87	fuor	fuori	adverb						apocope

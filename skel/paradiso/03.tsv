@@ -223,6 +223,7 @@ line	token	word	role	arg_line	arg_token
 75	8	cerne	subj	75	5
 75	8	cerne	obj	75	7
 76	2	vedrai	subj	0	0
+76	2	vedrai	obj	76	1
 76	2	vedrai	xcomp	76	4
 76	4	capere	obl:in	76	7
 77	2	essere	obl:in	77	4

@@ -725,10 +725,10 @@ line	token	word	deprel	head_line	head_token
 95	6	sortito	advcl	94	6
 96	1	al	case	96	2
 96	2	loco	obl	95	6
-96	3	che	obl	96	4
+96	3	che	obj	96	4
 96	4	perdé	acl:relcl	96	2
 96	5	l'	det	96	6
-96	6	anima	obj	96	4
+96	6	anima	nsubj	96	4
 96	7	ria	amod	96	6
 97	1	Però	advmod	97	3
 97	2	ti	iobj	97	3

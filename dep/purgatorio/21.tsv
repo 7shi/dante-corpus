@@ -568,7 +568,7 @@ line	token	word	deprel	head_line	head_token
 78	3	trema	advcl	77	8
 78	4	e	conj	78	7
 78	5	di	case	78	6
-78	6	che	obj	78	7
+78	6	che	obl	78	7
 78	7	congaudete	ccomp	76	6
 79	1	Ora	advmod	79	4
 79	2	chi	nsubj	79	3

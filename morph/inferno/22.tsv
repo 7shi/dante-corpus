@@ -115,7 +115,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	de	di	preposition						archaic
 18	la	la	article	f.	sg.				
 18	gente	gente	noun	f.	sg.				
-18	ch'	che	pronoun		sg.				elision
+18	ch'	che	relative pronoun		sg.				elision
 18	entro	entro	preposition						
 18	v'	vi	pronoun						elision
 18	era	essere	verb		sg.	3	imperfect	indicative	
@@ -344,7 +344,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 49	segnor	signore	noun	m.	sg.				apocope
 49	mi	mi	pronoun		sg.	1			
 49	puose	porre	verb		sg.	3	remote past	indicative	
-50	che	che	pronoun		sg.				relative
+50	che	che	relative pronoun		sg.				
 50	m'	mi	pronoun		sg.	1			elision
 50	avea	avere	verb		sg.	3	imperfect	indicative	apocope
 50	generato	generare	verb	m.	sg.		past	participle	
@@ -372,7 +372,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 53	far	fare	verb					infinitive	apocope
 53	baratteria	baratteria	noun	f.	sg.				
 54	di	di	preposition						
-54	ch'	che	conjunction						elision
+54	ch'	che	relative pronoun						elision
 54	io	io	pronoun		sg.	1			
 54	rendo	rendere	verb		sg.	1	present	indicative	
 54	ragione	ragione	noun	f.	sg.				
@@ -457,7 +457,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 65	conosci	conoscere	verb		sg.	2	present	indicative	
 65	tu	tu	pronoun		sg.	2			
 65	alcun	alcuno	pronoun	m.	sg.				apocope
-65	che	che	conjunction						
+65	che	che	relative pronoun						
 65	sia	essere	verb		sg.	3	present	subjunctive	
 65	latino	latino	adjective	m.	sg.				
 66	sotto	sotto	preposition						
@@ -472,7 +472,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	è	essere	verb		sg.	3	present	indicative	
 67	da	da	preposition						
 67	un	uno	pronoun	m.	sg.				
-67	che	che	pronoun						relative
+67	che	che	relative pronoun						
 67	fu	essere	verb		sg.	3	remote past	indicative	
 67	di	di	preposition						
 67	là	là	adverb						
@@ -540,7 +540,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	fuoro	essere	verb		pl.	3	remote past	indicative	archaic
 77	a	a	preposition						
 77	lui	lui	pronoun	m.	sg.	3			
-77	ch'	che	pronoun						elision
+77	ch'	che	relative pronoun						elision
 77	ancor	ancora	adverb						apocope
 77	mirava	mirare	verb		sg.	3	imperfect	indicative	
 77	sua	suo	adjective	f.	sg.				
@@ -578,7 +578,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 82	d'	di	preposition						elision
 82	ogne	ogni	adjective		sg.				
 82	froda	frode	noun	f.	sg.				archaic
-83	ch'	che	pronoun						elision
+83	ch'	che	relative pronoun						elision
 83	ebbe	avere	verb		sg.	3	remote past	indicative	
 83	i	il	article	m.	pl.				
 83	nemici	nemico	noun	m.	pl.				
@@ -643,7 +643,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	vedete	vedere	verb		pl.	2	present	indicative	
 91	l'	lo	article	m.	sg.				elision
 91	altro	altro	adjective	m.	sg.				RELCL_HEAD
-91	che	che	pronoun		sg.				
+91	che	che	relative pronoun		sg.				
 91	digrigna	digrignare	verb		sg.	3	present	indicative	
 92	i'	io	pronoun		sg.	1			apocope
 92	direi	dire	verb		sg.	1	present	conditional	
@@ -722,7 +722,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	stesso	stesso	adjective	m.	sg.				
 103	per	per	preposition						
 103	un	uno	pronoun	m.	sg.				
-103	ch'	che	conjunction						elision
+103	ch'	che	relative pronoun						elision
 103	io	io	pronoun		sg.	1			
 103	son	essere	verb		sg.	1	present	indicative	apocope
 103	ne	ne	pronoun						partitive
@@ -758,7 +758,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 107	disse	dire	verb		sg.	3	remote past	indicative	
 107	Odi	udire	verb		sg.	2	present	imperative	
 107	malizia	malizia	noun	f.	sg.				
-108	ch'	che	pronoun		sg.				elision
+108	ch'	che	relative pronoun		sg.				elision
 108	elli	egli	pronoun	m.	sg.				archaic
 108	ha	avere	verb		sg.	3	present	indicative	
 108	pensata	pensare	verb	f.	sg.		past	participle	
@@ -767,7 +767,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	giuso	giù	adverb						archaic
 109	Ond'	onde	conjunction						elision
 109	ei	egli	pronoun	m.	sg.	3			
-109	ch'	che	pronoun						elision
+109	ch'	che	relative pronoun						elision
 109	avea	avere	verb		sg.	3	imperfect	indicative	apocope
 109	lacciuoli	lacciuolo	noun	m.	pl.				
 109	a	a	preposition						
@@ -835,7 +835,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 117	vali	valere	verb		sg.	2	present	indicative	
 118	O	O	interjection						
 118	tu	tu	pronoun		sg.	2			
-118	che	che	pronoun		sg.				relative
+118	che	che	relative pronoun		sg.				
 118	leggi	leggere	verb		sg.	2	present	indicative	
 118	udirai	udire	verb		sg.	2	future	indicative	
 118	nuovo	nuovo	adjective	m.	sg.				
@@ -850,7 +850,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 119	volse	volgere	verb		sg.	3	remote past	indicative	
 120	quel	quello	pronoun	m.	sg.				
 120	prima	prima	adverb						
-120	ch'	che	pronoun		sg.				elision
+120	ch'	che	relative pronoun		sg.				elision
 120	a	a	preposition						
 120	ciò	ciò	pronoun		sg.				
 120	fare	fare	verb					infinitive	
@@ -889,7 +889,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 125	ma	ma	conjunction						
 125	quei	quello	pronoun	m.	sg.				archaic
 125	più	più	adverb						
-125	che	che	conjunction						
+125	che	che	relative pronoun						
 125	cagion	cagione	noun	f.	sg.				apocope
 125	fu	essere	verb		sg.	3	remote past	indicative	
 125	del	di+il	preposition+article	m.	sg.				contraction
@@ -1054,7 +1054,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 149	verso	verso	preposition						
 149	li	lo	article	m.	pl.				
 149	'mpaniati	impanare	adjective	m.	pl.				apheresis, RELCL_HEAD
-150	ch'	che	conjunction						elision
+150	ch'	che	relative pronoun						elision
 150	eran	essere	verb		pl.	3	imperfect	indicative	apocope
 150	già	già	adverb						
 150	cotti	cuocere	verb	m.	pl.		past	participle	

@@ -71,6 +71,7 @@ line	token	word	case
 85	2	m'	reflexive
 85	4	io	nominative
 85	6	io	nominative
+87	1	che	nominative
 87	2	mi	dative
 89	1	ch'	nominative
 92	6	io	nominative
@@ -82,7 +83,7 @@ line	token	word	case
 105	3	io	nominative
 106	2	chi	nominative
 107	2	mi	accusative
-107	6	ch'	ablative
+107	6	ch'	accusative
 107	7	io	nominative
 110	1	si	reflexive
 111	2	congiugnersi	reflexive

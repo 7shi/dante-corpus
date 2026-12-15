@@ -166,8 +166,7 @@ line	token	word	role	arg_line	arg_token
 58	6	era	obl:a	58	3
 58	6	era	obl:verso	59	3
 59	0			0	0
-60	1	rimanea	subj	59	4
-60	1	rimanea	obj	59	7
+60	1	rimanea	subj	59	7
 60	1	rimanea	obl:di	60	4
 61	6	ha	subj	61	2
 61	6	ha	obj	61	8

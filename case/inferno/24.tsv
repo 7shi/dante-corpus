@@ -13,6 +13,7 @@ line	token	word	case
 19	3	noi	nominative
 20	4	me	ablative
 20	5	si	reflexive
+21	2	ch'	accusative
 21	3	io	nominative
 23	2	seco	ablative
 24	5	diedemi	dative
@@ -54,6 +55,7 @@ line	token	word	case
 59	5	i'	nominative
 59	7	mi	reflexive
 60	5	i'	nominative
+62	1	ch'	nominative
 63	6	quel	nominative
 67	3	che	accusative
 68	6	che	nominative

@@ -907,11 +907,11 @@ line	token	word	deprel	head_line	head_token
 126	1	che	nsubj	126	2
 126	2	drizza	acl:relcl	125	5
 126	3	voi	obj	126	2
-126	4	che	obl	126	7
+126	4	che	obj	126	7
 126	5	'l	det	126	6
 126	6	mondo	nsubj	126	7
 126	7	fece	acl:relcl	126	3
-126	8	torti	obj	126	7
+126	8	torti	xcomp	126	7
 127	1	Tanto	advmod	127	2
 127	2	dice	root	0	0
 127	3	di	mark	127	4

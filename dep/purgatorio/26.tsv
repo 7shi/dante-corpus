@@ -379,7 +379,7 @@ line	token	word	deprel	head_line	head_token
 54	1	d'	case	54	2
 54	2	aver	obl	53	4
 54	3	quando	mark	54	5
-54	4	che	expl	54	5
+54	4	che	mark	54	5
 54	5	sia	advcl	54	2
 54	6	di	case	54	8
 54	7	pace	nmod	54	8
@@ -616,7 +616,7 @@ line	token	word	deprel	head_line	head_token
 88	4	atti	obj	88	2
 88	5	e	cc	88	9
 88	6	di	case	88	7
-88	7	che	obj	88	9
+88	7	che	obl	88	9
 88	8	fummo	cop	88	9
 88	9	rei	ccomp	88	2
 89	1	se	mark	89	6

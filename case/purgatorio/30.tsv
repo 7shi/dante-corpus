@@ -1,6 +1,5 @@
 line	token	word	case
 2	1	che	nominative
-3	5	che	nominative
 4	2	che	nominative
 4	5	ciascun	accusative
 6	1	qual	nominative
@@ -17,7 +16,6 @@ line	token	word	case
 29	1	che	nominative
 32	2	m'	dative
 34	5	che	nominative
-35	4	ch'	nominative
 38	4	che	nominative
 38	6	lei	ablative
 40	6	mi	accusative
@@ -107,3 +105,4 @@ line	token	word	case
 140	4	che	nominative
 140	5	l'	accusative
 143	3	si	reflexive
+145	3	che	nominative

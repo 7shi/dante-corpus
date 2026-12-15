@@ -54,6 +54,7 @@ line	token	word	case
 51	5	che	nominative
 52	4	mi	dative
 52	5	ti	accusative
+53	1	che	nominative
 53	2	mi	dative
 53	6	mi	accusative
 55	2	m'	accusative
@@ -109,6 +110,7 @@ line	token	word	case
 101	8	sé	ablative
 102	2	esse	nominative
 106	2	ciò	nominative
+106	7	che	accusative
 106	8	tu	nominative
 109	2	ciò	nominative
 110	1	che	nominative

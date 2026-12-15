@@ -15,6 +15,7 @@ line	token	word	case
 11	5	altro	ablative
 11	6	che	nominative
 14	2	io	nominative
+15	5	che	accusative
 17	3	alcun	nominative
 18	1	che	nominative
 19	4	io	nominative
@@ -95,7 +96,6 @@ line	token	word	case
 100	2	si	reflexive
 101	6	noi	dative
 102	3	cui	accusative
-103	1	che	nominative
 103	2	quella	nominative
 103	4	colui	genitive
 103	5	che	nominative

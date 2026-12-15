@@ -3363,6 +3363,16 @@ def test_classify_divergence_rule_bt_leaves_a_clause_with_its_own_relative_flagg
     assert any(v.detail.startswith("extra_arg") for v in violations)
 
 
+def test_classify_divergence_rule_bt_reads_relative_pronoun_pos_as_relative():
+    # Layer 2 marks relative `che`/`onde` by `pos` alone, with no `relative` note.
+    given, derived, idx, morph_pos, lemma, morph_rows = _free_relative_matrix_fixture()
+    morph_pos[(1, 7)] = "relative pronoun"
+    violations = skel._classify_divergence(given, derived, idx, morph_pos,
+                                           morph_lemma_by_position=lemma,
+                                           morph_rows=morph_rows)
+    assert any(v.detail.startswith("extra_arg") for v in violations)
+
+
 def _conjunct_subject_fixture(conj_deprel="conj"):
     """"**lasciò** qui loco vòto / **quella** ch'appar di qua, e sù **ricorse**" (inferno 34:125):
     the coordination head has no subject of its own and the overt `nsubj` is on its conjunct."""

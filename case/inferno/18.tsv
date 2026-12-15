@@ -5,6 +5,7 @@ line	token	word	case
 7	3	che	nominative
 13	5	quelli	nominative
 14	7	lor	genitive
+17	2	che	nominative
 18	4	che	nominative
 18	5	i	accusative
 20	3	trovammoci	reflexive
@@ -13,6 +14,7 @@ line	token	word	case
 24	2	che	ablative
 26	5	ci	dative
 27	4	noi	ablative
+31	1	che	nominative
 31	6	tutti	nominative
 36	1	che	nominative
 36	2	li	accusative
@@ -38,6 +40,7 @@ line	token	word	case
 52	4	me	dative
 52	7	lo	accusative
 53	2	sforzami	accusative
+54	1	che	nominative
 54	2	mi	accusative
 55	1	I'	nominative
 55	3	colui	nominative
@@ -98,6 +101,7 @@ line	token	word	case
 124	2	elli	nominative
 124	4	battendosi	reflexive
 125	3	m'	accusative
+126	1	ond'	ablative
 126	2	io	nominative
 127	2	ciò	ablative
 128	1	mi	dative

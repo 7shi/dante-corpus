@@ -106,7 +106,7 @@ line	token	word	role	arg_line	arg_token
 36	6	afferra	obj	36	4
 37	1	Mira	subj	0	0
 37	1	Mira	ccomp	37	4
-37	4	fatto	subj	37	2
+37	4	fatto	subj	0	0
 37	4	fatto	obj	37	5
 38	2	volle	subj	0	0
 38	2	volle	xcomp	38	3

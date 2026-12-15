@@ -363,6 +363,7 @@ line	token	word	role	arg_line	arg_token
 134	7	ritrova	obj	135	3
 135	1	pensando	subj	0	0
 135	6	indige	subj	135	5
+135	6	indige	obl	135	4
 136	2	era	subj	136	3
 136	2	era	obl:a	136	6
 137	1	veder	subj	0	0

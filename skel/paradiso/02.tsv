@@ -257,8 +257,9 @@ line	token	word	role	arg_line	arg_token
 86	1	esser	subj	86	4
 86	2	conviene	subj	86	1
 87	5	passar	subj	87	3
-87	7	lassi	subj	86	6
+87	7	lassi	subj	0	0
 87	7	lassi	obj	87	5
+87	7	lassi	obl:da	86	6
 88	7	rifonde	subj	88	5
 89	4	torna	subj	89	3
 89	4	torna	obl:per	89	6

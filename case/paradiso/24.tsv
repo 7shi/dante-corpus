@@ -7,12 +7,13 @@ line	token	word	case
 6	5	li	dative
 8	2	roratelo	accusative
 8	4	voi	nominative
+9	4	onde	ablative
 9	6	quel	nominative
+9	7	ch'	accusative
 9	8	ei	nominative
 11	1	si	reflexive
 14	1	si	reflexive
 14	8	chi	ablative
-15	6	che	nominative
 18	1	mi	dative
 19	2	quella	ablative
 19	3	ch'	accusative
@@ -29,6 +30,7 @@ line	token	word	case
 33	5	i'	nominative
 34	2	ella	nominative
 35	2	cui	dative
+36	1	ch'	accusative
 36	2	ei	nominative
 37	2	costui	accusative
 38	2	ti	dative
@@ -145,6 +147,7 @@ line	token	word	case
 138	6	vi	accusative
 139	8	queste	accusative
 141	6	este	accusative
+143	1	ch'	accusative
 143	2	io	nominative
 143	7	mi	dative
 145	1	Quest'	nominative

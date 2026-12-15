@@ -37,6 +37,7 @@ line	token	word	case
 49	4	te	ablative
 50	5	mi	accusative
 51	1	indurlo	accusative
+51	4	ch'	nominative
 51	6	me	ablative
 52	2	dilli	dative
 52	3	chi	nominative
@@ -51,7 +52,6 @@ line	token	word	case
 58	4	che	nominative
 59	6	che	nominative
 59	7	le	accusative
-61	1	che	nominative
 63	3	i'	nominative
 63	4	ne	ablative
 64	3	che	nominative

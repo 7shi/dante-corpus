@@ -349,7 +349,6 @@ line	token	word	role	arg_line	arg_token
 122	1	è	attr	121	5
 122	10	aspetta	subj	0	0
 122	10	aspetta	obj	123	1
-122	10	aspetta	obl:da	122	6
 123	2	far	subj	123	1
 123	2	far	obj	123	3
 123	4	possa	subj	123	1

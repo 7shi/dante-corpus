@@ -128,7 +128,7 @@ line	token	word	deprel	head_line	head_token
 19	7	in	case	19	8
 19	8	essa	obl	19	6
 20	1	mai	advmod	19	6
-20	2	che	det	20	4
+20	2	che	case	20	4
 20	3	le	det	20	4
 20	4	bolle	obj	19	6
 20	5	che	obj	20	8

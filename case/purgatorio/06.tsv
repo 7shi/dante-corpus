@@ -28,6 +28,7 @@ line	token	word	case
 18	1	che	nominative
 21	2	e'	nominative
 25	6	quante	ablative
+26	3	che	nominative
 26	7	altri	nominative
 27	3	s'	reflexive
 27	5	lor	genitive
@@ -133,7 +134,6 @@ line	token	word	case
 139	4	che	nominative
 142	3	te	ablative
 142	4	che	nominative
-143	2	ch'	nominative
 144	3	quel	nominative
 144	4	che	accusative
 144	5	tu	nominative

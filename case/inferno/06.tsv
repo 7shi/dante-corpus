@@ -54,6 +54,7 @@ line	token	word	case
 46	2	dimmi	dative
 46	3	chi	nominative
 46	4	tu	nominative
+46	6	che	nominative
 48	3	altra	nominative
 48	6	nulla	nominative
 49	2	elli	nominative
@@ -118,6 +119,7 @@ line	token	word	case
 104	2	ei	nominative
 106	2	elli	nominative
 106	4	me	dative
+107	1	che	nominative
 112	1	Noi	nominative
 113	5	i'	nominative
 114	5	si	reflexive

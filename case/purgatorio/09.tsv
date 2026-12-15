@@ -6,7 +6,7 @@ line	token	word	case
 10	3	che	nominative
 10	4	meco	ablative
 10	7	quel	accusative
-13	4	che	nominative
+13	4	che	ablative
 19	3	mi	dative
 22	3	mi	dative
 23	3	suoi	genitive
@@ -22,7 +22,6 @@ line	token	word	case
 36	6	si	reflexive
 38	2	lui	accusative
 39	6	il	accusative
-40	1	che	nominative
 40	2	mi	accusative
 40	4	io	nominative
 41	1	mi	dative
@@ -66,6 +65,7 @@ line	token	word	case
 72	6	la	accusative
 73	1	Noi	nominative
 73	2	ci	reflexive
+74	1	che	ablative
 74	4	pareami	dative
 75	5	che	nominative
 77	4	essa	ablative
