@@ -400,7 +400,7 @@ line	token	word	deprel	head_line	head_token
 56	1	nel	case	56	3
 56	2	doloroso	amod	56	3
 56	3	carcere	obl	55	8
-56	4	e	cc	58	8
+56	4	e	cc	56	6
 56	5	io	nsubj	56	6
 56	6	scorsi	root	0	0
 57	1	per	case	57	3
@@ -788,7 +788,7 @@ line	token	word	deprel	head_line	head_token
 108	5	'l	det	108	6
 108	6	fiato	obj	108	7
 108	7	piove	acl:relcl	108	3
-109	1	E	conj	110	1
+109	1	E	cc	110	1
 109	2	un	nsubj	110	1
 109	3	de'	case	109	4
 109	4	tristi	nmod	109	2

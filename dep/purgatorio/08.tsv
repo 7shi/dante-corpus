@@ -95,11 +95,11 @@ line	token	word	deprel	head_line	head_token
 14	2	uscìo	root	0	0
 14	3	di	case	14	4
 14	4	bocca	obl	14	2
-14	5	e	cc	14	6
+14	5	e	cc	14	9
 14	6	con	case	14	9
 14	7	sì	advmod	14	8
 14	8	dolci	amod	14	9
-14	9	note	obl	14	2
+14	9	note	conj	14	4
 15	1	che	mark	15	2
 15	2	fece	advcl	14	2
 15	3	me	obj	15	2
@@ -166,7 +166,7 @@ line	token	word	deprel	head_line	head_token
 24	2	aspettando	advcl	23	3
 24	3	palido	amod	22	4
 24	4	e	cc	24	5
-24	5	umìle	amod	22	4
+24	5	umìle	conj	24	3
 25	1	e	cc	25	2
 25	2	vidi	conj	22	2
 25	3	uscir	xcomp	25	2
@@ -184,7 +184,7 @@ line	token	word	deprel	head_line	head_token
 26	6	affocate	amod	26	5
 27	1	tronche	amod	26	5
 27	2	e	cc	27	3
-27	3	private	amod	26	5
+27	3	private	conj	27	1
 27	4	de	case	27	6
 27	5	le	det	27	6
 27	6	punte	obl	27	3
@@ -759,7 +759,7 @@ line	token	word	deprel	head_line	head_token
 105	1	ma	cc	105	2
 105	2	vidi	conj	103	3
 105	3	bene	advmod	105	2
-105	4	e	cc	105	9
+105	4	e	cc	105	6
 105	5	l'	det	105	6
 105	6	uno	obj	105	2
 105	7	e	cc	105	9
@@ -841,7 +841,7 @@ line	token	word	deprel	head_line	head_token
 116	4	Magra	nmod	116	2
 116	5	o	cc	116	7
 116	6	di	case	116	7
-116	7	parte	nmod	115	4
+116	7	parte	conj	116	2
 116	8	vicina	amod	116	7
 117	1	sai	advcl	117	2
 117	2	dillo	ccomp	115	1
@@ -946,7 +946,7 @@ line	token	word	deprel	head_line	head_token
 129	9	spada	conj	129	5
 130	1	Uso	nsubj	130	6
 130	2	e	cc	130	3
-130	3	natura	nsubj	130	6
+130	3	natura	conj	130	1
 130	4	sì	advmod	130	6
 130	5	la	obj	130	6
 130	6	privilegia	root	0	0
@@ -986,7 +986,7 @@ line	token	word	deprel	head_line	head_token
 135	1	con	case	135	6
 135	2	tutti	amod	135	6
 135	3	e	cc	135	4
-135	4	quattro	amod	135	6
+135	4	quattro	conj	135	2
 135	5	i	det	135	6
 135	6	piè	obl	135	7
 135	7	cuopre	acl:relcl	134	4

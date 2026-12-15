@@ -38,7 +38,6 @@ line	token	word	role	arg_line	arg_token
 20	3	gittando	subj	0	0
 20	3	gittando	obj	20	2
 20	3	gittando	obl:di	20	6
-20	3	gittando	obl	20	8
 21	3	date	subj	0	0
 21	3	date	obj	21	4
 21	3	date	obl	21	1

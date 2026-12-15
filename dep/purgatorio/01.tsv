@@ -232,7 +232,7 @@ line	token	word	deprel	head_line	head_token
 34	5	di	case	34	6
 34	6	pel	nmod	34	8
 34	7	bianco	amod	34	6
-34	8	mista	amod	34	3
+34	8	mista	conj	34	1
 35	1	portava	root	0	0
 35	2	a'	case	35	4
 35	3	suoi	det	35	4

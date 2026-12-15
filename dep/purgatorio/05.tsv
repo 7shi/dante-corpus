@@ -203,7 +203,7 @@ line	token	word	deprel	head_line	head_token
 27	6	oh	obl	27	1
 27	7	lungo	amod	27	6
 27	8	e	cc	27	9
-27	9	roco	amod	27	6
+27	9	roco	conj	27	7
 28	1	e	cc	29	1
 28	2	due	nsubj	29	1
 28	3	di	case	28	4
@@ -231,7 +231,7 @@ line	token	word	deprel	head_line	head_token
 31	6	potete	ccomp	31	4
 31	7	andarne	xcomp	31	6
 32	1	e	cc	32	2
-32	2	ritrarre	xcomp	31	6
+32	2	ritrarre	conj	31	7
 32	3	a	case	32	4
 32	4	color	obl	32	2
 32	5	che	nsubj	32	7
@@ -671,7 +671,7 @@ line	token	word	deprel	head_line	head_token
 90	7	con	case	90	9
 90	8	bassa	amod	90	9
 90	9	fronte	obl	90	4
-91	1	E	conj	91	2
+91	1	E	cc	91	2
 91	2	io	root	0	0
 91	3	a	case	91	4
 91	4	lui	obl	91	2
@@ -959,10 +959,10 @@ line	token	word	deprel	head_line	head_token
 128	2	per	case	128	4
 128	3	le	det	128	4
 128	4	ripe	obl	128	1
-128	5	e	cc	128	6
+128	5	e	cc	128	8
 128	6	per	case	128	8
 128	7	lo	det	128	8
-128	8	fondo	obl	128	1
+128	8	fondo	conj	128	4
 129	1	poi	advmod	129	6
 129	2	di	case	129	4
 129	3	sua	det:poss	129	4

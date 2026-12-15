@@ -211,7 +211,7 @@ line	token	word	deprel	head_line	head_token
 28	8	martìri	obl	28	6
 29	1	ma	cc	29	3
 29	2	di	case	29	3
-29	3	tenebre	obl	28	6
+29	3	tenebre	conj	28	8
 29	4	solo	advmod	29	3
 29	5	ove	obl	30	2
 29	6	i	det	29	7
@@ -375,7 +375,7 @@ line	token	word	deprel	head_line	head_token
 51	6	ché	mark	51	8
 51	7	non	advmod	51	8
 51	8	potesse	ccomp	51	5
-52	1	E	conj	52	7
+52	1	E	cc	52	7
 52	2	'l	det	52	4
 52	3	buon	amod	52	4
 52	4	Sordello	nsubj	52	7
@@ -424,7 +424,7 @@ line	token	word	deprel	head_line	head_token
 58	7	in	case	58	8
 58	8	giuso	obl	58	6
 59	1	e	cc	59	2
-59	2	passeggiar	xcomp	58	3
+59	2	passeggiar	conj	58	6
 59	3	la	det	59	4
 59	4	costa	obj	59	2
 59	5	intorno	advmod	59	2
@@ -714,7 +714,7 @@ line	token	word	deprel	head_line	head_token
 99	3	in	case	99	4
 99	4	Albia	obl	99	10
 99	5	e	cc	99	6
-99	6	Albia	nsubj	99	10
+99	6	Albia	conj	99	2
 99	7	in	case	99	8
 99	8	mar	obl	99	10
 99	9	ne	obl	99	10
@@ -971,7 +971,7 @@ line	token	word	deprel	head_line	head_token
 134	6	marchese	appos	134	5
 135	1	per	case	135	2
 135	2	cui	obl	136	1
-135	3	e	cc	135	8
+135	3	e	cc	135	4
 135	4	Alessandria	nsubj	136	1
 135	5	e	cc	135	8
 135	6	la	det	135	8

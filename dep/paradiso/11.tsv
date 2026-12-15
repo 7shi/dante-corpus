@@ -22,7 +22,7 @@ line	token	word	deprel	head_line	head_token
 4	3	a	fixed	4	2
 4	4	iura	obl	5	2
 4	5	e	cc	4	6
-4	6	chi	nsubj	5	2
+4	6	chi	conj	4	1
 4	7	ad	case	4	8
 4	8	amforismi	obl	5	2
 5	1	sen	obj	5	2
@@ -36,9 +36,9 @@ line	token	word	deprel	head_line	head_token
 6	3	regnar	conj	5	2
 6	4	per	case	6	5
 6	5	forza	obl	6	3
-6	6	o	cc	6	7
+6	6	o	cc	6	8
 6	7	per	case	6	8
-6	8	sofismi	obl	6	3
+6	8	sofismi	conj	6	5
 7	1	e	cc	7	2
 7	2	chi	nsubj	7	3
 7	3	rubare	conj	5	2
@@ -145,10 +145,10 @@ line	token	word	deprel	head_line	head_token
 23	1	in	case	23	8
 23	2	sì	advmod	23	3
 23	3	aperta	amod	23	8
-23	4	e	cc	23	7
+23	4	e	cc	23	8
 23	5	'n	case	23	8
 23	6	sì	advmod	23	7
-23	7	distesa	amod	23	8
+23	7	distesa	conj	23	3
 23	8	lingua	obl	22	8
 24	1	lo	det	24	2
 24	2	dicer	nsubj	22	8
@@ -507,7 +507,7 @@ line	token	word	deprel	head_line	head_token
 73	6	troppo	advmod	73	7
 73	7	chiuso	xcomp	73	5
 74	1	Francesco	obj	75	1
-74	2	e	cc	74	1
+74	2	e	cc	74	3
 74	3	Povertà	conj	74	1
 74	4	per	case	74	6
 74	5	questi	det	74	6
@@ -525,13 +525,13 @@ line	token	word	deprel	head_line	head_token
 76	5	i	det	76	8
 76	6	lor	det:poss	76	8
 76	7	lieti	amod	76	8
-76	8	sembianti	nsubj	78	1
+76	8	sembianti	conj	76	3
 77	1	amore	nsubj	78	1
 77	2	e	cc	77	3
-77	3	maraviglia	nsubj	78	1
+77	3	maraviglia	conj	77	1
 77	4	e	cc	77	6
 77	5	dolce	amod	77	6
-77	6	sguardo	nsubj	78	1
+77	6	sguardo	conj	77	1
 78	1	facieno	root	0	0
 78	2	esser	cop	78	3
 78	3	cagion	xcomp	78	1
@@ -672,7 +672,7 @@ line	token	word	deprel	head_line	head_token
 99	4	d'	case	99	6
 99	5	esto	det	99	6
 99	6	archimandrita	nmod	99	3
-100	1	E	conj	107	3
+100	1	E	cc	107	3
 100	2	poi	advmod	107	3
 100	3	che	mark	102	1
 100	4	per	case	100	6
@@ -870,7 +870,7 @@ line	token	word	deprel	head_line	head_token
 127	5	pecore	nsubj	129	2
 127	6	remote	amod	127	5
 128	1	e	cc	128	2
-128	2	vagabunde	amod	127	5
+128	2	vagabunde	conj	127	6
 128	3	più	advmod	128	6
 128	4	da	case	128	5
 128	5	esso	obl	128	6

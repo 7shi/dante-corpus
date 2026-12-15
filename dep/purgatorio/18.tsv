@@ -365,7 +365,7 @@ line	token	word	deprel	head_line	head_token
 50	1	è	conj	49	5
 50	2	da	case	50	3
 50	3	matera	obl	50	1
-50	4	ed	cc	50	5
+50	4	ed	cc	50	8
 50	5	è	cop	50	8
 50	6	con	case	50	7
 50	7	lei	obl	50	8
@@ -438,7 +438,7 @@ line	token	word	deprel	head_line	head_token
 60	3	lode	nmod	60	1
 60	4	o	cc	60	6
 60	5	di	case	60	6
-60	6	biasmo	nmod	60	1
+60	6	biasmo	conj	60	3
 60	7	non	advmod	60	8
 60	8	cape	conj	56	7
 61	1	Or	advmod	62	3
@@ -481,7 +481,7 @@ line	token	word	deprel	head_line	head_token
 66	1	che	mark	66	6
 66	2	buoni	amod	66	5
 66	3	e	cc	66	4
-66	4	rei	amod	66	5
+66	4	rei	conj	66	2
 66	5	amori	obj	66	6
 66	6	accoglie	advcl	64	8
 66	7	e	cc	66	8
@@ -621,7 +621,7 @@ line	token	word	deprel	head_line	head_token
 85	6	ragione	obj	86	6
 85	7	aperta	amod	85	6
 85	8	e	cc	85	9
-85	9	piana	amod	85	6
+85	9	piana	conj	85	7
 86	1	sovra	case	86	4
 86	2	le	det	86	4
 86	3	mie	det:poss	86	4
@@ -653,7 +653,7 @@ line	token	word	deprel	head_line	head_token
 90	6	era	aux	90	8
 90	7	già	advmod	90	8
 90	8	volta	acl:relcl	89	3
-91	1	E	conj	94	7
+91	1	E	cc	94	7
 91	2	quale	mark	91	5
 91	3	Ismeno	nsubj	91	5
 91	4	già	advmod	91	5
@@ -896,7 +896,7 @@ line	token	word	deprel	head_line	head_token
 125	2	de	case	125	4
 125	3	la	det	125	4
 125	4	mente	nmod	125	5
-125	5	peggio	amod	124	3
+125	5	peggio	conj	124	4
 125	6	e	cc	125	9
 125	7	che	nsubj	125	9
 125	8	mal	advmod	125	9

@@ -716,7 +716,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	far	fare	verb					infinitive	apocope
 96	lieta	lieto	adjective	f.	sg.				
 97	vincer	vincere	verb					infinitive	apocope
-97	potero	potere	verb		sg.	1	future	indicative	
+97	potero	potere	verb		pl.	3	remote past	indicative	archaic
 97	dentro	dentro	adverb						
 97	a	a	preposition						
 97	me	me	pronoun		sg.	1			

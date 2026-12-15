@@ -309,7 +309,7 @@ line	token	word	deprel	head_line	head_token
 45	3	in	case	45	5
 45	4	infinito	amod	45	5
 45	5	eccesso	obl	45	2
-46	1	E	cc	49	3
+46	1	E	cc	46	3
 46	2	ciò	nsubj	46	3
 46	3	fa	root	0	0
 46	4	certo	obj	46	3
@@ -519,9 +519,9 @@ line	token	word	deprel	head_line	head_token
 75	2	peccato	obl	74	1
 75	3	in	case	75	4
 75	4	vita	nmod	75	2
-75	5	o	cc	75	6
+75	5	o	cc	75	7
 75	6	in	case	75	7
-75	7	sermoni	nmod	75	2
+75	7	sermoni	conj	75	4
 76	1	Muore	root	0	0
 76	2	non	advmod	76	3
 76	3	battezzato	advcl	76	1
@@ -725,7 +725,7 @@ line	token	word	deprel	head_line	head_token
 104	6	credette	acl:relcl	104	4
 104	7	'n	case	104	8
 104	8	Cristo	obl	104	6
-105	1	né	cc	105	3
+105	1	né	cc	105	8
 105	2	pria	advmod	105	8
 105	3	né	cc	105	8
 105	4	poi	advmod	105	8
@@ -735,7 +735,7 @@ line	token	word	deprel	head_line	head_token
 105	8	chiavasse	advcl	104	6
 105	9	al	case	105	10
 105	10	legno	obl	105	8
-106	1	Ma	conj	106	2
+106	1	Ma	cc	106	2
 106	2	vedi	root	0	0
 106	3	molti	nsubj	106	4
 106	4	gridan	ccomp	106	2
@@ -873,9 +873,9 @@ line	token	word	deprel	head_line	head_token
 125	2	quel	nmod	124	6
 125	3	di	case	125	4
 125	4	Spagna	nmod	125	2
-125	5	e	conj	125	7
+125	5	e	cc	125	7
 125	6	di	case	125	7
-125	7	quel	nmod	124	6
+125	7	quel	conj	125	2
 125	8	di	case	125	9
 125	9	Boemme	nmod	125	7
 126	1	che	nsubj	126	5
@@ -883,7 +883,7 @@ line	token	word	deprel	head_line	head_token
 126	3	valor	obj	126	5
 126	4	non	advmod	126	5
 126	5	conobbe	acl:relcl	125	7
-126	6	né	conj	126	7
+126	6	né	cc	126	7
 126	7	volle	conj	126	5
 127	1	Vedrassi	root	0	0
 127	2	al	case	127	3
@@ -1007,7 +1007,7 @@ line	token	word	deprel	head_line	head_token
 144	6	che	nsubj	144	8
 144	7	la	obj	144	8
 144	8	fascia	acl:relcl	144	5
-145	1	E	conj	145	2
+145	1	E	cc	145	2
 145	2	creder	root	0	0
 145	3	de'	case	145	4
 145	4	ciascun	obl	145	2

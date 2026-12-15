@@ -308,9 +308,9 @@ line	token	word	deprel	head_line	head_token
 41	2	più	advmod	41	1
 41	3	di	case	41	4
 41	4	lui	obl	41	1
-41	5	che	cc	41	6
+41	5	che	cc	41	7
 41	6	di	case	41	7
-41	7	sé	obl	41	1
+41	7	sé	conj	41	4
 41	8	cura	obj	41	1
 42	1	tanto	advmod	41	1
 42	2	che	mark	42	6
@@ -547,7 +547,7 @@ line	token	word	deprel	head_line	head_token
 74	4	fatto	obl	74	9
 74	5	o	cc	74	7
 74	6	al	case	74	7
-74	7	nome	obl	74	9
+74	7	nome	conj	74	4
 74	8	si	expl	74	9
 74	9	conosca	acl:relcl	74	1
 75	1	e	cc	75	7
@@ -777,7 +777,7 @@ line	token	word	deprel	head_line	head_token
 104	1	io	nsubj	105	1
 104	2	Catalano	appos	104	1
 104	3	e	cc	104	4
-104	4	questi	nsubj	105	1
+104	4	questi	conj	104	1
 104	5	Loderingo	appos	104	4
 105	1	nomati	conj	103	3
 105	2	e	cc	105	7
@@ -1015,9 +1015,9 @@ line	token	word	deprel	head_line	head_token
 138	2	giace	acl:relcl	137	6
 138	3	in	case	138	4
 138	4	costa	obl	138	2
-138	5	e	cc	138	6
+138	5	e	cc	138	7
 138	6	nel	case	138	7
-138	7	fondo	obl	138	2
+138	7	fondo	conj	138	4
 138	8	soperchia	conj	138	2
 139	1	Lo	det	139	2
 139	2	duca	nsubj	139	3

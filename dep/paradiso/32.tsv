@@ -199,7 +199,7 @@ line	token	word	deprel	head_line	head_token
 29	6	e	cc	29	9
 29	7	li	det	29	9
 29	8	altri	amod	29	9
-29	9	scanni	nsubj	30	6
+29	9	scanni	conj	28	6
 30	1	di	case	30	3
 30	2	sotto	case	30	3
 30	3	lui	obl	30	6
@@ -238,9 +238,9 @@ line	token	word	deprel	head_line	head_token
 35	1	Francesco	nsubj	34	6
 35	2	Benedetto	nsubj	34	6
 35	3	e	cc	35	4
-35	4	Augustino	nsubj	34	6
+35	4	Augustino	conj	35	2
 36	1	e	cc	36	2
-36	2	altri	nsubj	34	6
+36	2	altri	conj	35	2
 36	3	fin	case	36	4
 36	4	qua	obl	34	6
 36	5	giù	advmod	36	4
@@ -366,10 +366,10 @@ line	token	word	deprel	head_line	head_token
 54	1	se	mark	54	4
 54	2	non	advmod	54	4
 54	3	come	case	54	4
-54	4	tristizia	obl	53	4
-54	5	o	cc	54	4
+54	4	tristizia	conj	52	4
+54	5	o	cc	54	6
 54	6	sete	conj	54	4
-54	7	o	cc	54	4
+54	7	o	cc	54	8
 54	8	fame	conj	54	4
 55	1	ché	mark	55	6
 55	2	per	case	55	4
@@ -406,7 +406,7 @@ line	token	word	deprel	head_line	head_token
 60	2	sé	obl	60	7
 60	3	qui	advmod	60	7
 60	4	più	advmod	60	7
-60	5	e	cc	60	4
+60	5	e	cc	60	6
 60	6	meno	conj	60	4
 60	7	eccellente	attr	59	5
 61	1	Lo	det	61	2
@@ -422,7 +422,7 @@ line	token	word	deprel	head_line	head_token
 62	4	e	cc	62	7
 62	5	in	case	62	7
 62	6	tanto	amod	62	7
-62	7	diletto	obl	61	7
+62	7	diletto	conj	62	3
 63	1	che	mark	63	7
 63	2	nulla	det	63	3
 63	3	volontà	nsubj	63	7
@@ -454,7 +454,7 @@ line	token	word	deprel	head_line	head_token
 67	2	ciò	nsubj	67	8
 67	3	espresso	amod	67	2
 67	4	e	cc	67	5
-67	5	chiaro	amod	67	2
+67	5	chiaro	conj	67	3
 67	6	vi	obl	67	8
 67	7	si	expl	67	8
 67	8	nota	root	0	0
@@ -730,7 +730,7 @@ line	token	word	deprel	head_line	head_token
 110	3	puote	acl:relcl	109	7
 110	4	in	case	110	5
 110	5	angelo	obl	110	3
-110	6	e	cc	110	7
+110	6	e	cc	110	8
 110	7	in	case	110	8
 110	8	alma	conj	110	5
 111	1	tutta	advmod	111	2
@@ -870,7 +870,7 @@ line	token	word	deprel	head_line	head_token
 129	6	lancia	obl	129	3
 129	7	e	cc	129	9
 129	8	coi	case	129	9
-129	9	clavi	obl	129	3
+129	9	clavi	conj	129	6
 130	1	siede	root	0	0
 130	2	lungh'	case	130	3
 130	3	esso	obl	130	1
@@ -891,7 +891,7 @@ line	token	word	deprel	head_line	head_token
 132	3	ingrata	amod	132	2
 132	4	mobile	amod	132	2
 132	5	e	cc	132	6
-132	6	retrosa	amod	132	2
+132	6	retrosa	conj	132	4
 133	1	Di	case	133	4
 133	2	contr'	fixed	133	1
 133	3	a	fixed	133	1

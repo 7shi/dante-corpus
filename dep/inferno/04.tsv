@@ -201,10 +201,10 @@ line	token	word	deprel	head_line	head_token
 29	9	grandi	conj	29	7
 30	1	d'	case	30	2
 30	2	infanti	nmod	29	4
-30	3	e	cc	30	4
+30	3	e	cc	30	5
 30	4	di	case	30	5
 30	5	femmine	conj	30	2
-30	6	e	cc	30	7
+30	6	e	cc	30	8
 30	7	di	case	30	8
 30	8	viri	conj	30	2
 31	1	Lo	det	31	3
@@ -336,7 +336,7 @@ line	token	word	deprel	head_line	head_token
 49	1	uscicci	ccomp	47	1
 49	2	mai	advmod	49	1
 49	3	alcuno	nsubj	49	1
-49	4	o	cc	50	3
+49	4	o	cc	49	7
 49	5	per	case	49	7
 49	6	suo	det:poss	49	7
 49	7	merto	obl	49	1
@@ -404,10 +404,10 @@ line	token	word	deprel	head_line	head_token
 59	5	e	cc	59	8
 59	6	co'	case	59	8
 59	7	suoi	det:poss	59	8
-59	8	nati	nmod	59	1
+59	8	nati	conj	59	4
 60	1	e	cc	60	3
 60	2	con	case	60	3
-60	3	Rachele	nmod	59	1
+60	3	Rachele	conj	59	4
 60	4	per	case	60	5
 60	5	cui	obl	60	7
 60	6	tanto	advmod	60	7
@@ -572,7 +572,7 @@ line	token	word	deprel	head_line	head_token
 83	7	venire	acl	83	4
 84	1	sembianz'	obj	84	2
 84	2	avevan	conj	83	1
-84	3	né	cc	84	6
+84	3	né	cc	84	4
 84	4	trista	amod	84	1
 84	5	né	cc	84	6
 84	6	lieta	conj	84	4
@@ -791,7 +791,7 @@ line	token	word	deprel	head_line	head_token
 116	3	aperto	amod	116	2
 116	4	luminoso	amod	116	2
 116	5	e	cc	116	6
-116	6	alto	amod	116	2
+116	6	alto	conj	116	4
 117	1	sì	advmod	117	5
 117	2	che	mark	117	5
 117	3	veder	xcomp	117	5

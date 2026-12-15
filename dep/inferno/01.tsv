@@ -238,7 +238,7 @@ line	token	word	deprel	head_line	head_token
 32	2	lonza	nsubj	31	2
 32	3	leggera	amod	32	2
 32	4	e	cc	32	5
-32	5	presta	amod	32	2
+32	5	presta	conj	32	3
 32	6	molto	advmod	32	5
 33	1	che	nsubj:pass	33	6
 33	2	di	case	33	3

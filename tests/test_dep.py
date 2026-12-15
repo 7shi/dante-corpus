@@ -330,6 +330,61 @@ def test_validate_unit_counts_obj_children_per_predicate():
     assert not any("obj children" in v.detail for v in violations)
 
 
+# --- coordinators (pattern 16) ---------------------------------------------------------
+
+
+def _coordinator_tags(rows, morph_rows=None, text="travaglie e pene"):
+    violations = dep.validate_unit([1], [text], _unit(rows), morph_rows=morph_rows)
+    return [v for v in violations if v.kind == "tag" and ("cc " in v.detail or "in conj" in v.detail)]
+
+
+def test_validate_unit_flags_cc_left_on_the_earlier_conjunct():
+    rows = [
+        dep.DepRow(1, 1, "travaglie", "root", 0, 0),
+        dep.DepRow(1, 2, "e", "cc", 1, 1),  # Inf. 7:20 before pattern 16
+        dep.DepRow(1, 3, "pene", "conj", 1, 1),
+    ]
+    tags = _coordinator_tags(rows)
+    assert len(tags) == 1 and "before 1.3 'pene'" in tags[0].detail
+
+
+def test_validate_unit_accepts_cc_on_the_following_conjunct():
+    rows = [
+        dep.DepRow(1, 1, "travaglie", "root", 0, 0),
+        dep.DepRow(1, 2, "e", "cc", 1, 3),
+        dep.DepRow(1, 3, "pene", "conj", 1, 1),
+    ]
+    assert _coordinator_tags(rows) == []
+
+
+def test_validate_unit_flags_cc_left_behind_in_a_nested_coordination():
+    # The later conjunct hangs off the head itself, not off the first conjunct.
+    rows = [
+        dep.DepRow(1, 1, "nere", "root", 0, 0),
+        dep.DepRow(1, 2, "bramose", "conj", 1, 1),
+        dep.DepRow(1, 3, "e", "cc", 1, 2),
+        dep.DepRow(1, 4, "correnti", "conj", 1, 2),
+    ]
+    tags = _coordinator_tags(rows, text="nere bramose e correnti")
+    assert len(tags) == 1 and "before 1.4 'correnti'" in tags[0].detail
+
+
+def test_validate_unit_flags_a_conjunction_in_conj():
+    from dante_corpus.morph import MorphRow
+    nos, texts = [1], ["E altro disse"]
+    rows = [
+        dep.DepRow(1, 1, "E", "conj", 1, 3),  # Inf. 9:34 before pattern 16
+        dep.DepRow(1, 2, "altro", "obj", 1, 3),
+        dep.DepRow(1, 3, "disse", "root", 0, 0),
+    ]
+    morph_rows = {1: [MorphRow(word="E", pos="conjunction"), MorphRow(word="altro", pos="pronoun"),
+                      MorphRow(word="disse", pos="verb")]}
+    tags = _coordinator_tags(rows, morph_rows, text=texts[0])
+    assert len(tags) == 1 and "(a coordinator is cc)" in tags[0].detail
+    rows[0] = dep.DepRow(1, 1, "E", "cc", 1, 3)
+    assert _coordinator_tags(rows, morph_rows, text=texts[0]) == []
+
+
 # --- subject agreement (Layer 2-aware soft check) ------------------------------------
 
 

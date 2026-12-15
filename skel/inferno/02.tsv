@@ -177,7 +177,6 @@ line	token	word	role	arg_line	arg_token
 61	0			0	0
 62	6	impedito	subj	61	2
 62	6	impedito	obl:di	61	8
-62	6	impedito	obl	62	4
 63	5	vòlt'	subj	61	2
 63	5	vòlt'	obl:in	63	3
 63	5	vòlt'	obl:per	63	8

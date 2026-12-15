@@ -117,3 +117,20 @@ Four units then diverged. Two were `dep/` errors, fixed there (pattern 15); `can
 | *Par.* 29:35 `strinse` | `subj=∅`, `obl=(35,4)` → `subj=(35,4)` `potenza` |
 
 *Par.* 17:92 `disse`, now `parataxis`, derives `∅` again; its stored `subj=(88,3)` `t'` stays as an `S1` resolution and is not the speaker. Census against §9: `D13` 1139 → 1173, `D14` 4100 → 4067, `S1` 492 → 472, `S4` 101 → 119, `S2` 581 → 590, `N1` 367 → 365, `D1` +1, `D6` −1, `D7` +1, `D8` −1, `V2`/`V3` −1.
+
+## 11. Coordinator Sync (2026-12-16)
+
+[`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 16 turned 392 same-relation sisters joined by a `cc` into coordinations. Where the stored skeleton held one argument per sister, the later ones now cite a conjunct of an argument already present; `canonicalize_unit()` was re-applied to the ten units that `skel --check` then flagged (a role mismatch on the conjunct, or an `xcomp` now reached through its first conjunct):
+
+| Position | Old → New |
+| :--- | :--- |
+| *Inf.* 2:62 `impedito` | `obl=(62,4)` dropped (conjunct of `ventura`) |
+| *Inf.* 28:9 `fu`, 28:15 `accoglie` | `obl:per=(10,8)`, `obl=(17,4)` dropped |
+| *Purg.* 10:31 `esser`, 14:141 `feci`, 30:20 `gittando` | `obl` on the second conjunct dropped |
+| *Purg.* 26:32 `basciarsi` | `xcomp` of `veggio` dropped; `subj=(32,2)` added |
+| *Purg.* 32:17 `tornarsi` | `xcomp` of `vidi` and `obl:con=(18,7)` dropped; `subj=(17,3)` added |
+| *Par.* 13:8 `basta` | `obl=(8,6)`, `obl=(8,8)` dropped (conjuncts of `cielo`) |
+| *Par.* 14:2 `movesi`, 14:7 `nacque`, 14:10 `dice` | `obl:da=(1,8)`, `obl:di=(8,6)`, `obl=(11,6)` dropped |
+| *Par.* 20:55 `segue` | `obl=(55,9)` dropped |
+
+The other units keep their stored citations of the later conjuncts, which `N1` now folds onto the coordination head. Census against §10: `N1` 365 → 607 firings (removal violations 5 → 239), `D7` 20856 → 20763, `D8` 9408 → 9251, `N4` 1418 → 1399, `D1` 14332 → 14317, `D6` 3034 → 3049, `D4` 512 → 509, `D13` 1173 → 1175, `D2` removal 36 → 40, `S1`/`S2` removal +2, `V2` −11, `V3` −13.

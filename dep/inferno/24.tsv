@@ -355,9 +355,9 @@ line	token	word	deprel	head_line	head_token
 48	3	non	advmod	48	5
 48	4	si	expl	48	5
 48	5	vien	ccomp	47	1
-48	6	né	cc	48	7
+48	6	né	cc	48	8
 48	7	sotto	case	48	8
-48	8	coltre	obl	48	5
+48	8	coltre	conj	48	2
 49	1	sanza	case	49	3
 49	2	la	det	49	3
 49	3	qual	obl	50	7
@@ -376,7 +376,7 @@ line	token	word	deprel	head_line	head_token
 51	2	fummo	conj	51	9
 51	3	in	case	51	4
 51	4	aere	obl	51	2
-51	5	e	cc	51	6
+51	5	e	cc	51	7
 51	6	in	case	51	7
 51	7	acqua	obl	51	9
 51	8	la	det	51	9
@@ -611,7 +611,7 @@ line	token	word	deprel	head_line	head_token
 83	4	di	case	83	7
 83	5	sì	advmod	83	6
 83	6	diversa	amod	83	7
-83	7	mena	nmod	82	5
+83	7	mena	conj	83	2
 84	1	che	mark	84	8
 84	2	la	det	84	3
 84	3	memoria	nsubj	84	8
@@ -639,7 +639,7 @@ line	token	word	deprel	head_line	head_token
 87	3	cencri	conj	86	3
 87	4	con	case	87	5
 87	5	anfisibena	nmod	87	3
-88	1	né	cc	88	4
+88	1	né	cc	88	3
 88	2	tante	amod	88	3
 88	3	pestilenzie	obj	89	1
 88	4	né	cc	88	6
@@ -652,7 +652,7 @@ line	token	word	deprel	head_line	head_token
 89	5	tutta	det	89	7
 89	6	l'	det	89	7
 89	7	Etïopia	obl	89	1
-90	1	né	cc	90	2
+90	1	né	cc	90	3
 90	2	con	case	90	3
 90	3	ciò	conj	89	7
 90	4	che	nsubj	90	10
@@ -666,13 +666,13 @@ line	token	word	deprel	head_line	head_token
 91	2	questa	det	91	6
 91	3	cruda	amod	91	6
 91	4	e	cc	91	5
-91	5	tristissima	amod	91	6
+91	5	tristissima	conj	91	3
 91	6	copia	obl	92	1
 92	1	corrëan	root	0	0
 92	2	genti	nsubj	92	1
 92	3	nude	amod	92	2
 92	4	e	cc	92	5
-92	5	spaventate	amod	92	2
+92	5	spaventate	conj	92	3
 93	1	sanza	case	93	2
 93	2	sperar	advcl	92	1
 93	3	pertugio	obj	93	2
@@ -729,7 +729,7 @@ line	token	word	deprel	head_line	head_token
 100	3	sì	advmod	100	4
 100	4	tosto	advmod	100	9
 100	5	mai	advmod	100	9
-100	6	né	cc	100	2
+100	6	né	cc	100	7
 100	7	I	conj	100	2
 100	8	si	expl	100	9
 100	9	scrisse	root	0	0
@@ -737,7 +737,7 @@ line	token	word	deprel	head_line	head_token
 101	2	el	nsubj	101	4
 101	3	s'	expl	101	4
 101	4	accese	advcl	100	9
-101	5	e	cc	101	4
+101	5	e	cc	101	6
 101	6	arse	conj	101	4
 101	7	e	cc	102	1
 101	8	cener	nsubj	102	4
@@ -800,9 +800,9 @@ line	token	word	deprel	head_line	head_token
 110	3	d'	case	110	4
 110	4	incenso	nmod	110	5
 110	5	lagrime	conj	109	1
-110	6	e	cc	110	7
+110	6	e	cc	110	8
 110	7	d'	case	110	8
-110	8	amomo	nmod	110	5
+110	8	amomo	conj	110	4
 111	1	e	cc	111	8
 111	2	nardo	nsubj	111	5
 111	3	e	cc	111	4
@@ -817,7 +817,7 @@ line	token	word	deprel	head_line	head_token
 112	4	quel	nsubj	112	3
 112	5	che	nsubj	112	6
 112	6	cade	acl:relcl	112	4
-112	7	e	cc	112	6
+112	7	e	cc	112	9
 112	8	non	advmod	112	9
 112	9	sa	conj	112	6
 112	10	como	obj	112	9
@@ -830,7 +830,7 @@ line	token	word	deprel	head_line	head_token
 113	7	terra	obl	113	9
 113	8	il	obj	113	9
 113	9	tira	acl:relcl	113	4
-114	1	o	cc	113	2
+114	1	o	cc	114	4
 114	2	d'	case	114	4
 114	3	altra	amod	114	4
 114	4	oppilazion	conj	113	2
@@ -855,7 +855,7 @@ line	token	word	deprel	head_line	head_token
 117	2	elli	nsubj	117	4
 117	3	ha	aux	117	4
 117	4	sofferta	acl:relcl	116	6
-117	5	e	cc	115	7
+117	5	e	cc	117	7
 117	6	guardando	advcl	117	7
 117	7	sospira	conj	115	7
 118	1	tal	attr	118	2
@@ -949,7 +949,7 @@ line	token	word	deprel	head_line	head_token
 129	7	sangue	nmod	129	5
 129	8	e	cc	129	10
 129	9	di	case	129	10
-129	10	crucci	nmod	129	5
+129	10	crucci	conj	129	7
 130	1	E	cc	130	8
 130	2	'l	det	130	3
 130	3	peccator	nsubj	130	8
@@ -1084,7 +1084,7 @@ line	token	word	deprel	head_line	head_token
 147	3	tempesta	obl	148	5
 147	4	impetüosa	amod	147	3
 147	5	e	cc	147	6
-147	6	agra	amod	147	3
+147	6	agra	conj	147	4
 148	1	sovra	case	148	2
 148	2	Campo	obl	148	5
 148	3	Picen	amod	148	2

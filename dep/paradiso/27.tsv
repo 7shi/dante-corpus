@@ -211,7 +211,7 @@ line	token	word	deprel	head_line	head_token
 32	1	di	case	32	3
 32	2	sé	obl	32	3
 32	3	sicura	advmod	31	6
-32	4	e	cc	32	5
+32	4	e	cc	32	8
 32	5	per	case	32	8
 32	6	l'	det	32	8
 32	7	altrui	amod	32	8
@@ -281,7 +281,7 @@ line	token	word	deprel	head_line	head_token
 42	7	usata	advcl	40	7
 43	1	ma	cc	43	3
 43	2	per	case	43	3
-43	3	acquisto	obl	40	7
+43	3	acquisto	conj	41	2
 43	4	d'	case	43	6
 43	5	esto	det	43	6
 43	6	viver	nmod	43	3
@@ -289,11 +289,11 @@ line	token	word	deprel	head_line	head_token
 44	1	e	cc	44	2
 44	2	Sisto	nsubj	45	1
 44	3	e	cc	44	4
-44	4	Pïo	nsubj	45	1
+44	4	Pïo	conj	44	2
 44	5	e	cc	44	6
-44	6	Calisto	nsubj	45	1
+44	6	Calisto	conj	44	2
 44	7	e	cc	44	8
-44	8	Urbano	nsubj	45	1
+44	8	Urbano	conj	44	2
 45	1	sparser	conj	40	7
 45	2	lo	det	45	3
 45	3	sangue	obj	45	1
@@ -641,11 +641,11 @@ line	token	word	deprel	head_line	head_token
 93	1	in	case	93	2
 93	2	carne	obl	91	6
 93	3	umana	amod	93	2
-93	4	o	cc	93	5
+93	4	o	cc	93	8
 93	5	ne	case	93	8
 93	6	le	det	93	8
 93	7	sue	det:poss	93	8
-93	8	pitture	obl	91	6
+93	8	pitture	conj	93	2
 94	1	tutte	det	94	2
 94	2	adunate	acl	91	7
 94	3	parrebber	conj	90	8
@@ -770,7 +770,7 @@ line	token	word	deprel	head_line	head_token
 111	10	ei	nsubj	111	11
 111	11	piove	acl:relcl	111	8
 112	1	Luce	nsubj	112	8
-112	2	e	cc	112	1
+112	2	e	cc	112	3
 112	3	amor	conj	112	1
 112	4	d'	case	112	6
 112	5	un	det	112	6
@@ -782,7 +782,7 @@ line	token	word	deprel	head_line	head_token
 113	3	questo	nsubj	113	2
 113	4	li	det	113	5
 113	5	altri	obj	113	2
-113	6	e	cc	112	8
+113	6	e	cc	114	6
 113	7	quel	det	113	8
 113	8	precinto	obj	114	6
 114	1	colui	nsubj	114	6
@@ -812,7 +812,7 @@ line	token	word	deprel	head_line	head_token
 117	5	mezzo	obl	117	3
 117	6	e	cc	117	8
 117	7	da	case	117	8
-117	8	quinto	obl	117	3
+117	8	quinto	conj	117	5
 118	1	e	cc	120	6
 118	2	come	mark	118	5
 118	3	il	det	118	4
@@ -824,7 +824,7 @@ line	token	word	deprel	head_line	head_token
 119	1	le	det	119	3
 119	2	sue	det:poss	119	3
 119	3	radici	obj	118	5
-119	4	e	cc	119	9
+119	4	e	cc	119	7
 119	5	ne	case	119	7
 119	6	li	det	119	7
 119	7	altri	conj	118	5
@@ -876,7 +876,7 @@ line	token	word	deprel	head_line	head_token
 126	4	sosine	obj	125	5
 126	5	vere	amod	126	4
 127	1	Fede	nsubj	127	5
-127	2	e	cc	127	1
+127	2	e	cc	127	3
 127	3	innocenza	conj	127	1
 127	4	son	cop	127	5
 127	5	reperte	root	0	0

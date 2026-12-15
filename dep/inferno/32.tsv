@@ -6,7 +6,7 @@ line	token	word	deprel	head_line	head_token
 1	5	rime	obj	1	3
 1	6	aspre	amod	1	5
 1	7	e	cc	1	8
-1	8	chiocce	amod	1	5
+1	8	chiocce	conj	1	6
 2	1	come	mark	2	3
 2	2	si	expl	2	3
 2	3	converrebbe	advcl	1	3
@@ -175,7 +175,7 @@ line	token	word	deprel	head_line	head_token
 24	4	e	cc	24	7
 24	5	non	advmod	24	8
 24	6	d'	case	24	7
-24	7	acqua	nmod	24	8
+24	7	acqua	conj	24	3
 24	8	sembiante	obj	24	1
 25	1	Non	advmod	25	2
 25	2	fece	root	0	0
@@ -192,7 +192,7 @@ line	token	word	deprel	head_line	head_token
 26	5	in	case	26	6
 26	6	Osterlicchi	obl	25	2
 27	1	né	cc	27	2
-27	2	Tanaï	nsubj	25	2
+27	2	Tanaï	conj	26	4
 27	3	là	advmod	27	4
 27	4	sotto	case	27	7
 27	5	'l	det	27	7
@@ -209,7 +209,7 @@ line	token	word	deprel	head_line	head_token
 29	3	sù	advmod	29	4
 29	4	caduto	advcl	30	7
 29	5	o	cc	29	6
-29	6	Pietrapana	nsubj	29	4
+29	6	Pietrapana	conj	28	6
 30	1	non	advmod	30	7
 30	2	avria	aux	30	7
 30	3	pur	advmod	30	7
@@ -275,7 +275,7 @@ line	token	word	deprel	head_line	head_token
 38	7	li	det	38	8
 38	8	occhi	nmod	38	10
 38	9	il	det	38	10
-38	10	cor	nsubj	39	5
+38	10	cor	conj	38	4
 38	11	tristo	amod	38	10
 39	1	tra	case	39	2
 39	2	lor	obl	39	5
@@ -416,7 +416,7 @@ line	token	word	deprel	head_line	head_token
 57	4	Alberto	appos	57	2
 57	5	e	cc	57	7
 57	6	di	case	57	7
-57	7	lor	obl	57	8
+57	7	lor	conj	57	2
 57	8	fue	root	0	0
 58	1	D'	case	58	3
 58	2	un	det	58	3
@@ -590,7 +590,7 @@ line	token	word	deprel	head_line	head_token
 81	3	perché	advmod	81	5
 81	4	mi	obj	81	5
 81	5	moleste	root	0	0
-82	1	E	conj	82	2
+82	1	E	cc	82	2
 82	2	io	root	0	0
 82	3	Maestro	vocative	82	8
 82	4	mio	amod	82	3

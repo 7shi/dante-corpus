@@ -360,7 +360,7 @@ line	token	word	deprel	head_line	head_token
 49	6	lor	obl	49	3
 49	7	le	det	49	8
 49	8	ciglia	obj	49	3
-50	1	e	cc	51	10
+50	1	e	cc	50	8
 50	2	un	det	50	3
 50	3	serpente	nsubj	50	8
 50	4	con	case	50	6
@@ -396,7 +396,7 @@ line	token	word	deprel	head_line	head_token
 54	1	poi	advmod	54	3
 54	2	li	iobj	54	3
 54	3	addentò	conj	52	6
-54	4	e	cc	54	10
+54	4	e	cc	54	6
 54	5	l'	det	54	6
 54	6	una	obj	54	3
 54	7	e	cc	54	10
@@ -455,12 +455,12 @@ line	token	word	deprel	head_line	head_token
 62	4	mischiar	conj	61	3
 62	5	lor	det:poss	62	6
 62	6	colore	obj	62	4
-63	1	né	cc	63	6
+63	1	né	cc	63	3
 63	2	l'	det	63	3
 63	3	un	nsubj	63	8
 63	4	né	cc	63	6
 63	5	l'	det	63	6
-63	6	altro	nsubj	63	8
+63	6	altro	conj	63	3
 63	7	già	advmod	63	8
 63	8	parea	conj	61	3
 63	9	quel	obj	63	8
@@ -506,7 +506,7 @@ line	token	word	deprel	head_line	head_token
 69	3	già	advmod	69	5
 69	4	non	advmod	69	5
 69	5	se'	cop	69	7
-69	6	né	cc	69	9
+69	6	né	cc	69	7
 69	7	due	ccomp	69	1
 69	8	né	cc	69	9
 69	9	uno	conj	69	7
@@ -562,7 +562,7 @@ line	token	word	deprel	head_line	head_token
 76	5	era	cop	76	6
 76	6	casso	root	0	0
 77	1	due	det	77	5
-77	2	e	cc	77	3
+77	2	e	cc	77	5
 77	3	nessun	det	77	5
 77	4	l'	det	77	5
 77	5	imagine	nsubj	78	1
@@ -608,7 +608,7 @@ line	token	word	deprel	head_line	head_token
 83	7	acceso	amod	83	6
 84	1	livido	amod	83	6
 84	2	e	cc	84	3
-84	3	nero	amod	83	6
+84	3	nero	conj	84	1
 84	4	come	case	84	5
 84	5	gran	obl	84	3
 84	6	di	case	84	7
@@ -667,7 +667,7 @@ line	token	word	deprel	head_line	head_token
 92	5	piaga	obl	93	1
 92	6	e	cc	92	8
 92	7	l'	det	92	8
-92	8	altro	nsubj	93	1
+92	8	altro	conj	92	2
 92	9	per	case	92	11
 92	10	la	det	92	11
 92	11	bocca	obl	93	1
@@ -703,7 +703,7 @@ line	token	word	deprel	head_line	head_token
 97	1	Taccia	root	0	0
 97	2	di	case	97	3
 97	3	Cadmo	obl	97	1
-97	4	e	cc	97	5
+97	4	e	cc	97	6
 97	5	d'	case	97	6
 97	6	Aretusa	conj	97	3
 97	7	Ovidio	nsubj	97	1
@@ -713,7 +713,7 @@ line	token	word	deprel	head_line	head_token
 98	4	in	case	98	5
 98	5	serpente	obl	99	1
 98	6	e	cc	98	7
-98	7	quella	nsubj	99	1
+98	7	quella	conj	98	3
 98	8	in	case	98	9
 98	9	fonte	obl	99	1
 99	1	converte	advcl	99	6
@@ -804,7 +804,7 @@ line	token	word	deprel	head_line	head_token
 111	2	facea	conj	109	1
 111	3	molle	xcomp	111	2
 111	4	e	cc	111	5
-111	5	quella	nsubj	111	2
+111	5	quella	conj	110	8
 111	6	di	case	111	7
 111	7	là	nmod	111	5
 111	8	dura	xcomp	111	2
@@ -1071,7 +1071,7 @@ line	token	word	deprel	head_line	head_token
 146	3	e	cc	146	6
 146	4	l'	det	146	5
 146	5	animo	nsubj	146	1
-146	6	smagato	attr	146	1
+146	6	smagato	conj	145	7
 147	1	non	advmod	147	2
 147	2	poter	conj	146	1
 147	3	quei	nsubj	147	2

@@ -16,7 +16,7 @@ line	token	word	deprel	head_line	head_token
 2	7	v'	obl	2	8
 2	8	er'	acl:relcl	2	5
 2	9	anco	advmod	2	8
-3	1	tal	attr	1	1
+3	1	tal	conj	2	2
 3	2	ch'	mark	3	7
 3	3	ogne	det	3	4
 3	4	vista	nsubj	3	7
@@ -39,10 +39,10 @@ line	token	word	deprel	head_line	head_token
 5	7	percosse	acl:relcl	4	4
 6	1	o	cc	6	3
 6	2	per	case	6	3
-6	3	tremoto	obl	5	7
+6	3	tremoto	conj	4	7
 6	4	o	cc	6	6
 6	5	per	case	6	6
-6	6	sostegno	obl	5	7
+6	6	sostegno	conj	4	7
 6	7	manco	amod	6	6
 7	1	che	mark	8	3
 7	2	da	case	7	3
@@ -605,7 +605,7 @@ line	token	word	deprel	head_line	head_token
 82	7	d'	case	82	9
 82	8	i	det	82	9
 82	9	morti	nmod	82	6
-83	1	E	conj	85	1
+83	1	E	cc	85	1
 83	2	'l	det	83	5
 83	3	mio	det:poss	83	5
 83	4	buon	amod	83	5
@@ -658,7 +658,7 @@ line	token	word	deprel	head_line	head_token
 90	1	non	advmod	90	2
 90	2	è	conj	88	3
 90	3	ladron	attr	90	2
-90	4	né	cc	90	7
+90	4	né	cc	90	6
 90	5	io	nsubj	90	6
 90	6	anima	conj	90	3
 90	7	fuia	amod	90	6
@@ -778,7 +778,7 @@ line	token	word	deprel	head_line	head_token
 105	5	e	cc	105	8
 105	6	ne	case	105	8
 105	7	l'	det	105	8
-105	8	aver	obl	105	2
+105	8	aver	conj	105	4
 105	9	di	case	105	10
 105	10	piglio	nmod	105	8
 106	1	Quivi	advmod	106	3
@@ -791,7 +791,7 @@ line	token	word	deprel	head_line	head_token
 107	2	è	conj	106	3
 107	3	Alessandro	nsubj	107	2
 107	4	e	cc	107	5
-107	5	Dïonisio	nsubj	107	2
+107	5	Dïonisio	conj	107	3
 107	6	fero	amod	107	5
 108	1	che	nsubj	108	2
 108	2	fé	acl:relcl	107	5

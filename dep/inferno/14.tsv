@@ -88,7 +88,7 @@ line	token	word	deprel	head_line	head_token
 13	5	rena	root	0	0
 13	6	arida	amod	13	5
 13	7	e	cc	13	8
-13	8	spessa	amod	13	5
+13	8	spessa	conj	13	6
 14	1	non	advmod	14	5
 14	2	d'	case	14	4
 14	3	altra	amod	14	4
@@ -691,7 +691,7 @@ line	token	word	deprel	head_line	head_token
 97	8	lieta	acl:relcl	97	2
 98	1	d'	case	98	2
 98	2	acqua	obl	97	8
-98	3	e	cc	98	4
+98	3	e	cc	98	5
 98	4	di	case	98	5
 98	5	fronde	conj	98	2
 98	6	che	nsubj	98	8

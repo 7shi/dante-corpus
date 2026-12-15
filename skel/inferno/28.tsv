@@ -23,7 +23,6 @@ line	token	word	role	arg_line	arg_token
 9	3	fu	obl:in	8	7
 9	3	fu	obl:di	9	6
 9	3	fu	obl:per	10	3
-9	3	fu	obl:per	10	8
 10	0			0	0
 11	5	fé	subj	11	1
 11	5	fé	obj	11	8
@@ -38,7 +37,6 @@ line	token	word	role	arg_line	arg_token
 15	9	accoglie	subj	15	3
 15	9	accoglie	subj	15	6
 15	9	accoglie	obl:a	16	2
-15	9	accoglie	obl	17	4
 16	5	fu	subj	17	2
 16	5	fu	attr	16	6
 17	0			0	0

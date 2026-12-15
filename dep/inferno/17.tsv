@@ -147,7 +147,7 @@ line	token	word	deprel	head_line	head_token
 20	4	in	case	20	5
 20	5	acqua	obl	20	3
 20	6	e	cc	20	7
-20	7	parte	nsubj	20	3
+20	7	parte	conj	20	2
 20	8	in	case	20	9
 20	9	terra	obl	20	3
 21	1	e	cc	22	4
@@ -364,7 +364,7 @@ line	token	word	deprel	head_line	head_token
 50	7	quando	mark	50	9
 50	8	son	aux:pass	50	9
 50	9	morsi	advcl	49	3
-51	1	o	cc	51	6
+51	1	o	cc	51	3
 51	2	da	case	51	3
 51	3	pulci	obl:agent	50	9
 51	4	o	cc	51	9
@@ -715,7 +715,7 @@ line	token	word	deprel	head_line	head_token
 98	3	larghe	amod	98	2
 98	4	e	cc	98	6
 98	5	lo	det	98	6
-98	6	scender	nsubj	98	8
+98	6	scender	conj	98	2
 98	7	sia	cop	98	8
 98	8	poco	conj	97	4
 99	1	pensa	conj	97	4
@@ -857,7 +857,7 @@ line	token	word	deprel	head_line	head_token
 117	5	viso	obl	117	10
 117	6	e	cc	117	8
 117	7	di	case	117	8
-117	8	sotto	obl	117	10
+117	8	sotto	conj	117	5
 117	9	mi	iobj	117	10
 117	10	venta	advcl	116	8
 118	1	Io	nsubj	118	2

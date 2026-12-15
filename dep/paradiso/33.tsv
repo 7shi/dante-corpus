@@ -344,7 +344,7 @@ line	token	word	deprel	head_line	head_token
 52	4	vista	nsubj	53	5
 52	5	venendo	advcl	53	5
 52	6	sincera	xcomp	52	5
-53	1	e	cc	53	4
+53	1	e	cc	53	2
 53	2	più	advmod	53	5
 53	3	e	cc	53	4
 53	4	più	conj	53	2
@@ -788,7 +788,7 @@ line	token	word	deprel	head_line	head_token
 115	2	la	det	115	6
 115	3	profonda	amod	115	6
 115	4	e	cc	115	5
-115	5	chiara	amod	115	6
+115	5	chiara	conj	115	3
 115	6	sussistenza	obl	116	5
 116	1	de	case	116	4
 116	2	l'	det	116	4
@@ -803,7 +803,7 @@ line	token	word	deprel	head_line	head_token
 117	4	e	cc	117	7
 117	5	d'	case	117	7
 117	6	una	det	117	7
-117	7	contenenza	nmod	116	7
+117	7	contenenza	conj	117	3
 118	1	e	cc	119	1
 118	2	l'	det	118	3
 118	3	un	nsubj	119	1

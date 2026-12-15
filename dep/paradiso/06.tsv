@@ -153,7 +153,7 @@ line	token	word	deprel	head_line	head_token
 20	8	vedi	advcl	20	1
 21	1	ogni	det	21	2
 21	2	contradizione	obj	20	8
-21	3	e	cc	21	6
+21	3	e	cc	21	4
 21	4	falsa	amod	21	2
 21	5	e	cc	21	6
 21	6	vera	conj	21	4
@@ -383,7 +383,7 @@ line	token	word	deprel	head_line	head_token
 52	3	giovanetti	appos	53	1
 52	4	trïunfaro	root	0	0
 53	1	Scipïone	nsubj	52	4
-53	2	e	cc	53	1
+53	2	e	cc	53	3
 53	3	Pompeo	conj	53	1
 53	4	e	cc	54	6
 53	5	a	case	53	7
@@ -557,7 +557,7 @@ line	token	word	deprel	head_line	head_token
 78	3	prese	acl:relcl	76	5
 78	4	subitana	amod	78	2
 78	5	e	cc	78	6
-78	6	atra	amod	78	2
+78	6	atra	conj	78	4
 79	1	Con	case	79	2
 79	2	costui	obl	79	3
 79	3	corse	root	0	0
@@ -624,7 +624,7 @@ line	token	word	deprel	head_line	head_token
 87	3	chiaro	amod	87	2
 87	4	e	cc	87	6
 87	5	con	case	87	6
-87	6	affetto	obl	86	8
+87	6	affetto	conj	87	2
 87	7	puro	amod	87	6
 88	1	ché	mark	89	2
 88	2	la	det	88	4
@@ -705,7 +705,7 @@ line	token	word	deprel	head_line	head_token
 98	6	e	cc	98	9
 98	7	di	case	98	9
 98	8	lor	det:poss	98	9
-98	9	falli	obl	98	3
+98	9	falli	conj	98	5
 99	1	che	nsubj	99	3
 99	2	son	cop	99	3
 99	3	cagion	acl:relcl	98	9
@@ -864,7 +864,7 @@ line	token	word	deprel	head_line	head_token
 120	3	li	obj	120	4
 120	4	vedem	advcl	119	4
 120	5	minor	xcomp	120	4
-120	6	né	cc	120	5
+120	6	né	cc	120	7
 120	7	maggi	conj	120	5
 121	1	Quindi	advmod	121	2
 121	2	addolcisce	root	0	0
@@ -903,7 +903,7 @@ line	token	word	deprel	head_line	head_token
 126	4	tra	case	126	6
 126	5	queste	det	126	6
 126	6	rote	nmod	126	3
-127	1	E	conj	128	1
+127	1	E	cc	128	1
 127	2	dentro	case	127	6
 127	3	a	fixed	127	2
 127	4	la	det	127	6
@@ -921,7 +921,7 @@ line	token	word	deprel	head_line	head_token
 129	3	ovra	nsubj	129	8
 129	4	grande	amod	129	3
 129	5	e	cc	129	6
-129	6	bella	amod	129	3
+129	6	bella	conj	129	4
 129	7	mal	advmod	129	8
 129	8	gradita	acl:relcl	128	5
 130	1	Ma	cc	131	3
@@ -962,7 +962,7 @@ line	token	word	deprel	head_line	head_token
 135	2	persona	appos	135	1
 135	3	umìle	amod	135	2
 135	4	e	cc	135	5
-135	5	peregrina	amod	135	2
+135	5	peregrina	conj	135	3
 136	1	E	cc	136	4
 136	2	poi	advmod	136	4
 136	3	il	obj	136	4

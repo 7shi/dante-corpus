@@ -211,7 +211,7 @@ line	token	word	deprel	head_line	head_token
 32	2	spessa	amod	31	5
 32	3	solida	amod	31	5
 32	4	e	cc	32	5
-32	5	pulita	amod	31	5
+32	5	pulita	conj	32	3
 33	1	quasi	advmod	33	2
 33	2	adamante	appos	31	5
 33	3	che	nsubj	33	6
@@ -444,7 +444,7 @@ line	token	word	deprel	head_line	head_token
 65	6	quale	obl	66	3
 65	7	e	cc	65	9
 65	8	nel	case	65	9
-65	9	quanto	obl	66	3
+65	9	quanto	conj	65	6
 66	1	notar	xcomp	66	3
 66	2	si	expl	66	3
 66	3	posson	acl:relcl	65	1
@@ -877,7 +877,7 @@ line	token	word	deprel	head_line	head_token
 127	2	moto	nsubj	129	6
 127	3	e	cc	127	5
 127	4	la	det	127	5
-127	5	virtù	nsubj	129	6
+127	5	virtù	conj	127	2
 127	6	d'	case	127	9
 127	7	i	det	127	9
 127	8	santi	amod	127	9

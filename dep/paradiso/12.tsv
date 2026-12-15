@@ -37,8 +37,8 @@ line	token	word	deprel	head_line	head_token
 6	2	moto	obl	6	9
 6	3	a	case	6	4
 6	4	moto	nmod	6	2
-6	5	e	conj	6	6
-6	6	canto	obl	6	9
+6	5	e	cc	6	6
+6	6	canto	conj	6	2
 6	7	a	case	6	8
 6	8	canto	nmod	6	6
 6	9	colse	conj	3	3
@@ -71,7 +71,7 @@ line	token	word	deprel	head_line	head_token
 11	2	archi	nsubj	10	3
 11	3	paralelli	amod	11	2
 11	4	e	cc	11	5
-11	5	concolori	amod	11	2
+11	5	concolori	conj	11	3
 12	1	quando	mark	12	6
 12	2	Iunone	nsubj	12	6
 12	3	a	case	12	5
@@ -402,7 +402,7 @@ line	token	word	deprel	head_line	head_token
 57	4	e	cc	57	7
 57	5	a'	case	57	6
 57	6	nemici	obl	57	7
-57	7	crudo	amod	56	7
+57	7	crudo	conj	57	1
 58	1	e	cc	58	6
 58	2	come	mark	58	4
 58	3	fu	aux:pass	58	4
@@ -580,10 +580,10 @@ line	token	word	deprel	head_line	head_token
 83	4	Ostïense	obl	83	2
 83	5	e	cc	83	7
 83	6	a	case	83	7
-83	7	Taddeo	obl	83	2
+83	7	Taddeo	conj	83	4
 84	1	ma	cc	84	3
 84	2	per	case	84	3
-84	3	amor	obl	85	7
+84	3	amor	conj	82	4
 84	4	de	case	84	7
 84	5	la	det	84	7
 84	6	verace	amod	84	7
@@ -628,14 +628,14 @@ line	token	word	deprel	head_line	head_token
 89	7	lei	obl	91	2
 90	1	ma	cc	90	3
 90	2	per	case	90	3
-90	3	colui	obl	91	2
+90	3	colui	conj	89	7
 90	4	che	nsubj	90	5
 90	5	siede	acl:relcl	90	3
 90	6	che	nsubj	90	7
 90	7	traligna	acl:relcl	90	3
 91	1	non	advmod	91	2
 91	2	dispensare	obj	94	1
-91	3	o	cc	91	6
+91	3	o	cc	91	4
 91	4	due	obj	91	2
 91	5	o	cc	91	6
 91	6	tre	conj	91	4
@@ -676,7 +676,7 @@ line	token	word	deprel	head_line	head_token
 97	3	dottrina	obl	98	6
 97	4	e	cc	97	6
 97	5	con	case	97	6
-97	6	volere	obl	98	6
+97	6	volere	conj	97	3
 97	7	insieme	advmod	98	6
 98	1	con	case	98	3
 98	2	l'	det	98	3
@@ -869,7 +869,7 @@ line	token	word	deprel	head_line	head_token
 124	3	fia	conj	122	4
 124	4	da	case	124	5
 124	5	Casal	obl	124	3
-124	6	né	cc	124	7
+124	6	né	cc	124	8
 124	7	d'	case	124	8
 124	8	Acquasparta	conj	124	5
 125	1	là	advmod	125	3

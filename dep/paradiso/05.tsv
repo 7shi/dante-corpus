@@ -162,7 +162,7 @@ line	token	word	deprel	head_line	head_token
 24	3	e	cc	24	4
 24	4	sole	conj	23	4
 24	5	fuoro	aux	24	8
-24	6	e	cc	24	7
+24	6	e	cc	24	8
 24	7	son	aux:pass	24	8
 24	8	dotate	acl:relcl	22	6
 25	1	Or	advmod	25	3
@@ -394,17 +394,17 @@ line	token	word	deprel	head_line	head_token
 56	4	alcun	det	56	3
 56	5	sanza	case	56	7
 56	6	la	det	56	7
-56	7	volta	obl	55	3
-57	1	e	cc	56	7
+56	7	volta	conj	56	3
+57	1	e	cc	57	4
 57	2	de	case	57	4
 57	3	la	det	57	4
 57	4	chiave	conj	56	7
 57	5	bianca	amod	57	4
-57	6	e	cc	57	4
+57	6	e	cc	57	9
 57	7	de	case	57	9
 57	8	la	det	57	9
 57	9	gialla	conj	56	7
-58	1	e	cc	55	3
+58	1	e	cc	58	4
 58	2	ogne	det	58	3
 58	3	permutanza	obj	58	4
 58	4	credi	conj	55	3
@@ -458,7 +458,7 @@ line	token	word	deprel	head_line	head_token
 65	5	ciò	obl	65	6
 65	6	far	xcomp	65	8
 65	7	non	advmod	65	8
-65	8	bieci	attr	65	1
+65	8	bieci	conj	65	2
 66	1	come	mark	66	2
 66	2	Ieptè	obl	65	1
 66	3	a	case	66	7
@@ -535,7 +535,7 @@ line	token	word	deprel	head_line	head_token
 76	1	Avete	root	0	0
 76	2	il	det	76	7
 76	3	novo	amod	76	7
-76	4	e	cc	76	6
+76	4	e	cc	76	7
 76	5	'l	det	76	7
 76	6	vecchio	conj	76	3
 76	7	Testamento	obj	76	1
@@ -624,7 +624,7 @@ line	token	word	deprel	head_line	head_token
 88	3	tacere	nsubj	89	1
 88	4	e	cc	88	6
 88	5	'l	det	88	6
-88	6	trasmutar	nsubj	89	1
+88	6	trasmutar	conj	88	3
 88	7	sembiante	obj	88	6
 89	1	puoser	root	0	0
 89	2	silenzio	obj	89	1
@@ -865,7 +865,7 @@ line	token	word	deprel	head_line	head_token
 122	3	fu	aux:pass	122	1
 122	4	e	cc	122	6
 122	5	da	case	122	6
-122	6	Beatrice	obl:agent	122	1
+122	6	Beatrice	conj	121	3
 122	7	Dì	ccomp	122	1
 122	8	dì	conj	122	7
 123	1	sicuramente	advmod	122	8

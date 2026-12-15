@@ -36,7 +36,7 @@ line	token	word	deprel	head_line	head_token
 5	5	sì	advmod	5	8
 5	6	de	case	5	8
 5	7	la	det	5	8
-5	8	pietate	nmod	4	6
+5	8	pietate	conj	5	3
 6	1	che	mark	6	2
 6	2	ritrarrà	advcl	4	2
 6	3	la	det	6	4
@@ -197,7 +197,7 @@ line	token	word	deprel	head_line	head_token
 27	4	e	cc	27	7
 27	5	del	case	27	7
 27	6	papale	amod	27	7
-27	7	ammanto	nmod	26	5
+27	7	ammanto	conj	27	3
 28	1	Andovvi	root	0	0
 28	2	poi	advmod	28	1
 28	3	lo	det	28	4
@@ -237,7 +237,7 @@ line	token	word	deprel	head_line	head_token
 33	2	degno	attr	33	1
 33	3	a	case	33	4
 33	4	ciò	obl	33	2
-33	5	né	cc	33	8
+33	5	né	cc	33	6
 33	6	io	nsubj	33	10
 33	7	né	cc	33	8
 33	8	altri	conj	33	6
@@ -443,7 +443,7 @@ line	token	word	deprel	head_line	head_token
 62	1	ne	cc	62	4
 62	2	la	det	62	4
 62	3	diserta	amod	62	4
-62	4	piaggia	obl	62	6
+62	4	piaggia	conj	61	8
 62	5	è	aux:pass	62	6
 62	6	impedito	ccomp	56	4
 63	1	sì	advmod	63	5
@@ -488,9 +488,9 @@ line	token	word	deprel	head_line	head_token
 67	6	tua	det:poss	67	7
 67	7	parola	obl	69	2
 67	8	ornata	amod	67	7
-68	1	e	cc	68	2
+68	1	e	cc	68	3
 68	2	con	case	68	3
-68	3	ciò	obl	69	2
+68	3	ciò	conj	67	7
 68	4	c'	nsubj	68	5
 68	5	ha	acl:relcl	68	3
 68	6	mestieri	obj	68	5
@@ -854,7 +854,7 @@ line	token	word	deprel	head_line	head_token
 117	6	venir	xcomp	117	4
 117	7	più	advmod	117	8
 117	8	presto	advmod	117	6
-118	1	E	cc	119	7
+118	1	E	cc	118	2
 118	2	venni	root	0	0
 118	3	a	case	118	4
 118	4	te	obl	118	2
@@ -967,7 +967,7 @@ line	token	word	deprel	head_line	head_token
 133	4	che	nsubj	133	6
 133	5	mi	obj	133	6
 133	6	soccorse	acl:relcl	133	3
-134	1	e	conj	134	2
+134	1	e	cc	134	2
 134	2	te	root	0	0
 134	3	cortese	amod	134	2
 134	4	ch'	nsubj	134	5
@@ -1032,4 +1032,4 @@ line	token	word	deprel	head_line	head_token
 142	4	cammino	obl	142	1
 142	5	alto	amod	142	4
 142	6	e	cc	142	7
-142	7	silvestro	amod	142	4
+142	7	silvestro	conj	142	5

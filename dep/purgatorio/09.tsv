@@ -151,7 +151,7 @@ line	token	word	deprel	head_line	head_token
 21	5	e	cc	21	8
 21	6	a	case	21	7
 21	7	calare	obl	21	8
-21	8	intesa	amod	20	2
+21	8	intesa	conj	19	6
 22	1	ed	cc	22	4
 22	2	esser	xcomp	22	4
 22	3	mi	iobj	22	4
@@ -215,7 +215,7 @@ line	token	word	deprel	head_line	head_token
 31	3	che	mark	31	7
 31	4	ella	nsubj	31	7
 31	5	e	cc	31	6
-31	6	io	nsubj	31	7
+31	6	io	conj	31	4
 31	7	ardesse	ccomp	31	2
 32	1	e	cc	32	6
 32	2	sì	advmod	32	6
@@ -564,12 +564,12 @@ line	token	word	deprel	head_line	head_token
 78	6	non	advmod	78	7
 78	7	facea	acl:relcl	78	3
 78	8	motto	obj	78	7
-79	1	E	conj	80	1
+79	1	E	cc	80	1
 79	2	come	mark	79	9
 79	3	l'	det	79	4
 79	4	occhio	obj	79	9
 79	5	più	advmod	79	9
-79	6	e	conj	79	5
+79	6	e	cc	79	5
 79	7	più	advmod	79	9
 79	8	v'	obl	79	9
 79	9	apersi	advcl	80	1
@@ -588,7 +588,7 @@ line	token	word	deprel	head_line	head_token
 81	7	non	advmod	81	9
 81	8	lo	obj	81	9
 81	9	soffersi	advcl	81	1
-82	1	e	conj	82	5
+82	1	e	cc	82	5
 82	2	una	det	82	3
 82	3	spada	obj	82	5
 82	4	nuda	amod	82	3
@@ -707,7 +707,7 @@ line	token	word	deprel	head_line	head_token
 98	3	petrina	obl	97	4
 98	4	ruvida	amod	98	3
 98	5	e	cc	98	6
-98	6	arsiccia	amod	98	3
+98	6	arsiccia	conj	98	4
 99	1	crepata	acl	98	3
 99	2	per	case	99	4
 99	3	lo	det	99	4
@@ -783,7 +783,7 @@ line	token	word	deprel	head_line	head_token
 109	6	piedi	obl	109	3
 110	1	misericordia	obj	110	2
 110	2	chiesi	conj	109	3
-110	3	e	cc	110	2
+110	3	e	cc	111	8
 110	4	ch'	mark	110	7
 110	5	el	nsubj	110	7
 110	6	m'	iobj	110	7
@@ -859,7 +859,7 @@ line	token	word	deprel	head_line	head_token
 119	6	poscia	advmod	120	1
 119	7	con	case	119	9
 119	8	la	det	119	9
-119	9	gialla	obl	120	1
+119	9	gialla	conj	119	4
 120	1	fece	root	0	0
 120	2	a	case	120	4
 120	3	la	det	120	4
@@ -907,7 +907,7 @@ line	token	word	deprel	head_line	head_token
 125	2	arte	nmod	124	10
 125	3	e	cc	125	5
 125	4	d'	case	125	5
-125	5	ingegno	nmod	124	10
+125	5	ingegno	conj	125	2
 125	6	avanti	advmod	125	8
 125	7	che	mark	125	8
 125	8	diserri	advcl	124	9

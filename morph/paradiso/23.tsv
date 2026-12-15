@@ -377,7 +377,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 56	con	con	preposition						
 56	le	il	article	f.	pl.				
 56	suore	suora	noun	f.	pl.				
-56	fero	ferre	verb		sg.	3	remote past	indicative	archaic
+56	fero	fare	verb		pl.	3	remote past	indicative	archaic
 57	del	di+il	preposition+article	m.	sg.				contraction
 57	latte	latte	noun	m.	sg.				
 57	lor	loro	adjective		pl.				apocope

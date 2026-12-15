@@ -6,11 +6,11 @@ line	token	word	deprel	head_line	head_token
 1	5	primo	amod	1	6
 1	6	cielo	nmod	1	3
 2	1	che	nsubj	2	5
-2	2	né	cc	2	7
+2	2	né	cc	2	3
 2	3	occaso	obj	2	5
 2	4	mai	advmod	2	5
 2	5	seppe	acl:relcl	1	3
-2	6	né	cc	3	8
+2	6	né	cc	7	3
 2	7	orto	conj	2	3
 3	1	né	cc	3	8
 3	2	d'	case	3	4
@@ -126,11 +126,11 @@ line	token	word	deprel	head_line	head_token
 20	1	e	cc	20	3
 20	2	fior	obj	20	3
 20	3	gittando	advcl	19	2
-20	4	e	cc	20	8
+20	4	e	cc	20	6
 20	5	di	case	20	6
 20	6	sopra	obl	20	3
 20	7	e	cc	20	8
-20	8	dintorno	obl	20	3
+20	8	dintorno	conj	20	6
 21	1	Manibus	obl	21	3
 21	2	oh	discourse	21	3
 21	3	date	ccomp	19	2
@@ -192,9 +192,9 @@ line	token	word	deprel	head_line	head_token
 30	3	in	case	30	4
 30	4	giù	obl	30	2
 30	5	dentro	obl	30	2
-30	6	e	cc	30	7
+30	6	e	cc	30	8
 30	7	di	case	30	8
-30	8	fori	obl	30	2
+30	8	fori	conj	30	5
 31	1	sovra	case	31	3
 31	2	candido	amod	31	3
 31	3	vel	obl	32	3
@@ -294,7 +294,7 @@ line	token	word	deprel	head_line	head_token
 45	1	quando	mark	45	2
 45	2	ha	advcl	44	5
 45	3	paura	obj	45	2
-45	4	o	cc	45	5
+45	4	o	cc	45	8
 45	5	quando	mark	45	8
 45	6	elli	nsubj	45	8
 45	7	è	cop	45	8
@@ -771,7 +771,7 @@ line	token	word	deprel	head_line	head_token
 111	6	compagne	advcl	110	2
 112	1	ma	cc	112	3
 112	2	per	case	112	3
-112	3	larghezza	obl	115	2
+112	3	larghezza	conj	109	4
 112	4	di	case	112	5
 112	5	grazie	nmod	112	3
 112	6	divine	amod	112	5
@@ -866,7 +866,7 @@ line	token	word	deprel	head_line	head_token
 125	2	mia	det:poss	125	4
 125	3	seconda	amod	125	4
 125	4	etade	obl	124	8
-125	5	e	cc	124	8
+125	5	e	cc	125	6
 125	6	mutai	conj	124	8
 125	7	vita	obj	125	6
 126	1	questi	nsubj	126	3
@@ -874,7 +874,7 @@ line	token	word	deprel	head_line	head_token
 126	3	tolse	root	0	0
 126	4	a	case	126	5
 126	5	me	obl	126	3
-126	6	e	cc	126	3
+126	6	e	cc	126	7
 126	7	diessi	conj	126	3
 126	8	altrui	obl	126	7
 127	1	Quando	mark	127	7
@@ -930,7 +930,7 @@ line	token	word	deprel	head_line	head_token
 134	3	quali	obl	135	2
 134	4	e	cc	134	6
 134	5	in	case	134	6
-134	6	sogno	obl	135	2
+134	6	sogno	conj	134	3
 134	7	e	cc	134	8
 134	8	altrimenti	conj	134	6
 135	1	lo	obj	135	2

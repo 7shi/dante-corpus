@@ -473,14 +473,14 @@ line	token	word	deprel	head_line	head_token
 66	7	era	cop	66	9
 66	8	già	advmod	66	9
 66	9	basso	acl:relcl	66	5
-67	1	E	conj	67	5
+67	1	E	cc	67	5
 67	2	di	case	67	4
 67	3	pochi	amod	67	4
 67	4	scaglion	obl	67	5
 67	5	levammo	root	0	0
 67	6	i	det	67	7
 67	7	saggi	obj	67	5
-68	1	che	conj	69	1
+68	1	che	cc	69	1
 68	2	'l	det	68	3
 68	3	sol	nsubj	68	4
 68	4	corcar	obj	69	1
@@ -552,7 +552,7 @@ line	token	word	deprel	head_line	head_token
 77	3	state	amod	77	2
 77	4	rapide	amod	77	2
 77	5	e	cc	77	6
-77	6	proterve	amod	77	2
+77	6	proterve	conj	77	4
 78	1	sovra	case	78	3
 78	2	le	det	78	3
 78	3	cime	obl	77	3
@@ -646,7 +646,7 @@ line	token	word	deprel	head_line	head_token
 90	5	più	advmod	90	6
 90	6	chiare	amod	89	8
 90	7	e	cc	90	8
-90	8	maggiori	amod	89	8
+90	8	maggiori	conj	90	6
 91	1	Sì	advmod	91	2
 91	2	ruminando	advcl	92	2
 91	3	e	cc	91	5
@@ -693,7 +693,7 @@ line	token	word	deprel	head_line	head_token
 96	8	ardente	xcomp	96	6
 97	1	giovane	amod	98	1
 97	2	e	cc	97	3
-97	3	bella	amod	98	1
+97	3	bella	conj	97	1
 97	4	in	case	97	5
 97	5	sogno	obl	97	7
 97	6	mi	iobj	97	7
@@ -774,7 +774,7 @@ line	token	word	deprel	head_line	head_token
 108	1	lei	conj	108	8
 108	2	lo	det	108	3
 108	3	vedere	orphan	108	1
-108	4	e	cc	108	7
+108	4	e	cc	108	8
 108	5	me	obj	108	8
 108	6	l'	det	108	7
 108	7	ovrare	nsubj	108	8

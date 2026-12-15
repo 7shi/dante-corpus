@@ -66,10 +66,10 @@ line	token	word	deprel	head_line	head_token
 10	4	trasparenti	amod	10	3
 10	5	e	cc	10	6
 10	6	tersi	conj	10	4
-11	1	o	cc	11	3
+11	1	o	cc	11	4
 11	2	ver	advmod	11	3
 11	3	per	case	11	4
-11	4	acque	obl	13	1
+11	4	acque	conj	10	3
 11	5	nitide	amod	11	4
 11	6	e	cc	11	7
 11	7	tranquille	conj	11	5
@@ -592,7 +592,7 @@ line	token	word	deprel	head_line	head_token
 84	8	voler	obl	84	10
 84	9	ne	obj	84	10
 84	10	'nvoglia	acl:relcl	84	4
-85	1	E	cc	86	2
+85	1	E	cc	85	6
 85	2	'n	case	85	5
 85	3	la	det	85	5
 85	4	sua	det:poss	85	5
@@ -779,7 +779,7 @@ line	token	word	deprel	head_line	head_token
 108	6	mia	det:poss	108	7
 108	7	vita	obl	108	8
 108	8	fusi	ccomp	108	3
-109	1	E	conj	112	9
+109	1	E	cc	112	9
 109	2	quest'	det	109	4
 109	3	altro	amod	109	4
 109	4	splendor	nsubj	112	9

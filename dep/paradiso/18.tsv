@@ -343,7 +343,7 @@ line	token	word	deprel	head_line	head_token
 49	5	luci	obl	49	8
 49	6	mota	amod	50	3
 49	7	e	cc	49	8
-49	8	mista	amod	50	3
+49	8	mista	conj	49	6
 50	1	mostrommi	root	0	0
 50	2	l'	det	50	3
 50	3	alma	nsubj	50	1
@@ -527,7 +527,7 @@ line	token	word	deprel	head_line	head_token
 75	4	or	advmod	75	5
 75	5	tonda	amod	75	8
 75	6	or	cc	75	7
-75	7	altra	amod	75	8
+75	7	altra	conj	75	5
 75	8	schiera	obj	75	1
 76	1	sì	advmod	77	2
 76	2	dentro	case	76	4
@@ -578,7 +578,7 @@ line	token	word	deprel	head_line	head_token
 83	3	e	cc	83	4
 83	4	rendili	conj	83	1
 83	5	longevi	xcomp	83	4
-84	1	ed	cc	83	4
+84	1	ed	cc	84	2
 84	2	essi	conj	83	4
 84	3	teco	orphan	84	2
 84	4	le	det	84	5
@@ -660,7 +660,7 @@ line	token	word	deprel	head_line	head_token
 96	4	d'	case	96	5
 96	5	oro	obl	96	6
 96	6	distinto	amod	96	2
-97	1	E	conj	97	2
+97	1	E	cc	97	2
 97	2	vidi	root	0	0
 97	3	scendere	xcomp	97	2
 97	4	altre	amod	97	5
@@ -672,9 +672,9 @@ line	token	word	deprel	head_line	head_token
 98	4	de	case	98	6
 98	5	l'	det	98	6
 98	6	emme	nmod	98	3
-98	7	e	conj	98	9
+98	7	e	cc	98	9
 98	8	lì	advmod	98	9
-98	9	quetarsi	xcomp	97	2
+98	9	quetarsi	conj	97	3
 99	1	cantando	advcl	98	9
 99	2	credo	parataxis	97	2
 99	3	il	det	99	4
@@ -789,7 +789,7 @@ line	token	word	deprel	head_line	head_token
 115	2	dolce	amod	115	3
 115	3	stella	vocative	116	2
 115	4	quali	det	115	7
-115	5	e	cc	115	6
+115	5	e	cc	115	7
 115	6	quante	det	115	7
 115	7	gemme	nsubj	116	2
 116	1	mi	iobj	116	2

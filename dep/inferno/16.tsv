@@ -164,7 +164,7 @@ line	token	word	deprel	head_line	head_token
 22	5	far	advcl	26	1
 22	6	nudi	xcomp	22	5
 22	7	e	cc	22	8
-22	8	unti	xcomp	22	5
+22	8	unti	conj	22	6
 23	1	avvisando	advcl	22	5
 23	2	lor	det:poss	23	3
 23	3	presa	obj	23	1
@@ -209,7 +209,7 @@ line	token	word	deprel	head_line	head_token
 29	2	in	case	29	3
 29	3	dispetto	obl	29	1
 29	4	noi	obj	29	1
-29	5	e	cc	29	4
+29	5	e	cc	29	7
 29	6	nostri	det:poss	29	7
 29	7	prieghi	conj	29	4
 30	1	cominciò	root	0	0
@@ -219,7 +219,7 @@ line	token	word	deprel	head_line	head_token
 30	5	'l	det	30	7
 30	6	tinto	amod	30	7
 30	7	aspetto	obl	31	7
-30	8	e	cc	30	7
+30	8	e	cc	30	9
 30	9	brollo	conj	30	7
 31	1	la	det	31	2
 31	2	fama	nsubj	31	7
@@ -286,7 +286,7 @@ line	token	word	deprel	head_line	head_token
 39	5	e	cc	39	8
 39	6	con	case	39	8
 39	7	la	det	39	8
-39	8	spada	obl	39	1
+39	8	spada	conj	39	3
 40	1	L'	det	40	2
 40	2	altro	nsubj	41	2
 40	3	ch'	nsubj	40	4
@@ -868,7 +868,7 @@ line	token	word	deprel	head_line	head_token
 122	2	ch'	obj	122	4
 122	3	io	nsubj	122	4
 122	4	attendo	acl:relcl	122	1
-122	5	e	conj	122	10
+122	5	e	cc	122	10
 122	6	che	obj	122	10
 122	7	il	det	122	9
 122	8	tuo	amod	122	9
@@ -907,7 +907,7 @@ line	token	word	deprel	head_line	head_token
 126	4	colpa	obl	126	5
 126	5	fa	advcl	125	4
 126	6	vergogna	obj	126	5
-127	1	ma	conj	127	5
+127	1	ma	cc	127	5
 127	2	qui	advmod	127	5
 127	3	tacer	xcomp	127	5
 127	4	nol	obj	127	5
@@ -938,7 +938,7 @@ line	token	word	deprel	head_line	head_token
 130	6	aere	obl	130	3
 130	7	grosso	amod	130	6
 130	8	e	cc	130	9
-130	9	scuro	amod	130	6
+130	9	scuro	conj	130	7
 131	1	venir	xcomp	130	3
 131	2	notando	advmod	131	1
 131	3	una	det	131	4

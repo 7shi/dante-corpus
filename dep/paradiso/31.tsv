@@ -168,7 +168,7 @@ line	token	word	deprel	head_line	head_token
 25	1	Questo	det	25	5
 25	2	sicuro	amod	25	5
 25	3	e	cc	25	4
-25	4	gaudïoso	amod	25	5
+25	4	gaudïoso	conj	25	2
 25	5	regno	nsubj	27	4
 26	1	frequente	amod	25	5
 26	2	in	case	26	3
@@ -176,7 +176,7 @@ line	token	word	deprel	head_line	head_token
 26	4	antica	amod	26	3
 26	5	e	cc	26	7
 26	6	in	case	26	7
-26	7	novella	obl	26	1
+26	7	novella	conj	26	3
 27	1	viso	obj	27	4
 27	2	e	cc	27	3
 27	3	amore	conj	27	1
@@ -266,7 +266,7 @@ line	token	word	deprel	head_line	head_token
 39	5	popol	obl	39	3
 39	6	giusto	amod	39	5
 39	7	e	cc	39	8
-39	8	sano	amod	39	5
+39	8	sano	conj	39	6
 40	1	di	case	40	3
 40	2	che	det	40	3
 40	3	stupor	obl	40	6
@@ -338,7 +338,7 @@ line	token	word	deprel	head_line	head_token
 50	5	e	cc	50	8
 50	6	di	case	50	8
 50	7	suo	det:poss	50	8
-50	8	riso	obl	50	4
+50	8	riso	conj	50	3
 51	1	e	cc	51	2
 51	2	atti	conj	49	2
 51	3	ornati	amod	51	2
@@ -555,7 +555,7 @@ line	token	word	deprel	head_line	head_token
 83	5	da	case	83	8
 83	6	la	det	83	8
 83	7	tua	det:poss	83	8
-83	8	bontate	obl	84	1
+83	8	bontate	conj	83	3
 84	1	riconosco	root	0	0
 84	2	la	det	84	3
 84	3	grazia	obj	84	1
@@ -641,7 +641,7 @@ line	token	word	deprel	head_line	head_token
 96	1	a	case	96	2
 96	2	che	obl	96	7
 96	3	priego	nsubj	96	7
-96	4	e	cc	96	3
+96	4	e	cc	96	5
 96	5	amor	conj	96	3
 96	6	santo	amod	96	5
 96	7	mandommi	acl:relcl	95	5
@@ -893,7 +893,7 @@ line	token	word	deprel	head_line	head_token
 132	2	distinto	acl	132	1
 132	3	di	case	132	4
 132	4	fulgore	obl	132	2
-132	5	e	cc	132	6
+132	5	e	cc	132	7
 132	6	d'	case	132	7
 132	7	arte	conj	132	4
 133	1	Vidi	root	0	0
@@ -904,7 +904,7 @@ line	token	word	deprel	head_line	head_token
 133	6	e	cc	133	9
 133	7	a	case	133	9
 133	8	lor	det:poss	133	9
-133	9	canti	obl	133	1
+133	9	canti	conj	133	4
 134	1	ridere	xcomp	133	1
 134	2	una	det	134	3
 134	3	bellezza	nsubj	134	1

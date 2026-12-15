@@ -13,7 +13,7 @@ line	token	word	deprel	head_line	head_token
 2	4	donna	nmod	1	8
 2	5	e	cc	2	7
 2	6	l'	det	2	7
-2	7	animo	nsubj	1	6
+2	7	animo	conj	1	4
 2	8	con	case	2	9
 2	9	essi	obl	1	6
 3	1	e	cc	3	8
@@ -24,7 +24,7 @@ line	token	word	deprel	head_line	head_token
 3	6	s'	obj	3	8
 3	7	era	aux	3	8
 3	8	tolto	conj	1	6
-4	1	E	conj	4	4
+4	1	E	cc	4	4
 4	2	quella	nsubj	4	4
 4	3	non	advmod	4	4
 4	4	ridea	conj	5	2

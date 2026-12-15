@@ -318,7 +318,8 @@ def validate_unit(
     pair is a mis-parse rather than a convention difference (the corpus already uses the UD shape
     everywhere else: 304 `conj` children of an `obj`); and an `nsubj`/`nsubj:pass` whose Layer-2
     person or number contradicts its finite head's (also Layer 2-aware — see
-    `_subject_agreement_violations`).
+    `_subject_agreement_violations`); and a coordinator off its own conjunct (see
+    `_coordinator_violations`).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -406,8 +407,61 @@ def validate_unit(
                       f"predicate {head_line}.{head_token} has {len(objs)} obj children: {cited}")
         )
 
+    violations.extend(_coordinator_violations(all_rows, morph_rows))
     violations.extend(_subject_agreement_violations(all_rows, morph_rows))
 
+    return violations
+
+
+def _coordinator_violations(
+    all_rows: list[DepRow],
+    morph_rows: dict[int, list[MorphRow]] | None,
+) -> list[Violation]:
+    """Soft checks (kind `tag`) for the UD coordinator conventions (CORRECTIONS.md pattern 16).
+
+    - A Layer-2 `conjunction` in `conj` with no dependents of its own is a coordinator, so `cc`
+      (only checked when `morph_rows` is supplied).
+    - A `cc` attaches to the conjunct that follows it: one whose head precedes it while that
+      coordination (the head's first conjunct and the `conj` dependents of both) still has a
+      member after it was left behind on an earlier conjunct.
+    """
+    violations: list[Violation] = []
+    index_map = {(row.line, row.token): row for row in all_rows}
+    children: dict[tuple[int, int], list[DepRow]] = {}
+    for row in all_rows:
+        children.setdefault((row.head_line, row.head_token), []).append(row)
+    for row in all_rows:
+        pos = (row.line, row.token)
+        if row.deprel == "conj" and morph_rows is not None and not children.get(pos):
+            line_rows = morph_rows.get(row.line)
+            if line_rows and 1 <= row.token <= len(line_rows) \
+                    and line_rows[row.token - 1].pos == "conjunction":
+                violations.append(
+                    Violation(row.line, "tag",
+                              f"conjunction {row.line}.{row.token} {row.word!r} in conj "
+                              f"(a coordinator is cc)")
+                )
+        if row.deprel != "cc":
+            continue
+        head_pos = (row.head_line, row.head_token)
+        head = index_map.get(head_pos)
+        if head is None or head_pos > pos:
+            continue
+        first = (head.head_line, head.head_token) if head.deprel == "conj" else head_pos
+        members = [first] + [(c.line, c.token) for c in children.get(first, ())
+                             if c.deprel == "conj"]
+        if first != head_pos:
+            members += [(c.line, c.token) for c in children.get(head_pos, ())
+                        if c.deprel == "conj"]
+        later = [m for m in members if m > pos]
+        if later:
+            target = index_map[min(later)]
+            violations.append(
+                Violation(row.line, "tag",
+                          f"cc {row.line}.{row.token} {row.word!r} on earlier conjunct "
+                          f"{head.line}.{head.token} {head.word!r}, before "
+                          f"{target.line}.{target.token} {target.word!r}")
+            )
     return violations
 
 

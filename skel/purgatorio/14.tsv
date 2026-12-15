@@ -408,7 +408,6 @@ line	token	word	role	arg_line	arg_token
 141	3	feci	subj	0	0
 141	3	feci	obj	141	8
 141	3	feci	obl:in	141	2
-141	3	feci	obl	141	6
 142	2	era	subj	142	4
 142	2	era	attr	142	8
 143	4	disse	subj	143	2

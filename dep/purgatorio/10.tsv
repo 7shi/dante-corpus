@@ -58,7 +58,7 @@ line	token	word	deprel	head_line	head_token
 8	7	e	cc	8	10
 8	8	d'	case	8	10
 8	9	altra	amod	8	10
-8	10	parte	obl	8	3
+8	10	parte	conj	8	6
 9	1	sì	advmod	9	2
 9	2	come	advcl	8	3
 9	3	l'	det	9	4
@@ -136,7 +136,7 @@ line	token	word	deprel	head_line	head_token
 19	1	ïo	nsubj	20	4
 19	2	stancato	advcl	20	4
 19	3	e	cc	19	4
-19	4	amendue	nsubj	20	4
+19	4	amendue	conj	19	1
 19	5	incerti	advcl	20	4
 20	1	di	case	20	3
 20	2	nostra	det:poss	20	3
@@ -188,7 +188,7 @@ line	token	word	deprel	head_line	head_token
 26	1	or	advmod	27	4
 26	2	dal	case	26	8
 26	3	sinistro	amod	26	8
-26	4	e	cc	26	6
+26	4	e	cc	26	8
 26	5	or	advmod	27	4
 26	6	dal	case	26	8
 26	7	destro	amod	26	8
@@ -224,7 +224,7 @@ line	token	word	deprel	head_line	head_token
 31	3	marmo	obl	31	1
 31	4	candido	amod	31	3
 31	5	e	cc	31	6
-31	6	addorno	obl	31	1
+31	6	addorno	conj	31	3
 32	1	d'	case	32	2
 32	2	intagli	obl	31	6
 32	3	sì	advmod	31	6
@@ -347,7 +347,7 @@ line	token	word	deprel	head_line	head_token
 49	5	mossi	advcl	49	9
 49	6	col	case	49	7
 49	7	viso	obl	49	5
-49	8	e	conj	49	9
+49	8	e	cc	49	9
 49	9	vedea	root	0	0
 50	1	di	case	50	2
 50	2	retro	obl	49	9
@@ -375,7 +375,7 @@ line	token	word	deprel	head_line	head_token
 53	3	io	nsubj	53	4
 53	4	varcai	advcl	49	9
 53	5	Virgilio	obj	53	4
-53	6	e	conj	53	7
+53	6	e	cc	53	7
 53	7	fe'	conj	53	4
 53	8	mi	obj	53	7
 53	9	presso	advmod	53	7
@@ -551,7 +551,7 @@ line	token	word	deprel	head_line	head_token
 78	3	atteggiata	amod	77	3
 78	4	e	cc	78	6
 78	5	di	case	78	6
-78	6	dolore	obl	78	3
+78	6	dolore	conj	78	2
 79	1	Intorno	advmod	79	4
 79	2	a	case	79	3
 79	3	lui	obl	79	4
@@ -705,7 +705,7 @@ line	token	word	deprel	head_line	head_token
 99	4	fabbro	obl	99	7
 99	5	loro	nmod	99	4
 99	6	a	mark	99	7
-99	7	veder	xcomp	97	4
+99	7	veder	conj	97	6
 99	8	care	obj	99	7
 100	1	Ecco	ccomp	101	1
 100	2	di	case	100	3

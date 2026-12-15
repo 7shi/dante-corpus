@@ -192,7 +192,7 @@ line	token	word	deprel	head_line	head_token
 27	5	uno	obl	27	9
 27	6	e	cc	27	8
 27	7	d'	case	27	8
-27	8	altro	obl	27	9
+27	8	altro	conj	27	5
 27	9	privo	xcomp	27	3
 28	1	Lo	det	28	2
 28	2	'mperador	nsubj	29	5
@@ -568,9 +568,9 @@ line	token	word	deprel	head_line	head_token
 78	2	duca	nsubj	79	1
 78	3	con	case	78	4
 78	4	fatica	obl	79	1
-78	5	e	cc	78	6
+78	5	e	cc	78	7
 78	6	con	case	78	7
-78	7	angoscia	obl	79	1
+78	7	angoscia	conj	78	4
 79	1	volse	root	0	0
 79	2	la	det	79	3
 79	3	testa	obj	79	1
@@ -960,7 +960,7 @@ line	token	word	deprel	head_line	head_token
 129	4	vista	obl	129	9
 129	5	ma	cc	129	7
 129	6	per	case	129	7
-129	7	suono	obl	129	9
+129	7	suono	conj	129	4
 129	8	è	cop	129	9
 129	9	noto	acl:relcl	127	1
 130	1	d'	case	130	3

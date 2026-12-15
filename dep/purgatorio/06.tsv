@@ -81,9 +81,9 @@ line	token	word	deprel	head_line	head_token
 11	2	a	case	11	3
 11	3	loro	obl	11	1
 11	4	e	cc	11	5
-11	5	qua	obl	11	1
+11	5	qua	conj	11	3
 11	6	e	cc	11	7
-11	7	là	obl	11	1
+11	7	là	conj	11	3
 11	8	la	det	11	9
 11	9	faccia	obj	11	1
 12	1	e	cc	12	4
@@ -110,7 +110,7 @@ line	token	word	deprel	head_line	head_token
 14	8	morte	obj	14	6
 15	1	e	cc	15	3
 15	2	l'	det	15	3
-15	3	altro	nsubj	13	2
+15	3	altro	conj	13	4
 15	4	ch'	nsubj	15	5
 15	5	annegò	acl:relcl	15	3
 15	6	correndo	advcl	15	5
@@ -149,7 +149,7 @@ line	token	word	deprel	head_line	head_token
 20	5	astio	obl	19	7
 20	6	e	cc	20	8
 20	7	per	case	20	8
-20	8	inveggia	obl	19	7
+20	8	inveggia	conj	20	5
 21	1	com'	mark	21	3
 21	2	e'	nsubj	21	3
 21	3	dicea	advcl	19	1
@@ -355,7 +355,7 @@ line	token	word	deprel	head_line	head_token
 48	3	monte	nmod	47	9
 48	4	ridere	xcomp	47	3
 48	5	e	cc	48	6
-48	6	felice	xcomp	47	3
+48	6	felice	conj	48	4
 49	1	E	cc	49	2
 49	2	io	root	0	0
 49	3	Segnore	vocative	49	4

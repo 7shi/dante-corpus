@@ -125,7 +125,7 @@ line	token	word	deprel	head_line	head_token
 18	6	corte	attr	18	5
 18	7	queste	det	18	8
 18	8	scale	nsubj	18	5
-19	1	Ma	conj	19	2
+19	1	Ma	cc	19	2
 19	2	dimmi	root	0	0
 19	3	e	cc	19	7
 19	4	come	case	19	5
@@ -324,10 +324,10 @@ line	token	word	deprel	head_line	head_token
 48	2	'l	det	48	3
 48	3	penter	obj	48	1
 48	4	vivendo	advcl	48	1
-48	5	e	conj	48	8
+48	5	e	cc	48	8
 48	6	ne	case	48	8
 48	7	li	det	48	8
-48	8	stremi	obl	48	1
+48	8	stremi	conj	47	6
 49	1	E	cc	49	2
 49	2	sappie	root	0	0
 49	3	che	mark	51	7
@@ -655,9 +655,9 @@ line	token	word	deprel	head_line	head_token
 97	5	nostro	det:poss	97	4
 97	6	antico	amod	97	4
 98	1	Cecilio	conj	97	4
-98	2	e	cc	98	1
+98	2	e	cc	98	3
 98	3	Plauto	conj	97	4
-98	4	e	cc	98	3
+98	4	e	cc	98	5
 98	5	Varro	conj	97	4
 98	6	se	mark	98	8
 98	7	lo	obj	98	8

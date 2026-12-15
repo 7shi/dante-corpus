@@ -510,7 +510,7 @@ line	token	word	deprel	head_line	head_token
 69	3	magrezza	obl	68	4
 69	4	e	cc	69	6
 69	5	per	case	69	6
-69	6	voler	obl	68	4
+69	6	voler	conj	69	3
 69	7	leggera	xcomp	69	6
 70	1	E	cc	73	2
 70	2	come	mark	71	1
@@ -776,7 +776,7 @@ line	token	word	deprel	head_line	head_token
 103	3	rami	nsubj	103	1
 103	4	gravidi	attr	103	1
 103	5	e	cc	103	6
-103	6	vivaci	attr	103	1
+103	6	vivaci	conj	103	4
 104	1	d'	case	104	4
 104	2	un	det	104	4
 104	3	altro	amod	104	4
@@ -784,7 +784,7 @@ line	token	word	deprel	head_line	head_token
 104	5	e	cc	104	8
 104	6	non	advmod	104	8
 104	7	molto	advmod	104	8
-104	8	lontani	attr	103	1
+104	8	lontani	conj	103	4
 105	1	per	mark	105	2
 105	2	esser	advcl	103	1
 105	3	pur	advmod	105	5
@@ -811,7 +811,7 @@ line	token	word	deprel	head_line	head_token
 108	2	bramosi	amod	108	3
 108	3	fantolini	appos	106	2
 108	4	e	cc	108	5
-108	5	vani	amod	108	3
+108	5	vani	conj	108	2
 109	1	che	nsubj	109	2
 109	2	pregano	acl:relcl	108	3
 109	3	e	cc	109	7
@@ -885,9 +885,9 @@ line	token	word	deprel	head_line	head_token
 119	1	per	case	120	2
 119	2	che	mark	120	2
 119	3	Virgilio	nsubj	120	2
-119	4	e	cc	119	3
+119	4	e	cc	119	5
 119	5	Stazio	conj	119	3
-119	6	e	cc	119	3
+119	6	e	cc	119	7
 119	7	io	conj	119	3
 119	8	ristretti	advcl	120	2
 120	1	oltre	advmod	120	2
@@ -1014,7 +1014,7 @@ line	token	word	deprel	head_line	head_token
 138	4	sì	advmod	138	5
 138	5	lucenti	amod	138	1
 138	6	e	cc	138	7
-138	7	rossi	amod	138	1
+138	7	rossi	conj	138	5
 139	1	com'	advmod	139	3
 139	2	io	nsubj	139	3
 139	3	vidi	advcl	137	6

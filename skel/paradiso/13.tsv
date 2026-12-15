@@ -24,8 +24,6 @@ line	token	word	role	arg_line	arg_token
 8	1	basta	subj	7	7
 8	1	basta	obl:a	7	5
 8	1	basta	obl:di	8	4
-8	1	basta	obl	8	6
-8	1	basta	obl	8	8
 9	8	vien	subj	7	7
 9	8	vien	obl:a	9	4
 10	1	imagini	subj	0	0

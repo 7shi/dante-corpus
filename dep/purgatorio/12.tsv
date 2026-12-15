@@ -21,7 +21,7 @@ line	token	word	deprel	head_line	head_token
 3	5	il	det	3	7
 3	6	dolce	amod	3	7
 3	7	pedagogo	nsubj	3	4
-4	1	Ma	conj	7	6
+4	1	Ma	cc	7	6
 4	2	quando	mark	4	3
 4	3	disse	advcl	7	6
 4	4	Lascia	ccomp	4	3
@@ -412,7 +412,7 @@ line	token	word	deprel	head_line	head_token
 61	4	cenere	obl	61	1
 61	5	e	cc	61	7
 61	6	in	case	61	7
-61	7	caverne	obl	61	1
+61	7	caverne	conj	61	4
 62	1	o	mark	62	2
 62	2	Ilïón	vocative	61	1
 62	3	come	case	62	4
@@ -453,7 +453,7 @@ line	token	word	deprel	head_line	head_token
 67	3	morti	nsubj	67	7
 67	4	e	cc	67	6
 67	5	i	det	67	6
-67	6	vivi	nsubj	67	7
+67	6	vivi	conj	67	3
 67	7	parean	root	0	0
 67	8	vivi	xcomp	67	7
 68	1	non	advmod	68	2
@@ -504,7 +504,7 @@ line	token	word	deprel	head_line	head_token
 73	8	vòlto	amod	73	7
 74	1	e	cc	74	3
 74	2	del	case	74	3
-74	3	cammin	obl	74	8
+74	3	cammin	conj	73	7
 74	4	del	case	74	5
 74	5	sole	nmod	74	3
 74	6	assai	advmod	74	7

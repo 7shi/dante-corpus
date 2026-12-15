@@ -100,7 +100,7 @@ line	token	word	deprel	head_line	head_token
 15	4	ogne	det	15	6
 15	5	lor	det:poss	15	6
 15	6	arte	obj	15	3
-16	1	ma	conj	17	2
+16	1	ma	cc	17	2
 16	2	con	case	16	4
 16	3	piena	amod	16	4
 16	4	letizia	obl	17	2
@@ -229,10 +229,10 @@ line	token	word	deprel	head_line	head_token
 34	1	Coi	case	34	2
 34	2	piè	obl	34	8
 34	3	ristetti	amod	34	2
-34	4	e	cc	34	5
+34	4	e	cc	34	7
 34	5	con	case	34	7
 34	6	li	det	34	7
-34	7	occhi	obl	34	8
+34	7	occhi	conj	34	2
 34	8	passai	root	0	0
 35	1	di	case	35	2
 35	2	là	obl	34	8
@@ -270,7 +270,7 @@ line	token	word	deprel	head_line	head_token
 40	4	che	nsubj	41	2
 40	5	si	expl	41	2
 40	6	gia	advmod	41	2
-41	1	e	cc	41	4
+41	1	e	cc	41	2
 41	2	cantando	acl:relcl	40	2
 41	3	e	cc	41	4
 41	4	scegliendo	conj	41	2
@@ -357,7 +357,7 @@ line	token	word	deprel	head_line	head_token
 53	2	terra	obl	52	7
 53	3	e	cc	53	5
 53	4	intra	case	53	5
-53	5	sé	obl	52	7
+53	5	sé	conj	53	2
 53	6	donna	vocative	55	1
 53	7	che	nsubj	53	8
 53	8	balli	acl:relcl	53	6
@@ -373,11 +373,11 @@ line	token	word	deprel	head_line	head_token
 55	3	su	advmod	55	2
 55	4	i	det	55	5
 55	5	vermigli	amod	56	1
-55	6	e	cc	55	10
+55	6	e	cc	56	1
 55	7	in	case	56	1
 55	8	su	advmod	55	7
 55	9	i	det	55	10
-55	10	gialli	amod	56	1
+55	10	gialli	conj	55	5
 56	1	fioretti	obl	55	1
 56	2	verso	case	56	3
 56	3	me	obl	55	1
@@ -789,10 +789,10 @@ line	token	word	deprel	head_line	head_token
 112	8	degna	advcl	113	7
 113	1	per	case	113	2
 113	2	sé	obl	112	8
-113	3	e	cc	113	4
+113	3	e	cc	113	6
 113	4	per	case	113	6
 113	5	suo	det:poss	113	6
-113	6	ciel	obl	112	8
+113	6	ciel	conj	113	2
 113	7	concepe	conj	110	8
 113	8	e	cc	113	9
 113	9	figlia	conj	110	8
@@ -818,7 +818,7 @@ line	token	word	deprel	head_line	head_token
 117	4	vi	obl	117	6
 117	5	s'	expl	117	6
 117	6	appiglia	advcl	115	2
-118	1	E	conj	118	2
+118	1	E	cc	118	2
 118	2	saper	root	0	0
 118	3	dei	case	119	8
 118	4	che	mark	119	8
@@ -833,7 +833,7 @@ line	token	word	deprel	head_line	head_token
 119	6	semenza	obl	119	8
 119	7	è	cop	119	8
 119	8	piena	ccomp	118	2
-120	1	e	conj	120	3
+120	1	e	cc	120	3
 120	2	frutto	obj	120	3
 120	3	ha	conj	119	8
 120	4	in	case	120	5
@@ -871,7 +871,7 @@ line	token	word	deprel	head_line	head_token
 124	4	fontana	obl	124	2
 124	5	salda	amod	124	4
 124	6	e	cc	124	7
-124	7	certa	amod	124	4
+124	7	certa	conj	124	5
 125	1	che	nsubj	125	7
 125	2	tanto	advmod	125	7
 125	3	dal	case	125	4

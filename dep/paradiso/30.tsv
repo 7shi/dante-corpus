@@ -263,7 +263,7 @@ line	token	word	deprel	head_line	head_token
 36	5	terminando	advcl	35	8
 37	1	con	case	37	2
 37	2	atto	obl	38	1
-37	3	e	cc	37	2
+37	3	e	cc	37	4
 37	4	voce	conj	37	2
 37	5	di	case	37	7
 37	6	spedito	amod	37	7
@@ -779,7 +779,7 @@ line	token	word	deprel	head_line	head_token
 111	4	verde	obl	111	2
 111	5	e	cc	111	7
 111	6	ne'	case	111	7
-111	7	fioretti	obl	111	2
+111	7	fioretti	conj	111	4
 111	8	opimo	amod	109	3
 112	1	sì	advmod	113	1
 112	2	soprastando	advcl	113	1
@@ -852,7 +852,7 @@ line	token	word	deprel	head_line	head_token
 121	2	e	cc	121	3
 121	3	lontano	advmod	121	6
 121	4	lì	advmod	121	6
-121	5	né	cc	121	8
+121	5	né	cc	121	6
 121	6	pon	root	0	0
 121	7	né	cc	121	8
 121	8	leva	conj	121	6
@@ -1009,7 +1009,7 @@ line	token	word	deprel	head_line	head_token
 143	2	tal	attr	142	2
 143	3	che	mark	144	2
 143	4	palese	advmod	144	2
-143	5	e	cc	143	4
+143	5	e	cc	143	6
 143	6	coverto	conj	143	4
 144	1	non	advmod	144	2
 144	2	anderà	advcl	143	2

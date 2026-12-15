@@ -57,7 +57,7 @@ line	token	word	deprel	head_line	head_token
 8	6	e	cc	8	9
 8	7	de'	case	8	9
 8	8	suoi	det:poss	8	9
-8	9	duci	nmod	8	3
+8	9	duci	conj	8	5
 9	1	nel	case	9	3
 9	2	benedetto	amod	9	3
 9	3	rostro	obl	9	4
@@ -376,7 +376,7 @@ line	token	word	deprel	head_line	head_token
 55	6	le	det	55	7
 55	7	leggi	obl	55	4
 55	8	e	cc	55	9
-55	9	meco	obl	55	4
+55	9	meco	conj	55	7
 56	1	sotto	case	56	3
 56	2	buona	amod	56	3
 56	3	intenzion	obl	57	6
@@ -412,7 +412,7 @@ line	token	word	deprel	head_line	head_token
 60	5	mondo	nsubj	60	7
 60	6	indi	advmod	60	7
 60	7	distrutto	ccomp	60	1
-61	1	E	conj	62	2
+61	1	E	cc	62	2
 61	2	quel	nsubj	62	2
 61	3	che	obj	61	4
 61	4	vedi	acl:relcl	61	2
@@ -429,7 +429,7 @@ line	token	word	deprel	head_line	head_token
 63	1	che	nsubj	63	2
 63	2	piagne	acl:relcl	62	5
 63	3	Carlo	obj	63	2
-63	4	e	cc	63	3
+63	4	e	cc	63	5
 63	5	Federigo	conj	63	3
 63	6	vivo	amod	63	5
 64	1	ora	advmod	64	2
@@ -712,7 +712,7 @@ line	token	word	deprel	head_line	head_token
 103	8	credi	advcl	103	6
 104	1	Gentili	obl	103	6
 104	2	ma	cc	104	3
-104	3	Cristiani	obl	103	6
+104	3	Cristiani	conj	104	1
 104	4	in	case	104	6
 104	5	ferma	amod	104	6
 104	6	fede	obl	103	6
@@ -720,7 +720,7 @@ line	token	word	deprel	head_line	head_token
 105	2	d'	case	105	4
 105	3	i	det	105	4
 105	4	passuri	nmod	105	10
-105	5	e	cc	105	6
+105	5	e	cc	105	10
 105	6	quel	det	105	10
 105	7	d'	case	105	9
 105	8	i	det	105	9
@@ -938,7 +938,7 @@ line	token	word	deprel	head_line	head_token
 135	4	tutti	det	135	6
 135	5	li	det	135	6
 135	6	eletti	obj	135	2
-136	1	ed	cc	136	2
+136	1	ed	cc	136	3
 136	2	ènne	cop	136	3
 136	3	dolce	conj	133	4
 136	4	così	advmod	136	5

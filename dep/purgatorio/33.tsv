@@ -18,7 +18,7 @@ line	token	word	deprel	head_line	head_token
 4	2	Bëatrice	nsubj	5	2
 4	3	sospirosa	amod	4	2
 4	4	e	cc	4	5
-4	5	pia	amod	4	2
+4	5	pia	conj	4	3
 5	1	quelle	obj	5	2
 5	2	ascoltava	conj	3	3
 5	3	sì	advmod	5	4
@@ -369,7 +369,7 @@ line	token	word	deprel	head_line	head_token
 54	7	a	case	54	9
 54	8	la	det	54	9
 54	9	morte	obl	54	6
-55	1	E	conj	55	2
+55	1	E	cc	55	2
 55	2	aggi	root	0	0
 55	3	a	case	55	4
 55	4	mente	obl	55	2
@@ -475,7 +475,7 @@ line	token	word	deprel	head_line	head_token
 68	8	mente	obl	67	3
 69	1	e	cc	69	3
 69	2	'l	det	69	3
-69	3	piacer	nsubj	67	3
+69	3	piacer	conj	68	2
 69	4	loro	nmod	69	3
 69	5	un	det	69	6
 69	6	Piramo	attr	67	3
@@ -547,7 +547,7 @@ line	token	word	deprel	head_line	head_token
 78	6	di	case	78	7
 78	7	palma	nmod	78	5
 78	8	cinto	acl	78	5
-79	1	E	conj	81	1
+79	1	E	cc	81	1
 79	2	io	discourse	81	1
 79	3	Sì	advmod	79	4
 79	4	come	mark	79	5

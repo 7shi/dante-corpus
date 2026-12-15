@@ -63,9 +63,12 @@ To keep `dante-corpus` reproducible and strictly text-grounded, open-ended seman
 
 ---
 
-## Future Direction: Bracket Anomaly Census (Concept)
+## Future Direction: Bracket Anomaly Census
 
-Phrase bracketing is the structural coherence check of the layer stack ([`ARCHITECTURE.md`](ARCHITECTURE.md) §3.5). Its next step is a census of bracket anomalies (label depth, split kinds, boundary-crossing splits), driven toward zero like the layer gates, with each finding fixed as a pattern in the owning layer's `CORRECTIONS.md`. Splits that hyperbaton explains are the poem's own word order and stay out of the count; how well the census tells them apart mechanically decides how far it reaches.
+Phrase bracketing is the structural coherence check of the layer stack ([`ARCHITECTURE.md`](ARCHITECTURE.md) §3.5). [`dep/bracket_census.py`](dep/bracket_census.py) counts bracket anomalies; each finding is fixed as a pattern in the owning layer's `CORRECTIONS.md`, and a convention driven to zero becomes a soft check there. Splits that hyperbaton explains are the poem's own word order and stay out of the count. It is a report, not a gate, because what it still lists is mostly legitimate.
+
+- **Done (2026-12-16)**: chained coordination flattened ([`dep/CORRECTIONS.md`](dep/CORRECTIONS.md) pattern 15); coordinators on their own conjunct, same-relation sisters coordinated (pattern 16, with `dep.py` soft checks).
+- **Remaining**: 29 cut coordinators and 7 cut prepositions, mostly ellipsis remnants whose modifiers hang on the first conjunct's predicate (*e per le coste giù ambo le braccia*) and inquits, which need an ellipsis (`orphan`) pattern rather than a re-attachment; 104 backward `conj` (a later clause chosen as the head of an earlier one, *Tant' è amara … dirò*), which do not split brackets but break the first-conjunct convention; 138 lines with overlapping gaps, mostly hyperbaton, which the census cannot yet tell from errors.
 
 ---
 

@@ -19,7 +19,7 @@ line	token	word	deprel	head_line	head_token
 3	2	mio	det:poss	3	3
 3	3	maestro	nsubj	1	3
 3	4	e	cc	3	5
-3	5	io	nsubj	1	3
+3	5	io	conj	3	3
 3	6	dopo	case	3	8
 3	7	le	det	3	8
 3	8	spalle	obl	1	3
@@ -63,7 +63,7 @@ line	token	word	deprel	head_line	head_token
 9	5	nessun	nsubj	9	7
 9	6	guardia	obj	9	7
 9	7	face	conj	8	5
-10	1	E	conj	10	2
+10	1	E	cc	10	2
 10	2	quelli	root	0	0
 10	3	a	case	10	4
 10	4	me	obl	10	2
@@ -243,7 +243,7 @@ line	token	word	deprel	head_line	head_token
 35	7	e	cc	35	10
 35	8	con	case	35	10
 35	9	la	det	35	10
-35	10	fronte	obl	35	4
+35	10	fronte	conj	35	6
 36	1	com'	mark	36	2
 36	2	avesse	advcl	35	4
 36	3	l'	det	36	4
@@ -426,7 +426,7 @@ line	token	word	deprel	head_line	head_token
 60	7	non	advmod	60	8
 60	8	è	conj	60	4
 60	9	teco	obl	60	8
-61	1	E	conj	61	2
+61	1	E	cc	61	2
 61	2	io	root	0	0
 61	3	a	case	61	4
 61	4	lui	obl	61	2
@@ -453,7 +453,7 @@ line	token	word	deprel	head_line	head_token
 64	1	Le	det	64	3
 64	2	sue	det:poss	64	3
 64	3	parole	nsubj	65	6
-64	4	e	cc	64	3
+64	4	e	cc	64	6
 64	5	'l	det	64	6
 64	6	modo	conj	64	3
 64	7	de	case	64	9

@@ -311,7 +311,7 @@ line	token	word	deprel	head_line	head_token
 42	3	color	obl	40	6
 42	4	ma	cc	42	6
 42	5	per	case	42	6
-42	6	lume	obl	40	6
+42	6	lume	conj	42	3
 42	7	parvente	amod	42	6
 43	1	Perch'	mark	43	11
 43	2	io	nsubj	43	11
@@ -475,7 +475,7 @@ line	token	word	deprel	head_line	head_token
 64	4	folgór	obj	64	2
 64	5	vivi	amod	64	4
 64	6	e	cc	64	7
-64	7	vincenti	amod	64	4
+64	7	vincenti	conj	64	5
 65	1	far	xcomp	64	2
 65	2	di	case	65	4
 65	3	noi	obl	65	1
@@ -529,7 +529,7 @@ line	token	word	deprel	head_line	head_token
 71	4	gioie	nsubj	71	2
 71	5	care	amod	71	4
 71	6	e	cc	71	7
-71	7	belle	amod	71	4
+71	7	belle	conj	71	5
 72	1	tanto	advmod	71	2
 72	2	che	mark	72	6
 72	3	non	advmod	72	6
@@ -721,7 +721,7 @@ line	token	word	deprel	head_line	head_token
 97	7	più	advmod	97	8
 97	8	vicino	acl:relcl	97	1
 98	1	frate	root	0	0
-98	2	e	cc	98	1
+98	2	e	cc	98	3
 98	3	maestro	conj	98	1
 98	4	fummi	cop	98	1
 98	5	ed	cc	99	3
@@ -770,7 +770,7 @@ line	token	word	deprel	head_line	head_token
 104	3	che	nsubj	105	1
 104	4	l'	det	104	5
 104	5	uno	det	104	9
-104	6	e	cc	104	8
+104	6	e	cc	104	9
 104	7	l'	det	104	8
 104	8	altro	det	104	9
 104	9	foro	obj	105	1
@@ -1043,7 +1043,7 @@ line	token	word	deprel	head_line	head_token
 142	2	l'	det	142	4
 142	3	una	amod	142	4
 142	4	parte	nsubj	142	8
-142	5	e	cc	142	10
+142	5	e	cc	142	8
 142	6	l'	det	142	7
 142	7	altra	nsubj	142	10
 142	8	tira	acl:relcl	139	3

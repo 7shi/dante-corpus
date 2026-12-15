@@ -316,7 +316,7 @@ line	token	word	deprel	head_line	head_token
 44	7	innamora	acl:relcl	44	2
 45	1	in	case	45	2
 45	2	te	obl	45	8
-45	3	e	cc	45	4
+45	3	e	cc	45	5
 45	4	in	case	45	5
 45	5	altrui	obl	45	8
 45	6	di	case	45	7
@@ -347,7 +347,7 @@ line	token	word	deprel	head_line	head_token
 48	4	secondo	amod	48	5
 48	5	lume	nsubj	48	2
 48	6	ancora	advmod	48	2
-49	1	E	conj	51	6
+49	1	E	cc	51	6
 49	2	quella	det	49	3
 49	3	pïa	nsubj	51	6
 49	4	che	nsubj	49	5
@@ -388,7 +388,7 @@ line	token	word	deprel	head_line	head_token
 54	5	tutto	det	54	7
 54	6	nostro	det:poss	54	7
 54	7	stuolo	obj	54	4
-55	1	però	conj	55	4
+55	1	però	cc	55	4
 55	2	li	obl	55	4
 55	3	è	aux:pass	55	4
 55	4	conceduto	conj	53	2
@@ -400,7 +400,7 @@ line	token	word	deprel	head_line	head_token
 56	3	Ierusalemme	obl	56	1
 56	4	per	case	56	5
 56	5	vedere	advcl	56	1
-57	1	anzi	conj	57	7
+57	1	anzi	cc	57	7
 57	2	che	mark	57	7
 57	3	'l	det	57	4
 57	4	militar	nsubj:pass	57	7
@@ -417,7 +417,7 @@ line	token	word	deprel	head_line	head_token
 58	8	sapere	obl	59	2
 59	1	son	aux:pass	59	2
 59	2	dimandati	acl:relcl	58	4
-59	3	ma	cc	59	4
+59	3	ma	cc	59	2
 59	4	perch'	mark	59	2
 59	5	ei	det	59	6
 59	6	rapporti	nsubj:pass	59	2
@@ -601,7 +601,7 @@ line	token	word	deprel	head_line	head_token
 84	4	e	cc	84	7
 84	5	a	case	84	7
 84	6	l'	det	84	7
-84	7	uscir	obl	83	7
+84	7	uscir	conj	84	3
 84	8	del	case	84	9
 84	9	campo	nmod	84	7
 85	1	vuol	ccomp	82	2
@@ -615,7 +615,7 @@ line	token	word	deprel	head_line	head_token
 85	9	dilette	acl:relcl	85	6
 86	1	di	case	86	2
 86	2	lei	obl	85	9
-86	3	ed	conj	86	4
+86	3	ed	cc	86	4
 86	4	emmi	conj	85	1
 86	5	a	case	86	6
 86	6	grato	xcomp	86	4
@@ -632,7 +632,7 @@ line	token	word	deprel	head_line	head_token
 88	2	io	root	0	0
 88	3	Le	det	88	4
 88	4	nove	nsubj	89	1
-88	5	e	cc	88	4
+88	5	e	cc	88	7
 88	6	le	det	88	7
 88	7	scritture	conj	88	4
 88	8	antiche	amod	88	7
@@ -744,9 +744,9 @@ line	token	word	deprel	head_line	head_token
 103	1	E	cc	106	2
 103	2	come	mark	103	3
 103	3	surge	advcl	106	2
-103	4	e	cc	103	3
+103	4	e	cc	103	5
 103	5	va	conj	103	3
-103	6	ed	cc	103	3
+103	6	ed	cc	103	7
 103	7	entra	conj	103	3
 103	8	in	case	103	9
 103	9	ballo	obl	103	7
@@ -787,11 +787,11 @@ line	token	word	deprel	head_line	head_token
 109	2	lì	advmod	109	1
 109	3	nel	case	109	4
 109	4	canto	obl	109	1
-109	5	e	conj	109	8
+109	5	e	cc	109	8
 109	6	ne	case	109	8
 109	7	la	det	109	8
-109	8	rota	obl	109	1
-110	1	e	conj	110	7
+109	8	rota	conj	109	4
+110	1	e	cc	110	7
 110	2	la	det	110	4
 110	3	mia	det:poss	110	4
 110	4	donna	nsubj	110	7
@@ -804,8 +804,8 @@ line	token	word	deprel	head_line	head_token
 111	2	come	case	111	3
 111	3	sposa	obl	110	7
 111	4	tacita	amod	111	3
-111	5	e	conj	111	6
-111	6	immota	amod	111	3
+111	5	e	cc	111	6
+111	6	immota	conj	111	4
 112	1	Questi	nsubj	112	3
 112	2	è	cop	112	3
 112	3	colui	root	0	0
@@ -1003,5 +1003,5 @@ line	token	word	deprel	head_line	head_token
 139	3	lei	obl	138	7
 139	4	e	cc	139	6
 139	5	nel	case	139	6
-139	6	mondo	obl	138	7
+139	6	mondo	conj	139	3
 139	7	felice	amod	139	6

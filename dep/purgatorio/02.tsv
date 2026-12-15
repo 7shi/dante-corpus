@@ -44,9 +44,9 @@ line	token	word	deprel	head_line	head_token
 7	2	che	mark	9	4
 7	3	le	det	7	8
 7	4	bianche	amod	7	8
-7	5	e	cc	7	7
+7	5	e	cc	7	8
 7	6	le	det	7	8
-7	7	vermiglie	amod	7	8
+7	7	vermiglie	conj	7	4
 7	8	guance	nsubj	9	4
 8	1	là	advmod	8	4
 8	2	dov'	mark	8	4
@@ -141,7 +141,7 @@ line	token	word	deprel	head_line	head_token
 21	1	rividil	root	0	0
 21	2	più	advmod	21	3
 21	3	lucente	xcomp	21	6
-21	4	e	cc	21	3
+21	4	e	cc	21	5
 21	5	maggior	conj	21	3
 21	6	fatto	xcomp	21	1
 22	1	Poi	advmod	22	8
@@ -742,7 +742,7 @@ line	token	word	deprel	head_line	head_token
 106	7	ti	iobj	106	8
 106	8	toglie	advcl	109	4
 107	1	memoria	obj	106	8
-107	2	o	cc	107	1
+107	2	o	cc	107	3
 107	3	uso	conj	107	1
 107	4	a	case	107	7
 107	5	l'	det	107	7

@@ -343,7 +343,7 @@ line	token	word	deprel	head_line	head_token
 47	8	settembre	conj	47	5
 48	1	e	cc	48	3
 48	2	di	case	48	3
-48	3	Maremma	nmod	48	8
+48	3	Maremma	conj	46	7
 48	4	e	cc	48	6
 48	5	di	case	48	6
 48	6	Sardigna	conj	48	3
@@ -552,7 +552,7 @@ line	token	word	deprel	head_line	head_token
 77	5	segnorso	obl	77	3
 78	1	né	cc	78	3
 78	2	a	case	78	3
-78	3	colui	obl	76	6
+78	3	colui	conj	77	2
 78	4	che	nsubj	78	7
 78	5	mal	advmod	78	6
 78	6	volontier	advmod	78	7
@@ -769,7 +769,7 @@ line	token	word	deprel	head_line	head_token
 107	2	vostra	det:poss	107	6
 107	3	sconcia	amod	107	6
 107	4	e	cc	107	5
-107	5	fastidiosa	amod	107	6
+107	5	fastidiosa	conj	107	3
 107	6	pena	nsubj	108	7
 108	1	di	case	108	2
 108	2	palesarvi	nmod	107	6
@@ -999,7 +999,7 @@ line	token	word	deprel	head_line	head_token
 137	5	con	case	137	7
 137	6	l'	det	137	7
 137	7	alchìmia	obl	137	2
-138	1	e	cc	138	3
+138	1	e	cc	138	4
 138	2	te	iobj	138	4
 138	3	dee	aux	138	4
 138	4	ricordar	conj	136	2

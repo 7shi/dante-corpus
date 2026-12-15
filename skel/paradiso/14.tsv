@@ -3,7 +3,6 @@ line	token	word	role	arg_line	arg_token
 2	1	movesi	subj	2	3
 2	1	movesi	obl:da	1	2
 2	1	movesi	obl:a	1	4
-2	1	movesi	obl:da	1	8
 2	1	movesi	obl:a	1	10
 2	1	movesi	obl:in	2	7
 3	4	percosso	subj	0	0
@@ -17,7 +16,6 @@ line	token	word	role	arg_line	arg_token
 6	0			0	0
 7	5	nacque	subj	7	4
 7	5	nacque	obl:di	8	3
-7	5	nacque	obl:di	8	6
 8	0			0	0
 9	7	piacque	subj	9	4
 9	7	piacque	obl:a	9	2
@@ -29,7 +27,6 @@ line	token	word	role	arg_line	arg_token
 10	8	dice	obj	10	6
 10	8	dice	obl	10	7
 10	8	dice	obl:con	11	4
-10	8	dice	obl	11	6
 11	0			0	0
 12	5	andare	subj	0	0
 12	5	andare	obl:a	12	8

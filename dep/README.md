@@ -48,6 +48,8 @@ In Python, read via `Canto.dep()` (`line -> tuple[DepRow, ...]`).
 
 Nested phrase brackets are derived from these trees at serve time (`Canto.phrases()`, `Canto.bracketed()`, `dante-corpus text phrase`; see [`../dante_corpus/README.md`](../dante_corpus/README.md) "Phrase Bracketing"), with local labels `{n}` joining the pieces of a discontinuous constituent.
 
+`uv run dep/bracket_census.py [--examples N]` counts bracket anomalies over all 100 cantos (cut coordinators and prepositions, splits across quote contexts, overlapping gaps): a report that points at tree errors, not a gate ([`../ARCHITECTURE.md`](../ARCHITECTURE.md) §3.5).
+
 ### Validation & Build (Build-Time Only)
 
 ```bash

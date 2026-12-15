@@ -183,7 +183,7 @@ line	token	word	deprel	head_line	head_token
 27	1	voci	conj	25	2
 27	2	alte	amod	27	1
 27	3	e	cc	27	4
-27	4	fioche	amod	27	1
+27	4	fioche	conj	27	2
 27	5	e	cc	27	6
 27	6	suon	conj	25	2
 27	7	di	case	27	8
@@ -458,7 +458,7 @@ line	token	word	deprel	head_line	head_token
 66	2	mosconi	obl	65	4
 66	3	e	cc	66	5
 66	4	da	case	66	5
-66	5	vespe	obl	65	4
+66	5	vespe	conj	66	2
 66	6	ch'	nsubj	66	7
 66	7	eran	acl:relcl	66	5
 66	8	ivi	advmod	66	7
@@ -656,7 +656,7 @@ line	token	word	deprel	head_line	head_token
 93	5	che	mark	93	7
 93	6	ti	expl	93	7
 93	7	porti	csubj	93	4
-94	1	E	conj	94	4
+94	1	E	cc	94	4
 94	2	'l	det	94	3
 94	3	duca	nsubj	94	4
 94	4	lui	root	0	0
@@ -742,7 +742,7 @@ line	token	word	deprel	head_line	head_token
 105	4	e	cc	105	7
 105	5	di	case	105	7
 105	6	lor	det:poss	105	7
-105	7	nascimenti	nmod	104	12
+105	7	nascimenti	conj	105	3
 106	1	Poi	advmod	106	3
 106	2	si	expl	106	3
 106	3	ritrasser	root	0	0
