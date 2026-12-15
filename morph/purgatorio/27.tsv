@@ -772,11 +772,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 107	le	il	article	f.	pl.				
 107	mani	mano	noun	f.	pl.				
 108	lei	lei	pronoun	f.	sg.				
-108	lo	lo	pronoun	m.	sg.				
+108	lo	lo	article	m.	sg.				
 108	vedere	vedere	verb					infinitive	
 108	e	e	conjunction						
 108	me	me	pronoun		sg.	1			
-108	l'	lo	pronoun	m.	sg.				elision
+108	l'	lo	article	m.	sg.				elision
 108	ovrare	operare	verb					infinitive	archaic
 108	appaga	appagare	verb		sg.	3	present	indicative	
 109	E	e	conjunction						

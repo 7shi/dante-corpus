@@ -138,7 +138,7 @@ line	token	word	deprel	head_line	head_token
 20	6	non	advmod	20	7
 20	7	ponta	advcl	21	7
 21	1	esser	cop	21	7
-21	2	dien	case	21	7
+21	2	dien	aux	21	7
 21	3	sempre	advmod	21	1
 21	4	li	det	21	6
 21	5	tuoi	amod	21	6

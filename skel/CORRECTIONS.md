@@ -75,4 +75,5 @@ The in-place `pos`/`mood`/`tense` canonicalization of `morph/` ([`../morph/CORRE
 | *Par.* 8:38 `piacerti` | `−subj=(39,6)` `poco`: an `S1` resolution grafted onto the enclitic's person; *per piacerti* is an infinitive whose subject (*noi*) is outside the `S2` chain |
 | *Purg.* 7:92 `negletto` | `+obj=(92,4)` `ciò` (*d'aver negletto ciò*, `avere`-aux participle, now `verb`) |
 | *Inf.* 28:122 `pesol`, *Inf.* 32:100 `dischiomi` | `−obj` self-citation (no longer `verb+pronoun`) |
+| *Purg.* 27:108 `vedere`, `ovrare` | `−subj=∅`, `−obj=(108,2)`/`(108,6)`: `lo`/`l'` became articles ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 9), so the nominalized infinitives are no longer predicates; they remain the subjects of `appaga` |
 
