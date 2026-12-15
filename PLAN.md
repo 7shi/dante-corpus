@@ -63,6 +63,17 @@ To keep `dante-corpus` reproducible and strictly text-grounded, open-ended seman
 
 ---
 
+## Future Direction: Downstream Verification Loop (Concept)
+
+The layer `--check` gates prove format and cross-layer consistency, not correctness: a row can be well-formed and consistent with every other layer and still be wrong (relative `cui` filed as a plain `pronoun` passed all gates until a per-lemma survey found it; [`morph/CORRECTIONS.md`](morph/CORRECTIONS.md) pattern 14). Correctness needs a reading of the analysis as meaning.
+
+- **`skel/` as a lightweight formalization**: Short of AMR/UNL (above), `skel/` tuples with their serve-time propositional attributes (`skel.proposition()`: tense/mood/aspect, voice, polarity, clause links) are the corpus's simplified formal representation of each proposition. They are the surface to verify, since an error in any lower layer (`pos`, attachment, role, voice) surfaces there.
+- **Verification belongs downstream**: Rendering `skel/` mechanically into English and judging whether the result makes sense is the intended check. It is not built here, and it is not judged against the existing translations, which already consume `dante-corpus` — scoring the corpus against them would be circular. A separate verification project attached to the translation side renders and judges, and feeds its findings back.
+- **Feedback contract**: A finding names the position (`canticle canto:line.token`), the layer, and the phenomenon, so it enters a layer's `CORRECTIONS.md` as a pattern rather than as a one-off spot fix, and it carries the content hashes of the cantos it read (`Canto.hashes()`, `dante-corpus hash`) so findings against an older artifact can be told apart from open ones. Any reference translation the verifier uses is a readout, never a target for the rules.
+- **This repository's side**: Keep `skel/` and `skel.proposition()` stable and served through the API and CLI (`dante-corpus text skel --format json`); the English renderer, its lemma glossary and the judging stay in the verification project.
+
+---
+
 ## Standing Engineering Disciplines
 
 - **Canonical Output First**: Rules exist to define and enforce a clean, uniform representation for downstream consumers — never to hide duplicate, missing, or contradictory output behind permissive checker exceptions.
