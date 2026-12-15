@@ -33,6 +33,8 @@ All layers are built across all 100 cantos (`inferno` 1–34, `purgatorio` 1–3
 
 ## Future Direction: Morphosyntactic & Propositional Completeness
 
+**Status (2026-12-15)**: Items 1–3 below are implemented: `morph/` is canonicalized in place ([`morph/PLAN.md`](morph/PLAN.md) Phases 1–4.1), and propositional attributes and clause links are served by `skel.proposition()` ([`skel/ARCHITECTURE.md`](skel/ARCHITECTURE.md) §2).
+
 `dante-corpus` intentionally stops short of generating full abstract semantic representations such as **AMR** or **UNL** (which require interpretive word-sense disambiguation, deep thematic role mapping, and discourse-wide coreference graphs). At the same time, bare predicate-argument token coordinates (`skel/`) alone omit inflectional and clausal operators that downstream translation (especially into morphologically rich target languages such as Dravidian languages) and knowledge-graph extraction require.
 
 To supply everything grammatically determined by the Italian text without crossing into open-ended interpretation — and **without introducing redundant sibling TSV annexes** that duplicate existing columns — future evolution splits cleanly between **in-place Layer-2 refinement** for single-token features and **serve-time Layer-5 derivation** for multi-token/clausal operators:

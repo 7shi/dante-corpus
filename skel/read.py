@@ -11,8 +11,9 @@ Prints, for the whole parse unit(s) containing the given line range:
   * the source line, and per token: Layer-2 lemma/POS/features/note, the `case` annex value,
     and the Layer-4 deprel with its head (`nsubj<-10.4`);
   * the Layer-3 NP spans, with their heads;
-  * the **artifact** rows (what the LLM read) and the **derived** rows (what `derive_unit`
-    computes) for the same unit, which is exactly the pair `--check` diffs.
+  * the **artifact** rows (what the LLM read), each with its serve-time propositional attributes
+    (`skel.proposition`: tense/mood, voice, polarity, clause link), and the **derived** rows
+    (what `derive_unit` computes) for the same unit, which is exactly the pair `--check` diffs.
 
 Lines inside the requested range are marked `===*`; surrounding lines of the same parse unit are
 printed as context because the derivation is computed per unit, not per line.
@@ -23,7 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from dante_corpus import api, dep as _dep, skel as _skel
+from dante_corpus import api, case as _case, dep as _dep, skel as _skel
 
 
 def main() -> None:
@@ -68,11 +69,21 @@ def main() -> None:
             if sp.line == no:
                 print(f"   NP [{sp.start}-{sp.end}] head={sp.head} '{sp.text}'")
 
+    dep_idx, children_idx = _dep.index(dep), _skel.children_index(dep)
+    morph_idx = _skel.morph_index(morph)
+    case_idx = _case.case_index(case) if case else {}
+
     print("\n--- skel artifact (the LLM's independent reading) ---")
     for t in c.skel():
         if lo <= t.line <= hi:
             args = ", ".join(f"{a.role}=({a.line},{a.token})" for a in t.args)
             print(f"  {t.line}.{t.token} {t.word}: {args}")
+            p = _skel.proposition(t, dep_idx, children_idx, morph_idx, case_idx)
+            link = f"{p.relation}<-{p.governor[0]}.{p.governor[1]}" if p.governor else ""
+            marks = " ".join(m.word for m in p.markers)
+            extra = " | ".join(x for x in (p.summary(), link + (f" [{marks}]" if marks else "")) if x)
+            if extra:
+                print(f"      {extra}")
 
     print("\n--- derived (derive_unit, the checker) ---")
     for unit in target:

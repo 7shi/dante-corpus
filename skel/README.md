@@ -43,6 +43,16 @@ dante-corpus text skel inferno 1:67-78 --format json
 
 In Python, read grouped, ID-addressed `SkelTuple` objects via `Canto.skel()`. Serve-time helpers `skel.antecedent()` (relative-pronoun antecedent NP), `skel.pro_drop_features()` (person/number for `subj=(0, 0)`), and `skel.arg_entity()` (the [`entity/`](../entity/README.md) mention headed at an argument, via `skel.entity_head_index()`) are derived on demand in `dante_corpus/skel/io.py`. `dante-corpus text skel` appends `-> <canonical>` to such arguments and antecedents (`entity_id` / `canonical` in `--format json`).
 
+`skel.proposition()` (`dante_corpus/skel/props.py`) adds each predicate's **propositional attributes**, also derived on demand from `morph/` + `dep/` + `case/`: composite tense and mood (with the modal, if any), voice (`active` / `passive` / `impersonal` / `reflexive`), polarity with its negator tokens, and the clause's link to its governor (Layer-4 relation plus `mark`/`cc` markers). `dante-corpus text skel` prints them as `props` and `link` lines under each predicate; `--format json` adds a `props` object:
+
+```text
+3: ché la diritta via era smarrita.
+    (3.1) smarrita
+        props    imperfect indicative · passive
+        link     advcl -> (2.1) ritrovai [ché]
+        subj     [la diritta via] (3.1)
+```
+
 ### Validation, Inspection & Rule Documentation
 
 ```bash

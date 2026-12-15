@@ -2,7 +2,7 @@
 
 This document specifies the design and execution plan for completing the **in-place canonicalization** of Layer 2 (`morph/<canticle>/NN.tsv`), closing `pos`, `mood`, and `tense` under deterministic validation while resolving non-finite omissions and fused-token feature collisions across all 100 cantos.
 
-**Status (2026-12-15)**: Phases 1–3 are complete (`morph --check` enforces §3 at 0 hard / 0 soft; corpus edits in [`CORRECTIONS.md`](CORRECTIONS.md) pattern 7). Phase 4.1, the `dep/` voice pass, is complete ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 10, [`CORRECTIONS.md`](CORRECTIONS.md) pattern 11). Phase 4.2 (serve-time propositional attributes) is open.
+**Status (2026-12-15)**: Phases 1–3 are complete (`morph --check` enforces §3 at 0 hard / 0 soft; corpus edits in [`CORRECTIONS.md`](CORRECTIONS.md) pattern 7). Phase 4.1, the `dep/` voice pass, is complete ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 10, [`CORRECTIONS.md`](CORRECTIONS.md) pattern 11). Phase 4.2, serve-time propositional attributes, is complete (`skel.proposition()`, [`../skel/ARCHITECTURE.md`](../skel/ARCHITECTURE.md) §2).
 
 For related documents:
 - **Corpus-wide architecture & roadmap**: [`../PLAN.md`](../PLAN.md), [`../ARCHITECTURE.md`](../ARCHITECTURE.md)

@@ -131,10 +131,11 @@ Layer 5 integrates all upstream work across three phases (detailed in [`skel/ARC
 3. **Phase C — Serve-Time Multi-Layer Dynamic Join** ([`dante_corpus/skel/io.py`](dante_corpus/skel/io.py), [`dante_corpus/cli.py`](dante_corpus/cli.py))
    - To avoid duplicated or stale cross-layer strings on disk, `skel/*.tsv` stores token coordinates only. At query time (`Canto.skel()`, `dante-corpus text skel`), `dante_corpus` joins all upstream layers on demand with zero model calls:
 
-| Upstream Layer(s) | Serve-Time Helper (`dante_corpus/skel/io.py`) | Enriched Information Added to `skel` Queries |
+| Upstream Layer(s) | Serve-Time Helper (`dante_corpus/skel/io.py`, `props.py`) | Enriched Information Added to `skel` Queries |
 | :--- | :--- | :--- |
 | **`morph/` + `dep/`** | `pro_drop_features()` | Person/number/gender features for `subj=(0, 0)` (`∅`) derived from the predicate or its auxiliary/copula |
 | **`np/`** | `np_head_index()` / `arg_np()` | Maximal single-line `[NP text]` span and `np_id` headed at `(arg_line, arg_token)` |
+| **`morph/` + `dep/` + `case/`** | `proposition()` | Composite tense/mood (modal), voice (`active`/`passive`/`impersonal`/`reflexive`), polarity with negator tokens, and the clause's link to its governor (relation + `mark`/`cc` markers) |
 | **`dep/` (+ `np/`)** | `antecedent()` | Antecedent coordinate (and corresponding NP span) for relative-clause (`acl:relcl`) predicates |
 | **`entity/` + `dep/`** | `entity_head_index()` / `arg_entity()` | `entity_id` and normalized `canonical` name (`-> <canonical>`) for arguments or antecedents heading an entity mention span |
 

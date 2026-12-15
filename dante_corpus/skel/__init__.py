@@ -154,6 +154,12 @@ from .rules import (
     _undecided_subject_slot,
     _wh_word_of_derived_clause,
 )
+from .props import (
+    MODAL_LEMMAS,
+    Marker,
+    Proposition,
+    proposition,
+)
 from .validate import (
     _dual_role_violations,
     validate_unit,
@@ -191,6 +197,10 @@ __all__ = [
     "antecedent",
     "children_index",
     "pro_drop_features",
+    "Proposition",
+    "Marker",
+    "MODAL_LEMMAS",
+    "proposition",
     "write_skel",
     "has_skel",
     "load_skel",

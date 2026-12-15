@@ -43,10 +43,15 @@ The role set is closed and UD-derived (`dante_corpus/skel/models.py`):
 - `subj` intentionally merges `nsubj`, `nsubj:pass`, `csubj`, and `csubj:pass`; passivity and clausal status are already recorded in Layer 4 (`dep/`).
 
 ### Serve-Time Derivations (Never Stored)
-To avoid redundant or stale annotations in TSV files, three properties are derived on demand in `dante_corpus/skel/io.py`:
+To avoid redundant or stale annotations in TSV files, these properties are derived on demand in `dante_corpus/skel/io.py` and `props.py`:
 - **`antecedent()`**: Resolves a relative-pronoun argument (e.g., `che`) to its antecedent NP span in Layer 3 / Layer 4.
 - **`pro_drop_features()`**: Derives person/number features for a `subj=(0, 0)` slot from the predicate's (or its auxiliary/copula's) Layer-2 morphology.
 - **`arg_entity()`**: Links an argument to the [`entity/`](../entity/README.md) mention headed at its token, via `entity_head_index()`. A mention's head is a span token that Layer 4 attaches outside the span (modifier relations such as `det`/`amod` are skipped unless nothing else leaves the span); nested mentions sharing a head resolve to the widest (`Nuovo Iasón` → Clemente V, not `Iasón`). Combined with `antecedent()`, a relative clause reaches the referent of its antecedent (*Inf.* 3:60 `fece` → `colui` → Celestino V). Pro-drop `∅` subjects are not resolved (coreference is a non-goal).
+- **`proposition()`** (`props.py`): The predicate's propositional attributes, read off the clause in Layers 2 and 4 and `case/`:
+  - **Composite tense & mood**: the finite carrier of the verbal chain (`aux`, `aux:pass`, `cop` children plus the lexical head); an `avere`/`essere` `aux` with a past participle makes it perfect (*era venuto* pluperfect, *fui giunto* past anterior, *è stato vero* present perfect). A modal `aux` (`potere`, `dovere`, `volere`, `solere`) is named.
+  - **Voice**: `passive` (`aux:pass`, `expl:pass`), `impersonal` (`expl:impers`, or a `si` Layer 2 notes `impersonal`), `reflexive` (a clitic or fused enclitic `case/` reads `reflexive`), else `active`; empty for a verbless predicate.
+  - **Polarity**: `negative` when the clause carries `non` (also fused, *nol*), `né` as `cc`/`advmod`, or a negative quantifier argument or its determiner (*nessun*, *nulla*); the negator tokens are listed. *mai* alone is not a negator.
+  - **Clause link**: the lexical head's Layer-4 relation (`advcl`, `parataxis`, `ccomp`, `xcomp`, `conj`, `acl:relcl`, ...), its governor, and its `mark` tokens (`cc` for `conj`). No discourse label is inferred beyond the marker itself.
 
 ---
 
@@ -88,7 +93,7 @@ The implementation is split into a pure, model-free core library (`dante_corpus/
 
 | Module | Responsibility |
 | :--- | :--- |
-| `__init__.py` | Public API re-exports (`SkelRow`, `SkelTuple`, `SkelArg`, `derive_unit`, `canonicalize_unit`, `validate_unit`, `tuples_canto`, `antecedent`, `pro_drop_features`, `arg_np`, `arg_entity`, `RULES`). |
+| `__init__.py` | Public API re-exports (`SkelRow`, `SkelTuple`, `SkelArg`, `derive_unit`, `canonicalize_unit`, `validate_unit`, `tuples_canto`, `antecedent`, `pro_drop_features`, `proposition`, `arg_np`, `arg_entity`, `RULES`). |
 | `models.py` | Frozen dataclasses (`SkelRow`, `SkelArg`, `SkelTuple`, `Repair`), closed role constants, `LanguagePack` / `ItalianLanguagePack`, and `GrammarContext`. |
 | `derive.py` | Deterministic derivation (`derive_unit`), 100-canto canonicalization (`canonicalize_unit`), control/adnominal subject candidate search, and coordination/NP-head normalization helpers. |
 | `registry.py` | Declarative `Rule` / `RuleRegistry` (`RULES`) registering all 28 active rules (`D1`–`D16`, `S1`–`S4`, `N1`–`N4`, `V1`–`V4`) with runtime firing-site tracking and toggle support for census runs. |
@@ -96,6 +101,7 @@ The implementation is split into a pure, model-free core library (`dante_corpus/
 | `validate.py` | Entry point `validate_unit()` orchestrating Hard structural checks (`V1`), Soft admissibility/consistency gates (`V2`–`V4`), and derivation comparison. |
 | `repairs.py` | Deterministic zero-model repair proposals (`_find_repairs`: Tier A mechanical label fixes, Tier B agreement-gated repairs). |
 | `io.py` | TSV I/O (`load_skel`, `write_skel`), parse-unit chunk resolution, and serve-time helpers (`tuples_canto`, `antecedent`, `pro_drop_features`, `arg_np`, `entity_head_index`, `arg_entity`). |
+| `props.py` | Serve-time propositional attributes (`proposition` → `Proposition`: composite tense/mood, voice, polarity, clause link). |
 
 ### Key Internal Abstractions
 - **`GrammarContext`** (`models.py`): Encapsulates multi-layer lookups (`dep_at()`, `morph_at()`, `head_of()`, `deprel_of()`, `is_verb()`, `is_pronoun()`, `case_slot()`) so derivation and validation functions do not pass raw index dictionaries around.
@@ -110,7 +116,7 @@ The implementation is split into a pure, model-free core library (`dante_corpus/
 | `driver_build.py` | Build driver: `SkelAdapter` on `dante_corpus.harness.CorpusRunner` (initial table generation and whole-unit regeneration). |
 | `driver_fix.py` | Three-stage `--fix` driver (deterministic repairs → class-targeted micro-prompts → whole-unit fallback) with field-note logging, built on the harness primitives (`run_unit_loop`, `JsonlLog`, `HarnessStatusLine`, `RunReport`). |
 | `driver_ui.py` | Helpers shared by `skel.py` and both drivers: upstream-layer row accessors, violation classification, deterministic repair application, field-note and rejection logging, and the `--stats` / `--fix` summary tables (the progress display is the harness's). |
-| `read.py` | Five-layer diagnostic inspector: prints a parse unit with `morph/`, `case/`, `np/`, `dep/`, stored `skel/` rows, and `derive_unit()` output side by side. |
+| `read.py` | Five-layer diagnostic inspector: prints a parse unit with `morph/`, `case/`, `np/`, `dep/`, stored `skel/` rows (with their `proposition()` attributes), and `derive_unit()` output side by side. |
 | `census_rules.py` | Runs an in-memory 100-canto rule census (toggle-off removal impact and live firing sites) using a unit-scoped `CachedCorpus`. |
 | `generate_rules_doc.py` | Regenerates [`RULES.md`](RULES.md) and [`RULES-ja.md`](RULES-ja.md) directly from live corpus census results and verbatim source lines — zero hardcoded verse citations. |
 
