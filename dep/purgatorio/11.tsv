@@ -810,7 +810,7 @@ line	token	word	deprel	head_line	head_token
 108	7	cielo	obl	108	9
 108	8	è	aux	108	9
 108	9	torto	acl:relcl	108	2
-109	1	Colui	nsubj	110	5
+109	1	Colui	dislocated	110	5
 109	2	che	nsubj	109	7
 109	3	del	case	109	4
 109	4	cammin	obj	109	7
@@ -820,7 +820,7 @@ line	token	word	deprel	head_line	head_token
 110	1	dinanzi	obl	109	7
 110	2	a	case	110	3
 110	3	me	obl	110	1
-110	4	Toscana	obl	110	5
+110	4	Toscana	nsubj	110	5
 110	5	sonò	root	0	0
 110	6	tutta	amod	110	4
 111	1	e	cc	111	8
@@ -829,7 +829,7 @@ line	token	word	deprel	head_line	head_token
 111	4	pena	advmod	111	8
 111	5	in	case	111	6
 111	6	Siena	obl	111	8
-111	7	sen	obj	111	8
+111	7	sen	expl	111	8
 111	8	pispiglia	conj	110	5
 112	1	ond'	obl	112	3
 112	2	era	cop	112	3

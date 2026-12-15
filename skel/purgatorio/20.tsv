@@ -316,7 +316,7 @@ line	token	word	role	arg_line	arg_token
 114	7	gira	obl	114	6
 115	3	ancise	subj	115	2
 115	3	ancise	obj	115	4
-116	4	grida	subj	115	1
+116	4	grida	subj	0	0
 116	4	grida	iobj	116	2
 116	4	grida	ccomp	117	1
 117	1	dilci	subj	0	0

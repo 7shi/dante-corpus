@@ -313,10 +313,9 @@ line	token	word	role	arg_line	arg_token
 109	7	piglia	subj	109	2
 109	7	piglia	obj	109	4
 109	7	piglia	obl	110	1
-110	5	sonò	subj	109	1
-110	5	sonò	obl	110	4
-111	8	pispiglia	subj	109	1
-111	8	pispiglia	obj	111	7
+110	5	sonò	subj	110	4
+111	8	pispiglia	subj	0	0
+111	8	pispiglia	obl	111	7
 111	8	pispiglia	obl:in	111	6
 112	2	era	subj	109	1
 112	2	era	attr	112	3

@@ -362,7 +362,7 @@ line	token	word	role	arg_line	arg_token
 134	1	son	subj	133	4
 134	1	son	attr	134	2
 134	1	son	obl:per	133	2
-135	2	studia	subj	133	4
+135	2	studia	subj	0	0
 135	2	studia	obl:a	134	6
 135	5	pare	subj	0	0
 135	5	pare	obl:a	135	8

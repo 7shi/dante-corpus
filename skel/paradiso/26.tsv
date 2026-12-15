@@ -233,6 +233,7 @@ line	token	word	role	arg_line	arg_token
 83	1	vagheggia	obj	83	6
 83	1	vagheggia	obl:da	82	8
 84	5	creasse	subj	84	4
+84	5	creasse	obj	84	1
 85	5	flette	subj	85	4
 85	5	flette	obj	85	7
 85	5	flette	obl:in	86	2

@@ -256,10 +256,10 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "name": "coordinate_subject_inheritance",
         "kind": "derivation",
         "branch": "1.3",
-        "ud_formulation": "unsubordinated verbal conj walks conj-ancestors for overt subj (cut at nearer subj sibling or mark)",
-        "description": "An unsubordinated verbal `conj` predicate without its own subject inherits the nearest `conj`-ancestor's overt subject, stopping at any intervening subject-bearing sibling or subordinated clause.",
+        "ud_formulation": "unsubordinated verbal conj walks conj-ancestors for overt subj (cut at nearer subj sibling or mark; none for an impersonal-si conj)",
+        "description": "An unsubordinated verbal `conj` predicate without its own subject inherits the nearest `conj`-ancestor's overt subject, stopping at any intervening subject-bearing sibling or subordinated clause. A conjunct with an impersonal `si` (`expl:impers`, or `expl` flagged `impersonal` in Layer 2) inherits nothing.",
         "ja_name": "等位動詞間の主語継承と境界遮断",
-        "ja_description": "主語を持たない非従属の等位動詞（conj）は上位の等位動詞から顕在主語を継承する。ただし途中に独自主語を持つ兄弟節や従属接続詞（mark）がある場合は継承を遮断する。",
+        "ja_description": "主語を持たない非従属の等位動詞（conj）は上位の等位動詞から顕在主語を継承する。ただし途中に独自主語を持つ兄弟節や従属接続詞（mark）がある場合は継承を遮断する。非人称の si（expl:impers、または Layer 2 で impersonal 指定の expl）を持つ等位動詞は継承しない。",
     },
     {
         "id": "D14",

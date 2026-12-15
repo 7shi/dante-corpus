@@ -132,7 +132,7 @@ line	token	word	role	arg_line	arg_token
 45	7	è	attr	45	9
 46	7	cancella	subj	46	2
 47	3	servata	subj	46	2
-48	6	favella	subj	46	2
+48	6	favella	subj	0	0
 48	6	favella	obl	47	5
 48	6	favella	obl:di	48	4
 49	2	necessitato	subj	0	0

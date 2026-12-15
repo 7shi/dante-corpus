@@ -330,7 +330,7 @@ line	token	word	role	arg_line	arg_token
 109	4	pianser	subj	109	6
 109	4	pianser	obl	109	2
 109	4	pianser	obl:per	110	3
-110	9	creda	subj	109	6
+110	9	creda	subj	0	0
 110	9	creda	ccomp	111	3
 111	3	trasmuti	subj	111	2
 111	3	trasmuti	obj	111	5

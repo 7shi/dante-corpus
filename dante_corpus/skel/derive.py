@@ -351,8 +351,17 @@ def derive_unit(
         # Rule D13: coordinate shared-subject propagation across unsubordinated verbal conjuncts.
         own_is_verb = is_verb_pos((own_morph or MorphRow("")).pos)
         _subordinated = any(c.deprel == "mark" for c in children.get(clause_pos, ()))
+        # An impersonal `si` (`expl:impers`, or `expl` flagged `impersonal` in Layer 2) makes the
+        # conjunct subjectless: "Toscana sonò tutta; e ora ... sen pispiglia" (purgatorio 11:111).
+        _impersonal = any(
+            c.deprel == "expl:impers"
+            or (c.deprel == "expl"
+                and "impersonal" in {f.strip() for f in
+                                     (morph_at(c.line, c.token) or MorphRow("")).note.split(",")})
+            for c in children.get(clause_pos, ())
+        )
         if (not has_subj and clause_row.deprel == "conj" and own_is_verb
-                and not _subordinated and RULES.is_enabled("D13")):
+                and not _subordinated and not _impersonal and RULES.is_enabled("D13")):
             seen = {clause_pos, pos}
             cur = index.get((clause_row.head_line, clause_row.head_token))
             while cur is not None and (cur.line, cur.token) not in seen:

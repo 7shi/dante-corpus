@@ -829,7 +829,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	pena	pena	noun	f.	sg.				
 111	in	in	preposition						
 111	Siena	Siena	noun	f.	sg.				
-111	sen	si+ne	pronoun+pronoun						contraction
+111	sen	si+ne	pronoun+pronoun						contraction, impersonal
 111	pispiglia	pispigliare	verb		sg.	3	present	indicative	
 112	ond'	onde	pronoun		sg.				elision
 112	era	essere	verb		sg.	3	imperfect	indicative	

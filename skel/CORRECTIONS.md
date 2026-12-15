@@ -51,3 +51,12 @@ A second pass required every entity mention to have one dependency head (2,894 m
 | *Inf.* 27:50 `conduce` | `−obl:da=(50,5)` `nido` (now `nmod` of `lïoncel`) |
 | *Purg.* 3:36 `tiene` | `subj=(36,1)` `che` → `subj=(36,4)` `sustanza`; `obj=(36,4)` → `obj=(36,1)`; `−obl:in=(36,7)` |
 | *Purg.* 11:109–110 | `obl=(110,1)` `dinanzi` moves from `sonò` to `piglia` |
+
+Follow-ups ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 8) changed rule `D13`: a conjunct with an impersonal `si` (`expl:impers`, or `expl` flagged `impersonal` in `morph/`) no longer inherits its coordinate subject (*e ora a pena in Siena sen pispiglia* has no subject; it had inherited `Toscana`). Eight stored subjects had been inherited that way and were kept only as `S1` resolutions; each was read:
+
+| Position | Old → New |
+| :--- | :--- |
+| *Purg.* 11:110–111 | `sonò`: `subj=(109,1)` `Colui`, `obl=(110,4)` → `subj=(110,4)` `Toscana`; `pispiglia`: `subj=(109,1)` → `∅`, `obj=(111,7)` → `obl=(111,7)` |
+| *Par.* 26:84 `creasse` | `+obj=(84,1)` `che` |
+| Impersonal `si`, inherited subject dropped (6) | *Purg.* 20:116 `grida` (`Polinestòr`), *Par.* 5:48 `favella` (`ultima`), *Par.* 6:110 `creda` (`figli`), *Par.* 9:135 `studia` (`Evangelio`), *Par.* 15:95 `convien` (`Quel`), *Par.* 28:49 `puote` (`ciò`) → `∅` |
+| Kept | *Purg.* 17:138 `si ragiona` (passive `si`; `amor` is the notional subject); *Purg.* 25:38 `si rimane` (pronominal, not impersonal: the `morph/` flag was removed, so `D13` derives `che` again) |

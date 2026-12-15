@@ -588,7 +588,7 @@ line	token	word	deprel	head_line	head_token
 83	5	l'	det	83	6
 83	6	anima	obj	83	1
 83	7	prima	amod	83	6
-84	1	che	mark	84	5
+84	1	che	obj	84	5
 84	2	la	det	84	4
 84	3	prima	amod	84	4
 84	4	virtù	nsubj	84	5

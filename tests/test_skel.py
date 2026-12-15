@@ -651,6 +651,31 @@ def _conj_unit(conj_pos: str):
     return skel.derive_unit([1], dep_rows, morph_rows)
 
 
+def _impersonal_conj_unit(note: str):
+    """"Toscana sonò tutta; e ... sen pispiglia" (purgatorio 11:110-111)."""
+    dep_rows = {1: [
+        dep.DepRow(line=1, token=1, word="Toscana", deprel="nsubj", head_line=1, head_token=2),
+        dep.DepRow(line=1, token=2, word="sonò", deprel="root", head_line=0, head_token=0),
+        dep.DepRow(line=1, token=3, word="e", deprel="cc", head_line=1, head_token=5),
+        dep.DepRow(line=1, token=4, word="sen", deprel="expl", head_line=1, head_token=5),
+        dep.DepRow(line=1, token=5, word="pispiglia", deprel="conj", head_line=1, head_token=2),
+    ]}
+    morph_rows = {1: [
+        morph.MorphRow(word="Toscana", pos="noun"),
+        morph.MorphRow(word="sonò", pos="verb", person="3"),
+        morph.MorphRow(word="e", pos="conjunction"),
+        morph.MorphRow(word="sen", pos="pronoun+pronoun", note=note),
+        morph.MorphRow(word="pispiglia", pos="verb", person="3"),
+    ]}
+    derived = skel.derive_unit([1], dep_rows, morph_rows)
+    return {(r.line, r.token, r.role): (r.arg_line, r.arg_token) for rows in derived.values() for r in rows}
+
+
+def test_derive_unit_d13_skips_an_impersonal_si_conjunct():
+    assert _impersonal_conj_unit("contraction")[(1, 5, "subj")] == (1, 1)
+    assert _impersonal_conj_unit("contraction, impersonal")[(1, 5, "subj")] == (0, 0)
+
+
 def test_derive_unit_does_not_promote_coordinating_conjunction():
     derived = _conj_unit("conjunction")
     assert {(r.line, r.token) for rows in derived.values() for r in rows} == {(1, 1)}

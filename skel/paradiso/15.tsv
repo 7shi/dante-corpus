@@ -244,7 +244,7 @@ line	token	word	role	arg_line	arg_token
 94	3	fu	attr	94	2
 94	7	fue	subj	91	4
 94	7	fue	attr	94	6
-95	3	convien	subj	91	4
+95	3	convien	subj	0	0
 95	3	convien	ccomp	96	3
 96	3	raccorci	subj	96	1
 96	3	raccorci	obj	95	7
