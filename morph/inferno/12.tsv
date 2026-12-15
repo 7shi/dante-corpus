@@ -4,7 +4,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 1	loco	luogo	noun	m.	sg.				archaic
 1	ov'	ove	adverb						elision
 1	a	a	preposition						
-1	scender	scendere	verb						apocope
+1	scender	scendere	verb					infinitive	apocope
 1	la	la	article	f.	sg.				
 1	riva	riva	noun	f.	sg.				
 2	venimmo	venire	verb		pl.	1	remote past	indicative	
@@ -21,7 +21,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 3	ogne	ogni	adjective		sg.				
 3	vista	vista	noun	f.	sg.				
 3	ne	ne	pronoun						
-3	sarebbe	essere	verb		sg.	3	present conditional	conditional	
+3	sarebbe	essere	verb		sg.	3	present	conditional	
 3	schiva	schivo	adjective	f.	sg.				
 4	Qual	quale	adjective	f.	sg.				
 4	è	essere	verb		sg.	3	present	indicative	
@@ -149,7 +149,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 21	ma	ma	conjunction						
 21	vassi	andare	verb		sg.	3	present	subjunctive	archaic
 21	per	per	preposition						
-21	veder	vedere	verb						apocope
+21	veder	vedere	verb					infinitive	apocope
 21	le	le	article	f.	pl.				
 21	vostre	vostro	adjective	f.	pl.				
 21	pene	pena	noun	f.	pl.				
@@ -164,13 +164,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 22	quella	quello	adjective	f.	sg.				
 23	c'	che	pronoun		sg.				elision
 23	ha	avere	verb		sg.	3	present	indicative	
-23	ricevuto	ricevere	verb	m.	sg.		past participle		
+23	ricevuto	ricevere	verb	m.	sg.		past	participle	
 23	già	già	adverb						
 23	'l	il	article	m.	sg.				elision
 23	colpo	colpo	noun	m.	sg.				
 23	mortale	mortale	adjective	m.	sg.				
 24	che	che	pronoun		sg.				
-24	gir	girare	verb						apocope
+24	gir	girare	verb					infinitive	apocope
 24	non	non	adverb						
 24	sa	sapere	verb		sg.	3	present	indicative	
 24	ma	ma	conjunction						
@@ -182,7 +182,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	io	io	pronoun		sg.	1			
 25	lo	lo	article	m.	sg.				
 25	Minotauro	Minotauro	noun	m.	sg.				
-25	far	fare	verb						apocope
+25	far	fare	verb					infinitive	apocope
 25	cotale	cotale	adjective	m.	sg.				
 26	e	e	conjunction						
 26	quello	quello	pronoun	m.	sg.				
@@ -224,7 +224,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 30	carco	carico	noun	m.	sg.				apocope
 31	Io	io	pronoun		sg.	1			
 31	gia	già	adverb						
-31	pensando	pensare	verb		sg.		present	gerund	
+31	pensando	pensare	verb					gerund	
 31	e	e	conjunction						
 31	quei	quello	pronoun	m.	sg.				archaic
 31	disse	dire	verb		sg.	3	remote past	indicative	
@@ -236,7 +236,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 32	ruina	ruina	noun	f.	sg.				
 32	ch'	che	pronoun		sg.				elision
 32	è	essere	verb		sg.	3	present	indicative	
-32	guardata	guardare	verb	f.	sg.		past participle		
+32	guardata	guardare	verb	f.	sg.		past	participle	
 33	da	da	preposition						
 33	quell'	quello	adjective	f.	sg.				elision
 33	ira	ira	noun	f.	sg.				
@@ -266,7 +266,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	non	non	adverb						
 36	era	essere	verb		sg.	3	imperfect	indicative	
 36	ancor	ancora	adverb						apocope
-36	cascata	cascare	verb	f.	sg.		past participle		
+36	cascata	cascare	verb	f.	sg.		past	participle	
 37	Ma	ma	conjunction						
 37	certo	certo	adverb						
 37	poco	poco	adverb						
@@ -316,7 +316,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	mondo	mondo	noun	m.	sg.				
 43	in	in	preposition						
 43	caòsso	caos	noun	m.	sg.				archaic
-43	converso	convertire	verb	m.	sg.		past participle		
+43	converso	convertire	verb	m.	sg.		past	participle	
 44	e	e	conjunction						
 44	in	in	preposition						
 44	quel	quello	adjective	m.	sg.				
@@ -329,7 +329,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	altrove	altrove	adverb						
 45	tal	tale	adjective	m.	sg.				apocope
 45	fece	fare	verb		sg.	3	remote past	indicative	
-45	riverso	riversare	verb	m.	sg.		past participle		
+45	riverso	riversare	verb	m.	sg.		past	participle	
 46	Ma	ma	conjunction						
 46	ficca	ficcare	verb		sg.	2	present	imperative	
 46	li	lo	article	m.	pl.				archaic
@@ -395,7 +395,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	secondo	secondo	conjunction						
 54	ch'	che	conjunction						elision
 54	avea	avere	verb		sg.	3	imperfect	indicative	archaic
-54	detto	dire	verb		sg.		past participle		
+54	detto	dire	verb	m.	sg.		past	participle	
 54	la	il	article	f.	sg.				
 54	mia	mio	adjective	f.	sg.				
 54	scorta	scorta	noun	f.	sg.				
@@ -419,11 +419,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 57	solien	solere	verb		pl.	3	present	indicative	apocope
 57	nel	in+il	preposition+article	m.	sg.				contraction
 57	mondo	mondo	noun	m.	sg.				
-57	andare	andare	verb				infinitive		
+57	andare	andare	verb					infinitive	
 57	a	a	preposition						
 57	caccia	caccia	noun	f.	sg.				
-58	Veggendoci	vedere+ci	verb+pronoun		pl.	1	gerund		contraction
-58	calar	calare	verb		sg.		infinitive		apocope
+58	Veggendoci	vedere+ci	verb+pronoun					gerund	contraction
+58	calar	calare	verb					infinitive	apocope
 58	ciascun	ciascuno	pronoun	m.	sg.				apocope
 58	ristette	ristare	verb		sg.	3	remote past	indicative	
 59	e	e	conjunction						
@@ -454,7 +454,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	scendete	scendere	verb		pl.	2	present	indicative	
 62	la	la	article	f.	sg.				
 62	costa	costa	noun	f.	sg.				
-63	Ditel	dite+lo	verb+pronoun		pl.	2	present	imperative	contraction
+63	Ditel	dire+lo	verb+pronoun		pl.	2	present	imperative	contraction
 63	costinci	costinci	adverb						archaic
 63	se	se	conjunction						
 63	non	non	adverb						
@@ -539,7 +539,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	mille	mille	numeral	m.	pl.				
 73	a	a	preposition						
 73	mille	mille	numeral	m.	pl.				
-74	saettando	saettare	verb				present	gerund	
+74	saettando	saettare	verb					gerund	
 74	qual	quale	adjective	f.	sg.				elision
 74	anima	anima	noun	f.	sg.				
 74	si	si	pronoun		sg.	3			reflexive
@@ -577,7 +577,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	Quando	quando	conjunction						
 79	s'	si	pronoun		sg.	3			elision
 79	ebbe	avere	verb		sg.	3	remote past	indicative	
-79	scoperta	scoprire	adjective	f.	sg.				
+79	scoperta	scoprire	verb	f.	sg.		past	participle	
 79	la	il	article	f.	sg.				
 79	gran	grande	adjective	f.	sg.				apocope
 79	bocca	bocca	noun	f.	sg.				
@@ -629,7 +629,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	e	e	conjunction						
 85	sì	sì	adverb						
 85	soletto	soletto	adjective	m.	sg.				
-86	mostrar	mostrare	verb						apocope
+86	mostrar	mostrare	verb					infinitive	apocope
 86	li	lo	pronoun	m.	sg.				
 86	mi	mi	pronoun		sg.	1			
 86	convien	convenire	verb		sg.	3	present	indicative	apocope
@@ -647,7 +647,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 88	si	si	pronoun		sg.	3			reflexive
 88	partì	partire	verb		sg.	3	remote past	indicative	
 88	da	da	preposition						
-88	cantare	cantare	verb				infinitive		
+88	cantare	cantare	verb					infinitive	
 88	alleluia	alleluia	noun	f.	sg.				
 89	che	che	conjunction						
 89	mi	mi	pronoun		sg.	1			
@@ -731,7 +731,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 98	guida	guidare	verb		sg.	2	present	imperative	
 99	e	e	conjunction						
 99	fa	fare	verb		sg.	2	present	imperative	
-99	cansar	cansare	verb						infinitive
+99	cansar	cansare	verb					infinitive	infinitive
 99	s'	se	pronoun						elision
 99	altra	altro	adjective	f.	sg.				
 99	schiera	schiera	noun	f.	sg.				
@@ -796,7 +796,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	che	che	pronoun		sg.				relative
 108	fé	fare	verb		sg.	3	remote past	indicative	
 108	Cicilia	Cecilia	proper noun	f.	sg.				
-108	aver	avere	verb				infinitive		apocope
+108	aver	avere	verb					infinitive	apocope
 108	dolorosi	doloroso	adjective	m.	pl.				
 108	anni	anno	noun	m.	pl.				
 109	E	e	conjunction						
@@ -825,7 +825,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	per	per	preposition						
 111	vero	vero	noun	m.	sg.				
 112	fu	essere	verb		sg.	3	remote past	indicative	
-112	spento	spendere	verb	m.	sg.				past participle
+112	spento	spendere	verb	m.	sg.		past	participle	past participle
 112	dal	da+il	preposition+article	m.	sg.				contraction
 112	figliastro	figliastro	noun	m.	sg.				
 112	sù	su	adverb						

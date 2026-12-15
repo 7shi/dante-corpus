@@ -96,7 +96,6 @@ line	token	word	role	arg_line	arg_token
 37	7	movete	subj	37	2
 38	2	sem	subj	34	1
 38	2	sem	attr	38	4
-38	9	piacerti	subj	39	6
 38	9	piacerti	iobj	38	9
 39	2	fia	subj	39	6
 39	2	fia	attr	39	4

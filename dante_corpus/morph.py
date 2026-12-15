@@ -48,14 +48,139 @@ def canon_header(header: str) -> str | None:
 
 # --- Closed tag sets ---------------------------------------------------------------
 
-# Structural features have small, stable vocabularies and are enforced. POS / tense / mood
-# vary more across archaic forms; they are collected (measure-then-freeze) and reported by
-# `validate_rows` rather than hard-failed. See PLAN.md "measure-then-freeze".
+# Every feature column has a closed vocabulary, enforced as soft (`tag`) violations by
+# `validate_line` — the *measure-then-freeze* closure of `pos`, `mood`, and `tense` completed
+# in morph/PLAN.md §3.
 CLOSED_TAGS: dict[str, set[str]] = {
     "gender": {"m.", "f.", "n."},
     "number": {"sg.", "pl."},
     "person": {"1", "2", "3"},
 }
+
+# A `pos` cell is one or more of these atomic tags, `+`-joined without spaces in reading order
+# (`preposition+article`, `verb+pronoun+pronoun`).
+CLOSED_ATOMIC_POS = frozenset({
+    "verb", "noun", "proper noun", "pronoun", "relative pronoun", "adjective", "article",
+    "preposition", "adverb", "conjunction", "numeral", "interjection",
+})
+
+# The closed (mood, tense) matrix for every token whose `pos` has a `verb` component. `mood`
+# and `tense` are orthogonal: non-finite moods carry no tense except the participle's
+# present/past (and the Latinate future participle, *passuri*); multi-token composite tenses
+# (perfect, pluperfect, passive) are derived at serve time, never stored on one token.
+MOOD_TENSES: dict[str, frozenset[str]] = {
+    "indicative": frozenset({"present", "imperfect", "remote past", "future"}),
+    "subjunctive": frozenset({"present", "imperfect"}),
+    "conditional": frozenset({"present"}),
+    "imperative": frozenset({"present"}),
+    "infinitive": frozenset({""}),
+    "gerund": frozenset({""}),
+    "participle": frozenset({"present", "past", "future"}),
+}
+FINITE_MOODS = frozenset({"indicative", "subjunctive", "conditional", "imperative"})
+NON_FINITE_MOODS = frozenset({"infinitive", "gerund", "participle"})
+
+
+def pos_parts(pos: str) -> list[str]:
+    """The `+`-separated components of a `pos` (or `lemma`) cell."""
+    return pos.split("+")
+
+
+def is_verbal(pos: str) -> bool:
+    """Whether a `pos` names `verb` as one of its components (`adverb` is not one)."""
+    return "verb" in pos_parts(pos)
+
+
+def _note_flags(note: str) -> set[str]:
+    return {f.strip() for f in note.split(",")}
+
+
+def feature_violations(row: "MorphRow") -> list[str]:
+    """Closed-vocabulary and feature-consistency problems of one row (morph/PLAN.md §3).
+
+    - `pos` is a `+`-join of `CLOSED_ATOMIC_POS` tags;
+    - a compound `pos` of k components has a k-component `lemma` (fused tokens decompose
+      component by component);
+    - a verbal row carries a `(mood, tense)` pair of `MOOD_TENSES` and the phi-features its mood
+      requires: finite moods `person` + `number` and no `gender`; infinitive/gerund none; a
+      participle `number`, no `person`, and `gender` unless present. On a fused token these are
+      the **verbal host's** features — an enclitic's are derived by `clitic_features`;
+    - a non-verbal row carries no `mood`/`tense`.
+
+    Rows flagged `FOREIGN` (not Italian) are exempt from every check but the `pos` vocabulary.
+    """
+    problems: list[str] = []
+    parts = pos_parts(row.pos)
+    if any(part not in CLOSED_ATOMIC_POS for part in parts):
+        problems.append(f"pos={row.pos!r}")
+    if "FOREIGN" in _note_flags(row.note):
+        return problems
+    if len(parts) > 1 and len(pos_parts(row.lemma)) != len(parts):
+        problems.append(f"lemma={row.lemma!r} has not {len(parts)} components like pos={row.pos!r}")
+    if not is_verbal(row.pos):
+        if row.mood or row.tense:
+            problems.append(f"mood/tense={row.mood!r}/{row.tense!r} on non-verb pos={row.pos!r}")
+        return problems
+    tenses = MOOD_TENSES.get(row.mood)
+    if tenses is None or row.tense not in tenses:
+        problems.append(f"(mood, tense)=({row.mood!r}, {row.tense!r})")
+        return problems
+    if row.mood in FINITE_MOODS:
+        if not row.person or not row.number:
+            problems.append(f"finite {row.mood} lacks person/number")
+        if row.gender:
+            problems.append(f"finite {row.mood} has gender={row.gender!r}")
+    elif row.mood in ("infinitive", "gerund"):
+        if row.person or row.number or row.gender:
+            problems.append(f"{row.mood} has person/number/gender")
+    else:  # participle
+        if row.person:
+            problems.append(f"participle has person={row.person!r}")
+        if not row.number:
+            problems.append("participle lacks number")
+        if row.tense == "present":
+            if row.gender:
+                problems.append(f"present participle has gender={row.gender!r}")
+        elif row.gender not in ("m.", "f."):
+            problems.append(f"{row.tense} participle has gender={row.gender!r}")
+    return problems
+
+
+# Closed-class clitic and pronoun-component lemmas -> lexical (person, number, gender). A fused
+# token's stored features are its verbal host's (`feature_violations`); its enclitics' features
+# are recovered from the decomposed lemma here instead of from extra columns. Readings the form
+# leaves open stay empty: reflexive `si`/`sé` takes its antecedent's number, `ne` is partitive or
+# first plural, `ci`/`vi` locative or personal (`case/` tells them apart: see `clitic_features`).
+_CLITIC_FEATURES: dict[str, tuple[str, str, str]] = {
+    "mi": ("1", "sg.", ""), "me": ("1", "sg.", ""),
+    "ti": ("2", "sg.", ""), "te": ("2", "sg.", ""),
+    "ci": ("1", "pl.", ""), "ce": ("1", "pl.", ""), "noi": ("1", "pl.", ""),
+    "vi": ("2", "pl.", ""), "ve": ("2", "pl.", ""), "voi": ("2", "pl.", ""),
+    "lo": ("3", "sg.", "m."), "il": ("3", "sg.", "m."), "esso": ("3", "sg.", "m."),
+    "la": ("3", "sg.", "f."),
+    "gli": ("3", "sg.", "m."),
+    "li": ("3", "pl.", "m."),
+    "le": ("3", "pl.", "f."),
+    "loro": ("3", "pl.", ""),
+    "si": ("3", "", ""), "se": ("3", "", ""), "sé": ("3", "", ""),
+    "ne": ("", "", ""),
+}
+
+# Cases under which a `ci`/`vi`/`ne` component is adverbial (there / thence), not a person.
+_NON_PERSONAL_CASES = frozenset({"locative", "ablative", "genitive"})
+
+
+def clitic_features(lemma_part: str, case: str = "") -> tuple[str, str, str]:
+    """`(person, number, gender)` of one pronoun component of a fused token's `lemma`.
+
+    `lemma_part` is one `+`-separated component (`mi` of `rispondere+mi`). Unknown lemmas give
+    `("", "", "")`. With the component's `case/` value, a locative/ablative/genitive `ci`, `vi`,
+    or `ne` (adverbial *there*, *thence*) also gives empty features.
+    """
+    part = lemma_part.strip().lower()
+    if part in ("ci", "ce", "vi", "ve", "ne") and case in _NON_PERSONAL_CASES:
+        return ("", "", "")
+    return _CLITIC_FEATURES.get(part, ("", "", ""))
 
 
 # --- MorphRow ----------------------------------------------------------------------
@@ -300,8 +425,9 @@ def validate_line(line_no: int, source_text: str, rows: list[MorphRow]) -> list[
     """Check that `rows` align 1:1 to the deterministic tokens of `source_text`.
 
     Hard checks (structural bar): one row per token, in order, each row's word a verbatim
-    token. Soft checks: closed-tag membership for gender/number/person (reported, not fatal —
-    callers decide). Returns all violations found.
+    token. Soft checks (`tag`): closed-tag membership for gender/number/person and the closed
+    `pos` / `(mood, tense)` / feature-consistency rules of `feature_violations` (reported, not
+    fatal — callers decide). Returns all violations found.
     """
     tokens = [t for t in tokenize(source_text) if has_alpha(t)]
     violations: list[Violation] = []
@@ -319,6 +445,8 @@ def validate_line(line_no: int, source_text: str, rows: list[MorphRow]) -> list[
                 violations.append(
                     Violation(line_no, "tag", f"{column}={value!r} for {row.word!r}")
                 )
+        for problem in feature_violations(row):
+            violations.append(Violation(line_no, "tag", f"{problem} for {row.word!r}"))
     return violations
 
 

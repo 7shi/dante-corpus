@@ -16,6 +16,7 @@ This document classifies those corrections by pattern with representative exampl
 | **4. Tuscan `ne` (= *ci*) & fused enclitic values** | ~10 rows (Steps 10, multiple-`obj`, reads) | Rule-U / Phase 5r & Layer 5 reads | *Purg.* 14:12–13 `ne` (*ne consola*, *ne ditta*, *ne fai maravigliar*: `ablative → accusative/dative`); *Inf.* 29:125 `Tra'mene` (`accusative+ablative → dative+ablative`, ethical dative). |
 | **5. Layer-2 scope shifts (additions, drops & chunk regen)** | ~65 rows across Steps 3, 5, membership & reads | Upstream `morph/` POS & fused-token fixes | Added rows for newly exposed pronouns/enclitics (32 from Layer-5 membership audit, e.g. `onde`, proclitic `l'`/`la`; *Inf.* 10:23 `ten`; *Par.* 5:37 `convienti`; *Par.* 10:147 `ch'`; 20-line chunk regen after `meco`/`teco`/`seco` normalization). Dropped rows retagged out of pronoun scope (*Purg.* 20:85 `men` → adverb; *Par.* 26:79 `mei`/`che`; *Par.* 9:135 `lor` `det:poss`). |
 | **6. Entity span cross-check** | 1 row (2026-12-15) | Matching `dep/` re-parse | *Purg.* 3:36 `che tiene una sustanza in tre persone`: the substance is the subject, `che` (the way) the object (`nominative → accusative`) |
+| **7. Layer-2 canonicalization scope sync** | 3 rows (2026-12-15) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 7j | Added *Purg.* 32:21 `mutarsi` (`mutare+si`, *prima che possa tutta in sé mutarsi*) `reflexive`; dropped *Inf.* 28:122 `pesol` (`pesolo`, adjective: *pesol con mano*) and *Inf.* 32:100 `dischiomi` (`dischiomare`, verb: *perché tu mi dischiomi*) |
 
 ---
 

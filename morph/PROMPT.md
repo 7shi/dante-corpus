@@ -12,6 +12,26 @@ Rules:
 * Exclude quotation marks. Apostrophes in contractions or elisions are not quotation marks.
 * Leave a cell blank when not applicable.
 * Keep Note brief (e.g. archaic, apocope, contraction, elision).
+* Part of Speech is one of: verb, noun, proper noun, pronoun, relative pronoun, adjective,
+  article, preposition, adverb, conjunction, numeral, interjection. For a fused word join one
+  tag per component with + and no spaces (preposition+article, verb+pronoun), and give the
+  Lemma the same number of +-joined components in the same order (Rispuosemi ->
+  rispondere+mi). Never put an inflection (participle, infinitive) in Part of Speech.
+* Mood is one of: indicative, subjunctive, conditional, imperative, infinitive, gerund,
+  participle. Tense depends on Mood:
+  - indicative: present, imperfect, remote past, or future
+  - subjunctive: present or imperfect
+  - conditional, imperative: present
+  - infinitive, gerund: blank
+  - participle: present or past
+  Every verb gets a Mood, including apocopated infinitives (dir, trattar) and participles
+  (venuti). A compound tense is one row per word: in "ho veduto", ho is indicative present and
+  veduto a past participle. Non-verbs leave Tense and Mood blank.
+* Person and Number of an indicative, subjunctive, conditional, or imperative verb are the
+  verb's own (Gender blank); a participle has Gender and Number but no Person; an infinitive
+  or gerund has no Gender, Number, or Person.
+* On a fused verb (verb+pronoun) Gender, Number, Person, Tense, and Mood describe the verb, never
+  the attached pronoun: aprirmi is an infinitive with blank Person and Number.
 * Output only the table, with no commentary before or after it.
 
 Example input:

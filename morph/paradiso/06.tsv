@@ -62,7 +62,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 8	mano	mano	noun	f.	sg.				
 9	e	e	conjunction						
 9	sì	sì	adverb						
-9	cangiando	cangiare	verb				present	gerund	
+9	cangiando	cangiare	verb					gerund	
 9	in	in	preposition						
 9	su	su	preposition						
 9	la	la	article	f.	sg.				
@@ -105,7 +105,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 14	natura	natura	noun	f.	sg.				
 14	in	in	preposition						
 14	Cristo	Cristo	noun	m.	sg.				
-14	esser	essere	verb						apocope
+14	esser	essere	verb					infinitive	apocope
 14	non	non	adverb						
 14	piùe	più	adverb						archaic
 15	credea	credere	verb		sg.	1	imperfect	indicative	apocope
@@ -171,7 +171,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 23	grazia	grazia	noun	f.	sg.				
 23	piacque	piacere	verb		sg.	3	remote past	indicative	
 23	di	di	preposition						
-23	spirarmi	spirare+mi	verb+pronoun		sg.	1	infinitive		contraction
+23	spirarmi	spirare+mi	verb+pronoun					infinitive	contraction
 24	l'	lo	article	m.	sg.				elision
 24	alto	alto	adjective	m.	sg.				
 24	lavoro	lavoro	noun	m.	sg.				
@@ -202,7 +202,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 27	ch'	che	conjunction						elision
 27	i'	io	pronoun		sg.	1			apocope
 27	dovessi	dovere	verb		sg.	1	imperfect	subjunctive	
-27	posarmi	posare+mi	verb+pronoun		sg.	1			reflexive
+27	posarmi	posare+mi	verb+pronoun					infinitive	reflexive
 28	Or	ora	adverb						apocope
 28	qui	qui	adverb						
 28	a	a	preposition						
@@ -220,7 +220,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 30	mi	mi	pronoun		sg.	1			
 30	stringe	stringere	verb		sg.	3	present	indicative	
 30	a	a	preposition						
-30	seguitare	seguitare	verb				infinitive	infinitive	
+30	seguitare	seguitare	verb					infinitive	
 30	alcuna	alcuno	adjective	f.	sg.				
 30	giunta	giunta	noun	f.	sg.				
 31	perché	perché	conjunction						
@@ -251,7 +251,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 34	virtù	virtù	noun	f.	sg.				
 34	l'	lo	pronoun	m.	sg.				elision
 34	ha	avere	verb		sg.	3	present	indicative	
-34	fatto	fare	verb	m.	sg.		past participle		
+34	fatto	fare	verb	m.	sg.		past	participle	
 34	degno	degno	adjective	m.	sg.				
 35	di	di	preposition						
 35	reverenza	reverenza	noun	f.	sg.				
@@ -264,7 +264,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	Pallante	Pallante	proper noun	m.	sg.				
 36	morì	morire	verb		sg.	3	remote past	indicative	
 36	per	per	preposition						
-36	darli	dare+gli	verb+pronoun		sg.				contraction
+36	darli	dare+gli	verb+pronoun					infinitive	contraction
 36	regno	regno	noun	m.	sg.				
 37	Tu	tu	pronoun		sg.	2			
 37	sai	sapere	verb		sg.	2	present	indicative	
@@ -309,7 +309,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 41	in	in	preposition						
 41	sette	sette	numeral						
 41	regi	re	noun	m.	pl.				
-42	vincendo	vincere	verb		sg.		present	gerund	
+42	vincendo	vincere	verb					gerund	
 42	intorno	intorno	adverb						
 42	le	lo	article	f.	pl.				
 42	genti	gente	noun	f.	pl.				
@@ -319,7 +319,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	ch'	che	pronoun		sg.				elision
 43	el	egli	pronoun	m.	sg.				
 43	fé	fare	verb		sg.	3	remote past	indicative	archaic
-43	portato	portare	verb	m.	sg.		past participle		
+43	portato	portare	verb	m.	sg.		past	participle	
 43	da	da	preposition						
 43	li	i	article	m.	pl.				archaic
 43	egregi	egregio	adjective	m.	pl.				
@@ -346,7 +346,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	cirro	cirro	noun	m.	sg.				
 47	negletto	negletto	adjective	m.	sg.				
 47	fu	essere	verb		sg.	3	remote past	indicative	
-47	nomato	nominare	verb	m.	sg.		remote past	indicative	
+47	nomato	nominare	verb	m.	sg.		past	participle	
 47	i	il	article	m.	pl.				
 47	Deci	Decio	proper noun	m.	pl.				
 47	e	e	conjunction						
@@ -405,7 +405,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	'l	lo	article	m.	sg.				elision
 55	ciel	cielo	noun	m.	sg.				apocope
 55	volle	volere	verb		sg.	3	remote past	indicative	
-56	redur	ridurre	verb				infinitive		apocope
+56	redur	ridurre	verb					infinitive	apocope
 56	lo	lo	article	m.	sg.				
 56	mondo	mondo	noun	m.	sg.				
 56	a	a	preposition						
@@ -460,7 +460,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	volo	volo	noun	m.	sg.				
 63	che	che	conjunction						
 63	nol	non+lo	adverb+pronoun	m.	sg.				contraction
-63	seguiteria	seguire	verb		sg.	3	conditional	indicative	archaic
+63	seguiteria	seguire	verb		sg.	3	present	conditional	archaic
 63	lingua	lingua	noun	f.	sg.				
 63	né	né	conjunction						
 63	penna	penna	noun	f.	sg.				
@@ -548,7 +548,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	trista	tristo	adjective	f.	sg.				
 76	Cleopatra	Cleopatra	noun	f.	sg.				
 77	che	che	pronoun		sg.				
-77	fuggendoli	fuggire+lo	verb+pronoun		pl.		gerund		enclitic pronoun
+77	fuggendoli	fuggire+lo	verb+pronoun					gerund	enclitic pronoun
 77	innanzi	innanzi	adverb						
 77	dal	da+il	preposition+article	m.	sg.				contraction
 77	colubro	colubro	noun	m.	sg.				
@@ -575,7 +575,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 80	pace	pace	noun	f.	sg.				
 81	che	che	conjunction						
 81	fu	essere	verb		sg.	3	remote past	indicative	
-81	serrato	serrare	verb	m.	sg.		past participle		
+81	serrato	serrare	verb	m.	sg.		past	participle	
 81	a	a	preposition						
 81	Giano	Giano	proper noun	m.	sg.				
 81	il	il	article	m.	sg.				
@@ -587,16 +587,16 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 82	'l	il	article	m.	sg.				elision
 82	segno	segno	noun	m.	sg.				
 82	che	che	pronoun						relative
-82	parlar	parlare	verb						apocope
+82	parlar	parlare	verb					infinitive	apocope
 82	mi	mi	pronoun		sg.	1			
 82	face	fare	verb		sg.	3	present	indicative	archaic
-83	fatto	fare	verb	m.	sg.				past participle
+83	fatto	fare	verb	m.	sg.		past	participle	past participle
 83	avea	avere	verb		sg.	3	imperfect	indicative	apocope
 83	prima	prima	adverb						
 83	e	e	conjunction						
 83	poi	poi	adverb						
 83	era	essere	verb		sg.	3	imperfect	indicative	
-83	fatturo	fare	verb	m.	sg.				archaic
+83	fatturo	fare	verb	m.	sg.		future	participle	archaic
 84	per	per	preposition						
 84	lo	lo	article	m.	sg.				
 84	regno	regno	noun	m.	sg.				
@@ -644,7 +644,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	dico	dire	verb		sg.	1	present	indicative	
 90	gloria	gloria	noun	f.	sg.				
 90	di	di	preposition						
-90	far	fare	verb						apocope
+90	far	fare	verb					infinitive	apocope
 90	vendetta	vendetta	noun	f.	sg.				
 90	a	a	preposition						
 90	la	lo	article	f.	sg.				
@@ -664,7 +664,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	con	con	preposition						
 92	Tito	Tito	noun	m.	sg.				
 92	a	a	preposition						
-92	far	fare	verb						apocope
+92	far	fare	verb					infinitive	apocope
 92	vendetta	vendetta	noun	f.	sg.				
 92	corse	correre	verb		sg.	3	remote past	indicative	
 93	de	di	preposition						archaic
@@ -688,12 +688,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	ali	ala	noun	f.	pl.				
 96	Carlo	Carlo	proper noun	m.	sg.				
 96	Magno	Magno	proper noun	m.	sg.				
-96	vincendo	vincere	verb				gerund		
+96	vincendo	vincere	verb					gerund	
 96	la	lo	pronoun	f.	sg.	3			
 96	soccorse	soccorrere	verb		sg.	3	remote past	indicative	
 97	Omai	ormai	adverb						archaic
 97	puoi	potere	verb		sg.	2	present	indicative	
-97	giudicar	giudicare	verb						apocope
+97	giudicar	giudicare	verb					infinitive	apocope
 97	di	di	preposition						
 97	quei	quello	adjective	m.	pl.				
 97	cotali	cotale	adjective	m.	pl.				RELCL_HEAD
@@ -734,7 +734,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	è	essere	verb		sg.	3	present	indicative	
 102	forte	forte	adjective		sg.				
 102	a	a	preposition						
-102	veder	vedere	verb						apocope
+102	veder	vedere	verb					infinitive	apocope
 102	chi	chi	pronoun						
 102	più	più	adverb						
 102	si	si	pronoun		sg.	3			reflexive
@@ -816,7 +816,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 113	spirti	spirito	noun	m.	pl.				apocope
 113	che	che	pronoun						relative
 113	son	essere	verb		pl.	3	present	indicative	apocope
-113	stati	essere	verb	m.	pl.		past participle		
+113	stati	essere	verb	m.	pl.		past	participle	
 113	attivi	attivo	adjective	m.	pl.				
 114	perché	perché	conjunction						
 114	onore	onore	noun	m.	sg.				
@@ -831,7 +831,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 115	poggian	poggiare	verb		pl.	3	present	indicative	apocope
 115	quivi	quivi	adverb						archaic
 116	sì	così	adverb						apocope
-116	disvïando	disviare	verb				gerund		
+116	disvïando	disviare	verb					gerund	
 116	pur	pure	adverb						apocope
 116	convien	convenire	verb		sg.	3	present	indicative	apocope
 116	che	che	conjunction						
@@ -880,7 +880,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	non	non	adverb						
 122	si	si	pronoun		sg.				reflexive
 122	puote	potere	verb		sg.	3	present	indicative	archaic
-123	torcer	torcere	verb						apocope
+123	torcer	torcere	verb					infinitive	apocope
 123	già	già	adverb						
 123	mai	mai	adverb						
 123	ad	a	preposition						
@@ -933,7 +933,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 130	lui	lui	pronoun	m.	sg.	3			
 131	non	non	adverb						
 131	hanno	avere	verb		pl.	3	present	indicative	
-131	riso	ridere	verb	m.	sg.		past participle		
+131	riso	ridere	verb	m.	sg.		past	participle	
 131	e	e	conjunction						
 131	però	però	adverb						
 131	mal	male	adverb						apocope
@@ -971,7 +971,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 136	parole	parola	noun	f.	pl.				
 136	biece	bieco	adjective	f.	pl.				
 137	a	a	preposition						
-137	dimandar	domandare	verb				infinitive		apocope
+137	dimandar	domandare	verb					infinitive	apocope
 137	ragione	ragione	noun	f.	sg.				
 137	a	a	preposition						
 137	questo	questo	adjective	m.	sg.				
@@ -999,7 +999,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 140	ch'	che	pronoun						elision
 140	elli	egli	pronoun	m.	sg.				archaic
 140	ebbe	avere	verb		sg.	3	remote past	indicative	
-141	mendicando	mendicare	verb				gerund		
+141	mendicando	mendicare	verb					gerund	
 141	sua	suo	adjective	f.	sg.				
 141	vita	vita	noun	f.	sg.				
 141	a	a	preposition						

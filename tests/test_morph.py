@@ -62,7 +62,12 @@ def test_align_chunk_round_trips_against_tokens():
     for line in lines:
         rows = aligned[line.no]
         assert tuple(r.word for r in rows) == line.tokens
-        assert morph.validate_line(line.no, line.text, rows) == []
+        # structurally aligned (no count/word violations); the raw LLM table's legacy
+        # `verb (past participle)` pos is left for the soft closed-vocabulary check
+        assert [v for v in morph.validate_line(line.no, line.text, rows) if v.kind != "tag"] == []
+    assert [v.detail for v in morph.validate_line(3, lines[2].text, aligned[3])] == [
+        "pos='verb (past participle)' for 'smarrita'"
+    ]
     # morphology actually landed on the right token
     assert aligned[2][1].lemma == "ritrovare"
     assert aligned[2][1].person == "1"
@@ -155,3 +160,126 @@ def test_write_load_round_trip(tmp_path, monkeypatch):
     assert morph.has_morph("inferno", 1)
     loaded = morph.load_morph("inferno", 1)
     assert loaded[1] == tuple(rows)
+
+
+# --- Closed pos / (mood, tense) / feature checks (morph/PLAN.md §3) --------------------
+
+
+def _row(**kw):
+    return morph.MorphRow(word=kw.pop("word", "x"), **kw)
+
+
+def test_feature_violations_accepts_canonical_rows():
+    rows = [
+        _row(lemma="in+il", pos="preposition+article", gender="m.", number="sg."),
+        _row(lemma="ritrovare", pos="verb", number="sg.", person="1",
+             tense="remote past", mood="indicative"),
+        _row(lemma="rispondere+mi", pos="verb+pronoun", number="sg.", person="3",
+             tense="remote past", mood="indicative"),
+        _row(lemma="aprire+mi", pos="verb+pronoun", mood="infinitive"),
+        _row(lemma="venire+mi", pos="verb+pronoun", mood="gerund"),
+        _row(lemma="smarrire", pos="verb", gender="f.", number="sg.",
+             tense="past", mood="participle"),
+        _row(lemma="amare", pos="verb", number="sg.", tense="present", mood="participle"),
+        _row(lemma="essere", pos="verb", number="sg.", person="3", tense="present",
+             mood="conditional"),
+        _row(lemma="smarrito", pos="adjective", gender="f.", number="sg."),
+    ]
+    for row in rows:
+        assert morph.feature_violations(row) == [], row
+
+
+def test_feature_violations_rejects_open_pos():
+    assert morph.feature_violations(_row(pos="participle"))
+    assert morph.feature_violations(_row(lemma="a+il", pos="preposition + article"))
+    assert morph.feature_violations(_row(pos=""))
+    assert morph.feature_violations(_row(pos="possessive adjective"))
+
+
+def test_feature_violations_compound_arity():
+    assert morph.feature_violations(_row(lemma="allotta", pos="preposition+article+noun"))
+    # a single-component pos may still carry a decomposed lemma (scope is pos-driven)
+    assert morph.feature_violations(_row(lemma="scostare+si", pos="verb", mood="infinitive")) == []
+
+
+def test_feature_violations_mood_tense_matrix():
+    bad = [
+        ("", ""), ("", "infinitive"), ("indicative", "conditional"), ("indicative", "pluperfect"),
+        ("subjunctive", "future"), ("infinitive", "present"), ("gerund", "present"),
+        ("imperative", ""),
+    ]
+    for mood, tense in bad:
+        row = _row(lemma="fare", pos="verb", number="sg.", person="3", mood=mood, tense=tense)
+        assert morph.feature_violations(row), (mood, tense)
+
+
+def test_feature_violations_phi_features():
+    # host-head rule: no enclitic person on a non-finite fused verb
+    assert morph.feature_violations(
+        _row(lemma="aprire+mi", pos="verb+pronoun", number="sg.", person="1", mood="infinitive"))
+    # finite needs person and number; no gender
+    assert morph.feature_violations(
+        _row(lemma="vedere", pos="verb", number="sg.", tense="imperfect", mood="indicative"))
+    assert morph.feature_violations(
+        _row(lemma="vedere+la", pos="verb+pronoun", gender="f.", number="sg.", person="1",
+             tense="remote past", mood="indicative"))
+    # past participle needs gender and number, never person
+    assert morph.feature_violations(
+        _row(lemma="fare", pos="verb", number="sg.", tense="past", mood="participle"))
+    assert morph.feature_violations(
+        _row(lemma="fare", pos="verb", gender="m.", number="sg.", person="3", tense="past",
+             mood="participle"))
+
+
+def test_feature_violations_non_verbs_carry_no_mood_or_tense():
+    assert morph.feature_violations(_row(lemma="fumo", pos="noun", tense="present",
+                                         mood="subjunctive"))
+    assert morph.feature_violations(_row(lemma="volgere", pos="adjective", tense="past"))
+    # `adverb` is not a verb component
+    assert morph.feature_violations(_row(lemma="bene", pos="adverb", mood="indicative"))
+
+
+def test_feature_violations_foreign_rows_only_need_closed_pos():
+    row = _row(lemma="cantar", pos="verb", number="sg.", note="participle, FOREIGN")
+    assert morph.feature_violations(row) == []
+    assert morph.feature_violations(_row(pos="particle", note="FOREIGN"))
+
+
+def test_validate_line_reports_feature_problems_as_tag():
+    rows = [morph.MorphRow(word="Nel", lemma="in+il", pos="preposition + article")]
+    violations = morph.validate_line(1, "Nel", rows)
+    assert [v.kind for v in violations] == ["tag"]
+
+
+def test_clitic_features():
+    assert morph.clitic_features("mi") == ("1", "sg.", "")
+    assert morph.clitic_features("te") == ("2", "sg.", "")
+    assert morph.clitic_features("lo") == ("3", "sg.", "m.")
+    assert morph.clitic_features("la") == ("3", "sg.", "f.")
+    assert morph.clitic_features("li") == ("3", "pl.", "m.")
+    assert morph.clitic_features("le") == ("3", "pl.", "f.")
+    assert morph.clitic_features("gli") == ("3", "sg.", "m.")
+    assert morph.clitic_features("si") == ("3", "", "")
+    assert morph.clitic_features("ci") == ("1", "pl.", "")
+    assert morph.clitic_features("vi") == ("2", "pl.", "")
+    assert morph.clitic_features("ne") == ("", "", "")
+    assert morph.clitic_features(" Mi ") == ("1", "sg.", "")
+    assert morph.clitic_features("rispondere") == ("", "", "")
+
+
+def test_clitic_features_adverbial_readings_by_case():
+    assert morph.clitic_features("vi", "locative") == ("", "", "")
+    assert morph.clitic_features("ci", "locative") == ("", "", "")
+    assert morph.clitic_features("ci", "accusative") == ("1", "pl.", "")
+    # a case never empties a personal-only clitic
+    assert morph.clitic_features("mi", "locative") == ("1", "sg.", "")
+
+
+def test_committed_fused_verbs_follow_the_host_head_rule():
+    """Corpus invariant: non-finite fused verbs carry no enclitic person (morph/PLAN.md §3.3)."""
+    for canticle, n in (("inferno", 34), ("purgatorio", 33), ("paradiso", 33)):
+        for number in range(1, n + 1):
+            for rows in morph.load_morph(canticle, number).values():
+                for row in rows:
+                    if morph.is_verbal(row.pos) and row.mood in morph.NON_FINITE_MOODS:
+                        assert not row.person, (canticle, number, row)

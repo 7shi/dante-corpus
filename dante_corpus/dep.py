@@ -34,7 +34,7 @@ from pathlib import Path
 from typing import Any
 
 from ._paths import DEP_DIR
-from .morph import MorphRow, Violation, read_table, strip_word_punct
+from .morph import NON_FINITE_MOODS, MorphRow, Violation, read_table, strip_word_punct
 from .tokenizer import has_alpha, tokenize
 
 # --- Table columns -----------------------------------------------------------------
@@ -422,8 +422,9 @@ def _morph_at(
 
 def _is_fused_non_finite(row: MorphRow) -> bool:
     """Whether a `person` on this row is the enclitic's rather than a verb's own: a fused token
-    (`verb+pronoun`, `adverb+pronoun`, ...) whose verb part carries neither tense nor mood."""
-    return "+" in row.pos and not row.tense and not row.mood
+    (`verb+pronoun`, `adverb+pronoun`, ...) whose verb part is non-finite (`mood` infinitive,
+    gerund, or participle) or carries neither tense nor mood (a non-verbal fused token)."""
+    return "+" in row.pos and (row.mood in NON_FINITE_MOODS or (not row.tense and not row.mood))
 
 
 def _case_lemma(

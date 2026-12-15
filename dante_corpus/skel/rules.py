@@ -796,8 +796,10 @@ def _classify_divergence(
     np_rows: dict[int, list[NPSpan]] | None = None,
 ) -> list[Violation]:
     violations: list[Violation] = []
+    # `mood tense` joined: rule BI looks for "infinitive" in it, which canonical Layer 2 carries
+    # in `mood` (legacy rows carried it in `tense`).
     morph_tense_by_position: dict[tuple[int, int], str] = {
-        (no, i + 1): row.tense
+        (no, i + 1): f"{row.mood} {row.tense}".strip()
         for no, rows in (morph_rows or {}).items() for i, row in enumerate(rows)
     }
     morph_note_by_position: dict[tuple[int, int], str] = {

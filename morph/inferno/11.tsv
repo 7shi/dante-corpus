@@ -65,7 +65,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 10	nostro	nostro	adjective	m.	sg.				
 10	scender	scendere	noun	m.	sg.				apocope
 10	conviene	convenire	verb		sg.	3	present	indicative	
-10	esser	essere	verb						apocope
+10	esser	essere	verb					infinitive	apocope
 10	tardo	tardo	adjective	m.	sg.				
 11	sì	sì	adverb						
 11	che	che	conjunction						
@@ -118,7 +118,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 17	cominciò	cominciare	verb		sg.	3	remote past	indicative	
 17	poi	poi	adverb						
 17	a	a	preposition						
-17	dir	dire	verb						apocope
+17	dir	dire	verb					infinitive	apocope
 17	son	essere	verb		pl.	3	present	indicative	apocope
 17	tre	tre	numeral						
 17	cerchietti	cerchietto	noun	m.	pl.				
@@ -229,7 +229,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 31	prossimo	prossimo	noun	m.	sg.				
 31	si	si	pronoun		sg.	3			reflexive
 31	pòne	porre	verb		sg.	3	present	indicative	
-32	far	fare	verb						apocope
+32	far	fare	verb					infinitive	apocope
 32	forza	forza	noun	f.	sg.				
 32	dico	dire	verb		sg.	1	present	indicative	
 32	in	in	preposition						
@@ -282,7 +282,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 39	schiere	schiera	noun	f.	pl.				
 40	Puote	potere	verb		sg.	3	present	indicative	archaic
 40	omo	uomo	noun	m.	sg.				
-40	avere	avere	verb						infinitive
+40	avere	avere	verb					infinitive	infinitive
 40	in	in	preposition						
 40	sé	sé	pronoun		sg.				
 40	man	mano	noun	f.	sg.				apocope
@@ -318,7 +318,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	piange	piangere	verb		sg.	3	present	indicative	
 45	là	là	adverb						
 45	dov'	dove	adverb						elision
-45	esser	essere	verb		sg.			infinitive	apocope
+45	esser	essere	verb					infinitive	apocope
 45	de'	di+i	preposition+article	m.	pl.				contraction
 45	giocondo	giocondo	adjective	m.	pl.				apocope
 46	Puossi	potere	verb		sg.	1	imperfect	subjunctive	archaic
@@ -329,12 +329,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	deïtade	divinità	noun	f.	sg.				archaic
 47	col	con+il	preposition+article	m.	sg.				contraction
 47	cor	cuore	noun	m.	sg.				apocope
-47	negando	negare	verb				present	gerund	
+47	negando	negare	verb					gerund	
 47	e	e	conjunction						
-47	bestemmiando	bestemmiare	verb				present	gerund	
+47	bestemmiando	bestemmiare	verb					gerund	
 47	quella	quello	pronoun	f.	sg.				
 48	e	e	conjunction						
-48	spregiando	spregiare	verb				present	gerund	
+48	spregiando	spregiare	verb					gerund	
 48	natura	natura	noun	f.	sg.				
 48	e	e	conjunction						
 48	sua	suo	adjective	f.	sg.				
@@ -354,7 +354,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	Caorsa	Caorsa	proper noun	f.	sg.				
 51	e	e	conjunction						
 51	chi	chi	pronoun		sg.				
-51	spregiando	spregiare	verb				gerund		
+51	spregiando	spregiare	verb					gerund	
 51	Dio	Dio	proper noun	m.	sg.				
 51	col	con+il	preposition+article	m.	sg.				contraction
 51	cor	cuore	noun	m.	sg.				apocope
@@ -365,11 +365,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	ogne	ogni	adjective		sg.				archaic
 52	coscïenza	coscienza	noun	f.	sg.				
 52	è	essere	verb		sg.	3	present	indicative	
-52	morsa	mordere	verb	f.	sg.		past participle		
+52	morsa	mordere	verb	f.	sg.		past	participle	
 53	può	potere	verb		sg.	3	present	indicative	
 53	l'	lo	article	m.	sg.				elision
 53	omo	uomo	noun	m.	sg.				archaic
-53	usare	usare	verb						
+53	usare	usare	verb					infinitive	
 53	in	in	preposition						
 53	colui	colui	pronoun	m.	sg.				
 53	che	che	relative pronoun		sg.				
@@ -622,7 +622,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 88	questi	questo	adjective	m.	pl.				
 88	felli	fellone	noun	m.	pl.				
 89	sien	essere	verb		pl.	3	present	subjunctive	
-89	dipartiti	dipartire	verb	m.	pl.				past participle
+89	dipartiti	dipartire	verb	m.	pl.		past	participle	past participle
 89	e	e	conjunction						
 89	perché	perché	conjunction						
 89	men	meno	adverb						apocope
@@ -754,11 +754,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 107	dal	da+il	preposition+article	m.	sg.				contraction
 107	principio	principio	noun	m.	sg.				
 107	convene	convenire	verb		sg.	3	present	indicative	
-108	prender	prendere	verb				infinitive		apocope
+108	prender	prendere	verb					infinitive	apocope
 108	sua	suo	adjective	f.	sg.				
 108	vita	vita	noun	f.	sg.				
 108	e	e	conjunction						
-108	avanzar	avanzare	verb				infinitive		apocope
+108	avanzar	avanzare	verb					infinitive	apocope
 108	la	la	article	f.	sg.				
 108	gente	gente	noun	f.	sg.				
 109	e	e	conjunction						

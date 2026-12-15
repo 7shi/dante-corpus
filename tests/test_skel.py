@@ -5497,3 +5497,18 @@ def test_rule_ei_reads_through_the_coordination_collapse():
 
 def test_rule_ei_coordination_leg_still_needs_a_quantifier():
     assert _rule_ei_pair_stands(_rule_ei_coordination_fixture(lemma="bello"))
+
+
+def test_rule_bi_obj_leg_reads_infinitive_from_mood_or_legacy_tense():
+    """Rule BI's `obj`-attached infinitive leg: canonical Layer 2 carries `infinitive` in `mood`
+    (`morph/PLAN.md` §4.3), legacy rows carried it in `tense` — both join as `mood tense`."""
+    from dante_corpus.skel.rules import _accusative_and_infinitive
+    idx = {
+        (1, 1): dep.DepRow(line=1, token=1, word="vidi", deprel="root", head_line=0, head_token=0),
+        (1, 2): dep.DepRow(line=1, token=2, word="uno", deprel="nsubj", head_line=1, head_token=3),
+        (1, 3): dep.DepRow(line=1, token=3, word="aspettar", deprel="obj", head_line=1,
+                           head_token=1),
+    }
+    for feats in ("infinitive", "infinitive ", " infinitive"):
+        assert _accusative_and_infinitive((1, 1), (1, 2), "obj", idx, {(1, 3): feats.strip()})
+    assert not _accusative_and_infinitive((1, 1), (1, 2), "obj", idx, {(1, 3): "gerund"})

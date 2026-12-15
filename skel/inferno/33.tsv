@@ -32,7 +32,7 @@ line	token	word	role	arg_line	arg_token
 10	3	so	ccomp	10	6
 10	6	se'	subj	10	5
 10	6	se'	attr	10	4
-11	1	venuto	subj	0	0
+11	1	venuto	subj	10	5
 11	1	venuto	obl:per	10	10
 12	2	sembri	subj	0	0
 12	2	sembri	attr	11	6

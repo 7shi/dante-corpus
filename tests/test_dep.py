@@ -925,3 +925,20 @@ def test_validate_unit_accepts_tutti_e_cinque_under_a_first_plural_head():
         ]
     }
     assert _agreement(nos, texts, rows, morph_rows) == []
+
+
+def test_is_fused_non_finite_reads_canonical_and_legacy_rows():
+    from dante_corpus.morph import MorphRow
+    # canonical: the non-finite mood is in `mood`
+    assert dep._is_fused_non_finite(MorphRow(word="aprirmi", lemma="aprire+mi",
+                                             pos="verb+pronoun", mood="infinitive"))
+    assert dep._is_fused_non_finite(MorphRow(word="venendomi", lemma="venire+mi",
+                                             pos="verb+pronoun", mood="gerund"))
+    # legacy: an unannotated fused verb (neither tense nor mood)
+    assert dep._is_fused_non_finite(MorphRow(word="aprirmi", lemma="aprire+mi",
+                                             pos="verb+pronoun", number="sg.", person="1"))
+    # a finite fused verb's person is its own
+    assert not dep._is_fused_non_finite(MorphRow(
+        word="Rispuosemi", lemma="rispondere+mi", pos="verb+pronoun", number="sg.", person="3",
+        tense="remote past", mood="indicative"))
+    assert not dep._is_fused_non_finite(MorphRow(word="aprire", pos="verb", mood="infinitive"))

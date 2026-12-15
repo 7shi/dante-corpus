@@ -10,7 +10,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 1	queta	quieto	adjective	f.	sg.				archaic
 2	per	per	preposition						
 2	non	non	adverb						
-2	dir	dire	verb				infinitive		apocope
+2	dir	dire	verb					infinitive	apocope
 2	più	più	adverb						
 2	e	e	conjunction						
 2	già	già	adverb						
@@ -34,7 +34,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 4	venìa	venire	verb		sg.	3	imperfect	indicative	archaic
 5	ne	ne	pronoun		sg.				
 5	fece	fare	verb		sg.	3	remote past	indicative	
-5	volger	volgere	verb				infinitive		apocope
+5	volger	volgere	verb					infinitive	apocope
 5	li	lo	article	m.	pl.				archaic
 5	occhi	occhio	noun	m.	pl.				
 5	a	a	preposition						
@@ -67,7 +67,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 9	che	che	pronoun	m.	sg.				relative
 9	l'	lo	pronoun	m.	sg.				elision
 9	avea	avere	verb		sg.	3	imperfect	indicative	apocope
-9	temperato	temperare	verb	m.	sg.		past participle		
+9	temperato	temperare	verb	m.	sg.		past	participle	
 9	con	con	preposition						
 9	sua	suo	adjective	f.	sg.				
 9	lima	lima	noun	f.	sg.				
@@ -95,7 +95,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 13	così	così	adverb						
 13	per	per	preposition						
 13	non	non	adverb						
-13	aver	avere	verb		sg.		infinitive		apocope
+13	aver	avere	verb					infinitive	apocope
 13	via	via	noun	f.	sg.				
 13	né	né	conjunction						
 13	forame	forame	noun	m.	sg.				
@@ -115,18 +115,18 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	poscia	poscia	adverb						
 16	ch'	che	conjunction						elision
 16	ebber	avere	verb		pl.	3	remote past	indicative	apocope
-16	colto	cogliere	verb	m.	sg.		past participle		
+16	colto	cogliere	verb	m.	sg.		past	participle	
 16	lor	loro	adjective		pl.				
 16	vïaggio	viaggio	noun	m.	sg.				
 17	su	su	adverb						
 17	per	per	preposition						
 17	la	lo	article	f.	sg.				
 17	punta	punta	noun	f.	sg.				
-17	dandole	dare+le	verb+pronoun				gerund		clitic
+17	dandole	dare+le	verb+pronoun					gerund	clitic
 17	quel	quello	adjective	m.	sg.				
 17	guizzo	guizzo	noun	m.	sg.				
 18	che	che	pronoun		sg.				relative
-18	dato	dare	verb	m.	sg.		past participle		
+18	dato	dare	verb	m.	sg.		past	participle	
 18	avea	avere	verb		sg.	3	imperfect	indicative	apocope
 18	la	lo	article	f.	sg.				
 18	lingua	lingua	noun	f.	sg.				
@@ -134,7 +134,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	lor	loro	adjective		pl.				
 18	passaggio	passaggio	noun	m.	sg.				
 19	udimmo	udire	verb		pl.	1	remote past	indicative	
-19	dire	dire	verb				infinitive		
+19	dire	dire	verb					infinitive	
 19	O	O	interjection						
 19	tu	tu	pronoun		sg.	2			
 19	a	a	preposition						
@@ -148,7 +148,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 20	parlavi	parlare	verb		sg.	2	imperfect	indicative	
 20	mo	mo	adverb						archaic
 20	lombardo	lombardo	adjective	m.	sg.				
-21	dicendo	dire	verb				gerund		
+21	dicendo	dire	verb					gerund	
 21	Istra	questa	pronoun	f.	sg.				archaic
 21	ten	te+ne	pronoun+pronoun		sg.	2			archaic
 21	va	andare	verb		sg.	2	present	indicative	
@@ -159,7 +159,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 22	perch'	perché	conjunction						elision
 22	io	io	pronoun		sg.	1			
 22	sia	essere	verb		sg.	1	present	subjunctive	
-22	giunto	giungere	verb	m.	sg.				past participle
+22	giunto	giungere	verb	m.	sg.		past	participle	past participle
 22	forse	forse	adverb						
 22	alquanto	alquanto	adverb						
 22	tardo	tardo	adjective	m.	sg.				
@@ -186,7 +186,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	questo	questo	adjective	m.	sg.				
 25	mondo	mondo	noun	m.	sg.				
 25	cieco	cieco	adjective	m.	sg.				
-26	caduto	cadere	verb	m.	sg.		past participle		
+26	caduto	cadere	verb	m.	sg.		past	participle	
 26	se'	essere	verb		sg.	2	present	indicative	apocope
 26	di	di	preposition						
 26	quella	quello	adjective	f.	sg.				
@@ -240,7 +240,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 32	di	di	preposition						
 32	costa	costa	noun	f.	sg.				
 33	dicendo	dire	verb					gerund	
-33	Parla	parlare	verb		sg.	2		imperative	
+33	Parla	parlare	verb		sg.	2	present	imperative	
 33	tu	tu	pronoun		sg.	2			
 33	questi	questo	pronoun	m.	sg.				archaic
 33	è	essere	verb		sg.	3	present	indicative	
@@ -256,7 +256,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 35	sanza	senza	preposition						archaic
 35	indugio	indugio	noun	m.	sg.				
 35	a	a	preposition						
-35	parlare	parlare	verb				infinitive		
+35	parlare	parlare	verb					infinitive	
 35	incominciai	incominciare	verb		sg.	1	remote past	indicative	
 36	O	o	interjection						
 36	anima	anima	noun	f.	sg.				
@@ -290,7 +290,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 40	Ravenna	Ravenna	proper noun	f.	sg.				
 40	sta	stare	verb		sg.	3	present	indicative	
 40	come	come	conjunction						
-40	stata	stare	verb	f.	sg.		past participle		
+40	stata	stare	verb	f.	sg.		past	participle	
 40	è	essere	verb		sg.	3	present	indicative	
 40	molt'	molto	adjective	m.	pl.				elision
 40	anni	anno	noun	m.	pl.				
@@ -406,13 +406,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	ne	ne	pronoun		sg.				
 55	conte	contare	verb		sg.	3	present	subjunctive	
 56	non	non	adverb						
-56	esser	essere	verb						infinitive
+56	esser	essere	verb					infinitive	infinitive
 56	duro	duro	adjective	m.	sg.				
 56	più	più	adverb						
 56	ch'	che	conjunction						elision
 56	altri	altro	pronoun	m.	sg.				archaic
 56	sia	essere	verb		sg.	3	present	subjunctive	
-56	stato	essere	verb	m.	sg.		past participle		
+56	stato	essere	verb	m.	sg.		past	participle	
 57	se	se	conjunction						
 57	'l	il	article	m.	sg.				elision
 57	nome	nome	noun	m.	sg.				
@@ -427,7 +427,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 58	foco	fuoco	noun	m.	sg.				archaic
 58	alquanto	alquanto	adverb						
 58	ebbe	avere	verb		sg.	3	remote past	indicative	
-58	rugghiato	rugghiare	verb				past participle		
+58	rugghiato	rugghiare	verb	m.	sg.		past	participle	
 59	al	a+il	preposition+article	m.	sg.				contraction
 59	modo	modo	noun	m.	sg.				
 59	suo	suo	adjective	m.	sg.				
@@ -496,10 +496,10 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	poi	poi	adverb						
 67	fui	essere	verb		sg.	1	remote past	indicative	
 67	cordigliero	cordigliero	noun	m.	sg.				
-68	credendomi	credere+mi	verb+pronoun		sg.	1	present	gerund	contraction
+68	credendomi	credere+mi	verb+pronoun					gerund	contraction
 68	sì	sì	adverb						
 68	cinto	cingere	adjective	m.	sg.				
-68	fare	fare	verb				present	infinitive	
+68	fare	fare	verb					infinitive	
 68	ammenda	ammenda	noun	f.	sg.				
 69	e	e	conjunction						
 69	certo	certo	adjective	m.	sg.				
@@ -583,7 +583,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	Quando	quando	conjunction						
 79	mi	mi	pronoun		sg.	1			reflexive
 79	vidi	vedere	verb		sg.	1	remote past	indicative	
-79	giunto	giungere	participle	m.	sg.				
+79	giunto	giungere	verb	m.	sg.		past	participle	
 79	in	in	preposition						
 79	quella	quello	adjective	f.	sg.				
 79	parte	parte	noun	f.	sg.				
@@ -619,14 +619,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 84	lasso	lasso	adjective	m.	sg.				
 84	e	e	conjunction						
 84	giovato	giovare	adjective	m.	sg.				
-84	sarebbe	essere	verb		sg.	3	conditional	indicative	
+84	sarebbe	essere	verb		sg.	3	present	conditional	
 85	Lo	lo	article	m.	sg.				
 85	principe	principe	noun	m.	sg.				
 85	d'	di	preposition						elision
 85	i	i	article	m.	pl.				
 85	novi	nuovo	adjective	m.	pl.				
 85	Farisei	Fariseo	noun	m.	pl.				
-86	avendo	avere	verb		sg.		present	gerund	
+86	avendo	avere	verb					gerund	
 86	guerra	guerra	noun	f.	sg.				
 86	presso	presso	preposition						
 86	a	a	preposition						
@@ -647,9 +647,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	e	e	conjunction						
 89	nessun	nessuno	adjective	m.	sg.				apocope
 89	era	essere	verb		sg.	3	imperfect	indicative	
-89	stato	stare	verb	m.	sg.		past participle		
+89	stato	stare	verb	m.	sg.		past	participle	
 89	a	a	preposition						
-89	vincer	vincere	verb				infinitive		apocope
+89	vincer	vincere	verb					infinitive	apocope
 89	Acri	Acri	noun	f.	sg.				
 90	né	né	conjunction						
 90	mercatante	mercatante	noun	m.	sg.				
@@ -673,7 +673,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	capestro	capestro	noun	m.	sg.				
 93	che	che	pronoun	m.	sg.				relative
 93	solea	solere	verb		sg.	3	imperfect	indicative	apocope
-93	fare	fare	verb				infinitive		
+93	fare	fare	verb					infinitive	
 93	i	il	article	m.	pl.				
 93	suoi	suo	adjective	m.	pl.				
 93	cinti	cinta	noun	m.	pl.				
@@ -688,7 +688,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	entro	entro	preposition						
 95	Siratti	Siratti	proper noun	m.	sg.				
 95	a	a	preposition						
-95	guerir	guarire	verb				infinitive		apocope
+95	guerir	guarire	verb					infinitive	apocope
 95	de	di	preposition						archaic
 95	la	la	article	f.	sg.				
 95	lebbre	lebbra	noun	f.	sg.				archaic
@@ -699,13 +699,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	per	per	preposition						
 96	maestro	maestro	noun	m.	sg.				
 97	a	a	preposition						
-97	guerir	guerire	verb				infinitive		apocope
+97	guerir	guerire	verb					infinitive	apocope
 97	de	di	preposition						archaic
 97	la	lo/la	article	f.	sg.				
 97	sua	suo	adjective	f.	sg.				
 97	superba	superbo	adjective	f.	sg.				
 97	febbre	febbre	noun	f.	sg.				
-98	domandommi	domandare+mi	verb+pronoun		sg.	1	present	indicative	contraction
+98	domandommi	domandare+mi	verb+pronoun		sg.	3	remote past	indicative	contraction
 98	consiglio	consiglio	noun	m.	sg.				
 98	e	e	conjunction						
 98	io	io	pronoun		sg.	1			
@@ -730,7 +730,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	tu	tu	pronoun		sg.	2			
 101	m'	mi	pronoun		sg.	1			elision
 101	insegna	insegnare	verb		sg.	2	present	imperative	
-101	fare	fare	verb				infinitive		
+101	fare	fare	verb					infinitive	
 102	sì	sì	adverb						
 102	come	come	conjunction						
 102	Penestrino	Penestrino	proper noun	m.	sg.				
@@ -788,7 +788,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 109	ov'	ove	adverb						elision
 109	io	io	pronoun		sg.	1			
 109	mo	mo	adverb						archaic
-109	cader	cadere	verb				infinitive		apocope
+109	cader	cadere	verb					infinitive	apocope
 109	deggio	dovere	verb		sg.	1	present	indicative	archaic
 110	lunga	lungo	adjective	f.	sg.				
 110	promessa	promessa	noun	f.	sg.				
@@ -798,7 +798,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 110	corto	corto	adjective	m.	sg.				
 111	ti	tu	pronoun		sg.	2			
 111	farà	fare	verb		sg.	3	future	indicative	
-111	trïunfar	trionfare	verb				infinitive		apocope
+111	trïunfar	trionfare	verb					infinitive	apocope
 111	ne	in	preposition						archaic
 111	l'	lo	article	m.	sg.				elision
 111	alto	alto	adjective	m.	sg.				
@@ -821,12 +821,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 114	li	gli	pronoun	m.	pl.	3			archaic
 114	disse	dire	verb		sg.	3	remote past	indicative	
 114	Non	non	adverb						
-114	portar	portare	verb						apocope
+114	portar	portare	verb					infinitive	apocope
 114	non	non	adverb						
 114	mi	mi	pronoun		sg.	1			
-114	far	fare	verb						apocope
+114	far	fare	verb					infinitive	apocope
 114	torto	torto	noun	m.	sg.				
-115	Venir	venire	verb						
+115	Venir	venire	verb					infinitive	
 115	se	se	pronoun		sg.	3			reflexive
 115	ne	ne	pronoun		sg.	3			particle
 115	dee	dovere	verb		sg.	3	present	indicative	archaic
@@ -843,7 +843,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 117	quale	quale	pronoun	m.	sg.				
 117	in	in	preposition						
 117	qua	qua	adverb						
-117	stato	essere	verb	m.	sg.		past participle		
+117	stato	essere	verb	m.	sg.		past	participle	
 117	li	lo	pronoun	m.	pl.	3			
 117	sono	essere	verb		pl.	3	present	indicative	
 117	a'	a+i	preposition+article	m.	pl.				contraction
@@ -878,7 +878,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	quando	quando	conjunction						
 122	mi	mi	pronoun		sg.	1			direct object
 122	prese	prendere	verb		sg.	3	remote past	indicative	
-122	dicendomi	dire+mi	verb+pronoun		sg.		gerund		contraction
+122	dicendomi	dire+mi	verb+pronoun					gerund	contraction
 122	Forse	forse	adverb						
 123	tu	tu	pronoun		sg.	2			
 123	non	non	adverb						
@@ -930,7 +930,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 129	e	e	conjunction						
 129	sì	sì	adverb						
 129	vestito	vestire	adjective	m.	sg.				
-129	andando	andare	verb				gerund		
+129	andando	andare	verb					gerund	
 129	mi	mi	pronoun		sg.	1			reflexive
 129	rancuro	rancurare	verb		sg.	1	present	indicative	archaic
 130	Quand'	quando	conjunction						elision
@@ -940,15 +940,15 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 130	suo	suo	adjective	m.	sg.				
 130	dir	dire	noun	m.	sg.				apocope
 130	così	così	adverb						
-130	compiuto	compiuto	adjective	m.	sg.				
+130	compiuto	compiere	verb	m.	sg.		past	participle	
 131	la	la	article	f.	sg.				
 131	fiamma	fiamma	noun	f.	sg.				
-131	dolorando	dolorare	verb				gerund		archaic
+131	dolorando	dolorare	verb					gerund	archaic
 131	si	si	pronoun		sg.	3			reflexive
 131	partio	partirsi	verb		sg.	3	remote past	indicative	archaic
-132	torcendo	torcere	verb				gerund		
+132	torcendo	torcere	verb					gerund	
 132	e	e	conjunction						
-132	dibattendo	dibattere	verb				gerund		
+132	dibattendo	dibattere	verb					gerund	
 132	'l	il	article	m.	sg.				elision
 132	corno	corno	noun	m.	sg.				
 132	aguto	acuto	adjective	m.	sg.				archaic
@@ -984,6 +984,6 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 136	a	a	preposition						
 136	quei	quello	pronoun	m.	pl.				
 136	che	che	pronoun						relative
-136	scommettendo	scommettere	verb				present	gerund	
+136	scommettendo	scommettere	verb					gerund	
 136	acquistan	acquistare	verb		pl.	3	present	indicative	apocope
 136	carco	carico	noun	m.	sg.				archaic

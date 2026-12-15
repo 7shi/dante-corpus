@@ -361,7 +361,6 @@ line	token	word	role	arg_line	arg_token
 121	5	tenea	obj	121	3
 121	5	tenea	obl:per	121	8
 122	1	pesol	subj	0	0
-122	1	pesol	obj	122	1
 122	1	pesol	obl:con	122	3
 122	1	pesol	obl:a	122	5
 123	3	mirava	subj	123	2

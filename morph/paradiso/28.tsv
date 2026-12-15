@@ -46,7 +46,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 7	sé	sé	pronoun		sg.	3			
 7	rivolge	rivolgere	verb		sg.	3	present	indicative	
 7	per	per	preposition						
-7	veder	vedere	verb						apocope
+7	veder	vedere	verb					infinitive	apocope
 7	se	se	conjunction						
 7	'l	il	article	m.	sg.				elision
 7	vetro	vetro	noun	m.	sg.				
@@ -82,7 +82,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 11	occhi	occhio	noun	m.	pl.				
 12	onde	onde	adverb						
 12	a	a	preposition						
-12	pigliarmi	pigliare+mi	verb+pronoun		sg.	1		infinitive	reflexive
+12	pigliarmi	pigliare+mi	verb+pronoun					infinitive	reflexive
 12	fece	fare	verb		sg.	3	remote past	indicative	
 12	Amor	amore	noun	m.	sg.				apocope
 12	la	lo	article	f.	sg.				
@@ -94,7 +94,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 13	rivolsi	rivolgere	verb		sg.	1	remote past	indicative	
 13	e	e	conjunction						
 13	furon	essere	verb		pl.	3	remote past	indicative	apocope
-13	tocchi	toccare	verb	m.	pl.		past participle		
+13	tocchi	toccare	verb	m.	pl.		past	participle	
 14	li	lo	article	m.	pl.				
 14	miei	mio	adjective	m.	pl.				
 14	da	da	preposition						
@@ -125,7 +125,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 17	ch'	che	pronoun		sg.				elision
 17	elli	elli	pronoun	m.	sg.				archaic
 17	affoca	affocare	verb		sg.	3	present	indicative	
-18	chiuder	chiudere	verb						apocope
+18	chiuder	chiudere	verb					infinitive	apocope
 18	conviensi	convenire	verb		sg.	3	present	indicative	
 18	per	per	preposition						
 18	lo	lo	article	m.	sg.				
@@ -138,7 +138,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 19	quinci	quinci	adverb						archaic
 19	più	più	adverb						
 19	poca	poco	adjective	f.	sg.				
-20	parrebbe	parere	verb		sg.	3	conditional	indicative	
+20	parrebbe	parere	verb		sg.	3	present	conditional	
 20	luna	luna	noun	f.	sg.				
 20	locata	locare	adjective	f.	sg.				archaic
 20	con	con	preposition						
@@ -183,8 +183,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 26	sì	sì	adverb						
 26	ratto	ratto	adjective	m.	sg.				adverbial use
 26	ch'	che	conjunction						elision
-26	avria	avere	verb		sg.	3	conditional	present	apocope
-26	vinto	vincere	verb		sg.		past participle		
+26	avria	avere	verb		sg.	3	present	conditional	apocope
+26	vinto	vincere	verb	m.	sg.		past	participle	
 27	quel	quello	adjective	m.	sg.				
 27	moto	moto	noun	m.	sg.				
 27	che	che	pronoun		sg.				
@@ -236,7 +236,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 32	Iuno	Iuno	proper noun	f.	sg.				
 33	intero	intero	adjective	m.	sg.				
 33	a	a	preposition						
-33	contenerlo	contenere+lo	verb+pronoun	m.	sg.				contraction
+33	contenerlo	contenere+lo	verb+pronoun					infinitive	contraction
 33	sarebbe	essere	verb		sg.	3	present	conditional	
 33	arto	arto	adjective	m.	sg.				
 34	Così	così	adverb						
@@ -336,7 +336,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	'l	il	article	m.	sg.				elision
 46	mondo	mondo	noun	m.	sg.				
 46	fosse	essere	verb		sg.	3	imperfect	subjunctive	
-46	posto	porre	verb	m.	sg.		past participle		
+46	posto	porre	verb	m.	sg.		past	participle	
 47	con	con	preposition						
 47	l'	il	article	m.	sg.				elision
 47	ordine	ordine	noun	m.	sg.				
@@ -348,19 +348,19 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	rote	ruota	noun	f.	pl.				
 48	sazio	sazio	adjective	m.	sg.				
 48	m'	mi	pronoun		sg.	1			elision
-48	avrebbe	avere	verb		sg.	3	conditional	indicative	
+48	avrebbe	avere	verb		sg.	3	present	conditional	
 48	ciò	ciò	pronoun		sg.				
 48	che	che	pronoun						
 48	m'	mi	pronoun		sg.	1			elision
 48	è	essere	verb		sg.	3	present	indicative	
-48	proposto	proporre	verb	m.	sg.		past participle		
+48	proposto	proporre	verb	m.	sg.		past	participle	
 49	ma	ma	conjunction						
 49	nel	in+il	preposition+article	m.	sg.				contraction
 49	mondo	mondo	noun	m.	sg.				
 49	sensibile	sensibile	adjective	m.	sg.				
 49	si	si	pronoun		sg.				impersonal
 49	puote	potere	verb		sg.	3	present	indicative	archaic
-50	veder	vedere	verb						apocope
+50	veder	vedere	verb					infinitive	apocope
 50	le	il	article	f.	pl.				
 50	volte	volta	noun	f.	pl.				
 50	tanto	tanto	adverb						
@@ -379,7 +379,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	mio	mio	adjective	m.	sg.				
 52	disir	desiderio	noun	m.	sg.				apocope
 52	dee	dovere	verb		sg.	3	present	indicative	archaic
-52	aver	avere	verb						apocope
+52	aver	avere	verb					infinitive	apocope
 52	fine	fine	noun	m.	sg.				
 53	in	in	preposition						
 53	questo	questo	adjective	m.	sg.				
@@ -395,7 +395,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	ha	avere	verb		sg.	3	present	indicative	
 54	per	per	preposition						
 54	confine	confine	noun	m.	sg.				
-55	udir	udire	verb						apocope
+55	udir	udire	verb					infinitive	apocope
 55	convienmi	convenire+mi	verb+pronoun		sg.	3	present	indicative	enclitic
 55	ancor	ancora	adverb						apocope
 55	come	come	conjunction						
@@ -433,9 +433,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 60	tanto	tanto	adverb						
 60	per	per	preposition						
 60	non	non	adverb						
-60	tentare	tentare	verb				present	infinitive	
+60	tentare	tentare	verb					infinitive	
 60	è	essere	verb		sg.	3	present	indicative	
-60	fatto	fare	verb	m.	sg.		past participle		
+60	fatto	fare	verb	m.	sg.		past	participle	
 60	sodo	sodo	adjective	m.	sg.				
 61	Così	così	adverb						
 61	la	il	article	f.	sg.				
@@ -451,7 +451,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	dicerò	dire	verb		sg.	1	future	indicative	
 62	se	se	conjunction						
 62	vuo'	volere	verb		sg.	2	present	indicative	apocope
-62	saziarti	saziare+ti	verb+pronoun				infinitive		contraction
+62	saziarti	saziare+ti	verb+pronoun					infinitive	contraction
 63	e	e	conjunction						
 63	intorno	intorno	adverb						
 63	da	da	preposition						
@@ -484,7 +484,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	Maggior	maggiore	adjective	f.	sg.				apocope
 67	bontà	bontà	noun	f.	sg.				
 67	vuol	volere	verb		sg.	3	present	indicative	apocope
-67	far	fare	verb						apocope
+67	far	fare	verb					infinitive	apocope
 67	maggior	maggiore	adjective	f.	sg.				apocope
 67	salute	salute	noun	f.	sg.				
 68	maggior	maggiore	adjective	f.	sg.				apocope
@@ -668,7 +668,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 93	inmilla	inmillare	verb		sg.	3	present	indicative	archaic
 94	Io	io	pronoun		sg.	1			
 94	sentiva	sentire	verb		sg.	1	imperfect	indicative	
-94	osannar	osannare	verb				infinitive		apocope
+94	osannar	osannare	verb					infinitive	apocope
 94	di	di	preposition						
 94	coro	coro	noun	m.	sg.				
 94	in	in	preposition						
@@ -706,7 +706,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 98	primi	primo	adjective	m.	pl.				
 99	t'	tu	pronoun		sg.	2			elision
 99	hanno	avere	verb		pl.	3	present	indicative	
-99	mostrato	mostrare	verb				past participle		
+99	mostrato	mostrare	verb	m.	sg.		past	participle	
 99	Serafi	Serafo	noun	m.	pl.				
 99	e	e	conjunction						
 99	Cherubi	Cherubo	noun	m.	pl.				
@@ -717,7 +717,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 100	suoi	suo	adjective	m.	pl.				
 100	vimi	vimo	noun	m.	pl.				archaic
 101	per	per	preposition						
-101	somigliarsi	somigliare	verb						reflexive
+101	somigliarsi	somigliare	verb					infinitive	reflexive
 101	al	a+il	preposition+article	m.	sg.				contraction
 101	punto	punto	noun	m.	sg.				
 101	quanto	quanto	adverb						
@@ -726,7 +726,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	posson	potere	verb		pl.	3	present	indicative	apocope
 102	quanto	quanto	adverb						
 102	a	a	preposition						
-102	veder	vedere	verb						apocope
+102	veder	vedere	verb					infinitive	apocope
 102	son	essere	verb		pl.	3	present	indicative	apocope
 102	soblimi	sublime	adjective		pl.				archaic
 103	Quelli	quello	adjective	m.	pl.				
@@ -750,7 +750,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 105	terminonno	terminare	verb		pl.	3	present	indicative	archaic
 106	e	e	conjunction						
 106	dei	dovere	verb		sg.	2	present	indicative	contraction
-106	saper	sapere	verb				infinitive		apocope
+106	saper	sapere	verb					infinitive	apocope
 106	che	che	relative pronoun	m.	pl.				
 106	tutti	tutto	pronoun	m.	pl.				
 106	hanno	avere	verb		pl.	3	present	indicative	
@@ -772,12 +772,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 109	Quinci	quinci	adverb						
 109	si	si	pronoun		sg.	3			
 109	può	potere	verb		sg.	3	present	indicative	
-109	veder	vedere	verb						apocope
+109	veder	vedere	verb					infinitive	apocope
 109	come	come	conjunction						
 109	si	si	pronoun		sg.	3			
 109	fonda	fondare	verb		sg.	3	present	indicative	
 110	l'	lo	article	m.	sg.				elision
-110	esser	essere	verb		sg.				apocope
+110	esser	essere	verb					infinitive	apocope
 110	beato	beato	adjective	m.	sg.				
 110	ne	in	preposition						archaic
 110	l'	lo	article	m.	sg.				elision
@@ -893,7 +893,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	verso	verso	preposition						
 128	Dio	Dio	noun	m.	sg.				
 129	tutti	tutto	adjective	m.	pl.				
-129	tirati	tirare	verb	m.	pl.		past participle		
+129	tirati	tirare	verb	m.	pl.		past	participle	
 129	sono	essere	verb		pl.	3	present	indicative	
 129	e	e	conjunction						
 129	tutti	tutto	adjective	m.	pl.				
@@ -904,7 +904,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 130	tanto	tanto	adjective	m.	sg.				
 130	disio	desiderio	noun	m.	sg.				apocope
 131	a	a	preposition						
-131	contemplar	contemplare	verb						apocope
+131	contemplar	contemplare	verb					infinitive	apocope
 131	questi	questo	adjective	m.	pl.				
 131	ordini	ordine	noun	m.	pl.				
 131	si	si	pronoun		sg.	3			reflexive

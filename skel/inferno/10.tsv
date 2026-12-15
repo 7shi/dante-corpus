@@ -273,7 +273,7 @@ line	token	word	role	arg_line	arg_token
 89	4	fu'	obl:a	89	2
 89	7	disse	subj	0	0
 89	7	disse	ccomp	89	4
-90	7	mosso	subj	0	0
+90	7	mosso	subj	89	5
 90	7	mosso	obl:senza	90	2
 90	7	mosso	obl:con	90	5
 91	2	fu'	subj	91	3

@@ -7,6 +7,19 @@ Per-token **morphology and lemma** (lemma, POS, gender, number, person, tense, m
 ## Key Design Points
 
 - **1:1 alignment to Layer 1**: Every alpha token in `Line.tokens` receives exactly one row. Contractions keep their surface form intact while recording decomposed lemmas (`Nel → in+il`, `del → di+il`).
+- **Closed `pos` vocabulary**: `pos` is a `+`-join (no spaces) of 12 atomic tags (`morph.CLOSED_ATOMIC_POS`): `verb`, `noun`, `proper noun`, `pronoun`, `relative pronoun`, `adjective`, `article`, `preposition`, `adverb`, `conjunction`, `numeral`, `interjection`. A compound `pos` of *k* components has a *k*-component `lemma` in reading order (`Nel` → `in+il` / `preposition+article`; `Rispuosemi` → `rispondere+mi` / `verb+pronoun`).
+- **Orthogonal `mood` × `tense` (`morph.MOOD_TENSES`)**: every verbal row carries one of 7 moods with its allowed tenses; non-verbs carry neither. Composite tenses, passive, and other multi-token operators are never stored on one token (they are serve-time derivations, see [`PLAN.md`](PLAN.md)).
+
+  | `mood` | `tense` | `person` / `number` / `gender` |
+  | :--- | :--- | :--- |
+  | `indicative` | `present`, `imperfect`, `remote past`, `future` | person + number; no gender |
+  | `subjunctive` | `present`, `imperfect` | person + number; no gender |
+  | `conditional`, `imperative` | `present` | person + number; no gender |
+  | `infinitive`, `gerund` | *(blank)* | none |
+  | `participle` | `present`, `past` (`future`: Latinate *fatturo*, *passuri*) | number; gender on past/future; no person |
+
+  Archaic synthetic forms map onto these classes with an explanatory `note` (`fora` → `conditional` `present`, *fora = sarebbe*; Latin perfects `Adhaesit`, `Delectasti` → `remote past`).
+- **Host-head rule for fused verbs**: on `verb+pronoun*` rows the inflection columns record the **verbal host** only (`aprirmi`: `infinitive`, no person/number; `Rispuosemi`: 3 sg. remote past). An enclitic's own person/number/gender is derived from its lemma component by `morph.clitic_features()` (`mi` → 1 sg., `la` → 3 sg. f.; with its `case/` value, a locative/ablative `ci`/`vi`/`ne` gives none).
 - **Machine-readable `note` flags**: Alongside linguistic descriptors (`contraction`, `elision`, `apocope`, `archaic`, `reflexive`, `enclitic pronoun`, `Latin`), comma-separated flags encode hand-verified exemptions for downstream layers:
   - `NO_NP` / `CONT_NEXT` (Layer 3): fixed-idiom nouns (`fin che`, `allotta`) and enjambed split words (*Par.* 26:10 `dia`).
   - `RELCL_HEAD` (Layer 4): non-nominal antecedents of `acl:relcl` clauses.
@@ -31,7 +44,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 `--check` validates all committed artifacts offline (`dante_corpus.morph.validate_line`):
 
 - **Hard**: Exact token count/order per line and verbatim Layer-1 word match.
-- **Soft**: Closed-tag membership for `gender` (`m./f./n.`), `number` (`sg./pl.`), and `person` (`1/2/3`).
+- **Soft** (`morph.feature_violations`): closed-tag membership for `gender` (`m./f./n.`), `number` (`sg./pl.`), and `person` (`1/2/3`); the closed `pos` vocabulary and compound `lemma`/`pos` component count; the `(mood, tense)` matrix; required/forbidden phi-features per mood; no `mood`/`tense` on non-verbs. Rows flagged `FOREIGN` are checked for the `pos` vocabulary only.
 
 ## Usage
 

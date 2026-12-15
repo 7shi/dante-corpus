@@ -287,6 +287,7 @@ line	token	word	role	arg_line	arg_token
 91	4	siede	subj	91	2
 91	7	fa	subj	91	2
 91	7	fa	obj	91	8
+92	3	negletto	obj	92	4
 92	6	far	subj	91	2
 92	7	dovea	subj	0	0
 92	7	dovea	obj	92	5

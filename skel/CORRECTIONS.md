@@ -60,3 +60,19 @@ Follow-ups ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 8) changed 
 | *Par.* 26:84 `creasse` | `+obj=(84,1)` `che` |
 | Impersonal `si`, inherited subject dropped (6) | *Purg.* 20:116 `grida` (`Polinestòr`), *Par.* 5:48 `favella` (`ultima`), *Par.* 6:110 `creda` (`figli`), *Par.* 9:135 `studia` (`Evangelio`), *Par.* 15:95 `convien` (`Quel`), *Par.* 28:49 `puote` (`ciò`) → `∅` |
 | Kept | *Purg.* 17:138 `si ragiona` (passive `si`; `amor` is the notional subject); *Purg.* 25:38 `si rimane` (pronominal, not impersonal: the `morph/` flag was removed, so `D13` derives `che` again) |
+
+## 4. Layer-2 Canonicalization Sync (2026-12-15)
+
+The in-place `pos`/`mood`/`tense` canonicalization of `morph/` ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 7) changed `derive_unit()` in nine units, and `canonicalize_unit()` was re-applied to each (8 rows changed, 2 added, 2 removed). Participles promoted to `verb` now take a control/adnominal subject (`S2`/`S3`) where they had a pro-drop `∅`, a non-finite infinitive no longer carries its enclitic's person, and two tokens that left the fused `verb+pronoun` class lost their self-cited enclitic argument (`D10`). Re-applying `canonicalize_unit()` to every unit of the corpus afterwards changes nothing. In the live census `D14` fires 4,205 → 4,104 and `S2` 566 → 582, because 96 non-finite fused verbs no longer carry the enclitic's `person`; no rule went to 0.
+
+| Position | Old → New |
+| :--- | :--- |
+| *Inf.* 10:90 `mosso` | `subj=∅` → `subj=(89,5)` `io` |
+| *Inf.* 24:94 `legate` | `subj=∅` → `subj=(92,2)` `genti` (`avere`-aux participle, now `verb`) |
+| *Inf.* 33:11 `venuto` | `subj=∅` → `subj=(10,5)` `tu` |
+| *Inf.* 34:90 `vidili` | `subj=∅` → `subj=(88,1)` `Io` (host now 1 sg., was the enclitic's 1 pl.) |
+| *Par.* 25:55 `conceduto` | `subj=(55,5)` `che` → `subj=(52,2)` `Chiesa` |
+| *Par.* 8:38 `piacerti` | `−subj=(39,6)` `poco`: an `S1` resolution grafted onto the enclitic's person; *per piacerti* is an infinitive whose subject (*noi*) is outside the `S2` chain |
+| *Purg.* 7:92 `negletto` | `+obj=(92,4)` `ciò` (*d'aver negletto ciò*, `avere`-aux participle, now `verb`) |
+| *Inf.* 28:122 `pesol`, *Inf.* 32:100 `dischiomi` | `−obj` self-citation (no longer `verb+pronoun`) |
+
