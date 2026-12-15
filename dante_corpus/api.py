@@ -10,6 +10,7 @@ from . import entity as _entity
 from . import hashes as _hashes
 from . import morph as _morph
 from . import np as _np
+from . import phrase as _phrase
 from . import skel as _skel
 from ._paths import SRC_DIR, QUOTES_DIR
 from .tokenizer import has_alpha, tokenize
@@ -21,6 +22,7 @@ DepRow = _dep.DepRow
 SkelArg = _skel.SkelArg
 SkelTuple = _skel.SkelTuple
 EntityMention = _entity.EntityMention
+Phrase = _phrase.Phrase
 
 VALID_CANTICLES = ("inferno", "purgatorio", "paradiso")
 REF_RE = re.compile(
@@ -133,6 +135,18 @@ class Canto:
         """Frozen Layer-5 predicate-argument skeleton: grouped, identified tuples, ordered by
         (line, token) (no model call)."""
         return _skel.tuples_canto(self.canticle, self.number)
+
+    def phrases(self) -> tuple[Phrase, ...]:
+        """Serve-time nested constituents derived from Layer 4 (+ Layer 2 for verbal heads),
+        ordered by (first position, size descending); discontinuous ones carry several pieces
+        (see `phrase.py`; no artifact, no model call)."""
+        morph = self.morph() if _morph.has_morph(self.canticle, self.number) else None
+        return _phrase.phrases(self.dep(), morph)
+
+    def bracketed(self) -> dict[int, str]:
+        """Each line's text with `phrases()` as parentheses; `{n}` local labels join the pieces
+        of a discontinuous constituent: `(foo {0}) (bar) ({0} baz)` reads `(foo baz) (bar)`."""
+        return _phrase.bracket({line.no: line.text for line in self._lines}, self.phrases())
 
     def entities(self) -> tuple[EntityMention, ...]:
         """Frozen Entity Mention Layer: single- and multi-line proper nouns, periphrases, and

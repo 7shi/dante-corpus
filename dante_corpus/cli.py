@@ -345,6 +345,10 @@ def build_parser() -> argparse.ArgumentParser:
     text_skel.add_argument("canticle")
     text_skel.add_argument("reference", help="canto or canto:start-end")
     _add_format_argument(text_skel, "text", "json", default="text")
+    text_phrase = text_sub.add_parser("phrase")
+    text_phrase.add_argument("canticle")
+    text_phrase.add_argument("reference", help="canto or canto:start-end")
+    _add_format_argument(text_phrase, "text", "json", default="text")
     text_entity = text_sub.add_parser("entity")
     text_entity.add_argument("canticle")
     text_entity.add_argument("reference", help="canto or canto:start-end")
@@ -452,6 +456,23 @@ def _handle_text(args: argparse.Namespace) -> int:
             ])
         else:
             print(_dep_rows(canto, lines, selected))
+        return 0
+
+    if args.action == "phrase":
+        canto_no = int(str(args.reference).split(":")[0])
+        canto = api.canto(args.canticle, canto_no)
+        text = canto.bracketed()
+        nos = {line.no for line in lines}
+        if args.format == "json":
+            _dump_json({
+                "lines": [{"no": line.no, "bracketed": text[line.no]} for line in lines],
+                "phrases": [
+                    ph.to_dict() for ph in canto.phrases()
+                    if any(p[0] in nos for p in ph.tokens)
+                ],
+            })
+        else:
+            print("\n".join(f"{line.no}: {text[line.no]}" for line in lines))
         return 0
 
     if args.action == "skel":

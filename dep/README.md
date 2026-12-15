@@ -9,7 +9,7 @@ Syntactic dependency trees (Universal Dependencies v2 labels) across multi-line 
 - **Multi-line sentence units (`dep.sentence_groups`)**: Lines are grouped by sentence-final punctuation (`.`, `!`, `?`), sub-splitting long sentences at `;`/`:` (`MAX_UNIT_LINES = 12`). Heads may point across lines, rejoining Layer 3's single-line NPs across enjambment.
 - **Index-cited tokens**: Every row stores `(head_line, head_token)` in Layer-1 1-based token coordinates, making Layer 4 directly joinable with Layers 1–3 (`dep.np_role()` derives an NP's clause function at serve time).
 - **Stacked prepositions**: Multiword prepositions use UD's opening-head `case` + `fixed` convention (e.g. *in su la cima*: `in` `case→cima`, `su` `fixed→in`).
-- **Derived, never stored**: NP clause roles (`np_role`), relative-pronoun antecedents (`acl:relcl` heads), and pronoun mentions (Layer-2 `PRON` joined with `dep`) are computed at serve time rather than duplicated in TSVs.
+- **Derived, never stored**: NP clause roles (`np_role`), nested phrase brackets (`dante_corpus/phrase.py`), relative-pronoun antecedents (`acl:relcl` heads), and pronoun mentions (Layer-2 `PRON` joined with `dep`) are computed at serve time rather than duplicated in TSVs.
 
 ## Output Format
 
@@ -45,6 +45,8 @@ dante-corpus text dep inferno 1:1-3 --format json
 ```
 
 In Python, read via `Canto.dep()` (`line -> tuple[DepRow, ...]`).
+
+Nested phrase brackets are derived from these trees at serve time (`Canto.phrases()`, `Canto.bracketed()`, `dante-corpus text phrase`; see [`../dante_corpus/README.md`](../dante_corpus/README.md) "Phrase Bracketing"), with local labels `{n}` joining the pieces of a discontinuous constituent.
 
 ### Validation & Build (Build-Time Only)
 

@@ -10,7 +10,7 @@ Python library and CLI serving the Italian source text of Dante's *Divina Commed
 dante-corpus list canticles
 dante-corpus list cantos <canticle>
 
-dante-corpus text lines|tokens|morph|case|np|dep|skel|entity <canticle> <reference> [--format text|json]
+dante-corpus text lines|tokens|morph|case|np|dep|phrase|skel|entity <canticle> <reference> [--format text|json]
 dante-corpus quote show <canticle> <canto> [--format xml|json]
 dante-corpus canto show <canticle> <canto> [--format text|json]
 dante-corpus hash <canticle> <canto> [--format text|json]
@@ -20,6 +20,7 @@ dante-corpus hash <canticle> <canto> [--format text|json]
 
 ```bash
 dante-corpus text morph  inferno 1:1-2
+dante-corpus text phrase inferno 1:1-3
 dante-corpus text skel   inferno 1:67-78
 dante-corpus text entity inferno 1:70-78 --format json
 dante-corpus hash        inferno 1
@@ -66,6 +67,8 @@ c.morph()    -> dict[int, tuple[MorphRow, ...]]
 c.case()     -> dict[int, tuple[CaseRow, ...]]
 c.np()       -> tuple[NPSpan, ...]
 c.dep()      -> dict[int, tuple[DepRow, ...]]
+c.phrases()  -> tuple[Phrase, ...]         # serve-time, from dep/ (+ morph/)
+c.bracketed() -> dict[int, str]           # line -> text with nested brackets
 c.skel()     -> tuple[SkelTuple, ...]
 c.entities() -> tuple[EntityMention, ...]
 c.hashes()   -> dict[str, str]            # layer -> sha256
@@ -83,8 +86,28 @@ All of them, and `SkelArg`, are importable from the package root (`from dante_co
 | `CaseRow` | `case.py` | `line`, `token`, `word`, `case` (helpers: `scope_slots`, `case_index`) |
 | `NPSpan` | `np.py` | `line`, `start`, `end`, `head`, `text`, serve-time `np_id`, nested `children` |
 | `DepRow` | `dep.py` | `line`, `token`, `word`, `deprel`, `head_line`, `head_token` (helpers: `index`, `np_role`) |
+| `Phrase` | `phrase.py` | `kind` (`verbal`/`dependent`), `deprel`, `head`, `tokens`, `pieces` (contiguous runs; several when discontinuous); `bracket()` renders them (see Phrase Bracketing below) |
 | `SkelTuple` / `SkelArg` | `skel/` | `line`, `token`, `word`, `skel_id`, `args` (helpers: `antecedent`, `pro_drop_features`, `proposition`, `arg_np`, `arg_entity`, `derive_unit`, `canonicalize_unit`) |
 | `EntityMention` | `entity.py` | `start_line`, `start_token`, `end_line`, `end_token`, `text`, `mention_type`, `category`, `canonical` |
+
+### Phrase Bracketing (`phrase.py`)
+
+`Canto.phrases()` / `Canto.bracketed()` / `dante-corpus text phrase` read nested constituents off the `dep/` tree at serve time (no artifact; `morph/` only tells verbal heads apart). Under a clause head every dependent is bracketed, even a single word, and the head with its `aux`/`aux:pass`/`cop` forms one verbal constituent; under a nominal head `case`/`det` and single-word modifiers stay bare; `mark`/`cc` stay bare everywhere; the sentence unit itself is not bracketed.
+
+```text
+1: (Nel mezzo (del cammin (di nostra vita)))
+2: (mi) (ritrovai) (per una selva oscura),
+3: (ché (la diritta via) (era smarrita)).
+```
+
+A constituent interrupted by another (hyperbaton) is split into pieces joined by local labels, as in an assembler: a piece that continues ends with `{n}` before its `)`, and the continuation starts with the same `{n}` after its `(`, so `(foo {0}) (bar) ({0} baz)` reads `(foo baz) (bar)`. A label is the smallest number not held by another pending continuation, so it grows past 0 only while gaps overlap:
+
+```text
+13: Ma (poi) (ch'(i') (fui {0}) (al piè (d'un colle)) ({0} giunto),
+19: (Allor) (fu {0}) (la paura {1}) (un poco) ({0} queta),
+```
+
+Labels are allocated over the whole canto, so a line range may show brackets opened or closed outside it. The source's own parentheses (*Purg.* 14:108, 16:144, 32:14–15) are shown as `[` `]`. `--format json` gives `{"lines": [{"no", "bracketed"}], "phrases": [Phrase.to_dict()]}`.
 
 ### Hashes & Tokenizer (`hashes.py`, `tokenizer.py`)
 

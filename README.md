@@ -44,6 +44,7 @@ uv run dante-corpus list canticles
 uv run dante-corpus list cantos inferno
 uv run dante-corpus text lines inferno 1:1-3
 uv run dante-corpus text tokens inferno 1
+uv run dante-corpus text phrase inferno 1:1-3
 uv run dante-corpus text skel inferno 1:67-78
 uv run dante-corpus text entity inferno 1:70-78
 uv run dante-corpus quote show inferno 1 --format xml

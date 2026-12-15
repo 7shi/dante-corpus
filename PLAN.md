@@ -25,7 +25,7 @@ All layers are built across all 100 cantos (`inferno` 1–34, `purgatorio` 1–3
 - **Layer 2 — Morphology + Lemma** ([`morph/README.md`](morph/README.md)): Per-token lemma, POS, and inflectional features (`morph/<canticle>/NN.tsv`).
 - **Pronoun Case Annex** ([`case/README.md`](case/README.md)): Grammatical case (`nominative`, `accusative`, `dative`, `genitive`, `ablative`, `locative`, `vocative`, `reflexive`) for every pronoun and fused clitic component (`case/<canticle>/NN.tsv`).
 - **Layer 3 — Noun Phrases** ([`np/README.md`](np/README.md)): Nested noun-phrase spans and heads (`np/<canticle>/NN.tsv`).
-- **Layer 4 — Dependency Trees** ([`dep/README.md`](dep/README.md)): Universal Dependencies trees across multi-line sentence units (`dep/<canticle>/NN.tsv`).
+- **Layer 4 — Dependency Trees** ([`dep/README.md`](dep/README.md)): Universal Dependencies trees across multi-line sentence units (`dep/<canticle>/NN.tsv`), from which nested phrase brackets are derived at serve time (`Canto.bracketed()`, `dante-corpus text phrase`), discontinuous constituents joined by local labels `{n}`.
 - **Layer 5 — Canonical Predicate-Argument Skeleton** ([`skel/README.md`](skel/README.md), [`skel/ARCHITECTURE.md`](skel/ARCHITECTURE.md), [`skel/RULES.md`](skel/RULES.md), [`skel/RULES-ja.md`](skel/RULES-ja.md)): Canonicalized predicate ↔ argument tuples (`skel/<canticle>/NN.tsv`) combining deterministic UD/case derivation with resolved pro-drop and control subjects.
 - **Entity Mention Layer** ([`entity/README.md`](entity/README.md)): Multi-line token-addressed entity mentions (`entity/<canticle>/NN.tsv`) with mention type, entity category, and canonical name, served via `Canto.entities()` and `dante-corpus text entity`.
 
