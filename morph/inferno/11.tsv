@@ -197,7 +197,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 27	e	e	conjunction						
 27	più	più	adverb						
 27	dolor	dolore	noun	m.	sg.				apocope
-27	li	lo	pronoun	m.	pl.	3			direct object
+27	li	li	pronoun	m.	pl.	3			direct object
 27	assale	assalire	verb		sg.	3	present	indicative	
 28	Di	di	preposition						
 28	vïolenti	violento	noun	m.	pl.				archaic
@@ -521,14 +521,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	puniti	punire	adjective	m.	pl.				
 74	se	se	conjunction						
 74	Dio	Dio	noun	m.	sg.				
-74	li	lo	pronoun	m.	pl.				
+74	li	li	pronoun	m.	pl.				
 74	ha	avere	verb		sg.	3	present	indicative	
 74	in	in	preposition						
 74	ira	ira	noun	f.	sg.				
 75	e	e	conjunction						
 75	se	se	conjunction						
 75	non	non	adverb						
-75	li	lo	pronoun	m.	pl.				
+75	li	li	pronoun	m.	pl.				
 75	ha	avere	verb		sg.	3	present	indicative	
 75	perché	perché	conjunction						
 75	sono	essere	verb		pl.	3	present	indicative	
@@ -558,7 +558,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 78	altrove	altrove	adverb						
 78	mira	mirare	verb		sg.	3	present	indicative	
 79	Non	non	adverb						
-79	ti	te	pronoun		sg.	2			
+79	ti	ti	pronoun		sg.	2			
 79	rimembra	rimembrare	verb		sg.	3	present	indicative	
 79	di	di	preposition						
 79	quelle	quello	adjective	f.	pl.				
@@ -630,7 +630,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 90	la	lo	article	f.	sg.				
 90	divina	divino	adjective	f.	sg.				
 90	vendetta	vendetta	noun	f.	sg.				
-90	li	lo	pronoun	m.	pl.				
+90	li	li	pronoun	m.	pl.				
 90	martelli	martellare	verb		sg.	3	present	subjunctive	
 91	O	o	interjection						
 91	sol	sole	noun	m.	sg.				
@@ -659,7 +659,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 94	dietro	dietro	adverb						
 94	un	uno	article	m.	sg.				indefinite
 94	poco	poco	noun	m.	sg.				
-94	ti	te	pronoun		sg.	2			reflexive
+94	ti	ti	pronoun		sg.	2			reflexive
 94	rivolvi	rivolgersi	verb		sg.	2	present	indicative	
 95	diss'	dire	verb		sg.	1	remote past	indicative	apocope
 95	io	io	pronoun		sg.	1			
@@ -681,7 +681,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 97	disse	dire	verb		sg.	3	remote past	indicative	
 97	a	a	preposition						
 97	chi	chi	pronoun						
-97	la	lo	pronoun	f.	sg.				
+97	la	la	pronoun	f.	sg.				
 97	'ntende	intendere	verb		sg.	3	present	indicative	elision
 98	nota	noto	adjective	f.	sg.				
 98	non	non	adverb						

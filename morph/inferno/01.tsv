@@ -662,7 +662,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 90	i	il	article	m.	pl.				
 90	polsi	polso	noun	m.	pl.				
 91	A	a	preposition						
-91	te	tu	pronoun		sg.	2			
+91	te	te	pronoun		sg.	2			
 91	convien	convenire	verb		sg.	3	present	indicative	apocope
 91	tenere	tenere	verb					infinitive	
 91	altro	altro	adjective	m.	sg.				
@@ -671,7 +671,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	poi	poi	adverb						
 92	che	che	conjunction						
 92	lagrimar	lagrimare	verb					infinitive	apocope
-92	mi	me	pronoun		sg.	1			
+92	mi	mi	pronoun		sg.	1			
 92	vide	vedere	verb		sg.	3	remote past	indicative	
 93	se	se	conjunction						
 93	vuo'	volere	verb		sg.	2	present	indicative	apocope
@@ -744,7 +744,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	veltro	veltro	noun	m.	sg.				
 102	verrà	venire	verb		sg.	3	future	indicative	
 102	che	che	conjunction						
-102	la	lo	pronoun	f.	sg.				
+102	la	la	pronoun	f.	sg.				
 102	farà	fare	verb		sg.	3	future	indicative	
 102	morir	morire	verb					infinitive	apocope
 102	con	con	preposition						
@@ -788,7 +788,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	di	di	preposition						
 108	ferute	feruta	noun	f.	pl.				archaic
 109	Questi	questo	pronoun	m.	sg.				
-109	la	lo	pronoun	f.	sg.				
+109	la	la	pronoun	f.	sg.				
 109	caccerà	cacciare	verb		sg.	3	future	indicative	
 109	per	per	preposition						
 109	ogne	ogni	adjective		sg.				archaic
@@ -885,7 +885,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	degna	degno	adjective	f.	sg.				
 123	con	con	preposition						
 123	lei	lei	pronoun	f.	sg.				
-123	ti	tu	pronoun		sg.	2			
+123	ti	ti	pronoun		sg.	2			
 123	lascerò	lasciare	verb		sg.	1	future	indicative	
 123	nel	in+il	preposition+article	m.	sg.				contraction
 123	mio	mio	adjective	m.	sg.				
@@ -943,7 +943,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 130	lui	lui	pronoun	m.	sg.	3			
 130	Poeta	poeta	noun	m.	sg.				
 130	io	io	pronoun		sg.	1			
-130	ti	tu	pronoun		sg.	2			
+130	ti	ti	pronoun		sg.	2			
 130	richeggio	richeggiare	verb		sg.	1	present	indicative	
 131	per	per	preposition						
 131	quello	quello	adjective	m.	sg.				
@@ -989,6 +989,6 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 136	mosse	muovere	verb		sg.	3	remote past	indicative	
 136	e	e	conjunction						
 136	io	io	pronoun		sg.	1			
-136	li	lo	pronoun	m.	sg.	3			archaic
+136	li	li	pronoun	m.	sg.	3			archaic
 136	tenni	tenere	verb		sg.	1	remote past	indicative	
 136	dietro	dietro	adverb						

@@ -54,7 +54,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 8	se	se	conjunction						
 8	tu	tu	pronoun		sg.	2			
 8	annoverar	annoverare	verb		sg.	2	future	indicative	apocope
-8	le	lo	pronoun	f.	pl.				
+8	le	le	pronoun	f.	pl.				
 8	credi	credere	verb		sg.	2	present	indicative	
 9	che	che	conjunction						
 9	miglia	miglio	noun	m.	pl.				
@@ -116,7 +116,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	e	e	conjunction						
 16	io	io	pronoun		sg.	1			
 16	retro	retro	preposition						
-16	li	lo	pronoun	m.	sg.	3			
+16	li	li	pronoun	m.	sg.	3			
 16	andava	andare	verb		sg.	1	imperfect	indicative	
 17	lo	il	article	m.	sg.				
 17	duca	duca	noun	m.	sg.				
@@ -227,7 +227,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 31	morte	morte	noun	f.	sg.				
 32	che	che	pronoun		sg.				
 32	non	non	adverb						
-32	li	lo	pronoun	m.	sg.	3			dative
+32	li	gli	pronoun	m.	sg.	3			dative
 32	è	essere	verb		sg.	3	present	indicative	
 32	vendicata	vendicare	verb	f.	sg.		past	participle	past participle
 32	ancor	ancora	adverb						apocope
@@ -246,7 +246,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 34	disdegnoso	disdegnoso	adjective	m.	sg.				
 34	ond'	onde	conjunction						elision
 34	el	egli	pronoun	m.	sg.	3			
-34	sen	se+ne	pronoun+pronoun						contraction
+34	sen	si+ne	pronoun+pronoun						contraction
 34	gio	gioia	noun	f.	sg.				apocope
 35	sanza	senza	preposition						archaic
 35	parlarmi	parlare+mi	verb+pronoun					infinitive	clitic
@@ -640,7 +640,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	se	se	conjunction						
 89	l'	la	article	f.	sg.				elision
 89	unghia	unghia	noun	f.	sg.				
-89	ti	tu	pronoun		sg.	2			
+89	ti	ti	pronoun		sg.	2			
 89	basti	bastare	verb		sg.	3	present	subjunctive	
 90	etternalmente	etternalmente	adverb						
 90	a	a	preposition						
@@ -833,7 +833,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 115	volle	volere	verb		sg.	3	remote past	indicative	
 115	ch'	che	conjunction						elision
 115	i'	io	pronoun		sg.	1			
-115	li	lo	pronoun	m.	sg.				
+115	li	gli	pronoun	m.	sg.				
 115	mostrassi	mostrare	verb		sg.	1	imperfect	subjunctive	archaic
 115	l'	la	article	f.	sg.				elision
 115	arte	arte	noun	f.	sg.				
@@ -911,7 +911,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 125	detto	detto	noun	m.	sg.				
 125	mio	mio	adjective	m.	sg.				
 125	Tra'	trarre	verb		sg.	2	present	imperative	apocope
-125	mene	me+ne	pronoun+pronoun						contraction
+125	mene	mi+ne	pronoun+pronoun						contraction
 125	Stricca	Stricca	proper noun		sg.				
 126	che	che	pronoun						relative
 126	seppe	sapere	verb		sg.	3	remote past	indicative	
@@ -965,7 +965,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 133	sappi	sapere	verb		sg.	2	present	subjunctive	
 133	chi	chi	pronoun		sg.				
 133	sì	così	adverb						archaic
-133	ti	te	pronoun		sg.	2			
+133	ti	ti	pronoun		sg.	2			
 133	seconda	secondare	verb		sg.	3	present	indicative	
 134	contra	contro	preposition						archaic
 134	i	il	article	m.	pl.				
@@ -981,7 +981,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 135	faccia	faccia	noun	f.	sg.				
 135	mia	mio	adjective	f.	sg.				
 135	ben	bene	adverb						apocope
-135	ti	te	pronoun		sg.	2			
+135	ti	ti	pronoun		sg.	2			
 135	risponda	rispondere	verb		sg.	3	present	subjunctive	
 136	sì	sì	adverb						
 136	vedrai	vedere	verb		sg.	2	future	indicative	

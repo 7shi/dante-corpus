@@ -211,7 +211,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 31	anco	ancora	adverb						apocope
 31	il	il	article	m.	sg.				
 31	cor	cuore	noun	m.	sg.				apocope
-31	me	me	pronoun		sg.	1			
+31	me	mi	pronoun		sg.	1			
 31	n'	ne	pronoun						elision
 31	accapriccia	accapricciare	verb		sg.	3	present	indicative	
 32	uno	uno	pronoun	m.	sg.				
@@ -258,7 +258,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	'l	il	article	m.	sg.				elision
 37	nome	nome	noun	m.	sg.				
 38	sì	sì	adverb						
-38	li	lo	pronoun	m.	pl.				
+38	li	li	pronoun	m.	pl.				
 38	notai	notare	verb		sg.	1	remote past	indicative	
 38	quando	quando	conjunction						
 38	fuorono	essere	verb		pl.	3	remote past	indicative	
@@ -276,7 +276,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 40	fa	fare	verb		sg.	2	present	imperative	
 40	che	che	conjunction						
 40	tu	tu	pronoun		sg.	2			
-40	li	lo	pronoun	m.	pl.				
+40	li	gli	pronoun	m.	pl.				
 40	metti	mettere	verb		sg.	2	present	indicative	
 41	li	lo	article	m.	pl.				
 41	unghioni	unghione	noun	m.	pl.				
@@ -317,7 +317,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	Lo	lo	article	m.	sg.				
 46	duca	duca	noun	m.	sg.				
 46	mio	mio	adjective	m.	sg.				
-46	li	lo	pronoun	m.	sg.	3			archaic
+46	li	gli	pronoun	m.	sg.	3			archaic
 46	s'	si	pronoun		sg.	3			elision
 46	accostò	accostare	verb		sg.	3	remote past	indicative	
 46	allato	allato	adjective	m.	sg.				archaic
@@ -394,7 +394,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 56	come	come	conjunction						
 56	a	a	preposition						
 56	porco	porco	noun	m.	sg.				
-57	li	lo	pronoun	m.	sg.				archaic
+57	li	li	pronoun	m.	sg.				archaic
 57	fé	fare	verb		sg.	3	remote past	indicative	
 57	sentir	sentire	verb					infinitive	apocope
 57	come	come	conjunction						
@@ -512,7 +512,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 72	lacerto	lacerto	noun	m.	sg.				
 73	Draghignazzo	Draghignazzo	noun	m.	sg.				proper noun
 73	anco	ancora	adverb						apocope
-73	i	li	pronoun	m.	pl.	3			clitic
+73	i	gli	pronoun	m.	pl.	3			clitic
 73	volle	volere	verb		sg.	3	remote past	indicative	
 73	dar	dare	verb					infinitive	apocope
 73	di	di	preposition						
@@ -593,14 +593,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 84	lor	loro	pronoun		pl.				apocope
 84	che	che	conjunction						
 84	ciascun	ciascuno	pronoun	m.	sg.				apocope
-84	se	sé	pronoun		sg.				
+84	se	si	pronoun		sg.				
 84	ne	ne	pronoun						
 84	loda	lodare	verb		sg.	3	present	indicative	
 85	Danar	denaro	noun	m.	sg.				apocope
 85	si	si	pronoun		sg.	3			reflexive
 85	tolse	togliere	verb		sg.	3	remote past	indicative	
 85	e	e	conjunction						
-85	lasciolli	lasciare+loro	verb+pronoun		sg.	3	remote past	indicative	contraction
+85	lasciolli	lasciare+li	verb+pronoun		sg.	3	remote past	indicative	contraction
 85	di	di	preposition						
 85	piano	piano	noun	m.	sg.				
 86	sì	sì	adverb						
@@ -800,11 +800,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 113	lui	lui	pronoun	m.	sg.	3			
 113	Se	se	conjunction						
 113	tu	tu	pronoun		sg.	2			
-113	ti	tu	pronoun		sg.	2			reflexive
+113	ti	ti	pronoun		sg.	2			reflexive
 113	cali	calare	verb		sg.	2	present	indicative	
 114	io	io	pronoun		sg.	1			
 114	non	non	adverb						
-114	ti	tu	pronoun		sg.	2			
+114	ti	ti	pronoun		sg.	2			
 114	verrò	venire	verb		sg.	1	future	indicative	
 114	dietro	dietro	adverb						
 114	di	di	preposition						
@@ -904,7 +904,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 126	giunto	giungere	adjective	m.	sg.				
 127	Ma	ma	conjunction						
 127	poco	poco	adverb						
-127	i	essi	pronoun	m.	pl.	3			
+127	i	gli	pronoun	m.	pl.	3			
 127	valse	valere	verb		sg.	3	remote past	indicative	
 127	ché	ché	conjunction						contraction
 127	l'	le	article	f.	pl.				elision
@@ -952,7 +952,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 133	buffa	buffa	noun	f.	sg.				
 134	volando	volare	verb					gerund	
 134	dietro	dietro	adverb						
-134	li	lo	pronoun	m.	pl.				
+134	li	li	pronoun	m.	pl.				
 134	tenne	tenere	verb		sg.	3	remote past	indicative	
 134	invaghito	invaghito	adjective	m.	sg.				
 135	che	che	conjunction						

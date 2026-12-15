@@ -202,7 +202,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 30	core	cuore	noun	m.	sg.				archaic
 30	ov'	ove	adverb						elision
 30	io	io	pronoun		sg.	1			
-30	le	lo	pronoun	f.	pl.				
+30	le	le	pronoun	f.	pl.				
 30	scrissi	scrivere	verb		sg.	1	remote past	indicative	
 31	La	lo	article	f.	sg.				
 31	parte	parte	noun	f.	sg.				
@@ -402,7 +402,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 59	bene	bene	noun	m.	sg.				
 59	operar	operare	noun	m.	sg.				apocope
 59	non	non	adverb						
-59	li	lo	pronoun	m.	sg.	3			archaic
+59	li	gli	pronoun	m.	sg.	3			archaic
 59	è	essere	verb		sg.	3	present	indicative	
 59	nocivo	nocivo	adjective	m.	sg.				
 60	avvegna	avvenire	verb		sg.	3	present	subjunctive	archaic
@@ -448,7 +448,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 66	del	di+il	preposition+article	m.	sg.				contraction
 66	suo	suo	adjective	m.	sg.				possessive
 66	fulgore	fulgore	noun	m.	sg.				
-66	il	il	pronoun	m.	sg.	3			
+66	il	lo	pronoun	m.	sg.	3			
 66	fa	fare	verb		sg.	3	present	indicative	
 66	vedere	vedere	verb					infinitive	
 66	ancora	ancora	adverb						
@@ -515,7 +515,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 75	la	la	pronoun	f.	sg.	3			
 75	sazia	saziare	verb		sg.	3	present	indicative	
 76	tal	tale	adjective	f.	sg.				
-76	mi	me	pronoun		sg.	1			
+76	mi	mi	pronoun		sg.	1			
 76	sembiò	sembrare	verb		sg.	3	remote past	indicative	
 76	l'	la	article	f.	sg.				elision
 76	imago	immagine	noun	f.	sg.				archaic
@@ -608,7 +608,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 88	cose	cosa	noun	f.	pl.				
 89	perch'	perché	conjunction						elision
 89	io	io	pronoun		sg.	1			
-89	le	lo	pronoun	f.	pl.				
+89	le	le	pronoun	f.	pl.				
 89	dico	dire	verb		sg.	1	present	indicative	
 89	ma	ma	conjunction						
 89	non	non	adverb						
@@ -641,7 +641,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 93	se	se	conjunction						
 93	altri	altro	pronoun	m.	sg.
 93	non	non	adverb						
-93	la	lo	pronoun	f.	sg.				
+93	la	la	pronoun	f.	sg.				
 93	prome	promuovere	verb		sg.	3	present	indicative	archaic
 94	Regnum	regnum	noun	n.	sg.				Latin
 94	celorum	caelum	noun	n.	pl.				Latin
@@ -690,7 +690,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 100	e	e	conjunction						
 100	la	il	article	f.	sg.				
 100	quinta	quinto	adjective	f.	sg.				
-101	ti	tu	pronoun		sg.	2			clitic
+101	ti	ti	pronoun		sg.	2			clitic
 101	fa	fare	verb		sg.	3	present	indicative	
 101	maravigliar	meravigliare	verb					infinitive	apocope
 101	perché	perché	conjunction						
@@ -852,7 +852,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	in	in	preposition						
 122	grazia	grazia	noun	f.	sg.				
 122	Dio	Dio	noun	m.	sg.				
-122	li	lo	pronoun	m.	sg.				archaic
+122	li	gli	pronoun	m.	sg.				archaic
 122	aperse	aprire	verb		sg.	3	remote past	indicative	
 123	l'	lo	article	m.	sg.				elision
 123	occhio	occhio	noun	m.	sg.				
@@ -884,7 +884,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 127	Quelle	quel	adjective	f.	pl.				
 127	tre	tre	numeral		pl.				
 127	donne	donna	noun	f.	pl.				
-127	li	li	pronoun	m.	pl.				
+127	li	gli	pronoun	m.	pl.				
 127	fur	essere	verb		pl.	3	remote past	indicative	archaic
 127	per	per	preposition						
 127	battesmo	battesimo	noun	m.	sg.				archaic

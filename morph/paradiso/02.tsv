@@ -122,7 +122,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 20	del	di+il	preposition+article	m.	sg.				contraction
 20	deïforme	deforme	adjective	m.	sg.				
 20	regno	regno	noun	m.	sg.				
-20	cen	ce+ne	pronoun+pronoun						contraction
+20	cen	ci+ne	pronoun+pronoun						contraction
 20	portava	portare	verb		sg.	3	imperfect	indicative	
 21	veloci	veloce	adjective		pl.				
 21	quasi	quasi	adverb						
@@ -350,7 +350,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	erra	errare	verb		sg.	3	present	indicative	
 53	l'	la	article	f.	sg.				elision
 53	oppinïon	opinione	noun	f.	sg.				apocope
-53	mi	me	pronoun		sg.	1			
+53	mi	mi	pronoun		sg.	1			
 53	disse	dire	verb		sg.	3	remote past	indicative	
 53	d'	di	preposition						elision
 53	i	i	article	m.	pl.				
@@ -363,7 +363,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	diserra	diserrare	verb		sg.	3	present	indicative	
 55	certo	certo	adverb						
 55	non	non	adverb						
-55	ti	te	pronoun		sg.	2			
+55	ti	ti	pronoun		sg.	2			
 55	dovrien	dovere	verb		pl.	3	present	conditional	archaic
 55	punger	pungere	verb					infinitive	apocope
 55	li	lo	article	m.	pl.				archaic
@@ -427,7 +427,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	argomentar	argomentare	noun	m.	sg.				apocope
 63	ch'	che	conjunction						elision
 63	io	io	pronoun		sg.	1			
-63	li	lo	pronoun	m.	sg.				archaic
+63	li	gli	pronoun	m.	sg.				archaic
 63	farò	fare	verb		sg.	1	future	indicative	
 63	avverso	avverso	adjective	m.	sg.				
 64	La	il	article	f.	sg.				
@@ -648,7 +648,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	se	se	conjunction						
 95	già	già	adverb						
 95	mai	mai	adverb						
-95	la	lo/la	pronoun	f.	sg.				
+95	la	la	pronoun	f.	sg.				
 95	provi	provare	verb		sg.	2	present	subjunctive	
 96	ch'	che	conjunction						elision
 96	esser	essere	verb					infinitive	apocope
@@ -667,7 +667,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 97	due	due	numeral		pl.				
 97	rimovi	rimuovere	verb		sg.	2	present	indicative	
 98	da	da	preposition						
-98	te	tu	pronoun		sg.	2			
+98	te	te	pronoun		sg.	2			
 98	d'	di	preposition						elision
 98	un	uno	article	m.	sg.				indefinite
 98	modo	modo	noun	m.	sg.				
@@ -692,7 +692,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 100	dopo	dopo	preposition						
 100	il	il	article	m.	sg.				
 100	dosso	dosso	noun	m.	sg.				
-101	ti	te	pronoun		sg.	2			
+101	ti	ti	pronoun		sg.	2			
 101	stea	stare	verb		sg.	3	present	subjunctive	
 101	un	uno	article	m.	sg.				indefinite
 101	lume	lume	noun	m.	sg.				
@@ -751,7 +751,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	primai	tremare	verb		sg.	1	remote past	indicative	typo
 109	così	così	adverb						
 109	rimaso	rimanere	verb	m.	sg.		past	participle	
-109	te	tu	pronoun		sg.	2			
+109	te	te	pronoun		sg.	2			
 109	ne	ne	pronoun		sg.				
 109	l'	lo	article	m.	sg.				elision
 109	intelletto	intelletto	noun	m.	sg.				
@@ -762,7 +762,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 110	sì	sì	adverb						
 110	vivace	vivace	adjective	f.	sg.				
 111	che	che	conjunction						
-111	ti	tu	pronoun		sg.	2			
+111	ti	ti	pronoun		sg.	2			
 111	tremolerà	tremolare	verb		sg.	3	future	indicative	
 111	nel	in+il	preposition+article	m.	sg.				contraction
 111	suo	suo	adjective	m.	sg.				

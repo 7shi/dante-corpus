@@ -348,7 +348,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 49	non	non	adverb						
 49	averebbe	avere	verb		sg.	3	present	conditional	
 49	in	in	preposition						
-49	te	tu	pronoun		sg.	2			
+49	te	te	pronoun		sg.	2			
 49	la	lo	article	f.	sg.				
 49	man	mano	noun	f.	sg.				apocope
 49	distesa	distendere	verb	f.	sg.		past	participle	
@@ -356,7 +356,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	la	lo	article	f.	sg.				
 50	cosa	cosa	noun	f.	sg.				
 50	incredibile	incredibile	adjective	f.	sg.				
-50	mi	me	pronoun		sg.	1			
+50	mi	mi	pronoun		sg.	1			
 50	fece	fare	verb		sg.	3	remote past	indicative	
 51	indurlo	indurre+lo	verb+pronoun					infinitive	contraction
 51	ad	a	preposition						
@@ -428,7 +428,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 59	Federigo	Federigo	proper noun	m.	sg.				
 59	e	e	conjunction						
 59	che	che	pronoun	m.	sg.				relative
-59	le	lo	pronoun	f.	pl.				
+59	le	le	pronoun	f.	pl.				
 59	volsi	volgere	verb		sg.	1	remote past	indicative	
 60	serrando	serrare	verb					gerund	
 60	e	e	conjunction						
@@ -586,7 +586,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 81	lui	lui	pronoun	m.	sg.	3			
 81	se	se	conjunction						
 81	più	più	adverb						
-81	ti	te	pronoun		sg.	2			
+81	ti	ti	pronoun		sg.	2			
 81	piace	piacere	verb		sg.	3	present	indicative	
 82	Ond'	onde	conjunction						elision
 82	ïo	io	pronoun		sg.	1			
@@ -616,7 +616,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	Se	se	conjunction						
 85	l'	lo	article	m.	sg.				elision
 85	om	uomo	noun	m.	sg.				apocope
-85	ti	tu	pronoun		sg.	2			
+85	ti	ti	pronoun		sg.	2			
 85	faccia	fare	verb		sg.	3	present	subjunctive	
 86	liberamente	liberamente	adverb						
 86	ciò	ciò	pronoun						
@@ -628,7 +628,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	spirito	spirito	noun	m.	sg.				
 87	incarcerato	incarcerare	adjective	m.	sg.				
 87	ancor	ancora	adverb						apocope
-87	ti	tu	pronoun		sg.	2			
+87	ti	ti	pronoun		sg.	2			
 87	piaccia	piacere	verb		sg.	3	present	subjunctive	
 88	di	di	preposition						
 88	dirne	dire+ne	verb+pronoun					infinitive	contraction
@@ -874,7 +874,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	poi	poi	adverb						
 122	che	che	conjunction						
 122	forse	forse	adverb						
-122	li	lo	pronoun	m.	sg.	3			archaic
+122	li	gli	pronoun	m.	sg.	3			archaic
 122	fallia	fallire	verb		sg.	3	present	indicative	
 122	la	la	article	f.	sg.				
 122	lena	lena	noun	f.	sg.				

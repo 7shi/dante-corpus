@@ -93,7 +93,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 14	in	in	preposition						
 14	dietro	dietro	adverb						
 14	venir	venire	verb					infinitive	apocope
-14	li	lo	pronoun	m.	pl.	3			
+14	li	gli	pronoun	m.	pl.	3			
 14	convenia	convenire	verb		sg.	3	imperfect	indicative	
 15	perché	perché	conjunction						
 15	'l	il	article	m.	sg.				elision
@@ -124,7 +124,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	sia	essere	verb		sg.	3	present	subjunctive	
 19	Se	se	conjunction						
 19	Dio	Dio	noun	m.	sg.				
-19	ti	te	pronoun		sg.	2			
+19	ti	ti	pronoun		sg.	2			
 19	lasci	lasciare	verb		sg.	3	present	subjunctive	
 19	lettor	lettore	noun	m.	sg.				apocope
 19	prender	prendere	verb					infinitive	apocope
@@ -292,7 +292,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	prima	prima	adverb						
 43	poi	poi	adverb						
 43	ribatter	ribattere	verb					infinitive	apocope
-43	li	lo	pronoun	m.	pl.	3			
+43	li	gli	pronoun	m.	pl.	3			
 43	convenne	convenire	verb		sg.	3	remote past	indicative	
 44	li	lo	article	m.	pl.				
 44	duo	due	numeral		pl.				
@@ -312,7 +312,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	ch'	che	pronoun		sg.				elision
 46	al	a+il	preposition+article	m.	sg.				contraction
 46	ventre	ventre	noun	m.	sg.				
-46	li	lo	pronoun	m.	pl.				
+46	li	gli	pronoun	m.	pl.				
 46	s'	si	pronoun		sg.				reflexive, elision
 46	atterga	attergere	verb		sg.	3	present	subjunctive	
 47	che	che	pronoun						
@@ -346,7 +346,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 51	'l	il	article	m.	sg.				elision
 51	mar	mare	noun	m.	sg.				apocope
 51	non	non	adverb						
-51	li	lo	pronoun	m.	sg.	3			archaic dative
+51	li	gli	pronoun	m.	sg.	3			archaic dative
 51	era	essere	verb		sg.	3	imperfect	indicative	
 51	la	la	article	f.	sg.				
 51	veduta	veduta	noun	f.	sg.				
@@ -710,7 +710,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	carboni	carbone	noun	m.	pl.				
 102	spenti	spento	adjective	m.	pl.				
 103	Ma	ma	conjunction						
-103	dimmi	dire+me	verb+pronoun		sg.	2	present	imperative	enclitic
+103	dimmi	dire+mi	verb+pronoun		sg.	2	present	imperative	enclitic
 103	de	di	preposition						archaic
 103	la	la	article	f.	sg.				
 103	gente	gente	noun	f.	sg.				
@@ -897,7 +897,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	ricordar	ricordare	verb					infinitive	apocope
 128	ché	ché	conjunction						contraction
 128	non	non	adverb						
-128	ti	te	pronoun		sg.	2			
+128	ti	ti	pronoun		sg.	2			
 128	nocque	nuocere	verb		sg.	3	remote past	indicative	
 129	alcuna	alcuno	adjective	f.	sg.				
 129	volta	volta	noun	f.	sg.				

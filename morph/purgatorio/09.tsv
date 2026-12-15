@@ -410,7 +410,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 58	genti	gente	noun	f.	pl.				
 58	forme	forma	noun	f.	pl.				
 59	ella	ella	pronoun	f.	sg.				
-59	ti	te	pronoun		sg.	2			
+59	ti	ti	pronoun		sg.	2			
 59	tolse	togliere	verb		sg.	3	remote past	indicative	
 59	e	e	conjunction						
 59	come	come	conjunction						
@@ -428,11 +428,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 60	sue	suo	adjective	f.	pl.				
 60	orme	orma	noun	f.	pl.				
 61	Qui	qui	adverb						
-61	ti	tu	pronoun		sg.	2			
+61	ti	ti	pronoun		sg.	2			
 61	posò	posare	verb		sg.	3	remote past	indicative	
 61	ma	ma	conjunction						
 61	pria	prima	adverb						archaic
-61	mi	me	pronoun		sg.	1			
+61	mi	mi	pronoun		sg.	1			
 61	dimostraro	dimostrare	verb		pl.	3	remote past	indicative	
 62	li	lo	article	m.	pl.				archaic
 62	occhi	occhio	noun	m.	pl.				
@@ -448,7 +448,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	sonno	sonno	noun	m.	sg.				
 63	ad	a	preposition						euphonic
 63	una	uno	numeral	f.	sg.				
-63	se	sé	pronoun		sg.	3			reflexive
+63	se	si	pronoun		sg.	3			reflexive
 63	n'	ne	pronoun		sg.				elision
 63	andaro	andare	verb		pl.	3	remote past	indicative	
 64	A	a	preposition						
@@ -515,11 +515,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 71	più	più	adverb						
 71	arte	arte	noun	f.	sg.				
 72	non	non	adverb						
-72	ti	te	pronoun		sg.	2			
+72	ti	ti	pronoun		sg.	2			
 72	maravigliar	maravigliarsi	verb					infinitive	apocope
 72	s'	se	conjunction						elision
 72	io	io	pronoun		sg.	1			
-72	la	lo	pronoun	f.	sg.				
+72	la	la	pronoun	f.	sg.				
 72	rincalzo	rincalzare	verb		sg.	1	present	indicative	
 73	Noi	noi	pronoun		pl.	1			
 73	ci	ci	pronoun		pl.	1			reflexive
@@ -1014,7 +1014,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 139	primo	primo	adjective	m.	sg.				
 139	tuono	tuono	noun	m.	sg.				
 140	e	e	conjunction						
-140	Te	tu	pronoun		sg.				Latin
+140	Te	te	pronoun		sg.				Latin
 140	Deum	Deus	noun	m.	sg.				Latin
 140	laudamus	laudare	verb		pl.	1	present	indicative	Latin
 140	mi	mi	pronoun		sg.	1			

@@ -85,13 +85,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 12	o	o	conjunction						
 12	descriva	descrivere	verb		sg.	3	present	subjunctive	
 13	Però	però	adverb						
-13	ti	te	pronoun		sg.	2			
+13	ti	ti	pronoun		sg.	2			
 13	prego	pregare	verb		sg.	1	present	indicative	
 13	dolce	dolce	adjective	m.	sg.				
 13	padre	padre	noun	m.	sg.				
 13	caro	caro	adjective	m.	sg.				
 14	che	che	conjunction						
-14	mi	me	pronoun		sg.	1			
+14	mi	mi	pronoun		sg.	1			
 14	dimostri	dimostrare	verb		sg.	2	present	subjunctive	
 14	amore	amore	noun	m.	sg.				
 14	a	a	preposition						
@@ -159,7 +159,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 23	dentro	dentro	adverb						
 23	a	a	preposition						
 23	voi	voi	pronoun		pl.	2			
-23	la	lo	pronoun	f.	sg.				
+23	la	la	pronoun	f.	sg.				
 23	spiega	spiegare	verb		sg.	3	present	indicative	
 24	sì	sì	adverb						
 24	che	che	conjunction						
@@ -240,7 +240,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	fa	fare	verb		sg.	3	present	indicative	
 33	gioire	gioire	verb					infinitive	archaic
 34	Or	ora	adverb						apocope
-34	ti	tu	pronoun		sg.	2			
+34	ti	ti	pronoun		sg.	2			
 34	puote	potere	verb		sg.	3	present	indicative	archaic
 34	apparer	apparire	verb					infinitive	apocope
 34	quant'	quanto	adverb						elision

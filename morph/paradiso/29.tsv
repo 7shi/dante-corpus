@@ -279,7 +279,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 41	Santo	santo	adjective	m.	sg.				
 42	e	e	conjunction						
 42	tu	tu	pronoun		sg.	2			
-42	te	te	pronoun		sg.	2			reflexive
+42	te	ti	pronoun		sg.	2			reflexive
 42	n'	ne	pronoun		sg.				elision
 42	avvedrai	avvedersi	verb		sg.	2	future	indicative	
 42	se	se	conjunction						
@@ -395,7 +395,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 59	la	la	article	f.	sg.				
 59	bontate	bontà	noun	f.	sg.				archaic
 60	che	che	pronoun		pl.				relative
-60	li	lo	pronoun	m.	pl.				
+60	li	li	pronoun	m.	pl.				
 60	avea	avere	verb		sg.	3	imperfect	indicative	apocope
 60	fatti	fare	verb	m.	pl.		past	participle	past participle
 60	a	a	preposition						
@@ -572,7 +572,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	sentiero	sentiero	noun	m.	sg.				
 86	filosofando	filosofare	verb					gerund	
 86	tanto	tanto	adverb						
-86	vi	voi	pronoun		pl.	2			
+86	vi	vi	pronoun		pl.	2			
 86	trasporta	trasportare	verb		sg.	3	present	indicative	
 87	l'	lo	article	m.	sg.				elision
 87	amor	amore	noun	m.	sg.				apocope
@@ -726,7 +726,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 107	vento	vento	noun	m.	sg.				
 108	e	e	conjunction						
 108	non	non	adverb						
-108	le	lo	pronoun	f.	pl.				
+108	le	le	pronoun	f.	pl.				
 108	scusa	scusare	verb		sg.	3	present	indicative	
 108	non	non	adverb						
 108	veder	vedere	verb					infinitive	apocope
@@ -808,7 +808,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 119	se	se	conjunction						
 119	'l	il	article	m.	sg.				elision
 119	vulgo	vulgo	noun	m.	sg.				
-119	il	il	pronoun	m.	sg.				
+119	il	lo	pronoun	m.	sg.				
 119	vedesse	vedere	verb		sg.	3	imperfect	subjunctive	
 119	vederebbe	vedere	verb		sg.	3	present	conditional	
 120	la	la	article	f.	sg.				

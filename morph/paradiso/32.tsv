@@ -37,7 +37,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 6	aperse	aprire	verb		sg.	3	remote past	indicative	
 6	e	e	conjunction						
 6	che	che	pronoun		sg.				
-6	la	lo	pronoun	f.	sg.				
+6	la	la	pronoun	f.	sg.				
 6	punse	pungere	verb		sg.	3	remote past	indicative	
 7	Ne	in	preposition						elision
 7	l'	lo	article	m.	sg.				elision
@@ -309,7 +309,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	vere	vero	adjective	f.	pl.				
 45	elezïoni	elezione	noun	f.	pl.				
 46	Ben	bene	adverb						
-46	te	te	pronoun		sg.	2			
+46	te	ti	pronoun		sg.	2			
 46	ne	ne	pronoun		sg.	3			
 46	puoi	potere	verb		sg.	2	present	indicative	
 46	accorger	accorgersi	verb					infinitive	apocope
@@ -324,12 +324,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	püerili	puerile	adjective	f.	pl.				
 48	se	se	conjunction						
 48	tu	tu	pronoun		sg.	2			
-48	li	lo	pronoun	m.	pl.				
+48	li	li	pronoun	m.	pl.				
 48	guardi	guardare	verb		sg.	2	present	indicative	
 48	bene	bene	adverb						
 48	e	e	conjunction						
 48	se	se	conjunction						
-48	li	lo	pronoun	m.	pl.				
+48	li	li	pronoun	m.	pl.				
 48	ascolti	ascoltare	verb		sg.	2	present	indicative	
 49	Or	ora	adverb						apocope
 49	dubbi	dubitare	verb		sg.	2	present	indicative	archaic
@@ -345,7 +345,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	legame	legame	noun	m.	sg.				
 51	in	in	preposition						
 51	che	che	pronoun						relative
-51	ti	tu	pronoun		sg.	2			
+51	ti	ti	pronoun		sg.	2			
 51	stringon	stringere	verb		pl.	3	present	indicative	apocope
 51	li	lo	article	m.	pl.				archaic
 51	pensier	pensiero	noun	m.	pl.				apocope
@@ -455,7 +455,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	espresso	espresso	adjective	m.	sg.				
 67	e	e	conjunction						
 67	chiaro	chiaro	adjective	m.	sg.				
-67	vi	voi	pronoun		pl.	2			
+67	vi	vi	pronoun		pl.	2			
 67	si	si	pronoun		sg.	3			
 67	nota	notare	verb		sg.	3	present	indicative	
 68	ne	in	preposition						archaic
@@ -577,7 +577,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	sua	suo	adjective	f.	sg.				
 86	chiarezza	chiarezza	noun	f.	sg.				
 87	sola	solo	adjective	f.	sg.				
-87	ti	te	pronoun		sg.	2			
+87	ti	ti	pronoun		sg.	2			
 87	può	potere	verb		sg.	3	present	indicative	
 87	disporre	disporre	verb					infinitive	
 87	a	a	preposition						

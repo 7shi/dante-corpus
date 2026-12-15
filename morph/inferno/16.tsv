@@ -79,12 +79,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 11	fiamme	fiamma	noun	f.	pl.				
 11	incese	incesare	adjective	f.	pl.				participle
 12	Ancor	ancora	adverb						apocope
-12	men	me+ne	pronoun+pronoun		sg.	1			contraction
+12	men	mi+ne	pronoun+pronoun		sg.	1			contraction
 12	duol	dolere	verb		sg.	3	present	indicative	apocope
 12	pur	pure	adverb						apocope
 12	ch'	che	conjunction						elision
 12	i'	io	pronoun		sg.	1			elision
-12	me	me	pronoun		sg.	1			reflexive
+12	me	mi	pronoun		sg.	1			reflexive
 12	ne	ne	pronoun		sg.				
 12	rimembri	rimembrare	verb		sg.	1	present	subjunctive	
 13	A	a	preposition						
@@ -129,7 +129,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	meglio	meglio	adverb						
 18	stesse	stare	verb		sg.	3	imperfect	subjunctive	
 18	a	a	preposition						
-18	te	tu	pronoun		sg.	2			
+18	te	te	pronoun		sg.	2			
 18	che	che	conjunction						comparative
 18	a	a	preposition						
 18	lor	loro	pronoun		pl.	3			apocope
@@ -472,7 +472,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 66	fama	fama	noun	f.	sg.				
 66	tua	tuo	adjective	f.	sg.				possessive
 66	dopo	dopo	preposition						
-66	te	tu	pronoun		sg.	2			
+66	te	te	pronoun		sg.	2			
 66	luca	lucere	verb		sg.	3	present	subjunctive	
 67	cortesia	cortesia	noun	f.	sg.				
 67	e	e	conjunction						
@@ -491,7 +491,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 69	se	se	conjunction						
 69	del	di+il	preposition+article	m.	sg.				contraction
 69	tutto	tutto	noun	m.	sg.				
-69	se	sé	pronoun		sg.	3			reflexive
+69	se	si	pronoun		sg.	3			reflexive
 69	n'	ne	pronoun		sg.	3			elision
 69	è	essere	verb		sg.	3	present	indicative	
 69	gita	gire	verb	f.	sg.		past	participle	archaic
@@ -533,7 +533,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	generata	generare	verb	f.	sg.		past	participle	past participle
 75	Fiorenza	Fiorenza	noun	f.	sg.				
 75	in	in	preposition						
-75	te	tu	pronoun		sg.	2			
+75	te	te	pronoun		sg.	2			
 75	sì	sì	adverb						
 75	che	che	conjunction						
 75	tu	tu	pronoun		sg.	2			
@@ -570,7 +570,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	volte	volta	noun	f.	pl.				
 79	sì	sì	adverb						
 79	poco	poco	adverb						
-79	ti	te	pronoun		sg.	2			
+79	ti	ti	pronoun		sg.	2			
 79	costa	costare	verb		sg.	3	present	indicative	
 80	rispuoser	rispondere	verb		pl.	3	remote past	indicative	apocope
 80	tutti	tutto	pronoun	m.	pl.				
@@ -578,7 +578,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 80	satisfare	satisfare	verb					infinitive	archaic
 80	altrui	altrui	pronoun		sg.				
 81	felice	felice	adjective		sg.				
-81	te	tu	pronoun		sg.	2			
+81	te	te	pronoun		sg.	2			
 81	se	se	conjunction						
 81	sì	sì	adverb						
 81	parli	parlare	verb		sg.	2	present	indicative	
@@ -920,7 +920,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	questa	questo	adjective	f.	sg.				
 128	comedìa	commedia	noun	f.	sg.				
 128	lettor	lettore	noun	m.	sg.				apocope
-128	ti	te	pronoun		sg.	2			
+128	ti	ti	pronoun		sg.	2			
 128	giuro	giurare	verb		sg.	1	present	indicative	
 129	s'	se	conjunction						elision
 129	elle	elle	pronoun	f.	pl.	3			

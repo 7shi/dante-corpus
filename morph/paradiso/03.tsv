@@ -172,12 +172,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 24	occhi	occhio	noun	m.	pl.				
 24	santi	santo	adjective	m.	pl.				
 25	Non	non	adverb						
-25	ti	te	pronoun		sg.	2			
+25	ti	ti	pronoun		sg.	2			
 25	maravigliar	maravigliarsi	verb					infinitive	apocope
 25	perch'	perché	conjunction						elision
 25	io	io	pronoun		sg.	1			
 25	sorrida	sorridere	verb		sg.	1	present	subjunctive	
-26	mi	me	pronoun		sg.	1			
+26	mi	mi	pronoun		sg.	1			
 26	disse	dire	verb		sg.	3	remote past	indicative	
 26	appresso	appresso	preposition						
 26	il	il	article	m.	sg.				
@@ -226,7 +226,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 32	verace	verace	adjective	f.	sg.				
 32	luce	luce	noun	f.	sg.				
 32	che	che	pronoun	f.	sg.				
-32	le	lo	pronoun	f.	pl.				
+32	le	le	pronoun	f.	pl.				
 32	appaga	appagare	verb		sg.	3	present	indicative	
 33	da	da	preposition						
 33	sé	sé	pronoun		sg.				reflexive
@@ -316,7 +316,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	vuol	volere	verb		sg.	3	present	indicative	apocope
 45	simile	simile	adjective		sg.				
 45	a	a	preposition						
-45	sé	se	pronoun		sg.				reflexive
+45	sé	sé	pronoun		sg.				reflexive
 45	tutta	tutto	adjective	f.	sg.				
 45	sua	suo	adjective	f.	sg.				
 45	corte	corte	noun	f.	sg.				
@@ -590,7 +590,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 84	'n	in	preposition						elision
 84	suo	suo	adjective	m.	sg.				
 84	voler	volere	noun	m.	sg.				apocope
-84	ne	noi	pronoun		pl.	1			archaic
+84	ne	ci	pronoun		pl.	1			archaic
 84	'nvoglia	invogliare	verb		sg.	3	present	indicative	elision
 85	E	e	conjunction						
 85	'n	in	preposition						elision
@@ -784,7 +784,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 109	altro	altro	adjective	m.	sg.				
 109	splendor	splendore	noun	m.	sg.				apocope
 109	che	che	relative pronoun		sg.				
-109	ti	te	pronoun		sg.	2			
+109	ti	ti	pronoun		sg.	2			
 109	si	si	pronoun		sg.	3			
 109	mostra	mostrare	verb		sg.	3	present	indicative	
 110	da	da	preposition						

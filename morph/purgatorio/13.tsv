@@ -643,9 +643,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 90	mente	mente	noun	f.	sg.				
 90	il	il	article	m.	sg.				
 90	fiume	fiume	noun	m.	sg.				
-91	ditemi	dire+me	verb+pronoun		pl.	2	present	imperative	enclitic
+91	ditemi	dire+mi	verb+pronoun		pl.	2	present	imperative	enclitic
 91	ché	perché	conjunction						contraction
-91	mi	me	pronoun		sg.	1			
+91	mi	mi	pronoun		sg.	1			
 91	fia	fare	verb		sg.	3	future	indicative	archaic
 91	grazioso	grazioso	adjective	m.	sg.				
 91	e	e	conjunction						
@@ -740,14 +740,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 103	che	che	pronoun						
 103	per	per	preposition						
 103	salir	salire	verb					infinitive	apocope
-103	ti	tu	pronoun		sg.	2			
+103	ti	ti	pronoun		sg.	2			
 103	dome	domare	verb		sg.	2	present	subjunctive	archaic
 104	se	se	conjunction						
 104	tu	tu	pronoun		sg.	2			
 104	se'	essere	verb		sg.	2	present	indicative	archaic
 104	quelli	quello	pronoun	m.	pl.				
 104	che	che	pronoun						
-104	mi	me	pronoun		sg.	1			
+104	mi	mi	pronoun		sg.	1			
 104	rispondesti	rispondere	verb		sg.	2	remote past	indicative	
 105	fammiti	fare+mi+ti	verb+pronoun+pronoun		sg.	2	present	imperative	contraction
 105	conto	conto	noun	m.	sg.				
@@ -882,7 +882,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	Omai	ormai	adverb						archaic
 122	più	più	adverb						
 122	non	non	adverb						
-122	ti	te	pronoun		sg.	2			
+122	ti	ti	pronoun		sg.	2			
 122	temo	temere	verb		sg.	1	present	indicative	
 123	come	come	conjunction						
 123	fé	fare	verb		sg.	3	remote past	indicative	archaic
@@ -1068,7 +1068,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 146	è	essere	verb		sg.	3	present	indicative	
 146	che	che	conjunction						
 146	Dio	Dio	noun	m.	sg.				
-146	t'	te	pronoun		sg.	2			elision
+146	t'	ti	pronoun		sg.	2			elision
 146	ami	amare	verb		sg.	3	present	subjunctive	
 147	però	però	conjunction						
 147	col	con+il	preposition+article	m.	sg.				contraction
@@ -1101,7 +1101,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 150	mi	mi	pronoun		sg.	1			
 150	rinfami	rinfamare	verb		sg.	2	present	subjunctive	
 151	Tu	tu	pronoun		sg.	2			
-151	li	lo	pronoun	m.	pl.	3			
+151	li	li	pronoun	m.	pl.	3			
 151	vedrai	vedere	verb		sg.	2	future	indicative	
 151	tra	tra	preposition						
 151	quella	quello	adjective	f.	sg.				

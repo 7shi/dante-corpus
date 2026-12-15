@@ -218,7 +218,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	voltando	voltare	verb					gerund	
 33	e	e	conjunction						
 33	percotendo	percotere	verb					gerund	
-33	li	lo	pronoun	m.	pl.	3			
+33	li	li	pronoun	m.	pl.	3			
 33	molesta	molestare	verb		sg.	3	present	indicative	
 34	Quando	quando	adverb						
 34	giungon	giungere	verb		pl.	3	present	indicative	apocope
@@ -285,11 +285,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	giù	giù	adverb						
 43	di	di	preposition						
 43	sù	sù	adverb						
-43	li	lo	pronoun	m.	pl.	3			direct object
+43	li	li	pronoun	m.	pl.	3			direct object
 43	mena	menare	verb		sg.	3	present	indicative	
 44	nulla	nullo	adjective	f.	sg.				
 44	speranza	speranza	noun	f.	sg.				
-44	li	lo	pronoun	m.	pl.	3			direct object
+44	li	li	pronoun	m.	pl.	3			direct object
 44	conforta	confortare	verb		sg.	3	present	indicative	
 44	mai	mai	adverb						
 45	non	non	adverb						
@@ -516,13 +516,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 77	e	e	conjunction						
 77	tu	tu	pronoun		sg.	2			
 77	allor	allora	adverb						apocope
-77	li	lo	pronoun	m.	pl.				
+77	li	li	pronoun	m.	pl.				
 77	priega	pregare	verb		sg.	2	present	imperative	
 78	per	per	preposition						
 78	quello	quello	adjective	m.	sg.				
 78	amor	amore	noun	m.	sg.				apocope
 78	che	che	pronoun						relative
-78	i	lo	pronoun	m.	pl.				elision
+78	i	li	pronoun	m.	pl.				elision
 78	mena	menare	verb		pl.	3	present	indicative	
 78	ed	e	conjunction						euphonic
 78	ei	ello	pronoun	m.	pl.	3			archaic
@@ -534,7 +534,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	vento	vento	noun	m.	sg.				
 79	a	a	preposition						
 79	noi	noi	pronoun		pl.	1			
-79	li	lo	pronoun	m.	pl.	3			direct object
+79	li	li	pronoun	m.	pl.	3			direct object
 79	piega	piegare	verb		sg.	3	present	indicative	
 80	mossi	muovere	verb		sg.	1	remote past	indicative	
 80	la	la	article	f.	sg.				
@@ -641,7 +641,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 94	e	e	conjunction						
 94	che	che	pronoun		sg.				
 94	parlar	parlare	verb					infinitive	apocope
-94	vi	voi	pronoun		pl.	2			clitic
+94	vi	vi	pronoun		pl.	2			clitic
 94	piace	piacere	verb		sg.	3	present	indicative	
 95	noi	noi	pronoun		pl.	1			
 95	udiremo	udire	verb		pl.	1	future	indicative	

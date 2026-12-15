@@ -10,7 +10,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 2	prima	prima	adverb						
 2	che	che	conjunction						
 2	morte	morte	noun	f.	sg.				
-2	li	lo	pronoun	m.	sg.	3			archaic
+2	li	gli	pronoun	m.	sg.	3			archaic
 2	abbia	avere	verb		sg.	3	present	subjunctive	
 2	dato	dare	verb	m.	sg.		past	participle	
 2	il	il	article	m.	sg.				
@@ -39,7 +39,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 5	tu	tu	pronoun		sg.	2			
 5	che	che	conjunction						
 5	più	più	adverb						
-5	li	lo	pronoun	m.	sg.				archaic
+5	li	gli	pronoun	m.	sg.				archaic
 5	t'	ti	pronoun		sg.	2			elision
 5	avvicini	avvicinare	verb		sg.	2	present	subjunctive	
 6	e	e	conjunction						
@@ -90,10 +90,10 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 11	vai	andare	verb		sg.	2	present	indicative	
 12	per	per	preposition						
 12	carità	carità	noun	f.	sg.				
-12	ne	noi	pronoun		pl.	1			archaic
+12	ne	ci	pronoun		pl.	1			archaic
 12	consola	consolare	verb		sg.	2	present	imperative	
 12	e	e	conjunction						
-12	ne	noi	pronoun		pl.	1			archaic
+12	ne	ci	pronoun		pl.	1			archaic
 12	ditta	dettare	verb		sg.	2	present	imperative	
 13	onde	onde	adverb						
 13	vieni	venire	verb		sg.	2	present	indicative	
@@ -293,7 +293,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 39	mal	male	adjective	m.	sg.				apocope
 39	uso	uso	noun	m.	sg.				
 39	che	che	pronoun						relative
-39	li	lo	pronoun	m.	pl.				
+39	li	li	pronoun	m.	pl.				
 39	fruga	frugare	verb		sg.	3	present	indicative	
 40	ond'	onde	conjunction						elision
 40	hanno	avere	verb		pl.	3	present	indicative	
@@ -311,7 +311,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 42	par	parere	verb		sg.	3	present	indicative	apocope
 42	che	che	conjunction						
 42	Circe	Circe	noun	f.	sg.				
-42	li	lo	pronoun	m.	pl.				
+42	li	li	pronoun	m.	pl.				
 42	avesse	avere	verb		sg.	3	imperfect	subjunctive	
 42	in	in	preposition						
 42	pastura	pastura	noun	f.	sg.				
@@ -392,7 +392,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	temono	temere	verb		pl.	3	present	indicative	
 54	ingegno	ingegno	noun	m.	sg.				
 54	che	che	pronoun		sg.				relative
-54	le	lo	pronoun	f.	pl.				
+54	le	le	pronoun	f.	pl.				
 54	occùpi	occupare	verb		sg.	3	present	subjunctive	
 55	Né	né	conjunction						
 55	lascerò	lasciare	verb		sg.	1	future	indicative	
@@ -436,7 +436,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 60	fiume	fiume	noun	m.	sg.				
 60	e	e	conjunction						
 60	tutti	tutto	adjective	m.	pl.				
-60	li	lo	pronoun	m.	pl.				
+60	li	li	pronoun	m.	pl.				
 60	sgomenta	sgomentare	verb		sg.	3	present	indicative	
 61	Vende	vendere	verb		sg.	3	present	indicative	
 61	la	lo	article	f.	sg.				
@@ -445,7 +445,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	essendo	essere	verb					gerund	
 61	viva	vivo	adjective	f.	sg.				
 62	poscia	poscia	adverb						archaic
-62	li	lo	pronoun	m.	pl.				
+62	li	li	pronoun	m.	pl.				
 62	ancide	ancidere	verb		sg.	3	present	indicative	archaic
 62	come	come	conjunction						
 62	antica	antico	adjective	f.	sg.				
@@ -581,7 +581,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	che	che	conjunction						
 79	Dio	Dio	noun	m.	sg.				
 79	in	in	preposition						
-79	te	tu	pronoun		sg.	2			
+79	te	te	pronoun		sg.	2			
 79	vuol	volere	verb		sg.	3	present	indicative	apocope
 79	che	che	conjunction						
 79	traluca	tralucere	verb		sg.	3	present	subjunctive	
@@ -589,7 +589,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 80	sua	suo	adjective	f.	sg.				
 80	grazia	grazia	noun	f.	sg.				
 80	non	non	adverb						
-80	ti	tu	pronoun		sg.	2			
+80	ti	ti	pronoun		sg.	2			
 80	sarò	essere	verb		sg.	1	future	indicative	
 80	scarso	scarso	adjective	m.	sg.				
 81	però	però	adverb						
@@ -752,7 +752,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	picciola	picciolo	adjective	f.	sg.				archaic
 102	gramigna	gramigna	noun	f.	sg.				
 103	Non	non	adverb						
-103	ti	te	pronoun		sg.	2			reflexive
+103	ti	ti	pronoun		sg.	2			reflexive
 103	maravigliar	maravigliarsi	verb					infinitive	apocope
 103	s'	se	conjunction						elision
 103	io	io	pronoun		sg.	1			

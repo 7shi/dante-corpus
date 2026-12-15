@@ -82,7 +82,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 11	andare	andare	noun	m.	sg.				infinitive as noun
 11	allenti	allentare	verb		sg.	3	present	subjunctive	
 12	che	che	pronoun						interrogative
-12	ti	te	pronoun		sg.	2			
+12	ti	ti	pronoun		sg.	2			
 12	fa	fare	verb		sg.	3	present	indicative	
 12	ciò	ciò	pronoun						
 12	che	che	pronoun						relative
@@ -488,7 +488,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	li	lo	article	m.	pl.				archaic
 67	altri	altro	adjective	m.	pl.				
 67	parlo	parlare	verb		sg.	1	present	indicative	
-68	ti	tu	pronoun		sg.	2			
+68	ti	ti	pronoun		sg.	2			
 68	priego	pregare	verb		sg.	1	present	indicative	
 68	se	se	conjunction						
 68	mai	mai	adverb						
@@ -505,7 +505,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 69	Carlo	Carlo	noun	m.	sg.				
 70	che	che	conjunction						
 70	tu	tu	pronoun		sg.	2			
-70	mi	me	pronoun		sg.	1			
+70	mi	mi	pronoun		sg.	1			
 70	sie	essere	verb		sg.	2	present	subjunctive	archaic
 70	di	di	preposition						
 70	tuoi	tuo	adjective	m.	pl.				
@@ -635,7 +635,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	si	si	pronoun		sg.	3			reflexive
 86	compia	compiere	verb		sg.	3	present	subjunctive	
 86	che	che	pronoun		sg.				relative
-86	ti	te	pronoun		sg.	2			
+86	ti	ti	pronoun		sg.	2			
 86	tragge	trarre	verb		sg.	3	present	subjunctive	
 86	a	a	preposition						
 86	l'	lo	article	m.	sg.				elision
@@ -680,7 +680,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	o	o	conjunction						
 91	qual	quale	adjective	f.	sg.				
 91	ventura	ventura	noun	f.	sg.				
-92	ti	tu	pronoun		sg.	2			
+92	ti	ti	pronoun		sg.	2			
 92	travïò	traviare	verb		sg.	3	remote past	indicative	
 92	sì	sì	adverb						
 92	fuor	fuori	adverb						apocope
@@ -784,7 +784,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 105	mi	mi	pronoun		sg.	1			
 105	privi	privare	verb		sg.	2	present	indicative	
 106	Tu	tu	pronoun		sg.	2			
-106	te	te	pronoun		sg.	2			reflexive
+106	te	ti	pronoun		sg.	2			reflexive
 106	ne	ne	pronoun		sg.				
 106	porti	portarsi	verb		sg.	2	present	indicative	
 106	di	di	preposition						
@@ -946,7 +946,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 126	la	la	article	f.	sg.				
 126	croce	croce	noun	f.	sg.				
 127	ch'	che	conjunction						elision
-127	i'	egli	pronoun	m.	sg.	3			elision
+127	i'	io	pronoun	m.	sg.	3			elision
 127	fe'	fare	verb		sg.	3	remote past	indicative	archaic
 127	di	di	preposition						
 127	me	me	pronoun		sg.	1			

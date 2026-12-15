@@ -14,7 +14,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 2	sparte	sparto	adjective	f.	pl.				
 3	e	e	conjunction						
 3	rende'	rendere	verb		sg.	1	remote past	indicative	apocope
-3	le	lo	pronoun	f.	pl.				clitic
+3	le	le	pronoun	f.	pl.				clitic
 3	a	a	preposition						
 3	colui	colui	pronoun	m.	sg.				
 3	ch'	che	pronoun		sg.				elision
@@ -507,7 +507,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 72	debiti	debito	adjective	m.	pl.				
 72	fregi	fregio	noun	m.	pl.				
 73	Or	ora	adverb						apocope
-73	mi	me	pronoun		sg.	1			
+73	mi	mi	pronoun		sg.	1			
 73	vien	venire	verb		sg.	3	present	indicative	apocope
 73	dietro	dietro	adverb						
 73	e	e	conjunction						
@@ -705,7 +705,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 99	cosa	cosa	noun	f.	sg.				
 99	vieta	vieto	adjective	f.	sg.				
 100	Rëa	Rea	noun	f.	sg.				
-100	la	lo	pronoun	f.	sg.	3			
+100	la	la	pronoun	f.	sg.	3			
 100	scelse	scegliere	verb		sg.	3	remote past	indicative	
 100	già	già	adverb						
 100	per	per	preposition						

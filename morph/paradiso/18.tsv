@@ -585,9 +585,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 84	cittadi	città	noun	f.	pl.				archaic
 84	e	e	conjunction						
 84	regni	regno	noun	m.	pl.				
-85	illustrami	illustrare+me	verb+pronoun		sg.	2	present	imperative	enclitic
+85	illustrami	illustrare+mi	verb+pronoun		sg.	2	present	imperative	enclitic
 85	di	di	preposition						
-85	te	tu	pronoun		sg.	2			
+85	te	te	pronoun		sg.	2			
 85	sì	sì	adverb						
 85	ch'	che	conjunction						elision
 85	io	io	pronoun		sg.	1			
@@ -682,7 +682,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 99	ch'	che	pronoun						elision
 99	a	a	preposition						
 99	sé	sé	pronoun		sg.	3			
-99	le	lo	pronoun	f.	pl.				
+99	le	le	pronoun	f.	pl.				
 99	move	muovere	verb		sg.	3	present	indicative	
 100	Poi	poi	adverb						
 100	come	come	conjunction						

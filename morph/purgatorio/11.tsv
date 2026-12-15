@@ -77,7 +77,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 11	fan	fare	verb		pl.	3	present	indicative	apocope
 11	sacrificio	sacrificio	noun	m.	sg.				
 11	a	a	preposition						
-11	te	tu	pronoun		sg.	2			
+11	te	te	pronoun		sg.	2			
 11	cantando	cantare	verb					gerund	
 11	osanna	osanna	noun	f.	sg.				
 12	così	così	adverb						
@@ -149,7 +149,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 21	lui	lui	pronoun	m.	sg.				
 21	che	che	pronoun		sg.				relative
 21	sì	sì	adverb						
-21	la	lo	pronoun	f.	sg.				
+21	la	la	pronoun	f.	sg.				
 21	sprona	spronare	verb		sg.	3	present	indicative	
 22	Quest'	questo	adjective	f.	sg.				elision
 22	ultima	ultimo	adjective	f.	sg.				
@@ -265,7 +265,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	giustizia	giustizia	noun	f.	sg.				
 37	e	e	conjunction						
 37	pietà	pietà	noun	f.	sg.				
-37	vi	voi	pronoun		pl.	2			
+37	vi	vi	pronoun		pl.	2			
 37	disgrievi	disgrievare	verb		sg.	3	present	subjunctive	
 38	tosto	tosto	adverb						
 38	sì	sì	adverb						
@@ -279,7 +279,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 39	il	il	article	m.	sg.				
 39	disio	desiderio	noun	m.	sg.				apocope
 39	vostro	vostro	adjective	m.	sg.				
-39	vi	voi	pronoun		pl.	2			
+39	vi	vi	pronoun		pl.	2			
 39	lievi	lievare	verb		sg.	3	present	subjunctive	
 40	mostrate	mostrare	verb		pl.	2	present	imperative	
 40	da	da	preposition						
@@ -549,12 +549,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 75	il	il	article	m.	sg.				
 75	peso	peso	noun	m.	sg.				
 75	che	che	pronoun		sg.				relative
-75	li	lo	pronoun	m.	pl.				
+75	li	li	pronoun	m.	pl.				
 75	'mpaccia	impacciare	verb		sg.	3	present	indicative	elision
 76	e	e	conjunction						
-76	videmi	vedere+me	verb+pronoun		sg.	3	remote past	indicative	contraction
+76	videmi	vedere+mi	verb+pronoun		sg.	3	remote past	indicative	contraction
 76	e	e	conjunction						
-76	conobbemi	conoscere+me	verb+pronoun		sg.	3	remote past	indicative	contraction
+76	conobbemi	conoscere+mi	verb+pronoun		sg.	3	remote past	indicative	contraction
 76	e	e	conjunction						
 76	chiamava	chiamare	verb		sg.	3	imperfect	indicative	
 77	tenendo	tenere	verb					gerund	
@@ -864,7 +864,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	va	andare	verb		sg.	3	present	indicative	
 116	e	e	conjunction						
 116	quei	colui	pronoun	m.	sg.				archaic
-116	la	lo	pronoun	f.	sg.				
+116	la	la	pronoun	f.	sg.				
 116	discolora	discolorare	verb		sg.	3	present	indicative	
 117	per	per	preposition						
 117	cui	cui	pronoun						relative
@@ -1043,7 +1043,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 141	chiosarlo	chiosare+lo	verb+pronoun					infinitive	clitic
 142	Quest'	questo	adjective	f.	sg.				elision
 142	opera	opera	noun	f.	sg.				
-142	li	lo	pronoun	m.	pl.				
+142	li	gli	pronoun	m.	pl.				
 142	tolse	togliere	verb		sg.	3	remote past	indicative	
 142	quei	quello	adjective	m.	pl.				
 142	confini	confine	noun	m.	pl.				

@@ -149,7 +149,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 22	la	lo	article	f.	sg.				
 22	via	via	noun	f.	sg.				
 22	lunga	lungo	adjective	f.	sg.				
-22	ne	noi	pronoun		pl.	1			archaic
+22	ne	ci	pronoun		pl.	1			archaic
 22	sospigne	sospingere	verb		sg.	3	present	subjunctive	
 23	Così	così	adverb						
 23	si	si	pronoun		sg.	3			reflexive
@@ -512,7 +512,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 75	de	di	preposition						archaic
 75	li	lo	article	m.	pl.				archaic
 75	altri	altro	adjective	m.	pl.				
-75	li	lo	pronoun	m.	pl.				
+75	li	li	pronoun	m.	pl.				
 75	diparte	dipartire	verb		sg.	3	present	indicative	
 76	E	e	conjunction						
 76	quelli	quello	pronoun	m.	pl.				
@@ -536,7 +536,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 78	ciel	cielo	noun	m.	sg.				apocope
 78	che	che	pronoun		sg.				relative
 78	sì	sì	adverb						
-78	li	lo	pronoun	m.	pl.				
+78	li	li	pronoun	m.	pl.				
 78	avanza	avanzare	verb		sg.	3	present	indicative	
 79	Intanto	intanto	adverb						
 79	voce	voce	noun	f.	sg.				
@@ -898,7 +898,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 133	miran	mirare	verb		pl.	3	present	indicative	apocope
 133	tutti	tutto	adjective	m.	pl.				
 133	onor	onore	noun	m.	sg.				apocope
-133	li	lo	pronoun	m.	pl.	3			
+133	li	gli	pronoun	m.	pl.	3			
 133	fanno	fare	verb		pl.	3	present	indicative	
 134	quivi	quivi	adverb						
 134	vid'	vedere	verb		sg.	1	remote past	indicative	apocope
@@ -913,7 +913,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 135	altri	altro	adjective	m.	pl.				
 135	più	più	adverb						
 135	presso	presso	adverb						
-135	li	lo	pronoun	m.	pl.	3			
+135	li	gli	pronoun	m.	pl.	3			
 135	stanno	stare	verb		pl.	3	present	indicative	
 136	Democrito	Democrito	noun	m.	sg.				
 136	che	che	pronoun						

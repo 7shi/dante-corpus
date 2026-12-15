@@ -82,7 +82,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 12	veramente	veramente	adverb						
 12	quand'	quando	conjunction						elision
 12	io	io	pronoun		sg.	1			
-12	t'	tu	pronoun		sg.	2			elision
+12	t'	ti	pronoun		sg.	2			elision
 12	odo	udire	verb		sg.	1	present	indicative	
 13	Tu	tu	pronoun		sg.	2			
 13	dei	dovere	verb		sg.	2	present	indicative	archaic
@@ -99,7 +99,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 14	arcivescovo	arcivescovo	noun	m.	sg.				
 14	Ruggieri	Ruggieri	proper noun	m.	sg.				
 15	or	ora	adverb						apocope
-15	ti	te	pronoun		sg.	2			
+15	ti	ti	pronoun		sg.	2			
 15	dirò	dire	verb		sg.	1	future	indicative	
 15	perché	perché	conjunction						
 15	i	io	pronoun		sg.	1			archaic
@@ -453,7 +453,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	carni	carne	noun	f.	pl.				
 63	e	e	conjunction						
 63	tu	tu	pronoun		sg.	2			
-63	le	lo	pronoun	f.	pl.				
+63	le	le	pronoun	f.	pl.				
 63	spoglia	spogliare	verb		sg.	2	present	indicative	archaic
 64	Queta'	quetare	verb		sg.	1	remote past	indicative	apocope
 64	mi	mi	pronoun		sg.	1			reflexive
@@ -476,7 +476,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 66	terra	terra	noun	f.	sg.				
 66	perché	perché	conjunction						
 66	non	non	adverb						
-66	t'	tu	pronoun		sg.	2			elision
+66	t'	ti	pronoun		sg.	2			elision
 66	apristi	aprire	verb		sg.	2	remote past	indicative	
 67	Poscia	poscia	adverb						
 67	che	che	conjunction						
@@ -535,7 +535,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	e	e	conjunction						
 74	due	due	numeral		pl.				
 74	dì	dì	noun	m.	pl.				
-74	li	lo	pronoun	m.	pl.				
+74	li	li	pronoun	m.	pl.				
 74	chiamai	chiamare	verb		sg.	1	remote past	indicative	
 74	poi	poi	adverb						
 74	che	che	conjunction						
@@ -592,7 +592,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 81	i	il	article	m.	pl.				
 81	vicini	vicino	noun	m.	pl.				
 81	a	a	preposition						
-81	te	tu	pronoun		sg.	2			
+81	te	te	pronoun		sg.	2			
 81	punir	punire	verb					infinitive	apocope
 81	son	essere	verb		pl.	3	present	indicative	apocope
 81	lenti	lento	adjective	m.	pl.				
@@ -629,7 +629,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	d'	di	preposition						elision
 86	aver	avere	verb					infinitive	apocope
 86	tradita	tradire	verb	f.	sg.		past	participle	
-86	te	tu	pronoun		sg.	2			
+86	te	te	pronoun		sg.	2			
 86	de	di	preposition						archaic
 86	le	le	article	f.	pl.				
 86	castella	castello	noun	f.	pl.				archaic
@@ -775,7 +775,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 106	dove	dove	adverb						
 107	di	di	preposition						
 107	ciò	ciò	pronoun		sg.				
-107	ti	tu	pronoun		sg.	2			
+107	ti	ti	pronoun		sg.	2			
 107	farà	fare	verb		sg.	3	future	indicative	
 107	l'	lo	article	m.	sg.				elision
 107	occhio	occhio	noun	m.	sg.				
@@ -844,16 +844,16 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 115	vuo'	volere	verb		sg.	2	present	indicative	apocope
 115	ch'	che	conjunction						elision
 115	i'	io	pronoun		sg.	1			apocope
-115	ti	te	pronoun		sg.	2			
+115	ti	ti	pronoun		sg.	2			
 115	sovvegna	sovvenire	verb		sg.	1	present	subjunctive	
-116	dimmi	dire+me	verb+pronoun		sg.	2	present	imperative	contraction
+116	dimmi	dire+mi	verb+pronoun		sg.	2	present	imperative	contraction
 116	chi	chi	pronoun		sg.				
 116	se'	essere	verb		sg.	2	present	indicative	apocope
 116	e	e	conjunction						
 116	s'	se	conjunction						elision
 116	io	io	pronoun		sg.	1			
 116	non	non	adverb						
-116	ti	te	pronoun		sg.	2			
+116	ti	ti	pronoun		sg.	2			
 116	disbrigo	disbrigare	verb		sg.	1	present	indicative	
 117	al	a+il	preposition+article	m.	sg.				contraction
 117	fondo	fondo	noun	m.	sg.				
@@ -861,7 +861,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 117	la	la	article	f.	sg.				
 117	ghiaccia	ghiaccia	noun	f.	sg.				
 117	ir	ire	verb					infinitive	archaic
-117	mi	me	pronoun		sg.	1			
+117	mi	mi	pronoun		sg.	1			
 117	convegna	convenire	verb		sg.	3	present	indicative	
 118	Rispuose	rispondere	verb		sg.	3	remote past	indicative	
 118	adunque	adunque	adverb						archaic
@@ -924,7 +924,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 126	ch'	che	conjunction						elision
 126	Atropòs	Atropo	noun	f.	sg.				
 126	mossa	mosso	adjective	f.	sg.				
-126	le	lo	pronoun	f.	sg.				
+126	le	le	pronoun	f.	sg.				
 126	dea	dare	verb		sg.	3	present	subjunctive	apocope
 127	E	e	conjunction						
 127	perché	perché	conjunction						

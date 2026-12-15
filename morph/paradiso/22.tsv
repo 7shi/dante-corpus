@@ -70,7 +70,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 9	buon	buono	adjective	m.	sg.				apocope
 9	zelo	zelo	noun	m.	sg.				
 10	Come	come	adverb						
-10	t'	tu	pronoun		sg.	2			elision
+10	t'	ti	pronoun		sg.	2			elision
 10	avrebbe	avere	verb		sg.	3	present	conditional	
 10	trasmutato	trasmutare	verb	m.	sg.		past	participle	
 10	il	il	article	m.	sg.				
@@ -86,7 +86,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 12	che	che	conjunction						
 12	'l	il	article	m.	sg.				elision
 12	grido	grido	noun	m.	sg.				
-12	t'	tu	pronoun		sg.	2			elision
+12	t'	ti	pronoun		sg.	2			elision
 12	ha	avere	verb		sg.	3	present	indicative	
 12	mosso	muovere	verb	m.	sg.		past	participle	
 12	cotanto	cotanto	adverb						archaic
@@ -99,7 +99,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 13	prieghi	preghiera	noun	m.	pl.				archaic
 13	suoi	suo	adjective	m.	pl.				
 14	già	già	adverb						
-14	ti	tu	pronoun		sg.	2			
+14	ti	ti	pronoun		sg.	2			
 14	sarebbe	essere	verb		sg.	3	present	conditional	
 14	nota	noto	adjective	f.	sg.				
 14	la	il	article	f.	sg.				
@@ -245,7 +245,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 35	alto	alto	adjective	m.	sg.				
 35	fine	fine	noun	m.	sg.				
 35	io	io	pronoun		sg.	1			
-35	ti	te	pronoun		sg.	2			
+35	ti	ti	pronoun		sg.	2			
 35	farò	fare	verb		sg.	1	future	indicative	
 35	risposta	risposta	noun	f.	sg.				
 36	pur	pure	adverb						apocope
@@ -254,7 +254,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	da	da	preposition						
 36	che	che	pronoun		sg.				
 36	sì	così	adverb						archaic
-36	ti	te	pronoun		sg.	2			
+36	ti	ti	pronoun		sg.	2			
 36	riguarde	riguardare	verb		sg.	3	present	indicative	archaic
 37	Quel	quello	adjective	m.	sg.				
 37	monte	monte	noun	m.	sg.				
@@ -285,7 +285,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 40	io	io	pronoun		sg.	1			
 40	che	che	pronoun						
 40	sù	su	adverb						
-40	vi	voi	pronoun		pl.	2			
+40	vi	vi	pronoun		pl.	2			
 40	portai	portare	verb		sg.	1	remote past	indicative	
 40	prima	prima	adverb						
 41	lo	lo	article	m.	sg.				archaic
@@ -410,12 +410,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 57	di	di	preposition						
 57	possanza	possanza	noun	f.	sg.				
 58	Però	però	adverb						
-58	ti	te	pronoun		sg.	2			clitic
+58	ti	ti	pronoun		sg.	2			clitic
 58	priego	pregare	verb		sg.	1	present	indicative	
 58	e	e	conjunction						
 58	tu	tu	pronoun		sg.	2			
 58	padre	padre	noun	m.	sg.				
-58	m'	me	pronoun		sg.	1			elision
+58	m'	mi	pronoun		sg.	1			elision
 58	accerta	accertare	verb		sg.	2	present	imperative	
 59	s'	se	conjunction						elision
 59	io	io	pronoun		sg.	1			
@@ -425,7 +425,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 59	grazia	grazia	noun	f.	sg.				
 59	ch'	che	conjunction						elision
 59	io	io	pronoun		sg.	1			
-60	ti	te	pronoun		sg.	2			clitic
+60	ti	ti	pronoun		sg.	2			clitic
 60	veggia	vedere	verb		sg.	1	present	subjunctive	
 60	con	con	preposition						
 60	imagine	immagine	noun	f.	sg.				archaic
@@ -491,13 +491,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 69	così	così	adverb						
 69	dal	da+il	preposition+article	m.	sg.				contraction
 69	viso	viso	noun	m.	sg.				
-69	ti	tu	pronoun		sg.	2			
+69	ti	ti	pronoun		sg.	2			
 69	s'	si	pronoun		sg.				elision
 69	invola	involare	verb		sg.	3	present	indicative	
 70	Infin	infine	adverb						apocope
 70	là	là	adverb						
 70	sù	su	adverb						
-70	la	lo	pronoun	f.	sg.	3			
+70	la	la	pronoun	f.	sg.	3			
 70	vide	vedere	verb		sg.	3	remote past	indicative	
 70	il	il	article	m.	sg.				
 70	patriarca	patriarca	noun	m.	sg.				
@@ -680,7 +680,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	'l	il	article	m.	sg.				elision
 96	soccorso	soccorso	noun	m.	sg.				
 97	Così	così	adverb						
-97	mi	me	pronoun		sg.	1			
+97	mi	mi	pronoun		sg.	1			
 97	disse	dire	verb		sg.	3	remote past	indicative	
 97	e	e	conjunction						
 97	indi	indi	adverb						
@@ -1003,7 +1003,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 141	per	per	preposition						
 141	che	che	conjunction						
 141	già	già	adverb						
-141	la	lo	pronoun	f.	sg.				
+141	la	la	pronoun	f.	sg.				
 141	credetti	credere	verb		sg.	1	remote past	indicative	
 141	rara	raro	adjective	f.	sg.				
 141	e	e	conjunction						

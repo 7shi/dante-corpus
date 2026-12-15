@@ -40,7 +40,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 6	che	che	conjunction						
 6	morte	morte	noun	f.	sg.				
 6	tempo	tempo	noun	m.	sg.				
-6	li	lo	pronoun	m.	sg.				archaic
+6	li	gli	pronoun	m.	sg.				archaic
 6	prescriba	prescrivere	verb		sg.	3	present	subjunctive	
 7	ponete	porre	verb		pl.	2	present	imperative	
 7	mente	mente	noun	f.	sg.				
@@ -256,7 +256,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	e	e	conjunction						
 37	gravi	grave	adjective	m.	pl.				
 38	come	come	adverb						
-38	ti	tu	pronoun		sg.	2			
+38	ti	ti	pronoun		sg.	2			
 38	piace	piacere	verb		sg.	3	present	indicative	
 38	intorno	intorno	adverb						
 38	de	di	preposition						archaic
@@ -467,7 +467,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 68	bene	bene	adverb						
 68	intendi	intendere	verb		sg.	2	present	indicative	
 68	perché	perché	conjunction						
-68	la	lo	pronoun	f.	sg.				
+68	la	la	pronoun	f.	sg.				
 68	ripuose	riporre	verb		sg.	3	remote past	indicative	
 69	tra	tra	preposition						
 69	le	lo	article	f.	pl.				
@@ -484,7 +484,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 70	profonde	profondo	adjective	f.	pl.				
 70	cose	cosa	noun	f.	pl.				
 71	che	che	pronoun	f.	pl.				relative
-71	mi	me	pronoun		sg.	1			
+71	mi	mi	pronoun		sg.	1			
 71	largiscon	largire	verb		pl.	3	present	indicative	apocope
 71	qui	qui	adverb						
 71	la	lo	article	f.	sg.				
@@ -625,7 +625,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 90	si	si	pronoun		sg.	3			reflexive
 90	fonda	fondare	verb		sg.	3	present	indicative	
 91	onde	onde	adverb						
-91	ti	te	pronoun		sg.	2			
+91	ti	ti	pronoun		sg.	2			
 91	venne	venire	verb		sg.	3	remote past	indicative	
 91	E	e	conjunction						
 91	io	io	pronoun		sg.	1			
@@ -652,7 +652,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 94	è	essere	verb		sg.	3	present	indicative	
 94	silogismo	silogismo	noun	m.	sg.				
 94	che	che	pronoun		sg.				relative
-94	la	lo	pronoun	f.	sg.	3			direct object
+94	la	la	pronoun	f.	sg.	3			direct object
 94	m'	mi	pronoun		sg.	1			elision
 94	ha	avere	verb		sg.	3	present	indicative	
 94	conchiusa	conchiudere	verb	f.	sg.		past	participle	
@@ -678,7 +678,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 98	proposizion	proposizione	noun	f.	sg.				apocope
 98	che	che	pronoun						relative
 98	così	così	adverb						
-98	ti	te	pronoun		sg.	2			
+98	ti	ti	pronoun		sg.	2			
 98	conchiude	conchiudere	verb		sg.	3	present	indicative	
 99	perché	perché	conjunction						
 99	l'	la	pronoun	f.	sg.				elision
@@ -727,7 +727,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 105	provarsi	provare+si	verb+pronoun					infinitive	reflexive
 105	non	non	adverb						
 105	altri	altro	pronoun	m.	pl.				
-105	il	il	pronoun	m.	sg.				
+105	il	lo	pronoun	m.	sg.				
 105	ti	ti	pronoun		sg.	2			
 105	giura	giurare	verb		sg.	3	present	indicative	
 106	Se	se	conjunction						
@@ -826,7 +826,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 119	mente	mente	noun	f.	sg.				
 119	la	lo	article	f.	sg.				
 119	bocca	bocca	noun	f.	sg.				
-119	t'	tu	pronoun		sg.	2			elision
+119	t'	ti	pronoun		sg.	2			elision
 119	aperse	aprire	verb		sg.	3	remote past	indicative	
 120	infino	infino	adverb						
 120	a	a	preposition						
@@ -1074,5 +1074,5 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 154	sì	sì	adverb						
 154	nel	in+il	preposition+article	m.	sg.				contraction
 154	dir	dire	noun	m.	sg.				apocope
-154	li	lo	pronoun	m.	sg.	3			archaic
+154	li	gli	pronoun	m.	sg.	3			archaic
 154	piacqui	piacere	verb		sg.	1	remote past	indicative	

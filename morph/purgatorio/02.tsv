@@ -34,7 +34,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 5	le	il	article	f.	pl.				
 5	Bilance	bilancia	noun	f.	pl.				
 6	che	che	pronoun						
-6	le	lo	pronoun	f.	pl.				
+6	le	le	pronoun	f.	pl.				
 6	caggion	cacciare	verb		pl.	3	present	indicative	apocope
 6	di	di	preposition						
 6	man	mano	noun	f.	sg.				apocope
@@ -739,7 +739,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 106	nuova	nuovo	adjective	f.	sg.				
 106	legge	legge	noun	f.	sg.				
 106	non	non	adverb						
-106	ti	tu	pronoun		sg.	2			
+106	ti	ti	pronoun		sg.	2			
 106	toglie	togliere	verb		sg.	3	present	indicative	
 107	memoria	memoria	noun	f.	sg.				
 107	o	o	conjunction						
@@ -749,7 +749,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 107	amoroso	amoroso	adjective	m.	sg.				
 107	canto	canto	noun	m.	sg.				
 108	che	che	pronoun						relative
-108	mi	me	pronoun		sg.	1			
+108	mi	mi	pronoun		sg.	1			
 108	solea	solere	verb		sg.	3	imperfect	indicative	apocope
 108	quetar	quietare	verb					infinitive	apocope
 108	tutte	tutto	adjective	f.	pl.				
@@ -757,7 +757,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	doglie	doglia	noun	f.	pl.				
 109	di	di	preposition						
 109	ciò	ciò	pronoun		sg.				
-109	ti	te	pronoun		sg.	2			
+109	ti	ti	pronoun		sg.	2			
 109	piaccia	piacere	verb		sg.	3	present	subjunctive	
 109	consolare	consolare	verb					infinitive	
 109	alquanto	alquanto	adverb						

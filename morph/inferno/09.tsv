@@ -5,7 +5,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 1	viltà	viltà	noun	f.	sg.				
 1	di	di	preposition						
 1	fuor	fuori	adverb						apocope
-1	mi	me	pronoun		sg.	1			
+1	mi	mi	pronoun		sg.	1			
 1	pinse	pingere	verb		sg.	3	remote past	indicative	
 2	veggendo	vedere	verb					gerund	
 2	il	il	article	m.	sg.				
@@ -184,7 +184,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	nuda	nudo	adjective	f.	sg.				
 26	ch'	che	conjunction						elision
 26	ella	ella	pronoun	f.	sg.				
-26	mi	me	pronoun		sg.	1			
+26	mi	mi	pronoun		sg.	1			
 26	fece	fare	verb		sg.	3	remote past	indicative	
 26	intrar	intrare	verb					infinitive	apocope
 26	dentr'	dentro	adverb						elision
@@ -223,7 +223,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 30	'l	il	article	m.	sg.				elision
 30	cammin	cammino	noun	m.	sg.				apocope
 30	però	però	conjunction						
-30	ti	te	pronoun		sg.	2			
+30	ti	ti	pronoun		sg.	2			
 30	fa	fare	verb		sg.	3	present	indicative	
 30	sicuro	sicuro	adjective	m.	sg.				
 31	Questa	questo	adjective	f.	sg.				
@@ -421,7 +421,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 58	ed	e	conjunction						euphonic
 58	elli	elli	pronoun	m.	sg.
 58	stessi	stesso	adjective	m.	pl.				
-59	mi	me	pronoun		sg.	1			clitic
+59	mi	mi	pronoun		sg.	1			clitic
 59	volse	volgere	verb		sg.	3	remote past	indicative	
 59	e	e	conjunction						
 59	non	non	adverb						
@@ -437,7 +437,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 60	sue	suo	adjective	f.	pl.				
 60	ancor	ancora	adverb						apocope
 60	non	non	adverb						
-60	mi	me	pronoun		sg.	1			clitic
+60	mi	mi	pronoun		sg.	1			clitic
 60	chiudessi	chiudere	verb		sg.	1	imperfect	subjunctive	
 61	O	O	interjection						
 61	voi	voi	pronoun		pl.	2			
@@ -633,7 +633,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	esso	esso	pronoun	m.	sg.				
 88	Ahi	ahi	interjection						
 88	quanto	quanto	adverb						
-88	mi	me	pronoun		sg.	1			
+88	mi	mi	pronoun		sg.	1			
 88	parea	parere	verb		sg.	3	imperfect	indicative	archaic
 88	pien	pieno	adjective	m.	sg.				apocope
 88	di	di	preposition						
@@ -748,7 +748,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 103	di	di	preposition						
 103	colui	colui	pronoun	m.	sg.				
 103	che	che	pronoun		sg.				
-103	li	lo	pronoun	m.	sg.				
+103	li	gli	pronoun	m.	sg.				
 103	è	essere	verb		sg.	3	present	indicative	
 103	davante	davante	adverb						
 104	e	e	conjunction						
@@ -765,7 +765,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 105	parole	parola	noun	f.	pl.				
 105	sante	santo	adjective	f.	pl.				
 106	Dentro	dentro	adverb						
-106	li	lo	pronoun	m.	pl.				
+106	li	gli	pronoun	m.	pl.				
 106	'ntrammo	entrare	verb		pl.	1	remote past	indicative	elision
 106	sanz'	senza	preposition						elision
 106	alcuna	alcuno	adjective	f.	sg.				

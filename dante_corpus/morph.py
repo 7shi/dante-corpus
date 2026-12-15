@@ -105,7 +105,8 @@ def feature_violations(row: "MorphRow") -> list[str]:
       requires: finite moods `person` + `number` and no `gender`; infinitive/gerund none; a
       participle `number`, no `person`, and `gender` unless present. On a fused token these are
       the **verbal host's** features — an enclitic's are derived by `clitic_features`;
-    - a non-verbal row carries no `mood`/`tense`.
+    - a non-verbal row carries no `mood`/`tense`;
+    - pronoun lemmas follow the clitic-form convention (`pronoun_lemma_violations`).
 
     Rows flagged `FOREIGN` (not Italian) are exempt from every check but the `pos` vocabulary.
     """
@@ -117,6 +118,7 @@ def feature_violations(row: "MorphRow") -> list[str]:
         return problems
     if len(parts) > 1 and len(pos_parts(row.lemma)) != len(parts):
         problems.append(f"lemma={row.lemma!r} has not {len(parts)} components like pos={row.pos!r}")
+    problems.extend(pronoun_lemma_violations(row))
     if not is_verbal(row.pos):
         if row.mood or row.tense:
             problems.append(f"mood/tense={row.mood!r}/{row.tense!r} on non-verb pos={row.pos!r}")
@@ -146,7 +148,55 @@ def feature_violations(row: "MorphRow") -> list[str]:
     return problems
 
 
-# Closed-class clitic and pronoun-component lemmas -> lexical (person, number, gender). A fused
+# Pronoun lemma convention (clitic form). An atonic clitic is lemmatized to its canonical clitic
+# form, whatever its surface allomorph: `m'`/`me` (in `me ne`) -> `mi`, `te lo` -> `ti`,
+# `se ne` -> `si`, `ce`/`ve` -> `ci`/`vi`, Dante's dative `li`/`i` -> `gli`, accusative `il` -> `lo`,
+# `ne` meaning *us* -> `ci`. A tonic oblique keeps its own form (`me`, `te`, `sé`, `noi`, `voi`,
+# also in `meco` = `me+con`), and a subject pronoun its nominative (`io`, `tu`, `egli`). Person and
+# case are therefore not in the lemma: `clitic_features` and `case/` supply them.
+ATONIC_CLITIC_LEMMAS = frozenset({"mi", "ti", "ci", "vi", "si", "lo", "la", "li", "le", "gli",
+                                  "ne", "loro"})
+_ATONIC_ONLY = frozenset({"mi", "ti", "ci", "vi", "si"})   # never after a preposition
+_ALLOMORPH_LEMMAS = frozenset({"ce", "ve", "se", "il"})    # surface variants, never a lemma
+# Standalone surfaces whose lemma the form alone decides (elided forms without the apostrophe).
+_SURFACE_LEMMA = {"mi": "mi", "m": "mi", "ti": "ti", "t": "ti", "si": "si", "s": "si",
+                  "vi": "vi", "v": "vi", "lo": "lo", "la": "la", "gli": "gli"}
+
+
+def pronoun_lemma_violations(row: "MorphRow") -> list[str]:
+    """Departures of a row's `pronoun` lemma components from the clitic-form convention.
+
+    - a fused component next to a preposition (`meco` = `me+con`) is tonic, so not `mi`/`ti`/
+      `ci`/`vi`/`si`; any other fused component (`dimmi` = `dire+mi`, `gliel'` = `gli+lo`) is an
+      atonic clitic, so one of `ATONIC_CLITIC_LEMMAS`;
+    - a standalone token whose surface decides it (`mi`, `m'`, `ti`, `si`, `vi`, `lo`, `la`,
+      `gli`) has that clitic as its lemma;
+    - no component is a surface allomorph (`ce`, `ve`, `se`, `il`).
+    """
+    parts, lemmas = pos_parts(row.pos), pos_parts(row.lemma)
+    if "pronoun" not in parts or len(parts) != len(lemmas):
+        return []
+    problems: list[str] = []
+    for j, (part, lemma) in enumerate(zip(parts, lemmas)):
+        if part != "pronoun":
+            continue
+        if lemma in _ALLOMORPH_LEMMAS:
+            problems.append(f"pronoun lemma {lemma!r} is a surface allomorph")
+        elif len(parts) > 1:
+            near_prep = any(0 <= x < len(parts) and parts[x] == "preposition" for x in (j - 1, j + 1))
+            if near_prep and lemma in _ATONIC_ONLY:
+                problems.append(f"pronoun lemma {lemma!r} is atonic next to a preposition")
+            elif not near_prep and lemma not in ATONIC_CLITIC_LEMMAS:
+                problems.append(f"enclitic lemma {lemma!r} is not a clitic form")
+        else:
+            expected = _SURFACE_LEMMA.get(row.word.lower().replace("’", "'").strip("'"))
+            if expected and lemma != expected:
+                problems.append(f"pronoun lemma {lemma!r} for {row.word!r} (expected {expected!r})")
+    return problems
+
+
+# Closed-class clitic and pronoun-component lemmas (clitic-form convention, see
+# `pronoun_lemma_violations`) -> lexical (person, number, gender). A fused
 # token's stored features are its verbal host's (`feature_violations`); its enclitics' features
 # are recovered from the decomposed lemma here instead of from extra columns. Readings the form
 # leaves open stay empty: reflexive `si`/`sé` takes its antecedent's number, `ne` is partitive or
@@ -154,15 +204,15 @@ def feature_violations(row: "MorphRow") -> list[str]:
 _CLITIC_FEATURES: dict[str, tuple[str, str, str]] = {
     "mi": ("1", "sg.", ""), "me": ("1", "sg.", ""),
     "ti": ("2", "sg.", ""), "te": ("2", "sg.", ""),
-    "ci": ("1", "pl.", ""), "ce": ("1", "pl.", ""), "noi": ("1", "pl.", ""),
-    "vi": ("2", "pl.", ""), "ve": ("2", "pl.", ""), "voi": ("2", "pl.", ""),
-    "lo": ("3", "sg.", "m."), "il": ("3", "sg.", "m."), "esso": ("3", "sg.", "m."),
+    "ci": ("1", "pl.", ""), "noi": ("1", "pl.", ""),
+    "vi": ("2", "pl.", ""), "voi": ("2", "pl.", ""),
+    "lo": ("3", "sg.", "m."), "esso": ("3", "sg.", "m."),
     "la": ("3", "sg.", "f."),
     "gli": ("3", "sg.", "m."),
     "li": ("3", "pl.", "m."),
     "le": ("3", "pl.", "f."),
     "loro": ("3", "pl.", ""),
-    "si": ("3", "", ""), "se": ("3", "", ""), "sé": ("3", "", ""),
+    "si": ("3", "", ""), "sé": ("3", "", ""),
     "ne": ("", "", ""),
 }
 
@@ -178,7 +228,7 @@ def clitic_features(lemma_part: str, case: str = "") -> tuple[str, str, str]:
     or `ne` (adverbial *there*, *thence*) also gives empty features.
     """
     part = lemma_part.strip().lower()
-    if part in ("ci", "ce", "vi", "ve", "ne") and case in _NON_PERSONAL_CASES:
+    if part in ("ci", "vi", "ne") and case in _NON_PERSONAL_CASES:
         return ("", "", "")
     return _CLITIC_FEATURES.get(part, ("", "", ""))
 

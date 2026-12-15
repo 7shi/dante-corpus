@@ -216,7 +216,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 31	figliuol	figliuolo	noun	m.	sg.				apocope
 31	mio	mio	adjective	m.	sg.				
 31	non	non	adverb						
-31	ti	te	pronoun		sg.	2			
+31	ti	ti	pronoun		sg.	2			
 31	dispiaccia	dispiacere	verb		sg.	3	present	indicative	
 32	se	se	conjunction						
 32	Brunetto	Brunetto	proper noun	m.	sg.				
@@ -280,7 +280,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 40	va	andare	verb		sg.	3	present	indicative	
 40	oltre	oltre	adverb						
 40	i'	io	pronoun		sg.	1			apocope
-40	ti	te	pronoun		sg.	2			
+40	ti	ti	pronoun		sg.	2			
 40	verrò	venire	verb		sg.	1	future	indicative	
 40	a'	a+i	preposition+article	m.	pl.				contraction
 40	panni	panno	noun	m.	pl.				
@@ -331,7 +331,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	dì	dì	noun	m.	sg.				
 47	qua	qua	adverb						
 47	giù	giù	adverb						
-47	ti	te	pronoun		sg.	2			clitic
+47	ti	ti	pronoun		sg.	2			clitic
 47	mena	menare	verb		sg.	3	present	indicative	
 48	e	e	conjunction						
 48	chi	chi	pronoun		sg.				
@@ -367,7 +367,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	Pur	pur	adverb						
 52	ier	ieri	adverb						apocope
 52	mattina	mattina	noun	f.	sg.				
-52	le	lo	pronoun	f.	pl.				
+52	le	le	pronoun	f.	pl.				
 52	volsi	volgere	verb		sg.	1	remote past	indicative	
 52	le	il	article	f.	pl.				
 52	spalle	spalla	noun	f.	pl.				
@@ -421,7 +421,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 59	il	il	article	m.	sg.				
 59	cielo	cielo	noun	m.	sg.				
 59	a	a	preposition						
-59	te	tu	pronoun		sg.	2			
+59	te	te	pronoun		sg.	2			
 59	così	così	adverb						
 59	benigno	benigno	adjective	m.	sg.				
 60	dato	dare	verb	m.	sg.		past	participle	
@@ -476,7 +476,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	fama	fama	noun	f.	sg.				
 67	nel	in+il	preposition+article	m.	sg.				contraction
 67	mondo	mondo	noun	m.	sg.				
-67	li	lo	pronoun	m.	pl.				
+67	li	li	pronoun	m.	pl.				
 67	chiama	chiamare	verb		sg.	3	present	indicative	
 67	orbi	orbo	adjective	m.	pl.				
 68	gent'	gente	noun	f.	sg.				apocope
@@ -498,7 +498,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 70	fortuna	fortuna	noun	f.	sg.				
 70	tanto	tanto	adverb						
 70	onor	onore	noun	m.	sg.				apocope
-70	ti	te	pronoun		sg.	2			
+70	ti	ti	pronoun		sg.	2			
 70	serba	serbare	verb		sg.	3	present	indicative	
 71	che	che	conjunction						
 71	l'	la	article	f.	sg.				elision
@@ -656,7 +656,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	vogl'	volere	verb		sg.	1	present	indicative	elision
 91	io	io	pronoun		sg.	1			
 91	che	che	conjunction						
-91	vi	voi	pronoun		pl.	2			
+91	vi	vi	pronoun		pl.	2			
 91	sia	essere	verb		sg.	3	present	subjunctive	
 91	manifesto	manifesto	adjective	m.	sg.				
 92	pur	pur	adverb						
@@ -718,7 +718,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 99	Bene	bene	adverb						
 99	ascolta	ascoltare	verb		sg.	3	present	indicative	
 99	chi	chi	pronoun						
-99	la	lo	pronoun	f.	sg.				
+99	la	la	pronoun	f.	sg.				
 99	nota	notare	verb		sg.	3	present	indicative	
 100	Né	né	conjunction						
 100	per	per	preposition						

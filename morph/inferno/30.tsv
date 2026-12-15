@@ -196,7 +196,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 29	che	che	conjunction						
 29	tirando	tirare	verb					gerund	
 30	grattar	grattare	verb					infinitive	apocope
-30	li	lo	pronoun	m.	sg.	3			archaic
+30	li	li	pronoun	m.	sg.	3			archaic
 30	fece	fare	verb		sg.	3	remote past	indicative	
 30	il	il	article	m.	sg.				
 30	ventre	ventre	noun	m.	sg.				
@@ -230,14 +230,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 34	l'	il	article	m.	sg.				elision
 34	altro	altro	adjective	m.	sg.				
 34	non	non	adverb						
-34	ti	tu	pronoun		sg.	2			
+34	ti	ti	pronoun		sg.	2			
 34	ficchi	ficcare	verb		sg.	3	present	subjunctive	
 35	li	lo	article	m.	pl.				archaic
 35	denti	dente	noun	m.	pl.				
 35	a	a	preposition						
 35	dosso	dosso	noun	m.	sg.				
 35	non	non	adverb						
-35	ti	tu	pronoun		sg.	2			
+35	ti	ti	pronoun		sg.	2			
 35	sia	essere	verb		sg.	3	present	subjunctive	
 35	fatica	fatica	noun	f.	sg.				
 36	a	a	preposition						
@@ -671,7 +671,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 93	destri	destro	adjective	m.	pl.				
 93	confini	confine	noun	m.	pl.				
 94	Qui	qui	adverb						
-94	li	lo	pronoun	m.	pl.	3			
+94	li	li	pronoun	m.	pl.	3			
 94	trovai	trovare	verb		sg.	1	remote past	indicative	
 94	e	e	conjunction						
 94	poi	poi	adverb						
@@ -732,7 +732,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	oscuro	oscuro	adjective	m.	sg.				
 102	col	con+il	preposition+article	m.	sg.				contraction
 102	pugno	pugno	noun	m.	sg.				
-102	li	lo	pronoun	m.	sg.	3			archaic
+102	li	gli	pronoun	m.	sg.	3			archaic
 102	percosse	percuotere	verb		sg.	3	remote past	indicative	
 102	l'	la	article	f.	sg.				elision
 102	epa	epa	noun	f.	sg.				archaic
@@ -746,7 +746,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 104	e	e	conjunction						
 104	mastro	maestro	noun	m.	sg.				apocope
 104	Adamo	Adamo	proper noun	m.	sg.				
-104	li	lo	pronoun	m.	sg.				archaic
+104	li	gli	pronoun	m.	sg.				archaic
 104	percosse	percuotere	verb		sg.	3	remote past	indicative	
 104	il	il	article	m.	sg.				
 104	volto	volto	noun	m.	sg.				
@@ -763,7 +763,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 106	lui	lui	pronoun	m.	sg.	3			
 106	Ancor	ancora	adverb						apocope
 106	che	che	conjunction						
-106	mi	me	pronoun		sg.	1			reflexive
+106	mi	mi	pronoun		sg.	1			reflexive
 106	sia	essere	verb		sg.	3	present	subjunctive	
 106	tolto	togliere	verb	m.	sg.		past	participle	
 107	lo	lo	article	m.	sg.				
@@ -930,7 +930,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 127	'l	il	article	m.	sg.				elision
 127	capo	capo	noun	m.	sg.				
 127	che	che	pronoun						relative
-127	ti	te	pronoun		sg.	2			
+127	ti	ti	pronoun		sg.	2			
 127	duole	dolere	verb		sg.	3	present	indicative	
 128	e	e	conjunction						
 128	per	per	preposition						
@@ -1048,14 +1048,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 144	d'	di	preposition						elision
 144	ogne	ogni	adjective		sg.				archaic
 144	trestizia	trestizia	noun	f.	sg.				archaic
-144	ti	te	pronoun		sg.	2			
+144	ti	ti	pronoun		sg.	2			
 144	disgrava	disgravare	verb		sg.	3	imperfect	indicative	
 145	E	e	conjunction						
 145	fa	fare	verb		sg.	2	present	indicative	
 145	ragion	ragione	noun	f.	sg.				apocope
 145	ch'	che	conjunction						elision
 145	io	io	pronoun		sg.	1			
-145	ti	te	pronoun		sg.	2			
+145	ti	ti	pronoun		sg.	2			
 145	sia	essere	verb		sg.	1	present	subjunctive	
 145	sempre	sempre	adverb						
 145	allato	allato	adjective	m.	sg.				
@@ -1064,7 +1064,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 146	avvien	avvenire	verb		sg.	3	present	indicative	apocope
 146	che	che	conjunction						
 146	fortuna	fortuna	noun	f.	sg.				
-146	t'	te	pronoun		sg.	2			elision
+146	t'	ti	pronoun		sg.	2			elision
 146	accoglia	accogliere	verb		sg.	3	present	subjunctive	
 147	dove	dove	adverb						
 147	sien	essere	verb		pl.	3	present	subjunctive	archaic

@@ -232,7 +232,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 31	queste	questo	adjective	f.	pl.				
 31	cose	cosa	noun	f.	pl.				
 32	non	non	adverb						
-32	ti	tu	pronoun		sg.	2			
+32	ti	ti	pronoun		sg.	2			
 32	fia	essere	verb		sg.	3	future	indicative	archaic
 32	grave	grave	adjective		sg.				
 32	ma	ma	conjunction						
@@ -242,7 +242,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	natura	natura	noun	f.	sg.				
 33	a	a	preposition						
 33	sentir	sentire	verb					infinitive	apocope
-33	ti	tu	pronoun		sg.	2			
+33	ti	ti	pronoun		sg.	2			
 33	dispuose	disporre	verb		sg.	3	remote past	indicative	
 34	Poi	poi	adverb						
 34	giunti	giunto	adjective	m.	pl.				
@@ -542,14 +542,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	mia	mio	adjective	f.	sg.				
 76	ragion	ragione	noun	f.	sg.				apocope
 76	non	non	adverb						
-76	ti	tu	pronoun		sg.	2			
+76	ti	ti	pronoun		sg.	2			
 76	disfama	disfamare	verb		sg.	3	present	indicative	
 77	vedrai	vedere	verb		sg.	2	future	indicative	
 77	Beatrice	Beatrice	noun	f.	sg.				
 77	ed	e	conjunction						euphonic variant
 77	ella	ella	pronoun	f.	sg.	3			
 77	pienamente	pienamente	adverb						
-78	ti	tu	pronoun		sg.	2			
+78	ti	ti	pronoun		sg.	2			
 78	torrà	togliere	verb		sg.	3	future	indicative	
 78	questa	questo	adjective	f.	sg.				
 78	e	e	conjunction						
@@ -645,7 +645,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	padre	padre	noun	m.	sg.				
 91	e	e	conjunction						
 91	io	io	pronoun		sg.	1			
-92	ti	te	pronoun		sg.	2			
+92	ti	ti	pronoun		sg.	2			
 92	cercavamo	cercare	verb		pl.	1	imperfect	indicative	
 92	E	e	conjunction						
 92	come	come	conjunction						
@@ -885,7 +885,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 124	m'	mi	pronoun		sg.	1			elision
 124	ascolte	ascoltare	verb		sg.	2	present	subjunctive	
 125	io	io	pronoun		sg.	1			
-125	ti	te	pronoun		sg.	2			
+125	ti	ti	pronoun		sg.	2			
 125	dirò	dire	verb		sg.	1	future	indicative	
 125	diss'	dire	verb		sg.	1	remote past	indicative	apocope
 125	io	io	pronoun		sg.	1			

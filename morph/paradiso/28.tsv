@@ -50,7 +50,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 7	se	se	conjunction						
 7	'l	il	article	m.	sg.				elision
 7	vetro	vetro	noun	m.	sg.				
-8	li	lo	pronoun	m.	sg.				
+8	li	gli	pronoun	m.	sg.				
 8	dice	dire	verb		sg.	3	present	indicative	
 8	il	il	article	m.	sg.				
 8	vero	vero	noun	m.	sg.				
@@ -308,7 +308,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	cerchio	cerchio	noun	m.	sg.				
 43	che	che	pronoun	m.	sg.				
 43	più	più	adverb						
-43	li	lo	pronoun	m.	sg.				
+43	li	gli	pronoun	m.	sg.				
 43	è	essere	verb		sg.	3	present	indicative	
 43	congiunto	congiungere	adjective	m.	sg.				
 44	e	e	conjunction						
@@ -447,7 +447,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	quel	quello	adjective	m.	sg.				RELCL_HEAD
 62	ch'	che	pronoun						elision
 62	io	io	pronoun		sg.	1			
-62	ti	te	pronoun		sg.	2			
+62	ti	ti	pronoun		sg.	2			
 62	dicerò	dire	verb		sg.	1	future	indicative	
 62	se	se	conjunction						
 62	vuo'	volere	verb		sg.	2	present	indicative	apocope
@@ -456,7 +456,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	intorno	intorno	adverb						
 63	da	da	preposition						
 63	esso	esso	pronoun	m.	sg.				
-63	t'	te	pronoun		sg.	2			elision
+63	t'	ti	pronoun		sg.	2			elision
 63	assottiglia	assottigliare	verb		sg.	2	present	imperative	
 64	Li	lo	article	m.	pl.				
 64	cerchi	cerchio	noun	m.	pl.				
@@ -677,7 +677,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	punto	punto	noun	m.	sg.				
 95	fisso	fisso	adjective	m.	sg.				
 95	che	che	pronoun						relative
-95	li	lo	pronoun	m.	pl.	3			
+95	li	li	pronoun	m.	pl.	3			
 95	tiene	tenere	verb		sg.	3	present	indicative	
 95	a	a	preposition						
 95	li	lo	article	m.	pl.				archaic
@@ -704,7 +704,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 98	I	il	article	m.	pl.				
 98	cerchi	cerchio	noun	m.	pl.				
 98	primi	primo	adjective	m.	pl.				
-99	t'	tu	pronoun		sg.	2			elision
+99	t'	ti	pronoun		sg.	2			elision
 99	hanno	avere	verb		pl.	3	present	indicative	
 99	mostrato	mostrare	verb	m.	sg.		past	participle	
 99	Serafi	Serafo	noun	m.	pl.				
@@ -734,7 +734,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 103	amori	amore	noun	m.	pl.				
 103	che	che	pronoun						
 103	'ntorno	intorno	adverb						elision
-103	li	lo	pronoun	m.	pl.				
+103	li	li	pronoun	m.	pl.				
 103	vonno	volere	verb		pl.	3	present	indicative	archaic
 104	si	si	pronoun			3			reflexive
 104	chiaman	chiamare	verb		pl.	3	present	indicative	apocope
@@ -910,7 +910,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	si	si	pronoun		sg.	3			reflexive
 131	mise	mettere	verb		sg.	3	remote past	indicative	
 132	che	che	conjunction						
-132	li	lo	pronoun	m.	pl.	3			
+132	li	li	pronoun	m.	pl.	3			
 132	nomò	nominare	verb		sg.	3	remote past	indicative	
 132	e	e	conjunction						
 132	distinse	distinguere	verb		sg.	3	remote past	indicative	

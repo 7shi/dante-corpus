@@ -170,7 +170,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 22	inganno	inganno	noun	m.	sg.				
 22	ascolta	ascoltare	verb		sg.	3	present	indicative	
 23	che	che	conjunction						
-23	li	lo	pronoun	m.	sg.				
+23	li	gli	pronoun	m.	sg.				
 23	sia	essere	verb		sg.	3	present	subjunctive	
 23	fatto	fare	verb	m.	sg.		past	participle	
 23	e	e	conjunction						
@@ -193,7 +193,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	barca	barca	noun	f.	sg.				
 26	e	e	conjunction						
 26	poi	poi	adverb						
-26	mi	me	pronoun		sg.	1			
+26	mi	mi	pronoun		sg.	1			
 26	fece	fare	verb		sg.	3	remote past	indicative	
 26	intrare	intrare	verb					infinitive	
 26	appresso	appresso	preposition						
@@ -216,7 +216,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 28	legno	legno	noun	m.	sg.				
 28	fui	essere	verb		sg.	1	remote past	indicative	
 29	segando	segare	verb					gerund	
-29	se	se	pronoun		sg.	3			
+29	se	si	pronoun		sg.	3			
 29	ne	ne	pronoun		sg.	3			
 29	va	andare	verb		sg.	3	present	indicative	
 29	l'	la	article	f.	sg.				elision
@@ -290,11 +290,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	lutto	lutto	noun	m.	sg.				
 38	spirito	spirito	noun	m.	sg.				
 38	maladetto	maledetto	adjective	m.	sg.				archaic
-38	ti	tu	pronoun		sg.	2			
+38	ti	ti	pronoun		sg.	2			
 38	rimani	rimanere	verb		sg.	2	present	indicative	
 39	ch'	che	conjunction						elision
 39	i'	io	pronoun		sg.	1			apocope
-39	ti	tu	pronoun		sg.	2			
+39	ti	ti	pronoun		sg.	2			
 39	conosco	conoscere	verb		sg.	1	present	indicative	
 39	ancor	ancora	adverb						apocope
 39	sie	essere	verb		sg.	2	present	indicative	archaic
@@ -340,7 +340,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	colei	colui	pronoun	f.	sg.				
 45	che	che	pronoun		sg.				
 45	'n	in	preposition						elision
-45	te	tu	pronoun		sg.	2			
+45	te	te	pronoun		sg.	2			
 45	s'	si	pronoun		sg.	3			elision
 45	incinse	incidere	verb		sg.	3	remote past	indicative	
 46	Quei	quello	pronoun	m.	sg.				archaic
@@ -410,7 +410,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	che	che	conjunction						
 55	la	la	article	f.	sg.				
 55	proda	proda	noun	f.	sg.				
-56	ti	tu	pronoun		sg.	2			
+56	ti	ti	pronoun		sg.	2			
 56	si	si	pronoun		sg.	3			impersonal
 56	lasci	lasciare	verb		sg.	3	present	subjunctive	
 56	veder	vedere	verb					infinitive	apocope
@@ -530,7 +530,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	fossero	essere	verb		pl.	3	imperfect	subjunctive	
 73	Ed	e	conjunction						euphonic
 73	ei	egli	pronoun	m.	sg.	3			
-73	mi	me	pronoun		sg.	1			
+73	mi	mi	pronoun		sg.	1			
 73	disse	dire	verb		sg.	3	remote past	indicative	
 73	Il	il	article	m.	sg.				
 73	foco	fuoco	noun	m.	sg.				archaic
@@ -539,7 +539,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	entro	entro	preposition						
 74	l'	li	pronoun	m.	pl.	3			elision
 74	affoca	affocare	verb		sg.	3	present	indicative	
-74	le	lo	pronoun	f.	pl.	3			
+74	le	le	pronoun	f.	pl.	3			
 74	dimostra	dimostrare	verb		sg.	3	present	indicative	
 74	rosse	rosso	adjective	f.	pl.				
 75	come	come	conjunction						
@@ -667,7 +667,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	qui	qui	adverb						
 92	rimarrai	rimanere	verb		sg.	2	future	indicative	
 93	che	che	pronoun	f.	sg.				relative
-93	li	lo/la	pronoun	f.	sg.				archaic
+93	li	gli	pronoun	f.	sg.				archaic
 93	ha'	avere	verb		sg.	3	present	indicative	apocope
 93	iscorta	iscortare	verb	f.	sg.		past	participle	archaic
 93	sì	così	adverb						archaic
@@ -783,7 +783,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	mondo	mondo	noun	m.	sg.				
 108	basso	basso	adjective	m.	sg.				
 109	Così	così	adverb						
-109	sen	se+ne	pronoun+pronoun						contraction
+109	sen	si+ne	pronoun+pronoun						contraction
 109	va	andare	verb		sg.	3	present	indicative	
 109	e	e	conjunction						
 109	quivi	quivi	adverb						

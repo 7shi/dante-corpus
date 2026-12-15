@@ -58,7 +58,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 9	la	la	article	f.	sg.				
 9	vista	vista	noun	f.	sg.				
 9	in	in	preposition						
-9	te	tu	pronoun		sg.	2			
+9	te	te	pronoun		sg.	2			
 9	smarrita	smarrire	adjective	f.	sg.				
 9	e	e	conjunction						
 9	non	non	adverb						
@@ -71,7 +71,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 10	questa	questo	adjective	f.	sg.				
 10	dia	regione	noun	f.	sg.				split word, CONT_NEXT
 11	regïon	regione	noun	f.	sg.				apocope, split word
-11	ti	te	pronoun		sg.	2			
+11	ti	ti	pronoun		sg.	2			
 11	conduce	condurre	verb		sg.	3	present	indicative	
 11	ha	avere	verb		sg.	3	present	indicative	
 11	ne	in	preposition						archaic
@@ -157,7 +157,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 22	più	più	adverb						
 22	angusto	angusto	adjective	m.	sg.				
 22	vaglio	vaglio	noun	m.	sg.				
-23	ti	te	pronoun		sg.	2			
+23	ti	ti	pronoun		sg.	2			
 23	conviene	convenire	verb		sg.	3	present	indicative	
 23	schiarar	schiarare	verb					infinitive	apocope
 23	dicer	dire	verb					infinitive	apocope
@@ -293,7 +293,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 41	sé	sé	pronoun		sg.	3			reflexive
 41	parlando	parlare	verb					gerund	
 42	Io	io	pronoun		sg.	1			
-42	ti	tu	pronoun		sg.	2			
+42	ti	ti	pronoun		sg.	2			
 42	farò	fare	verb		sg.	1	future	indicative	
 42	vedere	vedere	verb					infinitive	
 42	ogne	ogni	adjective		sg.				archaic
@@ -346,7 +346,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 49	senti	sentire	verb		sg.	2	present	indicative	
 49	altre	altro	adjective	f.	pl.				
 49	corde	corda	noun	f.	pl.				
-50	tirarti	tirare+te	verb+pronoun					infinitive	clitic
+50	tirarti	tirare+ti	verb+pronoun					infinitive	clitic
 50	verso	verso	preposition						
 50	lui	lui	pronoun	m.	sg.				
 50	sì	sì	adverb						
@@ -358,7 +358,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 51	denti	dente	noun	m.	pl.				
 51	questo	questo	adjective	m.	sg.				
 51	amor	amore	noun	m.	sg.				apocope
-51	ti	te	pronoun		sg.	2			
+51	ti	ti	pronoun		sg.	2			
 51	morde	mordere	verb		sg.	3	present	indicative	
 52	Non	non	adverb						
 52	fu	essere	verb		sg.	3	remote past	indicative	
@@ -429,7 +429,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	conoscenza	conoscenza	noun	f.	sg.				
 61	viva	vivo	adjective	f.	sg.				
 62	tratto	traere	verb	m.	sg.		past	participle	
-62	m'	me	pronoun		sg.	1			elision
+62	m'	mi	pronoun		sg.	1			elision
 62	hanno	avere	verb		pl.	3	present	indicative	
 62	del	di+il	preposition+article	m.	sg.				contraction
 62	mar	mare	noun	m.	sg.				apocope
@@ -440,7 +440,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	e	e	conjunction						
 63	del	di+il	preposition+article	m.	sg.				contraction
 63	diritto	diritto	noun	m.	sg.				
-63	m'	me	pronoun		sg.	1			elision
+63	m'	mi	pronoun		sg.	1			elision
 63	han	avere	verb		pl.	3	present	indicative	apocope
 63	posto	porre	verb	m.	sg.		past	participle	
 63	a	a	preposition						
@@ -614,7 +614,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	propria	proprio	adjective	f.	sg.				
 87	virtù	virtù	noun	f.	sg.				
 87	che	che	pronoun		sg.				
-87	la	lo	pronoun	f.	sg.	3			
+87	la	la	pronoun	f.	sg.	3			
 87	soblima	sobilimare	verb		sg.	3	present	indicative	archaic
 88	fec'	fare	verb		sg.	1	remote past	indicative	apocope
 88	io	io	pronoun		sg.	1			
@@ -675,7 +675,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	udirti	udire+ti	verb+pronoun					infinitive	enclitic
 96	tosto	tosto	adverb						
 96	non	non	adverb						
-96	la	lo	pronoun	f.	sg.				
+96	la	la	pronoun	f.	sg.				
 96	dico	dire	verb		sg.	1	present	indicative	
 97	Talvolta	talvolta	adverb						
 97	un	uno	article	m.	sg.				indefinite
@@ -722,7 +722,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 103	essermi	essere+mi	verb+pronoun					infinitive	contraction
 103	proferta	proferire	verb	f.	sg.		past	participle	past participle
 104	da	da	preposition						
-104	te	tu	pronoun		sg.	2			
+104	te	te	pronoun		sg.	2			
 104	la	lo	article	f.	sg.				
 104	voglia	voglia	noun	f.	sg.				
 104	tua	tuo	adjective	f.	sg.				
@@ -738,7 +738,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 105	certa	certo	adjective	f.	sg.				
 106	perch'	perché	conjunction						elision
 106	io	io	pronoun		sg.	1			
-106	la	lo	pronoun	f.	sg.				
+106	la	la	pronoun	f.	sg.				
 106	veggio	vedere	verb		sg.	1	present	indicative	
 106	nel	in+il	preposition+article	m.	sg.				contraction
 106	verace	verace	adjective	m.	sg.				

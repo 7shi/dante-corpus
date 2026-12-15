@@ -520,7 +520,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 72	s'	si	pronoun		sg.	3			elision
 72	attuta	attutare	verb		sg.	3	present	indicative	
 73	Beato	beato	adjective	m.	sg.				
-73	te	tu	pronoun		sg.	2			
+73	te	te	pronoun		sg.	2			
 73	che	che	pronoun		sg.				
 73	de	di	preposition						archaic
 73	le	lo	article	f.	pl.				
@@ -530,7 +530,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	colei	colui	pronoun	f.	sg.				
 74	che	che	pronoun		sg.				
 74	pria	pria	adverb						archaic
-74	m'	me	pronoun		sg.	1			elision
+74	m'	mi	pronoun		sg.	1			elision
 74	inchiese	inchiestare	verb		sg.	3	remote past	indicative	
 75	per	per	preposition						
 75	morir	morire	verb					infinitive	apocope
@@ -818,7 +818,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 115	questi	questo	pronoun	m.	sg.				
 115	ch'	che	pronoun						elision
 115	io	io	pronoun		sg.	1			
-115	ti	tu	pronoun		sg.	2			
+115	ti	ti	pronoun		sg.	2			
 115	cerno	cernere	verb		sg.	1	present	indicative	
 116	col	con+il	preposition+article	m.	sg.				contraction
 116	dito	dito	noun	m.	sg.				
@@ -910,7 +910,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 127	privilegio	privilegio	noun	m.	sg.				
 128	che	che	conjunction						
 128	licito	licito	adjective	m.	sg.				
-128	ti	te	pronoun		sg.	2			
+128	ti	ti	pronoun		sg.	2			
 128	sia	essere	verb		sg.	3	present	subjunctive	
 128	l'	lo	article	m.	sg.				elision
 128	andare	andare	noun	m.	sg.				
@@ -988,7 +988,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 138	apparecchiava	apparecchiare	verb		sg.	3	imperfect	indicative	
 138	grazïoso	grazioso	adjective	m.	sg.				
 138	loco	luogo	noun	m.	sg.				archaic
-139	El	el	pronoun	m.	sg.	3			
+139	El	egli	pronoun	m.	sg.	3			
 139	cominciò	cominciare	verb		sg.	3	remote past	indicative	
 139	liberamente	liberamente	adverb						
 139	a	a	preposition						
@@ -1057,5 +1057,5 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 148	nel	in+il	preposition+article	m.	sg.				contraction
 148	foco	fuoco	noun	m.	sg.				archaic
 148	che	che	pronoun						relative
-148	li	lo	pronoun	m.	pl.	3			
+148	li	li	pronoun	m.	pl.	3			
 148	affina	affinare	verb		sg.	3	present	indicative	

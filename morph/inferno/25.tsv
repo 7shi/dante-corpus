@@ -33,7 +33,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 4	amiche	amico	adjective	f.	pl.				
 5	perch'	perché	conjunction						elision
 5	una	uno	pronoun	f.	sg.				
-5	li	lo	pronoun	m.	sg.				archaic
+5	li	li	pronoun	m.	sg.				archaic
 5	s'	si	pronoun		sg.	3			elision
 5	avvolse	avvolgere	verb		sg.	3	remote past	indicative	
 5	allora	allora	adverb						
@@ -169,7 +169,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 23	l'	il	article	f.	pl.				elision
 23	ali	ala	noun	f.	pl.				
 23	aperte	aperto	adjective	f.	pl.				
-23	li	lo	pronoun	m.	sg.	3			archaic
+23	li	li	pronoun	m.	sg.	3			archaic
 23	giacea	giacere	verb		sg.	3	imperfect	indicative	
 23	un	uno	article	m.	sg.				indefinite
 23	draco	drago	noun	m.	sg.				archaic
@@ -286,7 +286,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 39	poi	poi	adverb						
 40	Io	io	pronoun		sg.	1			
 40	non	non	adverb						
-40	li	lo	pronoun	m.	pl.				
+40	li	li	pronoun	m.	pl.				
 40	conoscea	conoscere	verb		sg.	1	imperfect	indicative	apocope
 40	ma	ma	conjunction						
 40	ei	egli	pronoun	m.	sg.				archaic
@@ -382,7 +382,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	piè	piede	noun	m.	sg.				apocope
 52	di	di	preposition						
 52	mezzo	mezzo	noun	m.	sg.				
-52	li	lo	pronoun	m.	sg.	3			
+52	li	gli	pronoun	m.	sg.	3			
 52	avvinse	avvingere	verb		sg.	3	remote past	indicative	
 52	la	la	article	f.	sg.				
 52	pancia	pancia	noun	f.	sg.				
@@ -394,7 +394,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 53	braccia	braccio	noun	f.	pl.				
 53	prese	prendere	verb		sg.	3	remote past	indicative	
 54	poi	poi	adverb						
-54	li	lo	pronoun	m.	sg.	3			
+54	li	gli	pronoun	m.	sg.	3			
 54	addentò	addentare	verb		sg.	3	remote past	indicative	
 54	e	e	conjunction						
 54	l'	la	article	f.	sg.				elision
@@ -499,7 +499,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 68	Omè	ohimè	interjection						
 68	Agnel	Agnello	noun	m.	sg.				apocope
 68	come	come	adverb						
-68	ti	tu	pronoun		sg.	2			reflexive
+68	ti	ti	pronoun		sg.	2			reflexive
 68	muti	mutare	verb		sg.	2	present	indicative	
 69	Vedi	vedere	verb		sg.	2	present	indicative	
 69	che	che	conjunction						
@@ -1016,7 +1016,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 138	parlando	parlare	verb					gerund	
 138	sputa	sputare	verb		sg.	3	present	indicative	
 139	Poscia	poscia	adverb						
-139	li	lo	pronoun	m.	pl.				
+139	li	gli	pronoun	m.	pl.				
 139	volse	volgere	verb		sg.	3	remote past	indicative	
 139	le	lo	article	f.	pl.				
 139	novelle	novello	adjective	f.	pl.				
@@ -1050,7 +1050,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 143	trasmutare	trasmutare	verb					infinitive	
 143	e	e	conjunction						
 143	qui	qui	adverb						
-143	mi	me	pronoun		sg.	1			
+143	mi	mi	pronoun		sg.	1			
 143	scusi	scusare	verb		sg.	3	present	subjunctive	
 144	la	il	article	f.	sg.				
 144	novità	novità	noun	f.	sg.				

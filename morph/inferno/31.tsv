@@ -187,12 +187,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 27	però	però	conjunction						
 27	alquanto	alquanto	adverb						
 27	più	più	adverb						
-27	te	tu	pronoun		sg.	2			
+27	te	te	pronoun		sg.	2			
 27	stesso	stesso	adjective	m.	sg.				
 27	pungi	pungere	verb		sg.	2	present	indicative	
 28	Poi	poi	adverb						
 28	caramente	caramente	adverb						
-28	mi	me	pronoun		sg.	1			clitic
+28	mi	mi	pronoun		sg.	1			clitic
 28	prese	prendere	verb		sg.	3	remote past	indicative	
 28	per	per	preposition						
 28	mano	mano	noun	f.	sg.				
@@ -209,7 +209,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 30	'l	il	article	m.	sg.				elision
 30	fatto	fatto	noun	m.	sg.				
 30	men	meno	adverb						apocope
-30	ti	tu	pronoun		sg.	2			clitic
+30	ti	ti	pronoun		sg.	2			clitic
 30	paia	parere	verb		sg.	3	present	subjunctive	
 30	strano	strano	adjective	m.	sg.				
 31	sappi	sapere	verb		sg.	2	present	imperative	
@@ -374,7 +374,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	e	e	conjunction						
 54	più	più	adverb						
 54	discreta	discreto	adjective	f.	sg.				
-54	la	lo	pronoun	f.	sg.	3			
+54	la	la	pronoun	f.	sg.	3			
 54	ne	ne	pronoun		sg.	3			
 54	tene	tenere	verb		sg.	3	present	indicative	
 55	ché	perché	conjunction						contraction
@@ -906,7 +906,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 125	si	si	pronoun		sg.	3			impersonal
 125	brama	bramare	verb		sg.	3	present	indicative	
 126	però	perciò	adverb						archaic
-126	ti	tu	pronoun		sg.	2			reflexive
+126	ti	ti	pronoun		sg.	2			reflexive
 126	china	chinare	verb		sg.	2	present	imperative	
 126	e	e	conjunction						
 126	non	non	adverb						negation
@@ -914,7 +914,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 126	lo	lo	article	m.	sg.				
 126	grifo	grifo	noun	m.	sg.				
 127	Ancor	ancora	adverb						apocope
-127	ti	tu	pronoun		sg.	2			
+127	ti	ti	pronoun		sg.	2			
 127	può	potere	verb		sg.	3	present	indicative	
 127	nel	in+il	preposition+article	m.	sg.				contraction
 127	mondo	mondo	noun	m.	sg.				
@@ -971,7 +971,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 134	sì	sì	adverb						
 134	ch'	che	conjunction						elision
 134	io	io	pronoun		sg.	1			
-134	ti	te	pronoun		sg.	2			
+134	ti	ti	pronoun		sg.	2			
 134	prenda	prendere	verb		sg.	1	present	subjunctive	
 135	poi	poi	adverb						
 135	fece	fare	verb		sg.	3	remote past	indicative	

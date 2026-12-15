@@ -567,7 +567,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 78	l'	lo	pronoun	m.	sg.	3			elision
 78	accende	accendere	verb		sg.	3	present	indicative	
 79	Non	non	adverb						
-79	le	lo	pronoun	f.	sg.	3			indirect object
+79	le	le	pronoun	f.	sg.	3			indirect object
 79	farà	fare	verb		sg.	3	future	indicative	
 79	sì	sì	adverb						
 79	bella	bello	adjective	f.	sg.				
@@ -813,7 +813,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 112	la	il	article	f.	sg.				
 112	lucerna	lucerna	noun	f.	sg.				
 112	che	che	pronoun		sg.				
-112	ti	te	pronoun		sg.	2			
+112	ti	ti	pronoun		sg.	2			
 112	mena	menare	verb		sg.	3	present	indicative	
 112	in	in	preposition						
 112	alto	alto	noun	m.	sg.				
@@ -921,7 +921,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 126	ancora	ancora	adverb						
 127	e	e	conjunction						
 127	io	io	pronoun		sg.	1			
-127	vi	voi	pronoun		pl.	2			clitic
+127	vi	vi	pronoun		pl.	2			clitic
 127	giuro	giurare	verb		sg.	1	present	indicative	
 127	s'	se	conjunction						elision
 127	io	io	pronoun		sg.	1			
@@ -948,7 +948,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 130	e	e	conjunction						
 130	natura	natura	noun	f.	sg.				
 130	sì	sì	adverb						
-130	la	lo	pronoun	f.	sg.	3			
+130	la	la	pronoun	f.	sg.	3			
 130	privilegia	privilegiare	verb		sg.	3	present	indicative	
 131	che	che	conjunction						
 131	perché	perché	conjunction						
@@ -996,7 +996,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 136	cotesta	cotesto	adjective	f.	sg.				
 136	cortese	cortese	adjective	f.	sg.				
 136	oppinïone	opinione	noun	f.	sg.				archaic
-137	ti	te	pronoun		sg.	2			
+137	ti	ti	pronoun		sg.	2			
 137	fia	essere	verb		sg.	3	future	indicative	archaic
 137	chiavata	chiavare	verb	f.	sg.		past	participle	
 137	in	in	preposition						

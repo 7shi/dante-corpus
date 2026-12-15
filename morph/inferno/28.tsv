@@ -291,7 +291,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 42	ch'	che	conjunction						elision
 42	altri	altro	pronoun	m.	sg.				
 42	dinanzi	dinanzi	adverb						
-42	li	lo	pronoun	m.	pl.				archaic fem. pl.
+42	li	li	pronoun	m.	pl.				archaic fem. pl.
 42	rivada	rivadare	verb		sg.	3	present	subjunctive	
 43	Ma	ma	conjunction						
 43	tu	tu	pronoun		sg.	2			
@@ -363,7 +363,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 51	così	così	adverb						
 51	com'	come	conjunction						elision
 51	io	io	pronoun		sg.	1			
-51	ti	te	pronoun		sg.	2			
+51	ti	ti	pronoun		sg.	2			
 51	parlo	parlare	verb		sg.	1	present	indicative	
 52	Più	più	adverb						
 52	fuor	essere	verb		pl.	3	remote past	indicative	apocope
@@ -378,7 +378,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 53	nel	in+il	preposition+article	m.	sg.				contraction
 53	fosso	fosso	noun	m.	sg.				
 53	a	a	preposition						
-53	riguardarmi	riguardare+me	verb+pronoun					infinitive	enclitic
+53	riguardarmi	riguardare+mi	verb+pronoun					infinitive	enclitic
 54	per	per	preposition						
 54	maraviglia	maraviglia	noun	f.	sg.				
 54	oblïando	obliare	verb					gerund	
@@ -652,7 +652,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	porti	portare	verb		sg.	1	present	subjunctive	
 92	sù	su	adverb						
 92	di	di	preposition						
-92	te	tu	pronoun		sg.	2			
+92	te	te	pronoun		sg.	2			
 92	novella	novella	noun	f.	sg.				
 93	chi	chi	pronoun		sg.				
 93	è	essere	verb		sg.	3	present	indicative	
@@ -675,7 +675,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	e	e	conjunction						
 95	la	la	article	f.	sg.				
 95	bocca	bocca	noun	f.	sg.				
-95	li	lo	pronoun	m.	sg.				clitic
+95	li	gli	pronoun	m.	sg.				clitic
 95	aperse	aprire	verb		sg.	3	remote past	indicative	
 96	gridando	gridare	verb					gerund	
 96	Questi	questo	pronoun	m.	sg.				
@@ -748,7 +748,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 105	sozza	sozzo	adjective	f.	sg.				
 106	gridò	gridare	verb		sg.	3	remote past	indicative	
 106	Ricordera'	ricordare	verb		sg.	2	future	indicative	apocope
-106	ti	tu	pronoun		sg.	2			
+106	ti	ti	pronoun		sg.	2			
 106	anche	anche	adverb						
 106	del	di+il	preposition+article	m.	sg.				contraction
 106	Mosca	Mosca	noun	m.	sg.				
@@ -769,7 +769,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	tosca	tosco	adjective	f.	sg.				
 109	E	e	conjunction						
 109	io	io	pronoun		sg.	1			
-109	li	lo	pronoun	m.	sg.				archaic
+109	li	gli	pronoun	m.	sg.				archaic
 109	aggiunsi	aggiungere	verb		sg.	1	remote past	indicative	
 109	E	e	conjunction						
 109	morte	morte	noun	f.	sg.				

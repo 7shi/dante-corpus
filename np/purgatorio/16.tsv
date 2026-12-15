@@ -90,8 +90,8 @@ line	start	end	head	text
 37	4	5	5	quella fascia
 38	2	3	3	la morte
 38	5	5	5	men
-38	5	5	5	+me
 38	5	5	5	+ne
+38	5	5	5	+mi
 39	5	7	7	l'infernale ambascia
 40	3	3	3	Dio
 40	7	8	8	sua grazia
@@ -101,8 +101,8 @@ line	start	end	head	text
 42	6	7	7	moderno uso
 43	4	5	4	chi fosti
 43	7	8	8	la morte
-44	2	2	2	+me
-44	4	4	4	+me
+44	2	2	2	+mi
+44	4	4	4	+mi
 44	6	6	6	i'
 44	10	10	10	varco
 45	2	3	3	tue parole
@@ -379,4 +379,4 @@ line	start	end	head	text
 144	1	2	2	l'angelo
 144	7	7	7	io
 144	8	8	8	li
-145	7	7	7	+me
+145	7	7	7	+mi

@@ -36,7 +36,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 5	cominciai	cominciare	verb		sg.	1	remote past	indicative	
 5	com'	come	adverb						elision
 5	a	a	preposition						
-5	te	tu	pronoun		sg.	2			
+5	te	te	pronoun		sg.	2			
 5	piace	piacere	verb		sg.	3	present	indicative	
 6	parlami	parlare+mi	verb+pronoun		sg.	2	present	imperative	contraction
 6	e	e	conjunction						
@@ -128,7 +128,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 19	tegno	tenere	verb		sg.	1	present	indicative	archaic
 19	riposto	riporre	verb	m.	sg.		past	participle	
 20	a	a	preposition						
-20	te	tu	pronoun		sg.	2			
+20	te	te	pronoun		sg.	2			
 20	mio	mio	adjective	m.	sg.				
 20	cuor	cuore	noun	m.	sg.				apocope
 20	se	se	conjunction						
@@ -155,7 +155,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 22	del	di+il	preposition+article	m.	sg.				contraction
 22	foco	fuoco	noun	m.	sg.				archaic
 23	vivo	vivo	adjective	m.	sg.				
-23	ten	te+ne	pronoun+pronoun						contraction
+23	ten	ti+ne	pronoun+pronoun						contraction
 23	vai	andare	verb		sg.	2	present	indicative	
 23	così	così	adverb						
 23	parlando	parlare	verb					gerund	
@@ -169,7 +169,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	La	lo	article	f.	sg.				
 25	tua	tuo	adjective	f.	sg.				
 25	loquela	loquela	noun	f.	sg.				archaic
-25	ti	tu	pronoun		sg.	2			clitic
+25	ti	ti	pronoun		sg.	2			clitic
 25	fa	fare	verb		sg.	3	present	indicative	
 25	manifesto	manifesto	adjective	m.	sg.				
 26	di	di	preposition						
@@ -337,7 +337,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 48	per	per	preposition						
 48	due	due	numeral		pl.				
 48	fïate	fiata	noun	f.	pl.				
-48	li	lo	pronoun	m.	pl.				
+48	li	li	pronoun	m.	pl.				
 48	dispersi	disperdere	verb		sg.	1	remote past	indicative	
 49	S'	se	conjunction						elision
 49	ei	egli	pronoun	m.	pl.	3			
@@ -660,7 +660,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	Fiorenza	Firenze	noun	f.	sg.				archaic
 93	colui	colui	pronoun	m.	sg.				
 93	che	che	pronoun	m.	sg.				
-93	la	lo	pronoun	f.	sg.				
+93	la	la	pronoun	f.	sg.				
 93	difesi	difendere	verb		sg.	1	remote past	indicative	
 93	a	a	preposition						
 93	viso	viso	noun	m.	sg.				
@@ -799,7 +799,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 112	risposta	risposta	noun	f.	sg.				
 112	muto	muto	adjective	m.	sg.				
 113	fate	fare	verb		pl.	2	present	imperative	
-113	i	voi	pronoun		pl.	2			archaic
+113	i	gli	pronoun		pl.	2			archaic
 113	saper	sapere	verb					infinitive	apocope
 113	che	che	conjunction						
 113	'l	lo	pronoun	m.	sg.				elision
@@ -836,7 +836,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 117	con	con	preposition						
 117	lu'	lui	pronoun	m.	sg.				apocope
 117	istava	stare	verb		sg.	3	imperfect	indicative	archaic
-118	Dissemi	dire+me	verb+pronoun		sg.	3	remote past	indicative	enclitic
+118	Dissemi	dire+mi	verb+pronoun		sg.	3	remote past	indicative	enclitic
 118	Qui	qui	adverb						
 118	con	con	preposition						
 118	più	più	adverb						
@@ -856,7 +856,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 120	de	di	preposition						archaic
 120	li	i	article	m.	pl.				archaic
 120	altri	altro	adjective	m.	pl.				
-120	mi	me	pronoun		sg.	1			
+120	mi	mi	pronoun		sg.	1			
 120	taccio	tacere	verb		sg.	1	present	indicative	
 121	Indi	indi	adverb						
 121	s'	si	pronoun		sg.	3			elision
@@ -894,7 +894,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 125	smarrito	smarrire	adjective	m.	sg.				
 126	E	e	conjunction						
 126	io	io	pronoun		sg.	1			
-126	li	lo	pronoun	m.	sg.				archaic
+126	li	li	pronoun	m.	sg.				archaic
 126	sodisfeci	soddisfare	verb		sg.	1	remote past	indicative	
 126	al	a+il	preposition+article	m.	sg.				contraction
 126	suo	suo	adjective	m.	sg.				
@@ -908,7 +908,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 127	udito	udire	verb	m.	sg.		past	participle	
 128	hai	avere	verb		sg.	2	present	indicative	
 128	contra	contro	preposition						archaic
-128	te	tu	pronoun		sg.	2			
+128	te	te	pronoun		sg.	2			
 128	mi	mi	pronoun		sg.	1			
 128	comandò	comandare	verb		sg.	3	remote past	indicative	
 128	quel	quello	adjective	m.	sg.				

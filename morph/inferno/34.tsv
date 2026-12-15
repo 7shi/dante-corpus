@@ -118,7 +118,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 17	maestro	maestro	noun	m.	sg.				
 17	piacque	piacere	verb		sg.	3	remote past	indicative	
 17	di	di	preposition						
-17	mostrarmi	mostrare+me	verb+pronoun					infinitive	enclitic
+17	mostrarmi	mostrare+mi	verb+pronoun					infinitive	enclitic
 18	la	la	article	f.	sg.				
 18	creatura	creatura	noun	f.	sg.				
 18	ch'	che	pronoun		sg.	3			elision
@@ -146,7 +146,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 21	che	che	conjunction						
 21	di	di	preposition						
 21	fortezza	fortezza	noun	f.	sg.				
-21	t'	tu	pronoun		sg.	2			elision
+21	t'	ti	pronoun		sg.	2			elision
 21	armi	armare	verb		sg.	2	present	subjunctive	
 22	Com'	come	adverb						elision
 22	io	io	pronoun		sg.	1			
@@ -179,7 +179,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 26	pensa	pensare	verb		sg.	2	present	imperative	
 26	oggimai	oggimai	adverb						archaic
 26	per	per	preposition						
-26	te	tu	pronoun		sg.	2			
+26	te	te	pronoun		sg.	2			
 26	s'	se	conjunction						elision
 26	hai	avere	verb		sg.	2	present	indicative	
 26	fior	fiore	noun	m.	sg.				apocope
@@ -303,7 +303,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 41	ciascuna	ciascuno	adjective	f.	sg.				
 41	spalla	spalla	noun	f.	sg.				
 42	e	e	conjunction						
-42	sé	si	pronoun		pl.	3			archaic
+42	sé	sé	pronoun		pl.	3			archaic
 42	giugnieno	giungere	verb		pl.	3	present	indicative	archaic
 42	al	a+il	preposition+article	m.	sg.				contraction
 42	loco	luogo	noun	m.	sg.				archaic

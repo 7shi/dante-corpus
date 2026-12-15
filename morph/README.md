@@ -20,6 +20,7 @@ Per-token **morphology and lemma** (lemma, POS, gender, number, person, tense, m
 
   Archaic synthetic forms map onto these classes with an explanatory `note` (`fora` → `conditional` `present`, *fora = sarebbe*; Latin perfects `Adhaesit`, `Delectasti` → `remote past`).
 - **Host-head rule for fused verbs**: on `verb+pronoun*` rows the inflection columns record the **verbal host** only (`aprirmi`: `infinitive`, no person/number; `Rispuosemi`: 3 sg. remote past). An enclitic's own person/number/gender is derived from its lemma component by `morph.clitic_features()` (`mi` → 1 sg., `la` → 3 sg. f.; with its `case/` value, a locative/ablative `ci`/`vi`/`ne` gives none).
+- **Clitic-form pronoun lemmas (`morph.pronoun_lemma_violations`)**: an unstressed pronoun is lemmatized to its standard clitic form (`mi`, `ti`, `ci`, `vi`, `si`, `lo`, `la`, `li`, `le`, `gli`, `ne`; `loro`) whatever its surface allomorph — `m'` → `mi`, `me ne` → `mi`, `te lo` → `ti`, `se ne` → `si`, Dante's dative `li`/`i` → `gli`, object `il` → `lo`, `ne` = *us* → `ci`. A stressed oblique keeps its own form (`a me` → `me`, `sé`, `noi`; `meco` → `me+con`) and a subject pronoun its nominative (`io`, `tu`, `egli`). The lemma thus never encodes person or case: person comes from `clitic_features()`, case from [`case/`](../case/README.md). Every enclitic on a fused verb is a clitic form; the allomorphs `ce`/`ve`/`se`/`il` never appear as lemmas.
 - **Machine-readable `note` flags**: Alongside linguistic descriptors (`contraction`, `elision`, `apocope`, `archaic`, `reflexive`, `enclitic pronoun`, `Latin`), comma-separated flags encode hand-verified exemptions for downstream layers:
   - `NO_NP` / `CONT_NEXT` (Layer 3): fixed-idiom nouns (`fin che`, `allotta`) and enjambed split words (*Par.* 26:10 `dia`).
   - `RELCL_HEAD` (Layer 4): non-nominal antecedents of `acl:relcl` clauses.
@@ -44,7 +45,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 `--check` validates all committed artifacts offline (`dante_corpus.morph.validate_line`):
 
 - **Hard**: Exact token count/order per line and verbatim Layer-1 word match.
-- **Soft** (`morph.feature_violations`): closed-tag membership for `gender` (`m./f./n.`), `number` (`sg./pl.`), and `person` (`1/2/3`); the closed `pos` vocabulary and compound `lemma`/`pos` component count; the `(mood, tense)` matrix; required/forbidden phi-features per mood; no `mood`/`tense` on non-verbs. Rows flagged `FOREIGN` are checked for the `pos` vocabulary only.
+- **Soft** (`morph.feature_violations`): closed-tag membership for `gender` (`m./f./n.`), `number` (`sg./pl.`), and `person` (`1/2/3`); the closed `pos` vocabulary and compound `lemma`/`pos` component count; the `(mood, tense)` matrix; required/forbidden phi-features per mood; no `mood`/`tense` on non-verbs; clitic-form pronoun lemmas (`morph.pronoun_lemma_violations`). Rows flagged `FOREIGN` are checked for the `pos` vocabulary only.
 
 ## Usage
 

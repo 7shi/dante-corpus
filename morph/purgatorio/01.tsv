@@ -400,7 +400,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 57	mio	mio	adjective	m.	sg.				possessive
 57	che	che	conjunction						
 57	a	a	preposition						
-57	te	tu	pronoun		sg.	2			
+57	te	te	pronoun		sg.	2			
 57	si	si	pronoun		sg.	3			reflexive
 57	nieghi	negare	verb		sg.	3	present	subjunctive	
 58	Questi	questi	pronoun	m.	sg.				
@@ -496,7 +496,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 69	a	a	preposition						
 69	udirti	udire+ti	verb+pronoun					infinitive	enclitic
 70	Or	ora	adverb						
-70	ti	te	pronoun		sg.	2			
+70	ti	ti	pronoun		sg.	2			
 70	piaccia	piacere	verb		sg.	3	present	subjunctive	
 70	gradir	gradire	verb					infinitive	apocope
 70	la	il	article	f.	sg.				
@@ -521,7 +521,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	sai	sapere	verb		sg.	2	present	indicative	
 73	ché	perché	conjunction						archaic
 73	non	non	adverb						
-73	ti	te	pronoun		sg.	2			
+73	ti	ti	pronoun		sg.	2			
 73	fu	essere	verb		sg.	3	remote past	indicative	
 73	per	per	preposition						
 73	lei	lei	pronoun	f.	sg.				
@@ -573,7 +573,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	'n	in	preposition						elision
 79	vista	vista	noun	f.	sg.				
 79	ancor	ancora	adverb						apocope
-79	ti	te	pronoun		sg.	2			clitic
+79	ti	ti	pronoun		sg.	2			clitic
 79	priega	pregare	verb		sg.	3	present	indicative	
 80	o	o	interjection						
 80	santo	santo	adjective	m.	sg.				
@@ -590,7 +590,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 81	adunque	adunque	conjunction						
 81	a	a	preposition						
 81	noi	noi	pronoun		pl.	1			
-81	ti	te	pronoun		sg.	2			clitic
+81	ti	ti	pronoun		sg.	2			clitic
 81	piega	piegare	verb		sg.	3	present	indicative	
 82	Lasciane	lasciare+ne	verb+pronoun		sg.	2	present	imperative	contraction
 82	andar	andare	verb					infinitive	apocope
@@ -655,7 +655,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 90	fatta	fare	verb	f.	sg.		past	participle	past participle
 90	fu	essere	verb		sg.	3	remote past	indicative	
 90	quando	quando	conjunction						
-90	me	me	pronoun		sg.	1			
+90	me	mi	pronoun		sg.	1			
 90	n'	ne	pronoun						elision
 90	usci'	uscire	verb		sg.	1	remote past	indicative	apocope
 90	fora	fuori	adverb						archaic
@@ -664,7 +664,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	donna	donna	noun	f.	sg.				
 91	del	di+il	preposition+article	m.	sg.				contraction
 91	ciel	cielo	noun	m.	sg.				apocope
-91	ti	tu	pronoun		sg.	2			clitic
+91	ti	ti	pronoun		sg.	2			clitic
 91	move	muovere	verb		sg.	3	present	indicative	
 91	e	e	conjunction						
 91	regge	reggere	verb		sg.	3	present	indicative	
@@ -681,7 +681,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 93	che	che	conjunction						
 93	per	per	preposition						
 93	lei	lei	pronoun	f.	sg.				
-93	mi	me	pronoun		sg.	1			clitic
+93	mi	mi	pronoun		sg.	1			clitic
 93	richegge	richeggere	verb		sg.	3	present	subjunctive	
 94	Va	andare	verb		sg.	2	present	imperative	
 94	dunque	dunque	conjunction						
@@ -697,7 +697,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	schietto	schietto	adjective	m.	sg.				
 95	e	e	conjunction						
 95	che	che	conjunction						
-95	li	lo	pronoun	m.	sg.	3			
+95	li	gli	pronoun	m.	sg.	3			
 95	lavi	lavare	verb		sg.	2	present	subjunctive	
 95	'l	il	article	m.	sg.				elision
 95	viso	viso	noun	m.	sg.				
@@ -739,7 +739,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	giù	giù	adverb						
 101	colà	colà	adverb						
 101	dove	dove	adverb						
-101	la	lo	pronoun	f.	sg.	3			
+101	la	la	pronoun	f.	sg.	3			
 101	batte	battere	verb		sg.	3	present	indicative	
 101	l'	lo	article	f.	sg.				elision
 101	onda	onda	noun	f.	sg.				
@@ -869,7 +869,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 120	'nfino	infino	adverb						elision
 120	ad	a	preposition						
 120	essa	esso	pronoun	f.	sg.				
-120	li	lo	pronoun	m.	sg.				
+120	li	gli	pronoun	m.	sg.				
 120	pare	parere	verb		sg.	3	present	indicative	
 120	ire	ire	verb					infinitive	archaic
 120	in	in	preposition						

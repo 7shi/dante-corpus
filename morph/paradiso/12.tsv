@@ -31,7 +31,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 5	altra	altro	adjective	f.	sg.				
 5	di	di	preposition						
 5	cerchio	cerchio	noun	m.	sg.				
-5	la	lo	pronoun	f.	sg.				
+5	la	la	pronoun	f.	sg.				
 5	chiuse	chiudere	verb		sg.	3	remote past	indicative	
 6	e	e	conjunction						
 6	moto	moto	noun	m.	sg.				
@@ -754,7 +754,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	civil	civile	adjective	f.	sg.				apocope
 108	briga	briga	noun	f.	sg.				
 109	ben	bene	adverb						
-109	ti	te	pronoun		sg.	2			
+109	ti	ti	pronoun		sg.	2			
 109	dovrebbe	dovere	verb		sg.	3	present	conditional	
 109	assai	assai	adverb						
 109	esser	essere	verb					infinitive	apocope

@@ -231,7 +231,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 34	tanto	tanto	adverb						
 34	ben	bene	adverb						apocope
 34	favelle	favellare	verb		sg.	3	present	indicative	
-35	dimmi	dire+me	verb+pronoun		sg.	2	present	imperative	enclitic
+35	dimmi	dire+mi	verb+pronoun		sg.	2	present	imperative	enclitic
 35	chi	chi	pronoun						interrogative
 35	fosti	essere	verb		sg.	2	remote past	indicative	
 35	dissi	dire	verb		sg.	1	remote past	indicative	
@@ -268,7 +268,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 40	Ed	e	conjunction						euphonic
 40	elli	egli	pronoun	m.	sg.				archaic
 40	Io	io	pronoun		sg.	1			
-40	ti	te	pronoun		sg.	2			clitic
+40	ti	ti	pronoun		sg.	2			clitic
 40	dirò	dire	verb		sg.	1	future	indicative	
 40	non	non	adverb						
 40	per	per	preposition						
@@ -324,7 +324,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	vendetta	vendetta	noun	f.	sg.				
 48	e	e	conjunction						
 48	io	io	pronoun		sg.	1			
-48	la	lo	pronoun	f.	sg.				
+48	la	la	pronoun	f.	sg.				
 48	cheggio	cheggiare	verb		sg.	1	present	indicative	
 48	a	a	preposition						
 48	lui	lui	pronoun	m.	sg.				
@@ -685,7 +685,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 98	Santo	santo	adjective	m.	sg.				
 98	e	e	conjunction						
 98	che	che	conjunction						
-98	ti	tu	pronoun		sg.	2			
+98	ti	ti	pronoun		sg.	2			
 98	fece	fare	verb		sg.	3	remote past	indicative	
 99	verso	verso	preposition						
 99	me	me	pronoun		sg.	1			
@@ -948,7 +948,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 135	dubbiar	dubitare	verb					infinitive	apocope
 135	mentr'	mentre	conjunction						elision
 135	io	io	pronoun		sg.	1			
-135	ti	te	pronoun		sg.	2			
+135	ti	ti	pronoun		sg.	2			
 135	guido	guidare	verb		sg.	1	present	indicative	
 136	Glorïa	gloria	noun	f.	sg.				
 136	in	in	preposition						

@@ -336,7 +336,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	disse	dire	verb		sg.	3	remote past	indicative	
 46	infin	infino	adverb						apocope
 46	quivi	quivi	adverb						
-46	ti	te	pronoun		sg.	2			
+46	ti	ti	pronoun		sg.	2			
 46	tira	tirare	verb		sg.	3	present	indicative	
 47	additandomi	additare+mi	verb+pronoun					gerund	enclitic
 47	un	uno	article	m.	sg.				indefinite
@@ -400,7 +400,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	bassi	basso	adjective	m.	pl.				
 55	liti	lito	noun	m.	pl.				
 56	poscia	poscia	adverb						archaic
-56	li	lo	pronoun	m.	pl.				
+56	li	li	pronoun	m.	pl.				
 56	alzai	alzare	verb		sg.	1	remote past	indicative	
 56	al	a+il	preposition+article	m.	sg.				contraction
 56	sole	sole	noun	m.	sg.				
@@ -603,7 +603,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	Ma	ma	conjunction						
 85	se	se	conjunction						
 85	a	a	preposition						
-85	te	tu	pronoun		sg.	2			
+85	te	te	pronoun		sg.	2			
 85	piace	piacere	verb		sg.	3	present	indicative	
 85	volontier	volontieri	adverb						apocope
 85	saprei	sapere	verb		sg.	1	present	conditional	
@@ -652,14 +652,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	Però	però	conjunction						
 91	quand'	quando	conjunction						elision
 91	ella	ella	pronoun	f.	sg.	3			
-91	ti	tu	pronoun		sg.	2			
+91	ti	ti	pronoun		sg.	2			
 91	parrà	parere	verb		sg.	3	future	indicative	
 91	soave	soave	adjective		sg.				
 92	tanto	tanto	adverb						
 92	che	che	conjunction						
 92	sù	su	adverb						
 92	andar	andare	verb					infinitive	apocope
-92	ti	tu	pronoun		sg.	2			
+92	ti	ti	pronoun		sg.	2			
 92	fia	fieri	verb		sg.	3	future	indicative	archaic
 92	leggero	leggero	adjective	m.	sg.				
 93	com'	come	adverb						elision

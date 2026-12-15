@@ -610,14 +610,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	ciò	ciò	pronoun		sg.				
 89	ch'	che	relative pronoun		sg.				elision
 89	ammirar	ammirare	verb					infinitive	apocope
-89	ti	tu	pronoun		sg.	2			clitic
+89	ti	ti	pronoun		sg.	2			clitic
 89	face	fare	verb		sg.	3	present	indicative	
 90	e	e	conjunction						
 90	purgherò	purgare	verb		sg.	1	future	indicative	
 90	la	lo	article	f.	sg.				
 90	nebbia	nebbia	noun	f.	sg.				
 90	che	che	relative pronoun		sg.				
-90	ti	tu	pronoun		sg.	2			clitic
+90	ti	ti	pronoun		sg.	2			clitic
 90	fiede	fidare	verb		sg.	3	present	indicative	archaic
 91	Lo	lo	article	m.	sg.				
 91	sommo	sommo	adjective	m.	sg.				
@@ -950,7 +950,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 135	io	io	pronoun		sg.	1			
 135	più	più	adverb						
 135	non	non	adverb						
-135	ti	tu	pronoun		sg.	2			
+135	ti	ti	pronoun		sg.	2			
 135	scuopra	scoprire	verb		sg.	1	present	subjunctive	
 136	darotti	dare+ti	verb+pronoun		sg.	1	future	indicative	contraction
 136	un	uno	article	m.	sg.				indefinite
@@ -964,7 +964,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 137	'l	il	article	m.	sg.				elision
 137	mio	mio	adjective	m.	sg.				
 137	dir	dire	noun	m.	sg.				apocope
-137	ti	tu	pronoun		sg.	2			
+137	ti	ti	pronoun		sg.	2			
 137	sia	essere	verb		sg.	3	present	subjunctive	
 137	men	meno	adverb						apocope
 137	caro	caro	adjective	m.	sg.				

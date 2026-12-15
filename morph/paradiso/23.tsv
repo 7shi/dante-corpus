@@ -32,13 +32,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 5	lo	lo	article	m.	sg.				
 5	cibo	cibo	noun	m.	sg.				
 5	onde	onde	relative pronoun		sg.				
-5	li	lo	pronoun	m.	pl.	3			
+5	li	li	pronoun	m.	pl.	3			
 5	pasca	pascare	verb		sg.	3	present	subjunctive	
 6	in	in	preposition						
 6	che	che	relative pronoun		sg.				
 6	gravi	grave	adjective		pl.				
 6	labor	lavoro	noun	m.	pl.				apocope
-6	li	li	pronoun	m.	pl.	3			dative
+6	li	gli	pronoun	m.	pl.	3			dative
 6	sono	essere	verb		pl.	3	present	indicative	
 6	aggrati	aggrato	adjective	m.	pl.				archaic
 7	previene	prevenire	verb		sg.	3	present	indicative	
@@ -217,7 +217,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	mio	mio	adjective	m.	sg.				
 33	che	che	pronoun		sg.				
 33	non	non	adverb						
-33	la	lo	pronoun	f.	sg.				
+33	la	la	pronoun	f.	sg.				
 33	sostenea	sostenere	verb		sg.	3	imperfect	indicative	archaic
 34	Oh	oh	interjection						
 34	Bëatrice	Beatrice	proper noun	f.	sg.				
@@ -226,11 +226,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 34	e	e	conjunction						
 34	cara	caro	adjective	f.	sg.				
 35	Ella	ella	pronoun	f.	sg.	3			
-35	mi	me	pronoun		sg.	1			
+35	mi	mi	pronoun		sg.	1			
 35	disse	dire	verb		sg.	3	remote past	indicative	
 35	Quel	quello	pronoun	m.	sg.				
 35	che	che	pronoun		sg.				
-35	ti	te	pronoun		sg.	2			
+35	ti	ti	pronoun		sg.	2			
 35	sobranza	sobranzare	verb		sg.	3	present	indicative	archaic
 36	è	essere	verb		sg.	3	present	indicative	
 36	virtù	virtù	noun	f.	sg.				
@@ -573,7 +573,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	vertù	virtù	noun	f.	sg.				
 85	che	che	pronoun		sg.				
 85	sì	sì	adverb						
-85	li	lo	pronoun	m.	pl.				
+85	li	li	pronoun	m.	pl.				
 85	'mprenti	imprentare	verb		sg.	3	present	indicative	elision
 86	sù	su	adverb						
 86	t'	ti	pronoun		sg.	2			elision
@@ -618,7 +618,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	ambo	ambo	adjective	m.	pl.				
 91	le	il	article	f.	pl.				
 91	luci	luce	noun	f.	pl.				
-91	mi	me	pronoun		sg.	1			reflexive
+91	mi	mi	pronoun		sg.	1			reflexive
 91	dipinse	dipingere	verb		sg.	3	remote past	indicative	
 92	il	il	article	m.	sg.				
 92	quale	quale	pronoun	m.	sg.				

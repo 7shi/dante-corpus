@@ -122,7 +122,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	al	a+il	preposition+article	m.	sg.				contraction
 18	pozzo	pozzo	noun	m.	sg.				
 18	che	che	pronoun		sg.	3			relative
-18	i	lo/li	pronoun	m.	pl.				elision
+18	i	li	pronoun	m.	pl.				elision
 18	tronca	troncare	verb		sg.	3	present	indicative	
 18	e	e	conjunction						
 18	raccogli	raccogliere	verb		sg.	3	present	indicative	archaic
@@ -252,7 +252,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 35	gran	grande	adjective	f.	pl.				apocope
 35	ferze	ferza	noun	f.	pl.				
 36	che	che	pronoun		pl.				relative
-36	li	lo	pronoun	m.	pl.				
+36	li	li	pronoun	m.	pl.				
 36	battien	battere	verb		pl.	3	present	indicative	apocope
 36	crudelmente	crudelmente	adverb						
 36	di	di	preposition						
@@ -331,7 +331,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	viso	viso	noun	m.	sg.				
 47	ma	ma	conjunction						
 47	poco	poco	adverb						
-47	li	lo	pronoun		sg.	3			archaic
+47	li	gli	pronoun		sg.	3			archaic
 47	valse	valere	verb		sg.	3	remote past	indicative	
 48	ch'	che	conjunction						elision
 48	io	io	pronoun		sg.	1			
@@ -358,7 +358,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	Caccianemico	Caccianemico	noun	m.	sg.				proper noun
 51	Ma	ma	conjunction						
 51	che	che	pronoun						interrogative
-51	ti	te	pronoun		sg.	2			
+51	ti	ti	pronoun		sg.	2			
 51	mena	menare	verb		sg.	3	present	indicative	
 51	a	a	preposition						
 51	sì	sì	adverb						
@@ -449,7 +449,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	seno	seno	noun	m.	sg.				
 64	Così	così	adverb						
 64	parlando	parlare	verb					gerund	
-64	il	egli	pronoun	m.	sg.	3			
+64	il	lo	pronoun	m.	sg.	3			
 64	percosse	percuotere	verb		sg.	3	remote past	indicative	
 64	un	uno	article	m.	sg.				indefinite
 64	demonio	demonio	noun	m.	sg.				
@@ -962,7 +962,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 134	grazie	grazia	noun	f.	pl.				
 135	grandi	grande	adjective	f.	pl.				
 135	apo	appresso	preposition						archaic
-135	te	tu	pronoun		sg.				
+135	te	te	pronoun		sg.				
 135	Anzi	anzi	adverb						
 135	maravigliose	maraviglioso	adjective	f.	pl.				
 136	E	e	conjunction						

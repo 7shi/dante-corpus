@@ -459,14 +459,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 66	suo	suo	adjective	m.	sg.				
 66	veleno	veleno	noun	m.	sg.				
 67	Assai	assai	adverb						
-67	t'	tu	pronoun		sg.	2			elision
+67	t'	ti	pronoun		sg.	2			elision
 67	è	essere	verb		sg.	3	present	indicative	
 67	mo	mo	adverb						archaic
 67	aperta	aperto	adjective	f.	sg.				
 67	la	il	article	f.	sg.				
 67	latebra	latebra	noun	f.	sg.				
 68	che	che	pronoun						relative
-68	t'	tu	pronoun		sg.	2			elision
+68	t'	ti	pronoun		sg.	2			elision
 68	ascondeva	ascondere	verb		sg.	3	imperfect	indicative	
 68	la	il	article	f.	sg.				
 68	giustizia	giustizia	noun	f.	sg.				
@@ -621,7 +621,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	bene	bene	noun	m.	sg.				
 89	a	a	preposition						
 89	sé	sé	pronoun		sg.	3			
-89	la	lo/la	pronoun	f.	sg.	3			object pronoun
+89	la	la	pronoun	f.	sg.	3			object pronoun
 89	tira	tirare	verb		sg.	3	present	indicative	
 90	ma	ma	conjunction						
 90	essa	esso	pronoun	f.	sg.	3			
@@ -679,10 +679,10 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 98	mie	mio	adjective	f.	pl.				
 98	note	nota	noun	f.	pl.				
 98	a	a	preposition						
-98	te	tu	pronoun		sg.				
+98	te	te	pronoun		sg.				
 98	che	che	conjunction						
 98	non	non	adverb						
-98	le	lo	pronoun	f.	pl.				
+98	le	le	pronoun	f.	pl.				
 98	'ntendi	intendere	verb		sg.	2	present	indicative	elision
 99	tal	tale	adjective		sg.				apocope
 99	è	essere	verb		sg.	3	present	indicative	

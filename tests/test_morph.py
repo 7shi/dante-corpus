@@ -283,3 +283,45 @@ def test_committed_fused_verbs_follow_the_host_head_rule():
                 for row in rows:
                     if morph.is_verbal(row.pos) and row.mood in morph.NON_FINITE_MOODS:
                         assert not row.person, (canticle, number, row)
+
+
+def _pron(word, lemma, pos="pronoun", note=""):
+    return morph.MorphRow(word=word, lemma=lemma, pos=pos, note=note)
+
+
+def test_pronoun_lemma_violations_accepts_the_clitic_form_convention():
+    for row in (
+        _pron("mi", "mi"), _pron("m'", "mi"), _pron("t'", "ti"), _pron("la", "la"),
+        _pron("me", "me"),            # tonic (a me) and atonic (me ne -> mi) both possible
+        _pron("me", "mi"),
+        _pron("li", "gli"),           # Dante's dative li: the case decides, not the form
+        _pron("io", "io"), _pron("te", "te"),
+        _pron("dimmi", "dire+mi", "verb+pronoun"),
+        _pron("gliel'", "gli+lo", "pronoun+pronoun"),
+        _pron("meco", "me+con", "pronoun+preposition"),
+        _pron("dien", "di+loro", "preposition+pronoun"),
+    ):
+        assert morph.pronoun_lemma_violations(row) == [], row
+
+
+def test_pronoun_lemma_violations_flags_departures():
+    assert morph.pronoun_lemma_violations(_pron("mi", "me"))
+    assert morph.pronoun_lemma_violations(_pron("ti", "tu"))
+    assert morph.pronoun_lemma_violations(_pron("la", "lo"))
+    assert morph.pronoun_lemma_violations(_pron("se", "se"))           # allomorph, never a lemma
+    assert morph.pronoun_lemma_violations(_pron("dimmi", "dire+me", "verb+pronoun"))
+    assert morph.pronoun_lemma_violations(_pron("vedermi", "vedere+io", "verb+pronoun"))
+    assert morph.pronoun_lemma_violations(_pron("meco", "mi+con", "pronoun+preposition"))
+    # surfaced through feature_violations, exempt when FOREIGN
+    assert morph.feature_violations(_pron("mi", "me"))
+    assert morph.feature_violations(_pron("m'", "me", note="FOREIGN")) == []
+
+
+def test_committed_pronoun_lemmas_follow_the_clitic_form_convention():
+    """Corpus invariant: no pronoun lemma departs from the clitic-form convention."""
+    for canticle, n in (("inferno", 34), ("purgatorio", 33), ("paradiso", 33)):
+        for number in range(1, n + 1):
+            for rows in morph.load_morph(canticle, number).values():
+                for row in rows:
+                    if "FOREIGN" not in row.note:
+                        assert morph.pronoun_lemma_violations(row) == [], (canticle, number, row)

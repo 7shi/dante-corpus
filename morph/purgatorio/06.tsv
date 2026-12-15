@@ -22,7 +22,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 4	con	con	preposition						
 4	l'	lo	article	m.	sg.				elision
 4	altro	altro	adjective	m.	sg.				
-4	se	se	pronoun		sg.	3			reflexive
+4	se	si	pronoun		sg.	3			reflexive
 4	ne	ne	pronoun		sg.	3			
 4	va	andare	verb		sg.	3	present	indicative	
 4	tutta	tutto	adjective	f.	sg.				
@@ -40,7 +40,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 6	e	e	conjunction						
 6	qual	quale	pronoun		sg.				apocope
 6	dallato	da+il+lato	preposition+article+noun	m.	sg.				contraction
-6	li	lo	pronoun	m.	sg.	3			archaic
+6	li	li	pronoun	m.	sg.	3			archaic
 6	si	si	pronoun		sg.	3			reflexive
 6	reca	recare	verb		sg.	3	present	indicative	
 6	a	a	preposition						
@@ -317,12 +317,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	alto	alto	adjective	m.	sg.				
 43	sospetto	sospetto	noun	m.	sg.				
 44	non	non	adverb						
-44	ti	tu	pronoun		sg.	2			
+44	ti	ti	pronoun		sg.	2			
 44	fermar	fermare	verb					infinitive	apocope
 44	se	se	conjunction						
 44	quella	quello	pronoun	f.	sg.				
 44	nol	non+lo	adverb+pronoun	m.	sg.				contraction
-44	ti	tu	pronoun		sg.	2			
+44	ti	ti	pronoun		sg.	2			
 44	dice	dire	verb		sg.	3	present	indicative	
 45	che	che	pronoun						
 45	lume	lume	noun	m.	sg.				
@@ -342,7 +342,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	di	di	preposition						
 46	Beatrice	Beatrice	proper noun	f.	sg.				
 47	tu	tu	pronoun		sg.	2			
-47	la	lo	pronoun	f.	sg.				
+47	la	la	pronoun	f.	sg.				
 47	vedrai	vedere	verb		sg.	2	future	indicative	
 47	di	di	preposition						
 47	sopra	sopra	adverb						
@@ -591,7 +591,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 82	e	e	conjunction						
 82	ora	ora	adverb						
 82	in	in	preposition						
-82	te	tu	pronoun		sg.	2			
+82	te	te	pronoun		sg.	2			
 82	non	non	adverb						
 82	stanno	stare	verb		pl.	3	present	indicative	
 82	sanza	senza	preposition						archaic
@@ -626,7 +626,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	marine	marina	noun	f.	pl.				
 86	e	e	conjunction						
 86	poi	poi	adverb						
-86	ti	te	pronoun		sg.	2			reflexive
+86	ti	ti	pronoun		sg.	2			reflexive
 86	guarda	guardare	verb		sg.	2	present	imperative	
 86	in	in	preposition						
 86	seno	seno	noun	m.	sg.				
@@ -634,14 +634,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	alcuna	alcuno	adjective	f.	sg.				
 87	parte	parte	noun	f.	sg.				
 87	in	in	preposition						
-87	te	tu	pronoun		sg.	2			
+87	te	te	pronoun		sg.	2			
 87	di	di	preposition						
 87	pace	pace	noun	f.	sg.				
 87	gode	godere	verb		sg.	3	present	indicative	
 88	Che	che	pronoun		sg.				interrogative
 88	val	valere	verb		sg.	3	present	indicative	apocope
 88	perché	perché	conjunction						
-88	ti	te	pronoun		sg.	2			clitic
+88	ti	ti	pronoun		sg.	2			clitic
 88	racconciasse	racconciare	verb		sg.	3	imperfect	subjunctive	
 88	il	il	article	m.	sg.				
 88	freno	freno	noun	m.	sg.				
@@ -676,7 +676,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 93	ciò	ciò	pronoun	n.	sg.				
 93	che	che	pronoun	n.	sg.				
 93	Dio	Dio	noun	m.	sg.				
-93	ti	tu	pronoun		sg.	2			
+93	ti	ti	pronoun		sg.	2			
 93	nota	notare	verb		sg.	3	present	indicative	
 94	guarda	guardare	verb		sg.	2	present	indicative	
 94	come	come	adverb						
@@ -837,11 +837,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	di	di	preposition						
 116	noi	noi	pronoun		pl.	1			
 116	pietà	pietà	noun	f.	sg.				
-116	ti	tu	pronoun		sg.	2			
+116	ti	ti	pronoun		sg.	2			
 116	move	muovere	verb		sg.	3	present	indicative	
 117	a	a	preposition						
 117	vergognar	vergognarsi	verb					infinitive	apocope
-117	ti	tu	pronoun		sg.	2			reflexive
+117	ti	ti	pronoun		sg.	2			reflexive
 117	vien	venire	verb		sg.	3	present	indicative	apocope
 117	de	di	preposition						archaic
 117	la	lo	article	f.	sg.				
@@ -920,7 +920,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	digression	digressione	noun	f.	sg.				apocope
 128	che	che	pronoun						relative
 128	non	non	adverb						
-128	ti	tu	pronoun		sg.	2			
+128	ti	ti	pronoun		sg.	2			
 128	tocca	toccare	verb		sg.	3	present	indicative	
 129	mercé	merced	noun	f.	sg.				apocope
 129	del	di+il	preposition+article	m.	sg.				contraction
@@ -975,7 +975,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 135	mi	mi	pronoun		sg.	1			reflexive
 135	sobbarco	sobbarcare	verb		sg.	1	present	indicative	
 136	Or	ora	adverb						apocope
-136	ti	tu	pronoun		sg.	2			
+136	ti	ti	pronoun		sg.	2			
 136	fa	fare	verb		sg.	3	present	indicative	
 136	lieta	lieto	adjective	f.	sg.				
 136	ché	che	conjunction						contraction

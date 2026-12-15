@@ -51,7 +51,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 8	e	e	conjunction						
 8	netta	netto	adjective	f.	sg.				
 9	come	come	adverb						
-9	t'	tu	pronoun		sg.	2			elision
+9	t'	ti	pronoun		sg.	2			elision
 9	è	essere	verb		sg.	3	present	indicative	
 9	picciol	piccolo	adjective	m.	sg.				apocope
 9	fallo	fallo	noun	m.	sg.				
@@ -660,7 +660,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 94	vostra	vostro	adjective	f.	sg.				
 94	domanda	domanda	noun	f.	sg.				
 94	io	io	pronoun		sg.	1			
-94	vi	voi	pronoun		pl.	2			
+94	vi	vi	pronoun		pl.	2			
 94	confesso	confessare	verb		sg.	1	present	indicative	
 95	che	che	conjunction						
 95	questo	questo	adjective	m.	sg.				
@@ -797,7 +797,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 113	imperadrice	imperatrice	noun	f.	sg.				archaic
 114	ond'	onde	adverb						elision
 114	io	io	pronoun		sg.	1			
-114	ti	tu	pronoun		sg.	2			
+114	ti	ti	pronoun		sg.	2			
 114	priego	pregare	verb		sg.	1	present	indicative	
 114	che	che	conjunction						
 114	quando	quando	adverb						
@@ -913,7 +913,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 129	grave	grave	adjective	f.	sg.				
 129	mora	mora	noun	f.	sg.				
 130	Or	ora	adverb						
-130	le	lo	pronoun	f.	pl.				clitic
+130	le	le	pronoun	f.	pl.				clitic
 130	bagna	bagnare	verb		sg.	3	present	indicative	
 130	la	lo	article	f.	sg.				
 130	pioggia	pioggia	noun	f.	sg.				
@@ -931,7 +931,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	Verde	Verde	proper noun	m.	sg.				
 132	dov'	dove	adverb						elision
 132	e'	essere	verb		sg.	3	present	indicative	archaic
-132	le	lo	pronoun	f.	pl.				clitic
+132	le	le	pronoun	f.	pl.				clitic
 132	trasmutò	trasmutare	verb		sg.	3	remote past	indicative	
 132	a	a	preposition						
 132	lume	lume	noun	m.	sg.				
@@ -975,7 +975,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 137	si	si	pronoun		sg.	3			reflexive
 137	penta	pentire	verb		sg.	3	present	subjunctive	
 138	star	stare	verb					infinitive	apocope
-138	li	lo	pronoun	m.	pl.	3			
+138	li	gli	pronoun	m.	pl.	3			
 138	convien	convenire	verb		sg.	3	present	indicative	apocope
 138	da	da	preposition						
 138	questa	questo	adjective	f.	sg.				

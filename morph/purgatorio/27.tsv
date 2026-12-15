@@ -95,7 +95,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 13	disse	dire	verb		sg.	3	remote past	indicative	
 13	come	come	conjunction						
 13	noi	noi	pronoun		pl.	1			
-13	li	lo	pronoun	m.	pl.				archaic
+13	li	li	pronoun	m.	pl.				archaic
 13	fummo	essere	verb		pl.	1	remote past	indicative	
 13	presso	presso	adjective	m.	pl.				
 14	per	per	preposition						
@@ -159,7 +159,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 22	io	io	pronoun		sg.	1			
 23	sovresso	sovrasalire	verb		sg.	1	remote past	indicative	
 23	Gerïon	Gerione	noun	m.	sg.				proper noun
-23	ti	tu	pronoun		sg.	2			
+23	ti	ti	pronoun		sg.	2			
 23	guidai	guidare	verb		sg.	1	remote past	indicative	
 23	salvo	salvo	adjective	m.	sg.				
 24	che	che	pronoun		sg.				
@@ -186,7 +186,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 26	mille	mille	numeral						
 26	anni	anno	noun	m.	pl.				
 27	non	non	adverb						
-27	ti	te	pronoun		sg.	2			
+27	ti	ti	pronoun		sg.	2			
 27	potrebbe	potere	verb		sg.	3	present	conditional	
 27	far	fare	verb					infinitive	apocope
 27	d'	di	preposition						elision
@@ -241,7 +241,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	contra	contro	preposition						archaic
 33	coscïenza	coscienza	noun	f.	sg.				archaic
 34	Quando	quando	conjunction						
-34	mi	me	pronoun		sg.	1			
+34	mi	mi	pronoun		sg.	1			
 34	vide	vedere	verb		sg.	3	remote past	indicative	
 34	star	stare	verb					infinitive	apocope
 34	pur	pure	adverb						apocope
@@ -732,12 +732,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	una	uno	article	f.	sg.				indefinite
 102	ghirlanda	ghirlanda	noun	f.	sg.				
 103	Per	per	preposition						
-103	piacermi	piacere+me	verb+pronoun					infinitive	contraction
+103	piacermi	piacere+mi	verb+pronoun					infinitive	contraction
 103	a	a	preposition						
 103	lo	lo	article	m.	sg.				
 103	specchio	specchio	noun	m.	sg.				
 103	qui	qui	adverb						
-103	m'	me	pronoun		sg.	1			elision
+103	m'	mi	pronoun		sg.	1			elision
 103	addorno	addornare	verb		sg.	1	present	indicative	
 104	ma	ma	conjunction						
 104	mia	mio	adjective	f.	sg.				
@@ -927,7 +927,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 129	non	non	adverb						
 129	discerno	discernere	verb		sg.	1	present	indicative	
 130	Tratto	trarre	verb	m.	sg.		past	participle	
-130	t'	tu	pronoun		sg.	2			elision
+130	t'	ti	pronoun		sg.	2			elision
 130	ho	avere	verb		sg.	1	present	indicative	
 130	qui	qui	adverb						
 130	con	con	preposition						
@@ -987,12 +987,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 137	che	che	pronoun		pl.				
 137	lagrimando	lagrimare	verb					gerund	
 137	a	a	preposition						
-137	te	tu	pronoun		sg.	2			
+137	te	te	pronoun		sg.	2			
 137	venir	venire	verb					infinitive	apocope
 137	mi	mi	pronoun		sg.	1			
 137	fenno	fare	verb		pl.	3	remote past	indicative	
 138	seder	sedere	verb					infinitive	apocope
-138	ti	tu	pronoun		sg.	2			
+138	ti	ti	pronoun		sg.	2			
 138	puoi	potere	verb		sg.	2	present	indicative	
 138	e	e	conjunction						
 138	puoi	potere	verb		sg.	2	present	indicative	

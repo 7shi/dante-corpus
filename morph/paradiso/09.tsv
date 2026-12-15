@@ -58,7 +58,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 8	al	a+il	preposition+article	m.	sg.				contraction
 8	Sol	sole	noun	m.	sg.				apocope
 8	che	che	pronoun		sg.				relative
-8	la	lo	pronoun	f.	sg.	3			
+8	la	la	pronoun	f.	sg.	3			
 8	rïempie	riempire	verb		sg.	3	present	indicative	archaic
 9	come	come	conjunction						
 9	quel	quello	adjective	m.	sg.				
@@ -146,7 +146,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 21	i'	io	pronoun		sg.	1			apocope
 21	possa	potere	verb		sg.	1	present	subjunctive	
 21	in	in	preposition						
-21	te	tu	pronoun		sg.				
+21	te	te	pronoun		sg.				
 21	refletter	riflettere	verb					infinitive	apocope
 21	quel	quello	pronoun	m.	sg.				
 21	ch'	che	pronoun						elision
@@ -782,7 +782,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 109	tue	tuo	adjective	f.	pl.				
 109	voglie	voglia	noun	f.	pl.				
 109	piene	pieno	adjective	f.	pl.				
-110	ten	te+ne	pronoun+pronoun		sg.				contraction
+110	ten	ti+ne	pronoun+pronoun		sg.				contraction
 110	porti	portare	verb		sg.	2	present	subjunctive	
 110	che	che	conjunction						
 110	son	essere	verb		pl.	3	present	indicative	apocope

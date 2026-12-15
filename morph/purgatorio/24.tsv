@@ -288,7 +288,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 39	giustizia	giustizia	noun	f.	sg.				
 39	che	che	pronoun	f.	sg.				
 39	sì	così	adverb						archaic
-39	li	lo	pronoun	m.	sg.	3			archaic
+39	li	li	pronoun	m.	sg.	3			archaic
 39	pilucca	piluccare	verb		sg.	3	present	indicative	
 40	O	o	interjection						
 40	anima	anima	noun	f.	sg.				
@@ -305,7 +305,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 41	sì	sì	adverb						
 41	ch'	che	conjunction						elision
 41	io	io	pronoun		sg.	1			
-41	t'	te	pronoun		sg.	2			elision
+41	t'	ti	pronoun		sg.	2			elision
 41	intenda	intendere	verb		sg.	1	present	subjunctive	
 42	e	e	conjunction						
 42	te	te	pronoun		sg.	2			
@@ -326,7 +326,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 44	cominciò	cominciare	verb		sg.	3	remote past	indicative	
 44	el	egli	pronoun	m.	sg.	3			archaic
 44	che	che	conjunction						
-44	ti	tu	pronoun		sg.	2			
+44	ti	ti	pronoun		sg.	2			
 44	farà	fare	verb		sg.	3	future	indicative	
 44	piacere	piacere	noun	m.	sg.				
 45	la	la	article	f.	sg.				
@@ -335,10 +335,10 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	come	come	conjunction						
 45	ch'	che	conjunction						elision
 45	om	uomo	pronoun	m.	sg.				apocope
-45	la	lo/la	pronoun	f.	sg.	3			
+45	la	la	pronoun	f.	sg.	3			
 45	riprenda	riprendere	verb		sg.	3	present	subjunctive	
 46	Tu	tu	pronoun		sg.	2			
-46	te	te	pronoun		sg.	2			reflexive
+46	te	ti	pronoun		sg.	2			reflexive
 46	n'	ne	pronoun		sg.				elision
 46	andrai	andare	verb		sg.	2	future	indicative	
 46	con	con	preposition						
@@ -553,7 +553,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 75	fia	fare	verb		sg.	3	future	indicative	archaic
 75	ch'	che	conjunction						elision
 75	io	io	pronoun		sg.	1			
-75	ti	tu	pronoun		sg.	2			
+75	ti	ti	pronoun		sg.	2			
 75	riveggia	riveggere	verb		sg.	1	present	subjunctive	
 76	Non	non	adverb						
 76	so	sapere	verb		sg.	1	present	indicative	
@@ -668,7 +668,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	al	a+il	preposition+article	m.	sg.				contraction
 89	ciel	cielo	noun	m.	sg.				apocope
 89	che	che	conjunction						
-89	ti	te	pronoun		sg.	2			
+89	ti	ti	pronoun		sg.	2			
 89	fia	fare	verb		sg.	3	future	indicative	archaic
 89	chiaro	chiaro	adjective	m.	sg.				
 90	ciò	ciò	pronoun		sg.				
@@ -681,7 +681,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 90	non	non	adverb						
 90	puote	potere	verb		sg.	3	present	indicative	archaic
 91	Tu	tu	pronoun		sg.	2			
-91	ti	te	pronoun		sg.	2			reflexive
+91	ti	ti	pronoun		sg.	2			reflexive
 91	rimani	rimanere	verb		sg.	2	present	indicative	
 91	omai	ormai	adverb						archaic
 91	ché	perché	conjunction						contraction
@@ -925,7 +925,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 125	per	per	preposition						
 125	che	che	conjunction						
 125	no	non	adverb						apocope
-125	i	lo	pronoun	m.	pl.				
+125	i	li	pronoun	m.	pl.				
 125	volle	volere	verb		sg.	3	remote past	indicative	
 125	Gedeon	Gedeone	noun	m.	sg.				
 125	compagni	compagno	noun	m.	pl.				

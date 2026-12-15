@@ -21,7 +21,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 3	al	a+il	preposition+article	m.	sg.				contraction
 3	mezzo	mezzo	noun	m.	sg.				
 3	dì	dì	noun	m.	sg.				archaic
-3	sen	se+ne	pronoun+pronoun						contraction
+3	sen	si+ne	pronoun+pronoun						contraction
 3	vanno	andare	verb		pl.	3	present	indicative	
 4	quando	quando	conjunction						
 4	la	il	article	f.	sg.				
@@ -121,7 +121,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	mastro	mastro	noun	m.	sg.				
 17	quand'	quando	conjunction						elision
 17	io	io	pronoun		sg.	1			
-17	li	lo	pronoun	m.	sg.				archaic
+17	li	li	pronoun	m.	sg.				archaic
 17	vidi	vedere	verb		sg.	1	remote past	indicative	
 17	sì	sì	adverb						
 17	turbar	turbare	verb					infinitive	apocope
@@ -562,7 +562,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	risposta	risposta	noun	f.	sg.				
 76	disse	dire	verb		sg.	3	remote past	indicative	
 76	non	non	adverb						
-76	ti	te	pronoun		sg.	2			
+76	ti	ti	pronoun		sg.	2			
 76	rendo	rendere	verb		sg.	1	present	indicative	
 77	se	se	conjunction						
 77	non	non	adverb						
@@ -1109,5 +1109,5 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 151	ho	avere	verb		sg.	1	present	indicative	
 151	perché	perché	conjunction						
 151	doler	dolere	verb					infinitive	apocope
-151	ti	te	pronoun		sg.	2			
+151	ti	ti	pronoun		sg.	2			
 151	debbia	dovere	verb		sg.	3	present	subjunctive	

@@ -91,7 +91,7 @@ line	start	end	head	text
 35	2	2	2	io
 35	2	2	2	+io
 35	3	3	3	li
-35	3	3	3	+lo
+35	3	3	3	+li
 35	7	9	8	l'ali tese
 35	7	8	8	l'ali
 35	8	9	8	ali tese
@@ -198,7 +198,7 @@ line	start	end	head	text
 65	4	4	4	piombo
 66	2	2	2	Federigo
 66	3	3	3	le
-66	3	3	3	+lo
+66	3	3	3	+le
 66	6	6	6	paglia
 67	3	5	5	etterno faticoso manto
 67	5	5	5	manto
@@ -277,7 +277,7 @@ line	start	end	head	text
 85	6	7	7	l'occhio
 85	7	8	7	occhio bieco
 86	1	1	1	mi
-86	1	1	1	+me
+86	1	1	1	+mi
 86	5	5	5	parola
 87	2	2	2	si
 87	2	2	2	+si
@@ -381,7 +381,7 @@ line	start	end	head	text
 111	4	4	4	terra
 111	6	7	7	tre pali
 112	2	2	2	mi
-112	2	2	2	+me
+112	2	2	2	+mi
 112	4	4	4	tutto
 112	5	5	5	+si
 113	3	4	4	la barba
@@ -431,8 +431,8 @@ line	start	end	head	text
 127	4	4	4	frate
 127	5	6	6	cotal voce
 127	6	6	6	voce
-128	2	2	2	+voi
-128	5	5	5	+voi
+128	2	2	2	+vi
+128	5	5	5	+vi
 128	7	7	7	+ci
 129	3	5	4	la man destra
 129	4	5	4	man destra
@@ -488,8 +488,8 @@ line	start	end	head	text
 144	8	8	8	menzogna
 145	2	3	3	il duca
 145	5	6	6	gran passi
-145	7	7	7	+se
 145	7	7	7	+ne
+145	7	7	7	+si
 146	2	5	3	un poco d'ira
 146	2	3	3	un poco
 146	5	5	5	ira

@@ -169,17 +169,17 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 23	i	i	article	m.	pl.				
 23	Malebranche	Malebranche	noun	m.	pl.				
 23	Noi	noi	pronoun		pl.	1			
-23	li	lo	pronoun	m.	pl.				direct object
+23	li	li	pronoun	m.	pl.				direct object
 23	avem	avere	verb		pl.	1	present	indicative	apocope
 23	già	già	adverb						
 23	dietro	dietro	adverb						
 24	io	io	pronoun		sg.	1			
-24	li	lo	pronoun	m.	pl.				direct object
+24	li	li	pronoun	m.	pl.				direct object
 24	'magino	immaginare	verb		sg.	1	present	indicative	elision
 24	sì	sì	adverb						
 24	che	che	conjunction						
 24	già	già	adverb						
-24	li	lo	pronoun	m.	pl.				direct object
+24	li	li	pronoun	m.	pl.				direct object
 24	sento	sentire	verb		sg.	1	present	indicative	
 25	E	e	conjunction						
 25	quei	quello	pronoun	m.	sg.				archaic
@@ -258,7 +258,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 34	rendere	rendere	verb					infinitive	
 35	ch'	che	conjunction						elision
 35	io	io	pronoun		sg.	1			
-35	li	lo	pronoun	m.	pl.				
+35	li	li	pronoun	m.	pl.				
 35	vidi	vedere	verb		sg.	1	remote past	indicative	
 35	venir	venire	verb					infinitive	apocope
 35	con	con	preposition						
@@ -486,7 +486,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 65	tanto	tanto	adverb						
 66	che	che	conjunction						
 66	Federigo	Federigo	proper noun	m.	sg.				
-66	le	lo	pronoun	f.	pl.				
+66	le	le	pronoun	f.	pl.				
 66	mettea	mettere	verb		sg.	3	imperfect	subjunctive	
 66	di	di	preposition						
 66	paglia	paglia	noun	f.	sg.				
@@ -635,7 +635,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	l'	lo	article	m.	sg.				elision
 85	occhio	occhio	noun	m.	sg.				
 85	bieco	bieco	adjective	m.	sg.				
-86	mi	me	pronoun		sg.	1			
+86	mi	mi	pronoun		sg.	1			
 86	rimiraron	rimirare	verb		pl.	3	remote past	indicative	apocope
 86	sanza	senza	preposition						archaic
 86	far	fare	verb					infinitive	apocope
@@ -832,7 +832,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	tre	tre	numeral						
 111	pali	palo	noun	m.	pl.				
 112	Quando	quando	conjunction						
-112	mi	me	pronoun		sg.	1			
+112	mi	mi	pronoun		sg.	1			
 112	vide	vedere	verb		sg.	3	remote past	indicative	
 112	tutto	tutto	adjective	m.	sg.				
 112	si	si	pronoun		sg.	3			reflexive
@@ -940,10 +940,10 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 127	cotal	così+tale	adjective	f.	sg.				contraction
 127	voce	voce	noun	f.	sg.				
 128	Non	non	adverb						
-128	vi	voi	pronoun		pl.	2			
+128	vi	vi	pronoun		pl.	2			
 128	dispiaccia	dispiacere	verb		sg.	3	present	indicative	
 128	se	se	conjunction						
-128	vi	voi	pronoun		pl.	2			
+128	vi	vi	pronoun		pl.	2			
 128	lece	lece	verb		sg.	3	present	indicative	archaic
 128	dirci	dire+ci	verb+pronoun					infinitive	clitic
 129	s'	se	conjunction						elision
@@ -1070,7 +1070,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 145	a	a	preposition						
 145	gran	grande	adjective	m.	pl.				apocope
 145	passi	passo	noun	m.	pl.				
-145	sen	se+ne	pronoun+pronoun						contraction
+145	sen	si+ne	pronoun+pronoun						contraction
 145	gì	già	adverb						archaic
 146	turbato	turbare	adjective	m.	sg.				
 146	un	uno	article	m.	sg.				indefinite

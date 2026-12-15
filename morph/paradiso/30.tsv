@@ -153,7 +153,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 21	suo	suo	adjective	m.	sg.				possessive
 21	fattor	fattore	noun	m.	sg.				apocope
 21	tutta	tutto	adjective	f.	sg.				
-21	la	lo	pronoun	f.	sg.				direct object
+21	la	la	pronoun	f.	sg.				direct object
 21	goda	godere	verb		sg.	3	present	subjunctive	
 22	Da	da	preposition						
 22	questo	questo	adjective	m.	sg.				
@@ -630,7 +630,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	palpebre	palpebra	noun	f.	pl.				
 89	mie	mio	adjective	f.	pl.				
 89	così	così	adverb						
-89	mi	me	pronoun		sg.	1			
+89	mi	mi	pronoun		sg.	1			
 89	parve	parere	verb		sg.	3	remote past	indicative	
 90	di	di	preposition						
 90	sua	suo	adjective	f.	sg.				
@@ -659,7 +659,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 93	che	che	pronoun		sg.				
 93	disparve	disparire	verb		sg.	3	remote past	indicative	
 94	così	così	adverb						
-94	mi	me	pronoun		sg.	1			reflexive
+94	mi	mi	pronoun		sg.	1			reflexive
 94	si	si	pronoun		pl.	3			passive
 94	cambiaro	cambiare	verb		pl.	3	remote past	indicative	archaic
 94	in	in	preposition						

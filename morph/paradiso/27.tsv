@@ -500,7 +500,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	per	per	preposition						
 74	lo	lo	article	m.	sg.				
 74	molto	molto	noun	m.	sg.				
-75	li	lo	pronoun	m.	pl.	3			
+75	li	li	pronoun	m.	pl.	3			
 75	tolse	togliere	verb		sg.	3	remote past	indicative	
 75	il	il	article	m.	sg.				
 75	trapassar	trapassare	noun	m.	sg.				apocope
@@ -583,7 +583,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 84	carco	carico	noun	m.	sg.				apocope
 85	E	e	conjunction						
 85	più	più	adverb						
-85	mi	me	pronoun		sg.	1			reflexive
+85	mi	mi	pronoun		sg.	1			reflexive
 85	fora	essere	verb		sg.	3	present	conditional	archaic, fora = sarebbe
 85	discoverto	scoprire	verb	m.	sg.		past	participle	past participle
 85	il	il	article	m.	sg.				
@@ -703,7 +703,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	Bëatrice	Beatrice	proper noun	f.	sg.				
 102	per	per	preposition						
 102	loco	luogo	noun	m.	sg.				archaic
-102	mi	me	pronoun		sg.	1			
+102	mi	mi	pronoun		sg.	1			
 102	scelse	scegliere	verb		sg.	3	remote past	indicative	
 103	Ma	ma	conjunction						
 103	ella	ella	pronoun	f.	sg.	3			
@@ -832,7 +832,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 119	fronde	fronda	noun	f.	pl.				
 120	omai	ormai	adverb						
 120	a	a	preposition						
-120	te	tu	pronoun		sg.	2			
+120	te	te	pronoun		sg.	2			
 120	può	potere	verb		sg.	3	present	indicative	
 120	esser	essere	verb					infinitive	apocope
 120	manifesto	manifesto	adjective	m.	sg.				
@@ -844,7 +844,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 121	affonde	affondare	verb		sg.	3	present	indicative	
 122	sì	sì	adverb						
 122	sotto	sotto	preposition						
-122	te	tu	pronoun		sg.				
+122	te	te	pronoun		sg.				
 122	che	che	conjunction						
 122	nessuno	nessuno	pronoun	m.	sg.				
 122	ha	avere	verb		sg.	3	present	indicative	
@@ -951,7 +951,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 139	Tu	tu	pronoun		sg.	2			
 139	perché	perché	conjunction						
 139	non	non	adverb						
-139	ti	te	pronoun		sg.	2			
+139	ti	ti	pronoun		sg.	2			
 139	facci	fare	verb		sg.	3	present	subjunctive
 139	maraviglia	maraviglia	noun	f.	sg.				
 140	pensa	pensare	verb		sg.	2	present	imperative	

@@ -252,7 +252,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	ammirar	ammirare	verb					infinitive	apocope
 37	che	che	conjunction						
 37	sì	sì	adverb						
-37	li	lo	pronoun	m.	pl.	3			
+37	li	li	pronoun	m.	pl.	3			
 37	affama	affamare	verb		sg.	3	present	indicative	
 38	per	per	preposition						
 38	la	la	article	f.	sg.				
@@ -359,7 +359,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	il	il	article	m.	sg.				
 52	ver	vero	noun	m.	sg.				apocope
 52	di	di	preposition						
-52	te	tu	pronoun		sg.	2			
+52	te	te	pronoun		sg.	2			
 52	dì	dire	verb		sg.	2	present	imperative	archaic
 52	chi	chi	pronoun						
 52	son	essere	verb		pl.	3	present	indicative	apocope
@@ -368,7 +368,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 53	anime	anima	noun	f.	pl.				
 53	che	che	pronoun						
 53	là	là	adverb						
-53	ti	tu	pronoun		sg.	2			
+53	ti	ti	pronoun		sg.	2			
 53	fanno	fare	verb		pl.	3	present	indicative	
 53	scorta	scorta	noun	f.	sg.				
 54	non	non	adverb						
@@ -567,7 +567,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	la	il	article	f.	sg.				
 79	possa	possa	noun	f.	sg.				
 79	in	in	preposition						
-79	te	tu	pronoun		sg.	2			
+79	te	te	pronoun		sg.	2			
 79	finita	finire	verb	f.	sg.		past	participle	
 80	di	di	preposition						
 80	peccar	peccare	verb					infinitive	apocope
@@ -592,7 +592,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 82	venuto	venire	verb	m.	sg.		past	participle	
 82	ancora	ancora	adverb						
 83	Io	io	pronoun		sg.	1			
-83	ti	tu	pronoun		sg.	2			object
+83	ti	ti	pronoun		sg.	2			object
 83	credea	credere	verb		sg.	1	imperfect	indicative	apocope
 83	trovar	trovare	verb					infinitive	apocope
 83	là	là	adverb						
@@ -693,7 +693,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	Barbagia	Barbagia	noun	f.	sg.				
 96	dov'	dove	adverb						elision
 96	io	io	pronoun		sg.	1			
-96	la	lo	pronoun	f.	sg.				
+96	la	la	pronoun	f.	sg.				
 96	lasciai	lasciare	verb		sg.	1	remote past	indicative	
 97	O	O	interjection						
 97	dolce	dolce	adjective	m.	sg.				
@@ -804,8 +804,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 112	che	che	conjunction						
 112	più	più	adverb						
 112	non	non	adverb						
-112	mi	me	pronoun		sg.	1			
-112	ti	tu	pronoun		sg.	2			reflexive
+112	mi	mi	pronoun		sg.	1			
+112	ti	ti	pronoun		sg.	2			reflexive
 112	celi	celare	verb		sg.	2	present	subjunctive	
 113	vedi	vedere	verb		sg.	2	present	indicative	
 113	che	che	conjunction						
@@ -892,7 +892,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 123	'l	lo	pronoun	m.	sg.				elision
 123	seconda	secondare	verb		sg.	3	present	indicative	
 124	Indi	indi	adverb						
-124	m'	me	pronoun		sg.	1			elision
+124	m'	mi	pronoun		sg.	1			elision
 124	han	avere	verb		pl.	3	present	indicative	apocope
 124	tratto	trarre	verb	m.	sg.		past	participle	
 124	sù	su	adverb						

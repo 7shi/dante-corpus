@@ -296,7 +296,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 41	ed	e	conjunction						euphonic
 41	essa	esso	pronoun	f.	sg.				
 42	fatti	fare	verb	m.	pl.		past	participle	participle
-42	li	lo	pronoun	m.	pl.				
+42	li	li	pronoun	m.	pl.				
 42	avea	avere	verb		sg.	3	imperfect	indicative	apocope
 42	di	di	preposition						
 42	sé	sé	pronoun		sg.				
@@ -371,16 +371,16 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	La	il	article	f.	sg.				
 52	mia	mio	adjective	f.	sg.				
 52	letizia	letizia	noun	f.	sg.				
-52	mi	me	pronoun		sg.	1			
-52	ti	te	pronoun		sg.	2			
+52	mi	mi	pronoun		sg.	1			
+52	ti	ti	pronoun		sg.	2			
 52	tien	tenere	verb		sg.	3	present	indicative	apocope
 52	celato	celare	adjective	m.	sg.				
 53	che	che	conjunction						
-53	mi	me	pronoun		sg.	1			
+53	mi	mi	pronoun		sg.	1			
 53	raggia	raggiare	verb		sg.	3	present	indicative	
 53	dintorno	dintorno	adverb						
 53	e	e	conjunction						
-53	mi	me	pronoun		sg.	1			
+53	mi	mi	pronoun		sg.	1			
 53	nasconde	nascondere	verb		sg.	3	present	indicative	
 54	quasi	quasi	adverb						
 54	animal	animale	noun	m.	sg.				apocope
@@ -402,7 +402,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 56	giù	giù	adverb						
 56	stato	stare	verb	m.	sg.		past	participle	
 56	io	io	pronoun		sg.	1			
-56	ti	tu	pronoun		sg.	2			
+56	ti	ti	pronoun		sg.	2			
 56	mostrava	mostrare	verb		sg.	1	imperfect	indicative	archaic conditional
 57	di	di	preposition						
 57	mio	mio	adjective	m.	sg.				
@@ -548,7 +548,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 78	fuggeria	fuggire	verb		sg.	3	present	conditional	archaic
 78	perché	perché	conjunction						
 78	non	non	adverb						
-78	li	lo	pronoun	m.	sg.				archaic
+78	li	li	pronoun	m.	sg.				archaic
 78	offendesse	offendere	verb		sg.	3	imperfect	subjunctive	
 79	ché	perché	conjunction						
 79	veramente	veramente	adverb						
@@ -617,11 +617,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	s'	si	pronoun		sg.	3			elision
 87	inizia	iniziare	verb		sg.	3	present	indicative	
 88	per	per	preposition						
-88	te	tu	pronoun		sg.	2			
+88	te	te	pronoun		sg.	2			
 88	si	si	pronoun		sg.	3			impersonal
 88	veggia	vedere	verb		sg.	3	present	indicative	
 88	come	come	conjunction						
-88	la	lo	pronoun	f.	sg.	3			
+88	la	la	pronoun	f.	sg.	3			
 88	vegg'	vedere	verb		sg.	1	present	indicative	apocope
 88	io	io	pronoun		sg.	1			
 89	grata	grato	adjective	f.	sg.				
@@ -791,7 +791,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	primo	primo	adjective	m.	sg.				RELCL_HEAD
 111	che	che	pronoun		sg.				relative
 111	non	non	adverb						
-111	li	lo	pronoun	m.	pl.	3			
+111	li	li	pronoun	m.	pl.	3			
 111	ha	avere	verb		sg.	3	present	indicative	
 111	perfetti	perfetto	adjective	m.	pl.				
 112	Vuo'	volere	verb		sg.	2	present	indicative	apocope
@@ -800,7 +800,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 112	questo	questo	adjective	m.	sg.				
 112	ver	vero	noun	m.	sg.				apocope
 112	più	più	adverb						
-112	ti	te	pronoun		sg.	2			
+112	ti	ti	pronoun		sg.	2			
 112	s'	si	pronoun		sg.	3			elision
 112	imbianchi	imbiancare	verb		sg.	3	present	subjunctive	
 113	E	e	conjunction						
@@ -863,7 +863,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 120	maestro	maestro	noun	m.	sg.				
 120	vostro	vostro	adjective	m.	sg.				
 120	ben	bene	adverb						apocope
-120	vi	voi	pronoun		pl.	2			
+120	vi	vi	pronoun		pl.	2			
 120	scrive	scrivere	verb		sg.	3	present	indicative	
 121	Sì	sì	adverb						
 121	venne	venire	verb		sg.	3	remote past	indicative	
@@ -978,7 +978,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 137	sappi	sapere	verb		sg.	2	present	subjunctive	
 137	che	che	conjunction						
 137	di	di	preposition						
-137	te	tu	pronoun		sg.	2			
+137	te	te	pronoun		sg.	2			
 137	mi	mi	pronoun		sg.	1			
 137	giova	giovare	verb		sg.	3	present	indicative	
 138	un	uno	article	m.	sg.				indefinite

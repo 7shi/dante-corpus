@@ -39,7 +39,7 @@ line	start	end	head	text
 15	7	7	7	piè
 16	2	2	2	noi
 17	3	4	4	mio maestro
-17	7	7	7	+me
+17	7	7	7	+mi
 18	1	7	2	la creatura ch'ebbe il bel sembiante
 18	1	2	2	la creatura
 18	5	7	7	il bel sembiante
@@ -260,9 +260,9 @@ line	start	end	head	text
 105	2	2	2	sera
 105	4	4	4	mane
 105	7	8	8	il sol
-105	9	9	9	tragitto
 105	8	9	9	sol tragitto
 105	8	8	8	sol
+105	9	9	9	tragitto
 105	9	9	9	tragitto
 106	2	2	2	elli
 106	4	4	4	me

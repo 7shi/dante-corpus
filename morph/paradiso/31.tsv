@@ -197,7 +197,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 29	lor	loro	adjective		pl.				apocope
 29	vista	vista	noun	f.	sg.				
 29	sì	sì	adverb						
-29	li	lo	pronoun	m.	pl.				
+29	li	li	pronoun	m.	pl.				
 29	appaga	appagare	verb		sg.	3	present	indicative	
 30	guarda	guardare	verb		sg.	2	present	imperative	
 30	qua	qua	adverb						
@@ -451,7 +451,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 68	sommo	sommo	adjective	m.	sg.				
 68	grado	grado	noun	m.	sg.				
 68	tu	tu	pronoun		sg.	2			
-68	la	lo	pronoun	f.	sg.	3			direct object
+68	la	la	pronoun	f.	sg.	3			direct object
 68	rivedrai	rivedere	verb		sg.	2	future	indicative	
 69	nel	in+il	preposition+article	m.	sg.				contraction
 69	trono	trono	noun	m.	sg.				
@@ -758,7 +758,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 113	cominciò	cominciare	verb		sg.	3	remote past	indicative	
 113	elli	egli	pronoun	m.	sg.				archaic
 113	non	non	adverb						
-113	ti	tu	pronoun		sg.	2			
+113	ti	ti	pronoun		sg.	2			
 113	sarà	essere	verb		sg.	3	future	indicative	
 113	noto	noto	adjective	m.	sg.				
 114	tenendo	tenere	verb					gerund	

@@ -361,7 +361,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 49	quel	quello	pronoun	m.	sg.				
 49	ch'	che	conjunction						elision
 49	io	io	pronoun		sg.	1			
-49	ti	te	pronoun		sg.	2			
+49	ti	ti	pronoun		sg.	2			
 49	rispondo	rispondere	verb		sg.	1	present	indicative	
 50	e	e	conjunction						
 50	vedräi	vedere	verb		sg.	2	present	conditional	archaic spelling
@@ -486,7 +486,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	costoro	costoro	pronoun		pl.				demonstrative
 67	e	e	conjunction						
 67	chi	chi	pronoun		sg.				relative
-67	la	lo/la	pronoun	f.	sg.	3			
+67	la	la	pronoun	f.	sg.	3			
 67	duce	ducere	verb		sg.	3	present	indicative	archaic
 68	non	non	adverb						
 68	sta	stare	verb		sg.	3	present	indicative	
@@ -547,7 +547,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	ma	ma	conjunction						
 76	la	il	article	f.	sg.				
 76	natura	natura	noun	f.	sg.				
-76	la	lo	pronoun	f.	sg.				
+76	la	la	pronoun	f.	sg.				
 76	dà	dare	verb		sg.	3	present	indicative	
 76	sempre	sempre	adverb						
 76	scema	scemo	adjective	f.	sg.				

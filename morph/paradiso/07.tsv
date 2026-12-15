@@ -121,14 +121,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 20	giustamente	giustamente	adverb						
 21	punita	punire	verb	f.	sg.		past	participle	
 21	fosse	essere	verb		sg.	3	imperfect	subjunctive	
-21	t'	tu	pronoun		sg.	2			elision
+21	t'	ti	pronoun		sg.	2			elision
 21	ha	avere	verb		sg.	3	present	indicative	
 21	in	in	preposition						
 21	pensier	pensiero	noun	m.	sg.				apocope
 21	miso	mettere	verb	m.	sg.		past	participle	archaic
 22	ma	ma	conjunction						
 22	io	io	pronoun		sg.	1			
-22	ti	te	pronoun		sg.	2			
+22	ti	ti	pronoun		sg.	2			
 22	solverò	solvere	verb		sg.	1	future	indicative	
 22	tosto	tosto	adverb						
 22	la	lo	article	f.	sg.				
@@ -143,7 +143,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 24	di	di	preposition						
 24	gran	grande	adjective	f.	sg.				apocope
 24	sentenza	sentenza	noun	f.	sg.				
-24	ti	te	pronoun		sg.	2			
+24	ti	ti	pronoun		sg.	2			
 24	faran	fare	verb		pl.	3	future	indicative	apocope
 24	presente	presente	adjective	f.	sg.				
 25	Per	per	preposition						
@@ -324,7 +324,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 48	s'	si	pronoun		sg.	3			elision
 48	aperse	aprirsi	verb		sg.	3	remote past	indicative	
 49	Non	non	adverb						
-49	ti	tu	pronoun		sg.	2			
+49	ti	ti	pronoun		sg.	2			
 49	dee	dovere	verb		sg.	3	present	indicative	archaic
 49	oramai	oramai	adverb						
 49	parer	parere	verb					infinitive	apocope
@@ -537,7 +537,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	è	essere	verb		sg.	3	present	indicative	
 79	quel	quello	pronoun	m.	sg.				
 79	che	che	pronoun		sg.				relative
-79	la	lo	pronoun	f.	sg.				
+79	la	la	pronoun	f.	sg.				
 79	disfranca	disfrancare	verb		sg.	3	present	indicative	
 80	e	e	conjunction						
 80	falla	fare+la	verb+pronoun		sg.	3	present	indicative	contraction
@@ -979,7 +979,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 143	somma	sommo	adjective	f.	sg.				
 143	beninanza	beninanza	noun	f.	sg.				
 143	e	e	conjunction						
-143	la	lo/la	pronoun	f.	sg.	3			
+143	la	la	pronoun	f.	sg.	3			
 143	innamora	innamorare	verb		sg.	3	present	indicative	
 144	di	di	preposition						
 144	sé	sé	pronoun		sg.	3			
@@ -987,7 +987,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 144	che	che	conjunction						
 144	poi	poi	adverb						
 144	sempre	sempre	adverb						
-144	la	lo/la	pronoun	f.	sg.	3			
+144	la	la	pronoun	f.	sg.	3			
 144	disira	desiderare	verb		sg.	3	present	indicative	archaic
 145	E	e	conjunction						
 145	quinci	quinci	adverb						

@@ -111,7 +111,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	veggio	vedere	verb		sg.	1	present	indicative	
 16	ben	bene	adverb						apocope
 16	come	come	conjunction						
-16	ti	tu	pronoun		sg.	2			
+16	ti	ti	pronoun		sg.	2			
 16	tira	tirare	verb		sg.	3	present	indicative	
 17	uno	uno	adjective	m.	sg.				
 17	e	e	conjunction						
@@ -151,7 +151,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 22	Ancor	ancora	adverb						apocope
 22	di	di	preposition						
 22	dubitar	dubitare	verb					infinitive	apocope
-22	ti	te	pronoun		sg.	2			
+22	ti	ti	pronoun		sg.	2			
 22	dà	dare	verb		sg.	3	present	indicative	
 22	cagione	cagione	noun	f.	sg.				
 23	parer	parere	verb					infinitive	apocope
@@ -368,7 +368,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	natura	natura	noun	f.	sg.				
 54	per	per	preposition						
 54	forma	forma	noun	f.	sg.				
-54	la	lo	pronoun	f.	sg.				
+54	la	la	pronoun	f.	sg.				
 54	diede	dare	verb		sg.	3	remote past	indicative	
 55	e	e	conjunction						
 55	forse	forse	adverb						
@@ -437,7 +437,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 64	altra	altro	adjective	f.	sg.				
 64	dubitazion	dubitazione	noun	f.	sg.				apocope
 64	che	che	pronoun		sg.				
-64	ti	te	pronoun		sg.	2			
+64	ti	ti	pronoun		sg.	2			
 64	commove	commuovere	verb		sg.	3	present	indicative	
 65	ha	avere	verb		sg.	3	present	indicative	
 65	men	meno	adverb						apocope
@@ -447,7 +447,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 65	sua	suo	adjective	f.	sg.				
 65	malizia	malizia	noun	f.	sg.				
 66	non	non	adverb						
-66	ti	te	pronoun		sg.	2			
+66	ti	ti	pronoun		sg.	2			
 66	poria	potere	verb		sg.	3	present	conditional	archaic
 66	menar	menare	verb					infinitive	apocope
 66	da	da	preposition						
@@ -485,7 +485,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 71	veritate	verità	noun	f.	sg.				archaic
 72	come	come	conjunction						
 72	disiri	desiderare	verb		sg.	2	present	subjunctive	archaic
-72	ti	te	pronoun		sg.	2			
+72	ti	ti	pronoun		sg.	2			
 72	farò	fare	verb		sg.	1	future	indicative	
 72	contento	contento	adjective	m.	sg.				
 73	Se	se	conjunction						
@@ -615,7 +615,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 90	volte	volta	noun	f.	pl.				
 91	Ma	ma	conjunction						
 91	or	ora	adverb						apocope
-91	ti	tu	pronoun		sg.	2			
+91	ti	ti	pronoun		sg.	2			
 91	s'	si	pronoun		sg.	3			elision
 91	attraversa	attraversare	verb		sg.	3	present	indicative	
 91	un	uno	article	m.	sg.				indefinite
@@ -628,7 +628,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	tal	tale	adjective	m.	sg.				apocope
 92	che	che	conjunction						
 92	per	per	preposition						
-92	te	tu	pronoun		sg.	2			
+92	te	te	pronoun		sg.	2			
 92	stesso	stesso	adjective	m.	sg.				
 93	non	non	adverb						
 93	usciresti	uscire	verb		sg.	2	present	conditional	
@@ -636,7 +636,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 93	saresti	essere	verb		sg.	2	present	conditional	
 93	lasso	lasso	adjective	m.	sg.				
 94	Io	io	pronoun		sg.	1			
-94	t'	te	pronoun		sg.	2			elision
+94	t'	ti	pronoun		sg.	2			elision
 94	ho	avere	verb		sg.	1	present	indicative	
 94	per	per	preposition						
 94	certo	certo	adjective	m.	sg.				

@@ -1,8 +1,8 @@
 line	start	end	head	text
 1	6	7	7	la fiamma
 2	8	8	8	noi
-2	9	9	9	+se
 2	9	9	9	+ne
+2	9	9	9	+si
 3	2	6	3	la licenza del dolce poeta
 3	2	3	3	la licenza
 3	3	6	3	licenza del dolce poeta
@@ -47,8 +47,8 @@ line	start	end	head	text
 20	1	2	2	la voce
 20	7	7	7	lombardo
 21	2	2	2	Istra
-21	3	3	3	+te
 21	3	3	3	+ne
+21	3	3	3	+ti
 22	2	2	2	io
 23	2	2	2	t'
 23	4	7	4	restare a parlar meco

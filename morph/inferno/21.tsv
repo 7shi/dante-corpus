@@ -473,7 +473,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 65	ripa	ripa	noun	f.	sg.				
 65	sesta	sesto	adjective	f.	sg.				
 66	mestier	mestiere	noun	m.	sg.				apocope
-66	li	egli	pronoun	m.	sg.	3			archaic
+66	li	gli	pronoun	m.	sg.	3			archaic
 66	fu	essere	verb		sg.	3	remote past	indicative	
 66	d'	di	preposition						elision
 66	aver	avere	verb					infinitive	apocope
@@ -564,7 +564,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 78	lui	lui	pronoun	m.	sg.				
 78	dicendo	dire	verb					gerund	gerund
 78	Che	che	pronoun						
-78	li	lo	pronoun	m.	pl.	3			
+78	li	li	pronoun	m.	pl.	3			
 78	approda	approdare	verb		sg.	3	present	indicative	
 79	Credi	credere	verb		sg.	2	present	indicative	
 79	tu	tu	pronoun		sg.	2			
@@ -789,7 +789,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 109	andare	andare	verb					infinitive	infinitive as noun
 109	avante	avanti	adverb						archaic
 109	pur	pure	adverb						apocope
-109	vi	voi	pronoun		pl.	2			
+109	vi	vi	pronoun		pl.	2			
 109	piace	piacere	verb		sg.	3	present	indicative	
 110	andatevene	andare+vi+ne	verb+pronoun+pronoun		pl.	2	present	imperative	pronominal verb
 110	su	su	adverb						
@@ -836,7 +836,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	riguardar	riguardare	verb					infinitive	apocope
 116	s'	se	conjunction						elision
 116	alcun	alcuno	pronoun	m.	sg.				apocope
-116	se	se	pronoun		sg.	3			reflexive
+116	se	si	pronoun		sg.	3			reflexive
 116	ne	ne	pronoun		sg.				
 116	sciorina	sciorinare	verb		sg.	3	present	indicative	
 117	gite	andare	verb		pl.	2	present	imperative	archaic
@@ -922,7 +922,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 129	per	per	preposition						
 129	me	me	pronoun		sg.	1			
 129	non	non	adverb						
-129	la	lo	pronoun	f.	sg.				
+129	la	la	pronoun	f.	sg.				
 129	cheggio	cheggere	verb		sg.	1	present	indicative	archaic
 130	Se	se	conjunction						
 130	tu	tu	pronoun		sg.	2			

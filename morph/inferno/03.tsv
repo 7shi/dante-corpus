@@ -291,7 +291,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 41	lo	lo	article	m.	sg.				
 41	profondo	profondo	adjective	m.	sg.				
 41	inferno	inferno	noun	m.	sg.				
-41	li	lo	pronoun	m.	pl.				
+41	li	li	pronoun	m.	pl.				
 41	riceve	ricevere	verb		sg.	3	present	indicative	
 42	ch'	che	conjunction						elision
 42	alcuna	alcuno	adjective	f.	sg.				
@@ -312,7 +312,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 44	lor	loro	pronoun		pl.				apocope
 44	che	che	relative pronoun						
 44	lamentar	lamentare	verb					infinitive	apocope
-44	li	lo	pronoun		pl.				
+44	li	li	pronoun		pl.				
 44	fa	fare	verb		sg.	3	present	indicative	
 44	sì	sì	adverb						
 44	forte	forte	adjective		sg.				
@@ -352,7 +352,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	misericordia	misericordia	noun	f.	sg.				
 50	e	e	conjunction						
 50	giustizia	giustizia	noun	f.	sg.				
-50	li	lo	pronoun	m.	pl.				
+50	li	li	pronoun	m.	pl.				
 50	sdegna	sdegnare	verb		sg.	3	present	indicative	
 51	non	non	adverb						
 51	ragioniam	ragionare	verb		pl.	1	present	indicative	apocope
@@ -514,7 +514,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	e	e	conjunction						
 73	qual	quale	adjective		sg.				apocope
 73	costume	costume	noun	m.	sg.				
-74	le	lo	pronoun	f.	pl.				
+74	le	le	pronoun	f.	pl.				
 74	fa	fare	verb		sg.	3	present	indicative	
 74	di	di	preposition						
 74	trapassar	trapassare	verb					infinitive	apocope
@@ -534,7 +534,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	me	me	pronoun		sg.	1			
 76	Le	lo	article	f.	pl.				
 76	cose	cosa	noun	f.	pl.				
-76	ti	te	pronoun		sg.	2			
+76	ti	ti	pronoun		sg.	2			
 76	fier	essere	verb		pl.	3	future	indicative	archaic
 76	conte	conto	adjective	f.	pl.				
 77	quando	quando	conjunction						
@@ -662,7 +662,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 94	lui	lui	pronoun	m.	sg.	3			
 94	Caron	Caronte	noun	m.	sg.				apocope
 94	non	non	adverb						
-94	ti	tu	pronoun		sg.	2			reflexive
+94	ti	ti	pronoun		sg.	2			reflexive
 94	crucciare	crucciare	verb		sg.	2	present	imperative	
 95	vuolsi	volere+si	verb+pronoun		sg.	3	present	indicative	contraction
 95	così	così	adverb						
@@ -772,7 +772,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 110	loro	loro	pronoun		pl.	3			
 110	accennando	accennare	verb					gerund	
 110	tutte	tutto	pronoun	f.	pl.				
-110	le	lo	pronoun	f.	pl.				
+110	le	le	pronoun	f.	pl.				
 110	raccoglie	raccogliere	verb		sg.	3	present	indicative	
 111	batte	battere	verb		sg.	3	present	indicative	
 111	col	con+il	preposition+article	m.	sg.				contraction
@@ -879,7 +879,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 125	la	la	article	f.	sg.				
 125	divina	divino	adjective	f.	sg.				
 125	giustizia	giustizia	noun	f.	sg.				
-125	li	lo	pronoun		pl.	3			
+125	li	li	pronoun		pl.	3			
 125	sprona	spronare	verb		sg.	3	present	indicative	
 126	sì	sì	adverb						
 126	che	che	conjunction						
@@ -900,7 +900,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	se	se	conjunction						
 128	Caron	Caronte	noun	m.	sg.				apocope
 128	di	di	preposition						
-128	te	tu	pronoun		sg.				
+128	te	te	pronoun		sg.				
 128	si	si	pronoun		sg.				reflexive
 128	lagna	lagnarsi	verb		sg.	3	present	indicative	
 129	ben	bene	adverb						apocope

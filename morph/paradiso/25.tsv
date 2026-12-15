@@ -42,7 +42,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 6	ai	a+i	preposition+article	m.	pl.				contraction
 6	lupi	lupo	noun	m.	pl.				
 6	che	che	pronoun		pl.				
-6	li	lo	pronoun	m.	pl.				
+6	li	gli	pronoun	m.	pl.				
 6	danno	dare	verb		pl.	3	present	indicative	
 6	guerra	guerra	noun	f.	sg.				
 7	con	con	preposition						
@@ -171,7 +171,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 24	che	che	pronoun						relative
 24	là	là	adverb						
 24	sù	su	adverb						
-24	li	lo	pronoun	m.	pl.	3			
+24	li	li	pronoun	m.	pl.	3			
 24	prande	prandare	verb		sg.	3	present	indicative	
 25	Ma	ma	conjunction						
 25	poi	poi	adverb						
@@ -270,7 +270,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 38	a'	a	preposition						elision
 38	monti	monte	noun	m.	pl.				
 39	che	che	pronoun	m.	pl.				relative
-39	li	lo	pronoun	m.	pl.				direct object
+39	li	li	pronoun	m.	pl.				direct object
 39	'ncurvaron	incurvare	verb		pl.	3	remote past	indicative	apocope
 39	pria	prima	adverb						apocope
 39	col	con+il	preposition+article	m.	sg.				contraction
@@ -315,7 +315,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 44	bene	bene	adverb						
 44	innamora	innamorare	verb		sg.	3	present	indicative	
 45	in	in	preposition						
-45	te	tu	pronoun		sg.	2			
+45	te	te	pronoun		sg.	2			
 45	e	e	conjunction						
 45	in	in	preposition						
 45	altrui	altrui	pronoun						
@@ -339,7 +339,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	dì	dire	verb		sg.	2	present	imperative	apocope
 47	onde	onde	adverb						
 47	a	a	preposition						
-47	te	tu	pronoun		sg.				
+47	te	te	pronoun		sg.				
 47	venne	venire	verb		sg.	3	remote past	indicative	
 48	Così	così	adverb						
 48	seguì	seguire	verb		sg.	3	remote past	indicative	
@@ -434,7 +434,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	io	io	pronoun		sg.	1			
 61	ché	che	conjunction						contraction
 61	non	non	adverb						
-61	li	lo	pronoun	m.	pl.				
+61	li	gli	pronoun	m.	pl.				
 61	saran	essere	verb		pl.	3	future	indicative	apocope
 61	forti	forte	adjective	m.	pl.				
 62	né	né	conjunction						
@@ -451,7 +451,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	di	di	preposition						
 63	Dio	Dio	noun	m.	sg.				
 63	ciò	ciò	pronoun		sg.				
-63	li	lo	pronoun	m.	pl.				
+63	li	gli	pronoun	m.	pl.				
 63	comporti	comportare	verb		sg.	3	present	subjunctive	
 64	Come	come	conjunction						
 64	discente	discente	noun	m.	sg.				
@@ -502,7 +502,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 70	luce	luce	noun	f.	sg.				
 71	ma	ma	conjunction						
 71	quei	quello	pronoun	m.	sg.				
-71	la	lo	pronoun	f.	sg.				
+71	la	la	pronoun	f.	sg.				
 71	distillò	distillare	verb		sg.	3	remote past	indicative	
 71	nel	in+il	preposition+article	m.	sg.				contraction
 71	mio	mio	adjective	m.	sg.				
@@ -609,9 +609,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	io	io	pronoun		sg.	1			
 85	respiri	respirare	verb		sg.	1	present	subjunctive	
 85	a	a	preposition						
-85	te	tu	pronoun		sg.	2			
+85	te	te	pronoun		sg.	2			
 85	che	che	relative pronoun		sg.				
-85	ti	tu	pronoun		sg.	2			
+85	ti	ti	pronoun		sg.	2			
 85	dilette	dilettare	verb		sg.	3	present	subjunctive	
 86	di	di	preposition						
 86	lei	lei	pronoun	f.	sg.	3			
@@ -626,7 +626,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	che	che	relative pronoun		sg.				
 87	la	lo	article	f.	sg.				
 87	speranza	speranza	noun	f.	sg.				
-87	ti	tu	pronoun		sg.	2			
+87	ti	ti	pronoun		sg.	2			
 87	'mpromette	promettere	verb		sg.	3	present	indicative	elision
 88	E	e	conjunction						
 88	io	io	pronoun		sg.	1			

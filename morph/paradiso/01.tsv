@@ -148,8 +148,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 22	divina	divino	adjective	f.	sg.				
 22	virtù	virtù	noun	f.	sg.				
 22	se	se	conjunction						
-22	mi	me	pronoun		sg.	1			
-22	ti	tu	pronoun		sg.	2			
+22	mi	mi	pronoun		sg.	1			
+22	ti	ti	pronoun		sg.	2			
 22	presti	prestare	verb		sg.	2	present	subjunctive	
 23	tanto	tanto	adverb						
 23	che	che	conjunction						
@@ -321,7 +321,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 48	aguglia	aguglia	noun	f.	sg.				
 48	sì	sì	adverb						
 48	non	non	adverb						
-48	li	lo	pronoun	m.	sg.				archaic
+48	li	gli	pronoun	m.	sg.				archaic
 48	s'	si	pronoun		sg.	3			elision
 48	affisse	affissare	verb		sg.	3	remote past	indicative	
 48	unquanco	unquanco	adverb						archaic

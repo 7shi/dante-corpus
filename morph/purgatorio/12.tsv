@@ -250,7 +250,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	dolenti	dolente	adjective	m.	pl.				
 38	vedea	vedere	verb		sg.	1	imperfect	indicative	archaic
 38	io	io	pronoun		sg.	1			
-38	te	tu	pronoun		sg.	2			
+38	te	te	pronoun		sg.	2			
 38	segnata	segnato	adjective	f.	sg.				
 38	in	in	preposition						
 38	su	su	preposition						
@@ -363,7 +363,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	morto	morto	adjective	m.	sg.				
 54	lui	lui	pronoun	m.	sg.	3			
 54	quivi	quivi	adverb						archaic
-54	il	il	pronoun	m.	sg.	3			
+54	il	lo	pronoun	m.	sg.	3			
 54	lasciaro	lasciare	verb		pl.	3	remote past	indicative	archaic
 55	Mostrava	mostrare	verb		sg.	3	imperfect	indicative	
 55	la	lo	article	f.	sg.				
@@ -385,7 +385,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 57	io	io	pronoun		sg.	1			
 57	di	di	preposition						
 57	sangue	sangue	noun	m.	sg.				
-57	t'	tu	pronoun		sg.	2			elision
+57	t'	ti	pronoun		sg.	2			elision
 57	empio	empire	verb		sg.	1	present	indicative	
 58	Mostrava	mostrare	verb		sg.	3	imperfect	indicative	
 58	come	come	conjunction						
@@ -416,7 +416,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	o	o	interjection						
 62	Ilïón	Ilïón	noun	f.	sg.				
 62	come	come	adverb						
-62	te	tu	pronoun		sg.	2			
+62	te	te	pronoun		sg.	2			
 62	basso	basso	adjective	m.	sg.				
 62	e	e	conjunction						
 62	vile	vile	adjective	m.	sg.				
@@ -786,7 +786,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 115	santi	santo	adjective	m.	pl.				
 116	ed	e	conjunction						d euphonic
 116	esser	essere	verb					infinitive	
-116	mi	me	pronoun		sg.	1			
+116	mi	mi	pronoun		sg.	1			
 116	parea	parere	verb		sg.	3	imperfect	indicative	
 116	troppo	troppo	adverb						
 116	più	più	adverb						
@@ -796,7 +796,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 117	lo	lo	article	m.	sg.				
 117	pian	piano	noun	m.	sg.				apocope
 117	non	non	adverb						
-117	mi	me	pronoun		sg.	1			
+117	mi	mi	pronoun		sg.	1			
 117	parea	parere	verb		sg.	3	imperfect	indicative	
 117	davanti	davanti	adverb						
 118	Ond'	onde	adverb						elision

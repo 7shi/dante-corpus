@@ -51,7 +51,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 8	voglia	voglia	noun	f.	sg.				
 9	ch'	che	conjunction						elision
 9	io	io	pronoun		sg.	1			
-9	le	lo	pronoun	f.	pl.				
+9	le	le	pronoun	f.	pl.				
 9	pregassi	pregare	verb		sg.	1	imperfect	subjunctive	
 9	a	a	preposition						
 9	tacer	tacere	verb					infinitive	apocope
@@ -361,7 +361,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 53	in	in	preposition						
 53	ch'	che	conjunction						elision
 53	io	io	pronoun		sg.	1			
-53	ti	te	pronoun		sg.	2			
+53	ti	ti	pronoun		sg.	2			
 53	parlo	parlare	verb		sg.	1	present	indicative	
 53	mercè	mercede	noun	f.	sg.				archaic
 53	di	di	preposition						
@@ -371,7 +371,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	l'	lo	article	m.	sg.				elision
 54	alto	alto	adjective	m.	sg.				
 54	volo	volo	noun	m.	sg.				
-54	ti	te	pronoun		sg.	2			
+54	ti	ti	pronoun		sg.	2			
 54	vestì	vestire	verb		sg.	3	remote past	indicative	
 54	le	il	article	f.	pl.				
 54	piume	piuma	noun	f.	pl.				
@@ -415,7 +415,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 59	più	più	adverb						
 59	gaudïoso	gaudioso	adjective	m.	sg.				
 59	a	a	preposition						
-59	te	tu	pronoun		sg.	2			
+59	te	te	pronoun		sg.	2			
 59	non	non	adverb						
 59	mi	mi	pronoun		sg.	1			
 59	domandi	domandare	verb		sg.	2	present	subjunctive	
@@ -608,7 +608,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	supplico	supplicare	verb		sg.	1	present	indicative	
 85	io	io	pronoun		sg.	1			
 85	a	a	preposition						
-85	te	tu	pronoun		sg.	2			
+85	te	te	pronoun		sg.	2			
 85	vivo	vivo	adjective	m.	sg.				
 85	topazio	topazio	noun	m.	sg.				
 86	che	che	conjunction						
@@ -680,7 +680,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	lunga	lungo	adjective	f.	sg.				
 95	fatica	fatica	noun	f.	sg.				
 96	tu	tu	pronoun		sg.	2			
-96	li	lo	pronoun	m.	pl.				
+96	li	gli	pronoun	m.	pl.				
 96	raccorci	raccorciare	verb		sg.	2	present	subjunctive	
 96	con	con	preposition						
 96	l'	le	article	f.	pl.				elision
@@ -974,7 +974,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 139	Currado	Currado	proper noun	m.	sg.				
 140	ed	e	conjunction						
 140	el	egli	pronoun	m.	sg.				
-140	mi	me	pronoun		sg.	1			
+140	mi	mi	pronoun		sg.	1			
 140	cinse	cingere	verb		sg.	3	remote past	indicative	
 140	de	di	preposition						archaic
 140	la	la	article	f.	sg.				
@@ -984,12 +984,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 141	per	per	preposition						
 141	bene	bene	adverb						
 141	ovrar	operare	verb					infinitive	apocope
-141	li	lo	pronoun	m.	sg.				
+141	li	li	pronoun	m.	sg.				
 141	venni	venire	verb		sg.	1	remote past	indicative	
 141	in	in	preposition						
 141	grado	grado	noun	m.	sg.				
 142	Dietro	dietro	preposition						
-142	li	lo	pronoun	m.	pl.				clitic
+142	li	gli	pronoun	m.	pl.				clitic
 142	andai	andare	verb		sg.	1	remote past	indicative	
 142	incontro	incontro	noun	m.	sg.				NO_NP
 142	a	a	preposition						

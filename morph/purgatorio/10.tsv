@@ -628,7 +628,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 88	dov'	dove	adverb						elision
 88	io	io	pronoun		sg.	1			
 89	la	la	pronoun	f.	sg.				
-89	ti	tu	pronoun		sg.	2			
+89	ti	ti	pronoun		sg.	2			
 89	farà	fare	verb		sg.	3	future	indicative	
 89	ed	e	conjunction						euphonic
 89	ella	ella	pronoun	f.	sg.	3			
@@ -636,7 +636,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	altrui	altrui	adjective	m.	sg.				
 89	bene	bene	noun	m.	sg.				
 90	a	a	preposition						
-90	te	tu	pronoun		sg.	2			
+90	te	te	pronoun		sg.	2			
 90	che	che	pronoun						
 90	fia	essere	verb		sg.	3	future	indicative	archaic
 90	se	se	conjunction						
@@ -648,7 +648,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	ond'	onde	conjunction						elision
 91	elli	elli	pronoun	m.	sg.	3			archaic
 91	Or	ora	adverb						apocope
-91	ti	te	pronoun		sg.	2			
+91	ti	ti	pronoun		sg.	2			
 91	conforta	confortare	verb		sg.	2	present	imperative	
 91	ch'	che	conjunction						elision
 91	ei	egli	pronoun	m.	sg.	3			archaic
@@ -667,7 +667,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 93	vuole	volere	verb		sg.	3	present	indicative	
 93	e	e	conjunction						
 93	pietà	pietà	noun	f.	sg.				
-93	mi	me	pronoun		sg.	1			
+93	mi	mi	pronoun		sg.	1			
 93	ritene	ritenere	verb		sg.	3	present	indicative	
 94	Colui	colui	pronoun	m.	sg.				
 94	che	che	pronoun						relative
@@ -823,7 +823,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	tormento	tormento	noun	m.	sg.				
 116	a	a	preposition						
 116	terra	terra	noun	f.	sg.				
-116	li	lo	pronoun	m.	pl.				
+116	li	li	pronoun	m.	pl.				
 116	rannicchia	rannicchiare	verb		sg.	3	present	indicative	
 117	sì	sì	adverb						
 117	che	che	conjunction						
@@ -944,7 +944,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 134	nascere	nascere	verb					infinitive	
 134	'n	in	preposition						elision
 134	chi	chi	pronoun						
-134	la	lo	pronoun	f.	sg.				
+134	la	la	pronoun	f.	sg.				
 134	vede	vedere	verb		sg.	3	present	indicative	
 134	così	così	adverb						
 134	fatti	fatto	adjective	m.	pl.				

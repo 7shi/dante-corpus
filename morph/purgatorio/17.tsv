@@ -6,7 +6,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 1	ne	in	preposition						elision
 1	l'	la	article	f.	sg.				elision
 1	alpe	alpe	noun	f.	sg.				
-2	ti	tu	pronoun		sg.	2			
+2	ti	ti	pronoun		sg.	2			
 2	colse	cogliere	verb		sg.	3	remote past	indicative	
 2	nebbia	nebbia	noun	f.	sg.				
 2	per	per	preposition						
@@ -107,7 +107,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	'l	il	article	m.	sg.				elision
 16	senso	senso	noun	m.	sg.				
 16	non	non	adverb						
-16	ti	tu	pronoun		sg.	2			
+16	ti	ti	pronoun		sg.	2			
 16	porge	porgere	verb		sg.	3	present	indicative	
 17	Moveti	muovere+ti	verb+pronoun		sg.	3	present	indicative	contraction
 17	lume	lume	noun	m.	sg.				
@@ -257,14 +257,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	esser	essere	verb					infinitive	apocope
 36	nulla	nulla	adjective	f.	sg.				
 37	Ancisa	ancidere	verb	f.	sg.		past	participle	
-37	t'	tu	pronoun		sg.	2			elision
+37	t'	ti	pronoun		sg.	2			elision
 37	hai	avere	verb		sg.	2	present	indicative	
 37	per	per	preposition						
 37	non	non	adverb						
 37	perder	perdere	verb					infinitive	apocope
 37	Lavina	Lavinia	proper noun	f.	sg.				apocope
 38	or	ora	adverb						apocope
-38	m'	me	pronoun		sg.	1			elision
+38	m'	mi	pronoun		sg.	1			elision
 38	hai	avere	verb		sg.	2	present	indicative	
 38	perduta	perdere	verb	f.	sg.		past	participle	
 38	Io	io	pronoun		sg.	1			
@@ -528,14 +528,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	mia	mio	adjective	f.	sg.				
 73	perché	perché	conjunction						
 73	sì	sì	adverb						
-73	ti	tu	pronoun		sg.	2			reflexive
+73	ti	ti	pronoun		sg.	2			reflexive
 73	dilegue	dileguare	verb		sg.	3	present	subjunctive	archaic
 74	fra	fra	preposition						
 74	me	me	pronoun		sg.	1			
 74	stesso	stesso	adjective	m.	sg.				
 74	dicea	dire	verb		sg.	1	imperfect	indicative	archaic
 74	ché	che	conjunction						contraction
-74	mi	me	pronoun		sg.	1			reflexive
+74	mi	mi	pronoun		sg.	1			reflexive
 74	sentiva	sentire	verb		sg.	3	imperfect	indicative	
 75	la	il	article	f.	sg.				
 75	possa	possa	noun	f.	sg.				
@@ -943,7 +943,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 130	a	a	preposition						
 130	lui	lui	pronoun	m.	sg.				
 130	veder	vedere	verb					infinitive	apocope
-130	vi	voi	pronoun		pl.	2			
+130	vi	vi	pronoun		pl.	2			
 130	tira	tirare	verb		sg.	3	present	indicative	
 131	o	o	conjunction						
 131	a	a	preposition						
@@ -954,7 +954,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 132	dopo	dopo	preposition						
 132	giusto	giusto	adjective	m.	sg.				
 132	penter	pentere	verb					infinitive	apocope
-132	ve	voi	pronoun		pl.	2			clitic
+132	ve	vi	pronoun		pl.	2			clitic
 132	ne	ne	pronoun						clitic
 132	martira	martirizzare	verb		sg.	3	present	indicative	
 133	Altro	altro	adjective	m.	sg.				

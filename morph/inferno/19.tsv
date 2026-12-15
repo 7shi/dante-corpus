@@ -253,7 +253,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 34	vuo'	volere	verb		sg.	2	present	indicative	apocope
 34	ch'	che	conjunction						elision
 34	i'	io	pronoun		sg.	1			apocope
-34	ti	te	pronoun		sg.	2			
+34	ti	ti	pronoun		sg.	2			
 34	porti	portare	verb		sg.	1	present	subjunctive	
 35	là	là	adverb						
 35	giù	giù	adverb						
@@ -508,7 +508,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	ch'	che	conjunction						elision
 67	i'	io	pronoun		sg.	1			elision
 67	sia	essere	verb		sg.	1	present	subjunctive	
-67	ti	te	pronoun		sg.	2			
+67	ti	ti	pronoun		sg.	2			
 67	cal	calere	verb		sg.	3	present	indicative	archaic
 67	cotanto	cotanto	adverb						
 68	che	che	conjunction						
@@ -731,7 +731,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	anima	anima	noun	f.	sg.				
 96	ria	rio	adjective	f.	sg.				
 97	Però	però	adverb						
-97	ti	tu	pronoun		sg.	2			
+97	ti	ti	pronoun		sg.	2			
 97	sta	stare	verb		sg.	3	present	indicative	
 97	ché	che	conjunction						
 97	tu	tu	pronoun		sg.	2			
@@ -747,7 +747,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 98	moneta	moneta	noun	f.	sg.				
 99	ch'	che	conjunction						elision
 99	esser	essere	verb					infinitive	
-99	ti	tu	pronoun		sg.	2			
+99	ti	ti	pronoun		sg.	2			
 99	fece	fare	verb		sg.	3	remote past	indicative	
 99	contra	contra	preposition						
 99	Carlo	Carlo	noun	m.	sg.				proper noun
@@ -889,7 +889,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 118	E	e	conjunction						
 118	mentr'	mentre	conjunction						elision
 118	io	io	pronoun		sg.	1			
-118	li	lo	pronoun	m.	pl.				
+118	li	gli	pronoun	m.	pl.				
 118	cantava	cantare	verb		sg.	1	imperfect	indicative	
 118	cotai	cotale	adjective	f.	pl.				
 118	note	nota	noun	f.	pl.				
@@ -959,7 +959,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 127	sé	sé	pronoun		sg.	3			
 127	distretto	distrarre	verb	m.	sg.		past	participle	
 128	sì	sì	adverb						
-128	men	me+ne	pronoun+pronoun		sg.	1			archaic
+128	men	mi+ne	pronoun+pronoun		sg.	1			archaic
 128	portò	portare	verb		sg.	3	remote past	indicative	
 128	sovra	sopra	preposition						archaic
 128	'l	il	article	m.	sg.				elision

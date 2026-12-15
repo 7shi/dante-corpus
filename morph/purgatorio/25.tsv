@@ -42,7 +42,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 5	sua	suo	adjective	f.	sg.				
 5	che	che	pronoun						
 5	che	che	pronoun						
-5	li	lo	pronoun	m.	sg.				archaic
+5	li	gli	pronoun	m.	sg.				archaic
 5	appaia	apparire	verb		sg.	3	present	subjunctive	
 6	se	se	conjunction						
 6	di	di	preposition						
@@ -198,7 +198,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 27	che	che	pronoun		sg.				
 27	par	parere	verb		sg.	3	present	indicative	apocope
 27	duro	duro	adjective	m.	sg.				
-27	ti	tu	pronoun		sg.	2			
+27	ti	ti	pronoun		sg.	2			
 27	parrebbe	parere	verb		sg.	3	present	conditional	
 27	vizzo	vizzo	noun	m.	sg.				
 28	Ma	ma	conjunction						
@@ -230,7 +230,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 31	la	lo	article	f.	sg.				
 31	veduta	veduta	noun	f.	sg.				
 31	etterna	eterno	adjective	f.	sg.				
-31	li	lo	pronoun	m.	pl.				
+31	li	li	pronoun	m.	pl.				
 31	dislego	dislegare	verb		sg.	3	present	subjunctive	archaic
 32	rispuose	rispondere	verb		sg.	3	remote past	indicative	
 32	Stazio	Stazio	noun	m.	sg.				
@@ -259,7 +259,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 35	e	e	conjunction						
 35	riceve	ricevere	verb		sg.	3	present	indicative	
 36	lume	lume	noun	m.	sg.				
-36	ti	te	pronoun		sg.	2			
+36	ti	ti	pronoun		sg.	2			
 36	fiero	fiero	adjective	m.	sg.				
 36	al	a+il	preposition+article	m.	sg.				contraction
 36	come	come	adverb						
@@ -807,7 +807,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 113	in	in	preposition						
 113	suso	suso	adverb						
 114	che	che	pronoun	f.	sg.				
-114	la	lo	pronoun	f.	sg.				
+114	la	la	pronoun	f.	sg.				
 114	reflette	riflettere	verb		sg.	3	present	indicative	
 114	e	e	conjunction						
 114	via	via	adverb						
@@ -968,7 +968,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 137	che	che	pronoun	m.	sg.				
 137	'l	il	article	m.	sg.				elision
 137	foco	fuoco	noun	m.	sg.				archaic
-137	li	lo	pronoun	m.	pl.				
+137	li	li	pronoun	m.	pl.				
 137	abbruscia	abbrusciare	verb		sg.	3	present	indicative	
 138	con	con	preposition						
 138	tal	tale	adjective	f.	sg.				apocope

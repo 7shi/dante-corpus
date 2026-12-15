@@ -109,7 +109,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 15	al	a+il	preposition+article	m.	sg.				contraction
 15	mondo	mondo	noun	m.	sg.				
 15	che	che	pronoun						
-15	li	lo	pronoun	m.	pl.				
+15	li	li	pronoun	m.	pl.				
 15	chiama	chiamare	verb		sg.	3	present	indicative	
 16	Che	che	conjunction						
 16	se	se	conjunction						
@@ -156,7 +156,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 21	ordine	ordine	noun	m.	sg.				
 21	mondano	mondano	adjective	m.	sg.				
 22	Or	ora	adverb						
-22	ti	te	pronoun		sg.	2			
+22	ti	ti	pronoun		sg.	2			
 22	riman	rimanere	verb		sg.	3	present	indicative	apocope
 22	lettor	lettore	noun	m.	sg.				apocope
 22	sovra	sopra	preposition						variant
@@ -184,7 +184,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	innanzi	innanzi	adverb						
 25	omai	omai	adverb						
 25	per	per	preposition						
-25	te	tu	pronoun		sg.	2			
+25	te	te	pronoun		sg.	2			
 25	ti	ti	pronoun		sg.	2			reflexive
 25	ciba	cibare	verb		sg.	3	present	subjunctive	
 26	ché	che	conjunction						archaic
@@ -373,7 +373,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	Padre	padre	noun	m.	sg.				
 50	che	che	pronoun		sg.				
 50	sempre	sempre	adverb						
-50	la	lo	pronoun	f.	sg.	3			
+50	la	la	pronoun	f.	sg.	3			
 50	sazia	saziare	verb		sg.	3	present	indicative	
 51	mostrando	mostrare	verb					gerund	
 51	come	come	adverb						
@@ -451,7 +451,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	dispiacque	dispiacere	verb		sg.	3	remote past	indicative	
 61	ma	ma	conjunction						
 61	sì	sì	adverb						
-61	se	sé	pronoun		sg.	3			reflexive
+61	se	si	pronoun		sg.	3			reflexive
 61	ne	ne	pronoun		sg.	3			pronominal
 61	rise	ridere	verb		sg.	3	remote past	indicative	
 62	che	che	conjunction						
@@ -627,11 +627,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 84	amando	amare	verb					gerund	
 85	multiplicato	moltiplicare	adjective	m.	sg.				
 85	in	in	preposition						
-85	te	tu	pronoun		sg.	2			
+85	te	te	pronoun		sg.	2			
 85	tanto	tanto	adverb						
 85	resplende	resplendere	verb		sg.	3	present	indicative	
 86	che	che	conjunction						
-86	ti	tu	pronoun		sg.	2			
+86	ti	ti	pronoun		sg.	2			
 86	conduce	condurre	verb		sg.	3	present	indicative	
 86	su	su	adverb						
 86	per	per	preposition						
@@ -643,7 +643,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	nessun	nessuno	pronoun	m.	sg.				apocope
 87	discende	discendere	verb		sg.	3	present	indicative	
 88	qual	quale	pronoun		sg.				
-88	ti	te	pronoun		sg.	2			
+88	ti	ti	pronoun		sg.	2			
 88	negasse	negare	verb		sg.	3	imperfect	subjunctive	
 88	il	il	article	m.	sg.				
 88	vin	vino	noun	m.	sg.				apocope
@@ -996,7 +996,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 135	gravi	grave	adjective	m.	pl.				
 135	a	a	preposition						
 135	morir	morire	verb					infinitive	apocope
-135	li	lo	pronoun	m.	sg.	3			archaic
+135	li	gli	pronoun	m.	sg.	3			archaic
 135	parve	parere	verb		sg.	3	remote past	indicative	
 135	venir	venire	verb					infinitive	apocope
 135	tardo	tardo	adjective	m.	sg.				

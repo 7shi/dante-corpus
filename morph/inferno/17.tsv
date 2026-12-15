@@ -485,7 +485,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 66	questa	questo	adjective	f.	sg.				demonstrative
 66	fossa	fossa	noun	f.	sg.				
 67	Or	ora	adverb						apocope
-67	te	te	pronoun		sg.	2			
+67	te	ti	pronoun		sg.	2			
 67	ne	ne	pronoun						
 67	va	andare	verb		sg.	2	present	imperative	
 67	e	e	conjunction						
@@ -847,7 +847,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	discende	discendere	verb		sg.	3	present	indicative	
 116	ma	ma	conjunction						
 116	non	non	adverb						
-116	me	me	pronoun		sg.	1			
+116	me	mi	pronoun		sg.	1			
 116	n'	ne	pronoun		sg.				elision
 116	accorgo	accorgersi	verb		sg.	1	present	indicative	
 117	se	se	conjunction						

@@ -85,7 +85,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 14	grazia	grazia	noun	f.	sg.				
 14	e	e	conjunction						
 14	a	a	preposition						
-14	te	tu	pronoun		sg.				
+14	te	te	pronoun		sg.				
 14	non	non	adverb						
 14	ricorre	ricorrere	verb		sg.	3	present	indicative	
 15	sua	suo	adjective	f.	sg.				
@@ -111,16 +111,16 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	dimandar	domandare	noun	m.	sg.				apocope
 18	precorre	precorrere	verb		sg.	3	present	indicative	
 19	In	in	preposition						
-19	te	tu	pronoun		sg.	2			
+19	te	te	pronoun		sg.	2			
 19	misericordia	misericordia	noun	f.	sg.				
 19	in	in	preposition						
-19	te	tu	pronoun		sg.	2			
+19	te	te	pronoun		sg.	2			
 19	pietate	pietà	noun	f.	sg.				archaic
 20	in	in	preposition						
-20	te	tu	pronoun		sg.	2			
+20	te	te	pronoun		sg.	2			
 20	magnificenza	magnificenza	noun	f.	sg.				
 20	in	in	preposition						
-20	te	tu	pronoun		sg.	2			
+20	te	te	pronoun		sg.	2			
 20	s'	si	pronoun		sg.	3			elision
 20	aduna	adunare	verb		sg.	3	present	indicative	
 21	quantunque	quantunque	pronoun		sg.				
@@ -189,7 +189,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 29	tutti	tutto	adjective	m.	pl.				
 29	miei	mio	adjective	m.	pl.				
 29	prieghi	preghiera	noun	m.	pl.				
-30	ti	te	pronoun		sg.	2			
+30	ti	ti	pronoun		sg.	2			
 30	porgo	porgere	verb		sg.	1	present	indicative	
 30	e	e	conjunction						
 30	priego	pregare	verb		sg.	1	present	indicative	
@@ -201,7 +201,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 31	tu	tu	pronoun		sg.	2			
 31	ogne	ogni	adjective		sg.				archaic
 31	nube	nube	noun	f.	sg.				
-31	li	lo	pronoun	m.	sg.				
+31	li	gli	pronoun	m.	sg.				
 31	disleghi	dislegare	verb		sg.	2	present	subjunctive	
 32	di	di	preposition						
 32	sua	suo	adjective	f.	sg.				
@@ -214,11 +214,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	'l	lo	article	m.	sg.				elision
 33	sommo	sommo	adjective	m.	sg.				
 33	piacer	piacere	noun	m.	sg.				apocope
-33	li	lo	pronoun	m.	sg.				
+33	li	gli	pronoun	m.	sg.				
 33	si	si	pronoun		sg.	3			reflexive
 33	dispieghi	dispiegare	verb		sg.	3	present	subjunctive	
 34	Ancor	ancora	adverb						apocope
-34	ti	te	pronoun		sg.	2			
+34	ti	ti	pronoun		sg.	2			
 34	priego	pregare	verb		sg.	1	present	indicative	
 34	regina	regina	noun	f.	sg.				
 34	che	che	conjunction						
@@ -272,7 +272,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 42	i	il	article	m.	pl.				
 42	devoti	devoto	adjective	m.	pl.				
 42	prieghi	preghiera	noun	m.	pl.				archaic
-42	le	lo	pronoun	m.	pl.				archaic
+42	le	le	pronoun	m.	pl.				archaic
 42	son	essere	verb		pl.	3	present	indicative	apocope
 42	grati	grato	adjective	m.	pl.				
 43	indi	indi	adverb						
@@ -453,7 +453,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	luce	luce	noun	f.	sg.				
 67	che	che	pronoun		sg.				
 67	tanto	tanto	adverb						
-67	ti	tu	pronoun		sg.	2			reflexive
+67	ti	ti	pronoun		sg.	2			reflexive
 67	levi	levarsi	verb		sg.	2	present	indicative	
 68	da'	da+i	preposition+article	m.	pl.				contraction
 68	concetti	concetto	noun	m.	pl.				

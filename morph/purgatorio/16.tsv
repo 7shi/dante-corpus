@@ -223,7 +223,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 31	O	o	interjection						
 31	creatura	creatura	noun	f.	sg.				
 31	che	che	pronoun	f.	sg.				
-31	ti	tu	pronoun		sg.	2			reflexive
+31	ti	ti	pronoun		sg.	2			reflexive
 31	mondi	mondare	verb		sg.	2	present	subjunctive	
 32	per	per	preposition						
 32	tornar	tornare	verb					infinitive	apocope
@@ -231,18 +231,18 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 32	a	a	preposition						
 32	colui	colui	pronoun	m.	sg.				
 32	che	che	pronoun	m.	sg.				
-32	ti	tu	pronoun		sg.	2			
+32	ti	ti	pronoun		sg.	2			
 32	fece	fare	verb		sg.	3	remote past	indicative	
 33	maraviglia	maraviglia	noun	f.	sg.				
 33	udirai	udire	verb		sg.	2	future	indicative	
 33	se	se	conjunction						
-33	mi	me	pronoun		sg.	1			
+33	mi	mi	pronoun		sg.	1			
 33	secondi	secondare	verb		sg.	2	present	indicative	
 34	Io	io	pronoun		sg.	1			
-34	ti	tu	pronoun		sg.	2			
+34	ti	ti	pronoun		sg.	2			
 34	seguiterò	seguire	verb		sg.	1	future	indicative	
 34	quanto	quanto	adverb						
-34	mi	me	pronoun		sg.	1			
+34	mi	mi	pronoun		sg.	1			
 34	lece	licere	verb		sg.	3	present	indicative	archaic
 35	rispuose	rispondere	verb		sg.	3	remote past	indicative	archaic
 35	e	e	conjunction						
@@ -268,7 +268,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 38	la	lo	article	f.	sg.				
 38	morte	morte	noun	f.	sg.				
 38	dissolve	dissolvere	verb		sg.	3	present	indicative	
-38	men	me+ne	pronoun+pronoun		sg.	1			contraction
+38	men	mi+ne	pronoun+pronoun		sg.	1			contraction
 38	vo	vadere	verb		sg.	1	present	indicative	archaic
 38	suso	suso	adverb						
 39	e	e	conjunction						
@@ -281,7 +281,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 40	E	e	conjunction						
 40	se	se	conjunction						
 40	Dio	Dio	noun	m.	sg.				
-40	m'	me	pronoun		sg.	1			elision
+40	m'	mi	pronoun		sg.	1			elision
 40	ha	avere	verb		sg.	3	present	indicative	
 40	in	in	preposition						
 40	sua	suo	adjective	f.	sg.				
@@ -304,7 +304,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 42	moderno	moderno	adjective	m.	sg.				
 42	uso	uso	noun	m.	sg.				
 43	non	non	adverb						
-43	mi	me	pronoun		sg.	1			
+43	mi	mi	pronoun		sg.	1			
 43	celar	celare	verb		sg.	2	present	imperative	apocope
 43	chi	chi	pronoun						
 43	fosti	essere	verb		sg.	2	remote past	indicative	
@@ -312,9 +312,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	la	lo	article	f.	sg.				
 43	morte	morte	noun	f.	sg.				
 44	ma	ma	conjunction						
-44	dilmi	dire+me	verb+pronoun		sg.	2	present	imperative	contraction
+44	dilmi	dire+mi	verb+pronoun		sg.	2	present	imperative	contraction
 44	e	e	conjunction						
-44	dimmi	dire+me	verb+pronoun		sg.	2	present	imperative	contraction
+44	dimmi	dire+mi	verb+pronoun		sg.	2	present	imperative	contraction
 44	s'	se	conjunction						elision
 44	i'	io	pronoun		sg.	1			elision
 44	vo	andare	verb		sg.	1	present	indicative	
@@ -359,7 +359,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	e	e	conjunction						
 50	soggiunse	soggiungere	verb		sg.	3	remote past	indicative	
 50	I'	io	pronoun		sg.	1			elision
-50	ti	te	pronoun		sg.	2			
+50	ti	ti	pronoun		sg.	2			
 50	prego	pregare	verb		sg.	1	present	indicative	
 51	che	che	conjunction						
 51	per	per	preposition						
@@ -375,7 +375,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	Per	per	preposition						
 52	fede	fede	noun	f.	sg.				
 52	mi	mi	pronoun		sg.	1			reflexive
-52	ti	te	pronoun		sg.	2			
+52	ti	ti	pronoun		sg.	2			
 52	lego	legare	verb		sg.	1	present	indicative	
 53	di	di	preposition						
 53	far	fare	verb					infinitive	apocope
@@ -393,7 +393,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	s'	se	conjunction						elision
 54	io	io	pronoun		sg.	1			
 54	non	non	adverb						
-54	me	me	pronoun		sg.	1			reflexive
+54	me	mi	pronoun		sg.	1			reflexive
 54	ne	ne	pronoun		sg.	3			
 54	spiego	spiegare	verb		sg.	1	present	indicative	
 55	Prima	prima	adverb						
@@ -450,12 +450,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	sì	sì	adverb						
 62	ch'	che	conjunction						elision
 62	i'	io	pronoun		sg.	1			apocope
-62	la	lo	pronoun	f.	sg.				
+62	la	la	pronoun	f.	sg.				
 62	veggia	vedere	verb		sg.	1	present	subjunctive	
 62	e	e	conjunction						
 62	ch'	che	conjunction						elision
 62	i'	io	pronoun		sg.	1			apocope
-62	la	lo	pronoun	f.	sg.				
+62	la	la	pronoun	f.	sg.				
 62	mostri	mostrare	verb		sg.	1	present	subjunctive	
 62	altrui	altrui	pronoun						
 63	ché	che	conjunction						elision
@@ -466,7 +466,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	un	uno	pronoun	m.	sg.				
 63	qua	qua	adverb						
 63	giù	giù	adverb						
-63	la	lo	pronoun	f.	sg.				
+63	la	la	pronoun	f.	sg.				
 63	pone	porre	verb		sg.	3	present	indicative	
 64	Alto	alto	adjective	m.	sg.				
 64	sospir	sospiro	noun	m.	sg.				apocope
@@ -616,7 +616,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 83	cheggia	cheggiare	verb		sg.	3	present	indicative	archaic
 84	e	e	conjunction						
 84	io	io	pronoun		sg.	1			
-84	te	tu	pronoun		sg.	2			
+84	te	ti	pronoun		sg.	2			
 84	ne	ne	pronoun						
 84	sarò	essere	verb		sg.	1	future	indicative	
 84	or	ora	adverb						apocope
@@ -628,7 +628,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	a	a	preposition						
 85	lui	lui	pronoun	m.	sg.				
 85	che	che	pronoun		sg.				relative
-85	la	lo	pronoun	f.	sg.				direct object
+85	la	la	pronoun	f.	sg.				direct object
 85	vagheggia	vagheggiare	verb		sg.	3	present	indicative	
 86	prima	prima	adverb						
 86	che	che	conjunction						
@@ -1062,7 +1062,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 144	prima	prima	adverb						
 144	ch'	che	conjunction						elision
 144	io	io	pronoun		sg.	1			
-144	li	lo	pronoun	m.	sg.				archaic
+144	li	gli	pronoun	m.	sg.				archaic
 144	paia	parere	verb		sg.	1	present	subjunctive	
 145	Così	così	adverb						
 145	tornò	tornare	verb		sg.	3	remote past	indicative	
@@ -1070,4 +1070,4 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 145	più	più	adverb						
 145	non	non	adverb						
 145	volle	volere	verb		sg.	3	remote past	indicative	
-145	udirmi	udire+me	verb+pronoun					infinitive	clitic
+145	udirmi	udire+mi	verb+pronoun					infinitive	clitic

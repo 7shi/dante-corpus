@@ -68,7 +68,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 9	colore	colore	noun	m.	sg.				
 9	scialba	scialbo	adjective	f.	sg.				
 10	Io	io	pronoun		sg.	1			
-10	la	lo	pronoun	f.	sg.				
+10	la	la	pronoun	f.	sg.				
 10	mirava	mirare	verb		sg.	1	imperfect	indicative	
 10	e	e	conjunction						
 10	come	come	conjunction						
@@ -86,7 +86,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 12	lo	lo	article	m.	sg.				
 12	sguardo	sguardo	noun	m.	sg.				
 12	mio	mio	adjective	m.	sg.				
-12	le	lo	pronoun	f.	pl.				
+12	le	le	pronoun	f.	pl.				
 12	facea	fare	verb		sg.	3	imperfect	indicative	apocope
 12	scorta	scorta	noun	f.	sg.				
 13	la	la	article	f.	sg.				
@@ -94,7 +94,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 13	e	e	conjunction						
 13	poscia	poscia	adverb						archaic
 13	tutta	tutto	adjective	f.	sg.				
-13	la	lo	pronoun	f.	sg.				
+13	la	la	pronoun	f.	sg.				
 13	drizzava	drizzare	verb		sg.	3	imperfect	indicative	
 14	in	in	preposition						
 14	poco	poco	adjective	m.	sg.				
@@ -108,7 +108,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 15	amor	amore	noun	m.	sg.				apocope
 15	vuol	volere	verb		sg.	3	present	indicative	apocope
 15	così	così	adverb						
-15	le	lo	pronoun	f.	pl.				
+15	le	le	pronoun	f.	pl.				
 15	colorava	colorare	verb		sg.	3	imperfect	indicative	
 16	Poi	poi	adverb						
 16	ch'	che	conjunction						elision
@@ -475,7 +475,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 66	pasto	pasto	noun	m.	sg.				
 66	che	che	pronoun		sg.				
 66	là	là	adverb						
-66	il	il	pronoun	m.	sg.	3			direct object
+66	il	lo	pronoun	m.	sg.	3			direct object
 66	tira	tirare	verb		sg.	3	present	indicative	
 67	tal	tale	adjective		sg.				apocope
 67	mi	mi	pronoun		sg.	1			reflexive
@@ -935,7 +935,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 130	in	in	preposition						
 130	giù	giù	adverb						
 130	così	così	adverb						
-130	ti	tu	pronoun		sg.	2			
+130	ti	ti	pronoun		sg.	2			
 130	torse	torcere	verb		sg.	3	remote past	indicative	
 131	E	e	conjunction						
 131	io	io	pronoun		sg.	1			
@@ -947,7 +947,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 132	mia	mio	adjective	f.	sg.				
 132	coscïenza	coscienza	noun	f.	sg.				archaic
 132	dritto	dritto	adverb						
-132	mi	me	pronoun		sg.	1			reflexive
+132	mi	mi	pronoun		sg.	1			reflexive
 132	rimorse	rimordere	verb		sg.	3	remote past	indicative	
 133	Drizza	drizzare	verb		sg.	2	present	imperative	
 133	le	lo	article	f.	pl.				

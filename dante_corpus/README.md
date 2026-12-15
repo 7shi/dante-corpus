@@ -77,7 +77,7 @@ c.hashes()   -> dict[str, str]            # layer -> sha256
 | :--- | :--- | :--- |
 | `Line` | `api.py` | `no`, `text`, cached `tokens` (alpha-only Layer-1 tokens) |
 | `QuoteSpan` | `quotes.py` | `quote_id`, `start_line`, `end_line`, `start_col`, `end_col`, `marker`, `head`, nested `children` |
-| `MorphRow` | `morph.py` | `word`, `lemma`, `pos`, `gender`, `number`, `person`, `tense`, `mood`, `note` (closed vocabularies: `CLOSED_ATOMIC_POS`, `MOOD_TENSES`; helpers: `feature_violations`, `is_verbal`, `clitic_features` — an enclitic's person/number/gender from its lemma component) |
+| `MorphRow` | `morph.py` | `word`, `lemma`, `pos`, `gender`, `number`, `person`, `tense`, `mood`, `note` (closed vocabularies: `CLOSED_ATOMIC_POS`, `MOOD_TENSES`; helpers: `feature_violations`, `pronoun_lemma_violations`, `is_verbal`, `clitic_features` — an enclitic's person/number/gender from its lemma component) |
 | `CaseRow` | `case.py` | `line`, `token`, `word`, `case` (helpers: `scope_slots`, `case_index`) |
 | `NPSpan` | `np.py` | `line`, `start`, `end`, `head`, `text`, serve-time `np_id`, nested `children` |
 | `DepRow` | `dep.py` | `line`, `token`, `word`, `deprel`, `head_line`, `head_token` (helpers: `index`, `np_role`) |

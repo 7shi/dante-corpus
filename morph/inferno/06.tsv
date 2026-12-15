@@ -125,7 +125,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	ed	e	conjunction						euphonic
 18	isquatra	isquatrare	verb		sg.	3	present	indicative	
 19	Urlar	urlare	verb					infinitive	apocope
-19	li	lo	pronoun	m.	pl.				
+19	li	li	pronoun	m.	pl.				
 19	fa	fare	verb		sg.	3	present	indicative	
 19	la	la	article	f.	sg.				
 19	pioggia	pioggia	noun	f.	sg.				
@@ -182,7 +182,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 26	piene	pieno	adjective	f.	pl.				
 26	le	le	article	f.	pl.				
 26	pugna	pugna	noun	f.	pl.				archaic
-27	la	lo	pronoun	f.	sg.	3			
+27	la	la	pronoun	f.	sg.	3			
 27	gittò	gittare	verb		sg.	3	remote past	indicative	
 27	dentro	dentro	adverb						
 27	a	a	preposition						
@@ -302,7 +302,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	tu	tu	pronoun		sg.	2			
 43	hai	avere	verb		sg.	2	present	indicative	
 44	forse	forse	adverb						
-44	ti	tu	pronoun		sg.	2			
+44	ti	ti	pronoun		sg.	2			
 44	tira	tirare	verb		sg.	3	present	indicative	
 44	fuor	fuori	adverb						apocope
 44	de	di	preposition						archaic
@@ -315,7 +315,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	par	parere	verb		sg.	3	present	indicative	apocope
 45	ch'	che	conjunction						elision
 45	i'	io	pronoun		sg.	1			apocope
-45	ti	tu	pronoun		sg.	2			
+45	ti	ti	pronoun		sg.	2			
 45	vedessi	vedere	verb		sg.	1	imperfect	subjunctive	
 45	mai	mai	adverb						
 46	Ma	ma	conjunction						
@@ -625,7 +625,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	diverse	diverso	adjective	f.	pl.				
 86	colpe	colpa	noun	f.	pl.				AD_SENSUM
 86	giù	giù	adverb						
-86	li	lo	pronoun	m.	pl.	3			
+86	li	li	pronoun	m.	pl.	3			
 86	grava	gravare	verb		sg.	3	present	indicative	
 86	al	a+il	preposition+article	m.	sg.				contraction
 86	fondo	fondo	noun	m.	sg.				
@@ -633,7 +633,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	tanto	tanto	adverb						
 87	scendi	scendere	verb		sg.	2	present	indicative	
 87	là	là	adverb						
-87	i	lo	pronoun	m.	pl.	3			archaic
+87	i	li	pronoun	m.	pl.	3			archaic
 87	potrai	potere	verb		sg.	2	future	indicative	
 87	vedere	vedere	verb					infinitive	infinitive
 88	Ma	ma	conjunction						
@@ -667,7 +667,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	allora	allora	adverb						
 91	in	in	preposition						
 91	biechi	bieco	adjective	m.	pl.				
-92	guardommi	guardare+me	verb+pronoun		sg.	3	remote past	indicative	enclitic
+92	guardommi	guardare+mi	verb+pronoun		sg.	3	remote past	indicative	enclitic
 92	un	uno	article	m.	sg.				indefinite
 92	poco	poco	adverb						
 92	e	e	conjunction						

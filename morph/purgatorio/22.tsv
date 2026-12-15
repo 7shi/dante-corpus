@@ -107,7 +107,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	mia	mio	adjective	f.	sg.				
 16	benvoglienza	benvoglienza	noun	f.	sg.				
 16	inverso	inverso	preposition						archaic
-16	te	tu	pronoun		sg.	2			
+16	te	te	pronoun		sg.	2			
 16	fu	essere	verb		sg.	3	remote past	indicative	
 16	quale	quale	adjective		sg.				RELCL_HEAD
 17	più	più	adverb						
@@ -126,7 +126,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	queste	questo	adjective	f.	pl.				
 18	scale	scala	noun	f.	pl.				
 19	Ma	ma	conjunction						
-19	dimmi	dire+me	verb+pronoun		sg.	2	present	imperative	contraction
+19	dimmi	dire+mi	verb+pronoun		sg.	2	present	imperative	contraction
 19	e	e	conjunction						
 19	come	come	adverb						
 19	amico	amico	noun	m.	sg.				
@@ -397,7 +397,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 59	non	non	adverb						
 59	par	parere	verb		sg.	3	present	indicative	apocope
 59	che	che	conjunction						
-59	ti	te	pronoun		sg.	2			
+59	ti	ti	pronoun		sg.	2			
 59	facesse	fare	verb		sg.	3	imperfect	subjunctive	
 59	ancor	ancora	adverb						apocope
 59	fedele	fedele	adjective		sg.				
@@ -417,7 +417,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	o	o	conjunction						
 61	quai	quale	adjective	m.	pl.				archaic
 61	candele	candela	noun	f.	pl.				
-62	ti	tu	pronoun		sg.	2			
+62	ti	ti	pronoun		sg.	2			
 62	stenebraron	stenebrare	verb		pl.	3	remote past	indicative	apocope
 62	sì	sì	adverb						
 62	che	che	conjunction						
@@ -493,11 +493,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 72	ciel	cielo	noun	m.	sg.				apocope
 72	nova	nuovo	adjective	f.	sg.				archaic
 73	Per	per	preposition						
-73	te	tu	pronoun		sg.	2			
+73	te	te	pronoun		sg.	2			
 73	poeta	poeta	noun	m.	sg.				
 73	fui	essere	verb		sg.	1	remote past	indicative	
 73	per	per	preposition						
-73	te	tu	pronoun		sg.	2			
+73	te	te	pronoun		sg.	2			
 73	cristiano	cristiano	noun	m.	sg.				
 74	ma	ma	conjunction						
 74	perché	perché	conjunction						
@@ -556,7 +556,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 83	che	che	conjunction						
 83	quando	quando	conjunction						
 83	Domizian	Domiziano	proper noun	m.	sg.				apocope
-83	li	lo	pronoun	m.	pl.				
+83	li	li	pronoun	m.	pl.				
 83	perseguette	perseguire	verb		sg.	3	remote past	indicative	
 84	sanza	senza	preposition						archaic
 84	mio	mio	adjective	m.	sg.				
@@ -575,7 +575,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	si	si	pronoun		sg.	3			reflexive
 85	stette	stare	verb		sg.	3	remote past	indicative	
 86	io	io	pronoun		sg.	1			
-86	li	lo	pronoun	m.	pl.				
+86	li	gli	pronoun	m.	pl.				
 86	sovvenni	sovvenire	verb		sg.	1	remote past	indicative	
 86	e	e	conjunction						
 86	i	il	article	m.	pl.				
@@ -821,7 +821,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	destre	destro	adjective	f.	pl.				
 122	spalle	spalla	noun	f.	pl.				
 122	volger	volgere	verb					infinitive	apocope
-122	ne	noi	pronoun		pl.	1			archaic
+122	ne	ci	pronoun		pl.	1			archaic
 122	convegna	convenire	verb		sg.	3	present	indicative	
 123	girando	girare	verb					gerund	
 123	il	il	article	m.	sg.				

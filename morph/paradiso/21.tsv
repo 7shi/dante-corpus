@@ -126,7 +126,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	'n	in	preposition						elision
 18	questo	questo	adjective	m.	sg.				
 18	specchio	specchio	noun	m.	sg.				
-18	ti	tu	pronoun		sg.	2			
+18	ti	ti	pronoun		sg.	2			
 18	sarà	essere	verb		sg.	3	future	indicative	
 18	parvente	parvente	adjective		sg.				archaic
 19	Qual	quale	pronoun		sg.				
@@ -371,7 +371,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	mia	mio	adjective	f.	sg.				
 52	mercede	mercede	noun	f.	sg.				
 53	non	non	adverb						
-53	mi	me	pronoun		sg.	1			
+53	mi	mi	pronoun		sg.	1			
 53	fa	fare	verb		sg.	3	present	indicative	
 53	degno	degno	adjective	m.	sg.				
 53	de	di	preposition						archaic
@@ -384,12 +384,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	che	che	pronoun		sg.				
 54	'l	lo	article	m.	sg.				elision
 54	chieder	chiedere	verb					infinitive	apocope
-54	mi	me	pronoun		sg.	1			
+54	mi	mi	pronoun		sg.	1			
 54	concede	concedere	verb		sg.	3	present	indicative	
 55	vita	vita	noun	f.	sg.				
 55	beata	beato	adjective	f.	sg.				
 55	che	che	pronoun						relative
-55	ti	te	pronoun		sg.	2			reflexive
+55	ti	ti	pronoun		sg.	2			reflexive
 55	stai	stare	verb		sg.	2	present	indicative	
 55	nascosta	nascosto	adjective	f.	sg.				
 56	dentro	dentro	adverb						
@@ -405,7 +405,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 57	sì	sì	adverb						
 57	presso	presso	adverb						
 57	mi	mi	pronoun		sg.	1			
-57	t'	te	pronoun		sg.	2			elision
+57	t'	ti	pronoun		sg.	2			elision
 57	ha	avere	verb		sg.	3	present	indicative	
 57	posta	porre	verb	f.	sg.		past	participle	
 58	e	e	conjunction						
@@ -931,7 +931,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	pastori	pastore	noun	m.	pl.				
 131	e	e	conjunction						
 131	chi	chi	pronoun		sg.				
-131	li	lo	pronoun	m.	pl.				
+131	li	li	pronoun	m.	pl.				
 131	meni	menare	verb		sg.	3	present	subjunctive	
 132	tanto	tanto	adverb						
 132	son	essere	verb		pl.	3	present	indicative	apocope
@@ -940,7 +940,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 132	chi	chi	pronoun		sg.				
 132	di	di	preposition						
 132	rietro	rietro	adverb						archaic
-132	li	lo	pronoun	m.	pl.				
+132	li	li	pronoun	m.	pl.				
 132	alzi	alzare	verb		sg.	3	present	subjunctive	
 133	Cuopron	coprire	verb		pl.	3	present	indicative	apocope
 133	d'	di	preposition						elision

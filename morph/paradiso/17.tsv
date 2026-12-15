@@ -198,7 +198,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 28	stessa	stesso	adjective	f.	sg.				
 29	che	che	pronoun	f.	sg.				relative
 29	pria	prima	adverb						apocope
-29	m'	me	pronoun		sg.	1			elision
+29	m'	mi	pronoun		sg.	1			elision
 29	avea	avere	verb		sg.	3	imperfect	indicative	apocope
 29	parlato	parlare	verb	m.	sg.		past	participle	
 29	e	e	conjunction						
@@ -328,7 +328,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 48	di	di	preposition						
 48	Fiorenza	Fiorenza	noun	f.	sg.				
 48	partir	partire	verb					infinitive	apocope
-48	ti	tu	pronoun		sg.	2			
+48	ti	ti	pronoun		sg.	2			
 48	convene	convenire	verb		sg.	3	present	indicative	
 49	Questo	questo	pronoun	m.	sg.				
 49	si	si	pronoun		sg.	3			impersonal
@@ -371,7 +371,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	al	a+il	preposition+article	m.	sg.				contraction
 54	ver	vero	noun	m.	sg.				apocope
 54	che	che	pronoun		sg.	3			relative
-54	la	lo	pronoun	f.	sg.				
+54	la	la	pronoun	f.	sg.				
 54	dispensa	dispensare	verb		sg.	3	present	indicative	
 55	Tu	tu	pronoun		sg.	2			
 55	lascerai	lasciare	verb		sg.	2	future	indicative	
@@ -421,7 +421,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	quel	quello	pronoun	m.	sg.				
 61	che	che	relative pronoun						
 61	più	più	adverb						
-61	ti	te	pronoun		sg.	2			clitic
+61	ti	ti	pronoun		sg.	2			clitic
 61	graverà	gravare	verb		sg.	3	future	indicative	
 61	le	il	article	f.	pl.				
 61	spalle	spalla	noun	f.	pl.				
@@ -450,7 +450,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 65	farà	fare	verb		sg.	3	future	indicative	
 65	contr'	contro	preposition						apocope
 65	a	a	preposition						
-65	te	tu	pronoun		sg.	2			
+65	te	te	pronoun		sg.	2			
 65	ma	ma	conjunction						
 65	poco	poco	adverb						
 65	appresso	appresso	adverb						
@@ -474,14 +474,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 68	sì	sì	adverb						
 68	ch'	che	conjunction						elision
 68	a	a	preposition						
-68	te	tu	pronoun		sg.	2			
+68	te	te	pronoun		sg.	2			
 68	fia	essere	verb		sg.	3	future	indicative	archaic
 68	bello	bello	adjective	m.	sg.				
 69	averti	avere+ti	verb+pronoun					infinitive	contraction
 69	fatta	fare	verb	f.	sg.		past	participle	
 69	parte	parte	noun	f.	sg.				
 69	per	per	preposition						
-69	te	tu	pronoun		sg.	2			
+69	te	te	pronoun		sg.	2			
 69	stesso	stesso	adjective	m.	sg.				
 70	Lo	lo	article	m.	sg.				
 70	primo	primo	adjective	m.	sg.				
@@ -664,7 +664,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	di	di	preposition						
 95	quel	quello	pronoun	m.	sg.				
 95	che	che	pronoun		sg.				
-95	ti	tu	pronoun		sg.	2			
+95	ti	ti	pronoun		sg.	2			
 95	fu	essere	verb		sg.	3	remote past	indicative	
 95	detto	dire	verb	m.	sg.		past	participle	
 95	ecco	ecco	adverb						
@@ -956,7 +956,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 135	poco	poco	adjective	m.	sg.				
 135	argomento	argomento	noun	m.	sg.				
 136	Però	però	adverb						
-136	ti	tu	pronoun		sg.	2			
+136	ti	ti	pronoun		sg.	2			
 136	son	essere	verb		pl.	3	present	indicative	apocope
 136	mostrate	mostrare	verb	f.	pl.		past	participle	past participle
 136	in	in	preposition						

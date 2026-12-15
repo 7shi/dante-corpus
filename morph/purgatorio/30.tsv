@@ -171,7 +171,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 26	vapori	vapore	noun	m.	pl.				
 27	l'	lo	article	m.	sg.				elision
 27	occhio	occhio	noun	m.	sg.				
-27	la	lo	pronoun	f.	sg.				
+27	la	la	pronoun	f.	sg.				
 27	sostenea	sostenere	verb		sg.	3	imperfect	indicative	
 27	lunga	lungo	adjective	f.	sg.				
 27	fïata	fiata	noun	f.	sg.				archaic
@@ -372,7 +372,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 56	ancora	ancora	adverb						
 57	ché	che	conjunction						elision
 57	pianger	piangere	verb					infinitive	apocope
-57	ti	tu	pronoun		sg.	2			
+57	ti	ti	pronoun		sg.	2			
 57	conven	convenire	verb		sg.	3	present	indicative	apocope
 57	per	per	preposition						
 57	altra	altro	adjective	f.	sg.				
@@ -559,7 +559,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 83	di	di	preposition						
 83	sùbito	subito	adverb						
 83	In	in	preposition						
-83	te	tu	pronoun		sg.	2			
+83	te	te	pronoun		sg.	2			
 83	Domine	Dominus	noun	m.	sg.				Latin
 83	speravi	sperare	verb		sg.	1	remote past	indicative	Latin
 84	ma	ma	conjunction						
@@ -733,7 +733,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 106	più	più	adverb						
 106	cura	cura	noun	f.	sg.				
 107	che	che	conjunction						
-107	m'	me	pronoun		sg.	1			elision
+107	m'	mi	pronoun		sg.	1			elision
 107	intenda	intendere	verb		sg.	3	present	subjunctive	
 107	colui	colui	pronoun	m.	sg.				
 107	che	che	pronoun						

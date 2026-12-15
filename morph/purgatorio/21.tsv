@@ -90,7 +90,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 13	frati	frate	noun	m.	pl.				
 13	miei	mio	adjective	m.	pl.				
 13	Dio	Dio	noun	m.	sg.				
-13	vi	voi	pronoun		pl.	2			
+13	vi	vi	pronoun		pl.	2			
 13	dea	dare	verb		sg.	3	present	subjunctive	archaic
 13	pace	pace	noun	f.	sg.				
 14	Noi	noi	pronoun		pl.	1			
@@ -112,7 +112,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	Nel	in+il	preposition+article	m.	sg.				contraction
 16	beato	beato	adjective	m.	sg.				
 16	concilio	concilio	noun	m.	sg.				
-17	ti	te	pronoun		sg.	2			
+17	ti	ti	pronoun		sg.	2			
 17	ponga	porre	verb		sg.	3	present	subjunctive	
 17	in	in	preposition						
 17	pace	pace	noun	f.	sg.				
@@ -186,7 +186,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	notte	notte	noun	f.	sg.				
 25	fila	filare	verb		sg.	3	present	indicative	
 26	non	non	adverb						
-26	li	lo	pronoun	m.	sg.	3			archaic
+26	li	li	pronoun	m.	sg.	3			archaic
 26	avea	avere	verb		sg.	3	imperfect	indicative	apocope
 26	tratta	trarre	verb	f.	sg.		past	participle	
 26	ancora	ancora	adverb						
@@ -268,7 +268,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	piè	piede	noun	m.	pl.				apocope
 36	molli	molle	adjective	m.	pl.				
 37	Sì	sì	adverb						
-37	mi	me	pronoun		sg.	1			
+37	mi	mi	pronoun		sg.	1			
 37	diè	dare	verb		sg.	3	remote past	indicative	archaic
 37	dimandando	dimandare	verb					gerund	
 37	per	per	preposition						
@@ -520,7 +520,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 72	che	che	pronoun						
 72	tosto	tosto	adverb						
 72	sù	su	adverb						
-72	li	lo	pronoun	m.	pl.	3			direct object
+72	li	li	pronoun	m.	pl.	3			direct object
 72	'nvii	inviare	verb		sg.	3	present	subjunctive	elision
 73	Così	così	adverb						
 73	ne	ne	pronoun		sg.	3			
@@ -951,7 +951,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	dottor	dottore	noun	m.	sg.				apocope
 131	ma	ma	conjunction						
 131	el	egli	pronoun	m.	sg.				archaic
-131	li	lo	pronoun	m.	sg.				archaic
+131	li	gli	pronoun	m.	sg.				archaic
 131	disse	dire	verb		sg.	3	remote past	indicative	
 131	Frate	frate	noun	m.	sg.				
 132	non	non	adverb						
@@ -976,8 +976,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 134	amor	amore	noun	m.	sg.				apocope
 134	ch'	che	pronoun						elision
 134	a	a	preposition						
-134	te	tu	pronoun		sg.	2			
-134	mi	me	pronoun		sg.	1			
+134	te	te	pronoun		sg.	2			
+134	mi	mi	pronoun		sg.	1			
 134	scalda	scaldare	verb		sg.	3	present	indicative	
 135	quand'	quando	conjunction						elision
 135	io	io	pronoun		sg.	1			

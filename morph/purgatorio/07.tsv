@@ -340,10 +340,10 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	qua	qua	adverb						
 46	remote	remoto	adjective	f.	pl.				
 47	se	se	conjunction						
-47	mi	me	pronoun		sg.	1			
+47	mi	mi	pronoun		sg.	1			
 47	consenti	consentire	verb		sg.	2	present	indicative	
 47	io	io	pronoun		sg.	1			
-47	ti	te	pronoun		sg.	2			
+47	ti	ti	pronoun		sg.	2			
 47	merrò	mettere	verb		sg.	1	future	indicative	archaic
 47	ad	a	preposition						
 47	esse	esso	pronoun	f.	pl.				
@@ -351,7 +351,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 48	non	non	adverb						
 48	sanza	senza	preposition						archaic
 48	diletto	diletto	noun	m.	sg.				
-48	ti	te	pronoun		sg.	2			
+48	ti	ti	pronoun		sg.	2			
 48	fier	fare	verb		pl.	3	future	indicative	apocope
 48	note	noto	adjective	f.	pl.				
 49	Com'	come	adverb						elision
@@ -475,7 +475,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 66	che	che	conjunction						
 66	i	il	article	m.	pl.				
 66	vallon	vallone	noun	m.	pl.				apocope
-66	li	lo	pronoun	m.	pl.				
+66	li	li	pronoun	m.	pl.				
 66	sceman	scemare	verb		pl.	3	present	indicative	apocope
 66	quici	quici	adverb						archaic
 67	Colà	colà	adverb						
@@ -804,7 +804,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	duol	duolo	noun	m.	sg.				apocope
 111	che	che	pronoun						relative
 111	sì	così	adverb						apocope
-111	li	lo	pronoun	m.	pl.				
+111	li	li	pronoun	m.	pl.				
 111	lancia	lanciare	verb		sg.	3	present	indicative	
 112	Quel	quello	pronoun	m.	sg.				
 112	che	che	pronoun		sg.				relative
@@ -884,7 +884,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	vole	volere	verb		sg.	3	present	indicative	
 123	quei	colui	pronoun	m.	sg.				archaic
 123	che	che	pronoun		sg.				relative
-123	la	lo	pronoun	f.	sg.				
+123	la	la	pronoun	f.	sg.				
 123	dà	dare	verb		sg.	3	present	indicative	
 123	perché	perché	conjunction						
 123	da	da	preposition						

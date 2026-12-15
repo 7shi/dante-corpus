@@ -133,7 +133,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	mondo	mondo	noun	m.	sg.				
 18	la	la	article	f.	sg.				
 18	morte	morte	noun	f.	sg.				
-18	ti	tu	pronoun		sg.	2			
+18	ti	ti	pronoun		sg.	2			
 18	porse	porre	verb		sg.	3	remote past	indicative	
 19	Pàrtiti	partire	verb		sg.	2	present	imperative	reflexive
 19	bestia	bestia	noun	f.	sg.				
@@ -199,7 +199,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 27	buon	buono	adjective	m.	sg.				apocope
 27	che	che	conjunction						
 27	tu	tu	pronoun		sg.	2			
-27	ti	te	pronoun		sg.	2			reflexive
+27	ti	ti	pronoun		sg.	2			reflexive
 27	cale	calare	verb		sg.	2	present	subjunctive	archaic
 28	Così	così	adverb						
 28	prendemmo	prendere	verb		pl.	1	remote past	indicative	
@@ -612,7 +612,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 83	duca	duca	noun	m.	sg.				
 83	che	che	pronoun		sg.				
 83	già	già	adverb						
-83	li	lo	pronoun	m.	sg.	3			
+83	li	li	pronoun	m.	sg.	3			
 83	er'	essere	verb		sg.	3	imperfect	indicative	apocope
 83	al	a+il	preposition+article	m.	sg.				contraction
 83	petto	petto	noun	m.	sg.				
@@ -630,7 +630,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	sì	sì	adverb						
 85	soletto	soletto	adjective	m.	sg.				
 86	mostrar	mostrare	verb					infinitive	apocope
-86	li	lo	pronoun	m.	sg.				
+86	li	gli	pronoun	m.	sg.				
 86	mi	mi	pronoun		sg.	1			
 86	convien	convenire	verb		sg.	3	present	indicative	apocope
 86	la	la	article	f.	sg.				
@@ -727,12 +727,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 98	Torna	tornare	verb		sg.	2	present	imperative	
 98	e	e	conjunction						
 98	sì	sì	adverb						
-98	li	lo	pronoun	m.	pl.				
+98	li	li	pronoun	m.	pl.				
 98	guida	guidare	verb		sg.	2	present	imperative	
 99	e	e	conjunction						
 99	fa	fare	verb		sg.	2	present	imperative	
 99	cansar	cansare	verb					infinitive	infinitive
-99	s'	se	pronoun						elision
+99	s'	si	pronoun						elision
 99	altra	altro	adjective	f.	sg.				
 99	schiera	schiera	noun	f.	sg.				
 99	v'	vi	pronoun						elision
@@ -840,7 +840,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 113	quei	colui	pronoun	m.	sg.				archaic
 113	disse	dire	verb		sg.	3	remote past	indicative	
 114	Questi	questo	pronoun	m.	sg.				
-114	ti	tu	pronoun		sg.	2			
+114	ti	ti	pronoun		sg.	2			
 114	sia	essere	verb		sg.	3	present	subjunctive	
 114	or	ora	adverb						apocope
 114	primo	primo	adjective	m.	sg.				

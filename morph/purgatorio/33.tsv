@@ -317,7 +317,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	e	e	conjunction						
 47	Sfinge	Sfinge	proper noun	f.	sg.				
 47	men	meno	adverb						apocope
-47	ti	te	pronoun		sg.	2			
+47	ti	ti	pronoun		sg.	2			
 47	persuade	persuadere	verb		sg.	3	present	indicative	
 48	perch'	perché	conjunction						elision
 48	a	a	preposition						
@@ -531,7 +531,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	dipinto	dipingere	adjective	m.	sg.				
 77	che	che	conjunction						
 77	'l	lo	pronoun	m.	sg.				elision
-77	te	te	pronoun		sg.	2			
+77	te	ti	pronoun		sg.	2			
 77	ne	ne	pronoun		sg.				
 77	porti	portare	verb		sg.	3	present	subjunctive	
 77	dentro	dentro	adverb						
@@ -580,7 +580,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 83	vola	volare	verb		sg.	3	present	indicative	
 84	che	che	conjunction						
 84	più	più	adverb						
-84	la	lo	pronoun	f.	sg.				
+84	la	la	pronoun	f.	sg.				
 84	perde	perdere	verb		sg.	3	present	indicative	
 84	quanto	quanto	adverb						
 84	più	più	adverb						
@@ -649,13 +649,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 94	tu	tu	pronoun		sg.	2			
 94	ricordar	ricordare	verb					infinitive	apocope
 94	non	non	adverb						
-94	te	te	pronoun		sg.	2			
+94	te	ti	pronoun		sg.	2			
 94	ne	ne	pronoun						
 94	puoi	potere	verb		sg.	2	present	indicative	
 95	sorridendo	sorridere	verb					gerund	
 95	rispuose	rispuovere	verb		sg.	3	remote past	indicative	archaic
 95	or	ora	adverb						apocope
-95	ti	te	pronoun		sg.	2			
+95	ti	ti	pronoun		sg.	2			
 95	rammenta	rammentare	verb		sg.	2	present	imperative	
 96	come	come	conjunction						
 96	bevesti	bere	verb		sg.	2	remote past	indicative	
@@ -881,7 +881,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	e	e	conjunction						
 128	come	come	conjunction						
 128	tu	tu	pronoun		sg.	2			
-128	se'	si	pronoun		sg.	2			elision
+128	se'	sé	pronoun		sg.	2			elision
 128	usa	usare	verb		sg.	2	present	indicative	archaic
 129	la	lo	article	f.	sg.				
 129	tramortita	tramortito	adjective	f.	sg.				

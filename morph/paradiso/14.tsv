@@ -372,7 +372,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	folgór	folgore	noun	m.	sg.				apocope
 55	che	che	pronoun		sg.				relative
 55	già	già	adverb						
-55	ne	noi	pronoun		pl.	1			archaic
+55	ne	ci	pronoun		pl.	1			archaic
 55	cerchia	cerchiare	verb		sg.	3	present	indicative	
 56	fia	fare	verb		sg.	3	future	indicative	archaic
 56	vinto	vincere	adjective	m.	sg.				
@@ -406,7 +406,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 60	potrà	potere	verb		sg.	3	future	indicative	
 60	dilettarne	dilettare+ne	verb+pronoun					infinitive	contraction
 61	Tanto	tanto	adverb						
-61	mi	me	pronoun		sg.	1			
+61	mi	mi	pronoun		sg.	1			
 61	parver	parere	verb		pl.	3	remote past	indicative	apocope
 61	sùbiti	subito	adjective	m.	pl.				
 61	e	e	conjunction						
@@ -663,7 +663,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	Elïòs	Elios	noun	m.	sg.				proper noun
 96	che	che	pronoun						relative
 96	sì	così	adverb						archaic
-96	li	lo	pronoun	m.	pl.				
+96	li	li	pronoun	m.	pl.				
 96	addobbi	addobbare	verb		sg.	2	remote past	indicative	
 97	Come	come	adverb						
 97	distinta	distinto	adjective	f.	sg.				
@@ -731,7 +731,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 106	segue	seguire	verb		sg.	3	present	indicative	
 106	Cristo	Cristo	noun	m.	sg.				
 107	ancor	ancora	adverb						apocope
-107	mi	me	pronoun		sg.	1			
+107	mi	mi	pronoun		sg.	1			
 107	scuserà	scusare	verb		sg.	3	future	indicative	
 107	di	di	preposition						
 107	quel	quello	adjective	m.	sg.				RELCL_HEAD

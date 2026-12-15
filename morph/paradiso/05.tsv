@@ -1,7 +1,7 @@
 line	word	lemma	pos	gender	number	person	tense	mood	note
 1	S'	se	conjunction						elision
 1	io	io	pronoun		sg.	1			
-1	ti	te	pronoun		sg.	2			
+1	ti	ti	pronoun		sg.	2			
 1	fiammeggio	fiammeggiare	verb		sg.	1	present	indicative	
 1	nel	in+il	preposition+article	m.	sg.				contraction
 1	caldo	caldo	noun	m.	sg.				
@@ -166,7 +166,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 24	son	essere	verb		pl.	3	present	indicative	apocope
 24	dotate	dotare	adjective	f.	pl.				past participle
 25	Or	ora	adverb						apocope
-25	ti	te	pronoun		sg.	2			
+25	ti	ti	pronoun		sg.	2			
 25	parrà	parere	verb		sg.	3	future	indicative	
 25	se	se	conjunction						
 25	tu	tu	pronoun		sg.	2			
@@ -283,7 +283,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 40	quel	quello	adjective	m.	sg.				RELCL_HEAD
 40	ch'	che	conjunction						elision
 40	io	io	pronoun		sg.	1			
-40	ti	te	pronoun		sg.	2			
+40	ti	ti	pronoun		sg.	2			
 40	paleso	palesare	verb		sg.	1	present	indicative	
 41	e	e	conjunction						
 41	fermalvi	fermare+lo+vi	verb+pronoun+pronoun		sg.	2	present	imperative	contraction
@@ -558,7 +558,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	mala	male	adjective	f.	sg.				
 79	cupidigia	cupidigia	noun	f.	sg.				
 79	altro	altro	pronoun	m.	sg.				
-79	vi	voi	pronoun		pl.	2			
+79	vi	vi	pronoun		pl.	2			
 79	grida	gridare	verb		sg.	3	present	indicative	
 80	uomini	uomo	noun	m.	pl.				
 80	siate	essere	verb		pl.	2	present	subjunctive	
@@ -676,7 +676,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	che	che	conjunction						
 96	più	più	adverb						
 96	lucente	lucente	adjective		sg.				
-96	se	se	pronoun		sg.				
+96	se	si	pronoun		sg.				
 96	ne	ne	pronoun		sg.				
 96	fé	fare	verb		sg.	3	remote past	indicative	
 96	'l	lo	article	m.	sg.				elision
@@ -973,7 +973,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 136	più	più	adverb						
 136	letizia	letizia	noun	f.	sg.				
 136	sì	sì	adverb						
-136	mi	me	pronoun		sg.	1			
+136	mi	mi	pronoun		sg.	1			
 136	si	si	pronoun		sg.	3			reflexive
 136	nascose	nascondere	verb		sg.	3	remote past	indicative	
 137	dentro	dentro	adverb						
@@ -987,7 +987,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 138	così	così	adverb						
 138	chiusa	chiuso	adjective	f.	sg.				
 138	chiusa	chiuso	adjective	f.	sg.				
-138	mi	me	pronoun		sg.	1			
+138	mi	mi	pronoun		sg.	1			
 138	rispuose	rispondere	verb		sg.	3	remote past	indicative	
 139	nel	in+il	preposition+article	m.	sg.				contraction
 139	modo	modo	noun	m.	sg.				

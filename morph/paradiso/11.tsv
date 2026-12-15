@@ -10,7 +10,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 2	silogismi	silogismo	noun	m.	pl.				
 3	quei	quello	pronoun	m.	pl.				
 3	che	che	pronoun	m.	pl.				
-3	ti	te	pronoun		sg.	2			
+3	ti	ti	pronoun		sg.	2			
 3	fanno	fare	verb		pl.	3	present	indicative	
 3	in	in	preposition						
 3	basso	basso	noun	m.	sg.				
@@ -70,7 +70,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 10	sciolto	sciolgere	adjective	m.	sg.				
 11	con	con	preposition						
 11	Bëatrice	Beatrice	proper noun	f.	sg.				
-11	m'	me	pronoun		sg.	1			elision
+11	m'	mi	pronoun		sg.	1			elision
 11	era	essere	verb		sg.	3	imperfect	indicative	
 11	suso	su	adverb						archaic
 11	in	in	preposition						
@@ -424,7 +424,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	et	e	conjunction						archaic
 62	coram	coram	preposition						Latinism
 62	patre	pater	noun	m.	sg.				Latinism
-62	le	lo	pronoun	m.	sg.	3			clitic
+62	le	le	pronoun	m.	sg.	3			clitic
 62	si	si	pronoun		sg.	3			reflexive
 62	fece	fare	verb		sg.	3	remote past	indicative	
 62	unito	unito	adjective	m.	sg.				
@@ -460,7 +460,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	valse	valere	verb		sg.	3	remote past	indicative	
 67	udir	udire	verb					infinitive	apocope
 67	che	che	conjunction						
-67	la	lo	pronoun	f.	sg.	3			
+67	la	la	pronoun	f.	sg.	3			
 67	trovò	trovare	verb		sg.	3	remote past	indicative	
 67	sicura	sicuro	adjective	f.	sg.				
 68	con	con	preposition						
@@ -599,7 +599,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	umile	umile	adjective	m.	sg.				
 87	capestro	capestro	noun	m.	sg.				
 88	Né	né	conjunction						
-88	li	lo	pronoun	m.	pl.	3			
+88	li	gli	pronoun	m.	pl.	3			
 88	gravò	gravare	verb		sg.	3	remote past	indicative	
 88	viltà	viltà	noun	f.	sg.				
 88	di	di	preposition						

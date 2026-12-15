@@ -16,7 +16,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 2	già	già	adverb						
 2	da	da	preposition						
 2	noi	noi	pronoun		pl.	1			
-2	sen	se+ne	pronoun+pronoun						contraction
+2	sen	si+ne	pronoun+pronoun						contraction
 2	gia	già	adverb						
 3	con	con	preposition						
 3	la	la	article	f.	sg.				
@@ -150,7 +150,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 20	lombardo	lombardo	adjective	m.	sg.				
 21	dicendo	dire	verb					gerund	
 21	Istra	questa	pronoun	f.	sg.				archaic
-21	ten	te+ne	pronoun+pronoun		sg.	2			archaic
+21	ten	ti+ne	pronoun+pronoun		sg.	2			archaic
 21	va	andare	verb		sg.	2	present	indicative	
 21	più	più	adverb						
 21	non	non	adverb						
@@ -400,7 +400,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	Ora	ora	adverb						
 55	chi	chi	pronoun		sg.				
 55	se'	essere	verb		sg.	3	present	indicative	apocope
-55	ti	te	pronoun		sg.	2			clitic
+55	ti	ti	pronoun		sg.	2			clitic
 55	priego	pregare	verb		sg.	1	present	indicative	
 55	che	che	conjunction						
 55	ne	ne	pronoun		sg.				
@@ -485,7 +485,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 66	tema	tema	noun	m.	sg.				
 66	d'	di	preposition						elision
 66	infamia	infamia	noun	f.	sg.				
-66	ti	tu	pronoun		sg.	2			
+66	ti	ti	pronoun		sg.	2			
 66	rispondo	rispondere	verb		sg.	1	present	indicative	
 67	Io	io	pronoun		sg.	1			
 67	fui	essere	verb		sg.	1	remote past	indicative	
@@ -693,7 +693,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	la	la	article	f.	sg.				
 95	lebbre	lebbra	noun	f.	sg.				archaic
 96	così	così	adverb						
-96	mi	me	pronoun		sg.	1			
+96	mi	mi	pronoun		sg.	1			
 96	chiese	chiedere	verb		sg.	3	remote past	indicative	
 96	questi	questo	pronoun	m.	sg.				
 96	per	per	preposition						
@@ -724,7 +724,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 100	non	non	adverb						
 100	sospetti	sospettare	verb		sg.	3	present	subjunctive	
 101	finor	finora	adverb						apocope
-101	t'	tu	pronoun		sg.	2			elision
+101	t'	ti	pronoun		sg.	2			elision
 101	assolvo	assolvere	verb		sg.	1	present	indicative	
 101	e	e	conjunction						
 101	tu	tu	pronoun		sg.	2			
@@ -796,7 +796,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 110	l'	lo	article	m.	sg.				elision
 110	attender	attendere	noun	m.	sg.				apocope
 110	corto	corto	adjective	m.	sg.				
-111	ti	tu	pronoun		sg.	2			
+111	ti	ti	pronoun		sg.	2			
 111	farà	fare	verb		sg.	3	future	indicative	
 111	trïunfar	trionfare	verb					infinitive	apocope
 111	ne	in	preposition						archaic
@@ -827,7 +827,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 114	far	fare	verb					infinitive	apocope
 114	torto	torto	noun	m.	sg.				
 115	Venir	venire	verb					infinitive	
-115	se	se	pronoun		sg.	3			reflexive
+115	se	si	pronoun		sg.	3			reflexive
 115	ne	ne	pronoun		sg.	3			particle
 115	dee	dovere	verb		sg.	3	present	indicative	archaic
 115	giù	giù	adverb						
@@ -844,7 +844,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 117	in	in	preposition						
 117	qua	qua	adverb						
 117	stato	essere	verb	m.	sg.		past	participle	
-117	li	lo	pronoun	m.	pl.	3			
+117	li	gli	pronoun	m.	pl.	3			
 117	sono	essere	verb		pl.	3	present	indicative	
 117	a'	a+i	preposition+article	m.	pl.				contraction
 117	crini	crine	noun	m.	pl.				
@@ -907,7 +907,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 126	per	per	preposition						
 126	gran	grande	adjective	f.	sg.				apocope
 126	rabbia	rabbia	noun	f.	sg.				
-126	la	lo	pronoun	f.	sg.				
+126	la	la	pronoun	f.	sg.				
 126	si	si	pronoun		sg.	3			reflexive
 126	morse	mordere	verb		sg.	3	remote past	indicative	
 127	disse	dire	verb		sg.	3	remote past	indicative	

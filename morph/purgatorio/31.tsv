@@ -77,7 +77,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 11	memorie	memoria	noun	f.	pl.				
 11	triste	triste	adjective	f.	pl.				
 12	in	in	preposition						
-12	te	tu	pronoun		sg.	2			
+12	te	te	pronoun		sg.	2			
 12	non	non	adverb						
 12	sono	essere	verb		pl.	3	present	indicative	
 12	ancor	ancora	adverb						apocope
@@ -230,7 +230,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	labbra	labbro	noun	f.	pl.				
 33	a	a	preposition						
 33	fatica	fatica	noun	f.	sg.				
-33	la	lo	pronoun	f.	sg.				
+33	la	la	pronoun	f.	sg.				
 33	formaro	formare	verb		pl.	3	remote past	indicative	apocope
 34	Piangendo	piangere	verb					gerund	
 34	dissi	dire	verb		sg.	1	remote past	indicative	
@@ -332,7 +332,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 48	sepolta	sepolto	adjective	f.	sg.				
 49	Mai	mai	adverb						
 49	non	non	adverb						
-49	t'	tu	pronoun		sg.	2			elision
+49	t'	ti	pronoun		sg.	2			elision
 49	appresentò	appresentare	verb		sg.	3	remote past	indicative	
 49	natura	natura	noun	f.	sg.				
 49	o	o	conjunction						
@@ -359,7 +359,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	sommo	sommo	adjective	m.	sg.				
 52	piacer	piacere	noun	m.	sg.				apocope
 52	sì	così	adverb						
-52	ti	tu	pronoun		sg.	2			
+52	ti	ti	pronoun		sg.	2			
 52	fallio	fallire	verb		sg.	3	remote past	indicative	
 53	per	per	preposition						
 53	la	il	article	f.	sg.				
@@ -371,12 +371,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	dovea	dovere	verb		sg.	3	imperfect	indicative	apocope
 54	poi	poi	adverb						
 54	trarre	trarre	verb					infinitive	
-54	te	tu	pronoun		sg.	2			
+54	te	te	pronoun		sg.	2			
 54	nel	in+il	preposition+article	m.	sg.				contraction
 54	suo	suo	adjective	m.	sg.				
 54	disio	desiderio	noun	m.	sg.				apocope
 55	Ben	bene	adverb						apocope
-55	ti	tu	pronoun		sg.	2			reflexive
+55	ti	ti	pronoun		sg.	2			reflexive
 55	dovevi	dovere	verb		sg.	2	imperfect	indicative	
 55	per	per	preposition						
 55	lo	lo	article	m.	sg.				
@@ -398,7 +398,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 57	più	più	adverb						
 57	tale	tale	adjective		sg.				
 58	Non	non	adverb						
-58	ti	tu	pronoun		sg.	2			
+58	ti	ti	pronoun		sg.	2			
 58	dovea	dovere	verb		sg.	3	imperfect	indicative	apocope
 58	gravar	gravare	verb					infinitive	apocope
 58	le	lo	article	f.	pl.				
@@ -713,11 +713,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	acqua	acqua	noun	f.	sg.				
 102	inghiottissi	inghiottire	verb		sg.	1	imperfect	subjunctive	
 103	Indi	indi	adverb						
-103	mi	me	pronoun		sg.	1			
+103	mi	mi	pronoun		sg.	1			
 103	tolse	togliere	verb		sg.	3	remote past	indicative	
 103	e	e	conjunction						
 103	bagnato	bagnato	adjective	m.	sg.				
-103	m'	me	pronoun		sg.	1			elision
+103	m'	mi	pronoun		sg.	1			elision
 103	offerse	offrire	verb		sg.	3	remote past	indicative	
 104	dentro	dentro	adverb						
 104	a	a	preposition						
@@ -731,7 +731,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 105	ciascuna	ciascuno	pronoun	f.	sg.				
 105	del	di+il	preposition+article	m.	sg.				contraction
 105	braccio	braccio	noun	m.	sg.				
-105	mi	me	pronoun		sg.	1			
+105	mi	mi	pronoun		sg.	1			
 105	coperse	coprire	verb		sg.	3	remote past	indicative	
 106	Noi	noi	pronoun		pl.	1			
 106	siam	essere	verb		pl.	1	present	indicative	apocope
@@ -803,7 +803,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 115	non	non	adverb						
 115	risparmi	risparmiare	verb		sg.	2	present	subjunctive	
 116	posto	porre	verb	m.	sg.		past	participle	past participle
-116	t'	tu	pronoun		sg.	2			elision
+116	t'	ti	pronoun		sg.	2			elision
 116	avem	avere	verb		pl.	1	present	indicative	apocope
 116	dinanzi	dinanzi	adverb						
 116	a	a	preposition						
@@ -812,7 +812,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 117	ond'	onde	pronoun		sg.				elision
 117	Amor	amore	noun	m.	sg.				apocope
 117	già	già	adverb						
-117	ti	tu	pronoun		sg.	2			
+117	ti	ti	pronoun		sg.	2			
 117	trasse	trarre	verb		sg.	3	remote past	indicative	
 117	le	lo	article	f.	pl.				
 117	sue	suo	adjective	f.	pl.				
@@ -992,7 +992,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 143	tentando	tentare	verb					gerund	
 143	a	a	preposition						
 143	render	rendere	verb					infinitive	apocope
-143	te	tu	pronoun		sg.	2			
+143	te	te	pronoun		sg.	2			
 143	qual	quale	adjective		sg.				apocope
 143	tu	tu	pronoun		sg.	2			
 143	paresti	parere	verb		sg.	2	remote past	indicative	
@@ -1001,7 +1001,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 144	armonizzando	armonizzare	verb					gerund	
 144	il	il	article	m.	sg.				
 144	ciel	cielo	noun	m.	sg.				apocope
-144	t'	tu	pronoun		sg.	2			elision
+144	t'	ti	pronoun		sg.	2			elision
 144	adombra	adombrare	verb		sg.	3	present	indicative	
 145	quando	quando	adverb						
 145	ne	in	preposition						archaic

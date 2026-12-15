@@ -32,6 +32,11 @@ Rules:
   or gerund has no Gender, Number, or Person.
 * On a fused verb (verb+pronoun) Gender, Number, Person, Tense, and Mood describe the verb, never
   the attached pronoun: aprirmi is an infinitive with blank Person and Number.
+* Lemma an unstressed (clitic) pronoun by its standard clitic form: mi, ti, ci, vi, si, lo, la,
+  li, le, gli, ne. This holds for elided and variant forms too: m' -> mi, me in "me ne" -> mi,
+  te lo -> ti, se ne -> si, ce/ve -> ci/vi, a dative li or i (to him) -> gli, an object il -> lo,
+  ne meaning "us" -> ci. A stressed pronoun keeps its own form (a me -> me, per te -> te, sé,
+  noi, voi; meco -> me+con), and a subject pronoun its nominative (io, tu, egli).
 * Output only the table, with no commentary before or after it.
 
 Example input:

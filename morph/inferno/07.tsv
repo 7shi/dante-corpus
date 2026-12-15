@@ -21,7 +21,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 4	per	per	preposition						
 4	confortarmi	confortare+mi	verb+pronoun					infinitive	enclitic
 4	Non	non	adverb						
-4	ti	tu	pronoun		sg.	2			
+4	ti	ti	pronoun		sg.	2			
 4	noccia	noccere	verb		sg.	3	present	indicative	
 5	la	il	article	f.	sg.				
 5	tua	tuo	adjective	f.	sg.				
@@ -52,7 +52,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 8	lupo	lupo	noun	m.	sg.				
 9	consuma	consumare	verb		sg.	2	present	imperative	
 9	dentro	dentro	preposition						
-9	te	tu	pronoun		sg.	2			
+9	te	te	pronoun		sg.	2			
 9	con	con	preposition						
 9	la	lo	article	f.	sg.				
 9	tua	tuo	adjective	f.	sg.				
@@ -306,7 +306,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	dove	dove	adverb						
 45	colpa	colpa	noun	f.	sg.				
 45	contraria	contrario	adjective	f.	sg.				
-45	li	lo	pronoun	m.	pl.				
+45	li	li	pronoun	m.	pl.				
 45	dispaia	dispaiare	verb		sg.	3	present	indicative	
 46	Questi	questo	pronoun	m.	pl.				
 46	fuor	fuori	adverb						apocope
@@ -357,14 +357,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 53	sconoscente	sconoscente	adjective	f.	sg.				
 53	vita	vita	noun	f.	sg.				
 53	che	che	pronoun						
-53	i	essi	pronoun	m.	pl.				clitic
+53	i	li	pronoun	m.	pl.				clitic
 53	fé	fare	verb		sg.	3	remote past	indicative	archaic
 53	sozzi	sozzo	adjective	m.	pl.				
 54	ad	a	preposition						euphonic d
 54	ogne	ogni	adjective	f.	sg.				
 54	conoscenza	conoscenza	noun	f.	sg.				
 54	or	ora	adverb						apocope
-54	li	lo	pronoun	m.	pl.				clitic
+54	li	li	pronoun	m.	pl.				clitic
 54	fa	fare	verb		sg.	3	present	indicative	
 54	bruni	bruno	adjective	m.	pl.				
 55	In	in	preposition						
@@ -611,7 +611,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 88	hanno	avere	verb		pl.	3	present	indicative	
 88	triegue	tregua	noun	f.	pl.				archaic
 89	necessità	necessità	noun	f.	sg.				
-89	la	lo	pronoun	f.	sg.				
+89	la	la	pronoun	f.	sg.				
 89	fa	fare	verb		sg.	3	present	indicative	
 89	esser	essere	verb					infinitive	apocope
 89	veloce	veloce	adjective		sg.				
@@ -837,7 +837,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 120	come	come	conjunction						
 120	l'	lo	article	m.	sg.				elision
 120	occhio	occhio	noun	m.	sg.				
-120	ti	te	pronoun		sg.	2			
+120	ti	ti	pronoun		sg.	2			
 120	dice	dire	verb		sg.	3	present	indicative	
 120	u'	ove	adverb						apocope
 120	che	che	pronoun		sg.				
