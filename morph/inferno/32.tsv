@@ -442,7 +442,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	non	non	adverb						
 61	quelli	quello	pronoun	m.	pl.				
 61	a	a	preposition						
-61	cui	cui	pronoun		sg.				
+61	cui	cui	relative pronoun		sg.				
 61	fu	essere	verb		sg.	3	remote past	indicative	
 61	rotto	rompere	verb	m.	sg.		past	participle	
 61	il	il	article	m.	sg.				
@@ -537,7 +537,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	lo	lo	article	m.	sg.				
 73	mezzo	mezzo	noun	m.	sg.				
 74	al	a+il	preposition+article	m.	sg.				contraction
-74	quale	quale	pronoun	m.	sg.				
+74	quale	quale	relative pronoun	m.	sg.				
 74	ogne	ogni	adjective		sg.				
 74	gravezza	gravezza	noun	f.	sg.				
 74	si	si	pronoun		sg.	3			reflexive
@@ -876,7 +876,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 119	di	di	preposition						
 119	Beccheria	Beccheria	proper noun		sg.				
 120	di	di	preposition						
-120	cui	cui	pronoun		sg.				
+120	cui	cui	relative pronoun		sg.				
 120	segò	segare	verb		sg.	3	remote past	indicative	
 120	Fiorenza	Fiorenza	proper noun	f.	sg.				
 120	la	lo	article	f.	sg.				

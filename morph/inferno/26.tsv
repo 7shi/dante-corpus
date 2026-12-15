@@ -651,7 +651,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	pur	pure	adverb						apocope
 87	come	come	conjunction						
 87	quella	quello	pronoun	f.	sg.				
-87	cui	cui	pronoun		sg.				
+87	cui	cui	relative pronoun		sg.				
 87	vento	vento	noun	m.	sg.				
 87	affatica	affaticare	verb		sg.	3	present	indicative	
 88	indi	indi	adverb						
@@ -710,7 +710,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	debito	debito	adjective	m.	sg.				
 95	amore	amore	noun	m.	sg.				
 96	lo	lo	article	m.	sg.				
-96	qual	quale	pronoun	m.	sg.				apocope
+96	qual	quale	relative pronoun	m.	sg.				apocope
 96	dovea	dovere	verb		sg.	3	imperfect	indicative	apocope
 96	Penelopè	Penelope	noun	f.	sg.				
 96	far	fare	verb					infinitive	apocope
@@ -757,7 +757,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	picciola	piccolo	adjective	f.	sg.				
 102	da	da	preposition						
 102	la	la	article	f.	sg.				
-102	qual	quale	pronoun	f.	sg.				apocope
+102	qual	quale	relative pronoun	f.	sg.				apocope
 102	non	non	adverb						
 102	fui	essere	verb		sg.	1	remote past	indicative	
 102	diserto	disertare	verb	m.	sg.		past	participle	

@@ -382,7 +382,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	E	e	conjunction						
 55	Cirïatto	Ciriatto	proper noun	m.	sg.				
 55	a	a	preposition						
-55	cui	cui	pronoun		sg.	3			
+55	cui	cui	relative pronoun		sg.	3			
 55	di	di	preposition						
 55	bocca	bocca	noun	f.	sg.				
 55	uscia	uscire	verb		sg.	3	imperfect	indicative	
@@ -555,7 +555,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	fu	essere	verb		sg.	3	remote past	indicative	
 79	colui	colui	pronoun	m.	sg.				
 79	da	da	preposition						
-79	cui	cui	pronoun		sg.				
+79	cui	cui	relative pronoun		sg.				
 79	mala	malo	adjective	f.	sg.				
 79	partita	partita	noun	f.	sg.				
 80	di'	dire	verb		sg.	2	present	imperative	apocope

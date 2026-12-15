@@ -650,7 +650,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	padre	padre	noun	m.	sg.				
 92	antico	antico	adjective	m.	sg.				
 93	a	a	preposition						
-93	cui	cui	pronoun		sg.				relative
+93	cui	cui	relative pronoun		sg.				
 93	ciascuna	ciascuno	adjective	f.	sg.				
 93	sposa	sposa	noun	f.	sg.				
 93	è	essere	verb		sg.	3	present	indicative	

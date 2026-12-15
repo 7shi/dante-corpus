@@ -70,7 +70,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 11	li	gli	article	m.	pl.				archaic
 11	angeli	angelo	noun	m.	pl.				
 11	del	di+il	preposition+article	m.	sg.				contraction
-11	quale	quale	pronoun	m.	sg.				relative
+11	quale	quale	relative pronoun	m.	sg.				
 12	vivesi	vivere+si	verb+pronoun		sg.	3	present	indicative	enclitic
 12	qui	qui	adverb						
 12	ma	ma	conjunction						
@@ -170,7 +170,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 26	e	e	conjunction						
 26	però	però	adverb						
 26	quella	quello	pronoun	f.	sg.				
-27	cui	cui	pronoun		sg.				
+27	cui	cui	relative pronoun		sg.				
 27	non	non	adverb						
 27	potea	potere	verb		sg.	3	imperfect	indicative	apocope
 27	mia	mio	adjective	f.	sg.				
@@ -313,7 +313,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	ringrazio	ringraziare	verb		sg.	1	present	indicative	
 47	lui	lui	pronoun	m.	sg.	3			
 48	lo	lo	article	m.	sg.				
-48	qual	quale	pronoun	m.	sg.				apocope
+48	qual	quale	relative pronoun	m.	sg.				apocope
 48	dal	da+il	preposition+article	m.	sg.				contraction
 48	mortal	mortale	adjective	m.	sg.				apocope
 48	mondo	mondo	noun	m.	sg.				
@@ -438,7 +438,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 64	molti	molto	adjective	m.	pl.				
 65	lumi	lume	noun	m.	pl.				
 65	li	lo	article	m.	pl.				archaic
-65	quali	quale	pronoun	m.	pl.				
+65	quali	quale	relative pronoun	m.	pl.				
 65	e	e	conjunction						
 65	nel	in+il	preposition+article	m.	sg.				contraction
 65	quale	quale	pronoun	m.	sg.				
@@ -609,7 +609,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	per	per	preposition						
 89	vetro	vetro	noun	m.	sg.				
 90	lo	lo	article	m.	sg.				
-90	qual	quale	pronoun	m.	sg.				apocope
+90	qual	quale	relative pronoun	m.	sg.				apocope
 90	di	di	preposition						
 90	retro	retro	adverb						
 90	a	a	preposition						
@@ -780,7 +780,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 113	corpo	corpo	noun	m.	sg.				
 113	ne	in	preposition						archaic
 113	la	la	article	f.	sg.				
-113	cui	cui	pronoun		sg.				
+113	cui	cui	relative pronoun		sg.				
 113	virtute	virtù	noun	f.	sg.				archaic
 114	l'	il	article	m.	sg.				elision
 114	esser	essere	noun	m.	sg.				apocope
@@ -898,7 +898,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 130	e	e	conjunction						
 130	'l	il	article	m.	sg.				elision
 130	ciel	cielo	noun	m.	sg.				apocope
-130	cui	cui	pronoun		sg.				relative
+130	cui	cui	relative pronoun		sg.				
 130	tanti	tanto	adjective	m.	pl.				
 130	lumi	lume	noun	m.	pl.				
 130	fanno	fare	verb		pl.	3	present	indicative	

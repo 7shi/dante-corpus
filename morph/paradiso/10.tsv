@@ -883,7 +883,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 119	tempi	tempo	noun	m.	pl.				
 119	cristiani	cristiano	adjective	m.	pl.				
 120	del	di+il	preposition+article	m.	sg.				contraction
-120	cui	cui	pronoun	m.	sg.				
+120	cui	cui	relative pronoun	m.	sg.				
 120	latino	latino	noun	m.	sg.				
 120	Augustin	Augustino	proper noun	m.	sg.				apocope
 120	si	si	pronoun		sg.	3			reflexive

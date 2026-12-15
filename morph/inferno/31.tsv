@@ -302,7 +302,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 44	li	lo	article	m.	pl.				archaic
 44	orribili	orribile	adjective	m.	pl.				
 44	giganti	gigante	noun	m.	pl.				
-44	cui	cui	pronoun	m.	pl.				relative
+44	cui	cui	relative pronoun	m.	pl.				
 44	minaccia	minacciare	verb		sg.	3	present	indicative	
 45	Giove	Giove	noun	m.	sg.				
 45	del	di+il	preposition+article	m.	sg.				contraction
@@ -482,7 +482,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 68	la	lo	article	f.	sg.				
 68	fiera	fiero	adjective	f.	sg.				
 68	bocca	bocca	noun	f.	sg.				
-69	cui	cui	pronoun		sg.				relative
+69	cui	cui	relative pronoun		sg.				
 69	non	non	adverb						
 69	si	si	pronoun		sg.				impersonal
 69	convenia	convenire	verb		sg.	3	imperfect	indicative	
@@ -548,7 +548,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 77	Nembrotto	Nembrotto	proper noun	m.	sg.				
 77	per	per	preposition						
 77	lo	lo	article	m.	sg.				
-77	cui	cui	pronoun						relative
+77	cui	cui	relative pronoun						
 77	mal	male	adverb						apocope
 77	coto	coto	adjective	m.	sg.				archaic
 78	pur	pure	adverb						apocope

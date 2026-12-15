@@ -338,8 +338,7 @@ line	token	word	role	arg_line	arg_token
 115	2	udirai	obj	115	5
 116	1	vedrai	subj	0	0
 116	1	vedrai	obj	116	4
-117	7	grida	subj	117	6
-117	7	grida	obj	117	1
+117	7	grida	subj	117	1
 117	7	grida	obl:a	117	5
 118	2	vederai	subj	0	0
 118	2	vederai	obj	118	3

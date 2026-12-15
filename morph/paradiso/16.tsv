@@ -900,11 +900,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	gran	grande	adjective	m.	sg.				apocope
 128	barone	barone	noun	m.	sg.				
 128	il	il	article	m.	sg.				
-128	cui	cui	pronoun		sg.				
+128	cui	cui	relative pronoun		sg.				
 128	nome	nome	noun	m.	sg.				
 128	e	e	conjunction						
 128	'l	il	article	m.	sg.				elision
-128	cui	cui	pronoun		sg.				
+128	cui	cui	relative pronoun		sg.				
 128	pregio	pregio	noun	m.	sg.				
 129	la	lo	article	f.	sg.				
 129	festa	festa	noun	f.	sg.				

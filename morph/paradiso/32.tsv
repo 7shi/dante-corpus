@@ -412,7 +412,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	Lo	lo	article	m.	sg.				
 61	rege	re	noun	m.	sg.				archaic
 61	per	per	preposition						
-61	cui	cui	pronoun	m.	sg.				
+61	cui	cui	relative pronoun	m.	sg.				
 61	questo	questo	adjective	m.	sg.				
 61	regno	regno	noun	m.	sg.				
 61	pausa	pausare	verb		sg.	3	present	indicative	
@@ -674,7 +674,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	dolce	dolce	adjective	m.	sg.				
 101	loco	luogo	noun	m.	sg.				archaic
 102	nel	in+il	preposition+article	m.	sg.				contraction
-102	qual	quale	pronoun	m.	sg.				apocope
+102	qual	quale	relative pronoun	m.	sg.				apocope
 102	tu	tu	pronoun		sg.	2			
 102	siedi	sedere	verb		sg.	2	present	indicative	
 102	per	per	preposition						
@@ -819,7 +819,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	padre	padre	noun	m.	sg.				
 122	per	per	preposition						
 122	lo	lo	article	m.	sg.				
-122	cui	cui	pronoun	m.	sg.				relative
+122	cui	cui	relative pronoun	m.	sg.				
 122	ardito	ardito	adjective	m.	sg.				
 122	gusto	gusto	noun	m.	sg.				
 123	l'	la	article	f.	sg.				elision
@@ -838,7 +838,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 125	Santa	santo	adjective	f.	sg.				
 125	Chiesa	chiesa	noun	f.	sg.				
 125	a	a	preposition						
-125	cui	cui	pronoun		sg.				
+125	cui	cui	relative pronoun		sg.				
 125	Cristo	Cristo	noun	m.	sg.				
 125	le	lo	article	f.	pl.				
 125	chiavi	chiave	noun	f.	pl.				
@@ -882,7 +882,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	quel	quello	adjective	m.	sg.				
 131	duca	duca	noun	m.	sg.				
 131	sotto	sotto	preposition						
-131	cui	cui	pronoun	m.	sg.				
+131	cui	cui	relative pronoun	m.	sg.				
 131	visse	vivere	verb		sg.	3	remote past	indicative	
 131	di	di	preposition						
 131	manna	manna	noun	f.	sg.				

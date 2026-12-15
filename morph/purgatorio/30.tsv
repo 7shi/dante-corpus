@@ -334,7 +334,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	patre	padre	noun	m.	sg.				archaic
 51	Virgilio	Virgilio	proper noun	m.	sg.				
 51	a	a	preposition						
-51	cui	cui	pronoun		sg.				
+51	cui	cui	relative pronoun		sg.				
 51	per	per	preposition						
 51	mia	mio	adjective	f.	sg.				
 51	salute	salute	noun	f.	sg.				
@@ -927,7 +927,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 133	valse	valere	verb		sg.	3	remote past	indicative	
 134	con	con	preposition						
 134	le	lo	article	f.	pl.				
-134	quali	quale	pronoun	f.	pl.				
+134	quali	quale	relative pronoun	f.	pl.				
 134	e	e	conjunction						
 134	in	in	preposition						
 134	sogno	sogno	noun	m.	sg.				

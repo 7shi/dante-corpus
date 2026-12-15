@@ -23,7 +23,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 4	ciascuna	ciascuno	adjective	f.	sg.				
 4	rubinetto	rubinetto	noun	m.	sg.				
 4	in	in	preposition						
-4	cui	cui	pronoun		sg.				
+4	cui	cui	relative pronoun		sg.				
 5	raggio	raggio	noun	m.	sg.				
 5	di	di	preposition						
 5	sole	sole	noun	m.	sg.				
@@ -791,7 +791,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 113	volume	volume	noun	m.	sg.				
 113	aperto	aperto	adjective	m.	sg.				
 114	nel	in+il	preposition+article	m.	sg.				contraction
-114	qual	quale	pronoun	m.	sg.				apocope
+114	qual	quale	relative pronoun	m.	sg.				apocope
 114	si	si	pronoun		pl.				reflexive
 114	scrivon	scrivere	verb		pl.	3	present	indicative	apocope
 114	tutti	tutto	adjective	m.	pl.				

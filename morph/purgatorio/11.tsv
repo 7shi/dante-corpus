@@ -95,7 +95,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 13	manna	manna	noun	f.	sg.				
 14	sanza	senza	preposition						archaic
 14	la	il	article	f.	sg.				
-14	qual	quale	pronoun	f.	sg.				apocope
+14	qual	quale	relative pronoun	f.	sg.				apocope
 14	per	per	preposition						
 14	questo	questo	adjective	m.	sg.				
 14	aspro	aspro	adjective	m.	sg.				
@@ -342,13 +342,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	dette	dire	verb	f.	pl.		past	participle	
 47	avea	avere	verb		sg.	3	imperfect	indicative	apocope
 47	colui	colui	pronoun	m.	sg.				
-47	cu'	cui	pronoun		sg.				apocope
+47	cu'	cui	relative pronoun		sg.				apocope
 47	io	io	pronoun		sg.	1			
 47	seguiva	seguire	verb		sg.	1	imperfect	indicative	
 48	non	non	adverb						
 48	fur	essere	verb		pl.	3	remote past	indicative	apocope
 48	da	da	preposition						
-48	cui	cui	pronoun		sg.				
+48	cui	cui	pronoun		sg.				interrogative
 48	venisser	venire	verb		pl.	3	imperfect	subjunctive	apocope
 48	manifeste	manifesto	adjective	f.	pl.				
 49	ma	ma	conjunction						
@@ -867,7 +867,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	la	la	pronoun	f.	sg.				
 116	discolora	discolorare	verb		sg.	3	present	indicative	
 117	per	per	preposition						
-117	cui	cui	pronoun						relative
+117	cui	cui	relative pronoun						
 117	ella	ella	pronoun	f.	sg.				
 117	esce	uscire	verb		sg.	3	present	indicative	
 117	de	di	preposition						archaic
@@ -895,7 +895,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 120	è	essere	verb		sg.	3	present	indicative	
 120	quei	quello	pronoun	m.	sg.				
 120	di	di	preposition						
-120	cui	cui	pronoun		sg.				
+120	cui	cui	relative pronoun		sg.				
 120	tu	tu	pronoun		sg.	2			
 120	parlavi	parlare	verb		sg.	2	imperfect	indicative	
 120	ora	ora	adverb						

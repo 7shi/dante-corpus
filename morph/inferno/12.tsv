@@ -106,7 +106,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 15	sì	sì	adverb						
 15	come	come	conjunction						
 15	quei	quello	pronoun	m.	pl.				
-15	cui	cui	pronoun		sg.				
+15	cui	cui	relative pronoun		sg.				
 15	l'	lo	article	f.	sg.				elision
 15	ira	ira	noun	f.	sg.				
 15	dentro	dentro	adverb						
@@ -345,7 +345,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	sangue	sangue	noun	m.	sg.				
 47	in	in	preposition						
 47	la	la	article	f.	sg.				
-47	qual	quale	pronoun	f.	sg.				apocope
+47	qual	quale	relative pronoun	f.	sg.				apocope
 47	bolle	bollire	verb		sg.	3	present	indicative	
 48	qual	quale	pronoun		sg.				apocope
 48	che	che	relative pronoun		sg.				
@@ -518,7 +518,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 71	gran	grande	adjective	m.	sg.				apocope
 71	Chirón	Chirone	proper noun	m.	sg.				
 71	il	il	article	m.	sg.				
-71	qual	quale	pronoun	m.	sg.				
+71	qual	quale	relative pronoun	m.	sg.				
 71	nodrì	nutrire	verb		sg.	3	remote past	indicative	archaic
 71	Achille	Achille	proper noun	m.	sg.				
 72	quell'	quello	pronoun	m.	sg.				elision
@@ -667,7 +667,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	quella	quello	adjective	f.	sg.				
 91	virtù	virtù	noun	f.	sg.				
 91	per	per	preposition						
-91	cu'	cui	pronoun						apocope
+91	cu'	cui	relative pronoun						apocope
 91	io	io	pronoun		sg.	1			
 91	movo	muovere	verb		sg.	1	present	indicative	
 92	li	lo	article	m.	pl.				archaic
@@ -682,7 +682,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 93	de'	di+i	preposition+article	m.	pl.				contraction
 93	tuoi	tuo	pronoun	m.	pl.				
 93	a	a	preposition						
-93	cui	cui	pronoun						
+93	cui	cui	relative pronoun						
 93	noi	noi	pronoun		pl.	1			
 93	siamo	essere	verb		pl.	1	present	indicative	
 93	a	a	preposition						

@@ -229,7 +229,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 32	altro	altro	adjective	m.	sg.				
 32	duca	duca	noun	m.	sg.				
 33	per	per	preposition						
-33	cui	cui	pronoun		sg.				relative
+33	cui	cui	relative pronoun		sg.				
 33	del	di+il	preposition+article	m.	sg.				contraction
 33	mio	mio	adjective	m.	sg.				possessive
 33	sì	sì	adverb						
@@ -314,10 +314,10 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 44	due	due	numeral		pl.				
 44	campioni	campione	noun	m.	pl.				
 44	al	a+il	preposition+article	m.	sg.				contraction
-44	cui	cui	pronoun	m.	sg.				
+44	cui	cui	relative pronoun	m.	sg.				
 44	fare	fare	noun	m.	sg.				
 44	al	a+il	preposition+article	m.	sg.				contraction
-44	cui	cui	pronoun	m.	sg.				
+44	cui	cui	relative pronoun	m.	sg.				
 44	dire	dire	noun	m.	sg.				
 45	lo	lo	article	m.	sg.				
 45	popol	popolo	noun	m.	sg.				apocope
@@ -353,7 +353,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	dietro	dietro	preposition						
 50	a	a	preposition						
 50	le	le	article	f.	pl.				
-50	quali	quale	pronoun	f.	pl.				
+50	quali	quale	relative pronoun	f.	pl.				
 50	per	per	preposition						
 50	la	la	article	f.	sg.				
 50	lunga	lungo	adjective	f.	sg.				
@@ -482,7 +482,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 69	del	di+il	preposition+article	m.	sg.				contraction
 69	possessivo	possessivo	noun	m.	sg.				
 69	di	di	preposition						
-69	cui	cui	pronoun		sg.				
+69	cui	cui	relative pronoun		sg.				
 69	era	essere	verb		sg.	3	imperfect	indicative	
 69	tutto	tutto	adjective	m.	sg.				
 70	Domenico	Domenico	proper noun	m.	sg.				
@@ -570,7 +570,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 82	lo	lo	article	m.	sg.				
 82	mondo	mondo	noun	m.	sg.				
 82	per	per	preposition						
-82	cui	cui	pronoun		sg.				
+82	cui	cui	relative pronoun		sg.				
 82	mo	mo	adverb						archaic
 82	s'	si	pronoun		sg.	3			elision
 82	affanna	affannare	verb		sg.	3	present	indicative	
@@ -666,7 +666,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	lo	lo	article	m.	sg.				
 95	seme	seme	noun	m.	sg.				
 96	del	di+il	preposition+article	m.	sg.				contraction
-96	qual	quale	pronoun	m.	sg.				apocope
+96	qual	quale	relative pronoun	m.	sg.				apocope
 96	ti	ti	pronoun		sg.	2			
 96	fascian	fasciare	verb		pl.	3	present	indicative	apocope
 96	ventiquattro	ventiquattro	numeral						
@@ -765,7 +765,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 110	l'	la	article	f.	sg.				elision
 110	altra	altro	adjective	f.	sg.				RELCL_HEAD
 110	di	di	preposition						
-110	cui	cui	pronoun						
+110	cui	cui	relative pronoun						
 110	Tomma	Tommaso	proper noun	m.	sg.				apocope
 111	dinanzi	dinanzi	adverb						
 111	al	a+il	preposition+article	m.	sg.				contraction
@@ -938,7 +938,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 134	Pietro	Pietro	proper noun	m.	sg.				
 134	Spano	Spano	proper noun	m.	sg.				
 135	lo	lo	article	m.	sg.				
-135	qual	quale	pronoun	m.	sg.				apocope
+135	qual	quale	relative pronoun	m.	sg.				apocope
 135	giù	giù	adverb						
 135	luce	lucere	verb		sg.	3	present	indicative	
 135	in	in	preposition						

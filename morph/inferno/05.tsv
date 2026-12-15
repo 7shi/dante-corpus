@@ -122,7 +122,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 19	entri	entrare	verb		sg.	2	present	subjunctive	
 19	e	e	conjunction						
 19	di	di	preposition						
-19	cui	cui	pronoun		sg.				
+19	cui	cui	pronoun		sg.				interrogative
 19	tu	tu	pronoun		sg.	2			
 19	ti	ti	pronoun		sg.	2			reflexive
 19	fide	fidarsi	verb		sg.	2	present	indicative	archaic
@@ -347,7 +347,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	di	di	preposition						
 52	color	coloro	pronoun	m.	pl.				apocope
 52	di	di	preposition						
-52	cui	cui	pronoun		sg.				
+52	cui	cui	relative pronoun		sg.				
 52	novelle	novella	noun	f.	pl.				
 53	tu	tu	pronoun		sg.	2			
 53	vuo'	volere	verb		sg.	2	present	indicative	apocope
@@ -387,7 +387,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 58	è	essere	verb		sg.	3	present	indicative	
 58	Semiramìs	Semiramis	noun	f.	sg.				
 58	di	di	preposition						
-58	cui	cui	pronoun		sg.				
+58	cui	cui	relative pronoun		sg.				
 58	si	si	pronoun		sg.				impersonal
 58	legge	leggere	verb		sg.	3	present	indicative	
 59	che	che	conjunction						
@@ -427,7 +427,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 64	Elena	Elena	noun	f.	sg.				
 64	vedi	vedere	verb		sg.	2	present	indicative	
 64	per	per	preposition						
-64	cui	cui	pronoun		sg.				
+64	cui	cui	relative pronoun		sg.				
 64	tanto	tanto	adjective	m.	sg.				
 64	reo	reo	adjective	m.	sg.				
 65	tempo	tempo	noun	m.	sg.				
@@ -660,13 +660,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 97	Siede	sedere	verb		sg.	3	present	indicative	
 97	la	lo	article	f.	sg.				
 97	terra	terra	noun	f.	sg.				
-97	dove	dove	adverb						relative
+97	dove	dove	adverb						
 97	nata	nascere	verb	f.	sg.		past	participle	
 97	fui	essere	verb		sg.	1	remote past	indicative	
 98	su	su	preposition						
 98	la	lo	article	f.	sg.				
 98	marina	marina	noun	f.	sg.				
-98	dove	dove	adverb						relative
+98	dove	dove	adverb						
 98	'l	lo	article	m.	sg.				elision
 98	Po	Po	noun	m.	sg.				
 98	discende	discendere	verb		sg.	3	present	indicative	
@@ -928,7 +928,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 137	'l	il	article	m.	sg.				elision
 137	libro	libro	noun	m.	sg.				
 137	e	e	conjunction						
-137	chi	chi	pronoun		sg.				relative
+137	chi	chi	pronoun		sg.				
 137	lo	lo	pronoun	m.	sg.				
 137	scrisse	scrivere	verb		sg.	3	remote past	indicative	
 138	quel	quello	adjective	m.	sg.				demonstrative

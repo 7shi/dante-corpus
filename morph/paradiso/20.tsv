@@ -422,7 +422,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	declivo	declivo	adjective	m.	sg.				
 62	Guiglielmo	Guiglielmo	proper noun	m.	sg.				
 62	fu	essere	verb		sg.	3	remote past	indicative	
-62	cui	cui	pronoun		sg.				
+62	cui	cui	relative pronoun		sg.				
 62	quella	quello	adjective	f.	sg.				
 62	terra	terra	noun	f.	sg.				
 62	plora	plorare	verb		sg.	3	present	indicative	archaic
@@ -527,7 +527,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 77	etterno	eterno	adjective	m.	sg.				
 77	piacere	piacere	noun	m.	sg.				
 77	al	a+il	preposition+article	m.	sg.				contraction
-77	cui	cui	pronoun		sg.				
+77	cui	cui	relative pronoun		sg.				
 77	disio	desiderio	noun	m.	sg.				apocope
 78	ciascuna	ciascuno	adjective	f.	sg.				
 78	cosa	cosa	noun	f.	sg.				

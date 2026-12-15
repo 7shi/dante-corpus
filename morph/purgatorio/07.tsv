@@ -112,7 +112,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	Latin	Latino	noun	m.	sg.				apocope
 16	disse	dire	verb		sg.	3	remote past	indicative	
 16	per	per	preposition						
-16	cui	cui	pronoun		sg.				
+16	cui	cui	relative pronoun		sg.				
 17	mostrò	mostrare	verb		sg.	3	remote past	indicative	
 17	ciò	ciò	pronoun		sg.				
 17	che	che	relative pronoun		sg.				
@@ -734,7 +734,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	suo	suo	adjective	m.	sg.				
 101	figlio	figlio	noun	m.	sg.				
 102	barbuto	barbuto	adjective	m.	sg.				
-102	cui	cui	pronoun	m.	sg.				
+102	cui	cui	relative pronoun	m.	sg.				
 102	lussuria	lussuria	noun	f.	sg.				
 102	e	e	conjunction						
 102	ozio	ozio	noun	m.	sg.				
@@ -970,7 +970,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 134	Guiglielmo	Guiglielmo	proper noun	m.	sg.				
 134	marchese	marchese	noun	m.	sg.				
 135	per	per	preposition						
-135	cui	cui	pronoun						relative
+135	cui	cui	relative pronoun						
 135	e	e	conjunction						
 135	Alessandria	Alessandria	proper noun	f.	sg.				
 135	e	e	conjunction						

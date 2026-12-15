@@ -268,7 +268,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	fiamma	fiamma	noun	f.	sg.				
 37	più	più	adverb						
 37	sincera	sincero	adjective	f.	sg.				
-38	cui	cui	pronoun		sg.				
+38	cui	cui	relative pronoun		sg.				
 38	men	meno	adverb						apocope
 38	distava	distare	verb		sg.	3	imperfect	indicative	
 38	la	il	article	f.	sg.				
@@ -686,7 +686,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	terrà	tenere	verb		sg.	3	future	indicative	
 96	sempre	sempre	adverb						
 96	ne'	in+i	preposition+article	m.	pl.				contraction
-96	quai	quale	pronoun	m.	pl.				
+96	quai	quale	relative pronoun	m.	pl.				
 96	sempre	sempre	adverb						
 96	fuoro	essere	verb		pl.	3	remote past	indicative	archaic
 97	E	e	conjunction						

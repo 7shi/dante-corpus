@@ -118,6 +118,7 @@ line	token	word	role	arg_line	arg_token
 45	6	pende	obl:tra	43	2
 46	3	sente	subj	46	2
 46	3	sente	obj	46	4
+46	3	sente	obl	46	1
 46	3	sente	obl:da	47	2
 47	8	piange	subj	48	4
 47	8	piange	obj	47	7

@@ -575,7 +575,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 83	il	il	article	m.	sg.				
 83	lito	lito	noun	m.	sg.				
 84	nel	in+il	preposition+article	m.	sg.				contraction
-84	qual	quale	pronoun	m.	sg.				apocope
+84	qual	quale	relative pronoun	m.	sg.				apocope
 84	si	si	pronoun		sg.	3			reflexive
 84	fece	fare	verb		sg.	3	remote past	indicative	
 84	Europa	Europa	noun	f.	sg.				proper name

@@ -466,7 +466,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 66	sua	suo	adjective	f.	sg.				
 66	prima	primo	adjective	f.	sg.				
 66	mancia	mancia	noun	f.	sg.				
-67	cui	cui	pronoun		sg.				
+67	cui	cui	relative pronoun		sg.				
 67	più	più	adverb						
 67	si	si	pronoun		sg.	3			reflexive
 67	convenia	convenire	verb		sg.	3	imperfect	indicative	archaic
@@ -814,7 +814,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 115	bene	bene	adverb						
 115	nato	nato	adjective	m.	sg.				RELCL_HEAD
 115	a	a	preposition						
-115	cui	cui	pronoun		sg.				
+115	cui	cui	relative pronoun		sg.				
 115	veder	vedere	verb					infinitive	apocope
 115	li	lo	article	m.	pl.				archaic
 115	troni	trono	noun	m.	pl.				

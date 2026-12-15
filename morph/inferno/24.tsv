@@ -48,7 +48,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 7	lo	lo	article	m.	sg.				
 7	villanello	villanello	noun	m.	sg.				
 7	a	a	preposition						
-7	cui	cui	pronoun		sg.				
+7	cui	cui	relative pronoun		sg.				
 7	la	la	article	f.	sg.				
 7	roba	roba	noun	f.	sg.				
 7	manca	mancare	verb		sg.	3	present	indicative	
@@ -360,7 +360,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 48	coltre	coltre	noun	f.	sg.				
 49	sanza	senza	preposition						archaic
 49	la	lo	article	f.	sg.				
-49	qual	quale	pronoun	f.	sg.				apocope
+49	qual	quale	relative pronoun	f.	sg.				apocope
 49	chi	chi	pronoun		sg.	3			
 49	sua	suo	adjective	f.	sg.				
 49	vita	vita	noun	f.	sg.				

@@ -356,7 +356,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	suo	suo	adjective	m.	sg.				possessive
 52	fabbro	fabbro	noun	m.	sg.				
 52	da	da	preposition						
-52	cui	cui	pronoun	m.	sg.				relative
+52	cui	cui	relative pronoun	m.	sg.				
 53	crucciato	crucciato	adjective	m.	sg.				
 53	prese	prendere	verb		sg.	3	remote past	indicative	
 53	la	la	article	f.	sg.				
@@ -543,7 +543,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 77	picciol	piccolo	adjective	m.	sg.				apocope
 77	fiumicello	fiumicello	noun	m.	sg.				
 78	lo	lo	article	m.	sg.				
-78	cui	cui	pronoun	m.	sg.				relative
+78	cui	cui	relative pronoun	m.	sg.				
 78	rossore	rossore	noun	m.	sg.				
 78	ancor	ancora	adverb						apocope
 78	mi	mi	pronoun		sg.	1			
@@ -652,7 +652,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	'l	il	article	m.	sg.				elision
 92	pasto	pasto	noun	m.	sg.				
 93	di	di	preposition						
-93	cui	cui	pronoun		sg.	3			
+93	cui	cui	relative pronoun		sg.	3			
 93	largito	largire	verb	m.	sg.		past	participle	past participle
 93	m'	mi	pronoun		sg.	1			elision
 93	avëa	avere	verb		sg.	3	imperfect	indicative	archaic
@@ -674,7 +674,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	Creta	Creta	proper noun	f.	sg.				
 96	sotto	sotto	preposition						
 96	'l	il	article	m.	sg.				elision
-96	cui	cui	pronoun						
+96	cui	cui	relative pronoun						
 96	rege	re	noun	m.	sg.				archaic
 96	fu	essere	verb		sg.	3	remote past	indicative	
 96	già	già	adverb						
@@ -814,7 +814,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 113	lagrime	lacrima	noun	f.	pl.				
 113	goccia	gocciolare	verb		sg.	3	present	indicative	
 114	le	lo	article	f.	pl.				
-114	quali	quale	pronoun	f.	pl.				relative
+114	quali	quale	relative pronoun	f.	pl.				
 114	accolte	accogliere	adjective	f.	pl.				participle
 114	fóran	forare	verb		pl.	3	present	indicative	apocope
 114	quella	quello	adjective	f.	sg.				

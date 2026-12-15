@@ -215,7 +215,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 29	a	a	preposition						
 29	questa	questo	pronoun	f.	sg.				
 30	la	la	article	f.	sg.				
-30	qual	quale	pronoun	f.	sg.				apocope
+30	qual	quale	relative pronoun	f.	sg.				apocope
 30	mi	mi	pronoun		sg.	1			
 30	fece	fare	verb		sg.	3	remote past	indicative	
 30	a	a	preposition						
@@ -511,7 +511,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 71	stupore	stupore	noun	m.	sg.				
 71	scarche	scarco	adjective	f.	pl.				archaic
 72	lo	lo	article	m.	sg.				
-72	qual	quale	pronoun	m.	sg.				apocope
+72	qual	quale	relative pronoun	m.	sg.				apocope
 72	ne	in	preposition						archaic
 72	li	i	article	m.	pl.				archaic
 72	alti	alto	adjective	m.	pl.				
@@ -917,7 +917,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	al	a+il	preposition+article	m.	sg.				contraction
 128	chiostro	chiostro	noun	m.	sg.				
 129	nel	in+il	preposition+article	m.	sg.				contraction
-129	quale	quale	pronoun	m.	sg.				
+129	quale	quale	relative pronoun	m.	sg.				
 129	è	essere	verb		sg.	3	present	indicative	
 129	Cristo	Cristo	noun	m.	sg.				
 129	abate	abate	noun	m.	sg.				
@@ -1012,7 +1012,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 142	Ieu	ieu	pronoun		sg.	1			FOREIGN
 142	sui	esser	verb		sg.	1	present	indicative	FOREIGN
 142	Arnaut	Arnaut	proper noun	m.	sg.				FOREIGN
-142	que	que	pronoun		sg.				relative, FOREIGN
+142	que	que	relative pronoun		sg.				FOREIGN
 142	plor	plorar	verb		sg.	1	present	indicative	FOREIGN
 142	e	e	conjunction						FOREIGN
 142	vau	vaer	verb		sg.	1	present	indicative	FOREIGN
@@ -1027,7 +1027,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 144	jausen	jauisir	verb		sg.				participle, FOREIGN
 144	lo	lo	article	m.	sg.				FOREIGN
 144	joi	joi	noun	m.	sg.				FOREIGN
-144	qu'	que	pronoun		sg.				elision, FOREIGN
+144	qu'	que	relative pronoun		sg.				elision, FOREIGN
 144	esper	esperar	verb		sg.	1	present	indicative	apocope, FOREIGN
 144	denan	denan	adverb						FOREIGN
 145	Ara	ora	adverb						archaic, FOREIGN

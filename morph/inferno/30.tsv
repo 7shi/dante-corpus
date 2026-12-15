@@ -318,7 +318,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	fuor	fuori	adverb						apocope
 46	passati	passare	verb	m.	pl.		past	participle	
 47	sovra	sovra	preposition						
-47	cu'	cui	pronoun		sg.				elision
+47	cu'	cui	relative pronoun		sg.				elision
 47	io	io	pronoun		sg.	1			
 47	avea	avere	verb		sg.	1	imperfect	indicative	apocope
 47	l'	lo	article	m.	sg.				elision

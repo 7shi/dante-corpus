@@ -409,7 +409,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 60	con	con	preposition						
 60	Rachele	Rachele	proper noun	f.	sg.				
 60	per	per	preposition						
-60	cui	cui	pronoun		sg.				
+60	cui	cui	relative pronoun		sg.				
 60	tanto	tanto	adverb						
 60	fé	fare	verb		sg.	3	remote past	indicative	archaic
 61	e	e	conjunction						
@@ -826,7 +826,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 121	molti	molto	adjective	m.	pl.				
 121	compagni	compagno	noun	m.	pl.				
 122	tra	tra	preposition						
-122	quai	quale	pronoun	m.	pl.				archaic
+122	quai	quale	relative pronoun	m.	pl.				archaic
 122	conobbi	conoscere	verb		sg.	1	remote past	indicative	
 122	Ettòr	Ettore	proper noun	m.	sg.				apocope
 122	ed	e	conjunction						euphonic

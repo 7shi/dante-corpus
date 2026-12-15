@@ -100,7 +100,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 14	la	la	article	f.	sg.				
 14	bocca	bocca	noun	f.	sg.				
 15	al	a+il	preposition+article	m.	sg.				contraction
-15	quale	quale	pronoun	m.	sg.				
+15	quale	quale	relative pronoun	m.	sg.				
 15	intender	intendere	verb					infinitive	apocope
 15	fuor	essere	verb		pl.	3	remote past	indicative	apocope
 15	mestier	mestiere	noun	m.	sg.				apocope
@@ -167,7 +167,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 24	di	di	preposition						
 24	là	là	adverb						
 24	dal	da+il	preposition+article	m.	sg.				contraction
-24	qual	quale	pronoun	m.	sg.				apocope
+24	qual	quale	relative pronoun	m.	sg.				apocope
 24	non	non	adverb						
 24	è	essere	verb		sg.	3	present	indicative	
 24	a	a	preposition						

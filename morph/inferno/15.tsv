@@ -539,7 +539,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 75	lor	loro	pronoun		pl.				
 75	letame	letame	noun	m.	sg.				
 76	in	in	preposition						
-76	cui	cui	pronoun		sg.				
+76	cui	cui	relative pronoun		sg.				
 76	riviva	rivivere	verb		sg.	3	imperfect	indicative	
 76	la	il	article	f.	sg.				
 76	sementa	sementa	noun	f.	sg.				
@@ -854,7 +854,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 118	vien	venire	verb		sg.	3	present	indicative	apocope
 118	con	con	preposition						
 118	la	il	article	f.	sg.				
-118	quale	quale	pronoun	f.	sg.				
+118	quale	quale	relative pronoun	f.	sg.				
 118	esser	essere	verb					infinitive	apocope
 118	non	non	adverb						
 118	deggio	dovere	verb		sg.	1	present	indicative	archaic
@@ -864,7 +864,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 119	mio	mio	adjective	m.	sg.				
 119	Tesoro	tesoro	noun	m.	sg.				
 120	nel	in+il	preposition+article	m.	sg.				contraction
-120	qual	quale	pronoun	m.	sg.				apocope
+120	qual	quale	relative pronoun	m.	sg.				apocope
 120	io	io	pronoun		sg.	1			
 120	vivo	vivere	verb		sg.	1	present	indicative	
 120	ancora	ancora	adverb						

@@ -194,7 +194,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 28	un	uno	article	m.	sg.				indefinite
 28	tumulto	tumulto	noun	m.	sg.				
 28	il	il	article	m.	sg.				
-28	qual	quale	pronoun	m.	sg.				apocope
+28	qual	quale	relative pronoun	m.	sg.				apocope
 28	s'	si	pronoun		sg.	3			elision
 28	aggira	aggirare	verb		sg.	3	present	indicative	
 29	sempre	sempre	adverb						
@@ -942,7 +942,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 134	luce	luce	noun	f.	sg.				
 134	vermiglia	vermiglio	adjective	f.	sg.				
 135	la	la	article	f.	sg.				
-135	qual	quale	pronoun	f.	sg.				apocope
+135	qual	quale	relative pronoun	f.	sg.				apocope
 135	mi	mi	pronoun		sg.	1			
 135	vinse	vincere	verb		sg.	3	remote past	indicative	
 135	ciascun	ciascuno	adjective	m.	sg.				apocope
@@ -952,6 +952,6 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 136	come	come	conjunction						
 136	l'	lo	article	m.	sg.				elision
 136	uom	uomo	noun	m.	sg.				apocope
-136	cui	cui	pronoun		sg.				
+136	cui	cui	relative pronoun		sg.				
 136	sonno	sonno	noun	m.	sg.				
 136	piglia	pigliare	verb		sg.	3	present	indicative	

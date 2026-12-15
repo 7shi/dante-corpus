@@ -168,7 +168,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	come	come	conjunction						
 25	l'	lo	article	m.	sg.				elision
 25	uom	uomo	noun	m.	sg.				apocope
-25	cui	cui	pronoun	m.	sg.				
+25	cui	cui	relative pronoun	m.	sg.				
 25	tarda	tardare	verb		sg.	3	present	indicative	
 26	di	di	preposition						
 26	veder	vedere	verb					infinitive	apocope
@@ -178,7 +178,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 26	convien	convenire	verb		sg.	3	present	indicative	apocope
 26	fuggire	fuggire	verb					infinitive	
 27	e	e	conjunction						
-27	cui	cui	pronoun	m.	sg.				
+27	cui	cui	relative pronoun	m.	sg.				
 27	paura	paura	noun	f.	sg.				
 27	sùbita	subito	adjective	f.	sg.				
 27	sgagliarda	sgagliardare	verb		sg.	3	present	indicative	

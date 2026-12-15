@@ -76,7 +76,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 11	plaga	plaga	noun	f.	sg.				
 12	sotto	sotto	preposition						
 12	la	lo	article	f.	sg.				
-12	quale	quale	pronoun	f.	sg.				
+12	quale	quale	relative pronoun	f.	sg.				
 12	il	il	article	m.	sg.				
 12	sol	sole	noun	m.	sg.				apocope
 12	mostra	mostrare	verb		sg.	3	present	indicative	
@@ -235,7 +235,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	è	essere	verb		sg.	3	present	indicative	
 36	virtù	virtù	noun	f.	sg.				
 36	da	da	preposition						
-36	cui	cui	pronoun		sg.				
+36	cui	cui	relative pronoun		sg.				
 36	nulla	nulla	pronoun		sg.				
 36	si	si	pronoun		sg.	3			reflexive
 36	ripara	riparare	verb		sg.	3	present	indicative	
@@ -501,7 +501,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	li	il	article	m.	pl.				archaic
 74	gigli	giglio	noun	m.	pl.				
 75	al	a+il	preposition+article	m.	sg.				contraction
-75	cui	cui	pronoun						
+75	cui	cui	relative pronoun						
 75	odor	odore	noun	m.	sg.				apocope
 75	si	si	pronoun		sg.	3			reflexive
 75	prese	prendere	verb		sg.	3	remote past	indicative	
@@ -690,7 +690,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	bel	bello	adjective	m.	sg.				apocope
 101	zaffiro	zaffiro	noun	m.	sg.				
 102	del	di+il	preposition+article	m.	sg.				contraction
-102	quale	quale	pronoun	m.	sg.				
+102	quale	quale	relative pronoun	m.	sg.				
 102	il	il	article	m.	sg.				
 102	ciel	cielo	noun	m.	sg.				apocope
 102	più	più	adverb						

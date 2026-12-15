@@ -104,7 +104,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	dolce	dolce	adjective	m.	sg.				
 16	lume	lume	noun	m.	sg.				
 16	a	a	preposition						
-16	cui	cui	pronoun		sg.				
+16	cui	cui	relative pronoun		sg.				
 16	fidanza	fidanza	noun	f.	sg.				
 16	i'	io	pronoun		sg.	1			apocope
 16	entro	entrare	verb		sg.	1	present	indicative	
@@ -242,7 +242,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	dicendo	dire	verb					gerund	
 36	Amate	amare	verb		pl.	2	present	indicative	
 36	da	da	preposition						
-36	cui	cui	pronoun						
+36	cui	cui	relative pronoun						
 36	male	male	noun	m.	sg.				
 36	aveste	avere	verb		pl.	2	imperfect	subjunctive	
 37	E	e	conjunction						
@@ -427,7 +427,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	li	lo	article	m.	pl.				
 61	ciechi	cieco	noun	m.	pl.				
 61	a	a	preposition						
-61	cui	cui	pronoun		sg.				
+61	cui	cui	relative pronoun		sg.				
 61	la	lo	article	f.	sg.				
 61	roba	roba	noun	f.	sg.				
 61	falla	fallire	verb		sg.	3	present	indicative	
@@ -929,7 +929,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	sante	santo	adjective	f.	pl.				
 128	orazioni	orazione	noun	f.	pl.				
 129	a	a	preposition						
-129	cui	cui	pronoun		sg.				
+129	cui	cui	relative pronoun		sg.				
 129	di	di	preposition						
 129	me	me	pronoun		sg.	1			
 129	per	per	preposition						

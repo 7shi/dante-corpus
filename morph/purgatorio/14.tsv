@@ -1085,9 +1085,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 150	a	a	preposition						
 150	terra	terra	noun	f.	sg.				
 150	mira	mirare	verb		sg.	3	present	indicative	
-151	onde	onde	adverb						relative
+151	onde	onde	conjunction						
 151	vi	vi	pronoun		pl.	2			clitic
 151	batte	battere	verb		sg.	3	present	indicative	
-151	chi	chi	pronoun		sg.				relative
+151	chi	chi	pronoun		sg.				
 151	tutto	tutto	pronoun	m.	sg.				
 151	discerne	discernere	verb		sg.	3	present	indicative	

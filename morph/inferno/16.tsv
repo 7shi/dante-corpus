@@ -247,7 +247,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 34	l'	le	article	f.	pl.				elision
 34	orme	orma	noun	f.	pl.				
 34	di	di	preposition						
-34	cui	cui	pronoun						
+34	cui	cui	relative pronoun						
 34	pestar	pestare	verb					infinitive	apocope
 34	mi	mi	pronoun		sg.	1			
 34	vedi	vedere	verb		sg.	2	present	indicative	
@@ -500,7 +500,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 70	Guiglielmo	Guiglielmo	proper noun	m.	sg.				
 70	Borsiere	Borsiere	proper noun	m.	sg.				
 70	il	il	article	m.	sg.				
-70	qual	quale	pronoun	m.	sg.				apocope
+70	qual	quale	relative pronoun	m.	sg.				apocope
 70	si	si	pronoun		sg.	3			reflexive
 70	duole	dolere	verb		sg.	3	present	indicative	
 71	con	con	preposition						

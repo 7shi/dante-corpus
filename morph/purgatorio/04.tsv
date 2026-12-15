@@ -727,7 +727,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	gran	grande	adjective	m.	sg.				apocope
 101	petrone	petrone	noun	m.	sg.				
 102	del	di+il	preposition+article	m.	sg.				contraction
-102	qual	quale	pronoun	m.	sg.				apocope
+102	qual	quale	relative pronoun	m.	sg.				apocope
 102	né	né	conjunction						
 102	io	io	pronoun		sg.	1			
 102	né	né	conjunction						

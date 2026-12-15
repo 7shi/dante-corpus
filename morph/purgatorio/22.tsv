@@ -404,7 +404,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 60	la	il	article	f.	sg.				
 60	fede	fede	noun	f.	sg.				
 60	sanza	senza	preposition						archaic
-60	qual	quale	pronoun		sg.				apocope
+60	qual	quale	relative pronoun		sg.				apocope
 60	ben	bene	adverb						apocope
 60	far	fare	verb					infinitive	apocope
 60	non	non	adverb						

@@ -146,7 +146,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 21	per	per	preposition						
 21	veder	vedere	verb					infinitive	apocope
 21	di	di	preposition						
-21	cui	cui	pronoun		sg.				
+21	cui	cui	pronoun		sg.				interrogative
 21	fosser	essere	verb		pl.	3	imperfect	subjunctive	apocope
 21	li	lo	article	m.	pl.				archaic
 21	occhi	occhio	noun	m.	pl.				
@@ -254,7 +254,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	quasi	quasi	adverb						
 36	com'	come	conjunction						elision
 36	uom	uomo	noun	m.	sg.				apocope
-36	cui	cui	pronoun						
+36	cui	cui	relative pronoun						
 36	troppa	troppo	adjective	f.	sg.				
 36	voglia	voglia	noun	f.	sg.				
 36	smaga	smagare	verb		sg.	3	present	indicative	
@@ -605,7 +605,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	quel	quello	adjective	m.	sg.				
 86	mare	mare	noun	m.	sg.				
 86	al	a+il	preposition+article	m.	sg.				contraction
-86	qual	quale	pronoun	m.	sg.				apocope
+86	qual	quale	relative pronoun	m.	sg.				apocope
 86	tutto	tutto	pronoun	m.	sg.				
 86	si	si	pronoun		sg.				reflexive
 86	move	muovere	verb		sg.	3	present	indicative	archaic
@@ -703,7 +703,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 98	disse	dire	verb		sg.	3	remote past	indicative	
 98	a	a	preposition						
 98	la	la	article	f.	sg.				
-98	cui	cui	pronoun	f.	sg.				
+98	cui	cui	relative pronoun	f.	sg.				
 98	norma	norma	noun	f.	sg.				
 99	nel	in+il	preposition+article	m.	sg.				contraction
 99	vostro	vostro	adjective	m.	sg.				

@@ -10,7 +10,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 2	benedetto	benedetto	adjective	m.	sg.				
 2	Agnello	agnello	noun	m.	sg.				
 2	il	il	article	m.	sg.				
-2	qual	quale	pronoun	m.	sg.				apocope
+2	qual	quale	relative pronoun	m.	sg.				apocope
 2	vi	vi	pronoun		pl.	2			
 2	ciba	cibare	verb		sg.	3	present	subjunctive	
 3	sì	sì	adverb						
@@ -234,7 +234,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 34	gran	grande	adjective	m.	sg.				apocope
 34	viro	viro	noun	m.	sg.				archaic
 35	a	a	preposition						
-35	cui	cui	pronoun	m.	sg.				
+35	cui	cui	relative pronoun	m.	sg.				
 35	Nostro	nostro	adjective	m.	sg.				
 35	Segnor	Signore	noun	m.	sg.				apocope
 35	lasciò	lasciare	verb		sg.	3	remote past	indicative	
@@ -264,7 +264,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 38	fede	fede	noun	f.	sg.				
 39	per	per	preposition						
 39	la	la	article	f.	sg.				
-39	qual	quale	pronoun	f.	sg.				apocope
+39	qual	quale	relative pronoun	f.	sg.				apocope
 39	tu	tu	pronoun		sg.	2			
 39	su	su	adverb						
 39	per	per	preposition						
@@ -510,7 +510,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	credenza	credenza	noun	f.	sg.				
 74	sopra	sopra	preposition						
 74	la	la	article	f.	sg.				
-74	qual	quale	pronoun	f.	sg.				apocope
+74	qual	quale	relative pronoun	f.	sg.				apocope
 74	si	si	pronoun		sg.	3			reflexive
 74	fonda	fondare	verb		sg.	3	present	indicative	
 74	l'	la	article	f.	sg.				elision
@@ -619,7 +619,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	gioia	gioia	noun	f.	sg.				
 90	sopra	sopra	preposition						
 90	la	la	article	f.	sg.				
-90	quale	quale	pronoun	f.	sg.				
+90	quale	quale	relative pronoun	f.	sg.				
 90	ogne	ogni	adjective		sg.				archaic
 90	virtù	virtù	noun	f.	sg.				
 90	si	si	pronoun		sg.	3			reflexive
@@ -1066,7 +1066,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 153	appostolico	appostolico	adjective	m.	sg.				
 153	lume	lume	noun	m.	sg.				
 153	al	a+il	preposition+article	m.	sg.				contraction
-153	cui	cui	pronoun						
+153	cui	cui	relative pronoun						
 153	comando	comando	noun	m.	sg.				
 154	io	io	pronoun		sg.	1			
 154	avea	avere	verb		sg.	1	imperfect	indicative	apocope

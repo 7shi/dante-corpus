@@ -11,7 +11,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 2	nebbia	nebbia	noun	f.	sg.				
 2	per	per	preposition						
 2	la	la	article	f.	sg.				
-2	qual	quale	pronoun	f.	sg.				apocope
+2	qual	quale	relative pronoun	f.	sg.				apocope
 2	vedessi	vedere	verb		sg.	2	imperfect	subjunctive	
 3	non	non	adverb						
 3	altrimenti	altrimenti	adverb						
@@ -229,12 +229,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 32	d'	di	preposition						elision
 32	una	uno	article	f.	sg.				indefinite
 32	bulla	bulla	noun	f.	sg.				
-33	cui	cui	pronoun		sg.				relative
+33	cui	cui	relative pronoun		sg.				
 33	manca	mancare	verb		sg.	3	present	indicative	
 33	l'	la	article	f.	sg.				elision
 33	acqua	acqua	noun	f.	sg.				
 33	sotto	sotto	preposition						
-33	qual	quale	pronoun		sg.				apocope
+33	qual	quale	relative pronoun		sg.				apocope
 33	si	si	pronoun		sg.	3			reflexive
 33	feo	fare	verb		sg.	3	remote past	indicative	archaic
 34	surse	surgere	verb		sg.	3	remote past	indicative	
@@ -923,7 +923,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 127	bene	bene	noun	m.	sg.				
 127	apprende	apprendere	verb		sg.	3	present	indicative	
 128	nel	in+il	preposition+article	m.	sg.				contraction
-128	qual	quale	pronoun	m.	sg.				apocope
+128	qual	quale	relative pronoun	m.	sg.				apocope
 128	si	si	pronoun		sg.	3			reflexive
 128	queti	quetare	verb		sg.	3	present	subjunctive	
 128	l'	lo	article	m.	sg.				elision

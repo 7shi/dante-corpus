@@ -250,7 +250,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 35	una	uno	article	f.	sg.				indefinite
 35	sete	sete	noun	f.	sg.				
 36	ai	a+i	preposition+article	m.	pl.				contraction
-36	quali	quale	pronoun	m.	pl.				
+36	quali	quale	relative pronoun	m.	pl.				
 36	tu	tu	pronoun		sg.	2			
 36	del	di+il	preposition+article	m.	sg.				contraction
 36	mondo	mondo	noun	m.	sg.				

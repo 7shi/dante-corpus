@@ -123,7 +123,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 17	il	il	article	m.	sg.				
 17	punto	punto	noun	m.	sg.				
 18	a	a	preposition						
-18	cui	cui	pronoun		sg.				relative
+18	cui	cui	relative pronoun		sg.				
 18	tutti	tutto	adjective	m.	pl.				
 18	li	lo	article	m.	pl.				archaic
 18	tempi	tempo	noun	m.	pl.				
@@ -802,7 +802,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 113	lo	lo	article	m.	sg.				
 113	monte	monte	noun	m.	sg.				
 113	del	di+il	preposition+article	m.	sg.				contraction
-113	cui	cui	pronoun	m.	sg.				
+113	cui	cui	relative pronoun	m.	sg.				
 113	bel	bello	adjective	m.	sg.				apocope
 113	cacume	cacume	noun	m.	sg.				
 114	li	lo	article	m.	pl.				archaic

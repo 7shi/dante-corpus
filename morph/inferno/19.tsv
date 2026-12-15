@@ -133,7 +133,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 19	un	uno	pronoun	m.	sg.				
 19	de	di	preposition						archaic
 19	li	i	article	m.	pl.				archaic
-19	quali	quale	pronoun	m.	pl.				
+19	quali	quale	relative pronoun	m.	pl.				
 19	ancor	ancora	adverb						apocope
 19	non	non	adverb						
 19	è	essere	verb		sg.	3	present	indicative	
@@ -239,7 +239,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	diss'	dire	verb		sg.	1	remote past	indicative	apocope
 33	io	io	pronoun		sg.	1			
 33	e	e	conjunction						
-33	cui	cui	pronoun		sg.				
+33	cui	cui	relative pronoun		sg.				
 33	più	più	adverb						
 33	roggia	roggio	adjective	f.	sg.				
 33	fiamma	fiamma	noun	f.	sg.				
@@ -422,7 +422,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	sazio	sazio	adjective	m.	sg.				
 56	per	per	preposition						
 56	lo	lo	article	m.	sg.				
-56	qual	quale	pronoun	m.	sg.				apocope
+56	qual	quale	relative pronoun	m.	sg.				apocope
 56	non	non	adverb						
 56	temesti	temere	verb		sg.	2	remote past	indicative	
 56	tòrre	togliere	verb					infinitive	archaic
@@ -643,7 +643,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	Iasón	Iasone	noun	m.	sg.				archaic
 85	sarà	essere	verb		sg.	3	future	indicative	
 85	di	di	preposition						
-85	cui	cui	pronoun		sg.				
+85	cui	cui	relative pronoun		sg.				
 85	si	si	pronoun		sg.	3			impersonal
 85	legge	leggere	verb		sg.	3	present	indicative	
 86	ne'	in+i	preposition+article	m.	pl.				contraction

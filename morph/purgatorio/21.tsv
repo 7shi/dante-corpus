@@ -906,7 +906,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 125	quel	quello	adjective	m.	sg.				
 125	Virgilio	Virgilio	noun	m.	sg.				
 125	dal	da+il	preposition+article	m.	sg.				contraction
-125	qual	quale	pronoun	m.	sg.				apocope
+125	qual	quale	relative pronoun	m.	sg.				apocope
 125	tu	tu	pronoun		sg.	2			
 125	togliesti	togliere	verb		sg.	2	remote past	indicative	
 126	forte	forte	adjective		sg.				

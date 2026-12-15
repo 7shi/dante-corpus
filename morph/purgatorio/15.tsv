@@ -690,7 +690,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 97	la	la	article	f.	sg.				
 97	villa	villa	noun	f.	sg.				
 98	del	di+il	preposition+article	m.	sg.				contraction
-98	cui	cui	pronoun	m.	sg.				
+98	cui	cui	relative pronoun	m.	sg.				
 98	nome	nome	noun	m.	sg.				
 98	ne'	in+i	preposition+article	m.	pl.				contraction
 98	dèi	dio	noun	m.	pl.				
@@ -871,7 +871,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 123	a	a	preposition						
 123	guisa	guisa	noun	f.	sg.				
 123	di	di	preposition						
-123	cui	cui	pronoun						
+123	cui	cui	relative pronoun						
 123	vino	vino	noun	m.	sg.				
 123	o	o	conjunction						
 123	sonno	sonno	noun	m.	sg.				

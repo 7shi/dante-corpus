@@ -711,7 +711,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 98	già	già	adverb						
 98	nel	in+il	preposition+article	m.	sg.				contraction
 98	cospetto	cospetto	noun	m.	sg.				
-99	cui	cui	pronoun		sg.				
+99	cui	cui	relative pronoun		sg.				
 99	non	non	adverb						
 99	sarà	essere	verb		sg.	3	future	indicative	
 99	quest'	questo	adjective	f.	sg.				elision
@@ -719,7 +719,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 99	molto	molto	adverb						
 99	antica	antico	adjective	f.	sg.				
 100	nel	in+il	preposition+article	m.	sg.				contraction
-100	qual	quale	pronoun	m.	sg.				apocope
+100	qual	quale	relative pronoun	m.	sg.				apocope
 100	sarà	essere	verb		sg.	3	future	indicative	
 100	in	in	preposition						
 100	pergamo	Pergamo	noun	m.	sg.				
@@ -743,7 +743,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 103	mai	mai	adverb						
 103	quai	quale	adjective	f.	pl.				
 103	saracine	saraceno	adjective	f.	pl.				
-104	cui	cui	pronoun		sg.	3			relative
+104	cui	cui	relative pronoun		sg.	3			
 104	bisognasse	bisognare	verb		sg.	3	imperfect	subjunctive	
 104	per	per	preposition						
 104	farle	fare+le	verb+pronoun					infinitive	enclitic pronoun
@@ -948,7 +948,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	quell'	quello	pronoun	f.	sg.				elision
 131	ombra	ombra	noun	f.	sg.				
 132	per	per	preposition						
-132	cuï	cui	pronoun	m.	sg.				archaic
+132	cuï	cui	relative pronoun	m.	sg.				archaic
 132	scosse	scuotere	verb		sg.	3	remote past	indicative	
 132	dianzi	dianzi	adverb						
 132	ogne	ogni	adjective		sg.				archaic

@@ -841,12 +841,12 @@ line	token	word	deprel	head_line	head_token
 116	3	antichi	amod	116	4
 116	4	spiriti	obj	116	1
 116	5	dolenti	amod	116	4
-117	1	ch'	obj	117	7
+117	1	ch'	nsubj	117	7
 117	2	a	case	117	5
 117	3	la	det	117	5
 117	4	seconda	amod	117	5
 117	5	morte	obl	117	7
-117	6	ciascun	nsubj	117	7
+117	6	ciascun	appos	117	1
 117	7	grida	acl:relcl	116	4
 118	1	e	cc	118	2
 118	2	vederai	conj	116	1

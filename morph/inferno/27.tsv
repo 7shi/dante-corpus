@@ -138,7 +138,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 19	O	O	interjection						
 19	tu	tu	pronoun		sg.	2			
 19	a	a	preposition						
-19	cu'	cui	pronoun		sg.				apocope
+19	cu'	cui	relative pronoun		sg.				apocope
 19	io	io	pronoun		sg.	1			
 19	drizzo	drizzare	verb		sg.	1	present	indicative	
 20	la	la	article	f.	sg.				
@@ -374,7 +374,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 51	verno	inverno	noun	m.	sg.				apocope
 52	E	e	conjunction						
 52	quella	quello	pronoun	f.	sg.				
-52	cu'	cui	pronoun		sg.				apocope
+52	cu'	cui	relative pronoun		sg.				apocope
 52	il	il	article	m.	sg.				
 52	Savio	savio	noun	m.	sg.				
 52	bagna	bagnare	verb		sg.	3	present	indicative	
@@ -515,7 +515,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 70	gran	grande	adjective	m.	sg.				apocope
 70	prete	prete	noun	m.	sg.				
 70	a	a	preposition						
-70	cui	cui	pronoun		sg.				relative
+70	cui	cui	relative pronoun		sg.				
 70	mal	male	adverb						
 70	prenda	prendere	verb		sg.	3	present	subjunctive	
 71	che	che	relative pronoun						
@@ -840,7 +840,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	consiglio	consiglio	noun	m.	sg.				
 116	frodolente	frodolente	adjective	m.	sg.				
 117	dal	da+il	preposition+article	m.	sg.				contraction
-117	quale	quale	pronoun	m.	sg.				
+117	quale	quale	relative pronoun	m.	sg.				
 117	in	in	preposition						
 117	qua	qua	adverb						
 117	stato	essere	verb	m.	sg.		past	participle	

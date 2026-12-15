@@ -873,7 +873,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 120	dannò	dannare	verb		sg.	3	remote past	indicative	
 120	Minòs	Minos	proper noun	m.	sg.				
 120	a	a	preposition						
-120	cui	cui	pronoun						relative
+120	cui	cui	relative pronoun						
 120	fallar	fallare	verb					infinitive	apocope
 120	non	non	adverb						
 120	lece	licere	verb		sg.	3	present	indicative	archaic
@@ -932,7 +932,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 129	ne	in	preposition						archaic
 129	l'	lo	article	m.	sg.				elision
 129	orto	orto	noun	m.	sg.				
-129	dove	dove	adverb						relative
+129	dove	dove	adverb						
 129	tal	tale	adjective	m.	sg.				apocope
 129	seme	seme	noun	m.	sg.				
 129	s'	si	pronoun		sg.	3			reflexive elision

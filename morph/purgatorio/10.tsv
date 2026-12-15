@@ -525,7 +525,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	roman	romano	adjective	m.	sg.				apocope
 74	principato	principato	noun	m.	sg.				
 74	il	il	article	m.	sg.				
-74	cui	cui	pronoun		sg.				relative
+74	cui	cui	relative pronoun		sg.				
 74	valore	valore	noun	m.	sg.				
 75	mosse	muovere	verb		sg.	3	remote past	indicative	
 75	Gregorio	Gregorio	proper noun	m.	sg.				
@@ -613,7 +613,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	come	come	conjunction						
 87	persona	persona	noun	f.	sg.				
 87	in	in	preposition						
-87	cui	cui	pronoun		sg.	3			
+87	cui	cui	relative pronoun		sg.	3			
 87	dolor	dolore	noun	m.	sg.				apocope
 87	s'	si	pronoun		sg.	3			elision
 87	affretta	affrettare	verb		sg.	3	present	indicative	
@@ -912,7 +912,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 129	come	come	conjunction						
 129	vermo	verme	noun	m.	sg.				archaic
 129	in	in	preposition						
-129	cui	cui	pronoun		sg.				
+129	cui	cui	relative pronoun		sg.				
 129	formazion	formazione	noun	f.	sg.				apocope
 129	falla	fallire	verb		sg.	3	present	indicative	
 130	Come	come	conjunction						
@@ -934,7 +934,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 132	al	a+il	preposition+article	m.	sg.				contraction
 132	petto	petto	noun	m.	sg.				
 133	la	lo	article	f.	sg.				
-133	qual	quale	pronoun	f.	sg.				apocope
+133	qual	quale	relative pronoun	f.	sg.				apocope
 133	fa	fare	verb		sg.	3	present	indicative	
 133	del	di+il	preposition+article	m.	sg.				contraction
 133	non	non	adverb						

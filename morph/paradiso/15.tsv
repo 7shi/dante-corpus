@@ -646,7 +646,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	disse	dire	verb		sg.	3	remote past	indicative	
 91	Quel	quello	pronoun	m.	sg.				
 91	da	da	preposition						
-91	cui	cui	pronoun		sg.				
+91	cui	cui	relative pronoun		sg.				
 91	si	si	pronoun		sg.	3			
 91	dice	dire	verb		sg.	3	present	indicative	
 92	tua	tuo	adjective	f.	sg.				
@@ -999,7 +999,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 143	quella	quello	adjective	f.	sg.				
 143	legge	legge	noun	f.	sg.				
 143	il	il	article	m.	sg.				
-143	cui	cui	pronoun		sg.				relative
+143	cui	cui	relative pronoun		sg.				
 143	popolo	popolo	noun	m.	sg.				
 143	usurpa	usurpare	verb		sg.	3	present	indicative	
 144	per	per	preposition						
@@ -1021,7 +1021,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 146	mondo	mondo	noun	m.	sg.				
 146	fallace	fallace	adjective	m.	sg.				
 147	lo	lo	article	m.	sg.				
-147	cui	cui	pronoun						relative
+147	cui	cui	relative pronoun						
 147	amor	amore	noun	m.	sg.				apocope
 147	molt'	molto	adjective	f.	pl.				apocope
 147	anime	anima	noun	f.	pl.				

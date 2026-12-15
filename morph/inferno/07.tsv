@@ -152,7 +152,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 23	con	con	preposition						
 23	quella	quello	pronoun	f.	sg.				
 23	in	in	preposition						
-23	cui	cui	pronoun						
+23	cui	cui	relative pronoun						
 23	s'	si	pronoun		sg.	3			elision, reflexive
 23	intoppa	intoppare	verb		sg.	3	present	indicative	
 24	così	così	adverb						
@@ -323,7 +323,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	e	e	conjunction						
 47	cardinali	cardinale	noun	m.	pl.				
 48	in	in	preposition						
-48	cui	cui	pronoun		sg.				relative
+48	cui	cui	relative pronoun		sg.				
 48	usa	usare	verb		sg.	3	present	indicative	
 48	avarizia	avarizia	noun	f.	sg.				
 48	il	il	article	m.	sg.				
@@ -504,7 +504,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 72	'mbocche	imboccare	verb		sg.	2	present	subjunctive	aphesis
 73	Colui	colui	pronoun	m.	sg.				
 73	lo	lo	article	m.	sg.				
-73	cui	cui	pronoun	m.	sg.				
+73	cui	cui	relative pronoun	m.	sg.				
 73	saver	sapere	noun	m.	sg.				apocope
 73	tutto	tutto	adjective	m.	sg.				
 73	trascende	trascendere	verb		sg.	3	present	indicative	
@@ -807,7 +807,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	anime	anima	noun	f.	pl.				
 116	di	di	preposition						
 116	color	coloro	pronoun		pl.				apocope
-116	cui	cui	pronoun		sg.				relative
+116	cui	cui	relative pronoun		sg.				
 116	vinse	vincere	verb		sg.	3	remote past	indicative	
 116	l'	la	article	f.	sg.				elision
 116	ira	ira	noun	f.	sg.				

@@ -32,7 +32,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 5	e	e	conjunction						
 5	profondo	profondo	adjective	m.	sg.				
 6	di	di	preposition						
-6	cui	cui	pronoun		sg.				relative
+6	cui	cui	relative pronoun		sg.				
 6	suo	suo	adjective	m.	sg.				possessive
 6	loco	luogo	noun	m.	sg.				archaic
 6	dicerò	dire	verb		sg.	1	future	indicative	
@@ -539,7 +539,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	mal	male	adverb						
 76	nati	nascere	verb	m.	pl.		past	participle	
 77	ai	a+i	preposition+article	m.	pl.				contraction
-77	quali	quale	pronoun	m.	pl.				
+77	quali	quale	relative pronoun	m.	pl.				
 77	ancor	ancora	adverb						apocope
 77	non	non	adverb						
 77	vedesti	vedere	verb		sg.	2	remote past	indicative	

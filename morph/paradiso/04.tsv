@@ -873,7 +873,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 126	di	di	preposition						
 126	fuor	fuori	adverb						apocope
 126	dal	da+il	preposition+article	m.	sg.				contraction
-126	qual	quale	pronoun	m.	sg.				apocope
+126	qual	quale	relative pronoun	m.	sg.				apocope
 126	nessun	nessuno	adjective	m.	sg.				apocope
 126	vero	vero	noun	m.	sg.				
 126	si	si	pronoun		sg.	3			reflexive

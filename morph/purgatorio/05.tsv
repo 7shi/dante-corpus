@@ -118,7 +118,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	l'	lo	article	m.	sg.				elision
 16	omo	uomo	noun	m.	sg.				archaic
 16	in	in	preposition						
-16	cui	cui	pronoun	m.	sg.				
+16	cui	cui	relative pronoun	m.	sg.				
 16	pensier	pensiero	noun	m.	sg.				apocope
 16	rampolla	rampollare	verb		sg.	3	present	indicative	
 17	sovra	sopra	preposition						archaic
@@ -342,7 +342,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	membra	membro	noun	f.	pl.				archaic
 47	con	con	preposition						
 47	le	il	article	f.	pl.				
-47	quai	quale	pronoun	f.	pl.				
+47	quai	quale	relative pronoun	f.	pl.				
 47	nascesti	nascere	verb		sg.	2	remote past	indicative	
 48	venian	venire	verb		pl.	3	imperfect	indicative	apocope
 48	gridando	gridare	verb					gerund	
@@ -541,7 +541,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	sangue	sangue	noun	m.	sg.				
 74	in	in	preposition						
 74	sul	su+il	preposition+article	m.	sg.				contraction
-74	quale	quale	pronoun	m.	sg.				
+74	quale	quale	relative pronoun	m.	sg.				
 74	io	io	pronoun		sg.	1			
 74	sedea	sedere	verb		sg.	1	imperfect	indicative	archaic
 75	fatti	fare	verb	m.	pl.		past	participle	

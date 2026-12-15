@@ -523,7 +523,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	O	o	interjection						
 79	donna	donna	noun	f.	sg.				
 79	in	in	preposition						
-79	cui	cui	pronoun		sg.				
+79	cui	cui	relative pronoun		sg.				
 79	la	il	article	f.	sg.				
 79	mia	mio	adjective	f.	sg.				
 79	speranza	speranza	noun	f.	sg.				
@@ -783,7 +783,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	seder	sedere	verb					infinitive	apocope
 116	la	la	article	f.	sg.				
 116	regina	regina	noun	f.	sg.				
-117	cui	cui	pronoun	f.	sg.				relative
+117	cui	cui	relative pronoun	f.	sg.				
 117	questo	questo	adjective	m.	sg.				
 117	regno	regno	noun	m.	sg.				
 117	è	essere	verb		sg.	3	present	indicative	

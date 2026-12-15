@@ -359,7 +359,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 53	un	uno	article	m.	sg.				indefinite
 53	nodo	nodo	noun	m.	sg.				
 54	del	di+il	preposition+article	m.	sg.				contraction
-54	qual	quale	pronoun	m.	sg.				apocope
+54	qual	quale	relative pronoun	m.	sg.				apocope
 54	con	con	preposition						
 54	gran	grande	adjective	m.	sg.				apocope
 54	disio	desiderio	noun	m.	sg.				archaic
@@ -398,7 +398,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 59	di	di	preposition						
 59	ciascuno	ciascuno	pronoun	m.	sg.				
 59	il	il	article	m.	sg.				
-59	cui	cui	pronoun	m.	sg.				
+59	cui	cui	relative pronoun	m.	sg.				
 59	ingegno	ingegno	noun	m.	sg.				
 60	ne	in	preposition						archaic
 60	la	la	article	f.	sg.				
@@ -893,7 +893,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 130	paese	paese	noun	m.	sg.				
 130	sincero	sincero	adjective	m.	sg.				
 131	nel	in+il	preposition+article	m.	sg.				contraction
-131	qual	quale	pronoun	m.	sg.				apocope
+131	qual	quale	relative pronoun	m.	sg.				apocope
 131	tu	tu	pronoun		sg.	2			
 131	se'	essere	verb		sg.	2	present	indicative	apocope
 131	dir	dire	verb					infinitive	apocope

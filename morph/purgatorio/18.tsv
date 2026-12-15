@@ -21,7 +21,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 3	contento	contento	adjective	m.	sg.				
 4	e	e	conjunction						
 4	io	io	pronoun		sg.	1			
-4	cui	cui	pronoun		sg.				
+4	cui	cui	relative pronoun		sg.				
 4	nova	nuovo	adjective	f.	sg.				archaic
 4	sete	sete	noun	f.	sg.				
 4	ancor	ancora	adverb						apocope
@@ -95,7 +95,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 14	dimostri	dimostrare	verb		sg.	2	present	subjunctive	
 14	amore	amore	noun	m.	sg.				
 14	a	a	preposition						
-14	cui	cui	pronoun		sg.				relative
+14	cui	cui	relative pronoun		sg.				
 14	reduci	ridurre	verb		pl.	3	present	indicative	archaic
 15	ogne	ogni	adjective	m.	sg.				archaic
 15	buono	buono	adjective	m.	sg.				
@@ -377,7 +377,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 51	sé	sé	pronoun		sg.				
 51	colletta	coligere	adjective	f.	sg.				
 52	la	lo	article	f.	sg.				
-52	qual	quale	pronoun	f.	sg.				apocope
+52	qual	quale	relative pronoun	f.	sg.				apocope
 52	sanza	senza	preposition						archaic
 52	operar	operare	verb					infinitive	apocope
 52	non	non	adverb						
@@ -598,7 +598,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 82	ombra	ombra	noun	f.	sg.				
 82	gentil	gentile	adjective	f.	sg.				apocope
 82	per	per	preposition						
-82	cui	cui	pronoun		sg.				
+82	cui	cui	relative pronoun		sg.				
 82	si	si	pronoun		sg.				passive
 82	noma	nominare	verb		sg.	3	present	indicative	
 83	Pietola	Pietola	noun	f.	sg.				
@@ -691,7 +691,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	di	di	preposition						
 95	color	colore	noun	m.	sg.				apocope
 95	venendo	venire	verb					gerund	
-96	cui	cui	pronoun		sg.				
+96	cui	cui	relative pronoun		sg.				
 96	buon	buono	adjective	m.	sg.				apocope
 96	volere	volere	noun	m.	sg.				
 96	e	e	conjunction						
@@ -760,7 +760,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 106	O	o	interjection						
 106	gente	gente	noun	f.	sg.				
 106	in	in	preposition						
-106	cui	cui	pronoun		sg.				
+106	cui	cui	relative pronoun		sg.				
 106	fervore	fervore	noun	m.	sg.				
 106	aguto	acuto	adjective	m.	sg.				archaic
 106	adesso	adesso	adverb						
@@ -858,7 +858,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 119	buon	buono	adjective	m.	sg.				apocope
 119	Barbarossa	Barbarossa	noun	m.	sg.				
 120	di	di	preposition						
-120	cui	cui	pronoun		sg.				
+120	cui	cui	relative pronoun		sg.				
 120	dolente	dolente	adjective	m.	sg.				
 120	ancor	ancora	adverb						apocope
 120	Milan	Milano	noun	f.	sg.				apocope
@@ -967,7 +967,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 134	la	lo	article	f.	sg.				
 134	gente	gente	noun	f.	sg.				
 134	a	a	preposition						
-134	cui	cui	pronoun		sg.				
+134	cui	cui	relative pronoun		sg.				
 134	il	il	article	m.	sg.				
 134	mar	mare	noun	m.	sg.				apocope
 134	s'	si	pronoun		sg.	3			elision
@@ -1022,7 +1022,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 141	si	si	pronoun		sg.	3			reflexive
 141	mise	mettere	verb		sg.	3	remote past	indicative	
 142	del	di+il	preposition+article	m.	sg.				contraction
-142	qual	quale	pronoun	m.	sg.				
+142	qual	quale	relative pronoun	m.	sg.				
 142	più	più	adverb						
 142	altri	altro	pronoun	m.	pl.				
 142	nacquero	nascere	verb		pl.	3	remote past	indicative	

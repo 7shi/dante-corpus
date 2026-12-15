@@ -156,10 +156,10 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 21	padre	padre	noun	m.	sg.				
 21	eletto	eleggere	verb	m.	sg.		past	participle	
 22	la	lo	article	f.	sg.				
-22	quale	quale	pronoun	f.	sg.				
+22	quale	quale	relative pronoun	f.	sg.				
 22	e	e	conjunction						
 22	'l	il	article	m.	sg.				elision
-22	quale	quale	pronoun	m.	sg.				
+22	quale	quale	relative pronoun	m.	sg.				
 22	a	a	preposition						
 22	voler	volere	verb					infinitive	
 22	dir	dire	verb					infinitive	apocope
@@ -328,7 +328,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	viltade	viltà	noun	f.	sg.				archaic
 45	offesa	offendere	verb	f.	sg.		past	participle	
 46	la	la	article	f.	sg.				
-46	qual	quale	pronoun	f.	sg.				
+46	qual	quale	relative pronoun	f.	sg.				
 46	molte	molto	adjective	f.	pl.				
 46	fïate	fiata	noun	f.	pl.				archaic
 46	l'	lo	article	m.	sg.				elision
@@ -419,7 +419,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 58	cortese	cortese	adjective	f.	sg.				
 58	mantoana	mantoano	adjective	f.	sg.				
 59	di	di	preposition						
-59	cui	cui	pronoun	f.	sg.				
+59	cui	cui	relative pronoun	f.	sg.				
 59	la	lo	article	f.	sg.				
 59	fama	fama	noun	f.	sg.				
 59	ancor	ancora	adverb						apocope
@@ -550,7 +550,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	virtù	virtù	noun	f.	sg.				
 76	sola	solo	adjective	f.	sg.				
 76	per	per	preposition						
-76	cui	cui	pronoun		sg.				
+76	cui	cui	relative pronoun		sg.				
 77	l'	la	article	f.	sg.				elision
 77	umana	umano	adjective	f.	sg.				
 77	spezie	specie	noun	f.	sg.				archaic

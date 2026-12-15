@@ -151,7 +151,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 21	cammino	cammino	noun	m.	sg.				
 21	alcun	alcuno	pronoun	m.	sg.				apocope
 21	per	per	preposition						
-21	qual	quale	pronoun	m.	sg.				apocope
+21	qual	quale	relative pronoun	m.	sg.				apocope
 21	io	io	pronoun		sg.	1			
 21	vado	andare	verb		sg.	1	present	indicative	
 22	Ver	vero	adjective	m.	sg.				apocope
@@ -476,7 +476,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 65	di	di	preposition						
 65	spavento	spavento	noun	m.	sg.				
 66	per	per	preposition						
-66	cui	cui	pronoun		sg.				relative
+66	cui	cui	relative pronoun		sg.				
 66	tremavano	tremare	verb		pl.	3	imperfect	indicative	
 66	amendue	amendue	adjective	f.	pl.				archaic
 66	le	lo	article	f.	pl.				
@@ -680,7 +680,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 94	quella	quello	adjective	f.	sg.				
 94	voglia	voglia	noun	f.	sg.				
 95	a	a	preposition						
-95	cui	cui	pronoun		sg.				relative
+95	cui	cui	relative pronoun		sg.				
 95	non	non	adverb						
 95	puote	potere	verb		sg.	3	present	indicative	archaic
 95	il	il	article	m.	sg.				
@@ -737,7 +737,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	sembiante	sembiante	noun	m.	sg.				
 102	d'	di	preposition						elision
 102	omo	uomo	noun	m.	sg.				archaic
-102	cui	cui	pronoun		sg.	3			relative
+102	cui	cui	relative pronoun		sg.	3			
 102	altra	altro	adjective	f.	sg.				
 102	cura	cura	noun	f.	sg.				
 102	stringa	stringere	verb		sg.	3	present	subjunctive	

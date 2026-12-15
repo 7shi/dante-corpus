@@ -814,7 +814,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 110	'l	il	article	m.	sg.				elision
 110	punto	punto	noun	m.	sg.				
 111	al	a+il	preposition+article	m.	sg.				contraction
-111	qual	quale	pronoun	m.	sg.				apocope
+111	qual	quale	relative pronoun	m.	sg.				apocope
 111	si	si	pronoun		sg.				impersonal
 111	traggon	trarre	verb		pl.	3	present	indicative	apocope
 111	d'	di	preposition						elision
@@ -842,7 +842,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 114	e	e	conjunction						
 114	sotto	sotto	preposition						
 114	'l	il	article	m.	sg.				elision
-114	cui	quale	pronoun						
+114	cui	cui	relative pronoun						
 114	colmo	colmo	noun	m.	sg.				
 114	consunto	consumare	adjective	m.	sg.				past participle
 115	fu	essere	verb		sg.	3	remote past	indicative	

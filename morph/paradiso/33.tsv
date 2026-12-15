@@ -44,7 +44,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 7	amore	amore	noun	m.	sg.				
 8	per	per	preposition						
 8	lo	lo	article	m.	sg.				
-8	cui	cui	pronoun	m.	sg.				relative
+8	cui	cui	relative pronoun	m.	sg.				
 8	caldo	caldo	noun	m.	sg.				
 8	ne	in	preposition						archaic
 8	l'	la	article	f.	sg.				elision
@@ -283,7 +283,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	s'	si	pronoun		sg.				elision
 43	addrizzaro	addrizzare	verb		pl.	3	remote past	indicative	
 44	nel	in+il	preposition+article	m.	sg.				contraction
-44	qual	quale	pronoun	m.	sg.				apocope
+44	qual	quale	relative pronoun	m.	sg.				apocope
 44	non	non	adverb						
 44	si	si	pronoun		sg.				impersonal
 44	dee	dovere	verb		sg.	3	present	indicative	archaic

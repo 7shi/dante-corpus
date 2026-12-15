@@ -39,7 +39,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 6	sa	sapere	verb		sg.	3	present	indicative	
 6	né	né	conjunction						
 6	può	potere	verb		sg.	3	present	indicative	
-6	chi	chi	pronoun		sg.				relative
+6	chi	chi	pronoun		sg.				
 6	di	di	preposition						
 6	là	là	adverb						
 6	sù	su	adverb						
@@ -493,7 +493,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 71	essemplo	esempio	noun	m.	sg.				archaic
 71	basti	bastare	verb		sg.	3	present	subjunctive	
 72	a	a	preposition						
-72	cui	cui	pronoun		sg.				
+72	cui	cui	relative pronoun		sg.				
 72	esperïenza	esperienza	noun	f.	sg.				archaic
 72	grazia	grazia	noun	f.	sg.				
 72	serba	serbare	verb		sg.	3	present	indicative	archaic
@@ -737,11 +737,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 107	etterno	eterno	adjective	m.	sg.				
 107	valore	valore	noun	m.	sg.				
 107	il	il	article	m.	sg.				
-107	qual	quale	pronoun	m.	sg.				apocope
+107	qual	quale	relative pronoun	m.	sg.				apocope
 107	è	essere	verb		sg.	3	present	indicative	
 107	fine	fine	noun	m.	sg.				
 108	al	a+il	preposition+article	m.	sg.				contraction
-108	quale	quale	pronoun	m.	sg.				
+108	quale	quale	relative pronoun	m.	sg.				
 108	è	essere	verb		sg.	3	present	indicative	
 108	fatta	fare	verb	f.	sg.		past	participle	
 108	la	la	article	f.	sg.				
@@ -767,7 +767,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	e	e	conjunction						
 111	men	meno	adverb						apocope
 111	vicine	vicino	adjective	f.	pl.				
-112	onde	onde	adverb						relative
+112	onde	onde	conjunction						
 112	si	si	pronoun		pl.	3			reflexive
 112	muovono	muovere	verb		pl.	3	present	indicative	
 112	a	a	preposition						
@@ -845,7 +845,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	sempre	sempre	adverb						
 122	quïeto	quieto	adjective	m.	sg.				
 123	nel	in+il	preposition+article	m.	sg.				contraction
-123	qual	quale	pronoun	m.	sg.				apocope
+123	qual	quale	relative pronoun	m.	sg.				apocope
 123	si	si	pronoun		sg.	3			reflexive
 123	volge	volgere	verb		sg.	3	present	indicative	
 123	quel	quello	pronoun	m.	sg.				apocope

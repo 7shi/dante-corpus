@@ -7,7 +7,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 1	poema	poema	noun	m.	sg.				
 1	sacro	sacro	adjective	m.	sg.				
 2	al	a+il	preposition+article	m.	sg.				contraction
-2	quale	quale	pronoun	m.	sg.				
+2	quale	quale	relative pronoun	m.	sg.				
 2	ha	avere	verb		sg.	3	present	indicative	
 2	posto	porre	verb	m.	sg.		past	participle	
 2	mano	mano	noun	f.	sg.				
@@ -125,7 +125,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 17	il	il	article	m.	sg.				
 17	barone	barone	noun	m.	sg.				
 18	per	per	preposition						
-18	cui	cui	pronoun		sg.				
+18	cui	cui	relative pronoun		sg.				
 18	là	là	adverb						
 18	giù	giù	adverb						
 18	si	si	pronoun		sg.	3			reflexive
@@ -201,7 +201,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 29	Inclita	inclito	adjective	f.	sg.				
 29	vita	vita	noun	f.	sg.				
 29	per	per	preposition						
-29	cui	cui	pronoun		sg.				relative
+29	cui	cui	relative pronoun		sg.				
 29	la	il	article	f.	sg.				
 29	larghezza	larghezza	noun	f.	sg.				
 30	de	di	preposition						archaic
@@ -486,7 +486,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 68	gloria	gloria	noun	f.	sg.				
 68	futura	futuro	adjective	f.	sg.				
 68	il	il	article	m.	sg.				
-68	qual	quale	pronoun	m.	sg.				apocope
+68	qual	quale	relative pronoun	m.	sg.				apocope
 68	produce	produrre	verb		sg.	3	present	indicative	
 69	grazia	grazia	noun	f.	sg.				
 69	divina	divino	adjective	f.	sg.				

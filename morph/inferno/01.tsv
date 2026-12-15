@@ -627,7 +627,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	solo	solo	adjective	m.	sg.				
 86	colui	colui	pronoun	m.	sg.				
 86	da	da	preposition						
-86	cu'	cui	pronoun		sg.				apocope
+86	cu'	cui	relative pronoun		sg.				apocope
 86	io	io	pronoun		sg.	1			
 86	tolsi	togliere	verb		sg.	1	remote past	indicative	
 87	lo	lo	article	m.	sg.				
@@ -642,7 +642,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 88	la	il	article	f.	sg.				
 88	bestia	bestia	noun	f.	sg.				
 88	per	per	preposition						
-88	cu'	cui	pronoun		sg.				apocope
+88	cu'	cui	relative pronoun		sg.				apocope
 88	io	io	pronoun		sg.	1			
 88	mi	mi	pronoun		sg.	1			reflexive
 88	volsi	volgersi	verb		sg.	1	remote past	indicative	
@@ -731,7 +731,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 100	li	lo	article	m.	pl.				archaic
 100	animali	animale	noun	m.	pl.				
 100	a	a	preposition						
-100	cui	cui	pronoun		sg.				
+100	cui	cui	relative pronoun		sg.				
 100	s'	si	pronoun		sg.	3			elision
 100	ammoglia	ammogliare	verb		sg.	3	present	indicative	
 101	e	e	conjunction						
@@ -775,7 +775,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 106	fia	fare	verb		sg.	3	future	indicative	archaic
 106	salute	salute	noun	f.	sg.				
 107	per	per	preposition						
-107	cui	cui	pronoun		sg.				relative
+107	cui	cui	relative pronoun		sg.				
 107	morì	morire	verb		sg.	3	remote past	indicative	
 107	la	il	article	f.	sg.				
 107	vergine	vergine	noun	f.	sg.				
@@ -934,7 +934,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 129	oh	oh	interjection						
 129	felice	felice	adjective	m.	sg.				
 129	colui	colui	pronoun	m.	sg.				
-129	cu'	cui	pronoun		sg.				apocope
+129	cu'	cui	relative pronoun		sg.				apocope
 129	ivi	ivi	adverb						
 129	elegge	eleggere	verb		sg.	3	present	indicative	
 130	E	e	conjunction						
@@ -979,7 +979,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 134	Pietro	Pietro	noun	m.	sg.				
 135	e	e	conjunction						
 135	color	coloro	pronoun	m.	pl.				archaic
-135	cui	cui	pronoun	m.	pl.				
+135	cui	cui	relative pronoun	m.	pl.				
 135	tu	tu	pronoun		sg.	2			
 135	fai	fare	verb		sg.	2	present	indicative	
 135	cotanto	cotanto	adverb						

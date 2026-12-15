@@ -91,7 +91,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 12	mosso	muovere	verb	m.	sg.		past	participle	
 12	cotanto	cotanto	adverb						archaic
 13	nel	in+il	preposition+article	m.	sg.				contraction
-13	qual	quale	pronoun	m.	sg.				apocope
+13	qual	quale	relative pronoun	m.	sg.				apocope
 13	se	se	conjunction						
 13	'nteso	intendere	verb	m.	sg.		past	participle	elision
 13	avessi	avere	verb		sg.	3	imperfect	subjunctive	
@@ -259,7 +259,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	Quel	quello	adjective	m.	sg.				
 37	monte	monte	noun	m.	sg.				
 37	a	a	preposition						
-37	cui	cui	pronoun		sg.				
+37	cui	cui	relative pronoun		sg.				
 37	Cassino	Cassino	noun	m.	sg.				
 37	è	essere	verb		sg.	3	present	indicative	
 37	ne	in	preposition						archaic
@@ -758,7 +758,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 107	trïunfo	trionfo	noun	m.	sg.				
 107	per	per	preposition						
 107	lo	lo	article	m.	sg.				
-107	quale	quale	pronoun	m.	sg.				
+107	quale	quale	relative pronoun	m.	sg.				
 107	io	io	pronoun		sg.	1			
 107	piango	piangere	verb		sg.	1	present	indicative	
 107	spesso	spesso	adverb						
@@ -807,7 +807,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 113	gran	grande	adjective	f.	sg.				apocope
 113	virtù	virtù	noun	f.	sg.				
 113	dal	da+il	preposition+article	m.	sg.				contraction
-113	quale	quale	pronoun	m.	sg.				
+113	quale	quale	relative pronoun	m.	sg.				
 113	io	io	pronoun		sg.	1			
 113	riconosco	riconoscere	verb		sg.	1	present	indicative	
 114	tutto	tutto	pronoun	m.	sg.				

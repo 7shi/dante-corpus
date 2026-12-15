@@ -183,7 +183,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 26	caro	caro	adjective	m.	sg.				
 26	duce	duce	noun	m.	sg.				
 27	sotto	sotto	preposition						
-27	cui	cui	pronoun		sg.				relative
+27	cui	cui	relative pronoun		sg.				
 27	giacque	giacere	verb		sg.	3	remote past	indicative	
 27	ogne	ogni	adjective		sg.				archaic
 27	malizia	malizia	noun	f.	sg.				
@@ -602,7 +602,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 84	m'	mi	pronoun		sg.	1			reflexive, elision
 84	inventro	invenire	verb		sg.	1	present	indicative	archaic
 85	la	la	article	f.	sg.				
-85	cui	cui	pronoun		sg.				
+85	cui	cui	relative pronoun		sg.				
 85	virtù	virtù	noun	f.	sg.				
 85	col	con+il	preposition+article	m.	sg.				contraction
 85	mio	mio	adjective	m.	sg.				
@@ -621,7 +621,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	essenza	essenza	noun	f.	sg.				
 87	de	di	preposition						archaic
 87	la	la	article	f.	sg.				
-87	quale	quale	pronoun	f.	sg.				
+87	quale	quale	relative pronoun	f.	sg.				
 87	è	essere	verb		sg.	3	present	indicative	
 87	munta	mungere	verb	f.	sg.		past	participle	archaic
 88	Quinci	quinci	adverb						
@@ -789,7 +789,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 110	di	di	preposition						
 110	sotto	sotto	adverb						
 110	al	a+il	preposition+article	m.	sg.				contraction
-110	quale	quale	pronoun	m.	sg.				relative
+110	quale	quale	relative pronoun	m.	sg.				
 110	è	essere	verb		sg.	3	present	indicative	
 110	consecrato	consacrare	verb	m.	sg.		past	participle	archaic
 110	un	uno	article	m.	sg.				indefinite

@@ -8,7 +8,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 1	orizzonte	orizzonte	noun	m.	sg.				
 1	giunto	giungere	verb	m.	sg.		past	participle	
 2	lo	lo	article	m.	sg.				
-2	cui	cui	pronoun		sg.				relative
+2	cui	cui	relative pronoun		sg.				
 2	meridïan	meridiano	adjective	m.	sg.				apocope
 2	cerchio	cerchio	noun	m.	sg.				
 2	coverchia	coverchiare	verb		sg.	3	present	indicative	
@@ -124,7 +124,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	volar	volare	noun	m.	sg.				apocope
 18	pareggia	pareggiare	verb		sg.	3	present	indicative	
 19	Dal	di+il	preposition+article	m.	sg.				contraction
-19	qual	quale	pronoun	m.	sg.				apocope
+19	qual	quale	relative pronoun	m.	sg.				apocope
 19	com'	come	conjunction						elision
 19	io	io	pronoun		sg.	1			
 19	un	uno	article	m.	sg.				indefinite
@@ -659,7 +659,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	leva	levare	verb		sg.	3	present	indicative	
 95	quando	quando	adverb						
 95	e	e	conjunction						
-95	cui	cui	pronoun						relative
+95	cui	cui	relative pronoun						
 95	li	gli	pronoun	m.	sg.	3			archaic
 95	piace	piacere	verb		sg.	3	present	indicative	
 96	più	più	adverb						

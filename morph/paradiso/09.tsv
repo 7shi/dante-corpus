@@ -170,7 +170,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 24	seguette	seguire	verb		sg.	3	remote past	indicative	
 24	come	come	conjunction						
 24	a	a	preposition						
-24	cui	cui	pronoun						
+24	cui	cui	relative pronoun						
 24	di	di	preposition						
 24	ben	bene	noun	m.	sg.				apocope
 24	far	fare	verb					infinitive	apocope
@@ -670,7 +670,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 94	quella	quello	adjective	f.	sg.				
 94	gente	gente	noun	f.	sg.				
 94	a	a	preposition						
-94	cui	cui	pronoun		sg.				
+94	cui	cui	relative pronoun		sg.				
 95	fu	essere	verb		sg.	3	remote past	indicative	
 95	noto	noto	adjective	m.	sg.				
 95	il	il	article	m.	sg.				
@@ -840,7 +840,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 118	questo	questo	adjective	m.	sg.				
 118	cielo	cielo	noun	m.	sg.				
 118	in	in	preposition						
-118	cui	cui	pronoun	m.	sg.				
+118	cui	cui	relative pronoun	m.	sg.				
 118	l'	lo	article	f.	sg.				elision
 118	ombra	ombra	noun	f.	sg.				
 118	s'	si	pronoun		sg.	3			elision
@@ -922,7 +922,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	fattore	fattore	noun	m.	sg.				
 129	e	e	conjunction						
 129	di	di	preposition						
-129	cui	cui	pronoun		sg.				
+129	cui	cui	relative pronoun		sg.				
 129	è	essere	verb		sg.	3	present	indicative	
 129	la	lo	article	f.	sg.				
 129	'nvidia	invidia	noun	f.	sg.				elision

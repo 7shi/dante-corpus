@@ -444,7 +444,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	mi	mi	pronoun		sg.	1			
 62	mena	menare	verb		sg.	3	present	indicative	
 63	forse	forse	adverb						
-63	cui	cui	pronoun	m.	sg.				
+63	cui	cui	relative pronoun	m.	sg.				
 63	Guido	Guido	noun	m.	sg.				
 63	vostro	vostro	adjective	m.	sg.				
 63	ebbe	avere	verb		sg.	3	remote past	indicative	
@@ -518,7 +518,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	altro	altro	adjective	m.	sg.				
 73	magnanimo	magnanimo	adjective	m.	sg.				RELCL_HEAD
 73	a	a	preposition						
-73	cui	cui	pronoun		sg.				
+73	cui	cui	relative pronoun		sg.				
 73	posta	posto	adjective	f.	sg.				
 74	restato	restare	verb	m.	sg.		past	participle	
 74	m'	mi	pronoun		sg.	1			elision
@@ -930,7 +930,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	di	di	preposition						
 131	quella	quello	pronoun	f.	sg.				
 131	il	il	article	m.	sg.				
-131	cui	cui	pronoun		sg.				relative
+131	cui	cui	relative pronoun		sg.				
 131	bell'	bello	adjective	m.	sg.				elision
 131	occhio	occhio	noun	m.	sg.				
 131	tutto	tutto	pronoun	m.	sg.				

@@ -54,7 +54,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 8	papa	papa	noun	m.	sg.				
 8	guardo	guardare	verb		sg.	3	remote past	indicative	archaic
 9	lo	lo	article	m.	sg.				
-9	qual	quale	pronoun	m.	sg.				relative
+9	qual	quale	relative pronoun	m.	sg.				
 9	trasse	trarre	verb		sg.	3	remote past	indicative	
 9	Fotin	Fotino	noun	m.	sg.				proper noun, apocope
 9	de	di	preposition						archaic
@@ -565,7 +565,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	parole	parola	noun	f.	pl.				
 80	con	con	preposition						
 80	le	il	article	f.	pl.				
-80	quai	quale	pronoun	f.	pl.				archaic
+80	quai	quale	relative pronoun	f.	pl.				archaic
 80	la	il	article	f.	sg.				
 80	tua	tuo	adjective	f.	sg.				
 80	Etica	etica	noun	f.	sg.				

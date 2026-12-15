@@ -536,7 +536,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	bianche	bianco	adjective	f.	pl.				
 74	bende	benda	noun	f.	pl.				
 75	le	il	article	f.	pl.				
-75	quai	quale	pronoun	f.	pl.				archaic
+75	quai	quale	relative pronoun	f.	pl.				archaic
 75	convien	convenire	verb		sg.	3	present	indicative	apocope
 75	che	che	conjunction						
 75	misera	misero	adjective	f.	sg.				
@@ -914,7 +914,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 126	che	che	conjunction						
 126	ne	ne	pronoun		sg.				
 126	sa	sapere	verb		sg.	3	present	indicative	
-126	chi	chi	pronoun		sg.				relative
+126	chi	chi	pronoun		sg.				
 126	non	non	adverb						
 126	vi	vi	adverb						locative
 126	fu	essere	verb		sg.	3	remote past	indicative	

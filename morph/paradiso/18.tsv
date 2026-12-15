@@ -857,7 +857,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 124	milizia	milizia	noun	f.	sg.				
 124	del	di+il	preposition+article	m.	sg.				contraction
 124	ciel	cielo	noun	m.	sg.				apocope
-124	cu'	cui	pronoun		sg.				elision
+124	cu'	cui	relative pronoun		sg.				elision
 124	io	io	pronoun		sg.	1			
 124	contemplo	contemplare	verb		sg.	1	present	indicative	
 125	adora	adorare	verb		sg.	2	present	imperative	

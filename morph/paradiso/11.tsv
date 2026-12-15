@@ -192,7 +192,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 29	quel	quello	adjective	m.	sg.				
 29	consiglio	consiglio	noun	m.	sg.				
 29	nel	in+il	preposition+article	m.	sg.				contraction
-29	quale	quale	pronoun	m.	sg.				
+29	quale	quale	relative pronoun	m.	sg.				
 29	ogne	ogni	adjective		sg.				archaic
 29	aspetto	aspetto	noun	m.	sg.				
 30	creato	creare	adjective	m.	sg.				
@@ -309,7 +309,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	alto	alto	adjective	m.	sg.				
 45	monte	monte	noun	m.	sg.				
 45	pende	pendere	verb		sg.	3	present	indicative	
-46	onde	onde	adverb						relative
+46	onde	onde	relative pronoun						
 46	Perugia	Perugia	proper noun	f.	sg.				
 46	sente	sentire	verb		sg.	3	present	indicative	
 46	freddo	freddo	noun	m.	sg.				
@@ -403,7 +403,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 59	padre	padre	noun	m.	sg.				
 59	corse	correre	verb		sg.	3	remote past	indicative	
 59	a	a	preposition						
-59	cui	cui	pronoun		sg.				
+59	cui	cui	relative pronoun		sg.				
 59	come	come	conjunction						
 59	a	a	preposition						
 59	la	la	article	f.	sg.				
@@ -645,7 +645,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	a	a	preposition						
 95	costui	costui	pronoun	m.	sg.				
 95	la	lo	article	f.	sg.				
-95	cui	cui	pronoun		sg.				
+95	cui	cui	relative pronoun		sg.				
 95	mirabil	mirabile	adjective	f.	sg.				apocope
 95	vita	vita	noun	f.	sg.				
 96	meglio	meglio	adverb						

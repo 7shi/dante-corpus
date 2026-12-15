@@ -104,7 +104,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 15	l'	la	article	f.	sg.				elision
 15	altra	altro	adjective	f.	sg.				
 15	il	il	article	m.	sg.				
-15	cui	cui	pronoun		sg.				
+15	cui	cui	relative pronoun		sg.				
 15	ossame	ossame	noun	m.	sg.				
 15	ancor	ancora	adverb						apocope
 15	s'	si	pronoun		sg.	3			elision
@@ -497,12 +497,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 70	disse	dire	verb		sg.	3	remote past	indicative	
 70	O	o	interjection						
 70	tu	tu	pronoun		sg.	2			
-70	cui	cui	pronoun		sg.				
+70	cui	cui	relative pronoun		sg.				
 70	colpa	colpa	noun	f.	sg.				
 70	non	non	adverb						
 70	condanna	condannare	verb		sg.	3	present	indicative	
 71	e	e	conjunction						
-71	cu'	cui	pronoun		sg.				elision
+71	cu'	cui	relative pronoun		sg.				elision
 71	io	io	pronoun		sg.	1			
 71	vidi	vedere	verb		sg.	1	remote past	indicative	
 71	su	su	adverb						

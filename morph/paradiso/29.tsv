@@ -519,7 +519,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 78	da	da	preposition						
 78	essa	esso	pronoun	f.	sg.				
 78	da	da	preposition						
-78	cui	cui	pronoun						
+78	cui	cui	relative pronoun						
 78	nulla	nulla	pronoun		sg.				
 78	si	si	pronoun		sg.	3			reflexive
 78	nasconde	nascondere	verb		sg.	3	present	indicative	
@@ -819,7 +819,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 120	si	si	pronoun		sg.	3			
 120	confida	confidare	verb		sg.	3	present	indicative	
 121	per	per	preposition						
-121	cui	cui	pronoun		sg.	3			
+121	cui	cui	relative pronoun		sg.	3			
 121	tanta	tanto	adjective	f.	sg.				
 121	stoltezza	stoltezza	noun	f.	sg.				
 121	in	in	preposition						

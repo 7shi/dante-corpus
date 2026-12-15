@@ -256,7 +256,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 35	sotto	sotto	preposition						
 35	noi	noi	pronoun		pl.	1			
 36	de'	di+i	preposition+article	m.	pl.				contraction
-36	quai	quale	pronoun	m.	pl.				archaic
+36	quai	quale	relative pronoun	m.	pl.				archaic
 36	né	né	conjunction						
 36	io	io	pronoun		sg.	1			
 36	né	né	conjunction						
@@ -899,7 +899,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	empie	empio	adjective	f.	pl.				
 123	sotto	sotto	preposition						
 123	le	le	article	f.	pl.				
-123	quai	quale	pronoun	f.	pl.				archaic
+123	quai	quale	relative pronoun	f.	pl.				archaic
 123	ciascun	ciascuno	pronoun	m.	sg.				apocope
 123	cambiava	cambiare	verb		sg.	3	imperfect	indicative	
 123	muso	muso	noun	m.	sg.				

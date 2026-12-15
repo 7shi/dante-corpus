@@ -43,7 +43,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 7	quel	quello	adjective	m.	sg.				
 7	carro	carro	noun	m.	sg.				
 7	a	a	preposition						
-7	cu'	cui	pronoun	m.	sg.				elision
+7	cu'	cui	relative pronoun	m.	sg.				elision
 7	il	il	article	m.	sg.				
 7	seno	seno	noun	m.	sg.				
 8	basta	bastare	verb		sg.	3	present	indicative	
@@ -78,7 +78,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 11	lo	lo	article	m.	sg.				
 11	stelo	stelo	noun	m.	sg.				
 12	a	a	preposition						
-12	cui	cui	pronoun		sg.				
+12	cui	cui	relative pronoun		sg.				
 12	la	lo/la	article	f.	sg.				
 12	prima	primo	adjective	f.	sg.				
 12	rota	ruota	noun	f.	sg.				archaic spelling
@@ -230,7 +230,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 32	la	la	article	f.	sg.				
 32	luce	luce	noun	f.	sg.				
 32	in	in	preposition						
-32	che	cui	pronoun	f.	sg.				relative
+32	che	cui	relative pronoun	f.	sg.				
 32	mirabil	mirabile	adjective	f.	sg.				apocope
 32	vita	vita	noun	f.	sg.				
 33	del	di+il	preposition+article	m.	sg.				contraction
@@ -278,7 +278,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 38	bella	bello	adjective	f.	sg.				
 38	guancia	guancia	noun	f.	sg.				
 39	il	il	article	m.	sg.				
-39	cui	cui	pronoun		sg.				relative
+39	cui	cui	relative pronoun		sg.				
 39	palato	palato	noun	m.	sg.				
 39	a	a	preposition						
 39	tutto	tutto	adjective	m.	sg.				
@@ -485,7 +485,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	di	di	preposition						
 67	costoro	costoro	pronoun		pl.				demonstrative
 67	e	e	conjunction						
-67	chi	chi	pronoun		sg.				relative
+67	chi	chi	pronoun		sg.				
 67	la	la	pronoun	f.	sg.	3			
 67	duce	ducere	verb		sg.	3	present	indicative	archaic
 68	non	non	adverb						
@@ -908,7 +908,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 125	e	e	conjunction						
 125	molti	molto	adjective	m.	pl.				RELCL_HEAD
 126	li	lo	article	m.	pl.				
-126	quali	quale	pronoun	m.	pl.				
+126	quali	quale	relative pronoun	m.	pl.				
 126	andaro	andare	verb		pl.	3	remote past	indicative	archaic
 126	e	e	conjunction						
 126	non	non	adverb						

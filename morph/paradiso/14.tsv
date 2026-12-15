@@ -57,7 +57,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 8	di	di	preposition						
 8	Beatrice	Beatrice	noun	f.	sg.				
 9	a	a	preposition						
-9	cui	cui	pronoun		sg.				
+9	cui	cui	relative pronoun		sg.				
 9	sì	sì	adverb						
 9	cominciar	cominciare	noun	m.	sg.				apocope
 9	dopo	dopo	preposition						
@@ -824,7 +824,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 120	a	a	preposition						
 120	tal	tale	adjective	m.	sg.				apocope, RELCL_HEAD
 120	da	da	preposition						
-120	cui	cui	pronoun	m.	sg.				
+120	cui	cui	relative pronoun	m.	sg.				
 120	la	il	article	f.	sg.				
 120	nota	nota	noun	f.	sg.				
 120	non	non	adverb						
@@ -912,7 +912,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	occhi	occhio	noun	m.	pl.				
 131	belli	bello	adjective	m.	pl.				
 132	ne'	in+i	preposition+article	m.	pl.				contraction
-132	quai	quale	pronoun	m.	pl.				
+132	quai	quale	relative pronoun	m.	pl.				
 132	mirando	mirare	verb					gerund	
 132	mio	mio	adjective	m.	sg.				
 132	disio	desiderio	noun	m.	sg.				apocope

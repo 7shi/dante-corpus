@@ -256,7 +256,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	aperta	aperto	adjective	f.	sg.				RELCL_HEAD
 36	per	per	preposition						
 36	la	la	article	f.	sg.				
-36	qual	quale	pronoun	f.	sg.				apocope
+36	qual	quale	relative pronoun	f.	sg.				apocope
 36	tu	tu	pronoun		sg.	2			
 36	entre	entrare	verb		sg.	2	present	subjunctive	archaic
 37	Sù	sù	adverb						
@@ -546,7 +546,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	di	di	preposition						
 76	Dio	Dio	noun	m.	sg.				
 76	li	il	article	m.	pl.				archaic
-76	cui	cui	pronoun		pl.				relative
+76	cui	cui	relative pronoun		pl.				
 76	soffriri	soffrire	noun	m.	pl.				archaic
 77	e	e	conjunction						
 77	giustizia	giustizia	noun	f.	sg.				
@@ -642,7 +642,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	quella	quello	adjective	f.	sg.				
 89	creatura	creatura	noun	f.	sg.				
 90	le	lo	article	f.	pl.				
-90	cui	cui	pronoun	f.	pl.				relative
+90	cui	cui	relative pronoun	f.	pl.				
 90	parole	parola	noun	f.	pl.				
 90	pria	prima	adverb						apocope
 90	notar	notare	verb					infinitive	apocope
@@ -651,13 +651,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	dicendo	dire	verb					gerund	
 91	Spirto	spirito	noun	m.	sg.				apocope
 91	in	in	preposition						
-91	cui	cui	pronoun		sg.				
+91	cui	cui	relative pronoun		sg.				
 91	pianger	piangere	verb					infinitive	apocope
 91	matura	maturare	verb		sg.	3	present	indicative	
 92	quel	quello	pronoun	m.	sg.				
 92	sanza	senza	preposition						archaic
 92	'l	lo	article	m.	sg.				elision
-92	quale	quale	pronoun	m.	sg.				
+92	quale	quale	relative pronoun	m.	sg.				
 92	a	a	preposition						
 92	Dio	Dio	noun	m.	sg.				
 92	tornar	tornare	verb					infinitive	apocope

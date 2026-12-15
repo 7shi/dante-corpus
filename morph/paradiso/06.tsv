@@ -41,7 +41,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 6	a'	a+i	preposition+article	m.	pl.				contraction
 6	monti	monte	noun	m.	pl.				
 6	de'	di+i	preposition+article	m.	pl.				contraction
-6	quai	quale	pronoun	m.	pl.				
+6	quai	quale	relative pronoun	m.	pl.				
 6	prima	prima	adverb						
 6	uscìo	uscire	verb		sg.	3	remote past	indicative	archaic
 7	e	e	conjunction						
@@ -188,7 +188,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	commendai	commendare	verb		sg.	1	remote past	indicative	
 25	l'	le	article	f.	pl.				elision
 25	armi	arma	noun	f.	pl.				
-26	cui	cui	pronoun	m.	sg.				
+26	cui	cui	relative pronoun	m.	sg.				
 26	la	la	article	f.	sg.				
 26	destra	destra	noun	f.	sg.				
 26	del	di+il	preposition+article	m.	sg.				contraction
@@ -915,7 +915,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	di	di	preposition						
 128	Romeo	Romeo	proper noun	m.	sg.				
 128	di	di	preposition						
-128	cui	cui	pronoun		sg.	3			relative
+128	cui	cui	relative pronoun		sg.	3			
 129	fu	essere	verb		sg.	3	remote past	indicative	
 129	l'	lo	article	f.	sg.				elision
 129	ovra	opera	noun	f.	sg.				archaic

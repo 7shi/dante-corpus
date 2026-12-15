@@ -852,7 +852,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 119	E	e	conjunction						
 119	l'	il	article	m.	sg.				elision
 119	altro	altro	pronoun	m.	sg.				
-119	cui	cui	pronoun		sg.	3			
+119	cui	cui	relative pronoun		sg.	3			
 119	pareva	parere	verb		sg.	3	imperfect	indicative	
 119	tardar	tardare	verb					infinitive	apocope
 119	troppo	troppo	adverb						

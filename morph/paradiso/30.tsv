@@ -685,7 +685,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 97	di	di	preposition						
 97	Dio	Dio	noun	m.	sg.				
 97	per	per	preposition						
-97	cu'	cui	pronoun		sg.				apocope
+97	cu'	cui	relative pronoun		sg.				apocope
 97	io	io	pronoun		sg.	1			
 97	vidi	vedere	verb		sg.	1	remote past	indicative	
 98	l'	lo	article	m.	sg.				elision

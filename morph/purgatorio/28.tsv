@@ -61,7 +61,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 9	soave	soave	adjective	m.	sg.				
 9	vento	vento	noun	m.	sg.				
 10	per	per	preposition						
-10	cui	cui	pronoun		sg.				
+10	cui	cui	relative pronoun		sg.				
 10	le	il	article	f.	pl.				
 10	fronde	fronda	noun	f.	pl.				
 10	tremolando	tremolare	verb					gerund	

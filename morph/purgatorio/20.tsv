@@ -95,7 +95,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 13	O	O	interjection						
 13	ciel	cielo	noun	m.	sg.				apocope
 13	nel	in+il	preposition+article	m.	sg.				contraction
-13	cui	cui	pronoun		sg.				
+13	cui	cui	relative pronoun		sg.				
 13	girar	girare	noun	m.	sg.				apocope
 13	par	parere	verb		sg.	3	present	indicative	apocope
 13	che	che	conjunction						
@@ -110,7 +110,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 15	quando	quando	adverb						
 15	verrà	venire	verb		sg.	3	future	indicative	
 15	per	per	preposition						
-15	cui	cui	pronoun		sg.				
+15	cui	cui	relative pronoun		sg.				
 15	questa	questo	pronoun	f.	sg.				
 15	disceda	discendere	verb		sg.	3	present	subjunctive	
 16	Noi	noi	pronoun		pl.	1			
@@ -347,7 +347,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	i	il	article	m.	pl.				
 50	Luigi	Luigi	noun	m.	pl.				
 51	per	per	preposition						
-51	cui	cui	pronoun		sg.				
+51	cui	cui	relative pronoun		sg.				
 51	novellamente	novellamente	adverb						
 51	è	essere	verb		sg.	3	present	indicative	
 51	Francia	Francia	noun	f.	sg.				
@@ -410,7 +410,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 59	figlio	figlio	noun	m.	sg.				
 59	fu	essere	verb		sg.	3	remote past	indicative	
 59	dal	da+il	preposition+article	m.	sg.				contraction
-59	quale	quale	pronoun	m.	sg.				
+59	quale	quale	relative pronoun	m.	sg.				
 60	cominciar	cominciare	verb					infinitive	apocope
 60	di	di	preposition						
 60	costor	costoro	pronoun	m.	pl.				apocope
@@ -510,7 +510,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	lancia	lancia	noun	f.	sg.				
 74	con	con	preposition						
 74	la	la	article	f.	sg.				
-74	qual	quale	pronoun	f.	sg.				apocope
+74	qual	quale	relative pronoun	f.	sg.				apocope
 74	giostrò	giostrare	verb		sg.	3	remote past	indicative	
 74	Giuda	Giuda	proper noun	m.	sg.				
 74	e	e	conjunction						
@@ -719,7 +719,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 103	repetiam	ripetere	verb		pl.	1	present	subjunctive	archaic
 103	Pigmalïon	Pigmalione	noun	m.	sg.				archaic
 103	allotta	allottare	verb		sg.	3	present	indicative	
-104	cui	cui	pronoun	m.	sg.				relative
+104	cui	cui	relative pronoun	m.	sg.				
 104	traditore	traditore	noun	m.	sg.				
 104	e	e	conjunction						
 104	ladro	ladro	noun	m.	sg.				
@@ -749,7 +749,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 107	gorda	gordo	adjective	f.	sg.				archaic
 108	per	per	preposition						
 108	la	lo	article	f.	sg.				
-108	qual	quale	pronoun	f.	sg.				apocope
+108	qual	quale	relative pronoun	f.	sg.				apocope
 108	sempre	sempre	adverb						
 108	convien	convenire	verb		sg.	3	present	indicative	apocope
 108	che	che	conjunction						

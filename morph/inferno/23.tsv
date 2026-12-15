@@ -726,7 +726,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 97	chi	chi	pronoun						
 97	siete	essere	verb		pl.	2	present	indicative	
 97	a	a	preposition						
-97	cui	cui	pronoun						
+97	cui	cui	relative pronoun						
 97	tanto	tanto	adverb						
 97	distilla	distillare	verb		sg.	3	present	indicative	
 98	quant'	quanto	pronoun						elision
@@ -1054,7 +1054,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 143	vizi	vizio	noun	m.	pl.				
 143	assai	assai	adverb						
 143	tra	tra	preposition						
-143	quali	quale	pronoun	m.	pl.				
+143	quali	quale	relative pronoun	m.	pl.				
 143	udi'	udire	verb		sg.	1	remote past	indicative	apocope
 144	ch'	che	conjunction						elision
 144	elli	egli	pronoun	m.	sg.	3			

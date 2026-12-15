@@ -65,7 +65,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 10	quel	quello	adjective	m.	sg.				
 10	suono	suono	noun	m.	sg.				
 11	di	di	preposition						
-11	cui	cui	pronoun	m.	sg.				
+11	cui	cui	relative pronoun	m.	sg.				
 11	le	le	article	f.	pl.				
 11	Piche	pica	noun	f.	pl.				
 11	misere	misero	adjective	f.	pl.				
@@ -239,7 +239,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 35	capelli	capello	noun	m.	pl.				
 35	simigliante	simigliante	adjective	f.	sg.				
 36	de'	di+i	preposition+article	m.	pl.				contraction
-36	quai	quale	pronoun	m.	pl.				
+36	quai	quale	relative pronoun	m.	pl.				
 36	cadeva	cadere	verb		sg.	3	imperfect	indicative	
 36	al	a+il	preposition+article	m.	sg.				contraction
 36	petto	petto	noun	m.	sg.				
@@ -368,7 +368,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 53	ciel	cielo	noun	m.	sg.				apocope
 53	per	per	preposition						
 53	li	lo	article	m.	pl.				archaic
-53	cui	cui	pronoun		sg.	3			
+53	cui	cui	relative pronoun		sg.	3			
 53	prieghi	preghiera	noun	m.	pl.				archaic
 54	de	di	preposition						archaic
 54	la	la	article	f.	sg.				
@@ -447,7 +447,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	questa	questo	pronoun	f.	sg.				
 63	per	per	preposition						
 63	la	la	article	f.	sg.				
-63	quale	quale	pronoun	f.	sg.				
+63	quale	quale	relative pronoun	f.	sg.				
 63	i'	io	pronoun		sg.	1			apocope
 63	mi	mi	pronoun		sg.	1			reflexive
 63	son	essere	verb		sg.	1	present	indicative	apocope
