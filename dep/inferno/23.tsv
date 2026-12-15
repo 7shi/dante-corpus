@@ -175,7 +175,7 @@ line	token	word	deprel	head_line	head_token
 23	8	dietro	advmod	23	6
 24	1	io	nsubj	24	3
 24	2	li	obj	24	3
-24	3	'magino	conj	23	6
+24	3	'magino	conj	22	6
 24	4	sì	advmod	24	3
 24	5	che	mark	24	8
 24	6	già	advmod	24	8
@@ -303,7 +303,7 @@ line	token	word	deprel	head_line	head_token
 40	7	e	cc	40	10
 40	8	non	advmod	40	10
 40	9	s'	expl	40	10
-40	10	arresta	conj	40	6
+40	10	arresta	conj	40	2
 41	1	avendo	advcl	40	2
 41	2	più	advmod	41	1
 41	3	di	case	41	4
@@ -646,7 +646,7 @@ line	token	word	deprel	head_line	head_token
 87	4	in	case	87	5
 87	5	sé	obl	87	3
 87	6	e	cc	87	7
-87	7	dicean	conj	87	3
+87	7	dicean	conj	86	2
 87	8	seco	advmod	87	7
 88	1	Costui	nsubj	88	2
 88	2	par	ccomp	87	7

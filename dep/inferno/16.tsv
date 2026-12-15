@@ -104,7 +104,7 @@ line	token	word	deprel	head_line	head_token
 14	6	e	cc	15	1
 14	7	Or	advmod	14	8
 14	8	aspetta	ccomp	15	1
-15	1	disse	conj	14	1
+15	1	disse	conj	13	9
 15	2	a	case	15	3
 15	3	costor	obl	15	6
 15	4	si	expl	15	5
@@ -273,13 +273,13 @@ line	token	word	deprel	head_line	head_token
 37	6	Gualdrada	obl	37	2
 38	1	Guido	nsubj	38	3
 38	2	Guerra	flat	38	1
-38	3	ebbe	conj	37	2
+38	3	ebbe	conj	36	1
 38	4	nome	obj	38	3
 38	5	e	cc	39	1
 38	6	in	case	38	8
 38	7	sua	det:poss	38	8
 38	8	vita	obl	39	1
-39	1	fece	conj	38	3
+39	1	fece	conj	36	1
 39	2	col	case	39	3
 39	3	senno	obl	39	1
 39	4	assai	amod	39	3
@@ -430,7 +430,7 @@ line	token	word	deprel	head_line	head_token
 60	2	affezion	obl	60	3
 60	3	ritrassi	conj	58	4
 60	4	e	cc	60	5
-60	5	ascoltai	conj	60	3
+60	5	ascoltai	conj	58	4
 61	1	Lascio	root	0	0
 61	2	lo	det	61	3
 61	3	fele	obj	61	1

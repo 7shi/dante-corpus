@@ -45,7 +45,7 @@ line	token	word	deprel	head_line	head_token
 8	4	faville	nsubj	9	3
 9	1	mi	iobj	9	3
 9	2	si	expl	9	3
-9	3	velar	conj	7	6
+9	3	velar	conj	5	2
 9	4	di	case	9	6
 9	5	sùbita	amod	9	6
 9	6	distanza	obl	9	3
@@ -58,7 +58,7 @@ line	token	word	deprel	head_line	head_token
 11	1	fra	case	11	2
 11	2	me	obl	11	4
 11	3	dille	ccomp	11	4
-11	4	dicea	conj	10	4
+11	4	dicea	conj	10	2
 11	5	a	case	11	8
 11	6	la	det	11	8
 11	7	mia	det:poss	11	8
@@ -613,7 +613,7 @@ line	token	word	deprel	head_line	head_token
 91	5	per	case	91	7
 91	6	sua	det:poss	91	7
 91	7	cortesia	obl	92	1
-92	1	dimesso	conj	88	3
+92	1	dimesso	conj	87	5
 92	2	avesse	aux	92	1
 92	3	o	cc	93	2
 92	4	che	mark	93	2
@@ -853,11 +853,11 @@ line	token	word	deprel	head_line	head_token
 125	2	aere	conj	124	10
 125	3	e	cc	125	2
 125	4	la	det	125	5
-125	5	terra	conj	125	2
+125	5	terra	conj	124	10
 125	6	e	cc	125	5
 125	7	tutte	det	125	9
 125	8	lor	det:poss	125	9
-125	9	misture	conj	125	5
+125	9	misture	conj	124	10
 126	1	venire	xcomp	124	8
 126	2	a	case	126	3
 126	3	corruzione	obl	126	1
@@ -869,7 +869,7 @@ line	token	word	deprel	head_line	head_token
 127	3	cose	nsubj	127	6
 127	4	pur	advmod	127	6
 127	5	furon	cop	127	6
-127	6	creature	conj	124	8
+127	6	creature	conj	124	4
 128	1	per	case	128	2
 128	2	che	mark	129	2
 128	3	se	mark	128	10
@@ -881,7 +881,7 @@ line	token	word	deprel	head_line	head_token
 128	9	stato	cop	128	10
 128	10	vero	advcl	129	2
 129	1	esser	xcomp	129	2
-129	2	dovrien	conj	127	6
+129	2	dovrien	conj	124	4
 129	3	da	case	129	4
 129	4	corruzion	obl	129	5
 129	5	sicure	xcomp	129	1
@@ -980,7 +980,7 @@ line	token	word	deprel	head_line	head_token
 143	3	beninanza	nsubj	142	6
 143	4	e	cc	143	6
 143	5	la	obj	143	6
-143	6	innamora	conj	142	6
+143	6	innamora	conj	140	4
 144	1	di	case	144	2
 144	2	sé	obl	143	6
 144	3	sì	advmod	144	8

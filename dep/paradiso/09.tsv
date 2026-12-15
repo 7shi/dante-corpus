@@ -231,7 +231,7 @@ line	token	word	deprel	head_line	head_token
 32	3	chiamata	conj	31	4
 32	4	e	cc	32	6
 32	5	qui	advmod	32	6
-32	6	refulgo	conj	32	3
+32	6	refulgo	conj	31	4
 33	1	perché	mark	33	3
 33	2	mi	obj	33	3
 33	3	vinse	advcl	32	6
@@ -245,7 +245,7 @@ line	token	word	deprel	head_line	head_token
 34	3	a	case	34	4
 34	4	me	obl	34	6
 34	5	medesma	amod	34	4
-34	6	indulgo	conj	32	6
+34	6	indulgo	conj	31	4
 35	1	la	det	35	2
 35	2	cagion	obj	34	6
 35	3	di	case	35	5
@@ -254,7 +254,7 @@ line	token	word	deprel	head_line	head_token
 35	6	e	cc	35	9
 35	7	non	advmod	35	9
 35	8	mi	obj	35	9
-35	9	noia	conj	34	6
+35	9	noia	conj	31	4
 36	1	che	nsubj	36	2
 36	2	parria	acl:relcl	35	2
 36	3	forse	advmod	36	2
@@ -353,7 +353,7 @@ line	token	word	deprel	head_line	head_token
 50	1	tal	nsubj	50	2
 50	2	signoreggia	conj	43	4
 50	3	e	cc	50	4
-50	4	va	conj	50	2
+50	4	va	conj	43	4
 50	5	con	case	50	7
 50	6	la	det	50	7
 50	7	testa	obl	50	4
@@ -720,7 +720,7 @@ line	token	word	deprel	head_line	head_token
 101	2	da	case	101	3
 101	3	Demofoonte	obl:agent	100	5
 101	4	né	cc	101	5
-101	5	Alcide	conj	100	3
+101	5	Alcide	conj	97	6
 102	1	quando	mark	102	6
 102	2	Iole	obj	102	6
 102	3	nel	case	102	4

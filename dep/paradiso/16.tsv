@@ -116,7 +116,7 @@ line	token	word	deprel	head_line	head_token
 17	7	baldezza	obj	17	5
 18	1	voi	nsubj	18	3
 18	2	mi	obj	18	3
-18	3	levate	conj	17	3
+18	3	levate	conj	16	6
 18	4	sì	advmod	18	3
 18	5	ch'	mark	18	7
 18	6	i'	nsubj	18	7
@@ -435,7 +435,7 @@ line	token	word	deprel	head_line	head_token
 61	5	e	cc	61	6
 61	6	cambia	conj	61	3
 61	7	e	cc	61	8
-61	8	merca	conj	61	6
+61	8	merca	conj	61	3
 62	1	che	mark	62	4
 62	2	si	expl	62	4
 62	3	sarebbe	aux	62	4
@@ -455,7 +455,7 @@ line	token	word	deprel	head_line	head_token
 64	3	ancor	advmod	64	1
 64	4	de'	case	64	5
 64	5	Conti	nmod	64	2
-65	1	sarieno	conj	64	1
+65	1	sarieno	conj	62	4
 65	2	i	det	65	3
 65	3	Cerchi	nsubj	65	1
 65	4	nel	case	65	5
@@ -571,7 +571,7 @@ line	token	word	deprel	head_line	head_token
 81	5	le	det	81	6
 81	6	vite	nsubj	81	8
 81	7	son	cop	81	8
-81	8	corte	conj	80	5
+81	8	corte	conj	79	5
 82	1	E	cc	84	2
 82	2	come	mark	83	1
 82	3	'l	det	82	4
@@ -718,7 +718,7 @@ line	token	word	deprel	head_line	head_token
 102	7	elsa	conj	101	6
 102	8	e	cc	102	10
 102	9	'l	det	102	10
-102	10	pome	conj	102	7
+102	10	pome	conj	101	6
 103	1	Grand'	root	0	0
 103	2	era	cop	103	1
 103	3	già	advmod	103	1

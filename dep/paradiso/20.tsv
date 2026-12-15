@@ -449,7 +449,7 @@ line	token	word	deprel	head_line	head_token
 66	2	suo	det:poss	66	3
 66	3	fulgore	nmod	65	8
 66	4	il	obj	66	6
-66	5	fa	conj	64	2
+66	5	fa	conj	62	2
 66	6	vedere	xcomp	66	5
 66	7	ancora	advmod	66	6
 67	1	Chi	nsubj	67	2
@@ -678,7 +678,7 @@ line	token	word	deprel	head_line	head_token
 98	7	vinta	xcomp	98	5
 99	1	e	cc	99	3
 99	2	vinta	advcl	99	3
-99	3	vince	conj	98	2
+99	3	vince	conj	96	2
 99	4	con	case	99	6
 99	5	sua	det:poss	99	6
 99	6	beninanza	obl	99	3
@@ -877,7 +877,7 @@ line	token	word	deprel	head_line	head_token
 125	6	del	case	125	7
 125	7	paganesmo	nmod	125	4
 126	1	e	cc	126	2
-126	2	riprendiene	conj	124	8
+126	2	riprendiene	conj	124	3
 126	3	le	det	126	4
 126	4	genti	obj	126	2
 126	5	perverse	amod	126	4

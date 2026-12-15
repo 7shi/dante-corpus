@@ -279,9 +279,9 @@ line	token	word	deprel	head_line	head_token
 42	2	a	case	42	4
 42	3	suo	det:poss	42	4
 42	4	modo	obl	42	5
-42	5	tempera	conj	41	1
+42	5	tempera	conj	37	1
 42	6	e	cc	42	7
-42	7	suggella	conj	42	5
+42	7	suggella	conj	37	1
 43	1	Fatto	root	0	0
 43	2	avea	aux	43	1
 43	3	di	case	43	5
@@ -811,7 +811,7 @@ line	token	word	deprel	head_line	head_token
 117	5	sé	obl	117	6
 117	6	stringe	conj	115	3
 117	7	e	cc	117	8
-117	8	aduna	conj	117	6
+117	8	aduna	conj	115	3
 118	1	né	cc	119	5
 118	2	pur	advmod	119	5
 118	3	le	det	118	4

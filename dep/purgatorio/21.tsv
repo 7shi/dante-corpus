@@ -182,7 +182,7 @@ line	token	word	deprel	head_line	head_token
 25	3	lei	dislocated	26	4
 25	4	che	nsubj	25	8
 25	5	dì	obl	25	8
-25	6	e	conj	25	7
+25	6	e	conj	25	5
 25	7	notte	conj	25	5
 25	8	fila	acl:relcl	25	3
 26	1	non	advmod	26	4
@@ -205,7 +205,7 @@ line	token	word	deprel	head_line	head_token
 28	4	ch'	nsubj	28	9
 28	5	è	cop	28	9
 28	6	tua	amod	28	9
-28	7	e	conj	28	8
+28	7	e	conj	28	6
 28	8	mia	conj	28	6
 28	9	serocchia	acl:relcl	28	2
 29	1	venendo	advcl	29	5
@@ -840,16 +840,16 @@ line	token	word	deprel	head_line	head_token
 116	5	tacer	xcomp	116	4
 116	6	l'	det	116	7
 116	7	altra	nsubj	116	8
-116	8	scongiura	conj	116	4
+116	8	scongiura	conj	115	10
 117	1	ch'	mark	117	3
 117	2	io	nsubj	117	3
 117	3	dica	ccomp	116	8
 117	4	ond'	advmod	117	6
 117	5	io	nsubj	117	6
-117	6	sospiro	conj	116	4
+117	6	sospiro	conj	115	10
 117	7	e	cc	117	9
 117	8	sono	aux:pass	117	9
-117	9	inteso	conj	117	6
+117	9	inteso	conj	115	10
 118	1	dal	case	118	3
 118	2	mio	det:poss	118	3
 118	3	maestro	obl	117	9
@@ -858,7 +858,7 @@ line	token	word	deprel	head_line	head_token
 118	6	aver	obj	119	2
 118	7	paura	obj	118	6
 119	1	mi	iobj	119	2
-119	2	dice	conj	117	9
+119	2	dice	conj	115	10
 119	3	di	mark	119	4
 119	4	parlar	xcomp	118	6
 119	5	ma	cc	119	6

@@ -341,7 +341,7 @@ line	token	word	deprel	head_line	head_token
 50	1	e	cc	50	4
 50	2	tosto	advmod	50	4
 50	3	verrà	aux	50	4
-50	4	fatto	conj	49	8
+50	4	fatto	conj	49	3
 50	5	a	case	50	6
 50	6	chi	obl	50	4
 50	7	ciò	obj	50	8
@@ -445,7 +445,7 @@ line	token	word	deprel	head_line	head_token
 64	4	tutta	advmod	64	5
 64	5	matta	conj	64	3
 64	6	ed	cc	64	7
-64	7	empia	conj	64	5
+64	7	empia	conj	64	3
 65	1	si	expl	65	2
 65	2	farà	acl:relcl	62	3
 65	3	contr'	case	65	5
@@ -634,7 +634,7 @@ line	token	word	deprel	head_line	head_token
 90	4	e	cc	90	5
 90	5	mendici	conj	90	3
 91	1	e	cc	91	2
-91	2	portera'	conj	89	4
+91	2	portera'	conj	88	4
 91	3	ne	obl	91	2
 91	4	scritto	attr	91	2
 91	5	ne	case	91	7
@@ -644,9 +644,9 @@ line	token	word	deprel	head_line	head_token
 92	2	lui	nmod	91	7
 92	3	e	cc	92	5
 92	4	nol	obj	92	5
-92	5	dirai	conj	91	2
+92	5	dirai	conj	88	4
 92	6	e	cc	92	7
-92	7	disse	conj	88	4
+92	7	disse	parataxis	88	4
 92	8	cose	obj	92	7
 93	1	incredibili	amod	92	8
 93	2	a	case	93	3
@@ -845,7 +845,7 @@ line	token	word	deprel	head_line	head_token
 118	6	son	cop	118	8
 118	7	timido	amod	118	8
 118	8	amico	advcl	119	1
-119	1	temo	conj	116	3
+119	1	temo	conj	114	8
 119	2	di	mark	119	3
 119	3	perder	xcomp	119	1
 119	4	viver	obj	119	3

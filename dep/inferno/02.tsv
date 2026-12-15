@@ -520,7 +520,7 @@ line	token	word	deprel	head_line	head_token
 71	6	disio	acl:relcl	71	3
 72	1	amor	nsubj	72	3
 72	2	mi	obj	72	3
-72	3	mosse	conj	71	1
+72	3	mosse	conj	70	3
 72	4	che	nsubj	72	6
 72	5	mi	obj	72	6
 72	6	fa	acl:relcl	72	1
@@ -1017,7 +1017,7 @@ line	token	word	deprel	head_line	head_token
 140	4	segnore	conj	140	2
 140	5	e	cc	140	7
 140	6	tu	nsubj	140	7
-140	7	maestro	conj	140	4
+140	7	maestro	conj	140	2
 141	1	Così	advmod	141	3
 141	2	li	iobj	141	3
 141	3	dissi	root	0	0

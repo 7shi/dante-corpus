@@ -254,7 +254,7 @@ line	token	word	deprel	head_line	head_token
 34	8	salire	obl	35	3
 35	1	non	advmod	35	3
 35	2	m'	expl	35	3
-35	3	accors'	conj	34	3
+35	3	accors'	conj	32	3
 35	4	io	nsubj	35	3
 35	5	se	mark	35	10
 35	6	non	advmod	35	10
@@ -338,7 +338,7 @@ line	token	word	deprel	head_line	head_token
 45	5	di	mark	45	6
 45	6	veder	xcomp	45	8
 45	7	si	expl	45	8
-45	8	brami	conj	45	3
+45	8	brami	conj	44	3
 46	1	E	cc	47	5
 46	2	se	mark	46	7
 46	3	le	det	46	4
@@ -558,7 +558,7 @@ line	token	word	deprel	head_line	head_token
 74	9	voli	advcl	74	4
 75	1	dal	case	75	2
 75	2	muto	obl	75	3
-75	3	aspetti	conj	73	7
+75	3	aspetti	conj	71	2
 75	4	quindi	advmod	75	3
 75	5	le	det	75	6
 75	6	novelle	obj	75	3
@@ -968,7 +968,7 @@ line	token	word	deprel	head_line	head_token
 131	4	Beda	conj	131	2
 131	5	e	cc	131	7
 131	6	di	case	131	7
-131	7	Riccardo	conj	131	4
+131	7	Riccardo	conj	131	2
 132	1	che	nsubj	132	7
 132	2	a	case	132	3
 132	3	considerar	obl	132	7

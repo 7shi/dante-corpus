@@ -348,7 +348,7 @@ line	token	word	deprel	head_line	head_token
 49	5	è	conj	49	2
 49	6	Romoaldo	nsubj	49	5
 50	1	qui	advmod	50	2
-50	2	son	conj	49	5
+50	2	son	conj	49	2
 50	3	li	det	50	4
 50	4	frati	nsubj	50	2
 50	5	miei	amod	50	4
@@ -486,7 +486,7 @@ line	token	word	deprel	head_line	head_token
 68	4	infino	advmod	68	5
 68	5	ad	case	68	6
 68	6	essa	obl	68	7
-68	7	varca	conj	66	1
+68	7	varca	conj	64	3
 69	1	onde	mark	69	7
 69	2	così	advmod	69	7
 69	3	dal	case	69	4
@@ -693,7 +693,7 @@ line	token	word	deprel	head_line	head_token
 98	5	'l	det	98	6
 98	6	collegio	nsubj	98	8
 98	7	si	expl	98	8
-98	8	strinse	conj	97	7
+98	8	strinse	conj	97	3
 99	1	poi	advmod	99	8
 99	2	come	case	99	3
 99	3	turbo	obl	99	8
@@ -701,7 +701,7 @@ line	token	word	deprel	head_line	head_token
 99	5	sù	obl	99	8
 99	6	tutto	advmod	99	8
 99	7	s'	expl	99	8
-99	8	avvolse	conj	98	8
+99	8	avvolse	conj	97	3
 100	1	La	det	100	3
 100	2	dolce	amod	100	3
 100	3	donna	nsubj	100	8
@@ -971,7 +971,7 @@ line	token	word	deprel	head_line	head_token
 136	3	consiglio	obj	136	6
 136	4	per	case	136	5
 136	5	migliore	obl	136	6
-136	6	approbo	conj	134	5
+136	6	approbo	conj	133	3
 137	1	che	nsubj	137	3
 137	2	l'	obj	137	3
 137	3	ha	acl:relcl	136	3
@@ -984,7 +984,7 @@ line	token	word	deprel	head_line	head_token
 137	10	pensa	acl:relcl	137	7
 138	1	chiamar	xcomp	138	3
 138	2	si	expl	138	1
-138	3	puote	conj	136	6
+138	3	puote	conj	133	3
 138	4	veramente	advmod	138	3
 138	5	probo	obj	138	1
 139	1	Vidi	root	0	0

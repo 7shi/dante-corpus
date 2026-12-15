@@ -19,7 +19,7 @@ The repository separates **frozen data/driver directories** from the **runtime P
   - [`src/`](src/README.md) — Normalized Italian text (`src/<canticle>/NN.txt`), separating guillemet speech quotes (`«»`) from ASCII apostrophe elisions (`'`).
   - [`quotes/`](quotes/README.md) — Nested speech-quote XML per canticle, derived deterministically from `src/`.
 - **Runtime Package & Shared Harness**
-  - [`dante_corpus/`](dante_corpus/README.md) — Model-free query package (`api.py`, `tokenizer.py`, `hashes.py`, `cli.py`, and per-layer readers `morph.py`, `case.py`, `np.py`, `dep.py`, `skel/`, `entity.py`).
+  - [`dante_corpus/`](dante_corpus/README.md) — Model-free query package (`api.py`, `tokenizer.py`, `hashes.py`, `cli.py`, and per-layer readers `morph.py`, `case.py`, `np.py`, `dep.py`, `skel/`, `entity.py`, and the serve-time phrase bracketing `phrase.py`).
   - `dante_corpus/harness/` — Generic LLM-in-the-loop build framework (`CorpusRunner`, `LayerAdapter`, `run_unit_loop`, `llm7shi_generate`, `JsonlLog`, `RunReport`, `HarnessStatusLine`, `load_prompts`).
 - **Seven Harness-Using Layer Directories**
   - Grammatical stack: [`morph/`](morph/README.md), [`case/`](case/README.md), [`np/`](np/README.md), [`dep/`](dep/README.md), [`skel/`](skel/README.md)
@@ -102,6 +102,7 @@ All layers share a deterministic **1-based `(line, token)` alpha-token coordinat
 4. **`dep/` (Layer 4 — Multi-Line UD Dependency Trees)** — [`dep/dep.py`](dep/dep.py), [`dante_corpus/dep.py`](dante_corpus/dep.py)
    - **Processing**: Rejoins enjambed verse lines into multi-line sentence parse units (`dep.sentence_groups()`, split on `. ! ?` and sub-split on `; :` up to `MAX_UNIT_LINES = 12`). Presents authoritative numbered `Line.Token Word (POS)` lists to the LLM and records `(deprel, head_line, head_token)` (`0, 0` for `root`), gated on tree well-formedness (in-unit heads, acyclicity, root presence) and soft grammatical checks (UD label vocabulary, nominal `acl:relcl` heads, single `obj`, finite subject–verb agreement).
    - **Role in `skel/`**: Serves as the primary syntactic backbone for `skel.derive_unit()` (predicate identification, core/clausal/oblique attachment, preposition stacks, coordination chains, and control/adnominal walks) and resolves relative-clause antecedents at serve time (`antecedent()`).
+   - **Serve-time phrase bracketing**: [`dante_corpus/phrase.py`](dante_corpus/phrase.py) reads nested constituents off the trees (with `morph/` only to tell verbal heads), served by `Canto.phrases()`, `Canto.bracketed()`, and `dante-corpus text phrase`; a discontinuous constituent's pieces are joined by local labels `{n}`. No artifact is stored. Its brackets check every layer below them for structural coherence without semantic judgement (§3.5).
 
 ### 3.3 Entity Stack (`proper_noun/`, `entity/`)
 
@@ -139,6 +140,14 @@ Layer 5 integrates all upstream work across three phases (detailed in [`skel/ARC
 | **`dep/` (+ `np/`)** | `antecedent()` | Antecedent coordinate (and corresponding NP span) for relative-clause (`acl:relcl`) predicates |
 | **`entity/` + `dep/`** | `entity_head_index()` / `arg_entity()` | `entity_id` and normalized `canonical` name (`-> <canonical>`) for arguments or antecedents heading an entity mention span |
 
+### 3.5 Structural Coherence Check: Phrase Bracketing
+
+Nested phrase bracketing ([`dante_corpus/phrase.py`](dante_corpus/phrase.py); `Canto.bracketed()`, `dante-corpus text phrase`) is the furthest point this corpus reaches without entering meaning, one step short of UNL/AMR. It turns the layer stack into one visible structure, with discontinuous constituents joined by local labels `{n}`. A coherent analysis gives brackets without needless nesting or splitting, so the brackets check every layer below them structurally, with no semantic judgement; the `--check` gates prove format and cross-layer consistency, which an analysis can satisfy while still being wrong.
+
+- **Proven use**: Six labels open at once on *Purg.* 14:107 exposed chained coordination in `dep/`, and the follow-up found `dep/` errors that all `--check` gates had passed ([`dep/CORRECTIONS.md`](dep/CORRECTIONS.md) pattern 15, [`skel/CORRECTIONS.md`](skel/CORRECTIONS.md) §10).
+- **Reading the anomalies**: Needless depth (same-kind coordination chained) and splits that word order cannot explain (an attachment crossing a speech-quote or sentence-unit boundary, a function word cut off from its phrase) point to layer errors, to be fixed as patterns in the owning layer. Splits that hyperbaton explains (*ch'i' fui {0} … {0} giunto*) are the poem's own word order and stay.
+- **Boundary**: Checking that the structure *means* the right thing is downstream work ([`PLAN.md`](PLAN.md) "Downstream Verification Loop"). The planned census of bracket anomalies is in [`PLAN.md`](PLAN.md) "Bracket Anomaly Census".
+
 ---
 
 ## 4. Code & Harness Boundary Architecture
@@ -154,7 +163,7 @@ flowchart LR
 
     subgraph Pkg["dante_corpus/ (Runtime Package)"]
         API["api.py, tokenizer.py, hashes.py"]
-        LAYERS["morph.py, case.py, np.py,<br/>dep.py, skel/, entity.py"]
+        LAYERS["morph.py, case.py, np.py,<br/>dep.py, skel/, entity.py,<br/>phrase.py"]
         API --> LAYERS
     end
 
@@ -201,7 +210,7 @@ flowchart LR
 
 ## 6. Runtime Module Dependencies (`dante_corpus/`)
 
-Inside the runtime package itself, layer modules depend downward only on `_paths`, `tokenizer`, and `morph` (for shared `Violation` / table helpers), with `skel/` aggregating all grammatical layers:
+Inside the runtime package itself, layer modules depend downward only on `_paths`, `tokenizer`, and `morph` (for shared `Violation` / table helpers), with `skel/` aggregating all grammatical layers and `phrase.py` reading `dep.py` (plus `morph.py`):
 
 ```mermaid
 flowchart BT
@@ -212,6 +221,7 @@ flowchart BT
     NP["np.py"]
     DEP["dep.py"]
     ENTITY["entity.py"]
+    PHRASE["phrase.py"]
     SKEL["skel/"]
     API["api.py / hashes.py / cli.py"]
 
@@ -229,6 +239,9 @@ flowchart BT
     ENTITY --> PATHS
     ENTITY --> TOK
     ENTITY --> MORPH
+    PHRASE --> TOK
+    PHRASE --> MORPH
+    PHRASE --> DEP
     SKEL --> PATHS
     SKEL --> TOK
     SKEL --> MORPH
@@ -241,6 +254,7 @@ flowchart BT
     API --> DEP
     API --> SKEL
     API --> ENTITY
+    API --> PHRASE
 ```
 
 ---

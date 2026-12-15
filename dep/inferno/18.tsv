@@ -146,7 +146,7 @@ line	token	word	deprel	head_line	head_token
 21	5	io	nsubj	21	8
 21	6	dietro	advmod	21	8
 21	7	mi	expl	21	8
-21	8	mossi	conj	21	1
+21	8	mossi	conj	20	3
 22	1	A	case	22	3
 22	2	la	det	22	3
 22	3	man	obl	22	5
@@ -158,7 +158,7 @@ line	token	word	deprel	head_line	head_token
 23	2	tormento	conj	22	7
 23	3	e	cc	23	5
 23	4	novi	amod	23	5
-23	5	frustatori	conj	23	2
+23	5	frustatori	conj	22	7
 24	1	di	case	24	2
 24	2	che	obl	24	7
 24	3	la	det	24	5
@@ -232,7 +232,7 @@ line	token	word	deprel	head_line	head_token
 33	2	l'	det	33	4
 33	3	altra	amod	33	4
 33	4	sponda	obl	33	5
-33	5	vanno	conj	32	5
+33	5	vanno	conj	31	7
 33	6	verso	case	33	8
 33	7	'l	det	33	8
 33	8	monte	obl	33	5
@@ -667,7 +667,7 @@ line	token	word	deprel	head_line	head_token
 96	3	di	case	96	4
 96	4	Medea	nmod	96	7
 96	5	si	expl	96	6
-96	6	fa	conj	95	7
+96	6	fa	conj	94	1
 96	7	vendetta	obj	96	6
 97	1	Con	case	97	2
 97	2	lui	obl	97	4

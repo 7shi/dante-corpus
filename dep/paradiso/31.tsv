@@ -72,7 +72,7 @@ line	token	word	deprel	head_line	head_token
 11	3	foglie	obl	10	7
 11	4	e	cc	11	6
 11	5	quindi	advmod	11	6
-11	6	risaliva	conj	10	4
+11	6	risaliva	conj	2	3
 12	1	là	advmod	11	6
 12	2	dove	case	12	7
 12	3	'l	det	12	5
@@ -94,7 +94,7 @@ line	token	word	deprel	head_line	head_token
 14	5	oro	nmod	14	3
 14	6	e	cc	14	8
 14	7	l'	det	14	8
-14	8	altro	conj	14	3
+14	8	altro	conj	13	2
 14	9	tanto	advmod	14	10
 14	10	bianco	amod	14	8
 15	1	che	mark	15	7

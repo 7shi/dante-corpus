@@ -223,7 +223,7 @@ line	token	word	deprel	head_line	head_token
 33	1	ben	advmod	33	4
 33	2	avria	aux	33	4
 33	3	quivi	advmod	33	4
-33	4	conosciuta	conj	31	1
+33	4	conosciuta	conj	28	2
 33	5	l'	det	33	6
 33	6	emme	obj	33	4
 34	1	Chi	nsubj	34	2
@@ -283,10 +283,10 @@ line	token	word	deprel	head_line	head_token
 41	6	un'	det	41	7
 41	7	ombra	nsubj	41	1
 41	8	e	cc	41	9
-41	9	guardò	conj	41	1
+41	9	guardò	conj	37	2
 41	10	fiso	advmod	41	9
 42	1	poi	advmod	42	2
-42	2	gridò	conj	41	9
+42	2	gridò	conj	37	2
 42	3	forte	advmod	42	2
 42	4	Qual	det	42	5
 42	5	grazia	attr	42	7
@@ -944,7 +944,7 @@ line	token	word	deprel	head_line	head_token
 131	4	e	cc	131	7
 131	5	quest'	det	131	6
 131	6	altro	nsubj	131	7
-131	7	è	conj	131	2
+131	7	è	conj	130	2
 131	8	quell'	det	131	9
 131	9	ombra	attr	131	7
 132	1	per	case	132	2

@@ -119,7 +119,7 @@ line	token	word	deprel	head_line	head_token
 18	3	nol	obj	18	4
 18	4	vidi	conj	17	2
 18	5	né	cc	18	6
-18	6	credo	conj	18	4
+18	6	credo	conj	17	2
 18	7	che	mark	18	8
 18	8	sia	ccomp	18	6
 19	1	Se	mark	19	4
@@ -270,7 +270,7 @@ line	token	word	deprel	head_line	head_token
 39	2	retro	obl	39	3
 39	3	guarda	conj	37	4
 39	4	e	cc	39	5
-39	5	fa	conj	39	3
+39	5	fa	conj	37	4
 39	6	retroso	amod	39	7
 39	7	calle	obj	39	5
 40	1	Vedi	root	0	0
@@ -390,7 +390,7 @@ line	token	word	deprel	head_line	head_token
 57	2	un	det	57	3
 57	3	poco	advmod	57	5
 57	4	mi	iobj	57	5
-57	5	piace	conj	56	3
+57	5	piace	conj	55	2
 57	6	che	mark	57	8
 57	7	m'	obj	57	8
 57	8	ascolte	ccomp	57	5
@@ -603,7 +603,7 @@ line	token	word	deprel	head_line	head_token
 87	2	visse	conj	86	1
 87	3	e	cc	87	5
 87	4	vi	obl	87	5
-87	5	lasciò	conj	87	2
+87	5	lasciò	conj	86	1
 87	6	suo	det:poss	87	7
 87	7	corpo	obj	87	5
 87	8	vano	amod	87	7
@@ -793,7 +793,7 @@ line	token	word	deprel	head_line	head_token
 113	7	loco	obl	112	7
 114	1	ben	advmod	114	3
 114	2	lo	obj	114	3
-114	3	sai	conj	112	7
+114	3	sai	conj	112	2
 114	4	tu	nsubj	114	3
 114	5	che	mark	114	7
 114	6	la	obj	114	7
@@ -851,11 +851,11 @@ line	token	word	deprel	head_line	head_token
 122	2	spuola	conj	121	7
 122	3	e	cc	122	5
 122	4	'l	det	122	5
-122	5	fuso	conj	122	2
+122	5	fuso	conj	121	7
 122	6	e	cc	122	7
 122	7	fecersi	conj	121	5
 122	8	'ndivine	xcomp	122	7
-123	1	fecer	conj	122	7
+123	1	fecer	conj	121	5
 123	2	malie	obj	123	1
 123	3	con	case	123	4
 123	4	erbe	obl	123	1

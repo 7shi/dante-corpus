@@ -118,7 +118,7 @@ line	token	word	deprel	head_line	head_token
 19	6	pietate	conj	19	3
 20	1	in	case	20	2
 20	2	te	obl	20	7
-20	3	magnificenza	conj	19	6
+20	3	magnificenza	conj	19	3
 20	4	in	case	20	5
 20	5	te	obl	20	7
 20	6	s'	expl	20	7
@@ -668,7 +668,7 @@ line	token	word	deprel	head_line	head_token
 98	2	fissa	advmod	98	1
 98	3	immobile	conj	98	2
 98	4	e	cc	98	5
-98	5	attenta	conj	98	3
+98	5	attenta	conj	98	2
 99	1	e	cc	99	5
 99	2	sempre	advmod	99	5
 99	3	di	case	99	4
@@ -819,7 +819,7 @@ line	token	word	deprel	head_line	head_token
 119	3	e	cc	119	6
 119	4	'l	det	119	5
 119	5	terzo	nsubj	119	6
-119	6	parea	conj	119	1
+119	6	parea	conj	116	5
 119	7	foco	xcomp	119	6
 120	1	che	nsubj	120	7
 120	2	quinci	advmod	120	7
@@ -875,7 +875,7 @@ line	token	word	deprel	head_line	head_token
 126	3	te	obj	126	4
 126	4	ami	conj	124	8
 126	5	e	cc	126	6
-126	6	arridi	conj	126	4
+126	6	arridi	conj	124	8
 127	1	Quella	det	127	2
 127	2	circulazion	nsubj	131	2
 127	3	che	nsubj	128	1
@@ -961,7 +961,7 @@ line	token	word	deprel	head_line	head_token
 138	9	indova	conj	137	5
 139	1	ma	cc	139	3
 139	2	non	advmod	139	3
-139	3	eran	conj	137	2
+139	3	eran	conj	136	2
 139	4	da	case	139	5
 139	5	ciò	obl	139	3
 139	6	le	det	139	8
@@ -974,7 +974,7 @@ line	token	word	deprel	head_line	head_token
 140	5	mia	det:poss	140	6
 140	6	mente	nsubj:pass	140	8
 140	7	fu	aux:pass	140	8
-140	8	percossa	conj	139	3
+140	8	percossa	conj	136	2
 141	1	da	case	141	3
 141	2	un	det	141	3
 141	3	fulgore	obl:agent	140	8

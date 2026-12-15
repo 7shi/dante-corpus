@@ -552,11 +552,11 @@ line	token	word	deprel	head_line	head_token
 75	7	li	obj	75	8
 75	8	'mpaccia	acl:relcl	75	5
 76	1	e	cc	76	2
-76	2	videmi	conj	75	2
+76	2	videmi	conj	73	2
 76	3	e	cc	76	4
-76	4	conobbemi	conj	76	2
+76	4	conobbemi	conj	73	2
 76	5	e	cc	76	6
-76	6	chiamava	conj	76	4
+76	6	chiamava	conj	73	2
 77	1	tenendo	advcl	76	6
 77	2	li	det	77	3
 77	3	occhi	obj	77	1
@@ -930,7 +930,7 @@ line	token	word	deprel	head_line	head_token
 125	3	morì	advcl	124	5
 125	4	cotal	amod	125	5
 125	5	moneta	obj	125	6
-125	6	rende	conj	124	5
+125	6	rende	conj	124	2
 126	1	a	case	126	2
 126	2	sodisfar	xcomp	125	6
 126	3	chi	obj	126	2

@@ -49,7 +49,7 @@ line	token	word	deprel	head_line	head_token
 8	2	la	det	8	3
 8	3	ripa	nsubj	8	1
 8	4	e	cc	8	5
-8	5	parsi	conj	8	1
+8	5	parsi	conj	7	4
 8	6	la	det	8	7
 8	7	via	nsubj	8	5
 8	8	schietta	amod	8	7
@@ -311,7 +311,7 @@ line	token	word	deprel	head_line	head_token
 45	4	lungo	case	45	6
 45	5	la	det	45	6
 45	6	grotta	obl	45	7
-45	7	assiso	conj	44	2
+45	7	assiso	conj	43	2
 46	1	Allora	advmod	46	7
 46	2	più	advmod	46	7
 46	3	che	mark	46	4
@@ -323,7 +323,7 @@ line	token	word	deprel	head_line	head_token
 47	2	mi	obj	47	1
 47	3	innanzi	advmod	47	1
 47	4	e	cc	47	5
-47	5	vidi	conj	47	1
+47	5	vidi	conj	46	7
 47	6	ombre	obj	47	5
 47	7	con	case	47	8
 47	8	manti	nmod	47	6
@@ -555,7 +555,7 @@ line	token	word	deprel	head_line	head_token
 77	5	mia	det	77	6
 77	6	dimanda	obj	77	4
 78	1	ma	cc	78	2
-78	2	disse	conj	77	4
+78	2	disse	conj	76	2
 78	3	Parla	ccomp	78	2
 78	4	e	cc	78	5
 78	5	sie	conj	78	3

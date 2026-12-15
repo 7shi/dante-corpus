@@ -425,7 +425,7 @@ line	token	word	deprel	head_line	head_token
 60	7	fosser	aux	60	8
 60	8	difesi	advcl	59	7
 61	1	e	cc	61	2
-61	2	vidi	conj	58	6
+61	2	vidi	conj	55	8
 61	3	lume	obj	61	2
 61	4	in	case	61	5
 61	5	forma	obl	61	2

@@ -195,10 +195,10 @@ line	token	word	deprel	head_line	head_token
 27	2	in	case	27	4
 27	3	una	det	27	4
 27	4	persona	obl	27	5
-27	5	essa	conj	26	3
+27	5	essa	conj	25	5
 27	6	e	cc	27	8
 27	7	l'	det	27	8
-27	8	umana	conj	27	5
+27	8	umana	conj	25	5
 28	1	Compié	root	0	0
 28	2	'l	det	28	3
 28	3	cantare	nsubj	28	1
@@ -904,9 +904,9 @@ line	token	word	deprel	head_line	head_token
 125	1	Parmenide	appos	124	8
 125	2	Melisso	conj	125	1
 125	3	e	cc	125	4
-125	4	Brisso	conj	125	2
+125	4	Brisso	conj	125	1
 125	5	e	cc	125	6
-125	6	molti	conj	125	4
+125	6	molti	conj	125	1
 126	1	li	det	126	2
 126	2	quali	nsubj	126	3
 126	3	andaro	acl:relcl	125	6
@@ -921,7 +921,7 @@ line	token	word	deprel	head_line	head_token
 127	5	Arrio	conj	127	3
 127	6	e	cc	127	8
 127	7	quelli	det	127	8
-127	8	stolti	conj	127	5
+127	8	stolti	conj	127	3
 128	1	che	nsubj	128	2
 128	2	furon	acl:relcl	127	8
 128	3	come	case	128	4

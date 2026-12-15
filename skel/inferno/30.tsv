@@ -282,7 +282,7 @@ line	token	word	role	arg_line	arg_token
 97	7	accusò	obj	97	8
 98	3	è	subj	98	2
 98	3	è	attr	98	6
-99	4	gittan	subj	97	2
+99	4	gittan	subj	0	0
 99	4	gittan	obj	99	6
 99	4	gittan	obl:per	99	2
 100	8	recò	subj	100	6

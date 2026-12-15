@@ -413,7 +413,7 @@ line	token	word	deprel	head_line	head_token
 59	6	pargoletta	conj	59	4
 60	1	o	cc	60	3
 60	2	altra	amod	60	3
-60	3	novità	conj	59	6
+60	3	novità	conj	59	4
 60	4	con	case	60	7
 60	5	sì	advmod	60	6
 60	6	breve	amod	60	7
@@ -438,7 +438,7 @@ line	token	word	deprel	head_line	head_token
 63	4	indarno	advmod	63	3
 63	5	o	cc	63	7
 63	6	si	expl	63	7
-63	7	saetta	conj	63	3
+63	7	saetta	conj	61	6
 64	1	Quali	amod	64	2
 64	2	fanciulli	nsubj	65	6
 64	3	vergognando	advcl	65	6
@@ -704,7 +704,7 @@ line	token	word	deprel	head_line	head_token
 101	3	testa	obj	101	1
 101	4	e	cc	101	6
 101	5	mi	obj	101	6
-101	6	sommerse	conj	101	1
+101	6	sommerse	conj	100	7
 102	1	ove	advmod	102	2
 102	2	convenne	advcl	101	6
 102	3	ch'	mark	102	7
@@ -732,7 +732,7 @@ line	token	word	deprel	head_line	head_token
 105	3	del	case	105	4
 105	4	braccio	obl	105	6
 105	5	mi	obj	105	6
-105	6	coperse	conj	103	7
+105	6	coperse	conj	103	3
 106	1	Noi	nsubj	106	4
 106	2	siam	cop	106	4
 106	3	qui	advmod	106	4

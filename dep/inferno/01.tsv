@@ -33,7 +33,7 @@ line	token	word	deprel	head_line	head_token
 5	4	e	cc	5	5
 5	5	aspra	conj	5	3
 5	6	e	cc	5	7
-5	7	forte	conj	5	5
+5	7	forte	conj	5	3
 6	1	che	nsubj	6	4
 6	2	nel	case	6	3
 6	3	pensier	obl	6	4
@@ -485,7 +485,7 @@ line	token	word	deprel	head_line	head_token
 66	5	od	cc	66	6
 66	6	ombra	conj	66	1
 66	7	od	cc	66	8
-66	8	omo	conj	66	6
+66	8	omo	conj	66	1
 66	9	certo	amod	66	8
 67	1	Rispuosemi	root	0	0
 67	2	Non	advmod	67	3
@@ -757,9 +757,9 @@ line	token	word	deprel	head_line	head_token
 103	6	peltro	conj	103	4
 104	1	ma	cc	104	2
 104	2	sapïenza	conj	103	4
-104	3	amore	conj	104	2
+104	3	amore	conj	103	4
 104	4	e	cc	104	5
-104	5	virtute	conj	104	3
+104	5	virtute	conj	103	4
 105	1	e	cc	105	4
 105	2	sua	det:poss	105	3
 105	3	nazion	nsubj	105	4
@@ -782,9 +782,9 @@ line	token	word	deprel	head_line	head_token
 107	6	Cammilla	nsubj	107	3
 108	1	Eurialo	conj	107	6
 108	2	e	cc	108	3
-108	3	Turno	conj	108	1
+108	3	Turno	conj	107	6
 108	4	e	cc	108	5
-108	5	Niso	conj	108	3
+108	5	Niso	conj	107	6
 108	6	di	case	108	7
 108	7	ferute	obl	107	3
 109	1	Questi	nsubj	109	3
@@ -825,7 +825,7 @@ line	token	word	deprel	head_line	head_token
 113	8	tua	amod	113	9
 113	9	guida	attr	113	7
 114	1	e	cc	114	2
-114	2	trarrotti	conj	113	7
+114	2	trarrotti	conj	113	4
 114	3	di	case	114	4
 114	4	qui	obl	114	2
 114	5	per	case	114	6
@@ -849,7 +849,7 @@ line	token	word	deprel	head_line	head_token
 117	6	ciascun	appos	117	1
 117	7	grida	acl:relcl	116	4
 118	1	e	cc	118	2
-118	2	vederai	conj	116	1
+118	2	vederai	conj	115	2
 118	3	color	obj	118	2
 118	4	che	nsubj	118	5
 118	5	son	acl:relcl	118	3

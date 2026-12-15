@@ -61,16 +61,16 @@ line	token	word	deprel	head_line	head_token
 10	6	nome	obj	10	5
 10	7	Learco	appos	10	6
 11	1	e	cc	11	2
-11	2	rotollo	conj	9	3
+11	2	rotollo	conj	7	1
 11	3	e	cc	11	4
-11	4	percosselo	conj	11	2
+11	4	percosselo	conj	7	1
 11	5	ad	case	11	7
 11	6	un	det	11	7
 11	7	sasso	obl	11	4
 12	1	e	cc	12	4
 12	2	quella	nsubj	12	4
 12	3	s'	obj	12	4
-12	4	annegò	conj	11	4
+12	4	annegò	conj	7	1
 12	5	con	case	12	8
 12	6	l'	det	12	8
 12	7	altro	amod	12	8
@@ -548,7 +548,7 @@ line	token	word	deprel	head_line	head_token
 77	6	o	cc	77	9
 77	7	di	case	77	9
 77	8	lor	det:poss	77	9
-77	9	frate	conj	77	5
+77	9	frate	conj	77	2
 78	1	per	case	78	2
 78	2	Fonte	obl	78	5
 78	3	Branda	nmod	78	2
@@ -887,7 +887,7 @@ line	token	word	deprel	head_line	head_token
 122	5	lingua	conj	121	6
 122	6	e	cc	122	8
 122	7	l'	det	122	8
-122	8	acqua	conj	122	5
+122	8	acqua	conj	121	6
 122	9	marcia	amod	122	8
 123	1	che	nsubj	123	10
 123	2	'l	det	123	3
@@ -1028,7 +1028,7 @@ line	token	word	deprel	head_line	head_token
 141	3	e	cc	141	6
 141	4	nol	obj	141	7
 141	5	mi	obj	141	6
-141	6	credea	conj	140	5
+141	6	credea	conj	140	2
 141	7	fare	xcomp	141	6
 142	1	Maggior	amod	142	2
 142	2	difetto	nsubj	142	5

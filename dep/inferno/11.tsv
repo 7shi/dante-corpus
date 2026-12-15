@@ -198,7 +198,7 @@ line	token	word	deprel	head_line	head_token
 27	4	più	advmod	27	7
 27	5	dolor	nsubj	27	7
 27	6	li	obj	27	7
-27	7	assale	conj	26	7
+27	7	assale	conj	26	2
 28	1	Di	case	28	2
 28	2	vïolenti	obl	28	6
 28	3	il	det	28	5
@@ -258,9 +258,9 @@ line	token	word	deprel	head_line	head_token
 35	7	suo	det:poss	35	8
 35	8	avere	obl	35	4
 36	1	ruine	conj	34	1
-36	2	incendi	conj	36	1
+36	2	incendi	conj	34	1
 36	3	e	cc	36	4
-36	4	tollette	conj	36	1
+36	4	tollette	conj	34	1
 36	5	dannose	amod	36	4
 37	1	onde	mark	38	5
 37	2	omicide	obj	38	5
@@ -271,7 +271,7 @@ line	token	word	deprel	head_line	head_token
 37	7	fiere	acl:relcl	37	4
 38	1	guastatori	conj	37	2
 38	2	e	cc	38	3
-38	3	predon	conj	38	1
+38	3	predon	conj	37	2
 38	4	tutti	appos	37	2
 38	5	tormenta	advcl	35	4
 39	1	lo	det	39	2
@@ -429,7 +429,7 @@ line	token	word	deprel	head_line	head_token
 62	1	che	obj	62	2
 62	2	fa	acl:relcl	61	6
 62	3	natura	nsubj	62	2
-62	4	e	conj	62	5
+62	4	e	conj	61	6
 62	5	quel	conj	61	6
 62	6	ch'	nsubj:pass	62	7
 62	7	è	aux:pass	62	9
@@ -583,7 +583,7 @@ line	token	word	deprel	head_line	head_token
 82	3	e	cc	82	2
 82	4	la	det	83	1
 82	5	matta	amod	83	1
-83	1	bestialitade	conj	82	2
+83	1	bestialitade	conj	82	1
 83	2	e	cc	84	3
 83	3	come	advmod	84	3
 83	4	incontenenza	nsubj	84	3
@@ -593,7 +593,7 @@ line	token	word	deprel	head_line	head_token
 84	4	e	cc	84	7
 84	5	men	advmod	84	7
 84	6	biasimo	obj	84	7
-84	7	accatta	conj	84	3
+84	7	accatta	conj	79	3
 85	1	Se	mark	85	3
 85	2	tu	nsubj	85	3
 85	3	riguardi	advcl	88	2
@@ -815,4 +815,4 @@ line	token	word	deprel	head_line	head_token
 115	5	là	advmod	115	8
 115	6	oltra	advmod	115	8
 115	7	si	expl	115	8
-115	8	dismonta	conj	114	8
+115	8	dismonta	conj	113	4

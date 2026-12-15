@@ -347,13 +347,13 @@ line	token	word	deprel	head_line	head_token
 47	6	e	cc	47	9
 47	7	'l	det	47	8
 47	8	gelo	nsubj	47	9
-47	9	strinse	conj	44	7
+47	9	strinse	conj	44	1
 48	1	le	det	48	2
 48	2	lagrime	obj	47	9
 48	3	tra	case	48	4
 48	4	essi	obl	47	9
 48	5	e	cc	48	6
-48	6	riserrolli	conj	47	9
+48	6	riserrolli	conj	44	1
 49	1	Con	case	49	2
 49	2	legno	obl	49	7
 49	3	legno	amod	49	4
@@ -484,7 +484,7 @@ line	token	word	deprel	head_line	head_token
 66	2	tosco	advcl	66	5
 66	3	se'	nsubj	66	2
 66	4	ben	advmod	66	5
-66	5	sai	conj	65	3
+66	5	sai	conj	59	5
 66	6	omai	advmod	66	5
 66	7	chi	nsubj	66	8
 66	8	fu	ccomp	66	5
@@ -738,7 +738,7 @@ line	token	word	deprel	head_line	head_token
 101	5	io	nsubj	101	6
 101	6	sia	ccomp	101	3
 101	7	né	cc	101	8
-101	8	mosterrolti	conj	101	3
+101	8	mosterrolti	conj	100	8
 102	1	se	mark	102	8
 102	2	mille	nummod	102	3
 102	3	fiate	obl	102	8
@@ -953,7 +953,7 @@ line	token	word	deprel	head_line	head_token
 130	2	altrimenti	advmod	130	5
 130	3	Tidëo	nsubj	130	5
 130	4	si	expl	130	5
-130	5	rose	conj	128	9
+130	5	rose	conj	125	3
 131	1	le	det	131	2
 131	2	tempie	obj	130	5
 131	3	a	case	131	4

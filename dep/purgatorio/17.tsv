@@ -269,7 +269,7 @@ line	token	word	deprel	head_line	head_token
 38	4	perduta	conj	37	1
 38	5	Io	nsubj	38	7
 38	6	son	cop	38	7
-38	7	essa	conj	38	4
+38	7	essa	conj	37	1
 38	8	che	nsubj	38	9
 38	9	lutto	acl:relcl	38	7
 39	1	madre	vocative	38	9
@@ -482,7 +482,7 @@ line	token	word	deprel	head_line	head_token
 66	6	primo	amod	66	7
 66	7	grado	obl	66	8
 66	8	fui	advcl	67	1
-67	1	senti'	conj	65	1
+67	1	senti'	conj	64	2
 67	2	mi	expl	67	1
 67	3	presso	case	67	6
 67	4	quasi	advmod	67	6
@@ -585,7 +585,7 @@ line	token	word	deprel	head_line	head_token
 81	5	maestro	obl	81	3
 81	6	mio	det:poss	81	5
 81	7	e	cc	81	8
-81	8	dissi	conj	81	3
+81	8	dissi	conj	79	3
 82	1	Dolce	amod	82	3
 82	2	mio	det:poss	82	3
 82	3	padre	vocative	81	8
@@ -688,7 +688,7 @@ line	token	word	deprel	head_line	head_token
 96	3	troppo	conj	95	8
 96	4	o	cc	96	6
 96	5	per	case	96	6
-96	6	poco	conj	96	3
+96	6	poco	conj	95	8
 96	7	di	case	96	8
 96	8	vigore	nmod	96	6
 97	1	Mentre	mark	97	8
@@ -870,7 +870,7 @@ line	token	word	deprel	head_line	head_token
 120	7	contrario	obj	120	8
 120	8	ama	advcl	120	3
 121	1	ed	cc	121	2
-121	2	è	conj	118	1
+121	2	è	conj	115	1
 121	3	chi	nsubj	121	2
 121	4	per	case	121	5
 121	5	ingiuria	obl	121	8
@@ -887,7 +887,7 @@ line	token	word	deprel	head_line	head_token
 122	8	ghiotto	xcomp	122	4
 123	1	e	cc	123	3
 123	2	tal	nsubj	123	3
-123	3	convien	conj	121	2
+123	3	convien	conj	115	1
 123	4	che	mark	123	8
 123	5	'l	det	123	6
 123	6	male	obj	123	8
@@ -970,7 +970,7 @@ line	token	word	deprel	head_line	head_token
 134	2	è	conj	133	3
 134	3	felicità	nsubj	134	2
 134	4	non	advmod	134	5
-134	5	è	conj	134	2
+134	5	è	conj	133	3
 134	6	la	det	135	1
 134	7	buona	amod	135	1
 135	1	essenza	nsubj	134	5

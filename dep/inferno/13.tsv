@@ -230,7 +230,7 @@ line	token	word	deprel	head_line	head_token
 33	2	'l	det	33	3
 33	3	tronco	nsubj	33	5
 33	4	suo	det:poss	33	3
-33	5	gridò	conj	32	2
+33	5	gridò	conj	31	2
 33	6	Perché	advmod	33	8
 33	7	mi	obj	33	8
 33	8	schiante	ccomp	33	5
@@ -263,7 +263,7 @@ line	token	word	deprel	head_line	head_token
 37	6	fatti	conj	37	2
 37	7	sterpi	attr	37	6
 38	1	ben	advmod	38	2
-38	2	dovrebb'	conj	37	6
+38	2	dovrebb'	conj	37	2
 38	3	esser	xcomp	38	2
 38	4	la	det	38	6
 38	5	tua	det:poss	38	6
@@ -581,7 +581,7 @@ line	token	word	deprel	head_line	head_token
 81	1	ma	cc	81	2
 81	2	parla	conj	80	7
 81	3	e	cc	81	4
-81	4	chiedi	conj	81	2
+81	4	chiedi	conj	80	7
 81	5	a	case	81	6
 81	6	lui	obl	81	4
 81	7	se	mark	81	10

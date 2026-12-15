@@ -63,6 +63,12 @@ To keep `dante-corpus` reproducible and strictly text-grounded, open-ended seman
 
 ---
 
+## Future Direction: Bracket Anomaly Census (Concept)
+
+Phrase bracketing is the structural coherence check of the layer stack ([`ARCHITECTURE.md`](ARCHITECTURE.md) §3.5). Its next step is a census of bracket anomalies (label depth, split kinds, boundary-crossing splits), driven toward zero like the layer gates, with each finding fixed as a pattern in the owning layer's `CORRECTIONS.md`. Splits that hyperbaton explains are the poem's own word order and stay out of the count; how well the census tells them apart mechanically decides how far it reaches.
+
+---
+
 ## Future Direction: Downstream Verification Loop (Concept)
 
 The layer `--check` gates prove format and cross-layer consistency, not correctness: a row can be well-formed and consistent with every other layer and still be wrong (relative `cui` filed as a plain `pronoun` passed all gates until a per-lemma survey found it; [`morph/CORRECTIONS.md`](morph/CORRECTIONS.md) pattern 14). Correctness needs a reading of the analysis as meaning.

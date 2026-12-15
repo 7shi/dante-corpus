@@ -325,7 +325,7 @@ line	token	word	deprel	head_line	head_token
 46	5	Rinoardo	conj	46	3
 47	1	e	cc	47	3
 47	2	'l	det	47	3
-47	3	duca	conj	46	5
+47	3	duca	conj	46	3
 47	4	Gottifredi	appos	47	3
 47	5	la	det	47	7
 47	6	mia	det	47	7
@@ -334,7 +334,7 @@ line	token	word	deprel	head_line	head_token
 48	2	quella	det	48	3
 48	3	croce	obl	46	2
 48	4	e	cc	48	5
-48	5	Ruberto	conj	47	3
+48	5	Ruberto	conj	46	3
 48	6	Guiscardo	appos	48	5
 49	1	Indi	advmod	50	1
 49	2	tra	case	49	5
@@ -544,7 +544,7 @@ line	token	word	deprel	head_line	head_token
 78	3	or	advmod	78	4
 78	4	I	conj	78	2
 78	5	or	advmod	78	6
-78	6	L	conj	78	4
+78	6	L	conj	78	2
 78	7	in	case	78	9
 78	8	sue	det:poss	78	9
 78	9	figure	obl	77	4
@@ -566,7 +566,7 @@ line	token	word	deprel	head_line	head_token
 81	3	s'	obj	81	4
 81	4	arrestavano	conj	79	6
 81	5	e	cc	81	6
-81	6	taciensi	conj	81	4
+81	6	taciensi	conj	79	6
 82	1	O	mark	82	3
 82	2	diva	amod	82	3
 82	3	Pegasëa	vocative	85	1
@@ -758,7 +758,7 @@ line	token	word	deprel	head_line	head_token
 110	5	da	case	110	6
 110	6	lui	obl	110	8
 110	7	si	expl	110	8
-110	8	rammenta	conj	110	3
+110	8	rammenta	conj	109	6
 111	1	quella	det	111	2
 111	2	virtù	nsubj	110	8
 111	3	ch'	nsubj	111	4

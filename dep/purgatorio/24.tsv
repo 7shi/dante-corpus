@@ -36,7 +36,7 @@ line	token	word	deprel	head_line	head_token
 5	5	li	det	5	6
 5	6	occhi	nmod	5	3
 5	7	ammirazione	obj	6	1
-6	1	traean	conj	2	4
+6	1	traean	conj	2	1
 6	2	di	case	6	3
 6	3	me	obl	6	1
 6	4	di	case	6	6
@@ -163,9 +163,9 @@ line	token	word	deprel	head_line	head_token
 22	8	braccia	obl	22	1
 23	1	dal	case	23	2
 23	2	Torso	obl	23	3
-23	3	fu	conj	22	1
+23	3	fu	conj	19	6
 23	4	e	cc	23	5
-23	5	purga	conj	23	3
+23	5	purga	conj	19	6
 23	6	per	case	23	7
 23	7	digiuno	obl	23	5
 24	1	l'	det	24	2
@@ -489,7 +489,7 @@ line	token	word	deprel	head_line	head_token
 66	4	a	case	66	5
 66	5	fretta	obl	66	2
 66	6	e	cc	66	7
-66	7	vanno	conj	66	2
+66	7	vanno	conj	65	5
 66	8	in	case	66	9
 66	9	filo	obl	66	7
 67	1	così	advmod	68	4
@@ -827,13 +827,13 @@ line	token	word	deprel	head_line	head_token
 110	6	la	det	110	7
 110	7	voglia	nsubj	110	4
 110	8	acuta	xcomp	110	4
-111	1	tien	conj	109	7
+111	1	tien	conj	109	2
 111	2	alto	xcomp	111	1
 111	3	lor	det:poss	111	4
 111	4	disio	obj	111	1
 111	5	e	cc	111	7
 111	6	nol	obj	111	7
-111	7	nasconde	conj	111	1
+111	7	nasconde	conj	109	2
 112	1	Poi	advmod	112	3
 112	2	si	expl	112	3
 112	3	partì	root	0	0

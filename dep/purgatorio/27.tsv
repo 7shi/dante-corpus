@@ -230,8 +230,8 @@ line	token	word	deprel	head_line	head_token
 32	2	in	case	32	3
 32	3	qua	obl	32	1
 32	4	e	cc	32	5
-32	5	vieni	conj	32	1
-32	6	entra	conj	32	5
+32	5	vieni	conj	31	1
+32	6	entra	conj	31	1
 32	7	sicuro	advmod	32	6
 33	1	E	cc	33	4
 33	2	io	nsubj	33	4
@@ -751,7 +751,7 @@ line	token	word	deprel	head_line	head_token
 105	2	suo	det:poss	105	3
 105	3	miraglio	obl	104	8
 105	4	e	cc	105	5
-105	5	siede	conj	104	8
+105	5	siede	conj	103	8
 105	6	tutto	det	105	7
 105	7	giorno	obl	105	5
 106	1	Ell'	nsubj	106	2

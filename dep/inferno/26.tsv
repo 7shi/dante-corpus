@@ -113,7 +113,7 @@ line	token	word	deprel	head_line	head_token
 15	3	duca	nsubj	15	1
 15	4	mio	amod	15	3
 15	5	e	cc	15	6
-15	6	trasse	conj	15	1
+15	6	trasse	conj	13	3
 15	7	mee	obj	15	6
 16	1	e	cc	18	8
 16	2	proseguendo	advcl	18	8
@@ -157,7 +157,7 @@ line	token	word	deprel	head_line	head_token
 21	2	più	advmod	21	5
 21	3	lo	det	21	4
 21	4	'ngegno	obj	21	5
-21	5	affreno	conj	19	7
+21	5	affreno	conj	19	3
 21	6	ch'	mark	21	9
 21	7	i'	nsubj	21	9
 21	8	non	advmod	21	9
@@ -385,7 +385,7 @@ line	token	word	deprel	head_line	head_token
 51	3	fosse	ccomp	50	9
 51	4	e	cc	51	6
 51	5	già	advmod	51	6
-51	6	voleva	conj	50	9
+51	6	voleva	conj	50	4
 51	7	dirti	xcomp	51	6
 52	1	chi	nsubj	52	2
 52	2	è	ccomp	51	7
@@ -438,7 +438,7 @@ line	token	word	deprel	head_line	head_token
 58	5	lor	det:poss	58	6
 58	6	fiamma	obl	58	8
 58	7	si	expl	58	8
-58	8	geme	conj	57	4
+58	8	geme	conj	55	7
 59	1	l'	det	59	2
 59	2	agguato	nsubj	58	8
 59	3	del	case	59	4
@@ -770,19 +770,19 @@ line	token	word	deprel	head_line	head_token
 103	7	vidi	root	0	0
 103	8	infin	advmod	103	7
 103	9	la	det	103	10
-103	10	Spagna	conj	103	6
+103	10	Spagna	conj	103	3
 104	1	fin	advmod	104	2
 104	2	nel	case	104	3
 104	3	Morrocco	obl	103	7
 104	4	e	cc	104	6
 104	5	l'	det	104	6
-104	6	isola	conj	103	10
+104	6	isola	conj	103	3
 104	7	d'	case	104	9
 104	8	i	det	104	9
 104	9	Sardi	nmod	104	6
 105	1	e	cc	105	3
 105	2	l'	det	105	3
-105	3	altre	conj	104	6
+105	3	altre	conj	103	3
 105	4	che	obj	105	8
 105	5	quel	det	105	6
 105	6	mare	nsubj	105	8
@@ -829,7 +829,7 @@ line	token	word	deprel	head_line	head_token
 111	4	già	advmod	111	7
 111	5	m'	obj	111	7
 111	6	avea	aux	111	7
-111	7	lasciata	conj	110	6
+111	7	lasciata	conj	106	5
 111	8	Setta	nsubj	111	7
 112	1	O	mark	112	2
 112	2	frati	vocative	112	3
@@ -1031,7 +1031,7 @@ line	token	word	deprel	head_line	head_token
 141	1	e	cc	141	4
 141	2	la	det	141	3
 141	3	prora	nsubj	141	4
-141	4	ire	conj	140	4
+141	4	ire	conj	139	5
 141	5	in	case	141	6
 141	6	giù	obl	141	4
 141	7	com'	mark	141	9

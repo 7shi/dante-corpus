@@ -259,7 +259,7 @@ line	token	word	deprel	head_line	head_token
 37	5	sanza	case	37	6
 37	6	ritorno	obl	37	3
 38	1	altre	nsubj	38	2
-38	2	rivolgon	conj	37	3
+38	2	rivolgon	conj	36	2
 38	3	sé	obj	38	2
 38	4	onde	obl	38	6
 38	5	son	aux	38	6
@@ -267,7 +267,7 @@ line	token	word	deprel	head_line	head_token
 39	1	e	cc	39	4
 39	2	altre	nsubj	39	4
 39	3	roteando	advcl	39	4
-39	4	fan	conj	38	2
+39	4	fan	conj	36	2
 39	5	soggiorno	obj	39	4
 40	1	tal	det	40	2
 40	2	modo	obl	40	3
@@ -1005,7 +1005,7 @@ line	token	word	deprel	head_line	head_token
 142	1	né	cc	142	4
 142	2	io	nsubj	142	4
 142	3	lo	obj	142	4
-142	4	'ntesi	conj	140	2
+142	4	'ntesi	conj	139	4
 142	5	sì	mark	142	7
 142	6	mi	obj	142	7
 142	7	vinse	advcl	142	4

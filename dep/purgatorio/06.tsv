@@ -29,20 +29,20 @@ line	token	word	deprel	head_line	head_token
 4	8	la	det	4	9
 4	9	gente	nsubj	4	6
 5	1	qual	nsubj	5	2
-5	2	va	conj	4	6
+5	2	va	conj	2	5
 5	3	dinanzi	advmod	5	2
 5	4	e	cc	5	9
 5	5	qual	nsubj	5	9
 5	6	di	case	5	7
 5	7	dietro	obl	5	9
 5	8	il	obj	5	9
-5	9	prende	conj	5	2
+5	9	prende	conj	2	5
 6	1	e	cc	6	6
 6	2	qual	nsubj	6	6
 6	3	dallato	obl	6	6
 6	4	li	obj	6	6
 6	5	si	expl	6	6
-6	6	reca	conj	5	9
+6	6	reca	conj	2	5
 6	7	a	case	6	8
 6	8	mente	obl	6	6
 7	1	el	nsubj	7	4
@@ -53,7 +53,7 @@ line	token	word	deprel	head_line	head_token
 7	6	questo	obj	7	9
 7	7	e	cc	7	8
 7	8	quello	conj	7	6
-7	9	intende	conj	7	4
+7	9	intende	conj	2	5
 8	1	a	case	8	2
 8	2	cui	iobj	8	3
 8	3	porge	advcl	8	8
@@ -61,7 +61,7 @@ line	token	word	deprel	head_line	head_token
 8	5	man	obj	8	3
 8	6	più	advmod	8	8
 8	7	non	advmod	8	8
-8	8	fa	conj	7	9
+8	8	fa	conj	2	5
 8	9	pressa	obj	8	8
 9	1	e	cc	9	7
 9	2	così	advmod	9	7
@@ -69,7 +69,7 @@ line	token	word	deprel	head_line	head_token
 9	4	la	det	9	5
 9	5	calca	obl	9	7
 9	6	si	obj	9	7
-9	7	difende	conj	8	8
+9	7	difende	conj	2	5
 10	1	Tal	root	0	0
 10	2	era	cop	10	1
 10	3	io	nsubj	10	1
@@ -164,7 +164,7 @@ line	token	word	deprel	head_line	head_token
 22	5	dico	conj	19	1
 22	6	e	cc	22	8
 22	7	qui	advmod	22	8
-22	8	proveggia	conj	22	5
+22	8	proveggia	conj	19	1
 23	1	mentr'	mark	23	2
 23	2	è	advcl	22	8
 23	3	di	case	23	4
@@ -230,7 +230,7 @@ line	token	word	deprel	head_line	head_token
 31	5	pur	advmod	31	4
 31	6	di	case	31	7
 31	7	questo	obl	31	4
-32	1	sarebbe	conj	31	4
+32	1	sarebbe	conj	28	4
 32	2	dunque	advmod	32	1
 32	3	loro	det:poss	32	4
 32	4	speme	nsubj	32	1
@@ -238,7 +238,7 @@ line	token	word	deprel	head_line	head_token
 33	1	o	cc	33	4
 33	2	non	advmod	33	4
 33	3	m'	iobj	33	4
-33	4	è	conj	32	1
+33	4	è	conj	28	4
 33	5	'l	det	33	6
 33	6	detto	nsubj	33	4
 33	7	tuo	amod	33	6
@@ -343,7 +343,7 @@ line	token	word	deprel	head_line	head_token
 46	8	Beatrice	obl	46	6
 47	1	tu	nsubj	47	3
 47	2	la	obj	47	3
-47	3	vedrai	conj	46	6
+47	3	vedrai	conj	46	2
 47	4	di	case	47	5
 47	5	sopra	obl	47	3
 47	6	in	case	47	9
@@ -462,7 +462,7 @@ line	token	word	deprel	head_line	head_token
 63	6	occhi	nmod	63	3
 63	7	onesta	conj	62	4
 63	8	e	cc	63	9
-63	9	tarda	conj	63	7
+63	9	tarda	conj	62	4
 64	1	Ella	nsubj	64	4
 64	2	non	advmod	64	4
 64	3	ci	iobj	64	4
@@ -510,12 +510,12 @@ line	token	word	deprel	head_line	head_token
 70	7	la	det	70	8
 70	8	vita	conj	70	4
 71	1	ci	obj	71	2
-71	2	'nchiese	conj	69	4
+71	2	'nchiese	conj	67	4
 71	3	e	cc	71	7
 71	4	'l	det	71	6
 71	5	dolce	amod	71	6
 71	6	duca	nsubj	71	7
-71	7	incominciava	conj	71	2
+71	7	incominciava	conj	67	4
 72	1	Mantüa	obj	71	7
 72	2	e	cc	73	1
 72	3	l'	det	72	4
@@ -524,7 +524,7 @@ line	token	word	deprel	head_line	head_token
 72	6	in	case	72	7
 72	7	sé	obl	72	8
 72	8	romita	amod	72	4
-73	1	surse	conj	71	7
+73	1	surse	conj	67	4
 73	2	ver'	case	73	3
 73	3	lui	obl	73	1
 73	4	del	case	73	5
@@ -547,7 +547,7 @@ line	token	word	deprel	head_line	head_token
 75	7	un	nsubj	75	10
 75	8	l'	det	75	9
 75	9	altro	obj	75	10
-75	10	abbracciava	conj	73	1
+75	10	abbracciava	conj	67	4
 76	1	Ahi	vocative	76	3
 76	2	serva	amod	76	3
 76	3	Italia	root	0	0
@@ -605,7 +605,7 @@ line	token	word	deprel	head_line	head_token
 83	7	l'	det	83	8
 83	8	altro	conj	83	6
 83	9	si	expl	83	10
-83	10	rode	conj	82	6
+83	10	rode	conj	79	4
 84	1	di	case	84	2
 84	2	quei	obl	83	10
 84	3	ch'	obj	84	9
@@ -970,7 +970,7 @@ line	token	word	deprel	head_line	head_token
 135	1	sanza	case	135	2
 135	2	chiamare	obl	134	6
 135	3	e	cc	135	4
-135	4	grida	conj	134	6
+135	4	grida	conj	133	2
 135	5	I'	nsubj	135	7
 135	6	mi	obj	135	7
 135	7	sobbarco	ccomp	135	4
@@ -991,7 +991,7 @@ line	token	word	deprel	head_line	head_token
 137	6	e	cc	137	9
 137	7	tu	nsubj	137	9
 137	8	con	case	137	9
-137	9	senno	conj	137	5
+137	9	senno	conj	137	2
 138	1	S'	mark	138	3
 138	2	io	nsubj	138	3
 138	3	dico	advcl	138	9

@@ -652,9 +652,9 @@ line	token	word	deprel	head_line	head_token
 95	6	di	case	95	7
 95	7	corona	nmod	95	5
 96	1	e	cc	96	2
-96	2	cinsela	conj	94	5
+96	2	cinsela	conj	89	7
 96	3	e	cc	96	4
-96	4	girossi	conj	96	2
+96	4	girossi	conj	89	7
 96	5	intorno	case	96	7
 96	6	ad	case	96	7
 96	7	ella	obl	96	4

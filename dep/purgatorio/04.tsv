@@ -92,7 +92,7 @@ line	token	word	deprel	head_line	head_token
 12	5	e	cc	12	8
 12	6	quella	nsubj	12	8
 12	7	è	cop	12	8
-12	8	sciolta	conj	12	4
+12	8	sciolta	conj	10	5
 13	1	Di	case	13	2
 13	2	ciò	obl	13	3
 13	3	ebb'	root	0	0
@@ -405,7 +405,7 @@ line	token	word	deprel	head_line	head_token
 56	4	al	case	56	5
 56	5	sole	obl	56	3
 56	6	e	cc	56	7
-56	7	ammirava	conj	56	3
+56	7	ammirava	conj	55	4
 57	1	che	mark	57	6
 57	2	da	case	57	3
 57	3	sinistra	obl	57	6
@@ -853,7 +853,7 @@ line	token	word	deprel	head_line	head_token
 118	3	lui	obl	118	5
 118	4	fu'	aux	118	5
 118	5	giunto	advcl	118	6
-118	6	alzò	conj	117	3
+118	6	alzò	conj	115	1
 118	7	la	det	118	8
 118	8	testa	obj	118	6
 118	9	a	case	118	10
@@ -914,7 +914,7 @@ line	token	word	deprel	head_line	head_token
 126	5	usato	amod	126	4
 126	6	t'	obj	126	8
 126	7	ha'	aux	126	8
-126	8	ripriso	conj	125	3
+126	8	ripriso	conj	124	7
 127	1	Ed	cc	127	2
 127	2	elli	parataxis	127	9
 127	3	O	mark	127	4

@@ -3501,7 +3501,8 @@ def test_classify_divergence_rule_ed_requires_the_host_to_be_the_marker():
 
 def _sibling_subject_fixture(sibling_has_subject=True):
     """"Concreato fu **ordine** … **pura potenza** tenne la parte ima; / nel mezzo **strinse**"
-    (paradiso 29:31-35): a nearer conjunct has already supplied the coordination's subject."""
+    (paradiso 29:31-35, with strinse's own subject `potenza` removed): a nearer conjunct has
+    its own subject."""
     dep_rows = {
         1: [dep.DepRow(line=1, token=1, word="Concreato", deprel="root",
                        head_line=0, head_token=0),
@@ -3524,13 +3525,23 @@ def _sibling_subject_fixture(sibling_has_subject=True):
     return dep_rows, morph_rows
 
 
-def test_derive_unit_rule_ef_stops_at_a_sibling_that_supplied_a_subject():
+def test_derive_unit_rule_ef_inherits_from_the_nearest_earlier_conjunct():
+    # Every conjunct attaches to the first (dep/CORRECTIONS.md pattern 15), so the nearer
+    # sibling, not the first conjunct, is the donor, as the head was in a chained coordination.
     dep_rows, morph_rows = _sibling_subject_fixture()
     derived = skel.derive_unit([1, 2, 3], dep_rows, morph_rows)
     subjects = {(r.arg_line, r.arg_token) for r in derived[3] if r.role == "subj"}
+    assert subjects == {(2, 2)}
+
+
+def test_derive_unit_rule_ef_stops_at_a_subordinated_sibling():
+    dep_rows, morph_rows = _sibling_subject_fixture(sibling_has_subject=False)
+    dep_rows[2].append(dep.DepRow(line=2, token=2, word="che", deprel="mark",
+                                  head_line=2, head_token=1))
+    morph_rows[2].append(morph.MorphRow(word="che", pos="conjunction"))
+    derived = skel.derive_unit([1, 2, 3], dep_rows, morph_rows)
+    subjects = {(r.arg_line, r.arg_token) for r in derived[3] if r.role == "subj"}
     assert (1, 2) not in subjects
-    # It is a refusal, not a re-assignment: the slot goes to pro-drop for the authority model.
-    assert subjects == {(0, 0)}
 
 
 def test_derive_unit_rule_ef_still_inherits_across_a_subjectless_sibling():

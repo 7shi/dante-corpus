@@ -155,7 +155,7 @@ line	token	word	deprel	head_line	head_token
 23	5	raccolta	advmod	23	3
 24	1	e	cc	24	3
 24	2	altra	nsubj	24	3
-24	3	andava	conj	23	3
+24	3	andava	conj	22	2
 24	4	continüamente	advmod	24	3
 25	1	Quella	nsubj	25	7
 25	2	che	nsubj	25	3
@@ -478,7 +478,7 @@ line	token	word	deprel	head_line	head_token
 69	4	ed	cc	69	5
 69	5	ebbe	conj	68	5
 69	6	e	cc	69	7
-69	7	par	conj	69	5
+69	7	par	conj	68	5
 69	8	ch'	mark	69	10
 69	9	elli	nsubj	69	10
 69	10	abbia	ccomp	69	7
@@ -487,7 +487,7 @@ line	token	word	deprel	head_line	head_token
 70	3	disdegno	obl	69	10
 70	4	e	cc	70	6
 70	5	poco	advmod	70	6
-70	6	par	conj	69	7
+70	6	par	conj	68	5
 70	7	che	mark	70	9
 70	8	'l	obj	70	9
 70	9	pregi	ccomp	70	6
@@ -766,7 +766,7 @@ line	token	word	deprel	head_line	head_token
 108	1	poi	advmod	108	4
 108	2	è	cop	108	4
 108	3	di	case	108	4
-108	4	rame	conj	107	3
+108	4	rame	conj	106	8
 108	5	infino	advmod	108	4
 108	6	a	case	108	8
 108	7	la	det	108	8
@@ -777,7 +777,7 @@ line	token	word	deprel	head_line	head_token
 109	4	giuso	obl	109	7
 109	5	è	cop	109	7
 109	6	tutto	det	109	7
-109	7	ferro	conj	108	4
+109	7	ferro	conj	106	8
 109	8	eletto	amod	109	7
 110	1	salvo	mark	110	7
 110	2	che	mark	110	7
@@ -798,7 +798,7 @@ line	token	word	deprel	head_line	head_token
 111	9	su	fixed	111	8
 111	10	l'	det	111	11
 111	11	altro	obl	111	12
-111	12	eretto	conj	109	7
+111	12	eretto	conj	106	8
 112	1	Ciascuna	det	112	2
 112	2	parte	nsubj	112	8
 112	3	fuor	advmod	112	8
@@ -830,10 +830,10 @@ line	token	word	deprel	head_line	head_token
 116	2	Acheronte	obj	116	1
 116	3	Stige	conj	116	2
 116	4	e	cc	116	5
-116	5	Flegetonta	conj	116	3
+116	5	Flegetonta	conj	116	2
 117	1	poi	advmod	117	3
 117	2	sen	expl	117	3
-117	3	van	conj	116	1
+117	3	van	conj	115	7
 117	4	giù	advmod	117	3
 117	5	per	case	117	8
 117	6	questa	det	117	8
@@ -846,7 +846,7 @@ line	token	word	deprel	head_line	head_token
 118	5	non	advmod	118	7
 118	6	si	expl	118	7
 118	7	dismonta	advcl	118	2
-119	1	fanno	conj	117	3
+119	1	fanno	conj	115	7
 119	2	Cocito	obj	119	1
 119	3	e	cc	120	3
 119	4	qual	attr	119	5
@@ -855,12 +855,12 @@ line	token	word	deprel	head_line	head_token
 119	7	stagno	nsubj	119	5
 120	1	tu	nsubj	120	3
 120	2	lo	obj	120	3
-120	3	vedrai	conj	119	1
+120	3	vedrai	conj	115	7
 120	4	però	mark	120	8
 120	5	qui	obl	120	8
 120	6	non	advmod	120	8
 120	7	si	expl	120	8
-120	8	conta	conj	120	3
+120	8	conta	conj	115	7
 121	1	E	cc	121	2
 121	2	io	root	0	0
 121	3	a	case	121	4

@@ -47,7 +47,7 @@ Designating clause predicates, promoting overt copula verbs (`essere`) to unify 
 
 #### Rule `D1`: `clause_head_predicate`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **14,331** occurrences | **Removal Impact**: 1,216 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **14,332** occurrences | **Removal Impact**: 1,216 violations
 - **Formal Condition**: `deprel in {root, ccomp, xcomp, csubj, csubj:pass, advcl, acl, acl:relcl, parataxis}`
 - **Specification**: Clause-head token initiates a predicate tuple unless filtered or redirected to an overt copula verb.
 - **Verified Corpus Examples**:
@@ -102,7 +102,7 @@ Designating clause predicates, promoting overt copula verbs (`essere`) to unify 
 
 #### Rule `D6`: `coordinate_predicate_promotion`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **3,035** occurrences | **Removal Impact**: 245 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **3,034** occurrences | **Removal Impact**: 245 violations
 - **Formal Condition**: `deprel == 'conj' resolving to predicate and (is_verb_pos or has arg/aux child)`
 - **Specification**: Coordinate `conj` dependents resolving to a clause predicate are promoted when verbal (including pass-2 finite verb conjuncts) or when governing arguments/auxiliaries.
 - **Verified Corpus Examples**:
@@ -117,7 +117,7 @@ Mapping UD core/clausal/oblique dependents onto canonical roles and recovering d
 
 #### Rule `D7`: `core_and_clausal_arguments`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **20,855** occurrences | **Removal Impact**: 11,758 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **20,856** occurrences | **Removal Impact**: 11,860 violations
 - **Formal Condition**: `nsubj/csubj -> subj; obj -> obj; iobj -> iobj; attr -> attr; xcomp -> xcomp; ccomp -> ccomp`
 - **Specification**: Direct UD core and clausal dependents map onto canonical skeleton roles, redirecting clausal targets through `D3` copula promotion.
 - **Verified Corpus Examples**:
@@ -128,7 +128,7 @@ Mapping UD core/clausal/oblique dependents onto canonical roles and recovering d
 
 #### Rule `D8`: `prepositional_oblique_qualification`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **9,409** occurrences | **Removal Impact**: 8,585 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **9,408** occurrences | **Removal Impact**: 8,584 violations
 - **Formal Condition**: `deprel in {obl, obl:agent} -> obl:<prep_lemma> (via case child) or bare obl`
 - **Specification**: Oblique dependents (`obl`, `obl:agent`) carry `obl:<prep>` qualified by their governing preposition lemma, or bare `obl` when preposition-less.
 - **Verified Corpus Examples**:
@@ -187,9 +187,9 @@ Propagating shared subjects across finite coordinate verbs, assigning `∅` (`(0
 
 #### Rule `D13`: `coordinate_subject_inheritance`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **1,139** occurrences | **Removal Impact**: 1 violations
-- **Formal Condition**: `unsubordinated verbal conj walks conj-ancestors for overt subj (cut at nearer subj sibling or mark; none for an impersonal-si conj)`
-- **Specification**: An unsubordinated verbal `conj` predicate without its own subject inherits the nearest `conj`-ancestor's overt subject, stopping at any intervening subject-bearing sibling or subordinated clause. A conjunct with an impersonal `si` (`expl:impers`, or `expl` flagged `impersonal` in Layer 2) inherits nothing.
+- **Category**: `derivation` | **Corpus Firing Count**: **1,173** occurrences | **Removal Impact**: 1 violations
+- **Formal Condition**: `unsubordinated verbal conj takes the overt subj of the nearest earlier conjunct (earlier sibling conj nearest first, then the first conjunct, then outward through nested coordination; cut at a mark-bearing conjunct; none for an impersonal-si conj)`
+- **Specification**: An unsubordinated verbal `conj` predicate without its own subject inherits the overt subject of the nearest earlier conjunct: the earlier sibling conjuncts nearest first, then the first conjunct (every conjunct attaches to the first), then outward through a nested coordination; a subordinated (`mark`-bearing) conjunct stops the search. A conjunct with an impersonal `si` (`expl:impers`, or `expl` flagged `impersonal` in Layer 2) inherits nothing.
 - **Verified Corpus Examples**:
   - *Inferno* 1:23 `uscito fuor del pelago a la riva,`  
   Token `23.1` **`uscito`** (lemma=`uscire`, pos=`verb`, deprel=`conj`) — Served tuple: `23.1 uscito(subj=che (22.4), obl:con=[lena affannata] (22.6), obl:di=[pelago] (23.4), obl:a=[la riva] (23.7))`
@@ -198,7 +198,7 @@ Propagating shared subjects across finite coordinate verbs, assigning `∅` (`(0
 
 #### Rule `D14`: `finite_pro_drop_subject`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **4,100** occurrences | **Removal Impact**: 249 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **4,067** occurrences | **Removal Impact**: 245 violations
 - **Formal Condition**: `finite verb (own person or finite aux/cop) without overt/inherited subj -> subj=(0, 0)`
 - **Specification**: Every finite predicate still lacking an overt or inherited subject receives an explicit pro-drop null subject `subj = (0, 0)` (`∅`).
 - **Verified Corpus Examples**:
@@ -241,7 +241,7 @@ Licensing concrete in-unit subjects over `∅`, resolving non-finite control and
 
 #### Rule `S1`: `pro_drop_referent_resolution`
 
-- **Category**: `subject_authority` | **Corpus Firing Count**: **492** occurrences | **Removal Impact**: 867 violations
+- **Category**: `subject_authority` | **Corpus Firing Count**: **472** occurrences | **Removal Impact**: 833 violations
 - **Formal Condition**: `derived subj == (0, 0) licensed to resolve to concrete in-unit nominal/pronoun`
 - **Specification**: Where mechanical derivation yields only pro-drop `∅`, the skeleton licenses a concrete in-unit subject token when grammatically resolved.
 - **Verified Corpus Examples**:
@@ -252,7 +252,7 @@ Licensing concrete in-unit subjects over `∅`, resolving non-finite control and
 
 #### Rule `S2`: `non_finite_control_resolution`
 
-- **Category**: `subject_authority` | **Corpus Firing Count**: **581** occurrences | **Removal Impact**: 1,354 violations
+- **Category**: `subject_authority` | **Corpus Firing Count**: **590** occurrences | **Removal Impact**: 1,364 violations
 - **Formal Condition**: `non-finite xcomp/advcl/ccomp inherits controller from matrix {subj, obj, iobj, obl, +pronoun}`
 - **Specification**: Non-finite predicates (infinitives, gerunds, participles) lacking a local `nsubj` resolve their subject along the governing control/raising chain (including fused-clitic controllers).
 - **Verified Corpus Examples**:
@@ -274,14 +274,14 @@ Licensing concrete in-unit subjects over `∅`, resolving non-finite control and
 
 #### Rule `S4`: `coordinate_agreement_override`
 
-- **Category**: `subject_authority` | **Corpus Firing Count**: **101** occurrences | **Removal Impact**: 166 violations
+- **Category**: `subject_authority` | **Corpus Firing Count**: **119** occurrences | **Removal Impact**: 174 violations
 - **Formal Condition**: `subject_agreement == 'disagree' or donor_predicate_disagrees -> drop D13 inherited subj`
 - **Specification**: When a coordinate inherited subject (`D13`) clashes in person or number with the target verb or donor verb, the clashing subject is dropped in favor of `∅` or control resolution.
 - **Verified Corpus Examples**:
-  - *Inferno* 6:54 `come tu vedi, a la pioggia mi fiacco.`  
-  Token `54.8` **`fiacco`** (lemma=`fiaccare`, pos=`verb`, deprel=`conj`) — Served tuple: `54.8 fiacco(subj=∅, obj=mi (54.7), obl:a=[la pioggia] (54.6))`
-  - *Inferno* 6:87 `se tanto scendi, là i potrai vedere.`  
-  Token `87.7` **`vedere`** (lemma=`vedere`, pos=`verb`, deprel=`conj`) — Served tuple: `87.7 vedere(subj=∅, obj=[i] (87.5))`
+  - *Inferno* 4:139 `e vidi il buono accoglitor del quale,`  
+  Token `139.2` **`vidi`** (lemma=`vedere`, pos=`verb`, deprel=`conj`) — Served tuple: `139.2 vidi(subj=[ïo] (134.3), obj=[il buono accoglitor del quale] (139.5))`
+  - *Inferno* 4:140 `Dïascoride dico; e vidi Orfeo,`  
+  Token `140.4` **`vidi`** (lemma=`vedere`, pos=`verb`, deprel=`conj`) — Served tuple: `140.4 vidi(subj=[ïo] (134.3), obj=[Orfeo] (140.5))`
 
 ### 2.2 Cross-Layer Span & Preposition Normalization
 
@@ -289,7 +289,7 @@ Harmonizing citations across coordinate nominals, Layer-3 NP heads, multi-word `
 
 #### Rule `N1`: `coordination_head_collapse`
 
-- **Category**: `normalization` | **Corpus Firing Count**: **367** occurrences | **Removal Impact**: 5 violations
+- **Category**: `normalization` | **Corpus Firing Count**: **365** occurrences | **Removal Impact**: 5 violations
 - **Formal Condition**: `walk {conj, appos, flat, compound} within nominal domain to coordination head`
 - **Specification**: Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains.
 - **Verified Corpus Examples**:
@@ -354,7 +354,7 @@ Enforcing token bounds, clausal predicate targets, nominal/adverbial slot admiss
 
 #### Rule `V2`: `nominal_and_adverbial_admissibility`
 
-- **Category**: `membership` | **Corpus Firing Count**: **29,058** occurrences | **Removal Impact**: 0 violations
+- **Category**: `membership` | **Corpus Firing Count**: **29,057** occurrences | **Removal Impact**: 0 violations
 - **Formal Condition**: `arg in NP_heads | pronouns | predicates | adverbial_obl | ARG_DEPRELS`
 - **Specification**: Every non-null core or oblique argument must head a Layer-3 NP, be a pronoun/relativizer, be an in-unit predicate, or occupy a licensed adverbial/UD argument position.
 - **Verified Corpus Examples**:
@@ -365,7 +365,7 @@ Enforcing token bounds, clausal predicate targets, nominal/adverbial slot admiss
 
 #### Rule `V3`: `single_role_per_argument_gate`
 
-- **Category**: `dual_role` | **Corpus Firing Count**: **33,997** occurrences | **Removal Impact**: 0 violations
+- **Category**: `dual_role` | **Corpus Firing Count**: **33,996** occurrences | **Removal Impact**: 0 violations
 - **Formal Condition**: `|roles(pred, arg)| <= 1 unless licensed by V4 multi-slot fused clitic`
 - **Specification**: Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`.
 - **Verified Corpus Examples**:
@@ -391,31 +391,31 @@ Enforcing token bounds, clausal predicate targets, nominal/adverbial slot admiss
 
 | ID | Name | Category | Section | Firing Count | Removal Impact | Verified Sample | Summary |
 | :--- | :--- | :--- | :---: | ---: | ---: | :--- | :--- |
-| `D1` | `clause_head_predicate` | `derivation` | 1.1 | 14,331 | 1,216 | `inferno 1:2.2` | Clause-head token initiates a predicate tuple unless filtered or redirected to an overt copula verb. |
+| `D1` | `clause_head_predicate` | `derivation` | 1.1 | 14,332 | 1,216 | `inferno 1:2.2` | Clause-head token initiates a predicate tuple unless filtered or redirected to an overt copula verb. |
 | `D2` | `verb_with_argument_predicate` | `derivation` | 1.1 | 295 | 36 | `inferno 1:4.4` | Non-auxiliary verb outside clause-head deprels that governs at least one core or oblique argument is promoted as a predicate. |
 | `D3` | `copular_verb_promotion` | `derivation` | 1.1 | 989 | 0 | `inferno 1:7.2` | When a non-verbal predicate head carries an overt verbal copula (`cop`), the copula verb becomes the canonical predicate and takes the nominal/adjectival head as `attr`. |
 | `D4` | `secondary_xcomp_filter` | `derivation` | 1.1 | 512 | 1 | `inferno 1:51.7` | Bare non-verbal `xcomp` complements (`parea fioco`) remain predicative complements of their matrix verb rather than minting redundant empty predicate tuples. |
 | `D5` | `connective_and_orphan_filter` | `derivation` | 1.1 | 7 | 0 | `inferno 29:83.2` | Argument-less conjunctions attached in clause-head slots and non-verbal heads of gapped `orphan` clauses are excluded from false predicate promotion. |
-| `D6` | `coordinate_predicate_promotion` | `derivation` | 1.1 | 3,035 | 245 | `inferno 1:16.5` | Coordinate `conj` dependents resolving to a clause predicate are promoted when verbal (including pass-2 finite verb conjuncts) or when governing arguments/auxiliaries. |
-| `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 20,855 | 11,758 | `inferno 1:3.4` | Direct UD core and clausal dependents map onto canonical skeleton roles, redirecting clausal targets through `D3` copula promotion. |
-| `D8` | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,409 | 8,585 | `inferno 1:1.2` | Oblique dependents (`obl`, `obl:agent`) carry `obl:<prep>` qualified by their governing preposition lemma, or bare `obl` when preposition-less. |
+| `D6` | `coordinate_predicate_promotion` | `derivation` | 1.1 | 3,034 | 245 | `inferno 1:16.5` | Coordinate `conj` dependents resolving to a clause predicate are promoted when verbal (including pass-2 finite verb conjuncts) or when governing arguments/auxiliaries. |
+| `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 20,856 | 11,860 | `inferno 1:3.4` | Direct UD core and clausal dependents map onto canonical skeleton roles, redirecting clausal targets through `D3` copula promotion. |
+| `D8` | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,408 | 8,584 | `inferno 1:1.2` | Oblique dependents (`obl`, `obl:agent`) carry `obl:<prep>` qualified by their governing preposition lemma, or bare `obl` when preposition-less. |
 | `D9` | `auxiliary_stranded_arguments` | `derivation` | 1.2 | 13 | 2 | `inferno 16:105.4` | Arguments attached to an auxiliary/copula token in periphrasis (and inverted non-verbal `cop` complements) are collected onto the governing predicate. |
 | `D10` | `fused_enclitic_arguments` | `derivation` | 1.2 | 384 | 329 | `inferno 1:59.2` | Distinct-participant enclitic pronouns fused onto a verb (`Rispuosemi`, `dipartilla`, `faccel`) are derived as self-positioned arguments from the `case/` annex, excluding `reflexive` voice markers. |
 | `D11` | `expletive_clitic_participants` | `derivation` | 1.2 | 59 | 13 | `inferno 2:40.2` | Separate `expl`-tagged clitics that `case/` identifies as distinct participants (`sen`, ethical dative `mi`, locative `ci`/`vi`) become arguments, while inherent `reflexive` clitics (`mi ritrovai`) are excluded. |
 | `D12` | `case_corroborated_clitic_role` | `derivation` | 1.2 | 2 | 2 | `inferno 19:33.4` | Single-slot pronoun arguments attached as `obj` or `iobj` take their definitive `obj`/`iobj` role from `case/` when Layer 4's accusative/dative label disagrees. |
-| `D13` | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,139 | 1 | `inferno 1:23.1` | An unsubordinated verbal `conj` predicate without its own subject inherits the nearest `conj`-ancestor's overt subject, stopping at any intervening subject-bearing sibling or subordinated clause. A conjunct with an impersonal `si` (`expl:impers`, or `expl` flagged `impersonal` in Layer 2) inherits nothing. |
-| `D14` | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,100 | 249 | `inferno 1:2.2` | Every finite predicate still lacking an overt or inherited subject receives an explicit pro-drop null subject `subj = (0, 0)` (`∅`). |
+| `D13` | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,173 | 1 | `inferno 1:23.1` | An unsubordinated verbal `conj` predicate without its own subject inherits the overt subject of the nearest earlier conjunct: the earlier sibling conjuncts nearest first, then the first conjunct (every conjunct attaches to the first), then outward through a nested coordination; a subordinated (`mark`-bearing) conjunct stops the search. A conjunct with an impersonal `si` (`expl:impers`, or `expl` flagged `impersonal` in Layer 2) inherits nothing. |
+| `D14` | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,067 | 245 | `inferno 1:2.2` | Every finite predicate still lacking an overt or inherited subject receives an explicit pro-drop null subject `subj = (0, 0)` (`∅`). |
 | `D15` | `gapped_conjunct_remnants` | `derivation` | 1.3 | 13 | 14 | `inferno 15:96.6` | Coordinate gapped clauses (`conj` governing `orphan` remnants) fill the matrix predicate's argument slots a second time, matching prepositional slots first and placing `∅` behind overt slots. |
 | `D16` | `gapped_remnant_case_claim` | `derivation` | 1.3 | 8 | 4 | `inferno 19:114.4` | Before positional slot pairing in `D15`, any gapped remnant with a pronoun `case/` value claims its matching core slot regardless of surface word order. |
-| `S1` | `pro_drop_referent_resolution` | `subject_authority` | 2.1 | 492 | 867 | `inferno 1:121.8` | Where mechanical derivation yields only pro-drop `∅`, the skeleton licenses a concrete in-unit subject token when grammatically resolved. |
-| `S2` | `non_finite_control_resolution` | `subject_authority` | 2.1 | 581 | 1,354 | `inferno 1:26.6` | Non-finite predicates (infinitives, gerunds, participles) lacking a local `nsubj` resolve their subject along the governing control/raising chain (including fused-clitic controllers). |
+| `S1` | `pro_drop_referent_resolution` | `subject_authority` | 2.1 | 472 | 833 | `inferno 1:121.8` | Where mechanical derivation yields only pro-drop `∅`, the skeleton licenses a concrete in-unit subject token when grammatically resolved. |
+| `S2` | `non_finite_control_resolution` | `subject_authority` | 2.1 | 590 | 1,364 | `inferno 1:26.6` | Non-finite predicates (infinitives, gerunds, participles) lacking a local `nsubj` resolve their subject along the governing control/raising chain (including fused-clitic controllers). |
 | `S3` | `adnominal_participle_subject` | `subject_authority` | 2.1 | 155 | 188 | `inferno 1:17.1` | Adnominal participles and reduced relative predicates (`acl`, `acl:relcl`) resolve their subject to the modified head nominal or its co-indexed relative pronoun. |
-| `S4` | `coordinate_agreement_override` | `subject_authority` | 2.1 | 101 | 166 | `inferno 6:54.8` | When a coordinate inherited subject (`D13`) clashes in person or number with the target verb or donor verb, the clashing subject is dropped in favor of `∅` or control resolution. |
-| `N1` | `coordination_head_collapse` | `normalization` | 2.2 | 367 | 5 | `inferno 1:86.4` | Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains. |
+| `S4` | `coordinate_agreement_override` | `subject_authority` | 2.1 | 119 | 174 | `inferno 4:139.2` | When a coordinate inherited subject (`D13`) clashes in person or number with the target verb or donor verb, the clashing subject is dropped in favor of `∅` or control resolution. |
+| `N1` | `coordination_head_collapse` | `normalization` | 2.2 | 365 | 5 | `inferno 1:86.4` | Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains. |
 | `N2` | `np_head_equivalence` | `normalization` | 2.2 | 5 | 5 | `purgatorio 30:25.5` | When Layer 4's dependency edge and Layer 3's `NPSpan.head` land on different tokens of the same noun phrase, citations normalize onto a single canonical head. |
 | `N3` | `multiword_preposition_stack` | `normalization` | 2.2 | 156 | 0 | `inferno 4:7.4` | Complex multi-word prepositions connected via `fixed` edges resolve through the preposition stack to the governing nominal argument and primary preposition lemma. |
 | `N4` | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,418 | 0 | `inferno 1:1.1` | Articulated contractions and archaic poetic preposition spellings normalize onto a closed canonical `obl:<prep>` lemma vocabulary. |
 | `V1` | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,839 | 0 | `inferno 1:2.2` | Hard structural gate verifying token coordinates, surface word anchors, `(0, 0)` sentinel placement, fused-verb-only self-citation, and clausal target existence. |
-| `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 29,058 | 0 | `inferno 1:1.2` | Every non-null core or oblique argument must head a Layer-3 NP, be a pronoun/relativizer, be an in-unit predicate, or occupy a licensed adverbial/UD argument position. |
-| `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 33,997 | 0 | `inferno 1:1.2` | Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`. |
+| `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 29,057 | 0 | `inferno 1:1.2` | Every non-null core or oblique argument must head a Layer-3 NP, be a pronoun/relativizer, be an in-unit predicate, or occupy a licensed adverbial/UD argument position. |
+| `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 33,996 | 0 | `inferno 1:1.2` | Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`. |
 | `V4` | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 4 | 4 | `inferno 16:111.1` | Tokens fusing two distinct-participant pronouns (`gliel'`, `faccel`, `dammelo`) corroborated by multi-slot `case/` values legitimately fill two argument roles on one predicate. |

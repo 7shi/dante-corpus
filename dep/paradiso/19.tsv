@@ -56,7 +56,7 @@ line	token	word	deprel	head_line	head_token
 9	4	fantasia	obl	9	7
 9	5	già	advmod	9	7
 9	6	mai	advmod	9	7
-9	7	compreso	conj	8	6
+9	7	compreso	conj	8	2
 10	1	ch'	mark	10	3
 10	2	io	nsubj	10	3
 10	3	vidi	advcl	8	2
@@ -239,7 +239,7 @@ line	token	word	deprel	head_line	head_token
 35	6	l'	det	35	7
 35	7	ali	obl	35	9
 35	8	si	obj	35	9
-35	9	plaude	conj	35	1
+35	9	plaude	conj	34	4
 36	1	voglia	obj	36	2
 36	2	mostrando	advcl	35	9
 36	3	e	cc	36	4
@@ -457,7 +457,7 @@ line	token	word	deprel	head_line	head_token
 66	5	carne	nmod	66	2
 66	6	o	cc	66	8
 66	7	suo	det:poss	66	8
-66	8	veleno	conj	66	2
+66	8	veleno	conj	65	8
 67	1	Assai	advmod	67	5
 67	2	t'	iobj	67	5
 67	3	è	cop	67	5
@@ -627,7 +627,7 @@ line	token	word	deprel	head_line	head_token
 90	2	essa	nsubj	90	5
 90	3	radïando	advcl	90	5
 90	4	lui	obj	90	5
-90	5	cagiona	conj	89	7
+90	5	cagiona	conj	88	3
 91	1	Quale	advmod	94	3
 91	2	sovresso	case	91	4
 91	3	il	det	91	4

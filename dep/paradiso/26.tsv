@@ -408,7 +408,7 @@ line	token	word	deprel	head_line	head_token
 58	8	esser	conj	58	3
 58	9	mio	amod	58	8
 59	1	la	det	59	2
-59	2	morte	conj	58	8
+59	2	morte	conj	58	3
 59	3	ch'	obj	59	5
 59	4	el	nsubj	59	5
 59	5	sostenne	acl:relcl	59	2
@@ -416,7 +416,7 @@ line	token	word	deprel	head_line	head_token
 59	7	io	nsubj	59	8
 59	8	viva	advcl	59	5
 60	1	e	cc	60	2
-60	2	quel	conj	59	2
+60	2	quel	conj	58	3
 60	3	che	obj	60	4
 60	4	spera	acl:relcl	60	2
 60	5	ogne	det	60	6
@@ -491,7 +491,7 @@ line	token	word	deprel	head_line	head_token
 69	4	altri	obl	69	1
 69	5	Santo	obj	69	1
 69	6	santo	conj	69	5
-69	7	santo	conj	69	6
+69	7	santo	conj	69	5
 70	1	E	cc	70	7
 70	2	come	mark	70	7
 70	3	a	case	70	4
@@ -676,7 +676,7 @@ line	token	word	deprel	head_line	head_token
 96	4	tosto	advmod	96	7
 96	5	non	advmod	96	7
 96	6	la	obj	96	7
-96	7	dico	conj	95	5
+96	7	dico	conj	94	6
 97	1	Talvolta	advmod	97	5
 97	2	un	det	97	3
 97	3	animal	nsubj	97	5
@@ -842,7 +842,7 @@ line	token	word	deprel	head_line	head_token
 120	4	questo	det	120	5
 120	5	concilio	obj	120	3
 121	1	e	cc	121	2
-121	2	vidi	conj	120	3
+121	2	vidi	conj	118	3
 121	3	lui	obj	121	2
 121	4	tornare	xcomp	121	2
 121	5	a	case	121	8
@@ -950,7 +950,7 @@ line	token	word	deprel	head_line	head_token
 136	5	poi	advmod	136	4
 136	6	e	cc	136	8
 136	7	ciò	nsubj	136	8
-136	8	convene	conj	136	4
+136	8	convene	conj	134	3
 137	1	ché	mark	137	7
 137	2	l'	det	137	3
 137	3	uso	nsubj	137	7

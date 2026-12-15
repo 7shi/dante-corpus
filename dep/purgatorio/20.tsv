@@ -314,9 +314,9 @@ line	token	word	deprel	head_line	head_token
 46	2	se	mark	47	1
 46	3	Doagio	nsubj	47	1
 46	4	Lilla	conj	46	3
-46	5	Guanto	conj	46	4
+46	5	Guanto	conj	46	3
 46	6	e	cc	46	7
-46	7	Bruggia	conj	46	5
+46	7	Bruggia	conj	46	3
 47	1	potesser	advcl	47	4
 47	2	tosto	advmod	47	4
 47	3	ne	obl	47	4
@@ -456,7 +456,7 @@ line	token	word	deprel	head_line	head_token
 66	3	Normandia	conj	66	1
 66	4	prese	conj	64	2
 66	5	e	cc	66	6
-66	6	Guascogna	conj	66	3
+66	6	Guascogna	conj	66	1
 67	1	Carlo	nsubj	67	2
 67	2	venne	root	0	0
 67	3	in	case	67	4
@@ -470,7 +470,7 @@ line	token	word	deprel	head_line	head_token
 68	4	Curradino	nmod	68	1
 68	5	e	cc	69	1
 68	6	poi	advmod	69	1
-69	1	ripinse	conj	68	2
+69	1	ripinse	conj	67	2
 69	2	al	case	69	3
 69	3	ciel	obl	69	1
 69	4	Tommaso	obj	69	1
@@ -530,7 +530,7 @@ line	token	word	deprel	head_line	head_token
 76	4	ma	cc	76	5
 76	5	peccato	conj	76	3
 76	6	e	cc	76	7
-76	7	onta	conj	76	5
+76	7	onta	conj	76	3
 77	1	guadagnerà	root	0	0
 77	2	per	case	77	3
 77	3	sé	obl	77	6
@@ -795,7 +795,7 @@ line	token	word	deprel	head_line	head_token
 114	4	tutto	det	114	6
 114	5	'l	det	114	6
 114	6	monte	obl	114	7
-114	7	gira	conj	113	1
+114	7	gira	conj	112	2
 115	1	Polinestòr	nsubj	114	7
 115	2	ch'	nsubj	115	3
 115	3	ancise	acl:relcl	115	1
@@ -803,7 +803,7 @@ line	token	word	deprel	head_line	head_token
 116	1	ultimamente	advmod	116	4
 116	2	ci	iobj	116	4
 116	3	si	expl	116	4
-116	4	grida	conj	114	7
+116	4	grida	conj	112	2
 116	5	Crasso	vocative	116	4
 117	1	dilci	ccomp	116	4
 117	2	che	mark	117	4
@@ -859,7 +859,7 @@ line	token	word	deprel	head_line	head_token
 122	8	da	case	122	9
 122	9	presso	obl	123	2
 123	1	non	advmod	123	2
-123	2	alzava	conj	122	3
+123	2	alzava	conj	118	2
 123	3	la	det	123	4
 123	4	voce	obj	123	2
 123	5	altra	amod	123	6
@@ -1044,12 +1044,12 @@ line	token	word	deprel	head_line	head_token
 150	2	per	case	150	3
 150	3	me	obl	150	5
 150	4	lì	advmod	150	5
-150	5	potea	conj	149	7
+150	5	potea	conj	146	2
 150	6	cosa	obj	150	7
 150	7	vedere	xcomp	150	5
 151	1	così	advmod	151	3
 151	2	m'	expl	151	3
-151	3	andava	conj	150	5
+151	3	andava	conj	146	2
 151	4	timido	xcomp	151	3
 151	5	e	cc	151	6
 151	6	pensoso	conj	151	4

@@ -560,7 +560,7 @@ line	token	word	deprel	head_line	head_token
 84	3	là	advmod	84	6
 84	4	giù	advmod	84	6
 84	5	si	expl	84	6
-84	6	ritenne	conj	80	1
+84	6	ritenne	conj	76	1
 85	1	Riguarda	root	0	0
 85	2	omai	advmod	85	1
 85	3	ne	case	85	5

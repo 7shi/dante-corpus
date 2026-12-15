@@ -581,7 +581,7 @@ line	token	word	deprel	head_line	head_token
 81	7	soccorso	acl:relcl	81	2
 82	1	e	cc	82	3
 82	2	sì	advmod	82	3
-82	3	traevan	conj	76	3
+82	3	traevan	conj	73	2
 82	4	giù	advmod	82	3
 82	5	l'	det	82	6
 82	6	unghie	nsubj	82	3
@@ -803,7 +803,7 @@ line	token	word	deprel	head_line	head_token
 111	7	qui	advmod	111	10
 111	8	non	advmod	111	10
 111	9	mi	obj	111	10
-111	10	mena	conj	110	5
+111	10	mena	conj	109	2
 112	1	Vero	root	0	0
 112	2	è	cop	112	1
 112	3	ch'	mark	112	5
@@ -845,7 +845,7 @@ line	token	word	deprel	head_line	head_token
 116	4	feci	advcl	116	7
 116	5	Dedalo	appos	116	3
 116	6	mi	obj	116	7
-116	7	fece	conj	115	1
+116	7	fece	conj	112	1
 117	1	ardere	xcomp	116	7
 117	2	a	case	117	3
 117	3	tal	obl	117	1

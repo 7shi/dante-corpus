@@ -36,7 +36,7 @@ line	token	word	deprel	head_line	head_token
 5	5	temendo	advcl	4	3
 6	1	sì	advmod	6	3
 6	2	si	expl	6	3
-6	3	starebbe	conj	4	3
+6	3	starebbe	conj	2	6
 6	4	un	det	6	5
 6	5	cane	nsubj	6	3
 6	6	intra	case	6	8
@@ -195,10 +195,10 @@ line	token	word	deprel	head_line	head_token
 28	7	s'	obj	28	8
 28	8	india	acl:relcl	28	4
 29	1	Moïsè	conj	28	4
-29	2	Samuel	conj	29	1
+29	2	Samuel	conj	28	4
 29	3	e	cc	29	5
 29	4	quel	det	29	5
-29	5	Giovanni	conj	29	1
+29	5	Giovanni	conj	28	4
 30	1	che	obj	30	2
 30	2	prender	xcomp	30	3
 30	3	vuoli	acl:relcl	29	5
@@ -308,7 +308,7 @@ line	token	word	deprel	head_line	head_token
 45	3	Dio	obl	45	1
 45	4	e	cc	45	6
 45	5	altro	obj	45	6
-45	6	intende	conj	45	1
+45	6	intende	conj	43	5
 46	1	e	cc	47	5
 46	2	Santa	amod	46	3
 46	3	Chiesa	nsubj	47	5
@@ -385,7 +385,7 @@ line	token	word	deprel	head_line	head_token
 56	5	suona	advcl	55	8
 56	6	ed	cc	56	8
 56	7	esser	xcomp	56	8
-56	8	puote	conj	55	8
+56	8	puote	conj	52	1
 57	1	con	case	57	2
 57	2	intenzion	obl	56	8
 57	3	da	mark	57	6
@@ -429,7 +429,7 @@ line	token	word	deprel	head_line	head_token
 62	8	Giove	obj	63	5
 63	1	Mercurio	conj	62	8
 63	2	e	cc	63	3
-63	3	Marte	conj	63	1
+63	3	Marte	conj	62	8
 63	4	a	mark	63	5
 63	5	nominar	xcomp	63	6
 63	6	trascorse	advcl	61	5

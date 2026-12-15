@@ -150,7 +150,7 @@ line	token	word	deprel	head_line	head_token
 21	1	e	cc	21	4
 21	2	questo	nsubj	21	4
 21	3	sia	cop	21	4
-21	4	suggel	conj	20	1
+21	4	suggel	conj	16	3
 21	5	ch'	obj	21	8
 21	6	ogn'	det	21	7
 21	7	omo	nsubj	21	8
@@ -286,7 +286,7 @@ line	token	word	deprel	head_line	head_token
 38	2	se'	cop	38	3
 38	3	segnore	conj	37	6
 38	4	e	cc	38	5
-38	5	sai	conj	38	3
+38	5	sai	conj	37	6
 38	6	ch'	mark	38	10
 38	7	i'	nsubj	38	10
 38	8	non	advmod	38	10
@@ -296,7 +296,7 @@ line	token	word	deprel	head_line	head_token
 39	2	tuo	det:poss	39	3
 39	3	volere	obl	38	10
 39	4	e	cc	39	5
-39	5	sai	conj	38	5
+39	5	sai	conj	37	6
 39	6	quel	obj	39	5
 39	7	che	nsubj	39	9
 39	8	si	expl	39	9
@@ -310,7 +310,7 @@ line	token	word	deprel	head_line	head_token
 40	7	quarto	amod	40	6
 41	1	volgemmo	conj	40	2
 41	2	e	cc	41	3
-41	3	discendemmo	conj	41	1
+41	3	discendemmo	conj	40	2
 41	4	a	case	41	5
 41	5	mano	obl	41	3
 41	6	stanca	amod	41	5

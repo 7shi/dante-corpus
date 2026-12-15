@@ -291,7 +291,7 @@ line	token	word	deprel	head_line	head_token
 43	4	cinquecento	nsubj	44	4
 43	5	diece	conj	43	4
 43	6	e	cc	43	7
-43	7	cinque	conj	43	5
+43	7	cinque	conj	43	4
 44	1	messo	appos	43	4
 44	2	di	case	44	3
 44	3	Dio	nmod	44	1

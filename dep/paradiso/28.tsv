@@ -55,7 +55,7 @@ line	token	word	deprel	head_line	head_token
 8	3	il	det	8	4
 8	4	vero	obj	8	2
 8	5	e	cc	8	6
-8	6	vede	conj	7	3
+8	6	vede	conj	5	1
 8	7	ch'	mark	8	10
 8	8	el	nsubj	8	10
 8	9	s'	expl	8	10
@@ -138,7 +138,7 @@ line	token	word	deprel	head_line	head_token
 19	5	quinci	advmod	19	4
 19	6	più	advmod	19	7
 19	7	poca	xcomp	19	4
-20	1	parrebbe	conj	19	4
+20	1	parrebbe	conj	16	3
 20	2	luna	xcomp	20	1
 20	3	locata	advcl	20	1
 20	4	con	case	20	5

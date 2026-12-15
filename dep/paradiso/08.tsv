@@ -52,7 +52,7 @@ line	token	word	deprel	head_line	head_token
 8	6	per	case	8	7
 8	7	figlio	nmod	8	5
 9	1	e	cc	9	2
-9	2	dicean	conj	7	3
+9	2	dicean	conj	4	7
 9	3	ch'	mark	9	5
 9	4	el	nsubj	9	5
 9	5	sedette	ccomp	9	2
@@ -67,7 +67,7 @@ line	token	word	deprel	head_line	head_token
 10	5	io	nsubj	10	7
 10	6	principio	obj	10	7
 10	7	piglio	acl:relcl	10	3
-11	1	pigliavano	conj	9	2
+11	1	pigliavano	conj	4	7
 11	2	il	det	11	3
 11	3	vocabol	obj	11	1
 11	4	de	case	11	6
@@ -130,7 +130,7 @@ line	token	word	deprel	head_line	head_token
 18	6	altra	nsubj	18	7
 18	7	va	conj	18	4
 18	8	e	cc	18	9
-18	9	riede	conj	18	7
+18	9	riede	conj	18	4
 19	1	vid'	root	0	0
 19	2	io	nsubj	19	1
 19	3	in	case	19	5
@@ -890,10 +890,10 @@ line	token	word	deprel	head_line	head_token
 124	6	e	cc	124	7
 124	7	altro	conj	124	3
 124	8	Serse	appos	124	7
-125	1	altro	conj	124	7
+125	1	altro	conj	124	3
 125	2	Melchisedèch	appos	125	1
 125	3	e	cc	125	4
-125	4	altro	conj	125	1
+125	4	altro	conj	124	3
 125	5	quello	appos	125	4
 126	1	che	nsubj	126	8
 126	2	volando	advcl	126	8

@@ -434,7 +434,7 @@ line	token	word	deprel	head_line	head_token
 63	4	in	case	63	5
 63	5	dì	obl	63	7
 63	6	l'	obj	63	7
-63	7	amò	conj	62	6
+63	7	amò	conj	59	3
 63	8	più	advmod	63	9
 63	9	forte	advmod	63	7
 64	1	Questa	nsubj	66	5
@@ -480,7 +480,7 @@ line	token	word	deprel	head_line	head_token
 69	7	fé	acl:relcl	69	1
 69	8	paura	obj	69	7
 70	1	né	cc	70	2
-70	2	valse	conj	67	2
+70	2	valse	conj	66	5
 70	3	esser	nsubj	70	2
 70	4	costante	xcomp	70	3
 70	5	né	cc	70	6
@@ -629,7 +629,7 @@ line	token	word	deprel	head_line	head_token
 92	4	e	cc	92	7
 92	5	da	case	92	6
 92	6	lui	obl	92	7
-92	7	ebbe	conj	92	3
+92	7	ebbe	conj	88	3
 93	1	primo	amod	93	2
 93	2	sigillo	obj	92	7
 93	3	a	case	93	5
@@ -787,7 +787,7 @@ line	token	word	deprel	head_line	head_token
 115	7	preclara	amod	115	6
 116	1	mover	xcomp	116	3
 116	2	si	obj	116	1
-116	3	volle	conj	114	2
+116	3	volle	conj	113	1
 116	4	tornando	advcl	116	3
 116	5	al	case	116	7
 116	6	suo	det:poss	116	7
@@ -797,7 +797,7 @@ line	token	word	deprel	head_line	head_token
 117	3	suo	det:poss	117	4
 117	4	corpo	obl	117	6
 117	5	non	advmod	117	6
-117	6	volle	conj	116	3
+117	6	volle	conj	113	1
 117	7	altra	det	117	8
 117	8	bara	obj	117	6
 118	1	Pensa	root	0	0

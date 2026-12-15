@@ -137,7 +137,7 @@ line	token	word	deprel	head_line	head_token
 20	2	sì	advmod	20	5
 20	3	ver'	case	20	4
 20	4	noi	obl	20	5
-20	5	aguzzavan	conj	18	2
+20	5	aguzzavan	conj	17	2
 20	6	le	det	20	7
 20	7	ciglia	obj	20	5
 21	1	come	mark	21	5
@@ -286,7 +286,7 @@ line	token	word	deprel	head_line	head_token
 40	8	panni	obl	40	6
 41	1	e	cc	41	3
 41	2	poi	advmod	41	3
-41	3	rigiugnerò	conj	40	6
+41	3	rigiugnerò	conj	40	2
 41	4	la	det	41	6
 41	5	mia	det:poss	41	6
 41	6	masnada	obj	41	3
@@ -379,7 +379,7 @@ line	token	word	deprel	head_line	head_token
 53	6	in	case	53	7
 53	7	quella	obl	53	4
 54	1	e	cc	54	2
-54	2	reducemi	conj	53	3
+54	2	reducemi	conj	52	5
 54	3	a	case	54	4
 54	4	ca	obl	54	2
 54	5	per	case	54	7
@@ -890,7 +890,7 @@ line	token	word	deprel	head_line	head_token
 123	2	la	det	123	3
 123	3	campagna	obl	122	2
 123	4	e	cc	123	5
-123	5	parve	conj	121	5
+123	5	parve	conj	121	3
 123	6	di	case	123	7
 123	7	costoro	obl	123	5
 124	1	quelli	nsubj	123	5

@@ -38,7 +38,7 @@ line	token	word	deprel	head_line	head_token
 5	9	essa	obl	5	7
 6	1	qual	det	6	7
 6	2	fora	aux	6	3
-6	3	stata	conj	4	3
+6	3	stata	conj	1	2
 6	4	al	case	6	5
 6	5	fallo	obl	6	3
 6	6	degna	amod	6	7
@@ -668,7 +668,7 @@ line	token	word	deprel	head_line	head_token
 93	3	e	cc	93	6
 93	4	pietà	nsubj	93	6
 93	5	mi	obj	93	6
-93	6	ritene	conj	93	2
+93	6	ritene	conj	91	8
 94	1	Colui	nsubj	95	1
 94	2	che	nsubj	94	5
 94	3	mai	advmod	94	5
@@ -810,7 +810,7 @@ line	token	word	deprel	head_line	head_token
 114	5	sì	advmod	114	8
 114	6	nel	case	114	7
 114	7	veder	obl	114	8
-114	8	vaneggio	conj	114	3
+114	8	vaneggio	conj	113	6
 115	1	Ed	cc	115	2
 115	2	elli	root	0	0
 115	3	a	case	115	4

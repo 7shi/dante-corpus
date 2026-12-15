@@ -86,7 +86,7 @@ line	token	word	deprel	head_line	head_token
 13	4	la	det	13	5
 13	5	sembianza	obl	13	7
 13	6	sua	det:poss	13	5
-13	7	divenne	conj	12	1
+13	7	divenne	conj	11	1
 14	1	qual	attr	14	2
 14	2	diverrebbe	advcl	13	7
 14	3	Iove	nsubj	14	2
@@ -913,7 +913,7 @@ line	token	word	deprel	head_line	head_token
 133	3	balbuzïendo	advcl	133	4
 133	4	ama	conj	130	4
 133	5	e	cc	133	6
-133	6	ascolta	conj	133	4
+133	6	ascolta	conj	130	4
 134	1	la	det	134	2
 134	2	madre	obj	133	4
 134	3	sua	det:poss	134	2

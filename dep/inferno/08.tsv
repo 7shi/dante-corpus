@@ -68,7 +68,7 @@ line	token	word	deprel	head_line	head_token
 9	3	foco	nsubj	8	7
 9	4	e	cc	9	6
 9	5	chi	attr	9	6
-9	6	son	conj	8	7
+9	6	son	conj	8	4
 9	7	quei	nsubj	9	6
 9	8	che	nsubj	9	10
 9	9	'l	obj	9	10
@@ -204,7 +204,7 @@ line	token	word	deprel	head_line	head_token
 27	4	io	nsubj	27	5
 27	5	fui	advcl	27	7
 27	6	dentro	advmod	27	5
-27	7	parve	conj	26	4
+27	7	parve	conj	25	4
 27	8	carca	attr	27	7
 28	1	Tosto	advmod	28	9
 28	2	che	mark	28	9
@@ -270,7 +270,7 @@ line	token	word	deprel	head_line	head_token
 35	5	che	advmod	35	8
 35	6	sì	advmod	35	8
 35	7	se'	aux:pass	35	8
-35	8	fatto	conj	35	3
+35	8	fatto	conj	34	9
 35	9	brutto	xcomp	35	8
 36	1	Rispuose	root	0	0
 36	2	Vedi	ccomp	36	1
@@ -333,7 +333,7 @@ line	token	word	deprel	head_line	head_token
 44	2	'l	det	44	3
 44	3	volto	obj	44	1
 44	4	e	cc	44	5
-44	5	disse	conj	44	1
+44	5	disse	conj	43	8
 44	6	Alma	vocative	44	5
 44	7	sdegnosa	amod	44	6
 45	1	benedetta	ccomp	44	5
@@ -770,7 +770,7 @@ line	token	word	deprel	head_line	head_token
 106	8	lasso	amod	106	7
 107	1	conforta	conj	106	4
 107	2	e	cc	107	3
-107	3	ciba	conj	107	1
+107	3	ciba	conj	106	4
 107	4	di	case	107	5
 107	5	speranza	obl	107	3
 107	6	buona	amod	107	5

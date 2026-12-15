@@ -103,3 +103,17 @@ The retagging ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 14) 
 ## 9. Distributive Subject Sync (2026-12-16)
 
 The two `appos` fixes ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 14) each drop a second `subj` row: *Inf.* 13:107 `appesi` keeps `corpi`, *Inf.* 22:119 `volse` keeps `ciascun`. `canonicalize_unit()` on both units gives the same rows. Census: `D7` −2, no other rule changes.
+
+## 10. Flat Coordination Sync (2026-12-16)
+
+Flattening chained coordination ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 15) moved each later conjunct from its predecessor to the first conjunct. Rule `D13` walked `conj` ancestors and stopped at an earlier sibling conjunct that had its own subject, which on a chain had been the head and the donor: 137 inheritances fell to `D14` pro-drop and survived only as `S1` resolutions. `D13` now searches the earlier sibling conjuncts nearest first, then the first conjunct, then outward through a nested coordination, stopping at a `mark`-bearing conjunct (`dante_corpus/skel/derive.py`, registry text, tests). That recovers the chains and also covers the coordinations that were flat already.
+
+Four units then diverged. Two were `dep/` errors, fixed there (pattern 15); `canonicalize_unit()` was re-applied to the three units still in violation:
+
+| Position | Old → New |
+| :--- | :--- |
+| *Inf.* 23:107 `fummo` | `subj=(103,1)` `Frati` (the predicate of *Frati godenti fummo*) → `subj=(104,1)` `io` (*io Catalano e questi Loderingo*) |
+| *Inf.* 30:99 `gittan` | `subj=(97,2)` `una` → `∅` (3pl: *l'una … l'altr'*) |
+| *Par.* 29:35 `strinse` | `subj=∅`, `obl=(35,4)` → `subj=(35,4)` `potenza` |
+
+*Par.* 17:92 `disse`, now `parataxis`, derives `∅` again; its stored `subj=(88,3)` `t'` stays as an `S1` resolution and is not the speaker. Census against §9: `D13` 1139 → 1173, `D14` 4100 → 4067, `S1` 492 → 472, `S4` 101 → 119, `S2` 581 → 590, `N1` 367 → 365, `D1` +1, `D6` −1, `D7` +1, `D8` −1, `V2`/`V3` −1.

@@ -362,21 +362,34 @@ def derive_unit(
         )
         if (not has_subj and clause_row.deprel == "conj" and own_is_verb
                 and not _subordinated and not _impersonal and RULES.is_enabled("D13")):
+            # Every conjunct attaches to the first one (dep/CORRECTIONS.md pattern 15), so the
+            # donors are the earlier sibling conjuncts, nearest first, then the first conjunct;
+            # a donor with a `mark` (a subordinated conjunct) ends the search. A nested
+            # coordination continues from its first conjunct into the outer one.
             seen = {clause_pos, pos}
+            child_pos = clause_pos
             cur = index.get((clause_row.head_line, clause_row.head_token))
             while cur is not None and (cur.line, cur.token) not in seen:
                 cur_pos = (cur.line, cur.token)
                 seen.add(cur_pos)
-                nearer = [c for c in children.get(cur_pos, ())
-                          if c.deprel == "conj" and (c.line, c.token) < clause_pos
-                          and any(x.deprel in _SUBJ_DEPRELS
-                                  for x in children.get((c.line, c.token), ()))]
-                if nearer:
-                    break
-                inherited = next(
-                    (c for c in children.get(cur_pos, ()) if c.deprel in _SUBJ_DEPRELS),
-                    None,
-                )
+                donors = sorted(
+                    (c for c in children.get(cur_pos, ())
+                     if c.deprel == "conj" and (c.line, c.token) < child_pos),
+                    key=lambda c: (c.line, c.token), reverse=True,
+                ) + [cur]
+                inherited = None
+                stop = False
+                for donor in donors:
+                    donor_pos = (donor.line, donor.token)
+                    inherited = next(
+                        (c for c in children.get(donor_pos, ()) if c.deprel in _SUBJ_DEPRELS),
+                        None,
+                    )
+                    if inherited is not None:
+                        break
+                    if any(c.deprel == "mark" for c in children.get(donor_pos, ())):
+                        stop = True
+                        break
                 if inherited is not None:
                     inh_target = cop_redirect.get((inherited.line, inherited.token),
                                                   (inherited.line, inherited.token)) if inherited.deprel in ("csubj", "csubj:pass") else (inherited.line, inherited.token)
@@ -386,10 +399,9 @@ def derive_unit(
                     has_subj = True
                     RULES.record_hit("D13", pos)
                     break
-                if cur.deprel != "conj" or any(
-                    c.deprel == "mark" for c in children.get(cur_pos, ())
-                ):
+                if stop or cur.deprel != "conj":
                     break
+                child_pos = cur_pos
                 cur = index.get((cur.head_line, cur.head_token))
 
         # Rule D14: finite pro-drop ∅ subject.

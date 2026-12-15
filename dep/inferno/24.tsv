@@ -44,7 +44,7 @@ line	token	word	deprel	head_line	head_token
 6	5	la	det	6	7
 6	6	sua	det:poss	6	7
 6	7	penna	obl	6	8
-6	8	tempra	conj	6	3
+6	8	tempra	conj	4	8
 7	1	lo	det	7	2
 7	2	villanello	nsubj	8	2
 7	3	a	case	7	4
@@ -601,7 +601,7 @@ line	token	word	deprel	head_line	head_token
 81	6	bolgia	nsubj	81	7
 81	7	manifesta	conj	79	2
 82	1	e	cc	82	2
-82	2	vidivi	conj	81	7
+82	2	vidivi	conj	79	2
 82	3	entro	case	82	5
 82	4	terribile	amod	82	5
 82	5	stipa	obj	82	2
@@ -757,7 +757,7 @@ line	token	word	deprel	head_line	head_token
 104	1	la	det	104	2
 104	2	polver	nsubj	104	4
 104	3	si	expl	104	4
-104	4	raccolse	conj	102	1
+104	4	raccolse	conj	100	9
 104	5	per	case	104	6
 104	6	sé	obl	104	4
 104	7	stessa	amod	104	6
@@ -765,7 +765,7 @@ line	token	word	deprel	head_line	head_token
 105	2	'n	case	105	4
 105	3	quel	det	105	4
 105	4	medesmo	obl	105	5
-105	5	ritornò	conj	104	4
+105	5	ritornò	conj	100	9
 105	6	di	case	105	7
 105	7	butto	obl	105	5
 106	1	Così	advmod	106	7
@@ -794,7 +794,7 @@ line	token	word	deprel	head_line	head_token
 109	5	sua	det:poss	109	6
 109	6	vita	obl	109	8
 109	7	non	advmod	109	8
-109	8	pasce	conj	107	7
+109	8	pasce	conj	107	4
 110	1	ma	cc	110	5
 110	2	sol	amod	110	5
 110	3	d'	case	110	4
@@ -810,7 +810,7 @@ line	token	word	deprel	head_line	head_token
 111	5	son	cop	111	8
 111	6	l'	det	111	8
 111	7	ultime	amod	111	8
-111	8	fasce	conj	109	8
+111	8	fasce	conj	107	4
 112	1	E	cc	118	2
 112	2	qual	attr	112	3
 112	3	è	advcl	118	2
@@ -921,7 +921,7 @@ line	token	word	deprel	head_line	head_token
 126	2	e	cc	126	5
 126	3	Pistoia	nsubj	126	5
 126	4	mi	iobj	126	5
-126	5	fu	conj	125	8
+126	5	fu	conj	124	4
 126	6	degna	amod	126	7
 126	7	tana	attr	126	5
 127	1	E	cc	127	2
@@ -972,9 +972,9 @@ line	token	word	deprel	head_line	head_token
 132	3	trista	amod	132	4
 132	4	vergogna	obl	132	6
 132	5	si	expl	132	6
-132	6	dipinse	conj	131	2
+132	6	dipinse	conj	130	8
 133	1	poi	advmod	133	2
-133	2	disse	conj	132	6
+133	2	disse	conj	130	8
 133	3	Più	advmod	133	5
 133	4	mi	iobj	133	5
 133	5	duol	ccomp	133	2
@@ -1026,7 +1026,7 @@ line	token	word	deprel	head_line	head_token
 139	2	falsamente	advmod	139	5
 139	3	già	advmod	139	5
 139	4	fu	aux:pass	139	5
-139	5	apposto	conj	137	4
+139	5	apposto	conj	136	3
 139	6	altrui	iobj	139	5
 140	1	Ma	cc	142	1
 140	2	perché	mark	140	8

@@ -105,7 +105,7 @@ line	token	word	deprel	head_line	head_token
 15	5	volto	obj	15	8
 15	6	a'	case	15	7
 15	7	piè	obl	15	8
-15	8	rinverte	conj	13	6
+15	8	rinverte	conj	13	2
 16	1	Quando	mark	16	4
 16	2	noi	nsubj	16	4
 16	3	fummo	aux	16	4
@@ -313,7 +313,7 @@ line	token	word	deprel	head_line	head_token
 43	1	e	cc	43	4
 43	2	la	det	43	3
 43	3	destra	nsubj	43	4
-43	4	parea	conj	40	3
+43	4	parea	conj	39	6
 43	5	tra	case	43	6
 43	6	bianca	obl	43	4
 43	7	e	cc	43	8
@@ -322,7 +322,7 @@ line	token	word	deprel	head_line	head_token
 44	2	sinistra	nsubj	44	5
 44	3	a	mark	44	4
 44	4	vedere	advcl	44	5
-44	5	era	conj	43	4
+44	5	era	conj	39	6
 44	6	tal	attr	44	5
 44	7	quali	nsubj	45	1
 45	1	vegnon	acl:relcl	44	6
@@ -364,7 +364,7 @@ line	token	word	deprel	head_line	head_token
 50	3	modo	nsubj	50	1
 50	4	e	cc	50	6
 50	5	quelle	obj	50	6
-50	6	svolazzava	conj	50	1
+50	6	svolazzava	conj	49	2
 51	1	sì	advmod	50	6
 51	2	che	mark	51	6
 51	3	tre	nummod	51	4
@@ -377,7 +377,7 @@ line	token	word	deprel	head_line	head_token
 52	2	Cocito	nsubj	52	5
 52	3	tutto	advmod	52	5
 52	4	s'	expl	52	5
-52	5	aggelava	conj	50	6
+52	5	aggelava	conj	49	2
 53	1	Con	case	53	3
 53	2	sei	nummod	53	3
 53	3	occhi	obl	53	4
@@ -526,7 +526,7 @@ line	token	word	deprel	head_line	head_token
 72	5	fuoro	aux:pass	72	6
 72	6	aperte	advcl	73	1
 72	7	assai	advmod	72	6
-73	1	appigliò	conj	71	3
+73	1	appigliò	conj	70	8
 73	2	sé	obj	73	1
 73	3	a	case	73	6
 73	4	le	det	73	6
@@ -537,7 +537,7 @@ line	token	word	deprel	head_line	head_token
 74	3	in	case	74	4
 74	4	vello	obl	74	6
 74	5	giù	advmod	74	6
-74	6	discese	conj	73	1
+74	6	discese	conj	70	8
 74	7	poscia	advmod	74	6
 75	1	tra	case	75	4
 75	2	'l	det	75	4
@@ -632,7 +632,7 @@ line	token	word	deprel	head_line	head_token
 86	8	a	mark	86	9
 86	9	sedere	xcomp	86	2
 87	1	appresso	advmod	87	2
-87	2	porse	conj	86	2
+87	2	porse	conj	85	2
 87	3	a	case	87	4
 87	4	me	iobj	87	2
 87	5	l'	det	87	7
@@ -703,7 +703,7 @@ line	token	word	deprel	head_line	head_token
 96	5	a	case	96	7
 96	6	mezza	amod	96	7
 96	7	terza	obl	96	8
-96	8	riede	conj	95	9
+96	8	riede	conj	95	4
 97	1	Non	advmod	97	2
 97	2	era	root	0	0
 97	3	camminata	attr	97	2
@@ -754,7 +754,7 @@ line	token	word	deprel	head_line	head_token
 103	6	questi	nsubj	103	9
 103	7	com'	advmod	103	9
 103	8	è	cop	103	9
-103	9	fitto	conj	103	2
+103	9	fitto	conj	102	8
 104	1	sì	advmod	104	2
 104	2	sottosopra	advmod	103	9
 104	3	e	cc	105	6
@@ -768,7 +768,7 @@ line	token	word	deprel	head_line	head_token
 105	3	a	case	105	4
 105	4	mane	obl	105	6
 105	5	ha	aux	105	6
-105	6	fatto	conj	103	9
+105	6	fatto	conj	102	8
 105	7	il	det	105	8
 105	8	sol	nsubj	105	6
 105	9	tragitto	obj	105	6
@@ -919,7 +919,7 @@ line	token	word	deprel	head_line	head_token
 123	7	mar	nmod	123	8
 123	8	velo	obj	123	5
 124	1	e	cc	124	2
-124	2	venne	conj	123	5
+124	2	venne	conj	121	4
 124	3	a	case	124	5
 124	4	l'	det	124	5
 124	5	emisperio	obl	124	2
@@ -929,7 +929,7 @@ line	token	word	deprel	head_line	head_token
 125	1	per	mark	125	2
 125	2	fuggir	advcl	125	4
 125	3	lui	obj	125	2
-125	4	lasciò	conj	124	2
+125	4	lasciò	conj	121	4
 125	5	qui	advmod	125	4
 125	6	loco	obj	125	4
 125	7	vòto	amod	125	6
@@ -940,7 +940,7 @@ line	token	word	deprel	head_line	head_token
 126	5	qua	obl	126	3
 126	6	e	cc	126	8
 126	7	sù	advmod	126	8
-126	8	ricorse	conj	125	4
+126	8	ricorse	conj	121	4
 127	1	Luogo	nsubj	127	7
 127	2	è	cop	127	7
 127	3	là	advmod	127	7

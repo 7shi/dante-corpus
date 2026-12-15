@@ -634,7 +634,7 @@ line	token	word	deprel	head_line	head_token
 90	5	dire	nmod	90	1
 90	6	e	cc	90	8
 90	7	non	advmod	90	8
-90	8	saprei	conj	90	3
+90	8	saprei	conj	88	2
 91	1	Farotti	root	0	0
 91	2	ben	advmod	91	1
 91	3	di	case	91	4
@@ -647,7 +647,7 @@ line	token	word	deprel	head_line	head_token
 92	4	e	cc	92	7
 92	5	già	advmod	92	7
 92	6	mi	obj	92	7
-92	7	purgo	conj	92	1
+92	7	purgo	conj	91	1
 93	1	per	case	93	3
 93	2	ben	advmod	93	3
 93	3	dolermi	advcl	92	7
@@ -722,7 +722,7 @@ line	token	word	deprel	head_line	head_token
 102	6	là	obl	102	9
 102	7	più	advmod	102	9
 102	8	m'	obj	102	9
-102	9	appressai	conj	100	7
+102	9	appressai	conj	96	3
 103	1	Poi	advmod	103	5
 103	2	che	mark	103	5
 103	3	di	case	103	4
@@ -1023,7 +1023,7 @@ line	token	word	deprel	head_line	head_token
 143	4	passada	amod	143	5
 143	5	folor	obj	143	2
 144	1	e	cc	144	2
-144	2	vei	conj	143	2
+144	2	vei	conj	142	2
 144	3	jausen	advmod	144	2
 144	4	lo	det	144	5
 144	5	joi	obj	144	2

@@ -764,7 +764,7 @@ line	token	word	deprel	head_line	head_token
 109	3	percossa	amod	109	4
 109	4	pianta	nsubj	109	6
 109	5	tanto	advmod	109	6
-109	6	puote	conj	108	2
+109	6	puote	conj	107	7
 110	1	che	mark	110	8
 110	2	de	case	110	5
 110	3	la	det	110	5
@@ -793,9 +793,9 @@ line	token	word	deprel	head_line	head_token
 113	4	per	case	113	6
 113	5	suo	det:poss	113	6
 113	6	ciel	obl	112	8
-113	7	concepe	conj	111	6
+113	7	concepe	conj	110	8
 113	8	e	cc	113	9
-113	9	figlia	conj	113	7
+113	9	figlia	conj	110	8
 114	1	di	case	114	3
 114	2	diverse	amod	114	3
 114	3	virtù	nmod	114	5
@@ -933,7 +933,7 @@ line	token	word	deprel	head_line	head_token
 133	3	altri	amod	133	4
 133	4	sapori	obl	133	6
 133	5	esto	nsubj	133	6
-133	6	è	conj	131	6
+133	6	è	conj	131	3
 133	7	di	case	133	8
 133	8	sopra	obl	133	6
 134	1	E	cc	134	2
@@ -1037,6 +1037,6 @@ line	token	word	deprel	head_line	head_token
 148	3	la	det	148	5
 148	4	bella	amod	148	5
 148	5	donna	obl	148	6
-148	6	torna'	conj	146	5
+148	6	torna'	conj	145	3
 148	7	il	det	148	8
 148	8	viso	nsubj	148	6

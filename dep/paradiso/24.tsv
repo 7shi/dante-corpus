@@ -387,7 +387,7 @@ line	token	word	deprel	head_line	head_token
 55	7	essa	nsubj	56	2
 55	8	pronte	amod	56	1
 56	1	sembianze	obj	56	2
-56	2	femmi	conj	55	3
+56	2	femmi	conj	53	6
 56	3	perch'	mark	56	5
 56	4	ïo	nsubj	56	5
 56	5	spandessi	advcl	56	2
@@ -649,7 +649,7 @@ line	token	word	deprel	head_line	head_token
 93	8	le	det	93	10
 93	9	nuove	amod	93	10
 93	10	cuoia	obl	92	7
-94	1	è	conj	91	3
+94	1	è	conj	88	2
 94	2	silogismo	attr	94	1
 94	3	che	nsubj	94	7
 94	4	la	obj	94	7
@@ -935,7 +935,7 @@ line	token	word	deprel	head_line	head_token
 134	2	e	cc	134	3
 134	3	metafisice	amod	133	9
 134	4	ma	cc	134	5
-134	5	dalmi	conj	133	6
+134	5	dalmi	conj	130	5
 135	1	anche	advmod	134	5
 135	2	la	det	135	3
 135	3	verità	obj	134	5
@@ -966,14 +966,14 @@ line	token	word	deprel	head_line	head_token
 138	7	fé	advcl	137	8
 138	8	almi	xcomp	138	7
 139	1	e	cc	139	2
-139	2	credo	conj	134	5
+139	2	credo	conj	130	5
 139	3	in	case	139	5
 139	4	tre	nummod	139	5
 139	5	persone	obl	139	2
 139	6	etterne	amod	139	5
 139	7	e	cc	140	1
 139	8	queste	obj	140	1
-140	1	credo	conj	139	2
+140	1	credo	conj	130	5
 140	2	una	det	140	3
 140	3	essenza	xcomp	140	1
 140	4	sì	advmod	140	5

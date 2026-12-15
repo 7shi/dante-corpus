@@ -322,12 +322,12 @@ line	token	word	deprel	head_line	head_token
 47	2	spalle	conj	46	8
 47	3	e	cc	47	5
 47	4	'l	det	47	5
-47	5	petto	conj	47	2
+47	5	petto	conj	46	8
 47	6	e	cc	47	10
 47	7	del	case	47	8
 47	8	ventre	nmod	47	10
 47	9	gran	amod	47	10
-47	10	parte	conj	47	5
+47	10	parte	conj	46	8
 48	1	e	cc	48	8
 48	2	per	case	48	4
 48	3	le	det	48	4
@@ -335,7 +335,7 @@ line	token	word	deprel	head_line	head_token
 48	5	giù	advmod	48	4
 48	6	ambo	det	48	8
 48	7	le	det	48	8
-48	8	braccia	conj	47	10
+48	8	braccia	conj	46	8
 49	1	Natura	nsubj	50	6
 49	2	certo	advmod	50	6
 49	3	quando	mark	49	4
@@ -696,7 +696,7 @@ line	token	word	deprel	head_line	head_token
 96	6	già	advmod	96	9
 96	7	mai	advmod	96	9
 96	8	non	advmod	96	9
-96	9	move	conj	94	5
+96	9	move	conj	94	2
 97	1	E	conj	97	2
 97	2	io	root	0	0
 97	3	a	case	97	4
@@ -948,7 +948,7 @@ line	token	word	deprel	head_line	head_token
 131	2	man	obj	131	3
 131	3	distese	conj	130	2
 131	4	e	cc	131	5
-131	5	prese	conj	131	3
+131	5	prese	conj	130	2
 131	6	'l	det	131	7
 131	7	duca	obj	131	5
 131	8	mio	amod	131	7

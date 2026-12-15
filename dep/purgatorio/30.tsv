@@ -567,7 +567,7 @@ line	token	word	deprel	head_line	head_token
 84	3	pedes	obl	84	6
 84	4	meos	amod	84	3
 84	5	non	advmod	84	6
-84	6	passaro	conj	82	7
+84	6	passaro	conj	82	3
 85	1	Sì	advmod	86	7
 85	2	come	mark	86	7
 85	3	neve	nsubj	86	7

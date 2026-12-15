@@ -592,7 +592,7 @@ line	token	word	deprel	head_line	head_token
 86	3	chi	nsubj	86	4
 86	4	era	ccomp	86	2
 86	5	e	cc	86	6
-86	6	pregai	conj	86	2
+86	6	pregai	conj	85	2
 87	1	che	mark	87	7
 87	2	per	case	87	3
 87	3	parlarmi	advcl	87	7
@@ -619,7 +619,7 @@ line	token	word	deprel	head_line	head_token
 90	4	ma	cc	90	7
 90	5	tu	nsubj	90	7
 90	6	perché	advmod	90	7
-90	7	vai	conj	90	3
+90	7	vai	conj	89	6
 91	1	Casella	vocative	93	1
 91	2	mio	amod	91	1
 91	3	per	mark	91	4

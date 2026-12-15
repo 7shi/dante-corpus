@@ -233,7 +233,7 @@ line	token	word	deprel	head_line	head_token
 35	1	nel	case	35	2
 35	2	mezzo	obl	35	3
 35	3	strinse	conj	31	1
-35	4	potenza	obl	35	3
+35	4	potenza	nsubj	35	3
 35	5	con	case	35	6
 35	6	atto	obl	35	3
 36	1	tal	det	36	2
@@ -534,7 +534,7 @@ line	token	word	deprel	head_line	head_token
 80	4	e	cc	80	7
 80	5	però	advmod	80	7
 80	6	non	advmod	80	7
-80	7	bisogna	conj	79	3
+80	7	bisogna	conj	77	7
 81	1	rememorar	xcomp	80	7
 81	2	per	case	81	3
 81	3	concetto	obl	81	1
@@ -559,7 +559,7 @@ line	token	word	deprel	head_line	head_token
 84	4	uno	nsubj	84	7
 84	5	è	cop	84	7
 84	6	più	advmod	84	7
-84	7	colpa	conj	80	7
+84	7	colpa	conj	77	7
 84	8	e	cc	84	10
 84	9	più	advmod	84	10
 84	10	vergogna	conj	84	7
@@ -642,7 +642,7 @@ line	token	word	deprel	head_line	head_token
 96	4	'l	det	96	5
 96	5	Vangelio	nsubj	96	7
 96	6	si	expl	96	7
-96	7	tace	conj	95	6
+96	7	tace	conj	94	5
 97	1	Un	nsubj	97	2
 97	2	dice	root	0	0
 97	3	che	mark	97	7
@@ -753,7 +753,7 @@ line	token	word	deprel	head_line	head_token
 112	1	e	cc	112	4
 112	2	quel	nsubj	112	4
 112	3	tanto	advmod	112	4
-112	4	sonò	conj	111	2
+112	4	sonò	conj	109	2
 112	5	ne	case	112	8
 112	6	le	det	112	8
 112	7	sue	det:poss	112	8
@@ -796,7 +796,7 @@ line	token	word	deprel	head_line	head_token
 117	5	più	advmod	117	8
 117	6	non	advmod	117	8
 117	7	si	expl	117	8
-117	8	richiede	conj	117	1
+117	8	richiede	conj	115	3
 118	1	Ma	conj	118	7
 118	2	tale	amod	118	3
 118	3	uccel	nsubj	118	7

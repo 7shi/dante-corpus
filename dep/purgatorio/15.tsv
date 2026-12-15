@@ -303,7 +303,7 @@ line	token	word	deprel	head_line	head_token
 42	5	parole	obl	42	2
 42	6	sue	det:poss	42	5
 43	1	e	cc	43	2
-43	2	dirizza'	conj	41	5
+43	2	dirizza'	conj	41	2
 43	3	mi	obj	43	2
 43	4	a	case	43	5
 43	5	lui	obl	43	2
@@ -535,7 +535,7 @@ line	token	word	deprel	head_line	head_token
 75	6	a	case	75	8
 75	7	l'	det	75	8
 75	8	altro	obl	75	9
-75	9	rende	conj	74	11
+75	9	rende	conj	74	3
 76	1	E	cc	77	1
 76	2	se	mark	76	8
 76	3	la	det	76	5

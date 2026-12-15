@@ -43,7 +43,7 @@ line	token	word	deprel	head_line	head_token
 6	3	sanz'	case	6	4
 6	4	altro	obl	6	6
 6	5	ciò	obj	6	6
-6	6	forniro	conj	5	1
+6	6	forniro	conj	1	8
 7	1	E	cc	8	2
 7	2	io	nsubj	8	2
 7	3	più	advmod	7	4
@@ -144,7 +144,7 @@ line	token	word	deprel	head_line	head_token
 21	3	amico	obl	21	6
 21	4	omai	advmod	21	6
 21	5	meco	obl	21	6
-21	6	ragiona	conj	19	7
+21	6	ragiona	conj	19	2
 22	1	come	advmod	22	3
 22	2	poté	aux	22	3
 22	3	trovar	ccomp	19	2
@@ -582,7 +582,7 @@ line	token	word	deprel	head_line	head_token
 86	6	lor	det:poss	86	8
 86	7	dritti	amod	86	8
 86	8	costumi	nsubj	87	1
-87	1	fer	conj	86	3
+87	1	fer	conj	82	1
 87	2	dispregiare	xcomp	87	1
 87	3	a	case	87	4
 87	4	me	obl	87	2
@@ -765,7 +765,7 @@ line	token	word	deprel	head_line	head_token
 114	3	le	det	114	4
 114	4	suore	obl	114	6
 114	5	sue	det:poss	114	4
-114	6	Deïdamia	conj	113	7
+114	6	Deïdamia	conj	113	3
 115	1	Tacevansi	root	0	0
 115	2	ambedue	amod	115	5
 115	3	già	advmod	115	1
@@ -797,7 +797,7 @@ line	token	word	deprel	head_line	head_token
 119	4	e	cc	119	7
 119	5	la	det	119	6
 119	6	quinta	nsubj	119	7
-119	7	era	conj	119	1
+119	7	era	conj	115	1
 119	8	al	case	119	9
 119	9	temo	obl	119	7
 120	1	drizzando	advcl	119	7
@@ -993,7 +993,7 @@ line	token	word	deprel	head_line	head_token
 147	1	dispregiò	conj	146	1
 147	2	cibo	obj	147	1
 147	3	e	cc	147	4
-147	4	acquistò	conj	147	1
+147	4	acquistò	conj	146	1
 147	5	savere	obj	147	4
 148	1	Lo	det	148	2
 148	2	secol	nsubj	149	1

@@ -39,7 +39,7 @@ line	token	word	deprel	head_line	head_token
 6	4	e	cc	6	7
 6	5	'l	det	6	7
 6	6	primo	amod	6	7
-6	7	amore	conj	6	3
+6	7	amore	conj	5	4
 7	1	Dinanzi	obl	7	5
 7	2	a	case	7	3
 7	3	me	nmod	7	1
@@ -278,7 +278,7 @@ line	token	word	deprel	head_line	head_token
 39	6	ma	cc	39	9
 39	7	per	case	39	8
 39	8	sé	obl	39	9
-39	9	fuoro	conj	39	2
+39	9	fuoro	conj	38	6
 40	1	Caccianli	root	0	0
 40	2	i	det	40	3
 40	3	ciel	nsubj	40	1
@@ -355,7 +355,7 @@ line	token	word	deprel	head_line	head_token
 50	4	li	obj	50	5
 50	5	sdegna	conj	49	8
 51	1	non	advmod	51	2
-51	2	ragioniam	conj	50	5
+51	2	ragioniam	conj	49	8
 51	3	di	case	51	4
 51	4	lor	obl	51	2
 51	5	ma	cc	51	6

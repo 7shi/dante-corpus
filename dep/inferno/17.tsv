@@ -65,7 +65,7 @@ line	token	word	deprel	head_line	head_token
 9	4	la	det	9	5
 9	5	riva	obl	9	7
 9	6	non	advmod	9	7
-9	7	trasse	conj	8	4
+9	7	trasse	conj	8	2
 9	8	la	det	9	9
 9	9	coda	obj	9	7
 10	1	La	det	10	2
@@ -93,7 +93,7 @@ line	token	word	deprel	head_line	head_token
 12	8	fusto	conj	11	7
 13	1	due	nummod	13	2
 13	2	branche	obj	13	3
-13	3	avea	conj	11	3
+13	3	avea	conj	10	4
 13	4	pilose	amod	13	2
 13	5	insin	case	13	7
 13	6	l'	det	13	7
@@ -108,7 +108,7 @@ line	token	word	deprel	head_line	head_token
 14	8	le	det	14	9
 14	9	coste	conj	14	2
 15	1	dipinti	xcomp	15	2
-15	2	avea	conj	13	3
+15	2	avea	conj	10	4
 15	3	di	case	15	4
 15	4	nodi	obl	15	1
 15	5	e	cc	15	7
@@ -350,7 +350,7 @@ line	token	word	deprel	head_line	head_token
 48	8	suolo	conj	48	3
 49	1	non	advmod	49	2
 49	2	altrimenti	advmod	49	3
-49	3	fan	conj	47	5
+49	3	fan	conj	46	5
 49	4	di	case	49	5
 49	5	state	obl	49	3
 49	6	i	det	49	7
@@ -372,7 +372,7 @@ line	token	word	deprel	head_line	head_token
 51	6	mosche	conj	51	3
 51	7	o	cc	51	9
 51	8	da	case	51	9
-51	9	tafani	conj	51	6
+51	9	tafani	conj	51	3
 52	1	Poi	advmod	52	9
 52	2	che	mark	52	9
 52	3	nel	case	52	4
@@ -413,7 +413,7 @@ line	token	word	deprel	head_line	head_token
 56	7	segno	conj	56	4
 57	1	e	cc	57	3
 57	2	quindi	advmod	57	3
-57	3	par	conj	54	8
+57	3	par	conj	54	3
 57	4	che	mark	57	9
 57	5	'l	det	57	7
 57	6	loro	det:poss	57	7
@@ -674,7 +674,7 @@ line	token	word	deprel	head_line	head_token
 92	5	la	det	92	6
 92	6	voce	nsubj	92	8
 92	7	non	advmod	92	8
-92	8	venne	conj	92	2
+92	8	venne	conj	91	3
 93	1	com'	mark	93	3
 93	2	io	nsubj	93	3
 93	3	credetti	advcl	92	8
@@ -755,13 +755,13 @@ line	token	word	deprel	head_line	head_token
 103	5	petto	nsubj	103	3
 103	6	la	det	103	7
 103	7	coda	obj	103	8
-103	8	rivolse	conj	103	3
+103	8	rivolse	conj	101	8
 104	1	e	cc	104	6
 104	2	quella	obj	104	6
 104	3	tesa	amod	104	2
 104	4	come	mark	104	5
 104	5	anguilla	obl	104	6
-104	6	mosse	conj	103	8
+104	6	mosse	conj	101	8
 105	1	e	cc	105	9
 105	2	con	case	105	4
 105	3	le	det	105	4
@@ -770,7 +770,7 @@ line	token	word	deprel	head_line	head_token
 105	6	aere	obj	105	9
 105	7	a	case	105	8
 105	8	sé	obl	105	9
-105	9	raccolse	conj	104	6
+105	9	raccolse	conj	101	8
 106	1	Maggior	amod	106	2
 106	2	paura	nsubj	106	6
 106	3	non	advmod	106	4

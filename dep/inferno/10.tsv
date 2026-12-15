@@ -331,7 +331,7 @@ line	token	word	deprel	head_line	head_token
 47	7	e	cc	47	10
 47	8	a	case	47	10
 47	9	mia	det:poss	47	10
-47	10	parte	conj	47	6
+47	10	parte	conj	47	2
 48	1	sì	advmod	48	7
 48	2	che	mark	48	7
 48	3	per	case	48	5
@@ -857,7 +857,7 @@ line	token	word	deprel	head_line	head_token
 120	6	li	det	120	7
 120	7	altri	obl	120	9
 120	8	mi	iobj	120	9
-120	9	taccio	conj	119	3
+120	9	taccio	conj	118	7
 121	1	Indi	advmod	121	3
 121	2	s'	obj	121	3
 121	3	ascose	root	0	0
@@ -954,7 +954,7 @@ line	token	word	deprel	head_line	head_token
 134	2	il	det	134	3
 134	3	muro	obj	134	1
 134	4	e	cc	134	5
-134	5	gimmo	conj	134	1
+134	5	gimmo	conj	133	2
 134	6	inver'	case	134	8
 134	7	lo	det	134	8
 134	8	mezzo	obl	134	5

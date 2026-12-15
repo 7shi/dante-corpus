@@ -314,7 +314,7 @@ line	token	word	deprel	head_line	head_token
 44	1	ma	cc	44	2
 44	2	dilmi	conj	43	3
 44	3	e	cc	44	4
-44	4	dimmi	conj	44	2
+44	4	dimmi	conj	43	3
 44	5	s'	mark	44	7
 44	6	i'	nsubj	44	7
 44	7	vo	ccomp	44	4
@@ -340,7 +340,7 @@ line	token	word	deprel	head_line	head_token
 47	4	e	cc	47	7
 47	5	quel	det	47	6
 47	6	valore	obj	47	7
-47	7	amai	conj	47	3
+47	7	amai	conj	46	2
 48	1	al	case	48	2
 48	2	quale	obl	48	6
 48	3	ha	aux	48	6
@@ -675,7 +675,7 @@ line	token	word	deprel	head_line	head_token
 92	5	dietro	advmod	92	8
 92	6	ad	case	92	7
 92	7	esso	obl	92	8
-92	8	corre	conj	92	3
+92	8	corre	conj	91	6
 93	1	se	mark	93	6
 93	2	guida	obj	93	6
 93	3	o	cc	93	4
@@ -825,7 +825,7 @@ line	token	word	deprel	head_line	head_token
 111	2	viva	amod	111	3
 111	3	forza	obl	111	7
 111	4	mal	advmod	111	5
-111	5	convien	conj	109	9
+111	5	convien	conj	109	6
 111	6	che	mark	111	7
 111	7	vada	ccomp	111	5
 112	1	però	advmod	112	9

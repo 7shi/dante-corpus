@@ -548,7 +548,7 @@ line	token	word	deprel	head_line	head_token
 77	4	e	cc	77	7
 77	5	anco	advmod	77	7
 77	6	ad	case	77	7
-77	7	Angiolello	conj	77	3
+77	7	Angiolello	conj	76	5
 78	1	che	mark	79	1
 78	2	se	mark	78	7
 78	3	l'	det	78	4
@@ -870,10 +870,10 @@ line	token	word	deprel	head_line	head_token
 122	7	lanterna	nmod	122	5
 123	1	e	cc	123	3
 123	2	quel	nsubj	123	3
-123	3	mirava	conj	121	5
+123	3	mirava	conj	118	2
 123	4	noi	obj	123	3
 123	5	e	cc	123	6
-123	6	dicea	conj	123	3
+123	6	dicea	conj	118	2
 123	7	Oh	ccomp	123	6
 123	8	me	obj	123	7
 124	1	Di	case	124	2

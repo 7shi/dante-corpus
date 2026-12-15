@@ -79,14 +79,14 @@ line	token	word	deprel	head_line	head_token
 11	6	e	cc	12	2
 11	7	amendue	nsubj	12	2
 12	1	già	advmod	12	2
-12	2	mostravam	conj	10	6
+12	2	mostravam	conj	10	4
 12	3	com'	mark	12	5
 12	4	eravam	cop	12	5
 12	5	leggeri	ccomp	12	2
 13	1	ed	cc	13	4
 13	2	el	nsubj	13	4
 13	3	mi	iobj	13	4
-13	4	disse	conj	12	2
+13	4	disse	conj	10	4
 13	5	Volgi	ccomp	13	4
 13	6	li	det	13	7
 13	7	occhi	obj	13	5
@@ -625,7 +625,7 @@ line	token	word	deprel	head_line	head_token
 91	6	aperse	conj	91	3
 91	7	l'	det	91	8
 91	8	ale	obj	91	6
-92	1	disse	conj	91	6
+92	1	disse	conj	91	3
 92	2	Venite	ccomp	92	1
 92	3	qui	advmod	92	4
 92	4	son	conj	92	2

@@ -47,7 +47,7 @@ line	token	word	deprel	head_line	head_token
 7	6	con	case	7	7
 7	7	che	obl	7	8
 7	8	sale	acl:relcl	7	5
-8	1	fatti	conj	4	7
+8	1	fatti	conj	2	3
 8	2	avea	aux	8	1
 8	3	due	obj	8	1
 8	4	nel	case	8	5
@@ -58,7 +58,7 @@ line	token	word	deprel	head_line	head_token
 9	2	'l	det	9	3
 9	3	terzo	nsubj	9	5
 9	4	già	advmod	9	5
-9	5	chinava	conj	8	1
+9	5	chinava	conj	2	3
 9	6	in	case	9	7
 9	7	giuso	obl	9	5
 9	8	l'	det	9	9
@@ -353,7 +353,7 @@ line	token	word	deprel	head_line	head_token
 50	6	'l	obj	50	7
 50	7	chiude	acl:relcl	50	4
 50	8	dintorno	advmod	50	7
-51	1	vedi	conj	50	1
+51	1	vedi	conj	49	6
 51	2	l'	det	51	3
 51	3	entrata	obj	51	1
 51	4	là	advmod	51	7
@@ -419,7 +419,7 @@ line	token	word	deprel	head_line	head_token
 59	8	fu	cop	59	9
 59	9	chiaro	advcl	60	2
 60	1	sen	expl	60	2
-60	2	venne	conj	59	3
+60	2	venne	conj	58	2
 60	3	suso	advmod	60	2
 60	4	e	cc	60	5
 60	5	io	conj	60	2
@@ -450,7 +450,7 @@ line	token	word	deprel	head_line	head_token
 63	7	una	obl	63	10
 63	8	se	obl	63	10
 63	9	n'	obl	63	10
-63	10	andaro	conj	61	7
+63	10	andaro	conj	61	3
 64	1	A	case	64	2
 64	2	guisa	obl	67	2
 64	3	d'	case	64	4
@@ -795,7 +795,7 @@ line	token	word	deprel	head_line	head_token
 111	5	petto	obl	111	8
 111	6	pria	advmod	111	8
 111	7	mi	obj	111	8
-111	8	diedi	conj	110	2
+111	8	diedi	conj	109	3
 112	1	Sette	nummod	112	2
 112	2	P	obj	112	7
 112	3	ne	case	112	5
@@ -850,7 +850,7 @@ line	token	word	deprel	head_line	head_token
 118	8	altra	nsubj	118	11
 118	9	era	cop	118	11
 118	10	d'	case	118	11
-118	11	argento	conj	118	5
+118	11	argento	conj	120	1
 119	1	pria	advmod	120	1
 119	2	con	case	119	4
 119	3	la	det	119	4
