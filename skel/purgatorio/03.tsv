@@ -99,9 +99,8 @@ line	token	word	role	arg_line	arg_token
 34	4	spera	ccomp	35	2
 35	2	trascorrer	subj	34	7
 35	2	trascorrer	obj	35	5
-36	2	tiene	subj	36	1
-36	2	tiene	obj	36	4
-36	2	tiene	obl:in	36	7
+36	2	tiene	subj	36	4
+36	2	tiene	obj	36	1
 37	1	State	subj	0	0
 37	1	State	attr	37	2
 37	1	State	obl:a	37	6

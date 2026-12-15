@@ -8,7 +8,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 19	0	19	0				
 22	2	22	2	Tosco	demonym	GROUP	Toscani
 22	5	22	8	la città del foco	periphrasis	PLACE	Dite
-26	2	26	4	quella nobil patrïa	periphrasis	PLACE	Firenze
+26	2	26	5	quella nobil patrïa natio	periphrasis	PLACE	Firenze
 28	0	28	0				
 31	0	31	0				
 32	3	32	3	Farinata	proper	PERSON	Farinata degli Uberti

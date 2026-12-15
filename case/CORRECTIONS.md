@@ -15,6 +15,7 @@ This document classifies those corrections by pattern with representative exampl
 | **3. Postposed / inverted subjects & objects (`nominative` ↔ `accusative`)** | ~25 rows (Steps 7, 8, reads) | `nominative`-vs-`obj` & Layer 5 reads | Object misread as subject under poetic inversion (*Purg.* 19:144 `lei`, *Par.* 1:90 `che`, *Purg.* 31:15 `quale`: `nominative/ablative → accusative`); postposed subject misread as oblique/accusative (*Purg.* 5:135 `colui`: `→ nominative`). |
 | **4. Tuscan `ne` (= *ci*) & fused enclitic values** | ~10 rows (Steps 10, multiple-`obj`, reads) | Rule-U / Phase 5r & Layer 5 reads | *Purg.* 14:12–13 `ne` (*ne consola*, *ne ditta*, *ne fai maravigliar*: `ablative → accusative/dative`); *Inf.* 29:125 `Tra'mene` (`accusative+ablative → dative+ablative`, ethical dative). |
 | **5. Layer-2 scope shifts (additions, drops & chunk regen)** | ~65 rows across Steps 3, 5, membership & reads | Upstream `morph/` POS & fused-token fixes | Added rows for newly exposed pronouns/enclitics (32 from Layer-5 membership audit, e.g. `onde`, proclitic `l'`/`la`; *Inf.* 10:23 `ten`; *Par.* 5:37 `convienti`; *Par.* 10:147 `ch'`; 20-line chunk regen after `meco`/`teco`/`seco` normalization). Dropped rows retagged out of pronoun scope (*Purg.* 20:85 `men` → adverb; *Par.* 26:79 `mei`/`che`; *Par.* 9:135 `lor` `det:poss`). |
+| **6. Entity span cross-check** | 1 row (2026-12-15) | Matching `dep/` re-parse | *Purg.* 3:36 `che tiene una sustanza in tre persone`: the substance is the subject, `che` (the way) the object (`nominative → accusative`) |
 
 ---
 

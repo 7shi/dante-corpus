@@ -22,8 +22,8 @@ line	token	word	deprel	head_line	head_token
 3	7	vita	obj	3	8
 3	8	perde	acl:relcl	3	1
 4	1	lo	det	4	2
-4	2	più	advmod	4	6
-4	3	che	mark	4	6
+4	2	più	advmod	4	4
+4	3	che	case	4	4
 4	4	padre	nsubj	4	6
 4	5	mi	iobj	4	6
 4	6	dicea	root	0	0

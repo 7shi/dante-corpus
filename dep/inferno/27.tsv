@@ -362,7 +362,7 @@ line	token	word	deprel	head_line	head_token
 50	2	il	det	50	3
 50	3	lïoncel	nsubj	50	1
 50	4	dal	case	50	5
-50	5	nido	obl	50	1
+50	5	nido	nmod	50	3
 50	6	bianco	amod	50	5
 51	1	che	nsubj	51	2
 51	2	muta	acl:relcl	50	3

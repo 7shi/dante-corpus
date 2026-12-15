@@ -312,8 +312,8 @@ line	token	word	role	arg_line	arg_token
 108	9	torto	obl:in	108	7
 109	7	piglia	subj	109	2
 109	7	piglia	obj	109	4
+109	7	piglia	obl	110	1
 110	5	sonò	subj	109	1
-110	5	sonò	obl	110	1
 110	5	sonò	obl	110	4
 111	8	pispiglia	subj	109	1
 111	8	pispiglia	obj	111	7

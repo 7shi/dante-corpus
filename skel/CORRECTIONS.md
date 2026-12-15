@@ -42,3 +42,12 @@ Multi-token `proper`/`demonym` mentions of [`../entity/`](../entity/README.md) (
 | Position | Old → New |
 | :--- | :--- |
 | *Par.* 15:112 `Bellincion Berti` | `andar`, `cinto`: `subj=(112,2)` `Berti` → `subj=(112,1)` `Bellincion` |
+
+A second pass required every entity mention to have one dependency head (2,894 mentions; 11 periphrases had two or three). The `dep/` fixes ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 7) changed `derive_unit()` in four units; the stored rows were brought in line with it (two of the removed obliques had been accepted by validation, not derived):
+
+| Position | Old → New |
+| :--- | :--- |
+| *Inf.* 16:108 `prender` | `−obl:a=(108,6)` `pelle` (now `nmod` of `lonza`) |
+| *Inf.* 27:50 `conduce` | `−obl:da=(50,5)` `nido` (now `nmod` of `lïoncel`) |
+| *Purg.* 3:36 `tiene` | `subj=(36,1)` `che` → `subj=(36,4)` `sustanza`; `obj=(36,4)` → `obj=(36,1)`; `−obl:in=(36,7)` |
+| *Purg.* 11:109–110 | `obl=(110,1)` `dinanzi` moves from `sonò` to `piglia` |

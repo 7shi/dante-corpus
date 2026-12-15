@@ -76,6 +76,7 @@ Claude checked the 566 `keep` rows of `review.tsv`, the 408 periphrases kept by 
 | **Family names filed as persons** | 2 | *Inf.* 32:116 `Duera`, 32:119 `Beccheria` (`PERSON` → `GROUP`) |
 | **Not an entity** | 2 dropped | *Inf.* 31:92 `sommo Giove` (the `Giove` row covers it); *Par.* 30:9 `la più bella` (the brightest fading star) |
 | **Common words read as names** | 2 dropped | *Inf.* 27:21 `Istra` (Lombard adverb "now", not Istria); *Purg.* 3:25 `Vespero` (the evening hour, not Venus). Both came from the `proper_noun/` seed and were found when that layer was re-adjudicated |
+| **Span cut short** | 2 extended | Found by requiring one dependency head per mention: *Inf.* 10:26 `quella nobil patrïa` → `quella nobil patrïa natio` (`natio` is the head in `dep/` and `morph/`; `review.tsv` records the longer span as a dropped variant); *Par.* 13:40 `quel che, forato da la lancia` → through `sodisfece` (41:6), the end of the relative clause |
 
 The `keep` rows had one wrong referent (*Inf.* 6:96). In the `drop` sample, no real entity had been dropped; the vocative and deictic drops agree with the extended rule.
 

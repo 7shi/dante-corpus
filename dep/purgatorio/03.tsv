@@ -245,13 +245,13 @@ line	token	word	deprel	head_line	head_token
 35	3	la	det	35	5
 35	4	infinita	amod	35	5
 35	5	via	obj	35	2
-36	1	che	nsubj	36	2
+36	1	che	obj	36	2
 36	2	tiene	acl:relcl	35	5
 36	3	una	det	36	4
-36	4	sustanza	obj	36	2
+36	4	sustanza	nsubj	36	2
 36	5	in	case	36	7
 36	6	tre	nummod	36	7
-36	7	persone	obl	36	2
+36	7	persone	nmod	36	4
 37	1	State	root	0	0
 37	2	contenti	xcomp	37	1
 37	3	umana	amod	37	4

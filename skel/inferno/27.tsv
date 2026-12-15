@@ -140,7 +140,6 @@ line	token	word	role	arg_line	arg_token
 49	0			0	0
 50	1	conduce	subj	50	3
 50	1	conduce	obj	49	2
-50	1	conduce	obl:da	50	5
 51	2	muta	subj	51	1
 51	2	muta	obj	51	3
 51	2	muta	obl:da	51	6

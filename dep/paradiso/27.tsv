@@ -682,7 +682,7 @@ line	token	word	deprel	head_line	head_token
 99	1	e	cc	99	6
 99	2	nel	case	99	3
 99	3	ciel	obl	99	6
-99	4	velocissimo	advmod	99	6
+99	4	velocissimo	amod	99	3
 99	5	m'	obj	99	6
 99	6	impulse	conj	98	7
 100	1	Le	det	100	2

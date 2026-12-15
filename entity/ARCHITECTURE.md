@@ -135,7 +135,7 @@ uv run entity/entity.py inferno purgatorio paradiso --merge bootstrap gemma4 qwe
 - **Overlaps** (`resolve_overlaps()`): of identical spans, or overlapping rows of one entity, the best-ranked row is kept (seed, then `A`, `C`, single-model; reviewed rows first; then the shorter).
 
 ### Corpus Breakdown (Current Frozen State)
-- **Total**: 2,894 mentions (75 multi-line), 1,239 distinct canonical entities
+- **Total**: 2,894 mentions (76 multi-line), 1,239 distinct canonical entities
 - **By `mention_type`**: `proper` (1,970), `periphrasis` (770), `demonym` (154)
 - **By `category`**: `PERSON` (1,001), `PLACE` (742), `DEITY` (546), `GROUP` (258), `CREATURE` (161), `ASTRONOMY` (118), `WORK` (49), `OTHER` (19)
 

@@ -13,7 +13,7 @@ start_line	start_token	end_line	end_token	text	mention_type	category	canonical
 33	4	33	4	Dio	proper	DEITY	Dio
 37	5	38	2	petto onde la costa si trasse	periphrasis	PERSON	Adamo
 38	5	38	7	la bella guancia	periphrasis	PERSON	Eva
-40	3	40	8	quel che, forato da la lancia	periphrasis	DEITY	Gesù Cristo
+40	3	41	6	quel che, forato da la lancia e prima e poscia tanto sodisfece	periphrasis	DEITY	Gesù Cristo
 45	2	45	10	quel valor che l'uno e l'altro fece	periphrasis	DEITY	Dio
 48	0	48	0				
 49	0	49	0				

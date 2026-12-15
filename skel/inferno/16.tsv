@@ -292,7 +292,6 @@ line	token	word	role	arg_line	arg_token
 107	4	pensai	obl	107	6
 108	1	prender	subj	0	0
 108	1	prender	obj	108	3
-108	1	prender	obl:a	108	6
 109	9	sciolta	subj	109	3
 109	9	sciolta	obj	109	4
 109	9	sciolta	obl:da	109	8

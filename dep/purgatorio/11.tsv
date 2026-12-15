@@ -817,7 +817,7 @@ line	token	word	deprel	head_line	head_token
 109	5	sì	advmod	109	6
 109	6	poco	advmod	109	7
 109	7	piglia	acl:relcl	109	1
-110	1	dinanzi	obl	110	5
+110	1	dinanzi	obl	109	7
 110	2	a	case	110	3
 110	3	me	obl	110	1
 110	4	Toscana	obl	110	5
