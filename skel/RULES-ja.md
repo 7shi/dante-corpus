@@ -289,7 +289,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `N1`: 等位項・同格・複合固有名詞の主要部正規化 (`coordination_head_collapse`)
 
-- **種別**: `normalization` | **コーパス実発火数**: **369 件** | **無効化時の違反増加**: 5 件
+- **種別**: `normalization` | **コーパス実発火数**: **367 件** | **無効化時の違反増加**: 5 件
 - **形式条件**: `walk {conj, appos, flat, compound} within nominal domain to coordination head`
 - **仕様解説**: 等位接続された名詞項（conj）、同格（appos）、複数語固有名詞（flat）への引用を、節境界を越えない範囲で等位構造の先頭主要部へ正規化する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -411,7 +411,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 | `S2` | 非定形述語のコントロール・繰り上げ主語解決 | `non_finite_control_resolution` | `subject_authority` | 2.1 | 566 | 1,274 | `inferno 1:26.6` | 局所主語を持たない不定詞・ジェルンディオ・分詞について、主節側のコントロール連鎖（主語・目的語・斜格・接合代名詞）から主語を解決する。 |
 | `S3` | 連体分詞・縮約関係節の被修飾名詞主語解決 | `adnominal_participle_subject` | `subject_authority` | 2.1 | 155 | 188 | `inferno 1:17.1` | 名詞を修飾する分詞節・関係節（acl, acl:relcl）において、被修飾主要部名詞（または同一指標の関係代名詞）を主語として解決する。 |
 | `S4` | 人称・数不一致による等位継承主語の棄却と再解決 | `coordinate_agreement_override` | `subject_authority` | 2.1 | 100 | 164 | `inferno 6:54.8` | 等位継承された主語（D13）が対象動詞または供給元動詞と人称・数で矛盾する場合、誤った継承主語を棄却してゼロ主語（∅）またはコントロール主語へ切り替える。 |
-| `N1` | 等位項・同格・複合固有名詞の主要部正規化 | `coordination_head_collapse` | `normalization` | 2.2 | 369 | 5 | `inferno 1:86.4` | 等位接続された名詞項（conj）、同格（appos）、複数語固有名詞（flat）への引用を、節境界を越えない範囲で等位構造の先頭主要部へ正規化する。 |
+| `N1` | 等位項・同格・複合固有名詞の主要部正規化 | `coordination_head_collapse` | `normalization` | 2.2 | 367 | 5 | `inferno 1:86.4` | 等位接続された名詞項（conj）、同格（appos）、複数語固有名詞（flat）への引用を、節境界を越えない範囲で等位構造の先頭主要部へ正規化する。 |
 | `N2` | Layer 3 名詞句主要部と Layer 4 依存付着点の等価正規化 | `np_head_equivalence` | `normalization` | 2.2 | 4 | 4 | `purgatorio 30:25.5` | 同一の名詞句スパン内で Layer 3 の句主要部（head）と Layer 4 の依存付着トークンが異なる場合、同一項への引用として正規化する。 |
 | `N3` | 複合前置詞スタック（fixed 連鎖）の正規化 | `multiword_preposition_stack` | `normalization` | 2.2 | 156 | 0 | `inferno 4:7.4` | fixed 関係で結ばれた複合前置詞（dinanzi a, in su, dietro a 等）を束ね、支配される名詞主要部と先頭前置詞レンマへ正規化する。 |
 | `N4` | 冠詞融合・古語前置詞レンマの標準形正規化 | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,419 | 0 | `inferno 1:1.1` | 冠詞融合形（nel→in, del→di, pel→per）や詩的異表記（sanza→senza, inver'→verso, fra→tra）を統一された標準 obl:<prep> ロール名へ正規化する。 |

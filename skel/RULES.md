@@ -289,7 +289,7 @@ Harmonizing citations across coordinate nominals, Layer-3 NP heads, multi-word `
 
 #### Rule `N1`: `coordination_head_collapse`
 
-- **Category**: `normalization` | **Corpus Firing Count**: **369** occurrences | **Removal Impact**: 5 violations
+- **Category**: `normalization` | **Corpus Firing Count**: **367** occurrences | **Removal Impact**: 5 violations
 - **Formal Condition**: `walk {conj, appos, flat, compound} within nominal domain to coordination head`
 - **Specification**: Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains.
 - **Verified Corpus Examples**:
@@ -411,7 +411,7 @@ Enforcing token bounds, clausal predicate targets, nominal/adverbial slot admiss
 | `S2` | `non_finite_control_resolution` | `subject_authority` | 2.1 | 566 | 1,274 | `inferno 1:26.6` | Non-finite predicates (infinitives, gerunds, participles) lacking a local `nsubj` resolve their subject along the governing control/raising chain (including fused-clitic controllers). |
 | `S3` | `adnominal_participle_subject` | `subject_authority` | 2.1 | 155 | 188 | `inferno 1:17.1` | Adnominal participles and reduced relative predicates (`acl`, `acl:relcl`) resolve their subject to the modified head nominal or its co-indexed relative pronoun. |
 | `S4` | `coordinate_agreement_override` | `subject_authority` | 2.1 | 100 | 164 | `inferno 6:54.8` | When a coordinate inherited subject (`D13`) clashes in person or number with the target verb or donor verb, the clashing subject is dropped in favor of `∅` or control resolution. |
-| `N1` | `coordination_head_collapse` | `normalization` | 2.2 | 369 | 5 | `inferno 1:86.4` | Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains. |
+| `N1` | `coordination_head_collapse` | `normalization` | 2.2 | 367 | 5 | `inferno 1:86.4` | Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains. |
 | `N2` | `np_head_equivalence` | `normalization` | 2.2 | 4 | 4 | `purgatorio 30:25.5` | When Layer 4's dependency edge and Layer 3's `NPSpan.head` land on different tokens of the same noun phrase, citations normalize onto a single canonical head. |
 | `N3` | `multiword_preposition_stack` | `normalization` | 2.2 | 156 | 0 | `inferno 4:7.4` | Complex multi-word prepositions connected via `fixed` edges resolve through the preposition stack to the governing nominal argument and primary preposition lemma. |
 | `N4` | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,419 | 0 | `inferno 1:1.1` | Articulated contractions and archaic poetic preposition spellings normalize onto a closed canonical `obl:<prep>` lemma vocabulary. |

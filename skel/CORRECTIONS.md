@@ -32,3 +32,13 @@ Before canonicalization, Phases 5–7 drove legacy soft violations from `5,919` 
 | **3. Spurious arguments & non-complement clauses (Phase 7)** | ~25 positions | Dropped adverbial/conditional/consecutive clauses misregistered as `ccomp`/`xcomp` (*Inf.* 22:84 `fé`, *Purg.* 9:72 `maravigliar`, *Purg.* 5:48 `venian`), vocatives as `obj` (*Purg.* 27:10 `morde`), and idiom objects (`non so che`, *Purg.* 24:107). |
 | **4. Structural outliers & `dual_role` contradictions (Phase 7)** | 18 positions | Resolved 3 `dual_role` contradictions (*Par.* 23:107 `dia`, *Par.* 29:105 `gridan`, *Par.* 31:124 `aspetta`), 7 structural outliers (`extra_tuple`/`missing_tuple`/non-NP args, e.g. *Inf.* 30:59 `perché`, *Purg.* 31:15 `mestier`), and 8 verbless speech frames (`io: subj=(0,0), ccomp=(...)`, e.g. *Inf.* 7:49, *Purg.* 6:49). |
 | **5. Upstream cross-layer retags (Phases 5–7)** | >200 positions across 100 cantos | Surfaced and corrected upstream errors in [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) (multiple `obj`, agreement sweep, speech frames, 19-batch read series, Phase 7 refusal/read retags), [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md), [`../np/CORRECTIONS.md`](../np/CORRECTIONS.md), and [`../case/CORRECTIONS.md`](../case/CORRECTIONS.md). |
+
+---
+
+## 3. Entity Span Cross-Check (2026-12-15)
+
+Multi-token `proper`/`demonym` mentions of [`../entity/`](../entity/README.md) (150 spans) were checked against the stored arguments; one name had a stored citation of its `flat` dependent instead of its head (the only such rows in the corpus). `validate_unit()` had accepted them because `N1` normalizes a `flat` dependent onto its head; the stored rows now equal `derive_unit()`, so `N1` fires twice less (369 → 367).
+
+| Position | Old → New |
+| :--- | :--- |
+| *Par.* 15:112 `Bellincion Berti` | `andar`, `cinto`: `subj=(112,2)` `Berti` → `subj=(112,1)` `Bellincion` |

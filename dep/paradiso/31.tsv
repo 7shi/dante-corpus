@@ -721,7 +721,7 @@ line	token	word	deprel	head_line	head_token
 107	1	Segnor	vocative	108	4
 107	2	mio	amod	107	1
 107	3	Iesù	appos	107	1
-107	4	Cristo	appos	107	1
+107	4	Cristo	flat	107	3
 107	5	Dio	appos	107	1
 107	6	verace	amod	107	5
 108	1	or	advmod	108	4
