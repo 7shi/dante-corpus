@@ -7,7 +7,7 @@
 Rather than forcing downstream projects to re-derive Italian morphosyntax, argument structure, or named/periphrastic entities in their own prompts, `dante-corpus` computes, normalizes, validates, and serves two unified pillars across all 100 cantos:
 
 1. **Canonical Grammatical Analysis Stack** (`Line.tokens`, `quotes/`, `morph/`, `case/`, `np/`, `dep/`, `skel/`)
-   - Normalized, self-consistent morphological, syntactic, and predicate-argument representations with **0 hard / 0 soft violations** across all 100 cantos.
+   - Token-aligned morphological, syntactic, and predicate-argument representations passing all current `--check` gates with **0 hard / 0 soft violations** across all 100 cantos (see [`ARCHITECTURE.md`](ARCHITECTURE.md) for the step-by-step pipeline and serve-time joins).
    - Layer 5 (`skel/`) serves a **single canonical schema** (verb-headed copular predications when a copula verb is present, elided-copula nominal predications only when verbless, 0 duplicate copula+complement predicate pairs, complete clausal complements `ccomp`/`xcomp`, and complete bound/reflexive clitic arguments corroborated by `case/`).
    - Documented in [`skel/RULES.md`](skel/RULES.md) (English) and [`skel/RULES-ja.md`](skel/RULES-ja.md) (Japanese), synchronized directly with live corpus firing counts and verified textual citations.
 2. **Entity Mention Layer** (`entity/`)
@@ -31,10 +31,31 @@ All layers are built across all 100 cantos (`inferno` 1–34, `purgatorio` 1–3
 
 ---
 
+## Future Direction: Morphosyntactic & Propositional Completeness
+
+`dante-corpus` intentionally stops short of generating full abstract semantic representations such as **AMR** or **UNL** (which require interpretive word-sense disambiguation, deep thematic role mapping, and discourse-wide coreference graphs). At the same time, bare predicate-argument token coordinates (`skel/`) alone omit inflectional and clausal operators that downstream translation (especially into morphologically rich target languages such as Dravidian languages) and knowledge-graph extraction require.
+
+To supply everything grammatically determined by the Italian text without crossing into open-ended interpretation — and **without introducing redundant sibling TSV annexes** that duplicate existing columns — future evolution splits cleanly between **in-place Layer-2 refinement** for single-token features and **serve-time Layer-5 derivation** for multi-token/clausal operators:
+
+1. **In-Place Layer-2 (`morph/`) Canonicalization** (see [`morph/PLAN.md`](morph/PLAN.md))
+   - Refine `morph/<canticle>/NN.tsv` directly in place (preserving its 9-column schema as the single source of truth rather than splitting verb inflection into a separate annex like [`case/`](case/README.md)).
+   - Complete the deferred *measure-then-freeze* closure of `pos`, `mood`, and `tense`, enforcing closed, orthogonal vocabularies in `morph --check` alongside `gender`, `number`, and `person`, and filling all missing non-finite verb tags (`infinitive`, `participle`, `gerund`).
+   - Standardize **fused tokens** (`verb+pronoun`, etc.) so stored `MorphRow` inflectional columns always record the **host head's** features (leaving `person` empty on non-finite verbs), while closed-class enclitic person/number/gender features are derived deterministically at runtime from decomposed `+clitic` lemmas in `MorphRow.lemma` and [`case/`](case/README.md).
+2. **Predicate-Level Propositional Attributes on `skel/` (Separated as Serve-Time Derivations)**
+   - Keep multi-token grammatical operators out of `morph/*.tsv` and derive them deterministically on demand in `dante_corpus/skel/` from `morph/` + `dep/` + `case/` (zero new TSV artifacts):
+     - **Composite tense, mood & aspect**: Combining auxiliaries and copulas (`aux`, `aux:pass`, `cop`) with lexical heads (e.g., pluperfect, compound past, periphrastic passive).
+     - **Grammatical voice**: Distinguishing active, periphrastic passive (`aux:pass`), impersonal/passive `si`, and reflexive/pronominal voice (`case=reflexive`).
+     - **Polarity (negation)**: Attaching clausal negation (`non`, `né`, negative arguments) from Layer-4 dependents so consumers know immediately whether a proposition is affirmed or negated.
+3. **Inter-Clausal Connective Linkage (Separated as Serve-Time Derivations)**
+   - Surface non-complement clausal links already encoded in Layer 4 (`advcl` edges paired with their subordinating `mark` tokens such as causal *ché/perché*, temporal *quando/mentre*, conditional *se*, purpose *acciò che*, and `parataxis`) alongside `skel/` propositions, providing deterministic clause-to-clause structure for translation and knowledge-graph pipelines without inventing speculative discourse labels.
+
+---
+
 ## Consumer Responsibilities (Out of Scope for the Base Corpus)
 
-To keep `dante-corpus` reproducible and text-grounded, open-ended interpretive tasks remain downstream:
-- **Full pronominal & zero-subject coreference chains** (linking every bare `io`, `tu`, `lui`, or `∅` across scenes to narrative speakers).
+To keep `dante-corpus` reproducible and strictly text-grounded, open-ended semantic and interpretive tasks remain downstream:
+- **Full AMR / UNL semantic-graph abstraction** (lexical sense / PropBank frame disambiguation and deep thematic roles such as `Agent`/`Theme` abstracted across voice alternations).
+- **Discourse-wide pronominal & zero-subject coreference chains** (linking every bare `io`, `tu`, `lui`, or `∅` across scenes to narrative speakers).
 - **Closed knowledge-graph relation ontologies** and allegorical/theological commentary framing.
 - **Target-language translation alignment** (e.g., Dravidian, English, or Japanese rendering choices).
 
