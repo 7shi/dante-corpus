@@ -106,9 +106,9 @@ The implementation is split into a pure, model-free core library (`dante_corpus/
 | Script | Responsibility |
 | :--- | :--- |
 | `skel.py` | Main CLI entry point supporting `--check`, `--stats`, `--repair`, `--fix`, and build modes across canticle/canto specs. |
-| `driver_build.py` | Unit-level LLM build driver (for initial table generation; lazy-imports `llm7shi` only on live model calls). |
-| `driver_fix.py` | Three-stage `--fix` driver (deterministic repairs → class-targeted micro-prompts → whole-unit fallback) with field-note logging. |
-| `driver_ui.py` | Shared progress bars, summary tables, and stream formatting. |
+| `driver_build.py` | Build driver: `SkelAdapter` on `dante_corpus.harness.CorpusRunner` (initial table generation and whole-unit regeneration). |
+| `driver_fix.py` | Three-stage `--fix` driver (deterministic repairs → class-targeted micro-prompts → whole-unit fallback) with field-note logging, built on the harness primitives (`run_unit_loop`, `JsonlLog`, `HarnessStatusLine`, `RunReport`). |
+| `driver_ui.py` | Helpers shared by `skel.py` and both drivers: upstream-layer row accessors, violation classification, deterministic repair application, field-note and rejection logging, and the `--stats` / `--fix` summary tables (the progress display is the harness's). |
 | `read.py` | Five-layer diagnostic inspector: prints a parse unit with `morph/`, `case/`, `np/`, `dep/`, stored `skel/` rows, and `derive_unit()` output side by side. |
 | `census_rules.py` | Runs an in-memory 100-canto rule census (toggle-off removal impact and live firing sites) using a unit-scoped `CachedCorpus`. |
 | `generate_rules_doc.py` | Regenerates [`RULES.md`](RULES.md) and [`RULES-ja.md`](RULES-ja.md) directly from live corpus census results and verbatim source lines — zero hardcoded verse citations. |
