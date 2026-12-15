@@ -43,9 +43,10 @@ The role set is closed and UD-derived (`dante_corpus/skel/models.py`):
 - `subj` intentionally merges `nsubj`, `nsubj:pass`, `csubj`, and `csubj:pass`; passivity and clausal status are already recorded in Layer 4 (`dep/`).
 
 ### Serve-Time Derivations (Never Stored)
-To avoid redundant or stale annotations in TSV files, two properties are derived on demand in `dante_corpus/skel/io.py`:
+To avoid redundant or stale annotations in TSV files, three properties are derived on demand in `dante_corpus/skel/io.py`:
 - **`antecedent()`**: Resolves a relative-pronoun argument (e.g., `che`) to its antecedent NP span in Layer 3 / Layer 4.
 - **`pro_drop_features()`**: Derives person/number features for a `subj=(0, 0)` slot from the predicate's (or its auxiliary/copula's) Layer-2 morphology.
+- **`arg_entity()`**: Links an argument to the [`entity/`](../entity/README.md) mention headed at its token, via `entity_head_index()`. A mention's head is a span token that Layer 4 attaches outside the span (modifier relations such as `det`/`amod` are skipped unless nothing else leaves the span); nested mentions sharing a head resolve to the widest (`Nuovo Iasón` → Clemente V, not `Iasón`). Combined with `antecedent()`, a relative clause reaches the referent of its antecedent (*Inf.* 3:60 `fece` → `colui` → Celestino V). Pro-drop `∅` subjects are not resolved (coreference is a non-goal).
 
 ---
 
@@ -87,14 +88,14 @@ The implementation is split into a pure, model-free core library (`dante_corpus/
 
 | Module | Responsibility |
 | :--- | :--- |
-| `__init__.py` | Public API re-exports (`SkelRow`, `SkelTuple`, `SkelArg`, `derive_unit`, `canonicalize_unit`, `validate_unit`, `tuples_canto`, `antecedent`, `pro_drop_features`, `RULES`). |
+| `__init__.py` | Public API re-exports (`SkelRow`, `SkelTuple`, `SkelArg`, `derive_unit`, `canonicalize_unit`, `validate_unit`, `tuples_canto`, `antecedent`, `pro_drop_features`, `arg_np`, `arg_entity`, `RULES`). |
 | `models.py` | Frozen dataclasses (`SkelRow`, `SkelArg`, `SkelTuple`, `Repair`), closed role constants, `LanguagePack` / `ItalianLanguagePack`, and `GrammarContext`. |
 | `derive.py` | Deterministic derivation (`derive_unit`), 100-canto canonicalization (`canonicalize_unit`), control/adnominal subject candidate search, and coordination/NP-head normalization helpers. |
 | `registry.py` | Declarative `Rule` / `RuleRegistry` (`RULES`) registering all 28 active rules (`D1`–`D16`, `S1`–`S4`, `N1`–`N4`, `V1`–`V4`) with runtime firing-site tracking and toggle support for census runs. |
 | `rules.py` | Divergence evaluation and subject-authority logic (`_apply_subj_authority`, `_case_corroborated_role`, normalization passes) wired directly to `RULES`. |
 | `validate.py` | Entry point `validate_unit()` orchestrating Hard structural checks (`V1`), Soft admissibility/consistency gates (`V2`–`V4`), and derivation comparison. |
 | `repairs.py` | Deterministic zero-model repair proposals (`_find_repairs`: Tier A mechanical label fixes, Tier B agreement-gated repairs). |
-| `io.py` | TSV I/O (`load_skel`, `write_skel`), parse-unit chunk resolution, and serve-time helpers (`tuples_canto`, `antecedent`, `pro_drop_features`, `arg_np`). |
+| `io.py` | TSV I/O (`load_skel`, `write_skel`), parse-unit chunk resolution, and serve-time helpers (`tuples_canto`, `antecedent`, `pro_drop_features`, `arg_np`, `entity_head_index`, `arg_entity`). |
 
 ### Key Internal Abstractions
 - **`GrammarContext`** (`models.py`): Encapsulates multi-layer lookups (`dep_at()`, `morph_at()`, `head_of()`, `deprel_of()`, `is_verb()`, `is_pronoun()`, `case_slot()`) so derivation and validation functions do not pass raw index dictionaries around.

@@ -1562,6 +1562,64 @@ def test_np_head_index_and_arg_np():
     assert skel.arg_np(arg, idx) is parent
 
 
+def test_entity_head_index_and_arg_entity():
+    from dante_corpus.entity import EntityMention
+
+    # "vidi il nuovo Iasón che fece": `il` is `det` on the verb (an exit that is a modifier),
+    # `Iasón` is the real head, and the inner proper mention shares that head.
+    d = {
+        1: (
+            dep.DepRow(1, 1, "vidi", "root", 0, 0),
+            dep.DepRow(1, 2, "il", "det", 1, 1),
+            dep.DepRow(1, 3, "nuovo", "amod", 1, 4),
+            dep.DepRow(1, 4, "Iasón", "obj", 1, 1),
+            dep.DepRow(1, 5, "che", "nsubj", 1, 6),
+            dep.DepRow(1, 6, "fece", "acl:relcl", 1, 4),
+        ),
+    }
+    wide = EntityMention(1, 2, 1, 4, "il nuovo Iasón", "periphrasis", "PERSON", "Clemente V", "1.1")
+    inner = EntityMention(1, 4, 1, 4, "Iasón", "proper", "PERSON", "Giasone", "1.2")
+    idx = skel.entity_head_index((inner, wide), d)
+    assert idx == {(1, 4): wide}
+    assert skel.arg_entity(skel.SkelArg(role="obj", line=1, token=4), idx) is wide
+    assert skel.arg_entity(skel.SkelArg(role="subj", line=1, token=5), idx) is None
+    assert skel.arg_entity(skel.SkelArg(role="subj", line=0, token=0), idx) is None
+
+
+def test_entity_head_index_falls_back_to_modifier_exits():
+    from dante_corpus.entity import EntityMention
+
+    # Every token of "nobil patria" leaves the span through a modifier relation.
+    d = {
+        1: (
+            dep.DepRow(1, 1, "nobil", "amod", 1, 3),
+            dep.DepRow(1, 2, "patria", "amod", 1, 3),
+            dep.DepRow(1, 3, "fui", "root", 0, 0),
+        ),
+    }
+    m = EntityMention(1, 1, 1, 2, "nobil patria", "periphrasis", "PLACE", "Firenze", "1.1")
+    assert skel.entity_head_index((m,), d) == {(1, 1): m, (1, 2): m}
+
+
+def test_cli_text_skel_shows_entity_canonicals():
+    import json
+    import subprocess
+    import sys
+
+    proc = subprocess.run(
+        [sys.executable, "-m", "dante_corpus", "text", "skel", "inferno", "3:59-60"],
+        capture_output=True, text=True, check=True,
+    )
+    assert "(antecedent [colui] (59.3) -> Celestino V)" in proc.stdout
+    proc = subprocess.run(
+        [sys.executable, "-m", "dante_corpus", "text", "skel", "paradiso", "15:112", "--format", "json"],
+        capture_output=True, text=True, check=True,
+    )
+    andar = next(t for t in json.loads(proc.stdout) if t["word"] == "andar")
+    subj = next(a for a in andar["args"] if a["role"] == "subj")
+    assert subj["canonical"] == "Bellincion Berti" and subj["entity_id"] == "112.1"
+
+
 def test_antecedent_via_acl_relcl():
     idx = dep.index(_canto1_dep())
     t = skel.SkelTuple(line=6, token=4, word="rinova", skel_id="6.1")

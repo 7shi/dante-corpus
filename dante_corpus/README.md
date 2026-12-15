@@ -81,7 +81,7 @@ c.hashes()   -> dict[str, str]            # layer -> sha256
 | `CaseRow` | `case.py` | `line`, `token`, `word`, `case` (helpers: `scope_slots`, `case_index`) |
 | `NPSpan` | `np.py` | `line`, `start`, `end`, `head`, `text`, serve-time `np_id`, nested `children` |
 | `DepRow` | `dep.py` | `line`, `token`, `word`, `deprel`, `head_line`, `head_token` (helpers: `index`, `np_role`) |
-| `SkelTuple` / `SkelArg` | `skel/` | `line`, `token`, `word`, `skel_id`, `args` (helpers: `antecedent`, `pro_drop_features`, `arg_np`, `derive_unit`, `canonicalize_unit`) |
+| `SkelTuple` / `SkelArg` | `skel/` | `line`, `token`, `word`, `skel_id`, `args` (helpers: `antecedent`, `pro_drop_features`, `arg_np`, `arg_entity`, `derive_unit`, `canonicalize_unit`) |
 | `EntityMention` | `entity.py` | `start_line`, `start_token`, `end_line`, `end_token`, `text`, `mention_type`, `category`, `canonical` |
 
 ### Hashes & Tokenizer (`hashes.py`, `tokenizer.py`)

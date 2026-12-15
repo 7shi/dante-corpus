@@ -56,12 +56,14 @@ flowchart TD
     PN --> ENTITY["entity/<br/>Entity mention layer"]
     MORPH --> ENTITY
     DEP --> ENTITY
+
+    ENTITY -. "serve-time join only<br/>(argument → mention)" .-> SKEL
 ```
 
 ### Key Independence Constraints
 - **`case/` is blind to `dep/` at build time**: `case/case.py` reuses `dep.sentence_groups()` (a pure function of source punctuation) to form parse units, but never reads `dep/` TSVs during generation. `dep/` TSVs are joined only post-freeze in `--stats` for adjudication.
 - **`skel/` is blind to `dep/` in LLM prompts**: During initial generation (`skel/driver_build.py`), the LLM receives `src/`, `morph/`, and `np/` only; `dep/` and `case/` are used exclusively by the deterministic derivation (`skel.derive_unit()`) and validation/canonicalization gates.
-- **`skel/` and `entity/` are independent**: Neither layer imports or consumes the other.
+- **`skel/` and `entity/` are independent at build time**: Neither layer's build or validation reads the other. They meet only at serve time: `skel.entity_head_index()` / `skel.arg_entity()` link a stored argument to the entity mention headed at its token (and `dante-corpus text skel` shows the canonical), without storing anything.
 - **`entity/` does not consume `np/`**: Its committed data was built from a deterministic seed (`--bootstrap`: `proper_noun/`, `morph/`, `dep/`, `entity/gazetteer.py`), two LLM runs, and a rule-based merge with a review table (see [`entity/ARCHITECTURE.md`](entity/ARCHITECTURE.md)).
 
 ---

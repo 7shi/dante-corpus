@@ -5,6 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from ..dep import DepRow
+from ..entity import EntityMention
 from ..morph import MorphRow, read_table, strip_word_punct
 from ..np import NPSpan
 from ..tokenizer import has_alpha, tokenize
@@ -83,7 +84,7 @@ def resolve_chunk(
     return result, mismatches
 
 
-# --- Serve-time joins (Layer 3 <-> Layer 5, Layer 4 <-> Layer 5) --------------------
+# --- Serve-time joins (Layer 3/4 and entity/ <-> Layer 5) --------------------
 
 
 def _iter_np(spans: tuple[NPSpan, ...]):
@@ -120,6 +121,62 @@ def antecedent(pred: SkelTuple, idx: dict[tuple[int, int], DepRow]) -> tuple[int
     if row is not None and row.deprel == "acl:relcl":
         return (row.head_line, row.head_token)
     return None
+
+
+# Dependency relations of a mention's modifiers: a token attached outside the mention by one of
+# these is not the mention's head (e.g. `quel`/`det` when Layer 4 hangs it on the verb).
+_ENTITY_MODIFIER_DEPRELS = frozenset({
+    "det", "det:poss", "amod", "advmod", "mark", "case", "cc", "punct", "aux", "cop",
+})
+
+
+def _mention_tokens(
+    mention: EntityMention, line_lengths: dict[int, int]
+) -> list[tuple[int, int]]:
+    out: list[tuple[int, int]] = []
+    for no in range(mention.start_line, mention.end_line + 1):
+        first = mention.start_token if no == mention.start_line else 1
+        last = mention.end_token if no == mention.end_line else line_lengths.get(no, 0)
+        out.extend((no, tok) for tok in range(first, last + 1))
+    return out
+
+
+def entity_head_index(
+    mentions: tuple[EntityMention, ...] | list[EntityMention],
+    dep_data: dict[int, tuple[DepRow, ...]],
+) -> dict[tuple[int, int], EntityMention]:
+    """(line, token) -> the widest entity mention headed there.
+
+    A mention's head is a token of its span that Layer 4 attaches outside the span; modifiers
+    (`_ENTITY_MODIFIER_DEPRELS`) are skipped unless no other token leaves the span. Nested
+    mentions sharing a head (`Nuovo Iasón` / `Iasón`) resolve to the widest, like
+    `np_head_index`. Tokens inside a mention that are not its head (`rifiuto` in `colui che
+    fece per viltade il gran rifiuto`) are not indexed, so their own arguments stay unlinked.
+    """
+    rows = {(r.line, r.token): r for line_rows in dep_data.values() for r in line_rows}
+    lengths = {no: len(line_rows) for no, line_rows in dep_data.items()}
+    idx: dict[tuple[int, int], EntityMention] = {}
+    width: dict[tuple[int, int], int] = {}
+    for mention in mentions:
+        tokens = _mention_tokens(mention, lengths)
+        inside = set(tokens)
+        exits = [
+            pos for pos in tokens
+            if pos in rows and (rows[pos].head_line, rows[pos].head_token) not in inside
+        ]
+        heads = [pos for pos in exits if rows[pos].deprel not in _ENTITY_MODIFIER_DEPRELS] or exits
+        for pos in heads:
+            if len(tokens) > width.get(pos, 0):
+                idx[pos] = mention
+                width[pos] = len(tokens)
+    return idx
+
+
+def arg_entity(
+    arg: SkelArg, idx: dict[tuple[int, int], EntityMention]
+) -> EntityMention | None:
+    """The entity mention headed at `arg`'s position, or None. Derived, never stored."""
+    return idx.get((arg.line, arg.token))
 
 
 def children_index(data: dict[int, tuple[DepRow, ...]]) -> dict[tuple[int, int], list[DepRow]]:

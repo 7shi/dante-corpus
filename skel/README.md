@@ -41,7 +41,7 @@ dante-corpus text skel inferno 1:1-9
 dante-corpus text skel inferno 1:67-78 --format json
 ```
 
-In Python, read grouped, ID-addressed `SkelTuple` objects via `Canto.skel()`. Serve-time helpers `skel.antecedent()` (relative-pronoun antecedent NP) and `skel.pro_drop_features()` (person/number for `subj=(0, 0)`) are derived on demand in `dante_corpus/skel/io.py`.
+In Python, read grouped, ID-addressed `SkelTuple` objects via `Canto.skel()`. Serve-time helpers `skel.antecedent()` (relative-pronoun antecedent NP), `skel.pro_drop_features()` (person/number for `subj=(0, 0)`), and `skel.arg_entity()` (the [`entity/`](../entity/README.md) mention headed at an argument, via `skel.entity_head_index()`) are derived on demand in `dante_corpus/skel/io.py`. `dante-corpus text skel` appends `-> <canonical>` to such arguments and antecedents (`entity_id` / `canonical` in `--format json`).
 
 ### Validation, Inspection & Rule Documentation
 

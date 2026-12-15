@@ -26,7 +26,7 @@ The Entity Mention Layer captures token-addressed, multi-line capable entity men
 
 ### Explicit Non-Goals
 - `entity/` does **not** perform general noun-phrase linking (`np/` is not consumed) or open-ended discourse coreference resolution (e.g., linking bare pronouns `io`/`tu`/`lui` or pro-drop subjects across scenes). Those remain downstream responsibilities (see [`../PLAN.md`](../PLAN.md)).
-- `entity/` is independent of Layer 5 (`skel/`): neither layer imports or reads the other.
+- `entity/` is independent of Layer 5 (`skel/`) at build time: neither layer's build or validation reads the other. `skel.arg_entity()` joins them at serve time only (see [`../skel/ARCHITECTURE.md`](../skel/ARCHITECTURE.md) §2).
 
 ### Scope Rules
 These rules decide what counts as a mention; the LLM prompt ([`PROMPT.md`](PROMPT.md)) states the same rules. The mechanical ones are code in `dante_corpus/entity.py`: `trim_span()` (span boundaries), `mention_issues()` (role/deictic periphrases, composite or lowercase canonicals, spans opening with a preposition), `is_role_noun_phrase()` (a `PERSON` role noun with adjectives, in any case, a lone demonym, or a demonstrative + one word), and `is_non_name_group()`. `validate_entities()` reports `mention_issues()` as soft violations (`tag`) when given `morph/` rows, as `--check` and the LLM gate do.

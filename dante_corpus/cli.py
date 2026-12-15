@@ -5,6 +5,7 @@ import sys
 from . import api
 from . import case as _case
 from . import dep as _dep
+from . import entity as _entity
 from . import hashes as _hashes
 from . import morph as _morph
 from . import np as _np
@@ -117,16 +118,24 @@ def _dep_row_dict(canto: api.Canto, row: api.DepRow) -> dict[str, object]:
     return data
 
 
+def _entity_suffix(
+    pos: tuple[int, int],
+    entity_idx: dict[tuple[int, int], api.EntityMention] | None,
+) -> str:
+    mention = entity_idx.get(pos) if entity_idx is not None else None
+    return f" -> {mention.canonical}" if mention is not None else ""
+
+
 def _arg_repr(
     arg: api.SkelArg,
     np_idx: dict[tuple[int, int], api.NPSpan] | None,
+    entity_idx: dict[tuple[int, int], api.EntityMention] | None = None,
 ) -> str:
     if arg.line == 0 and arg.token == 0:
         return "∅"
     span = np_idx.get((arg.line, arg.token)) if np_idx is not None else None
-    if span is not None:
-        return f"[{span.text}] ({span.np_id})"
-    return f"{arg.line}.{arg.token}"
+    shown = f"[{span.text}] ({span.np_id})" if span is not None else f"{arg.line}.{arg.token}"
+    return shown + _entity_suffix((arg.line, arg.token), entity_idx)
 
 
 def _skel_rows(
@@ -136,6 +145,7 @@ def _skel_rows(
     dep_idx: dict[tuple[int, int], api.DepRow] | None,
     morph_idx: dict[tuple[int, int], api.MorphRow] | None,
     children_idx: dict[tuple[int, int], list] | None,
+    entity_idx: dict[tuple[int, int], api.EntityMention] | None = None,
 ) -> str:
     by_line: dict[int, list[api.SkelTuple]] = {}
     for t in tuples:
@@ -151,10 +161,10 @@ def _skel_rows(
                 if ante is not None:
                     ante_span = np_idx.get(ante) if np_idx is not None else None
                     shown = f"[{ante_span.text}] ({ante_span.np_id})" if ante_span else f"{ante[0]}.{ante[1]}"
-                    suffix = f" (antecedent {shown})"
+                    suffix = f" (antecedent {shown}{_entity_suffix(ante, entity_idx)})"
             out.append(f"    ({t.skel_id}) {t.word}{suffix}")
             for arg in t.args:
-                shown = _arg_repr(arg, np_idx)
+                shown = _arg_repr(arg, np_idx, entity_idx)
                 if (arg.line, arg.token) == (0, 0) and morph_idx is not None and children_idx is not None:
                     feats = _skel.pro_drop_features(t, morph_idx, children_idx)
                     if feats:
@@ -169,17 +179,26 @@ def _skel_tuple_to_dict(
     dep_idx: dict[tuple[int, int], api.DepRow] | None,
     morph_idx: dict[tuple[int, int], api.MorphRow] | None,
     children_idx: dict[tuple[int, int], list] | None,
+    entity_idx: dict[tuple[int, int], api.EntityMention] | None = None,
 ) -> dict[str, object]:
     data = t.to_dict()
     if dep_idx is not None:
         ante = _skel.antecedent(t, dep_idx)
         if ante is not None:
             data["antecedent"] = {"line": ante[0], "token": ante[1]}
+            mention = entity_idx.get(ante) if entity_idx is not None else None
+            if mention is not None:
+                data["antecedent"].update(entity_id=mention.entity_id, canonical=mention.canonical)
     for arg_data, arg in zip(data["args"], t.args):
         if np_idx is not None:
             span = _skel.arg_np(arg, np_idx)
             if span is not None:
                 arg_data["np_id"] = span.np_id
+        if entity_idx is not None:
+            mention = _skel.arg_entity(arg, entity_idx)
+            if mention is not None:
+                arg_data["entity_id"] = mention.entity_id
+                arg_data["canonical"] = mention.canonical
         if (arg.line, arg.token) == (0, 0) and morph_idx is not None and children_idx is not None:
             feats = _skel.pro_drop_features(t, morph_idx, children_idx)
             if feats:
@@ -399,12 +418,18 @@ def _handle_text(args: argparse.Namespace) -> int:
         children_idx = (
             _skel.children_index(canto.dep()) if _dep.has_dep(args.canticle, canto_no) else None
         )
+        entity_idx = (
+            _skel.entity_head_index(canto.entities(), canto.dep())
+            if _dep.has_dep(args.canticle, canto_no) and _entity.has_entities(args.canticle, canto_no)
+            else None
+        )
         if args.format == "json":
             _dump_json([
-                _skel_tuple_to_dict(t, np_idx, dep_idx, morph_idx, children_idx) for t in tuples
+                _skel_tuple_to_dict(t, np_idx, dep_idx, morph_idx, children_idx, entity_idx)
+                for t in tuples
             ])
         else:
-            print(_skel_rows(lines, tuples, np_idx, dep_idx, morph_idx, children_idx))
+            print(_skel_rows(lines, tuples, np_idx, dep_idx, morph_idx, children_idx, entity_idx))
         return 0
 
     if args.action == "entity":
