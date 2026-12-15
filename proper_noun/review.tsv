@@ -1,0 +1,151 @@
+loc	source	name	action	note
+inf01:110	both	'nferno	drop	lowercase celestial/afterlife common noun
+inf02:7	qwen3.8fn	muse	keep	the Muses (deities), invoked
+inf02:21	qwen3.8fn	empireo	drop	lowercase celestial/afterlife common noun
+inf03:41	both	inferno	drop	lowercase celestial/afterlife common noun
+inf04:45	both	limbo	drop	lowercase celestial/afterlife common noun
+inf05:10	both	inferno	drop	lowercase celestial/afterlife common noun
+inf05:100	gemma4	Amor	keep	personified Love, as in inf05:103/106
+inf06:40	both	'nferno	drop	lowercase celestial/afterlife common noun
+inf06:84	both	'nferno	drop	lowercase celestial/afterlife common noun
+inf08:75	gemma4	inferno	drop	lowercase celestial/afterlife common noun
+inf09:38	qwen3.8fn	furïe	keep	the Furies (mythological)
+inf10:36	both	inferno	drop	lowercase celestial/afterlife common noun
+inf12:35	both	inferno	drop	lowercase celestial/afterlife common noun
+inf12:111	gemma4	Opizzo da Esti	keep	name-form variant: joined 'X da Y' as Guido da Prata
+inf12:111	qwen3.8fn	Opizzo	drop	name-form variant: Opizzo da Esti
+inf12:111	qwen3.8fn	Esti	drop	name-form variant: Opizzo da Esti
+inf12:128	gemma4	bulicame	drop	lowercase common noun here (capitalized Bulicame inf14:79)
+inf15:119	gemma4	Tesoro	keep	work title (Brunetto's Tresor)
+inf16:33	both	'nferno	drop	lowercase celestial/afterlife common noun
+inf16:128	gemma4	comedìa	keep	work title, as inf21:2
+inf17:70	qwen3.8fn	padoano	keep	people/demonym
+inf18:1	both	inferno	drop	lowercase celestial/afterlife common noun
+inf18:58	gemma4	bolognese	keep	people/demonym
+inf19:106	qwen3.8fn	Vangelista	keep	antonomasia used as a name, as Batista
+inf21:48	gemma4	Santo Volto	keep	named relic of Lucca
+inf22:85	qwen3.8fn	Danar	drop	common noun 'money'
+inf23:103	gemma4	Frati godenti	keep	religious order (faction)
+inf23:103	gemma4	bolognesi	keep	people/demonym
+inf24:2	gemma4	sol	drop	lowercase celestial/afterlife common noun
+inf25:13	both	'nferno	drop	lowercase celestial/afterlife common noun
+inf26:3	both	'nferno	drop	lowercase celestial/afterlife common noun
+inf26:75	qwen3.8fn	greci	keep	people/demonym
+inf26:131	both	luna	drop	lowercase celestial/afterlife common noun
+inf27:21	gemma4	Istra	drop	Lombard adverb 'now', not Istria
+inf28:50	both	'nferno	drop	lowercase celestial/afterlife common noun
+inf30:31	qwen3.8fn	Aretin	keep	people/demonym
+inf31:67	qwen3.8fn	Raphèl	drop	Nimrod's meaningless words
+inf32:68	gemma4	Camiscion de' Pazzi	keep	name-form variant: joined
+inf32:68	qwen3.8fn	Camiscion	drop	name-form variant: Camiscion de' Pazzi
+inf32:68	qwen3.8fn	Pazzi	drop	name-form variant: Camiscion de' Pazzi
+inf33:88	qwen3.8fn	Innocenti	drop	adjective 'innocent', line-initial capital
+inf34:1	qwen3.8fn	Vexilla regis prodeunt	keep	hymn title
+inf34:1	qwen3.8fn	inferni	drop	lowercase celestial/afterlife common noun
+inf34:81	both	inferno	drop	lowercase celestial/afterlife common noun
+pur01:91	gemma4	ciel	drop	lowercase celestial/afterlife common noun
+pur01:99	both	paradiso	drop	lowercase celestial/afterlife common noun
+pur01:107	gemma4	sol	drop	lowercase celestial/afterlife common noun
+pur01:129	both	inferno	drop	lowercase celestial/afterlife common noun
+pur02:112	gemma4	Amor che ne la mente mi ragiona	keep	name-form variant: canzone title
+pur02:112	qwen3.8fn	Amor	drop	name-form variant: part of the canzone title
+pur03:25	both	Vespero	drop	common noun 'evening', line-initial capital
+pur04:16	gemma4	sole	drop	lowercase celestial/afterlife common noun
+pur04:81	gemma4	sole	drop	lowercase celestial/afterlife common noun
+pur04:119	gemma4	sole	drop	lowercase celestial/afterlife common noun
+pur05:104	both	inferno	drop	lowercase celestial/afterlife common noun
+pur05:105	gemma4	ciel	drop	lowercase celestial/afterlife common noun
+pur06:74	qwen3.8fn	Mantoano	keep	people/demonym
+pur07:21	both	inferno	drop	lowercase celestial/afterlife common noun
+pur07:26	gemma4	Sol	keep	capitalized Sol
+pur07:39	both	purgatorio	drop	lowercase celestial/afterlife common noun
+pur09:49	both	purgatorio	drop	lowercase celestial/afterlife common noun
+pur10:14	gemma4	luna	drop	lowercase celestial/afterlife common noun
+pur11:58	gemma4	Tosco	keep	people/demonym
+pur11:134	gemma4	Campo di Siena	keep	name-form variant: place name
+pur11:134	qwen3.8fn	Siena	drop	name-form variant: part of Campo di Siena
+pur14:100	gemma4	Fabbro	keep	Fabbro de' Lambertazzi
+pur14:103	gemma4	Tosco	keep	people/demonym
+pur15:6	qwen3.8fn	vespero	drop	common noun 'evening'
+pur16:1	qwen3.8fn	inferno	drop	lowercase celestial/afterlife common noun
+pur19:2	gemma4	luna	drop	lowercase celestial/afterlife common noun
+pur19:10	gemma4	sol	drop	lowercase celestial/afterlife common noun
+pur20:136	qwen3.8fn	Glorïa in excelsis	keep	hymn title
+pur21:32	both	inferno	drop	lowercase celestial/afterlife common noun
+pur21:97	gemma4	l'Eneïda	drop	name-form variant: article; Eneïda
+pur21:97	qwen3.8fn	Eneïda	keep	name-form variant: without the article
+pur22:14	both	limbo	drop	lowercase celestial/afterlife common noun
+pur22:14	both	'nferno	drop	lowercase celestial/afterlife common noun
+pur22:112	gemma4	Langia	keep	the spring Langia
+pur23:11	gemma4	Domine	drop	Latin 'Lord' inside a psalm incipit
+pur23:74	gemma4	Elì	keep	name of God in Christ's cry
+pur23:101	gemma4	fiorentine	keep	people/demonym
+pur23:114	gemma4	sol	drop	lowercase celestial/afterlife common noun
+pur24:20	gemma4	Bonagiunta da Lucca	keep	name-form variant: joined
+pur24:20	qwen3.8fn	Bonagiunta	drop	name-form variant: Bonagiunta da Lucca
+pur24:20	qwen3.8fn	Lucca	drop	name-form variant: Bonagiunta da Lucca
+pur24:22	gemma4	Santa Chiesa	keep	as elsewhere
+pur24:56	gemma4	Notaro	keep	antonomasia (Giacomo da Lentini), as Batista
+pur30:25	gemma4	sol	drop	lowercase celestial/afterlife common noun
+pur30:83	gemma4	Domine	drop	Latin 'Lord' inside a psalm incipit
+pur33:104	gemma4	sole	drop	lowercase celestial/afterlife common noun
+pur33:111	qwen3.8fn	alpe	drop	lowercase common noun 'mountains'
+par01:47	gemma4	sole	drop	lowercase celestial/afterlife common noun
+par01:54	both	sole	drop	lowercase celestial/afterlife common noun
+par01:91	gemma4	terra	drop	lowercase celestial/afterlife common noun
+par01:115	gemma4	luna	drop	lowercase celestial/afterlife common noun
+par01:117	gemma4	terra	drop	lowercase celestial/afterlife common noun
+par03:119	gemma4	Soave	keep	Swabia
+par06:22	gemma4	Chiesa	keep	the Church, as Santa Chiesa
+par06:74	both	inferno	drop	lowercase celestial/afterlife common noun
+par06:95	gemma4	Santa Chiesa	keep	as elsewhere
+par07:14	qwen3.8fn	Be	keep	first syllable of Beatrice
+par07:38	both	paradiso	drop	lowercase celestial/afterlife common noun
+par07:87	qwen3.8fn	paradiso	drop	lowercase celestial/afterlife common noun
+par08:2	qwen3.8fn	Ciprigna	keep	Venus
+par08:37	gemma4	Voi che 'ntendendo il terzo ciel movete	keep	canzone title
+par09:8	gemma4	Sol	keep	capitalized Sol
+par09:56	gemma4	ferrarese	keep	people/demonym
+par09:100	qwen3.8fn	Rodopëa	keep	Phyllis of Rhodope
+par10:53	gemma4	Sol	keep	capitalized Sol
+par10:105	both	paradiso	drop	lowercase celestial/afterlife common noun
+par11:53	gemma4	Ascesi	keep	Assisi
+par11:54	gemma4	Orïente	keep	name proposed for Assisi
+par12:133	gemma4	Ugo	drop	name-form variant: Ugo da San Vittore
+par12:133	gemma4	San Vittore	drop	name-form variant: Ugo da San Vittore
+par12:133	qwen3.8fn	Ugo da San Vittore	keep	name-form variant: joined
+par13:128	gemma4	Scritture	keep	as Scrittura
+par14:38	both	paradiso	drop	lowercase celestial/afterlife common noun
+par15:134	gemma4	Batisteo	keep	the Baptistery of Florence
+par16:34	qwen3.8fn	Ave	keep	prayer title, as Regina celi
+par16:82	qwen3.8fn	luna	drop	lowercase celestial/afterlife common noun
+par17:82	gemma4	Guasco	keep	people/demonym
+par20:68	gemma4	Rifëo Troiano	drop	name-form variant: Rifëo + Troiano
+par20:68	qwen3.8fn	Rifëo	keep	name-form variant: name
+par20:68	qwen3.8fn	Troiano	keep	name-form variant: demonym, as Tosco
+par20:94	gemma4	Regnum celorum	keep	Latin name of the Kingdom of Heaven
+par20:106	both	'nferno	drop	lowercase celestial/afterlife common noun
+par21:59	both	paradiso	drop	lowercase celestial/afterlife common noun
+par22:82	gemma4	Chiesa	keep	the Church, as Santa Chiesa
+par23:61	both	paradiso	drop	lowercase celestial/afterlife common noun
+par23:136	qwen3.8fn	Filio	keep	the Son, as Figlio
+par24:35	qwen3.8fn	Nostro Segnor	keep	as Nostra Donna
+par26:18	qwen3.8fn	Amore	keep	personified Love, as Amor
+par26:134	gemma4	I	keep	name of God
+par27:2	gemma4	paradiso	drop	lowercase celestial/afterlife common noun
+par27:24	gemma4	Figliuol di Dio	drop	name-form variant: periphrasis; Dio
+par27:24	qwen3.8fn	Dio	keep	name-form variant: drop the periphrasis
+par27:69	gemma4	sol	drop	lowercase celestial/afterlife common noun
+par27:86	gemma4	sol	drop	lowercase celestial/afterlife common noun
+par28:122	gemma4	Dominazioni	keep	angelic order, as Troni
+par28:122	gemma4	Virtudi	keep	angelic order, as Troni
+par28:123	gemma4	Podestadi	keep	angelic order, as Troni
+par28:126	gemma4	Angelici	drop	adjective 'angelic'
+par30:44	both	paradiso	drop	lowercase celestial/afterlife common noun
+par30:105	gemma4	sol	drop	lowercase celestial/afterlife common noun
+par30:147	gemma4	Simon mago	drop	name-form variant: epithet; Simon
+par30:147	qwen3.8fn	Simon	keep	name-form variant: drop the epithet
+par31:52	both	paradiso	drop	lowercase celestial/afterlife common noun
+par31:81	both	inferno	drop	lowercase celestial/afterlife common noun
+par32:33	both	inferno	drop	lowercase celestial/afterlife common noun
+par32:125	gemma4	Santa Chiesa	keep	as elsewhere

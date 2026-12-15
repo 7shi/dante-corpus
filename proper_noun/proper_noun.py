@@ -311,6 +311,15 @@ def main() -> int:
         ),
     )
     parser.add_argument(
+        "-o",
+        "--out-dir",
+        type=Path,
+        help=(
+            "Directory holding <canticle>/<NN>.tsv (default: proper_noun/), "
+            "e.g. proper_noun/qwen3.8fn for a comparison run"
+        ),
+    )
+    parser.add_argument(
         "--test",
         action="store_true",
         help="Process only the first pending group per canto, for a quick smoke test",
@@ -337,6 +346,7 @@ def main() -> int:
     config = config_from_args(args)
     adapter = ProperNounAdapter(
         block_size=args.block_size,
+        base_dir=args.out_dir.resolve() if args.out_dir else None,
         max_units=1 if args.test else None,
     )
     report = CorpusRunner().run(targets, adapter=adapter, config=config)

@@ -1,4 +1,3 @@
-'nferno	i:1:110	i:6:40	i:6:84	i:16:33	i:25:13	i:26:3	i:28:50	pu:22:14	pa:20:106
 Abbagliato	i:29:132
 Abido	pu:28:74
 Abraàm	i:4:58
@@ -48,6 +47,7 @@ Alì	i:28:32
 Amiclate	pa:11:68
 Amor	i:5:100	i:5:103	i:5:106	pu:24:53	pu:31:117	pa:28:12
 Amor che ne la mente mi ragiona	pu:2:112
+Amore	pa:26:18
 Anania	pa:26:12
 Anassagora	i:4:137
 Anastagi	pu:14:107
@@ -55,7 +55,6 @@ Anastasio	i:11:8
 Anchise	i:1:74	pu:18:137	pa:15:25	pa:19:132
 Anfïarao	i:20:34
 Anfïone	i:32:11
-Angelici	pa:28:126
 Angiolello	i:28:77
 Anibale	pa:6:50
 Anibàl	i:31:117
@@ -81,7 +80,7 @@ Arcangeli	pa:28:125
 Archian	pu:5:125
 Archiano	pu:5:95
 Ardinghi	pa:16:93
-Aretin	pu:6:13
+Aretin	i:30:31	pu:6:13
 Aretini	i:22:5
 Aretusa	i:25:97
 Arezzo	i:29:109
@@ -118,6 +117,7 @@ Aulide	i:20:111
 Aurora	pu:2:8
 Ausonia	pa:8:61
 Austro	pu:32:99
+Ave	pa:16:34
 Aventino	i:25:26
 Averoìs	i:4:144
 Avicenna	i:4:143
@@ -135,6 +135,7 @@ Bari	pa:8:62
 Barucci	pa:16:104
 Batista	i:13:143	i:30:74	pu:22:152	pa:16:47
 Batisteo	pa:15:134
+Be	pa:7:14
 Beatrice	i:2:70	i:2:103	pu:6:46	pu:7:128	pu:15:77	pu:18:48	pu:18:73	pu:23:128	pu:27:53	pu:30:73	pu:31:80	pu:31:107	pu:31:114	pu:31:133	pu:32:85	pu:32:106	pa:1:46	pa:1:64	pa:2:22	pa:3:127	pa:4:13	pa:4:139	pa:5:16	pa:5:85	pa:5:122	pa:7:16	pa:14:8	pa:15:70	pa:16:13	pa:17:5	pa:17:30	pa:18:53	pa:23:76	pa:24:10	pa:24:22	pa:24:55	pa:25:137	pa:26:77	pa:27:34	pa:31:59	pa:31:66	pa:31:76	pa:33:38
 Beccheria	i:32:119
 Beda	pa:10:131
@@ -281,6 +282,7 @@ Cimabue	pu:11:94
 Cincinnato	pa:15:129
 Ciotto	pa:19:127
 Cipri	i:28:82
+Ciprigna	pa:8:2
 Circe	i:26:91	pu:14:42
 Ciro	pu:12:56
 Cirra	pa:1:36
@@ -350,13 +352,12 @@ Deïdamìa	i:26:62
 Deïfile	pu:22:110
 Diana	pu:13:153	pu:25:131
 Dido	i:5:85	pa:8:9
-Dio	i:1:131	i:2:91	i:2:103	i:3:39	i:3:63	i:3:103	i:3:108	i:3:122	i:4:38	i:7:19	i:8:60	i:11:26	i:11:31	i:11:51	i:11:74	i:11:84	i:11:105	i:12:119	i:14:16	i:14:70	i:19:2	i:20:19	i:24:119	i:25:3	i:25:14	pu:2:29	pu:2:123	pu:3:126	pu:4:129	pu:5:56	pu:5:104	pu:6:42	pu:6:93	pu:7:5	pu:8:12	pu:8:66	pu:9:104	pu:10:108	pu:11:71	pu:11:90	pu:13:122	pu:13:124	pu:13:146	pu:14:79	pu:16:18	pu:16:40	pu:16:123	pu:16:141	pu:19:76	pu:19:92	pu:19:113	pu:21:13	pu:21:20	pu:22:66	pu:23:58	pu:23:81	pu:23:91	pu:27:6	pu:27:24	pu:28:125	pu:30:142	pu:33:36	pu:33:44	pu:33:59	pu:33:71	pa:1:105	pa:2:29	pa:2:42	pa:4:45	pa:5:19	pa:5:27	pa:5:28	pa:6:4	pa:6:23	pa:6:111	pa:7:30	pa:7:47	pa:7:56	pa:7:91	pa:7:103	pa:7:115	pa:7:119	pa:8:90	pa:9:62	pa:9:73	pa:10:56	pa:10:140	pa:12:17	pa:12:132	pa:13:33	pa:14:89	pa:16:143	pa:17:33	pa:18:4	pa:20:110	pa:20:122	pa:20:134	pa:21:92	pa:21:114	pa:22:80	pa:22:83	pa:22:95	pa:23:114	pa:23:137	pa:24:4	pa:24:113	pa:24:130	pa:25:11	pa:25:63	pa:25:90	pa:26:48	pa:26:56	pa:26:109	pa:27:57	pa:27:105	pa:28:128	pa:29:21	pa:29:77	pa:30:97	pa:30:122	pa:30:145	pa:31:107	pa:32:93	pa:32:113	pa:33:40
+Dio	i:1:131	i:2:91	i:2:103	i:3:39	i:3:63	i:3:103	i:3:108	i:3:122	i:4:38	i:7:19	i:8:60	i:11:26	i:11:31	i:11:51	i:11:74	i:11:84	i:11:105	i:12:119	i:14:16	i:14:70	i:19:2	i:20:19	i:24:119	i:25:3	i:25:14	pu:2:29	pu:2:123	pu:3:126	pu:4:129	pu:5:56	pu:5:104	pu:6:42	pu:6:93	pu:7:5	pu:8:12	pu:8:66	pu:9:104	pu:10:108	pu:11:71	pu:11:90	pu:13:122	pu:13:124	pu:13:146	pu:14:79	pu:16:18	pu:16:40	pu:16:123	pu:16:141	pu:19:76	pu:19:92	pu:19:113	pu:21:13	pu:21:20	pu:22:66	pu:23:58	pu:23:81	pu:23:91	pu:27:6	pu:27:24	pu:28:125	pu:30:142	pu:33:36	pu:33:44	pu:33:59	pu:33:71	pa:1:105	pa:2:29	pa:2:42	pa:4:45	pa:5:19	pa:5:27	pa:5:28	pa:6:4	pa:6:23	pa:6:111	pa:7:30	pa:7:47	pa:7:56	pa:7:91	pa:7:103	pa:7:115	pa:7:119	pa:8:90	pa:9:62	pa:9:73	pa:10:56	pa:10:140	pa:12:17	pa:12:132	pa:13:33	pa:14:89	pa:16:143	pa:17:33	pa:18:4	pa:20:110	pa:20:122	pa:20:134	pa:21:92	pa:21:114	pa:22:80	pa:22:83	pa:22:95	pa:23:114	pa:23:137	pa:24:4	pa:24:113	pa:24:130	pa:25:11	pa:25:63	pa:25:90	pa:26:48	pa:26:56	pa:26:109	pa:27:24	pa:27:57	pa:27:105	pa:28:128	pa:29:21	pa:29:77	pa:30:97	pa:30:122	pa:30:145	pa:31:107	pa:32:93	pa:32:113	pa:33:40
 Dite	i:8:68	i:11:65	i:12:39	i:34:20
 Doagio	pu:20:46
 Dolcin	i:28:55
 Domenico	pa:10:95	pa:12:70
 Dominazioni	pa:28:122
-Domine	pu:23:11	pu:30:83
 Domizian	pu:22:83
 Donato	pa:12:137
 Donne ch'avete intelletto d'amore	pu:24:51
@@ -392,6 +393,7 @@ Elïòs	pa:14:96
 Ema	pa:16:143
 Empedoclès	i:4:138
 Enea	i:4:122
+Eneïda	pu:21:97
 Enëa	i:2:32	i:26:93
 Epicuro	i:10:14
 Equatore	pu:4:80
@@ -446,7 +448,7 @@ Fiamminghi	i:15:4
 Fiesole	i:15:62	pa:15:126	pa:16:122
 Fifanti	pa:16:104
 Figlio	pa:27:1
-Figliuol di Dio	pa:27:24
+Filio	pa:23:136
 Filippeschi	pu:6:107
 Filippi	pu:20:50	pa:16:89
 Filippo Argenti	i:8:61
@@ -530,6 +532,7 @@ Giudei	i:23:123	i:27:87	pa:7:47	pa:29:102
 Giudeo	pa:5:81
 Giuochi	pa:16:104
 Glauco	pa:1:68
+Glorïa in excelsis	pu:20:136
 Gomita	i:22:81
 Gomorra	pu:26:40
 Gorgona	i:33:82
@@ -612,7 +615,6 @@ Isopo	i:23:4
 Ispagna	pu:18:102
 Israèl	i:4:59
 Isräel	pu:2:46
-Istra	i:27:21
 Italia	i:1:106	i:9:114	i:20:61	pu:6:76	pu:6:124	pu:7:95	pu:13:96	pu:20:67	pu:30:86	pa:21:106	pa:30:137
 Iuba	pa:6:70
 Iudìt	pa:32:10
@@ -683,6 +685,7 @@ Malebolge	i:18:1	i:21:5	i:24:37	i:29:41
 Malebranche	i:21:37	i:22:100	i:23:23	i:33:142
 Manfredi	pu:3:112
 Manto	i:20:55
+Mantoano	pu:6:74
 Mantüa	i:20:93	pu:6:72
 Mar Rosso	i:24:90
 Marcabò	i:28:75
@@ -779,6 +782,7 @@ Noli	pu:4:25
 Normandia	pu:20:66
 Norvegia	pa:19:139
 Nostra Donna	pa:21:123
+Nostro Segnor	pa:24:35
 Notaro	pu:24:56
 Noè	i:4:56	pa:12:17
 Nïobè	pu:12:37
@@ -914,7 +918,7 @@ Reno	i:18:61	pu:14:92	pa:6:58
 Riccardo	pa:10:131
 Ridolfo	pa:8:72
 Rife	pu:26:43
-Rifëo Troiano	pa:20:68
+Rifëo	pa:20:68
 Rinier	pu:14:88
 Rinier Pazzo	i:12:137
 Rinier da Corneto	i:12:137
@@ -922,6 +926,7 @@ Rinoardo	pa:18:46
 Roboàm	pu:12:46
 Rodano	i:9:112	pa:6:60	pa:8:59
 Rodolfo	pu:7:94
+Rodopëa	pa:9:100
 Roma	i:1:71	i:2:20	i:14:105	i:31:59	pu:6:112	pu:16:106	pu:16:127	pu:18:80	pu:21:89	pu:29:115	pu:32:102	pa:6:57	pa:9:140	pa:15:126	pa:16:10	pa:24:63	pa:27:62	pa:31:34
 Romagna	i:27:37	i:33:154	pu:5:69	pu:15:44
 Romagnuoli	i:27:28	pu:14:99
@@ -949,7 +954,6 @@ Samuel	pa:4:29
 San Benedetto	i:16:100
 San Giovanni	i:19:17	pa:16:25
 San Pietro	i:31:59
-San Vittore	pa:12:133
 San Zeno	pu:18:118
 Sanesi	i:29:134	pu:11:65
 Sanleo	pu:4:25
@@ -1008,8 +1012,7 @@ Silvestro	i:27:94	pa:11:83
 Silvïo	i:2:13
 Simeonta	pa:6:67
 Simifonti	pa:16:62
-Simon	i:19:1
-Simon mago	pa:30:147
+Simon	i:19:1	pa:30:147
 Simonide	pu:22:107
 Sinigaglia	pa:16:75
 Sinon	i:30:98	i:30:116
@@ -1111,6 +1114,7 @@ Trivïa	pa:23:26
 Troia	i:1:74	i:30:98	i:30:114	pu:12:61
 Troian	i:30:14
 Troiani	i:13:11	i:28:10	pa:15:126
+Troiano	pa:20:68
 Troni	pa:9:61	pa:28:104
 Tronto	pa:8:63
 Tulïo	i:4:141
@@ -1123,8 +1127,8 @@ Ubaldo	pa:11:44
 Ubertin Donato	pa:16:119
 Uccellatoio	pa:15:110
 Ughi	pa:16:88
-Ugo	pa:12:133
 Ugo Ciappetta	pu:20:49
+Ugo da San Vittore	pa:12:133
 Ugolin d'Azzo	pu:14:105
 Ugolin de' Fantolin	pu:14:121
 Ugolino	i:33:13	i:33:85
@@ -1140,6 +1144,7 @@ Val di Magra	i:24:145	pu:8:116
 Valdichiana	i:29:47
 Valdigrieve	pa:16:66
 Vangelio	pu:22:154	pa:29:96
+Vangelista	i:19:106
 Vanni Fucci	i:24:125
 Varo	pa:6:58
 Varro	pu:22:98
@@ -1152,7 +1157,7 @@ Verde	pu:3:131	pa:8:63
 Verona	i:15:122	pu:18:118
 Veronica	pa:31:104
 Verrucchio	i:27:46
-Vespero	pu:3:25
+Vexilla regis prodeunt	i:34:1
 Vico de li Strami	pa:10:137
 Vincenza	pa:9:47
 Vincislao	pu:7:101
@@ -1168,24 +1173,17 @@ Zenone	i:4:138
 Zodïaco	pu:4:64
 bolognese	i:18:58
 bolognesi	i:23:103
-bulicame	i:12:128
-ciel	pu:1:91	pu:5:105
 comedìa	i:16:128	i:21:2
 ferrarese	pa:9:56
 fiorentine	pu:23:101
 francesca	i:29:123
-inferno	i:3:41	i:5:10	i:8:75	i:10:36	i:12:35	i:18:1	i:34:81	pu:1:129	pu:5:104	pu:7:21	pu:21:32	pa:6:74	pa:31:81	pa:32:33
-l'Eneïda	pu:21:97
-limbo	i:4:45	pu:22:14
-luna	i:26:131	pu:10:14	pu:19:2	pa:1:115
-paradiso	pu:1:99	pa:7:38	pa:10:105	pa:14:38	pa:21:59	pa:23:61	pa:27:2	pa:30:44	pa:31:52
-purgatorio	pu:7:39	pu:9:49
+furïe	i:9:38
+greci	i:26:75
+muse	i:2:7
+padoano	i:17:70
 san Pietro	i:1:134	i:19:91
 sanese	i:29:122
 sant' Antonio	pa:29:124
 saracine	pu:23:103
-sol	i:24:2	pu:1:107	pu:19:10	pu:23:114	pu:30:25	pa:27:69	pa:27:86	pa:30:105
-sole	pu:4:16	pu:4:81	pu:4:119	pu:33:104	pa:1:47	pa:1:54
-terra	pa:1:91	pa:1:117
 Ëolo	pu:28:21
 Ëufratès	pu:33:112
