@@ -99,3 +99,7 @@ Rule BT (`_free_relative_matrix_head` in `dante_corpus/skel/rules.py`) recognize
 ## 8. Relative `cui`/`quale` Sync (2026-12-16)
 
 The retagging ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 14) changes no unit's violations: rule BT reads a `relative pronoun` `pos` as relative (§7), and the free-relative `chi` it accepts stays `pronoun`. Two units follow the `dep/` fixes ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 13): *Inf.* 1:117 `grida` takes `ch'` as `subj` in place of `ciascun`, dropping the `obj`; *Par.* 11:46 `sente` gains `onde` as `obl`. Census: no rule drops to zero (`S1` 872 → 867 units, `D7` −1, `D8` +1).
+
+## 9. Distributive Subject Sync (2026-12-16)
+
+The two `appos` fixes ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 14) each drop a second `subj` row: *Inf.* 13:107 `appesi` keeps `corpi`, *Inf.* 22:119 `volse` keeps `ciascun`. `canonicalize_unit()` on both units gives the same rows. Census: `D7` −2, no other rule changes.

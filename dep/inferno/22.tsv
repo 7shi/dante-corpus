@@ -848,7 +848,7 @@ line	token	word	deprel	head_line	head_token
 119	6	li	det	119	7
 119	7	occhi	obj	119	8
 119	8	volse	appos	118	7
-120	1	quel	nsubj	119	8
+120	1	quel	appos	119	1
 120	2	prima	advmod	119	8
 120	3	ch'	nsubj	120	9
 120	4	a	case	120	6

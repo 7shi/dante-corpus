@@ -773,7 +773,7 @@ line	token	word	deprel	head_line	head_token
 107	4	nostri	det:poss	107	5
 107	5	corpi	nsubj:pass	107	6
 107	6	appesi	conj	106	3
-108	1	ciascuno	nsubj:pass	107	6
+108	1	ciascuno	appos	107	5
 108	2	al	case	108	3
 108	3	prun	obl	107	6
 108	4	de	case	108	6

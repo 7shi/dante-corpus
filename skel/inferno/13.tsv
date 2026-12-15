@@ -314,7 +314,6 @@ line	token	word	role	arg_line	arg_token
 106	3	strascineremo	subj	0	0
 106	3	strascineremo	obj	106	2
 107	6	appesi	subj	107	5
-107	6	appesi	subj	108	1
 107	6	appesi	obl:per	107	1
 107	6	appesi	obl:a	108	3
 108	0			0	0
