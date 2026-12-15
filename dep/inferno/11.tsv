@@ -217,7 +217,7 @@ line	token	word	deprel	head_line	head_token
 30	1	in	case	30	3
 30	2	tre	nummod	30	3
 30	3	gironi	obl	30	5
-30	4	è	aux	30	5
+30	4	è	aux:pass	30	5
 30	5	distinto	conj	28	6
 30	6	e	cc	30	7
 30	7	costrutto	conj	30	5
@@ -363,8 +363,8 @@ line	token	word	deprel	head_line	head_token
 52	2	frode	obj	53	4
 52	3	ond'	obl	52	7
 52	4	ogne	det	52	5
-52	5	coscïenza	nsubj	52	7
-52	6	è	aux	52	7
+52	5	coscïenza	nsubj:pass	52	7
+52	6	è	aux:pass	52	7
 52	7	morsa	acl:relcl	52	2
 53	1	può	aux	53	4
 53	2	l'	det	53	3
@@ -431,8 +431,8 @@ line	token	word	deprel	head_line	head_token
 62	3	natura	nsubj	62	2
 62	4	e	conj	62	5
 62	5	quel	conj	61	6
-62	6	ch'	nsubj	62	7
-62	7	è	aux	62	9
+62	6	ch'	nsubj:pass	62	7
+62	7	è	aux:pass	62	9
 62	8	poi	advmod	62	9
 62	9	aggiunto	acl:relcl	62	5
 63	1	di	case	63	2
@@ -459,10 +459,10 @@ line	token	word	deprel	head_line	head_token
 65	7	Dite	nsubj	65	8
 65	8	siede	acl:relcl	64	8
 66	1	qualunque	det	66	2
-66	2	trade	nsubj	66	6
+66	2	trade	nsubj:pass	66	6
 66	3	in	case	66	4
 66	4	etterno	obl	66	6
-66	5	è	aux	66	6
+66	5	è	aux:pass	66	6
 66	6	consunto	advcl	61	8
 67	1	E	cc	67	2
 67	2	io	root	0	0
@@ -516,8 +516,8 @@ line	token	word	deprel	head_line	head_token
 73	5	la	det	73	6
 73	6	città	obl	74	3
 73	7	roggia	amod	73	6
-74	1	sono	aux	74	3
-74	2	ei	nsubj	74	3
+74	1	sono	aux:pass	74	3
+74	2	ei	nsubj:pass	74	3
 74	3	puniti	ccomp	70	2
 74	4	se	mark	74	7
 74	5	Dio	nsubj	74	7

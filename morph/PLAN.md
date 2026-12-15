@@ -2,7 +2,7 @@
 
 This document specifies the design and execution plan for completing the **in-place canonicalization** of Layer 2 (`morph/<canticle>/NN.tsv`), closing `pos`, `mood`, and `tense` under deterministic validation while resolving non-finite omissions and fused-token feature collisions across all 100 cantos.
 
-**Status (2026-12-15)**: Phases 1–3 are complete (`morph --check` enforces §3 at 0 hard / 0 soft; corpus edits in [`CORRECTIONS.md`](CORRECTIONS.md) pattern 7). Phase 4 (the `dep/` voice pass and serve-time propositional attributes) is open.
+**Status (2026-12-15)**: Phases 1–3 are complete (`morph --check` enforces §3 at 0 hard / 0 soft; corpus edits in [`CORRECTIONS.md`](CORRECTIONS.md) pattern 7). Phase 4.1, the `dep/` voice pass, is complete ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 10, [`CORRECTIONS.md`](CORRECTIONS.md) pattern 11). Phase 4.2 (serve-time propositional attributes) is open.
 
 For related documents:
 - **Corpus-wide architecture & roadmap**: [`../PLAN.md`](../PLAN.md), [`../ARCHITECTURE.md`](../ARCHITECTURE.md)
@@ -116,6 +116,7 @@ Auditing `dep/<canticle>/NN.tsv` across all 100 cantos shows that negation (`non
 - `dep/` currently contains **1,227 `aux` edges** (`essere` 692, `avere` 319, modal verbs `potere`/`dovere`/`solere`/`volere` 121, and **13 `si` tokens mistagged `aux` instead of `expl`**) versus **only 2 `aux:pass` edges** (and 15 `nsubj:pass`).
 - Consequently, **active unaccusative compound tenses** (*Inf.* 1:13 `fui ... giunto` "had arrived", 1:20 `era durata` "had lasted") and **periphrastic passives** (*Inf.* 1:33 `era coverta` "was covered", 2:23 `fu stabilita` "was established", 2:45 `è ... offesa` "is afflicted") both carry `essere (deprel=aux) + participle`, making them indistinguishable from `dep` labels alone.
 - In addition, **245 `aux`-headed past participles** (`essere + adjective` ×213 such as *Inf.* 1:13 `fui giunto`; `avere + adjective` ×32) are currently tagged `pos="adjective"` rather than `pos="verb", mood="participle", tense="past"` in `morph/`.
+- **Resolved (2026-12-15)**: `dep/` now has 443 `aux:pass`, 330 `nsubj:pass`, 84 `obl:agent` and 748 `aux`; see [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 10.
 - **Planned resolution**: Coordinate `morph/` participle POS normalization on `aux`-governed heads with a targeted `dep/` pass over the ~692 `essere (aux)` positions (separating unaccusative perfect `aux` from passive `aux:pass`, and retagging the 13 `si` rows from `aux` to `expl`).
 
 ### 4.3 Downstream Code Compatibility Seams

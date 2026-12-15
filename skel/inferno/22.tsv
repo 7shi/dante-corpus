@@ -386,7 +386,8 @@ line	token	word	role	arg_line	arg_token
 123	1	saltò	obl:in	122	9
 123	7	sciolse	subj	121	2
 123	7	sciolse	obl:di	123	4
-124	0			0	0
+124	7	compunto	subj	124	3
+124	7	compunto	obl:di	124	5
 125	6	fu	subj	125	4
 125	6	fu	attr	125	5
 125	6	fu	obl:di	125	8
@@ -424,9 +425,9 @@ line	token	word	role	arg_line	arg_token
 138	8	ghermito	subj	133	2
 138	8	ghermito	obl:con	138	4
 138	8	ghermito	obl:sopra	138	7
-139	6	sparvier	subj	139	3
-139	6	sparvier	xcomp	140	2
-140	2	artigliar	subj	139	3
+139	4	fu	subj	139	3
+139	4	fu	attr	139	6
+139	4	fu	xcomp	140	2
 140	2	artigliar	obj	140	4
 141	1	cadder	subj	140	6
 141	1	cadder	obl:in	141	3

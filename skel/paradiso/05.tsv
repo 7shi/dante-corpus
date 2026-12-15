@@ -135,7 +135,7 @@ line	token	word	role	arg_line	arg_token
 48	6	favella	subj	0	0
 48	6	favella	obl	47	5
 48	6	favella	obl:di	48	4
-49	2	necessitato	subj	0	0
+49	2	necessitato	subj	46	2
 49	2	necessitato	xcomp	50	3
 50	3	offerere	obj	50	2
 50	3	offerere	obl:a	49	6

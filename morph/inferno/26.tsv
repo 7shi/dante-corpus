@@ -964,7 +964,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	luna	luna	noun	f.	sg.				
 132	poi	poi	adverb						
 132	che	che	conjunction						
-132	'ntrati	entrare	adjective	m.	pl.				elision
+132	'ntrati	entrare	verb	m.	pl.		past	participle	elision
 132	eravam	essere	verb		pl.	1	imperfect	indicative	apocope
 132	ne	in	preposition						archaic
 132	l'	lo	article	m.	sg.				elision

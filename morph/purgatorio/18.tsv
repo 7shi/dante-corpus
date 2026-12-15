@@ -206,7 +206,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 29	forma	forma	noun	f.	sg.				
 29	ch'	che	pronoun						elision
 29	è	essere	verb		sg.	3	present	indicative	
-29	nata	nascere	adjective	f.	sg.				
+29	nata	nascere	verb	f.	sg.		past	participle	
 29	a	a	preposition						
 29	salire	salire	verb					infinitive	
 30	là	là	adverb						
@@ -963,7 +963,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 133	dicean	dire	verb		pl.	3	imperfect	indicative	apocope
 133	Prima	prima	adverb						
 133	fue	essere	verb		sg.	3	remote past	indicative	archaic
-134	morta	morto	adjective	f.	sg.				
+134	morta	morire	verb	f.	sg.		past	participle	
 134	la	lo	article	f.	sg.				
 134	gente	gente	noun	f.	sg.				
 134	a	a	preposition						

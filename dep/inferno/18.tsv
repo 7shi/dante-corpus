@@ -420,9 +420,9 @@ line	token	word	deprel	head_line	head_token
 59	7	pieno	conj	58	6
 60	1	che	mark	60	7
 60	2	tante	det	60	3
-60	3	lingue	nsubj	60	7
+60	3	lingue	nsubj:pass	60	7
 60	4	non	advmod	60	7
-60	5	son	aux	60	7
+60	5	son	aux:pass	60	7
 60	6	ora	advmod	60	7
 60	7	apprese	advcl	59	7
 61	1	a	case	61	2

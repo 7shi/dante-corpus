@@ -167,7 +167,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 23	a	a	preposition						
 23	me	me	pronoun		sg.	1			
 23	esser	essere	verb					infinitive	apocope
-23	percosso	percuotere	adjective	m.	sg.				
+23	percosso	percuotere	verb	m.	sg.		past	participle	
 24	per	per	preposition						
 24	che	che	conjunction						
 24	a	a	preposition						
@@ -200,7 +200,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 27	inver'	invero	adverb						apocope
 27	noi	noi	pronoun		pl.	1			
 27	esser	essere	verb					infinitive	apocope
-27	mosso	mosso	adjective	m.	sg.				
+27	mosso	muovere	verb	m.	sg.		past	participle	
 28	Non	non	adverb						
 28	ti	ti	pronoun		sg.	2			
 28	maravigliar	maravigliarsi	verb					infinitive	apocope
@@ -245,7 +245,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	ti	ti	pronoun		sg.	2			
 33	dispuose	disporre	verb		sg.	3	remote past	indicative	
 34	Poi	poi	adverb						
-34	giunti	giunto	adjective	m.	pl.				
+34	giunti	giungere	verb	m.	pl.		past	participle	
 34	fummo	essere	verb		pl.	1	remote past	indicative	
 34	a	a	preposition						
 34	l'	lo	article	m.	sg.				elision
@@ -276,7 +276,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 38	Beati	beatus	adjective	m.	pl.				Latin
 38	misericordes	misericors	adjective	m.	pl.				Latin
 38	fue	essere	verb		sg.	3	remote past	indicative	archaic
-39	cantato	cantare	adjective	m.	sg.				
+39	cantato	cantare	verb	m.	sg.		past	participle	
 39	retro	retro	adverb						archaic
 39	e	e	conjunction						
 39	Godi	godere	verb		sg.	2	present	imperative	
@@ -561,7 +561,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	che	che	conjunction						
 79	tosto	tosto	adverb						
 79	sieno	essere	verb		pl.	3	present	subjunctive	
-79	spente	spento	adjective	f.	pl.				
+79	spente	spegnere	verb	f.	pl.		past	participle	
 80	come	come	adverb						
 80	son	essere	verb		pl.	3	present	indicative	apocope
 80	già	già	adverb						
@@ -743,7 +743,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 105	è	essere	verb		sg.	3	present	indicative	
 105	per	per	preposition						
 105	noi	noi	pronoun		pl.	1			
-105	condannato	condannato	adjective	m.	sg.				
+105	condannato	condannare	verb	m.	sg.		past	participle	
 106	Poi	poi	adverb						
 106	vidi	vedere	verb		sg.	1	remote past	indicative	
 106	genti	gente	noun	f.	pl.				
@@ -913,7 +913,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	non	non	adverb						
 128	mi	mi	pronoun		sg.	1			
 128	sarian	essere	verb		pl.	3	present	conditional	apocope
-128	chiuse	chiuso	adjective	f.	pl.				
+128	chiuse	chiudere	verb	f.	pl.		past	participle	
 129	le	lo/la	article	f.	pl.				
 129	tue	tuo	adjective	f.	pl.				
 129	cogitazion	cogitazione	noun	f.	pl.				apocope
@@ -942,7 +942,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 132	etterno	eterno	adjective	f.	sg.				
 132	fonte	fonte	noun	f.	sg.				
 132	son	essere	verb		pl.	3	present	indicative	apocope
-132	diffuse	diffondere	adjective	f.	pl.				
+132	diffuse	diffondere	verb	f.	pl.		past	participle	
 133	Non	non	adverb						
 133	dimandai	domandare	verb		sg.	1	remote past	indicative	archaic
 133	Che	che	pronoun		sg.				

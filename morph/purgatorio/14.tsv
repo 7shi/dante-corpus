@@ -941,7 +941,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 129	confidare	confidare	verb					infinitive	
 130	Poi	poi	adverb						
 130	fummo	essere	verb		pl.	1	remote past	indicative	
-130	fatti	fare	adjective	m.	pl.				past participle
+130	fatti	fare	verb	m.	pl.		past	participle	past participle
 130	soli	solo	adjective	m.	pl.				
 130	procedendo	procedere	verb					gerund	gerund
 131	folgore	folgore	noun	m.	sg.				

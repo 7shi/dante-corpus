@@ -170,7 +170,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	parte	parte	noun	f.	sg.				
 25	onde	onde	pronoun						
 25	sono	essere	verb		pl.	3	present	indicative	
-25	intercisi	intercidere	adjective	m.	pl.				
+25	intercisi	intercidere	verb	m.	pl.		past	participle	
 26	di	di	preposition						
 26	vòti	voto	adjective	m.	pl.				
 26	i	il	article	m.	pl.				
@@ -497,7 +497,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	di	di	preposition						
 73	lor	loro	adjective		pl.				apocope
 73	costume	costume	noun	m.	sg.				
-74	locati	locare	adjective	m.	pl.				
+74	locati	locare	verb	m.	pl.		past	participle	
 74	son	essere	verb		pl.	3	present	indicative	apocope
 74	per	per	preposition						
 74	gradi	grado	noun	m.	pl.				
@@ -529,7 +529,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	prime	primo	adjective	f.	pl.				
 79	etadi	età	noun	f.	pl.				archaic
 79	fuor	essere	verb		pl.	3	remote past	indicative	apocope
-79	compiute	compiuto	adjective	f.	pl.				
+79	compiute	compiere	verb	f.	pl.		past	participle	
 80	convenne	convenire	verb		sg.	3	remote past	indicative	
 80	ai	a+i	preposition+article	m.	pl.				contraction
 80	maschi	maschio	noun	m.	pl.				

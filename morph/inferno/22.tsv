@@ -262,7 +262,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 38	notai	notare	verb		sg.	1	remote past	indicative	
 38	quando	quando	conjunction						
 38	fuorono	essere	verb		pl.	3	remote past	indicative	
-38	eletti	eletto	adjective	m.	pl.				
+38	eletti	eleggere	verb	m.	pl.		past	participle	
 39	e	e	conjunction						
 39	poi	poi	adverb						
 39	ch'	che	conjunction						elision
@@ -334,7 +334,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 48	regno	regno	noun	m.	sg.				
 48	di	di	preposition						
 48	Navarra	Navarra	noun	f.	sg.				
-48	nato	nascere	adjective	m.	sg.				past participle
+48	nato	nascere	verb	m.	sg.		past	participle	past participle
 49	Mia	mio	adjective	f.	sg.				
 49	madre	madre	noun	f.	sg.				
 49	a	a	preposition						
@@ -885,7 +885,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 124	di	di	preposition						
 124	colpa	colpa	noun	f.	sg.				
 124	fu	essere	verb		sg.	3	remote past	indicative	
-124	compunto	compungere	adjective	m.	sg.				
+124	compunto	compungere	verb	m.	sg.		past	participle	
 125	ma	ma	conjunction						
 125	quei	quello	pronoun	m.	sg.				archaic
 125	più	più	adverb						
@@ -901,7 +901,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 126	gridò	gridare	verb		sg.	3	remote past	indicative	
 126	Tu	tu	pronoun		sg.	2			
 126	se'	essere	verb		sg.	2	present	indicative	apocope
-126	giunto	giungere	adjective	m.	sg.				
+126	giunto	giungere	verb	m.	sg.		past	participle	
 127	Ma	ma	conjunction						
 127	poco	poco	adverb						
 127	i	gli	pronoun	m.	pl.	3			
@@ -967,7 +967,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 136	'l	il	article	m.	sg.				elision
 136	barattier	barattiere	noun	m.	sg.				apocope
 136	fu	essere	verb		sg.	3	remote past	indicative	
-136	disparito	disparire	adjective	m.	sg.				
+136	disparito	disparire	verb	m.	sg.		past	participle	
 137	così	così	adverb						
 137	volse	volgere	verb		sg.	3	remote past	indicative	
 137	li	i	article	m.	pl.				archaic
@@ -982,13 +982,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 138	sopra	sopra	preposition						
 138	'l	il	article	m.	sg.				elision
 138	fosso	fosso	noun	m.	sg.				
-138	ghermito	ghermire	adjective	m.	sg.				
+138	ghermito	ghermire	verb	m.	sg.		past	participle	
 139	Ma	ma	conjunction						
 139	l'	lo	article	m.	sg.				elision
 139	altro	altro	pronoun	m.	sg.				
 139	fu	essere	verb		sg.	3	remote past	indicative	
 139	bene	bene	adverb						
-139	sparvier	sparvere	verb					infinitive	archaic
+139	sparvier	sparviero	noun	m.	sg.				archaic
 139	grifagno	grifagno	adjective	m.	sg.				
 140	ad	a	preposition						euphonic
 140	artigliar	artigliare	verb					infinitive	apocope
@@ -1057,7 +1057,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 150	ch'	che	conjunction						elision
 150	eran	essere	verb		pl.	3	imperfect	indicative	apocope
 150	già	già	adverb						
-150	cotti	cuocere	adjective	m.	pl.				
+150	cotti	cuocere	verb	m.	pl.		past	participle	
 150	dentro	dentro	adverb						
 150	da	da	preposition						
 150	la	lo	article	f.	sg.				

@@ -19,6 +19,7 @@ This document classifies those corrections by pattern with representative exampl
 | **7. Clitic-form lemma sync** | 40 mention texts (2026-12-15) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 8 | `+lemma` texts follow the new Layer-2 pronoun lemmas: 32 on fused tokens rewritten by `--fix-clitics` (`+me` → `+mi` on `dimmi`/`Dissemi`, `+se` → `+si` on `sen`, `+loro` → `+li` on *Inf.* 22:85 `lasciolli`); 8 legacy mentions on standalone pronouns (*Inf.* 18:64 `il` `+egli` → `+lo`, *Inf.* 23:86 `mi` `+me` → `+mi`, *Inf.* 23:128 `vi` `+voi` → `+vi`) rewritten by hand, since `--fix-clitics` only reconciles compound tokens. |
 | **8. POS-fix sync** | 2 removed (2026-12-15) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 9 | Dropped the single-token span on the article `lo` in *Purg.* 27:108 (`[lo vedere]` stays) and the `+loro` mention on *Purg.* 13:21 `dien` (now *dovere*, no longer fused) |
 | **9. Enclitic-verb clitic sync** | 98 added (2026-12-15) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 10 | `--fix-clitics` added the `+lemma` mentions of the 94 verbs retagged `verb+pronoun` (`+si` on `scostarsi`, `+mi` on `femmi`; two each on `portandosene`, `vassene`, `ridurlasi`, `Védeisi`) |
+| **10. Voice-pass sync** | 1 added (2026-12-15) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 11 | *Inf.* 19:129 `[tragetto]`, now a noun (*è tragetto*, *is a crossing*) |
 
 ---
 

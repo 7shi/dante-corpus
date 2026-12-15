@@ -79,7 +79,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 11	che	che	conjunction						
 11	n'	ne	pronoun		sg.				elision
 11	è	essere	verb		sg.	3	present	indicative	
-11	concesso	concedere	adjective	m.	sg.				
+11	concesso	concedere	verb	m.	sg.		past	participle	
 12	e	e	conjunction						
 12	altro	altro	adjective	m.	sg.				
 12	è	essere	verb		sg.	3	present	indicative	
@@ -218,7 +218,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 30	là	là	adverb						
 30	sì	sì	adverb						
 30	fu	essere	verb		sg.	3	remote past	indicative	
-30	partito	partire	adjective	m.	sg.				
+30	partito	partire	verb	m.	sg.		past	participle	
 31	O	O	interjection						
 31	duca	duca	noun	m.	sg.				
 31	mio	mio	adjective	m.	sg.				

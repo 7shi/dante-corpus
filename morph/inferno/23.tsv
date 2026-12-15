@@ -389,7 +389,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 52	i	il	article	m.	pl.				
 52	piè	piede	noun	m.	pl.				apocope
 52	suoi	suo	adjective	m.	pl.				
-52	giunti	giunto	adjective	m.	pl.				
+52	giunti	giungere	verb	m.	pl.		past	participle	
 52	al	a+il	preposition+article	m.	sg.				contraction
 52	letto	letto	noun	m.	sg.				
 53	del	di+il	preposition+article	m.	sg.				contraction
@@ -699,7 +699,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 94	loro	loro	pronoun		pl.				
 94	I'	io	pronoun		sg.	1			apocope
 94	fui	essere	verb		sg.	1	remote past	indicative	
-94	nato	nascere	adjective	m.	sg.				
+94	nato	nascere	verb	m.	sg.		past	participle	
 94	e	e	conjunction						
 94	cresciuto	crescere	adjective	m.	sg.				
 95	sovra	sopra	preposition						archaic
@@ -924,7 +924,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 125	colui	colui	pronoun	m.	sg.				
 125	ch'	che	relative pronoun						elision
 125	era	essere	verb		sg.	3	imperfect	indicative	
-125	disteso	distendere	adjective	m.	sg.				
+125	disteso	distendere	verb	m.	sg.		past	participle	
 125	in	in	preposition						
 125	croce	croce	noun	f.	sg.				
 126	tanto	tanto	adverb						

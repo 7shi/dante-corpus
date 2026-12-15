@@ -288,7 +288,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 42	prima	prima	adverb						
 42	che	che	conjunction						
 42	sie	essere	verb		sg.	3	present	subjunctive	archaic
-42	morto	morto	adjective	m.	sg.				
+42	morto	morire	verb	m.	sg.		past	participle	
 43	Io	io	pronoun		sg.	1			
 43	fui	essere	verb		sg.	1	remote past	indicative	
 43	radice	radice	noun	f.	sg.				

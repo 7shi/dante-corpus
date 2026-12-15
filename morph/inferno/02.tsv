@@ -154,7 +154,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 21	ciel	cielo	noun	m.	sg.				apocope
 21	per	per	preposition						
 21	padre	padre	noun	m.	sg.				
-21	eletto	eletto	adjective	m.	sg.				
+21	eletto	eleggere	verb	m.	sg.		past	participle	
 22	la	lo	article	f.	sg.				
 22	quale	quale	pronoun	f.	sg.				
 22	e	e	conjunction						
@@ -461,7 +461,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 64	sia	essere	verb		sg.	3	present	subjunctive	
 64	già	già	adverb						
 64	sì	sì	adverb						
-64	smarrito	smarrito	adjective	m.	sg.				
+64	smarrito	smarrire	verb	m.	sg.		past	participle	
 65	ch'	che	conjunction						elision
 65	io	io	pronoun		sg.	1			
 65	mi	mi	pronoun		sg.	1			reflexive
@@ -469,7 +469,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 65	tardi	tardi	adverb						
 65	al	a+il	preposition+article	m.	sg.				contraction
 65	soccorso	soccorso	noun	m.	sg.				
-65	levata	levare	adjective	f.	sg.				
+65	levata	levare	verb	f.	sg.		past	participle	
 66	per	per	preposition						
 66	quel	quello	adjective	m.	sg.				RELCL_HEAD
 66	ch'	che	pronoun						elision
@@ -504,7 +504,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 69	i'	io	pronoun		sg.	1			elision
 69	ne	ne	pronoun		sg.				
 69	sia	essere	verb		sg.	1	present	subjunctive	
-69	consolata	consolare	adjective	f.	sg.				
+69	consolata	consolare	verb	f.	sg.		past	participle	
 70	I'	io	pronoun		sg.	1			elision
 70	son	essere	verb		sg.	1	present	indicative	apocope
 70	Beatrice	Beatrice	noun	f.	sg.				

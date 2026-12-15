@@ -28,7 +28,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 4	e	e	conjunction						
 4	tal	tale	adjective		sg.				
 4	era	essere	verb		sg.	3	imperfect	indicative	
-4	sentito	sentire	adjective	m.	sg.				
+4	sentito	sentire	verb	m.	sg.		past	participle	
 5	e	e	conjunction						
 5	da	da	preposition						
 5	Beatrice	Beatrice	proper noun	f.	sg.				
@@ -135,7 +135,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 19	era	essere	verb		sg.	1	imperfect	indicative	
 19	a	a	preposition						
 19	Virgilio	Virgilio	noun	m.	sg.				
-19	congiunto	congiunto	adjective	m.	sg.				
+19	congiunto	congiungere	verb	m.	sg.		past	participle	
 20	su	su	preposition						
 20	per	per	preposition						
 20	lo	lo	article	m.	sg.				
@@ -676,7 +676,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	pochi	poco	adjective	m.	pl.				
 96	giri	giro	noun	m.	pl.				
 96	son	essere	verb		pl.	3	present	indicative	apocope
-96	nascose	nascosto	adjective	f.	pl.				past participle
+96	nascose	nascondere	verb	f.	pl.		past	participle	past participle
 97	Non	non	adverb						
 97	vo'	volere	verb		sg.	1	present	indicative	apocope
 97	però	però	conjunction						

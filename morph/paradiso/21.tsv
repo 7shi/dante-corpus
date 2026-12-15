@@ -231,7 +231,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	ciel	cielo	noun	m.	sg.				apocope
 33	quindi	quindi	adverb						
 33	fosse	essere	verb		sg.	3	imperfect	subjunctive	
-33	diffuso	diffondere	adjective	m.	sg.				
+33	diffuso	diffondere	verb	m.	sg.		past	participle	
 34	E	e	conjunction						
 34	come	come	adverb						
 34	per	per	preposition						
@@ -549,7 +549,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	par	parere	verb		sg.	3	present	indicative	apocope
 76	forte	forte	adjective	m.	sg.				
 77	perché	perché	conjunction						
-77	predestinata	predestinare	adjective	f.	sg.				
+77	predestinata	predestinare	verb	f.	sg.		past	participle	
 77	fosti	essere	verb		sg.	2	remote past	indicative	
 77	sola	solo	adjective	f.	sg.				
 78	a	a	preposition						
@@ -623,7 +623,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	la	la	article	f.	sg.				
 87	quale	quale	pronoun	f.	sg.				
 87	è	essere	verb		sg.	3	present	indicative	
-87	munta	montare	adjective	f.	sg.				archaic
+87	munta	mungere	verb	f.	sg.		past	participle	archaic
 88	Quinci	quinci	adverb						
 88	vien	venire	verb		sg.	3	present	indicative	apocope
 88	l'	lo/la	article	f.	sg.				elision
@@ -693,7 +693,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	creata	creare	adjective	f.	sg.				
 96	vista	vista	noun	f.	sg.				
 96	è	essere	verb		sg.	3	present	indicative	
-96	scisso	scindere	adjective	m.	sg.				
+96	scisso	scindere	verb	m.	sg.		past	participle	
 97	E	e	conjunction						
 97	al	a+il	preposition+article	m.	sg.				contraction
 97	mondo	mondo	noun	m.	sg.				
@@ -791,7 +791,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 110	al	a+il	preposition+article	m.	sg.				contraction
 110	quale	quale	pronoun	m.	sg.				relative
 110	è	essere	verb		sg.	3	present	indicative	
-110	consecrato	consacrare	adjective	m.	sg.				archaic
+110	consecrato	consacrare	verb	m.	sg.		past	participle	archaic
 110	un	uno	article	m.	sg.				indefinite
 110	ermo	ermo	noun	m.	sg.				
 111	che	che	pronoun		sg.				relative

@@ -107,9 +107,9 @@ line	token	word	deprel	head_line	head_token
 15	3	che	mark	15	8
 15	4	da	case	15	5
 15	5	me	obl	15	8
-15	6	tu	nsubj	15	8
+15	6	tu	nsubj:pass	15	8
 15	7	non	advmod	15	8
-15	8	sia	aux	15	9
+15	8	sia	aux:pass	15	9
 15	9	mozzo	ccomp	15	2
 16	1	Io	nsubj	16	2
 16	2	sentia	root	0	0
@@ -202,9 +202,9 @@ line	token	word	deprel	head_line	head_token
 28	1	Così	advmod	28	5
 28	2	per	case	28	4
 28	3	una	det	28	4
-28	4	voce	obl	28	5
+28	4	voce	obl:agent	28	5
 28	5	detto	root	0	0
-28	6	fue	aux	28	5
+28	6	fue	aux:pass	28	5
 29	1	onde	mark	29	5
 29	2	'l	det	29	3
 29	3	maestro	nsubj	29	5
@@ -331,7 +331,7 @@ line	token	word	deprel	head_line	head_token
 46	1	Lombardo	attr	46	2
 46	2	fui	root	0	0
 46	3	e	cc	46	5
-46	4	fu'	aux	46	5
+46	4	fu'	aux:pass	46	5
 46	5	chiamato	conj	46	2
 46	6	Marco	obj	46	5
 47	1	del	case	47	2
@@ -401,7 +401,7 @@ line	token	word	deprel	head_line	head_token
 55	3	scempio	nsubj	55	2
 55	4	e	cc	55	7
 55	5	ora	advmod	55	7
-55	6	è	aux	55	7
+55	6	è	aux:pass	55	7
 55	7	fatto	conj	55	2
 55	8	doppio	xcomp	55	7
 56	1	ne	case	56	3
@@ -515,10 +515,10 @@ line	token	word	deprel	head_line	head_token
 70	3	fosse	advcl	70	7
 70	4	in	case	70	5
 70	5	voi	obl	70	7
-70	6	fora	aux	70	7
+70	6	fora	aux:pass	70	7
 70	7	distrutto	root	0	0
 71	1	libero	amod	71	2
-71	2	arbitrio	nsubj	70	7
+71	2	arbitrio	nsubj:pass	70	7
 71	3	e	cc	71	5
 71	4	non	advmod	71	5
 71	5	fora	conj	70	7
@@ -546,9 +546,9 @@ line	token	word	deprel	head_line	head_token
 74	7	i'	nsubj	74	9
 74	8	'l	obj	74	9
 74	9	dica	ccomp	74	5
-75	1	lume	nsubj	75	4
+75	1	lume	nsubj:pass	75	4
 75	2	v'	iobj	75	4
-75	3	è	aux	75	4
+75	3	è	aux:pass	75	4
 75	4	dato	conj	73	6
 75	5	a	case	75	6
 75	6	bene	obl	75	4
@@ -557,7 +557,7 @@ line	token	word	deprel	head_line	head_token
 75	9	malizia	obl	75	4
 76	1	e	cc	76	3
 76	2	libero	amod	76	3
-76	3	voler	nsubj	75	4
+76	3	voler	nsubj:pass	75	4
 76	4	che	nsubj	78	2
 76	5	se	mark	77	7
 76	6	fatica	nsubj	77	7

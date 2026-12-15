@@ -274,8 +274,8 @@ line	token	word	deprel	head_line	head_token
 39	6	davante	advmod	39	5
 40	1	O	vocative	40	2
 40	2	tu	vocative	41	2
-40	3	che	nsubj	40	8
-40	4	se'	aux	40	8
+40	3	che	nsubj:pass	40	8
+40	4	se'	aux:pass	40	8
 40	5	per	case	40	7
 40	6	questo	det	40	7
 40	7	'nferno	obl	40	8
@@ -285,8 +285,8 @@ line	token	word	deprel	head_line	head_token
 41	3	riconoscimi	ccomp	41	2
 41	4	se	mark	41	5
 41	5	sai	advcl	41	3
-42	1	tu	nsubj	42	7
-42	2	fosti	aux	42	7
+42	1	tu	nsubj:pass	42	7
+42	2	fosti	aux:pass	42	7
 42	3	prima	advmod	42	6
 42	4	ch'	mark	42	6
 42	5	io	nsubj	42	6
@@ -323,12 +323,12 @@ line	token	word	deprel	head_line	head_token
 46	3	chi	ccomp	46	2
 46	4	tu	nsubj	46	5
 46	5	se'	cop	46	3
-46	6	che	nsubj	47	3
+46	6	che	nsubj:pass	47	3
 46	7	'n	case	47	1
 46	8	sì	advmod	46	9
 46	9	dolente	amod	47	1
 47	1	loco	obl	47	3
-47	2	se'	aux	47	3
+47	2	se'	aux:pass	47	3
 47	3	messo	conj	46	3
 47	4	e	cc	47	7
 47	5	hai	aux	47	7

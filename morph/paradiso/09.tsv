@@ -52,7 +52,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 7	quel	quello	adjective	m.	sg.				
 7	lume	lume	noun	m.	sg.				
 7	santo	santo	adjective	m.	sg.				
-8	rivolta	rivolto	adjective	f.	sg.				
+8	rivolta	rivolgere	verb	f.	sg.		past	participle	
 8	s'	si	pronoun		sg.	3			elision
 8	era	essere	verb		sg.	3	imperfect	indicative	
 8	al	a+il	preposition+article	m.	sg.				contraction

@@ -386,9 +386,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	li	lo	article	m.	pl.				archaic
 54	occhi	occhio	noun	m.	pl.				
 54	miei	mio	adjective	m.	pl.				
-54	disposta	disposto	adjective	f.	sg.				
+54	disposta	disporre	verb	f.	sg.		past	participle	
 55	Era	essere	verb		sg.	3	imperfect	indicative	
-55	intagliato	intagliare	adjective	m.	sg.				
+55	intagliato	intagliare	verb	m.	sg.		past	participle	
 55	lì	lì	adverb						
 55	nel	in+il	preposition+article	m.	sg.				contraction
 55	marmo	marmo	noun	m.	sg.				
@@ -590,7 +590,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 84	figliuol	figliuolo	noun	m.	sg.				apocope
 84	ch'	che	pronoun		sg.				elision
 84	è	essere	verb		sg.	3	present	indicative	
-84	morto	morto	adjective	m.	sg.				
+84	morto	morire	verb	m.	sg.		past	participle	
 84	ond'	onde	adverb						elision
 84	io	io	pronoun		sg.	1			
 84	m'	mi	pronoun		sg.	1			elision

@@ -550,9 +550,9 @@ line	token	word	deprel	head_line	head_token
 74	11	casso	conj	74	8
 75	1	divenner	conj	73	1
 75	2	membra	xcomp	75	1
-75	3	che	nsubj	75	7
+75	3	che	nsubj:pass	75	7
 75	4	non	advmod	75	7
-75	5	fuor	aux	75	7
+75	5	fuor	aux:pass	75	7
 75	6	mai	advmod	75	7
 75	7	viste	acl:relcl	75	2
 76	1	Ogne	det	76	3
@@ -618,10 +618,10 @@ line	token	word	deprel	head_line	head_token
 85	3	parte	nsubj	86	8
 85	4	onde	obl	85	7
 85	5	prima	advmod	85	7
-85	6	è	aux	85	7
+85	6	è	aux:pass	85	7
 85	7	preso	acl:relcl	85	3
 86	1	nostro	det:poss	86	2
-86	2	alimento	nsubj	85	7
+86	2	alimento	nsubj:pass	85	7
 86	3	a	case	86	5
 86	4	l'	det	86	5
 86	5	un	obl	86	8
@@ -683,7 +683,7 @@ line	token	word	deprel	head_line	head_token
 94	3	ormai	advmod	94	1
 94	4	là	obl	94	1
 94	5	dov'	mark	94	7
-94	6	e'	aux	94	7
+94	6	e'	nsubj	94	7
 94	7	tocca	acl	94	4
 95	1	del	case	95	3
 95	2	misero	amod	95	3
@@ -698,7 +698,7 @@ line	token	word	deprel	head_line	head_token
 96	5	quel	obj	96	4
 96	6	ch'	nsubj	96	9
 96	7	or	advmod	96	9
-96	8	si	aux	96	9
+96	8	si	expl	96	9
 96	9	scocca	acl:relcl	96	5
 97	1	Taccia	root	0	0
 97	2	di	case	97	3

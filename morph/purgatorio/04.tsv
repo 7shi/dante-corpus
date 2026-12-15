@@ -117,7 +117,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	non	non	adverb						
 16	m'	mi	pronoun		sg.	1			elision
 16	era	essere	verb		sg.	3	imperfect	indicative	
-16	accorto	accorto	adjective	m.	sg.				
+16	accorto	accorgersi	verb	m.	sg.		past	participle	
 16	quando	quando	conjunction						
 17	venimmo	venire	verb		pl.	1	remote past	indicative	
 17	ove	ove	adverb						
@@ -385,7 +385,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 53	levante	levante	noun	m.	sg.				
 53	ond'	onde	pronoun						elision
 53	eravam	essere	verb		pl.	1	imperfect	indicative	apocope
-53	saliti	salire	adjective	m.	pl.				
+53	saliti	salire	verb	m.	pl.		past	participle	
 54	che	che	pronoun		sg.				
 54	suole	solere	verb		sg.	3	present	indicative	
 54	a	a	preposition						

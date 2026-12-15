@@ -171,7 +171,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	noi	noi	pronoun		pl.	1			
 25	volar	volare	noun	m.	pl.				apocope
 25	furon	essere	verb		pl.	3	remote past	indicative	apocope
-25	sentiti	sentire	adjective	m.	pl.				past participle
+25	sentiti	sentire	verb	m.	pl.		past	participle	past participle
 26	non	non	adverb						
 26	però	però	adverb						
 26	visti	vedere	adjective	m.	pl.				past participle
@@ -384,7 +384,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	presso	presso	adverb						
 55	di	di	preposition						
 55	lor	loro	pronoun		pl.				apocope
-55	giunto	giungere	adjective	m.	sg.				
+55	giunto	giungere	verb	m.	sg.		past	participle	
 56	che	che	conjunction						
 56	li	il	article	m.	pl.				
 56	atti	atto	noun	m.	pl.				
@@ -400,7 +400,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 57	di	di	preposition						
 57	grave	grave	adjective	m.	sg.				
 57	dolor	dolore	noun	m.	sg.				apocope
-57	munto	muntere	adjective	m.	sg.				archaic
+57	munto	mungere	verb	m.	sg.		past	participle	archaic
 58	Di	di	preposition						
 58	vil	vile	adjective	m.	sg.				apocope
 58	ciliccio	ciliccio	noun	m.	sg.				
@@ -422,7 +422,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 60	la	la	article	f.	sg.				
 60	ripa	ripa	noun	f.	sg.				
 60	eran	essere	verb		pl.	3	imperfect	indicative	apocope
-60	sofferti	sofferto	adjective	m.	pl.				
+60	sofferti	soffrire	verb	m.	pl.		past	participle	
 61	Così	così	adverb						
 61	li	lo	article	m.	pl.				
 61	ciechi	cieco	noun	m.	pl.				
@@ -833,7 +833,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 115	Colle	Colle	noun	m.	sg.				
 116	in	in	preposition						
 116	campo	campo	noun	m.	sg.				
-116	giunti	giungere	adjective	m.	pl.				
+116	giunti	giungere	verb	m.	pl.		past	participle	
 116	co'	con+i	preposition+article	m.	pl.				contraction
 116	loro	loro	adjective		pl.				
 116	avversari	avversario	noun	m.	pl.				
@@ -964,7 +964,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 133	fieno	essere	verb		pl.	3	present	indicative	archaic
 133	ancor	ancora	adverb						apocope
 133	qui	qui	adverb						
-133	tolti	tolto	adjective	m.	pl.				
+133	tolti	togliere	verb	m.	pl.		past	participle	
 134	ma	ma	conjunction						
 134	picciol	piccolo	adjective	m.	sg.				apocope
 134	tempo	tempo	noun	m.	sg.				
@@ -978,7 +978,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 135	esser	essere	verb					infinitive	apocope
 135	con	con	preposition						
 135	invidia	invidia	noun	f.	sg.				
-135	vòlti	volto	adjective	m.	pl.				
+135	vòlti	volgere	verb	m.	pl.		past	participle	
 136	Troppa	troppo	adjective	f.	sg.				
 136	è	essere	verb		sg.	3	present	indicative	
 136	più	più	adverb						
@@ -986,7 +986,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 136	paura	paura	noun	f.	sg.				
 136	ond'	onda	relative pronoun	f.	sg.				elision
 136	è	essere	verb		sg.	3	present	indicative	
-136	sospesa	sospendere	adjective	f.	sg.				
+136	sospesa	sospendere	verb	f.	sg.		past	participle	
 137	l'	il	article	f.	sg.				elision
 137	anima	anima	noun	f.	sg.				
 137	mia	mio	adjective	f.	sg.				

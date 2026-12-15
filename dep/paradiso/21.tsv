@@ -224,13 +224,13 @@ line	token	word	deprel	head_line	head_token
 32	5	pensai	advcl	31	1
 32	6	ch'	mark	33	7
 32	7	ogne	det	32	8
-32	8	lume	nsubj	33	7
+32	8	lume	nsubj:pass	33	7
 33	1	che	nsubj	33	2
 33	2	par	acl:relcl	32	8
 33	3	nel	case	33	4
 33	4	ciel	obl	33	2
 33	5	quindi	advmod	33	7
-33	6	fosse	aux	33	7
+33	6	fosse	aux:pass	33	7
 33	7	diffuso	ccomp	32	5
 34	1	E	cc	40	3
 34	2	come	mark	36	2
@@ -550,7 +550,7 @@ line	token	word	deprel	head_line	head_token
 76	10	forte	attr	76	9
 77	1	perché	mark	77	2
 77	2	predestinata	advcl	76	9
-77	3	fosti	aux	77	2
+77	3	fosti	aux:pass	77	2
 77	4	sola	amod	77	2
 78	1	a	case	78	3
 78	2	questo	det	78	3
@@ -622,7 +622,7 @@ line	token	word	deprel	head_line	head_token
 87	4	de	case	87	6
 87	5	la	det	87	6
 87	6	quale	obl	87	8
-87	7	è	aux	87	8
+87	7	è	aux:pass	87	8
 87	8	munta	acl:relcl	87	3
 88	1	Quinci	advmod	88	2
 88	2	vien	root	0	0
@@ -692,7 +692,7 @@ line	token	word	deprel	head_line	head_token
 96	3	ogne	det	96	5
 96	4	creata	amod	96	5
 96	5	vista	obl	96	7
-96	6	è	aux	96	7
+96	6	è	aux:pass	96	7
 96	7	scisso	advcl	94	5
 97	1	E	cc	98	2
 97	2	al	case	97	3
@@ -790,10 +790,10 @@ line	token	word	deprel	head_line	head_token
 110	2	sotto	case	110	4
 110	3	al	case	110	4
 110	4	quale	obl	110	6
-110	5	è	aux	110	6
+110	5	è	aux:pass	110	6
 110	6	consecrato	acl:relcl	109	4
 110	7	un	det	110	8
-110	8	ermo	nsubj	110	6
+110	8	ermo	nsubj:pass	110	6
 111	1	che	nsubj	111	3
 111	2	suole	aux	111	3
 111	3	esser	acl:relcl	110	8
@@ -846,7 +846,7 @@ line	token	word	deprel	head_line	head_token
 119	1	fertilemente	advmod	118	1
 119	2	e	cc	119	5
 119	3	ora	advmod	119	5
-119	4	è	aux	119	5
+119	4	è	aux:pass	119	5
 119	5	fatto	conj	118	2
 119	6	vano	xcomp	119	5
 120	1	sì	advmod	120	4
@@ -884,7 +884,7 @@ line	token	word	deprel	head_line	head_token
 124	5	era	aux	124	6
 124	6	rimasa	root	0	0
 125	1	quando	mark	125	3
-125	2	fui	aux	125	3
+125	2	fui	aux:pass	125	3
 125	3	chiesto	advcl	124	6
 125	4	e	cc	125	5
 125	5	tratto	conj	125	3

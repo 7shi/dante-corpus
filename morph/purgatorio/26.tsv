@@ -193,7 +193,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 26	io	io	pronoun		sg.	1			
 26	non	non	adverb						
 26	fossi	essere	verb		sg.	1	imperfect	subjunctive	
-26	atteso	attendere	adjective	m.	sg.				past participle
+26	atteso	attendere	verb	m.	sg.		past	participle	past participle
 27	ad	a	preposition						
 27	altra	altro	adjective	f.	sg.				
 27	novità	novità	noun	f.	sg.				
@@ -727,7 +727,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 103	che	che	conjunction						
 103	di	di	preposition						
 103	riguardar	riguardare	verb					infinitive	apocope
-103	pasciuto	pasciuto	adjective	m.	sg.				
+103	pasciuto	pascere	verb	m.	sg.		past	participle	
 103	fui	essere	verb		sg.	1	remote past	indicative	
 104	tutto	tutto	adjective	m.	sg.				
 104	m'	mi	pronoun		sg.	1			elision

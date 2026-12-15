@@ -46,7 +46,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 7	la	lo	article	f.	sg.				
 7	seguente	seguente	adjective	f.	sg.				
 7	tomba	tomba	noun	f.	sg.				
-8	montati	montare	adjective	m.	pl.				past participle
+8	montati	montare	verb	m.	pl.		past	participle	past participle
 8	de	di	preposition						archaic
 8	lo	lo	article	m.	sg.				
 8	scoglio	scoglio	noun	m.	sg.				
@@ -522,7 +522,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 69	ch'	che	conjunction						elision
 69	i'	io	pronoun		sg.	1			elision
 69	fui	essere	verb		sg.	1	remote past	indicative	
-69	vestito	vestire	adjective	m.	sg.				
+69	vestito	vestire	verb	m.	sg.		past	participle	
 69	del	di+il	preposition+article	m.	sg.				contraction
 69	gran	grande	adjective	m.	sg.				apocope
 69	manto	manto	noun	m.	sg.				
@@ -974,7 +974,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 129	quinto	quinto	adjective	m.	sg.				
 129	argine	argine	noun	m.	sg.				
 129	è	essere	verb		sg.	3	present	indicative	
-129	tragetto	traghettare	verb	m.	sg.		past	participle	
+129	tragetto	tragetto	noun	m.	sg.				
 130	Quivi	quivi	adverb						archaic
 130	soavemente	soavemente	adverb						
 130	spuose	spondere	verb		sg.	3	remote past	indicative	
@@ -1000,4 +1000,4 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 133	vallon	vallone	noun	m.	sg.				apocope
 133	mi	mi	pronoun		sg.	1			
 133	fu	essere	verb		sg.	3	remote past	indicative	
-133	scoperto	scoprire	adjective	m.	sg.				
+133	scoperto	scoprire	verb	m.	sg.		past	participle	

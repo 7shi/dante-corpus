@@ -51,7 +51,7 @@ line	token	word	deprel	head_line	head_token
 8	6	scrisse	conj	8	2
 8	7	incostro	obl	8	6
 9	1	né	cc	9	7
-9	2	fu	aux	9	7
+9	2	fu	aux:pass	9	7
 9	3	per	case	9	4
 9	4	fantasia	obl	9	7
 9	5	già	advmod	9	7
@@ -90,8 +90,8 @@ line	token	word	deprel	head_line	head_token
 13	5	giusto	xcomp	13	4
 13	6	e	cc	13	7
 13	7	pio	conj	13	5
-14	1	son	aux	14	4
-14	2	io	nsubj	14	4
+14	1	son	aux:pass	14	4
+14	2	io	nsubj:pass	14	4
 14	3	qui	advmod	14	4
 14	4	essaltato	ccomp	13	2
 14	5	a	case	14	7
@@ -250,14 +250,14 @@ line	token	word	deprel	head_line	head_token
 37	3	farsi	xcomp	37	1
 37	4	quel	det	37	5
 37	5	segno	obj	37	3
-37	6	che	nsubj	38	6
+37	6	che	nsubj:pass	38	6
 37	7	di	case	37	8
 37	8	laude	nmod	38	6
 38	1	de	case	38	4
 38	2	la	det	38	4
 38	3	divina	amod	38	4
 38	4	grazia	nmod	38	6
-38	5	era	aux	38	6
+38	5	era	aux:pass	38	6
 38	6	contesto	acl:relcl	37	5
 39	1	con	case	39	2
 39	2	canti	obl	38	6
@@ -645,8 +645,8 @@ line	token	word	deprel	head_line	head_token
 93	1	e	cc	93	8
 93	2	come	mark	93	8
 93	3	quel	nsubj	93	8
-93	4	ch'	nsubj	93	6
-93	5	è	aux	93	6
+93	4	ch'	nsubj:pass	93	6
+93	5	è	aux:pass	93	6
 93	6	pasto	acl:relcl	93	3
 93	7	la	obj	93	8
 93	8	rimira	advcl	94	3

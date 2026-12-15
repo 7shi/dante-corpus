@@ -522,8 +522,8 @@ line	token	word	deprel	head_line	head_token
 72	1	e	cc	73	1
 72	2	quando	mark	72	6
 72	3	l'	det	72	4
-72	4	ali	nsubj	72	6
-72	5	fuoro	aux	72	6
+72	4	ali	nsubj:pass	72	6
+72	5	fuoro	aux:pass	72	6
 72	6	aperte	advcl	73	1
 72	7	assai	advmod	72	6
 73	1	appigliò	conj	71	3
@@ -829,8 +829,8 @@ line	token	word	deprel	head_line	head_token
 112	5	l'	det	112	6
 112	6	emisperio	obl	112	7
 112	7	giunto	advcl	116	2
-113	1	ch'	nsubj	113	3
-113	2	è	aux	113	3
+113	1	ch'	nsubj:pass	113	3
+113	2	è	aux:pass	113	3
 113	3	contraposto	acl:relcl	112	6
 113	4	a	case	113	5
 113	5	quel	obl	113	3
@@ -961,7 +961,7 @@ line	token	word	deprel	head_line	head_token
 129	5	ma	cc	129	7
 129	6	per	case	129	7
 129	7	suono	obl	129	9
-129	8	è	aux	129	9
+129	8	è	cop	129	9
 129	9	noto	acl:relcl	127	1
 130	1	d'	case	130	3
 130	2	un	det	130	3

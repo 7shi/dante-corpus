@@ -92,7 +92,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 13	da	da	preposition						
 13	la	lo	article	f.	sg.				
 13	selva	selva	noun	f.	sg.				
-13	rimossi	rimuovere	adjective	m.	pl.				
+13	rimossi	rimuovere	verb	m.	pl.		past	participle	
 14	tanto	tanto	adverb						
 14	ch'	che	conjunction						elision
 14	i'	io	pronoun		sg.	1			elision
@@ -105,7 +105,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 15	io	io	pronoun		sg.	1			
 15	in	in	preposition						
 15	dietro	dietro	adverb						
-15	rivolto	rivolgere	adjective	m.	sg.				
+15	rivolto	rivolgere	verb	m.	sg.		past	participle	
 15	mi	mi	pronoun		sg.	1			reflexive
 15	fossi	essere	verb		sg.	1	imperfect	subjunctive	
 16	quando	quando	conjunction						
@@ -416,7 +416,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 58	sì	sì	adverb						
 58	per	per	preposition						
 58	tempo	tempo	noun	m.	sg.				
-58	morto	morto	adjective	m.	sg.				
+58	morto	morire	verb	m.	sg.		past	participle	
 59	veggendo	vedere	verb					gerund	
 59	il	il	article	m.	sg.				
 59	cielo	cielo	noun	m.	sg.				

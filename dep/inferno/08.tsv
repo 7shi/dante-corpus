@@ -171,7 +171,7 @@ line	token	word	deprel	head_line	head_token
 22	7	ascolta	acl:relcl	22	3
 23	1	che	mark	23	4
 23	2	li	obl	23	4
-23	3	sia	aux	23	4
+23	3	sia	aux:pass	23	4
 23	4	fatto	acl:relcl	22	6
 23	5	e	cc	23	9
 23	6	poi	advmod	23	9
@@ -269,7 +269,7 @@ line	token	word	deprel	head_line	head_token
 35	4	se'	cop	35	3
 35	5	che	advmod	35	8
 35	6	sì	advmod	35	8
-35	7	se'	aux	35	8
+35	7	se'	aux:pass	35	8
 35	8	fatto	conj	35	3
 35	9	brutto	xcomp	35	8
 36	1	Rispuose	root	0	0
@@ -722,11 +722,11 @@ line	token	word	deprel	head_line	head_token
 101	1	e	cc	102	1
 101	2	se	mark	101	9
 101	3	'l	det	101	4
-101	4	passar	nsubj	101	9
+101	4	passar	nsubj:pass	101	9
 101	5	più	advmod	101	6
 101	6	oltre	advmod	101	9
 101	7	ci	obl	101	9
-101	8	è	aux	101	9
+101	8	è	aux:pass	101	9
 101	9	negato	advcl	102	1
 102	1	ritroviam	conj	100	3
 102	2	l'	det	102	3
@@ -756,9 +756,9 @@ line	token	word	deprel	head_line	head_token
 105	4	tòrre	advcl	104	4
 105	5	alcun	nsubj	105	4
 105	6	da	case	105	7
-105	7	tal	obl	105	10
-105	8	n'	nsubj	105	10
-105	9	è	aux	105	10
+105	7	tal	obl:agent	105	10
+105	8	n'	nsubj:pass	105	10
+105	9	è	aux:pass	105	10
 105	10	dato	advcl	105	4
 106	1	Ma	cc	106	4
 106	2	qui	advmod	106	4

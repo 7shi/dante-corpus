@@ -525,7 +525,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 77	ch'	che	conjunction						elision
 77	i'	io	pronoun		sg.	1			elision
 77	sarei	essere	verb		sg.	1	present	conditional	
-77	smarrito	smarrito	adjective	m.	sg.				
+77	smarrito	smarrire	verb	m.	sg.		past	participle	
 78	se	se	conjunction						
 78	li	i	article	m.	pl.				archaic
 78	occhi	occhio	noun	m.	pl.				
@@ -916,7 +916,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 132	lei	lei	pronoun	f.	sg.	3			
 132	tutto	tutto	adjective	m.	sg.				
 132	era	essere	verb		sg.	3	imperfect	indicative	
-132	messo	mettere	adjective	m.	sg.				participle
+132	messo	mettere	verb	m.	sg.		past	participle	participle
 133	Qual	quale	pronoun		sg.				apocope
 133	è	essere	verb		sg.	3	present	indicative	
 133	'l	il	article	m.	sg.				elision

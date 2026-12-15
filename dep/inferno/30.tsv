@@ -95,8 +95,8 @@ line	token	word	deprel	head_line	head_token
 15	4	col	case	15	5
 15	5	regno	obl	15	9
 15	6	il	det	15	7
-15	7	re	nsubj	15	9
-15	8	fu	aux	15	9
+15	7	re	nsubj:pass	15	9
+15	8	fu	aux:pass	15	9
 15	9	casso	advcl	13	5
 16	1	Ecuba	nsubj	20	2
 16	2	trista	amod	16	1
@@ -726,7 +726,7 @@ line	token	word	deprel	head_line	head_token
 100	10	noia	obl	100	8
 101	1	forse	advmod	100	8
 101	2	d'	case	101	4
-101	3	esser	aux	101	4
+101	3	esser	aux:pass	101	4
 101	4	nomato	nmod	100	10
 101	5	sì	advmod	101	6
 101	6	oscuro	xcomp	101	4
@@ -764,10 +764,10 @@ line	token	word	deprel	head_line	head_token
 106	4	Ancor	advmod	106	8
 106	5	che	mark	106	8
 106	6	mi	iobj	106	8
-106	7	sia	aux	106	8
+106	7	sia	aux:pass	106	8
 106	8	tolto	advcl	108	1
 107	1	lo	det	107	2
-107	2	muover	nsubj	106	8
+107	2	muover	nsubj:pass	106	8
 107	3	per	case	107	5
 107	4	le	det	107	5
 107	5	membra	nmod	107	2
@@ -823,7 +823,7 @@ line	token	word	deprel	head_line	head_token
 114	2	've	obl	114	8
 114	3	del	case	114	4
 114	4	ver	obl	114	8
-114	5	fosti	aux	114	8
+114	5	fosti	aux:pass	114	8
 114	6	a	case	114	7
 114	7	Troia	obl	114	8
 114	8	richesto	acl:relcl	113	7
@@ -903,7 +903,7 @@ line	token	word	deprel	head_line	head_token
 124	2	il	det	124	3
 124	3	monetier	root	0	0
 124	4	Così	advmod	124	6
-124	5	si	aux:pass	124	6
+124	5	si	expl	124	6
 124	6	squarcia	ccomp	124	3
 125	1	la	det	125	2
 125	2	bocca	nsubj:pass	124	6

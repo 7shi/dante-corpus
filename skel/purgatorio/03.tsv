@@ -145,7 +145,7 @@ line	token	word	role	arg_line	arg_token
 54	4	salir	subj	54	5
 54	6	va	subj	54	5
 54	6	va	obl:senza	54	8
-55	5	tenendo	subj	0	0
+55	5	tenendo	subj	55	4
 55	5	tenendo	obj	55	7
 56	1	essaminava	subj	0	0
 56	1	essaminava	obj	56	5
@@ -375,7 +375,7 @@ line	token	word	role	arg_line	arg_token
 130	7	move	obl:di	131	2
 130	7	move	obl:lungo	131	8
 131	0			0	0
-132	4	trasmutò	subj	0	0
+132	4	trasmutò	subj	132	2
 132	4	trasmutò	obj	132	3
 132	4	trasmutò	obl	132	1
 132	4	trasmutò	obl:a	132	6

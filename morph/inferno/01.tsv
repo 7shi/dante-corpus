@@ -17,7 +17,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 3	diritta	diritto	adjective	f.	sg.				
 3	via	via	noun	f.	sg.				
 3	era	essere	verb		sg.	3	imperfect	indicative	
-3	smarrita	smarrito	adjective	f.	sg.				
+3	smarrita	smarrire	verb	f.	sg.		past	participle	
 4	Ahi	ahi	interjection						
 4	quanto	quanto	adverb						
 4	a	a	preposition						
@@ -99,7 +99,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 13	d'	di	preposition						elision
 13	un	uno	article	m.	sg.				indefinite
 13	colle	colle	noun	m.	sg.				
-13	giunto	giungere	adjective	m.	sg.				
+13	giunto	giungere	verb	m.	sg.		past	participle	
 14	là	là	adverb						
 14	dove	dove	adverb						
 14	terminava	terminare	verb		sg.	3	imperfect	indicative	
@@ -267,7 +267,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	ritornar	ritornare	verb					infinitive	apocope
 36	più	più	adverb						
 36	volte	volta	noun	f.	pl.				
-36	vòlto	volgere	adjective	m.	sg.				past participle
+36	vòlto	volgere	verb	m.	sg.		past	participle	past participle
 37	Temp'	tempo	noun	m.	sg.				apocope
 37	era	essere	verb		sg.	3	imperfect	indicative	
 37	dal	da+il	preposition+article	m.	sg.				contraction
@@ -546,7 +546,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 75	superbo	superbo	adjective	m.	sg.				
 75	Ilïón	Ilion	proper noun	m.	sg.				
 75	fu	essere	verb		sg.	3	remote past	indicative	
-75	combusto	combusto	adjective	m.	sg.				
+75	combusto	comburere	verb	m.	sg.		past	participle	
 76	Ma	ma	conjunction						
 76	tu	tu	pronoun		sg.	2			
 76	perché	perché	adverb						

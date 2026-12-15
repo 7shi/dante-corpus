@@ -107,8 +107,9 @@ line	token	word	role	arg_line	arg_token
 35	8	tratto	obj	35	5
 35	8	tratto	obl:verso	36	4
 36	0			0	0
-37	6	dritte	subj	38	2
-37	6	dritte	obl:in	37	4
+37	5	furon	subj	38	2
+37	5	furon	attr	37	6
+37	5	furon	obl:in	37	4
 38	0			0	0
 39	4	avieno	subj	39	1
 39	4	avieno	obj	39	2

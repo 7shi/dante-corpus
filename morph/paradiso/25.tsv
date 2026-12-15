@@ -827,7 +827,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 114	al	a+il	preposition+article	m.	sg.				contraction
 114	grande	grande	adjective	m.	sg.				
 114	officio	ufficio	noun	m.	sg.				archaic
-114	eletto	eleggere	adjective	m.	sg.				
+114	eletto	eleggere	verb	m.	sg.		past	participle	
 115	La	lo/la	article	f.	sg.				
 115	donna	donna	noun	f.	sg.				
 115	mia	mio	adjective	f.	sg.				

@@ -880,7 +880,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	torna	tornare	verb		sg.	3	present	indicative	
 122	tal	tale	adjective	m.	sg.				apocope
 122	qual	quale	adjective	m.	sg.				apocope
-122	e'	essere	verb		sg.	3	present	indicative	elision
+122	e'	egli	pronoun	m.	sg.	3			elision
 122	si	si	pronoun		sg.	3			reflexive
 122	move	muovere	verb		sg.	3	present	indicative	archaic
 123	chi	chi	pronoun		sg.				

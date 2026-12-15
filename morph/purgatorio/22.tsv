@@ -1040,4 +1040,4 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 154	Vangelio	vangelo	noun	m.	sg.				
 154	v'	vi	pronoun						elision
 154	è	essere	verb		sg.	3	present	indicative	
-154	aperto	aperto	adjective	m.	sg.				
+154	aperto	aprire	verb	m.	sg.		past	participle	

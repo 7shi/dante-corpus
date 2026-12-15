@@ -15,8 +15,8 @@ line	token	word	deprel	head_line	head_token
 3	1	ché	mark	3	6
 3	2	la	det	3	4
 3	3	diritta	amod	3	4
-3	4	via	nsubj	3	6
-3	5	era	aux	3	6
+3	4	via	nsubj:pass	3	6
+3	5	era	aux:pass	3	6
 3	6	smarrita	advcl	2	2
 4	1	Ahi	discourse	4	7
 4	2	quanto	advmod	4	9
@@ -240,11 +240,11 @@ line	token	word	deprel	head_line	head_token
 32	4	e	cc	32	5
 32	5	presta	amod	32	2
 32	6	molto	advmod	32	5
-33	1	che	nsubj	33	6
+33	1	che	nsubj:pass	33	6
 33	2	di	case	33	3
 33	3	pel	obl	33	6
 33	4	macolato	amod	33	3
-33	5	era	aux	33	6
+33	5	era	aux:pass	33	6
 33	6	coverta	acl:relcl	32	2
 34	1	e	cc	34	5
 34	2	non	advmod	34	5
@@ -544,8 +544,8 @@ line	token	word	deprel	head_line	head_token
 75	2	che	mark	75	7
 75	3	'l	det	75	5
 75	4	superbo	amod	75	5
-75	5	Ilïón	nsubj	75	7
-75	6	fu	aux	75	7
+75	5	Ilïón	nsubj:pass	75	7
+75	6	fu	aux:pass	75	7
 75	7	combusto	advcl	74	5
 76	1	Ma	discourse	76	4
 76	2	tu	nsubj	76	4

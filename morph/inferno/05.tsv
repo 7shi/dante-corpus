@@ -367,7 +367,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	lussuria	lussuria	noun	f.	sg.				
 55	fu	essere	verb		sg.	3	remote past	indicative	
 55	sì	sì	adverb						
-55	rotta	rotto	adjective	f.	sg.				
+55	rotta	rompere	verb	f.	sg.		past	participle	
 56	che	che	conjunction						
 56	libito	libito	noun	m.	sg.				archaic
 56	fé	fare	verb		sg.	3	remote past	indicative	archaic
@@ -382,7 +382,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 57	in	in	preposition						
 57	che	che	pronoun		sg.				relative
 57	era	essere	verb		sg.	3	imperfect	indicative	
-57	condotta	condotto	adjective	f.	sg.				
+57	condotta	condurre	verb	f.	sg.		past	participle	
 58	Ell'	elle	pronoun	f.	sg.	3			elision
 58	è	essere	verb		sg.	3	present	indicative	
 58	Semiramìs	Semiramis	noun	f.	sg.				
@@ -661,7 +661,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 97	la	lo	article	f.	sg.				
 97	terra	terra	noun	f.	sg.				
 97	dove	dove	adverb						relative
-97	nata	nato	adjective	f.	sg.				
+97	nata	nascere	verb	f.	sg.		past	participle	
 97	fui	essere	verb		sg.	1	remote past	indicative	
 98	su	su	preposition						
 98	la	lo	article	f.	sg.				

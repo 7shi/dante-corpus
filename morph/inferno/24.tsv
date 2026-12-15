@@ -269,7 +269,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	io	io	pronoun		sg.	1			
 36	sarei	essere	verb		sg.	1	present	conditional	
 36	ben	bene	adverb						apocope
-36	vinto	vincere	adjective	m.	sg.				
+36	vinto	vincere	verb	m.	sg.		past	participle	
 37	Ma	ma	conjunction						
 37	perché	perché	conjunction						
 37	Malebolge	Malebolge	noun	f.	sg.				
@@ -1089,7 +1089,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 148	Campo	campo	noun	m.	sg.				
 148	Picen	Piceno	adjective	m.	sg.				apocope
 148	fia	essere	verb		sg.	3	future	indicative	archaic
-148	combattuto	combattuto	verb	m.	sg.		past	participle	past participle
+148	combattuto	combattere	verb	m.	sg.		past	participle	past participle
 149	ond'	onde	conjunction						elision
 149	ei	egli	pronoun	m.	sg.	3			variant
 149	repente	repentino	adverb						

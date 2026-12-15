@@ -549,7 +549,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 80	dottrina	dottrina	noun	f.	sg.				
 80	fosse	essere	verb		sg.	3	imperfect	subjunctive	
 80	così	così	adverb						
-80	'nteso	inteso	adjective	m.	sg.				apocope
+80	'nteso	intendere	verb	m.	sg.		past	participle	apocope
 81	non	non	adverb						
 81	lì	lì	adverb						
 81	avria	avere	verb		sg.	3	present	conditional	archaic
@@ -638,7 +638,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	Santo	santo	adjective	m.	sg.				
 92	ch'	che	pronoun		sg.				elision
 92	è	essere	verb		sg.	3	present	indicative	
-92	diffusa	diffuso	adjective	f.	sg.				
+92	diffusa	diffondere	verb	f.	sg.		past	participle	
 93	in	in	preposition						
 93	su	su	preposition						
 93	le	le	article	f.	pl.				

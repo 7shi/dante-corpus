@@ -558,13 +558,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 77	saria	essere	verb		sg.	3	present	conditional	archaic
 77	di	di	preposition						
 77	color	colore	noun	m.	sg.				apocope
-77	vinto	vincere	adjective	m.	sg.				participle
+77	vinto	vincere	verb	m.	sg.		past	participle	participle
 78	come	come	conjunction						
 78	dal	da+il	preposition+article	m.	sg.				contraction
 78	suo	suo	adjective	m.	sg.				
 78	maggiore	maggiore	adjective	m.	sg.				
 78	è	essere	verb		sg.	3	present	indicative	
-78	vinto	vincere	adjective	m.	sg.				participle
+78	vinto	vincere	verb	m.	sg.		past	participle	participle
 78	il	il	article	m.	sg.				
 78	meno	meno	noun	m.	sg.				
 79	Non	non	adverb						

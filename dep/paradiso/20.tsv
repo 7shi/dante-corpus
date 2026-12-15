@@ -240,7 +240,7 @@ line	token	word	deprel	head_line	head_token
 35	6	testa	obl	35	8
 35	7	mi	obl	35	8
 35	8	scintilla	acl:relcl	35	1
-36	1	e'	aux	36	6
+36	1	e'	nsubj	36	6
 36	2	di	case	36	5
 36	3	tutti	det	36	5
 36	4	lor	det:poss	36	5
@@ -617,7 +617,7 @@ line	token	word	deprel	head_line	head_token
 90	1	sì	advmod	90	7
 90	2	che	mark	90	7
 90	3	se	mark	90	5
-90	4	son	aux	90	5
+90	4	son	aux:pass	90	5
 90	5	credute	advcl	90	7
 90	6	sono	cop	90	7
 90	7	ascose	advcl	88	2
@@ -674,7 +674,7 @@ line	token	word	deprel	head_line	head_token
 98	3	lei	obj	98	2
 98	4	perché	mark	98	5
 98	5	vuole	advcl	98	2
-98	6	esser	aux	98	7
+98	6	esser	aux:pass	98	7
 98	7	vinta	xcomp	98	5
 99	1	e	cc	99	3
 99	2	vinta	advcl	99	3
@@ -770,8 +770,8 @@ line	token	word	deprel	head_line	head_token
 111	2	che	mark	111	7
 111	3	potesse	aux	111	7
 111	4	sua	det:poss	111	5
-111	5	voglia	nsubj	111	7
-111	6	esser	aux	111	7
+111	5	voglia	nsubj:pass	111	7
+111	6	esser	aux:pass	111	7
 111	7	mossa	advcl	110	7
 112	1	L'	det	112	2
 112	2	anima	nsubj	114	1
@@ -964,7 +964,7 @@ line	token	word	deprel	head_line	head_token
 139	1	Così	advmod	141	1
 139	2	da	case	139	4
 139	3	quella	det	139	4
-139	4	imagine	obl	141	1
+139	4	imagine	obl:agent	141	1
 139	5	divina	amod	139	4
 140	1	per	mark	140	2
 140	2	farmi	advcl	141	1
@@ -975,9 +975,9 @@ line	token	word	deprel	head_line	head_token
 140	7	vista	obj	140	2
 141	1	data	root	0	0
 141	2	mi	iobj	141	1
-141	3	fu	aux	141	1
+141	3	fu	aux:pass	141	1
 141	4	soave	amod	141	5
-141	5	medicina	nsubj	141	1
+141	5	medicina	nsubj:pass	141	1
 142	1	E	cc	145	8
 142	2	come	mark	143	2
 142	3	a	case	142	5

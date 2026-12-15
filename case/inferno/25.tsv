@@ -88,6 +88,7 @@ line	token	word	case
 92	2	un	nominative
 92	8	altro	nominative
 93	6	si	reflexive
+94	6	e'	nominative
 96	5	quel	accusative
 96	6	ch'	nominative
 96	8	si	reflexive

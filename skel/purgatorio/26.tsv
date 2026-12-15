@@ -200,8 +200,9 @@ line	token	word	role	arg_line	arg_token
 70	4	fece	subj	70	1
 70	4	fece	obj	70	3
 70	4	fece	obl:in	70	7
-71	7	scarche	subj	0	0
-71	7	scarche	obl:di	71	6
+71	4	furon	subj	0	0
+71	4	furon	attr	71	7
+71	4	furon	obl:di	71	6
 72	9	attuta	subj	72	2
 72	9	attuta	obl:in	72	6
 73	1	Beato	subj	73	2

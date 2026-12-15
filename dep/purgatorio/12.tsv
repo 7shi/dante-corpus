@@ -167,8 +167,8 @@ line	token	word	deprel	head_line	head_token
 24	8	avanza	advcl	23	4
 25	1	Vedea	root	0	0
 25	2	colui	obj	25	1
-25	3	che	nsubj	25	6
-25	4	fu	aux	25	6
+25	3	che	nsubj:pass	25	6
+25	4	fu	aux:pass	25	6
 25	5	nobil	advmod	25	6
 25	6	creato	acl:relcl	25	2
 26	1	più	advmod	25	5
@@ -397,9 +397,9 @@ line	token	word	deprel	head_line	head_token
 59	2	Assiri	nsubj	58	6
 59	3	poi	advmod	59	6
 59	4	che	mark	59	6
-59	5	fu	aux	59	6
+59	5	fu	aux:pass	59	6
 59	6	morto	advcl	58	6
-59	7	Oloferne	nsubj	59	6
+59	7	Oloferne	nsubj:pass	59	6
 60	1	e	cc	60	4
 60	2	anche	advmod	60	4
 60	3	le	det	60	4
@@ -659,8 +659,8 @@ line	token	word	deprel	head_line	head_token
 97	1	Menocci	obl	98	3
 97	2	ove	advmod	97	6
 97	3	la	det	97	4
-97	4	roccia	nsubj	97	6
-97	5	era	aux	97	6
+97	4	roccia	nsubj:pass	97	6
+97	5	era	aux:pass	97	6
 97	6	tagliata	acl:relcl	97	1
 98	1	quivi	obl	98	3
 98	2	mi	iobj	98	3
@@ -823,7 +823,7 @@ line	token	word	deprel	head_line	head_token
 121	1	Rispuose	root	0	0
 121	2	Quando	mark	123	8
 121	3	i	det	121	4
-121	4	P	nsubj	123	8
+121	4	P	nsubj:pass	123	8
 121	5	che	nsubj	121	7
 121	6	son	aux	121	7
 121	7	rimasi	acl:relcl	121	4
@@ -834,7 +834,7 @@ line	token	word	deprel	head_line	head_token
 122	5	presso	advmod	122	7
 122	6	che	mark	122	7
 122	7	stinti	acl	121	4
-123	1	saranno	aux	123	8
+123	1	saranno	aux:pass	123	8
 123	2	com'	mark	123	3
 123	3	è	advcl	123	8
 123	4	l'	det	123	5

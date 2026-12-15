@@ -649,7 +649,7 @@ line	token	word	deprel	head_line	head_token
 91	3	l'	det	91	4
 91	4	aere	nsubj	93	4
 91	5	quand'	mark	91	6
-91	6	è	aux	91	8
+91	6	è	cop	91	8
 91	7	ben	advmod	91	8
 91	8	pïorno	advcl	93	4
 92	1	per	case	92	4
@@ -714,7 +714,7 @@ line	token	word	deprel	head_line	head_token
 100	5	poscia	advmod	100	4
 100	6	sua	det:poss	100	7
 100	7	paruta	obj	100	4
-101	1	è	aux	101	2
+101	1	è	aux:pass	101	2
 101	2	chiamata	root	0	0
 101	3	ombra	obj	101	2
 101	4	e	cc	101	6

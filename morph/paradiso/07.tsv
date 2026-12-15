@@ -231,7 +231,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 35	unita	unire	adjective	f.	sg.				
 36	qual	quale	adjective		sg.				apocope
 36	fu	essere	verb		sg.	3	remote past	indicative	
-36	creata	creare	adjective	f.	sg.				
+36	creata	creare	verb	f.	sg.		past	participle	
 36	fu	essere	verb		sg.	3	remote past	indicative	
 36	sincera	sincero	adjective	f.	sg.				
 36	e	e	conjunction						
@@ -243,7 +243,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	pur	pure	adverb						apocope
 37	fu	essere	verb		sg.	3	remote past	indicative	
 37	ella	ella	pronoun	f.	sg.	3			
-37	sbandita	sbandire	adjective	f.	sg.				
+37	sbandita	sbandire	verb	f.	sg.		past	participle	
 38	di	di	preposition						
 38	paradiso	paradiso	noun	m.	sg.				
 38	però	però	conjunction						
@@ -684,7 +684,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	sodisfar	sodisfare	verb					infinitive	apocope
 102	per	per	preposition						
 102	sé	sé	pronoun		sg.				
-102	dischiuso	dischiudere	adjective	m.	sg.				
+102	dischiuso	dischiudere	verb	m.	sg.		past	participle	
 103	Dunque	dunque	conjunction						
 103	a	a	preposition						
 103	Dio	Dio	noun	m.	sg.				

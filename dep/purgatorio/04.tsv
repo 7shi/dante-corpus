@@ -983,14 +983,14 @@ line	token	word	deprel	head_line	head_token
 134	8	grazia	obl	134	9
 134	9	viva	acl:relcl	134	5
 135	1	l'	det	135	2
-135	2	altra	nsubj	135	10
+135	2	altra	nsubj:pass	135	10
 135	3	che	nsubj	135	4
 135	4	val	acl:relcl	135	2
 135	5	che	mark	135	10
 135	6	'n	case	135	7
 135	7	ciel	obl	135	10
 135	8	non	advmod	135	10
-135	9	è	aux	135	10
+135	9	è	aux:pass	135	10
 135	10	udita	conj	130	2
 136	1	E	conj	136	7
 136	2	già	advmod	136	7

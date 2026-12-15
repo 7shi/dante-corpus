@@ -329,7 +329,7 @@ def clean(canticles: list[str], size: int, spec: str | None) -> int:
 # that are plainly the subject of their clause, read `nominative` by `case` and `obj` by
 # Layer 4. The pilot sampled clitics only and so never saw that class, and with the original
 # obj/iobj-only mapping it fell out of the candidate list entirely.
-_DEP_EXPECTS = {"obj": "accusative", "iobj": "dative", "nsubj": "nominative"}
+_DEP_EXPECTS = {"obj": "accusative", "iobj": "dative", "nsubj": "nominative", "nsubj:pass": "nominative"}
 
 # Only a value that competes for the same slot counts as a contradiction. `reflexive` against
 # `obj` is not one: it is a level difference (the reflexive of `mi volsi` may well be Layer 4's

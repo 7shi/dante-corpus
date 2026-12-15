@@ -359,8 +359,9 @@ line	token	word	role	arg_line	arg_token
 128	6	giuro	iobj	128	5
 128	6	giuro	ccomp	130	3
 128	6	giuro	obl:per	127	9
-129	8	vòte	subj	129	2
-129	8	vòte	obl:di	129	7
+129	4	sien	subj	129	2
+129	4	sien	attr	129	8
+129	4	sien	obl:di	129	7
 130	3	vidi	subj	130	2
 130	3	vidi	obj	131	4
 130	3	vidi	xcomp	131	1

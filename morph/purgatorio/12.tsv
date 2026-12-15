@@ -398,7 +398,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 59	poi	poi	adverb						
 59	che	che	conjunction						
 59	fu	essere	verb		sg.	3	remote past	indicative	
-59	morto	morto	adjective	m.	sg.				
+59	morto	morire	verb	m.	sg.		past	participle	
 59	Oloferne	Oloferne	noun	m.	sg.				
 60	e	e	conjunction						
 60	anche	anche	adverb						
@@ -661,7 +661,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 97	la	lo	article	f.	sg.				
 97	roccia	roccia	noun	f.	sg.				
 97	era	essere	verb		sg.	3	imperfect	indicative	
-97	tagliata	tagliare	adjective	f.	sg.				
+97	tagliata	tagliare	verb	f.	sg.		past	participle	
 98	quivi	quivi	adverb						
 98	mi	mi	pronoun		sg.	1			
 98	batté	battere	verb		sg.	3	remote past	indicative	
@@ -806,7 +806,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 118	qual	quale	adjective		sg.				apocope
 118	cosa	cosa	noun	f.	sg.				
 118	greve	greve	adjective	f.	sg.				
-119	levata	levata	verb	f.	sg.		past	participle	
+119	levata	levare	verb	f.	sg.		past	participle	
 119	s'	si	pronoun		sg.				elision
 119	è	essere	verb		sg.	3	present	indicative	
 119	da	da	preposition						
@@ -826,7 +826,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 121	P	pelo	noun	m.	pl.				truncated
 121	che	che	pronoun		pl.				
 121	son	essere	verb		pl.	3	present	indicative	apocope
-121	rimasi	rimasto	adjective	m.	pl.				
+121	rimasi	rimanere	verb	m.	pl.		past	participle	
 122	ancor	ancora	adverb						apocope
 122	nel	in+il	preposition+article	m.	sg.				contraction
 122	volto	volto	noun	m.	sg.				
@@ -841,7 +841,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 123	un	uno	pronoun	m.	sg.				
 123	del	di+il	preposition+article	m.	sg.				contraction
 123	tutto	tutto	noun	m.	sg.				
-123	rasi	raso	adjective	m.	pl.				
+123	rasi	radere	verb	m.	pl.		past	participle	
 124	fier	fieri	verb		pl.	3	future	indicative	
 124	li	il	article	m.	pl.				
 124	tuoi	tuo	adjective	m.	pl.				

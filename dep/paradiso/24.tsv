@@ -541,13 +541,13 @@ line	token	word	deprel	head_line	head_token
 79	1	Allora	advmod	79	2
 79	2	udi'	root	0	0
 79	3	Se	mark	80	6
-79	4	quantunque	nsubj	80	6
+79	4	quantunque	nsubj:pass	80	6
 79	5	s'	expl	79	6
 79	6	acquista	acl:relcl	79	4
 80	1	giù	advmod	79	6
 80	2	per	case	80	3
 80	3	dottrina	obl	79	6
-80	4	fosse	aux	80	6
+80	4	fosse	aux:pass	80	6
 80	5	così	advmod	80	6
 80	6	'nteso	advcl	81	3
 81	1	non	advmod	81	3
@@ -636,8 +636,8 @@ line	token	word	deprel	head_line	head_token
 92	2	lo	det	92	3
 92	3	Spirito	nmod	91	8
 92	4	Santo	amod	92	3
-92	5	ch'	nsubj	92	6
-92	6	è	aux	92	7
+92	5	ch'	nsubj:pass	92	6
+92	6	è	aux:pass	92	7
 92	7	diffusa	acl:relcl	91	8
 93	1	in	case	93	10
 93	2	su	case	93	10
@@ -771,7 +771,7 @@ line	token	word	deprel	head_line	head_token
 111	4	vite	attr	111	2
 111	5	e	cc	111	8
 111	6	ora	advmod	111	7
-111	7	è	aux	111	8
+111	7	è	aux:pass	111	8
 111	8	fatta	conj	111	2
 111	9	pruno	attr	111	8
 112	1	Finito	advcl	113	1

@@ -430,7 +430,7 @@ line	token	word	deprel	head_line	head_token
 61	2	com'	mark	61	4
 61	3	io	nsubj	61	4
 61	4	dissi	advcl	61	6
-61	5	fui	aux	61	6
+61	5	fui	aux:pass	61	6
 61	6	mandato	root	0	0
 61	7	ad	case	61	8
 61	8	esso	obl	61	6
@@ -607,7 +607,7 @@ line	token	word	deprel	head_line	head_token
 83	6	lei	obl	83	2
 84	1	se	mark	84	7
 84	2	d'	case	84	4
-84	3	esser	aux	84	4
+84	3	esser	aux:pass	84	4
 84	4	mentovato	xcomp	84	7
 84	5	là	advmod	84	4
 84	6	giù	advmod	84	4
@@ -651,9 +651,9 @@ line	token	word	deprel	head_line	head_token
 89	6	per	case	89	8
 89	7	quella	det	89	8
 89	8	legge	obl	89	5
-90	1	che	nsubj	90	2
+90	1	che	nsubj:pass	90	2
 90	2	fatta	acl:relcl	89	8
-90	3	fu	aux	90	2
+90	3	fu	aux:pass	90	2
 90	4	quando	mark	90	7
 90	5	me	expl	90	7
 90	6	n'	obl	90	7

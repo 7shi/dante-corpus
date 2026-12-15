@@ -443,7 +443,7 @@ line	token	word	deprel	head_line	head_token
 61	2	quelli	conj	59	6
 61	3	a	case	61	4
 61	4	cui	obl	61	6
-61	5	fu	aux	61	6
+61	5	fu	aux:pass	61	6
 61	6	rotto	acl:relcl	61	2
 61	7	il	det	61	8
 61	8	petto	nsubj:pass	61	6
@@ -476,7 +476,7 @@ line	token	word	deprel	head_line	head_token
 64	8	oltre	advmod	64	7
 64	9	più	advmod	64	7
 65	1	e	cc	65	3
-65	2	fu	aux	65	3
+65	2	fu	aux:pass	65	3
 65	3	nomato	conj	59	5
 65	4	Sassol	nsubj:pass	65	3
 65	5	Mascheroni	flat	65	4
@@ -863,7 +863,7 @@ line	token	word	deprel	head_line	head_token
 117	5	stanno	acl:relcl	116	7
 117	6	freschi	xcomp	117	5
 118	1	Se	mark	118	3
-118	2	fossi	aux	118	3
+118	2	fossi	aux:pass	118	3
 118	3	domandato	advcl	119	3
 118	4	Altri	amod	118	5
 118	5	chi	nsubj	118	7

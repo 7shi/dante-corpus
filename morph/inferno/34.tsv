@@ -524,7 +524,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 72	l'	le	article	f.	pl.				elision
 72	ali	ala	noun	f.	pl.				
 72	fuoro	essere	verb		pl.	3	remote past	indicative	archaic
-72	aperte	aprire	adjective	f.	pl.				
+72	aperte	aprire	verb	f.	pl.		past	participle	
 72	assai	assai	adverb						
 73	appigliò	appigliare	verb		sg.	3	remote past	indicative	
 73	sé	sé	pronoun		sg.	3			reflexive
@@ -831,7 +831,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 112	giunto	giungere	adjective	m.	sg.				past participle
 113	ch'	che	pronoun						elision
 113	è	essere	verb		sg.	3	present	indicative	
-113	contraposto	contrapporre	adjective	m.	sg.				archaic, past participle
+113	contraposto	contrapporre	verb	m.	sg.		past	participle	archaic, past participle
 113	a	a	preposition						
 113	quel	quello	adjective	m.	sg.				demonstrative, RELCL_HEAD
 113	che	che	pronoun						

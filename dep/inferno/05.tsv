@@ -74,7 +74,7 @@ line	token	word	deprel	head_line	head_token
 12	3	vuol	advcl	11	1
 12	4	che	mark	12	7
 12	5	giù	advmod	12	7
-12	6	sia	aux	12	7
+12	6	sia	aux:pass	12	7
 12	7	messa	xcomp	12	3
 13	1	Sempre	advmod	13	6
 13	2	dinanzi	obl	13	6
@@ -94,7 +94,7 @@ line	token	word	deprel	head_line	head_token
 15	3	odono	conj	15	1
 15	4	e	cc	15	8
 15	5	poi	advmod	15	8
-15	6	son	aux	15	8
+15	6	son	aux:pass	15	8
 15	7	giù	advmod	15	8
 15	8	volte	conj	15	3
 16	1	O	vocative	16	2
@@ -198,8 +198,8 @@ line	token	word	deprel	head_line	head_token
 30	1	se	mark	30	6
 30	2	da	case	30	4
 30	3	contrari	amod	30	4
-30	4	venti	obl	30	6
-30	5	è	aux	30	6
+30	4	venti	obl:agent	30	6
+30	5	è	aux:pass	30	6
 30	6	combattuto	advcl	29	4
 31	1	La	det	31	2
 31	2	bufera	nsubj	32	1
@@ -365,7 +365,7 @@ line	token	word	deprel	head_line	head_token
 55	2	vizio	obl	55	7
 55	3	di	case	55	4
 55	4	lussuria	nmod	55	2
-55	5	fu	aux	55	7
+55	5	fu	aux:pass	55	7
 55	6	sì	advmod	55	7
 55	7	rotta	root	0	0
 56	1	che	mark	56	3
@@ -381,7 +381,7 @@ line	token	word	deprel	head_line	head_token
 57	4	biasmo	obj	57	2
 57	5	in	case	57	6
 57	6	che	obl	57	8
-57	7	era	aux	57	8
+57	7	era	aux:pass	57	8
 57	8	condotta	acl:relcl	57	4
 58	1	Ell'	nsubj	58	2
 58	2	è	root	0	0
@@ -690,9 +690,9 @@ line	token	word	deprel	head_line	head_token
 101	4	la	det	101	6
 101	5	bella	amod	101	6
 101	6	persona	obl	101	1
-102	1	che	nsubj	102	4
+102	1	che	nsubj:pass	102	4
 102	2	mi	iobj	102	4
-102	3	fu	aux	102	4
+102	3	fu	aux:pass	102	4
 102	4	tolta	acl:relcl	101	6
 102	5	e	cc	102	10
 102	6	'l	det	102	7
@@ -735,11 +735,11 @@ line	token	word	deprel	head_line	head_token
 107	6	ci	obj	107	7
 107	7	spense	acl:relcl	107	3
 108	1	Queste	det	108	2
-108	2	parole	nsubj	108	7
+108	2	parole	nsubj:pass	108	7
 108	3	da	case	108	4
-108	4	lor	obl	108	7
+108	4	lor	obl:agent	108	7
 108	5	ci	iobj	108	7
-108	6	fuor	aux	108	7
+108	6	fuor	aux:pass	108	7
 108	7	porte	root	0	0
 109	1	Quand'	mark	109	3
 109	2	io	nsubj	109	3
@@ -904,11 +904,11 @@ line	token	word	deprel	head_line	head_token
 133	3	il	det	133	5
 133	4	disïato	amod	133	5
 133	5	riso	obj	133	2
-134	1	esser	aux	134	2
+134	1	esser	aux:pass	134	2
 134	2	basciato	xcomp	133	2
 134	3	da	case	134	5
 134	4	cotanto	amod	134	5
-134	5	amante	obl	134	2
+134	5	amante	obl:agent	134	2
 135	1	questi	nsubj	136	4
 135	2	che	nsubj	135	8
 135	3	mai	advmod	135	8

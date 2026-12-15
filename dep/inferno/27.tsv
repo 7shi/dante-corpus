@@ -921,11 +921,11 @@ line	token	word	deprel	head_line	head_token
 127	9	furo	acl:relcl	127	6
 128	1	per	mark	128	8
 128	2	ch'	mark	128	8
-128	3	io	nsubj	128	8
+128	3	io	nsubj:pass	128	8
 128	4	là	advmod	128	8
 128	5	dove	mark	128	6
 128	6	vedi	advcl	128	8
-128	7	son	aux	128	8
+128	7	son	aux:pass	128	8
 128	8	perduto	advcl	127	3
 129	1	e	cc	129	6
 129	2	sì	advmod	129	3
@@ -944,7 +944,7 @@ line	token	word	deprel	head_line	head_token
 131	1	la	det	131	2
 131	2	fiamma	nsubj	131	5
 131	3	dolorando	advcl	131	5
-131	4	si	aux	131	5
+131	4	si	expl	131	5
 131	5	partio	root	0	0
 132	1	torcendo	advcl	131	5
 132	2	e	cc	132	3

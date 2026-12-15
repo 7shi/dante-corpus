@@ -609,7 +609,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	l'	lo	article	m.	sg.				elision
 85	orgoglio	orgoglio	noun	m.	sg.				
 85	sì	sì	adverb						
-85	caduto	cadere	adjective	m.	sg.				
+85	caduto	cadere	verb	m.	sg.		past	participle	
 86	ch'	che	conjunction						elision
 86	e'	egli	pronoun	m.	sg.	3			archaic
 86	si	si	pronoun		sg.	3			reflexive
@@ -627,7 +627,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	Omai	ormai	adverb						archaic
 87	non	non	adverb						
 87	sia	essere	verb		sg.	3	present	subjunctive	
-87	feruto	ferire	adjective	m.	sg.				archaic
+87	feruto	ferire	verb	m.	sg.		past	participle	archaic
 88	E	e	conjunction						
 88	'l	il	article	m.	sg.				elision
 88	duca	duca	noun	m.	sg.				
@@ -824,7 +824,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 114	la	la	article	f.	sg.				
 114	via	via	noun	f.	sg.				
 114	fu	essere	verb		sg.	3	remote past	indicative	
-114	rotta	rompere	adjective	f.	sg.				
+114	rotta	rompere	verb	f.	sg.		past	participle	
 115	Io	io	pronoun		sg.	1			
 115	mando	mandare	verb		sg.	1	present	indicative	
 115	verso	verso	preposition						

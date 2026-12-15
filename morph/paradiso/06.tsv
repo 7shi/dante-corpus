@@ -195,7 +195,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 26	ciel	cielo	noun	m.	sg.				apocope
 26	fu	essere	verb		sg.	3	remote past	indicative	
 26	sì	sì	adverb						
-26	congiunta	congiunto	adjective	f.	sg.				
+26	congiunta	congiungere	verb	f.	sg.		past	participle	
 27	che	che	conjunction						
 27	segno	segno	noun	m.	sg.				
 27	fu	essere	verb		sg.	3	remote past	indicative	

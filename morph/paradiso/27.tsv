@@ -529,7 +529,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 78	come	come	adverb						
 78	tu	tu	pronoun		sg.	2			
 78	se'	essere	verb		sg.	2	present	indicative	apocope
-78	vòlto	volgere	adjective	m.	sg.				
+78	vòlto	volgere	verb	m.	sg.		past	participle	
 79	Da	da	preposition						
 79	l'	la	article	f.	sg.				elision
 79	ora	ora	noun	f.	sg.				

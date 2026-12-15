@@ -284,8 +284,8 @@ line	token	word	deprel	head_line	head_token
 41	1	però	mark	41	6
 41	2	che	mark	41	6
 41	3	le	det	41	4
-41	4	ferite	nsubj	41	6
-41	5	son	aux	41	6
+41	4	ferite	nsubj:pass	41	6
+41	5	son	aux:pass	41	6
 41	6	richiuse	advcl	37	8
 42	1	prima	advmod	42	6
 42	2	ch'	mark	42	6
@@ -311,8 +311,8 @@ line	token	word	deprel	head_line	head_token
 44	6	a	case	44	8
 44	7	la	det	44	8
 44	8	pena	obl	44	5
-45	1	ch'	nsubj	45	3
-45	2	è	aux	45	3
+45	1	ch'	nsubj:pass	45	3
+45	2	è	aux:pass	45	3
 45	3	giudicata	acl:relcl	44	8
 45	4	in	case	45	8
 45	5	su	fixed	45	4
@@ -558,7 +558,7 @@ line	token	word	deprel	head_line	head_token
 78	7	è	cop	78	8
 78	8	vano	advcl	79	1
 79	1	gittati	ccomp	76	3
-79	2	saran	aux	79	1
+79	2	saran	aux:pass	79	1
 79	3	fuor	obl	79	1
 79	4	di	case	79	6
 79	5	lor	det:poss	79	6

@@ -256,7 +256,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	mostraro	mostrare	verb		pl.	3	remote past	indicative	
 37	non	non	adverb						
 37	perché	perché	conjunction						
-37	sortita	sortire	adjective	f.	sg.				
+37	sortita	sortire	verb	f.	sg.		past	participle	
 38	sia	essere	verb		sg.	3	present	subjunctive	
 38	questa	questo	adjective	f.	sg.				
 38	spera	sfera	noun	f.	sg.				
@@ -363,7 +363,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 53	quella	quello	pronoun	f.	sg.				
 53	quindi	quindi	adverb						
 53	esser	essere	verb					infinitive	apocope
-53	decisa	decidere	adjective	f.	sg.				
+53	decisa	decidere	verb	f.	sg.		past	participle	
 54	quando	quando	conjunction						
 54	natura	natura	noun	f.	sg.				
 54	per	per	preposition						
@@ -507,7 +507,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 75	alme	anima	noun	f.	pl.				archaic
 75	per	per	preposition						
 75	essa	esso	pronoun	f.	sg.				
-75	scusate	scusare	adjective	f.	pl.				participle
+75	scusate	scusare	verb	f.	pl.		past	participle	participle
 76	ché	perché	conjunction						contraction
 76	volontà	volontà	noun	f.	sg.				
 76	se	se	conjunction						

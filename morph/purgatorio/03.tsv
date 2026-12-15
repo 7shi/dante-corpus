@@ -77,7 +77,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 12	che	che	pronoun		sg.				
 12	prima	prima	adverb						
 12	era	essere	verb		sg.	3	imperfect	indicative	
-12	ristretta	ristretto	adjective	f.	sg.				
+12	ristretta	restringere	verb	f.	sg.		past	participle	
 13	lo	lo	article	m.	sg.				
 13	'ntento	intento	noun	m.	sg.				elision
 13	rallargò	rallargare	verb		sg.	3	remote past	indicative	
@@ -106,7 +106,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	dietro	dietro	adverb						
 16	fiammeggiava	fiammeggiare	verb		sg.	3	imperfect	indicative	
 16	roggio	roggio	adjective	m.	sg.				archaic
-17	rotto	rotto	adjective	m.	sg.				
+17	rotto	rompere	verb	m.	sg.		past	participle	
 17	m'	mi	pronoun		sg.	1			elision
 17	era	essere	verb		sg.	3	imperfect	indicative	
 17	dinanzi	dinanzi	adverb						
@@ -130,7 +130,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 19	paura	paura	noun	f.	sg.				
 20	d'	di	preposition						elision
 20	essere	essere	verb					infinitive	
-20	abbandonato	abbandonare	adjective	m.	sg.				
+20	abbandonato	abbandonare	verb	m.	sg.		past	participle	
 20	quand'	quando	conjunction						elision
 20	io	io	pronoun		sg.	1			
 20	vidi	vedere	verb		sg.	1	remote past	indicative	
@@ -279,11 +279,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 41	sarebbe	essere	verb		sg.	3	present	conditional	
 41	lor	loro	pronoun		pl.	3			
 41	disio	desiderio	noun	m.	sg.				apocope
-41	quetato	quietare	adjective	m.	sg.				past participle
+41	quetato	quietare	verb	m.	sg.		past	participle	past participle
 42	ch'	che	conjunction						elision
 42	etternalmente	etternalmente	adverb						
 42	è	essere	verb		sg.	3	present	indicative	
-42	dato	dare	adjective	m.	sg.				past participle
+42	dato	dare	verb	m.	sg.		past	participle	past participle
 42	lor	loro	pronoun		pl.	3			
 42	per	per	preposition						
 42	lutto	lutto	noun	m.	sg.				
@@ -377,7 +377,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	E	e	conjunction						
 55	mentre	mentre	conjunction						
 55	ch'	che	conjunction						elision
-55	e'	essere	verb		sg.	3	present	indicative	archaic
+55	e'	egli	pronoun	m.	sg.	3			archaic
 55	tenendo	tenere	verb					gerund	
 55	'l	il	article	m.	sg.				elision
 55	viso	viso	noun	m.	sg.				
@@ -679,7 +679,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	in	in	preposition						
 96	terra	terra	noun	f.	sg.				
 96	è	essere	verb		sg.	3	present	indicative	
-96	fesso	fesso	adjective	m.	sg.				
+96	fesso	fendere	verb	m.	sg.		past	participle	
 97	Non	non	adverb						
 97	vi	vi	pronoun		pl.	2			reflexive
 97	maravigliate	maravigliarsi	verb		pl.	2	present	imperative	
@@ -930,7 +930,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	'l	il	article	m.	sg.				elision
 131	Verde	Verde	proper noun	m.	sg.				
 132	dov'	dove	adverb						elision
-132	e'	essere	verb		sg.	3	present	indicative	archaic
+132	e'	egli	pronoun	m.	sg.	3			archaic
 132	le	le	pronoun	f.	pl.				clitic
 132	trasmutò	trasmutare	verb		sg.	3	remote past	indicative	
 132	a	a	preposition						

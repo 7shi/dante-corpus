@@ -50,6 +50,7 @@ line	token	word	case
 51	3	quella	ablative
 52	2	chi	nominative
 54	5	chi	nominative
+55	4	e'	nominative
 57	2	io	nominative
 58	4	m'	dative
 59	3	che	nominative
@@ -121,6 +122,7 @@ line	token	word	case
 124	6	che	nominative
 125	2	me	ablative
 130	2	le	accusative
+132	2	e'	nominative
 132	3	le	accusative
 133	2	lor	genitive
 133	6	si	reflexive

@@ -5,7 +5,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 1	di	di	preposition						
 1	là	là	adverb						
 1	Nesso	Nesso	proper noun	m.	sg.				
-1	arrivato	arrivare	adjective	m.	sg.				
+1	arrivato	arrivare	verb	m.	sg.		past	participle	
 2	quando	quando	conjunction						
 2	noi	noi	pronoun		pl.	1			
 2	ci	ci	pronoun		pl.	1			reflexive
@@ -18,7 +18,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 3	neun	nessun	adjective	m.	sg.				archaic
 3	sentiero	sentiero	noun	m.	sg.				
 3	era	essere	verb		sg.	3	imperfect	indicative	
-3	segnato	segnare	adjective	m.	sg.				
+3	segnato	segnare	verb	m.	sg.		past	participle	
 4	Non	non	adverb						
 4	fronda	fronda	noun	f.	sg.				
 4	verde	verde	adjective	f.	sg.				
@@ -772,7 +772,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 107	i	i	article	m.	pl.				
 107	nostri	nostro	adjective	m.	pl.				
 107	corpi	corpo	noun	m.	pl.				
-107	appesi	appeso	adjective	m.	pl.				
+107	appesi	appendere	verb	m.	pl.		past	participle	
 108	ciascuno	ciascuno	pronoun	m.	sg.				
 108	al	a+il	preposition+article	m.	sg.				contraction
 108	prun	pruno	noun	m.	sg.				apocope
@@ -786,7 +786,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 109	ancora	ancora	adverb						
 109	al	a+il	preposition+article	m.	sg.				contraction
 109	tronco	tronco	noun	m.	sg.				
-109	attesi	attendere	adjective	m.	pl.				
+109	attesi	attendere	verb	m.	pl.		past	participle	
 110	credendo	credere	verb					gerund	
 110	ch'	che	conjunction						elision
 110	altro	altro	pronoun	m.	sg.				
@@ -799,7 +799,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	d'	di	preposition						elision
 111	un	uno	article	m.	sg.				indefinite
 111	romor	romore	noun	m.	sg.				apocope
-111	sorpresi	sorprendere	adjective	m.	pl.				
+111	sorpresi	sorprendere	verb	m.	pl.		past	participle	
 112	similemente	similemente	adverb						
 112	a	a	preposition						
 112	colui	colui	pronoun	m.	sg.				
@@ -996,7 +996,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 139	O	o	interjection						
 139	anime	anima	noun	f.	pl.				
 139	che	che	pronoun		pl.				relative
-139	giunte	giungere	adjective	f.	pl.				
+139	giunte	giungere	verb	f.	pl.		past	participle	
 140	siete	essere	verb		pl.	2	present	indicative	
 140	a	a	preposition						
 140	veder	vedere	verb					infinitive	apocope

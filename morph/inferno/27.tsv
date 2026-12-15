@@ -926,7 +926,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	dove	dove	adverb						
 128	vedi	vedere	verb		sg.	2	present	indicative	
 128	son	essere	verb		sg.	1	present	indicative	apocope
-128	perduto	perdere	adjective	m.	sg.				
+128	perduto	perdere	verb	m.	sg.		past	participle	
 129	e	e	conjunction						
 129	sì	sì	adverb						
 129	vestito	vestire	adjective	m.	sg.				

@@ -222,8 +222,8 @@ line	token	word	deprel	head_line	head_token
 30	6	non	advmod	30	7
 30	7	adocchia	advcl	29	5
 31	1	Ond'	advmod	31	4
-31	2	io	nsubj	31	4
-31	3	fui	aux	31	4
+31	2	io	nsubj:pass	31	4
+31	3	fui	aux:pass	31	4
 31	4	tratto	root	0	0
 31	5	fuor	advmod	31	4
 31	6	de	case	31	9
@@ -693,11 +693,11 @@ line	token	word	deprel	head_line	head_token
 95	6	divina	amod	95	7
 95	7	fiamma	nmod	94	5
 96	1	onde	obl	96	3
-96	2	sono	aux	96	3
+96	2	sono	aux:pass	96	3
 96	3	allumati	acl:relcl	95	7
 96	4	più	advmod	96	6
 96	5	di	case	96	6
-96	6	mille	nsubj	96	3
+96	6	mille	nsubj:pass	96	3
 97	1	de	case	97	3
 97	2	l'	det	97	3
 97	3	Eneïda	obl	97	4
@@ -824,8 +824,8 @@ line	token	word	deprel	head_line	head_token
 114	4	riso	nmod	114	2
 114	5	dimostrommi	ccomp	113	1
 115	1	Or	advmod	115	10
-115	2	son	aux	115	10
-115	3	io	nsubj	115	10
+115	2	son	aux:pass	115	10
+115	3	io	nsubj:pass	115	10
 115	4	d'	case	115	6
 115	5	una	det	115	6
 115	6	parte	obl	115	10
@@ -848,7 +848,7 @@ line	token	word	deprel	head_line	head_token
 117	5	io	nsubj	117	6
 117	6	sospiro	conj	116	4
 117	7	e	cc	117	9
-117	8	sono	aux	117	9
+117	8	sono	aux:pass	117	9
 117	9	inteso	conj	117	6
 118	1	dal	case	118	3
 118	2	mio	det:poss	118	3

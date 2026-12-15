@@ -826,7 +826,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 114	qui	qui	adverb						
 114	ne	ne	pronoun						
 114	son	essere	verb		sg.	1	present	indicative	apocope
-114	punita	punire	adjective	f.	sg.				
+114	punita	punire	verb	f.	sg.		past	participle	
 115	Quel	quello	adjective	m.	sg.				RELCL_HEAD
 115	ch'	che	pronoun						elision
 115	avarizia	avarizia	noun	f.	sg.				

@@ -380,7 +380,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 57	mente	mente	noun	f.	sg.				
 57	mia	mio	adjective	f.	sg.				
 57	era	essere	verb		sg.	3	imperfect	indicative	
-57	sospesa	sospendere	adjective	f.	sg.				
+57	sospesa	sospendere	verb	f.	sg.		past	participle	
 58	Uno	uno	pronoun	m.	sg.				
 58	intendëa	intendere	verb		sg.	3	imperfect	indicative	archaic
 58	e	e	conjunction						
@@ -399,7 +399,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 60	le	lo	article	f.	pl.				
 60	genti	gente	noun	f.	pl.				
 60	glorïose	glorioso	adjective	f.	pl.				archaic
-61	Diffuso	diffuso	adjective	m.	sg.				
+61	Diffuso	diffondere	verb	m.	sg.		past	participle	
 61	era	essere	verb		sg.	3	imperfect	indicative	
 61	per	per	preposition						
 61	li	lo	article	m.	pl.				archaic

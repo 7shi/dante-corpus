@@ -126,7 +126,7 @@ def antecedent(pred: SkelTuple, idx: dict[tuple[int, int], DepRow]) -> tuple[int
 # Dependency relations of a mention's modifiers: a token attached outside the mention by one of
 # these is not the mention's head (e.g. `quel`/`det` when Layer 4 hangs it on the verb).
 _ENTITY_MODIFIER_DEPRELS = frozenset({
-    "det", "det:poss", "amod", "advmod", "mark", "case", "cc", "punct", "aux", "cop",
+    "det", "det:poss", "amod", "advmod", "mark", "case", "cc", "punct", "aux", "aux:pass", "cop",
 })
 
 

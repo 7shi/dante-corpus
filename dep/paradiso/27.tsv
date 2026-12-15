@@ -257,9 +257,9 @@ line	token	word	deprel	head_line	head_token
 39	6	mutò	advcl	37	2
 39	7	piùe	advmod	39	6
 40	1	Non	advmod	40	7
-40	2	fu	aux	40	7
+40	2	fu	aux:pass	40	7
 40	3	la	det	40	4
-40	4	sposa	nsubj	40	7
+40	4	sposa	nsubj:pass	40	7
 40	5	di	case	40	6
 40	6	Cristo	nmod	40	4
 40	7	allevata	ccomp	37	2
@@ -273,7 +273,7 @@ line	token	word	deprel	head_line	head_token
 41	8	di	case	41	9
 41	9	Cleto	nmod	41	7
 42	1	per	mark	42	7
-42	2	essere	aux	42	7
+42	2	essere	aux:pass	42	7
 42	3	ad	case	42	4
 42	4	acquisto	obl	42	7
 42	5	d'	case	42	6
@@ -325,9 +325,9 @@ line	token	word	deprel	head_line	head_token
 49	2	che	mark	50	1
 49	3	le	det	49	4
 49	4	chiavi	nsubj	50	1
-49	5	che	nsubj	49	8
+49	5	che	nsubj:pass	49	8
 49	6	mi	iobj	49	8
-49	7	fuor	aux	49	8
+49	7	fuor	aux:pass	49	8
 49	8	concesse	acl:relcl	49	4
 50	1	divenisser	ccomp	46	2
 50	2	signaculo	xcomp	50	1
@@ -584,10 +584,10 @@ line	token	word	deprel	head_line	head_token
 85	1	E	cc	85	5
 85	2	più	advmod	85	5
 85	3	mi	iobj	85	5
-85	4	fora	aux	85	5
+85	4	fora	aux:pass	85	5
 85	5	discoverto	root	0	0
 85	6	il	det	85	7
-85	7	sito	nsubj	85	5
+85	7	sito	nsubj:pass	85	5
 86	1	di	case	86	3
 86	2	questa	det	86	3
 86	3	aiuola	nmod	85	7
@@ -973,7 +973,7 @@ line	token	word	deprel	head_line	head_token
 142	3	che	mark	142	7
 142	4	gennaio	nsubj	142	7
 142	5	tutto	amod	142	4
-142	6	si	aux	142	7
+142	6	si	expl	142	7
 142	7	sverni	advcl	144	1
 143	1	per	case	143	3
 143	2	la	det	143	3

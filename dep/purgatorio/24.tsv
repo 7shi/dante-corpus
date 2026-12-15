@@ -587,7 +587,7 @@ line	token	word	deprel	head_line	head_token
 79	3	'l	det	79	4
 79	4	loco	nsubj	80	9
 79	5	u'	obl	79	9
-79	6	fui	aux	79	9
+79	6	fui	aux:pass	79	9
 79	7	a	case	79	8
 79	8	viver	obl	79	9
 79	9	posto	acl:relcl	79	4
@@ -862,11 +862,11 @@ line	token	word	deprel	head_line	head_token
 116	2	è	conj	115	1
 116	3	più	advmod	116	4
 116	4	sù	obl	116	2
-116	5	che	nsubj	116	7
-116	6	fu	aux	116	7
+116	5	che	nsubj:pass	116	7
+116	6	fu	aux:pass	116	7
 116	7	morso	acl:relcl	116	1
 116	8	da	case	116	9
-116	9	Eva	obl	116	7
+116	9	Eva	obl:agent	116	7
 117	1	e	cc	117	5
 117	2	questa	det	117	3
 117	3	pianta	nsubj	117	5

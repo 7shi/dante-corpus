@@ -419,7 +419,7 @@ line	token	word	deprel	head_line	head_token
 61	5	giorno	advmod	62	2
 61	6	a	case	61	7
 61	7	giorno	nmod	61	5
-62	1	essere	aux	62	2
+62	1	essere	aux:pass	62	2
 62	2	aggiunto	xcomp	61	4
 62	3	come	case	62	4
 62	4	quei	obl	62	2
@@ -648,8 +648,8 @@ line	token	word	deprel	head_line	head_token
 93	7	esso	obl	93	8
 93	8	riedi	acl:relcl	93	4
 94	1	S'	mark	94	7
-94	2	io	nsubj	94	7
-94	3	fui	aux	94	7
+94	2	io	nsubj:pass	94	7
+94	3	fui	aux:pass	94	7
 94	4	del	case	94	6
 94	5	primo	amod	94	6
 94	6	dubbio	obl	94	7
@@ -664,7 +664,7 @@ line	token	word	deprel	head_line	head_token
 96	3	un	det	96	4
 96	4	nuovo	obl	96	7
 96	5	più	advmod	96	7
-96	6	fu'	aux	96	7
+96	6	fu'	aux:pass	96	7
 96	7	inretito	root	0	0
 97	1	e	cc	97	2
 97	2	dissi	conj	96	7
@@ -742,11 +742,11 @@ line	token	word	deprel	head_line	head_token
 107	8	fine	acl:relcl	107	4
 108	1	al	case	108	2
 108	2	quale	obl	108	4
-108	3	è	aux	108	4
+108	3	è	aux:pass	108	4
 108	4	fatta	acl:relcl	107	8
 108	5	la	det	108	7
 108	6	toccata	amod	108	7
-108	7	norma	nsubj	108	4
+108	7	norma	nsubj:pass	108	4
 109	1	Ne	case	109	3
 109	2	l'	det	109	3
 109	3	ordine	obl	109	8

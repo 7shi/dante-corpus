@@ -59,7 +59,7 @@ line	token	word	deprel	head_line	head_token
 9	3	splendor	obj	9	7
 9	4	quel	det	9	5
 9	5	ch'	nsubj	9	7
-9	6	e'	aux	9	7
+9	6	e'	nsubj	9	7
 9	7	refuse	advcl	7	4
 10	1	Come	advmod	10	3
 10	2	si	expl	10	3
@@ -304,7 +304,7 @@ line	token	word	deprel	head_line	head_token
 42	7	degna	xcomp	42	6
 43	1	e	cc	43	8
 43	2	come	mark	43	4
-43	3	è	aux	43	4
+43	3	è	aux:pass	43	4
 43	4	detto	advcl	43	8
 43	5	a	case	43	7
 43	6	sua	det:poss	43	7
@@ -405,7 +405,7 @@ line	token	word	deprel	head_line	head_token
 57	7	crudo	amod	56	7
 58	1	e	cc	58	6
 58	2	come	mark	58	4
-58	3	fu	aux	58	4
+58	3	fu	aux:pass	58	4
 58	4	creata	advcl	58	6
 58	5	fu	cop	58	6
 58	6	repleta	root	0	0
@@ -426,8 +426,8 @@ line	token	word	deprel	head_line	head_token
 61	1	Poi	advmod	61	6
 61	2	che	mark	61	6
 61	3	le	det	61	4
-61	4	sponsalizie	nsubj	61	6
-61	5	fuor	aux	61	6
+61	4	sponsalizie	nsubj:pass	61	6
+61	5	fuor	aux:pass	61	6
 61	6	compiute	advcl	65	1
 62	1	al	case	62	3
 62	2	sacro	amod	62	3
@@ -486,7 +486,7 @@ line	token	word	deprel	head_line	head_token
 69	5	era	acl:relcl	69	2
 69	6	tutto	attr	69	5
 70	1	Domenico	nsubj:pass	70	3
-70	2	fu	aux	70	3
+70	2	fu	aux:pass	70	3
 70	3	detto	root	0	0
 70	4	e	cc	70	7
 70	5	io	nsubj	70	7
@@ -531,7 +531,7 @@ line	token	word	deprel	head_line	head_token
 75	7	Cristo	nsubj	75	6
 76	1	Spesse	amod	76	2
 76	2	fïate	obl	77	1
-76	3	fu	aux	77	1
+76	3	fu	aux:pass	77	1
 76	4	tacito	xcomp	77	1
 76	5	e	cc	76	6
 76	6	desto	conj	76	4
@@ -541,7 +541,7 @@ line	token	word	deprel	head_line	head_token
 77	4	da	case	77	7
 77	5	la	det	77	7
 77	6	sua	det:poss	77	7
-77	7	nutrice	obl	77	1
+77	7	nutrice	obl:agent	77	1
 78	1	come	mark	78	2
 78	2	dicesse	advcl	77	1
 78	3	Io	nsubj	78	5
@@ -838,9 +838,9 @@ line	token	word	deprel	head_line	head_token
 120	2	lagnerà	advcl	118	4
 120	3	che	mark	120	8
 120	4	l'	det	120	5
-120	5	arca	nsubj	120	8
+120	5	arca	nsubj:pass	120	8
 120	6	li	obl	120	8
-120	7	sia	aux	120	8
+120	7	sia	aux:pass	120	8
 120	8	tolta	ccomp	120	2
 121	1	Ben	advmod	121	2
 121	2	dico	root	0	0

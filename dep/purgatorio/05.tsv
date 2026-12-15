@@ -256,7 +256,7 @@ line	token	word	deprel	head_line	head_token
 35	2	io	nsubj	35	3
 35	3	avviso	advcl	35	7
 35	4	assai	advmod	35	7
-35	5	è	aux	35	7
+35	5	è	aux:pass	35	7
 35	6	lor	iobj	35	7
 35	7	risposto	root	0	0
 36	1	fàccianli	ccomp	35	7
@@ -534,7 +534,7 @@ line	token	word	deprel	head_line	head_token
 73	4	ma	cc	75	1
 73	5	li	det	73	7
 73	6	profondi	amod	73	7
-73	7	fóri	nsubj	75	1
+73	7	fóri	nsubj:pass	75	1
 74	1	ond'	obl	74	2
 74	2	uscì	acl:relcl	73	7
 74	3	'l	det	74	4
@@ -546,7 +546,7 @@ line	token	word	deprel	head_line	head_token
 74	9	sedea	acl:relcl	74	4
 75	1	fatti	conj	73	2
 75	2	mi	iobj	75	1
-75	3	fuoro	aux	75	1
+75	3	fuoro	aux:pass	75	1
 75	4	in	case	75	5
 75	5	grembo	obl	75	1
 75	6	a	case	75	8
@@ -859,8 +859,8 @@ line	token	word	deprel	head_line	head_token
 115	3	valle	obj	116	6
 115	4	come	mark	115	8
 115	5	'l	det	115	6
-115	6	dì	nsubj	115	8
-115	7	fu	aux	115	8
+115	6	dì	nsubj:pass	115	8
+115	7	fu	aux:pass	115	8
 115	8	spento	advcl	116	6
 116	1	da	case	116	2
 116	2	Pratomagno	obl	116	6

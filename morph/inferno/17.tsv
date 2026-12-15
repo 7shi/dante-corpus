@@ -133,7 +133,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	tele	tela	noun	f.	pl.				
 18	per	per	preposition						
 18	Aragne	Aragne	noun	f.	sg.				
-18	imposte	imporre	adjective	f.	pl.				
+18	imposte	imporre	verb	f.	pl.		past	participle	
 19	Come	come	conjunction						
 19	talvolta	talvolta	adverb						
 19	stanno	stare	verb		pl.	3	present	indicative	

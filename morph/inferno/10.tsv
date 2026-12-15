@@ -69,7 +69,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 10	me	me	pronoun		sg.	1			
 10	Tutti	tutto	pronoun	m.	pl.				
 10	saran	essere	verb		pl.	3	future	indicative	apocope
-10	serrati	serrare	adjective	m.	pl.				
+10	serrati	serrare	verb	m.	pl.		past	participle	
 11	quando	quando	conjunction						
 11	di	di	preposition						
 11	Iosafàt	Iosafàt	noun	m.	sg.				
@@ -109,7 +109,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	faci	fare	verb		sg.	2	present	indicative	
 17	quinc'	quindici	numeral		sg.				elision
 17	entro	entro	preposition						
-17	satisfatto	soddisfatto	adjective	m.	sg.				archaic
+17	satisfatto	soddisfare	verb	m.	sg.		past	participle	archaic
 17	sarà	essere	verb		sg.	3	future	indicative	
 17	tosto	tosto	adverb						
 18	e	e	conjunction						
@@ -404,7 +404,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 57	sospecciar	sospettare	noun	m.	sg.				apocope
 57	fu	essere	verb		sg.	3	remote past	indicative	
 57	tutto	tutto	adverb						
-57	spento	spegnere	adjective	m.	sg.				
+57	spento	spegnere	verb	m.	sg.		past	participle	
 58	piangendo	piangere	verb					gerund	
 58	disse	dire	verb		sg.	3	remote past	indicative	
 58	Se	se	conjunction						
@@ -520,7 +520,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	a	a	preposition						
 73	cui	cui	pronoun		sg.				
 73	posta	posto	adjective	f.	sg.				
-74	restato	restare	adjective	m.	sg.				
+74	restato	restare	verb	m.	sg.		past	participle	
 74	m'	mi	pronoun		sg.	1			elision
 74	era	essere	verb		sg.	3	imperfect	indicative	
 74	non	non	adverb						
@@ -764,7 +764,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	del	di+il	preposition+article	m.	sg.				contraction
 108	futuro	futuro	noun	m.	sg.				
 108	fia	essere	verb		sg.	3	future	indicative	archaic
-108	chiusa	chiuso	adjective	f.	sg.				
+108	chiusa	chiudere	verb	f.	sg.		past	participle	
 108	la	la	article	f.	sg.				
 108	porta	porta	noun	f.	sg.				
 109	Allor	allora	adverb						apocope
@@ -788,7 +788,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	co'	con+i	preposition+article	m.	pl.				contraction
 111	vivi	vivo	adjective	m.	pl.				
 111	ancor	ancora	adverb						apocope
-111	congiunto	congiungere	adjective	m.	sg.				
+111	congiunto	congiungere	verb	m.	sg.		past	participle	
 112	e	e	conjunction						
 112	s'	se	conjunction						elision
 112	i'	io	pronoun		sg.	1			

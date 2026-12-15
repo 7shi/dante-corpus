@@ -62,7 +62,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 9	organi	organo	noun	m.	pl.				
 9	suoi	suo	adjective	m.	pl.				
 9	fosse	essere	verb		sg.	3	imperfect	subjunctive	
-9	dischiusa	dischiudere	adjective	f.	sg.				
+9	dischiusa	dischiudere	verb	f.	sg.		past	participle	
 10	Poco	poco	adverb						
 10	sofferse	soffrire	verb		sg.	3	remote past	indicative	
 10	poi	poi	adverb						
@@ -345,14 +345,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	in	in	preposition						
 50	ch'	che	pronoun						elision
 50	io	io	pronoun		sg.	1			
-51	rinchiusa	rinchiudere	adjective	f.	sg.				
+51	rinchiusa	rinchiudere	verb	f.	sg.		past	participle	
 51	fui	essere	verb		sg.	1	remote past	indicative	
 51	e	e	conjunction						
 51	che	che	pronoun						
 51	so'	essere	verb		pl.	3	present	indicative	apocope
 51	'n	in	preposition						elision
 51	terra	terra	noun	f.	sg.				
-51	sparte	spargere	adjective	f.	pl.				
+51	sparte	spargere	verb	f.	pl.		past	participle	
 52	e	e	conjunction						
 52	se	se	conjunction						
 52	'l	il	article	m.	sg.				elision
@@ -749,7 +749,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 107	al	a+il	preposition+article	m.	sg.				contraction
 107	mondo	mondo	noun	m.	sg.				
 108	fummo	essere	verb		pl.	1	remote past	indicative	
-108	ordinate	ordinare	adjective	f.	pl.				
+108	ordinate	ordinare	verb	f.	pl.		past	participle	
 108	a	a	preposition						
 108	lei	lei	pronoun	f.	sg.	3			
 108	per	per	preposition						

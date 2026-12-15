@@ -47,18 +47,18 @@ flowchart TD
 
 #### 規則 `D1`: 節主要部の述語認定 (`clause_head_predicate`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **14,332 件** | **無効化時の違反増加**: 1,232 件
+- **種別**: `derivation` | **コーパス実発火数**: **14,332 件** | **無効化時の違反増加**: 1,216 件
 - **形式条件**: `deprel in {root, ccomp, xcomp, csubj, csubj:pass, advcl, acl, acl:relcl, parataxis}`
 - **仕様解説**: 節主要部ラベル（root, ccomp, xcomp, csubj, advcl, acl, acl:relcl, parataxis）を持つトークンを述語として認定する。
 - **実コーパス発火例（原文自動抽出）**:
   - *地獄篇 (Inferno)* 1:2 `mi ritrovai per una selva oscura,`  
   Token `2.2` **`ritrovai`** (lemma=`ritrovare`, pos=`verb`, deprel=`root`) — 正規出力タプル: `2.2 ritrovai(subj=∅, obl:in=[mezzo del cammin di nostra vita] (1.2), obl:per=[una selva oscura] (2.5))`
   - *地獄篇 (Inferno)* 1:3 `ché la diritta via era smarrita.`  
-  Token `3.6` **`smarrita`** (lemma=`smarrito`, pos=`adjective`, deprel=`advcl`) — 正規出力タプル: `3.6 smarrita(subj=[la diritta via] (3.4))`
+  Token `3.6` **`smarrita`** (lemma=`smarrire`, pos=`verb`, deprel=`advcl`) — 正規出力タプル: `3.6 smarrita(subj=[la diritta via] (3.4))`
 
 #### 規則 `D2`: 項を支配する非助動詞の述語昇格 (`verb_with_argument_predicate`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **293 件** | **無効化時の違反増加**: 36 件
+- **種別**: `derivation` | **コーパス実発火数**: **295 件** | **無効化時の違反増加**: 36 件
 - **形式条件**: `is_verb_pos(pos) and deprel not in {aux, aux:pass, cop} and has child in ARG_DEPRELS`
 - **仕様解説**: 節主要部ラベルを持たない動詞であっても、助動詞・繋辞以外で中核項または斜格項を支配する場合は述語に昇格する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -69,7 +69,7 @@ flowchart TD
 
 #### 規則 `D3`: 繋辞動詞の正規述語昇格（コピュラ構文統一） (`copular_verb_promotion`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **973 件** | **無効化時の違反増加**: 0 件
+- **種別**: `derivation` | **コーパス実発火数**: **989 件** | **無効化時の違反増加**: 0 件
 - **形式条件**: `not is_verb_pos(head) and child.deprel == 'cop' and is_verb_pos(child) -> pred=child, attr=head`
 - **仕様解説**: 名詞・形容詞等の非動詞主要部が動詞の繋辞（cop）を伴う場合、繋辞動詞を正規述語に昇格させ、補語を attr 項として統一表現する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -102,7 +102,7 @@ flowchart TD
 
 #### 規則 `D6`: 等位接続された述語の昇格 (`coordinate_predicate_promotion`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **3,036 件** | **無効化時の違反増加**: 245 件
+- **種別**: `derivation` | **コーパス実発火数**: **3,035 件** | **無効化時の違反増加**: 245 件
 - **形式条件**: `deprel == 'conj' resolving to predicate and (is_verb_pos or has arg/aux child)`
 - **仕様解説**: 述語に連なる等位要素（conj）のうち、動詞（第2パスの定形動詞を含む）または独自の項・繋辞を持つ要素を述語として昇格させる。
 - **実コーパス発火例（原文自動抽出）**:
@@ -117,18 +117,18 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `D7`: 中核項および節補部のロール導出 (`core_and_clausal_arguments`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **20,864 件** | **無効化時の違反増加**: 11,745 件
+- **種別**: `derivation` | **コーパス実発火数**: **20,874 件** | **無効化時の違反増加**: 11,763 件
 - **形式条件**: `nsubj/csubj -> subj; obj -> obj; iobj -> iobj; attr -> attr; xcomp -> xcomp; ccomp -> ccomp`
 - **仕様解説**: UDの中核項（nsubj/csubj→subj, obj, iobj, attr）および節補部（xcomp, ccomp）を正規ロールへ写像し、節補部の参照先は D3 の繋辞昇格に連動させる。
 - **実コーパス発火例（原文自動抽出）**:
   - *地獄篇 (Inferno)* 1:3 `ché la diritta via era smarrita.`  
-  Token `3.4` **`via`** (lemma=`via`, pos=`noun`, deprel=`nsubj`) — 正規出力タプル: `3.6 smarrita(subj=[la diritta via] (3.4))`
+  Token `3.4` **`via`** (lemma=`via`, pos=`noun`, deprel=`nsubj:pass`) — 正規出力タプル: `3.6 smarrita(subj=[la diritta via] (3.4))`
   - *地獄篇 (Inferno)* 1:4 `Ahi quanto a dir qual era è cosa dura`  
   Token `4.6` **`era`** (lemma=`essere`, pos=`verb`, deprel=`ccomp`) — 正規出力タプル: `4.6 era(subj=[esta selva selvaggia e aspra e forte] (5.2), attr=qual (4.5))`
 
 #### 規則 `D8`: 前置詞斜格のレンマ修飾と裸斜格の導出 (`prepositional_oblique_qualification`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **9,400 件** | **無効化時の違反増加**: 8,577 件
+- **種別**: `derivation` | **コーパス実発火数**: **9,402 件** | **無効化時の違反増加**: 8,579 件
 - **形式条件**: `deprel in {obl, obl:agent} -> obl:<prep_lemma> (via case child) or bare obl`
 - **仕様解説**: 斜格項（obl, obl:agent）に前置詞（case 子ノード）がある場合は正規化レンマ付きの obl:<prep> とし、前置詞がない場合は裸の obl とする。
 - **実コーパス発火例（原文自動抽出）**:
@@ -139,7 +139,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `D9`: 助動詞・繋辞側に付着した項の回収 (`auxiliary_stranded_arguments`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **14 件** | **無効化時の違反増加**: 3 件
+- **種別**: `derivation` | **コーパス実発火数**: **13 件** | **無効化時の違反増加**: 2 件
 - **形式条件**: `non-subj ARG_DEPRELS attached to aux/cop child (or inverted non-verb cop child)`
 - **仕様解説**: 迂言形の助動詞・繋辞トークンに付着した非主語項（および逆向きに cop 付与された名詞・形容詞補語）を述語本体へ回収する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -187,7 +187,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `D13`: 等位動詞間の主語継承と境界遮断 (`coordinate_subject_inheritance`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **1,130 件** | **無効化時の違反増加**: 1 件
+- **種別**: `derivation` | **コーパス実発火数**: **1,138 件** | **無効化時の違反増加**: 1 件
 - **形式条件**: `unsubordinated verbal conj walks conj-ancestors for overt subj (cut at nearer subj sibling or mark; none for an impersonal-si conj)`
 - **仕様解説**: 主語を持たない非従属の等位動詞（conj）は上位の等位動詞から顕在主語を継承する。ただし途中に独自主語を持つ兄弟節や従属接続詞（mark）がある場合は継承を遮断する。非人称の si（expl:impers、または Layer 2 で impersonal 指定の expl）を持つ等位動詞は継承しない。
 - **実コーパス発火例（原文自動抽出）**:
@@ -198,7 +198,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `D14`: 定形述語におけるゼロ主語（Pro-Drop ∅）の付与 (`finite_pro_drop_subject`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **4,104 件** | **無効化時の違反増加**: 235 件
+- **種別**: `derivation` | **コーパス実発火数**: **4,089 件** | **無効化時の違反増加**: 237 件
 - **形式条件**: `finite verb (own person or finite aux/cop) without overt/inherited subj -> subj=(0, 0)`
 - **仕様解説**: 顕在主語も継承主語も持たない定形述語（自身の活用または定形助動詞により人称を持つもの）に対し、明示的なゼロ主語 subj = (0, 0)（∅）を付与する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -241,7 +241,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `S1`: ゼロ主語（∅）の文内具体主語への解決認可 (`pro_drop_referent_resolution`)
 
-- **種別**: `subject_authority` | **コーパス実発火数**: **489 件** | **無効化時の違反増加**: 863 件
+- **種別**: `subject_authority` | **コーパス実発火数**: **484 件** | **無効化時の違反増加**: 853 件
 - **形式条件**: `derived subj == (0, 0) licensed to resolve to concrete in-unit nominal/pronoun`
 - **仕様解説**: 機械導出がゼロ主語（0, 0）となる箇所において、同一ユニット内に文脈・統語上特定可能な具体主語トークンがある場合はその解決値を認可する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -252,7 +252,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `S2`: 非定形述語のコントロール・繰り上げ主語解決 (`non_finite_control_resolution`)
 
-- **種別**: `subject_authority` | **コーパス実発火数**: **582 件** | **無効化時の違反増加**: 1,355 件
+- **種別**: `subject_authority` | **コーパス実発火数**: **581 件** | **無効化時の違反増加**: 1,355 件
 - **形式条件**: `non-finite xcomp/advcl/ccomp inherits controller from matrix {subj, obj, iobj, obl, +pronoun}`
 - **仕様解説**: 局所主語を持たない不定詞・ジェルンディオ・分詞について、主節側のコントロール連鎖（主語・目的語・斜格・接合代名詞）から主語を解決する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -274,7 +274,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `S4`: 人称・数不一致による等位継承主語の棄却と再解決 (`coordinate_agreement_override`)
 
-- **種別**: `subject_authority` | **コーパス実発火数**: **98 件** | **無効化時の違反増加**: 160 件
+- **種別**: `subject_authority` | **コーパス実発火数**: **100 件** | **無効化時の違反増加**: 164 件
 - **形式条件**: `subject_agreement == 'disagree' or donor_predicate_disagrees -> drop D13 inherited subj`
 - **仕様解説**: 等位継承された主語（D13）が対象動詞または供給元動詞と人称・数で矛盾する場合、誤った継承主語を棄却してゼロ主語（∅）またはコントロール主語へ切り替える。
 - **実コーパス発火例（原文自動抽出）**:
@@ -289,7 +289,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `N1`: 等位項・同格・複合固有名詞の主要部正規化 (`coordination_head_collapse`)
 
-- **種別**: `normalization` | **コーパス実発火数**: **371 件** | **無効化時の違反増加**: 5 件
+- **種別**: `normalization` | **コーパス実発火数**: **367 件** | **無効化時の違反増加**: 5 件
 - **形式条件**: `walk {conj, appos, flat, compound} within nominal domain to coordination head`
 - **仕様解説**: 等位接続された名詞項（conj）、同格（appos）、複数語固有名詞（flat）への引用を、節境界を越えない範囲で等位構造の先頭主要部へ正規化する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -322,7 +322,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `N4`: 冠詞融合・古語前置詞レンマの標準形正規化 (`preposition_lemma_canonicalization`)
 
-- **種別**: `normalization` | **コーパス実発火数**: **1,417 件** | **無効化時の違反増加**: 0 件
+- **種別**: `normalization` | **コーパス実発火数**: **1,418 件** | **無効化時の違反増加**: 0 件
 - **形式条件**: `articulated/archaic prepositions (nel->in, pel->per, sanza->senza, fra->tra, inver'->verso)`
 - **仕様解説**: 冠詞融合形（nel→in, del→di, pel→per）や詩的異表記（sanza→senza, inver'→verso, fra→tra）を統一された標準 obl:<prep> ロール名へ正規化する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -343,18 +343,18 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `V1`: トークン座標・語形一致・節補部参照先のハード整合性検証 (`token_and_clausal_integrity`)
 
-- **種別**: `integrity` | **コーパス実発火数**: **17,839 件** | **無効化時の違反増加**: 0 件
+- **種別**: `integrity` | **コーパス実発火数**: **17,841 件** | **無効化時の違反増加**: 0 件
 - **形式条件**: `in-unit bounds & word match; (0,0) only for subj/empty; arg==pred only for verb+pronoun; ccomp/xcomp in preds`
 - **仕様解説**: ユニット内のトークン範囲、表層語形の一致、ゼロ番地 (0,0) の主語限定、自己参照の接合代名詞動詞への限定、および ccomp/xcomp 参照先の述語実在性を厳格に検証する。
 - **実コーパス発火例（原文自動抽出）**:
   - *地獄篇 (Inferno)* 1:2 `mi ritrovai per una selva oscura,`  
   Token `2.2` **`ritrovai`** (lemma=`ritrovare`, pos=`verb`, deprel=`root`) — 正規出力タプル: `2.2 ritrovai(subj=∅, obl:in=[mezzo del cammin di nostra vita] (1.2), obl:per=[una selva oscura] (2.5))`
   - *地獄篇 (Inferno)* 1:3 `ché la diritta via era smarrita.`  
-  Token `3.6` **`smarrita`** (lemma=`smarrito`, pos=`adjective`, deprel=`advcl`) — 正規出力タプル: `3.6 smarrita(subj=[la diritta via] (3.4))`
+  Token `3.6` **`smarrita`** (lemma=`smarrire`, pos=`verb`, deprel=`advcl`) — 正規出力タプル: `3.6 smarrita(subj=[la diritta via] (3.4))`
 
 #### 規則 `V2`: 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート (`nominal_and_adverbial_admissibility`)
 
-- **種別**: `membership` | **コーパス実発火数**: **29,054 件** | **無効化時の違反増加**: 0 件
+- **種別**: `membership` | **コーパス実発火数**: **29,064 件** | **無効化時の違反増加**: 0 件
 - **形式条件**: `arg in NP_heads | pronouns | predicates | adverbial_obl | ARG_DEPRELS`
 - **仕様解説**: すべての非ゼロ項が、Layer 3 名詞句主要部・代名詞・ユニット内述語・副詞的斜格・UD項位置のいずれかとして文法的に認容される位置にあることを検証する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -365,7 +365,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `V3`: 同一述語における同一トークンの二重ロール禁止ゲート (`single_role_per_argument_gate`)
 
-- **種別**: `dual_role` | **コーパス実発火数**: **33,975 件** | **無効化時の違反増加**: 0 件
+- **種別**: `dual_role` | **コーパス実発火数**: **34,001 件** | **無効化時の違反増加**: 0 件
 - **形式条件**: `|roles(pred, arg)| <= 1 unless licensed by V4 multi-slot fused clitic`
 - **仕様解説**: V4 で認可される複数代名詞融合形を除き、1つのトークンが同一述語に対して複数の異なる役割（subj と obj 等）を同時に担う自己矛盾を禁止する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -391,31 +391,31 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 | ID | 規則名 | コード名 | 種別 | 節 | 実発火数 | 無効化影響 | 代表発火箇所 | 概要 |
 | :--- | :--- | :--- | :--- | :---: | ---: | ---: | :--- | :--- |
-| `D1` | 節主要部の述語認定 | `clause_head_predicate` | `derivation` | 1.1 | 14,332 | 1,232 | `inferno 1:2.2` | 節主要部ラベル（root, ccomp, xcomp, csubj, advcl, acl, acl:relcl, parataxis）を持つトークンを述語として認定する。 |
-| `D2` | 項を支配する非助動詞の述語昇格 | `verb_with_argument_predicate` | `derivation` | 1.1 | 293 | 36 | `inferno 1:4.4` | 節主要部ラベルを持たない動詞であっても、助動詞・繋辞以外で中核項または斜格項を支配する場合は述語に昇格する。 |
-| `D3` | 繋辞動詞の正規述語昇格（コピュラ構文統一） | `copular_verb_promotion` | `derivation` | 1.1 | 973 | 0 | `inferno 1:7.2` | 名詞・形容詞等の非動詞主要部が動詞の繋辞（cop）を伴う場合、繋辞動詞を正規述語に昇格させ、補語を attr 項として統一表現する。 |
+| `D1` | 節主要部の述語認定 | `clause_head_predicate` | `derivation` | 1.1 | 14,332 | 1,216 | `inferno 1:2.2` | 節主要部ラベル（root, ccomp, xcomp, csubj, advcl, acl, acl:relcl, parataxis）を持つトークンを述語として認定する。 |
+| `D2` | 項を支配する非助動詞の述語昇格 | `verb_with_argument_predicate` | `derivation` | 1.1 | 295 | 36 | `inferno 1:4.4` | 節主要部ラベルを持たない動詞であっても、助動詞・繋辞以外で中核項または斜格項を支配する場合は述語に昇格する。 |
+| `D3` | 繋辞動詞の正規述語昇格（コピュラ構文統一） | `copular_verb_promotion` | `derivation` | 1.1 | 989 | 0 | `inferno 1:7.2` | 名詞・形容詞等の非動詞主要部が動詞の繋辞（cop）を伴う場合、繋辞動詞を正規述語に昇格させ、補語を attr 項として統一表現する。 |
 | `D4` | 二次述語形容詞・名詞（裸の xcomp）の重複述語抑止 | `secondary_xcomp_filter` | `derivation` | 1.1 | 511 | 1 | `inferno 1:51.7` | 独自の項や助動詞を持たない非動詞の xcomp 補語（parea fioco の fioco 等）は主節動詞の補語に留め、空の重複述語タプルを生成しない。 |
 | `D5` | 無項接続詞・空所化残余主要部の述語除外 | `connective_and_orphan_filter` | `derivation` | 1.1 | 6 | 0 | `inferno 29:83.2` | 節主要部位置に置かれた項を持たない接続詞や、動詞省略節（orphan）の非動詞主要部が誤って述語化されるのを防ぐ。 |
-| `D6` | 等位接続された述語の昇格 | `coordinate_predicate_promotion` | `derivation` | 1.1 | 3,036 | 245 | `inferno 1:16.5` | 述語に連なる等位要素（conj）のうち、動詞（第2パスの定形動詞を含む）または独自の項・繋辞を持つ要素を述語として昇格させる。 |
-| `D7` | 中核項および節補部のロール導出 | `core_and_clausal_arguments` | `derivation` | 1.2 | 20,864 | 11,745 | `inferno 1:3.4` | UDの中核項（nsubj/csubj→subj, obj, iobj, attr）および節補部（xcomp, ccomp）を正規ロールへ写像し、節補部の参照先は D3 の繋辞昇格に連動させる。 |
-| `D8` | 前置詞斜格のレンマ修飾と裸斜格の導出 | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,400 | 8,577 | `inferno 1:1.2` | 斜格項（obl, obl:agent）に前置詞（case 子ノード）がある場合は正規化レンマ付きの obl:<prep> とし、前置詞がない場合は裸の obl とする。 |
-| `D9` | 助動詞・繋辞側に付着した項の回収 | `auxiliary_stranded_arguments` | `derivation` | 1.2 | 14 | 3 | `inferno 16:105.4` | 迂言形の助動詞・繋辞トークンに付着した非主語項（および逆向きに cop 付与された名詞・形容詞補語）を述語本体へ回収する。 |
+| `D6` | 等位接続された述語の昇格 | `coordinate_predicate_promotion` | `derivation` | 1.1 | 3,035 | 245 | `inferno 1:16.5` | 述語に連なる等位要素（conj）のうち、動詞（第2パスの定形動詞を含む）または独自の項・繋辞を持つ要素を述語として昇格させる。 |
+| `D7` | 中核項および節補部のロール導出 | `core_and_clausal_arguments` | `derivation` | 1.2 | 20,874 | 11,763 | `inferno 1:3.4` | UDの中核項（nsubj/csubj→subj, obj, iobj, attr）および節補部（xcomp, ccomp）を正規ロールへ写像し、節補部の参照先は D3 の繋辞昇格に連動させる。 |
+| `D8` | 前置詞斜格のレンマ修飾と裸斜格の導出 | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,402 | 8,579 | `inferno 1:1.2` | 斜格項（obl, obl:agent）に前置詞（case 子ノード）がある場合は正規化レンマ付きの obl:<prep> とし、前置詞がない場合は裸の obl とする。 |
+| `D9` | 助動詞・繋辞側に付着した項の回収 | `auxiliary_stranded_arguments` | `derivation` | 1.2 | 13 | 2 | `inferno 16:105.4` | 迂言形の助動詞・繋辞トークンに付着した非主語項（および逆向きに cop 付与された名詞・形容詞補語）を述語本体へ回収する。 |
 | `D10` | 動詞接合代名詞（エンクリティック）項の導出 | `fused_enclitic_arguments` | `derivation` | 1.2 | 384 | 328 | `inferno 1:59.2` | 動詞に融合した接合代名詞（Rispuosemi, dipartilla, faccel 等）について、case アネックスの格に基づき独立参与者の項（obj, iobj, obl）を導出する（再帰態マーカー reflexive は除外）。 |
 | `D11` | 分離接語（expl）における独立参与者の抽出と再帰接語の統一除外 | `expletive_clitic_participants` | `derivation` | 1.2 | 59 | 13 | `inferno 2:40.2` | Layer 4 で expl とされた接語のうち、case アネックスが独立参加者（与格・対格・奪格・処格）と判定したものを項として復元し、純粋な再帰マーカー（reflexive）は一貫して除外する。 |
 | `D12` | 代名詞格アネックスによる直接・間接目的語ロールの確定 | `case_corroborated_clitic_role` | `derivation` | 1.2 | 2 | 2 | `inferno 19:33.4` | 代名詞の obj / iobj について、Layer 4 の依存ラベルと case アネックスの単一格（accusative / dative）が食い違う場合、格アネックスに従ってロールを確定する。 |
-| `D13` | 等位動詞間の主語継承と境界遮断 | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,130 | 1 | `inferno 1:23.1` | 主語を持たない非従属の等位動詞（conj）は上位の等位動詞から顕在主語を継承する。ただし途中に独自主語を持つ兄弟節や従属接続詞（mark）がある場合は継承を遮断する。非人称の si（expl:impers、または Layer 2 で impersonal 指定の expl）を持つ等位動詞は継承しない。 |
-| `D14` | 定形述語におけるゼロ主語（Pro-Drop ∅）の付与 | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,104 | 235 | `inferno 1:2.2` | 顕在主語も継承主語も持たない定形述語（自身の活用または定形助動詞により人称を持つもの）に対し、明示的なゼロ主語 subj = (0, 0)（∅）を付与する。 |
+| `D13` | 等位動詞間の主語継承と境界遮断 | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,138 | 1 | `inferno 1:23.1` | 主語を持たない非従属の等位動詞（conj）は上位の等位動詞から顕在主語を継承する。ただし途中に独自主語を持つ兄弟節や従属接続詞（mark）がある場合は継承を遮断する。非人称の si（expl:impers、または Layer 2 で impersonal 指定の expl）を持つ等位動詞は継承しない。 |
+| `D14` | 定形述語におけるゼロ主語（Pro-Drop ∅）の付与 | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,089 | 237 | `inferno 1:2.2` | 顕在主語も継承主語も持たない定形述語（自身の活用または定形助動詞により人称を持つもの）に対し、明示的なゼロ主語 subj = (0, 0)（∅）を付与する。 |
 | `D15` | 動詞省略（Gapping）等位節の残余項スロット割り当て | `gapped_conjunct_remnants` | `derivation` | 1.3 | 13 | 14 | `inferno 15:96.6` | 動詞が省略された等位節（orphan 子ノードを持つ conj）の残余要素を主節述語の項スロットへ再割り当てする（前置詞一致を優先し、ゼロ主語スロットは末尾に回す）。 |
 | `D16` | 格アネックスによる省略節残余項のスロット優先確定 | `gapped_remnant_case_claim` | `derivation` | 1.3 | 8 | 4 | `inferno 19:114.4` | 交差配列や倒置を含む動詞省略節において、語順による割り当ての前に case アネックスの格（主格・対格・与格）を用いて残余代名詞のスロットを確定する。 |
-| `S1` | ゼロ主語（∅）の文内具体主語への解決認可 | `pro_drop_referent_resolution` | `subject_authority` | 2.1 | 489 | 863 | `inferno 1:121.8` | 機械導出がゼロ主語（0, 0）となる箇所において、同一ユニット内に文脈・統語上特定可能な具体主語トークンがある場合はその解決値を認可する。 |
-| `S2` | 非定形述語のコントロール・繰り上げ主語解決 | `non_finite_control_resolution` | `subject_authority` | 2.1 | 582 | 1,355 | `inferno 1:26.6` | 局所主語を持たない不定詞・ジェルンディオ・分詞について、主節側のコントロール連鎖（主語・目的語・斜格・接合代名詞）から主語を解決する。 |
+| `S1` | ゼロ主語（∅）の文内具体主語への解決認可 | `pro_drop_referent_resolution` | `subject_authority` | 2.1 | 484 | 853 | `inferno 1:121.8` | 機械導出がゼロ主語（0, 0）となる箇所において、同一ユニット内に文脈・統語上特定可能な具体主語トークンがある場合はその解決値を認可する。 |
+| `S2` | 非定形述語のコントロール・繰り上げ主語解決 | `non_finite_control_resolution` | `subject_authority` | 2.1 | 581 | 1,355 | `inferno 1:26.6` | 局所主語を持たない不定詞・ジェルンディオ・分詞について、主節側のコントロール連鎖（主語・目的語・斜格・接合代名詞）から主語を解決する。 |
 | `S3` | 連体分詞・縮約関係節の被修飾名詞主語解決 | `adnominal_participle_subject` | `subject_authority` | 2.1 | 155 | 188 | `inferno 1:17.1` | 名詞を修飾する分詞節・関係節（acl, acl:relcl）において、被修飾主要部名詞（または同一指標の関係代名詞）を主語として解決する。 |
-| `S4` | 人称・数不一致による等位継承主語の棄却と再解決 | `coordinate_agreement_override` | `subject_authority` | 2.1 | 98 | 160 | `inferno 6:54.8` | 等位継承された主語（D13）が対象動詞または供給元動詞と人称・数で矛盾する場合、誤った継承主語を棄却してゼロ主語（∅）またはコントロール主語へ切り替える。 |
-| `N1` | 等位項・同格・複合固有名詞の主要部正規化 | `coordination_head_collapse` | `normalization` | 2.2 | 371 | 5 | `inferno 1:86.4` | 等位接続された名詞項（conj）、同格（appos）、複数語固有名詞（flat）への引用を、節境界を越えない範囲で等位構造の先頭主要部へ正規化する。 |
+| `S4` | 人称・数不一致による等位継承主語の棄却と再解決 | `coordinate_agreement_override` | `subject_authority` | 2.1 | 100 | 164 | `inferno 6:54.8` | 等位継承された主語（D13）が対象動詞または供給元動詞と人称・数で矛盾する場合、誤った継承主語を棄却してゼロ主語（∅）またはコントロール主語へ切り替える。 |
+| `N1` | 等位項・同格・複合固有名詞の主要部正規化 | `coordination_head_collapse` | `normalization` | 2.2 | 367 | 5 | `inferno 1:86.4` | 等位接続された名詞項（conj）、同格（appos）、複数語固有名詞（flat）への引用を、節境界を越えない範囲で等位構造の先頭主要部へ正規化する。 |
 | `N2` | Layer 3 名詞句主要部と Layer 4 依存付着点の等価正規化 | `np_head_equivalence` | `normalization` | 2.2 | 4 | 4 | `purgatorio 30:25.5` | 同一の名詞句スパン内で Layer 3 の句主要部（head）と Layer 4 の依存付着トークンが異なる場合、同一項への引用として正規化する。 |
 | `N3` | 複合前置詞スタック（fixed 連鎖）の正規化 | `multiword_preposition_stack` | `normalization` | 2.2 | 156 | 0 | `inferno 4:7.4` | fixed 関係で結ばれた複合前置詞（dinanzi a, in su, dietro a 等）を束ね、支配される名詞主要部と先頭前置詞レンマへ正規化する。 |
-| `N4` | 冠詞融合・古語前置詞レンマの標準形正規化 | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,417 | 0 | `inferno 1:1.1` | 冠詞融合形（nel→in, del→di, pel→per）や詩的異表記（sanza→senza, inver'→verso, fra→tra）を統一された標準 obl:<prep> ロール名へ正規化する。 |
-| `V1` | トークン座標・語形一致・節補部参照先のハード整合性検証 | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,839 | 0 | `inferno 1:2.2` | ユニット内のトークン範囲、表層語形の一致、ゼロ番地 (0,0) の主語限定、自己参照の接合代名詞動詞への限定、および ccomp/xcomp 参照先の述語実在性を厳格に検証する。 |
-| `V2` | 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 29,054 | 0 | `inferno 1:1.2` | すべての非ゼロ項が、Layer 3 名詞句主要部・代名詞・ユニット内述語・副詞的斜格・UD項位置のいずれかとして文法的に認容される位置にあることを検証する。 |
-| `V3` | 同一述語における同一トークンの二重ロール禁止ゲート | `single_role_per_argument_gate` | `dual_role` | 3.1 | 33,975 | 0 | `inferno 1:1.2` | V4 で認可される複数代名詞融合形を除き、1つのトークンが同一述語に対して複数の異なる役割（subj と obj 等）を同時に担う自己矛盾を禁止する。 |
+| `N4` | 冠詞融合・古語前置詞レンマの標準形正規化 | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,418 | 0 | `inferno 1:1.1` | 冠詞融合形（nel→in, del→di, pel→per）や詩的異表記（sanza→senza, inver'→verso, fra→tra）を統一された標準 obl:<prep> ロール名へ正規化する。 |
+| `V1` | トークン座標・語形一致・節補部参照先のハード整合性検証 | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,841 | 0 | `inferno 1:2.2` | ユニット内のトークン範囲、表層語形の一致、ゼロ番地 (0,0) の主語限定、自己参照の接合代名詞動詞への限定、および ccomp/xcomp 参照先の述語実在性を厳格に検証する。 |
+| `V2` | 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 29,064 | 0 | `inferno 1:1.2` | すべての非ゼロ項が、Layer 3 名詞句主要部・代名詞・ユニット内述語・副詞的斜格・UD項位置のいずれかとして文法的に認容される位置にあることを検証する。 |
+| `V3` | 同一述語における同一トークンの二重ロール禁止ゲート | `single_role_per_argument_gate` | `dual_role` | 3.1 | 34,001 | 0 | `inferno 1:1.2` | V4 で認可される複数代名詞融合形を除き、1つのトークンが同一述語に対して複数の異なる役割（subj と obj 等）を同時に担う自己矛盾を禁止する。 |
 | `V4` | 複数代名詞融合トークン（二重接語）の複数ロール認可 | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 4 | 4 | `inferno 16:111.1` | 2つの代名詞が融合したトークン（gliel', faccel 等）について、case アネックスの複数スロット（dative+accusative 等）が裏付ける場合に限り同一述語での2ロール充足を認可する。 |

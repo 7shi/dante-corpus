@@ -233,7 +233,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	di	di	preposition						
 36	stupor	stupore	noun	m.	sg.				apocope
 36	tremando	tremare	verb					gerund	
-36	affranto	affranto	adjective	m.	sg.				
+36	affranto	affrangere	verb	m.	sg.		past	participle	
 37	sanza	sanza	preposition						archaic
 37	de	di	preposition						archaic
 37	li	lo	article	m.	pl.				archaic
@@ -662,7 +662,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 97	intorno	intorno	adverb						
 97	al	a+il	preposition+article	m.	sg.				contraction
 97	cor	cuore	noun	m.	sg.				apocope
-97	ristretto	ristretto	adjective	m.	sg.				
+97	ristretto	restringere	verb	m.	sg.		past	participle	
 98	spirito	spirito	noun	m.	sg.				
 98	e	e	conjunction						
 98	acqua	acqua	noun	f.	sg.				
@@ -988,7 +988,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 142	di	di	preposition						
 142	Dio	Dio	noun	m.	sg.				
 142	sarebbe	essere	verb		sg.	3	present	conditional	
-142	rotto	rotto	adjective	m.	sg.				
+142	rotto	rompere	verb	m.	sg.		past	participle	
 143	se	se	conjunction						
 143	Letè	Letè	noun	m.	sg.				
 143	si	si	pronoun		sg.	3			reflexive

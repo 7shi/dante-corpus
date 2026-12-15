@@ -218,7 +218,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 30	tre	tre	numeral		pl.				
 30	gironi	girone	noun	m.	pl.				
 30	è	essere	verb		sg.	3	present	indicative	
-30	distinto	distinto	adjective	m.	sg.				
+30	distinto	distinguere	verb	m.	sg.		past	participle	
 30	e	e	conjunction						
 30	costrutto	costrutto	adjective	m.	sg.				
 31	A	a	preposition						
@@ -434,7 +434,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	ch'	che	pronoun						elision
 62	è	essere	verb		sg.	3	present	indicative	
 62	poi	poi	adverb						
-62	aggiunto	aggiungere	adjective	m.	sg.				
+62	aggiunto	aggiungere	verb	m.	sg.		past	participle	
 63	di	di	preposition						
 63	che	che	pronoun						relative
 63	la	la	article	f.	sg.				
@@ -463,7 +463,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 66	in	in	preposition						
 66	etterno	eterno	noun	m.	sg.				archaic
 66	è	essere	verb		sg.	3	present	indicative	
-66	consunto	consumare	adjective	m.	sg.				participle
+66	consunto	consumare	verb	m.	sg.		past	participle	participle
 67	E	e	conjunction						
 67	io	io	pronoun		sg.	1			
 67	Maestro	maestro	noun	m.	sg.				
@@ -518,7 +518,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	roggia	roggio	adjective	f.	sg.				archaic
 74	sono	essere	verb		pl.	3	present	indicative	
 74	ei	egli	pronoun	m.	pl.				archaic
-74	puniti	punire	adjective	m.	pl.				
+74	puniti	punire	verb	m.	pl.		past	participle	
 74	se	se	conjunction						
 74	Dio	Dio	noun	m.	sg.				
 74	li	li	pronoun	m.	pl.				

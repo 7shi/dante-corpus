@@ -915,9 +915,9 @@ line	token	word	deprel	head_line	head_token
 136	2	lato	obl	137	1
 136	3	onde	obl	136	8
 136	4	'l	det	136	5
-136	5	cammin	nsubj	136	8
+136	5	cammin	nsubj:pass	136	8
 136	6	nostro	det:poss	136	5
-136	7	era	aux	136	8
+136	7	era	aux:pass	136	8
 136	8	chiuso	acl:relcl	136	2
 137	1	cadea	root	0	0
 137	2	de	case	137	5
@@ -1039,5 +1039,5 @@ line	token	word	deprel	head_line	head_token
 154	3	lo	det	154	4
 154	4	Vangelio	obl	154	7
 154	5	v'	obl	154	7
-154	6	è	aux	154	7
+154	6	è	aux:pass	154	7
 154	7	aperto	advcl	153	8

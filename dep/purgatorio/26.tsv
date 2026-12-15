@@ -103,7 +103,7 @@ line	token	word	deprel	head_line	head_token
 15	3	uscir	nmod	14	6
 15	4	dove	case	15	7
 15	5	non	advmod	15	7
-15	6	fosser	aux	15	7
+15	6	fosser	aux:pass	15	7
 15	7	arsi	advcl	15	3
 16	1	O	vocative	16	2
 16	2	tu	nsubj	18	1
@@ -506,7 +506,7 @@ line	token	word	deprel	head_line	head_token
 71	1	ma	cc	72	9
 71	2	poi	advmod	71	3
 71	3	che	mark	71	7
-71	4	furon	aux	71	7
+71	4	furon	cop	71	7
 71	5	di	case	71	6
 71	6	stupore	obl	71	7
 71	7	scarche	advcl	72	9
@@ -728,7 +728,7 @@ line	token	word	deprel	head_line	head_token
 103	3	di	case	103	4
 103	4	riguardar	obl	103	5
 103	5	pasciuto	advcl	104	3
-103	6	fui	aux	103	5
+103	6	fui	aux:pass	103	5
 104	1	tutto	advmod	104	4
 104	2	m'	obj	104	3
 104	3	offersi	root	0	0

@@ -242,7 +242,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	canti	canto	noun	m.	pl.				
 36	era	essere	verb		sg.	3	imperfect	indicative	
 36	già	già	adverb						
-36	inteso	intendere	adjective	m.	sg.				
+36	inteso	intendere	verb	m.	sg.		past	participle	
 37	O	O	interjection						
 37	sacrosante	sacrosanto	adjective	f.	pl.				
 37	Vergini	vergine	noun	f.	pl.				
@@ -782,7 +782,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 112	che	che	conjunction						
 112	non	non	adverb						
 112	eran	essere	verb		pl.	3	imperfect	indicative	apocope
-112	viste	visto	adjective	f.	pl.				
+112	viste	vedere	verb	f.	pl.		past	participle	
 113	le	lo	article	f.	pl.				
 113	membra	membro	noun	f.	pl.				
 113	d'	di	preposition						elision
@@ -824,7 +824,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 118	che	che	pronoun						relative
 118	svïando	sviare	verb					gerund	archaic
 118	fu	essere	verb		sg.	3	remote past	indicative	
-118	combusto	combusto	adjective	m.	sg.				
+118	combusto	comburere	verb	m.	sg.		past	participle	
 119	per	per	preposition						
 119	l'	la	article	f.	sg.				elision
 119	orazion	orazione	noun	f.	sg.				apocope

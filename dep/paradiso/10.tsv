@@ -63,7 +63,7 @@ line	token	word	deprel	head_line	head_token
 9	5	e	cc	9	7
 9	6	l'	det	9	7
 9	7	altro	conj	9	4
-9	8	si	aux	9	9
+9	8	si	expl	9	9
 9	9	percuote	acl:relcl	8	7
 10	1	e	cc	10	3
 10	2	lì	advmod	10	3
@@ -198,8 +198,8 @@ line	token	word	deprel	head_line	head_token
 27	1	quella	det	27	2
 27	2	materia	nsubj	26	4
 27	3	ond'	obl	27	6
-27	4	io	nsubj	27	6
-27	5	son	aux	27	6
+27	4	io	nsubj:pass	27	6
+27	5	son	aux:pass	27	6
 27	6	fatto	acl:relcl	27	2
 27	7	scriba	obj	27	6
 28	1	Lo	det	28	2
@@ -834,8 +834,8 @@ line	token	word	deprel	head_line	head_token
 112	7	u'	obl	113	3
 112	8	sì	advmod	112	9
 112	9	profondo	amod	113	1
-113	1	saver	nsubj	113	3
-113	2	fu	aux	113	3
+113	1	saver	nsubj:pass	113	3
+113	2	fu	aux:pass	113	3
 113	3	messo	acl:relcl	112	6
 113	4	che	mark	114	5
 113	5	se	mark	113	9
@@ -938,8 +938,8 @@ line	token	word	deprel	head_line	head_token
 127	1	Lo	det	127	2
 127	2	corpo	nsubj	127	7
 127	3	ond'	obl	127	6
-127	4	ella	nsubj	127	6
-127	5	fu	aux	127	6
+127	4	ella	nsubj:pass	127	6
+127	5	fu	aux:pass	127	6
 127	6	cacciata	acl:relcl	127	2
 127	7	giace	root	0	0
 128	1	giuso	advmod	127	7

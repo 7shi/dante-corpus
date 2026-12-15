@@ -5,7 +5,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 1	da	da	preposition						
 1	quell'	quello	adjective	f.	pl.				elision
 1	ombre	ombra	noun	f.	pl.				
-1	partito	partire	adjective	m.	sg.				
+1	partito	partire	verb	m.	sg.		past	participle	
 2	e	e	conjunction						
 2	seguitava	seguitare	verb		sg.	1	imperfect	indicative	archaic
 2	l'	le	article	f.	pl.				elision
@@ -544,7 +544,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	quale	quale	pronoun	m.	sg.				
 74	io	io	pronoun		sg.	1			
 74	sedea	sedere	verb		sg.	1	imperfect	indicative	archaic
-75	fatti	fatto	adjective	m.	pl.				
+75	fatti	fare	verb	m.	pl.		past	participle	
 75	mi	mi	pronoun		sg.	1			
 75	fuoro	essere	verb		pl.	3	remote past	indicative	archaic
 75	in	in	preposition						

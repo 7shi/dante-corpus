@@ -113,8 +113,8 @@ line	token	word	role	arg_line	arg_token
 42	2	fa	subj	42	4
 42	6	spaventato		0	0
 42	7	agghiaccia	subj	42	5
-43	1	Dallato	subj	43	7
-43	1	Dallato	iobj	43	2
+43	3	era	subj	43	7
+43	3	era	iobj	43	2
 44	4	er'	subj	44	3
 44	4	er'	attr	44	5
 44	4	er'	obl:che	44	10

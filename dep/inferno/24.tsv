@@ -266,8 +266,8 @@ line	token	word	deprel	head_line	head_token
 36	3	di	case	36	4
 36	4	lui	obl	36	2
 36	5	ma	cc	36	9
-36	6	io	nsubj	36	9
-36	7	sarei	aux	36	9
+36	6	io	nsubj:pass	36	9
+36	7	sarei	aux:pass	36	9
 36	8	ben	advmod	36	9
 36	9	vinto	conj	36	2
 37	1	Ma	cc	41	3
@@ -992,7 +992,7 @@ line	token	word	deprel	head_line	head_token
 134	7	vedi	acl:relcl	134	3
 135	1	che	mark	135	8
 135	2	quando	mark	135	8
-135	3	fui	aux	135	8
+135	3	fui	aux:pass	135	8
 135	4	de	case	135	7
 135	5	l'	det	135	7
 135	6	altra	amod	135	7
@@ -1008,7 +1008,7 @@ line	token	word	deprel	head_line	head_token
 136	8	chiedi	acl:relcl	136	5
 137	1	in	case	137	2
 137	2	giù	obl	137	4
-137	3	son	aux	137	4
+137	3	son	aux:pass	137	4
 137	4	messo	conj	136	3
 137	5	tanto	advmod	137	4
 137	6	perch'	mark	138	1
@@ -1025,7 +1025,7 @@ line	token	word	deprel	head_line	head_token
 139	1	e	cc	139	5
 139	2	falsamente	advmod	139	5
 139	3	già	advmod	139	5
-139	4	fu	aux	139	5
+139	4	fu	aux:pass	139	5
 139	5	apposto	conj	137	4
 139	6	altrui	iobj	139	5
 140	1	Ma	cc	142	1
@@ -1088,7 +1088,7 @@ line	token	word	deprel	head_line	head_token
 148	1	sovra	case	148	2
 148	2	Campo	obl	148	5
 148	3	Picen	amod	148	2
-148	4	fia	aux	148	5
+148	4	fia	aux:pass	148	5
 148	5	combattuto	conj	145	1
 149	1	ond'	mark	149	4
 149	2	ei	nsubj	149	4
@@ -1099,9 +1099,9 @@ line	token	word	deprel	head_line	head_token
 150	1	sì	advmod	150	7
 150	2	ch'	mark	150	7
 150	3	ogne	det	150	4
-150	4	Bianco	nsubj	150	7
+150	4	Bianco	nsubj:pass	150	7
 150	5	ne	obl	150	7
-150	6	sarà	aux	150	7
+150	6	sarà	aux:pass	150	7
 150	7	feruto	advcl	149	4
 151	1	E	cc	151	2
 151	2	detto	root	0	0

@@ -388,10 +388,11 @@ line	token	word	role	arg_line	arg_token
 127	2	è	attr	127	7
 127	2	è	obl:da	127	6
 128	6	distende	subj	128	4
-129	9	noto	subj	129	1
-129	9	noto	obl:per	129	4
-129	9	noto	obl:per	129	7
-129	9	noto	obl:di	130	3
+129	8	è	subj	129	1
+129	8	è	attr	129	9
+129	8	è	obl:per	129	4
+129	8	è	obl:per	129	7
+129	8	è	obl:di	130	3
 130	6	discende	subj	130	4
 130	6	discende	obl:per	131	3
 130	6	discende	obl:con	132	2

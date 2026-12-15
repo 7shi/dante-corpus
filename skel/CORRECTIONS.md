@@ -78,3 +78,10 @@ The in-place `pos`/`mood`/`tense` canonicalization of `morph/` ([`../morph/CORRE
 | *Purg.* 27:108 `vedere`, `ovrare` | `−subj=∅`, `−obj=(108,2)`/`(108,6)`: `lo`/`l'` became articles ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 9), so the nominalized infinitives are no longer predicates; they remain the subjects of `appaga` |
 | *Inf.* 15:12 `félli`, *Par.* 7:17 `raggiandomi`, *Par.* 23:96 `cinsela`; *Par.* 15:90, 24:56 `femmi`; *Par.* 23:51 `ridurlasi`; *Purg.* 4:9 `vassene`, *Purg.* 22:112 `Védeisi` | `+obj`; `+iobj`; `+obj`+`iobj`; `+obl` self-citations (`D10`): the tokens became `verb+pronoun` ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 10) |
 
+## 5. Voice Pass Sync (2026-12-15)
+
+The `dep/` voice pass ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 10) and its Layer-2 fixes ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 11) changed `derive_unit()` in 25 units, and `canonicalize_unit()` was re-applied to each. `aux:pass`, `nsubj:pass` and `obl:agent` derive exactly as `aux`, `nsubj` and `obl` did, so the changes come from three sources:
+
+- **New copulas (`D3`, 973 → 989)**: under real adjectives and the nouns that were mis-tagged verbs, the predicate moves from the adjective to `essere`, which takes the adjective as `attr` (*Inf.* 10:112 *fui muto*, *Inf.* 34:129 *è noto*, *Par.* 17:18 *son presenti*, *Par.* 7:127 *furon creature*, *Inf.* 22:139 *fu ... sparvier*, *Inf.* 33:7 *esser dien seme*).
+- **Participles promoted to `verb`**: they now head their own predicate where they have arguments (*Inf.* 10:111 *è co' vivi ancor congiunto*, *Inf.* 22:124 *ciascun di colpa fu compunto*).
+- **`e'` as a subject pronoun**: the pro-drop `∅` resolves to `e'` (*Inf.* 25:94, *Purg.* 3:55, 3:132, 6:21, *Par.* 13:122, 15:17); *Purg.* 9:43 *Dallato m'era*: the arguments move to `era`.

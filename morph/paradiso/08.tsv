@@ -1034,7 +1034,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 146	tal	tale	adjective		sg.				
 146	che	che	conjunction						
 146	fia	essere	verb		sg.	3	future	indicative	archaic
-146	nato	nascere	adjective	m.	sg.				
+146	nato	nascere	verb	m.	sg.		past	participle	
 146	a	a	preposition						
 146	cignersi	cingere	verb					infinitive	reflexive
 146	la	lo/la	article	f.	sg.				

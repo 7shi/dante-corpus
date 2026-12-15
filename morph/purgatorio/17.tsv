@@ -171,7 +171,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 24	allor	allora	adverb						apocope
 24	da	da	preposition						
 24	lei	lei	pronoun	f.	sg.				
-24	ricetta	ricevuto	adjective	f.	sg.				
+24	ricetta	ricevere	verb	f.	sg.		past	participle	
 25	Poi	poi	adverb						
 25	piovve	piovere	verb		sg.	3	remote past	indicative	
 25	dentro	dentro	adverb						
@@ -800,7 +800,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	ogne	ogni	adjective	m.	sg.				archaic
 111	effetto	effetto	noun	m.	sg.				
 111	è	essere	verb		sg.	3	present	indicative	
-111	deciso	deciso	adjective	m.	sg.				
+111	deciso	decidere	verb	m.	sg.		past	participle	
 112	Resta	restare	verb		sg.	3	present	indicative	
 112	se	se	conjunction						
 112	dividendo	dividere	verb					gerund	

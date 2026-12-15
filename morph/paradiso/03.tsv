@@ -80,7 +80,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 12	i	il	article	m.	pl.				
 12	fondi	fondo	noun	m.	pl.				
 12	sien	essere	verb		pl.	3	present	subjunctive	apocope
-12	persi	perdere	adjective	m.	pl.				past participle
+12	persi	perdere	verb	m.	pl.		past	participle	past participle
 13	tornan	tornare	verb		pl.	3	present	indicative	apocope
 13	d'	di	preposition						elision
 13	i	il	article	m.	pl.				
@@ -835,7 +835,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 115	al	a+il	preposition+article	m.	sg.				contraction
 115	mondo	mondo	noun	m.	sg.				
 115	fu	essere	verb		sg.	3	remote past	indicative	
-115	rivolta	rivoltare	adjective	f.	sg.				
+115	rivolta	rivoltare	verb	f.	sg.		past	participle	
 116	contra	contro	preposition						archaic
 116	suo	suo	adjective	m.	sg.				
 116	grado	grado	noun	m.	sg.				
@@ -851,7 +851,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 117	cor	cuore	noun	m.	sg.				apocope
 117	già	già	adverb						
 117	mai	mai	adverb						
-117	disciolta	disciogliere	adjective	f.	sg.				
+117	disciolta	disciogliere	verb	f.	sg.		past	participle	
 118	Quest'	questo	pronoun	m.	sg.				elision
 118	è	essere	verb		sg.	3	present	indicative	
 118	la	il	article	f.	sg.				

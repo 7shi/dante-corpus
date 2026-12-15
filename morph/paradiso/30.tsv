@@ -119,7 +119,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	si	si	pronoun		sg.	3			passive
 16	dice	dire	verb		sg.	3	present	indicative	
 17	fosse	essere	verb		sg.	3	imperfect	subjunctive	
-17	conchiuso	conchiudere	adjective	m.	sg.				past participle
+17	conchiuso	conchiudere	verb	m.	sg.		past	participle	past participle
 17	tutto	tutto	pronoun	m.	sg.				
 17	in	in	preposition						
 17	una	uno	article	f.	sg.				indefinite
@@ -948,7 +948,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 134	v'	vi	adverb						elision
 134	è	essere	verb		sg.	3	present	indicative	
 134	sù	su	adverb						
-134	posta	posto	adjective	f.	sg.				
+134	posta	porre	verb	f.	sg.		past	participle	
 135	prima	prima	adverb						
 135	che	che	conjunction						
 135	tu	tu	pronoun		sg.	2			
@@ -977,7 +977,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 138	ch'	che	conjunction						elision
 138	ella	ella	pronoun	f.	sg.	3			
 138	sia	essere	verb		sg.	3	present	subjunctive	
-138	disposta	disporre	adjective	f.	sg.				
+138	disposta	disporre	verb	f.	sg.		past	participle	
 139	La	lo	article	f.	sg.				
 139	cieca	cieco	adjective	f.	sg.				
 139	cupidigia	cupidigia	noun	f.	sg.				

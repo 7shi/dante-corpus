@@ -343,9 +343,11 @@ line	token	word	role	arg_line	arg_token
 126	1	venire	subj	124	10
 126	1	venire	obl:a	126	3
 126	5	durar	subj	124	10
-127	6	creature	subj	127	3
+127	5	furon	subj	127	3
+127	5	furon	attr	127	6
 128	7	detto	subj	128	5
-128	10	vero	subj	128	4
+128	9	stato	subj	128	4
+128	9	stato	attr	128	10
 129	1	esser	subj	127	3
 129	1	esser	xcomp	129	5
 129	2	dovrien	subj	127	3

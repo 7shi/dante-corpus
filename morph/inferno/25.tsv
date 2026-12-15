@@ -683,7 +683,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 94	ormai	ormai	adverb						
 94	là	là	adverb						
 94	dov'	dove	adverb						elision
-94	e'	essere	verb		sg.	3	present	indicative	
+94	e'	egli	pronoun	m.	sg.	3			
 94	tocca	toccare	verb		sg.	3	present	indicative	
 95	del	di+il	preposition+article	m.	sg.				contraction
 95	misero	misero	adjective	m.	sg.				

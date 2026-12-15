@@ -187,7 +187,8 @@ line	token	word	role	arg_line	arg_token
 60	7	sgomenta	obj	60	6
 61	1	Vende	subj	0	0
 61	1	Vende	obj	61	3
-61	6	viva	subj	0	0
+61	5	essendo	subj	0	0
+61	5	essendo	attr	61	6
 62	3	ancide	subj	0	0
 62	3	ancide	obj	62	2
 62	3	ancide	obl:come	62	6

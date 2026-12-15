@@ -56,7 +56,7 @@ line	token	word	role	arg_line	arg_token
 19	1	Vidi	subj	0	0
 19	1	Vidi	obj	19	3
 20	0			0	0
-21	3	dicea	subj	0	0
+21	3	dicea	subj	21	2
 22	5	dico	subj	0	0
 22	5	dico	obj	22	1
 22	8	proveggia	subj	23	6

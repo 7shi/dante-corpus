@@ -366,7 +366,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	l'	il	article	m.	sg.				elision
 54	ultimo	ultimo	adjective	m.	sg.				
 54	dì	dì	noun	m.	sg.				
-54	percosso	percosso	adjective	m.	sg.				
+54	percosso	percuotere	verb	m.	sg.		past	participle	
 54	fui	essere	verb		sg.	1	remote past	indicative	
 55	o	o	conjunction						
 55	s'	se	conjunction						elision
@@ -753,7 +753,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 106	di	di	preposition						
 106	fin	fino	adjective	m.	sg.				apocope
 106	oro	oro	noun	m.	sg.				
-106	formata	formare	adjective	f.	sg.				past participle
+106	formata	formare	verb	f.	sg.		past	participle	past participle
 107	e	e	conjunction						
 107	puro	puro	adjective	m.	sg.				
 107	argento	argento	noun	m.	sg.				

@@ -435,9 +435,9 @@ line	token	word	deprel	head_line	head_token
 61	2	per	case	61	4
 61	3	nulla	det	61	4
 61	4	offension	obl	62	2
-61	5	che	nsubj	61	8
+61	5	che	nsubj:pass	61	8
 61	6	mi	iobj	61	8
-61	7	sia	aux	61	8
+61	7	sia	aux:pass	61	8
 61	8	fatta	acl:relcl	61	4
 62	1	non	advmod	62	2
 62	2	temer	conj	59	9
@@ -594,7 +594,7 @@ line	token	word	deprel	head_line	head_token
 83	3	ché	mark	83	7
 83	4	nel	case	83	5
 83	5	cielo	obl	83	7
-83	6	è	aux	83	7
+83	6	è	aux:pass	83	7
 83	7	voluto	advcl	83	1
 84	1	ch'	mark	84	3
 84	2	i'	nsubj	84	3
@@ -626,7 +626,7 @@ line	token	word	deprel	head_line	head_token
 87	5	altri	obl	87	2
 87	6	Omai	advmod	87	9
 87	7	non	advmod	87	9
-87	8	sia	aux	87	9
+87	8	sia	aux:pass	87	9
 87	9	feruto	ccomp	87	2
 88	1	E	conj	88	3
 88	2	'l	det	88	3
@@ -822,8 +822,8 @@ line	token	word	deprel	head_line	head_token
 114	3	che	mark	114	8
 114	4	qui	advmod	114	8
 114	5	la	det	114	6
-114	6	via	nsubj	114	8
-114	7	fu	aux	114	8
+114	6	via	nsubj:pass	114	8
+114	7	fu	aux:pass	114	8
 114	8	rotta	advcl	114	2
 115	1	Io	nsubj	115	2
 115	2	mando	root	0	0

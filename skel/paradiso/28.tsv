@@ -95,8 +95,9 @@ line	token	word	role	arg_line	arg_token
 31	6	sparto	obl:di	32	3
 32	0			0	0
 33	3	contenerlo	obj	33	3
-33	5	arto	subj	32	6
-33	5	arto	xcomp	33	3
+33	4	sarebbe	subj	32	6
+33	4	sarebbe	attr	33	5
+33	4	sarebbe	xcomp	33	3
 34	0			0	0
 35	4	movea	subj	34	3
 35	4	movea	subj	34	8

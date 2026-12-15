@@ -306,7 +306,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 42	sù	su	adverb						
 42	dovria	dovere	verb		sg.	3	present	conditional	apocope
 42	esser	essere	verb					infinitive	apocope
-42	gradita	gradito	adjective	f.	sg.				
+42	gradita	gradire	verb	f.	sg.		past	participle	
 43	E	e	conjunction						
 43	io	io	pronoun		sg.	1			
 43	che	che	relative pronoun		sg.				
@@ -335,8 +335,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	stato	essere	verb	m.	sg.		past	participle	past participle
 46	dal	da+il	preposition+article	m.	sg.				contraction
 46	foco	fuoco	noun	m.	sg.				archaic
-46	coperto	coprire	adjective	m.	sg.				past participle
-47	gittato	gittare	adjective	m.	sg.				past participle
+46	coperto	coprire	verb	m.	sg.		past	participle	past participle
+47	gittato	gittare	verb	m.	sg.		past	participle	past participle
 47	mi	mi	pronoun		sg.	1			reflexive
 47	sarei	essere	verb		sg.	1	present	conditional	
 47	tra	tra	preposition						
@@ -929,7 +929,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 129	di	di	preposition						
 129	lunga	lungo	adjective	f.	sg.				
 129	grazia	grazia	noun	f.	sg.				
-129	vòte	volere	verb	f.	pl.		past	participle	archaic
+129	vòte	vuoto	adjective	f.	pl.				archaic
 130	ch'	che	conjunction						elision
 130	i'	io	pronoun		sg.	1			elision
 130	vidi	vedere	verb		sg.	1	remote past	indicative	
@@ -972,7 +972,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 135	nel	in+il	preposition+article	m.	sg.				contraction
 135	mare	mare	noun	m.	sg.				
 135	è	essere	verb		sg.	3	present	indicative	
-135	chiuso	chiudere	adjective	m.	sg.				
+135	chiuso	chiudere	verb	m.	sg.		past	participle	
 136	che	che	pronoun						
 136	'n	in	preposition						elision
 136	sù	su	adverb						

@@ -155,7 +155,7 @@ line	token	word	deprel	head_line	head_token
 23	1	di	case	23	2
 23	2	che	obl	24	8
 23	3	le	det	23	4
-23	4	creature	nsubj	24	8
+23	4	creature	nsubj:pass	24	8
 23	5	intelligenti	amod	23	4
 24	1	e	cc	24	2
 24	2	tutte	conj	23	4
@@ -163,7 +163,7 @@ line	token	word	deprel	head_line	head_token
 24	4	sole	conj	23	4
 24	5	fuoro	aux	24	8
 24	6	e	cc	24	7
-24	7	son	aux	24	8
+24	7	son	aux:pass	24	8
 24	8	dotate	acl:relcl	22	6
 25	1	Or	advmod	25	3
 25	2	ti	iobj	25	3
@@ -342,7 +342,7 @@ line	token	word	deprel	head_line	head_token
 48	6	favella	conj	46	7
 49	1	però	advmod	49	2
 49	2	necessitato	conj	46	7
-49	3	fu	aux	49	2
+49	3	fu	aux:pass	49	2
 49	4	a	case	49	6
 49	5	li	det	49	6
 49	6	Ebrei	obl	50	3
@@ -411,7 +411,7 @@ line	token	word	deprel	head_line	head_token
 58	5	stolta	xcomp	58	4
 59	1	se	mark	60	8
 59	2	la	det	59	3
-59	3	cosa	nsubj	60	8
+59	3	cosa	nsubj:pass	60	8
 59	4	dimessa	acl	59	3
 59	5	in	case	59	7
 59	6	la	det	59	7
@@ -422,7 +422,7 @@ line	token	word	deprel	head_line	head_token
 60	4	nel	case	60	5
 60	5	sei	nmod	60	3
 60	6	non	advmod	60	8
-60	7	è	aux	60	8
+60	7	è	aux:pass	60	8
 60	8	raccolta	advcl	58	4
 61	1	Però	advmod	63	4
 61	2	qualunque	det	61	3
@@ -855,17 +855,17 @@ line	token	word	deprel	head_line	head_token
 120	8	sazia	conj	119	3
 121	1	Così	advmod	122	1
 121	2	da	case	121	3
-121	3	un	obl	122	1
+121	3	un	obl:agent	122	1
 121	4	di	case	121	6
 121	5	quelli	det	121	6
 121	6	spirti	nmod	121	3
 121	7	pii	amod	121	6
 122	1	detto	root	0	0
 122	2	mi	iobj	122	1
-122	3	fu	aux	122	1
+122	3	fu	aux:pass	122	1
 122	4	e	cc	122	6
 122	5	da	case	122	6
-122	6	Beatrice	obl	122	1
+122	6	Beatrice	obl:agent	122	1
 122	7	Dì	ccomp	122	1
 122	8	dì	conj	122	7
 123	1	sicuramente	advmod	122	8

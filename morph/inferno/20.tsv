@@ -197,7 +197,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 28	quand'	quando	conjunction						elision
 28	è	essere	verb		sg.	3	present	indicative	
 28	ben	bene	adverb						apocope
-28	morta	morto	adjective	f.	sg.				
+28	morta	morire	verb	f.	sg.		past	participle	
 29	chi	chi	pronoun		sg.				
 29	è	essere	verb		sg.	3	present	indicative	
 29	più	più	adverb						

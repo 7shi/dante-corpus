@@ -137,7 +137,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	gridava	gridare	verb		sg.	3	imperfect	indicative	
 18	Or	ora	adverb						apocope
 18	se'	essere	verb		sg.	2	present	indicative	apocope
-18	giunta	giungere	adjective	f.	sg.				
+18	giunta	giungere	verb	f.	sg.		past	participle	
 18	anima	anima	noun	f.	sg.				
 18	fella	fellone	adjective	f.	sg.				
 19	Flegïàs	Flegias	noun	m.	sg.				proper noun
@@ -727,7 +727,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	oltre	oltre	adverb						
 101	ci	ci	pronoun		pl.	1			
 101	è	essere	verb		sg.	3	present	indicative	
-101	negato	negato	adjective	m.	sg.				
+101	negato	negare	verb	m.	sg.		past	participle	
 102	ritroviam	ritrovare	verb		pl.	1	present	subjunctive	apocope
 102	l'	le	article	f.	pl.				elision
 102	orme	orma	noun	f.	pl.				

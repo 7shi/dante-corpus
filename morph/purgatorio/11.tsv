@@ -591,7 +591,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 80	arte	arte	noun	f.	sg.				
 81	ch'	che	pronoun		sg.				elision
 81	alluminar	alluminare	noun	f.	sg.				apocope
-81	chiamata	chiamare	adjective	f.	sg.				
+81	chiamata	chiamare	verb	f.	sg.		past	participle	
 81	è	essere	verb		sg.	3	present	indicative	
 81	in	in	preposition						
 81	Parisi	Parigi	proper noun	f.	sg.				archaic
@@ -773,7 +773,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 104	che	che	conjunction						
 104	se	se	conjunction						
 104	fossi	essere	verb		sg.	2	imperfect	subjunctive	
-104	morto	morto	adjective	m.	sg.				
+104	morto	morire	verb	m.	sg.		past	participle	
 105	anzi	anzi	adverb						
 105	che	che	conjunction						
 105	tu	tu	pronoun		sg.	2			
@@ -809,7 +809,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	in	in	preposition						
 108	cielo	cielo	noun	m.	sg.				
 108	è	essere	verb		sg.	3	present	indicative	
-108	torto	torto	adjective	m.	sg.				
+108	torto	torcere	verb	m.	sg.		past	participle	
 109	Colui	colui	pronoun	m.	sg.				
 109	che	che	pronoun		sg.				
 109	del	di+il	preposition+article	m.	sg.				contraction
@@ -836,7 +836,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 112	sire	sire	noun	m.	sg.				
 112	quando	quando	conjunction						
 112	fu	essere	verb		sg.	3	remote past	indicative	
-112	distrutta	distruggere	adjective	f.	sg.				
+112	distrutta	distruggere	verb	f.	sg.		past	participle	
 113	la	il	article	f.	sg.				
 113	rabbia	rabbia	noun	f.	sg.				
 113	fiorentina	fiorentino	adjective	f.	sg.				

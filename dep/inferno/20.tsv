@@ -70,9 +70,9 @@ line	token	word	deprel	head_line	head_token
 10	9	basso	obl	10	5
 11	1	mirabilmente	advmod	11	2
 11	2	apparve	root	0	0
-11	3	esser	aux	11	4
+11	3	esser	aux:pass	11	4
 11	4	travolto	xcomp	11	2
-12	1	ciascun	nsubj	11	4
+12	1	ciascun	nsubj:pass	11	4
 12	2	tra	case	12	4
 12	3	'l	det	12	4
 12	4	mento	obl	11	4
@@ -97,9 +97,9 @@ line	token	word	deprel	head_line	head_token
 14	6	convenia	conj	11	2
 15	1	perché	mark	15	7
 15	2	'l	det	15	3
-15	3	veder	nsubj	15	7
+15	3	veder	nsubj:pass	15	7
 15	4	dinanzi	advmod	15	3
-15	5	era	aux	15	7
+15	5	era	aux:pass	15	7
 15	6	lor	obl	15	7
 15	7	tolto	advcl	14	6
 16	1	Forse	advmod	17	2

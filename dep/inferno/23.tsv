@@ -94,10 +94,10 @@ line	token	word	deprel	head_line	head_token
 13	1	Io	nsubj	13	2
 13	2	pensava	root	0	0
 13	3	così	advmod	13	2
-13	4	Questi	nsubj	14	2
+13	4	Questi	nsubj:pass	14	2
 13	5	per	case	13	6
-13	6	noi	obl	14	2
-14	1	sono	aux	14	2
+13	6	noi	obl:agent	14	2
+14	1	sono	aux:pass	14	2
 14	2	scherniti	ccomp	13	2
 14	3	con	case	14	4
 14	4	danno	obl	14	2
@@ -788,10 +788,10 @@ line	token	word	deprel	head_line	head_token
 105	7	presi	conj	105	1
 106	1	come	mark	106	4
 106	2	suole	aux	106	4
-106	3	esser	aux	106	4
+106	3	esser	aux:pass	106	4
 106	4	tolto	advcl	105	7
 106	5	un	det	106	6
-106	6	uom	nsubj	106	4
+106	6	uom	nsubj:pass	106	4
 106	7	solingo	amod	106	6
 107	1	per	case	107	2
 107	2	conservar	advcl	105	7
@@ -922,8 +922,8 @@ line	token	word	deprel	head_line	head_token
 124	5	Virgilio	nsubj	124	4
 125	1	sovra	case	125	2
 125	2	colui	obl	124	4
-125	3	ch'	nsubj	125	5
-125	4	era	aux	125	5
+125	3	ch'	nsubj:pass	125	5
+125	4	era	aux:pass	125	5
 125	5	disteso	acl:relcl	125	2
 125	6	in	case	125	7
 125	7	croce	obl	125	5

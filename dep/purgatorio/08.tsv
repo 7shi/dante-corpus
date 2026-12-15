@@ -430,10 +430,10 @@ line	token	word	deprel	head_line	head_token
 60	7	acquisti	advcl	59	4
 61	1	E	cc	62	7
 61	2	come	mark	61	7
-61	3	fu	aux	61	7
+61	3	fu	aux:pass	61	7
 61	4	la	det	61	6
 61	5	mia	det:poss	61	6
-61	6	risposta	nsubj	61	7
+61	6	risposta	nsubj:pass	61	7
 61	7	udita	advcl	62	7
 62	1	Sordello	nsubj	62	7
 62	2	ed	cc	62	3
@@ -789,7 +789,7 @@ line	token	word	deprel	head_line	head_token
 108	5	rivolando	advcl	107	7
 108	6	iguali	advmod	108	5
 109	1	L'	det	109	2
-109	2	ombra	nsubj	111	7
+109	2	ombra	nsubj:pass	111	7
 109	3	che	nsubj	109	8
 109	4	s'	expl	109	8
 109	5	era	aux	109	8
@@ -804,7 +804,7 @@ line	token	word	deprel	head_line	head_token
 110	6	assalto	obl	110	2
 111	1	punto	advmod	111	2
 111	2	non	advmod	111	7
-111	3	fu	aux	111	7
+111	3	fu	aux:pass	111	7
 111	4	da	case	111	6
 111	5	me	nsubj	111	6
 111	6	guardare	obl	111	7
@@ -852,7 +852,7 @@ line	token	word	deprel	head_line	head_token
 117	7	grande	acl:relcl	115	4
 117	8	là	advmod	117	9
 117	9	era	cop	117	7
-118	1	Fui	aux	118	2
+118	1	Fui	aux:pass	118	2
 118	2	chiamato	root	0	0
 118	3	Currado	obj	118	2
 118	4	Malaspina	flat	118	3
@@ -995,9 +995,9 @@ line	token	word	deprel	head_line	head_token
 136	1	che	mark	137	3
 136	2	cotesta	det	136	4
 136	3	cortese	amod	136	4
-136	4	oppinïone	nsubj	137	3
+136	4	oppinïone	nsubj:pass	137	3
 137	1	ti	iobj	137	3
-137	2	fia	aux	137	3
+137	2	fia	aux:pass	137	3
 137	3	chiavata	advcl	133	4
 137	4	in	case	137	5
 137	5	mezzo	obl	137	3

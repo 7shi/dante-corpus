@@ -110,7 +110,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 17	la	il	article	f.	sg.				
 17	parte	parte	noun	f.	sg.				
 17	ond'	onde	pronoun	f.	sg.				elision
-17	e'	essere	verb		sg.	3	present	indicative	archaic
+17	e'	egli	pronoun	m.	sg.	3			archaic
 17	s'	si	pronoun		sg.				elision
 17	accende	accendere	verb		sg.	3	present	indicative	
 18	nulla	nulla	pronoun	f.	sg.				
@@ -299,7 +299,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	affetto	affetto	noun	m.	sg.				
 44	fu	essere	verb		sg.	3	remote past	indicative	
 44	sì	sì	adverb						
-44	sfogato	sfogare	adjective	m.	sg.				
+44	sfogato	sfogare	verb	m.	sg.		past	participle	
 44	che	che	conjunction						
 44	'l	lo	article	m.	sg.				elision
 44	parlar	parlare	noun	m.	sg.				apocope

@@ -91,7 +91,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 12	distesa	distendere	adjective	f.	sg.				past participle
 13	che	che	pronoun		sg.				
 13	fu	essere	verb		sg.	3	remote past	indicative	
-13	concetta	concepire	adjective	f.	sg.				
+13	concetta	concepire	verb	f.	sg.		past	participle	
 13	ne	in	preposition						archaic
 13	la	lo	article	f.	sg.				
 13	falsa	falso	adjective	f.	sg.				
@@ -825,7 +825,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	per	per	preposition						
 111	vero	vero	noun	m.	sg.				
 112	fu	essere	verb		sg.	3	remote past	indicative	
-112	spento	spendere	verb	m.	sg.		past	participle	past participle
+112	spento	spegnere	verb	m.	sg.		past	participle	past participle
 112	dal	da+il	preposition+article	m.	sg.				contraction
 112	figliastro	figliastro	noun	m.	sg.				
 112	sù	su	adverb						

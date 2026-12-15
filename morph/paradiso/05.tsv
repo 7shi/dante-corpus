@@ -164,7 +164,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 24	fuoro	essere	verb		pl.	3	remote past	indicative	archaic
 24	e	e	conjunction						
 24	son	essere	verb		pl.	3	present	indicative	apocope
-24	dotate	dotare	adjective	f.	pl.				past participle
+24	dotate	dotare	verb	f.	pl.		past	participle	past participle
 25	Or	ora	adverb						apocope
 25	ti	ti	pronoun		sg.	2			
 25	parrà	parere	verb		sg.	3	future	indicative	
@@ -341,7 +341,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 48	si	si	pronoun		sg.	3			impersonal
 48	favella	favellare	verb		sg.	3	present	indicative	
 49	però	però	conjunction						
-49	necessitato	necessitato	adjective	m.	sg.				
+49	necessitato	necessitare	verb	m.	sg.		past	participle	
 49	fu	essere	verb		sg.	3	remote past	indicative	
 49	a	a	preposition						
 49	li	il	article	m.	pl.				archaic

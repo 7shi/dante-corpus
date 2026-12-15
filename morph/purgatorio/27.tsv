@@ -325,7 +325,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	fa	fare	verb		sg.	3	present	indicative	
 45	ch'	che	conjunction						elision
 45	è	essere	verb		sg.	3	present	indicative	
-45	vinto	vincere	adjective	m.	sg.				
+45	vinto	vincere	verb	m.	sg.		past	participle	
 45	al	a+il	preposition+article	m.	sg.				contraction
 45	pome	pomo	noun	m.	sg.				archaic
 46	Poi	poi	adverb						

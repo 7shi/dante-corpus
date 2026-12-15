@@ -115,10 +115,10 @@ line	token	word	deprel	head_line	head_token
 18	2	de	case	18	4
 18	3	la	det	18	4
 18	4	gente	nmod	17	7
-18	5	ch'	nsubj	18	9
+18	5	ch'	nsubj:pass	18	9
 18	6	entro	advmod	18	9
 18	7	v'	obl	18	9
-18	8	era	aux	18	9
+18	8	era	aux:pass	18	9
 18	9	incesa	acl:relcl	18	4
 19	1	Come	case	19	3
 19	2	i	det	19	3
@@ -261,7 +261,7 @@ line	token	word	deprel	head_line	head_token
 38	2	li	obj	38	3
 38	3	notai	conj	37	2
 38	4	quando	mark	38	6
-38	5	fuorono	aux	38	6
+38	5	fuorono	aux:pass	38	6
 38	6	eletti	advcl	38	3
 39	1	e	cc	39	7
 39	2	poi	advmod	39	7
@@ -881,10 +881,10 @@ line	token	word	deprel	head_line	head_token
 123	7	sciolse	conj	123	1
 124	1	Di	case	124	7
 124	2	che	mark	124	7
-124	3	ciascun	nsubj	124	7
+124	3	ciascun	nsubj:pass	124	7
 124	4	di	case	124	5
 124	5	colpa	obl	124	7
-124	6	fu	aux	124	7
+124	6	fu	aux:pass	124	7
 124	7	compunto	obl	126	3
 125	1	ma	cc	125	2
 125	2	quei	conj	124	3
@@ -976,7 +976,7 @@ line	token	word	deprel	head_line	head_token
 137	6	suo	det:poss	137	7
 137	7	compagno	obl	137	2
 138	1	e	cc	138	8
-138	2	fu	aux	138	8
+138	2	fu	aux:pass	138	8
 138	3	con	case	138	4
 138	4	lui	obl	138	8
 138	5	sopra	case	138	7
@@ -986,10 +986,10 @@ line	token	word	deprel	head_line	head_token
 139	1	Ma	cc	139	6
 139	2	l'	det	139	3
 139	3	altro	nsubj	139	6
-139	4	fu	aux	139	6
+139	4	fu	cop	139	6
 139	5	bene	advmod	139	6
 139	6	sparvier	root	0	0
-139	7	grifagno	amod	139	3
+139	7	grifagno	amod	139	6
 140	1	ad	case	140	2
 140	2	artigliar	xcomp	139	6
 140	3	ben	advmod	140	2
@@ -1054,8 +1054,8 @@ line	token	word	deprel	head_line	head_token
 149	4	verso	case	149	6
 149	5	li	det	149	6
 149	6	'mpaniati	obl	149	1
-150	1	ch'	nsubj	150	4
-150	2	eran	aux	150	4
+150	1	ch'	nsubj:pass	150	4
+150	2	eran	aux:pass	150	4
 150	3	già	advmod	150	4
 150	4	cotti	acl:relcl	149	6
 150	5	dentro	advmod	150	4

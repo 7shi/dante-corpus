@@ -45,8 +45,9 @@ line	token	word	role	arg_line	arg_token
 17	3	sieno	obl:in	17	5
 17	6	mirando	subj	0	0
 17	6	mirando	obj	17	8
-18	7	presenti	subj	18	5
-18	7	presenti	obl:a	18	2
+18	6	son	subj	18	5
+18	6	son	attr	18	7
+18	6	son	obl:a	18	2
 19	7	congiunto	subj	19	3
 19	7	congiunto	obl:a	19	6
 19	7	congiunto	obl:su	20	4

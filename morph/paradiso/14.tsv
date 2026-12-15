@@ -582,7 +582,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	io	io	pronoun		sg.	1			
 85	era	essere	verb		sg.	1	imperfect	indicative	
 85	più	più	adverb						
-85	levato	levato	adjective	m.	sg.				
+85	levato	levare	verb	m.	sg.		past	participle	
 86	per	per	preposition						
 86	l'	lo	article	m.	sg.				elision
 86	affocato	affocato	adjective	m.	sg.				

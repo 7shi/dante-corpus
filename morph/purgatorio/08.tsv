@@ -434,7 +434,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	la	il	article	f.	sg.				
 61	mia	mio	adjective	f.	sg.				
 61	risposta	risposta	noun	f.	sg.				
-61	udita	udire	adjective	f.	sg.				past participle
+61	udita	udire	verb	f.	sg.		past	participle	past participle
 62	Sordello	Sordello	proper noun	m.	sg.				
 62	ed	e	conjunction						variation
 62	elli	ello	pronoun	m.	sg.	3			archaic

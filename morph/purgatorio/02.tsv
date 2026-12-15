@@ -6,7 +6,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 1	a	a	preposition						
 1	l'	lo	article	m.	sg.				elision
 1	orizzonte	orizzonte	noun	m.	sg.				
-1	giunto	giungere	adjective	m.	sg.				
+1	giunto	giungere	verb	m.	sg.		past	participle	
 2	lo	lo	article	m.	sg.				
 2	cui	cui	pronoun		sg.				relative
 2	meridïan	meridiano	adjective	m.	sg.				apocope
@@ -699,7 +699,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 100	a	a	preposition						
 100	la	la	article	f.	sg.				
 100	marina	marina	noun	f.	sg.				
-100	vòlto	volto	adjective	m.	sg.				
+100	vòlto	volgere	verb	m.	sg.		past	participle	
 101	dove	dove	adverb						
 101	l'	la	article	f.	sg.				elision
 101	acqua	acqua	noun	f.	sg.				

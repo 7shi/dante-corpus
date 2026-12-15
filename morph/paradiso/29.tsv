@@ -261,7 +261,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 39	altro	altro	adjective	m.	sg.				
 39	mondo	mondo	noun	m.	sg.				
 39	fosse	essere	verb		sg.	3	imperfect	subjunctive	
-39	fatto	fare	adjective	m.	sg.				
+39	fatto	fare	verb	m.	sg.		past	participle	
 40	ma	ma	conjunction						
 40	questo	questo	adjective	m.	sg.				
 40	vero	vero	noun	m.	sg.				
@@ -859,7 +859,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 127	Ma	ma	conjunction						
 127	perché	perché	conjunction						
 127	siam	essere	verb		pl.	1	present	indicative	apocope
-127	digressi	digredire	adjective	m.	pl.				
+127	digressi	digredire	verb	m.	pl.		past	participle	
 127	assai	assai	adverb						
 127	ritorci	ritorcere	verb		sg.	2	present	imperative	
 128	li	lo	article	m.	pl.				archaic

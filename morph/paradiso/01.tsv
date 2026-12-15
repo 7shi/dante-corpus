@@ -420,7 +420,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	a	a	preposition						
 61	giorno	giorno	noun	m.	sg.				
 62	essere	essere	verb					infinitive	
-62	aggiunto	aggiungere	adjective	m.	sg.				
+62	aggiunto	aggiungere	verb	m.	sg.		past	participle	
 62	come	come	conjunction						
 62	quei	quello	pronoun	m.	sg.				archaic
 62	che	che	pronoun		sg.	3			
@@ -653,7 +653,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 94	del	di+il	preposition+article	m.	sg.				contraction
 94	primo	primo	adjective	m.	sg.				
 94	dubbio	dubbio	noun	m.	sg.				
-94	disvestito	disvestire	adjective	m.	sg.				
+94	disvestito	disvestire	verb	m.	sg.		past	participle	
 95	per	per	preposition						
 95	le	lo	article	f.	pl.				
 95	sorrise	sorridente	adjective	f.	pl.				archaic
@@ -665,7 +665,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 96	nuovo	nuovo	noun	m.	sg.				
 96	più	più	adverb						
 96	fu'	essere	verb		sg.	3	remote past	indicative	apocope
-96	inretito	inretire	adjective	m.	sg.				archaic
+96	inretito	inretire	verb	m.	sg.		past	participle	archaic
 97	e	e	conjunction						
 97	dissi	dire	verb		sg.	1	remote past	indicative	
 97	Già	già	adverb						
@@ -972,7 +972,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 140	giù	giù	adverb						
 140	ti	ti	pronoun		sg.	2			reflexive
 140	fossi	essere	verb		sg.	2	imperfect	subjunctive	
-140	assiso	assiso	adjective	m.	sg.				
+140	assiso	assidere	verb	m.	sg.		past	participle	
 141	com'	come	adverb						elision
 141	a	a	preposition						
 141	terra	terra	noun	f.	sg.				

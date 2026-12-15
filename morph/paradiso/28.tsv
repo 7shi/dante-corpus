@@ -199,7 +199,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 28	d'	di	preposition						elision
 28	un	uno	article	m.	sg.				indefinite
 28	altro	altro	adjective	m.	sg.				
-28	circumcinto	circumcinto	adjective	m.	sg.				
+28	circumcinto	circumcingere	verb	m.	sg.		past	participle	
 29	e	e	conjunction						
 29	quel	quello	pronoun	m.	sg.				apocope
 29	dal	da+il	preposition+article	m.	sg.				contraction
@@ -310,7 +310,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	più	più	adverb						
 43	li	gli	pronoun	m.	sg.				
 43	è	essere	verb		sg.	3	present	indicative	
-43	congiunto	congiungere	adjective	m.	sg.				
+43	congiunto	congiungere	verb	m.	sg.		past	participle	
 44	e	e	conjunction						
 44	sappi	sapere	verb		sg.	2	present	imperative	
 44	che	che	conjunction						
@@ -327,7 +327,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	ond'	onde	pronoun		sg.				elision
 45	elli	egli	pronoun	m.	sg.				archaic
 45	è	essere	verb		sg.	3	present	indicative	
-45	punto	pungere	adjective	m.	sg.				
+45	punto	pungere	verb	m.	sg.		past	participle	
 46	E	e	conjunction						
 46	io	io	pronoun		sg.	1			
 46	a	a	preposition						

@@ -383,8 +383,9 @@ line	token	word	role	arg_line	arg_token
 128	3	portò	subj	0	0
 128	3	portò	obj	128	2
 128	3	portò	obl:sopra	128	6
-129	8	tragetto	subj	129	1
-129	8	tragetto	obl:da	129	6
+129	7	è	subj	129	1
+129	7	è	attr	129	8
+129	7	è	obl:da	129	6
 130	3	spuose	subj	0	0
 130	3	spuose	obj	130	5
 131	0			0	0

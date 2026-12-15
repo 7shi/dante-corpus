@@ -723,7 +723,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 100	sarà	essere	verb		sg.	3	future	indicative	
 100	in	in	preposition						
 100	pergamo	Pergamo	noun	m.	sg.				
-100	interdetto	interdetto	adjective	m.	sg.				
+100	interdetto	interdire	verb	m.	sg.		past	participle	
 101	a	a	preposition						
 101	le	le	article	f.	pl.				
 101	sfacciate	sfacciato	adjective	f.	pl.				

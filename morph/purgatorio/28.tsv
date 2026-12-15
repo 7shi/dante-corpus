@@ -279,7 +279,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 41	fiore	fiore	noun	m.	sg.				
 42	ond'	onde	pronoun						elision
 42	era	essere	verb		sg.	3	imperfect	indicative	
-42	pinta	pingere	adjective	f.	sg.				
+42	pinta	pingere	verb	f.	sg.		past	participle	
 42	tutta	tutto	adjective	f.	sg.				
 42	la	il	article	f.	sg.				
 42	sua	suo	adjective	f.	sg.				
@@ -418,7 +418,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	l'	le	article	f.	pl.				elision
 61	erbe	erba	noun	f.	pl.				
 61	sono	essere	verb		pl.	3	present	indicative	
-62	bagnate	bagnare	adjective	f.	pl.				
+62	bagnate	bagnare	verb	f.	pl.		past	participle	
 62	già	già	adverb						
 62	da	da	preposition						
 62	l'	le	article	f.	pl.				elision
@@ -731,7 +731,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 105	non	non	adverb						
 105	li	gli	pronoun	m.	sg.	3			archaic
 105	è	essere	verb		sg.	3	present	indicative	
-105	rotto	rompere	adjective	m.	sg.				
+105	rotto	rompere	verb	m.	sg.		past	participle	
 105	il	il	article	m.	sg.				
 105	cerchio	cerchio	noun	m.	sg.				
 105	d'	di	preposition						elision

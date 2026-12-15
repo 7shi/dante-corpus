@@ -264,7 +264,8 @@ line	token	word	role	arg_line	arg_token
 89	4	raggia	subj	89	2
 90	7	vive	subj	0	0
 90	7	vive	obl:in	90	6
-91	8	pïorno	subj	0	0
+91	6	è	subj	0	0
+91	6	è	attr	91	8
 92	9	reflette	subj	92	5
 92	9	reflette	obl:in	92	7
 93	4	diventa	subj	91	4

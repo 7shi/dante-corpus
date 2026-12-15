@@ -110,7 +110,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 15	tu	tu	pronoun		sg.	2			
 15	non	non	adverb						negation
 15	sia	essere	verb		sg.	2	present	subjunctive	
-15	mozzo	mozzare	adjective	m.	sg.				
+15	mozzo	mozzare	verb	m.	sg.		past	participle	
 16	Io	io	pronoun		sg.	1			
 16	sentia	sentire	verb		sg.	1	imperfect	indicative	archaic
 16	voci	voce	noun	f.	pl.				

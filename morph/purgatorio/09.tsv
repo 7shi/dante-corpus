@@ -292,7 +292,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 42	che	che	pronoun		sg.				
 42	spaventato	spaventare	adjective	m.	sg.				
 42	agghiaccia	agghiacciare	verb		sg.	3	present	indicative	
-43	Dallato	dallare	verb	m.	sg.		past	participle	archaic
+43	Dallato	dallato	adverb						archaic
 43	m'	mi	pronoun		sg.	1			elision
 43	era	essere	verb		sg.	3	imperfect	indicative	
 43	solo	solo	adjective	m.	sg.				
@@ -317,7 +317,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 45	a	a	preposition						
 45	la	la	article	f.	sg.				
 45	marina	marina	noun	f.	sg.				
-45	torto	torto	adjective	m.	sg.				
+45	torto	torcere	verb	m.	sg.		past	participle	
 46	Non	non	adverb						
 46	aver	avere	verb					infinitive	apocope
 46	tema	tema	noun	m.	sg.				
@@ -344,7 +344,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 49	omai	omai	adverb						
 49	al	a+il	preposition+article	m.	sg.				contraction
 49	purgatorio	purgatorio	noun	m.	sg.				
-49	giunto	giungere	adjective	m.	sg.				
+49	giunto	giungere	verb	m.	sg.		past	participle	
 50	vedi	vedere	verb		sg.	2	present	indicative	
 50	là	là	adverb						
 50	il	il	article	m.	sg.				

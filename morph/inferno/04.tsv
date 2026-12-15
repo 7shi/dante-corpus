@@ -281,7 +281,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 40	altro	altro	adjective	m.	sg.				
 40	rio	rio	adjective	m.	sg.				
 41	semo	essere	verb		pl.	1	present	indicative	archaic
-41	perduti	perdere	adjective	m.	pl.				
+41	perduti	perdere	verb	m.	pl.		past	participle	
 41	e	e	conjunction						
 41	sol	solo	adjective		sg.				apocope
 41	di	di	preposition						
@@ -430,7 +430,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	umani	umano	adjective	m.	pl.				
 63	non	non	adverb						
 63	eran	essere	verb		pl.	3	imperfect	indicative	apocope
-63	salvati	salvare	adjective	m.	pl.				
+63	salvati	salvare	verb	m.	pl.		past	participle	
 64	Non	non	adverb						
 64	lasciavam	lasciare	verb		pl.	1	imperfect	indicative	apocope
 64	l'	lo	article	m.	sg.				elision
@@ -560,7 +560,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 82	la	lo	article	f.	sg.				
 82	voce	voce	noun	f.	sg.				
 82	fu	essere	verb		sg.	3	remote past	indicative	
-82	restata	restare	adjective	f.	sg.				
+82	restata	restare	verb	f.	sg.		past	participle	
 82	e	e	conjunction						
 82	queta	quieto	adjective	f.	sg.				archaic
 83	vidi	vedere	verb		sg.	1	remote past	indicative	

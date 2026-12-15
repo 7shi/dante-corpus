@@ -240,7 +240,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 35	testa	testa	noun	f.	sg.				
 35	mi	mi	pronoun		sg.	1			
 35	scintilla	scintillare	verb		sg.	3	present	indicative	
-36	e'	essere	verb		sg.	3	present	indicative	archaic
+36	e'	essi	pronoun	m.	pl.	3			archaic
 36	di	di	preposition						
 36	tutti	tutto	adjective	m.	pl.				
 36	lor	loro	adjective		pl.				apocope
@@ -618,7 +618,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 90	che	che	conjunction						
 90	se	se	conjunction						
 90	son	essere	verb		pl.	3	present	indicative	apocope
-90	credute	creduto	adjective	f.	pl.				
+90	credute	credere	verb	f.	pl.		past	participle	
 90	sono	essere	verb		pl.	3	present	indicative	
 90	ascose	ascoso	adjective	f.	pl.				
 91	Fai	fare	verb		sg.	2	present	imperative	
@@ -772,7 +772,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	sua	suo	adjective	f.	sg.				
 111	voglia	voglia	noun	f.	sg.				
 111	esser	essere	verb					infinitive	apocope
-111	mossa	muovere	adjective	f.	sg.				
+111	mossa	muovere	verb	f.	sg.		past	participle	
 112	L'	lo	article	f.	sg.				elision
 112	anima	anima	noun	f.	sg.				
 112	glorïosa	glorioso	adjective	f.	sg.				archaic

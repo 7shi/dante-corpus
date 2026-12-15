@@ -19,8 +19,8 @@ line	token	word	role	arg_line	arg_token
 6	3	pensando	subj	0	0
 6	8	favelli	subj	6	6
 6	8	favelli	obl	6	7
-7	7	dien	subj	7	5
-7	7	dien	obj	7	8
+7	6	esser	subj	7	5
+7	6	esser	attr	7	8
 8	2	frutti	subj	8	1
 8	2	frutti	obj	8	3
 8	2	frutti	obl:a	8	5

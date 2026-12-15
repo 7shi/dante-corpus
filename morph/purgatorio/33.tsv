@@ -560,7 +560,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 80	impressa	imprimere	adjective	f.	sg.				
 80	non	non	adverb						
 80	trasmuta	trasmutare	verb		sg.	3	present	indicative	
-81	segnato	segnare	adjective	m.	sg.				past participle
+81	segnato	segnare	verb	m.	sg.		past	participle	past participle
 81	è	essere	verb		sg.	3	present	indicative	
 81	or	ora	adverb						apocope
 81	da	da	preposition						
@@ -909,7 +909,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 132	per	per	preposition						
 132	segno	segno	noun	m.	sg.				
 132	fuor	fuori	adverb						apocope
-132	dischiusa	dischiudere	adjective	f.	sg.				
+132	dischiusa	dischiudere	verb	f.	sg.		past	participle	
 133	così	così	adverb						
 133	poi	poi	adverb						
 133	che	che	conjunction						

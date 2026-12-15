@@ -504,11 +504,11 @@ line	token	word	deprel	head_line	head_token
 69	7	si	expl	69	8
 69	8	prende	advcl	69	2
 70	1	Com'	mark	70	7
-70	2	io	nsubj	70	7
+70	2	io	nsubj:pass	70	7
 70	3	nel	case	70	5
 70	4	quinto	amod	70	5
 70	5	giro	obl	70	7
-70	6	fui	aux	70	7
+70	6	fui	aux:pass	70	7
 70	7	dischiuso	advcl	71	1
 71	1	vidi	root	0	0
 71	2	gente	obj	71	1
@@ -593,7 +593,7 @@ line	token	word	deprel	head_line	head_token
 83	3	a	case	83	4
 83	4	noi	obl	83	2
 83	5	ne	obj	82	7
-83	6	fu	aux	82	7
+83	6	fu	aux:pass	82	7
 83	7	per	case	84	3
 83	8	ch'	mark	84	3
 83	9	io	nsubj	84	3
@@ -774,7 +774,7 @@ line	token	word	deprel	head_line	head_token
 107	1	ma	cc	108	2
 107	2	come	mark	107	3
 107	3	fatto	advcl	108	2
-107	4	fui	aux	107	3
+107	4	fui	aux:pass	107	3
 107	5	roman	amod	107	6
 107	6	pastore	obl	107	3
 108	1	così	advmod	108	2
@@ -825,7 +825,7 @@ line	token	word	deprel	head_line	head_token
 114	3	vedi	advcl	114	7
 114	4	qui	advmod	114	7
 114	5	ne	obl	114	7
-114	6	son	aux	114	7
+114	6	son	aux:pass	114	7
 114	7	punita	conj	113	3
 115	1	Quel	nsubj	115	7
 115	2	ch'	obj	115	4

@@ -231,8 +231,8 @@ line	token	word	deprel	head_line	head_token
 32	8	arde	acl:relcl	32	4
 33	1	li	det	33	3
 33	2	tuoi	det:poss	33	3
-33	3	concetti	nsubj	33	5
-33	4	sarebbero	aux	33	5
+33	3	concetti	nsubj:pass	33	5
+33	4	sarebbero	aux:pass	33	5
 33	5	espressi	ccomp	31	5
 34	1	Ma	cc	35	7
 34	2	perché	mark	34	6
@@ -257,7 +257,7 @@ line	token	word	deprel	head_line	head_token
 36	7	ti	obj	36	8
 36	8	riguarde	acl:relcl	36	3
 37	1	Quel	det	37	2
-37	2	monte	nsubj	38	2
+37	2	monte	nsubj:pass	38	2
 37	3	a	case	37	4
 37	4	cui	obl	37	6
 37	5	Cassino	nsubj	37	6
@@ -265,7 +265,7 @@ line	token	word	deprel	head_line	head_token
 37	7	ne	case	37	9
 37	8	la	det	37	9
 37	9	costa	obl	37	6
-38	1	fu	aux	38	2
+38	1	fu	aux:pass	38	2
 38	2	frequentato	root	0	0
 38	3	già	advmod	38	2
 38	4	in	case	38	7
@@ -274,7 +274,7 @@ line	token	word	deprel	head_line	head_token
 38	7	cima	obl	38	2
 39	1	da	case	39	3
 39	2	la	det	39	3
-39	3	gente	obl	38	2
+39	3	gente	obl:agent	38	2
 39	4	ingannata	amod	39	3
 39	5	e	cc	39	7
 39	6	mal	advmod	39	7
@@ -535,13 +535,13 @@ line	token	word	deprel	head_line	head_token
 75	6	le	det	75	7
 75	7	carte	nmod	75	4
 76	1	Le	det	76	2
-76	2	mura	nsubj	77	1
+76	2	mura	nsubj:pass	77	1
 76	3	che	nsubj	76	5
 76	4	solieno	aux	76	5
 76	5	esser	acl:relcl	76	2
 76	6	badia	attr	76	5
 77	1	fatte	root	0	0
-77	2	sono	aux	77	1
+77	2	sono	aux:pass	77	1
 77	3	spelonche	attr	77	1
 77	4	e	cc	78	2
 77	5	le	det	78	1
@@ -845,8 +845,8 @@ line	token	word	deprel	head_line	head_token
 118	2	poi	advmod	120	6
 118	3	quando	mark	118	7
 118	4	mi	iobj	118	7
-118	5	fu	aux	118	7
-118	6	grazia	nsubj	118	7
+118	5	fu	aux:pass	118	7
+118	6	grazia	nsubj:pass	118	7
 118	7	largita	advcl	120	6
 119	1	d'	mark	119	2
 119	2	entrar	xcomp	118	7
@@ -859,9 +859,9 @@ line	token	word	deprel	head_line	head_token
 119	9	gira	acl:relcl	119	6
 120	1	la	det	120	3
 120	2	vostra	det:poss	120	3
-120	3	regïon	nsubj	120	6
+120	3	regïon	nsubj:pass	120	6
 120	4	mi	iobj	120	6
-120	5	fu	aux	120	6
+120	5	fu	aux:pass	120	6
 120	6	sortita	conj	115	3
 121	1	A	case	121	2
 121	2	voi	obl	121	5
