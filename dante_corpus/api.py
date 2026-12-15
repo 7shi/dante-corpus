@@ -141,7 +141,7 @@ class Canto:
 
     def hashes(self) -> dict[str, str]:
         """Content hash (sha256) of every layer artifact that exists for this canto, keyed by
-        layer name (`text`/`morph`/`np`/`dep`/`skel`/`case`). See PLAN.md "Versioning"."""
+        layer name (`text`/`morph`/`np`/`dep`/`skel`/`case`/`entity`/`quotes`; see `hashes.py`)."""
         return _hashes.canto_hashes(self.canticle, self.number)
 
     def to_dict(self) -> dict[str, object]:

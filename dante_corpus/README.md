@@ -73,6 +73,8 @@ c.hashes()   -> dict[str, str]            # layer -> sha256
 
 ### Core Data Types
 
+All of them, and `SkelArg`, are importable from the package root (`from dante_corpus import DepRow, SkelTuple`).
+
 | Type | Module | Fields / Notes |
 | :--- | :--- | :--- |
 | `Line` | `api.py` | `no`, `text`, cached `tokens` (alpha-only Layer-1 tokens) |
@@ -86,7 +88,7 @@ c.hashes()   -> dict[str, str]            # layer -> sha256
 
 ### Hashes & Tokenizer (`hashes.py`, `tokenizer.py`)
 
-- `hashes.py`: `LAYERS = ("text", "morph", "np", "dep", "skel", "case", "entity")`, `artifact_path()`, `artifact_hash()`, `canto_hashes()`.
+- `hashes.py`: `LAYERS = ("text", "morph", "np", "dep", "skel", "case", "entity", "quotes")`, `artifact_path()`, `artifact_bytes()`, `artifact_hash()`, `canto_hashes()`. A `quotes` hash covers only the canto's `<canto n="N">` element of the canticle XML.
 - `tokenizer.py`: `tokenize(text)` (keeps trailing apostrophes with preceding token, leading apostrophes with following token) and `has_alpha(text)`.
 
 ---

@@ -1,4 +1,4 @@
-"""Tests for content-addressed artifact hashing (PLAN.md "Versioning")."""
+"""Tests for content-addressed artifact hashing (`dante_corpus/hashes.py`)."""
 
 import hashlib
 
@@ -27,6 +27,7 @@ def test_artifact_hash_and_canto_hashes(tmp_path, monkeypatch):
     monkeypatch.setattr(hashes._skel, "SKEL_DIR", tmp_path / "skel")
     monkeypatch.setattr(hashes._case, "CASE_DIR", tmp_path / "case")
     monkeypatch.setattr(hashes._entity, "ENTITY_DIR", tmp_path / "entity")
+    monkeypatch.setattr(hashes, "QUOTES_DIR", tmp_path / "quotes")
 
     text_path = src_dir / "inferno" / "01.txt"
     text_path.parent.mkdir(parents=True)
@@ -50,3 +51,25 @@ def test_artifact_hash_missing_raises(tmp_path, monkeypatch):
     except FileNotFoundError:
         return
     raise AssertionError("expected FileNotFoundError for missing artifact")
+
+
+def test_quotes_hash_is_canto_granular(tmp_path, monkeypatch):
+    monkeypatch.setattr(hashes, "QUOTES_DIR", tmp_path)
+    xml = tmp_path / "inferno.xml"
+    xml.write_text(
+        '<canticle name="inferno">\n  <canto n="1">\n    <q id="1:5" line="5"/>\n  </canto>\n'
+        '  <canto n="2">\n  </canto>\n  <canto n="12"/>\n</canticle>\n',
+        encoding="utf-8",
+    )
+    one = hashes.artifact_hash("quotes", "inferno", 1)
+    assert one == hashlib.sha256(
+        b'<canto n="1">\n    <q id="1:5" line="5"/>\n  </canto>'
+    ).hexdigest()
+    assert hashes.artifact_bytes("quotes", "inferno", 12) == b'<canto n="12"/>'
+    assert hashes.artifact_bytes("quotes", "inferno", 3) is None
+
+    # Editing canto 2 leaves canto 1's hash unchanged.
+    xml.write_text(xml.read_text(encoding="utf-8").replace(
+        '<canto n="2">\n  </canto>', '<canto n="2">\n    <q id="2:9" line="9"/>\n  </canto>'),
+        encoding="utf-8")
+    assert hashes.artifact_hash("quotes", "inferno", 1) == one
