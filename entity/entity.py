@@ -116,7 +116,8 @@ def check_cantos(canticles: list[str], spec: str | None, show_stats: bool = Fals
                 if m.start_line != m.end_line:
                     multi_line += 1
             violations = entity.validate_entities(
-                nos, texts, mentions, morph.load_morph(canticle, number)
+                nos, texts, mentions, morph.load_morph(canticle, number),
+                dep.load_dep(canticle, number),
             )
             for v in violations:
                 if v.kind == "tag":
@@ -241,12 +242,13 @@ class EntityAdapter:
         texts_all = [l.text for l in lines]
         text_by_no = dict(zip(nos_all, texts_all))
         morph_by_no = morph.load_morph(canticle, canto)
+        dep_by_no = dep.load_dep(canticle, canto)
         seed_all = extract_canto_mentions_bootstrap(
             nos_all,
             texts_all,
             load_proper_noun_seed(canticle, canto),
             morph_by_no,
-            dep.load_dep(canticle, canto),
+            dep_by_no,
         )
         groups = unit_groups(nos_all, texts_all)
         if self.max_units is not None:
@@ -280,6 +282,7 @@ class EntityAdapter:
                     "unit_nos": list(group),
                     "text_by_no": text_by_no,
                     "morph_by_no": morph_by_no,
+                    "dep_by_no": dep_by_no,
                 },
                 initial=unit_seeds,
             )
@@ -352,7 +355,8 @@ class EntityAdapter:
         text_by_no: dict[int, str] = unit.payload["text_by_no"]
         unit_texts = [text_by_no[no] for no in unit_nos]
         violations = entity.validate_entities(
-            unit_nos, unit_texts, value, unit.payload.get("morph_by_no")
+            unit_nos, unit_texts, value, unit.payload.get("morph_by_no"),
+            unit.payload.get("dep_by_no"),
         )
         hard = [v for v in violations if v.kind != "tag"]
         soft = [v for v in violations if v.kind == "tag"]

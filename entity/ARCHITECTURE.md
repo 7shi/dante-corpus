@@ -29,7 +29,7 @@ The Entity Mention Layer captures token-addressed, multi-line capable entity men
 - `entity/` is independent of Layer 5 (`skel/`) at build time: neither layer's build or validation reads the other. `skel.arg_entity()` joins them at serve time only (see [`../skel/ARCHITECTURE.md`](../skel/ARCHITECTURE.md) §2).
 
 ### Scope Rules
-These rules decide what counts as a mention; the LLM prompt ([`PROMPT.md`](PROMPT.md)) states the same rules. The mechanical ones are code in `dante_corpus/entity.py`: `trim_span()` (span boundaries), `mention_issues()` (role/deictic periphrases, composite or lowercase canonicals, spans opening with a preposition), `is_role_noun_phrase()` (a `PERSON` role noun with adjectives, in any case, a lone demonym, or a demonstrative + one word), and `is_non_name_group()`. `validate_entities()` reports `mention_issues()` as soft violations (`tag`) when given `morph/` rows, as `--check` and the LLM gate do.
+These rules decide what counts as a mention; the LLM prompt ([`PROMPT.md`](PROMPT.md)) states the same rules. The mechanical ones are code in `dante_corpus/entity.py`: `trim_span()` (span boundaries), `mention_issues()` (role/deictic periphrases, composite or lowercase canonicals, spans opening with a preposition), `is_role_noun_phrase()` (a `PERSON` role noun with adjectives, in any case, a lone demonym, or a demonstrative + one word), and `is_non_name_group()`. `validate_entities()` reports `mention_issues()` as soft violations (`tag`) when given `morph/` rows, and, when given `dep/` rows, a mention whose tokens leave the span through more than one Layer-4 head (`mention_exits()`; either the span or the parse is wrong, and `skel.arg_entity()` relies on one head), as `--check` and the LLM gate do.
 
 | Case | Rule |
 | :--- | :--- |
@@ -148,7 +148,7 @@ uv run entity/entity.py inferno purgatorio paradiso --merge bootstrap gemma4 qwe
 - **Parse units**: Sentence groups from `dep.sentence_groups()` (aligned with Layer 4/5 units).
 - **Seeding**: `EntityAdapter.load_canto()` computes the deterministic bootstrap mentions as `UnitSpec.initial` and presents them in the user prompt alongside the numbered token stream so the model can keep, refine, or add mentions using [`PROMPT.md`](PROMPT.md).
 - **Resume behavior**: Decided from the TSV alone (the `--log` file is never read). A unit is settled, and skipped without `--force`, iff one of its lines holds a row — a mention or a zero-mention sentinel (`dante_corpus.entity.load_row_lines()`). Only processed units are written back, and a unit that fails its gate is not written, so an interrupted or failed unit is retried on the next run.
-- **Mechanical gate**: Replies are parsed by `parse_llm_unit_reply()` (7-column TSV or `NONE`) and validated by `dante_corpus.entity.validate_entities()` (with `morph/` rows, so scope-rule issues come back as soft violations) inside the bounded harness retry loop before writing to disk.
+- **Mechanical gate**: Replies are parsed by `parse_llm_unit_reply()` (7-column TSV or `NONE`) and validated by `dante_corpus.entity.validate_entities()` (with `morph/` and `dep/` rows, so scope-rule issues and multi-head spans come back as soft violations) inside the bounded harness retry loop before writing to disk.
 
 ### `--bootstrap` vs. LLM Output Differences
 
@@ -169,7 +169,7 @@ Both modes write the same 8-column `EntityMention` TSV schema and pass the same 
 
 | Module | Responsibility |
 | :--- | :--- |
-| [`dante_corpus/entity.py`](../dante_corpus/entity.py) | Pure runtime library (free of `api` and `harness`): `EntityMention`, closed vocabularies, `alpha_token_offsets()`, `expected_span_text()`, `align_line_substring()`, scope rules (`trim_span()`, `mention_issues()`, `is_non_name_group()`), `validate_entities()`, `load_entities()`, `write_entities()`. |
+| [`dante_corpus/entity.py`](../dante_corpus/entity.py) | Pure runtime library (free of `api` and `harness`): `EntityMention`, closed vocabularies, `alpha_token_offsets()`, `expected_span_text()`, `align_line_substring()`, scope rules (`trim_span()`, `mention_issues()`, `is_non_name_group()`), `mention_tokens()` / `mention_exits()`, `validate_entities()`, `load_entities()`, `write_entities()`. |
 | [`entity/gazetteer.py`](gazetteer.py) | Curated Dante entity dictionaries, relational/classic periphrasis tables, `classify_proper_surface()`, and `extract_canto_mentions_bootstrap()`. |
 | [`entity/entity.py`](entity.py) | CLI driver (`--bootstrap`, `--check`, `--stats`, `--index`, `--compare`, `--merge`, and `-m MODEL` harness runs) plus `EntityAdapter` and `load_proper_noun_seed()`. |
 | [`entity/compare.py`](compare.py) | Aligns several entity sets by span and classifies the clusters (`--compare` report; input to the merge). |

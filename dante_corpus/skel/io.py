@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from ..dep import DepRow
-from ..entity import EntityMention
+from ..entity import EntityMention, mention_exits, mention_tokens
 from ..morph import MorphRow, read_table, strip_word_punct
 from ..np import NPSpan
 from ..tokenizer import has_alpha, tokenize
@@ -130,17 +130,6 @@ _ENTITY_MODIFIER_DEPRELS = frozenset({
 })
 
 
-def _mention_tokens(
-    mention: EntityMention, line_lengths: dict[int, int]
-) -> list[tuple[int, int]]:
-    out: list[tuple[int, int]] = []
-    for no in range(mention.start_line, mention.end_line + 1):
-        first = mention.start_token if no == mention.start_line else 1
-        last = mention.end_token if no == mention.end_line else line_lengths.get(no, 0)
-        out.extend((no, tok) for tok in range(first, last + 1))
-    return out
-
-
 def entity_head_index(
     mentions: tuple[EntityMention, ...] | list[EntityMention],
     dep_data: dict[int, tuple[DepRow, ...]],
@@ -153,22 +142,18 @@ def entity_head_index(
     `np_head_index`. Tokens inside a mention that are not its head (`rifiuto` in `colui che
     fece per viltade il gran rifiuto`) are not indexed, so their own arguments stay unlinked.
     """
-    rows = {(r.line, r.token): r for line_rows in dep_data.values() for r in line_rows}
     lengths = {no: len(line_rows) for no, line_rows in dep_data.items()}
     idx: dict[tuple[int, int], EntityMention] = {}
     width: dict[tuple[int, int], int] = {}
     for mention in mentions:
-        tokens = _mention_tokens(mention, lengths)
-        inside = set(tokens)
-        exits = [
-            pos for pos in tokens
-            if pos in rows and (rows[pos].head_line, rows[pos].head_token) not in inside
-        ]
-        heads = [pos for pos in exits if rows[pos].deprel not in _ENTITY_MODIFIER_DEPRELS] or exits
-        for pos in heads:
-            if len(tokens) > width.get(pos, 0):
+        size = len(mention_tokens(mention, lengths))
+        exits = mention_exits(mention, dep_data)
+        heads = [r for r in exits if r.deprel not in _ENTITY_MODIFIER_DEPRELS] or exits
+        for row in heads:
+            pos = (row.line, row.token)
+            if size > width.get(pos, 0):
                 idx[pos] = mention
-                width[pos] = len(tokens)
+                width[pos] = size
     return idx
 
 

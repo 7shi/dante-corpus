@@ -7,7 +7,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from dante_corpus import EntityMention, api, entity, morph
+from dante_corpus import EntityMention, api, dep, entity, morph
 from dante_corpus.morph import MorphRow
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -135,6 +135,29 @@ def test_validate_entities_reports_scope_issues_as_soft_with_morph():
     assert [v.kind for v in soft] == ["tag"]
 
 
+def test_validate_entities_reports_a_mention_with_two_dependency_heads():
+    from dante_corpus.dep import DepRow
+
+    nos, texts = [1], ["prender la lonza a la pelle dipinta"]
+    rows = [EntityMention(1, 2, 1, 7, "la lonza a la pelle dipinta", "periphrasis", "CREATURE", "Lonza")]
+
+    def dep_map(pelle_head):
+        return {1: (
+            DepRow(1, 1, "prender", "root", 0, 0),
+            DepRow(1, 2, "la", "det", 1, 3),
+            DepRow(1, 3, "lonza", "obj", 1, 1),
+            DepRow(1, 4, "a", "case", 1, 6),
+            DepRow(1, 5, "la", "det", 1, 6),
+            DepRow(1, 6, "pelle", *pelle_head),
+            DepRow(1, 7, "dipinta", "amod", 1, 6),
+        )}
+
+    assert entity.validate_entities(nos, texts, rows, dep_by_line=dep_map(("nmod", 1, 3))) == []
+    soft = entity.validate_entities(nos, texts, rows, dep_by_line=dep_map(("obl", 1, 1)))
+    assert [v.kind for v in soft] == ["tag"]
+    assert "2 dependency heads (lonza/obj, pelle/obl)" in soft[0].detail
+
+
 def test_write_and_load_entities_round_trip(tmp_path):
     mentions = [
         EntityMention(74, 7, 74, 7, "Troia", "proper", "PLACE", "Troia"),
@@ -214,7 +237,8 @@ def test_all_100_cantos_entity_layer_zero_violations():
             texts = [line.text for line in lines]
             mentions = c.entities()
             violations = entity.validate_entities(
-                nos, texts, mentions, morph.load_morph(canticle, number)
+                nos, texts, mentions, morph.load_morph(canticle, number),
+                dep.load_dep(canticle, number),
             )
             assert not violations, f"{canticle} {number}: {violations}"
             cantos_checked += 1

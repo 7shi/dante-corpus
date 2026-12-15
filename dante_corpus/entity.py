@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Iterable
 
 from ._paths import ENTITY_DIR
+from .dep import DepRow
 from .morph import MorphRow, Violation
 from .tokenizer import has_alpha, tokenize
 
@@ -382,15 +383,46 @@ def mention_issues(
     return issues
 
 
+def mention_tokens(
+    m: EntityMention, line_lengths: dict[int, int]
+) -> list[tuple[int, int]]:
+    """The `(line, token)` positions a mention covers; `line_lengths` gives each line's
+    alpha-token count (needed for the full middle and tail of a multi-line span)."""
+    out: list[tuple[int, int]] = []
+    for no in range(m.start_line, m.end_line + 1):
+        first = m.start_token if no == m.start_line else 1
+        last = m.end_token if no == m.end_line else line_lengths.get(no, 0)
+        out.extend((no, tok) for tok in range(first, last + 1))
+    return out
+
+
+def mention_exits(
+    m: EntityMention, dep_by_line: dict[int, tuple[DepRow, ...]]
+) -> list[DepRow]:
+    """The Layer-4 rows of a mention's tokens whose head lies outside the span. A mention
+    parsed as one phrase has exactly one: its head."""
+    rows = {(r.line, r.token): r for no in range(m.start_line, m.end_line + 1)
+            for r in dep_by_line.get(no, ())}
+    lengths = {no: len(dep_by_line.get(no, ())) for no in range(m.start_line, m.end_line + 1)}
+    tokens = mention_tokens(m, lengths)
+    inside = set(tokens)
+    return [rows[pos] for pos in tokens
+            if pos in rows and (rows[pos].head_line, rows[pos].head_token) not in inside]
+
+
 def validate_entities(
     nos: list[int],
     texts: list[str],
     mentions: list[EntityMention] | tuple[EntityMention, ...],
     morph_by_line: dict[int, tuple[MorphRow, ...]] | None = None,
+    dep_by_line: dict[int, tuple[DepRow, ...]] | None = None,
 ) -> list[Violation]:
     """Validate all `EntityMention` rows of a canto or line range (hard and soft checks).
 
-    With `morph_by_line`, `mention_issues` are reported as soft (`tag`) violations.
+    With `morph_by_line`, `mention_issues` are reported as soft (`tag`) violations. With
+    `dep_by_line`, a mention whose tokens leave the span through more than one Layer-4 head is
+    a soft violation too: either the span or the parse is wrong (the serve-time join
+    `skel.arg_entity()` relies on one head per mention).
     """
     text_by_line = dict(zip(nos, texts))
     violations: list[Violation] = []
@@ -417,6 +449,17 @@ def validate_entities(
                     f"entity span {span} text {m.text!r} != expected {expected!r}",
                 )
             )
+        elif dep_by_line is not None:
+            exits = mention_exits(m, dep_by_line)
+            if len(exits) > 1:
+                heads = ", ".join(f"{r.word}/{r.deprel}" for r in exits)
+                violations.append(
+                    Violation(
+                        m.start_line,
+                        "tag",
+                        f"{len(exits)} dependency heads ({heads}) in {m.text!r} at {span}",
+                    )
+                )
 
         if m.mention_type not in MENTION_TYPES:
             violations.append(
