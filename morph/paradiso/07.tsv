@@ -11,7 +11,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 3	horum	hic	pronoun	m.	pl.				
 3	malacòth	malacoth	noun						Hebrew
 4	Così	così	adverb						
-4	volgendosi	volgere+si	verb					gerund	reflexive
+4	volgendosi	volgere+si	verb+pronoun					gerund	reflexive
 4	a	a	preposition						
 4	la	il	article	f.	sg.				
 4	nota	nota	noun	f.	sg.				
@@ -99,7 +99,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	Beatrice	Beatrice	noun	f.	sg.				
 17	e	e	conjunction						
 17	cominciò	cominciare	verb		sg.	3	remote past	indicative	
-17	raggiandomi	raggiungere+mi	verb					gerund	contraction
+17	raggiandomi	raggiare+mi	verb+pronoun					gerund	contraction
 17	d'	di	preposition						elision
 17	un	uno	article	m.	sg.				indefinite
 17	riso	riso	noun	m.	sg.				
@@ -819,7 +819,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 120	fosse	essere	verb		sg.	3	imperfect	subjunctive	
 120	umilïato	umiliare	verb	m.	sg.		past	participle	
 120	ad	a	preposition						euphonic
-120	incarnarsi	incarnare+si	verb					infinitive	reflexive
+120	incarnarsi	incarnare+si	verb+pronoun					infinitive	reflexive
 121	Or	ora	adverb						apocope
 121	per	per	preposition						
 121	empierti	empiere+ti	verb+pronoun					infinitive	clitic

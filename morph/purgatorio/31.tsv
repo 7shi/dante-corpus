@@ -528,7 +528,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	faccia	faccia	noun	f.	sg.				
 76	si	si	pronoun		sg.	3			reflexive
 76	distese	distendere	verb		sg.	3	remote past	indicative	
-77	posarsi	posare+si	verb					infinitive	reflexive
+77	posarsi	posare+si	verb+pronoun					infinitive	reflexive
 77	quelle	quello	adjective	f.	pl.				
 77	prime	primo	adjective	f.	pl.				
 77	creature	creatura	noun	f.	pl.				

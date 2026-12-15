@@ -128,7 +128,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 19	quelle	quello	adjective	f.	pl.				
 19	sempiterne	sempiterno	adjective	f.	pl.				
 19	rose	rosa	noun	f.	pl.				
-20	volgiensi	volgere+si	verb		pl.	3	remote past	indicative	enclitic pronoun
+20	volgiensi	volgere+si	verb+pronoun		pl.	3	remote past	indicative	enclitic pronoun
 20	circa	circa	preposition						
 20	noi	noi	pronoun		pl.	1			
 20	le	il	article	f.	pl.				
@@ -170,7 +170,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	e	e	conjunction						
 25	a	a	preposition						
 25	voler	volere	verb					infinitive	apocope
-25	quetarsi	quetare+si	verb					infinitive	reflexive
+25	quetarsi	quetare+si	verb+pronoun					infinitive	reflexive
 26	pur	pure	adverb						apocope
 26	come	come	conjunction						
 26	li	lo	article	m.	pl.				archaic
@@ -185,7 +185,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 27	insieme	insieme	adverb						
 27	chiudere	chiudere	verb					infinitive	
 27	e	e	conjunction						
-27	levarsi	levare+si	verb					infinitive	reflexive
+27	levarsi	levare+si	verb+pronoun					infinitive	reflexive
 28	del	di+il	preposition+article	m.	sg.				contraction
 28	cor	cuore	noun	m.	sg.				apocope
 28	de	di	preposition						archaic

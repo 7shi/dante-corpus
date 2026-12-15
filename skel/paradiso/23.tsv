@@ -133,6 +133,8 @@ line	token	word	role	arg_line	arg_token
 50	7	ingegna	subj	50	5
 50	7	ingegna	xcomp	51	3
 51	3	ridurlasi	subj	50	5
+51	3	ridurlasi	obj	51	3
+51	3	ridurlasi	iobj	51	3
 51	3	ridurlasi	obl:a	51	6
 52	3	udi'	subj	52	2
 52	3	udi'	obj	52	5
@@ -249,6 +251,7 @@ line	token	word	role	arg_line	arg_token
 95	1	formata	obl:in	95	3
 95	1	formata	obl:a	95	5
 96	2	cinsela	subj	94	7
+96	2	cinsela	obj	96	2
 96	4	girossi	subj	94	7
 96	4	girossi	obl:intorno	96	7
 97	5	suona	subj	97	2

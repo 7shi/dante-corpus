@@ -48,6 +48,7 @@ line	start	end	head	text
 20	2	5	3	l'un de' lati
 20	5	5	5	lati
 20	8	10	10	l'altro schermo
+21	1	1	1	+si
 21	3	5	5	i miseri profani
 22	4	7	4	Cerbero, il gran vermo
 22	4	4	4	Cerbero
@@ -101,6 +102,7 @@ line	start	end	head	text
 38	6	6	6	seder
 39	2	2	2	ella
 39	3	3	3	ci
+39	5	5	5	+si
 40	2	8	2	tu che se' per questo 'nferno tratto
 40	2	2	2	tu
 40	6	7	7	questo 'nferno

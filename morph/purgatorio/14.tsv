@@ -355,7 +355,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 48	torce	torcere	verb		sg.	3	remote past	indicative	
 48	il	il	article	m.	sg.				
 48	muso	muso	noun	m.	sg.				
-49	Vassi	andare+si	verb		sg.	3	present	indicative	reflexive
+49	Vassi	andare+si	verb+pronoun		sg.	3	present	indicative	reflexive
 49	caggendo	cadere	verb					gerund	gerund
 49	e	e	conjunction						
 49	quant'	quanto	adverb						elision
@@ -367,7 +367,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	trova	trovare	verb		sg.	3	present	indicative	
 50	di	di	preposition						
 50	can	cane	noun	m.	sg.				apocope
-50	farsi	fare+si	verb					infinitive	reflexive
+50	farsi	fare+si	verb+pronoun					infinitive	reflexive
 50	lupi	lupo	noun	m.	pl.				
 51	la	la	article	f.	sg.				
 51	maladetta	maledetto	adjective	f.	sg.				archaic
@@ -624,7 +624,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	Di	di	preposition						
 85	mia	mio	adjective	f.	sg.				
 85	semente	semente	noun	f.	sg.				
-85	cotal	così+tale	adjective	f.	sg.				contraction
+85	cotal	cotale	adjective	f.	sg.				contraction
 85	paglia	paglia	noun	f.	sg.				
 85	mieto	mietere	verb		sg.	1	present	indicative	
 86	o	o	interjection						

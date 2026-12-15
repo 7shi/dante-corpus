@@ -96,6 +96,7 @@ line	token	word	case
 83	1	m'	accusative
 83	5	i'	nominative
 83	10	io	nominative
+84	5	farsi	reflexive
 86	1	si	reflexive
 86	3	che	nominative
 86	4	ti	accusative

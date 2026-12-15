@@ -112,7 +112,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 17	parlato	parlare	verb	m.	sg.		past	participle	
 17	sorridendo	sorridere	verb					gerund	
 18	incominciar	incominciare	verb					infinitive	apocope
-18	faccendosi	fare+si	verb					gerund	reflexive
+18	faccendosi	fare+si	verb+pronoun					gerund	reflexive
 18	più	più	adverb						
 18	mera	mero	adjective	f.	sg.				
 19	Così	così	adverb						
@@ -269,7 +269,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 40	l'	lo	article	m.	sg.				elision
 40	un	uno	pronoun	m.	sg.				
 40	dirò	dire	verb		sg.	1	future	indicative	
-40	però	perché	conjunction						
+40	però	perciò	conjunction						
 40	che	che	conjunction						
 40	d'	di	preposition						elision
 40	amendue	amendue	pronoun	f.	pl.				
@@ -564,9 +564,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 82	oh	oh	interjection						
 82	ben	bene	noun	m.	sg.				apocope
 82	ferace	ferace	adjective	m.	sg.				
-83	Scalzasi	scalzare+si	verb		sg.	3	present	indicative	enclitic
+83	Scalzasi	scalzare+si	verb+pronoun		sg.	3	present	indicative	enclitic
 83	Egidio	Egidio	proper noun	m.	sg.				
-83	scalzasi	scalzare+si	verb		sg.	3	present	indicative	enclitic
+83	scalzasi	scalzare+si	verb+pronoun		sg.	3	present	indicative	enclitic
 83	Silvestro	Silvestro	proper noun	m.	sg.				
 84	dietro	dietro	adverb						
 84	a	a	preposition						
@@ -801,7 +801,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 117	altra	altro	adjective	f.	sg.				
 117	bara	bara	noun	f.	sg.				
 118	Pensa	pensare	verb		sg.	2	present	imperative	
-118	oramai	ora+mai	adverb						
+118	oramai	ormai	adverb						
 118	qual	quale	pronoun		sg.				
 118	fu	essere	verb		sg.	3	remote past	indicative	
 118	colui	colui	pronoun	m.	sg.				

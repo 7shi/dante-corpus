@@ -248,6 +248,7 @@ line	start	end	head	text
 94	7	7	7	Farfarello
 95	3	4	4	li occhi
 95	6	6	6	fedire
+96	2	2	2	+ti
 96	4	4	4	costà
 96	5	6	6	malvagio uccello
 97	2	2	2	voi
@@ -297,6 +298,7 @@ line	start	end	head	text
 114	7	7	7	gualoppo
 115	4	5	5	la pece
 115	6	7	7	l'ali
+116	1	1	1	+si
 116	2	3	3	'l collo
 116	6	7	7	la ripa
 116	8	8	8	scudo

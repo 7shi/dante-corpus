@@ -150,6 +150,7 @@ line	token	word	role	arg_line	arg_token
 55	3	volsi	obl:a	55	5
 56	2	femmi	subj	55	7
 56	2	femmi	obj	56	1
+56	2	femmi	iobj	56	2
 56	5	spandessi	subj	56	4
 56	5	spandessi	obj	57	2
 57	0			0	0

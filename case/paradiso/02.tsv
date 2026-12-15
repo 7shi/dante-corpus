@@ -12,6 +12,7 @@ line	token	word	case
 10	1	Voialtri	nominative
 10	3	che	nominative
 11	9	quale	genitive
+12	1	vivesi	reflexive
 12	5	sen	reflexive+ablative
 15	5	che	nominative
 16	3	che	nominative

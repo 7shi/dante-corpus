@@ -92,6 +92,7 @@ line	token	word	case
 93	2	s'	reflexive
 93	5	grattarmi	dative
 95	1	che	nominative
+96	2	Fatti	reflexive
 97	2	voi	nominative
 99	4	io	nominative
 99	5	ne	ablative
@@ -115,6 +116,7 @@ line	token	word	case
 113	9	ti	reflexive
 114	1	io	nominative
 114	3	ti	dative
+116	1	Lascisi	reflexive
 117	4	tu	nominative
 117	8	noi	ablative
 118	2	tu	vocative

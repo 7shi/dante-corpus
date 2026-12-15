@@ -58,7 +58,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 8	l'	la	article	f.	sg.				elision
 8	anima	anima	noun	f.	sg.				
 8	volta	volgere	adjective	f.	sg.				past participle
-9	vassene	andare+si+ne	verb		sg.	3	present	indicative	pronominal
+9	vassene	andare+si+ne	verb+pronoun+pronoun		sg.	3	present	indicative	pronominal
 9	'l	il	article	m.	sg.				elision
 9	tempo	tempo	noun	m.	sg.				
 9	e	e	conjunction						
@@ -173,14 +173,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 24	schiera	schiera	noun	f.	sg.				
 24	si	si	pronoun		sg.	3			reflexive
 24	partìne	partire+ne	verb+pronoun		sg.	3	remote past	indicative	enclitic
-25	Vassi	vadere+si	verb		sg.	3	present	subjunctive	impersonal
+25	Vassi	vadere+si	verb+pronoun		sg.	3	present	subjunctive	impersonal
 25	in	in	preposition						
 25	Sanleo	Sanleo	proper noun	m.	sg.				
 25	e	e	conjunction						
-25	discendesi	discendere+si	verb		sg.	3	present	subjunctive	impersonal
+25	discendesi	discendere+si	verb+pronoun		sg.	3	present	subjunctive	impersonal
 25	in	in	preposition						
 25	Noli	Noli	proper noun	m.	sg.				
-26	montasi	montare+si	verb		sg.	3	present	subjunctive	impersonal
+26	montasi	montare+si	verb+pronoun		sg.	3	present	subjunctive	impersonal
 26	su	su	adverb						
 26	in	in	preposition						
 26	Bismantova	Bismantova	proper noun	f.	sg.				

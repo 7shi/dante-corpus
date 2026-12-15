@@ -325,7 +325,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	il	il	article	m.	sg.				
 46	mio	mio	adjective	m.	sg.				
 46	segnore	segnore	noun	m.	sg.				
-47	fatti	fare+si	verb		sg.	2	present	imperative	contraction
+47	fatti	fare+ti	verb+pronoun		sg.	2	present	imperative	contraction
 47	sicur	sicuro	adjective	m.	sg.				apocope
 47	ché	che	conjunction						contraction
 47	noi	noi	pronoun		pl.	1			

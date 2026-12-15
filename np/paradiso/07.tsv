@@ -6,6 +6,7 @@ line	start	end	head	text
 3	1	4	2	felices ignes horum malacòth
 3	2	4	2	ignes horum malacòth
 3	3	4	4	horum malacòth
+4	2	2	2	+si
 4	4	6	5	la nota sua
 5	4	4	4	me
 5	5	7	5	cantare essa sustanza
@@ -41,6 +42,7 @@ line	start	end	head	text
 16	3	3	3	me
 16	4	5	5	cotal Beatrice
 16	5	5	5	Beatrice
+17	3	3	3	+mi
 17	5	6	6	un riso
 17	6	6	6	riso
 18	1	1	1	tal
@@ -287,7 +289,7 @@ line	start	end	head	text
 119	5	8	6	'l Figliuol di Dio
 119	6	8	6	Figliuol di Dio
 119	8	8	8	Dio
-120	0	0	0	
+120	5	5	5	+si
 121	3	3	3	+ti
 121	5	6	6	ogne disio
 122	3	3	3	+ti

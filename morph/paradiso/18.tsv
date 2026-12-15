@@ -288,7 +288,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 40	alto	alto	adjective	m.	sg.				
 40	Macabeo	Macabeo	proper noun	m.	sg.				
 41	vidi	vedere	verb		sg.	1	remote past	indicative	
-41	moversi	muovere+si	verb					infinitive	reflexive
+41	moversi	muovere+si	verb+pronoun					infinitive	reflexive
 41	un	uno	article	m.	sg.				indefinite
 41	altro	altro	adjective	m.	sg.				
 41	roteando	roteare	verb					gerund	
@@ -553,7 +553,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	a	a	preposition						
 79	sua	suo	adjective	f.	sg.				
 79	nota	nota	noun	f.	sg.				
-79	moviensi	muovere+si	verb		pl.	3	imperfect	indicative	archaic
+79	moviensi	muovere+si	verb+pronoun		pl.	3	imperfect	indicative	archaic
 80	poi	poi	adverb						
 80	diventando	diventare	verb					gerund	
 80	l'	lo	article	m.	sg.				elision
@@ -566,7 +566,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 81	s'	si	pronoun		pl.	3			elision
 81	arrestavano	arrestare	verb		pl.	3	imperfect	indicative	
 81	e	e	conjunction						
-81	taciensi	tacere+si	verb		pl.	3	imperfect	indicative	archaic
+81	taciensi	tacere+si	verb+pronoun		pl.	3	imperfect	indicative	archaic
 82	O	O	interjection						
 82	diva	diva	adjective	f.	sg.				
 82	Pegasëa	Pegasea	noun	f.	sg.				
@@ -607,7 +607,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 87	questi	questo	adjective	m.	pl.				
 87	versi	verso	noun	m.	pl.				
 87	brevi	breve	adjective	m.	pl.				
-88	Mostrarsi	mostrare+si	verb					infinitive	reflexive
+88	Mostrarsi	mostrare+si	verb+pronoun					infinitive	reflexive
 88	dunque	dunque	conjunction						
 88	in	in	preposition						
 88	cinque	cinque	numeral						
@@ -674,7 +674,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 98	emme	emme	noun	f.	sg.				
 98	e	e	conjunction						
 98	lì	lì	adverb						
-98	quetarsi	quetare+si	verb					infinitive	reflexive
+98	quetarsi	quetare+si	verb+pronoun					infinitive	reflexive
 99	cantando	cantare	verb					gerund	
 99	credo	credere	verb		sg.	1	present	indicative	
 99	il	il	article	m.	sg.				
@@ -699,7 +699,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	li	i	article	m.	pl.				archaic
 102	stolti	stolto	noun	m.	pl.				
 102	sogliono	sogliare	verb		pl.	3	present	indicative	
-102	agurarsi	agurare+si	verb					infinitive	reflexive
+102	agurarsi	agurare+si	verb+pronoun					infinitive	reflexive
 103	resurger	risorgere	verb					infinitive	apocope
 103	parver	parere	verb		pl.	3	remote past	indicative	apocope
 103	quindi	quindi	adverb						

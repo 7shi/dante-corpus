@@ -582,7 +582,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	io	io	pronoun		sg.	1			
 79	fosse	essere	verb		sg.	1	imperfect	subjunctive	
 79	fuggito	fuggire	verb	m.	sg.		past	participle	
-79	inver'	in+verso	preposition						contraction
+79	inver'	inverso	preposition						contraction
 79	la	il	article	f.	sg.				
 79	Mira	Mira	noun	f.	sg.				proper noun
 80	quando	quando	conjunction						
@@ -620,7 +620,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 84	le	lo	article	f.	pl.				
 84	mie	mio	adjective	f.	pl.				
 84	vene	vena	noun	f.	pl.				
-84	farsi	fare+si	verb					infinitive	reflexive
+84	farsi	fare+si	verb+pronoun					infinitive	reflexive
 84	in	in	preposition						
 84	terra	terra	noun	f.	sg.				
 84	laco	lago	noun	m.	sg.				archaic

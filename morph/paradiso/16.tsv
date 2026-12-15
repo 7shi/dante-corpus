@@ -450,7 +450,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	a	a	preposition						
 63	la	la	article	f.	sg.				
 63	cerca	cerca	noun	f.	sg.				
-64	sariesi	essere+si	verb		sg.	3	future	indicative	enclitic pronoun
+64	sariesi	essere+si	verb+pronoun		sg.	3	future	indicative	enclitic pronoun
 64	Montemurlo	Montemurlo	noun	m.	sg.				
 64	ancor	ancora	adverb						apocope
 64	de'	di+i	preposition+article	m.	pl.				contraction

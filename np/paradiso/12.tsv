@@ -48,6 +48,7 @@ line	start	end	head	text
 19	3	5	5	quelle sempiterne rose
 19	4	5	5	sempiterne rose
 19	5	5	5	rose
+20	1	1	1	+si
 20	3	3	3	noi
 20	4	6	6	le due ghirlande
 20	5	6	6	due ghirlande
@@ -66,6 +67,7 @@ line	start	end	head	text
 24	3	6	3	luce gaudïose e blande
 25	3	3	3	punto
 25	6	7	6	voler quetarsi
+25	7	7	7	+si
 26	3	10	4	li occhi ch'al piacer che i move
 26	3	4	4	li occhi
 26	7	10	7	piacer che i move
@@ -73,6 +75,7 @@ line	start	end	head	text
 26	9	9	9	i
 27	3	3	3	chiudere
 27	5	5	5	levarsi
+27	5	5	5	+si
 28	2	9	2	cor de l'una de le luci nove
 28	2	2	2	cor
 28	4	9	5	l'una de le luci nove

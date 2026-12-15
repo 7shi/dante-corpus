@@ -128,7 +128,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `D8`: 前置詞斜格のレンマ修飾と裸斜格の導出 (`prepositional_oblique_qualification`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **9,400 件** | **無効化時の違反増加**: 8,575 件
+- **種別**: `derivation` | **コーパス実発火数**: **9,400 件** | **無効化時の違反増加**: 8,577 件
 - **形式条件**: `deprel in {obl, obl:agent} -> obl:<prep_lemma> (via case child) or bare obl`
 - **仕様解説**: 斜格項（obl, obl:agent）に前置詞（case 子ノード）がある場合は正規化レンマ付きの obl:<prep> とし、前置詞がない場合は裸の obl とする。
 - **実コーパス発火例（原文自動抽出）**:
@@ -150,7 +150,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `D10`: 動詞接合代名詞（エンクリティック）項の導出 (`fused_enclitic_arguments`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **375 件** | **無効化時の違反増加**: 320 件
+- **種別**: `derivation` | **コーパス実発火数**: **384 件** | **無効化時の違反増加**: 328 件
 - **形式条件**: `verb+pronoun with case in {accusative->obj, dative->iobj, ablative/locative->obl}`
 - **仕様解説**: 動詞に融合した接合代名詞（Rispuosemi, dipartilla, faccel 等）について、case アネックスの格に基づき独立参与者の項（obj, iobj, obl）を導出する（再帰態マーカー reflexive は除外）。
 - **実コーパス発火例（原文自動抽出）**:
@@ -289,7 +289,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `N1`: 等位項・同格・複合固有名詞の主要部正規化 (`coordination_head_collapse`)
 
-- **種別**: `normalization` | **コーパス実発火数**: **367 件** | **無効化時の違反増加**: 5 件
+- **種別**: `normalization` | **コーパス実発火数**: **371 件** | **無効化時の違反増加**: 5 件
 - **形式条件**: `walk {conj, appos, flat, compound} within nominal domain to coordination head`
 - **仕様解説**: 等位接続された名詞項（conj）、同格（appos）、複数語固有名詞（flat）への引用を、節境界を越えない範囲で等位構造の先頭主要部へ正規化する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -354,7 +354,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `V2`: 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート (`nominal_and_adverbial_admissibility`)
 
-- **種別**: `membership` | **コーパス実発火数**: **29,045 件** | **無効化時の違反増加**: 0 件
+- **種別**: `membership` | **コーパス実発火数**: **29,054 件** | **無効化時の違反増加**: 0 件
 - **形式条件**: `arg in NP_heads | pronouns | predicates | adverbial_obl | ARG_DEPRELS`
 - **仕様解説**: すべての非ゼロ項が、Layer 3 名詞句主要部・代名詞・ユニット内述語・副詞的斜格・UD項位置のいずれかとして文法的に認容される位置にあることを検証する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -365,7 +365,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `V3`: 同一述語における同一トークンの二重ロール禁止ゲート (`single_role_per_argument_gate`)
 
-- **種別**: `dual_role` | **コーパス実発火数**: **33,967 件** | **無効化時の違反増加**: 0 件
+- **種別**: `dual_role` | **コーパス実発火数**: **33,975 件** | **無効化時の違反増加**: 0 件
 - **形式条件**: `|roles(pred, arg)| <= 1 unless licensed by V4 multi-slot fused clitic`
 - **仕様解説**: V4 で認可される複数代名詞融合形を除き、1つのトークンが同一述語に対して複数の異なる役割（subj と obj 等）を同時に担う自己矛盾を禁止する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -376,7 +376,7 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 
 #### 規則 `V4`: 複数代名詞融合トークン（二重接語）の複数ロール認可 (`multi_slot_fused_clitic_license`)
 
-- **種別**: `dual_role` | **コーパス実発火数**: **3 件** | **無効化時の違反増加**: 3 件
+- **種別**: `dual_role` | **コーパス実発火数**: **4 件** | **無効化時の違反増加**: 4 件
 - **形式条件**: `pos.count('pronoun') >= 2 with distinct supporting case/ slots (e.g. dative+accusative)`
 - **仕様解説**: 2つの代名詞が融合したトークン（gliel', faccel 等）について、case アネックスの複数スロット（dative+accusative 等）が裏付ける場合に限り同一述語での2ロール充足を認可する。
 - **実コーパス発火例（原文自動抽出）**:
@@ -398,9 +398,9 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 | `D5` | 無項接続詞・空所化残余主要部の述語除外 | `connective_and_orphan_filter` | `derivation` | 1.1 | 6 | 0 | `inferno 29:83.2` | 節主要部位置に置かれた項を持たない接続詞や、動詞省略節（orphan）の非動詞主要部が誤って述語化されるのを防ぐ。 |
 | `D6` | 等位接続された述語の昇格 | `coordinate_predicate_promotion` | `derivation` | 1.1 | 3,036 | 245 | `inferno 1:16.5` | 述語に連なる等位要素（conj）のうち、動詞（第2パスの定形動詞を含む）または独自の項・繋辞を持つ要素を述語として昇格させる。 |
 | `D7` | 中核項および節補部のロール導出 | `core_and_clausal_arguments` | `derivation` | 1.2 | 20,864 | 11,745 | `inferno 1:3.4` | UDの中核項（nsubj/csubj→subj, obj, iobj, attr）および節補部（xcomp, ccomp）を正規ロールへ写像し、節補部の参照先は D3 の繋辞昇格に連動させる。 |
-| `D8` | 前置詞斜格のレンマ修飾と裸斜格の導出 | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,400 | 8,575 | `inferno 1:1.2` | 斜格項（obl, obl:agent）に前置詞（case 子ノード）がある場合は正規化レンマ付きの obl:<prep> とし、前置詞がない場合は裸の obl とする。 |
+| `D8` | 前置詞斜格のレンマ修飾と裸斜格の導出 | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,400 | 8,577 | `inferno 1:1.2` | 斜格項（obl, obl:agent）に前置詞（case 子ノード）がある場合は正規化レンマ付きの obl:<prep> とし、前置詞がない場合は裸の obl とする。 |
 | `D9` | 助動詞・繋辞側に付着した項の回収 | `auxiliary_stranded_arguments` | `derivation` | 1.2 | 14 | 3 | `inferno 16:105.4` | 迂言形の助動詞・繋辞トークンに付着した非主語項（および逆向きに cop 付与された名詞・形容詞補語）を述語本体へ回収する。 |
-| `D10` | 動詞接合代名詞（エンクリティック）項の導出 | `fused_enclitic_arguments` | `derivation` | 1.2 | 375 | 320 | `inferno 1:59.2` | 動詞に融合した接合代名詞（Rispuosemi, dipartilla, faccel 等）について、case アネックスの格に基づき独立参与者の項（obj, iobj, obl）を導出する（再帰態マーカー reflexive は除外）。 |
+| `D10` | 動詞接合代名詞（エンクリティック）項の導出 | `fused_enclitic_arguments` | `derivation` | 1.2 | 384 | 328 | `inferno 1:59.2` | 動詞に融合した接合代名詞（Rispuosemi, dipartilla, faccel 等）について、case アネックスの格に基づき独立参与者の項（obj, iobj, obl）を導出する（再帰態マーカー reflexive は除外）。 |
 | `D11` | 分離接語（expl）における独立参与者の抽出と再帰接語の統一除外 | `expletive_clitic_participants` | `derivation` | 1.2 | 59 | 13 | `inferno 2:40.2` | Layer 4 で expl とされた接語のうち、case アネックスが独立参加者（与格・対格・奪格・処格）と判定したものを項として復元し、純粋な再帰マーカー（reflexive）は一貫して除外する。 |
 | `D12` | 代名詞格アネックスによる直接・間接目的語ロールの確定 | `case_corroborated_clitic_role` | `derivation` | 1.2 | 2 | 2 | `inferno 19:33.4` | 代名詞の obj / iobj について、Layer 4 の依存ラベルと case アネックスの単一格（accusative / dative）が食い違う場合、格アネックスに従ってロールを確定する。 |
 | `D13` | 等位動詞間の主語継承と境界遮断 | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,130 | 1 | `inferno 1:23.1` | 主語を持たない非従属の等位動詞（conj）は上位の等位動詞から顕在主語を継承する。ただし途中に独自主語を持つ兄弟節や従属接続詞（mark）がある場合は継承を遮断する。非人称の si（expl:impers、または Layer 2 で impersonal 指定の expl）を持つ等位動詞は継承しない。 |
@@ -411,11 +411,11 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 | `S2` | 非定形述語のコントロール・繰り上げ主語解決 | `non_finite_control_resolution` | `subject_authority` | 2.1 | 582 | 1,355 | `inferno 1:26.6` | 局所主語を持たない不定詞・ジェルンディオ・分詞について、主節側のコントロール連鎖（主語・目的語・斜格・接合代名詞）から主語を解決する。 |
 | `S3` | 連体分詞・縮約関係節の被修飾名詞主語解決 | `adnominal_participle_subject` | `subject_authority` | 2.1 | 155 | 188 | `inferno 1:17.1` | 名詞を修飾する分詞節・関係節（acl, acl:relcl）において、被修飾主要部名詞（または同一指標の関係代名詞）を主語として解決する。 |
 | `S4` | 人称・数不一致による等位継承主語の棄却と再解決 | `coordinate_agreement_override` | `subject_authority` | 2.1 | 98 | 160 | `inferno 6:54.8` | 等位継承された主語（D13）が対象動詞または供給元動詞と人称・数で矛盾する場合、誤った継承主語を棄却してゼロ主語（∅）またはコントロール主語へ切り替える。 |
-| `N1` | 等位項・同格・複合固有名詞の主要部正規化 | `coordination_head_collapse` | `normalization` | 2.2 | 367 | 5 | `inferno 1:86.4` | 等位接続された名詞項（conj）、同格（appos）、複数語固有名詞（flat）への引用を、節境界を越えない範囲で等位構造の先頭主要部へ正規化する。 |
+| `N1` | 等位項・同格・複合固有名詞の主要部正規化 | `coordination_head_collapse` | `normalization` | 2.2 | 371 | 5 | `inferno 1:86.4` | 等位接続された名詞項（conj）、同格（appos）、複数語固有名詞（flat）への引用を、節境界を越えない範囲で等位構造の先頭主要部へ正規化する。 |
 | `N2` | Layer 3 名詞句主要部と Layer 4 依存付着点の等価正規化 | `np_head_equivalence` | `normalization` | 2.2 | 4 | 4 | `purgatorio 30:25.5` | 同一の名詞句スパン内で Layer 3 の句主要部（head）と Layer 4 の依存付着トークンが異なる場合、同一項への引用として正規化する。 |
 | `N3` | 複合前置詞スタック（fixed 連鎖）の正規化 | `multiword_preposition_stack` | `normalization` | 2.2 | 156 | 0 | `inferno 4:7.4` | fixed 関係で結ばれた複合前置詞（dinanzi a, in su, dietro a 等）を束ね、支配される名詞主要部と先頭前置詞レンマへ正規化する。 |
 | `N4` | 冠詞融合・古語前置詞レンマの標準形正規化 | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,417 | 0 | `inferno 1:1.1` | 冠詞融合形（nel→in, del→di, pel→per）や詩的異表記（sanza→senza, inver'→verso, fra→tra）を統一された標準 obl:<prep> ロール名へ正規化する。 |
 | `V1` | トークン座標・語形一致・節補部参照先のハード整合性検証 | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,839 | 0 | `inferno 1:2.2` | ユニット内のトークン範囲、表層語形の一致、ゼロ番地 (0,0) の主語限定、自己参照の接合代名詞動詞への限定、および ccomp/xcomp 参照先の述語実在性を厳格に検証する。 |
-| `V2` | 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 29,045 | 0 | `inferno 1:1.2` | すべての非ゼロ項が、Layer 3 名詞句主要部・代名詞・ユニット内述語・副詞的斜格・UD項位置のいずれかとして文法的に認容される位置にあることを検証する。 |
-| `V3` | 同一述語における同一トークンの二重ロール禁止ゲート | `single_role_per_argument_gate` | `dual_role` | 3.1 | 33,967 | 0 | `inferno 1:1.2` | V4 で認可される複数代名詞融合形を除き、1つのトークンが同一述語に対して複数の異なる役割（subj と obj 等）を同時に担う自己矛盾を禁止する。 |
-| `V4` | 複数代名詞融合トークン（二重接語）の複数ロール認可 | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 3 | 3 | `inferno 16:111.1` | 2つの代名詞が融合したトークン（gliel', faccel 等）について、case アネックスの複数スロット（dative+accusative 等）が裏付ける場合に限り同一述語での2ロール充足を認可する。 |
+| `V2` | 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 29,054 | 0 | `inferno 1:1.2` | すべての非ゼロ項が、Layer 3 名詞句主要部・代名詞・ユニット内述語・副詞的斜格・UD項位置のいずれかとして文法的に認容される位置にあることを検証する。 |
+| `V3` | 同一述語における同一トークンの二重ロール禁止ゲート | `single_role_per_argument_gate` | `dual_role` | 3.1 | 33,975 | 0 | `inferno 1:1.2` | V4 で認可される複数代名詞融合形を除き、1つのトークンが同一述語に対して複数の異なる役割（subj と obj 等）を同時に担う自己矛盾を禁止する。 |
+| `V4` | 複数代名詞融合トークン（二重接語）の複数ロール認可 | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 4 | 4 | `inferno 16:111.1` | 2つの代名詞が融合したトークン（gliel', faccel 等）について、case アネックスの複数スロット（dative+accusative 等）が裏付ける場合に限り同一述語での2ロール充足を認可する。 |

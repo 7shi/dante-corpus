@@ -880,7 +880,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 124	Ed	e	conjunction						euphonic
 124	elli	egli	pronoun	m.	sg.	3			archaic
 124	allor	allora	adverb						apocope
-124	battendosi	battere+si	verb					gerund	reflexive
+124	battendosi	battere+si	verb+pronoun					gerund	reflexive
 124	la	il	article	f.	sg.				
 124	zucca	zucca	noun	f.	sg.				
 125	Qua	qua	adverb						

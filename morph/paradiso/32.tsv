@@ -507,7 +507,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 75	nel	in+il	preposition+article	m.	sg.				contraction
 75	primiero	primiero	adjective	m.	sg.				archaic
 75	acume	acume	noun	m.	sg.				
-76	Bastavasi	bastare+si	verb		sg.	3	imperfect	indicative	enclitic
+76	Bastavasi	bastare+si	verb+pronoun		sg.	3	imperfect	indicative	enclitic
 76	ne'	in+i	preposition+article	m.	pl.				contraction
 76	secoli	secolo	noun	m.	pl.				
 76	recenti	recente	adjective	m.	pl.				

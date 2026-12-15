@@ -217,7 +217,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 32	l'	lo	article	m.	sg.				elision
 32	opposito	opposto	adjective	m.	sg.				
 32	punto	punto	noun	m.	sg.				
-33	gridandosi	gridare+si	verb					gerund	reflexive
+33	gridandosi	gridare+si	verb+pronoun					gerund	reflexive
 33	anche	anche	adverb						
 33	loro	loro	pronoun		pl.				
 33	ontoso	ontoso	adjective	m.	sg.				

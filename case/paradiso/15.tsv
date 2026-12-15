@@ -81,7 +81,9 @@ line	token	word	case
 87	2	mi	accusative
 88	5	che	ablative
 88	6	io	nominative
+88	7	compiacemmi	reflexive
 89	3	io	nominative
+90	4	femmi	dative
 91	2	mi	dative
 91	4	Quel	nominative
 91	6	cui	ablative

@@ -15,6 +15,7 @@ line	token	word	case
 11	7	cominciarsi	reflexive
 12	3	Colui	nominative
 13	3	me	ablative
+13	6	farsi	reflexive
 14	2	si	reflexive
 16	2	tu	vocative
 16	3	che	nominative
@@ -36,6 +37,8 @@ line	token	word	case
 29	7	questa	ablative
 30	2	qual	nominative
 30	3	mi	accusative
+31	6	farsi	reflexive
+32	4	basciarsi	reflexive
 32	5	una	ablative
 32	7	una	ablative
 35	1	s'	reflexive

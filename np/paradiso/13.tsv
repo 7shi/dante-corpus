@@ -45,6 +45,7 @@ line	start	end	head	text
 16	8	10	9	li raggi suoi
 16	9	10	9	raggi suoi
 17	2	2	2	amendue
+17	3	3	3	+si
 17	5	5	5	maniera
 18	2	3	3	l'uno
 18	6	6	6	primo
@@ -130,6 +131,7 @@ line	start	end	head	text
 50	7	9	9	'l mio dire
 51	2	3	3	vero farsi
 51	2	2	2	vero
+51	3	3	3	+si
 51	5	5	5	centro
 51	7	7	7	tondo
 52	1	9	6	Ciò che non more e ciò che può morire

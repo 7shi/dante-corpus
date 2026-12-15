@@ -130,8 +130,10 @@ line	start	end	head	text
 47	6	7	7	lor possa
 48	3	3	3	lor
 48	6	7	7	il muso
+49	1	1	1	+si
 49	5	5	5	ella
 50	5	5	5	can
+50	6	6	6	+si
 50	7	7	7	lupi
 51	1	5	5	la maladetta e sventurata fossa
 51	5	5	5	fossa

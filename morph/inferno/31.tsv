@@ -275,7 +275,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 39	e	e	conjunction						
 39	cresciemi	crescere+mi	verb+pronoun		sg.	3	imperfect	indicative	enclitic
 39	paura	paura	noun	f.	sg.				
-40	però	perché	conjunction						
+40	però	perciò	conjunction						
 40	che	che	conjunction						
 40	come	come	conjunction						
 40	su	su	preposition						
@@ -512,7 +512,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 72	passïon	passione	noun	f.	sg.				apocope
 72	ti	ti	pronoun		sg.	2			
 72	tocca	toccare	verb		sg.	3	present	indicative	
-73	Cércati	cercare+ti	verb		sg.	2	present	imperative	reflexive
+73	Cércati	cercare+ti	verb+pronoun		sg.	2	present	imperative	reflexive
 73	al	a+il	preposition+article	m.	sg.				contraction
 73	collo	collo	noun	m.	sg.				
 73	e	e	conjunction						

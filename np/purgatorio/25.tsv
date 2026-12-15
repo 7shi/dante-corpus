@@ -214,6 +214,7 @@ line	start	end	head	text
 83	2	2	2	intelligenza
 83	4	4	4	volontade
 84	2	2	2	atto
+85	2	2	2	+si
 85	4	5	4	sé stessa
 86	3	7	4	l'una de le rive
 86	6	7	7	le rive
@@ -305,6 +306,7 @@ line	start	end	head	text
 127	2	8	3	il fine ch'a quell' inno fassi
 127	2	3	3	il fine
 127	6	7	7	quell' inno
+127	8	8	8	+si
 128	3	3	3	Virum
 129	3	4	4	l'inno
 129	5	5	5	bassi

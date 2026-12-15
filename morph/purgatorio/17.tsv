@@ -1,5 +1,5 @@
 line	word	lemma	pos	gender	number	person	tense	mood	note
-1	Ricorditi	ricordare+si	verb		sg.	2	present	imperative	reflexive
+1	Ricorditi	ricordare+ti	verb+pronoun		sg.	2	present	imperative	reflexive
 1	lettor	lettore	noun	m.	sg.				apocope
 1	se	se	conjunction						
 1	mai	mai	adverb						

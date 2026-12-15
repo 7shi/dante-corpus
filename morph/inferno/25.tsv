@@ -530,7 +530,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 72	eran	essere	verb		pl.	3	imperfect	indicative	apocope
 72	due	due	numeral		pl.				
 72	perduti	perdere	noun	m.	pl.				
-73	Fersi	fare+si	verb		pl.	3	remote past	indicative	reflexive
+73	Fersi	fare+si	verb+pronoun		pl.	3	remote past	indicative	reflexive
 73	le	il	article	f.	pl.				
 73	braccia	braccio	noun	f.	pl.				
 73	due	due	numeral		pl.				

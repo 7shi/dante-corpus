@@ -230,6 +230,7 @@ line	token	word	role	arg_line	arg_token
 90	3	rispondendo		0	0
 90	4	femmi	subj	0	0
 90	4	femmi	obj	90	2
+90	4	femmi	iobj	90	4
 91	3	disse	subj	0	0
 91	3	disse	iobj	91	2
 91	3	disse	ccomp	94	3

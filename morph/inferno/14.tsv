@@ -738,7 +738,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 104	volte	volto	adjective	f.	pl.				
 104	le	lo	article	f.	pl.				
 104	spalle	spalla	noun	f.	pl.				
-104	inver'	in+verso	preposition						contraction
+104	inver'	inverso	preposition						contraction
 104	Dammiata	Dammiata	proper noun	f.	sg.				
 105	e	e	conjunction						
 105	Roma	Roma	proper noun	f.	sg.				
@@ -1003,7 +1003,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 139	è	essere	verb		sg.	3	present	indicative	
 139	tempo	tempo	noun	m.	sg.				
 139	da	da	preposition						
-139	scostarsi	scostare+si	verb					infinitive	reflexive
+139	scostarsi	scostare+si	verb+pronoun					infinitive	reflexive
 140	dal	da+il	preposition+article	m.	sg.				contraction
 140	bosco	bosco	noun	m.	sg.				
 140	fa	fare	verb		sg.	2	present	imperative	

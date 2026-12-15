@@ -221,7 +221,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 31	odi	udire	verb		sg.	2	present	indicative	
 31	e	e	conjunction						
 31	credi	credere	verb		sg.	2	present	indicative	
-32	ché	per+che	conjunction						contraction
+32	ché	perché	conjunction						contraction
 32	la	il	article	f.	sg.				
 32	verace	verace	adjective	f.	sg.				
 32	luce	luce	noun	f.	sg.				

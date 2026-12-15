@@ -128,7 +128,7 @@ Mapping UD core/clausal/oblique dependents onto canonical roles and recovering d
 
 #### Rule `D8`: `prepositional_oblique_qualification`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **9,400** occurrences | **Removal Impact**: 8,575 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **9,400** occurrences | **Removal Impact**: 8,577 violations
 - **Formal Condition**: `deprel in {obl, obl:agent} -> obl:<prep_lemma> (via case child) or bare obl`
 - **Specification**: Oblique dependents (`obl`, `obl:agent`) carry `obl:<prep>` qualified by their governing preposition lemma, or bare `obl` when preposition-less.
 - **Verified Corpus Examples**:
@@ -150,7 +150,7 @@ Mapping UD core/clausal/oblique dependents onto canonical roles and recovering d
 
 #### Rule `D10`: `fused_enclitic_arguments`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **375** occurrences | **Removal Impact**: 320 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **384** occurrences | **Removal Impact**: 328 violations
 - **Formal Condition**: `verb+pronoun with case in {accusative->obj, dative->iobj, ablative/locative->obl}`
 - **Specification**: Distinct-participant enclitic pronouns fused onto a verb (`Rispuosemi`, `dipartilla`, `faccel`) are derived as self-positioned arguments from the `case/` annex, excluding `reflexive` voice markers.
 - **Verified Corpus Examples**:
@@ -289,7 +289,7 @@ Harmonizing citations across coordinate nominals, Layer-3 NP heads, multi-word `
 
 #### Rule `N1`: `coordination_head_collapse`
 
-- **Category**: `normalization` | **Corpus Firing Count**: **367** occurrences | **Removal Impact**: 5 violations
+- **Category**: `normalization` | **Corpus Firing Count**: **371** occurrences | **Removal Impact**: 5 violations
 - **Formal Condition**: `walk {conj, appos, flat, compound} within nominal domain to coordination head`
 - **Specification**: Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains.
 - **Verified Corpus Examples**:
@@ -354,7 +354,7 @@ Enforcing token bounds, clausal predicate targets, nominal/adverbial slot admiss
 
 #### Rule `V2`: `nominal_and_adverbial_admissibility`
 
-- **Category**: `membership` | **Corpus Firing Count**: **29,045** occurrences | **Removal Impact**: 0 violations
+- **Category**: `membership` | **Corpus Firing Count**: **29,054** occurrences | **Removal Impact**: 0 violations
 - **Formal Condition**: `arg in NP_heads | pronouns | predicates | adverbial_obl | ARG_DEPRELS`
 - **Specification**: Every non-null core or oblique argument must head a Layer-3 NP, be a pronoun/relativizer, be an in-unit predicate, or occupy a licensed adverbial/UD argument position.
 - **Verified Corpus Examples**:
@@ -365,7 +365,7 @@ Enforcing token bounds, clausal predicate targets, nominal/adverbial slot admiss
 
 #### Rule `V3`: `single_role_per_argument_gate`
 
-- **Category**: `dual_role` | **Corpus Firing Count**: **33,967** occurrences | **Removal Impact**: 0 violations
+- **Category**: `dual_role` | **Corpus Firing Count**: **33,975** occurrences | **Removal Impact**: 0 violations
 - **Formal Condition**: `|roles(pred, arg)| <= 1 unless licensed by V4 multi-slot fused clitic`
 - **Specification**: Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`.
 - **Verified Corpus Examples**:
@@ -376,7 +376,7 @@ Enforcing token bounds, clausal predicate targets, nominal/adverbial slot admiss
 
 #### Rule `V4`: `multi_slot_fused_clitic_license`
 
-- **Category**: `dual_role` | **Corpus Firing Count**: **3** occurrences | **Removal Impact**: 3 violations
+- **Category**: `dual_role` | **Corpus Firing Count**: **4** occurrences | **Removal Impact**: 4 violations
 - **Formal Condition**: `pos.count('pronoun') >= 2 with distinct supporting case/ slots (e.g. dative+accusative)`
 - **Specification**: Tokens fusing two distinct-participant pronouns (`gliel'`, `faccel`, `dammelo`) corroborated by multi-slot `case/` values legitimately fill two argument roles on one predicate.
 - **Verified Corpus Examples**:
@@ -398,9 +398,9 @@ Enforcing token bounds, clausal predicate targets, nominal/adverbial slot admiss
 | `D5` | `connective_and_orphan_filter` | `derivation` | 1.1 | 6 | 0 | `inferno 29:83.2` | Argument-less conjunctions attached in clause-head slots and non-verbal heads of gapped `orphan` clauses are excluded from false predicate promotion. |
 | `D6` | `coordinate_predicate_promotion` | `derivation` | 1.1 | 3,036 | 245 | `inferno 1:16.5` | Coordinate `conj` dependents resolving to a clause predicate are promoted when verbal (including pass-2 finite verb conjuncts) or when governing arguments/auxiliaries. |
 | `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 20,864 | 11,745 | `inferno 1:3.4` | Direct UD core and clausal dependents map onto canonical skeleton roles, redirecting clausal targets through `D3` copula promotion. |
-| `D8` | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,400 | 8,575 | `inferno 1:1.2` | Oblique dependents (`obl`, `obl:agent`) carry `obl:<prep>` qualified by their governing preposition lemma, or bare `obl` when preposition-less. |
+| `D8` | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,400 | 8,577 | `inferno 1:1.2` | Oblique dependents (`obl`, `obl:agent`) carry `obl:<prep>` qualified by their governing preposition lemma, or bare `obl` when preposition-less. |
 | `D9` | `auxiliary_stranded_arguments` | `derivation` | 1.2 | 14 | 3 | `inferno 16:105.4` | Arguments attached to an auxiliary/copula token in periphrasis (and inverted non-verbal `cop` complements) are collected onto the governing predicate. |
-| `D10` | `fused_enclitic_arguments` | `derivation` | 1.2 | 375 | 320 | `inferno 1:59.2` | Distinct-participant enclitic pronouns fused onto a verb (`Rispuosemi`, `dipartilla`, `faccel`) are derived as self-positioned arguments from the `case/` annex, excluding `reflexive` voice markers. |
+| `D10` | `fused_enclitic_arguments` | `derivation` | 1.2 | 384 | 328 | `inferno 1:59.2` | Distinct-participant enclitic pronouns fused onto a verb (`Rispuosemi`, `dipartilla`, `faccel`) are derived as self-positioned arguments from the `case/` annex, excluding `reflexive` voice markers. |
 | `D11` | `expletive_clitic_participants` | `derivation` | 1.2 | 59 | 13 | `inferno 2:40.2` | Separate `expl`-tagged clitics that `case/` identifies as distinct participants (`sen`, ethical dative `mi`, locative `ci`/`vi`) become arguments, while inherent `reflexive` clitics (`mi ritrovai`) are excluded. |
 | `D12` | `case_corroborated_clitic_role` | `derivation` | 1.2 | 2 | 2 | `inferno 19:33.4` | Single-slot pronoun arguments attached as `obj` or `iobj` take their definitive `obj`/`iobj` role from `case/` when Layer 4's accusative/dative label disagrees. |
 | `D13` | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,130 | 1 | `inferno 1:23.1` | An unsubordinated verbal `conj` predicate without its own subject inherits the nearest `conj`-ancestor's overt subject, stopping at any intervening subject-bearing sibling or subordinated clause. A conjunct with an impersonal `si` (`expl:impers`, or `expl` flagged `impersonal` in Layer 2) inherits nothing. |
@@ -411,11 +411,11 @@ Enforcing token bounds, clausal predicate targets, nominal/adverbial slot admiss
 | `S2` | `non_finite_control_resolution` | `subject_authority` | 2.1 | 582 | 1,355 | `inferno 1:26.6` | Non-finite predicates (infinitives, gerunds, participles) lacking a local `nsubj` resolve their subject along the governing control/raising chain (including fused-clitic controllers). |
 | `S3` | `adnominal_participle_subject` | `subject_authority` | 2.1 | 155 | 188 | `inferno 1:17.1` | Adnominal participles and reduced relative predicates (`acl`, `acl:relcl`) resolve their subject to the modified head nominal or its co-indexed relative pronoun. |
 | `S4` | `coordinate_agreement_override` | `subject_authority` | 2.1 | 98 | 160 | `inferno 6:54.8` | When a coordinate inherited subject (`D13`) clashes in person or number with the target verb or donor verb, the clashing subject is dropped in favor of `∅` or control resolution. |
-| `N1` | `coordination_head_collapse` | `normalization` | 2.2 | 367 | 5 | `inferno 1:86.4` | Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains. |
+| `N1` | `coordination_head_collapse` | `normalization` | 2.2 | 371 | 5 | `inferno 1:86.4` | Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains. |
 | `N2` | `np_head_equivalence` | `normalization` | 2.2 | 4 | 4 | `purgatorio 30:25.5` | When Layer 4's dependency edge and Layer 3's `NPSpan.head` land on different tokens of the same noun phrase, citations normalize onto a single canonical head. |
 | `N3` | `multiword_preposition_stack` | `normalization` | 2.2 | 156 | 0 | `inferno 4:7.4` | Complex multi-word prepositions connected via `fixed` edges resolve through the preposition stack to the governing nominal argument and primary preposition lemma. |
 | `N4` | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,417 | 0 | `inferno 1:1.1` | Articulated contractions and archaic poetic preposition spellings normalize onto a closed canonical `obl:<prep>` lemma vocabulary. |
 | `V1` | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,839 | 0 | `inferno 1:2.2` | Hard structural gate verifying token coordinates, surface word anchors, `(0, 0)` sentinel placement, fused-verb-only self-citation, and clausal target existence. |
-| `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 29,045 | 0 | `inferno 1:1.2` | Every non-null core or oblique argument must head a Layer-3 NP, be a pronoun/relativizer, be an in-unit predicate, or occupy a licensed adverbial/UD argument position. |
-| `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 33,967 | 0 | `inferno 1:1.2` | Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`. |
-| `V4` | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 3 | 3 | `inferno 16:111.1` | Tokens fusing two distinct-participant pronouns (`gliel'`, `faccel`, `dammelo`) corroborated by multi-slot `case/` values legitimately fill two argument roles on one predicate. |
+| `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 29,054 | 0 | `inferno 1:1.2` | Every non-null core or oblique argument must head a Layer-3 NP, be a pronoun/relativizer, be an in-unit predicate, or occupy a licensed adverbial/UD argument position. |
+| `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 33,975 | 0 | `inferno 1:1.2` | Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`. |
+| `V4` | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 4 | 4 | `inferno 16:111.1` | Tokens fusing two distinct-participant pronouns (`gliel'`, `faccel`, `dammelo`) corroborated by multi-slot `case/` values legitimately fill two argument roles on one predicate. |

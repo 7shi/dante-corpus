@@ -64,7 +64,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 9	prenderò	prendere	verb		sg.	1	future	indicative	
 9	'l	il	article	m.	sg.				elision
 9	cappello	cappello	noun	m.	sg.				
-10	però	perché	conjunction						
+10	però	perciò	conjunction						
 10	che	che	conjunction						
 10	ne	in	preposition						archaic
 10	la	la	article	f.	sg.				
@@ -783,7 +783,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	loro	loro	adjective		pl.				
 108	ardente	ardente	adjective	m.	sg.				
 108	amore	amore	noun	m.	sg.				
-109	Misesi	mettere+si	verb		sg.	3	remote past	indicative	reflexive
+109	Misesi	mettere+si	verb+pronoun		sg.	3	remote past	indicative	reflexive
 109	lì	lì	adverb						
 109	nel	in+il	preposition+article	m.	sg.				contraction
 109	canto	canto	noun	m.	sg.				

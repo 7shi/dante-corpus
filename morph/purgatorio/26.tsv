@@ -91,7 +91,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 13	me	me	pronoun		sg.	1			
 13	quanto	quanto	adverb						
 13	potëan	potere	verb		pl.	3	imperfect	indicative	archaic
-13	farsi	fare+si	verb					infinitive	reflexive
+13	farsi	fare+si	verb+pronoun					infinitive	reflexive
 14	certi	certo	adjective	m.	pl.				
 14	si	si	pronoun						reflexive
 14	fero	fare	verb		pl.	3	remote past	indicative	archaic
@@ -226,12 +226,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 31	d'	di	preposition						elision
 31	ogne	ogni	adjective		sg.				archaic
 31	parte	parte	noun	f.	sg.				
-31	farsi	fare+si	verb					infinitive	reflexive
+31	farsi	fare+si	verb+pronoun					infinitive	reflexive
 31	presta	presto	adjective	f.	sg.				
 32	ciascun'	ciascuno	adjective	f.	sg.				elision
 32	ombra	ombra	noun	f.	sg.				
 32	e	e	conjunction						
-32	basciarsi	baciare+si	verb					infinitive	reflexive
+32	basciarsi	baciare+si	verb+pronoun					infinitive	reflexive
 32	una	uno	pronoun	f.	sg.				
 32	con	con	preposition						
 32	una	uno	pronoun	f.	sg.				
@@ -313,7 +313,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 44	parte	parte	noun	f.	sg.				
 44	e	e	conjunction						
 44	parte	parte	noun	f.	sg.				
-44	inver'	in+verso	preposition						contraction
+44	inver'	inverso	preposition						contraction
 44	l'	le	article	f.	pl.				elision
 44	arene	arena	noun	f.	pl.				
 45	queste	questo	pronoun	f.	pl.				

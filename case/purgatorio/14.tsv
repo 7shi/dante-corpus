@@ -52,7 +52,9 @@ line	token	word	case
 42	5	li	accusative
 47	6	lor	genitive
 48	3	lor	ablative
+49	1	Vassi	reflexive
 49	5	ella	nominative
+50	6	farsi	reflexive
 54	5	che	nominative
 54	6	le	accusative
 55	6	altri	nominative

@@ -97,7 +97,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 15	fossero	essere	verb		pl.	3	imperfect	subjunctive	
 15	augelli	augello	noun	m.	pl.				
 15	e	e	conjunction						
-15	cambiassersi	cambiare+si	verb		pl.	3	imperfect	subjunctive	contraction
+15	cambiassersi	cambiare+si	verb+pronoun		pl.	3	imperfect	subjunctive	contraction
 15	penne	penna	noun	f.	pl.				
 16	La	lo	article	f.	sg.				
 16	provedenza	provvidenza	noun	f.	sg.				archaic

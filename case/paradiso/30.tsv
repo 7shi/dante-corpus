@@ -70,6 +70,7 @@ line	token	word	case
 82	4	che	nominative
 83	7	si	reflexive
 85	3	io	nominative
+86	5	chinandomi	reflexive
 87	1	che	nominative
 87	2	si	reflexive
 87	6	s'	reflexive
@@ -91,8 +92,10 @@ line	token	word	case
 102	1	che	nominative
 102	4	lui	ablative
 103	2	si	reflexive
+106	1	Fassi	reflexive
 108	1	che	nominative
 110	1	si	reflexive
+110	5	vedersi	reflexive
 114	1	quanto	nominative
 114	3	noi	ablative
 115	7	sé	ablative

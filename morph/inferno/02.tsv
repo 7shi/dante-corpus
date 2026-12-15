@@ -356,7 +356,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 49	ti	ti	pronoun		sg.	2			reflexive
 49	solve	solvere	verb		sg.	2	present	subjunctive	
 50	dirotti	dire	verb		sg.	1	future	indicative	archaic
-50	perch'	per+ché	conjunction						elision
+50	perch'	perché	conjunction						elision
 50	io	io	pronoun		sg.	1			
 50	venni	venire	verb		sg.	1	remote past	indicative	
 50	e	e	conjunction						

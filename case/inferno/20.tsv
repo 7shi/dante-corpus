@@ -31,6 +31,7 @@ line	token	word	case
 36	5	ciascheduno	nominative
 37	2	c'	locative
 40	3	che	nominative
+42	1	cangiandosi	reflexive
 43	5	li	dative
 46	3	quel	nominative
 46	4	ch'	nominative
@@ -58,6 +59,7 @@ line	token	word	case
 73	5	quanto	nominative
 74	1	ciò	nominative
 74	2	che	nominative
+75	2	fassi	reflexive
 77	6	si	reflexive
 79	6	el	nominative
 80	4	si	reflexive

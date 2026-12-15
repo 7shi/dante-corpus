@@ -56,7 +56,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 9	dimostran	dimostrare	verb		pl.	3	present	indicative	apocope
 9	l'	le	article	f.	pl.				elision
 9	Orse	orsa	noun	f.	pl.				
-10	Voialtri	voi+altro	pronoun	m.	pl.	2			contraction
+10	Voialtri	voialtri	pronoun	m.	pl.	2			contraction
 10	pochi	poco	adjective	m.	pl.				
 10	che	che	pronoun						relative
 10	drizzaste	drizzare	verb		pl.	2	remote past	indicative	
@@ -71,7 +71,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 11	angeli	angelo	noun	m.	pl.				
 11	del	di+il	preposition+article	m.	sg.				contraction
 11	quale	quale	pronoun	m.	sg.				relative
-12	vivesi	vivere+si	verb		sg.	3	present	indicative	enclitic
+12	vivesi	vivere+si	verb+pronoun		sg.	3	present	indicative	enclitic
 12	qui	qui	adverb						
 12	ma	ma	conjunction						
 12	non	non	adverb						

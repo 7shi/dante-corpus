@@ -1,5 +1,6 @@
 line	token	word	case
 3	3	horum	genitive
+4	2	volgendosi	reflexive
 5	4	me	ablative
 6	6	s'	reflexive
 7	2	essa	nominative
@@ -17,6 +18,7 @@ line	token	word	case
 15	1	mi	accusative
 15	6	ch'	nominative
 16	3	me	accusative
+17	3	raggiandomi	accusative
 21	3	t'	accusative
 22	2	io	nominative
 22	3	ti	dative
@@ -96,6 +98,7 @@ line	token	word	case
 116	7	rilevarsi	reflexive
 117	3	elli	nominative
 117	7	sé	ablative
+120	5	incarnarsi	reflexive
 121	3	empierti	accusative
 122	3	dichiararti	dative
 123	2	tu	nominative

@@ -748,7 +748,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	trista	tristo	adjective	f.	sg.				
 111	come	come	conjunction						
 111	fue	essere	verb		sg.	3	remote past	indicative	archaic
-112	Védeisi	vedere+si	verb		sg.	3	present	indicative	reflexive
+112	Védeisi	vedere+vi+si	verb+pronoun+pronoun		sg.	3	present	indicative	reflexive
 112	quella	quello	pronoun	f.	sg.				
 112	che	che	pronoun						
 112	mostrò	mostrare	verb		sg.	3	remote past	indicative	
@@ -766,7 +766,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 114	suore	suora	noun	f.	pl.				
 114	sue	suo	adjective	f.	pl.				
 114	Deïdamia	Deidamia	proper noun	f.	sg.				
-115	Tacevansi	tacere+si	verb		pl.	3	imperfect	indicative	enclitic pronoun
+115	Tacevansi	tacere+si	verb+pronoun		pl.	3	imperfect	indicative	enclitic pronoun
 115	ambedue	ambedue	adjective	m.	pl.				
 115	già	già	adverb						
 115	li	lo	article	m.	pl.				archaic

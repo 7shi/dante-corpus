@@ -1,4 +1,5 @@
 line	token	word	case
+2	2	disbramarsi	reflexive
 3	5	m'	dative
 4	2	essi	nominative
 6	2	sé	reflexive
@@ -9,6 +10,9 @@ line	token	word	case
 10	4	ch'	nominative
 12	6	mi	accusative
 15	5	mi	reflexive
+17	5	tornarsi	reflexive
+19	6	salvarsi	reflexive
+20	1	volgesi	reflexive
 20	4	sé	reflexive
 21	6	sé	ablative
 21	7	mutarsi	reflexive
@@ -102,6 +106,7 @@ line	token	word	case
 150	1	m'	dative
 151	5	li	dative
 152	5	lei	ablative
+153	2	basciavansi	reflexive
 155	2	me	dative
 156	1	la	accusative
 158	5	trassel	accusative

@@ -8,7 +8,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 1	e	e	conjunction						
 1	attenti	attento	adjective	m.	pl.				
 2	a	a	preposition						
-2	disbramarsi	disbramare+si	verb					infinitive	reflexive
+2	disbramarsi	disbramare+si	verb+pronoun					infinitive	reflexive
 2	la	lo	article	f.	sg.				
 2	decenne	decenne	adjective	f.	sg.				
 2	sete	sete	noun	f.	sg.				
@@ -119,7 +119,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 17	glorïoso	glorioso	adjective	m.	sg.				archaic
 17	essercito	esercito	noun	m.	sg.				archaic
 17	e	e	conjunction						
-17	tornarsi	tornare+si	verb					infinitive	reflexive
+17	tornarsi	tornare+si	verb+pronoun					infinitive	reflexive
 18	col	con+il	preposition+article	m.	sg.				contraction
 18	sole	sole	noun	m.	sg.				
 18	e	e	conjunction						
@@ -134,8 +134,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 19	li	lo	article	m.	pl.				archaic
 19	scudi	scudo	noun	m.	pl.				
 19	per	per	preposition						
-19	salvarsi	salvare+si	verb					infinitive	reflexive
-20	volgesi	volgere+si	verb		sg.	3	present	indicative	enclitic
+19	salvarsi	salvare+si	verb+pronoun					infinitive	reflexive
+20	volgesi	volgere+si	verb+pronoun		sg.	3	present	indicative	enclitic
 20	schiera	schiera	noun	f.	sg.				
 20	e	e	conjunction						
 20	sé	sé	pronoun		sg.	3			reflexive
@@ -903,7 +903,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	del	di+il	preposition+article	m.	sg.				contraction
 128	cielo	cielo	noun	m.	sg.				
 128	e	e	conjunction						
-128	cotal	cotal	adjective		sg.				archaic
+128	cotal	cotale	adjective		sg.				archaic
 128	disse	dire	verb		sg.	3	remote past	indicative	
 129	O	o	interjection						
 129	navicella	navicella	noun	f.	sg.				
@@ -1077,7 +1077,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 152	un	uno	article	m.	sg.				indefinite
 152	gigante	gigante	noun	m.	sg.				
 153	e	e	conjunction						
-153	basciavansi	baciare+si	verb		pl.	3	imperfect	indicative	archaic, contraction
+153	basciavansi	baciare+si	verb+pronoun		pl.	3	imperfect	indicative	archaic, contraction
 153	insieme	insieme	adverb						
 153	alcuna	alcuno	adjective	f.	sg.				
 153	volta	volta	noun	f.	sg.				

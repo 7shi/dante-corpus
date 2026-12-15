@@ -1069,7 +1069,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 153	andar	andare	noun	m.	sg.				apocope
 153	più	più	adverb						
 153	interdetto	interdetto	adjective	m.	sg.				
-154	fermandosi	fermare+si	verb					gerund	reflexive
+154	fermandosi	fermare+si	verb+pronoun					gerund	reflexive
 154	ivi	ivi	adverb						
 154	con	con	preposition						
 154	le	il	article	f.	pl.				

@@ -76,4 +76,5 @@ The in-place `pos`/`mood`/`tense` canonicalization of `morph/` ([`../morph/CORRE
 | *Purg.* 7:92 `negletto` | `+obj=(92,4)` `ciò` (*d'aver negletto ciò*, `avere`-aux participle, now `verb`) |
 | *Inf.* 28:122 `pesol`, *Inf.* 32:100 `dischiomi` | `−obj` self-citation (no longer `verb+pronoun`) |
 | *Purg.* 27:108 `vedere`, `ovrare` | `−subj=∅`, `−obj=(108,2)`/`(108,6)`: `lo`/`l'` became articles ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 9), so the nominalized infinitives are no longer predicates; they remain the subjects of `appaga` |
+| *Inf.* 15:12 `félli`, *Par.* 7:17 `raggiandomi`, *Par.* 23:96 `cinsela`; *Par.* 15:90, 24:56 `femmi`; *Par.* 23:51 `ridurlasi`; *Purg.* 4:9 `vassene`, *Purg.* 22:112 `Védeisi` | `+obj`; `+iobj`; `+obj`+`iobj`; `+obl` self-citations (`D10`): the tokens became `verb+pronoun` ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 10) |
 

@@ -104,6 +104,7 @@ line	start	end	head	text
 40	3	3	3	nome
 40	5	7	7	l'alto Macabeo
 40	7	7	7	Macabeo
+41	2	2	2	+si
 41	3	4	4	un altro
 41	4	4	4	altro
 42	2	2	2	letizia
@@ -222,10 +223,12 @@ line	start	end	head	text
 78	6	6	6	L
 78	8	9	9	sue figure
 79	4	5	5	sua nota
+79	6	6	6	+si
 80	3	7	4	l'un di questi segni
 80	3	4	4	l'un
 80	6	7	7	questi segni
 81	1	2	2	un poco
+81	6	6	6	+si
 82	2	3	3	diva Pegasëa
 82	5	6	6	li 'ngegni
 83	4	4	4	+li
@@ -244,6 +247,7 @@ line	start	end	head	text
 87	5	7	6	questi versi brevi
 87	6	7	6	versi brevi
 87	6	6	6	versi
+88	1	1	1	+si
 88	4	6	5	cinque volte sette
 88	4	5	5	cinque volte
 88	6	6	6	sette
@@ -275,6 +279,7 @@ line	start	end	head	text
 97	4	5	5	altre luci
 98	2	6	3	il colmo de l'emme
 98	5	6	6	l'emme
+98	9	9	9	+si
 99	3	9	4	il ben ch'a sé le move
 99	3	4	4	il ben
 99	7	7	7	sé
@@ -287,6 +292,7 @@ line	start	end	head	text
 101	3	3	3	faville
 102	2	3	3	li stolti
 102	3	3	3	stolti
+102	5	5	5	+si
 103	4	6	6	più di mille
 104	1	1	1	luci
 104	4	5	4	qual assai

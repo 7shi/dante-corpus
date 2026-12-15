@@ -243,7 +243,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	voglia	voglia	noun	f.	sg.				
 36	mostrando	mostrare	verb					gerund	
 36	e	e	conjunction						
-36	faccendosi	fare+si	verb					gerund	reflexive
+36	faccendosi	fare+si	verb+pronoun					gerund	reflexive
 36	bello	bello	adjective	m.	sg.				
 37	vid'	vedere	verb		sg.	1	remote past	indicative	elision
 37	io	io	pronoun		sg.	1			

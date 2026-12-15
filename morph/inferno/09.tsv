@@ -356,7 +356,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 49	ciascuna	ciascuno	pronoun	f.	sg.				
 49	il	il	article	m.	sg.				
 49	petto	petto	noun	m.	sg.				
-50	battiensi	battere+si	verb		pl.	3	imperfect	indicative	enclitic
+50	battiensi	battere+si	verb+pronoun		pl.	3	imperfect	indicative	enclitic
 50	a	a	preposition						
 50	palme	palma	noun	f.	pl.				
 50	e	e	conjunction						
@@ -756,7 +756,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 104	movemmo	muovere	verb		pl.	1	remote past	indicative	
 104	i	il	article	m.	pl.				
 104	piedi	piede	noun	m.	pl.				
-104	inver'	in+verso	preposition						contraction
+104	inver'	inverso	preposition						contraction
 104	la	la	article	f.	sg.				
 104	terra	terra	noun	f.	sg.				
 105	sicuri	sicuro	adjective	m.	pl.				

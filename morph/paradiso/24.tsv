@@ -387,7 +387,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	essa	esso	pronoun	f.	sg.				
 55	pronte	pronto	adjective	f.	pl.				
 56	sembianze	sembianza	noun	f.	pl.				
-56	femmi	fare+mi	verb		sg.	3	remote past	indicative	contraction
+56	femmi	fare+mi	verb+pronoun		sg.	3	remote past	indicative	contraction
 56	perch'	perché	conjunction						elision
 56	ïo	io	pronoun		sg.	1			
 56	spandessi	spandere	verb		sg.	1	imperfect	subjunctive	

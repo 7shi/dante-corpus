@@ -117,7 +117,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	suoi	suo	adjective	m.	pl.				
 17	e	e	conjunction						
 17	amendue	ambedue	pronoun	f.	pl.				archaic
-17	girarsi	girare+si	verb					infinitive	reflexive
+17	girarsi	girare+si	verb+pronoun					infinitive	reflexive
 17	per	per	preposition						
 17	maniera	maniera	noun	f.	sg.				
 18	che	che	conjunction						
@@ -374,7 +374,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 50	dire	dire	noun	m.	sg.				substantivized verb
 51	nel	in+il	preposition+article	m.	sg.				contraction
 51	vero	vero	noun	m.	sg.				
-51	farsi	fare+si	verb					infinitive	reflexive
+51	farsi	fare+si	verb+pronoun					infinitive	reflexive
 51	come	come	conjunction						
 51	centro	centro	noun	m.	sg.				
 51	in	in	preposition						

@@ -43,6 +43,7 @@ line	token	word	case
 38	5	el	nominative
 38	6	si	reflexive
 39	2	mi	dative
+41	2	moversi	reflexive
 44	2	ne	ablative
 50	1	mostrommi	dative
 50	4	che	nominative
@@ -61,7 +62,9 @@ line	token	word	case
 71	6	che	nominative
 74	4	lor	ablative
 75	3	sé	ablative
+79	6	moviensi	reflexive
 81	3	s'	reflexive
+81	6	taciensi	reflexive
 82	4	che	nominative
 83	4	rendili	accusative
 84	2	essi	accusative
@@ -71,12 +74,15 @@ line	token	word	case
 85	6	io	nominative
 86	5	io	nominative
 86	6	l'	accusative
+88	1	Mostrarsi	reflexive
 89	5	io	nominative
 90	5	mi	dative
+98	9	quetarsi	reflexive
 99	5	ch'	nominative
 99	7	sé	dative
 99	8	le	accusative
 102	1	onde	ablative
+102	5	agurarsi	reflexive
 105	5	che	nominative
 105	6	l'	accusative
 106	3	ciascuna	nominative

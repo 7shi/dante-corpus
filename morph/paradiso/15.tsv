@@ -304,7 +304,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 44	'l	lo	article	m.	sg.				elision
 44	parlar	parlare	noun	m.	sg.				apocope
 44	discese	discendere	verb		sg.	3	remote past	indicative	
-45	inver'	in+verso	preposition						contraction
+45	inver'	inverso	preposition						contraction
 45	lo	lo	article	m.	sg.				
 45	segno	segno	noun	m.	sg.				
 45	del	di+il	preposition+article	m.	sg.				contraction
@@ -629,7 +629,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 88	in	in	preposition						
 88	che	che	pronoun		sg.				
 88	io	io	pronoun		sg.	1			
-88	compiacemmi	compiacere+mi	verb		sg.	1	remote past	indicative	enclitic
+88	compiacemmi	compiacere+mi	verb+pronoun		sg.	1	remote past	indicative	enclitic
 89	pur	pure	adverb						apocope
 89	aspettando	aspettare	verb					gerund	
 89	io	io	pronoun		sg.	1			
@@ -637,10 +637,10 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	la	lo	article	f.	sg.				
 89	tua	tuo	adjective	f.	sg.				
 89	radice	radice	noun	f.	sg.				
-90	cotal	così+tale	adjective	m.	sg.				contraction
+90	cotal	cotale	adjective	m.	sg.				contraction
 90	principio	principio	noun	m.	sg.				
 90	rispondendo	rispondere	verb					gerund	
-90	femmi	fare+mi	verb		sg.	3	remote past	indicative	enclitic
+90	femmi	fare+mi	verb+pronoun		sg.	3	remote past	indicative	enclitic
 91	Poscia	poi	adverb						archaic
 91	mi	mi	pronoun		sg.	1			
 91	disse	dire	verb		sg.	3	remote past	indicative	

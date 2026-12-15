@@ -212,7 +212,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 30	tutti	tutto	adjective	m.	pl.				
 30	monchi	monco	adjective	m.	pl.				
 31	Allor	allora	adverb						archaic
-31	porsi	porre+si	verb		sg.	1	remote past	indicative	reflexive
+31	porsi	porre+si	verb+pronoun		sg.	1	remote past	indicative	reflexive
 31	la	il	article	f.	sg.				
 31	mano	mano	noun	f.	sg.				
 31	un	uno	article	m.	sg.				indefinite
@@ -245,7 +245,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 35	ricominciò	ricominciare	verb		sg.	3	remote past	indicative	
 35	a	a	preposition						
 35	dir	dire	verb					infinitive	apocope
-35	Perché	per+ché	conjunction						contraction
+35	Perché	perché	conjunction						contraction
 35	mi	mi	pronoun		sg.	1			
 35	scerpi	scerpere	verb		sg.	2	present	indicative	
 36	non	non	adverb						

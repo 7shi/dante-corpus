@@ -209,7 +209,8 @@ line	start	end	head	text
 81	8	8	8	mente
 82	3	5	4	li occhi miei
 82	6	6	6	virtute
-83	0	0	0	
+83	2	2	2	+si
+83	4	4	4	+mi
 84	3	4	4	mia donna
 84	6	8	8	più alta salute
 85	4	4	4	io
@@ -282,6 +283,7 @@ line	start	end	head	text
 110	3	3	3	lumi
 111	2	3	2	congiugnersi insieme
 111	2	2	2	congiugnersi
+111	2	2	2	+si
 111	6	6	6	trapasso
 112	5	7	5	diritte e torte
 113	1	3	1	veloci e tarde
@@ -291,6 +293,7 @@ line	start	end	head	text
 114	1	2	2	le minuzie
 114	5	5	5	corpi
 114	6	8	6	lunghe e corte
+115	1	1	1	+si
 115	3	7	4	lo raggio onde si lista
 115	3	4	4	lo raggio
 116	2	7	3	l'ombra che, per sua difesa

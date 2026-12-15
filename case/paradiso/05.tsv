@@ -79,10 +79,12 @@ line	token	word	case
 98	1	qual	accusative
 98	2	mi	reflexive
 98	4	io	nominative
+101	1	traggonsi	reflexive
 101	5	ciò	ablative
 101	6	che	nominative
 102	4	lo	accusative
 103	3	io	nominative
+104	1	trarsi	reflexive
 104	3	noi	ablative
 104	6	ciascun	ablative
 104	7	s'	reflexive

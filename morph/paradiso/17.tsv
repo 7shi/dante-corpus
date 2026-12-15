@@ -4,7 +4,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 1	a	a	preposition						
 1	Climenè	Climenè	noun	m.	sg.				proper noun
 1	per	per	preposition						
-1	accertarsi	accertare+si	verb					infinitive	reflexive
+1	accertarsi	accertare+si	verb+pronoun					infinitive	reflexive
 2	di	di	preposition						
 2	ciò	ciò	pronoun		sg.				
 2	ch'	che	pronoun		sg.				elision
@@ -563,7 +563,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 80	la	il	article	f.	sg.				
 80	novella	novello	adjective	f.	sg.				
 80	età	età	noun	f.	sg.				
-80	ché	per+che	conjunction						contraction
+80	ché	perché	conjunction						contraction
 80	pur	pure	adverb						apocope
 80	nove	nove	numeral						
 80	anni	anno	noun	m.	pl.				

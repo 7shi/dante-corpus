@@ -10,10 +10,13 @@ line	token	word	case
 17	4	che	accusative
 18	3	che	nominative
 18	8	s'	reflexive
+20	1	volgiensi	reflexive
 20	3	noi	ablative
+25	7	quetarsi	reflexive
 26	5	ch'	nominative
 26	8	che	nominative
 26	9	i	accusative
+27	5	levarsi	reflexive
 29	1	si	reflexive
 30	2	mi	dative
 30	5	volgermi	reflexive

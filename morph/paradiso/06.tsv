@@ -464,7 +464,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	lingua	lingua	noun	f.	sg.				
 63	né	né	conjunction						
 63	penna	penna	noun	f.	sg.				
-64	Inver'	in+verso	preposition		sg.				contraction
+64	Inver'	inverso	preposition						contraction
 64	la	la	article	f.	sg.				
 64	Spagna	Spagna	noun	f.	sg.				
 64	rivolse	rivolgere	verb		sg.	3	remote past	indicative	

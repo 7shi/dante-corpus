@@ -178,7 +178,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 23	se	si	pronoun		sg.	3			reflexive
 23	ne	ne	pronoun		sg.				
 23	rammarca	rammarcare	verb		sg.	3	present	indicative	
-24	fecesi	fare+si	verb		sg.	3	remote past	indicative	contraction
+24	fecesi	fare+si	verb+pronoun		sg.	3	remote past	indicative	contraction
 24	Flegïàs	Flegias	proper noun	m.	sg.				
 24	ne	in	preposition						archaic
 24	l'	la	article	f.	sg.				elision

@@ -80,6 +80,7 @@ line	token	word	case
 80	1	solvesi	reflexive
 81	1	ne	ablative
 81	3	seco	ablative
+85	2	restarsi	reflexive
 85	4	sé	ablative
 86	4	una	ablative
 88	5	la	accusative
@@ -112,6 +113,7 @@ line	token	word	case
 123	4	mi	accusative
 125	3	io	nominative
 125	6	loro	ablative
+127	8	fassi	reflexive
 130	1	Finitolo	accusative
 131	1	si	reflexive
 131	6	caccionne	ablative

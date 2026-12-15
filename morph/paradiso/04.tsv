@@ -878,7 +878,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 126	vero	vero	noun	m.	sg.				
 126	si	si	pronoun		sg.	3			reflexive
 126	spazia	spaziare	verb		sg.	3	present	indicative	
-127	Posasi	posare+si	verb		sg.	3	present	subjunctive	reflexive
+127	Posasi	posare+si	verb+pronoun		sg.	3	present	subjunctive	reflexive
 127	in	in	preposition						
 127	esso	esso	pronoun	m.	sg.				
 127	come	come	conjunction						

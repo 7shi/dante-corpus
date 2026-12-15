@@ -20,6 +20,7 @@ line	token	word	case
 16	2	io	nominative
 17	1	che	nominative
 17	3	m'	dative
+18	2	faccendosi	reflexive
 19	3	io	nominative
 21	4	onde	ablative
 22	1	Tu	nominative
@@ -64,6 +65,8 @@ line	token	word	case
 73	3	io	nominative
 80	1	si	reflexive
 81	4	li	dative
+83	1	Scalzasi	reflexive
+83	3	scalzasi	reflexive
 85	2	sen	reflexive+ablative
 87	1	che	accusative
 88	2	li	dative

@@ -1,5 +1,6 @@
 line	start	end	head	text
 1	3	5	4	li occhi miei
+2	2	2	2	+si
 2	3	5	5	la decenne sete
 3	2	4	4	li altri sensi
 4	2	2	2	essi
@@ -32,10 +33,13 @@ line	start	end	head	text
 15	4	4	4	forza
 16	4	5	4	braccio destro
 17	1	3	3	lo glorïoso essercito
+17	5	5	5	+si
 18	2	2	2	sole
 18	5	7	7	le sette fiamme
 18	9	9	9	volto
 19	3	4	4	li scudi
+19	6	6	6	+si
+20	1	1	1	+si
 20	2	2	2	schiera
 20	4	4	4	sé
 20	6	7	7	col segno
@@ -411,6 +415,7 @@ line	start	end	head	text
 152	3	3	3	costa
 152	5	5	5	lei
 152	7	8	8	un gigante
+153	2	2	2	+si
 153	4	5	5	alcuna volta
 154	3	7	4	l'occhio cupido e vagante
 154	3	4	4	l'occhio

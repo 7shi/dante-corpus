@@ -607,7 +607,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 88	la	lo	article	f.	sg.				
 88	creatura	creatura	noun	f.	sg.				
 88	bella	bello	adjective	f.	sg.				
-89	biancovestito	bianco+vestito	adjective	m.	sg.				compound
+89	biancovestito	biancovestito	adjective	m.	sg.				compound
 89	e	e	conjunction						
 89	ne	in	preposition						archaic
 89	la	lo	article	f.	sg.				

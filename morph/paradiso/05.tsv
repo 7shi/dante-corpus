@@ -711,7 +711,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 100	tranquilla	tranquillo	adjective	f.	sg.				
 100	e	e	conjunction						
 100	pura	puro	adjective	f.	sg.				
-101	traggonsi	trarre+si	verb		pl.	3	present	indicative	reflexive
+101	traggonsi	trarre+si	verb+pronoun		pl.	3	present	indicative	reflexive
 101	i	il	article	m.	pl.				
 101	pesci	pesce	noun	m.	pl.				
 101	a	a	preposition						
@@ -735,7 +735,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 103	di	di	preposition						
 103	mille	mille	numeral						
 103	splendori	splendore	noun	m.	pl.				
-104	trarsi	trarre+si	verb					infinitive	reflexive
+104	trarsi	trarre+si	verb+pronoun					infinitive	reflexive
 104	ver'	verso	preposition						elision
 104	noi	noi	pronoun		pl.	1			
 104	e	e	conjunction						

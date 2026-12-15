@@ -811,7 +811,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 115	seme	seme	noun	m.	sg.				AD_SENSUM
 115	d'	di	preposition						elision
 115	Adamo	Adamo	noun	m.	sg.				
-116	gittansi	gettare+si	verb		pl.	3	present	indicative	contraction
+116	gittansi	gettare+si	verb+pronoun		pl.	3	present	indicative	contraction
 116	di	di	preposition						
 116	quel	quello	adjective	m.	sg.				
 116	lito	lito	noun	m.	sg.				

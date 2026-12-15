@@ -163,7 +163,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 23	non	non	adverb						
 23	lo	lo	pronoun		sg.				
 23	scrivo	scrivere	verb		sg.	1	present	indicative	
-24	però	perché	conjunction						archaic
+24	però	perciò	conjunction						archaic
 24	ch'	che	conjunction						elision
 24	ogne	ogni	adjective		sg.				archaic
 24	parlar	parlare	noun	m.	sg.				apocope

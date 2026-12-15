@@ -674,7 +674,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	per	per	preposition						
 95	fedire	fedire	verb					infinitive	
 96	disse	dire	verb		sg.	3	remote past	indicative	
-96	Fatti	fare+si	verb		sg.	2	present	imperative	reflexive
+96	Fatti	fare+ti	verb+pronoun		sg.	2	present	imperative	reflexive
 96	'n	in	preposition						elision
 96	costà	costa	noun	f.	sg.				apocope
 96	malvagio	malvagio	adjective	m.	sg.				
@@ -746,7 +746,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 105	mette	mettere	verb		sg.	3	present	indicative	
 106	Cagnazzo	Cagnazzo	noun	m.	sg.				proper name
 106	a	a	preposition						
-106	cotal	cotal	adjective	m.	sg.				archaic
+106	cotal	cotale	adjective	m.	sg.				archaic
 106	motto	motto	noun	m.	sg.				
 106	levò	levare	verb		sg.	3	remote past	indicative	
 106	'l	il	article	m.	sg.				elision
@@ -816,7 +816,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 115	pece	pece	noun	f.	sg.				
 115	l'	le	article	f.	pl.				elision
 115	ali	ala	noun	f.	pl.				
-116	Lascisi	lasciare+si	verb		sg.	3	present	subjunctive	reflexive
+116	Lascisi	lasciare+si	verb+pronoun		sg.	3	present	subjunctive	reflexive
 116	'l	lo	article	m.	sg.				elision
 116	collo	collo	noun	m.	sg.				
 116	e	e	conjunction						

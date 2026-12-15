@@ -681,7 +681,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 99	altrove	altrove	adverb						
 99	attenta	attento	adjective	f.	sg.				
 100	Veramente	veramente	adverb						
-100	oramai	ora+mai	adverb						contraction
+100	oramai	ormai	adverb						contraction
 100	saranno	essere	verb		pl.	3	future	indicative	
 100	nude	nudo	adjective	f.	pl.				
 101	le	lo	article	f.	pl.				
@@ -805,7 +805,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 117	sé	sé	pronoun		sg.				reflexive
 117	lontana	lontano	adjective	f.	sg.				
 118	Per	per	preposition						
-118	cotal	cotal	adjective	m.	sg.				archaic
+118	cotal	cotale	adjective	m.	sg.				archaic
 118	priego	priego	noun	m.	sg.				
 118	detto	dire	verb	m.	sg.		past	participle	
 118	mi	mi	pronoun		sg.	1			
@@ -920,7 +920,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 134	la	lo	article	f.	sg.				
 134	bella	bello	adjective	f.	sg.				
 134	donna	donna	noun	f.	sg.				
-134	mossesi	muovere+si	verb		sg.	3	remote past	indicative	enclitic
+134	mossesi	muovere+si	verb+pronoun		sg.	3	remote past	indicative	enclitic
 134	e	e	conjunction						
 134	a	a	preposition						
 134	Stazio	Stazio	proper noun	m.	sg.				

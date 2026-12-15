@@ -742,7 +742,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 104	e'	essi	pronoun	m.	pl.				clitic
 104	son	essere	verb		pl.	3	present	indicative	apocope
 104	vaghi	vago	adjective	m.	pl.				
-105	volgendosi	volgere+si	verb					gerund	reflexive
+105	volgendosi	volgere+si	verb+pronoun					gerund	reflexive
 105	ver'	verso	preposition						apocope
 105	lui	lui	pronoun	m.	sg.				
 105	non	non	adverb						

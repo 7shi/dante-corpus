@@ -107,7 +107,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 16	forza	forza	noun	f.	sg.				
 16	già	già	adverb						
 16	di	di	preposition						
-16	parlasia	parlare+si	verb		sg.	3	present	indicative	contraction
+16	parlasia	parlasia	noun	f.	sg.				archaic
 17	si	si	pronoun		sg.	3			reflexive
 17	travolse	travolgere	verb		sg.	3	remote past	indicative	
 17	così	così	adverb						
@@ -283,7 +283,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 41	maschio	maschio	noun	m.	sg.				
 41	femmina	femmina	noun	f.	sg.				
 41	divenne	divenire	verb		sg.	3	remote past	indicative	
-42	cangiandosi	cangiare+si	verb					gerund	reflexive
+42	cangiandosi	cangiare+si	verb+pronoun					gerund	reflexive
 42	le	il	article	f.	pl.				
 42	membra	membro	noun	f.	pl.				
 42	tutte	tutto	adjective	f.	pl.				
@@ -516,7 +516,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	non	non	adverb						
 74	può	potere	verb		sg.	3	present	indicative	
 75	e	e	conjunction						
-75	fassi	fare+si	verb		sg.	3	present	subjunctive	contraction
+75	fassi	fare+si	verb+pronoun		sg.	3	present	subjunctive	contraction
 75	fiume	fiume	noun	m.	sg.				
 75	giù	giù	adverb						
 75	per	per	preposition						
@@ -724,7 +724,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 104	degno	degno	adjective	m.	sg.				
 104	di	di	preposition						
 104	nota	nota	noun	f.	sg.				
-105	ché	per+che	conjunction						contraction
+105	ché	perché	conjunction						contraction
 105	solo	solo	adjective	m.	sg.				
 105	a	a	preposition						
 105	ciò	ciò	pronoun	m.	sg.				
@@ -886,7 +886,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 126	spine	spina	noun	f.	pl.				
 127	e	e	conjunction						
 127	già	già	adverb						
-127	iernotte	ieri+notte	noun	f.	sg.				compound
+127	iernotte	iernotte	noun	f.	sg.				compound
 127	fu	essere	verb		sg.	3	remote past	indicative	
 127	la	il	article	f.	sg.				
 127	luna	luna	noun	f.	sg.				

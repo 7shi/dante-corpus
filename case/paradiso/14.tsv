@@ -66,6 +66,8 @@ line	token	word	case
 80	1	mi	dative
 80	2	si	reflexive
 81	1	si	reflexive
+83	2	rilevarsi	reflexive
+83	4	vidimi	reflexive
 85	2	m'	reflexive
 85	4	io	nominative
 85	6	io	nominative
@@ -83,7 +85,9 @@ line	token	word	case
 107	6	ch'	ablative
 107	7	io	nominative
 110	1	si	reflexive
+111	2	congiugnersi	reflexive
 112	2	si	reflexive
+115	1	moversi	reflexive
 115	5	onde	ablative
 115	6	si	reflexive
 116	4	che	accusative

@@ -2,6 +2,7 @@ line	token	word	case
 4	1	tu	nominative
 4	3	colei	nominative
 4	4	che	nominative
+6	4	farsi	reflexive
 7	4	si	reflexive
 8	3	cui	genitive
 10	4	noi	ablative
@@ -83,7 +84,9 @@ line	token	word	case
 93	6	i'	nominative
 94	4	m'	dative
 96	1	che	nominative
+99	5	faceasi	reflexive
 100	5	si	reflexive
+101	2	volgersi	reflexive
 101	4	lei	ablative
 102	5	si	reflexive
 103	5	ch'	nominative

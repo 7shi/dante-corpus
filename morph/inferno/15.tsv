@@ -86,7 +86,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 12	fosse	essere	verb		sg.	3	imperfect	subjunctive	
 12	lo	lo	article	m.	sg.				
 12	maestro	maestro	noun	m.	sg.				
-12	félli	fare+li	verb		sg.	3	remote past	indicative	enclitic pronoun
+12	félli	fare+li	verb+pronoun		sg.	3	remote past	indicative	enclitic pronoun
 13	Già	già	adverb						
 13	eravam	essere	verb		pl.	1	imperfect	indicative	apocope
 13	da	da	preposition						

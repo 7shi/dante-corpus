@@ -510,7 +510,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 77	nulla	nulla	pronoun	f.	sg.				
 77	mi	mi	pronoun		sg.	1			
 77	facea	fare	verb		sg.	3	imperfect	indicative	archaic
-77	ché	per+che	conjunction						contraction
+77	ché	perché	conjunction						contraction
 77	süa	suo	adjective	f.	sg.				archaic
 77	effige	effige	noun	f.	sg.				
 78	non	non	adverb						
@@ -681,7 +681,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	farà	fare	verb		sg.	3	future	indicative	
 101	ogne	ogni	adjective		sg.				archaic
 101	grazia	grazia	noun	f.	sg.				
-102	però	perché	conjunction						archaic
+102	però	perciò	conjunction						archaic
 102	ch'	che	conjunction						elision
 102	i'	io	pronoun		sg.	1			apocope
 102	sono	essere	verb		sg.	1	present	indicative	

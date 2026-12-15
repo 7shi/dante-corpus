@@ -21,6 +21,8 @@ line	start	end	head	text
 8	5	5	5	sé
 8	6	8	7	l'anima volta
 8	6	7	7	l'anima
+9	1	1	1	+si
+9	1	1	1	+ne
 9	2	3	3	'l tempo
 9	5	6	6	l'uom
 10	2	3	3	altra potenza
@@ -64,8 +66,11 @@ line	start	end	head	text
 24	3	3	3	noi
 24	4	5	5	la schiera
 24	7	7	7	+ne
+25	1	1	1	+si
 25	3	3	3	Sanleo
+25	5	5	5	+si
 25	7	7	7	Noli
+26	1	1	1	+si
 26	4	4	4	Bismantova
 26	7	7	7	Cacume
 27	2	2	2	esso

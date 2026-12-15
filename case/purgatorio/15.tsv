@@ -97,6 +97,7 @@ line	token	word	case
 105	8	noi	ablative
 108	3	sé	dative
 109	2	lui	nominative
+109	4	chinarsi	reflexive
 110	1	che	nominative
 110	2	l'	accusative
 114	4	che	nominative
@@ -131,7 +132,9 @@ line	token	word	case
 134	7	che	nominative
 136	4	darti	dative
 139	1	Noi	nominative
+142	9	farsi	reflexive
 143	3	noi	ablative
 144	3	quello	ablative
+144	7	cansarsi	reflexive
 145	1	Questo	nominative
 145	2	ne	ablative

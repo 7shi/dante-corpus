@@ -608,7 +608,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 84	prima	prima	adverb						
 84	agute	acuto	adjective	f.	pl.				archaic
 85	Sanza	senza	preposition						archaic
-85	restarsi	restare+si	verb					infinitive	reflexive
+85	restarsi	restare+si	verb+pronoun					infinitive	reflexive
 85	per	per	preposition						
 85	sé	sé	pronoun		sg.				
 85	stessa	stesso	adjective	f.	sg.				
@@ -908,7 +908,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 127	a	a	preposition						
 127	quell'	quello	adjective	m.	sg.				elision
 127	inno	inno	noun	m.	sg.				
-127	fassi	fare+si	verb		sg.	3	present	subjunctive	passive
+127	fassi	fare+si	verb+pronoun		sg.	3	present	subjunctive	passive
 128	gridavano	gridare	verb		pl.	3	imperfect	indicative	
 128	alto	alto	adverb						
 128	Virum	virum	noun	m.	sg.				Latin

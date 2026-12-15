@@ -234,9 +234,11 @@ line	start	end	head	text
 87	6	6	6	nome
 88	2	3	2	fronda mia
 88	6	6	6	io
+88	7	7	7	+mi
 89	3	3	3	io
 89	5	7	7	la tua radice
 90	1	2	2	cotal principio
+90	4	4	4	+mi
 91	4	8	4	Quel da cui si dice
 91	4	4	4	Quel
 91	6	6	6	cui

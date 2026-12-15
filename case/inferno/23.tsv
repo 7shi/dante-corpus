@@ -47,6 +47,7 @@ line	token	word	case
 44	2	si	reflexive
 45	1	che	nominative
 48	2	ella	nominative
+50	1	portandosene	reflexive+ablative
 50	2	me	accusative
 53	5	e'	nominative
 54	2	noi	ablative

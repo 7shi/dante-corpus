@@ -606,7 +606,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	de	di	preposition						
 86	li	lo	article	m.	pl.				
 86	occhi	occhio	noun	m.	pl.				
-86	chinandomi	chinare+mi	verb					gerund	reflexive
+86	chinandomi	chinare+mi	verb+pronoun					gerund	reflexive
 86	a	a	preposition						
 86	l'	la	article	f.	sg.				elision
 86	onda	onda	noun	f.	sg.				
@@ -741,7 +741,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 105	troppo	troppo	adverb						
 105	larga	largo	adjective	f.	sg.				
 105	cintura	cintura	noun	f.	sg.				
-106	Fassi	fare+si	verb		sg.	3	present	indicative	archaic/reflexive
+106	Fassi	fare+si	verb+pronoun		sg.	3	present	indicative	archaic/reflexive
 106	di	di	preposition						
 106	raggio	raggio	noun	m.	sg.				
 106	tutta	tutto	adjective	f.	sg.				
@@ -771,7 +771,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 110	specchia	specchiarsi	verb		sg.	3	present	indicative	
 110	quasi	quasi	adverb						
 110	per	per	preposition						
-110	vedersi	vedere+si	verb					infinitive	reflexive
+110	vedersi	vedere+si	verb+pronoun					infinitive	reflexive
 110	addorno	addorno	adjective	m.	sg.				
 111	quando	quando	conjunction						
 111	è	essere	verb		sg.	3	present	indicative	

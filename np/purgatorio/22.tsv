@@ -289,6 +289,8 @@ line	start	end	head	text
 110	4	4	4	Argia
 111	2	6	2	Ismene sì trista come fue
 111	2	2	2	Ismene
+112	1	1	1	+vi
+112	1	1	1	+si
 112	2	2	2	quella
 112	5	5	5	Langia
 113	2	5	3	la figlia di Tiresia
@@ -299,6 +301,7 @@ line	start	end	head	text
 114	3	5	4	le suore sue
 114	4	5	4	suore sue
 114	6	6	6	Deïdamia
+115	1	1	1	+si
 115	2	2	2	ambedue
 115	4	5	5	li poeti
 116	2	2	2	novo

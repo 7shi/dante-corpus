@@ -596,7 +596,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 81	punir	punire	verb					infinitive	apocope
 81	son	essere	verb		pl.	3	present	indicative	apocope
 81	lenti	lento	adjective	m.	pl.				
-82	muovasi	muovere+si	verb		sg.	3	present	subjunctive	enclitic
+82	muovasi	muovere+si	verb+pronoun		sg.	3	present	subjunctive	enclitic
 82	la	lo/la	article	f.	sg.				
 82	Capraia	Capraia	noun	f.	sg.				
 82	e	e	conjunction						

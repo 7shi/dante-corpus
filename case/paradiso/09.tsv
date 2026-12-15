@@ -49,6 +49,7 @@ line	token	word	case
 57	3	chi	nominative
 57	4	'l	accusative
 58	1	che	accusative
+59	2	mostrarsi	reflexive
 61	4	voi	nominative
 62	1	onde	ablative
 62	4	noi	dative
@@ -101,6 +102,7 @@ line	token	word	case
 105	4	ch'	accusative
 106	2	si	reflexive
 106	7	ch'	nominative
+107	4	discernesi	reflexive
 108	7	quel	accusative
 110	1	ten	accusative+ablative
 111	4	mi	dative

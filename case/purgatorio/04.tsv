@@ -7,6 +7,7 @@ line	token	word	case
 6	8	s'	reflexive
 7	4	s'	reflexive
 8	5	sé	ablative
+9	1	vassene	reflexive+ablative
 9	8	se	reflexive
 9	9	n'	ablative
 10	5	quella	nominative
@@ -28,6 +29,9 @@ line	token	word	case
 24	3	noi	ablative
 24	6	si	reflexive
 24	7	partìne	ablative
+25	1	Vassi	reflexive
+25	5	discendesi	reflexive
+26	1	montasi	reflexive
 27	2	esso	ablative
 30	1	che	nominative
 30	3	mi	dative

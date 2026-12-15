@@ -244,6 +244,7 @@ line	start	end	head	text
 108	5	5	5	Martira
 108	5	5	5	Martira
 109	2	2	2	lui
+109	4	4	4	+si
 109	6	7	7	la morte
 110	1	1	1	che
 110	2	2	2	l'
@@ -334,11 +335,13 @@ line	start	end	head	text
 141	2	3	3	i raggi
 141	3	6	3	raggi serotini e lucenti
 142	7	8	8	un fummo
+142	9	9	9	+si
 143	3	3	3	noi
 143	5	6	6	la notte
 144	3	3	3	quello
 144	5	7	5	loco da cansarsi
 144	5	5	5	loco
+144	7	7	7	+si
 145	1	1	1	Questo
 145	4	9	5	li occhi e l'aere puro
 145	4	5	5	li occhi

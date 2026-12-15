@@ -33,7 +33,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 5	suoni	suonare	verb		sg.	3	present	subjunctive	
 5	la	la	article	f.	sg.				
 5	tromba	tromba	noun	f.	sg.				
-6	però	perché	conjunction						
+6	però	perciò	conjunction						
 6	che	che	conjunction						
 6	ne	in	preposition						archaic
 6	la	la	article	f.	sg.				
@@ -391,7 +391,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 51	la	la	article	f.	sg.				
 51	morte	morte	noun	f.	sg.				
 51	cessa	cessare	verb		sg.	3	present	indicative	
-52	Ed	e+d	conjunction						euphonic
+52	Ed	e	conjunction						euphonic
 52	el	egli	pronoun	m.	sg.	3			archaic
 52	gridò	gridare	verb		sg.	3	remote past	indicative	
 52	Se'	essere	verb		sg.	2	present	indicative	apocope

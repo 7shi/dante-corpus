@@ -32,7 +32,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 6	non	non	adverb						
 6	disdegnò	disdegnare	verb		sg.	3	remote past	indicative	
 6	di	di	preposition						
-6	farsi	fare+si	verb					infinitive	reflexive
+6	farsi	fare+si	verb+pronoun					infinitive	reflexive
 6	sua	suo	adjective	f.	sg.				possessive
 6	fattura	fattura	noun	f.	sg.				
 7	Nel	in+il	preposition+article	m.	sg.				contraction
@@ -673,16 +673,16 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 99	sempre	sempre	adverb						
 99	di	di	preposition						
 99	mirar	mirare	verb					infinitive	apocope
-99	faceasi	fare+si	verb		sg.	3	imperfect	indicative	enclitic
+99	faceasi	fare+si	verb+pronoun		sg.	3	imperfect	indicative	enclitic
 99	accesa	accendere	adjective	f.	sg.				past participle
 100	A	a	preposition						
 100	quella	quello	adjective	f.	sg.				
 100	luce	luce	noun	f.	sg.				
-100	cotal	tale	adjective	f.	sg.				archaic
+100	cotal	cotale	adjective	f.	sg.				archaic
 100	si	si	pronoun		sg.	3			impersonal
 100	diventa	diventare	verb		sg.	3	present	indicative	
 101	che	che	conjunction						
-101	volgersi	volgere+si	verb					infinitive	reflexive
+101	volgersi	volgere+si	verb+pronoun					infinitive	reflexive
 101	da	da	preposition						
 101	lei	lei	pronoun	f.	sg.				
 101	per	per	preposition						

@@ -141,7 +141,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 20	l'	lo	article	m.	sg.				elision
 20	altro	altro	adjective	m.	sg.				
 20	schermo	schermo	noun	m.	sg.				
-21	volgonsi	volgere+si	verb		pl.	3	present	indicative	reflexive
+21	volgonsi	volgere+si	verb+pronoun		pl.	3	present	indicative	reflexive
 21	spesso	spesso	adverb						
 21	i	il	article	m.	pl.				
 21	miseri	misero	adjective	m.	pl.				
@@ -270,7 +270,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 39	ella	ella	pronoun	f.	sg.	3			
 39	ci	ci	pronoun		pl.	1			
 39	vide	vedere	verb		sg.	3	remote past	indicative	
-39	passarsi	passare+si	verb					infinitive	reflexive
+39	passarsi	passare+si	verb+pronoun					infinitive	reflexive
 39	davante	davante	adverb						
 40	O	O	interjection						
 40	tu	tu	pronoun		sg.	2			

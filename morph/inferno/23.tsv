@@ -371,7 +371,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 49	per	per	preposition						
 49	quel	quello	adjective	m.	sg.				
 49	vivagno	vivagno	noun	m.	sg.				
-50	portandosene	portare+si+ne	verb					gerund	contraction
+50	portandosene	portare+si+ne	verb+pronoun+pronoun					gerund	contraction
 50	me	me	pronoun		sg.	1			
 50	sovra	sopra	preposition						apocope
 50	'l	il	article	m.	sg.				elision
@@ -937,7 +937,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 127	drizzò	drizzare	verb		sg.	3	remote past	indicative	
 127	al	a+il	preposition+article	m.	sg.				contraction
 127	frate	frate	noun	m.	sg.				
-127	cotal	così+tale	adjective	f.	sg.				contraction
+127	cotal	cotale	adjective	f.	sg.				contraction
 127	voce	voce	noun	f.	sg.				
 128	Non	non	adverb						
 128	vi	vi	pronoun		pl.	2			

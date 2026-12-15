@@ -239,6 +239,7 @@ line	start	end	head	text
 85	7	7	7	spegli
 86	3	4	4	li occhi
 86	4	4	4	occhi
+86	5	5	5	+mi
 86	7	8	8	l'onda
 86	8	8	8	onda
 87	1	1	1	che
@@ -290,6 +291,7 @@ line	start	end	head	text
 104	4	6	6	la sua circunferenza
 105	3	3	3	sol
 105	4	6	6	troppo larga cintura
+106	1	1	1	+si
 106	3	3	3	raggio
 106	4	6	6	tutta sua parvenza
 107	3	6	3	sommo del mobile primo
@@ -300,7 +302,7 @@ line	start	end	head	text
 109	5	8	5	acqua di suo imo
 109	5	5	5	acqua
 109	7	8	8	suo imo
-110	0	0	0	
+110	5	5	5	+si
 111	4	4	4	verde
 111	7	8	7	fioretti opimo
 111	7	7	7	fioretti

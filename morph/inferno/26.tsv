@@ -646,7 +646,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	antica	antico	adjective	f.	sg.				
 86	cominciò	cominciare	verb		sg.	3	remote past	indicative	
 86	a	a	preposition						
-86	crollarsi	crollare+si	verb					infinitive	reflexive
+86	crollarsi	crollare+si	verb+pronoun					infinitive	reflexive
 86	mormorando	mormorare	verb					gerund	
 87	pur	pure	adverb						apocope
 87	come	come	conjunction						

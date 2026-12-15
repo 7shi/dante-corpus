@@ -14,6 +14,7 @@ line	token	word	case
 16	3	un	nominative
 16	6	altro	ablative
 17	2	amendue	nominative
+17	3	girarsi	reflexive
 18	3	uno	nominative
 18	9	altro	nominative
 21	1	che	nominative
@@ -38,6 +39,7 @@ line	token	word	case
 49	6	quel	dative
 49	8	io	nominative
 49	9	ti	dative
+51	3	farsi	reflexive
 52	1	Ciò	nominative
 52	2	che	nominative
 52	6	ciò	nominative

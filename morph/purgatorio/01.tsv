@@ -676,7 +676,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	è	essere	verb		sg.	3	present	indicative	
 92	mestier	mestiere	noun	m.	sg.				apocope
 92	lusinghe	lusinga	noun	f.	pl.				
-93	bastisi	bastare+si	verb		sg.	3	present	subjunctive	enclitic
+93	bastisi	bastare+si	verb+pronoun		sg.	3	present	subjunctive	enclitic
 93	ben	bene	adverb						apocope
 93	che	che	conjunction						
 93	per	per	preposition						
@@ -969,11 +969,11 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 135	l'	la	article	f.	sg.				elision
 135	umile	umile	adjective	f.	sg.				
 135	pianta	pianta	noun	f.	sg.				
-135	cotal	così+tale	adjective	f.	sg.				contraction
+135	cotal	cotale	adjective	f.	sg.				contraction
 135	si	si	pronoun		sg.	3			reflexive
 135	rinacque	rinascere	verb		sg.	3	remote past	indicative	
 136	subitamente	subitamente	adverb						
 136	là	là	adverb						RELCL_HEAD
 136	onde	onde	conjunction						
 136	l'	lo	pronoun	m.	sg.				elision
-136	avelse	avere+si	verb		sg.	3	imperfect	indicative	reflexive
+136	avelse	avellere	verb		sg.	3	imperfect	indicative	archaic

@@ -17,6 +17,7 @@ line	token	word	case
 15	4	che	nominative
 19	2	li	accusative
 20	3	un	ablative
+21	1	volgonsi	reflexive
 22	2	ci	accusative
 24	4	che	nominative
 27	1	la	accusative
@@ -36,6 +37,7 @@ line	token	word	case
 38	7	si	reflexive
 39	2	ella	nominative
 39	3	ci	accusative
+39	5	passarsi	reflexive
 40	2	tu	vocative
 40	3	che	nominative
 41	1	mi	dative

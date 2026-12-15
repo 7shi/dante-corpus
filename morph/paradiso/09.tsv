@@ -414,7 +414,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 58	prete	prete	noun	m.	sg.				
 58	cortese	cortese	adjective	m.	sg.				
 59	per	per	preposition						
-59	mostrarsi	mostrare+si	verb					infinitive	reflexive
+59	mostrarsi	mostrare+si	verb+pronoun					infinitive	reflexive
 59	di	di	preposition						
 59	parte	parte	noun	f.	sg.				
 59	e	e	conjunction						
@@ -762,7 +762,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 107	cotanto	cotanto	adjective	m.	sg.				
 107	affetto	affetto	noun	m.	sg.				
 107	e	e	conjunction						
-107	discernesi	discernere+si	verb		sg.	3	present	indicative	enclitic
+107	discernesi	discernere+si	verb+pronoun		sg.	3	present	indicative	enclitic
 107	'l	il	article	m.	sg.				elision
 107	bene	bene	noun	m.	sg.				
 108	per	per	preposition						
@@ -942,7 +942,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	e	e	conjunction						
 131	li	lo	article	m.	pl.				
 131	agni	agnello	noun	m.	pl.				archaic
-132	però	perché	conjunction						archaic
+132	però	perciò	conjunction						archaic
 132	che	che	conjunction						
 132	fatto	fare	verb	m.	sg.		past	participle	
 132	ha	avere	verb		sg.	3	present	indicative	

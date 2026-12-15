@@ -34,6 +34,7 @@ line	token	word	case
 36	6	si	reflexive
 38	1	ch'	nominative
 40	5	si	reflexive
+41	2	dilatarsi	reflexive
 41	6	vi	locative
 42	8	s'	reflexive
 44	5	sé	ablative
@@ -47,6 +48,7 @@ line	token	word	case
 49	6	si	reflexive
 50	5	che	nominative
 50	6	s'	reflexive
+51	3	ridurlasi	accusative+dative
 52	2	io	nominative
 53	7	si	reflexive
 54	3	che	accusative
@@ -90,6 +92,8 @@ line	token	word	case
 92	2	quale	nominative
 92	5	quanto	accusative
 93	1	che	nominative
+96	2	cinsela	accusative
+96	4	girossi	reflexive
 96	7	ella	ablative
 98	6	sé	reflexive
 99	3	che	nominative

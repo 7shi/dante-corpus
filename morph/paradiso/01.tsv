@@ -795,7 +795,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 115	porta	portare	verb		sg.	3	present	indicative	
 115	il	il	article	m.	sg.				
 115	foco	fuoco	noun	m.	sg.				archaic
-115	inver'	in+verso	preposition						contraction
+115	inver'	inverso	preposition						contraction
 115	la	la	article	f.	sg.				
 115	luna	luna	noun	f.	sg.				
 116	questi	questo	pronoun	m.	sg.				
@@ -982,7 +982,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 141	vivo	vivo	adjective	m.	sg.				
 142	Quinci	quinci	adverb						archaic
 142	rivolse	rivolgere	verb		sg.	3	remote past	indicative	
-142	inver'	in+verso	preposition						elision
+142	inver'	inverso	preposition						elision
 142	lo	lo	article	m.	sg.				
 142	cielo	cielo	noun	m.	sg.				
 142	il	il	article	m.	sg.				

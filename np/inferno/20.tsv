@@ -105,6 +105,7 @@ line	start	end	head	text
 40	5	5	5	sembiante
 41	3	3	3	maschio
 41	4	4	4	femmina
+42	1	1	1	+si
 42	2	5	3	le membra tutte quante
 42	2	3	3	le membra
 43	5	5	5	li
@@ -189,6 +190,7 @@ line	start	end	head	text
 74	4	6	4	grembo a Benaco
 74	4	4	4	grembo
 74	6	6	6	Benaco
+75	2	2	2	+si
 75	3	3	3	fiume
 75	6	7	7	verdi paschi
 76	3	4	4	l'acqua

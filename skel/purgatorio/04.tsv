@@ -23,6 +23,7 @@ line	token	word	role	arg_line	arg_token
 8	2	tegna	obj	8	7
 8	2	tegna	obl:a	8	5
 9	1	vassene	subj	9	3
+9	1	vassene	obl	9	1
 9	10	avvede	subj	9	6
 9	10	avvede	obl	9	9
 10	4	è	subj	10	3
