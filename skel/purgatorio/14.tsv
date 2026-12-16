@@ -197,6 +197,7 @@ line	token	word	role	arg_line	arg_token
 63	8	priva	obj	63	1
 63	8	priva	obj	63	5
 63	8	priva	obl:di	63	3
+63	8	priva	obl:di	63	7
 64	2	esce	subj	0	0
 64	2	esce	obl:di	64	6
 65	1	lasciala	subj	0	0

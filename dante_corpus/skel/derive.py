@@ -446,6 +446,20 @@ def derive_unit(
             clause_head = (clause_row.head_line, clause_row.head_token)
             if clause_row.deprel == "conj" and clause_head in gapped_conjuncts:
                 gapped_sources.append(index[clause_head])
+            # Anchored gapping: the gapped conjunct hangs on the argument it parallels
+            # ("fé savorose ... le ghiande, / e nettare con sete ogne ruscello", purgatorio
+            # 22:149-150), so it takes that argument's role and only its orphans are paired.
+            anchored: dict[tuple[int, int], str] = {}
+            for row_ in sorted(pred_args, key=_row_sort_key):
+                if (not row_.role or (row_.arg_line, row_.arg_token) == (0, 0)
+                        or (row_.arg_line, row_.arg_token) in predicate_positions):
+                    continue
+                for c in children.get((row_.arg_line, row_.arg_token), ()):
+                    c_pos = (c.line, c.token)
+                    if (c.deprel == "conj" and c_pos in gapped_conjuncts
+                            and c_pos not in anchored and c_pos not in predicate_positions):
+                        anchored[c_pos] = row_.role
+                        gapped_sources.append(c)
             for conjunct in sorted(gapped_sources, key=lambda c: (c.line, c.token)):
                 RULES.record_hit("D15", (conjunct.line, conjunct.token))
                 slots: list[str] = []
@@ -457,6 +471,9 @@ def derive_unit(
                     if row_.role not in slots and row_.role not in null_slots:
                         bucket.append(row_.role)
                 slots += null_slots
+                conjunct_pos = (conjunct.line, conjunct.token)
+                if conjunct_pos in anchored:
+                    slots = [s for s in slots if s != anchored[conjunct_pos]]
                 remnants = [conjunct] + sorted(
                     (c for c in children.get((conjunct.line, conjunct.token), ())
                      if c.deprel == "orphan"),
@@ -465,6 +482,9 @@ def derive_unit(
                 if any(c.deprel == "case" for c in children.get((conjunct.line, conjunct.token), ())):
                     slots = [s for s in slots if s != "subj"]
                 assigned: list[tuple[str, DepRow]] = []
+                if conjunct_pos in anchored:
+                    remnants.remove(conjunct)
+                    assigned.append((anchored[conjunct_pos], conjunct))
                 for remnant in list(remnants):
                     if not any(c.deprel == "case"
                                for c in children.get((remnant.line, remnant.token), ())):
@@ -474,6 +494,30 @@ def derive_unit(
                         slots.remove(label)
                         remnants.remove(remnant)
                         assigned.append((label, remnant))
+                    elif True:
+                        # A prepositional remnant without a parallel slot is its own oblique.
+                        remnants.remove(remnant)
+                        assigned.append((label, remnant))
+                if True:
+                    for remnant in list(remnants):
+                        rem_morph = morph_at(remnant.line, remnant.token)
+                        rem_pos_tag = rem_morph.pos.lower() if rem_morph else ""
+                        nominalized = any(c.deprel == "det"
+                                          for c in children.get((remnant.line, remnant.token), ()))
+                        if is_verb_pos(rem_pos_tag) and not nominalized:
+                            # A verbal remnant pairs only with a clausal slot of its own mood
+                            # ("lo vedere", with its article, is nominal).
+                            remnants.remove(remnant)
+                            for row_ in sorted(pred_args, key=_row_sort_key):
+                                filler = morph_at(row_.arg_line, row_.arg_token)
+                                if (row_.role in ("xcomp", "ccomp") and row_.role in slots
+                                        and filler is not None and rem_morph is not None
+                                        and filler.mood == rem_morph.mood):
+                                    slots.remove(row_.role)
+                                    assigned.append((row_.role, remnant))
+                                    break
+                        elif rem_pos_tag.startswith("adverb"):
+                            remnants.remove(remnant)
                 if RULES.is_enabled("D16"):
                     for remnant in list(remnants):
                         rem_pos = (remnant.line, remnant.token)
@@ -487,6 +531,10 @@ def derive_unit(
                             remnants.remove(remnant)
                             assigned.append((claimed[0], remnant))
                             RULES.record_hit("D16", rem_pos)
+                if conjunct_pos in anchored:
+                    # The anchor fixes the alignment; a nominal orphan is not the subject
+                    # unless its case/ value claimed it above.
+                    slots = [s_ for s_ in slots if s_ != "subj"]
                 assigned.extend(zip(slots, remnants))
                 for role, remnant in assigned:
                     pred_args.append(

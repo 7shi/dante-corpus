@@ -118,6 +118,7 @@ line	token	word	role	arg_line	arg_token
 36	5	può	xcomp	36	4
 37	4	vid'	subj	37	5
 37	4	vid'	obj	37	1
+37	4	vid'	obj	39	4
 37	4	vid'	xcomp	38	5
 37	4	vid'	obl:di	38	3
 38	5	fender	subj	37	1

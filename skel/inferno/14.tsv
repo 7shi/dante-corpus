@@ -63,6 +63,7 @@ line	token	word	role	arg_line	arg_token
 24	3	andava	subj	24	2
 25	3	giva	subj	25	2
 25	5	era	subj	25	1
+25	5	era	subj	26	2
 25	5	era	attr	25	7
 26	5	giacëa	subj	26	4
 26	5	giacëa	obl:a	26	7

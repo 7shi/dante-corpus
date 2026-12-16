@@ -366,6 +366,7 @@ line	token	word	role	arg_line	arg_token
 141	8	fé	obl:di	141	4
 142	2	vidi	subj	0	0
 142	2	vidi	obj	142	3
+142	2	vidi	obj	143	7
 142	2	vidi	obl:in	142	6
 143	0			0	0
 144	1	venir	subj	143	7

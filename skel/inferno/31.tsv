@@ -119,6 +119,8 @@ line	token	word	role	arg_line	arg_token
 45	6	tuona	subj	0	0
 46	3	scorgeva	subj	46	2
 46	3	scorgeva	obj	46	8
+46	3	scorgeva	obj	48	8
+46	3	scorgeva	obl:per	48	4
 47	0			0	0
 48	0			0	0
 49	4	lasciò	subj	0	0

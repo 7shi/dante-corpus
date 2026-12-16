@@ -4479,6 +4479,8 @@ def _gapped_remnant_case_fixture(remnant_case="accusative"):
         dep.DepRow(line=1, token=3, word="me", deprel="obj", head_line=1, head_token=5),
         dep.DepRow(line=1, token=4, word="ovrare", deprel="nsubj", head_line=1, head_token=5),
         dep.DepRow(line=1, token=5, word="appaga", deprel="root", head_line=0, head_token=0),
+        # `lo`, moved after the clause: its article makes the infinitive nominal.
+        dep.DepRow(line=1, token=6, word="lo", deprel="det", head_line=1, head_token=2),
     ]}
     morph_rows = {1: [
         morph.MorphRow(word="lei", pos="pronoun"),
@@ -4486,6 +4488,7 @@ def _gapped_remnant_case_fixture(remnant_case="accusative"):
         morph.MorphRow(word="me", pos="pronoun"),
         morph.MorphRow(word="ovrare", pos="verb"),
         morph.MorphRow(word="appaga", pos="verb", person="3"),
+        morph.MorphRow(word="lo", pos="article"),
     ]}
     case_rows = {1: [case.CaseRow(line=1, token=1, word="lei", case=remnant_case)]}
     derived = skel.derive_unit([1], dep_rows, morph_rows, case_rows)
@@ -5626,3 +5629,40 @@ def test_validate_unit_accepts_fused_clitic_infinitive_subject():
     assert any(r.token == 5 and r.role == "subj" and (r.arg_line, r.arg_token) == (90, 7)
                for r in rows[90])
     assert not _reflexive_subject_details(rows, unit, texts, dep_rows, morph_rows, case_rows)
+
+
+def test_derive_unit_rule_d15_reads_a_conjunct_anchored_on_its_parallel_argument():
+    # "fé savorose con fame le ghiande, / e nettare con sete ogne ruscello" (purgatorio
+    # 22:149-150): `ruscello` is `conj` of `ghiande`, the object it parallels, so it takes the
+    # object slot; `sete` pairs by preposition, `nettare` takes what is left, never the subject.
+    dep_rows = {1: [
+        dep.DepRow(line=1, token=1, word="secol", deprel="nsubj", head_line=1, head_token=2),
+        dep.DepRow(line=1, token=2, word="fé", deprel="root", head_line=0, head_token=0),
+        dep.DepRow(line=1, token=3, word="savorose", deprel="xcomp", head_line=1, head_token=2),
+        dep.DepRow(line=1, token=4, word="con", deprel="case", head_line=1, head_token=5),
+        dep.DepRow(line=1, token=5, word="fame", deprel="obl", head_line=1, head_token=2),
+        dep.DepRow(line=1, token=6, word="ghiande", deprel="obj", head_line=1, head_token=2),
+        dep.DepRow(line=1, token=7, word="e", deprel="cc", head_line=1, head_token=11),
+        dep.DepRow(line=1, token=8, word="nettare", deprel="orphan", head_line=1, head_token=11),
+        dep.DepRow(line=1, token=9, word="con", deprel="case", head_line=1, head_token=10),
+        dep.DepRow(line=1, token=10, word="sete", deprel="orphan", head_line=1, head_token=11),
+        dep.DepRow(line=1, token=11, word="ruscello", deprel="conj", head_line=1, head_token=6),
+    ]}
+    morph_rows = {1: [
+        morph.MorphRow(word="secol", pos="noun"),
+        morph.MorphRow(word="fé", pos="verb", person="3"),
+        morph.MorphRow(word="savorose", pos="adjective"),
+        morph.MorphRow(word="con", lemma="con", pos="preposition"),
+        morph.MorphRow(word="fame", pos="noun"),
+        morph.MorphRow(word="ghiande", pos="noun"),
+        morph.MorphRow(word="e", pos="conjunction"),
+        morph.MorphRow(word="nettare", pos="noun"),
+        morph.MorphRow(word="con", lemma="con", pos="preposition"),
+        morph.MorphRow(word="sete", pos="noun"),
+        morph.MorphRow(word="ruscello", pos="noun"),
+    ]}
+    derived = skel.derive_unit([1], dep_rows, morph_rows, {})
+    roles = {(r.role, r.arg_token) for r in derived[1] if r.token == 2}
+    assert {("obj", 11), ("obl:con", 10)} <= roles
+    assert ("subj", 1) in roles and ("subj", 8) not in roles and ("subj", 11) not in roles
+    assert any(t == 8 and role in ("xcomp", "attr") for role, t in roles)

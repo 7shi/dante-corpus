@@ -188,6 +188,7 @@ line	token	word	role	arg_line	arg_token
 65	1	sarieno	subj	65	3
 65	1	sarieno	subj	66	6
 65	1	sarieno	obl:in	65	5
+65	1	sarieno	obl:in	66	4
 66	0			0	0
 67	0			0	0
 68	2	fu	subj	67	3
