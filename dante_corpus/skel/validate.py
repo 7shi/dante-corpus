@@ -168,7 +168,7 @@ def validate_unit(
 
     for row in all_rows:
         if row.token > 0 and not _role_valid(row.role):
-            violations.append(Violation(row.line, "tag", f"role {row.role!r} not in frozen vocabulary"))
+            violations.append(Violation(row.line, "vocab", f"role {row.role!r} not in frozen vocabulary"))
 
     if morph_rows is not None and np_rows is not None and RULES.is_enabled("V2"):
         pronoun_positions = {

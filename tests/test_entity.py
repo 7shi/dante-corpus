@@ -43,7 +43,7 @@ def test_validate_entities_flags_structural_and_vocabulary_errors():
     ]
     violations = entity.validate_entities(nos, texts, bad)
     kinds = {v.kind for v in violations}
-    assert {"word", "dup", "type", "category", "tag", "position"} <= kinds
+    assert {"word", "dup", "type", "category", "canonical", "position"} <= kinds
 
 
 def _rows(*items: tuple[str, str, str]) -> tuple[MorphRow, ...]:

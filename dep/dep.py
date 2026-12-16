@@ -25,9 +25,9 @@ soon as they validate, so an interrupted run continues where it stopped.
     uv run dep.py inferno --fix -m ollama:gpt-oss  # regenerate units with soft violations
 
 `--check` validates committed artifacts against the deterministic tokens (every token has
-exactly one row, every head resolves in-unit, no cycles, at least one root per unit) and reports
-soft violations (deprel outside the frozen UD vocabulary, more than one root in a unit,
-`acl:relcl` heads that are not nominal).
+exactly one row, every head resolves in-unit, no cycles, at least one root per unit, every
+deprel in the frozen UD vocabulary) and reports soft violations (more than one root in a unit,
+`acl:relcl` heads that are not nominal, and the other convention checks of `validate_unit`).
 
 When Layer-2 morphology is present, generation annotates the numbered token list with each
 token's part of speech, and the `acl:relcl`-head soft check uses it too.
@@ -348,7 +348,7 @@ def build(canticles: list[str], args: argparse.Namespace, *, generate=None) -> i
     return 0 if report.gate_passed else 1
 
 
-def check(canticles: list[str], spec: str | None) -> int:
+def check(canticles: list[str], spec: str | None, strict: bool = False) -> int:
     hard = 0
     soft = 0
     for canticle in canticles:
@@ -385,7 +385,7 @@ def check(canticles: list[str], spec: str | None) -> int:
             if missing:
                 print(f"{canticle} {number}: missing lines {missing}", file=sys.stderr)
     print(f"check complete: {hard} hard, {soft} soft violation(s)")
-    return 1 if hard else 0
+    return 1 if hard or (strict and soft) else 0
 
 
 def clean(canticles: list[str], size: int, spec: str | None) -> int:
@@ -498,6 +498,7 @@ def main() -> int:
                         help=f"max lines per parse unit (default {dep.MAX_UNIT_LINES})")
     parser.add_argument("-c", "--canto", metavar="SPEC", help=api.CANTO_SPEC_HELP)
     parser.add_argument("--check", action="store_true", help="validate artifacts, no model call")
+    parser.add_argument("--strict", action="store_true", help="with --check: also fail (exit 1) on soft violations")
     parser.add_argument("--clean", action="store_true",
                         help="remove parse units with hard violations, then exit")
     parser.add_argument("--fix-labels", action="store_true",
@@ -511,7 +512,7 @@ def main() -> int:
         parser.error(err)
 
     if args.check:
-        return check(args.canticles, args.canto)
+        return check(args.canticles, args.canto, strict=args.strict)
     if args.clean:
         return clean(args.canticles, args.chunk, args.canto)
     if args.fix_labels:

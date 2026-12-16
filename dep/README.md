@@ -32,8 +32,8 @@ line	token	word	deprel	head_line	head_token
 
 `--check` validates all committed artifacts offline (`dante_corpus.dep.validate_unit`):
 
-- **Hard**: Exact token count/order per line (`count`), word match (`word`), valid in-unit head or `(0, 0)` root (`head`), acyclicity (`cycle`), and at least one root per unit (`root`).
-- **Soft**: Frozen UD `DEPRELS` vocabulary, multiple roots per unit, nominal `acl:relcl` heads (or Layer-2 `RELCL_HEAD` flag), at most one `obj` per predicate, and finite subject–verb person/number agreement against Layer 2 (with structural exclusions and Layer-2 `AD_SENSUM`/`FOREIGN` flags).
+- **Hard**: Exact token count/order per line (`count`), word match (`word`), valid in-unit head or `(0, 0)` root (`head`), acyclicity (`cycle`), at least one root per unit (`root`), and the frozen UD `DEPRELS` vocabulary (`vocab`).
+- **Soft**: Multiple roots per unit, nominal `acl:relcl` heads (or Layer-2 `RELCL_HEAD` flag), at most one `obj` per predicate, and finite subject–verb person/number agreement against Layer 2 (with structural exclusions and Layer-2 `AD_SENSUM`/`FOREIGN` flags).
 
 ## Usage
 

@@ -41,9 +41,9 @@ position, and lets a unit keep the classes that were settled instead of discardi
 improvement.
 
 `--check` validates committed artifacts against the deterministic derivation (`skel.
-derive_unit`) and reports soft violations (role outside the frozen vocabulary, a nominal-role
-argument heading no NP/pronoun/predicate, and — the central check — every divergence from
-the derivation: `missing_tuple`/`extra_tuple`/`missing_arg`/`extra_arg`/`role_mismatch`).
+derive_unit`); a role outside the frozen vocabulary is hard (`vocab`). It reports soft
+violations (a nominal-role argument heading no NP/pronoun/predicate, and — the central check —
+every divergence from the derivation: `missing_tuple`/`extra_tuple`/`missing_arg`/`extra_arg`/`role_mismatch`).
 
 `--log FILE` collects two things: the responses that failed to validate, and the model's own
 `NOTE` lines — one per question it could not answer in the shape asked for (see the *field
@@ -236,7 +236,7 @@ except ImportError:
     )
 
 
-def check(canticles: list[str], spec: str | None) -> int:
+def check(canticles: list[str], spec: str | None, strict: bool = False) -> int:
     hard = 0
     soft = 0
     for canticle in canticles:
@@ -277,7 +277,7 @@ def check(canticles: list[str], spec: str | None) -> int:
             if missing:
                 print(f"{canticle} {number}: missing lines {missing}", file=sys.stderr)
     print(f"check complete: {hard} hard, {soft} soft violation(s)")
-    return 1 if hard else 0
+    return 1 if hard or (strict and soft) else 0
 
 
 def stats(canticles: list[str], spec: str | None) -> int:
@@ -390,6 +390,7 @@ def main() -> int:
                         help=f"max lines per parse unit (default {dep.MAX_UNIT_LINES})")
     parser.add_argument("-c", "--canto", metavar="SPEC", help=api.CANTO_SPEC_HELP)
     parser.add_argument("--check", action="store_true", help="validate artifacts, no model call")
+    parser.add_argument("--strict", action="store_true", help="with --check: also fail (exit 1) on soft violations")
     parser.add_argument("--stats", action="store_true",
                         help="validate artifacts, no model call; print soft-violation counts by class")
     parser.add_argument("--clean", action="store_true",
@@ -410,7 +411,7 @@ def main() -> int:
         parser.error(err)
 
     if args.check:
-        return check(args.canticles, args.canto)
+        return check(args.canticles, args.canto, strict=args.strict)
     if args.stats:
         return stats(args.canticles, args.canto)
     if args.clean:

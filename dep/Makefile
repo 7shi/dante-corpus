@@ -12,7 +12,7 @@ dep:
 	uv run dep.py $(CANTICLES) -m $(MODEL) --log dep.log --started-at $(STARTED_AT)
 
 check:
-	uv run dep.py $(CANTICLES) --check
+	uv run dep.py $(CANTICLES) --check --strict
 
 fix-labels:
 	uv run dep.py $(CANTICLES) --fix-labels

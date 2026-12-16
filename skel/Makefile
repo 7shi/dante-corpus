@@ -12,7 +12,7 @@ skel:
 	uv run skel.py $(CANTICLES) -m $(MODEL) --log skel.log --started-at $(STARTED_AT)
 
 check:
-	uv run skel.py $(CANTICLES) --check
+	uv run skel.py $(CANTICLES) --check --strict
 
 stats:
 	uv run skel.py $(CANTICLES) --stats

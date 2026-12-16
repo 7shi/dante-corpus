@@ -208,7 +208,7 @@ def test_validate_unit_flags_unknown_role():
     nos, texts = [1], ["Nel mezzo"]
     rows = [skel.SkelRow(1, 2, "mezzo", "bogus", 1, 1)]
     violations = skel.validate_unit(nos, texts, _unit(rows))
-    assert any(v.kind == "tag" and "bogus" in v.detail for v in violations)
+    assert any(v.kind == "vocab" and "bogus" in v.detail for v in violations)
 
 
 def test_validate_unit_accepts_obl_prep_role():

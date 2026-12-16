@@ -48,9 +48,9 @@ def canon_header(header: str) -> str | None:
 
 # --- Closed tag sets ---------------------------------------------------------------
 
-# Every feature column has a closed vocabulary, enforced as soft (`tag`) violations by
+# Every feature column has a closed vocabulary, enforced as hard (`vocab`) violations by
 # `validate_line` — the *measure-then-freeze* closure of `pos`, `mood`, and `tense` completed
-# in morph/PLAN.md §3.
+# in morph/PLAN.md §3, after which membership is purely formal.
 CLOSED_TAGS: dict[str, set[str]] = {
     "gender": {"m.", "f.", "n."},
     "number": {"sg.", "pl."},
@@ -98,6 +98,19 @@ def _note_flags(note: str) -> set[str]:
 def feature_violations(row: "MorphRow") -> list[str]:
     """Closed-vocabulary and feature-consistency problems of one row (morph/PLAN.md §3).
 
+    The formal problems of `formal_feature_violations` plus the pronoun lemma convention
+    (`pronoun_lemma_violations`), which `FOREIGN` rows are exempt from.
+    """
+    problems = formal_feature_violations(row)
+    if "FOREIGN" not in _note_flags(row.note):
+        problems.extend(pronoun_lemma_violations(row))
+    return problems
+
+
+def formal_feature_violations(row: "MorphRow") -> list[str]:
+    """The purely formal problems of one row, decided by closed tables alone (hard in
+    `validate_line`):
+
     - `pos` is a `+`-join of `CLOSED_ATOMIC_POS` tags;
     - a compound `pos` of k components has a k-component `lemma` (fused tokens decompose
       component by component);
@@ -105,8 +118,7 @@ def feature_violations(row: "MorphRow") -> list[str]:
       requires: finite moods `person` + `number` and no `gender`; infinitive/gerund none; a
       participle `number`, no `person`, and `gender` unless present. On a fused token these are
       the **verbal host's** features — an enclitic's are derived by `clitic_features`;
-    - a non-verbal row carries no `mood`/`tense`;
-    - pronoun lemmas follow the clitic-form convention (`pronoun_lemma_violations`).
+    - a non-verbal row carries no `mood`/`tense`.
 
     Rows flagged `FOREIGN` (not Italian) are exempt from every check but the `pos` vocabulary.
     """
@@ -118,7 +130,6 @@ def feature_violations(row: "MorphRow") -> list[str]:
         return problems
     if len(parts) > 1 and len(pos_parts(row.lemma)) != len(parts):
         problems.append(f"lemma={row.lemma!r} has not {len(parts)} components like pos={row.pos!r}")
-    problems.extend(pronoun_lemma_violations(row))
     if not is_verbal(row.pos):
         if row.mood or row.tense:
             problems.append(f"mood/tense={row.mood!r}/{row.tense!r} on non-verb pos={row.pos!r}")
@@ -475,9 +486,10 @@ def validate_line(line_no: int, source_text: str, rows: list[MorphRow]) -> list[
     """Check that `rows` align 1:1 to the deterministic tokens of `source_text`.
 
     Hard checks (structural bar): one row per token, in order, each row's word a verbatim
-    token. Soft checks (`tag`): closed-tag membership for gender/number/person and the closed
-    `pos` / `(mood, tense)` / feature-consistency rules of `feature_violations` (reported, not
-    fatal — callers decide). Returns all violations found.
+    token; closed-tag membership for gender/number/person (`vocab`) and the closed `pos` /
+    `(mood, tense)` / feature-consistency rules of `formal_feature_violations` (`feature`).
+    Soft checks (`tag`): the pronoun lemma convention (`pronoun_lemma_violations`). Returns all
+    violations found.
     """
     tokens = [t for t in tokenize(source_text) if has_alpha(t)]
     violations: list[Violation] = []
@@ -493,10 +505,13 @@ def validate_line(line_no: int, source_text: str, rows: list[MorphRow]) -> list[
             value = getattr(row, column)
             if value and value not in allowed:
                 violations.append(
-                    Violation(line_no, "tag", f"{column}={value!r} for {row.word!r}")
+                    Violation(line_no, "vocab", f"{column}={value!r} for {row.word!r}")
                 )
-        for problem in feature_violations(row):
-            violations.append(Violation(line_no, "tag", f"{problem} for {row.word!r}"))
+        for problem in formal_feature_violations(row):
+            violations.append(Violation(line_no, "feature", f"{problem} for {row.word!r}"))
+        if "FOREIGN" not in _note_flags(row.note):
+            for problem in pronoun_lemma_violations(row):
+                violations.append(Violation(line_no, "tag", f"{problem} for {row.word!r}"))
     return violations
 
 

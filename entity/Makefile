@@ -13,7 +13,7 @@ bootstrap:
 	uv run python3 entity.py $(CANTICLES) --bootstrap --force --index
 
 check:
-	uv run python3 entity.py $(CANTICLES) --check
+	uv run python3 entity.py $(CANTICLES) --check --strict
 
 stats:
 	uv run python3 entity.py $(CANTICLES) --stats

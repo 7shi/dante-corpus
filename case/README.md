@@ -27,7 +27,7 @@ line	token	word	case
 
 ## Check & Stats
 
-- **`--check`** (offline, hard checks only): verifies exact in-scope token count/order (`count`), verbatim Layer-1 word match (`word`), component count for fused tokens (`slot`), and closed-vocabulary membership (`tag`).
+- **`--check`** (offline, hard checks only): verifies exact in-scope token count/order (`count`), verbatim Layer-1 word match (`word`), component count for fused tokens (`slot`), and closed-vocabulary membership, non-empty (`vocab`).
 - **`--stats`** (offline): reports vocabulary distribution and cross-checks `case` against `dep` (`obj`↔`accusative`, `iobj`↔`dative`, `nsubj`↔`nominative`, impossible pairings). Pass `--stats --full` to list all remaining positions.
 
 ## Usage

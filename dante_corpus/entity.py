@@ -479,7 +479,7 @@ def validate_entities(
             )
         if not m.canonical.strip():
             violations.append(
-                Violation(m.start_line, "tag", f"empty canonical name for {m.text!r} at {span}")
+                Violation(m.start_line, "canonical", f"empty canonical name for {m.text!r} at {span}")
             )
         elif morph_by_line is not None:
             for issue in mention_issues(m, morph_by_line):

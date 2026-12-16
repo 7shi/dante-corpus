@@ -58,7 +58,7 @@ def canon_header(header: str) -> str | None:
     return _HEADER_ALIASES.get(header.strip().lower())
 
 
-# Frozen soft-check vocabulary (UD v2 universal relations plus the subtypes used by Italian UD
+# Frozen vocabulary, a hard check (`vocab`) since the freeze (UD v2 universal relations plus the subtypes used by Italian UD
 # treebanks; measure-then-freeze — see dep/README.md and PLAN.md). `punct`/`goeswith`/`clf`/
 # `list`/`reparandum` are excluded: punctuation is never tokenized here. `dep` is kept as the
 # generic escape hatch UD itself defines for a relation that resists closed-set classification.
@@ -365,16 +365,16 @@ def validate_unit(
 ) -> list[Violation]:
     """Check `rows_by_line` for one parse unit against its deterministic tokens.
 
-    Hard checks (structural bar; kinds `count`/`word`/`head`/`cycle`/`root`): each line has
+    Hard checks (structural bar; kinds `count`/`word`/`head`/`cycle`/`root`/`vocab`): each line has
     exactly one row per token, in order; each row's word matches its token (elision spelling
     tolerated via `morph.strip_word_punct`, as Layer 3 does); every head cites an in-unit
     `(line, token)` or is the `(0, 0)` root sentinel, consistently with `deprel == "root"`; no
     token is its own head; the head chain from every token reaches a root with no cycle; the
-    unit has at least one root. Soft checks (kind `tag`): more than one root in a unit (expected
+    unit has at least one root; every `deprel` is in the frozen `DEPRELS` vocabulary. Soft
+    checks (kind `tag`): more than one root in a unit (expected
     for `;`/`:`-sub-split long sentences, see `sentence_groups`), unless each root is its own
     sentence on its own side of a quote edge the unit starts inside (see
-    `_extra_roots_tolerated`); `deprel` outside the frozen
-    `DEPRELS` vocabulary; an `acl:relcl` relation whose head token is not a nominal Layer-2 POS
+    `_extra_roots_tolerated`); an `acl:relcl` relation whose head token is not a nominal Layer-2 POS
     (only checked when `morph_rows` is supplied, the Layer 2-aware policy PLAN.md calls for
     resolving relative-pronoun antecedents structurally rather than storing them); a predicate
     carrying more than one `obj` child, which UD does not allow — coordinated objects attach the
@@ -460,7 +460,7 @@ def validate_unit(
         dependents_of.setdefault((row.head_line, row.head_token), []).append(row)
     for row in all_rows:
         if row.deprel not in DEPRELS:
-            violations.append(Violation(row.line, "tag", f"deprel {row.deprel!r} not in frozen set"))
+            violations.append(Violation(row.line, "vocab", f"deprel {row.deprel!r} not in frozen set"))
         if row.deprel == "acl:relcl" and morph_rows is not None:
             head_rows = morph_rows.get(row.head_line)
             if head_rows and 1 <= row.head_token <= len(head_rows):

@@ -208,7 +208,7 @@ def test_validate_unit_flags_unknown_deprel():
         dep.DepRow(1, 2, "mezzo", "root", 0, 0),
     ]
     violations = dep.validate_unit(nos, texts, _unit(rows))
-    assert any(v.kind == "tag" and "bogus" in v.detail for v in violations)
+    assert any(v.kind == "vocab" and "bogus" in v.detail for v in violations)
 
 
 def test_validate_unit_flags_multiple_roots_as_soft():

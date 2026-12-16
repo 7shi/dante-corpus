@@ -239,7 +239,7 @@ def build(canticles: list[str], args: argparse.Namespace, *, generate=None) -> i
     return 0 if report.gate_passed else 1
 
 
-def check(canticles: list[str], spec: str | None) -> int:
+def check(canticles: list[str], spec: str | None, strict: bool = False) -> int:
     hard = 0
     soft = 0
     for canticle in canticles:
@@ -268,7 +268,7 @@ def check(canticles: list[str], spec: str | None) -> int:
             if missing:
                 print(f"{canticle} {number}: missing lines {missing}", file=sys.stderr)
     print(f"check complete: {hard} hard, {soft} soft violation(s)")
-    return 1 if hard else 0
+    return 1 if hard or (strict and soft) else 0
 
 
 def clean(canticles: list[str], size: int, spec: str | None) -> int:
@@ -331,6 +331,7 @@ def main() -> int:
     parser.add_argument("--chunk", type=int, default=3, help="lines per LLM call (default 3)")
     parser.add_argument("-c", "--canto", metavar="SPEC", help=api.CANTO_SPEC_HELP)
     parser.add_argument("--check", action="store_true", help="validate artifacts, no model call")
+    parser.add_argument("--strict", action="store_true", help="with --check: also fail (exit 1) on soft violations")
     parser.add_argument("--clean", action="store_true",
                         help="remove chunks with count violations, then exit")
     add_harness_args(parser, default_model=None, default_max_turns=3)
@@ -340,7 +341,7 @@ def main() -> int:
         parser.error(err)
 
     if args.check:
-        return check(args.canticles, args.canto)
+        return check(args.canticles, args.canto, strict=args.strict)
     if args.clean:
         return clean(args.canticles, args.chunk, args.canto)
     if args.dry_run:

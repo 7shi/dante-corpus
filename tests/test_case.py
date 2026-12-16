@@ -97,8 +97,8 @@ def test_validate_line_flags_count_word_slot_and_tag():
     assert "count" in kinds([case.CaseRow(2, 1, "mi", "accusative"),
                              case.CaseRow(2, 5, "selva", "nominative")])
     assert "word" in kinds([case.CaseRow(2, 1, "ti", "accusative")])
-    assert "tag" in kinds([case.CaseRow(2, 1, "mi", "prepositional")])
-    assert "tag" in kinds([case.CaseRow(2, 1, "mi", "")])
+    assert "vocab" in kinds([case.CaseRow(2, 1, "mi", "prepositional")])
+    assert "vocab" in kinds([case.CaseRow(2, 1, "mi", "")])
     fused = (MorphRow(word="gliel", lemma="gli+lo", pos="pronoun+pronoun"),)
     assert "slot" in {v.kind for v in
                       case.validate_line(1, "gliel", fused,

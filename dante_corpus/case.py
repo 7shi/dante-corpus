@@ -264,7 +264,7 @@ def validate_line(
     - `count` — exactly one row per in-scope token, in token order, and none anywhere else;
     - `word`  — the row's word is the verbatim Layer-1 token at its index;
     - `slot`  — one case value per pronoun component of the Layer-2 `pos`;
-    - `tag`   — every value is in the closed vocabulary, and non-empty.
+    - `vocab` — every value is in the closed vocabulary, and non-empty.
     """
     tokens = [t for t in tokenize(source_text) if has_alpha(t)]
     expected = targets(line_no, list(morph_rows))
@@ -303,10 +303,10 @@ def validate_line(
         for value in values:
             if value not in CASES:
                 violations.append(
-                    Violation(line_no, "tag", f"case={value!r} for {row.word!r}")
+                    Violation(line_no, "vocab", f"case={value!r} for {row.word!r}")
                 )
         if not values:
-            violations.append(Violation(line_no, "tag", f"empty case for {row.word!r}"))
+            violations.append(Violation(line_no, "vocab", f"empty case for {row.word!r}"))
     if list(rows) != sorted(rows, key=lambda r: r.token):
         violations.append(Violation(line_no, "count", "rows are not in token order"))
     return violations

@@ -88,7 +88,9 @@ def bootstrap_canto(canticle: str, number: int, force: bool = False) -> int:
     return len(mentions)
 
 
-def check_cantos(canticles: list[str], spec: str | None, show_stats: bool = False) -> int:
+def check_cantos(
+    canticles: list[str], spec: str | None, show_stats: bool = False, strict: bool = False,
+) -> int:
     hard = 0
     soft = 0
     total_mentions = 0
@@ -134,7 +136,7 @@ def check_cantos(canticles: list[str], spec: str | None, show_stats: bool = Fals
         )
         print("by mention_type:", dict(by_type.most_common()))
         print("by category:", dict(by_cat.most_common()))
-    return 1 if hard > 0 else 0
+    return 1 if hard > 0 or (strict and soft > 0) else 0
 
 
 def build_index(canticles: list[str], spec: str | None) -> Path:
@@ -420,6 +422,7 @@ def main() -> int:
     parser.add_argument("canticles", nargs="+", choices=["inferno", "purgatorio", "paradiso"])
     parser.add_argument("-c", "--canto", help=api.CANTO_SPEC_HELP)
     parser.add_argument("--check", action="store_true", help="Validate entity TSVs (no model call)")
+    parser.add_argument("--strict", action="store_true", help="with --check: also fail (exit 1) on soft violations")
     parser.add_argument("--stats", action="store_true", help="Validate and report mention statistics")
     parser.add_argument(
         "--bootstrap",
@@ -521,7 +524,7 @@ def main() -> int:
         build_index(args.canticles, args.canto)
 
     if args.check or args.stats or not (args.bootstrap or args.model or args.dry_run or args.index):
-        rc = check_cantos(args.canticles, args.canto, show_stats=args.stats)
+        rc = check_cantos(args.canticles, args.canto, show_stats=args.stats, strict=args.strict)
 
     return rc
 

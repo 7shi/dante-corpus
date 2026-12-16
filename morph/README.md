@@ -44,8 +44,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 
 `--check` validates all committed artifacts offline (`dante_corpus.morph.validate_line`):
 
-- **Hard**: Exact token count/order per line and verbatim Layer-1 word match.
-- **Soft** (`morph.feature_violations`): closed-tag membership for `gender` (`m./f./n.`), `number` (`sg./pl.`), and `person` (`1/2/3`); the closed `pos` vocabulary and compound `lemma`/`pos` component count; the `(mood, tense)` matrix; required/forbidden phi-features per mood; no `mood`/`tense` on non-verbs; clitic-form pronoun lemmas (`morph.pronoun_lemma_violations`). Rows flagged `FOREIGN` are checked for the `pos` vocabulary only.
+- **Hard**: Exact token count/order per line and verbatim Layer-1 word match; closed-tag membership for `gender` (`m./f./n.`), `number` (`sg./pl.`), and `person` (`1/2/3`) (`vocab`); and the purely formal rules of `morph.formal_feature_violations` (`feature`): the closed `pos` vocabulary and compound `lemma`/`pos` component count, the `(mood, tense)` matrix, required/forbidden phi-features per mood, no `mood`/`tense` on non-verbs. Rows flagged `FOREIGN` are checked for the `pos` vocabulary only.
+- **Soft** (`tag`): clitic-form pronoun lemmas (`morph.pronoun_lemma_violations`), skipped on `FOREIGN` rows.
 
 ## Usage
 

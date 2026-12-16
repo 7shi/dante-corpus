@@ -63,8 +63,9 @@ def test_align_chunk_round_trips_against_tokens():
         rows = aligned[line.no]
         assert tuple(r.word for r in rows) == line.tokens
         # structurally aligned (no count/word violations); the raw LLM table's legacy
-        # `verb (past participle)` pos is left for the soft closed-vocabulary check
-        assert [v for v in morph.validate_line(line.no, line.text, rows) if v.kind != "tag"] == []
+        # `verb (past participle)` pos is left for the hard closed-vocabulary check
+        assert [v for v in morph.validate_line(line.no, line.text, rows)
+                if v.kind in ("count", "word")] == []
     assert [v.detail for v in morph.validate_line(3, lines[2].text, aligned[3])] == [
         "pos='verb (past participle)' for 'smarrita'"
     ]
@@ -92,7 +93,7 @@ def test_validate_line_flags_count_and_word():
 def test_validate_line_flags_closed_tag():
     rows = [morph.MorphRow(word="Nel", gender="masc")]
     violations = morph.validate_line(1, "Nel", rows)
-    assert any(v.kind == "tag" for v in violations)
+    assert any(v.kind == "vocab" for v in violations)
 
 
 def test_split_table_salvages_transformed_word():
@@ -245,10 +246,18 @@ def test_feature_violations_foreign_rows_only_need_closed_pos():
     assert morph.feature_violations(_row(pos="particle", note="FOREIGN"))
 
 
-def test_validate_line_reports_feature_problems_as_tag():
+def test_validate_line_reports_feature_problems_as_hard_feature():
     rows = [morph.MorphRow(word="Nel", lemma="in+il", pos="preposition + article")]
     violations = morph.validate_line(1, "Nel", rows)
+    assert [v.kind for v in violations] == ["feature"]
+
+
+def test_validate_line_keeps_the_pronoun_lemma_convention_soft():
+    rows = [morph.MorphRow(word="mi", lemma="me", pos="pronoun")]
+    violations = morph.validate_line(1, "mi", rows)
     assert [v.kind for v in violations] == ["tag"]
+    foreign = [morph.MorphRow(word="mi", lemma="me", pos="pronoun", note="FOREIGN")]
+    assert morph.validate_line(1, "mi", foreign) == []
 
 
 def test_clitic_features():
