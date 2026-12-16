@@ -417,12 +417,12 @@ line	token	word	role	arg_line	arg_token
 141	7	mise	obl	141	3
 142	5	nacquero	subj	142	4
 142	5	nacquero	obl:di	142	2
-143	7	vaneggiai	subj	141	2
+143	7	vaneggiai	subj	0	0
 143	7	vaneggiai	obl:di	143	4
 143	7	vaneggiai	obl:in	143	6
 144	6	ricopersi	subj	0	0
 144	6	ricopersi	obj	144	3
 144	6	ricopersi	obl:per	144	5
-145	6	trasmutai	subj	141	2
+145	6	trasmutai	subj	0	0
 145	6	trasmutai	obj	145	3
 145	6	trasmutai	obl:in	145	5

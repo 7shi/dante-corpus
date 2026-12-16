@@ -231,7 +231,7 @@ line	token	word	role	arg_line	arg_token
 87	4	fu	attr	87	5
 87	4	fu	obl:da	86	6
 88	2	ricovrar		0	0
-88	3	potiensi	subj	85	2
+88	3	potiensi	subj	0	0
 88	3	potiensi	xcomp	88	2
 88	3	potiensi	obl:per	89	5
 88	6	badi	subj	88	5

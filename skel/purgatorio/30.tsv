@@ -107,7 +107,7 @@ line	token	word	role	arg_line	arg_token
 47	5	rimaso	subj	46	7
 47	5	rimaso	obl	47	3
 47	8	tremi	subj	0	0
-48	1	conosco	subj	46	7
+48	1	conosco	subj	0	0
 48	1	conosco	obj	48	3
 49	5	lasciati	subj	49	2
 49	5	lasciati	obj	49	3
@@ -197,7 +197,7 @@ line	token	word	role	arg_line	arg_token
 77	2	veggendomi	subj	0	0
 77	2	veggendomi	obj	77	2
 77	2	veggendomi	obl:in	77	4
-77	6	trassi	subj	76	2
+77	6	trassi	subj	0	0
 77	6	trassi	obj	77	5
 77	6	trassi	obl:a	77	9
 78	4	gravò	subj	78	2
@@ -327,7 +327,7 @@ line	token	word	role	arg_line	arg_token
 126	3	tolse	subj	126	1
 126	3	tolse	obj	126	2
 126	3	tolse	obl:a	126	5
-126	7	diessi	subj	126	1
+126	7	diessi	subj	0	0
 126	7	diessi	obl	126	8
 127	7	salita	subj	0	0
 127	7	salita	obl:di	127	3
@@ -336,7 +336,7 @@ line	token	word	role	arg_line	arg_token
 128	5	cresciuta	obl	128	6
 129	1	fu'	subj	129	2
 129	1	fu'	attr	129	6
-130	2	volse	subj	129	2
+130	2	volse	subj	0	0
 130	2	volse	obj	130	4
 130	2	volse	obl:per	130	7
 131	4	seguendo	subj	0	0

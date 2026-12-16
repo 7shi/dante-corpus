@@ -109,7 +109,7 @@ line	token	word	role	arg_line	arg_token
 37	3	avea	obj	37	5
 38	3	distava	subj	38	5
 38	3	distava	obl	38	1
-39	1	credo	subj	34	3
+39	1	credo	subj	0	0
 39	1	credo	ccomp	39	8
 39	8	invera	subj	0	0
 39	8	invera	obl:di	39	6

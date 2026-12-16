@@ -3,10 +3,12 @@ line	token	word	role	arg_line	arg_token
 1	6	volge	subj	1	5
 1	6	volge	obj	1	8
 1	6	volge	obl:a	2	2
-2	4	'ntenerisce	subj	3	2
+2	4	'ntenerisce	subj	1	5
 2	4	'ntenerisce	obj	2	6
-3	5	detto	subj	3	3
+2	4	'ntenerisce	obl	3	2
+3	5	detto	subj	0	0
 3	5	detto	obj	3	9
+3	5	detto	obl	3	3
 3	5	detto	obl:a	3	8
 4	0			0	0
 5	1	punge	subj	4	2

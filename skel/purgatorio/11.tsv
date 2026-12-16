@@ -254,7 +254,7 @@ line	token	word	role	arg_line	arg_token
 87	7	intese	subj	87	6
 87	7	intese	obl	87	4
 88	6	paga	subj	88	8
-89	4	sarei	subj	88	8
+89	4	sarei	subj	0	0
 89	8	fosse	subj	0	0
 89	8	fosse	ccomp	90	5
 90	2	possendo	subj	0	0

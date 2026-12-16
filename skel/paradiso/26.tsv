@@ -158,7 +158,7 @@ line	token	word	role	arg_line	arg_token
 51	7	morde	obj	51	6
 52	2	fu	subj	52	6
 52	2	fu	attr	52	3
-53	8	accorsi	subj	52	6
+53	8	accorsi	subj	0	0
 53	8	accorsi	obj	53	7
 53	8	accorsi	ccomp	54	3
 54	3	menar	subj	54	5
@@ -266,7 +266,7 @@ line	token	word	role	arg_line	arg_token
 95	5	vedi	subj	95	4
 95	5	vedi	obj	95	7
 96	3	udirti	obj	96	3
-96	7	dico	subj	95	4
+96	7	dico	subj	0	0
 96	7	dico	obj	96	6
 97	5	broglia	subj	97	3
 98	5	convien	subj	98	4
@@ -337,9 +337,9 @@ line	token	word	role	arg_line	arg_token
 118	3	mosse	subj	118	5
 118	3	mosse	obj	118	6
 119	0			0	0
-120	3	desiderai	subj	118	5
+120	3	desiderai	subj	0	0
 120	3	desiderai	obj	120	5
-121	2	vidi	subj	118	5
+121	2	vidi	subj	0	0
 121	2	vidi	obj	121	3
 121	2	vidi	xcomp	121	4
 121	4	tornare	subj	121	3

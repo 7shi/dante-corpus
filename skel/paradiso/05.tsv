@@ -98,13 +98,14 @@ line	token	word	role	arg_line	arg_token
 36	10	scoverto	subj	36	7
 36	10	scoverto	obj	36	6
 36	10	scoverto	iobj	36	8
-37	1	convienti	subj	34	1
+37	1	convienti	subj	0	0
 37	1	convienti	iobj	37	1
 37	1	convienti	xcomp	37	3
 37	3	sedere	subj	0	0
 37	3	sedere	obl:a	37	7
-38	8	preso	subj	38	4
-38	8	preso	obj	38	6
+38	8	preso	subj	0	0
+38	8	preso	obj	38	4
+38	8	preso	obl	38	6
 39	1	richiede	subj	0	0
 39	1	richiede	obj	39	3
 39	1	richiede	obl:a	39	6
@@ -175,7 +176,7 @@ line	token	word	role	arg_line	arg_token
 64	2	prendan	subj	64	4
 64	2	prendan	obj	64	6
 64	2	prendan	obl:a	64	8
-65	1	siate	subj	64	4
+65	1	siate	subj	0	0
 65	1	siate	attr	65	2
 65	1	siate	obl	66	2
 65	6	far	subj	0	0
@@ -190,7 +191,7 @@ line	token	word	role	arg_line	arg_token
 69	1	ritrovar	subj	0	0
 69	1	ritrovar	obj	69	5
 69	1	ritrovar	attr	68	7
-69	2	puoi	subj	67	5
+69	2	puoi	subj	0	0
 69	2	puoi	xcomp	69	1
 70	2	pianse	subj	70	3
 70	2	pianse	obj	70	7
@@ -256,7 +257,7 @@ line	token	word	role	arg_line	arg_token
 92	1	percuote	obl:in	91	7
 92	4	sia	subj	92	6
 92	4	sia	attr	92	7
-93	2	corremmo	subj	88	3
+93	2	corremmo	subj	0	0
 93	2	corremmo	obl:come	91	4
 93	2	corremmo	obl:in	93	5
 94	5	vid'	subj	94	6

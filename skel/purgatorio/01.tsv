@@ -7,7 +7,7 @@ line	token	word	role	arg_line	arg_token
 3	2	lascia	subj	3	1
 3	2	lascia	obj	3	6
 3	2	lascia	obl:a	3	5
-4	2	canterò	subj	2	3
+4	2	canterò	subj	0	0
 4	2	canterò	obl:di	4	6
 5	6	purga	subj	5	4
 5	6	purga	obj	5	5
@@ -228,7 +228,7 @@ line	token	word	role	arg_line	arg_token
 77	3	vive	subj	77	2
 77	8	lega	subj	77	5
 77	8	lega	obj	77	6
-78	2	son	subj	76	4
+78	2	son	subj	0	0
 78	2	son	obl:di	78	4
 78	6	son	subj	78	8
 79	9	priega	subj	79	4
@@ -237,7 +237,7 @@ line	token	word	role	arg_line	arg_token
 80	8	tegni	subj	80	4
 80	8	tegni	obj	80	7
 80	8	tegni	obl:per	80	6
-81	9	piega	subj	76	4
+81	9	piega	subj	0	0
 81	9	piega	obj	81	8
 81	9	piega	obl:per	81	4
 81	9	piega	obl:a	81	7

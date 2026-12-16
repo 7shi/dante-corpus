@@ -380,11 +380,11 @@ line	token	word	deprel	head_line	head_token
 56	1	di	mark	56	3
 56	2	non	advmod	56	3
 56	3	celar	xcomp	55	2
-56	4	qual	obj	56	6
+56	4	qual	xcomp	56	6
 56	5	hai	aux	56	6
 56	6	vista	ccomp	56	3
 56	7	la	det	56	8
-56	8	pianta	nsubj	56	6
+56	8	pianta	obj	56	6
 57	1	ch'	nsubj:pass	57	6
 57	2	è	aux:pass	57	6
 57	3	or	advmod	57	6

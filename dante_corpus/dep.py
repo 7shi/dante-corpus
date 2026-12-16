@@ -96,8 +96,9 @@ _NSUBJ_DEPRELS = frozenset({"nsubj", "nsubj:pass"})
 
 # Relative and interrogative pronouns take their person from the antecedent, not from their own
 # Layer-2 row (which tags them 3rd by default), so their agreement with a finite head is not
-# decidable from the two rows alone — see the agreement check in `validate_unit`.
-_ANTECEDENT_PERSON_LEMMAS = frozenset({"che", "chi", "cui", "quale"})
+# decidable from the two rows alone — see the agreement check in `validate_unit`. `qui` is the
+# Latin relative of "Benedictus qui venis" (purgatorio 30:19), 2nd person from its addressee.
+_ANTECEDENT_PERSON_LEMMAS = frozenset({"che", "chi", "cui", "quale", "qui"})
 
 # Distributive pronouns: they resume a plural subject one member at a time, so a singular one
 # under a plural verb is the construction working, not a disagreement — "vanno a vicenda

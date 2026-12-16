@@ -197,7 +197,7 @@ line	token	word	role	arg_line	arg_token
 67	6	chiama	obl:in	67	4
 68	2	è	subj	68	1
 68	2	è	attr	68	3
-69	4	fa	subj	67	2
+69	4	fa	subj	0	0
 69	4	fa	ccomp	69	8
 69	8	forbi	subj	69	6
 69	8	forbi	obj	69	7

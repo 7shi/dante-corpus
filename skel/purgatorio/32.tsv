@@ -96,7 +96,7 @@ line	token	word	role	arg_line	arg_token
 37	3	mormorare	subj	0	0
 37	3	mormorare	obj	37	6
 37	3	mormorare	obl:a	37	5
-38	2	cerchiaro	subj	37	1
+38	2	cerchiaro	subj	0	0
 38	2	cerchiaro	obj	38	4
 39	0			0	0
 40	7	dilata	subj	40	4
@@ -394,11 +394,11 @@ line	token	word	role	arg_line	arg_token
 150	2	apparve	obl:con	150	5
 151	7	tolta	subj	0	0
 151	7	tolta	iobj	151	5
-152	1	vidi	subj	149	4
+152	1	vidi	subj	0	0
 152	1	vidi	obj	152	8
 152	1	vidi	obl:di	152	3
 152	1	vidi	obl:a	152	5
-153	2	basciavansi	subj	149	4
+153	2	basciavansi	subj	0	0
 153	2	basciavansi	obl	153	5
 154	0			0	0
 155	3	rivolse	subj	155	6

@@ -280,7 +280,7 @@ line	token	word	role	arg_line	arg_token
 105	8	sortille	subj	105	4
 106	2	quïetata	subj	106	3
 106	2	quïetata	obl:in	106	6
-107	9	vidi	subj	104	1
+107	9	vidi	subj	0	0
 107	9	vidi	obj	107	2
 107	9	vidi	xcomp	108	1
 108	1	rappresentare	subj	107	2

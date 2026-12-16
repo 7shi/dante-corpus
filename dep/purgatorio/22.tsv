@@ -237,8 +237,8 @@ line	token	word	deprel	head_line	head_token
 35	3	me	obl	34	6
 35	4	e	cc	36	5
 35	5	questa	det	35	6
-35	6	dismisura	nsubj	36	5
-36	1	migliaia	obj	36	5
+35	6	dismisura	obj	36	5
+36	1	migliaia	nsubj	36	5
 36	2	di	case	36	3
 36	3	lunari	nmod	36	1
 36	4	hanno	aux	36	5

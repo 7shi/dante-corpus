@@ -22,7 +22,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 3	i	i	article	m.	pl.				
 3	sommersi	sommerso	adjective	m.	pl.				
 4	Io	io	pronoun		sg.	1			
-4	era	essere	verb		sg.	3	imperfect	indicative	
+4	era	essere	verb		sg.	1	imperfect	indicative	
 4	già	già	adverb						
 4	disposto	disposto	adjective	m.	sg.				
 4	tutto	tutto	adjective	m.	sg.				

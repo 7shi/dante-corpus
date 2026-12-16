@@ -103,8 +103,8 @@ line	token	word	role	arg_line	arg_token
 34	6	partita	subj	34	4
 34	6	partita	obl:da	35	3
 35	0			0	0
-36	5	punita	subj	35	6
-36	5	punita	obj	36	1
+36	5	punita	subj	36	1
+36	5	punita	obj	35	6
 37	4	fosse	subj	0	0
 37	4	fosse	ccomp	37	7
 37	7	drizzai	subj	37	6
@@ -354,7 +354,7 @@ line	token	word	role	arg_line	arg_token
 123	6	solemo	xcomp	123	5
 124	4	fu	subj	124	3
 124	4	fu	attr	124	7
-125	2	prendemmo	subj	124	3
+125	2	prendemmo	subj	0	0
 125	2	prendemmo	obj	125	4
 125	2	prendemmo	obl:con	125	7
 125	2	prendemmo	obl:per	126	3

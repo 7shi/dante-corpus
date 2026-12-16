@@ -70,7 +70,7 @@ line	token	word	deprel	head_line	head_token
 10	6	sciolto	acl	11	3
 11	1	con	case	11	2
 11	2	Bëatrice	obl	12	3
-11	3	m'	nsubj:pass	12	3
+11	3	m'	expl	12	3
 11	4	era	aux:pass	12	3
 11	5	suso	advmod	12	3
 11	6	in	case	11	7

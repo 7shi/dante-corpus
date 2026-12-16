@@ -8,9 +8,9 @@ line	token	word	role	arg_line	arg_token
 3	4	è	subj	3	3
 3	4	è	attr	3	7
 3	4	è	obl:per	3	6
-4	6	mossi	subj	2	3
+4	6	mossi	subj	0	0
 4	6	mossi	obj	4	3
-5	5	riguardai	subj	2	3
+5	5	riguardai	subj	0	0
 6	2	conoscer	subj	0	0
 6	2	conoscer	obj	6	4
 6	7	fossi	subj	6	6
@@ -278,7 +278,7 @@ line	token	word	role	arg_line	arg_token
 98	1	volsersi	obl:con	98	6
 99	5	sorrise	subj	99	4
 99	5	sorrise	obl:di	99	7
-100	8	fenno	subj	99	4
+100	8	fenno	subj	0	0
 100	8	fenno	obj	100	4
 100	8	fenno	iobj	100	7
 101	5	fecer	subj	101	2

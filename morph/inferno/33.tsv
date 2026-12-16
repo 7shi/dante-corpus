@@ -419,7 +419,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 58	mi	mi	pronoun		sg.	1			reflexive
 58	morsi	mordere	verb		sg.	1	remote past	indicative	
 59	ed	e	conjunction						euphonic
-59	ei	egli	pronoun	m.	sg.				
+59	ei	egli	pronoun	m.	pl.				
 59	pensando	pensare	verb					gerund	gerund
 59	ch'	che	conjunction						elision
 59	io	io	pronoun		sg.	1			
@@ -431,7 +431,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 60	manicar	manicare	verb					infinitive	archaic
 60	di	di	preposition						
 60	sùbito	subito	adverb						
-60	levorsi	levarsi	verb		sg.	3	remote past	indicative	enclitic
+60	levorsi	levarsi	verb		pl.	3	remote past	indicative	enclitic
 61	e	e	conjunction						
 61	disser	dire	verb		pl.	3	remote past	indicative	archaic
 61	Padre	padre	noun	m.	sg.				

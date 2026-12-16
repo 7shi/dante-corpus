@@ -106,7 +106,7 @@ line	token	word	role	arg_line	arg_token
 37	2	elli	ccomp	37	8
 37	2	elli	obl:a	37	4
 37	8	caggia	subj	37	7
-38	8	acquista	subj	37	7
+38	8	acquista	subj	0	0
 38	8	acquista	obl:a	38	4
 38	8	acquista	obl:dietro	38	7
 39	4	appaia	subj	39	6

@@ -215,7 +215,7 @@ line	token	word	role	arg_line	arg_token
 79	5	hanno	subj	79	3
 79	5	hanno	obj	79	7
 80	2	come	subj	80	3
-80	5	celasi	subj	79	3
+80	5	celasi	subj	0	0
 80	5	celasi	obl:in	80	7
 81	2	dura	subj	81	1
 81	7	son	subj	81	6
@@ -358,7 +358,7 @@ line	token	word	role	arg_line	arg_token
 139	1	era	subj	139	3
 139	1	era	attr	139	2
 139	1	era	obl:per	137	4
-140	5	fuggisti	subj	140	2
+140	5	fuggisti	subj	0	0
 140	5	fuggisti	obj	141	2
 140	5	fuggisti	obl:per	141	7
 141	0			0	0

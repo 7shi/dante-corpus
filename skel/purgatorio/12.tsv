@@ -28,7 +28,7 @@ line	token	word	role	arg_line	arg_token
 9	2	rimanessero	iobj	9	1
 9	2	rimanessero	attr	9	4
 10	4	mosso	subj	10	1
-10	6	seguia	subj	0	0
+10	6	seguia	subj	10	1
 10	6	seguia	obj	11	5
 11	0			0	0
 12	2	mostravam	subj	11	7
@@ -317,7 +317,7 @@ line	token	word	role	arg_line	arg_token
 117	7	parea	obl:per	117	4
 118	2	io	subj	0	0
 118	2	io	ccomp	118	4
-118	4	dì	subj	118	2
+118	4	dì	subj	0	0
 118	4	dì	obj	118	6
 119	1	levata	subj	118	6
 119	1	levata	obl:da	119	5

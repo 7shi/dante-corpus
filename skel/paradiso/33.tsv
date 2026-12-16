@@ -94,7 +94,7 @@ line	token	word	role	arg_line	arg_token
 36	0			0	0
 37	1	Vinca	subj	37	3
 37	1	Vinca	obj	37	5
-38	1	vedi	subj	37	3
+38	1	vedi	subj	0	0
 38	1	vedi	obj	38	2
 38	1	vedi	obl:con	38	5
 39	6	chiudon	subj	0	0
@@ -368,7 +368,7 @@ line	token	word	role	arg_line	arg_token
 136	2	era	obl:a	136	6
 137	1	veder	subj	0	0
 137	1	veder	ccomp	137	5
-137	2	voleva	subj	136	3
+137	2	voleva	subj	0	0
 137	2	voleva	xcomp	137	1
 137	5	convenne	subj	138	2
 137	5	convenne	obl:a	138	4

@@ -99,8 +99,8 @@ line	token	word	role	arg_line	arg_token
 30	8	ponno	xcomp	30	5
 31	0			0	0
 32	0			0	0
-33	3	messi	subj	32	1
-33	3	messi	obj	33	1
+33	3	messi	subj	0	0
+33	3	messi	obj	32	1
 33	3	messi	obl:con	31	2
 33	3	messi	obl:con	32	3
 33	3	messi	obl:da	33	7
@@ -348,7 +348,7 @@ line	token	word	role	arg_line	arg_token
 115	7	vuo'	ccomp	115	11
 115	11	sovvegna	subj	115	9
 115	11	sovvegna	obj	115	10
-116	1	dimmi	subj	115	3
+116	1	dimmi	subj	0	0
 116	1	dimmi	iobj	116	1
 116	1	dimmi	ccomp	116	3
 116	3	se'	subj	116	2

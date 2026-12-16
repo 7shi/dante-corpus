@@ -186,9 +186,9 @@ line	token	word	role	arg_line	arg_token
 61	5	soggiunse	subj	0	0
 61	5	soggiunse	ccomp	61	4
 61	7	vien	subj	61	9
-62	3	arrestate	subj	61	9
+62	3	arrestate	subj	0	0
 62	3	arrestate	obl	62	2
-62	5	studiate	subj	61	9
+62	5	studiate	subj	0	0
 62	5	studiate	obj	62	7
 63	7	annera	subj	63	4
 64	2	salia	subj	64	4
@@ -330,7 +330,7 @@ line	token	word	role	arg_line	arg_token
 119	2	usò	subj	118	1
 119	2	usò	obj	119	1
 119	2	usò	obl:in	118	3
-119	6	furo	subj	118	1
+119	6	furo	subj	0	0
 119	6	furo	attr	119	7
 120	2	fosser	subj	0	0
 120	2	fosser	attr	120	7
@@ -348,7 +348,7 @@ line	token	word	role	arg_line	arg_token
 124	0			0	0
 125	2	corsa	subj	124	3
 125	2	corsa	obl:sotto	124	6
-125	4	fummo	subj	124	3
+125	4	fummo	subj	0	0
 125	4	fummo	obl:in	125	8
 126	3	ficcò	subj	126	4
 126	3	ficcò	obj	126	6

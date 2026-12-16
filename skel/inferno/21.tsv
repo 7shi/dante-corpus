@@ -299,7 +299,7 @@ line	token	word	role	arg_line	arg_token
 97	3	accostai	obj	97	2
 97	3	accostai	obl:con	97	7
 97	3	accostai	obl:lungo	98	4
-98	7	torceva	subj	97	1
+98	7	torceva	subj	0	0
 98	7	torceva	obj	98	9
 98	7	torceva	obl:da	99	3
 99	6	era	subj	99	5

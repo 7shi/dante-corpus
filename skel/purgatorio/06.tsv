@@ -136,7 +136,7 @@ line	token	word	role	arg_line	arg_token
 49	4	andiamo	obl:a	49	7
 50	5	affatico	subj	0	0
 50	5	affatico	obj	50	4
-51	2	vedi	subj	49	2
+51	2	vedi	subj	0	0
 51	2	vedi	ccomp	51	9
 51	9	getta	subj	51	6
 51	9	getta	obj	51	8
@@ -353,7 +353,7 @@ line	token	word	role	arg_line	arg_token
 130	2	han	subj	130	1
 130	2	han	obj	130	3
 130	2	han	obl:in	130	5
-130	8	scocca	subj	130	1
+130	8	scocca	subj	0	0
 131	3	venir	subj	0	0
 131	3	venir	obl:senza	131	5
 131	3	venir	obl:a	131	8

@@ -226,7 +226,7 @@ line	token	word	deprel	head_line	head_token
 31	6	io	nsubj	31	4
 31	7	ed	cc	31	8
 31	8	ella	conj	31	6
-32	1	Cunizza	nsubj:pass	32	3
+32	1	Cunizza	xcomp	32	3
 32	2	fui	aux:pass	32	3
 32	3	chiamata	conj	31	4
 32	4	e	cc	32	6

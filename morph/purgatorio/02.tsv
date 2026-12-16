@@ -708,7 +708,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	s'	si	pronoun		sg.				elision
 101	insala	insalare	verb		sg.	3	present	indicative	
 102	benignamente	benignamente	adverb						
-102	fu'	essere	verb		sg.	3	remote past	indicative	apocope
+102	fu'	essere	verb		sg.	1	remote past	indicative	apocope
 102	da	da	preposition						
 102	lui	lui	pronoun	m.	sg.				
 102	ricolto	ricogliere	verb	m.	sg.		past	participle	past participle

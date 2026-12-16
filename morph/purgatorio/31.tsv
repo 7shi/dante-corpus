@@ -326,7 +326,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 47	contraria	contrario	adjective	f.	sg.				
 47	parte	parte	noun	f.	sg.				
 48	mover	muovere	verb					infinitive	apocope
-48	dovieti	dovere	verb		sg.	2	present	indicative	archaic
+48	dovieti	dovere+ti	verb+pronoun		sg.	3	imperfect	indicative	enclitic
 48	mia	mio	adjective	f.	sg.				
 48	carne	carne	noun	f.	sg.				
 48	sepolta	sepolto	adjective	f.	sg.				

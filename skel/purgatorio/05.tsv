@@ -126,7 +126,7 @@ line	token	word	role	arg_line	arg_token
 40	4	tornasser	obl:in	40	7
 41	2	giunti	subj	0	0
 41	2	giunti	obl	41	3
-41	9	dier	subj	37	5
+41	9	dier	subj	0	0
 41	9	dier	obj	41	10
 41	9	dier	obl:con	41	6
 41	9	dier	obl:a	41	8

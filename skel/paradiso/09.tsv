@@ -90,11 +90,12 @@ line	token	word	role	arg_line	arg_token
 30	2	fece	obl:a	30	5
 31	4	nacqui	subj	31	6
 31	4	nacqui	obl:di	31	3
-32	3	chiamata	subj	32	1
-32	6	refulgo	subj	0	0
+32	3	chiamata	subj	31	6
+32	3	chiamata	attr	32	1
+32	6	refulgo	subj	31	6
 33	3	vinse	subj	33	5
 33	3	vinse	obj	33	2
-34	6	indulgo	subj	0	0
+34	6	indulgo	subj	31	6
 34	6	indulgo	obj	35	2
 34	6	indulgo	obl:a	34	4
 35	9	noia	subj	0	0
@@ -110,7 +111,7 @@ line	token	word	role	arg_line	arg_token
 39	3	rimase	obl:di	37	6
 39	7	moia	subj	0	0
 40	6	incinqua	subj	40	3
-41	1	vedi	subj	39	2
+41	1	vedi	subj	0	0
 41	1	vedi	ccomp	41	5
 41	3	far	subj	41	7
 41	5	dee	subj	41	7

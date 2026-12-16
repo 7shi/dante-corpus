@@ -138,7 +138,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	altro	altro	adjective	m.	sg.				
 18	insolla	insollare	verb		sg.	3	present	indicative	
 19	Che	che	pronoun						interrogative
-19	potea	potere	verb		sg.	3	imperfect	indicative	
+19	potea	potere	verb		sg.	1	imperfect	indicative	
 19	io	io	pronoun		sg.	1			
 19	ridir	ridire	verb					infinitive	apocope
 19	se	se	conjunction						

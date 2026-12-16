@@ -327,7 +327,7 @@ line	token	word	role	arg_line	arg_token
 133	4	guardi	obj	133	5
 133	8	revela	subj	133	6
 133	8	revela	obl:per	134	2
-134	3	vedrai	subj	130	2
+134	3	vedrai	subj	0	0
 134	3	vedrai	ccomp	135	4
 135	4	cela	subj	135	2
 135	4	cela	obl:in	134	7
@@ -350,7 +350,8 @@ line	token	word	role	arg_line	arg_token
 142	1	Vedi	subj	0	0
 142	1	Vedi	obj	142	3
 143	0			0	0
-144	2	fatti	subj	144	1
+144	2	fatti	subj	0	0
+144	2	fatti	obj	144	1
 144	8	spezza	subj	0	0
 144	8	spezza	obl:in	144	6
 145	2	manendo	subj	145	1

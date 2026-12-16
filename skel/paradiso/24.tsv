@@ -57,7 +57,7 @@ line	token	word	role	arg_line	arg_token
 21	4	lasciò	obj	21	7
 21	4	lasciò	obl	21	3
 22	0			0	0
-23	2	volse	subj	20	2
+23	2	volse	subj	0	0
 23	2	volse	obl	22	3
 23	2	volse	obl	22	4
 23	2	volse	obl:con	23	5
@@ -224,7 +224,7 @@ line	token	word	role	arg_line	arg_token
 83	6	trascorsa	subj	84	6
 83	6	trascorsa	obl:di	84	3
 84	0			0	0
-85	2	dimmi	subj	84	6
+85	2	dimmi	subj	0	0
 85	2	dimmi	iobj	85	2
 85	2	dimmi	ccomp	85	6
 85	6	hai	subj	85	4

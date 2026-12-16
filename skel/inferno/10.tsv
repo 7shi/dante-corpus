@@ -79,7 +79,7 @@ line	token	word	role	arg_line	arg_token
 27	5	fui	obl:a	27	3
 28	4	uscìo	subj	28	3
 28	4	uscìo	obl:di	29	2
-29	8	accostai	subj	28	3
+29	8	accostai	subj	0	0
 29	8	accostai	obj	29	7
 29	8	accostai	obl:a	30	6
 30	1	temendo	subj	0	0
@@ -154,7 +154,7 @@ line	token	word	role	arg_line	arg_token
 52	2	surse	subj	53	2
 52	2	surse	obl:a	52	5
 53	0			0	0
-54	1	credo	subj	53	2
+54	1	credo	subj	0	0
 54	1	credo	ccomp	54	7
 54	7	levata	subj	0	0
 54	7	levata	obl:in	54	6

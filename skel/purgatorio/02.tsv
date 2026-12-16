@@ -101,7 +101,7 @@ line	token	word	role	arg_line	arg_token
 39	8	sostenne	subj	39	4
 39	8	sostenne	obj	39	7
 39	8	sostenne	obl:da	39	6
-40	2	chinail	subj	39	4
+40	2	chinail	subj	0	0
 40	7	venne	subj	40	5
 40	7	venne	obl	40	6
 40	7	venne	obl:a	40	9

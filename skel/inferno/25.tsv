@@ -115,7 +115,7 @@ line	token	word	role	arg_line	arg_token
 37	6	siete	subj	37	7
 37	6	siete	attr	37	5
 38	6	ristette	subj	38	4
-39	2	intendemmo	subj	34	6
+39	2	intendemmo	subj	0	0
 39	2	intendemmo	obl:a	39	5
 40	4	conoscea	subj	40	1
 40	4	conoscea	obj	40	3

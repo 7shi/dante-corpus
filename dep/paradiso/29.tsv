@@ -972,7 +972,7 @@ line	token	word	deprel	head_line	head_token
 143	5	poscia	advmod	144	2
 143	6	che	mark	144	2
 143	7	tanti	det	144	1
-144	1	speculi	nsubj	144	2
+144	1	speculi	obj	144	2
 144	2	fatti	advcl	142	1
 144	3	s'	expl	144	4
 144	4	ha	aux	144	2

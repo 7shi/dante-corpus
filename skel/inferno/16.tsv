@@ -20,7 +20,7 @@ line	token	word	role	arg_line	arg_token
 7	6	gridava	subj	7	5
 7	6	gridava	ccomp	8	1
 8	1	Sòstati	subj	8	2
-8	8	sembri	subj	9	2
+8	8	sembri	subj	0	0
 8	8	sembri	xcomp	9	1
 8	8	sembri	obl:a	8	6
 8	8	sembri	obl	8	7

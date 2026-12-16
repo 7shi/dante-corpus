@@ -32,6 +32,7 @@ This document classifies those corrections by pattern with representative exampl
 | **20. *che t'è giovato* (2026-12-16)** | 1 row changed | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 27 | *Inf.* 13:134 *che t'è giovato di me fare schermo?*: *che* “in what” is the adverbial `obl` of *giovato*, whose subject is the clause *fare schermo*: `nominative` → `accusative`. |
 | **21. *il mi consento* (2026-12-16)** | 1 row added | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 24 | *Inf.* 25:48 *a pena il mi consento*: *il*, now the pronoun *lo*, the `obj` of *consento*: `accusative`. |
 | **22. *sé da sé lontana* (2026-12-16)** | 1 row changed | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 26 | *Purg.* 33:117: the first *sé*, the object of the verb *lontana*: `ablative` → `accusative`. |
+| **23. Subjects that disagree with their verb (2026-12-16)** | 3 rows changed, 2 added, 1 removed | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 34, [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 27 | *Purg.* 8:3 *c'* `nominative` → `ablative` ("on which"); *Purg.* 31:58 *ti* `accusative` → `dative`; *Par.* 5:38 *c'* `accusative` → `locative`; added the clitics of *Purg.* 31:48 *dovieti* `accusative` and *Par.* 13:33 *fumi* `dative`; *Inf.* 27:21 *Istra*, now an adverb, removed. |
 
 ---
 

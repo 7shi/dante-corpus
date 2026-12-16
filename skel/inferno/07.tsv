@@ -19,7 +19,7 @@ line	token	word	role	arg_line	arg_token
 7	3	rivolse	obl:a	7	7
 8	2	disse	subj	0	0
 8	2	disse	ccomp	8	3
-8	3	Taci	subj	8	5
+8	3	Taci	subj	0	0
 9	1	consuma	subj	0	0
 9	1	consuma	obl:dentro	9	3
 9	1	consuma	obl:con	9	7
@@ -157,7 +157,7 @@ line	token	word	role	arg_line	arg_token
 59	5	posti	obl:a	59	8
 60	3	sia	subj	60	2
 60	3	sia	attr	60	1
-60	7	appulcro	subj	58	5
+60	7	appulcro	subj	0	0
 60	7	appulcro	obj	60	4
 60	7	appulcro	iobj	60	6
 61	2	puoi	subj	0	0
@@ -330,7 +330,7 @@ line	token	word	role	arg_line	arg_token
 118	5	è	subj	118	6
 118	5	è	obl:sotto	118	4
 118	8	sospira	subj	118	7
-119	2	fanno	subj	118	6
+119	2	fanno	subj	0	0
 119	2	fanno	obj	119	5
 119	2	fanno	xcomp	119	3
 119	3	pullular	subj	119	5

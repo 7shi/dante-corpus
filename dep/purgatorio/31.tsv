@@ -328,7 +328,7 @@ line	token	word	deprel	head_line	head_token
 48	1	mover	xcomp	48	2
 48	2	dovieti	ccomp	47	2
 48	3	mia	det:poss	48	4
-48	4	carne	nsubj	48	1
+48	4	carne	nsubj	48	2
 48	5	sepolta	amod	48	4
 49	1	Mai	advmod	49	4
 49	2	non	advmod	49	4
@@ -398,11 +398,11 @@ line	token	word	deprel	head_line	head_token
 57	8	più	advmod	57	9
 57	9	tale	acl:relcl	57	4
 58	1	Non	advmod	58	4
-58	2	ti	obj	58	4
+58	2	ti	iobj	58	4
 58	3	dovea	aux	58	4
 58	4	gravar	root	0	0
 58	5	le	det	58	6
-58	6	penne	nsubj	58	4
+58	6	penne	obj	58	4
 58	7	in	case	58	8
 58	8	giuso	obl	58	4
 59	1	ad	mark	59	2
@@ -410,10 +410,10 @@ line	token	word	deprel	head_line	head_token
 59	3	più	amod	59	4
 59	4	colpo	obj	59	2
 59	5	o	cc	59	6
-59	6	pargoletta	conj	59	4
+59	6	pargoletta	nsubj	58	4
 60	1	o	cc	60	3
 60	2	altra	amod	60	3
-60	3	novità	conj	59	4
+60	3	novità	conj	59	6
 60	4	con	case	60	7
 60	5	sì	advmod	60	6
 60	6	breve	amod	60	7

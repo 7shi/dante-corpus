@@ -858,7 +858,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 118	esser	essere	verb					infinitive	apocope
 118	non	non	adverb						
 118	deggio	dovere	verb		sg.	1	present	indicative	archaic
-119	Sieti	essere+ti	verb+pronoun		sg.	2	present	subjunctive	contraction
+119	Sieti	essere+ti	verb+pronoun		sg.	3	present	subjunctive	contraction
 119	raccomandato	raccomandare	adjective	m.	sg.				
 119	il	il	article	m.	sg.				
 119	mio	mio	adjective	m.	sg.				

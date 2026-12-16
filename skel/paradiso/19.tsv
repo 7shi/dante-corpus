@@ -261,7 +261,7 @@ line	token	word	role	arg_line	arg_token
 93	8	rimira	subj	93	3
 93	8	rimira	obj	93	7
 94	3	fece	subj	95	3
-94	6	leväi	subj	95	3
+94	6	leväi	subj	0	0
 94	6	leväi	obj	94	8
 95	0			0	0
 96	1	movea	subj	95	4

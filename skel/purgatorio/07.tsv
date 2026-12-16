@@ -72,7 +72,7 @@ line	token	word	role	arg_line	arg_token
 23	7	venuto	obl:di	23	6
 24	5	mosse	subj	24	1
 24	5	mosse	obj	24	4
-24	9	vegno	subj	24	1
+24	9	vegno	subj	0	0
 24	9	vegno	obl:con	24	8
 25	3	far		0	0
 25	7	fare		0	0
@@ -331,7 +331,7 @@ line	token	word	role	arg_line	arg_token
 105	1	morì	subj	103	3
 105	2	fuggendo		0	0
 105	4	disfiorando	obj	105	6
-106	1	guardate	subj	103	3
+106	1	guardate	subj	0	0
 106	1	guardate	ccomp	106	5
 106	5	batte	subj	106	7
 107	3	vedete	subj	0	0

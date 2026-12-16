@@ -394,7 +394,7 @@ line	token	word	role	arg_line	arg_token
 137	8	giova	subj	0	0
 137	8	giova	iobj	137	7
 137	8	giova	obl:di	137	6
-138	3	voglio	subj	136	2
+138	3	voglio	subj	0	0
 138	3	voglio	ccomp	138	6
 138	6	ammanti	subj	138	2
 138	6	ammanti	obj	138	5

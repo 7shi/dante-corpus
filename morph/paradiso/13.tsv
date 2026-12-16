@@ -238,7 +238,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	di	di	preposition						
 33	Dio	Dio	noun	m.	sg.				
 33	narrata	narrare	verb	f.	sg.		past	participle	passive participle
-33	fumi	essere	verb		sg.	1	remote past	indicative	archaic
+33	fumi	essere+mi	verb+pronoun		sg.	3	remote past	indicative	enclitic
 34	e	e	conjunction						
 34	disse	dire	verb		sg.	3	remote past	indicative	
 34	Quando	quando	conjunction						

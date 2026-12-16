@@ -270,7 +270,7 @@ line	token	word	role	arg_line	arg_token
 106	5	drizzi	subj	0	0
 106	5	drizzi	obj	106	7
 106	5	drizzi	obl:a	106	4
-107	1	vedrai	subj	104	5
+107	1	vedrai	subj	0	0
 107	1	vedrai	xcomp	107	2
 107	2	aver	subj	0	0
 107	2	aver	obj	107	4

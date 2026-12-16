@@ -265,9 +265,9 @@ line	token	word	deprel	head_line	head_token
 38	1	però	mark	38	8
 38	2	che	mark	38	8
 38	3	'l	det	38	4
-38	4	cibo	nsubj	38	8
+38	4	cibo	obj	38	8
 38	5	rigido	amod	38	4
-38	6	c'	obj	38	8
+38	6	c'	expl	38	8
 38	7	hai	aux	38	8
 38	8	preso	advcl	39	1
 39	1	richiede	conj	34	7

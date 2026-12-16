@@ -109,14 +109,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 15	cinquanta	cinquanta	numeral						
 15	gradi	grado	noun	m.	pl.				
 15	salito	salire	verb	m.	sg.		past	participle	
-15	era	essere	verb		sg.	1	imperfect	indicative	
+15	era	essere	verb		sg.	3	imperfect	indicative	
 16	lo	lo	article	m.	sg.				
 16	sole	sole	noun	m.	sg.				
 16	e	e	conjunction						
 16	io	io	pronoun		sg.	1			
 16	non	non	adverb						
 16	m'	mi	pronoun		sg.	1			elision
-16	era	essere	verb		sg.	3	imperfect	indicative	
+16	era	essere	verb		sg.	1	imperfect	indicative	
 16	accorto	accorgersi	verb	m.	sg.		past	participle	
 16	quando	quando	conjunction						
 17	venimmo	venire	verb		pl.	1	remote past	indicative	

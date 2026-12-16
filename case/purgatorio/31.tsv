@@ -32,6 +32,7 @@ line	token	word	case
 38	1	ciò	accusative
 38	2	che	accusative
 42	2	sé	reflexive
+48	2	dovieti	accusative
 49	3	t'	dative
 50	7	ch'	ablative
 50	8	io	nominative
@@ -41,7 +42,7 @@ line	token	word	case
 55	2	ti	reflexive
 57	4	me	ablative
 57	5	che	nominative
-58	2	ti	accusative
+58	2	ti	dative
 63	2	si	reflexive
 63	6	si	reflexive
 65	6	stannosi	reflexive

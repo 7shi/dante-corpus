@@ -1,5 +1,5 @@
 line	word	lemma	pos	gender	number	person	tense	mood	note
-1	Solea	solere	verb		sg.	1	imperfect	indicative	apocope
+1	Solea	solere	verb		sg.	3	imperfect	indicative	apocope
 1	creder	credere	verb					infinitive	apocope
 1	lo	lo	article	m.	sg.				
 1	mondo	mondo	noun	m.	sg.				
@@ -264,7 +264,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	ciel	cielo	noun	m.	sg.				apocope
 37	movete	muovere	verb		pl.	2	present	indicative	
 38	e	e	conjunction						
-38	sem	essere	verb		sg.	1	present	indicative	archaic
+38	sem	essere	verb		pl.	1	present	indicative	archaic
 38	sì	sì	adverb						
 38	pien	pieno	adjective	m.	sg.				apocope
 38	d'	di	preposition						elision

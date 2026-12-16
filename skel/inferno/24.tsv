@@ -130,7 +130,7 @@ line	token	word	role	arg_line	arg_token
 43	4	era	attr	43	8
 44	3	fui	subj	44	2
 44	8	potea	subj	44	6
-45	3	assisi	subj	43	2
+45	3	assisi	subj	0	0
 45	3	assisi	obl:in	45	7
 46	2	convien	subj	0	0
 46	2	convien	ccomp	46	7
@@ -255,7 +255,7 @@ line	token	word	role	arg_line	arg_token
 81	4	fu	subj	81	6
 81	4	fu	iobj	81	3
 81	4	fu	attr	81	7
-82	2	vidivi	subj	81	6
+82	2	vidivi	subj	0	0
 82	2	vidivi	obj	82	5
 82	2	vidivi	obl	82	2
 83	0			0	0
@@ -400,7 +400,7 @@ line	token	word	role	arg_line	arg_token
 134	7	vedi	subj	134	5
 134	7	vedi	obj	134	6
 134	7	vedi	obl	134	4
-135	8	tolto	subj	133	7
+135	8	tolto	subj	0	0
 135	8	tolto	obl:di	135	7
 136	3	posso	subj	136	1
 136	3	posso	xcomp	136	4

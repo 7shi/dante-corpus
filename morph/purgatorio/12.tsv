@@ -66,7 +66,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 9	scemi	scemo	adjective	m.	pl.				
 10	Io	io	pronoun		sg.	1			
 10	m'	mi	pronoun		sg.	1			elision
-10	era	essere	verb		sg.	3	imperfect	indicative	
+10	era	essere	verb		sg.	1	imperfect	indicative	
 10	mosso	muovere	verb	m.	sg.		past	participle	past participle
 10	e	e	conjunction						
 10	seguia	seguire	verb		sg.	1	imperfect	indicative	

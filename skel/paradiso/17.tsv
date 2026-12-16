@@ -10,7 +10,7 @@ line	token	word	role	arg_line	arg_token
 3	4	fa	obl:a	3	8
 4	2	era	subj	4	3
 4	2	era	attr	4	1
-4	7	sentito	subj	4	3
+4	7	sentito	subj	0	0
 4	7	sentito	obl:da	5	3
 5	0			0	0
 6	6	mutato	subj	6	1
@@ -227,7 +227,7 @@ line	token	word	role	arg_line	arg_token
 91	2	portera'	attr	91	4
 91	2	portera'	obl	91	3
 91	2	portera'	obl:in	91	7
-92	5	dirai	subj	89	6
+92	5	dirai	subj	0	0
 92	5	dirai	obj	92	4
 92	7	disse	subj	0	0
 92	7	disse	obj	92	8

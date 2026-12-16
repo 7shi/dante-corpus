@@ -224,13 +224,13 @@ line	token	word	deprel	head_line	head_token
 31	4	studïose	conj	31	3
 31	5	e	cc	31	6
 31	6	conte	conj	31	3
-32	1	Gualandi	nsubj	33	3
+32	1	Gualandi	obj	33	3
 32	2	con	case	32	3
 32	3	Sismondi	obl	33	3
 32	4	e	cc	32	6
 32	5	con	case	32	6
 32	6	Lanfranchi	conj	32	3
-33	1	s'	obj	33	3
+33	1	s'	expl	33	3
 33	2	avea	aux	33	3
 33	3	messi	root	0	0
 33	4	dinanzi	advmod	33	3

@@ -290,7 +290,7 @@ line	token	word	role	arg_line	arg_token
 98	6	balestra	subj	98	4
 99	2	germoglia	subj	0	0
 99	2	germoglia	obl:come	99	4
-100	1	Surge	subj	101	2
+100	1	Surge	subj	0	0
 100	1	Surge	obl:in	100	3
 101	3	pascendo	subj	101	2
 101	3	pascendo	obl:di	101	8
@@ -340,8 +340,8 @@ line	token	word	role	arg_line	arg_token
 117	5	rompieno	obl:di	117	4
 118	1	Quel	subj	0	0
 118	1	Quel	ccomp	118	4
-118	4	accorri	subj	118	6
-118	5	accorri	subj	118	6
+118	4	accorri	subj	0	0
+118	5	accorri	subj	0	0
 119	5	pareva	subj	0	0
 119	5	pareva	xcomp	119	6
 119	5	pareva	obl	119	4
@@ -414,7 +414,7 @@ line	token	word	role	arg_line	arg_token
 141	2	ha	xcomp	141	9
 141	9	disgiunte	subj	141	5
 141	9	disgiunte	obl:da	141	8
-142	1	raccoglietele	subj	139	2
+142	1	raccoglietele	subj	0	0
 142	1	raccoglietele	obj	142	1
 142	1	raccoglietele	obl:a	142	3
 143	2	fui	subj	143	1

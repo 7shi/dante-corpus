@@ -381,7 +381,7 @@ line	token	word	role	arg_line	arg_token
 147	5	facëan	obj	147	6
 147	5	facëan	obl	147	1
 148	0			0	0
-149	1	giurato	subj	145	2
+149	1	giurato	subj	0	0
 149	1	giurato	obj	149	5
 149	1	giurato	ccomp	150	3
 150	3	ardesser	subj	150	2

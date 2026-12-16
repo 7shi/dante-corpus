@@ -114,7 +114,7 @@ line	token	word	role	arg_line	arg_token
 36	6	aver	obj	36	7
 36	6	aver	obl:di	36	5
 37	2	mormorava	subj	37	1
-37	5	so	subj	37	1
+37	5	so	subj	0	0
 37	5	so	ccomp	38	1
 38	1	sentiv'	subj	38	2
 38	1	sentiv'	obj	37	7

@@ -250,7 +250,7 @@ line	token	word	role	arg_line	arg_token
 88	2	son	subj	88	1
 88	2	son	obl:per	88	4
 88	2	son	obl:tra	88	8
-89	3	indussero	subj	88	1
+89	3	indussero	subj	0	0
 89	3	indussero	obj	89	2
 89	3	indussero	xcomp	89	5
 89	5	batter	subj	0	0

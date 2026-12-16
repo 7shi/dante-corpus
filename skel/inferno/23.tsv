@@ -391,7 +391,7 @@ line	token	word	role	arg_line	arg_token
 136	9	coperchia	subj	0	0
 136	9	coperchia	obj	136	8
 137	1	montar	obl:per	137	6
-137	2	potrete	subj	134	4
+137	2	potrete	subj	0	0
 137	2	potrete	xcomp	137	1
 138	2	giace	subj	138	1
 138	2	giace	obl:in	138	4

@@ -272,7 +272,7 @@ line	token	word	role	arg_line	arg_token
 85	6	mieto	subj	0	0
 85	6	mieto	obj	85	5
 85	6	mieto	obl:di	85	3
-86	5	poni	subj	86	2
+86	5	poni	subj	0	0
 86	5	poni	obj	86	7
 87	3	è	subj	87	7
 87	3	è	attr	87	4
@@ -366,7 +366,7 @@ line	token	word	role	arg_line	arg_token
 128	2	sentivano	xcomp	128	3
 128	3	andar	subj	128	1
 128	5	tacendo	subj	0	0
-129	1	facëan	subj	127	1
+129	1	facëan	subj	0	0
 129	1	facëan	obj	129	2
 129	1	facëan	xcomp	129	5
 129	5	confidare	subj	129	2

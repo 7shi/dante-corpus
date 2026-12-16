@@ -143,7 +143,7 @@ line	token	word	role	arg_line	arg_token
 52	0			0	0
 53	8	fece	subj	53	6
 53	8	fece	obl:di	52	4
-54	2	fissi	subj	53	6
+54	2	fissi	subj	0	0
 54	2	fissi	obj	54	4
 54	2	fissi	obl:a	54	6
 54	2	fissi	obl:oltre	54	9

@@ -124,11 +124,11 @@ line	token	word	role	arg_line	arg_token
 37	2	io	subj	0	0
 37	2	io	ccomp	38	4
 37	2	io	obl:a	37	4
-38	4	rimani	subj	37	2
+38	4	rimani	subj	0	0
 38	4	rimani	obl:con	37	6
 39	4	conosco	subj	39	2
 39	4	conosco	obj	39	3
-39	6	sie	subj	39	2
+39	6	sie	subj	0	0
 39	6	sie	attr	39	7
 40	2	distese	subj	0	0
 40	2	distese	obj	40	7

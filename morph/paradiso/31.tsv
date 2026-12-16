@@ -270,7 +270,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 40	di	di	preposition						
 40	che	che	pronoun		sg.				exclamative
 40	stupor	stupore	noun	m.	sg.				apocope
-40	dovea	dovere	verb		sg.	3	imperfect	indicative	apocope
+40	dovea	dovere	verb		sg.	1	imperfect	indicative	apocope
 40	esser	essere	verb					infinitive	apocope
 40	compiuto	compiuto	adjective	m.	sg.				
 41	Certo	certo	adjective	m.	sg.				

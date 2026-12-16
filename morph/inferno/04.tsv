@@ -357,7 +357,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 51	coverto	coperto	adjective	m.	sg.				archaic
 52	rispuose	rispondere	verb		sg.	3	remote past	indicative	archaic
 52	Io	io	pronoun		sg.	1			
-52	era	essere	verb		sg.	3	imperfect	indicative	
+52	era	essere	verb		sg.	1	imperfect	indicative	
 52	nuovo	nuovo	adjective	m.	sg.				
 52	in	in	preposition						
 52	questo	questo	adjective	m.	sg.				

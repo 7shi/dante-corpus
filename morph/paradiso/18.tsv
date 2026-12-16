@@ -433,7 +433,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	col	con+il	preposition+article	m.	sg.				contraction
 62	cielo	cielo	noun	m.	sg.				
 62	insieme	insieme	adverb						
-62	avea	avere	verb		sg.	1	imperfect	indicative	apocope
+62	avea	avere	verb		sg.	3	imperfect	indicative	apocope
 62	cresciuto	crescere	verb	m.	sg.		past	participle	
 62	l'	lo	article	m.	sg.				elision
 62	arco	arco	noun	m.	sg.				

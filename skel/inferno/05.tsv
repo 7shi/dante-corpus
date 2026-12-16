@@ -76,7 +76,7 @@ line	token	word	role	arg_line	arg_token
 26	2	farmisi	iobj	26	2
 26	2	farmisi	xcomp	26	3
 26	3	sentire	subj	0	0
-26	6	venuto	subj	25	5
+26	6	venuto	subj	0	0
 26	6	venuto	obl	27	1
 27	6	percuote	subj	27	4
 27	6	percuote	obj	27	5
@@ -209,7 +209,7 @@ line	token	word	role	arg_line	arg_token
 71	1	nomar	obj	71	3
 72	3	giunse	subj	72	1
 72	3	giunse	iobj	72	2
-72	5	fui	subj	72	1
+72	5	fui	subj	0	0
 72	5	fui	attr	72	7
 73	2	cominciai	subj	73	1
 73	2	cominciai	ccomp	74	1
@@ -240,7 +240,7 @@ line	token	word	role	arg_line	arg_token
 80	1	mossi	subj	0	0
 80	1	mossi	obj	80	3
 80	1	mossi	ccomp	81	1
-81	1	venite	subj	80	5
+81	1	venite	subj	0	0
 81	1	venite	xcomp	81	4
 81	4	parlar	obl:a	81	3
 81	8	niega	subj	81	6
@@ -410,7 +410,7 @@ line	token	word	role	arg_line	arg_token
 137	2	fu	attr	137	1
 137	8	scrisse	subj	137	6
 137	8	scrisse	obj	137	7
-138	6	leggemmo	subj	137	4
+138	6	leggemmo	subj	0	0
 138	6	leggemmo	obl	138	2
 138	6	leggemmo	obl	138	5
 139	7	disse	subj	139	5

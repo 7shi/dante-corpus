@@ -197,7 +197,7 @@ line	token	word	role	arg_line	arg_token
 68	1	vide	subj	68	4
 68	1	vide	obj	68	2
 68	1	vide	obl:senza	67	7
-69	2	mosse	subj	67	3
+69	2	mosse	subj	0	0
 69	2	mosse	subj	69	4
 69	2	mosse	obl:per	68	9
 69	2	mosse	obl:di	69	6
@@ -273,7 +273,7 @@ line	token	word	role	arg_line	arg_token
 91	8	avanzi	obl:in	91	7
 92	1	ricominciò	subj	92	4
 92	1	ricominciò	ccomp	91	8
-93	1	Venite	subj	91	2
+93	1	Venite	subj	0	0
 93	1	Venite	obl:a	93	5
 94	3	venimmo	subj	0	0
 94	3	venimmo	obl	94	2

@@ -140,10 +140,10 @@ line	token	word	role	arg_line	arg_token
 49	8	lassa	xcomp	49	6
 50	5	sdegna	subj	50	1
 50	5	sdegna	obj	50	4
-51	2	ragioniam	subj	50	1
+51	2	ragioniam	subj	0	0
 51	2	ragioniam	obl:di	51	4
-51	6	guarda	subj	50	1
-51	8	passa	subj	50	1
+51	6	guarda	subj	0	0
+51	8	passa	subj	0	0
 52	4	riguardai	subj	52	3
 52	5	vidi	subj	52	2
 52	5	vidi	obj	52	7
@@ -273,14 +273,14 @@ line	token	word	role	arg_line	arg_token
 94	4	lui	subj	94	3
 94	4	lui	ccomp	94	8
 94	4	lui	ccomp	95	1
-94	8	crucciare	subj	94	5
+94	8	crucciare	subj	0	0
 94	8	crucciare	obj	94	7
 95	1	vuolsi	subj	0	0
 95	1	vuolsi	obl	95	3
 95	6	puote	subj	0	0
 95	6	puote	obj	96	1
 96	4	vuole	subj	96	2
-96	8	dimandare	subj	94	5
+96	8	dimandare	subj	0	0
 97	3	quete	subj	97	6
 98	0			0	0
 99	6	avea	subj	99	1
@@ -353,7 +353,7 @@ line	token	word	role	arg_line	arg_token
 127	3	passa	subj	127	5
 128	8	lagna	subj	128	4
 128	8	lagna	obl:di	128	6
-129	2	puoi	subj	127	5
+129	2	puoi	subj	0	0
 129	2	puoi	xcomp	129	3
 129	3	sapere	ccomp	129	9
 129	9	suona	subj	129	8
@@ -370,7 +370,7 @@ line	token	word	role	arg_line	arg_token
 135	4	vinse	subj	135	2
 135	4	vinse	obj	135	6
 135	4	vinse	iobj	135	3
-136	2	caddi	subj	133	2
+136	2	caddi	subj	0	0
 136	2	caddi	obl:come	136	5
 136	8	piglia	subj	136	7
 136	8	piglia	obj	136	6

@@ -42,6 +42,21 @@ def _subj_arg(by_arg_map: dict[tuple[int, int], str]) -> tuple[int, int] | None:
     return next((arg for arg, role in by_arg_map.items() if role == "subj"), None)
 
 
+def _disagrees(
+    subj: tuple[int, int], pos: tuple[int, int],
+    morph_rows: dict[int, list[MorphRow]] | None,
+    children_by_pos: "dict[tuple[int, int], list[DepRow]] | None",
+) -> bool:
+    """Whether Layer 2 says `subj` disagrees in person or number with the predicate at `pos`."""
+    if subj is None or subj == (0, 0) or morph_rows is None or children_by_pos is None:
+        return False
+    line_rows = morph_rows.get(subj[0])
+    if line_rows and 1 <= subj[1] <= len(line_rows) and "verb" in line_rows[subj[1] - 1].pos:
+        return False  # a clausal subject has no person/number of its own, as in `dep`'s check
+    return (subject_agreement(subj, _finite_head_of(pos, children_by_pos, morph_rows),
+                                  morph_rows, children_by_pos)[0] == "disagree")
+
+
 def _apply_subj_authority(
     g: dict[tuple[int, int], str], d: dict[tuple[int, int], str],
     pos: tuple[int, int], derived_by_pred: dict[tuple[int, int], list[SkelRow]],
@@ -65,7 +80,9 @@ def _apply_subj_authority(
             g.pop(g_subj, None)
             d.pop((0, 0), None)
         elif g_subj is not None:
-            if rule_active("S1", pos):
+            # A concrete subject that Layer 2 says disagrees with the verb is not an antecedent.
+            if (not _disagrees(g_subj, pos, morph_rows, children_by_pos)
+                    and rule_active("S1", pos)):
                 g.pop(g_subj, None)
                 d.pop((0, 0), None)
         else:
@@ -76,22 +93,25 @@ def _apply_subj_authority(
                                  np_spans_by_line)
     elif (morph_rows is not None and children_by_pos is not None
           and _inherited_subject(pos, dep_index_by_pos)
-          and _subj_arg(g) != d_subj
-          and (subject_agreement(d_subj, _finite_head_of(pos, children_by_pos, morph_rows),
-                                 morph_rows, children_by_pos)[0] == "disagree"
+          and (_disagrees(d_subj, pos, morph_rows, children_by_pos)
                or _donor_predicate_disagrees(pos, d_subj, dep_index_by_pos, children_by_pos,
                                              morph_rows))
           and rule_active("S4", pos)):
         # Rule S4: coordinate inherited subject clashes in person/number with target or donor verb.
+        # The stored row may keep the same subject only where the target verb itself agrees (the
+        # clash was the donor's: "io con lui volgemmo … senti' mi presso", purgatorio 17:67).
         d.pop(d_subj, None)
         if _subj_arg(g) == (0, 0):
             g.pop((0, 0), None)
-        else:
+        elif _subj_arg(g) == d_subj and not _disagrees(d_subj, pos, morph_rows, children_by_pos):
+            g.pop(d_subj, None)
+        elif not _disagrees(_subj_arg(g), pos, morph_rows, children_by_pos):
             _accept_control_subjects(g, pos, derived_by_pred, dep_index_by_pos, morph_rows,
                                      np_spans_by_line)
     elif given_by_pred is not None and _inherited_subject(pos, dep_index_by_pos):
         g_subj = _subj_arg(g)
-        if g_subj is None or g_subj == d_subj:
+        if (g_subj is None or g_subj == d_subj
+                or _disagrees(g_subj, pos, morph_rows, children_by_pos)):
             return
         head = _coordination_head(pos, dep_index_by_pos)
         head_given = next(

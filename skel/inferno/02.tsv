@@ -15,7 +15,7 @@ line	token	word	role	arg_line	arg_token
 5	0			0	0
 6	2	ritrarrà	subj	6	4
 6	7	erra	subj	6	5
-7	8	aiutate	subj	9	6
+7	8	aiutate	subj	0	0
 7	8	aiutate	obj	7	7
 8	4	scrivesti	subj	8	3
 8	4	scrivesti	obj	8	5
@@ -161,7 +161,7 @@ line	token	word	role	arg_line	arg_token
 54	7	richiesi	xcomp	54	4
 55	1	Lucevan	subj	55	3
 55	1	Lucevan	obl:che	55	8
-56	2	cominciommi	subj	55	3
+56	2	cominciommi	subj	0	0
 56	2	cominciommi	iobj	56	2
 56	2	cominciommi	xcomp	56	4
 56	4	dir	subj	0	0
@@ -180,7 +180,7 @@ line	token	word	role	arg_line	arg_token
 63	5	vòlt'	subj	61	2
 63	5	vòlt'	obl:in	63	3
 63	5	vòlt'	obl:per	63	8
-64	2	temo	subj	61	2
+64	2	temo	subj	0	0
 64	2	temo	ccomp	64	8
 64	8	smarrito	subj	61	2
 65	8	levata	subj	65	2
@@ -366,7 +366,7 @@ line	token	word	role	arg_line	arg_token
 121	6	restai	subj	121	2
 122	6	allette	subj	122	3
 122	6	allette	obl:in	122	5
-123	6	hai	subj	122	3
+123	6	hai	subj	0	0
 123	6	hai	obj	123	2
 124	0			0	0
 125	1	curan	subj	124	5

@@ -48,7 +48,7 @@ line	token	word	role	arg_line	arg_token
 17	9	sentia	xcomp	18	2
 18	2	piangere	subj	17	7
 18	4	lagnarsi	subj	17	7
-19	4	udi'	subj	16	1
+19	4	udi'	subj	17	2
 19	4	udi'	obj	19	6
 19	4	udi'	xcomp	20	4
 19	4	udi'	obl:per	19	3

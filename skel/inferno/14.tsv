@@ -407,7 +407,7 @@ line	token	word	role	arg_line	arg_token
 139	4	è	xcomp	139	7
 139	7	scostarsi	subj	0	0
 139	7	scostarsi	obl:da	140	2
-140	3	fa	subj	139	5
+140	3	fa	subj	0	0
 140	3	fa	ccomp	140	9
 140	9	vegne	subj	0	0
 140	9	vegne	obl:di	140	6

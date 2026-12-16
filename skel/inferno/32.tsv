@@ -182,7 +182,7 @@ line	token	word	role	arg_line	arg_token
 65	3	nomato	subj	65	4
 66	3	se'	subj	0	0
 66	3	se'	attr	66	2
-66	5	sai	subj	65	4
+66	5	sai	subj	0	0
 66	5	sai	ccomp	66	8
 66	8	fu	subj	66	7
 67	5	metti	subj	0	0

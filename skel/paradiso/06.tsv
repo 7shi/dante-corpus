@@ -36,7 +36,7 @@ line	token	word	role	arg_line	arg_token
 13	8	fossi	attr	13	9
 13	8	fossi	obl:a	13	7
 14	5	esser	subj	14	2
-15	1	credea	subj	16	4
+15	1	credea	subj	0	0
 15	1	credea	xcomp	14	5
 15	6	era	subj	16	4
 15	6	era	attr	15	7

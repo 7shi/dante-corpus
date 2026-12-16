@@ -28,7 +28,8 @@ line	token	word	role	arg_line	arg_token
 10	6	sciolto	subj	11	3
 10	6	sciolto	obl:da	10	5
 11	0			0	0
-12	3	accolto	subj	11	3
+12	3	accolto	subj	0	0
+12	3	accolto	iobj	11	3
 12	3	accolto	obl:con	11	2
 12	3	accolto	obl:in	11	7
 13	5	tornato	subj	13	3
@@ -260,7 +261,7 @@ line	token	word	role	arg_line	arg_token
 103	3	trovare	obj	104	3
 103	3	trovare	obl:a	103	5
 104	7	stare	subj	0	0
-105	1	redissi	subj	102	2
+105	1	redissi	subj	0	0
 105	1	redissi	obl:a	105	3
 106	0			0	0
 107	3	prese	subj	0	0

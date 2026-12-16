@@ -146,7 +146,7 @@ line	token	word	role	arg_line	arg_token
 51	4	strinsi	obl:a	51	6
 51	4	strinsi	obl:per	51	8
 52	1	Vegna	subj	52	2
-52	5	farem	subj	52	2
+52	5	farem	subj	0	0
 52	5	farem	obj	52	4
 52	5	farem	obl:di	52	7
 53	1	dicevan	subj	53	2

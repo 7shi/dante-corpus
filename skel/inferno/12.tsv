@@ -291,10 +291,10 @@ line	token	word	role	arg_line	arg_token
 98	2	disse	subj	97	1
 98	2	disse	iobj	98	4
 98	2	disse	ccomp	98	5
-98	5	Torna	subj	98	4
-98	9	guida	subj	98	4
+98	5	Torna	subj	0	0
+98	9	guida	subj	0	0
 98	9	guida	obj	98	8
-99	2	fa	subj	98	4
+99	2	fa	subj	0	0
 99	2	fa	xcomp	99	3
 99	3	cansar	subj	98	8
 99	8	intoppa	subj	99	6

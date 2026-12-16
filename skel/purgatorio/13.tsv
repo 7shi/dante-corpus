@@ -106,7 +106,7 @@ line	token	word	role	arg_line	arg_token
 40	3	vuol	xcomp	40	4
 40	4	esser	subj	40	2
 40	4	esser	obl:di	40	7
-41	1	credo	subj	40	2
+41	1	credo	subj	0	0
 41	1	credo	ccomp	41	4
 41	1	credo	obl:per	41	7
 41	4	udirai	subj	0	0
@@ -465,7 +465,7 @@ line	token	word	role	arg_line	arg_token
 151	3	vedrai	obl:tra	151	6
 152	2	spera	subj	152	1
 152	2	spera	obl:in	152	4
-152	6	perderagli	subj	151	1
+152	6	perderagli	subj	0	0
 152	6	perderagli	obj	153	3
 152	6	perderagli	iobj	152	6
 153	6	trovar	obj	153	8

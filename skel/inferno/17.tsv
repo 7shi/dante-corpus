@@ -104,7 +104,7 @@ line	token	word	role	arg_line	arg_token
 40	4	sian	subj	40	3
 40	4	sian	attr	40	6
 41	3	torni	subj	0	0
-41	4	parlerò	subj	40	3
+41	4	parlerò	subj	0	0
 41	4	parlerò	obl:con	41	6
 42	3	conceda	subj	0	0
 42	3	conceda	obj	42	6
@@ -270,7 +270,7 @@ line	token	word	role	arg_line	arg_token
 96	8	sostenne	obj	96	7
 97	2	disse	subj	94	2
 97	2	disse	ccomp	97	4
-97	4	moviti	subj	97	3
+97	4	moviti	subj	0	0
 98	7	sia	subj	98	2
 98	7	sia	attr	98	8
 99	1	pensa	subj	0	0
@@ -328,7 +328,7 @@ line	token	word	role	arg_line	arg_token
 115	4	notando	obl	115	2
 116	1	rota	subj	115	1
 116	3	discende	subj	115	1
-116	8	accorgo	subj	115	1
+116	8	accorgo	subj	0	0
 116	8	accorgo	obl	116	7
 117	10	venta	subj	115	1
 117	10	venta	iobj	117	9

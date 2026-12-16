@@ -569,7 +569,7 @@ line	token	word	deprel	head_line	head_token
 82	2	che	mark	83	8
 82	3	come	mark	82	5
 82	4	noi	nsubj	82	5
-82	5	sem	advcl	83	8
+82	5	sem	csubj	83	8
 82	6	di	case	82	7
 82	7	soglia	obl	82	5
 82	8	in	case	82	9

@@ -15,7 +15,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 2	core	cuore	noun	m.	sg.				archaic
 3	lo	lo	article	m.	sg.				
 3	dì	dì	noun	m.	sg.				
-3	c'	ci	pronoun		pl.	1			elision
+3	c'	che	relative pronoun						elision
 3	han	avere	verb		pl.	3	present	indicative	apocope
 3	detto	dire	verb	m.	sg.		past	participle	
 3	ai	a+i	preposition+article	m.	pl.				contraction

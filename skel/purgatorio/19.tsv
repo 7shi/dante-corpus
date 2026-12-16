@@ -68,7 +68,7 @@ line	token	word	role	arg_line	arg_token
 23	8	ausa	obl	23	6
 24	3	parte	subj	23	5
 24	3	parte	obl	24	2
-24	7	appago	subj	23	5
+24	7	appago	subj	0	0
 24	7	appago	obj	24	6
 25	3	era	subj	25	5
 25	3	era	attr	25	6
@@ -345,14 +345,14 @@ line	token	word	role	arg_line	arg_token
 106	5	fu	attr	106	6
 107	3	fatto	subj	0	0
 107	3	fatto	obl	107	6
-108	2	scopersi	subj	106	3
+108	2	scopersi	subj	0	0
 108	2	scopersi	obj	108	4
 109	1	Vidi	subj	0	0
 109	1	Vidi	ccomp	109	6
 109	6	acquetava	subj	109	8
 110	3	salir	subj	0	0
 110	3	salir	obl:in	110	7
-110	4	potiesi	subj	109	8
+110	4	potiesi	subj	0	0
 110	4	potiesi	xcomp	110	3
 111	8	accese	subj	111	9
 111	8	accese	obl:in	111	6
@@ -403,7 +403,7 @@ line	token	word	role	arg_line	arg_token
 128	8	accorse	obj	128	7
 128	8	accorse	obl:di	129	5
 129	2	ascoltando	subj	0	0
-130	3	disse	subj	127	1
+130	3	disse	subj	0	0
 130	3	disse	ccomp	130	8
 130	8	torse	subj	130	2
 130	8	torse	obj	130	7
@@ -445,7 +445,7 @@ line	token	word	role	arg_line	arg_token
 140	6	pianger		0	0
 140	7	disagia	subj	140	4
 140	7	disagia	ccomp	140	6
-141	3	maturo	subj	140	4
+141	3	maturo	subj	0	0
 141	3	maturo	obj	141	4
 141	3	maturo	obl:con	141	2
 141	7	dicesti	subj	141	6

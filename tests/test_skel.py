@@ -4851,3 +4851,43 @@ def test_arg_conjuncts_walks_the_coordination_and_stops_at_a_verb():
     arg = skel.SkelArg("subj", 1, 1)
     assert skel.arg_conjuncts(arg, children, morph_idx) == ((1, 2), (1, 4), (2, 2))
     assert skel.arg_conjuncts(skel.SkelArg("subj", 0, 0), children, morph_idx) == ()
+
+
+# --- §29: subject authority requires agreement -----------------------------------------
+
+
+def _pro_drop_fixture(subj_word, subj_pos, person, number, deprel="vocative"):
+    """"e disse a Nesso: «Torna»" (inferno 12:98) in miniature: `derive` leaves the
+    imperative's subject `∅`, and a stored concrete subject is only an antecedent when Layer 2
+    lets it agree with the verb."""
+    derived = {1: [skel.SkelRow(1, 2, "torna", "subj", 0, 0)]}
+    given = {1: [skel.SkelRow(1, 2, "torna", "subj", 1, 1)]}
+    dep_index_by_pos = {
+        (1, 1): dep.DepRow(line=1, token=1, word=subj_word, deprel=deprel,
+                           head_line=1, head_token=2),
+        (1, 2): dep.DepRow(line=1, token=2, word="torna", deprel="root",
+                           head_line=0, head_token=0),
+    }
+    morph_rows = {1: [
+        morph.MorphRow(word=subj_word, lemma=subj_word.lower(), pos=subj_pos,
+                       number=number, person=person),
+        morph.MorphRow(word="torna", lemma="tornare", pos="verb", number="sg.", person="2",
+                       tense="present", mood="imperative"),
+    ]}
+    morph_pos = {(1, 1): subj_pos, (1, 2): "verb"}
+    return skel._classify_divergence(given, derived, dep_index_by_pos, morph_pos, None, None,
+                                     morph_rows, None)
+
+
+def test_s1_refuses_a_subject_that_disagrees_with_the_verb():
+    # A vocative addressee is third person in Layer 2: not the 2nd-person subject's antecedent.
+    assert any(v.detail.startswith("extra_arg") for v in _pro_drop_fixture("Nesso", "proper noun", "", "sg."))
+
+
+def test_s1_accepts_a_subject_that_agrees():
+    assert _pro_drop_fixture("tu", "pronoun", "2", "sg.", deprel="nsubj") == []
+
+
+def test_s1_leaves_a_clausal_subject_alone():
+    # A verb has no person of its own to test, as in `dep`'s agreement check.
+    assert _pro_drop_fixture("tornare", "verb", "", "", deprel="csubj") == []
