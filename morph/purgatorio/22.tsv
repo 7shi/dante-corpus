@@ -639,7 +639,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 95	m'	mi	pronoun		sg.	1			elision
 95	ascondeva	ascondere	verb		sg.	3	imperfect	indicative	
 95	quanto	quanto	adverb						
-95	bene	bene	adverb						
+95	bene	bene	noun	m.	sg.				
 95	io	io	pronoun		sg.	1			
 95	dico	dire	verb		sg.	1	present	indicative	
 96	mentre	mentre	conjunction						

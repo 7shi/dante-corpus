@@ -261,11 +261,11 @@ line	token	word	deprel	head_line	head_token
 36	1	Se'	cop	36	2
 36	2	savio	root	0	0
 36	3	intendi	conj	36	2
-36	4	me'	obj	36	3
+36	4	me'	advmod	36	3
 36	5	ch'	mark	36	8
 36	6	i'	nsubj	36	8
 36	7	non	advmod	36	8
-36	8	ragiono	ccomp	36	3
+36	8	ragiono	advcl	36	4
 37	1	E	cc	37	3
 37	2	qual	attr	37	3
 37	3	è	parataxis	40	3

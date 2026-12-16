@@ -591,7 +591,7 @@ line	token	word	deprel	head_line	head_token
 84	7	propria	amod	84	8
 84	8	carne	obl	84	4
 85	1	Perché	mark	85	3
-85	2	men	iobj	85	3
+85	2	men	advmod	85	3
 85	3	paia	advcl	86	1
 85	4	il	det	85	5
 85	5	mal	nsubj	85	3

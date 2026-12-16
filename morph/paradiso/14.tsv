@@ -523,7 +523,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 77	come	come	adverb						
 77	si	si	pronoun		sg.	3			reflexive
 77	fece	fare	verb		sg.	3	remote past	indicative	
-77	sùbito	subito	adverb						
+77	sùbito	subito	adjective	m.	sg.				
 77	e	e	conjunction						
 77	candente	candente	adjective	m.	sg.				
 78	a	a	preposition						

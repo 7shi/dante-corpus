@@ -732,7 +732,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 104	noi	noi	pronoun		pl.	1			
 104	a	a	preposition						
 104	chi	chi	pronoun						
-104	mal	male	adverb						apocope
+104	mal	male	noun	m.	sg.				apocope
 104	ne	ne	pronoun						
 104	disira	desiderare	verb		sg.	3	present	indicative	
 105	se	se	conjunction						

@@ -802,7 +802,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	altro	altro	adjective	m.	sg.				
 111	scoglio	scoglio	noun	m.	sg.				
 111	che	che	relative pronoun		sg.				
-111	via	via	adverb						
+111	via	via	noun	f.	sg.				
 111	face	fare	verb		sg.	3	present	indicative	archaic
 112	Ier	ieri	adverb						apocope
 112	più	più	adverb						

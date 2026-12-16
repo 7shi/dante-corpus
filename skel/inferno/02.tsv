@@ -98,8 +98,6 @@ line	token	word	role	arg_line	arg_token
 36	1	Se'	subj	0	0
 36	1	Se'	attr	36	2
 36	3	intendi	subj	0	0
-36	3	intendi	obj	36	4
-36	3	intendi	ccomp	36	8
 36	8	ragiono	subj	36	6
 37	3	è	subj	37	4
 37	3	è	attr	37	2

@@ -400,7 +400,7 @@ line	token	word	role	arg_line	arg_token
 133	4	dar	obj	133	5
 133	4	dar	iobj	133	6
 134	3	avea	subj	0	0
-134	3	avea	obj	134	2
+134	3	avea	obj	134	1
 134	4	disparve	subj	0	0
 134	4	disparve	obl:per	134	7
 135	7	andando	subj	135	6

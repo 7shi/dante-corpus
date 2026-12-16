@@ -346,3 +346,19 @@ Rules `D10`/`D11` turn a clitic Layer 4 attaches as `expl` into an argument when
 - **Datives stored as objects**: *Inf.* 26:110 *lasciai* (`obj` *Sibilia*), *Purg.* 20:55 *trova'* (`obj` *freno*), *Inf.* 33:130 *tolto* (a passive) `obj` → `iobj`.
 - ***se'* is *sei*** ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 33): *Purg.* 27:132 *fuor* ×2 had `obl` on the verb; the predicates are now the copulas, `subj` `∅`, `attr` *fuor*, `obl:di` *vie*/*arte*. *Inf.* 19:55 *Se'* (`attr` *sazio*), *Purg.* 31:68 *se'* (`subj` `∅`, `attr` *dolente*; *udir* loses its `obj`), *Purg.* 33:128 *usa* loses `obj` *se'*. *Inf.* 34:114 *consunto* replaces *fu* as the predicate.
 
+## 38. Arguments on Adverbs (2026-12-17)
+
+51 stored `subj`/`obj`/`iobj`/`attr` rows named a token Layer 2 tags adverb, preposition or interjection. Most stand: quantity words used as pronouns (*poco è più morte*, *Cotanto è giusto*, *hanno molto*), *far sì che*, quoted words (*Pape*, *Ecco*, *'mo' e 'issa'*), adverbial predicates of copulas (*fora meglio*, *è tosto*, *Quant' è*), and elliptical *come* (*non sa como*). The rest were read one by one:
+
+- **Nominals** ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 34): *ali* (*Inf.* 16:87), *via* (21:111), *bene* (*Purg.* 22:95), *mal* (15:104) are nouns, *sùbito* (*Par.* 14:77) an adjective; the stored rows stand.
+- **Adverbs as arguments** ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 43): *Purg.* 20:85 *paia* loses `iobj` *men*; *Inf.* 2:36 *intendi* loses `obj` *me'* and `ccomp` *ragiono* (a comparative clause); *Par.* 19:133 *è* `subj` *quanto* → `∅`; *Purg.* 22:61 *Se così è* `subj` *così* → `∅` with `attr` *così*.
+- **A relative**: *Purg.* 26:134 *avea* `obj` *presso* → *che* (*altrui secondo / che presso avea*).
+
+## 39. Infinitives With a Subject of Their Own (2026-12-17)
+
+Infinitives with an `nsubj` that are neither `xcomp`/`ccomp` nor under a causative or perception verb, and carry no finite `aux` (the modal `aux` cases wait on the modal decision), were read one by one (34; [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 44 lists what stands):
+
+- *Inf.* 13:114 *ode* gains `xcomp` *stormire* (its causee *frasche* conjoined to the object *bestie*).
+- *Purg.* 12:83 *sì che i diletti lo 'nvïarci in suso* ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 35): *diletti* is the predicate (`subj` *'nvïarci*, `iobj` *i*); *'nvïarci* loses `subj` *diletti* and `obj` *lo*, and its clitic is `obj`, not `iobj`.
+- *Inf.* 25:31 *cessar* (a perfect) and *Purg.* 27:4 *rïarse* (a participle): the stored rows stand.
+

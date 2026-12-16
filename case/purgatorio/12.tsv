@@ -60,8 +60,8 @@ line	token	word	case
 79	5	che	nominative
 79	6	s'	reflexive
 80	4	noi	ablative
-83	5	lo	accusative
-83	6	'nvïarci	dative
+83	3	i	dative
+83	6	'nvïarci	accusative
 85	1	Io	nominative
 87	4	parlarmi	reflexive
 88	2	noi	dative

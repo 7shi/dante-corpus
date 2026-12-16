@@ -41,6 +41,8 @@ This document classifies those corrections by pattern with representative exampl
 | **29. Truncated perfects and *licere* (2026-12-16)** | 1 row added | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 31 | *Inf.* 13:54 *dove tornar li lece*: *li*, no longer an article, `dative`. |
 | **30. Relatives read as conjunctions (2026-12-17)** | 15 rows added | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 41 | 13 relative subjects *che*/*ch'* `nominative`; *Inf.* 24:11 *che si faccia* and *Par.* 32:91 *quantunque* `accusative`. |
 | **31. Clitic participants and *se'* (2026-12-17)** | 7 values, 5 rows removed | [`../skel/CORRECTIONS.md`](../skel/CORRECTIONS.md) §37 | Reflexive, not a participant: *Inf.* 2:40 *tal mi fec' ïo*, 6:54 *mi fiacco*, 33:64 *Queta'mi* (`accusative` → `reflexive`), *Par.* 9:110 *ten porti* (`reflexive+ablative`, like every *sen*; *voglie* is the object). Dative, not accusative: *Inf.* 26:110 *da la man destra mi lasciai Sibilia*, *Purg.* 20:55 *trova'mi stretto … il freno*, *Inf.* 33:130 *l'è tolto*. Five *se'* rows removed (the verb *sei*, [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 33). |
+| **32. A relative *che* (2026-12-17)** | 1 row added | [`../skel/CORRECTIONS.md`](../skel/CORRECTIONS.md) §38 | *Purg.* 26:134 *che presso avea* `accusative` (the relative object, [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 34). |
+| **33. *i diletti lo 'nvïarci* (2026-12-17)** | 1 added, 1 removed, 1 value | [`../skel/CORRECTIONS.md`](../skel/CORRECTIONS.md) §39 | *Purg.* 12:83 *i* `dative` added, *lo* (an article, [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 35) removed, *'nvïarci* `dative` → `accusative` (*inviare* takes its object, "send us up"). |
 
 ---
 

@@ -27,7 +27,7 @@ line	token	word	deprel	head_line	head_token
 4	5	Gange	obl	4	8
 4	6	da	case	4	7
 4	7	nona	obl	4	8
-4	8	rïarse	conj	1	7
+4	8	rïarse	conj	3	1
 5	1	sì	advmod	5	2
 5	2	stava	root	0	0
 5	3	il	det	5	4

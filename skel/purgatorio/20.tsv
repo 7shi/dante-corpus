@@ -225,7 +225,6 @@ line	token	word	role	arg_line	arg_token
 84	4	cura	subj	83	6
 84	4	cura	obl:di	84	8
 85	3	paia	subj	85	5
-85	3	paia	iobj	85	2
 86	1	veggio	subj	0	0
 86	1	veggio	obj	86	6
 86	1	veggio	xcomp	86	4

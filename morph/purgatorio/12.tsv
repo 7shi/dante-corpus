@@ -567,9 +567,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 82	addorna	addornare	verb		sg.	3	present	indicative	
 83	sì	sì	adverb						
 83	che	che	conjunction						
-83	i	i	article	m.	pl.				
-83	diletti	diletto	noun	m.	pl.				
-83	lo	lo	pronoun	m.	sg.				
+83	i	gli	pronoun		sg.	3			archaic
+83	diletti	dilettare	verb		sg.	3	present	subjunctive	
+83	lo	lo	article	m.	sg.				
 83	'nvïarci	inviare+ci	verb+pronoun					infinitive	elision
 83	in	in	preposition						
 83	suso	su	adverb						archaic

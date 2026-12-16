@@ -620,7 +620,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	e	e	conjunction						
 86	a	a	preposition						
 86	fuggirsi	fuggirsi	verb					infinitive	reflexive
-87	ali	a+le	preposition+article	f.	pl.				contraction
+87	ali	ala	noun	f.	pl.				
 87	sembiar	sembrare	verb		pl.	3	remote past	indicative	apocope
 87	le	lo	article	f.	pl.				
 87	gambe	gamba	noun	f.	pl.				

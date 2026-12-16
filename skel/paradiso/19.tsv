@@ -361,7 +361,7 @@ line	token	word	role	arg_line	arg_token
 132	3	finì	obj	132	6
 133	3	dare	xcomp	133	5
 133	5	intender	ccomp	133	7
-133	7	è	subj	133	6
+133	7	è	subj	0	0
 133	7	è	attr	133	8
 134	4	fian	subj	134	3
 134	4	fian	attr	134	5

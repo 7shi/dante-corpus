@@ -409,9 +409,9 @@ line	token	word	deprel	head_line	head_token
 60	6	far	csubj	60	8
 60	7	non	advmod	60	8
 60	8	basta	acl:relcl	60	2
-61	1	Se	mark	61	3
-61	2	così	nsubj	61	3
-61	3	è	advcl	62	2
+61	1	Se	mark	61	2
+61	2	così	advcl	62	2
+61	3	è	cop	61	2
 61	4	qual	det	61	5
 61	5	sole	nsubj	62	2
 61	6	o	cc	61	8

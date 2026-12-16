@@ -222,7 +222,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 30	a	a	preposition						
 30	vicino	vicino	noun	m.	sg.				
 31	onde	onde	conjunction						
-31	cessar	cessare	verb					infinitive	apocope
+31	cessar	cessare	verb		pl.	3	remote past	indicative	apocope
 31	le	lo	article	f.	pl.				
 31	sue	suo	adjective	f.	pl.				
 31	opere	opera	noun	f.	pl.				

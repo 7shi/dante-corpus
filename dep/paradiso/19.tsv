@@ -928,7 +928,7 @@ line	token	word	deprel	head_line	head_token
 133	3	dare	advcl	134	5
 133	4	ad	mark	133	5
 133	5	intender	xcomp	133	3
-133	6	quanto	nsubj	133	8
+133	6	quanto	advmod	133	8
 133	7	è	cop	133	8
 133	8	poco	ccomp	133	5
 134	1	la	det	134	3

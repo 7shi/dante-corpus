@@ -175,7 +175,8 @@ line	token	word	role	arg_line	arg_token
 59	5	facesse	attr	59	7
 60	8	basta	subj	60	6
 60	8	basta	obl:senza	60	4
-61	3	è	subj	61	2
+61	3	è	subj	0	0
+61	3	è	attr	61	2
 62	2	stenebraron	subj	61	5
 62	2	stenebraron	obj	62	1
 62	6	drizzasti	subj	62	5

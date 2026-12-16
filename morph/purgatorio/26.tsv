@@ -951,8 +951,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 133	dar	dare	verb					infinitive	apocope
 133	luogo	luogo	noun	m.	sg.				
 133	altrui	altrui	pronoun		sg.				
-133	secondo	secondo	conjunction						
-134	che	che	conjunction						
+133	secondo	secondo	adjective	m.	sg.				
+134	che	che	relative pronoun		sg.				
 134	presso	presso	adverb						
 134	avea	avere	verb		sg.	3	imperfect	indicative	apocope
 134	disparve	disparire	verb		sg.	3	remote past	indicative	

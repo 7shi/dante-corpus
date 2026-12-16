@@ -227,9 +227,9 @@ line	token	word	role	arg_line	arg_token
 82	8	addorna	subj	0	0
 82	8	addorna	obj	82	4
 82	8	addorna	obl:di	82	2
-83	6	'nvïarci	subj	83	4
-83	6	'nvïarci	obj	83	5
-83	6	'nvïarci	iobj	83	6
+83	4	diletti	subj	83	6
+83	4	diletti	iobj	83	3
+83	6	'nvïarci	obj	83	6
 83	6	'nvïarci	obl:in	83	8
 84	1	pensa	subj	0	0
 84	1	pensa	ccomp	84	7
