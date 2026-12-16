@@ -218,11 +218,11 @@ line	token	word	role	arg_line	arg_token
 83	1	fai	obj	82	6
 83	1	fai	attr	83	2
 83	4	rendili	subj	82	4
-83	4	rendili	subj	84	3
+83	4	rendili	subj	84	2
 83	4	rendili	obj	83	4
-83	4	rendili	obj	84	2
+83	4	rendili	obj	84	5
 83	4	rendili	attr	83	5
-83	4	rendili	attr	84	5
+83	4	rendili	obl	84	3
 84	0			0	0
 85	1	illustrami	subj	0	0
 85	1	illustrami	obj	85	1

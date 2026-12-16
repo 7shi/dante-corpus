@@ -93,7 +93,7 @@ line	token	word	role	arg_line	arg_token
 36	1	dicendo	ccomp	36	2
 36	2	Amate	subj	0	0
 36	2	Amate	obl:da	36	4
-36	6	aveste	subj	36	4
+36	6	aveste	subj	0	0
 36	6	aveste	obj	36	5
 37	4	maestro	subj	0	0
 37	4	maestro	ccomp	37	7

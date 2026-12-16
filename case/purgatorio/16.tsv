@@ -130,7 +130,7 @@ line	token	word	case
 107	4	che	nominative
 109	2	un	nominative
 109	4	altro	accusative
-110	5	un	ablative
+110	5	un	nominative
 110	8	altro	ablative
 112	5	un	nominative
 112	7	altro	accusative

@@ -207,7 +207,7 @@ def _skel_rows(
             for arg in t.args:
                 shown = _arg_repr(arg, np_idx, entity_idx)
                 if children_idx is not None:
-                    for c in _skel.arg_conjuncts(arg, children_idx, morph_idx):
+                    for c in _skel.arg_conjuncts(arg, children_idx, morph_idx, (t.line, t.token)):
                         shown += " + " + _arg_repr(api.SkelArg(arg.role, *c), np_idx, entity_idx)
                 if (arg.line, arg.token) == (0, 0) and morph_idx is not None and children_idx is not None:
                     feats = _skel.pro_drop_features(t, morph_idx, children_idx)
@@ -259,7 +259,7 @@ def _skel_tuple_to_dict(
                 data["antecedent"].update(entity_id=mention.entity_id, canonical=mention.canonical)
     for arg_data, arg in zip(data["args"], t.args):
         if children_idx is not None:
-            conjuncts = _skel.arg_conjuncts(arg, children_idx, morph_idx)
+            conjuncts = _skel.arg_conjuncts(arg, children_idx, morph_idx, (t.line, t.token))
             if conjuncts:
                 arg_data["conjuncts"] = [_conjunct_dict(c, np_idx, entity_idx) for c in conjuncts]
         if np_idx is not None:

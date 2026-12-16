@@ -332,7 +332,8 @@ line	token	word	role	arg_line	arg_token
 109	8	raccolta	obl:a	109	7
 110	2	chiamò	subj	0	0
 110	2	chiamò	obl:per	110	6
-111	6	guardare	subj	111	5
+111	6	guardare	subj	109	2
+111	6	guardare	obj	111	5
 111	7	sciolta	subj	109	2
 112	6	mena	subj	112	4
 112	6	mena	obj	112	5

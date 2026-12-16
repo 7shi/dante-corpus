@@ -536,6 +536,13 @@ def derive_unit(
                         value = case_by_pos.get(rem_pos)
                         if not value or SLOT_SEP in value:
                             continue
+                        if value in ("ablative", "locative"):
+                            # A prepositional pronoun without a `case` child ("teco",
+                            # paradiso 18:84) is an oblique remnant, never a core slot.
+                            remnants.remove(remnant)
+                            assigned.append(("obl", remnant))
+                            RULES.record_hit("D16", rem_pos)
+                            continue
                         claimed = [s for s in slots if s in ("subj", "obj", "iobj")
                                    and _case_supports_role(value, s)]
                         if len(claimed) == 1:

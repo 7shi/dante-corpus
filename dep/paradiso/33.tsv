@@ -100,9 +100,9 @@ line	token	word	deprel	head_line	head_token
 16	4	non	advmod	16	6
 16	5	pur	advmod	16	6
 16	6	soccorre	root	0	0
-17	1	a	case	17	3
-17	2	chi	nsubj	17	3
-17	3	domanda	advcl	16	6
+17	1	a	case	17	2
+17	2	chi	obl	16	6
+17	3	domanda	acl:relcl	17	2
 17	4	ma	cc	18	4
 17	5	molte	det	17	6
 17	6	fïate	obl	18	4

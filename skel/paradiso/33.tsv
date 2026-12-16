@@ -34,6 +34,7 @@ line	token	word	role	arg_line	arg_token
 15	3	vuol	xcomp	15	4
 15	4	volar	obl:senza	15	6
 16	6	soccorre	subj	16	3
+16	6	soccorre	obl:a	17	2
 17	3	domanda	subj	17	2
 18	4	precorre	subj	16	3
 18	4	precorre	obl	17	6

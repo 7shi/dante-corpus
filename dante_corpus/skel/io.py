@@ -168,14 +168,17 @@ def arg_conjuncts(
     arg: SkelArg,
     children_idx: dict[tuple[int, int], list[DepRow]],
     morph_idx: "dict[tuple[int, int], MorphRow] | None" = None,
+    pred: "tuple[int, int] | None" = None,
 ) -> tuple[tuple[int, int], ...]:
     """The other members of the coordination `arg` heads, in text order. Derived, never stored.
 
     The skeleton cites a coordinated argument by its head only (rule N1, CORRECTIONS.md §28); the
     conjuncts are Layer 4's `conj` dependents of that head, walked transitively. A verb conjunct
-    of a nominal head is not a member (rule CD): Layer 4 has promoted it to a clause of its own.
+    of a nominal head is not a member (rule CD): Layer 4 has promoted it to a clause of its own. An argument fused into its own predicate's
+    token (`pred`, a clitic as in "rendili", paradiso 18:83) has none: that token's `conj`
+    dependents coordinate the verb, not the clitic.
     """
-    if (arg.line, arg.token) == (0, 0):
+    if (arg.line, arg.token) == (0, 0) or (arg.line, arg.token) == pred:
         return ()
 
     def is_verb(pos: tuple[int, int]) -> bool:

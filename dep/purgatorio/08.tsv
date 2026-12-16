@@ -806,7 +806,7 @@ line	token	word	deprel	head_line	head_token
 111	2	non	advmod	111	7
 111	3	fu	aux:pass	111	7
 111	4	da	mark	111	6
-111	5	me	nsubj	111	6
+111	5	me	obj	111	6
 111	6	guardare	advcl	111	7
 111	7	sciolta	root	0	0
 112	1	Se	mark	113	1
