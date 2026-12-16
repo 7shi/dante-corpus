@@ -92,10 +92,10 @@ line	token	word	role	arg_line	arg_token
 30	4	fatene	attr	30	5
 30	4	fatene	obl:di	30	3
 30	4	fatene	obl	30	4
-31	4	maestro	ccomp	31	6
-31	6	potete	subj	31	5
-31	6	potete	xcomp	31	7
+31	4	maestro	ccomp	31	7
+31	7	andarne	subj	31	5
 31	7	andarne	obl	31	7
+32	2	ritrarre	subj	31	5
 32	2	ritrarre	ccomp	33	6
 32	2	ritrarre	obl:a	32	4
 32	7	mandaro	subj	32	5
@@ -111,10 +111,9 @@ line	token	word	role	arg_line	arg_token
 36	1	fàccianli	subj	0	0
 36	1	fàccianli	obj	36	2
 36	1	fàccianli	iobj	36	1
+36	4	esser	subj	0	0
 36	4	esser	iobj	36	6
 36	4	esser	attr	36	7
-36	5	può	subj	0	0
-36	5	può	xcomp	36	4
 37	4	vid'	subj	37	5
 37	4	vid'	obj	37	1
 37	4	vid'	obj	39	4
@@ -229,8 +228,7 @@ line	token	word	role	arg_line	arg_token
 70	4	sie	obl:in	71	2
 71	9	adori	subj	0	0
 71	9	adori	obl:per	71	7
-72	4	possa	subj	72	3
-72	4	possa	xcomp	72	5
+72	5	purgar	subj	72	3
 72	5	purgar	obj	72	8
 73	2	fu'	subj	73	3
 74	2	uscì	subj	74	4

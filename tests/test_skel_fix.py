@@ -532,10 +532,14 @@ def _stub_model(monkeypatch, reply, fixture=None):
     monkeypatch.setattr(drv.skel, "write_skel", lambda *a, **k: written.append(a))
     monkeypatch.setattr(drv.skel, "has_skel", lambda c, n: True)
     monkeypatch.setattr(drv.skel, "load_skel", lambda c, n: {k: list(v) for k, v in fixture.skel_rows.items()})
-    monkeypatch.setattr(drv, "_morph_rows", lambda c, n: {k: list(v) for k, v in fixture.morph_rows.items()})
-    monkeypatch.setattr(drv, "_np_rows", lambda c, n: {k: list(v) for k, v in fixture.np_rows.items()})
-    monkeypatch.setattr(drv, "_dep_rows", lambda c, n: {k: list(v) for k, v in fixture.dep_rows.items()})
-    monkeypatch.setattr(drv, "_case_rows", lambda c, n: {k: list(v) for k, v in fixture.case_rows.items()})
+    # `_fix_canto` lives in `driver_fix`, which imported the loaders by name: patch them there
+    # too, or the fixture's dep/morph would silently be the live corpus.
+    fix_mod = sys.modules[drv._fix_canto.__module__]
+    for mod in {drv, fix_mod}:
+        monkeypatch.setattr(mod, "_morph_rows", lambda c, n: {k: list(v) for k, v in fixture.morph_rows.items()})
+        monkeypatch.setattr(mod, "_np_rows", lambda c, n: {k: list(v) for k, v in fixture.np_rows.items()})
+        monkeypatch.setattr(mod, "_dep_rows", lambda c, n: {k: list(v) for k, v in fixture.dep_rows.items()})
+        monkeypatch.setattr(mod, "_case_rows", lambda c, n: {k: list(v) for k, v in fixture.case_rows.items()})
 
     class FakeCanto:
         def lines(self):

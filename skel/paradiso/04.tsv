@@ -72,8 +72,6 @@ line	token	word	role	arg_line	arg_token
 29	0			0	0
 30	2	prender	subj	0	0
 30	2	prender	obj	30	1
-30	3	vuoli	subj	0	0
-30	3	vuoli	xcomp	30	2
 30	5	dico	subj	30	4
 30	5	dico	obj	30	7
 31	2	hanno	subj	28	4
@@ -145,9 +143,7 @@ line	token	word	role	arg_line	arg_token
 55	5	è	attr	55	8
 56	5	suona	subj	56	3
 56	7	esser	subj	0	0
-56	8	puote	subj	0	0
-56	8	puote	xcomp	56	7
-56	8	puote	obl:con	57	2
+56	7	esser	obl:con	57	2
 57	6	derisa	subj	57	2
 58	3	intende	subj	58	2
 58	3	intende	xcomp	58	4
@@ -203,9 +199,8 @@ line	token	word	role	arg_line	arg_token
 79	6	piega	subj	79	4
 80	1	segue	subj	0	0
 80	1	segue	obj	80	3
-81	1	possendo	subj	80	6
-81	1	possendo	xcomp	81	2
-81	2	rifuggir	subj	80	7
+80	7	fero	subj	80	6
+81	2	rifuggir	subj	80	6
 81	2	rifuggir	obl:in	81	5
 82	3	stato	subj	82	5
 82	3	stato	attr	82	6
@@ -249,8 +244,6 @@ line	token	word	role	arg_line	arg_token
 95	6	mentire	subj	95	2
 96	3	è	subj	0	0
 96	3	è	obl	96	8
-97	3	potesti	subj	0	0
-97	3	potesti	xcomp	97	6
 97	6	udire	subj	0	0
 97	6	udire	ccomp	98	7
 97	6	udire	obl:da	97	5
@@ -285,8 +278,6 @@ line	token	word	role	arg_line	arg_token
 107	7	mischia	obl:a	107	5
 107	9	fanno	subj	0	0
 108	3	scusar	subj	108	8
-108	6	posson	subj	108	8
-108	6	posson	xcomp	108	3
 109	4	consente	subj	109	1
 109	4	consente	obl:a	109	6
 110	2	consentevi	subj	0	0
@@ -371,13 +362,9 @@ line	token	word	role	arg_line	arg_token
 135	7	è	subj	135	5
 135	7	è	attr	135	8
 135	7	è	obl	135	6
-136	2	vo'	subj	136	1
-136	2	vo'	xcomp	136	3
-136	3	saper	subj	0	0
-136	3	saper	ccomp	136	7
-136	7	può	subj	136	6
-136	7	può	xcomp	136	8
-136	8	sodisfarvi	subj	0	0
+136	3	saper	subj	136	1
+136	3	saper	ccomp	136	8
+136	8	sodisfarvi	subj	136	6
 136	8	sodisfarvi	obj	136	8
 136	8	sodisfarvi	obl:a	137	2
 137	3	manchi	subj	0	0

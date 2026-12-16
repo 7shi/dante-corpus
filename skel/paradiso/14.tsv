@@ -45,8 +45,6 @@ line	token	word	role	arg_line	arg_token
 17	2	sarete	subj	0	0
 17	2	sarete	attr	17	3
 18	1	esser	subj	18	8
-18	2	porà	subj	0	0
-18	2	porà	xcomp	18	1
 18	8	nòi	subj	0	0
 18	8	nòi	obj	18	7
 18	8	nòi	obl:a	18	5
@@ -351,9 +349,8 @@ line	token	word	role	arg_line	arg_token
 134	5	fanno	subj	133	8
 135	8	rivolto	subj	135	3
 135	8	rivolto	obl:a	135	10
+136	1	escusar	subj	133	2
 136	1	escusar	obl:di	136	4
-136	2	puommi	subj	133	2
-136	2	puommi	xcomp	136	1
 136	8	accuso	subj	136	6
 136	8	accuso	obj	136	7
 137	2	escusarmi		0	0

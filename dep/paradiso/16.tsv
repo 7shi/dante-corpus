@@ -139,9 +139,9 @@ line	token	word	deprel	head_line	head_token
 20	6	sé	obl	20	7
 20	7	fa	acl:relcl	20	2
 20	8	letizia	obj	20	7
-21	1	perché	mark	21	2
-21	2	può	advcl	20	7
-21	3	sostener	xcomp	21	2
+21	1	perché	mark	21	3
+21	2	può	aux	21	3
+21	3	sostener	advcl	20	7
 21	4	che	mark	21	7
 21	5	non	advmod	21	7
 21	6	si	expl	21	7
@@ -702,10 +702,10 @@ line	token	word	deprel	head_line	head_token
 100	4	Pressa	nmod	100	1
 100	5	sapeva	root	0	0
 100	6	già	advmod	100	5
-100	7	come	mark	101	3
-101	1	regger	xcomp	101	3
-101	2	si	expl	101	3
-101	3	vuole	ccomp	100	5
+100	7	come	mark	101	1
+101	1	regger	ccomp	100	5
+101	2	si	expl	101	1
+101	3	vuole	aux	101	1
 101	4	e	cc	101	5
 101	5	avea	conj	100	5
 101	6	Galigaio	obj	101	5

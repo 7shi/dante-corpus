@@ -244,10 +244,9 @@ line	token	word	role	arg_line	arg_token
 77	7	deduca	obj	77	6
 78	2	fare	obj	78	5
 78	2	fare	obl:a	78	4
+78	8	far	subj	78	7
 78	8	far	obj	78	6
-78	10	vuo'	subj	78	7
-78	10	vuo'	xcomp	78	8
-78	10	vuo'	obl	78	11
+78	8	far	obl	78	11
 79	7	vuol	subj	79	4
 79	7	vuol	xcomp	79	9
 79	7	vuol	obl:in	79	6
@@ -348,8 +347,6 @@ line	token	word	role	arg_line	arg_token
 122	10	aspetta	obj	123	1
 123	2	far	subj	123	1
 123	2	far	obj	123	3
-123	4	possa	subj	123	1
-123	4	possa	xcomp	123	2
 123	5	tralignando	subj	123	1
 124	2	va	subj	0	0
 124	9	diletta	subj	125	3

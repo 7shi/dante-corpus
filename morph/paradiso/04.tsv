@@ -544,7 +544,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 80	e	e	conjunction						
 80	così	così	adverb						
 80	queste	questo	pronoun	f.	pl.				
-80	fero	feroce	adjective	f.	pl.				archaic
+80	fero	fare	verb		pl.	3	remote past	indicative	archaic
 81	possendo	potere	verb					gerund	
 81	rifuggir	rifuggire	verb					infinitive	apocope
 81	nel	in+il	preposition+article	m.	sg.				contraction

@@ -143,8 +143,6 @@ line	token	word	role	arg_line	arg_token
 47	9	mirava	obj	48	2
 48	4	conoscer	subj	0	0
 48	4	conoscer	obj	48	5
-48	6	volesse	subj	0	0
-48	6	volesse	xcomp	48	4
 49	2	era	subj	49	1
 49	2	era	ccomp	49	8
 49	8	annerava	subj	49	6
@@ -312,8 +310,6 @@ line	token	word	role	arg_line	arg_token
 103	3	vidi	subj	103	1
 103	3	vidi	ccomp	104	2
 103	6	dicer	subj	103	1
-103	8	posso	subj	103	1
-103	8	posso	xcomp	103	6
 104	2	mosser	subj	104	4
 105	2	vidi	subj	103	1
 105	2	vidi	obj	105	6

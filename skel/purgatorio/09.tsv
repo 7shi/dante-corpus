@@ -431,8 +431,6 @@ line	token	word	role	arg_line	arg_token
 143	4	udiva	obj	143	2
 143	6	prender	subj	0	0
 143	6	prender	obj	143	5
-143	8	suole	subj	0	0
-143	8	suole	xcomp	143	6
 144	3	cantar	subj	0	0
 144	7	stea	subj	0	0
 144	7	stea	xcomp	144	3

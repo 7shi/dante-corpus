@@ -237,11 +237,9 @@ line	token	word	role	arg_line	arg_token
 85	2	era	subj	85	1
 85	2	era	attr	85	7
 86	4	perder	obj	86	5
-87	3	potea	subj	0	0
-87	3	potea	xcomp	87	4
-87	3	potea	obl:in	87	1
 87	4	parlarmi	subj	0	0
 87	4	parlarmi	attr	87	5
+87	4	parlarmi	obl:in	87	1
 88	3	venìa	subj	88	5
 88	3	venìa	obl:a	88	2
 89	0			0	0

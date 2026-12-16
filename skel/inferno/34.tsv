@@ -95,10 +95,8 @@ line	token	word	role	arg_line	arg_token
 31	5	fan	subj	31	3
 31	5	fan	obl:con	31	9
 32	1	vedi	subj	0	0
-32	1	vedi	ccomp	32	5
+32	1	vedi	ccomp	32	4
 32	4	esser	subj	32	7
-32	5	dee	subj	32	7
-32	5	dee	xcomp	32	4
 33	7	confaccia	subj	33	1
 33	7	confaccia	obl:a	33	5
 34	3	fu	subj	34	2

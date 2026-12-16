@@ -33,8 +33,6 @@ line	token	word	role	arg_line	arg_token
 11	3	ridendo	subj	11	2
 11	5	pensar	subj	0	0
 11	5	pensar	obj	11	6
-11	7	puoi	subj	0	0
-11	7	puoi	xcomp	11	5
 12	7	mosso	subj	12	4
 12	7	mosso	obj	12	5
 13	4	'nteso	subj	0	0
@@ -166,9 +164,7 @@ line	token	word	role	arg_line	arg_token
 58	3	priego	obj	58	2
 58	8	accerta	subj	58	5
 58	8	accerta	obj	58	7
-58	8	accerta	ccomp	59	3
-59	3	posso	subj	59	2
-59	3	posso	xcomp	59	4
+58	8	accerta	ccomp	59	4
 59	4	prender	subj	59	2
 59	4	prender	obj	59	6
 60	2	veggia	subj	59	8
@@ -283,8 +279,6 @@ line	token	word	role	arg_line	arg_token
 104	2	fu	obl	103	4
 105	2	agguagliar	subj	0	0
 105	2	agguagliar	obl:a	105	8
-105	4	potesse	subj	0	0
-105	4	potesse	xcomp	105	2
 106	3	torni	subj	106	2
 106	3	torni	obl:a	107	1
 107	6	piango	subj	107	5
@@ -338,8 +332,6 @@ line	token	word	role	arg_line	arg_token
 124	2	se'	attr	124	4
 125	1	cominciò	subj	125	2
 125	1	cominciò	ccomp	124	2
-125	5	dei	subj	125	4
-125	5	dei	xcomp	126	1
 126	1	aver	subj	125	4
 126	1	aver	obj	126	3
 127	8	inlei	subj	127	5
@@ -376,8 +368,6 @@ line	token	word	role	arg_line	arg_token
 137	10	pensa	obl:a	137	9
 138	1	chiamar	subj	137	7
 138	1	chiamar	obj	138	5
-138	3	puote	subj	137	7
-138	3	puote	xcomp	138	1
 139	1	Vidi	subj	0	0
 139	1	Vidi	obj	139	3
 139	1	Vidi	obl:senza	140	3

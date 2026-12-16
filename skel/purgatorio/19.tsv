@@ -249,9 +249,7 @@ line	token	word	role	arg_line	arg_token
 78	1	drizzate	obj	78	2
 78	1	drizzate	obl:verso	78	6
 79	3	venite	subj	79	2
-80	2	volete	subj	79	2
-80	2	volete	xcomp	80	3
-80	3	trovar	subj	0	0
+80	3	trovar	subj	79	2
 80	3	trovar	obj	80	5
 81	4	sien	subj	81	3
 81	4	sien	obl:di	81	7
@@ -272,9 +270,7 @@ line	token	word	role	arg_line	arg_token
 86	4	assentì	obl:con	86	7
 87	3	chiedea	subj	87	5
 87	3	chiedea	obj	87	2
-88	4	potei	subj	88	3
-88	4	potei	xcomp	88	7
-88	7	fare	subj	0	0
+88	7	fare	subj	88	3
 88	7	fare	obl:di	88	6
 88	7	fare	obl:a	88	10
 89	1	trassimi	subj	0	0
@@ -291,8 +287,6 @@ line	token	word	role	arg_line	arg_token
 91	6	matura	obl:in	91	4
 92	7	tornar	subj	0	0
 92	7	tornar	obl:a	92	6
-92	9	pòssi	subj	0	0
-92	9	pòssi	xcomp	92	7
 93	1	sosta	subj	0	0
 93	1	sosta	obj	93	8
 93	1	sosta	obl:per	93	5
@@ -353,8 +347,6 @@ line	token	word	role	arg_line	arg_token
 109	6	acquetava	subj	109	8
 110	3	salir	subj	0	0
 110	3	salir	obl:in	110	7
-110	4	potiesi	subj	0	0
-110	4	potiesi	xcomp	110	3
 111	8	accese	subj	111	9
 111	8	accese	obl:in	111	6
 112	0			0	0
@@ -396,9 +388,7 @@ line	token	word	role	arg_line	arg_token
 126	2	staremo	attr	126	3
 127	4	inginocchiato	subj	127	1
 127	4	inginocchiato	obj	127	2
-127	6	volea	subj	127	1
-127	6	volea	xcomp	127	7
-127	7	dire	subj	0	0
+127	7	dire	subj	127	1
 128	4	cominciai	subj	128	3
 128	8	accorse	subj	128	6
 128	8	accorse	obj	128	7

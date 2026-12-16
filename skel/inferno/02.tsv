@@ -46,8 +46,6 @@ line	token	word	role	arg_line	arg_token
 17	4	pensando	obj	17	7
 18	2	uscir	subj	18	1
 18	2	uscir	obl:di	18	5
-18	3	dovea	subj	18	1
-18	3	dovea	xcomp	18	2
 19	2	pare	subj	18	8
 19	2	pare	attr	19	3
 19	2	pare	obl:a	19	5
@@ -248,9 +246,7 @@ line	token	word	role	arg_line	arg_token
 84	6	tornar	subj	84	7
 84	8	ardi	subj	84	7
 84	8	ardi	xcomp	84	6
-85	4	vuo'	subj	85	3
-85	4	vuo'	xcomp	85	5
-85	5	saver	subj	0	0
+85	5	saver	subj	85	3
 85	5	saver	obj	85	6
 85	5	saver	obl:a	85	8
 86	1	dirotti	subj	0	0
@@ -263,8 +259,6 @@ line	token	word	role	arg_line	arg_token
 88	1	Temer	subj	0	0
 88	1	Temer	obl:di	88	7
 88	1	Temer	obl:di	90	3
-88	3	dee	subj	0	0
-88	3	dee	xcomp	88	1
 89	2	hanno	subj	89	1
 89	2	hanno	obj	89	3
 89	5	fare	subj	0	0

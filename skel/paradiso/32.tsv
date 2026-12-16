@@ -127,11 +127,9 @@ line	token	word	role	arg_line	arg_token
 51	4	stringon	obj	51	3
 51	4	stringon	obl:in	51	2
 52	0			0	0
-53	4	puote	subj	53	2
-53	4	puote	xcomp	53	5
-53	4	puote	obl:dentro	52	4
 53	5	aver	subj	53	2
 53	5	aver	xcomp	53	6
+53	5	aver	obl:dentro	52	4
 53	6	sito	subj	53	2
 54	0			0	0
 55	6	stabilito	subj	56	1
@@ -265,9 +263,7 @@ line	token	word	role	arg_line	arg_token
 109	2	elli	ccomp	111	2
 109	2	elli	obl:a	109	4
 110	2	esser	subj	0	0
-110	3	puote	subj	0	0
-110	3	puote	xcomp	110	2
-110	3	puote	obl:in	110	5
+110	2	esser	obl:in	110	5
 111	2	è	subj	109	5
 111	2	è	obl:in	111	4
 111	7	volem	subj	0	0
@@ -380,9 +376,7 @@ line	token	word	role	arg_line	arg_token
 147	3	conven	ccomp	147	6
 147	6	impetri	subj	148	1
 147	6	impetri	obl:da	148	3
-148	5	puote	subj	148	4
-148	5	puote	xcomp	148	6
-148	6	aiutarti	subj	0	0
+148	6	aiutarti	subj	148	4
 148	6	aiutarti	obj	148	6
 149	4	seguirai	subj	149	2
 149	4	seguirai	obj	149	3

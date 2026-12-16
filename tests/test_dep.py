@@ -1310,3 +1310,23 @@ def test_experiencer_dative_violations_want_iobj_on_verbs_of_seeming():
     rows[0] = dep.DepRow(1, 1, "mi", "iobj", 1, 2)
     assert dep._experiencer_dative_violations(rows, morph_rows) == []
 
+
+
+def test_modal_head_violations_want_the_modal_as_aux():
+    """*può l'omo usare*: *può* is the `aux` of *usare*, not its head; a marked infinitive
+    stays an `xcomp` (*vorresti a 'nvitar*) (dep/CORRECTIONS.md pattern 45)."""
+    from dante_corpus.morph import MorphRow
+    morph_rows = {1: [MorphRow(word="può", lemma="potere", pos="verb", mood="indicative"),
+                      MorphRow(word="omo", lemma="uomo", pos="noun"),
+                      MorphRow(word="usare", lemma="usare", pos="verb", mood="infinitive")]}
+    rows = [dep.DepRow(1, 1, "può", "root", 0, 0), dep.DepRow(1, 2, "omo", "nsubj", 1, 1),
+            dep.DepRow(1, 3, "usare", "xcomp", 1, 1)]
+    found = dep._modal_head_violations(rows, morph_rows)
+    assert len(found) == 1 and "'usare'" in found[0].detail
+
+    marked = rows + [dep.DepRow(1, 4, "a", "mark", 1, 3)]
+    assert dep._modal_head_violations(marked, morph_rows) == []
+
+    rows = [dep.DepRow(1, 1, "può", "aux", 1, 3), dep.DepRow(1, 2, "omo", "nsubj", 1, 3),
+            dep.DepRow(1, 3, "usare", "root", 0, 0)]
+    assert dep._modal_head_violations(rows, morph_rows) == []

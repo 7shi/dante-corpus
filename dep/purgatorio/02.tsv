@@ -685,9 +685,9 @@ line	token	word	deprel	head_line	head_token
 98	6	ha	aux	98	7
 98	7	tolto	conj	96	5
 99	1	chi	obj	98	7
-99	2	ha	aux	99	3
-99	3	voluto	acl:relcl	99	1
-99	4	intrar	xcomp	99	3
+99	2	ha	aux	99	4
+99	3	voluto	aux	99	4
+99	4	intrar	acl:relcl	99	1
 99	5	con	case	99	7
 99	6	tutta	det	99	7
 99	7	pace	obl	98	7

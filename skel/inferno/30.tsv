@@ -233,8 +233,6 @@ line	token	word	role	arg_line	arg_token
 81	6	ho	obl	81	5
 82	3	fossi	subj	82	2
 82	3	fossi	attr	82	8
-83	3	potessi	subj	83	2
-83	3	potessi	xcomp	83	7
 83	7	andare	subj	83	2
 83	7	andare	obj	83	9
 83	7	andare	obl:in	83	6
@@ -423,8 +421,6 @@ line	token	word	role	arg_line	arg_token
 138	9	agogna	obj	138	3
 139	3	fec'	subj	139	4
 139	3	fec'	attr	139	1
-139	6	possendo	subj	0	0
-139	6	possendo	xcomp	139	7
 139	7	parlare	subj	0	0
 140	2	disïava	subj	0	0
 140	2	disïava	xcomp	140	3
@@ -455,9 +451,7 @@ line	token	word	role	arg_line	arg_token
 146	7	accoglia	obj	146	6
 147	2	sien	subj	147	3
 147	2	sien	obl:in	147	6
-148	2	voler	subj	0	0
-148	2	voler	xcomp	148	4
 148	4	udire	subj	0	0
 148	4	udire	obj	148	3
-148	5	è	subj	148	2
+148	5	è	subj	148	4
 148	5	è	attr	148	7

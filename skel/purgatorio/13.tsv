@@ -42,10 +42,8 @@ line	token	word	role	arg_line	arg_token
 17	7	conduci	obj	17	6
 18	1	dicea	subj	0	0
 18	1	dicea	ccomp	17	7
-18	1	dicea	ccomp	18	5
+18	1	dicea	ccomp	18	3
 18	3	condur	subj	0	0
-18	5	vuol	subj	0	0
-18	5	vuol	xcomp	18	3
 19	2	scaldi	subj	19	1
 19	2	scaldi	obj	19	4
 19	8	luci	subj	19	5
@@ -102,8 +100,6 @@ line	token	word	role	arg_line	arg_token
 38	0			0	0
 39	1	tratte	subj	39	5
 39	1	tratte	obl:di	39	3
-40	3	vuol	subj	40	2
-40	3	vuol	xcomp	40	4
 40	4	esser	subj	40	2
 40	4	esser	obl:di	40	7
 41	1	credo	subj	0	0
@@ -187,10 +183,8 @@ line	token	word	role	arg_line	arg_token
 68	8	parlo	subj	68	7
 68	8	parlo	obl	68	6
 69	6	largir	subj	69	1
+69	6	largir	obl:a	68	4
 69	6	largir	obl:di	69	5
-69	8	vole	subj	69	1
-69	8	vole	xcomp	69	6
-69	8	vole	obl:a	68	4
 70	10	fóra	subj	70	5
 70	10	fóra	obj	70	9
 70	10	fóra	obl:a	70	3
@@ -211,10 +205,9 @@ line	token	word	role	arg_line	arg_token
 75	5	volsi	obj	75	4
 75	5	volsi	obl:a	75	8
 76	2	sapev'	subj	76	3
-76	2	sapev'	ccomp	76	5
-76	5	volea	subj	76	8
-76	5	volea	xcomp	76	6
+76	2	sapev'	ccomp	76	6
 76	6	dir		0	0
+76	6	dir	subj	76	8
 77	4	attese	subj	76	3
 77	4	attese	obj	77	6
 78	2	disse	subj	76	3
@@ -226,9 +219,8 @@ line	token	word	role	arg_line	arg_token
 79	3	venìa	iobj	79	2
 79	3	venìa	obl:da	79	6
 80	5	cader		0	0
-80	7	puote	subj	0	0
-80	7	puote	xcomp	80	5
-80	7	puote	obl	80	4
+80	5	cader	subj	0	0
+80	5	cader	obl	80	4
 81	6	inghirlanda	subj	0	0
 81	6	inghirlanda	obl:da	81	4
 82	6	eran	subj	83	1
@@ -289,8 +281,7 @@ line	token	word	role	arg_line	arg_token
 100	4	vidi	obl:tra	100	3
 100	8	aspettava	subj	100	7
 100	8	aspettava	obl:in	101	2
-101	5	volesse	subj	101	6
-101	5	volesse	xcomp	101	7
+101	7	dir	subj	101	6
 101	7	dir	obj	101	8
 102	9	levava	subj	0	0
 102	9	levava	obj	102	2

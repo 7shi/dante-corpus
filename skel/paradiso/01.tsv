@@ -23,8 +23,6 @@ line	token	word	role	arg_line	arg_token
 7	2	appressando	obj	7	3
 7	2	appressando	obl:a	7	6
 8	4	profonda	subj	8	2
-9	6	può	subj	0	0
-9	6	può	xcomp	9	7
 9	7	ire	subj	0	0
 9	7	ire	obl:dietro	9	4
 10	0			0	0
@@ -89,8 +87,7 @@ line	token	word	role	arg_line	arg_token
 31	2	parturir	subj	32	5
 31	2	parturir	obj	31	3
 31	2	parturir	obl:su	32	2
-32	3	dovria	subj	32	5
-32	3	dovria	xcomp	31	2
+32	0			0	0
 33	6	asseta	subj	33	3
 33	6	asseta	obl:di	33	5
 34	5	seconda	subj	34	2
@@ -132,14 +129,14 @@ line	token	word	role	arg_line	arg_token
 47	4	riguardar	obl:in	47	6
 48	6	affisse	subj	48	1
 48	6	affisse	obl	48	4
-49	6	suole	subj	49	5
-49	6	suole	xcomp	50	1
+49	0			0	0
+50	1	uscir	subj	49	5
 50	1	uscir	obl:di	50	3
+50	5	risalire	subj	49	5
 50	5	risalire	obl:in	50	7
 51	3	pelegrin	subj	0	0
 51	5	tornar		0	0
-51	6	vuole	subj	51	4
-51	6	vuole	xcomp	51	5
+51	5	tornar	subj	51	4
 52	0			0	0
 53	8	fece	subj	53	6
 53	8	fece	obl:di	52	4
@@ -382,8 +379,6 @@ line	token	word	role	arg_line	arg_token
 135	2	atterra	subj	134	6
 135	2	atterra	obj	135	1
 135	2	atterra	obl:da	135	6
-136	2	dei	subj	0	0
-136	2	dei	xcomp	136	4
 136	4	ammirar	subj	0	0
 136	4	ammirar	obj	137	3
 136	7	stimo	subj	0	0

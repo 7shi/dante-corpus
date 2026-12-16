@@ -222,9 +222,7 @@ line	token	word	role	arg_line	arg_token
 72	5	portò	subj	70	2
 72	5	portò	obj	72	7
 72	5	portò	obl	72	4
-73	4	volle	subj	73	1
-73	4	volle	xcomp	73	5
-73	5	dar	subj	0	0
+73	5	dar	subj	73	1
 73	5	dar	obj	73	3
 73	5	dar	obl:di	73	7
 73	5	dar	obl:a	74	4
@@ -294,10 +292,8 @@ line	token	word	role	arg_line	arg_token
 96	1	disse	ccomp	96	2
 96	2	Fatti	subj	0	0
 96	2	Fatti	obl:in	96	4
-97	3	volete	subj	97	2
-97	3	volete	xcomp	97	4
-97	4	vedere	subj	0	0
-97	6	udire	subj	0	0
+97	4	vedere	subj	97	2
+97	6	udire	subj	97	2
 98	1	ricominciò	subj	98	3
 98	1	ricominciò	ccomp	99	6
 98	1	ricominciò	ccomp	100	2

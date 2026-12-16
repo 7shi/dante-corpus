@@ -43,9 +43,8 @@ line	token	word	role	arg_line	arg_token
 14	8	aspetta	subj	0	0
 15	1	disse	subj	13	7
 15	1	disse	ccomp	14	8
-15	1	disse	ccomp	15	5
-15	5	vuole	subj	0	0
-15	5	vuole	xcomp	15	6
+15	1	disse	ccomp	15	6
+15	6	esser	subj	0	0
 15	6	esser	attr	15	7
 15	6	esser	obl:a	15	3
 16	4	fosse	subj	16	6
@@ -270,8 +269,7 @@ line	token	word	role	arg_line	arg_token
 100	1	rimbomba	subj	94	3
 100	1	rimbomba	obl:sopra	100	5
 101	5	cadere	obl:a	101	8
-102	2	dovea	subj	0	0
-102	2	dovea	xcomp	102	5
+102	5	esser	subj	0	0
 102	5	esser	attr	102	6
 102	5	esser	obl:per	102	4
 103	0			0	0
@@ -318,10 +316,9 @@ line	token	word	role	arg_line	arg_token
 117	8	seconda	subj	117	3
 117	8	seconda	obj	117	1
 117	8	seconda	obl:con	117	6
+118	6	esser	subj	118	5
 118	6	esser	attr	118	3
-118	7	dienno	subj	118	5
-118	7	dienno	xcomp	118	6
-118	7	dienno	obl:presso	119	3
+118	6	esser	obl:presso	119	3
 119	6	veggion	subj	119	4
 119	6	veggion	obj	119	9
 120	6	miran	subj	119	4
@@ -351,9 +348,7 @@ line	token	word	role	arg_line	arg_token
 126	5	fa	obj	126	6
 126	5	fa	obl:senza	126	4
 127	3	tacer	subj	0	0
-127	5	posso	subj	0	0
-127	5	posso	obj	127	4
-127	5	posso	xcomp	127	3
+127	3	tacer	obj	127	4
 128	6	giuro	subj	0	0
 128	6	giuro	iobj	128	5
 128	6	giuro	ccomp	130	3

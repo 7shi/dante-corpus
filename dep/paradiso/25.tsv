@@ -991,10 +991,10 @@ line	token	word	deprel	head_line	head_token
 137	4	per	mark	137	5
 137	5	veder	xcomp	137	3
 137	6	Beatrice	obj	137	5
-138	1	per	mark	138	3
-138	2	non	advmod	138	3
-138	3	poter	advcl	136	7
-138	4	veder	xcomp	138	3
+138	1	per	mark	138	4
+138	2	non	advmod	138	4
+138	3	poter	aux	138	4
+138	4	veder	advcl	136	7
 138	5	benché	mark	138	7
 138	6	io	nsubj	138	7
 138	7	fossi	advcl	138	4

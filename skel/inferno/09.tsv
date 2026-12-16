@@ -271,10 +271,9 @@ line	token	word	role	arg_line	arg_token
 93	7	alletta	obl:in	93	5
 94	2	recalcitrate	subj	0	0
 94	2	recalcitrate	obl:a	94	5
-95	4	puote	subj	95	6
-95	4	puote	xcomp	95	8
-95	4	puote	obl:a	95	2
+95	8	esser	subj	95	6
 95	8	esser	attr	95	9
+95	8	esser	obl:a	95	2
 96	7	cresciuta	subj	96	2
 96	7	cresciuta	obj	96	8
 96	7	cresciuta	obl	96	4

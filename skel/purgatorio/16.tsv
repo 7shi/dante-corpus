@@ -314,8 +314,6 @@ line	token	word	role	arg_line	arg_token
 98	1	Nullo		0	0
 98	7	procede	subj	98	6
 99	1	rugumar	subj	98	5
-99	2	può	subj	98	5
-99	2	può	xcomp	99	1
 99	5	ha	subj	98	5
 99	5	ha	obj	99	7
 100	8	vede	subj	100	5
@@ -460,7 +458,5 @@ line	token	word	role	arg_line	arg_token
 144	9	paia	subj	144	7
 144	9	paia	iobj	144	8
 145	2	tornò	subj	0	0
-145	6	volle	subj	0	0
-145	6	volle	xcomp	145	7
 145	7	udirmi	subj	0	0
 145	7	udirmi	obj	145	7

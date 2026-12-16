@@ -29,15 +29,11 @@ line	token	word	role	arg_line	arg_token
 9	8	abbandono	obl:per	11	4
 10	8	diffidi	subj	10	3
 10	8	diffidi	obl:di	10	7
-11	7	può	subj	11	5
-11	7	può	xcomp	11	8
-11	8	redire	subj	0	0
+11	8	redire	subj	11	5
 11	8	redire	obl:sopra	12	2
 12	8	guidi	subj	12	5
 12	8	guidi	obj	12	7
-13	2	poss'	subj	13	3
-13	2	poss'	xcomp	13	7
-13	7	ridire	subj	0	0
+13	7	ridire	subj	13	3
 13	7	ridire	obj	13	1
 13	7	ridire	obl:di	13	6
 14	2	rimirando	subj	0	0
@@ -334,8 +330,6 @@ line	token	word	role	arg_line	arg_token
 125	5	sono	subj	125	4
 125	5	sono	obl:in	125	7
 126	0			0	0
-127	3	solea	subj	0	0
-127	3	solea	xcomp	127	7
 127	7	far	subj	0	0
 127	7	far	obj	127	8
 127	7	far	obl:con	127	6
@@ -355,15 +349,11 @@ line	token	word	role	arg_line	arg_token
 132	5	guasti	obj	132	4
 132	7	son	subj	131	3
 132	7	son	attr	132	8
-133	2	puoi	subj	133	3
-133	2	puoi	xcomp	133	4
 133	4	dire	subj	133	3
 133	4	dire	ccomp	133	6
 133	6	ho	subj	133	5
 133	6	ho	obj	133	9
 133	6	ho	obl:a	134	3
-134	5	volle	subj	134	4
-134	5	volle	xcomp	134	6
 134	6	viver	subj	134	4
 135	6	tratto	subj	135	2
 135	6	tratto	obl:per	135	4

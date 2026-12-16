@@ -103,8 +103,6 @@ line	token	word	role	arg_line	arg_token
 37	2	fummo	attr	37	1
 37	6	fatti	subj	0	0
 37	6	fatti	attr	37	7
-38	2	dovrebb'	subj	38	6
-38	2	dovrebb'	xcomp	38	3
 38	3	esser	subj	38	6
 38	3	esser	attr	38	8
 39	2	state	subj	0	0
@@ -159,8 +157,6 @@ line	token	word	role	arg_line	arg_token
 55	9	adeschi	subj	0	0
 55	9	adeschi	obj	55	8
 55	9	adeschi	obl:con	55	7
-56	4	posso	subj	56	2
-56	4	posso	xcomp	56	5
 56	5	tacere	subj	56	2
 56	9	gravi	subj	56	7
 57	6	ragionar		0	0

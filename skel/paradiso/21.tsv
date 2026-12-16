@@ -333,9 +333,8 @@ line	token	word	role	arg_line	arg_token
 116	2	passava	xcomp	117	1
 116	2	passava	obl:con	115	4
 117	1	contento	obl:in	117	3
+118	1	Render	subj	118	4
 118	1	Render	obl:a	118	7
-118	2	solea	subj	118	4
-118	2	solea	xcomp	118	1
 119	5	fatto	subj	118	4
 119	5	fatto	attr	119	6
 120	4	convien	subj	0	0

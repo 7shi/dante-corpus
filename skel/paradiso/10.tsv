@@ -10,8 +10,6 @@ line	token	word	role	arg_line	arg_token
 5	4	fé	subj	3	5
 5	4	fé	obl:con	5	3
 5	6	esser	subj	6	5
-5	8	puote	subj	6	5
-5	8	puote	xcomp	5	6
 6	2	gustar	subj	6	5
 6	2	gustar	obj	6	4
 6	7	rimira	subj	6	5
@@ -62,9 +60,8 @@ line	token	word	role	arg_line	arg_token
 22	3	riman	obl:sopra	22	8
 23	2	pensando	obl:a	23	4
 23	7	preliba	subj	23	5
+24	2	esser	subj	0	0
 24	2	esser	attr	24	4
-24	3	vuoi	subj	0	0
-24	3	vuoi	xcomp	24	2
 25	1	Messo	subj	0	0
 25	1	Messo	obj	25	2
 25	9	ciba	subj	0	0
@@ -121,8 +118,7 @@ line	token	word	role	arg_line	arg_token
 44	3	direi	ccomp	44	7
 44	7	imaginasse	subj	0	0
 45	2	creder		0	0
-45	3	puossi	subj	0	0
-45	3	puossi	xcomp	45	2
+45	2	creder	subj	0	0
 45	6	veder		0	0
 45	8	brami	subj	0	0
 45	8	brami	xcomp	45	6
@@ -242,9 +238,7 @@ line	token	word	role	arg_line	arg_token
 89	8	fora	obl:come	90	4
 90	10	cala	subj	90	5
 90	10	cala	obl:a	90	7
-91	2	vuo'	subj	91	1
-91	2	vuo'	xcomp	91	3
-91	3	saper	subj	0	0
+91	3	saper	subj	91	1
 91	3	saper	ccomp	91	8
 91	8	infiora	subj	92	2
 91	8	infiora	obl:di	91	6
@@ -273,8 +267,6 @@ line	token	word	role	arg_line	arg_token
 99	6	Thomas	subj	99	5
 100	7	esser	subj	0	0
 100	7	esser	xcomp	100	9
-100	8	vuo'	subj	0	0
-100	8	vuo'	xcomp	100	7
 100	9	certo	subj	0	0
 100	9	certo	obl:di	100	6
 101	7	vien	subj	0	0
@@ -396,8 +388,7 @@ line	token	word	role	arg_line	arg_token
 146	3	render	obj	146	4
 146	3	render	obl:a	146	6
 146	3	render	obl:in	146	8
+147	5	esser	subj	147	4
 147	5	esser	attr	147	8
-147	7	pò	subj	147	4
-147	7	pò	xcomp	147	5
-147	7	pò	obl	148	3
+147	5	esser	obl	148	3
 148	7	insempra	subj	148	5

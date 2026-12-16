@@ -332,9 +332,8 @@ line	token	word	role	arg_line	arg_token
 118	6	disviticchia	obl:con	119	2
 119	5	vien	subj	119	4
 119	5	vien	obl:a	119	9
+120	2	scorger	subj	0	0
 120	2	scorger	ccomp	120	7
-120	3	puoi	subj	0	0
-120	3	puoi	xcomp	120	2
 120	7	picchia	subj	120	5
 120	7	picchia	obj	120	6
 121	0			0	0

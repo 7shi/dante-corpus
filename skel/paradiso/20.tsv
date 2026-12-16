@@ -76,10 +76,8 @@ line	token	word	role	arg_line	arg_token
 31	6	vede	obl:in	32	3
 31	8	pate	subj	31	5
 32	5	incominciommi	subj	0	0
-32	5	incominciommi	ccomp	33	5
+32	5	incominciommi	ccomp	33	3
 33	3	riguardar	subj	31	2
-33	5	vole	subj	31	2
-33	5	vole	xcomp	33	3
 34	8	fommi	subj	34	6
 34	8	fommi	obj	34	7
 34	8	fommi	obl	34	5
@@ -185,8 +183,6 @@ line	token	word	role	arg_line	arg_token
 71	1	veder	subj	70	8
 71	1	veder	obj	70	6
 71	1	veder	obl:di	71	7
-71	3	può	subj	70	8
-71	3	può	xcomp	71	1
 72	6	discerna	subj	72	4
 72	6	discerna	obj	72	8
 73	7	spazia	subj	73	3
@@ -251,8 +247,6 @@ line	token	word	role	arg_line	arg_token
 92	1	apprende	obl:per	91	8
 93	1	veder	subj	91	4
 93	1	veder	obj	92	6
-93	3	può	subj	91	4
-93	3	può	xcomp	93	1
 93	8	prome	subj	93	5
 93	8	prome	obj	93	7
 94	4	pate	subj	94	1
@@ -266,8 +260,6 @@ line	token	word	role	arg_line	arg_token
 97	10	sobranza	obl:a	97	9
 98	2	vince	subj	96	1
 98	2	vince	obj	98	3
-98	5	vuole	subj	0	0
-98	5	vuole	xcomp	98	7
 98	7	vinta	subj	0	0
 99	2	vinta	subj	0	0
 99	3	vince	subj	96	1
@@ -312,9 +304,7 @@ line	token	word	role	arg_line	arg_token
 113	7	fu	obl:in	113	6
 114	1	credette	subj	112	2
 114	1	credette	obl:in	114	3
-114	5	potëa	subj	114	4
-114	5	potëa	xcomp	114	6
-114	6	aiutarla	subj	0	0
+114	6	aiutarla	subj	114	4
 114	6	aiutarla	obj	114	6
 115	2	credendo	subj	112	2
 115	4	accese	subj	112	2

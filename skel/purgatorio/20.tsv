@@ -63,8 +63,6 @@ line	token	word	role	arg_line	arg_token
 22	4	fosti	attr	22	3
 23	2	veder	subj	0	0
 23	2	veder	obl:per	23	7
-23	4	può	subj	0	0
-23	4	può	xcomp	23	2
 24	2	sponesti	subj	0	0
 24	2	sponesti	obj	24	5
 25	2	intesi	subj	0	0
@@ -214,8 +212,6 @@ line	token	word	role	arg_line	arg_token
 80	6	patteggiarne	obl	80	6
 81	2	fanno	subj	81	4
 81	2	fanno	obl:di	81	8
-82	4	puoi	subj	82	5
-82	4	puoi	xcomp	82	7
 82	7	farne	subj	82	5
 82	7	farne	obj	82	3
 82	7	farne	obl	82	7
@@ -358,8 +354,6 @@ line	token	word	role	arg_line	arg_token
 128	6	prese	obj	128	5
 129	2	prender	subj	129	1
 129	2	prender	obj	129	4
-129	3	suol	subj	129	1
-129	3	suol	xcomp	129	2
 129	8	vada	subj	129	5
 129	8	vada	obl:a	129	7
 130	4	scoteo	subj	130	7
@@ -387,8 +381,6 @@ line	token	word	role	arg_line	arg_token
 137	8	compresi	obl:da	137	7
 138	2	intender	subj	0	0
 138	2	intender	obj	138	4
-138	6	poteo	subj	0	0
-138	6	poteo	xcomp	138	2
 139	2	istavamo	subj	139	1
 139	2	istavamo	attr	139	3
 139	2	istavamo	obl:come	140	3
@@ -423,10 +415,9 @@ line	token	word	role	arg_line	arg_token
 149	7	oso	subj	149	6
 149	7	oso	xcomp	149	5
 149	7	oso	obl:per	149	4
-150	5	potea	subj	149	6
-150	5	potea	xcomp	150	7
-150	5	potea	obl:per	150	3
+150	7	vedere	subj	149	6
 150	7	vedere	obj	150	6
+150	7	vedere	obl:per	150	3
 151	3	andava	subj	149	6
 151	3	andava	iobj	151	2
 151	3	andava	attr	151	4

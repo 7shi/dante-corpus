@@ -316,8 +316,7 @@ line	token	word	role	arg_line	arg_token
 127	2	è	attr	127	1
 127	5	tace	subj	127	4
 127	7	dicer		0	0
-127	8	vole	subj	127	4
-127	8	vole	xcomp	127	7
+127	7	dicer	subj	127	4
 128	2	trasse	subj	128	3
 128	2	trasse	obj	128	1
 128	2	trasse	obl:in	124	2

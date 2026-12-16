@@ -226,9 +226,9 @@ line	token	word	deprel	head_line	head_token
 33	1	l'	det	33	2
 33	2	anime	obj	32	6
 33	3	sì	advmod	32	6
-33	4	ch'	mark	33	6
-33	5	esser	xcomp	33	6
-33	6	vorrebber	advcl	32	6
+33	4	ch'	mark	33	5
+33	5	esser	advcl	32	6
+33	6	vorrebber	aux	33	5
 33	7	sorde	xcomp	33	5
 34	1	Noi	nsubj	34	2
 34	2	passavam	root	0	0

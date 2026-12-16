@@ -352,8 +352,7 @@ line	token	word	role	arg_line	arg_token
 127	3	passa	subj	127	5
 128	8	lagna	subj	128	4
 128	8	lagna	obl:di	128	6
-129	2	puoi	subj	0	0
-129	2	puoi	xcomp	129	3
+129	3	sapere	subj	0	0
 129	3	sapere	ccomp	129	9
 129	9	suona	subj	129	8
 130	1	Finito	subj	130	2

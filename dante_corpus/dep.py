@@ -404,7 +404,9 @@ def validate_unit(
     an `nsubj` on an infinitive `xcomp` of a modal or raising verb heading it (the subject is the
     finite verb's, `_raised_subject_violations`, pattern 40; Layer 2-aware); and a personal
     clitic as `expl` on a verb of seeming, pleasing or befitting (a dative experiencer is `iobj`,
-    `_experiencer_dative_violations`, pattern 42; Layer 2-aware).
+    `_experiencer_dative_violations`, pattern 42; Layer 2-aware); and a modal (*potere*,
+    *dovere*, *volere*, *solere*) heading a bare infinitive as `xcomp` (a modal is the
+    infinitive's `aux`, `_modal_head_violations`, pattern 45; Layer 2-aware).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -553,6 +555,7 @@ def validate_unit(
     violations.extend(_causee_subject_violations(all_rows, morph_rows))
     violations.extend(_raised_subject_violations(all_rows, morph_rows))
     violations.extend(_experiencer_dative_violations(all_rows, morph_rows))
+    violations.extend(_modal_head_violations(all_rows, morph_rows))
 
     return violations
 
@@ -741,17 +744,23 @@ def _causee_subject_violations(
     `obj` (or `iobj`), the infinitive its `xcomp` (*Inf.* 1:90 *mi fa tremar le vene*, *Inf.*
     4:53 *vidi venire un possente*), never the infinitive's `nsubj`. A conjunct infinitive
     (*ode le bestie, e le frasche stormire*) and one introduced by a `mark` keep their own
-    subject (CORRECTIONS.md pattern 39; Layer 2-aware)."""
+    subject, and so does one whose modal is its finite `aux` (*vedi … quant' esser dee quel
+    tutto*, pattern 45) (CORRECTIONS.md pattern 39; Layer 2-aware)."""
     if morph_rows is None:
         return []
     index = {(r.line, r.token): r for r in all_rows}
     marked = {(r.head_line, r.head_token) for r in all_rows if r.deprel == "mark"}
+    finite_aux = {(r.head_line, r.head_token) for r in all_rows
+                  if r.deprel == "aux" and (m := _morph_at(morph_rows, r.line, r.token)) is not None
+                  and m.mood not in _NON_FINITE_MOODS}
     out = []
     for row in all_rows:
         if row.deprel not in ("nsubj", "nsubj:pass"):
             continue
         inf = index.get((row.head_line, row.head_token))
         if inf is None or inf.deprel not in ("xcomp", "ccomp") or (inf.line, inf.token) in marked:
+            continue
+        if (inf.line, inf.token) in finite_aux:
             continue
         inf_morph = _morph_at(morph_rows, inf.line, inf.token)
         matrix = _morph_at(morph_rows, inf.head_line, inf.head_token)
@@ -766,8 +775,8 @@ def _causee_subject_violations(
     return out
 
 
-# Modal and raising verbs that head their infinitive (rather than standing as its `aux`): the
-# subject is theirs (dep/CORRECTIONS.md pattern 40).
+# Raising verbs that head their infinitive: the subject is theirs (dep/CORRECTIONS.md pattern
+# 40). Since pattern 45 the modals head only an infinitive introduced by a `mark`.
 _RAISING_MATRIX_LEMMAS = frozenset({"dovere", "potere", "volere", "solere", "parere", "sembrare"})
 
 
@@ -800,6 +809,43 @@ def _raised_subject_violations(
                              f"{row.deprel} {row.line}.{row.token} {row.word!r} on infinitive "
                              f"{inf.line}.{inf.token} {inf.word!r} under {matrix.lemma!r} (the subject "
                              f"is {inf.head_line}.{inf.head_token}'s)"))
+    return out
+
+
+_NON_FINITE_MOODS = frozenset({"", "infinitive", "gerund", "participle"})
+
+# Modals stand as the `aux` of their bare infinitive (dep/CORRECTIONS.md pattern 45); the same
+# lemmas as `skel/props.py` MODAL_LEMMAS.
+_MODAL_LEMMAS = frozenset({"potere", "dovere", "volere", "solere"})
+
+
+def _modal_head_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
+) -> list[Violation]:
+    """*potere*, *dovere*, *volere* and *solere* are the `aux` of a bare infinitive (*può l'omo
+    usare*, *quel può surgere*), attached, like a copula, to the predicate an infinitive `cop` or
+    `aux`/`aux:pass` serves (*può esser vero*); they do not head it as `xcomp`. An infinitive
+    introduced by a `mark` stays an `xcomp` (*vorrebbe di vedere*, *vorresti a 'nvitar*)
+    (CORRECTIONS.md pattern 45; Layer 2-aware)."""
+    if morph_rows is None:
+        return []
+    marked = {(r.head_line, r.head_token) for r in all_rows if r.deprel == "mark"}
+    inf_chain = {(r.head_line, r.head_token) for r in all_rows
+                 if r.deprel in ("cop", "aux", "aux:pass")
+                 and (m := _morph_at(morph_rows, r.line, r.token)) is not None and m.mood == "infinitive"}
+    out = []
+    for row in all_rows:
+        if row.deprel != "xcomp" or (row.line, row.token) in marked:
+            continue
+        head = _morph_at(morph_rows, row.head_line, row.head_token)
+        if head is None or head.pos.split("+")[0] != "verb" or head.lemma.split("+")[0] not in _MODAL_LEMMAS:
+            continue
+        m = _morph_at(morph_rows, row.line, row.token)
+        if m is None or (m.mood != "infinitive" and (row.line, row.token) not in inf_chain):
+            continue
+        out.append(Violation(row.line, "tag",
+                             f"modal {row.head_line}.{row.head_token} {head.lemma!r} heads xcomp "
+                             f"{row.line}.{row.token} {row.word!r} (a modal is the aux of its infinitive)"))
     return out
 
 

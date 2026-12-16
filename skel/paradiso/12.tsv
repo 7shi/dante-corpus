@@ -49,8 +49,6 @@ line	token	word	role	arg_line	arg_token
 24	0			0	0
 25	1	insieme	subj	22	4
 25	1	insieme	obl:a	25	3
-25	6	voler	xcomp	25	7
-25	7	quetarsi		0	0
 26	10	move	subj	26	8
 26	10	move	obj	26	9
 27	1	conviene	subj	0	0
@@ -157,8 +155,6 @@ line	token	word	role	arg_line	arg_token
 65	1	vide	obl:in	65	3
 66	2	uscir	subj	66	1
 66	2	uscir	obl:di	66	5
-66	3	dovea	subj	66	1
-66	3	dovea	xcomp	66	2
 67	3	fosse	subj	65	6
 67	3	fosse	ccomp	67	5
 67	5	era	subj	65	6
@@ -268,11 +264,9 @@ line	token	word	role	arg_line	arg_token
 108	2	vinse	subj	107	5
 108	2	vinse	obj	108	8
 108	2	vinse	obl:in	108	4
-109	3	dovrebbe	subj	110	2
-109	3	dovrebbe	xcomp	109	5
-109	3	dovrebbe	obl	109	2
 109	5	esser	subj	110	2
 109	5	esser	attr	109	6
+109	5	esser	obl	109	2
 110	0			0	0
 111	5	fu	subj	110	8
 111	5	fu	attr	111	7

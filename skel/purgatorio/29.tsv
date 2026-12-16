@@ -253,8 +253,7 @@ line	token	word	role	arg_line	arg_token
 97	7	spargo	obj	98	1
 98	7	strigne	subj	98	5
 98	7	strigne	obj	98	6
-99	6	posso	subj	0	0
-99	6	posso	xcomp	99	7
+99	7	esser	subj	0	0
 99	7	esser	attr	99	8
 99	7	esser	obl:a	99	4
 100	2	leggi	subj	0	0

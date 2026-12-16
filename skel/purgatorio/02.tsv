@@ -283,8 +283,6 @@ line	token	word	role	arg_line	arg_token
 98	7	tolto	obj	99	1
 98	7	tolto	obl:da	98	4
 98	7	tolto	obl:con	99	7
-99	3	voluto	subj	99	1
-99	3	voluto	xcomp	99	4
 99	4	intrar	subj	99	1
 100	9	vòlto	subj	100	3
 100	9	vòlto	obl:a	100	8

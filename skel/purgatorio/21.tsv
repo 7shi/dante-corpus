@@ -134,9 +134,8 @@ line	token	word	role	arg_line	arg_token
 44	10	riceve	obj	44	3
 44	10	riceve	obl:da	44	7
 44	10	riceve	obl:in	44	9
+45	1	esser	subj	0	0
 45	1	esser	attr	45	8
-45	3	puote	subj	0	0
-45	3	puote	xcomp	45	1
 46	0			0	0
 47	7	cade	subj	46	4
 47	7	cade	obl	48	3
@@ -411,8 +410,6 @@ line	token	word	role	arg_line	arg_token
 132	9	vedi	subj	132	4
 132	9	vedi	obj	132	8
 133	3	surgendo	subj	133	2
-133	5	puoi	subj	0	0
-133	5	puoi	xcomp	134	1
 134	1	comprender	subj	0	0
 134	1	comprender	obj	133	7
 134	9	scalda	subj	134	5

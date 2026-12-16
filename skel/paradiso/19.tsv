@@ -118,7 +118,7 @@ line	token	word	role	arg_line	arg_token
 39	9	gaude	subj	39	6
 39	9	gaude	obl	39	3
 40	2	cominciò	subj	0	0
-40	2	cominciò	ccomp	43	2
+40	2	cominciò	ccomp	43	6
 40	5	volse	subj	40	4
 40	5	volse	obj	40	7
 40	5	volse	obl:a	41	3
@@ -126,8 +126,7 @@ line	token	word	role	arg_line	arg_token
 42	1	distinse	subj	40	4
 42	1	distinse	obj	42	3
 42	1	distinse	obl:a	41	9
-43	2	poté	subj	40	3
-43	2	poté	xcomp	43	6
+43	6	fare	subj	40	3
 43	6	fare	obj	43	4
 43	6	fare	attr	43	7
 43	6	fare	obl:in	44	4
@@ -156,10 +155,9 @@ line	token	word	role	arg_line	arg_token
 54	6	son	subj	54	5
 54	6	son	attr	54	7
 54	6	son	obl:di	54	2
-55	2	pò	subj	52	3
-55	2	pò	xcomp	55	6
-55	2	pò	obl:da	55	5
+55	6	esser	subj	52	3
 55	6	esser	attr	55	7
+55	6	esser	obl:da	55	5
 56	5	discerna	subj	0	0
 56	5	discerna	obj	56	4
 56	5	discerna	obl:di	57	3
@@ -220,8 +218,7 @@ line	token	word	role	arg_line	arg_token
 78	9	crede	subj	78	7
 79	4	se'	subj	79	2
 79	4	se'	attr	79	3
-79	6	vuo'	subj	79	5
-79	6	vuo'	xcomp	79	7
+79	7	sedere	subj	79	5
 79	7	sedere	obl:a	79	9
 80	2	giudicar	obj	80	6
 80	2	giudicar	obl:di	80	4
@@ -337,8 +334,7 @@ line	token	word	role	arg_line	arg_token
 122	2	fa	subj	122	1
 122	2	fa	obj	122	4
 122	2	fa	attr	122	8
-123	4	può	subj	0	0
-123	4	può	xcomp	123	5
+123	5	soffrir	subj	0	0
 123	5	soffrir	obl:dentro	123	9
 124	1	Vedrassi	subj	0	0
 124	1	Vedrassi	obj	124	3

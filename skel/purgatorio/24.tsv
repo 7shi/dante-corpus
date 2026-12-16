@@ -293,9 +293,8 @@ line	token	word	role	arg_line	arg_token
 89	9	fia	subj	90	1
 89	9	fia	iobj	89	8
 89	9	fia	attr	89	10
+90	7	dichiarar	subj	90	5
 90	7	dichiarar	obj	90	2
-90	9	puote	subj	90	5
-90	9	puote	xcomp	90	7
 91	3	rimani	subj	91	1
 91	8	è	subj	91	7
 91	8	è	attr	91	9
@@ -433,9 +432,7 @@ line	token	word	role	arg_line	arg_token
 140	7	dar	subj	0	0
 140	7	dar	obj	140	8
 141	3	va	subj	141	4
-141	5	vuole	subj	141	4
-141	5	vuole	xcomp	141	6
-141	6	andar	subj	0	0
+141	6	andar	subj	141	4
 141	6	andar	obl:per	141	8
 142	8	tolta	subj	142	2
 142	8	tolta	obj	142	7

@@ -231,9 +231,8 @@ line	token	word	role	arg_line	arg_token
 87	4	fu	attr	87	5
 87	4	fu	obl:da	86	6
 88	2	ricovrar		0	0
-88	3	potiensi	subj	0	0
-88	3	potiensi	xcomp	88	2
-88	3	potiensi	obl:per	89	5
+88	2	ricovrar	subj	0	0
+88	2	ricovrar	obl:per	89	5
 88	6	badi	subj	88	5
 89	0			0	0
 90	2	passar	subj	0	0
@@ -250,12 +249,9 @@ line	token	word	role	arg_line	arg_token
 95	6	puoi	subj	0	0
 96	5	fisso	subj	0	0
 96	5	fisso	obl:a	96	3
-97	2	potea	subj	97	4
-97	2	potea	xcomp	98	2
+97	0			0	0
 98	2	sodisfar	subj	97	4
 98	2	sodisfar	obl:in	97	6
-98	5	potere	subj	0	0
-98	5	potere	xcomp	98	6
 98	6	ir	subj	0	0
 99	3	obedïendo	subj	0	0
 99	3	obedïendo	obl:con	99	2
@@ -265,8 +261,6 @@ line	token	word	role	arg_line	arg_token
 100	4	ir	subj	0	0
 101	3	è	subj	101	2
 101	3	è	attr	101	5
-102	2	poter	subj	0	0
-102	2	poter	xcomp	102	3
 102	3	sodisfar	subj	0	0
 102	3	sodisfar	obl:per	102	5
 102	6	dischiuso	subj	101	9
@@ -349,16 +343,13 @@ line	token	word	role	arg_line	arg_token
 128	9	stato	attr	128	10
 129	1	esser	subj	127	3
 129	1	esser	xcomp	129	5
-129	2	dovrien	subj	127	3
-129	2	dovrien	xcomp	129	1
 129	5	sicure	subj	127	3
 129	5	sicure	obl:da	129	4
 130	0			0	0
 131	4	se'	subj	131	3
 131	4	se'	obl:in	131	2
+131	5	dir	subj	130	2
 131	5	dir	attr	131	8
-131	7	posson	subj	130	2
-131	7	posson	xcomp	131	5
 132	3	sono	subj	0	0
 132	3	sono	obl:in	132	6
 133	7	nomati	subj	133	5

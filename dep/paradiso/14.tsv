@@ -114,8 +114,8 @@ line	token	word	deprel	head_line	head_token
 17	2	sarete	cop	17	3
 17	3	visibili	advcl	16	4
 17	4	rifatti	conj	17	3
-18	1	esser	xcomp	18	2
-18	2	porà	conj	13	1
+18	1	esser	conj	13	1
+18	2	porà	aux	18	1
 18	3	ch'	mark	18	8
 18	4	al	case	18	5
 18	5	veder	obl	18	8
@@ -918,8 +918,8 @@ line	token	word	deprel	head_line	head_token
 132	5	disio	nsubj	132	6
 132	6	ha	acl:relcl	131	6
 132	7	posa	obj	132	6
-133	1	ma	cc	136	2
-133	2	chi	nsubj	136	2
+133	1	ma	cc	136	1
+133	2	chi	nsubj	136	1
 133	3	s'	expl	133	4
 133	4	avvede	acl:relcl	133	2
 133	5	che	mark	134	5
@@ -943,8 +943,8 @@ line	token	word	deprel	head_line	head_token
 135	8	rivolto	ccomp	133	4
 135	9	a	case	135	10
 135	10	quelli	obl	135	8
-136	1	escusar	xcomp	136	2
-136	2	puommi	conj	130	5
+136	1	escusar	conj	130	5
+136	2	puommi	aux	136	1
 136	3	di	case	136	4
 136	4	quel	obl	136	1
 136	5	ch'	mark	136	8
@@ -952,9 +952,9 @@ line	token	word	deprel	head_line	head_token
 136	7	m'	obj	136	8
 136	8	accuso	acl:relcl	136	4
 137	1	per	mark	137	2
-137	2	escusarmi	advcl	136	2
+137	2	escusarmi	advcl	136	1
 137	3	e	cc	137	4
-137	4	vedermi	advcl	136	2
+137	4	vedermi	advcl	136	1
 137	5	dir	xcomp	137	4
 137	6	vero	obj	137	5
 138	1	ché	mark	138	6
@@ -962,7 +962,7 @@ line	token	word	deprel	head_line	head_token
 138	3	piacer	nsubj	138	6
 138	4	santo	amod	138	3
 138	5	non	advmod	138	6
-138	6	è	advcl	136	2
+138	6	è	advcl	136	1
 138	7	qui	advmod	138	8
 138	8	dischiuso	xcomp	138	6
 139	1	perché	mark	139	3

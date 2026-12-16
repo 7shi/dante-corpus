@@ -412,10 +412,10 @@ line	token	word	deprel	head_line	head_token
 55	2	l'	det	55	4
 55	3	alta	amod	55	4
 55	4	provedenza	nsubj	57	7
-55	5	che	nsubj	55	7
+55	5	che	nsubj	56	1
 55	6	lor	iobj	56	1
-55	7	volle	acl:relcl	55	4
-56	1	porre	xcomp	55	7
+55	7	volle	aux	56	1
+56	1	porre	acl:relcl	55	4
 56	2	ministri	obj	56	1
 56	3	de	case	56	5
 56	4	la	det	56	5
@@ -1005,8 +1005,8 @@ line	token	word	deprel	head_line	head_token
 136	7	e	cc	136	9
 136	8	nol	obj	136	9
 136	9	coperchia	conj	136	6
-137	1	montar	xcomp	137	2
-137	2	potrete	conj	134	2
+137	1	montar	conj	134	2
+137	2	potrete	aux	137	1
 137	3	su	advmod	137	1
 137	4	per	case	137	6
 137	5	la	det	137	6

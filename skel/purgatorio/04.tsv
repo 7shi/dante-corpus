@@ -153,8 +153,6 @@ line	token	word	role	arg_line	arg_token
 53	1	vòlti	obl:a	53	3
 53	6	saliti	subj	0	0
 53	6	saliti	obl	53	4
-54	2	suole	subj	54	1
-54	2	suole	xcomp	54	5
 54	4	riguardar	subj	54	6
 54	5	giovare	subj	54	1
 54	5	giovare	iobj	54	6
@@ -194,9 +192,7 @@ line	token	word	role	arg_line	arg_token
 66	3	uscisse	subj	0	0
 66	3	uscisse	obl:di	66	6
 67	3	sia	subj	67	2
-67	6	vuoi	subj	0	0
-67	6	vuoi	xcomp	67	7
-67	7	poter	xcomp	67	8
+67	8	pensare	subj	0	0
 67	8	pensare	obj	67	5
 67	8	pensare	ccomp	67	3
 68	2	raccolto	subj	0	0
@@ -253,8 +249,6 @@ line	token	word	role	arg_line	arg_token
 86	4	andar	subj	0	0
 86	8	sale	subj	86	7
 87	3	salir	subj	87	7
-87	5	posson	subj	87	7
-87	5	posson	xcomp	87	3
 88	2	elli	subj	0	0
 88	2	elli	ccomp	88	7
 88	2	elli	obl:a	88	4

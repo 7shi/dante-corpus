@@ -146,10 +146,10 @@ line	token	word	role	arg_line	arg_token
 48	3	avrebbe	attr	48	1
 48	8	proposto	subj	48	5
 48	8	proposto	iobj	48	6
-49	6	puote	subj	0	0
-49	6	puote	xcomp	50	1
-49	6	puote	obl:in	49	3
+49	0			0	0
+50	1	veder	subj	0	0
 50	1	veder	obj	50	3
+50	1	veder	obl:in	49	3
 51	3	son	subj	51	2
 51	3	son	attr	51	7
 51	3	son	obl:da	51	5
@@ -183,8 +183,6 @@ line	token	word	role	arg_line	arg_token
 62	5	dicerò	subj	62	3
 62	5	dicerò	obj	62	2
 62	5	dicerò	iobj	62	4
-62	7	vuo'	subj	0	0
-62	7	vuo'	xcomp	62	8
 62	8	saziarti	subj	0	0
 62	8	saziarti	obj	62	8
 63	6	assottiglia	subj	0	0
@@ -196,9 +194,7 @@ line	token	word	role	arg_line	arg_token
 65	0			0	0
 66	3	distende	subj	66	1
 66	3	distende	obl:per	66	7
-67	3	vuol	subj	67	2
-67	3	vuol	xcomp	67	4
-67	4	far	subj	0	0
+67	4	far	subj	67	2
 67	4	far	obj	67	6
 68	5	cape	subj	68	2
 68	5	cape	obj	68	4
@@ -289,8 +285,6 @@ line	token	word	role	arg_line	arg_token
 104	2	chiaman	obj	104	3
 105	6	terminonno	subj	0	0
 105	6	terminonno	obj	105	5
-106	2	dei	subj	0	0
-106	2	dei	xcomp	106	3
 106	3	saper	subj	0	0
 106	3	saper	ccomp	106	6
 106	6	hanno	subj	106	5
@@ -299,8 +293,7 @@ line	token	word	role	arg_line	arg_token
 107	6	profonda	obl:in	108	2
 108	6	queta	subj	108	8
 108	6	queta	obl:in	108	4
-109	3	può	subj	0	0
-109	3	può	xcomp	109	4
+109	4	veder	subj	0	0
 109	4	veder	ccomp	109	7
 109	7	fonda	subj	110	2
 109	7	fonda	obl:in	110	6

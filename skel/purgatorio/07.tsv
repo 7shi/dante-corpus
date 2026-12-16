@@ -115,8 +115,6 @@ line	token	word	role	arg_line	arg_token
 38	1	dà	obj	37	8
 38	1	dà	iobj	38	2
 38	5	venir	subj	0	0
-38	6	possiam	subj	0	0
-38	6	possiam	xcomp	38	5
 39	4	ha	subj	39	3
 39	4	ha	obj	39	6
 39	4	ha	obl	39	2
@@ -129,8 +127,6 @@ line	token	word	role	arg_line	arg_token
 41	3	è	attr	41	1
 41	3	è	obl	41	2
 42	3	ir	subj	0	0
-42	4	posso	subj	0	0
-42	4	posso	xcomp	42	3
 42	9	accosto	subj	0	0
 42	9	accosto	obj	42	8
 42	9	accosto	iobj	42	7
@@ -160,8 +156,7 @@ line	token	word	role	arg_line	arg_token
 49	2	è	subj	49	3
 49	5	risposto	subj	0	0
 49	5	risposto	ccomp	49	2
-49	7	volesse	subj	49	6
-49	7	volesse	xcomp	50	1
+50	1	salir	subj	49	6
 50	1	salir	obl:di	50	3
 50	6	impedito	subj	50	5
 50	6	impedito	obl:di	51	2
@@ -183,8 +178,7 @@ line	token	word	role	arg_line	arg_token
 57	6	intriga	subj	57	1
 57	6	intriga	obj	57	5
 57	6	intriga	obl:con	57	3
-58	3	poria	subj	0	0
-58	3	poria	xcomp	58	6
+58	6	tornare	subj	0	0
 58	6	tornare	obl:con	58	5
 58	6	tornare	obl:in	58	8
 59	2	passeggiar	obj	59	4
@@ -199,13 +193,11 @@ line	token	word	role	arg_line	arg_token
 62	2	disse	ccomp	62	1
 62	2	disse	ccomp	62	6
 62	6	dici	subj	0	0
-62	6	dici	ccomp	63	4
+62	6	dici	ccomp	63	2
 62	6	dici	obl	62	4
 62	6	dici	obl	62	5
 63	2	aver	subj	0	0
 63	2	aver	obj	63	5
-63	4	può	subj	0	0
-63	4	può	xcomp	63	2
 63	6	dimorando		0	0
 64	4	eravam	subj	0	0
 64	4	eravam	attr	64	2
@@ -286,16 +278,12 @@ line	token	word	role	arg_line	arg_token
 91	7	fa	obj	91	8
 92	3	negletto	obj	92	4
 92	6	far	subj	91	2
-92	7	dovea	subj	0	0
-92	7	dovea	obj	92	5
-92	7	dovea	xcomp	92	6
+92	6	far	obj	92	5
 93	4	move	subj	93	2
 93	4	move	obj	93	5
 93	4	move	obl:a	93	9
 94	3	fu	subj	91	1
 94	3	fu	attr	94	1
-94	5	potea	subj	94	4
-94	5	potea	xcomp	95	1
 95	1	sanar	subj	94	4
 95	1	sanar	obj	95	3
 95	5	hanno	subj	95	4
@@ -363,8 +351,7 @@ line	token	word	role	arg_line	arg_token
 116	7	siede	obl:a	116	6
 117	2	andava	subj	117	4
 117	2	andava	obl:di	117	6
-118	4	puote	subj	0	0
-118	4	puote	xcomp	118	5
+118	5	dir	subj	0	0
 118	5	dir	obl:di	118	9
 119	4	hanno	subj	119	1
 119	4	hanno	obj	119	6

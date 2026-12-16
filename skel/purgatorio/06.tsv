@@ -344,11 +344,10 @@ line	token	word	role	arg_line	arg_token
 125	7	diventa	attr	125	6
 126	4	parteggiando	subj	0	0
 126	5	viene	subj	126	3
-127	4	puoi	subj	0	0
-127	4	puoi	xcomp	127	5
-127	4	puoi	obl	129	1
+127	5	esser	subj	0	0
 127	5	esser	attr	127	6
 127	5	esser	obl:di	128	3
+127	5	esser	obl	129	1
 128	7	tocca	subj	128	4
 128	7	tocca	obj	128	6
 129	7	argomenta	subj	129	5

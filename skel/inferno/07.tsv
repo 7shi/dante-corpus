@@ -160,8 +160,6 @@ line	token	word	role	arg_line	arg_token
 60	7	appulcro	subj	0	0
 60	7	appulcro	obj	60	4
 60	7	appulcro	iobj	60	6
-61	2	puoi	subj	0	0
-61	2	puoi	xcomp	61	4
 61	4	veder	subj	0	0
 61	4	veder	obj	61	7
 62	6	commessi	subj	62	4
@@ -170,9 +168,7 @@ line	token	word	role	arg_line	arg_token
 64	6	è	subj	64	5
 64	6	è	obl:sotto	64	9
 65	4	fu	subj	65	2
-66	2	poterebbe	subj	64	4
-66	2	poterebbe	xcomp	66	3
-66	3	farne	subj	0	0
+66	3	farne	subj	64	4
 66	3	farne	obj	66	5
 66	3	farne	xcomp	66	4
 66	3	farne	obl	66	3
@@ -359,8 +355,6 @@ line	token	word	role	arg_line	arg_token
 126	2	dir	subj	0	0
 126	2	dir	obj	126	3
 126	2	dir	obl:con	126	6
-126	4	posson	subj	0	0
-126	4	posson	xcomp	126	2
 127	2	girammo	subj	0	0
 127	2	girammo	obl:di	127	6
 127	2	girammo	obl	128	2

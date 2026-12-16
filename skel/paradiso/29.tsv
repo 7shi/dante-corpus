@@ -26,8 +26,6 @@ line	token	word	role	arg_line	arg_token
 10	4	dico	subj	10	3
 10	4	dico	obj	11	1
 10	7	dimando	subj	10	3
-11	4	vuoli	subj	11	3
-11	4	vuoli	xcomp	11	5
 11	5	udir	subj	11	3
 11	5	udir	obj	11	2
 11	10	visto	subj	11	7
@@ -39,15 +37,13 @@ line	token	word	role	arg_line	arg_token
 13	3	aver	obj	13	8
 13	3	aver	obl:a	13	5
 14	4	può	subj	14	2
-15	1	potesse	subj	14	8
-15	1	potesse	xcomp	15	3
 15	2	risplendendo	subj	0	0
-15	3	dir	subj	0	0
+15	3	dir	subj	14	8
 15	3	dir	ccomp	15	4
 15	3	dir	obl:in	16	3
 15	4	Subsisto	subj	0	0
 16	0			0	0
-17	5	comprender	subj	0	0
+17	5	comprender	subj	14	8
 17	5	comprender	obl:di	17	4
 17	8	piacque	subj	0	0
 17	8	piacque	iobj	17	7

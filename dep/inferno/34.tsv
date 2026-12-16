@@ -227,11 +227,11 @@ line	token	word	deprel	head_line	head_token
 31	9	braccia	obl	31	5
 32	1	vedi	conj	29	5
 32	2	oggimai	advmod	32	1
-32	3	quant'	advmod	32	5
-32	4	esser	xcomp	32	5
-32	5	dee	ccomp	32	1
+32	3	quant'	advmod	32	4
+32	4	esser	ccomp	32	1
+32	5	dee	aux	32	4
 32	6	quel	det	32	7
-32	7	tutto	nsubj	32	5
+32	7	tutto	nsubj	32	4
 33	1	ch'	nsubj	33	7
 33	2	a	case	33	5
 33	3	così	advmod	33	4

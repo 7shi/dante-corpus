@@ -127,8 +127,6 @@ line	token	word	role	arg_line	arg_token
 43	7	disse	subj	43	2
 43	7	disse	ccomp	43	8
 43	8	Come		0	0
-44	1	volenci	subj	0	0
-44	1	volenci	xcomp	44	2
 44	2	star	subj	0	0
 44	2	star	obl:di	44	4
 44	6	sorrise	subj	0	0
@@ -178,9 +176,8 @@ line	token	word	role	arg_line	arg_token
 59	8	era	subj	59	6
 60	4	vinse	subj	0	0
 60	4	vinse	obj	60	3
+60	6	guardar	subj	0	0
 60	6	guardar	obj	60	7
-60	8	potei	subj	0	0
-60	8	potei	xcomp	60	6
 61	4	va	subj	61	2
 61	4	va	obl	61	3
 61	5	soggiunse	subj	0	0
@@ -245,8 +242,7 @@ line	token	word	role	arg_line	arg_token
 86	0			0	0
 87	0			0	0
 88	2	parer		0	0
-88	3	potea	subj	88	1
-88	3	potea	xcomp	88	2
+88	2	parer	subj	88	1
 89	5	vedea	subj	89	6
 89	5	vedea	obj	89	8
 89	5	vedea	obl:per	89	4
@@ -395,10 +391,6 @@ line	token	word	role	arg_line	arg_token
 137	7	fenno	obj	137	6
 137	7	fenno	xcomp	137	5
 138	1	seder	subj	0	0
-138	3	puoi	subj	0	0
-138	3	puoi	xcomp	138	1
-138	5	puoi	subj	0	0
-138	5	puoi	xcomp	138	6
 138	6	andar	subj	0	0
 138	6	andar	obl:tra	138	8
 139	2	aspettar	subj	0	0

@@ -673,9 +673,9 @@ line	token	word	deprel	head_line	head_token
 92	4	lagrimar	xcomp	92	6
 92	5	mi	obj	92	6
 92	6	vide	advcl	92	1
-93	1	se	mark	93	2
-93	2	vuo'	advcl	91	3
-93	3	campar	xcomp	93	2
+93	1	se	mark	93	3
+93	2	vuo'	aux	93	3
+93	3	campar	advcl	91	3
 93	4	d'	case	93	6
 93	5	esto	det	93	6
 93	6	loco	obl	93	3

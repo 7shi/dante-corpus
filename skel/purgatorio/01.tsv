@@ -145,9 +145,8 @@ line	token	word	role	arg_line	arg_token
 55	10	spieghi	obl:di	56	3
 56	6	è	subj	56	5
 56	6	è	attr	56	7
+57	1	esser	subj	57	5
 57	1	esser	ccomp	57	10
-57	3	puote	subj	57	5
-57	3	puote	xcomp	57	1
 57	10	nieghi	subj	0	0
 57	10	nieghi	obl:a	57	8
 58	3	vide	subj	58	1
@@ -265,10 +264,9 @@ line	token	word	role	arg_line	arg_token
 87	7	fei	obj	87	3
 88	8	dimora	subj	0	0
 88	8	dimora	obl:di	88	4
+89	2	muover	subj	0	0
 89	2	muover	obj	89	4
-89	5	può	subj	0	0
-89	5	può	xcomp	89	2
-89	5	può	obl:per	89	8
+89	2	muover	obl:per	89	8
 90	2	fatta	subj	90	1
 90	7	usci'	subj	0	0
 90	7	usci'	obl	90	6
@@ -309,11 +307,9 @@ line	token	word	role	arg_line	arg_token
 103	5	facesse	subj	103	4
 103	5	facesse	obj	103	6
 104	2	indurasse	subj	103	4
-104	4	puote	subj	103	3
-104	4	puote	xcomp	104	5
-104	4	puote	obl	104	3
 104	5	aver	subj	103	3
 104	5	aver	obj	104	6
+104	5	aver	obl	104	3
 105	7	seconda	subj	0	0
 105	7	seconda	obl:a	105	5
 106	3	sia	subj	106	7

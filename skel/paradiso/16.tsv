@@ -56,8 +56,7 @@ line	token	word	role	arg_line	arg_token
 20	7	fa	subj	20	4
 20	7	fa	obj	20	8
 20	7	fa	obl:di	20	6
-21	2	può	subj	0	0
-21	2	può	xcomp	21	3
+21	3	sostener	subj	0	0
 21	3	sostener	ccomp	21	7
 21	7	spezza	subj	0	0
 22	1	Ditemi	subj	0	0
@@ -262,10 +261,9 @@ line	token	word	role	arg_line	arg_token
 98	0			0	0
 99	7	preso	subj	98	5
 100	5	sapeva	subj	100	1
-100	5	sapeva	ccomp	101	3
+100	5	sapeva	ccomp	101	1
 101	1	regger		0	0
-101	3	vuole	subj	0	0
-101	3	vuole	xcomp	101	1
+101	1	regger	subj	0	0
 101	5	avea	subj	100	1
 101	5	avea	obj	101	6
 101	5	avea	obl:in	102	3

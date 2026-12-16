@@ -54,10 +54,9 @@ line	token	word	role	arg_line	arg_token
 19	4	lasci	xcomp	19	6
 19	6	prender	obj	19	7
 20	5	pensa	subj	0	0
-20	5	pensa	ccomp	21	3
+20	5	pensa	ccomp	21	4
 20	5	pensa	obl:per	20	7
-21	3	potea	subj	21	2
-21	3	potea	xcomp	21	4
+21	4	tener	subj	21	2
 21	4	tener	obj	21	6
 21	4	tener	attr	21	7
 22	0			0	0
@@ -108,8 +107,6 @@ line	token	word	role	arg_line	arg_token
 37	1	Mira	ccomp	37	4
 37	4	fatto	subj	0	0
 37	4	fatto	obj	37	5
-38	2	volle	subj	0	0
-38	2	volle	xcomp	38	3
 38	3	veder	subj	0	0
 39	3	guarda	subj	0	0
 39	3	guarda	obl:di	39	2
@@ -200,9 +197,7 @@ line	token	word	role	arg_line	arg_token
 67	2	è	obl:in	67	4
 68	0			0	0
 69	1	segnar	subj	68	1
-69	2	poria	subj	68	1
-69	2	poria	xcomp	69	1
-69	2	poria	obl	67	6
+69	1	segnar	obl	67	6
 69	5	fesse	subj	69	4
 69	5	fesse	obj	69	7
 70	1	Siede	subj	70	2
@@ -215,8 +210,6 @@ line	token	word	role	arg_line	arg_token
 73	6	caschi	subj	73	4
 74	7	star	subj	74	2
 74	7	star	obl:in	74	4
-74	9	può	subj	74	2
-74	9	può	xcomp	74	7
 75	2	fassi	subj	73	4
 75	2	fassi	obj	75	3
 75	2	fassi	obl:per	75	7
@@ -354,8 +347,6 @@ line	token	word	role	arg_line	arg_token
 118	4	vedi	obj	118	5
 119	3	inteso	subj	119	1
 119	3	inteso	obl:a	119	5
-120	2	vorrebbe	subj	119	1
-120	2	vorrebbe	xcomp	119	3
 120	6	pente	subj	119	1
 121	1	Vedi	subj	0	0
 121	1	Vedi	obj	121	3

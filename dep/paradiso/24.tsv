@@ -722,9 +722,9 @@ line	token	word	deprel	head_line	head_token
 104	4	fosser	ccomp	103	6
 104	5	Quel	det	104	6
 104	6	medesmo	nsubj	105	8
-105	1	che	nsubj	105	2
-105	2	vuol	acl:relcl	104	6
-105	3	provarsi	xcomp	105	2
+105	1	che	nsubj	105	3
+105	2	vuol	aux	105	3
+105	3	provarsi	acl:relcl	104	6
 105	4	non	advmod	105	5
 105	5	altri	appos	104	6
 105	6	il	obj	105	8
@@ -831,10 +831,10 @@ line	token	word	deprel	head_line	head_token
 120	1	infino	advmod	120	2
 120	2	a	case	120	3
 120	3	qui	obl	119	8
-120	4	come	mark	120	7
-120	5	aprir	xcomp	120	7
-120	6	si	expl	120	7
-120	7	dovea	advcl	119	8
+120	4	come	mark	120	5
+120	5	aprir	advcl	119	8
+120	6	si	expl	120	5
+120	7	dovea	aux	120	5
 121	1	sì	advmod	121	4
 121	2	ch'	mark	121	4
 121	3	io	nsubj	121	4

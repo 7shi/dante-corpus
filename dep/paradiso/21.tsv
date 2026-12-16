@@ -836,10 +836,10 @@ line	token	word	deprel	head_line	head_token
 117	2	ne'	case	117	3
 117	3	pensier	obl	117	1
 117	4	contemplativi	amod	117	3
-118	1	Render	xcomp	118	2
-118	2	solea	root	0	0
+118	1	Render	root	0	0
+118	2	solea	aux	118	1
 118	3	quel	det	118	4
-118	4	chiostro	nsubj	118	2
+118	4	chiostro	nsubj	118	1
 118	5	a	case	118	7
 118	6	questi	det	118	7
 118	7	cieli	obl	118	1
@@ -847,7 +847,7 @@ line	token	word	deprel	head_line	head_token
 119	2	e	cc	119	5
 119	3	ora	advmod	119	5
 119	4	è	aux:pass	119	5
-119	5	fatto	conj	118	2
+119	5	fatto	conj	118	1
 119	6	vano	xcomp	119	5
 120	1	sì	advmod	120	4
 120	2	che	mark	120	4

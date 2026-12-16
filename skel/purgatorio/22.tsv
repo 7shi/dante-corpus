@@ -123,12 +123,10 @@ line	token	word	role	arg_line	arg_token
 42	2	sentirei	subj	0	0
 42	2	sentirei	obj	42	4
 43	3	accorsi	subj	0	0
-43	3	accorsi	ccomp	44	1
+43	3	accorsi	ccomp	43	6
 43	6	aprir	subj	44	3
 43	6	aprir	obj	43	8
 43	6	aprir	xcomp	44	5
-44	1	potean	subj	44	3
-44	1	potean	xcomp	43	6
 44	5	spendere		0	0
 44	7	pente'	subj	0	0
 44	7	pente'	obl:di	45	3
@@ -351,8 +349,6 @@ line	token	word	role	arg_line	arg_token
 123	1	girando	subj	0	0
 123	1	girando	obj	123	3
 123	5	far	subj	0	0
-123	6	solemo	subj	0	0
-123	6	solemo	xcomp	123	5
 124	4	fu	subj	124	3
 124	4	fu	attr	124	7
 125	2	prendemmo	subj	0	0

@@ -145,7 +145,6 @@ line	token	word	role	arg_line	arg_token
 47	1	comincia'	subj	47	2
 47	1	comincia'	ccomp	46	1
 47	1	comincia'	ccomp	49	1
-47	4	voler	xcomp	47	5
 47	5	esser	attr	47	6
 47	5	esser	obl:di	48	3
 48	5	vince	subj	48	4
@@ -324,8 +323,6 @@ line	token	word	role	arg_line	arg_token
 115	1	Traemmoci	obl:in	116	2
 116	0			0	0
 117	3	veder	subj	117	6
-117	5	potien	subj	117	6
-117	5	potien	xcomp	117	3
 118	0			0	0
 119	3	mostrati	subj	119	5
 119	3	mostrati	iobj	119	1
@@ -391,8 +388,7 @@ line	token	word	role	arg_line	arg_token
 143	0			0	0
 144	6	feo	subj	144	2
 144	6	feo	obj	144	5
-145	3	posso	subj	145	1
-145	3	posso	xcomp	145	4
+145	4	ritrar	subj	145	1
 145	4	ritrar	obl:di	145	6
 145	4	ritrar	obl:a	145	8
 146	5	caccia	subj	146	8

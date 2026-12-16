@@ -223,11 +223,9 @@ line	token	word	role	arg_line	arg_token
 82	3	scende	subj	0	0
 82	3	scende	obl:per	82	7
 83	1	monta	subj	0	0
-83	5	voglio	subj	83	4
-83	5	voglio	xcomp	83	6
+83	6	esser	subj	83	4
 83	6	esser	attr	83	7
-84	6	possa	subj	84	4
-84	6	possa	xcomp	84	7
+84	7	far	subj	84	4
 84	7	far	obj	84	8
 85	2	è	subj	85	3
 85	2	è	attr	85	1
@@ -248,9 +246,7 @@ line	token	word	role	arg_line	arg_token
 90	6	fa	obl:a	90	5
 91	3	assettai	subj	91	1
 91	3	assettai	obl:in	91	7
-92	2	volli	subj	91	1
-92	2	volli	xcomp	92	3
-92	3	dir	subj	0	0
+92	3	dir	subj	91	1
 92	3	dir	ccomp	93	4
 92	8	venne	subj	92	6
 93	3	credetti	subj	93	2

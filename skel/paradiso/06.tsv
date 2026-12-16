@@ -162,11 +162,10 @@ line	token	word	role	arg_line	arg_token
 54	6	parve	subj	0	0
 54	6	parve	attr	54	7
 54	6	parve	obl:a	53	7
-55	9	volle	subj	55	8
-55	9	volle	xcomp	56	1
-55	9	volle	obl	55	5
+55	0			0	0
 56	1	redur	subj	55	8
 56	1	redur	obj	56	3
+56	1	redur	obl	55	5
 56	1	redur	obl:a	56	6
 57	7	tolle	subj	57	1
 57	7	tolle	obj	57	6
@@ -357,8 +356,7 @@ line	token	word	role	arg_line	arg_token
 121	2	addolcisce	subj	122	4
 121	2	addolcisce	obj	121	5
 121	2	addolcisce	obl:in	122	2
-122	9	puote	subj	0	0
-122	9	puote	xcomp	123	1
+122	0			0	0
 123	1	torcer	subj	0	0
 123	1	torcer	obl:a	123	6
 124	3	fanno	subj	124	2

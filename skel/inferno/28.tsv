@@ -1,6 +1,5 @@
 line	token	word	role	arg_line	arg_token
-1	2	poria	subj	1	1
-1	2	poria	xcomp	2	1
+1	0			0	0
 2	1	dicer	subj	1	1
 2	1	dicer	obl:con	1	6
 2	1	dicer	obl:di	2	3
@@ -166,9 +165,7 @@ line	token	word	role	arg_line	arg_token
 56	4	vedra'	subj	56	2
 56	4	vedra'	obj	56	6
 56	4	vedra'	obl:in	56	8
-57	4	vuol	subj	57	2
-57	4	vuol	xcomp	57	7
-57	7	seguitarmi	subj	0	0
+57	7	seguitarmi	subj	57	2
 57	7	seguitarmi	obj	57	7
 58	0			0	0
 59	2	rechi	subj	58	5
@@ -372,10 +369,8 @@ line	token	word	role	arg_line	arg_token
 125	2	eran	obl:in	125	5
 125	2	eran	obl:in	125	9
 126	2	esser	subj	0	0
-126	3	può	subj	0	0
-126	3	può	xcomp	126	2
 126	5	sa	subj	126	4
-126	5	sa	ccomp	126	3
+126	5	sa	ccomp	126	2
 126	8	governa	subj	126	6
 127	7	fue	subj	0	0
 127	7	fue	obl:a	127	4

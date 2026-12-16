@@ -86,12 +86,10 @@ line	token	word	role	arg_line	arg_token
 34	1	surse	obl:in	34	4
 35	1	piangendo	subj	34	6
 35	4	dicea	subj	34	6
-35	4	dicea	ccomp	36	5
-36	5	voluto	subj	0	0
-36	5	voluto	xcomp	36	6
-36	5	voluto	obl:per	36	3
+35	4	dicea	ccomp	36	6
 36	6	esser	subj	0	0
 36	6	esser	attr	36	7
+36	6	esser	obl:per	36	3
 37	1	Ancisa	subj	0	0
 37	1	Ancisa	iobj	37	2
 37	6	perder	subj	0	0
@@ -256,8 +254,6 @@ line	token	word	role	arg_line	arg_token
 93	9	sai	obj	93	8
 94	3	è	subj	94	2
 94	3	è	obl:senza	94	6
-95	4	puote	subj	95	3
-95	4	puote	xcomp	95	5
 95	5	errar	subj	95	3
 95	5	errar	obl:per	95	8
 96	0			0	0
@@ -268,8 +264,6 @@ line	token	word	role	arg_line	arg_token
 98	6	misura	obj	98	4
 98	6	misura	obl:in	98	3
 99	1	esser	subj	99	4
-99	3	può	subj	99	4
-99	3	può	xcomp	99	1
 100	6	torce	subj	0	0
 100	6	torce	obl:a	100	4
 100	6	torce	obl:con	100	10
@@ -278,9 +272,8 @@ line	token	word	role	arg_line	arg_token
 101	7	corre	subj	0	0
 101	7	corre	obl:in	101	9
 102	0			0	0
+103	2	comprender	subj	0	0
 103	2	comprender	ccomp	103	6
-103	3	puoi	subj	0	0
-103	3	puoi	xcomp	103	2
 103	5	esser	subj	104	1
 103	5	esser	attr	104	2
 103	5	esser	obl:in	104	4
@@ -288,15 +281,14 @@ line	token	word	role	arg_line	arg_token
 104	0			0	0
 105	6	merta	subj	105	5
 105	6	merta	obj	105	7
-106	5	può	subj	107	1
-106	5	può	xcomp	107	5
+106	0			0	0
+107	5	volger	subj	107	1
 107	5	volger	obj	107	6
 107	5	volger	obl:da	106	8
 108	5	son	subj	108	7
 108	5	son	obl:da	108	3
+109	3	intender	subj	0	0
 109	3	intender	ccomp	110	6
-109	6	può	subj	0	0
-109	6	può	xcomp	109	3
 110	4	stante	obl:per	110	3
 110	6	esser	subj	110	5
 110	6	esser	attr	109	7

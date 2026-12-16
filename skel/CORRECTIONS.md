@@ -362,3 +362,14 @@ Infinitives with an `nsubj` that are neither `xcomp`/`ccomp` nor under a causati
 - *Purg.* 12:83 *sì che i diletti lo 'nvïarci in suso* ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 35): *diletti* is the predicate (`subj` *'nvïarci*, `iobj` *i*); *'nvïarci* loses `subj` *diletti* and `obj` *lo*, and its clitic is `obj`, not `iobj`.
 - *Inf.* 25:31 *cessar* (a perfect) and *Purg.* 27:4 *rïarse* (a participle): the stored rows stand.
 
+## 40. Modals as `aux` (2026-12-17)
+
+With the modals the `aux` of their infinitive ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 45), the infinitive (or, over a copula, the copula, rule `D3`) is the predicate of 267 clauses that had cited the modal. The stored rows were moved mechanically: the modal's `xcomp` row dropped, its other arguments merged into the infinitive's (a concrete `subj` replacing `∅`, duplicates dropped), and arguments that cited the modal (a `ccomp`, a `conj`) redirected to the new predicate. Then, read one by one:
+
+- **Lines left without a predicate** (12 lines in 10 cantos, e.g. *Inf.* 14:16, *Par.* 1:32, 1:49, 6:55, 6:122): an empty row, as for any line with no predicate.
+- **Conjoined infinitives** now take the subject of the infinitive they are conjoined to (rule `S1`): *Inf.* 22:97 *volete vedere o udire*, 27:81 *calar … e raccoglier*, 27:103 *serrare e diserrare*, *Purg.* 5:32 *andarne / e ritrarre*, *Par.* 1:50 *uscir … e risalire*, 29:17 *dir … comprender*.
+- **Clitics fused on the modal** (*Purg.* 25:33 *potert' … far nego*, 31:48 *mover dovieti*): an `aux` carries no arguments in the derivation, as for the clitics already fused on an `aux` (*averlo visto*, *Sieti raccomandato*), so the `iobj`/`obj` rows were dropped. This is a gap in the derivation, not a reading: a clitic fused on any `aux` is lost to the skeleton (18 tokens).
+- *Par.* 5:51 *saver dei* `subj` (the modal) → `∅`; *Par.* 12:25 *a voler quetarsi* (a conjunct of a noun) is no predicate; *Par.* 4:80 *fero* ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 36) is the predicate of *queste*, the subject of *rifuggir*.
+
+`tests/test_skel_fix.py` patched the Layer-4 loaders on the `skel.py` module only, while `_fix_canto` in `driver_fix.py` had imported them by name, so its fixture read live `dep/` for *Purg.* 1:104 *puote aver*; the stub now patches both modules. [`RULES.md`](RULES.md) and [`RULES-ja.md`](RULES-ja.md) regenerated.
+

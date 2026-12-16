@@ -324,9 +324,8 @@ line	token	word	role	arg_line	arg_token
 105	2	sapem	subj	0	0
 105	2	sapem	obj	105	1
 105	2	sapem	obl:di	105	5
+106	2	comprender	subj	0	0
 106	2	comprender	ccomp	107	1
-106	3	puoi	subj	0	0
-106	3	puoi	xcomp	106	2
 107	1	fia	subj	107	3
 107	1	fia	attr	106	6
 107	1	fia	obl:da	107	6

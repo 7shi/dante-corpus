@@ -168,9 +168,7 @@ line	token	word	role	arg_line	arg_token
 62	6	darà	obl	62	5
 63	6	aver	subj	63	2
 63	6	aver	obj	63	7
-63	8	puoi	subj	63	2
-63	8	puoi	xcomp	63	6
-63	8	puoi	obl:da	63	4
+63	6	aver	obl:da	63	4
 64	1	Guardò	subj	0	0
 65	1	rispuose	subj	0	0
 65	1	rispuose	ccomp	65	2
@@ -401,9 +399,8 @@ line	token	word	role	arg_line	arg_token
 141	7	diventa	attr	141	2
 141	7	diventa	obl:per	141	5
 142	1	Vedi	subj	0	0
-142	1	Vedi	ccomp	142	6
-142	6	puoi	subj	142	4
-142	6	puoi	xcomp	142	7
+142	1	Vedi	ccomp	142	7
+142	7	far	subj	142	4
 142	7	far	obj	142	5
 142	7	far	attr	142	8
 143	1	revelando	obj	144	8

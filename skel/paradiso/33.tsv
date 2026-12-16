@@ -30,8 +30,7 @@ line	token	word	role	arg_line	arg_token
 14	3	vuol	obj	14	4
 14	9	ricorre	subj	14	2
 14	9	ricorre	obl:a	14	7
-15	3	vuol	subj	15	2
-15	3	vuol	xcomp	15	4
+15	4	volar	subj	15	2
 15	4	volar	obl:senza	15	6
 16	6	soccorre	subj	16	3
 16	6	soccorre	obl:a	17	2
@@ -369,8 +368,6 @@ line	token	word	role	arg_line	arg_token
 136	2	era	obl:a	136	6
 137	1	veder	subj	0	0
 137	1	veder	ccomp	137	5
-137	2	voleva	subj	0	0
-137	2	voleva	xcomp	137	1
 137	5	convenne	subj	138	2
 137	5	convenne	obl:a	138	4
 138	9	indova	subj	138	2

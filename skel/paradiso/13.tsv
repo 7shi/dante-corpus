@@ -135,9 +135,8 @@ line	token	word	role	arg_line	arg_token
 51	3	farsi	obl:in	51	2
 51	3	farsi	obl:come	51	5
 52	4	more	subj	52	2
-52	8	può	subj	52	7
-52	8	può	xcomp	52	9
 52	9	morire		0	0
+52	9	morire	subj	52	7
 53	2	è	subj	52	1
 53	2	è	attr	53	5
 54	2	partorisce	subj	54	6
@@ -230,8 +229,7 @@ line	token	word	role	arg_line	arg_token
 93	4	Chiedi	subj	0	0
 93	6	dimandare	subj	92	2
 94	3	parlato	subj	0	0
-94	8	posse	subj	94	6
-94	8	posse	xcomp	95	2
+95	2	veder	subj	94	6
 95	2	veder	ccomp	95	5
 95	5	fu	subj	95	4
 95	5	fu	attr	95	6
@@ -253,10 +251,9 @@ line	token	word	role	arg_line	arg_token
 100	4	dare	obj	100	6
 100	4	dare	xcomp	100	7
 100	7	esse	subj	100	6
+101	6	far	subj	0	0
 101	6	far	obj	102	1
 101	6	far	obl:di	101	5
-101	8	puote	subj	0	0
-101	8	puote	xcomp	101	6
 102	7	avesse	subj	102	1
 102	7	avesse	obj	102	5
 103	6	dissi	subj	103	5

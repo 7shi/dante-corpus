@@ -139,15 +139,13 @@ line	token	word	role	arg_line	arg_token
 45	7	è	subj	0	0
 45	7	è	attr	45	9
 46	2	elli	subj	0	0
-46	2	elli	ccomp	47	3
+46	2	elli	ccomp	47	1
 46	2	elli	obl:a	46	4
 46	8	vede	subj	0	0
 46	8	vede	obj	46	6
 47	1	dir	subj	47	4
 47	1	dir	iobj	47	2
 47	1	dir	ccomp	46	8
-47	3	poss'	subj	47	4
-47	3	poss'	xcomp	47	1
 47	10	aspetta	subj	0	0
 47	10	aspetta	obj	47	9
 47	10	aspetta	obl:da	47	6
@@ -318,8 +316,6 @@ line	token	word	role	arg_line	arg_token
 109	3	vive	subj	109	2
 109	9	bugio	subj	109	6
 109	9	bugio	iobj	109	8
-110	1	vuole	subj	109	1
-110	1	vuole	xcomp	110	2
 110	2	andar	subj	109	1
 110	9	riluca	subj	110	7
 111	3	dite	subj	0	0
@@ -341,8 +337,6 @@ line	token	word	role	arg_line	arg_token
 115	2	siam	obl:di	115	4
 115	6	muoverci	subj	115	1
 116	2	restar	subj	115	1
-116	4	potem	subj	0	0
-116	4	potem	xcomp	116	2
 116	6	perdona	subj	0	0
 117	5	tieni	subj	0	0
 117	5	tieni	obj	117	4
@@ -413,8 +407,6 @@ line	token	word	role	arg_line	arg_token
 139	7	divise	obj	140	2
 139	7	divise	obl	139	3
 140	4	veder	subj	140	3
-140	7	potiersi	subj	140	3
-140	7	potiersi	xcomp	140	4
 141	7	mise	subj	141	2
 141	7	mise	obl	141	3
 142	5	nacquero	subj	142	4

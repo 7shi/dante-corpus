@@ -75,8 +75,6 @@ line	token	word	role	arg_line	arg_token
 26	1	trovasti	subj	0	0
 26	1	trovasti	obj	25	2
 26	1	trovasti	obl:per	22	9
-27	1	dovessiti	subj	0	0
-27	1	dovessiti	xcomp	27	3
 27	3	spogliar	subj	0	0
 27	3	spogliar	obj	27	5
 27	3	spogliar	obl:di	26	5
@@ -132,12 +130,9 @@ line	token	word	role	arg_line	arg_token
 46	1	pon	obj	46	4
 46	8	ascolta	subj	0	0
 47	2	udirai	subj	0	0
-47	2	udirai	ccomp	48	2
+47	2	udirai	ccomp	48	1
 48	1	mover	subj	48	4
 48	1	mover	obl:in	47	6
-48	2	dovieti	subj	48	4
-48	2	dovieti	obj	48	2
-48	2	dovieti	xcomp	48	1
 49	4	appresentò	subj	49	5
 49	4	appresentò	obj	50	1
 49	4	appresentò	iobj	49	3

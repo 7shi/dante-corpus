@@ -79,7 +79,7 @@ line	token	word	deprel	head_line	head_token
 13	5	e	cc	13	7
 13	6	tanto	advmod	13	7
 13	7	vali	conj	13	2
-14	1	che	mark	15	3
+14	1	che	mark	15	4
 14	2	qual	nsubj	14	3
 14	3	vuol	acl:relcl	15	2
 14	4	grazia	obj	14	3
@@ -89,9 +89,9 @@ line	token	word	deprel	head_line	head_token
 14	8	non	advmod	14	9
 14	9	ricorre	conj	14	3
 15	1	sua	det	15	2
-15	2	disïanza	nsubj	15	3
-15	3	vuol	advcl	13	4
-15	4	volar	xcomp	15	3
+15	2	disïanza	nsubj	15	4
+15	3	vuol	aux	15	4
+15	4	volar	advcl	13	4
 15	5	sanz'	case	15	6
 15	6	ali	obl	15	4
 16	1	La	det	16	3
@@ -945,8 +945,8 @@ line	token	word	deprel	head_line	head_token
 136	5	quella	det	136	6
 136	6	vista	obl	136	2
 136	7	nova	amod	136	6
-137	1	veder	xcomp	137	2
-137	2	voleva	conj	136	2
+137	1	veder	conj	136	2
+137	2	voleva	aux	137	1
 137	3	come	mark	137	5
 137	4	si	expl	137	5
 137	5	convenne	ccomp	137	1

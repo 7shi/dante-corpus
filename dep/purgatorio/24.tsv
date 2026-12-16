@@ -675,11 +675,11 @@ line	token	word	deprel	head_line	head_token
 90	2	che	obj	90	7
 90	3	'l	det	90	5
 90	4	mio	det:poss	90	5
-90	5	dir	nsubj	90	9
+90	5	dir	nsubj	90	7
 90	6	più	advmod	90	7
-90	7	dichiarar	xcomp	90	9
-90	8	non	advmod	90	9
-90	9	puote	acl:relcl	90	1
+90	7	dichiarar	acl:relcl	90	1
+90	8	non	advmod	90	7
+90	9	puote	aux	90	7
 91	1	Tu	nsubj	91	3
 91	2	ti	expl	91	3
 91	3	rimani	root	0	0
@@ -1037,8 +1037,8 @@ line	token	word	deprel	head_line	head_token
 141	2	si	expl	141	3
 141	3	va	conj	140	6
 141	4	chi	nsubj	141	3
-141	5	vuole	acl:relcl	141	4
-141	6	andar	xcomp	141	5
+141	5	vuole	aux	141	6
+141	6	andar	acl:relcl	141	4
 141	7	per	case	141	8
 141	8	pace	obl	141	6
 142	1	L'	det	142	2

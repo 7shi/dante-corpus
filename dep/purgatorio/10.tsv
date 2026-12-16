@@ -848,9 +848,9 @@ line	token	word	deprel	head_line	head_token
 119	7	a	case	119	9
 119	8	quei	det	119	9
 119	9	sassi	obl	119	5
-120	1	già	advmod	120	3
-120	2	scorger	xcomp	120	3
-120	3	puoi	conj	118	2
+120	1	già	advmod	120	2
+120	2	scorger	conj	118	2
+120	3	puoi	aux	120	2
 120	4	come	mark	120	7
 120	5	ciascun	nsubj	120	7
 120	6	si	obj	120	7

@@ -272,11 +272,9 @@ line	token	word	role	arg_line	arg_token
 92	3	stranïasse	obj	92	4
 92	3	stranïasse	obl:da	92	8
 93	5	rimorda	subj	93	4
-94	4	ricordar	subj	0	0
+94	4	ricordar	subj	94	3
 94	4	ricordar	obj	94	6
 94	4	ricordar	obl	94	7
-94	8	puoi	subj	94	3
-94	8	puoi	xcomp	94	4
 95	1	sorridendo	subj	0	0
 95	2	rispuose	subj	0	0
 95	2	rispuose	ccomp	95	5

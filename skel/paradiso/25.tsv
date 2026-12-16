@@ -391,8 +391,6 @@ line	token	word	role	arg_line	arg_token
 137	3	volsi	xcomp	137	5
 137	5	veder	subj	0	0
 137	5	veder	obj	137	6
-138	3	poter	subj	0	0
-138	3	poter	xcomp	138	4
 138	4	veder	subj	0	0
 138	7	fossi	subj	138	6
 138	7	fossi	obl:presso	139	3

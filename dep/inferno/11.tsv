@@ -280,9 +280,9 @@ line	token	word	deprel	head_line	head_token
 39	4	per	case	39	6
 39	5	diverse	amod	39	6
 39	6	schiere	obl	38	5
-40	1	Puote	root	0	0
-40	2	omo	nsubj	40	1
-40	3	avere	xcomp	40	1
+40	1	Puote	aux	40	3
+40	2	omo	nsubj	40	3
+40	3	avere	root	0	0
 40	4	in	case	40	5
 40	5	sé	obl	40	3
 40	6	man	obj	40	3
@@ -296,7 +296,7 @@ line	token	word	deprel	head_line	head_token
 41	7	nel	case	42	1
 41	8	secondo	amod	42	1
 42	1	giron	obl	42	2
-42	2	convien	conj	40	1
+42	2	convien	conj	40	3
 42	3	che	mark	42	7
 42	4	sanza	case	42	5
 42	5	pro	obl	42	7

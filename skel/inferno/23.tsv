@@ -142,8 +142,8 @@ line	token	word	role	arg_line	arg_token
 53	6	furon	subj	53	5
 53	6	furon	obl:in	53	9
 54	6	era	subj	54	7
-55	7	volle	subj	55	5
-55	7	volle	xcomp	56	1
+55	0			0	0
+56	1	porre	subj	55	5
 56	1	porre	obj	56	2
 56	1	porre	iobj	55	6
 57	3	partirs'	subj	0	0
@@ -393,9 +393,8 @@ line	token	word	role	arg_line	arg_token
 136	5	è	obl:in	136	4
 136	9	coperchia	subj	0	0
 136	9	coperchia	obj	136	8
+137	1	montar	subj	0	0
 137	1	montar	obl:per	137	6
-137	2	potrete	subj	0	0
-137	2	potrete	xcomp	137	1
 138	2	giace	subj	138	1
 138	2	giace	obl:in	138	4
 138	8	soperchia	subj	138	1

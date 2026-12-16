@@ -909,12 +909,12 @@ line	token	word	deprel	head_line	head_token
 126	3	che	nsubj	126	5
 126	4	parteggiando	advcl	126	5
 126	5	viene	acl:relcl	126	2
-127	1	Fiorenza	vocative	127	4
+127	1	Fiorenza	vocative	127	6
 127	2	mia	det:poss	127	1
-127	3	ben	advmod	127	4
-127	4	puoi	root	0	0
+127	3	ben	advmod	127	6
+127	4	puoi	aux	127	6
 127	5	esser	cop	127	6
-127	6	contenta	xcomp	127	4
+127	6	contenta	root	0	0
 128	1	di	case	128	3
 128	2	questa	det	128	3
 128	3	digression	obl	127	6
@@ -922,7 +922,7 @@ line	token	word	deprel	head_line	head_token
 128	5	non	advmod	128	7
 128	6	ti	obj	128	7
 128	7	tocca	acl:relcl	128	3
-129	1	mercé	obl	127	4
+129	1	mercé	obl	127	6
 129	2	del	case	129	3
 129	3	popol	nmod	129	1
 129	4	tuo	det:poss	129	3

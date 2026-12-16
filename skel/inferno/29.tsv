@@ -192,8 +192,6 @@ line	token	word	role	arg_line	arg_token
 71	1	guardando	subj	0	0
 71	3	ascoltando	subj	0	0
 71	3	ascoltando	obj	71	5
-72	3	potean	subj	72	1
-72	3	potean	xcomp	72	4
 72	4	levar	subj	72	1
 72	4	levar	obj	72	7
 73	2	vidi	subj	73	1

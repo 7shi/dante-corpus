@@ -893,9 +893,9 @@ line	token	word	deprel	head_line	head_token
 127	3	colui	nsubj	127	2
 127	4	che	nsubj	127	5
 127	5	tace	acl:relcl	127	3
-127	6	e	cc	127	8
-127	7	dicer	xcomp	127	8
-127	8	vole	conj	127	5
+127	6	e	cc	127	7
+127	7	dicer	conj	127	5
+127	8	vole	aux	127	7
 128	1	mi	obj	128	2
 128	2	trasse	root	0	0
 128	3	Bëatrice	nsubj	128	2

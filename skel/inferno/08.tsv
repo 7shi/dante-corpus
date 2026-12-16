@@ -30,12 +30,11 @@ line	token	word	role	arg_line	arg_token
 9	10	fenno	subj	9	8
 9	10	fenno	obj	9	9
 10	2	elli	subj	0	0
-10	2	elli	ccomp	11	3
+10	2	elli	ccomp	11	2
 10	2	elli	obl:a	10	4
+11	2	scorgere	subj	0	0
 11	2	scorgere	obj	11	4
 11	2	scorgere	obl:per	10	9
-11	3	puoi	subj	0	0
-11	3	puoi	xcomp	11	2
 11	7	aspetta	subj	11	5
 12	8	nasconde	subj	12	3
 12	8	nasconde	obj	12	6
@@ -272,8 +271,6 @@ line	token	word	role	arg_line	arg_token
 85	1	va	obl:per	85	4
 86	6	fece	subj	86	5
 86	6	fece	obj	86	7
-87	2	voler	subj	0	0
-87	2	voler	xcomp	87	4
 87	4	parlar	subj	0	0
 87	4	parlar	iobj	87	3
 88	2	chiusero	subj	0	0
@@ -351,9 +348,8 @@ line	token	word	role	arg_line	arg_token
 111	8	tenciona	subj	111	2
 111	8	tenciona	iobj	111	7
 111	8	tenciona	obl:in	111	6
+112	1	Udir	subj	0	0
 112	1	Udir	obj	112	4
-112	3	potti	subj	0	0
-112	3	potti	xcomp	112	1
 112	8	porse	subj	0	0
 112	8	porse	obj	112	5
 112	8	porse	obl:a	112	7

@@ -58,9 +58,7 @@ line	token	word	role	arg_line	arg_token
 22	4	trasportato	obj	22	2
 22	4	trasportato	obl:dentro	23	4
 23	0			0	0
-24	2	potea	subj	23	8
-24	2	potea	xcomp	24	3
-24	3	rivedere	subj	0	0
+24	3	rivedere	subj	23	8
 24	3	rivedere	ccomp	24	7
 24	7	'ntrassi	subj	24	5
 24	7	'ntrassi	obl	24	4
@@ -122,8 +120,6 @@ line	token	word	role	arg_line	arg_token
 44	2	scaldi	obl:a	43	6
 44	6	credere	subj	44	4
 44	6	credere	obl:a	44	8
-45	2	soglion	subj	45	1
-45	2	soglion	xcomp	45	3
 45	3	esser	subj	45	1
 45	3	esser	attr	45	4
 46	1	vegnati	subj	0	0
@@ -133,8 +129,6 @@ line	token	word	role	arg_line	arg_token
 47	1	diss'	subj	47	2
 47	1	diss'	ccomp	46	1
 47	1	diss'	obl:a	47	4
-48	4	possa	subj	48	3
-48	4	possa	xcomp	48	5
 48	5	intender	subj	48	3
 48	5	intender	ccomp	48	8
 48	8	canti	subj	48	7
@@ -227,16 +221,13 @@ line	token	word	role	arg_line	arg_token
 79	2	tienvi	obl:in	77	5
 80	3	rende	subj	80	5
 80	3	rende	obj	80	2
-81	2	puote	subj	81	1
-81	2	puote	xcomp	81	3
+81	3	disnebbiar	subj	81	1
 81	3	disnebbiar	obj	81	5
 82	4	se'	subj	82	3
 82	8	pregasti	subj	82	3
 82	8	pregasti	obj	82	7
 83	1	dì	subj	82	2
-83	1	dì	ccomp	83	4
-83	4	vuoli	subj	0	0
-83	4	vuoli	xcomp	83	5
+83	1	dì	ccomp	83	5
 83	5	udir	subj	0	0
 83	5	udir	obj	83	3
 83	8	venni	subj	83	7

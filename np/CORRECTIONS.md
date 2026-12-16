@@ -37,6 +37,7 @@ This document classifies those corrections by pattern with representative exampl
 | **25. *se'* a verb** | 3 removed, 1 narrowed (2026-12-17) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 33 | *Purg.* 31:68 `[se' dolente]` and `[se']`, *Purg.* 33:128 `[se']` removed; *Inf.* 34:112 `[l'emisperio giunto]` → `[l'emisperio]`. |
 | **26. Nouns tagged otherwise** | 2 added (2026-12-17) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 34 | *Inf.* 16:87 `[ali]`, *Purg.* 15:104 `[mal]`. |
 | **27. *i diletti* a pronoun and a verb** | 1 replaced by 2 (2026-12-17) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 35 | *Purg.* 12:83 `[i diletti]` → `[i]` and `[lo 'nvïarci]` (a substantivized infinitive, as *Inf.* 2:68 `[suo campare]`). |
+| **28. *fero* a verb** | 1 narrowed (2026-12-17) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 36 | *Par.* 4:80 `[queste fero]` → `[queste]`. |
 
 ---
 

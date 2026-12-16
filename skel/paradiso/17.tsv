@@ -212,8 +212,6 @@ line	token	word	role	arg_line	arg_token
 84	3	curar	obl:di	84	5
 85	0			0	0
 86	1	saranno	subj	85	3
-87	3	potran	subj	86	6
-87	3	potran	xcomp	87	4
 87	4	tener	subj	86	6
 87	4	tener	obj	87	6
 87	4	tener	obl	87	2

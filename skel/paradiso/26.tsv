@@ -164,8 +164,7 @@ line	token	word	role	arg_line	arg_token
 54	3	menar	subj	54	5
 55	2	ricominciai	subj	0	0
 55	2	ricominciai	ccomp	57	6
-56	2	posson	subj	56	1
-56	2	posson	xcomp	56	3
+56	3	far	subj	56	1
 56	3	far	obj	56	5
 56	3	far	xcomp	56	6
 56	6	volgere	subj	56	5
@@ -308,9 +307,7 @@ line	token	word	role	arg_line	arg_token
 108	3	face	obj	108	4
 108	3	face	attr	108	7
 108	3	face	obl:di	108	6
-109	2	vuogli	subj	109	1
-109	2	vuogli	xcomp	109	3
-109	3	udir	subj	0	0
+109	3	udir	subj	109	1
 109	3	udir	obj	109	4
 109	5	è	subj	0	0
 109	5	è	ccomp	109	9

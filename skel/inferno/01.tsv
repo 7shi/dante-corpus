@@ -267,8 +267,6 @@ line	token	word	role	arg_line	arg_token
 92	6	vide	subj	0	0
 92	6	vide	obj	92	5
 92	6	vide	xcomp	92	4
-93	2	vuo'	subj	0	0
-93	2	vuo'	xcomp	93	3
 93	3	campar	subj	0	0
 93	3	campar	obl:di	93	6
 94	8	gride	subj	94	7

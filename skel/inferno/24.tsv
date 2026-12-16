@@ -99,10 +99,8 @@ line	token	word	role	arg_line	arg_token
 31	5	vestito	subj	0	0
 31	5	vestito	obl:di	31	7
 32	0			0	0
-33	1	potavam	subj	32	2
-33	1	potavam	xcomp	33	3
-33	1	potavam	obl:a	32	4
 33	3	montar	subj	32	2
+33	3	montar	obl:a	32	4
 33	3	montar	obl:di	33	5
 34	4	fosse	subj	0	0
 34	4	fosse	ccomp	35	6
@@ -219,8 +217,6 @@ line	token	word	role	arg_line	arg_token
 70	2	era	subj	70	1
 70	2	era	attr	70	3
 70	2	era	obl:in	70	5
-71	2	poteano	subj	70	8
-71	2	poteano	xcomp	71	3
 71	3	ire	subj	70	8
 71	3	ire	obl:a	71	5
 71	3	ire	obl:per	71	8
@@ -403,9 +399,7 @@ line	token	word	role	arg_line	arg_token
 134	7	vedi	obl	134	4
 135	8	tolto	subj	0	0
 135	8	tolto	obl:di	135	7
-136	3	posso	subj	136	1
-136	3	posso	xcomp	136	4
-136	4	negar	subj	0	0
+136	4	negar	subj	136	1
 136	4	negar	obj	136	5
 136	8	chiedi	subj	136	7
 136	8	chiedi	obj	136	6
@@ -445,5 +439,3 @@ line	token	word	role	arg_line	arg_token
 151	2	detto	obj	151	3
 151	6	doler	subj	0	0
 151	6	doler	iobj	151	7
-151	8	debbia	subj	0	0
-151	8	debbia	xcomp	151	6

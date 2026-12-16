@@ -106,9 +106,7 @@ line	token	word	role	arg_line	arg_token
 38	5	tormenta	obj	37	2
 38	5	tormenta	obl:per	39	6
 39	0			0	0
-40	1	Puote	subj	40	2
-40	1	Puote	xcomp	40	3
-40	3	avere	subj	0	0
+40	3	avere	subj	40	2
 40	3	avere	obj	40	6
 40	3	avere	obl:in	40	5
 41	0			0	0
