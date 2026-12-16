@@ -214,7 +214,6 @@ line	token	word	role	arg_line	arg_token
 81	2	coverti	obl:di	81	4
 82	1	vid'	subj	82	2
 82	1	vid'	obj	82	5
-82	1	vid'	obl:senza	84	2
 83	1	folgorate	subj	82	5
 83	1	folgorate	obl:di	83	3
 83	1	folgorate	obl:da	83	5

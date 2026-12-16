@@ -63,7 +63,6 @@ line	token	word	role	arg_line	arg_token
 19	6	è	attr	19	7
 20	0			0	0
 21	9	trapunta	subj	20	6
-21	9	trapunta	obj	21	8
 22	1	ebbe	subj	22	4
 22	1	ebbe	obj	20	6
 22	1	ebbe	obl:in	22	8
@@ -354,7 +353,6 @@ line	token	word	role	arg_line	arg_token
 111	1	tien	subj	109	5
 111	1	tien	obj	111	4
 111	1	tien	attr	111	2
-111	1	tien	obl:per	110	3
 111	7	nasconde	subj	109	5
 111	7	nasconde	obj	111	6
 112	3	partì	subj	0	0

@@ -69,7 +69,6 @@ line	token	word	role	arg_line	arg_token
 28	3	fermar	obj	28	10
 29	2	fassi	subj	0	0
 29	2	fassi	obj	29	1
-29	2	fassi	obl:in	28	3
 29	2	fassi	obl:di	29	5
 30	4	dico	subj	30	3
 30	4	dico	obj	30	2
@@ -208,8 +207,9 @@ line	token	word	role	arg_line	arg_token
 72	3	parlar	obl:di	72	7
 73	1	Siate	subj	0	0
 73	1	Siate	xcomp	73	6
+73	4	muovervi		0	0
 73	6	gravi	subj	0	0
-73	6	gravi	obl:a	73	4
+73	6	gravi	xcomp	73	4
 74	2	siate	subj	0	0
 74	2	siate	obl:come	74	4
 75	3	crediate	subj	0	0

@@ -210,7 +210,6 @@ line	token	word	role	arg_line	arg_token
 82	9	inganni	subj	82	5
 82	9	inganni	obj	82	8
 83	1	parran	subj	83	2
-83	1	parran	obl:in	84	3
 84	3	curar	subj	0	0
 84	3	curar	obl:di	84	5
 85	0			0	0

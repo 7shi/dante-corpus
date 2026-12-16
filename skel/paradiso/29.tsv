@@ -55,7 +55,6 @@ line	token	word	role	arg_line	arg_token
 17	8	piacque	iobj	17	7
 18	2	aperse	subj	18	8
 18	2	aperse	obj	18	1
-18	2	aperse	obl:per	13	3
 18	2	aperse	obl:in	18	5
 19	6	giacque	subj	0	0
 20	6	procedette	subj	21	2

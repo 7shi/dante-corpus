@@ -220,6 +220,7 @@ line	token	word	role	arg_line	arg_token
 84	2	venien	obl:sotto	82	4
 84	2	venien	obl:a	83	4
 85	2	cantavan	subj	85	1
+85	2	cantavan	ccomp	85	3
 85	3	Benedicta	subj	85	4
 85	3	Benedicta	obl:in	86	3
 86	0			0	0

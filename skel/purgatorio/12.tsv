@@ -238,7 +238,6 @@ line	token	word	role	arg_line	arg_token
 84	7	raggiorna	subj	84	4
 85	2	era	subj	85	1
 85	2	era	attr	85	7
-85	2	era	xcomp	86	4
 86	4	perder	obj	86	5
 87	3	potea	subj	0	0
 87	3	potea	xcomp	87	4
@@ -286,7 +285,6 @@ line	token	word	role	arg_line	arg_token
 102	0			0	0
 103	2	rompe	subj	103	7
 103	2	rompe	obl:a	100	3
-103	2	rompe	obl:per	100	6
 103	2	rompe	obl:per	104	3
 104	6	fero	subj	104	4
 104	6	fero	obl:a	104	8

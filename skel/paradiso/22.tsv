@@ -82,7 +82,6 @@ line	token	word	role	arg_line	arg_token
 28	0			0	0
 29	5	fessi	subj	25	1
 29	5	fessi	obj	28	3
-29	5	fessi	obl:per	30	2
 30	2	far	obj	30	7
 30	2	far	attr	30	8
 30	2	far	obl:di	30	4

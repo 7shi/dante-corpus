@@ -16,7 +16,6 @@ line	token	word	role	arg_line	arg_token
 6	4	abbia	obl:in	6	6
 7	3	rivolge	subj	5	2
 7	3	rivolge	obj	7	2
-7	3	rivolge	obl:per	7	5
 7	5	veder	subj	0	0
 7	5	veder	ccomp	8	2
 8	2	dice	subj	7	8

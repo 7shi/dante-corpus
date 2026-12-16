@@ -259,7 +259,6 @@ line	token	word	role	arg_line	arg_token
 102	5	vedere	obj	102	4
 102	6	ha	subj	102	1
 102	6	ha	obj	102	9
-102	6	ha	obl:in	102	5
 103	3	distende	subj	0	0
 103	3	distende	obl:in	103	6
 104	0			0	0

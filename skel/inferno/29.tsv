@@ -107,7 +107,6 @@ line	token	word	role	arg_line	arg_token
 34	1	fece	attr	34	3
 34	7	gio	subj	34	5
 34	7	gio	obl	34	6
-34	7	gio	obl:senza	35	2
 35	2	parlarmi	iobj	35	2
 35	6	estimo	subj	35	5
 36	7	fatto	subj	36	6

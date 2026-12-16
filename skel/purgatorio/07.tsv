@@ -176,7 +176,6 @@ line	token	word	role	arg_line	arg_token
 53	2	Vedi	subj	0	0
 54	2	varcheresti	subj	0	0
 54	2	varcheresti	obj	53	5
-54	2	varcheresti	obl:dopo	54	6
 54	6	partito	subj	54	5
 55	6	desse	subj	55	5
 55	6	desse	obj	55	7

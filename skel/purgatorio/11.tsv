@@ -162,8 +162,6 @@ line	token	word	role	arg_line	arg_token
 55	8	noma	subj	55	2
 56	1	guardere'	subj	56	2
 56	1	guardere'	obj	55	1
-56	1	guardere'	obl:per	56	4
-56	1	guardere'	obl:per	57	3
 56	4	veder	xcomp	56	8
 56	8	conosco	subj	56	6
 56	8	conosco	obj	56	7

@@ -94,7 +94,6 @@ line	token	word	role	arg_line	arg_token
 35	3	generando	obj	35	4
 36	7	sappiendo		0	0
 37	2	era	subj	0	0
-37	2	era	obl:in	37	4
 37	4	ammirar	ccomp	37	8
 37	8	affama	subj	37	5
 37	8	affama	obj	37	7

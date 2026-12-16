@@ -286,7 +286,6 @@ line	token	word	role	arg_line	arg_token
 110	3	trarlo	obl:a	110	7
 111	3	meritò	subj	111	2
 111	3	meritò	obj	111	1
-111	3	meritò	obl:in	111	6
 111	6	farsi	attr	111	7
 112	0			0	0
 113	1	raccomandò	subj	0	0

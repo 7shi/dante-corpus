@@ -171,7 +171,7 @@ line	token	word	role	arg_line	arg_token
 61	6	fa	subj	61	5
 61	6	fa	obj	61	7
 62	3	libero	subj	0	0
-62	3	libero	obl:a	62	5
+62	3	libero	xcomp	62	5
 62	5	mutar	subj	0	0
 62	5	mutar	obj	62	6
 63	3	sorprende	subj	62	1
@@ -299,7 +299,6 @@ line	token	word	role	arg_line	arg_token
 101	3	assentirei	subj	0	0
 101	3	assentirei	obj	101	5
 102	4	deggio	subj	0	0
-102	4	deggio	obl:a	102	7
 103	1	Volser	subj	103	2
 103	1	Volser	obj	103	6
 103	1	Volser	obl:a	103	4

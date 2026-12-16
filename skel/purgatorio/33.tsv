@@ -332,7 +332,6 @@ line	token	word	role	arg_line	arg_token
 116	3	è	subj	116	4
 116	3	è	attr	116	2
 116	8	dispiega	subj	116	5
-116	8	dispiega	obj	117	5
 116	8	dispiega	obl:da	117	3
 117	8	lontana	subj	116	5
 117	8	lontana	obj	117	5

@@ -425,7 +425,6 @@ line	token	word	role	arg_line	arg_token
 138	8	ghermito	obl:sopra	138	7
 139	4	fu	subj	139	3
 139	4	fu	attr	139	6
-139	4	fu	xcomp	140	2
 140	2	artigliar	obj	140	4
 141	1	cadder	subj	140	6
 141	1	cadder	obl:in	141	3

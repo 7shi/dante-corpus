@@ -40,9 +40,10 @@ line	token	word	role	arg_line	arg_token
 13	5	cangiata	obl:in	14	2
 14	6	prende	subj	0	0
 14	6	prende	obj	14	8
+15	6	pascer		0	0
 15	7	caccia	subj	0	0
 15	7	caccia	obj	15	4
-15	7	caccia	obl:a	15	6
+15	7	caccia	xcomp	15	6
 16	3	fece	subj	16	6
 16	3	fece	obj	16	2
 16	3	fece	xcomp	16	4
@@ -94,7 +95,6 @@ line	token	word	role	arg_line	arg_token
 30	10	reggia	subj	30	8
 30	10	reggia	obj	30	9
 31	2	era	subj	31	3
-31	2	era	obl:da	31	5
 31	5	vestito	subj	0	0
 31	5	vestito	obl:di	31	7
 32	0			0	0

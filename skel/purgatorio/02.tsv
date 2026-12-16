@@ -121,7 +121,6 @@ line	token	word	role	arg_line	arg_token
 47	1	cantavan	subj	47	2
 47	1	cantavan	obj	46	2
 47	1	cantavan	obl:a	47	6
-47	1	cantavan	obl:con	48	8
 48	8	scripto	subj	48	2
 49	2	fece	subj	0	0
 49	2	fece	obj	49	4
@@ -186,7 +185,6 @@ line	token	word	role	arg_line	arg_token
 70	6	porta	obj	70	7
 71	1	tragge	subj	71	3
 71	1	tragge	obl:a	70	4
-71	1	tragge	obl:per	71	5
 71	5	udir	obj	71	6
 72	3	calcar		0	0
 72	6	mostra	subj	72	4
@@ -363,7 +361,6 @@ line	token	word	role	arg_line	arg_token
 127	6	abbian	obl	127	4
 128	2	lasciano	subj	125	2
 128	2	lasciano	xcomp	128	3
-128	2	lasciano	obl:senza	126	3
 128	3	star	obj	128	5
 129	2	assaliti	subj	0	0
 129	2	assaliti	obl:da	129	6

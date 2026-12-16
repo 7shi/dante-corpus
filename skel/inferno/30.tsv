@@ -311,6 +311,7 @@ line	token	word	role	arg_line	arg_token
 107	7	son	attr	107	8
 108	1	ho	subj	108	2
 108	1	ho	obj	108	4
+108	1	ho	xcomp	108	8
 108	8	sciolto	subj	108	4
 108	8	sciolto	obl:a	108	7
 109	3	rispuose	subj	109	2

@@ -15,7 +15,6 @@ line	token	word	role	arg_line	arg_token
 6	4	entra	subj	5	5
 6	4	entra	obl:per	6	6
 7	2	fia	subj	7	5
-7	2	fia	obl:in	8	2
 8	2	giugnere	subj	7	5
 8	2	giugnere	xcomp	8	4
 8	4	veder	subj	7	5
@@ -306,7 +305,6 @@ line	token	word	role	arg_line	arg_token
 110	6	esser	obl:da	110	8
 111	3	odiare	obj	111	2
 111	7	deciso	subj	111	5
-111	7	deciso	obl:da	111	3
 112	1	Resta	subj	113	1
 112	1	Resta	ccomp	113	7
 112	3	dividendo	subj	0	0

@@ -25,7 +25,6 @@ line	token	word	role	arg_line	arg_token
 11	2	era	iobj	11	1
 11	2	era	obl:in	11	4
 12	2	caldo	subj	11	7
-12	2	caldo	obl:per	12	6
 13	1	Fé	subj	13	3
 13	5	fé	subj	13	6
 13	5	fé	obj	14	1

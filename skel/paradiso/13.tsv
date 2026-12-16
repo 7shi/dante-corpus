@@ -221,6 +221,7 @@ line	token	word	role	arg_line	arg_token
 89	4	fu	subj	89	3
 89	4	fu	obl:senza	89	6
 90	1	comincerebber	subj	90	3
+90	1	comincerebber	ccomp	89	4
 91	3	paia	subj	91	5
 91	8	pare	subj	91	6
 92	1	pensa	subj	92	2
@@ -235,7 +236,6 @@ line	token	word	role	arg_line	arg_token
 93	4	Chiedi	subj	0	0
 93	6	dimandare	subj	92	2
 94	3	parlato	subj	0	0
-94	3	parlato	obl:per	97	3
 94	8	posse	subj	94	6
 94	8	posse	xcomp	95	2
 95	2	veder	ccomp	95	5
@@ -339,7 +339,6 @@ line	token	word	role	arg_line	arg_token
 127	2	fé	subj	127	3
 128	2	furon	subj	128	1
 128	2	furon	obl:come	128	4
-128	2	furon	obl:in	129	2
 129	2	render	subj	0	0
 129	2	render	obj	129	6
 129	2	render	attr	129	3

@@ -333,7 +333,6 @@ line	token	word	role	arg_line	arg_token
 110	2	chiamò	obl:per	110	6
 111	6	guardare	subj	111	5
 111	7	sciolta	subj	109	2
-111	7	sciolta	obl:da	111	6
 112	6	mena	subj	112	4
 112	6	mena	obj	112	5
 112	6	mena	obl:in	112	8

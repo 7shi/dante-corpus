@@ -147,7 +147,6 @@ line	token	word	role	arg_line	arg_token
 44	5	disse	ccomp	45	3
 45	3	va	subj	0	0
 45	7	ascolta	subj	0	0
-45	7	ascolta	obl:in	45	6
 46	4	vai	subj	46	3
 46	6	esser	subj	0	0
 46	6	esser	attr	46	7

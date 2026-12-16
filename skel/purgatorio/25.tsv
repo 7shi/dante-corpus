@@ -349,11 +349,12 @@ line	token	word	role	arg_line	arg_token
 122	5	udi'	subj	0	0
 122	5	udi'	obl:in	121	5
 122	6	cantando	obj	121	2
+123	3	volger		0	0
 123	5	fé	subj	123	1
 123	5	fé	obj	123	4
 123	5	fé	xcomp	123	6
 123	6	caler	subj	123	4
-123	6	caler	obl:di	123	3
+123	6	caler	xcomp	123	3
 124	2	vidi	subj	0	0
 124	2	vidi	obj	124	3
 124	7	andando	subj	124	3

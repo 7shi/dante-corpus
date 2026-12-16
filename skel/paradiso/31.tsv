@@ -245,7 +245,6 @@ line	token	word	role	arg_line	arg_token
 98	5	acconcerà	subj	98	2
 98	5	acconcerà	obj	98	7
 98	5	acconcerà	iobj	98	4
-98	5	acconcerà	obl:a	99	3
 99	3	montar	subj	0	0
 99	3	montar	obl:per	99	6
 100	8	ardo	subj	100	7

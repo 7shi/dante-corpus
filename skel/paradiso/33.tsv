@@ -34,7 +34,6 @@ line	token	word	role	arg_line	arg_token
 15	3	vuol	xcomp	15	4
 15	4	volar	obl:senza	15	6
 16	6	soccorre	subj	16	3
-16	6	soccorre	obl:a	17	3
 17	3	domanda	subj	17	2
 18	4	precorre	subj	16	3
 18	4	precorre	obl	17	6
@@ -257,10 +256,11 @@ line	token	word	role	arg_line	arg_token
 96	4	ammirar	obj	96	6
 97	6	sospesa	subj	97	3
 98	1	mirava	subj	97	3
+99	4	mirar		0	0
 99	5	faceasi	subj	97	3
 99	5	faceasi	xcomp	99	6
 99	6	accesa	subj	97	3
-99	6	accesa	obl:di	99	4
+99	6	accesa	xcomp	99	4
 100	6	diventa	subj	0	0
 100	6	diventa	obl:a	100	3
 101	2	volgersi	subj	0	0

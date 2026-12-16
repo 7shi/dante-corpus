@@ -89,7 +89,6 @@ line	token	word	role	arg_line	arg_token
 31	5	veder	subj	0	0
 31	5	veder	obj	31	7
 32	3	fia	subj	32	4
-32	3	fia	obl:a	31	5
 32	3	fia	obl	32	2
 32	6	fieti	subj	32	7
 32	6	fieti	iobj	32	6

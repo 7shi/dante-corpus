@@ -907,19 +907,6 @@ def _accept_control_subjects(
 
 _ELIDED_COPULA_DEPRELS = frozenset({"conj", "appos", "attr"})
 
-# Rule AY: the children that make an `amod` adjective an adjective *phrase* — one governing an
-# argument of its own — rather than a bare attributive.
-_ADJECTIVE_COMPLEMENT_DEPRELS = frozenset(
-    {"obl", "obl:agent", "nmod", "obj", "iobj", "ccomp", "xcomp", "advcl", "nsubj"}
-)
-
-# Rule Z: the deprels that put a token in an argument or adjunct *slot* rather than at a clause
-# head. A verb form sitting in one of these is a predicate no reading disputes — the derivation
-# is silent about it only because `derive_unit`'s rule 1 keys on `CLAUSE_HEAD_DEPRELS` and its
-# rule 2 needs the verb to carry an argument child of its own.
-_NOMINAL_SLOT_DEPRELS = frozenset({"obl", "obl:agent", "nmod", "nsubj", "nsubj:pass", "obj",
-                                   "iobj", "advmod"})
-
 _CONJ_WALK_LIMIT = 8
 
 
@@ -1046,52 +1033,6 @@ def _distinctly_marked_conjunct(
     return own is not None and own != marker(head)
 
 
-def _conj_shared_argument(
-    pos: tuple[int, int], arg: tuple[int, int], grole: str,
-    dep_index_by_pos: dict[tuple[int, int], DepRow],
-    derived_by_pred: dict[tuple[int, int], list[SkelRow]],
-    d: dict[tuple[int, int], str],
-) -> bool:
-    """Rule AJ: an argument gapped from the coordination head onto this conjunct.
-
-    `derive_unit`'s step 3 propagates a shared **subject** across a coordination and nothing else,
-    but Italian gaps objects and datives just as freely — "li rami *schianta*, *abbatte* e *porta*
-    fori" (inferno 9:70), "m'hai sicurtà *renduta* e *tratto* d'alto periglio" (8:98), "lo spirito
-    lasso *conforta* e *ciba*" (8:107). The LLM restates the shared argument under each conjunct,
-    which is the correct reading; the derivation, reading only each predicate's own children,
-    sees it once and reports the restatements as extra arguments.
-
-    Accepted whatever role the conjunct assigns it: gapping genuinely changes the role, as in
-    "ha *tolto* loro, e *posti* a questa zuffa" (7:59), where `loro` is the head's `iobj` and the
-    conjunct's `obj`. The gate that keeps this from absorbing real disagreements is on the *slot*,
-    not the role — the conjunct must have no derived filler of that role of its own. `subj` is
-    excluded throughout: step 3 and the authority model (rules AC, AG, AH) already own it.
-    """
-    if grole == "subj" or arg == (0, 0) or grole in d.values():
-        return False
-    cluster: set[tuple[int, int]] = set()
-    frontier = [pos]
-    while frontier and len(cluster) < _CONJ_WALK_LIMIT * 2:
-        cur = frontier.pop()
-        if cur in cluster:
-            continue
-        cluster.add(cur)
-        row = dep_index_by_pos.get(cur)
-        if row is not None and row.deprel == "conj":
-            head = (row.head_line, row.head_token)
-            if head in dep_index_by_pos:
-                frontier.append(head)
-        for other in dep_index_by_pos.values():
-            if other.deprel == "conj" and (other.head_line, other.head_token) == cur:
-                frontier.append((other.line, other.token))
-    cluster.discard(pos)
-    return any(
-        (r.arg_line, r.arg_token) == arg and r.role not in ("", "subj")
-        for member in cluster
-        for r in derived_by_pred.get(member, ())
-    )
-
-
 def _np_head_equivalent(
     a: tuple[int, int], b: tuple[int, int], np_spans_by_line: dict[int, list[NPSpan]]
 ) -> bool:
@@ -1139,45 +1080,6 @@ def _merge_auxiliary_citations(
     return out
 
 
-def _nested_in_named_phrase(
-    arg: tuple[int, int], g: dict[tuple[int, int], str], d: dict[tuple[int, int], str],
-    np_spans_by_line: "dict[int, list[NPSpan]] | None",
-) -> bool:
-    """Rule BR: a derived argument buried inside a Layer-3 noun phrase whose head is another
-    derived argument of the same predicate, and the LLM named that head."""
-    if np_spans_by_line is None or arg == (0, 0):
-        return False
-    for span in np_spans_by_line.get(arg[0], ()):
-        if not (span.start <= arg[1] <= span.end) or span.head == arg[1]:
-            continue
-        outer = (arg[0], span.head)
-        if outer in d and outer in g:
-            return True
-    return False
-
-
-def _conjunct_named_by_phrase_head(
-    arg: tuple[int, int], grole: str, d: dict[tuple[int, int], str],
-    dep_index_by_pos: dict[tuple[int, int], DepRow] | None,
-    morph_pos_by_position: dict[tuple[int, int], str] | None,
-    np_spans_by_line: "dict[int, list[NPSpan]] | None",
-) -> bool:
-    """Rule DZ: rule AI's NP-head equivalence read **through** rule C's coordination collapse."""
-    if np_spans_by_line is None or arg == (0, 0):
-        return False
-    for span in np_spans_by_line.get(arg[0], ()):
-        if span.head != arg[1]:
-            continue
-        for tok in range(span.start, span.end + 1):
-            member = (arg[0], tok)
-            if member == arg:
-                continue
-            head = _coordination_head(member, dep_index_by_pos, morph_pos_by_position)
-            if head != member and d.get(head) == grole:
-                return True
-    return False
-
-
 def _merge_np_head_citations(
     g: dict[tuple[int, int], str], d: dict[tuple[int, int], str],
     np_spans_by_line: dict[int, list[NPSpan]],
@@ -1196,63 +1098,6 @@ def _merge_np_head_citations(
             if match is None:
                 continue
             RULES.record_hit("N2", match)
-            unmatched_g.remove(match)
-            del g[match]
-            g[a_d] = role
-
-
-_FLOATING_QUANTIFIERS = frozenset({
-    "tutto", "quanto", "ambedue", "amendue", "entrambi", "ciascuno", "ognuno",
-})
-_ADNOMINAL_DEPRELS = frozenset({"amod", "nmod", "det", "det:poss", "nummod"})
-_QUANTIFIER_POS = frozenset({"adjective", "numeral", "pronoun"})
-
-
-def _floating_quantifier_of(
-    arg: tuple[int, int], target: tuple[int, int],
-    dep_index_by_pos: dict[tuple[int, int], DepRow] | None,
-    morph_lemma_by_position: dict[tuple[int, int], str] | None,
-    morph_pos_by_position: dict[tuple[int, int], str] | None,
-) -> bool:
-    """Rule EI: whether `arg` is a **floating quantifier** of the nominal at `target`."""
-    if (arg == (0, 0) or target == (0, 0) or arg == target
-            or dep_index_by_pos is None or morph_lemma_by_position is None):
-        return False
-    if morph_lemma_by_position.get(arg, "").lower() not in _FLOATING_QUANTIFIERS:
-        return False
-    if morph_pos_by_position is None:
-        return False
-    if morph_pos_by_position.get(arg, "").strip().lower() not in _QUANTIFIER_POS:
-        return False
-    row = dep_index_by_pos.get(arg)
-    if row is None or row.deprel not in _ADNOMINAL_DEPRELS:
-        return False
-    head = (row.head_line, row.head_token)
-    if head == target:
-        return True
-    return _coordination_head(head, dep_index_by_pos, morph_pos_by_position) == target
-
-
-def _merge_floating_quantifier_citations(
-    g: dict[tuple[int, int], str], d: dict[tuple[int, int], str],
-    dep_index_by_pos: dict[tuple[int, int], DepRow] | None,
-    morph_lemma_by_position: dict[tuple[int, int], str] | None,
-    morph_pos_by_position: dict[tuple[int, int], str] | None,
-) -> None:
-    """Rule EI: re-key a given citation onto the derived one when `_floating_quantifier_of` says
-    the first is a floating quantifier of the second in the same role. Mutates `g` in place."""
-    roles = {role for arg, role in d.items() if arg not in g}
-    for role in sorted(roles):
-        unmatched_d = sorted(a for a, r in d.items() if r == role and a not in g)
-        unmatched_g = sorted(a for a, r in g.items() if r == role and a not in d)
-        for a_d in unmatched_d:
-            match = next(
-                (a for a in unmatched_g
-                 if _floating_quantifier_of(a, a_d, dep_index_by_pos, morph_lemma_by_position,
-                                            morph_pos_by_position)),
-                None)
-            if match is None:
-                continue
             unmatched_g.remove(match)
             del g[match]
             g[a_d] = role
@@ -1287,34 +1132,6 @@ def _adverb_cluster_head(
     if row.deprel == "advmod" and "adverb" in morph_pos_by_position.get(arg, "").lower():
         return head
     return None
-
-
-def _merge_adverb_cluster_citations(
-    g: dict[tuple[int, int], str], pos: tuple[int, int],
-    dep_index_by_pos: dict[tuple[int, int], DepRow],
-    children_by_pos: dict[tuple[int, int], list[DepRow]] | None,
-    morph_pos_by_position: dict[tuple[int, int], str] | None,
-) -> dict[tuple[int, int], str]:
-    """Rule BJ: the adverb-preposition cluster names one oblique, from either of its two words."""
-    if children_by_pos is None or morph_pos_by_position is None:
-        return g
-
-    def cluster_head(arg: tuple[int, int]) -> tuple[int, int]:
-        head = _adverb_cluster_head(arg, dep_index_by_pos, children_by_pos, morph_pos_by_position)
-        if head is None or head == pos:
-            return arg
-        host = dep_index_by_pos[head]
-        return head if (host.head_line, host.head_token) == pos else arg
-
-    out: dict[tuple[int, int], str] = {}
-    for arg, role in g.items():
-        key = arg
-        if arg != (0, 0) and (role == "obl" or role.startswith("obl:")):
-            key = cluster_head(arg)
-        prev = out.get(key)
-        if prev is None or (_role_rank(role), role) < (_role_rank(prev), prev):
-            out[key] = role
-    return out
 
 
 def _aux_head(

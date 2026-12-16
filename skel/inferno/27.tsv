@@ -37,7 +37,6 @@ line	token	word	role	arg_line	arg_token
 13	4	aver	obj	13	5
 14	0			0	0
 15	2	convertïan	subj	15	4
-15	2	convertïan	obl:per	13	4
 15	2	convertïan	obl:da	14	2
 15	2	convertïan	obl:in	14	7
 16	5	colto	subj	0	0

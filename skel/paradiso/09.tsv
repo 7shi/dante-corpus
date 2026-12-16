@@ -123,7 +123,6 @@ line	token	word	role	arg_line	arg_token
 44	5	richiude	obj	44	1
 45	3	esser	attr	45	4
 45	7	pente	subj	43	6
-45	7	pente	obl:per	45	3
 46	3	fia	subj	43	6
 46	3	fia	ccomp	47	1
 47	1	cangerà	subj	46	5

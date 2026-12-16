@@ -149,7 +149,6 @@ line	token	word	role	arg_line	arg_token
 55	1	trova'	subj	0	0
 55	1	trova'	obj	55	2
 55	1	trova'	obj	55	8
-55	1	trova'	attr	57	8
 55	1	trova'	xcomp	55	3
 55	3	stretto	obl:in	55	6
 56	0			0	0

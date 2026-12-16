@@ -269,7 +269,6 @@ line	token	word	role	arg_line	arg_token
 96	3	udirti	obj	96	3
 96	7	dico	subj	95	4
 96	7	dico	obj	96	6
-96	7	dico	obl:per	96	3
 97	5	broglia	subj	97	3
 98	5	convien	subj	98	4
 98	5	convien	ccomp	98	8

@@ -193,7 +193,6 @@ line	token	word	role	arg_line	arg_token
 67	2	movi	subj	0	0
 68	5	ha	subj	68	4
 68	5	ha	obj	68	6
-68	5	ha	obl:a	68	9
 69	2	aiuta	subj	0	0
 69	2	aiuta	obj	69	1
 69	2	aiuta	obl:con	67	7
