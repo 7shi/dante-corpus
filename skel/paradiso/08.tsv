@@ -306,7 +306,7 @@ line	token	word	role	arg_line	arg_token
 108	3	sarebbero	subj	0	0
 108	3	sarebbero	attr	108	4
 109	3	esser	subj	109	2
-109	5	può	subj	106	6
+109	5	può	subj	109	2
 109	5	può	xcomp	109	3
 110	2	muovon	subj	110	1
 110	2	muovon	obj	110	4

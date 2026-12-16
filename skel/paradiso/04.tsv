@@ -54,7 +54,7 @@ line	token	word	role	arg_line	arg_token
 22	5	dà	obj	22	6
 22	5	dà	iobj	22	4
 22	5	dà	obl:secondo	24	3
-23	1	parer	subj	0	0
+23	1	parer	subj	23	4
 23	1	parer	xcomp	23	2
 23	2	tornarsi	subj	23	4
 23	2	tornarsi	obl:a	23	7

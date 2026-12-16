@@ -500,7 +500,7 @@ line	token	word	deprel	head_line	head_token
 73	2	lì	advmod	73	1
 73	3	novelle	amod	73	4
 73	4	sussistenze	nsubj	74	1
-74	1	cominciare	xcomp	73	1
+74	1	cominciare	csubj	73	1
 74	2	a	mark	74	3
 74	3	vedere	xcomp	74	1
 74	4	e	cc	74	5

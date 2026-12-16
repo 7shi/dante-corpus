@@ -411,7 +411,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 59	fu	essere	verb		sg.	3	remote past	indicative	
 59	dal	da+il	preposition+article	m.	sg.				contraction
 59	quale	quale	relative pronoun	m.	sg.				
-60	cominciar	cominciare	verb					infinitive	apocope
+60	cominciar	cominciare	verb		pl.	3	remote past	indicative	apocope
 60	di	di	preposition						
 60	costor	costoro	pronoun	m.	pl.				apocope
 60	le	le	article	f.	pl.				
@@ -979,7 +979,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 140	pastor	pastore	noun	m.	pl.				apocope
 140	che	che	relative pronoun		pl.				
 140	prima	prima	adverb						
-140	udir	udire	verb					infinitive	apocope
+140	udir	udire	verb		pl.	3	remote past	indicative	apocope
 140	quel	quello	adjective	m.	sg.				
 140	canto	canto	noun	m.	sg.				
 141	fin	fine	noun	m.	sg.				NO_NP

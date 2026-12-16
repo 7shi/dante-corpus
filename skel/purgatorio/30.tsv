@@ -230,8 +230,7 @@ line	token	word	role	arg_line	arg_token
 89	6	perde	subj	89	5
 89	6	perde	obj	89	7
 89	8	spiri	subj	89	4
-90	3	par	subj	0	0
-90	3	par	ccomp	90	5
+90	3	par	subj	90	5
 90	5	fonder	subj	90	4
 90	5	fonder	obj	90	7
 91	2	fui	subj	0	0

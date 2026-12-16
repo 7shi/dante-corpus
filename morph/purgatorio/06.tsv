@@ -190,7 +190,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 26	quell'	quello	adjective	f.	pl.				elision
 26	ombre	ombra	noun	f.	pl.				
 26	che	che	relative pronoun						
-26	pregar	pregare	verb					infinitive	apocope
+26	pregar	pregare	verb		pl.	3	remote past	indicative	apocope
 26	pur	pure	adverb						apocope
 26	ch'	che	conjunction						elision
 26	altri	altro	pronoun	m.	sg.

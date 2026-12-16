@@ -908,7 +908,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	che	che	relative pronoun	m.	pl.				
 122	satolli	satollo	adjective	m.	pl.				
 123	Tesëo	Teseo	proper noun	m.	sg.				
-123	combatter	combattere	verb					infinitive	apocope
+123	combatter	combattere	verb		pl.	3	remote past	indicative	apocope
 123	co'	con+i	preposition+article	m.	pl.				contraction
 123	doppi	doppio	adjective	m.	pl.				
 123	petti	petto	noun	m.	pl.				
@@ -920,7 +920,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 124	al	a+il	preposition+article	m.	sg.				contraction
 124	ber	bere	verb					infinitive	apocope
 124	si	si	pronoun		pl.	3			reflexive
-124	mostrar	mostrare	verb					infinitive	apocope
+124	mostrar	mostrare	verb		pl.	3	remote past	indicative	apocope
 124	molli	molle	adjective	m.	pl.				
 125	per	per	preposition						
 125	che	che	conjunction						

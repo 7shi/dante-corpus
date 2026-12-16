@@ -113,7 +113,7 @@ line	token	word	deprel	head_line	head_token
 17	3	per	case	17	5
 17	4	lo	det	17	5
 17	5	mar	obl	17	6
-17	6	venir	acl:relcl	17	2
+17	6	venir	xcomp	16	3
 17	7	sì	advmod	17	8
 17	8	ratto	advmod	17	6
 18	1	che	mark	18	7

@@ -709,7 +709,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 100	braccia	braccio	noun	f.	pl.				
 100	ardite	ardito	adjective	f.	pl.				
 101	ch'	che	relative pronoun						elision
-101	abbracciar	abbracciare	verb					infinitive	apocope
+101	abbracciar	abbracciare	verb		pl.	3	remote past	indicative	apocope
 101	nostra	nostro	adjective	f.	sg.				
 101	figlia	figlia	noun	f.	sg.				
 101	o	o	interjection						

@@ -760,7 +760,7 @@ line	token	word	deprel	head_line	head_token
 109	5	esser	xcomp	109	3
 109	6	palese	attr	109	5
 110	1	l'	det	110	2
-110	2	eccellenza	nsubj	109	5
+110	2	eccellenza	nsubj	109	3
 110	3	de	case	110	5
 110	4	l'	det	110	5
 110	5	altra	nmod	110	2

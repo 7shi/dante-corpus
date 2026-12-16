@@ -179,9 +179,8 @@ line	token	word	role	arg_line	arg_token
 72	5	pare	subj	72	4
 72	8	par	subj	72	4
 72	8	par	attr	72	9
-73	1	parvemi	subj	0	0
+73	1	parvemi	subj	74	1
 73	1	parvemi	iobj	73	1
-73	1	parvemi	xcomp	74	1
 74	1	cominciare	subj	73	4
 74	1	cominciare	xcomp	74	3
 74	3	vedere		0	0

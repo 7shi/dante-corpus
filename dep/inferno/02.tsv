@@ -119,7 +119,7 @@ line	token	word	deprel	head_line	head_token
 17	5	l'	det	17	7
 17	6	alto	amod	17	7
 17	7	effetto	obj	17	4
-18	1	ch'	nsubj	18	2
+18	1	ch'	nsubj	18	3
 18	2	uscir	xcomp	18	3
 18	3	dovea	acl:relcl	17	7
 18	4	di	case	18	5

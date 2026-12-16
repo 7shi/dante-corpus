@@ -898,7 +898,7 @@ line	token	word	deprel	head_line	head_token
 128	6	prese	advcl	127	3
 128	7	un	det	128	8
 128	8	gelo	nsubj	128	6
-129	1	qual	nsubj	129	2
+129	1	qual	nsubj	129	3
 129	2	prender	xcomp	129	3
 129	3	suol	advcl	128	6
 129	4	colui	obj	129	2

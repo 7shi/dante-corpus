@@ -400,7 +400,9 @@ def validate_unit(
     (`_comparative_marker_violations`, CORRECTIONS.md pattern 38; Layer 2-aware); and a
     nominal relation on a token carrying a `cop` (`_copular_clause_violations`, pattern 38); and
     an `nsubj` on an infinitive complement of a causative or perception verb (the causee is
-    the matrix verb's `obj`/`iobj`, `_causee_subject_violations`, pattern 39; Layer 2-aware).
+    the matrix verb's `obj`/`iobj`, `_causee_subject_violations`, pattern 39; Layer 2-aware); and
+    an `nsubj` on an infinitive `xcomp` of a modal or raising verb heading it (the subject is the
+    finite verb's, `_raised_subject_violations`, pattern 40; Layer 2-aware).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -547,6 +549,7 @@ def validate_unit(
     violations.extend(_comparative_marker_violations(all_rows, morph_rows))
     violations.extend(_copular_clause_violations(all_rows))
     violations.extend(_causee_subject_violations(all_rows, morph_rows))
+    violations.extend(_raised_subject_violations(all_rows, morph_rows))
 
     return violations
 
@@ -757,6 +760,43 @@ def _causee_subject_violations(
                              f"{row.deprel} {row.line}.{row.token} {row.word!r} on infinitive "
                              f"{inf.line}.{inf.token} {inf.word!r} under {matrix.lemma!r} (the causee "
                              f"is the obj of {inf.head_line}.{inf.head_token})"))
+    return out
+
+
+# Modal and raising verbs that head their infinitive (rather than standing as its `aux`): the
+# subject is theirs (dep/CORRECTIONS.md pattern 40).
+_RAISING_MATRIX_LEMMAS = frozenset({"dovere", "potere", "volere", "solere", "parere", "sembrare"})
+
+
+def _raised_subject_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
+) -> list[Violation]:
+    """When a modal or raising verb heads its infinitive as `xcomp`, the shared subject is the
+    head's `nsubj`, as in the majority (*Inf.* 13:38 *ben dovrebb' esser la tua man più pia*,
+    *Purg.* 1:25 *Goder pareva 'l ciel*), not the infinitive's; an impersonal *parere* takes the
+    infinitive clause as `csubj` instead (*parvemi … sussistenze cominciare*) (CORRECTIONS.md
+    pattern 40; Layer 2-aware)."""
+    if morph_rows is None:
+        return []
+    index = {(r.line, r.token): r for r in all_rows}
+    marked = {(r.head_line, r.head_token) for r in all_rows if r.deprel == "mark"}
+    out = []
+    for row in all_rows:
+        if row.deprel not in ("nsubj", "nsubj:pass"):
+            continue
+        inf = index.get((row.head_line, row.head_token))
+        if inf is None or inf.deprel != "xcomp" or (inf.line, inf.token) in marked:
+            continue
+        inf_morph = _morph_at(morph_rows, inf.line, inf.token)
+        matrix = _morph_at(morph_rows, inf.head_line, inf.head_token)
+        if inf_morph is None or matrix is None or inf_morph.mood != "infinitive":
+            continue
+        if matrix.pos.split("+")[0] != "verb" or matrix.lemma.split("+")[0] not in _RAISING_MATRIX_LEMMAS:
+            continue
+        out.append(Violation(row.line, "tag",
+                             f"{row.deprel} {row.line}.{row.token} {row.word!r} on infinitive "
+                             f"{inf.line}.{inf.token} {inf.word!r} under {matrix.lemma!r} (the subject "
+                             f"is {inf.head_line}.{inf.head_token}'s)"))
     return out
 
 

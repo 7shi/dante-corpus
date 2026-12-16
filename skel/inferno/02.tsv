@@ -46,7 +46,7 @@ line	token	word	role	arg_line	arg_token
 17	4	pensando	obj	17	7
 18	2	uscir	subj	18	1
 18	2	uscir	obl:di	18	5
-18	3	dovea	subj	0	0
+18	3	dovea	subj	18	1
 18	3	dovea	xcomp	18	2
 19	2	pare	subj	18	8
 19	2	pare	attr	19	3

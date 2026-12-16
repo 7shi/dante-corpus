@@ -311,7 +311,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	la	la	article	f.	sg.				
 43	natura	natura	noun	f.	sg.				
 43	umana	umano	adjective	f.	sg.				
-43	lece	lece	adjective	f.	sg.				
+43	lece	licere	verb		sg.	3	present	indicative	archaic
 44	aver	avere	verb					infinitive	apocope
 44	di	di	preposition						
 44	lume	lume	noun	m.	sg.				

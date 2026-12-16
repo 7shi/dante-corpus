@@ -1272,3 +1272,24 @@ def test_causee_subject_violations_want_the_causee_as_the_matrix_object():
     rows[3] = dep.DepRow(1, 4, "possente", "nsubj", 1, 2)
     rows[1] = dep.DepRow(1, 2, "venire", "conj", 1, 1)
     assert dep._causee_subject_violations(rows, morph_rows) == []
+
+
+def test_raised_subject_violations_want_the_subject_on_the_modal_head():
+    """*ben dovrebb' esser la tua man più pia*: *man* is the `nsubj` of *dovrebb'*, which heads
+    *esser* as `xcomp`, not of *esser* (dep/CORRECTIONS.md pattern 40)."""
+    from dante_corpus.morph import MorphRow
+    morph_rows = {1: [MorphRow(word="dovrebb'", lemma="dovere", pos="verb", mood="conditional"),
+                      MorphRow(word="esser", lemma="essere", pos="verb", mood="infinitive"),
+                      MorphRow(word="man", lemma="mano", pos="noun")]}
+    rows = [dep.DepRow(1, 1, "dovrebb'", "root", 0, 0), dep.DepRow(1, 2, "esser", "xcomp", 1, 1),
+            dep.DepRow(1, 3, "man", "nsubj", 1, 2)]
+    found = dep._raised_subject_violations(rows, morph_rows)
+    assert len(found) == 1 and "'man'" in found[0].detail and "'dovere'" in found[0].detail
+
+    rows[2] = dep.DepRow(1, 3, "man", "nsubj", 1, 1)
+    assert dep._raised_subject_violations(rows, morph_rows) == []
+
+    rows[1] = dep.DepRow(1, 1, "dovrebb'", "aux", 1, 2)
+    rows[0] = dep.DepRow(1, 2, "esser", "root", 0, 0)
+    rows[2] = dep.DepRow(1, 3, "man", "nsubj", 1, 2)
+    assert dep._raised_subject_violations(rows, morph_rows) == []

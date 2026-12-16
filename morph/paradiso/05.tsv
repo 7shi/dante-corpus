@@ -505,7 +505,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 71	i	il	article	m.	pl.				
 71	savi	savio	noun	m.	pl.				
 72	ch'	che	relative pronoun						elision
-72	udir	udire	verb					infinitive	apocope
+72	udir	udire	verb		pl.	3	remote past	indicative	apocope
 72	parlar	parlare	verb					infinitive	apocope
 72	di	di	preposition						
 72	così	così	adverb						

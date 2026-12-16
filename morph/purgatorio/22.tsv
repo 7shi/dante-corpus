@@ -728,7 +728,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	già	già	adverb						
 108	di	di	preposition						
 108	lauro	lauro	noun	m.	sg.				
-108	ornar	ornare	verb					infinitive	apocope
+108	ornar	ornare	verb		pl.	3	remote past	indicative	apocope
 108	la	la	article	f.	sg.				
 108	fronte	fronte	noun	f.	sg.				
 109	Quivi	quivi	adverb						

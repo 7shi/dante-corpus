@@ -295,7 +295,7 @@ line	token	word	deprel	head_line	head_token
 41	4	si	expl	41	5
 41	5	dee	ccomp	41	1
 41	6	l'	det	41	7
-41	7	omo	nsubj	41	3
+41	7	omo	nsubj	41	5
 41	8	eccellente	amod	41	7
 42	1	sì	advmod	42	7
 42	2	ch'	mark	42	7

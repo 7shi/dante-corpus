@@ -699,7 +699,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 99	rime	rima	noun	f.	pl.				
 99	d'	di	preposition						elision
 99	amore	amore	noun	m.	sg.				
-99	usar	usare	verb					infinitive	apocope
+99	usar	usare	verb		pl.	3	remote past	indicative	apocope
 99	dolci	dolce	adjective	f.	pl.				
 99	e	e	conjunction						
 99	leggiadre	leggiadro	adjective	f.	pl.				

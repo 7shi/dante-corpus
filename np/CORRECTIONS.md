@@ -33,6 +33,7 @@ This document classifies those corrections by pattern with representative exampl
 | **21. Forms exposed by prepositional phrases** | 1 added, 1 split (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 28 | *Inf.* 20:76 `[co]` added (*capo*, a noun); *Par.* 21:17 `[quelli specchi]` → `[quelli]` `[specchi]` (*quelli* a pronoun). |
 | **22. Forms exposed by accusative subjects** | 2 added (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 29 | *Inf.* 34:71 `[di tempo e loco poste]` and `[poste]`, the noun's span shaped like *Inf.* 23:148 `[le poste de le care piante]`. |
 | **23. Forms exposed by minority-case roles** | 1 added, 3 removed, 1 reshaped (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 30 | *Inf.* 23:15 `[lor nòi]` → `[lor]` and `[nòi]` removed (a verb); *Purg.* 27:90 `[lor]` → `[lor solere]` with `[solere]`, the substantivized infinitive's span as *Inf.* 2:68 `[suo campare]`; *Par.* 16:137 `[morti]` removed (a participle). |
+| **24. *lece* a verb** | 2 removed (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 31 | *Inf.* 13:54 `[li lece]` and `[lece]` removed (*lece* is the verb *licere*, *li* a dative pronoun). |
 
 ---
 

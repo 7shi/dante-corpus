@@ -152,7 +152,9 @@ line	token	word	role	arg_line	arg_token
 53	6	rinfreschi	obj	53	5
 53	6	rinfreschi	obl:in	52	9
 53	6	rinfreschi	obl:in	54	2
-54	5	tornar	subj	54	7
+54	5	tornar	subj	54	6
+54	7	lece	subj	54	5
+54	7	lece	iobj	54	6
 55	3	tronco	ccomp	55	9
 55	9	adeschi	subj	0	0
 55	9	adeschi	obj	55	8

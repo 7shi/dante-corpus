@@ -267,7 +267,7 @@ line	token	word	deprel	head_line	head_token
 38	3	esser	xcomp	38	2
 38	4	la	det	38	6
 38	5	tua	det:poss	38	6
-38	6	man	nsubj	38	3
+38	6	man	nsubj	38	2
 38	7	più	advmod	38	8
 38	8	pia	attr	38	3
 39	1	se	mark	39	2
@@ -384,10 +384,10 @@ line	token	word	deprel	head_line	head_token
 54	1	nel	case	54	2
 54	2	mondo	obl	53	6
 54	3	sù	advmod	54	2
-54	4	dove	advmod	54	5
-54	5	tornar	acl:relcl	54	2
-54	6	li	det	54	7
-54	7	lece	nsubj	54	5
+54	4	dove	advmod	54	7
+54	5	tornar	csubj	54	7
+54	6	li	iobj	54	7
+54	7	lece	acl:relcl	54	2
 55	1	E	cc	55	3
 55	2	'l	det	55	3
 55	3	tronco	root	0	0

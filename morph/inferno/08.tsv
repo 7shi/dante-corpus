@@ -18,7 +18,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 3	occhi	occhio	noun	m.	pl.				
 3	nostri	nostro	adjective	m.	pl.				
 3	n'	ne	pronoun		sg.				elision
-3	andar	andare	verb					infinitive	apocope
+3	andar	andare	verb		pl.	3	remote past	indicative	apocope
 3	suso	suso	adverb						archaic
 3	a	a	preposition						
 3	la	la	article	f.	sg.				

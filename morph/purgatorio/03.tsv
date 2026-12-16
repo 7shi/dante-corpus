@@ -61,7 +61,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 10	li	lo	article	m.	pl.				
 10	piedi	piede	noun	m.	pl.				
 10	suoi	suo	adjective	m.	pl.				
-10	lasciar	lasciare	verb					infinitive	apocope
+10	lasciar	lasciare	verb		pl.	3	remote past	indicative	apocope
 10	la	la	article	f.	sg.				
 10	fretta	fretta	noun	f.	sg.				
 11	che	che	relative pronoun		sg.				

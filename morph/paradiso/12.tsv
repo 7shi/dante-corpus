@@ -439,7 +439,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	Fede	fede	noun	f.	sg.				
 63	u'	ove	pronoun						elision
 63	si	si	pronoun		sg.	3			reflexive
-63	dotar	dotare	verb					infinitive	apocope
+63	dotar	dotare	verb		pl.	3	remote past	indicative	apocope
 63	di	di	preposition						
 63	mutüa	mutuo	adjective	f.	sg.				archaic
 63	salute	salute	noun	f.	sg.				

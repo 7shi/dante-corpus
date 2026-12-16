@@ -231,7 +231,7 @@ line	token	word	deprel	head_line	head_token
 32	4	esser	xcomp	32	5
 32	5	dee	ccomp	32	1
 32	6	quel	det	32	7
-32	7	tutto	nsubj	32	4
+32	7	tutto	nsubj	32	5
 33	1	ch'	nsubj	33	7
 33	2	a	case	33	5
 33	3	così	advmod	33	4

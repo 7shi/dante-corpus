@@ -386,8 +386,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 54	sù	su	adverb						
 54	dove	dove	adverb						
 54	tornar	tornare	verb					infinitive	apocope
-54	li	lo	article	m.	pl.				
-54	lece	lece	noun	m.	pl.				archaic
+54	li	gli	pronoun	m.	sg.	3			archaic dative
+54	lece	licere	verb		sg.	3	present	indicative	archaic
 55	E	e	conjunction						
 55	'l	il	article	m.	sg.				elision
 55	tronco	tronco	noun	m.	sg.				

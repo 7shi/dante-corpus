@@ -771,7 +771,7 @@ line	token	word	deprel	head_line	head_token
 108	5	ma	cc	108	6
 108	6	ruine	conj	108	4
 109	1	e	cc	109	5
-109	2	ciò	nsubj	109	3
+109	2	ciò	nsubj	109	5
 109	3	esser	xcomp	109	5
 109	4	non	advmod	109	5
 109	5	può	conj	107	1

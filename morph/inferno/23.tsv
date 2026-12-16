@@ -944,7 +944,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	dispiaccia	dispiacere	verb		sg.	3	present	indicative	
 128	se	se	conjunction						
 128	vi	vi	pronoun		pl.	2			
-128	lece	lece	verb		sg.	3	present	indicative	archaic
+128	lece	licere	verb		sg.	3	present	indicative	archaic
 128	dirci	dire+ci	verb+pronoun					infinitive	clitic
 129	s'	se	conjunction						elision
 129	a	a	preposition						

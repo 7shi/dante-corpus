@@ -607,7 +607,7 @@ line	token	word	deprel	head_line	head_token
 90	2	che	mark	90	3
 90	3	par	advcl	88	6
 90	4	foco	nsubj	90	5
-90	5	fonder	ccomp	90	3
+90	5	fonder	csubj	90	3
 90	6	la	det	90	7
 90	7	candela	obj	90	5
 91	1	così	advmod	91	2

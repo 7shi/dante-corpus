@@ -316,3 +316,13 @@ Two Layer-4 soft checks guard the new conventions, and unit tests now cover §31
 - **`case/`** ([`../case/CORRECTIONS.md`](../case/CORRECTIONS.md) pattern 28): *lui* `accusative`, the possessive dative *li* `dative`.
 
 The `case/`–Layer-4 contradictions fall from 17 to 10: free relatives (9, now including *vidi specchiarsi … quanto di noi … fatto ha ritorno*) and *Te lucis ante*. Subject agreement is unchanged (22 disagreements, none an error). The 20 new phrase discontinuities are the order *vidi venire un possente … per*: the `obj` between the infinitive and its own dependents.
+
+## 35. Subjects of Infinitives Under Other Verbs (2026-12-16)
+
+§34 left the infinitives carrying an `nsubj` of their own under verbs other than causative and perception verbs (about 260, most of them correct: an infinitive whose modal is its `aux`, *può l'omo usare*; impersonal *convenire* with a clausal subject; conjunct infinitives; historical infinitives). Read by head:
+
+- **Modal and raising heads** ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 40, with a soft check): where *dovere*, *potere*, *volere*, *solere*, *parere* or *sembrare* heads its infinitive as `xcomp`, the majority puts the subject on the head; 11 that hung it on the infinitive moved. The stored rows mostly cited it on the head already; *Inf.* 2:18 *dovea* and *Par.* 4:23 *parer* gain their subject for `∅`, and *Par.* 8:109 *ciò esser non può* had cited *il ciel* three lines up as *può*'s subject. *Inf.* 16:9 *ne sembri / esser alcun* takes *alcun* as *esser*'s `attr`, its subject `∅` (*tu*); the impersonal *parvemi* and *par* take their infinitive clause as `subj` (it was `xcomp`/`ccomp`, with a `∅` subject beside it).
+- **Truncated perfects** ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 31): 14 apocopated 3rd plural remote pasts were tagged infinitives (*li piedi suoi lasciar la fretta*, *i pastor che prima udir quel canto*); found among infinitives with a subject or heading a relative clause. *Purg.* 3:10 then had subject and object swapped (*lasciar* `subj` *piedi*, `obj` *fretta*). *lece* is the verb *licere* in all three places; *Inf.* 13:54 *dove tornar li lece* is re-headed on *lece*, which takes *tornar* as `subj` and *li* as `iobj` (*tornar*'s `subj` *li*, the controller, not *lece*).
+- **Stored roles synced:** *Purg.* 2:16 *apparve* gains *venir* as `xcomp` (it was an `acl:relcl` of *lume*).
+
+Subject agreement on stored subjects rises from 7457 to 7464 agreements, the 22 disagreements unchanged; the `case/`–Layer-4 contradictions stay at 10.

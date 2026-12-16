@@ -26,8 +26,8 @@ line	token	word	role	arg_line	arg_token
 9	3	è	subj	9	5
 9	3	è	iobj	9	2
 9	3	è	attr	9	7
-10	5	lasciar	subj	10	7
-10	5	lasciar	obj	10	3
+10	5	lasciar	subj	10	3
+10	5	lasciar	obj	10	7
 11	7	dismaga	subj	11	1
 11	7	dismaga	obj	11	3
 11	7	dismaga	obl:a	11	6

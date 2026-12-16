@@ -59,7 +59,7 @@ line	token	word	deprel	head_line	head_token
 8	7	ne	obl	8	8
 8	8	sembri	advcl	8	1
 9	1	esser	xcomp	8	8
-9	2	alcun	nsubj	9	1
+9	2	alcun	attr	9	1
 9	3	di	case	9	5
 9	4	nostra	det:poss	9	5
 9	5	terra	nmod	9	2

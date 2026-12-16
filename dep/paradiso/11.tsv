@@ -783,7 +783,7 @@ line	token	word	deprel	head_line	head_token
 115	3	suo	det:poss	115	4
 115	4	grembo	obl	116	1
 115	5	l'	det	115	6
-115	6	anima	nsubj	116	1
+115	6	anima	nsubj	116	3
 115	7	preclara	amod	115	6
 116	1	mover	xcomp	116	3
 116	2	si	obj	116	1

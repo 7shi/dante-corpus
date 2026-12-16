@@ -157,7 +157,7 @@ line	token	word	deprel	head_line	head_token
 23	1	parer	csubj	22	5
 23	2	tornarsi	xcomp	23	1
 23	3	l'	det	23	4
-23	4	anime	nsubj	23	2
+23	4	anime	nsubj	23	1
 23	5	a	case	23	7
 23	6	le	det	23	7
 23	7	stelle	obl	23	2

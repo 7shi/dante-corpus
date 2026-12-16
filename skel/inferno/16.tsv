@@ -24,7 +24,8 @@ line	token	word	role	arg_line	arg_token
 8	8	sembri	xcomp	9	1
 8	8	sembri	obl:a	8	6
 8	8	sembri	obl	8	7
-9	1	esser	subj	9	2
+9	1	esser	subj	0	0
+9	1	esser	attr	9	2
 10	4	vidi	subj	0	0
 10	4	vidi	obj	10	3
 10	4	vidi	obl:in	10	7
