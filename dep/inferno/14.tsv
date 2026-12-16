@@ -166,7 +166,7 @@ line	token	word	deprel	head_line	head_token
 25	7	molta	root	0	0
 26	1	e	cc	26	2
 26	2	quella	conj	25	1
-26	3	men	conj	25	6
+26	3	men	orphan	26	2
 26	4	che	nsubj	26	5
 26	5	giacëa	acl:relcl	26	2
 26	6	al	case	26	7

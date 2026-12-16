@@ -1054,9 +1054,9 @@ line	token	word	deprel	head_line	head_token
 147	1	hai	aux	147	3
 147	2	tu	nsubj	147	3
 147	3	mutato	root	0	0
-147	4	e	cc	147	6
-147	5	rinovate	amod	147	6
-147	6	membre	conj	146	1
+147	4	e	cc	147	5
+147	5	rinovate	conj	147	3
+147	6	membre	obj	147	5
 148	1	E	cc	149	1
 148	2	se	mark	148	5
 148	3	ben	advmod	148	5

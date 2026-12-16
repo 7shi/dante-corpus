@@ -775,7 +775,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 109	avresti	avere	verb		sg.	2	present	conditional	
 109	in	in	preposition						
 109	tanto	tanto	adjective	m.	sg.				
-109	tratto	tratto	noun	m.	sg.				
+109	tratto	trarre	verb	m.	sg.		past	participle	
 109	e	e	conjunction						
 109	messo	mettere	verb	m.	sg.		past	participle	
 110	nel	in+il	preposition+article	m.	sg.				contraction

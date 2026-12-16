@@ -783,11 +783,11 @@ line	token	word	deprel	head_line	head_token
 109	6	piedi	obl	109	3
 110	1	misericordia	obj	110	2
 110	2	chiesi	conj	109	3
-110	3	e	cc	111	8
+110	3	e	cc	110	7
 110	4	ch'	mark	110	7
 110	5	el	nsubj	110	7
 110	6	m'	iobj	110	7
-110	7	aprisse	ccomp	110	2
+110	7	aprisse	conj	110	1
 111	1	ma	cc	111	8
 111	2	tre	nummod	111	3
 111	3	volte	obl	111	8

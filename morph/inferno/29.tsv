@@ -620,7 +620,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	di	di	preposition						
 86	loro	loro	pronoun		pl.				
 87	e	e	conjunction						
-87	che	che	pronoun						interrogative
+87	che	che	relative pronoun						
 87	fai	fare	verb		sg.	2	present	indicative	
 87	d'	di	preposition						elision
 87	esse	esso	pronoun	f.	pl.				

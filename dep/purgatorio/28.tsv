@@ -55,7 +55,7 @@ line	token	word	deprel	head_line	head_token
 8	8	fronte	obl	8	5
 9	1	non	advmod	9	3
 9	2	di	case	9	4
-9	3	più	advmod	8	5
+9	3	più	advmod	9	4
 9	4	colpo	obl	8	5
 9	5	che	mark	9	7
 9	6	soave	amod	9	7

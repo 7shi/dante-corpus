@@ -5,7 +5,7 @@ Phrase bracketing (`dante_corpus/phrase.py`) is read off `dep/`, so where the br
 cross for no reason the word order explains, the dependency tree is the suspect. This census
 counts the splits and sorts out the classes that point at annotation errors from those that are
 the poem's own word order. It is a report, not a gate: fixes go into the owning layer as patterns
-(`dep/CORRECTIONS.md` 15–17), and conventions that reach zero become soft checks in `dep.py`.
+(`dep/CORRECTIONS.md` 15–21), and conventions that reach zero become soft checks in `dep.py`.
 
 Classes:
 
@@ -15,8 +15,10 @@ Classes:
 - `quote-cross`: a split constituent whose pieces lie in different quote contexts (two sibling
   quotes around an inquit count as one context). Mostly a quoted speech governed by a verb of
   saying outside it.
-- `overlapping-gaps`: lines where two distinct gaps are open at once (stacked labels for nested
-  constituents sharing one gap are not counted). Mostly hyperbaton.
+- `overlapping-gaps`: lines where two distinct gaps are open at once. A gap that only passes an
+  outer constituent's displacement down to a constituent inside it is not a second gap: when Q
+  lies inside P and Q's gap is P's gap plus material of P itself (*di quest' anime stanche* fronted
+  out of *farne posare una*), Q's gap is dropped. Mostly hyperbaton.
 
 Usage: uv run dep/bracket_census.py [--examples N]
 """
@@ -77,15 +79,16 @@ def census(examples: int) -> None:
                     stack.extend(kids.get(x, ()))
                 return out
 
-            gaps = set()
+            gaps: dict[tuple[int, int], set[int]] = {}
             for ph in c.phrases():
                 tot["constituents"] += 1
                 if not ph.discontinuous:
                     continue
                 tot["discontinuous"] += 1
                 by_kind[f"{ph.kind}:{ph.deprel}"] += 1
+                toks = {order[t] for t in ph.tokens}
                 for (_, b1), (a2, _) in zip(ph.pieces, ph.pieces[1:]):
-                    gaps.add((order[b1], order[a2]))
+                    gaps.setdefault((order[b1], order[a2]), toks)
                 for (_, b1), (a2, _) in zip(ph.pieces, ph.pieces[1:]):
                     qa, qb = quotes.get(b1, ()), quotes.get(a2, ())
                     if not (len(qa) == len(qb) and qa[:-1] == qb[:-1]):
@@ -94,8 +97,14 @@ def census(examples: int) -> None:
                         ex["quote-cross"].append(f"{ref}:{ph.head[0]} {ph.deprel}: {words}")
                         break
 
+            def inside(g):
+                return set(range(g[0] + 1, g[1]))
+
+            own = [g for g, qt in gaps.items()
+                   if not any(qt < pt and inside(h) <= inside(g) and inside(g) - inside(h) <= pt
+                              for h, pt in gaps.items() if h != g)]
             depth: Counter[int] = Counter()
-            for a, b in gaps:
+            for a, b in own:
                 for i in range(a, b):
                     depth[i] += 1
             deep_lines = sorted({seq[i][0] for i, d in depth.items() if d >= 2})

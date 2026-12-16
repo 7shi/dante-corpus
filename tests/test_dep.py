@@ -401,6 +401,22 @@ def test_validate_unit_flags_a_case_after_its_head():
     assert [v for v in dep.validate_unit(nos, texts, _unit(rows)) if "after its head" in v.detail] == []
 
 
+def test_validate_unit_flags_a_coordinator_cut_off_from_its_conjunct():
+    nos, texts = [1], ["indi donne gridavano e mariti"]
+    rows = [
+        dep.DepRow(1, 1, "indi", "advmod", 1, 3),
+        dep.DepRow(1, 2, "donne", "nsubj", 1, 3),
+        dep.DepRow(1, 3, "gridavano", "root", 0, 0),
+        dep.DepRow(1, 4, "e", "cc", 1, 2),  # Purg. 25:134 before pattern 21
+        dep.DepRow(1, 5, "mariti", "nsubj", 1, 3),
+    ]
+    tags = [v for v in dep.validate_unit(nos, texts, _unit(rows)) if "cut off" in v.detail]
+    assert len(tags) == 1 and "[gridavano]" in tags[0].detail
+    rows[3] = dep.DepRow(1, 4, "e", "cc", 1, 5)
+    rows[4] = dep.DepRow(1, 5, "mariti", "conj", 1, 2)
+    assert [v for v in dep.validate_unit(nos, texts, _unit(rows)) if "cut off" in v.detail] == []
+
+
 # --- subject agreement (Layer 2-aware soft check) ------------------------------------
 
 

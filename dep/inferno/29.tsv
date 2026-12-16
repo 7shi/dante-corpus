@@ -619,9 +619,9 @@ line	token	word	deprel	head_line	head_token
 86	7	un	obl	86	1
 86	8	di	case	86	9
 86	9	loro	nmod	86	7
-87	1	e	cc	88	1
-87	2	che	amod	87	7
-87	3	fai	ccomp	86	1
+87	1	e	cc	87	3
+87	2	che	nsubj	87	3
+87	3	fai	conj	85	8
 87	4	d'	case	87	5
 87	5	esse	obl	87	3
 87	6	talvolta	advmod	87	3

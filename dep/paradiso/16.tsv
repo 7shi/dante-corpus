@@ -375,12 +375,12 @@ line	token	word	deprel	head_line	head_token
 53	3	ch'	obj	53	5
 53	4	io	nsubj	53	5
 53	5	dico	acl:relcl	53	2
-53	6	e	cc	54	3
+53	6	e	cc	54	4
 53	7	al	case	53	8
-53	8	Galluzzo	obl	52	6
-54	1	e	cc	54	4
+53	8	Galluzzo	obl	54	4
+54	1	e	cc	54	3
 54	2	a	case	54	3
-54	3	Trespiano	obl	52	6
+54	3	Trespiano	conj	53	8
 54	4	aver	conj	52	5
 54	5	vostro	det:poss	54	6
 54	6	confine	obj	54	4

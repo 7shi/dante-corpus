@@ -819,12 +819,12 @@ line	token	word	deprel	head_line	head_token
 120	4	dubbiosi	amod	120	5
 120	5	disiri	obj	120	2
 121	1	E	cc	121	2
-121	2	quella	conj	123	5
+121	2	quella	root	0	0
 121	3	a	case	121	4
 121	4	me	obl	121	2
 121	5	Nessun	det	121	7
 121	6	maggior	amod	121	7
-121	7	dolore	obj	121	2
+121	7	dolore	ccomp	121	2
 122	1	che	mark	122	2
 122	2	ricordarsi	acl	121	7
 122	3	del	case	122	4
@@ -834,7 +834,7 @@ line	token	word	deprel	head_line	head_token
 123	2	miseria	obl	122	2
 123	3	e	cc	123	5
 123	4	ciò	obj	123	5
-123	5	sa	root	0	0
+123	5	sa	conj	121	7
 123	6	'l	det	123	8
 123	7	tuo	amod	123	8
 123	8	dottore	nsubj	123	5

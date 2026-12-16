@@ -320,7 +320,8 @@ def validate_unit(
     person or number contradicts its finite head's (also Layer 2-aware — see
     `_subject_agreement_violations`); and a coordinator off its own conjunct (see
     `_coordinator_violations`); and a `case` after its head (Italian has prepositions only,
-    CORRECTIONS.md pattern 18).
+    CORRECTIONS.md pattern 18); and a `cc` or `case` cut off from its head (see
+    `_cut_function_word_violations`).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -416,6 +417,7 @@ def validate_unit(
         for row in all_rows
         if row.deprel == "case" and (0, 0) < (row.head_line, row.head_token) < (row.line, row.token)
     )
+    violations.extend(_cut_function_word_violations(all_rows))
     violations.extend(_subject_agreement_violations(all_rows, morph_rows))
 
     return violations
@@ -469,6 +471,46 @@ def _coordinator_violations(
                           f"cc {row.line}.{row.token} {row.word!r} on earlier conjunct "
                           f"{head.line}.{head.token} {head.word!r}, before "
                           f"{target.line}.{target.token} {target.word!r}")
+            )
+    return violations
+
+
+def _cut_function_word_violations(all_rows: list[DepRow]) -> list[Violation]:
+    """Soft check (kind `tag`): a `cc` or `case` separated from its head by a token outside the
+    head's subtree (CORRECTIONS.md pattern 21).
+
+    The UD shape keeps a coordinator next to its own conjunct and a preposition next to its
+    nominal, so material between them that the head does not govern means the head is wrong
+    (the bracket census's `cut-cc` / `cut-case`, `dep/bracket_census.py`). A leaf `advmod`
+    between them is tolerated (*e nondimeno èli*).
+    """
+    children: dict[tuple[int, int], list[tuple[int, int]]] = {}
+    for row in all_rows:
+        children.setdefault((row.head_line, row.head_token), []).append((row.line, row.token))
+    index_map = {(row.line, row.token): row for row in all_rows}
+    order = sorted(index_map)
+    rank = {pos: i for i, pos in enumerate(order)}
+    violations: list[Violation] = []
+    for row in all_rows:
+        head_pos = (row.head_line, row.head_token)
+        if row.deprel not in ("cc", "case") or head_pos not in rank:
+            continue
+        subtree: set[tuple[int, int]] = set()
+        stack = [head_pos]
+        while stack:
+            cur = stack.pop()
+            if cur not in subtree:
+                subtree.add(cur)
+                stack.extend(children.get(cur, ()))
+        lo, hi = sorted((rank[(row.line, row.token)], rank[head_pos]))
+        cut = [order[i] for i in range(lo + 1, hi) if order[i] not in subtree
+               and not (index_map[order[i]].deprel == "advmod" and not children.get(order[i]))]
+        if cut:
+            words = " ".join(index_map[p].word for p in cut)
+            violations.append(
+                Violation(row.line, "tag",
+                          f"{row.deprel} {row.line}.{row.token} {row.word!r} cut off from its head "
+                          f"{head_pos[0]}.{head_pos[1]} by [{words}]")
             )
     return violations
 

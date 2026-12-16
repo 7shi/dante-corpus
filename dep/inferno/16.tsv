@@ -215,10 +215,10 @@ line	token	word	deprel	head_line	head_token
 30	1	cominciò	root	0	0
 30	2	l'	det	30	3
 30	3	uno	nsubj	30	1
-30	4	e	cc	29	1
+30	4	e	cc	30	7
 30	5	'l	det	30	7
 30	6	tinto	amod	30	7
-30	7	aspetto	obl	31	7
+30	7	aspetto	conj	28	3
 30	8	e	cc	30	9
 30	9	brollo	conj	30	7
 31	1	la	det	31	2

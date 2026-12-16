@@ -739,7 +739,7 @@ line	token	word	deprel	head_line	head_token
 101	6	quindi	advmod	101	8
 101	7	si	obj	101	8
 101	8	tolse	root	0	0
-102	1	e	cc	103	3
+102	1	e	cc	103	8
 102	2	poi	advmod	103	8
 102	3	ch'	mark	102	7
 102	4	al	case	102	5
@@ -748,9 +748,9 @@ line	token	word	deprel	head_line	head_token
 102	7	sentì	advcl	103	8
 102	8	a	case	102	9
 102	9	gioco	obl	102	7
-103	1	là	advmod	103	3
+103	1	là	advmod	103	8
 103	2	'v'	obl	103	3
-103	3	era	conj	101	8
+103	3	era	advcl	103	1
 103	4	'l	det	103	5
 103	5	petto	nsubj	103	3
 103	6	la	det	103	7

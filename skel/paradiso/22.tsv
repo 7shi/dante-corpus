@@ -257,10 +257,12 @@ line	token	word	role	arg_line	arg_token
 93	2	vederai	obj	93	4
 93	5	fatto	attr	93	6
 94	3	vòlto	subj	94	2
+94	3	vòlto	attr	94	4
+95	2	fu	subj	94	2
+95	2	fu	attr	96	1
+95	2	fu	xcomp	96	3
 95	6	fuggir	subj	95	5
 95	9	volse	subj	95	8
-96	1	mirabile	subj	95	6
-96	1	mirabile	xcomp	96	3
 96	3	veder	subj	0	0
 96	3	veder	ccomp	96	7
 96	7	soccorso	subj	0	0
@@ -296,9 +298,10 @@ line	token	word	role	arg_line	arg_token
 108	8	percuoto	subj	107	5
 108	8	percuoto	obj	108	6
 108	8	percuoto	iobj	108	7
+109	6	tratto	subj	109	1
+109	6	tratto	obj	110	4
+109	6	tratto	obl:in	109	5
 109	8	messo	subj	109	1
-109	8	messo	obj	110	4
-109	8	messo	obl:in	109	6
 109	8	messo	obl:in	110	2
 110	8	vidi	subj	110	7
 110	8	vidi	obj	110	10

@@ -407,6 +407,8 @@ line	token	word	role	arg_line	arg_token
 147	3	mutato	subj	147	2
 147	3	mutato	obj	146	1
 147	3	mutato	obl	145	2
+147	5	rinovate	subj	147	2
+147	5	rinovate	obj	147	6
 148	5	ricordi	subj	0	0
 148	7	vedi	subj	0	0
 148	7	vedi	obj	148	8

@@ -427,7 +427,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	vede	vedere	verb		sg.	3	present	indicative	
 62	e	e	conjunction						
 62	nondimeno	nondimeno	adverb						
-63	èli	egli	pronoun	m.	sg.	3			archaic
+63	èli	essere+lì	verb+adverb		sg.	3	present	indicative	contraction
 63	ma	ma	conjunction						
 63	cela	celare	verb		sg.	3	present	indicative	
 63	lui	lui	pronoun	m.	sg.	3			

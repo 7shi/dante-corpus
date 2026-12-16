@@ -85,7 +85,6 @@ line	token	word	role	arg_line	arg_token
 31	7	pieghi	subj	31	2
 31	7	pieghi	obj	31	6
 31	7	pieghi	xcomp	32	2
-31	7	pieghi	obl	30	7
 32	2	dirne	subj	31	6
 32	2	dirne	ccomp	32	5
 32	2	dirne	obl	32	2

@@ -944,8 +944,8 @@ line	token	word	deprel	head_line	head_token
 133	5	indi	advmod	134	1
 133	6	donne	nsubj	134	1
 134	1	gridavano	conj	133	4
-134	2	e	cc	133	6
-134	3	mariti	nsubj	134	1
+134	2	e	cc	134	3
+134	3	mariti	conj	133	6
 134	4	che	nsubj	134	6
 134	5	fuor	cop	134	6
 134	6	casti	acl:relcl	134	3

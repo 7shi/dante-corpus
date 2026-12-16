@@ -1055,7 +1055,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 147	tu	tu	pronoun		sg.	2			
 147	mutato	mutare	verb	m.	sg.		past	participle	
 147	e	e	conjunction						
-147	rinovate	rinovare	adjective	f.	pl.				
+147	rinovate	rinovare	verb	f.	pl.		past	participle	
 147	membre	membra	noun	f.	pl.				archaic
 148	E	e	conjunction						
 148	se	se	conjunction						

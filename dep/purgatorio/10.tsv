@@ -412,9 +412,9 @@ line	token	word	deprel	head_line	head_token
 58	2	parea	root	0	0
 58	3	gente	nsubj	58	2
 58	4	e	cc	60	1
-58	5	tutta	amod	58	3
-58	6	quanta	amod	58	3
-59	1	partita	acl	58	3
+58	5	tutta	nsubj	60	1
+58	6	quanta	amod	58	5
+59	1	partita	acl	58	5
 59	2	in	case	59	4
 59	3	sette	nummod	59	4
 59	4	cori	obl	59	1

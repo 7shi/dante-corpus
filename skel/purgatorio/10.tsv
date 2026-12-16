@@ -148,11 +148,10 @@ line	token	word	role	arg_line	arg_token
 56	5	traendo	obj	56	7
 57	4	teme	subj	57	5
 58	2	parea	subj	58	3
-59	1	partita	subj	58	3
 59	1	partita	obl:in	59	4
-60	1	faceva	subj	58	3
 60	1	faceva	xcomp	60	2
 60	1	faceva	obl:a	59	8
+60	1	faceva	subj	58	5
 60	2	dir	subj	60	4
 60	2	dir	obj	60	5
 61	0			0	0

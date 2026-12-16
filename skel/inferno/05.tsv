@@ -358,9 +358,9 @@ line	token	word	role	arg_line	arg_token
 119	5	concedette	obl:a	119	2
 120	2	conosceste	subj	0	0
 120	2	conosceste	obj	120	5
-121	2	quella	subj	123	8
-121	2	quella	obj	121	7
+121	2	quella	ccomp	121	7
 121	2	quella	obl:a	121	4
+121	7	dolore		0	0
 122	2	ricordarsi	subj	0	0
 122	2	ricordarsi	obl:di	122	4
 122	2	ricordarsi	obl:in	123	2

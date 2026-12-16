@@ -153,12 +153,12 @@ line	token	word	role	arg_line	arg_token
 52	5	esser	subj	53	2
 52	5	esser	xcomp	52	6
 52	6	vicine	subj	53	2
-52	6	vicine	obl:a	53	8
-52	6	vicine	obl:a	54	3
 53	5	dico	subj	53	4
 53	5	dico	obj	53	3
 54	4	aver	subj	53	2
 54	4	aver	obj	54	6
+54	4	aver	obl:a	53	8
+54	4	aver	obl:a	54	3
 55	2	averle	subj	0	0
 55	2	averle	obj	55	2
 55	5	sostener	subj	0	0
