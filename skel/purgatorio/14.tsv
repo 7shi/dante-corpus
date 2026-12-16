@@ -338,7 +338,7 @@ line	token	word	role	arg_line	arg_token
 117	3	figliar	subj	0	0
 117	3	figliar	obj	117	5
 117	8	impiglia	subj	117	1
-117	8	impiglia	obl:di	117	3
+117	8	impiglia	xcomp	117	3
 118	2	faranno	subj	118	4
 119	3	girà	subj	118	8
 119	3	girà	iobj	119	1

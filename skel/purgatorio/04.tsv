@@ -292,7 +292,7 @@ line	token	word	role	arg_line	arg_token
 99	3	sedere	subj	0	0
 99	3	sedere	obl:in	99	5
 99	7	distretta	subj	0	0
-99	7	distretta	obl:di	99	3
+99	7	distretta	xcomp	99	3
 100	9	torse	subj	100	5
 100	9	torse	obl:a	100	2
 101	2	vedemmo	subj	100	5

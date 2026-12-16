@@ -185,7 +185,7 @@ line	token	word	role	arg_line	arg_token
 67	7	dì	iobj	67	6
 67	7	dì	ccomp	69	2
 68	7	tocche	subj	68	5
-68	7	tocche	obj	68	4
+68	7	tocche	obl:di	68	4
 68	7	tocche	iobj	68	6
 69	2	è	subj	68	2
 69	2	è	attr	69	1

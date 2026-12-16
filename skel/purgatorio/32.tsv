@@ -1,7 +1,7 @@
 line	token	word	role	arg_line	arg_token
 1	2	eran	subj	1	4
 1	2	eran	attr	1	6
-1	8	attenti	obl:a	2	2
+1	8	attenti	xcomp	2	2
 2	2	disbramarsi	subj	0	0
 2	2	disbramarsi	obj	2	5
 3	6	eran	subj	3	4
@@ -237,7 +237,7 @@ line	token	word	role	arg_line	arg_token
 93	5	intender	obj	93	4
 93	8	chiuso	subj	93	2
 93	8	chiuso	obj	93	6
-93	8	chiuso	obl:a	93	5
+93	8	chiuso	xcomp	93	5
 94	2	sedeasi	subj	0	0
 94	2	sedeasi	obl:in	94	6
 94	2	sedeasi	obl:come	95	2

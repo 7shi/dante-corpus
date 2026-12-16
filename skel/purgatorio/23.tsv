@@ -160,7 +160,8 @@ line	token	word	role	arg_line	arg_token
 56	2	dà	subj	55	2
 56	2	dà	obj	56	8
 56	2	dà	iobj	56	1
-56	2	dà	obl:di	56	4
+56	2	dà	xcomp	56	4
+56	4	pianger		0	0
 57	1	rispuos'	subj	57	2
 57	1	rispuos'	iobj	57	3
 57	1	rispuos'	ccomp	56	2

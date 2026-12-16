@@ -49,9 +49,10 @@ line	token	word	role	arg_line	arg_token
 17	6	perdona	subj	17	5
 18	4	guardar	subj	17	5
 18	4	guardar	obj	18	7
+19	5	legger		0	0
 19	7	adona	subj	19	3
 19	7	adona	obj	19	6
-19	7	adona	obl:di	19	5
+19	7	adona	xcomp	19	5
 20	2	spermentar	obj	19	2
 20	2	spermentar	obl:con	20	6
 21	2	libera	subj	0	0

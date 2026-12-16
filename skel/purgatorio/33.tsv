@@ -335,6 +335,7 @@ line	token	word	role	arg_line	arg_token
 116	8	dispiega	obj	117	5
 116	8	dispiega	obl:da	117	3
 117	8	lontana	subj	116	5
+117	8	lontana	obj	117	5
 117	8	lontana	obl:da	117	7
 118	4	detto	subj	0	0
 118	4	detto	iobj	118	5

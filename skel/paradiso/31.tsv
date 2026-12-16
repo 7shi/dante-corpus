@@ -235,7 +235,7 @@ line	token	word	role	arg_line	arg_token
 95	2	disse	subj	94	4
 95	2	disse	ccomp	97	1
 96	7	mandommi	subj	96	3
-96	7	mandommi	obj	96	2
+96	7	mandommi	obl:a	96	2
 96	7	mandommi	obj	96	7
 97	1	vola	subj	0	0
 97	1	vola	obl:con	97	4

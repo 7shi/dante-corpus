@@ -227,7 +227,7 @@ line	token	word	role	arg_line	arg_token
 75	8	parlar		0	0
 75	10	prende	subj	0	0
 75	10	prende	xcomp	75	8
-75	10	prende	obl:a	75	9
+75	10	prende	iobj	75	9
 76	0			0	0
 77	1	facea	subj	76	2
 77	1	facea	obj	77	3

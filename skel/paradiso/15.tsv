@@ -160,7 +160,7 @@ line	token	word	role	arg_line	arg_token
 62	4	miran	obl:in	62	7
 63	5	pensi	subj	0	0
 63	8	pandi	subj	63	7
-63	8	pandi	obj	63	2
+63	8	pandi	obl:in	63	2
 64	9	veglio	subj	64	8
 64	9	veglio	obl:in	64	7
 64	9	veglio	obl:con	65	3

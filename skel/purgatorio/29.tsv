@@ -42,9 +42,10 @@ line	token	word	role	arg_line	arg_token
 16	6	trascorse	obl:da	17	3
 16	6	trascorse	obl:per	17	7
 17	0			0	0
+18	4	balenar		0	0
 18	6	mise	subj	0	0
 18	6	mise	obj	18	5
-18	6	mise	obl:di	18	4
+18	6	mise	xcomp	18	4
 18	6	mise	obl:in	18	8
 19	6	vien	subj	19	4
 19	7	resta	subj	19	4

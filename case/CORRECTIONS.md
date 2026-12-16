@@ -31,6 +31,7 @@ This document classifies those corrections by pattern with representative exampl
 | **19. *dinne* (2026-12-16)** | 1 row changed | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 22 | *Inf.* 13:89 *dinne* "tell us", once a preposition + pronoun: the clitic `ablative` → `dative`. |
 | **20. *che t'è giovato* (2026-12-16)** | 1 row changed | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 27 | *Inf.* 13:134 *che t'è giovato di me fare schermo?*: *che* “in what” is the adverbial `obl` of *giovato*, whose subject is the clause *fare schermo*: `nominative` → `accusative`. |
 | **21. *il mi consento* (2026-12-16)** | 1 row added | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 24 | *Inf.* 25:48 *a pena il mi consento*: *il*, now the pronoun *lo*, the `obj` of *consento*: `accusative`. |
+| **22. *sé da sé lontana* (2026-12-16)** | 1 row changed | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 26 | *Purg.* 33:117: the first *sé*, the object of the verb *lontana*: `ablative` → `accusative`. |
 
 ---
 

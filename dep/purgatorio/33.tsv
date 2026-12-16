@@ -800,7 +800,7 @@ line	token	word	deprel	head_line	head_token
 117	2	un	det	117	3
 117	3	principio	obl	116	8
 117	4	e	cc	117	8
-117	5	sé	orphan	117	8
+117	5	sé	obj	117	8
 117	6	da	case	117	7
 117	7	sé	obl	117	8
 117	8	lontana	conj	116	8

@@ -803,7 +803,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 117	sé	sé	pronoun		sg.				reflexive
 117	da	da	preposition						
 117	sé	sé	pronoun		sg.				reflexive
-117	lontana	lontano	adjective	f.	sg.				
+117	lontana	lontanare	verb		sg.	3	present	indicative	
 118	Per	per	preposition						
 118	cotal	cotale	adjective	m.	sg.				archaic
 118	priego	priego	noun	m.	sg.				

@@ -366,11 +366,12 @@ line	token	word	role	arg_line	arg_token
 133	5	ritorna	obl:a	133	4
 134	1	è	subj	133	1
 134	1	è	attr	134	3
+135	3	morir		0	0
 135	5	parve	subj	135	6
 135	5	parve	obl:in	134	9
 135	5	parve	obl	135	4
 135	6	venir	subj	134	7
-135	6	venir	obl:a	135	3
+135	6	venir	xcomp	135	3
 136	2	è	subj	136	1
 136	2	è	attr	136	4
 137	2	leggendo	subj	137	1

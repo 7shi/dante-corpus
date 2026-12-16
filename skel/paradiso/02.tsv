@@ -1,7 +1,8 @@
 line	token	word	role	arg_line	arg_token
 1	4	siete	subj	1	3
 1	4	siete	obl:in	1	7
-2	1	desiderosi	obl:di	2	3
+2	1	desiderosi	xcomp	2	3
+2	3	ascoltar		0	0
 2	4	seguiti	obl:a	3	4
 3	7	varca	subj	3	5
 4	1	tornate	subj	1	2

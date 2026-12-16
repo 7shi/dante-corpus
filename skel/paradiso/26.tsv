@@ -60,9 +60,10 @@ line	token	word	role	arg_line	arg_token
 20	1	tolta	obj	19	5
 20	1	tolta	iobj	20	2
 20	1	tolta	obl:di	20	6
+21	2	ragionare		0	0
 21	5	mise	subj	19	3
 21	5	mise	obj	21	4
-21	5	mise	obl:di	21	2
+21	5	mise	xcomp	21	2
 21	5	mise	obl:in	21	7
 22	2	disse	subj	19	3
 22	2	disse	ccomp	23	2

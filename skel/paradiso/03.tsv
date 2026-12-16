@@ -98,7 +98,8 @@ line	token	word	role	arg_line	arg_token
 33	6	torcer	obj	33	8
 34	7	parea	subj	34	6
 34	7	parea	xcomp	34	9
-34	9	vaga	obl:di	35	2
+34	9	vaga	xcomp	35	2
+35	2	ragionar		0	0
 35	3	drizza'	subj	34	2
 35	3	drizza'	obj	35	4
 35	3	drizza'	obl:a	34	5
