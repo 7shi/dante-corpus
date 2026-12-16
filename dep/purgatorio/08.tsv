@@ -312,7 +312,7 @@ line	token	word	deprel	head_line	head_token
 45	1	grazïoso	conj	43	5
 45	2	fia	cop	45	1
 45	3	lor	iobj	45	1
-45	4	vedervi	nsubj	45	1
+45	4	vedervi	csubj	45	1
 45	5	assai	advmod	45	1
 46	1	Solo	amod	46	3
 46	2	tre	nummod	46	3

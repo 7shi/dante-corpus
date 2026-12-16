@@ -568,7 +568,7 @@ line	token	word	deprel	head_line	head_token
 82	6	oltre	case	82	8
 82	7	la	det	82	8
 82	8	rivera	conj	82	4
-83	1	vincer	nsubj	83	2
+83	1	vincer	csubj	83	2
 83	2	pariemi	root	0	0
 83	3	più	advmod	83	2
 83	4	sé	obj	83	1

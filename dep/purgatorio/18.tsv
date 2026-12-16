@@ -932,7 +932,7 @@ line	token	word	deprel	head_line	head_token
 129	2	questo	obj	129	3
 129	3	intesi	conj	127	3
 129	4	e	cc	129	7
-129	5	ritener	nsubj	129	7
+129	5	ritener	csubj	129	7
 129	6	mi	iobj	129	7
 129	7	piacque	conj	127	3
 130	1	E	cc	131	1

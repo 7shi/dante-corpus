@@ -21,7 +21,7 @@ line	token	word	deprel	head_line	head_token
 4	1	Ahi	discourse	4	7
 4	2	quanto	advmod	4	9
 4	3	a	mark	4	4
-4	4	dir	nsubj	4	7
+4	4	dir	csubj	4	7
 4	5	qual	attr	4	6
 4	6	era	ccomp	4	4
 4	7	è	root	0	0

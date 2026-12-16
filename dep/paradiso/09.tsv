@@ -173,7 +173,7 @@ line	token	word	deprel	head_line	head_token
 24	4	cui	obl	24	8
 24	5	di	mark	24	7
 24	6	ben	obj	24	7
-24	7	far	nsubj	24	8
+24	7	far	csubj	24	8
 24	8	giova	advcl	24	1
 25	1	In	case	25	3
 25	2	quella	det	25	3
@@ -403,7 +403,7 @@ line	token	word	deprel	head_line	head_token
 57	2	stanco	conj	55	3
 57	3	chi	nsubj	57	5
 57	4	'l	obj	57	5
-57	5	pesasse	nsubj	57	2
+57	5	pesasse	csubj	57	2
 57	6	a	case	57	7
 57	7	oncia	obl	57	5
 57	8	a	case	57	9
@@ -790,7 +790,7 @@ line	token	word	deprel	head_line	head_token
 110	6	in	case	110	8
 110	7	questa	det	110	8
 110	8	spera	obl	110	5
-111	1	proceder	nsubj	111	5
+111	1	proceder	csubj	111	5
 111	2	ancor	advmod	111	1
 111	3	oltre	advmod	111	1
 111	4	mi	iobj	111	5

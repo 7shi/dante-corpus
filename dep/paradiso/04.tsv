@@ -154,7 +154,7 @@ line	token	word	deprel	head_line	head_token
 22	4	ti	iobj	22	5
 22	5	dà	root	0	0
 22	6	cagione	obj	22	5
-23	1	parer	nsubj	22	5
+23	1	parer	csubj	22	5
 23	2	tornarsi	xcomp	23	1
 23	3	l'	det	23	4
 23	4	anime	nsubj	23	2
@@ -273,7 +273,7 @@ line	token	word	deprel	head_line	head_token
 39	6	men	advmod	39	7
 39	7	salita	acl:relcl	39	3
 40	1	Così	advmod	40	3
-40	2	parlar	nsubj	40	3
+40	2	parlar	csubj	40	3
 40	3	conviensi	root	0	0
 40	4	al	case	40	6
 40	5	vostro	det:poss	40	6
@@ -453,7 +453,7 @@ line	token	word	deprel	head_line	head_token
 66	5	da	case	66	6
 66	6	me	obl	66	4
 66	7	altrove	advmod	66	4
-67	1	Parere	nsubj	68	8
+67	1	Parere	csubj	68	8
 67	2	ingiusta	xcomp	67	1
 67	3	la	det	67	5
 67	4	nostra	det	67	5
@@ -694,7 +694,7 @@ line	token	word	deprel	head_line	head_token
 102	3	di	case	102	4
 102	4	quel	obl	102	2
 102	5	che	obj	102	6
-102	6	far	nsubj	102	9
+102	6	far	csubj	102	9
 102	7	non	advmod	102	9
 102	8	si	expl	102	9
 102	9	convenne	acl:relcl	102	4

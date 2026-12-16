@@ -943,7 +943,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 136	dolce	dolce	adjective	m.	sg.				
 136	così	così	adverb						
 136	fatto	fare	verb	m.	sg.		past	participle	
-136	scemo	scemo	adjective	m.	sg.				
+136	scemo	scemo	noun	m.	sg.				
 137	perché	perché	conjunction						
 137	il	il	article	m.	sg.				
 137	ben	bene	noun	m.	sg.				apocope

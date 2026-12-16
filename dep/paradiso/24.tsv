@@ -310,7 +310,7 @@ line	token	word	deprel	head_line	head_token
 44	6	glorïarla	advcl	43	6
 45	1	di	case	45	2
 45	2	lei	obl	45	3
-45	3	parlare	nsubj	45	5
+45	3	parlare	csubj	45	5
 45	4	è	cop	45	5
 45	5	ben	conj	41	4
 45	6	ch'	mark	45	9
@@ -528,7 +528,7 @@ line	token	word	deprel	head_line	head_token
 76	4	credenza	obl	76	6
 76	5	ci	iobj	76	6
 76	6	convene	root	0	0
-77	1	silogizzar	nsubj	76	6
+77	1	silogizzar	csubj	76	6
 77	2	sanz'	case	77	3
 77	3	avere	advcl	77	1
 77	4	altra	amod	77	5

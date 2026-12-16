@@ -177,6 +177,7 @@ line	token	word	role	arg_line	arg_token
 64	6	è	subj	64	8
 65	8	siede	subj	65	7
 65	8	siede	obl	65	6
+66	2	trade	subj	0	0
 66	6	consunto	subj	66	2
 66	6	consunto	obl:in	64	3
 66	6	consunto	obl:in	66	4

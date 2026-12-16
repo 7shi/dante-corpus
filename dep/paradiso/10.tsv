@@ -1090,6 +1090,6 @@ line	token	word	deprel	head_line	head_token
 148	2	non	advmod	148	7
 148	3	colà	obl	147	7
 148	4	dove	case	148	7
-148	5	gioir	nsubj	148	7
+148	5	gioir	csubj	148	7
 148	6	s'	expl	148	7
 148	7	insempra	advcl	147	7

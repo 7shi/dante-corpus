@@ -406,7 +406,7 @@ line	token	word	deprel	head_line	head_token
 60	3	sanza	case	60	4
 60	4	qual	obl	60	8
 60	5	ben	advmod	60	6
-60	6	far	nsubj	60	8
+60	6	far	csubj	60	8
 60	7	non	advmod	60	8
 60	8	basta	acl:relcl	60	2
 61	1	Se	mark	61	3
@@ -820,7 +820,7 @@ line	token	word	deprel	head_line	head_token
 122	1	le	det	122	3
 122	2	destre	amod	122	3
 122	3	spalle	obj	122	4
-122	4	volger	nsubj	122	6
+122	4	volger	csubj	122	6
 122	5	ne	obl	122	6
 122	6	convegna	ccomp	121	6
 123	1	girando	advcl	122	6

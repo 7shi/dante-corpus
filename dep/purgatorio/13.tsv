@@ -524,7 +524,7 @@ line	token	word	deprel	head_line	head_token
 73	2	me	obl	73	3
 73	3	pareva	advcl	75	5
 73	4	andando	advcl	73	3
-73	5	fare	nsubj	73	3
+73	5	fare	csubj	73	3
 73	6	oltraggio	obj	73	5
 74	1	veggendo	advcl	73	3
 74	2	altrui	obj	74	1
@@ -692,7 +692,7 @@ line	token	word	deprel	head_line	head_token
 97	3	parve	root	0	0
 97	4	per	case	97	5
 97	5	risposta	obl	97	3
-97	6	udire	nsubj	97	3
+97	6	udire	csubj	97	3
 98	1	più	advmod	98	2
 98	2	innanzi	advmod	97	6
 98	3	alquanto	advmod	98	2
@@ -1069,7 +1069,7 @@ line	token	word	deprel	head_line	head_token
 146	6	che	mark	146	9
 146	7	Dio	nsubj	146	9
 146	8	t'	obj	146	9
-146	9	ami	nsubj	146	5
+146	9	ami	csubj	146	5
 147	1	però	advmod	147	7
 147	2	col	case	147	3
 147	3	priego	obl	147	7

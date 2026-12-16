@@ -631,7 +631,7 @@ line	token	word	deprel	head_line	head_token
 87	4	ti	iobj	87	5
 87	5	piaccia	conj	85	7
 88	1	di	case	88	2
-88	2	dirne	nsubj	87	5
+88	2	dirne	csubj	87	5
 88	3	come	mark	88	7
 88	4	l'	det	88	5
 88	5	anima	nsubj	88	7

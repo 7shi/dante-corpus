@@ -682,7 +682,7 @@ line	token	word	deprel	head_line	head_token
 100	5	si	expl	100	6
 100	6	diventa	root	0	0
 101	1	che	mark	102	2
-101	2	volgersi	nsubj	102	2
+101	2	volgersi	csubj	102	2
 101	3	da	case	101	4
 101	4	lei	obl	101	2
 101	5	per	case	101	7

@@ -701,7 +701,7 @@ line	token	word	deprel	head_line	head_token
 97	6	d'	case	97	8
 97	7	este	det	97	8
 97	8	parole	nmod	97	5
-98	1	Sperent	nsubj	98	9
+98	1	Sperent	csubj	98	9
 98	2	in	case	98	3
 98	3	te	obl	98	1
 98	4	di	case	98	5

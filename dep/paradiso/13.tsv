@@ -312,7 +312,7 @@ line	token	word	deprel	head_line	head_token
 43	4	natura	obl	43	6
 43	5	umana	amod	43	4
 43	6	lece	advcl	44	6
-44	1	aver	nsubj	43	6
+44	1	aver	csubj	43	6
 44	2	di	case	44	3
 44	3	lume	obj	44	1
 44	4	tutto	nsubj:pass	44	6

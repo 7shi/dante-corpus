@@ -587,7 +587,7 @@ line	token	word	deprel	head_line	head_token
 81	4	è	conj	79	3
 81	5	uo'	attr	81	4
 81	6	ch'	mark	81	7
-81	7	aprirmi	nsubj	81	4
+81	7	aprirmi	csubj	81	4
 81	8	il	det	81	10
 81	9	tuo	det:poss	81	10
 81	10	talento	obj	81	7

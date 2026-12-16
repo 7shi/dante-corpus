@@ -609,7 +609,7 @@ line	token	word	deprel	head_line	head_token
 83	6	uom	obl	83	4
 83	7	lasso	amod	83	6
 84	1	conviensi	advcl	82	1
-84	2	dipartir	nsubj	84	1
+84	2	dipartir	csubj	84	1
 84	3	da	case	84	5
 84	4	tanto	amod	84	5
 84	5	male	obl	84	2

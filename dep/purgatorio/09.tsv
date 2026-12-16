@@ -1019,7 +1019,7 @@ line	token	word	deprel	head_line	head_token
 140	4	laudamus	obj	141	1
 140	5	mi	obl	140	6
 140	6	parea	conj	139	3
-141	1	udire	nsubj	140	6
+141	1	udire	csubj	140	6
 141	2	in	case	141	3
 141	3	voce	obl	141	1
 141	4	mista	amod	141	3

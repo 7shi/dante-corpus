@@ -25,6 +25,7 @@ This document classifies those corrections by pattern with representative exampl
 | **13. Bracket census sync, second round** | 1 removed, 1 narrowed (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 18 | *Par.* 19:63 `[èli]` removed (a verb); *Par.* 22:109 `[tanto tratto]` → `[tanto]` (*tratto* a participle) |
 | **14. *se'* a verb** | 2 removed (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 19 | *Inf.* 32:66 `[tosco se']` and `[se']` removed: *se tosco se'* is "if you are Tuscan", *se'* = *sei*. |
 | **15. *atar* a verb** | 1 narrowed (2026-12-16) | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 24 | *Purg.* 11:34 `[loro atar]` → `[loro]`: *atar* is the infinitive *aitare*, *loro* its dative object. |
+| **16. Clausal subjects** | 2 added, 6 removed, 1 widened (2026-12-16) | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 25 | *Inf.* 26:30 `[vendemmia e ara]`, `[vendemmia]`, `[ara]` removed (verbs), `[e']` added; *Purg.* 24:54 `[e']` added; *Par.* 3:79 `[esto beato]` + `[esse]` → `[esto beato esse]`; *Par.* 20:136 `[ènne dolce così fatto scemo]`, `[ènne dolce]` → `[così fatto scemo]`; *Purg.* 11:124 `[Ito]` removed (a participle). |
 
 ---
 

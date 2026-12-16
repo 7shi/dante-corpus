@@ -59,7 +59,8 @@ line	token	word	case
 52	8	un	nominative
 52	9	che	nominative
 53	2	mi	dative
-54	1	ch'	nominative
+54	1	ch'	accusative
+54	2	e'	nominative
 55	3	issa	accusative
 55	5	io	nominative
 55	7	elli	nominative

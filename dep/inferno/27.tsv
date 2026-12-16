@@ -166,7 +166,7 @@ line	token	word	deprel	head_line	head_token
 23	1	non	advmod	23	3
 23	2	t'	iobj	23	3
 23	3	incresca	ccomp	19	2
-23	4	restare	nsubj	23	3
+23	4	restare	csubj	23	3
 23	5	a	mark	23	6
 23	6	parlar	xcomp	23	4
 23	7	meco	obl	23	6
@@ -858,7 +858,7 @@ line	token	word	deprel	head_line	head_token
 118	8	si	expl	118	9
 118	9	pente	acl:relcl	118	6
 119	1	né	cc	119	6
-119	2	pentere	nsubj	119	6
+119	2	pentere	csubj	119	6
 119	3	e	cc	119	4
 119	4	volere	conj	119	2
 119	5	insieme	advmod	119	6

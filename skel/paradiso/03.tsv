@@ -233,8 +233,6 @@ line	token	word	role	arg_line	arg_token
 78	7	rimiri	obj	78	5
 79	2	è	subj	80	1
 79	2	è	attr	79	3
-79	2	è	obl:a	79	6
-80	1	tenersi	subj	79	7
 80	1	tenersi	obl:a	80	6
 81	4	fansi	subj	81	6
 81	4	fansi	obj	81	3

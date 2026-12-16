@@ -637,7 +637,7 @@ line	token	word	deprel	head_line	head_token
 94	1	Di	case	94	2
 94	2	quel	obl	95	2
 94	3	che	obj	94	4
-94	4	udire	nsubj	94	9
+94	4	udire	csubj	94	9
 94	5	e	cc	94	7
 94	6	che	obj	94	7
 94	7	parlar	conj	94	4

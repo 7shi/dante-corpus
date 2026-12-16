@@ -138,7 +138,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 19	d'	di	preposition						elision
 19	intelletto	intelletto	noun	m.	sg.				
 20	ch'	che	conjunction						elision
-20	e'	essere	verb		sg.	3	present	indicative	elision
+20	e'	egli	pronoun	m.	sg.	3			elision
 20	fu	essere	verb		sg.	3	remote past	indicative	
 20	de	di	preposition						archaic
 20	l'	la	article	f.	sg.				elision

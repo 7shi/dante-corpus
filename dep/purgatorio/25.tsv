@@ -312,7 +312,7 @@ line	token	word	deprel	head_line	head_token
 43	5	è	cop	43	7
 43	6	più	advmod	43	7
 43	7	bello	advcl	43	3
-44	1	tacer	nsubj	43	7
+44	1	tacer	csubj	43	7
 44	2	che	mark	44	3
 44	3	dire	conj	44	1
 44	4	e	cc	44	7
@@ -815,7 +815,7 @@ line	token	word	deprel	head_line	head_token
 114	7	lei	obl	114	8
 114	8	sequestra	conj	114	3
 115	1	ond'	mark	115	4
-115	2	ir	nsubj	115	4
+115	2	ir	csubj	115	4
 115	3	ne	advmod	115	2
 115	4	convenia	advcl	112	7
 115	5	dal	case	115	6

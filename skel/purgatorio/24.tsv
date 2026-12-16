@@ -173,7 +173,8 @@ line	token	word	role	arg_line	arg_token
 53	3	spira	subj	53	1
 53	3	spira	iobj	53	2
 53	4	noto	subj	52	9
-54	3	ditta	subj	54	1
+54	3	ditta	subj	54	2
+54	3	ditta	obj	54	1
 54	6	significando	subj	52	9
 54	6	significando	obl:a	53	8
 55	4	vegg'	subj	55	5

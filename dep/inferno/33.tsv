@@ -123,7 +123,7 @@ line	token	word	deprel	head_line	head_token
 18	1	e	cc	18	3
 18	2	poscia	advmod	18	3
 18	3	morto	conj	17	6
-18	4	dir	nsubj	18	6
+18	4	dir	csubj	18	6
 18	5	non	advmod	18	6
 18	6	è	root	0	0
 18	7	mestieri	attr	18	6
@@ -255,7 +255,7 @@ line	token	word	deprel	head_line	head_token
 36	1	mi	iobj	36	2
 36	2	parea	conj	34	5
 36	3	lor	obj	36	4
-36	4	veder	nsubj	36	2
+36	4	veder	csubj	36	2
 36	5	fender	xcomp	36	4
 36	6	li	det	36	7
 36	7	fianchi	obj	36	5
@@ -860,7 +860,7 @@ line	token	word	deprel	head_line	head_token
 117	3	de	case	117	5
 117	4	la	det	117	5
 117	5	ghiaccia	nmod	117	2
-117	6	ir	nsubj	117	8
+117	6	ir	csubj	117	8
 117	7	mi	expl	117	8
 117	8	convegna	conj	116	1
 118	1	Rispuose	root	0	0

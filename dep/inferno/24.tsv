@@ -415,7 +415,7 @@ line	token	word	deprel	head_line	head_token
 56	3	da	case	56	4
 56	4	costoro	obl	56	6
 56	5	esser	aux	56	6
-56	6	partito	nsubj	56	2
+56	6	partito	csubj	56	2
 57	1	Se	mark	57	4
 57	2	tu	nsubj	57	4
 57	3	mi	obj	57	4

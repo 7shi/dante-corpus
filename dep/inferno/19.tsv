@@ -504,7 +504,7 @@ line	token	word	deprel	head_line	head_token
 66	7	richiedi	ccomp	66	2
 67	1	Se	mark	67	8
 67	2	di	case	67	3
-67	3	saper	nsubj	67	8
+67	3	saper	csubj	67	8
 67	4	ch'	mark	67	6
 67	5	i'	nsubj	67	6
 67	6	sia	obj	67	3

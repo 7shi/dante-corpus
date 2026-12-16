@@ -918,11 +918,11 @@ line	token	word	deprel	head_line	head_token
 123	6	le	det	123	8
 123	7	sue	det:poss	123	8
 123	8	mani	obl	123	2
-124	1	Ito	nsubj	124	2
-124	2	è	root	0	0
-124	3	così	advmod	124	2
+124	1	Ito	root	0	0
+124	2	è	aux	124	1
+124	3	così	advmod	124	1
 124	4	e	cc	124	5
-124	5	va	conj	124	2
+124	5	va	conj	124	1
 124	6	sanza	case	124	7
 124	7	riposo	obl	124	5
 125	1	poi	advmod	125	3
@@ -930,7 +930,7 @@ line	token	word	deprel	head_line	head_token
 125	3	morì	advcl	124	5
 125	4	cotal	amod	125	5
 125	5	moneta	obj	125	6
-125	6	rende	conj	124	2
+125	6	rende	conj	124	1
 126	1	a	case	126	2
 126	2	sodisfar	xcomp	125	6
 126	3	chi	obj	126	2

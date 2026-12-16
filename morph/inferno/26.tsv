@@ -228,10 +228,10 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 30	forse	forse	adverb						
 30	colà	colà	adverb						
 30	dov'	dove	adverb						elision
-30	e'	essere	verb		sg.	3	present	indicative	
-30	vendemmia	vendemmia	noun	f.	sg.				
+30	e'	egli	pronoun	m.	sg.	3			elision
+30	vendemmia	vendemmiare	verb		sg.	3	present	indicative	
 30	e	e	conjunction						
-30	ara	ara	noun	f.	sg.				
+30	ara	arare	verb		sg.	3	present	indicative	
 31	di	di	preposition						
 31	tante	tanto	adjective	f.	pl.				
 31	fiamme	fiamma	noun	f.	pl.				

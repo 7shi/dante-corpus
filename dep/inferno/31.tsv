@@ -367,7 +367,7 @@ line	token	word	deprel	head_line	head_token
 53	2	si	expl	53	3
 53	3	pente	advcl	54	8
 53	4	chi	nsubj	53	5
-53	5	guarda	nsubj	54	8
+53	5	guarda	csubj	54	8
 53	6	sottilmente	advmod	53	5
 54	1	più	advmod	54	2
 54	2	giusta	xcomp	54	8
@@ -702,7 +702,7 @@ line	token	word	deprel	head_line	head_token
 97	3	a	case	97	4
 97	4	lui	obl	97	2
 97	5	S'	mark	97	7
-97	6	esser	nsubj	97	7
+97	6	esser	csubj	97	7
 97	7	puote	advcl	97	9
 97	8	io	nsubj	97	9
 97	9	vorrei	ccomp	97	2

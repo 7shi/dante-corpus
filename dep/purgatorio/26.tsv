@@ -940,7 +940,7 @@ line	token	word	deprel	head_line	head_token
 131	7	mondo	obl	131	2
 132	1	dove	case	132	5
 132	2	poter	aux	132	3
-132	3	peccar	nsubj	132	5
+132	3	peccar	csubj	132	5
 132	4	non	advmod	132	5
 132	5	è	acl:relcl	131	7
 132	6	più	advmod	132	7

@@ -459,7 +459,7 @@ line	token	word	deprel	head_line	head_token
 65	7	Dite	nsubj	65	8
 65	8	siede	acl:relcl	64	8
 66	1	qualunque	det	66	2
-66	2	trade	nsubj:pass	66	6
+66	2	trade	csubj:pass	66	6
 66	3	in	case	66	4
 66	4	etterno	obl	66	6
 66	5	è	aux:pass	66	6

@@ -685,7 +685,7 @@ line	token	word	deprel	head_line	head_token
 98	5	la	det	98	7
 98	6	prima	amod	98	7
 98	7	valle	obl	99	1
-99	1	sapere	nsubj	98	3
+99	1	sapere	csubj	98	3
 99	2	e	cc	99	4
 99	3	di	case	99	4
 99	4	color	conj	98	7

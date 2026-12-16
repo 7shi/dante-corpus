@@ -51,7 +51,7 @@ line	token	word	deprel	head_line	head_token
 7	6	pigliare	acl	7	4
 7	7	a	case	7	8
 7	8	gabbo	obl	7	6
-8	1	discriver	nsubj	7	3
+8	1	discriver	csubj	7	3
 8	2	fondo	obj	8	1
 8	3	a	case	8	6
 8	4	tutto	det	8	6
@@ -98,7 +98,7 @@ line	token	word	deprel	head_line	head_token
 14	3	nel	case	14	4
 14	4	loco	obl	14	2
 14	5	onde	obl	14	8
-14	6	parlare	nsubj	14	8
+14	6	parlare	csubj	14	8
 14	7	è	cop	14	8
 14	8	duro	acl:relcl	14	4
 15	1	mei	obl	15	3
@@ -658,7 +658,7 @@ line	token	word	deprel	head_line	head_token
 91	3	io	nsubj	91	1
 91	4	e	cc	91	8
 91	5	caro	xcomp	91	6
-91	6	esser	nsubj	91	8
+91	6	esser	csubj	91	8
 91	7	ti	iobj	91	8
 91	8	puote	conj	91	1
 92	1	fu	root	0	0
@@ -782,7 +782,7 @@ line	token	word	deprel	head_line	head_token
 107	1	non	advmod	107	3
 107	2	ti	iobj	107	3
 107	3	basta	root	0	0
-107	4	sonar	nsubj	107	3
+107	4	sonar	csubj	107	3
 107	5	con	case	107	7
 107	6	le	det	107	7
 107	7	mascelle	obl	107	4

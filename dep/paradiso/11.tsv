@@ -355,7 +355,7 @@ line	token	word	deprel	head_line	head_token
 52	3	d'	case	52	5
 52	4	esso	det	52	5
 52	5	loco	nmod	52	7
-52	6	fa	nsubj	53	2
+52	6	fa	csubj	53	2
 52	7	parole	obj	52	6
 53	1	non	advmod	53	2
 53	2	dica	root	0	0
@@ -458,7 +458,7 @@ line	token	word	deprel	head_line	head_token
 66	7	invito	obl	66	5
 67	1	né	cc	67	2
 67	2	valse	conj	66	5
-67	3	udir	nsubj	67	2
+67	3	udir	csubj	67	2
 67	4	che	mark	67	6
 67	5	la	obj	67	6
 67	6	trovò	ccomp	67	3
@@ -481,7 +481,7 @@ line	token	word	deprel	head_line	head_token
 69	8	paura	obj	69	7
 70	1	né	cc	70	2
 70	2	valse	conj	66	5
-70	3	esser	nsubj	70	2
+70	3	esser	csubj	70	2
 70	4	costante	xcomp	70	3
 70	5	né	cc	70	6
 70	6	feroce	conj	70	4

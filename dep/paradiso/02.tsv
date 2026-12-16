@@ -249,7 +249,7 @@ line	token	word	deprel	head_line	head_token
 38	4	altra	amod	38	3
 38	5	patio	ccomp	37	9
 39	1	ch'	mark	39	3
-39	2	esser	nsubj	39	3
+39	2	esser	csubj	39	3
 39	3	convien	ccomp	37	9
 39	4	se	mark	39	8
 39	5	corpo	nsubj	39	8

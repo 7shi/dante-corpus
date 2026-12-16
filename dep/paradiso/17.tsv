@@ -327,7 +327,7 @@ line	token	word	deprel	head_line	head_token
 48	1	tal	advmod	48	6
 48	2	di	case	48	3
 48	3	Fiorenza	obl	48	4
-48	4	partir	nsubj	48	6
+48	4	partir	csubj	48	6
 48	5	ti	iobj	48	6
 48	6	convene	root	0	0
 49	1	Questo	nsubj:pass	49	3
@@ -478,7 +478,7 @@ line	token	word	deprel	head_line	head_token
 68	8	fia	cop	68	9
 68	9	bello	advcl	68	1
 69	1	averti	aux	69	2
-69	2	fatta	nsubj	68	9
+69	2	fatta	csubj	68	9
 69	3	parte	obj	69	2
 69	4	per	case	69	5
 69	5	te	obl	69	2

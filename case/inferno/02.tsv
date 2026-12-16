@@ -24,6 +24,7 @@ line	token	word	case
 18	5	lui	genitive
 18	8	chi	nominative
 18	11	quale	nominative
+20	2	e'	nominative
 22	2	quale	nominative
 22	5	quale	nominative
 25	4	onde	ablative

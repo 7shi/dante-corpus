@@ -575,7 +575,7 @@ line	token	word	deprel	head_line	head_token
 80	1	rispuoser	root	0	0
 80	2	tutti	nsubj	80	1
 80	3	il	det	80	4
-80	4	satisfare	nsubj	79	8
+80	4	satisfare	csubj	79	8
 80	5	altrui	obj	80	4
 81	1	felice	obj	80	1
 81	2	te	nsubj	81	1
@@ -602,7 +602,7 @@ line	token	word	deprel	head_line	head_token
 84	1	quando	mark	84	3
 84	2	ti	iobj	84	3
 84	3	gioverà	advcl	85	1
-84	4	dicere	nsubj	84	3
+84	4	dicere	csubj	84	3
 84	5	I'	nsubj	84	6
 84	6	fui	ccomp	84	4
 85	1	fa	root	0	0
@@ -644,7 +644,7 @@ line	token	word	deprel	head_line	head_token
 90	4	maestro	obl	90	5
 90	5	parve	advcl	88	6
 90	6	di	mark	90	7
-90	7	partirsi	nsubj	90	5
+90	7	partirsi	csubj	90	5
 91	1	Io	nsubj	91	3
 91	2	lo	obj	91	3
 91	3	seguiva	root	0	0

@@ -145,7 +145,7 @@ line	token	word	deprel	head_line	head_token
 19	5	io	nsubj	19	4
 19	6	questa	det	19	7
 19	7	persona	obj	19	4
-20	1	dirvi	nsubj	20	6
+20	1	dirvi	csubj	20	6
 20	2	ch'	mark	20	4
 20	3	i'	nsubj	20	4
 20	4	sia	ccomp	20	1
@@ -910,7 +910,7 @@ line	token	word	deprel	head_line	head_token
 124	9	diletta	advcl	124	2
 125	1	troppo	advmod	124	9
 125	2	di	case	125	3
-125	3	pianger	nsubj	124	9
+125	3	pianger	csubj	124	9
 125	4	più	advmod	125	3
 125	5	che	mark	125	7
 125	6	di	case	125	7

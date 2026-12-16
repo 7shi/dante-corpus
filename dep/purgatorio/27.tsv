@@ -384,7 +384,7 @@ line	token	word	deprel	head_line	head_token
 54	3	occhi	obj	54	6
 54	4	suoi	det	54	3
 54	5	già	advmod	54	6
-54	6	veder	nsubj	54	7
+54	6	veder	csubj	54	7
 54	7	parmi	ccomp	54	1
 55	1	Guidavaci	root	0	0
 55	2	una	det	55	3
@@ -699,7 +699,7 @@ line	token	word	deprel	head_line	head_token
 97	6	mi	iobj	97	7
 97	7	parea	root	0	0
 98	1	donna	obj	98	2
-98	2	vedere	nsubj	97	7
+98	2	vedere	csubj	97	7
 98	3	andar	xcomp	98	2
 98	4	per	case	98	6
 98	5	una	det	98	6
@@ -777,7 +777,7 @@ line	token	word	deprel	head_line	head_token
 108	4	e	cc	108	8
 108	5	me	obj	108	8
 108	6	l'	det	108	7
-108	7	ovrare	nsubj	108	8
+108	7	ovrare	csubj	108	8
 108	8	appaga	conj	108	1
 109	1	E	cc	112	3
 109	2	già	advmod	112	3

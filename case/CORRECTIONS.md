@@ -27,6 +27,7 @@ This document classifies those corrections by pattern with representative exampl
 | **15. *èli* a verb (2026-12-16)** | 1 row removed | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 18 | *Par.* 19:63 *èli* `nominative` dropped: *è lì*, no longer a pronoun |
 | **16. Subjects on reflexive clitics (2026-12-16)** | 2 rows removed, 1 changed | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 19 | *Inf.* 32:66 `se` `nominative` and `se'` `reflexive` dropped (a conjunction and *sei*); *Purg.* 1:90 *me n'usci'* `me` `nominative` → `reflexive`. |
 | **17. *loro atar* (2026-12-16)** | 1 row changed | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 24 | *Purg.* 11:34 *Ben si de' loro atar lavar le note*: `loro` `genitive` → `dative`, the object of *atar* ("help them"), not the possessor of *note*. |
+| **18. *e'* as *egli* (2026-12-16)** | 4 rows added, 1 changed | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 25 | The pronoun *e'*, once tagged `essere`, gains its `nominative` row in *Inf.* 2:20, 26:30, *Purg.* 14:4 and 24:54; *Purg.* 24:54 *ch'* `nominative` → `accusative`, the object of *ditta*. |
 
 ---
 

@@ -128,7 +128,7 @@ line	token	word	deprel	head_line	head_token
 18	6	fianco	obj	18	4
 19	1	Né	advmod	21	1
 19	2	l'	det	19	3
-19	3	interporsi	nsubj	21	1
+19	3	interporsi	csubj	21	1
 19	4	tra	case	19	6
 19	5	'l	det	19	6
 19	6	disopra	obl	19	3
@@ -653,7 +653,7 @@ line	token	word	deprel	head_line	head_token
 97	6	questo	det	97	7
 97	7	giardino	obl	97	1
 98	1	ché	mark	98	5
-98	2	veder	nsubj	98	5
+98	2	veder	csubj	98	5
 98	3	lui	obj	98	2
 98	4	t'	iobj	98	5
 98	5	acconcerà	advcl	97	1
@@ -753,7 +753,7 @@ line	token	word	deprel	head_line	head_token
 112	2	di	case	112	3
 112	3	grazia	nmod	112	1
 112	4	quest'	det	112	5
-112	5	esser	nsubj	113	6
+112	5	esser	csubj	113	6
 112	6	giocondo	amod	112	5
 113	1	cominciò	root	0	0
 113	2	elli	nsubj	113	1

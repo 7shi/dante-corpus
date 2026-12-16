@@ -92,7 +92,7 @@ line	token	word	deprel	head_line	head_token
 14	1	e	cc	14	6
 14	2	in	case	14	3
 14	3	dietro	obl	14	4
-14	4	venir	nsubj	14	6
+14	4	venir	csubj	14	6
 14	5	li	iobj	14	6
 14	6	convenia	conj	11	2
 15	1	perché	mark	15	7
@@ -291,7 +291,7 @@ line	token	word	deprel	head_line	head_token
 43	1	e	cc	43	6
 43	2	prima	advmod	43	6
 43	3	poi	advmod	43	6
-43	4	ribatter	nsubj	43	6
+43	4	ribatter	csubj	43	6
 43	5	li	iobj	43	6
 43	6	convenne	conj	40	1
 44	1	li	det	44	3

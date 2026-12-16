@@ -777,7 +777,7 @@ line	token	word	deprel	head_line	head_token
 109	6	si	expl	109	7
 109	7	fonda	ccomp	109	4
 110	1	l'	det	110	2
-110	2	esser	nsubj	109	7
+110	2	esser	csubj	109	7
 110	3	beato	xcomp	110	2
 110	4	ne	case	110	6
 110	5	l'	det	110	6
@@ -953,7 +953,7 @@ line	token	word	deprel	head_line	head_token
 138	1	ché	mark	138	8
 138	2	chi	nsubj	138	4
 138	3	'l	obj	138	4
-138	4	vide	nsubj	138	8
+138	4	vide	csubj	138	8
 138	5	qua	advmod	138	4
 138	6	sù	advmod	138	4
 138	7	gliel	obj	138	8

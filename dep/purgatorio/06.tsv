@@ -200,7 +200,7 @@ line	token	word	deprel	head_line	head_token
 27	3	s'	expl	27	4
 27	4	avacci	advcl	26	8
 27	5	lor	obl	27	4
-27	6	divenir	nsubj	27	4
+27	6	divenir	csubj	27	4
 27	7	sante	xcomp	27	6
 28	1	io	nsubj	28	2
 28	2	cominciai	root	0	0

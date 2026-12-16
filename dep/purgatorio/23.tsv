@@ -68,7 +68,7 @@ line	token	word	deprel	head_line	head_token
 9	8	costo	obl	9	5
 10	1	Ed	cc	10	7
 10	2	ecco	advmod	10	7
-10	3	piangere	nsubj	10	7
+10	3	piangere	csubj	10	7
 10	4	e	cc	10	5
 10	5	cantar	conj	10	3
 10	6	s'	expl	10	7
@@ -218,7 +218,7 @@ line	token	word	deprel	head_line	head_token
 32	4	de	case	32	6
 32	5	li	det	32	6
 32	6	uomini	nmod	32	3
-32	7	legge	nsubj	33	4
+32	7	legge	csubj	33	4
 32	8	omo	obj	32	7
 33	1	ben	advmod	33	4
 33	2	avria	aux	33	4

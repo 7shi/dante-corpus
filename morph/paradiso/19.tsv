@@ -629,7 +629,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 90	lui	lui	pronoun	m.	sg.	3			
 90	cagiona	cagionare	verb		sg.	3	present	indicative	
 91	Quale	quale	adjective		sg.				
-91	sovresso	sovrasalire	verb	m.	sg.		past	participle	
+91	sovresso	sovresso	preposition						archaic
 91	il	il	article	m.	sg.				
 91	nido	nido	noun	m.	sg.				
 91	si	si	pronoun		sg.	3			reflexive

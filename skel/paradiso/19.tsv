@@ -254,7 +254,7 @@ line	token	word	role	arg_line	arg_token
 90	5	cagiona	subj	90	2
 90	5	cagiona	obj	90	4
 91	6	rigira	subj	91	1
-91	6	rigira	obl:sovrasalire	91	4
+91	6	rigira	obl:sopra	91	4
 92	4	pasciuti	subj	92	6
 92	4	pasciuti	obj	92	8
 93	6	pasto	subj	93	4

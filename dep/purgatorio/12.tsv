@@ -47,7 +47,7 @@ line	token	word	deprel	head_line	head_token
 7	1	dritto	advmod	7	6
 7	2	sì	advmod	7	3
 7	3	come	mark	7	5
-7	4	andar	nsubj	7	5
+7	4	andar	csubj	7	5
 7	5	vuolsi	advcl	7	6
 7	6	rife'	root	0	0
 7	7	mi	obj	7	6
@@ -99,7 +99,7 @@ line	token	word	deprel	head_line	head_token
 14	5	tranquillar	advcl	14	1
 14	6	la	det	14	7
 14	7	via	obj	14	5
-15	1	veder	nsubj	14	1
+15	1	veder	csubj	14	1
 15	2	lo	det	15	3
 15	3	letto	obj	15	1
 15	4	de	case	15	6
@@ -785,7 +785,7 @@ line	token	word	deprel	head_line	head_token
 115	6	scaglion	obl	115	2
 115	7	santi	amod	115	6
 116	1	ed	cc	116	4
-116	2	esser	nsubj	116	4
+116	2	esser	csubj	116	4
 116	3	mi	iobj	116	4
 116	4	parea	conj	115	2
 116	5	troppo	advmod	116	6
@@ -861,7 +861,7 @@ line	token	word	deprel	head_line	head_token
 126	2	fia	cop	126	3
 126	3	diletto	conj	125	6
 126	4	loro	nmod	126	3
-126	5	esser	nsubj	126	3
+126	5	esser	csubj	126	3
 126	6	sù	advmod	126	7
 126	7	pinti	xcomp	126	5
 127	1	Allor	advmod	127	2

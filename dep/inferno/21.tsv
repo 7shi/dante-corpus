@@ -766,7 +766,7 @@ line	token	word	deprel	head_line	head_token
 106	4	noi	iobj	106	2
 106	5	Più	advmod	106	6
 106	6	oltre	advmod	106	7
-106	7	andar	nsubj	107	4
+106	7	andar	csubj	107	4
 106	8	per	case	107	1
 106	9	questo	det	107	1
 107	1	iscoglio	obl	106	7
@@ -786,7 +786,7 @@ line	token	word	deprel	head_line	head_token
 109	1	E	cc	110	1
 109	2	se	mark	109	8
 109	3	l'	det	109	4
-109	4	andare	nsubj	109	8
+109	4	andare	csubj	109	8
 109	5	avante	advmod	109	4
 109	6	pur	advmod	109	8
 109	7	vi	iobj	109	8

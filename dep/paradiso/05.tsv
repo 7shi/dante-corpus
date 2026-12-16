@@ -470,7 +470,7 @@ line	token	word	deprel	head_line	head_token
 67	2	più	advmod	67	4
 67	3	si	expl	67	4
 67	4	convenia	conj	65	1
-67	5	dicer	nsubj	67	4
+67	5	dicer	csubj	67	4
 67	6	Mal	advmod	67	7
 67	7	feci	ccomp	67	5
 68	1	che	mark	68	3
@@ -815,7 +815,7 @@ line	token	word	deprel	head_line	head_token
 115	3	nato	vocative	119	3
 115	4	a	case	115	5
 115	5	cui	obl	116	4
-115	6	veder	nsubj	116	4
+115	6	veder	csubj	116	4
 115	7	li	det	115	8
 115	8	troni	obj	115	6
 116	1	del	case	116	2

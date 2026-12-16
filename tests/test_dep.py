@@ -424,6 +424,28 @@ def test_validate_unit_flags_a_verb_as_advmod():
     assert tags() == []
 
 
+def test_validate_unit_flags_a_verb_as_nominal_subject():
+    from dante_corpus.morph import MorphRow
+    nos, texts = [1], ["pianger ti conven"]
+    rows = [
+        dep.DepRow(1, 1, "pianger", "nsubj", 1, 3),  # Purg. 30:57 before pattern 25
+        dep.DepRow(1, 2, "ti", "iobj", 1, 3),
+        dep.DepRow(1, 3, "conven", "root", 0, 0),
+    ]
+    morph_rows = {1: [MorphRow(word="pianger", pos="verb", mood="infinitive"),
+                      MorphRow(word="ti", pos="pronoun", person="2", number="sg."),
+                      MorphRow(word="conven", pos="verb", person="3", number="sg.",
+                               tense="present", mood="indicative")]}
+
+    def tags():
+        return [v for v in dep.validate_unit(nos, texts, _unit(rows), morph_rows=morph_rows)
+                if "heading a subject" in v.detail]
+
+    assert len(tags()) == 1 and "'pianger' as nsubj" in tags()[0].detail
+    rows[0] = dep.DepRow(1, 1, "pianger", "csubj", 1, 3)
+    assert tags() == []
+
+
 def test_validate_unit_flags_a_coordinator_cut_off_from_its_conjunct():
     nos, texts = [1], ["indi donne gridavano e mariti"]
     rows = [

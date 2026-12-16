@@ -626,7 +626,7 @@ line	token	word	deprel	head_line	head_token
 90	5	mi	obl	90	6
 90	6	parver	advcl	89	6
 90	7	dette	xcomp	90	6
-91	1	DILIGITE	nsubj	92	2
+91	1	DILIGITE	csubj	92	2
 91	2	IUSTITIAM	obj	91	1
 91	3	primai	amod	92	2
 92	1	fur	cop	92	2
@@ -638,7 +638,7 @@ line	token	word	deprel	head_line	head_token
 92	7	'l	det	92	8
 92	8	dipinto	nmod	92	4
 93	1	QUI	advmod	93	2
-93	2	IUDICATIS	nsubj	93	5
+93	2	IUDICATIS	csubj	93	5
 93	3	TERRAM	obj	93	2
 93	4	fur	cop	93	5
 93	5	sezzai	conj	92	2

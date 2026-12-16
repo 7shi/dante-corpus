@@ -945,7 +945,7 @@ line	token	word	deprel	head_line	head_token
 128	4	se	mark	128	6
 128	5	vi	obl	128	6
 128	6	lece	advcl	128	3
-128	7	dirci	nsubj	128	3
+128	7	dirci	csubj	128	3
 129	1	s'	mark	129	6
 129	2	a	case	129	4
 129	3	la	det	129	4

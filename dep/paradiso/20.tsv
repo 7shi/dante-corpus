@@ -121,7 +121,7 @@ line	token	word	deprel	head_line	head_token
 18	4	li	det	18	6
 18	5	angelici	amod	18	6
 18	6	squilli	obl	18	1
-19	1	udir	nsubj	19	3
+19	1	udir	csubj	19	3
 19	2	mi	iobj	19	3
 19	3	parve	root	0	0
 19	4	un	det	19	5
@@ -317,7 +317,7 @@ line	token	word	deprel	head_line	head_token
 46	4	caro	advmod	46	5
 46	5	costa	ccomp	46	2
 47	1	non	advmod	47	2
-47	2	seguir	nsubj	46	5
+47	2	seguir	csubj	46	5
 47	3	Cristo	obj	47	2
 47	4	per	case	47	6
 47	5	l'	det	47	6
@@ -942,8 +942,8 @@ line	token	word	deprel	head_line	head_token
 136	2	ènne	cop	136	3
 136	3	dolce	conj	133	4
 136	4	così	advmod	136	5
-136	5	fatto	nsubj	136	3
-136	6	scemo	xcomp	136	5
+136	5	fatto	amod	136	6
+136	6	scemo	nsubj	136	3
 137	1	perché	mark	137	9
 137	2	il	det	137	3
 137	3	ben	nsubj	137	9
@@ -1017,7 +1017,7 @@ line	token	word	deprel	head_line	head_token
 146	7	benedette	amod	146	6
 147	1	pur	advmod	147	7
 147	2	come	mark	147	7
-147	3	batter	nsubj	147	7
+147	3	batter	csubj	147	7
 147	4	d'	case	147	5
 147	5	occhi	obl	147	3
 147	6	si	expl	147	7

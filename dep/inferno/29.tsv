@@ -808,7 +808,7 @@ line	token	word	deprel	head_line	head_token
 112	2	è	cop	112	1
 112	3	ch'	mark	112	5
 112	4	i'	nsubj	112	5
-112	5	dissi	nsubj	112	1
+112	5	dissi	csubj	112	1
 112	6	lui	iobj	112	5
 112	7	parlando	advcl	112	5
 112	8	a	case	112	9
@@ -874,7 +874,7 @@ line	token	word	deprel	head_line	head_token
 120	2	Minòs	nsubj	120	1
 120	3	a	case	120	4
 120	4	cui	obl	120	7
-120	5	fallar	nsubj	120	7
+120	5	fallar	csubj	120	7
 120	6	non	advmod	120	7
 120	7	lece	acl:relcl	120	2
 121	1	E	cc	121	3

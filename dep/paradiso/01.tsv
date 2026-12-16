@@ -73,7 +73,7 @@ line	token	word	deprel	head_line	head_token
 11	3	mia	det:poss	11	4
 11	4	mente	obl	11	6
 11	5	potei	aux	11	6
-11	6	far	nsubj	12	3
+11	6	far	csubj	12	3
 11	7	tesoro	obj	11	6
 12	1	sarà	cop	12	3
 12	2	ora	advmod	12	1
@@ -482,7 +482,7 @@ line	token	word	deprel	head_line	head_token
 69	9	altri	amod	69	10
 69	10	dèi	nmod	69	6
 70	1	Trasumanar	obj	70	2
-70	2	significar	nsubj	71	3
+70	2	significar	csubj	71	3
 70	3	per	case	70	4
 70	4	verba	obl	71	3
 71	1	non	advmod	71	3

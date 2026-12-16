@@ -49,7 +49,7 @@ line	token	word	deprel	head_line	head_token
 7	2	a	case	7	3
 7	3	noi	obl	7	4
 7	4	converrà	ccomp	8	1
-7	5	vincer	nsubj	7	4
+7	5	vincer	csubj	7	4
 7	6	la	det	7	7
 7	7	punga	obj	7	5
 8	1	cominciò	root	0	0

@@ -374,7 +374,9 @@ def validate_unit(
     `_coordinator_violations`); and a `case` after its head (Italian has prepositions only,
     CORRECTIONS.md pattern 18); and a `cc` or `case` cut off from its head (see
     `_cut_function_word_violations`); and a Layer-2 verb as `advmod` (a gerund or participle is a
-    clause, `advcl`, CORRECTIONS.md pattern 24; Layer 2-aware).
+    clause, `advcl`, CORRECTIONS.md pattern 24; Layer 2-aware); and a Layer-2 verb as `nsubj` or
+    `nsubj:pass` (a verb heading a subject is a clausal subject, `csubj`, CORRECTIONS.md
+    pattern 25; Layer 2-aware).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -454,6 +456,14 @@ def validate_unit(
                     Violation(row.line, "tag",
                               f"verb {row.line}.{row.token} {row.word!r} as advmod "
                               f"(a non-finite verb is a clause: advcl)")
+                )
+        if row.deprel in ("nsubj", "nsubj:pass") and morph_rows is not None:
+            own = _morph_at(morph_rows, row.line, row.token)
+            if own is not None and own.pos.split("+")[0] == "verb":
+                violations.append(
+                    Violation(row.line, "tag",
+                              f"verb {row.line}.{row.token} {row.word!r} as {row.deprel} "
+                              f"(a verb heading a subject is a clause: c{row.deprel[1:]})")
                 )
 
     obj_children: dict[tuple[int, int], list[DepRow]] = {}

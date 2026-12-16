@@ -658,7 +658,7 @@ line	token	word	deprel	head_line	head_token
 92	1	tanto	advmod	91	6
 92	2	che	mark	92	7
 92	3	sù	advmod	92	4
-92	4	andar	nsubj	92	6
+92	4	andar	csubj	92	6
 92	5	ti	obl	92	6
 92	6	fia	cop	92	7
 92	7	leggero	advcl	92	1
@@ -919,7 +919,7 @@ line	token	word	deprel	head_line	head_token
 127	2	elli	parataxis	127	9
 127	3	O	mark	127	4
 127	4	frate	vocative	127	9
-127	5	andar	nsubj	127	9
+127	5	andar	csubj	127	9
 127	6	in	case	127	7
 127	7	sù	obl	127	5
 127	8	che	obj	127	9

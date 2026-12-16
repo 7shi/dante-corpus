@@ -768,7 +768,7 @@ line	token	word	deprel	head_line	head_token
 112	4	Ëufratès	obj	113	1
 112	5	e	cc	112	6
 112	6	Tigri	conj	112	4
-113	1	veder	nsubj	113	3
+113	1	veder	csubj	113	3
 113	2	mi	iobj	113	3
 113	3	parve	root	0	0
 113	4	uscir	xcomp	113	1

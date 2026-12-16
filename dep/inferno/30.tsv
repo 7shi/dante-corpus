@@ -781,7 +781,7 @@ line	token	word	deprel	head_line	head_token
 108	5	a	case	108	7
 108	6	tal	det	108	7
 108	7	mestiere	obl	108	8
-108	8	sciolto	attr	108	4
+108	8	sciolto	xcomp	108	1
 109	1	Ond'	advmod	109	3
 109	2	ei	nsubj	109	3
 109	3	rispuose	root	0	0
@@ -1073,7 +1073,7 @@ line	token	word	deprel	head_line	head_token
 147	5	simigliante	amod	147	6
 147	6	piato	obl	147	2
 148	1	ché	mark	148	7
-148	2	voler	nsubj	148	7
+148	2	voler	csubj	148	7
 148	3	ciò	obj	148	4
 148	4	udire	xcomp	148	2
 148	5	è	cop	148	7

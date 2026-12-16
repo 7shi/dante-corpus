@@ -874,7 +874,7 @@ line	token	word	deprel	head_line	head_token
 122	1	poscia	advmod	122	2
 122	2	conchiuse	conj	121	2
 122	3	Dunque	advmod	123	1
-122	4	esser	nsubj	123	1
+122	4	esser	csubj	123	1
 122	5	diverse	attr	122	4
 123	1	convien	ccomp	122	2
 123	2	di	case	123	4

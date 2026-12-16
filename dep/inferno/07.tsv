@@ -686,7 +686,7 @@ line	token	word	deprel	head_line	head_token
 99	5	e	cc	99	10
 99	6	'l	det	99	8
 99	7	troppo	amod	99	8
-99	8	star	nsubj	99	10
+99	8	star	csubj	99	10
 99	9	si	expl	99	10
 99	10	vieta	conj	97	2
 100	1	Noi	nsubj	100	2

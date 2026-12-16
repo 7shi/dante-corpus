@@ -119,7 +119,7 @@ line	token	word	deprel	head_line	head_token
 20	2	giusta	amod	20	3
 20	3	vendetta	nsubj:pass	21	1
 20	4	giustamente	advmod	21	1
-21	1	punita	nsubj	21	7
+21	1	punita	csubj	21	7
 21	2	fosse	aux:pass	21	1
 21	3	t'	obj	21	7
 21	4	ha	aux	21	7

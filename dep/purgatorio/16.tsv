@@ -252,7 +252,7 @@ line	token	word	deprel	head_line	head_token
 35	6	non	advmod	35	7
 35	7	lascia	advcl	36	4
 36	1	l'	det	36	2
-36	2	udir	nsubj	36	4
+36	2	udir	csubj	36	4
 36	3	ci	obj	36	4
 36	4	terrà	conj	34	3
 36	5	giunti	xcomp	36	4
@@ -1054,7 +1054,7 @@ line	token	word	deprel	head_line	head_token
 143	3	e	cc	143	5
 143	4	me	iobj	143	5
 143	5	convien	conj	142	1
-143	6	partirmi	nsubj	143	5
+143	6	partirmi	csubj	143	5
 144	1	l'	det	144	2
 144	2	angelo	nsubj	144	3
 144	3	è	parataxis	143	5

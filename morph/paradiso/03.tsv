@@ -551,7 +551,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	ad	a	preposition						
 79	esto	questo	adjective	m.	sg.				archaic
 79	beato	beato	adjective	m.	sg.				
-79	esse	essere	verb					infinitive	
+79	esse	essere	noun	m.	sg.				Latin
 80	tenersi	tenere+si	verb+pronoun					infinitive	reflexive
 80	dentro	dentro	adverb						
 80	a	a	preposition						

@@ -82,7 +82,7 @@ line	token	word	deprel	head_line	head_token
 12	2	un	det	12	5
 12	3	altro	amod	12	5
 12	4	vero	amod	12	5
-12	5	andare	nsubj	10	3
+12	5	andare	csubj	10	3
 12	6	a	case	12	8
 12	7	la	det	12	8
 12	8	radice	obl	12	5
@@ -866,7 +866,7 @@ line	token	word	deprel	head_line	head_token
 125	3	a	case	125	4
 125	4	me	obl	125	5
 125	5	venìa	advcl	124	3
-125	6	Resurgi	nsubj	125	5
+125	6	Resurgi	csubj	125	5
 125	7	e	cc	125	8
 125	8	Vinci	conj	125	6
 126	1	come	mark	126	3

@@ -31,7 +31,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 4	ma	ma	conjunction						
 4	so	sapere	verb		sg.	1	present	indicative	
 4	ch'	che	conjunction						elision
-4	e'	essere	verb		sg.	3	present	indicative	archaic
+4	e'	egli	pronoun	m.	sg.	3			archaic
 4	non	non	adverb						
 4	è	essere	verb		sg.	3	present	indicative	
 4	solo	solo	adjective	m.	sg.				

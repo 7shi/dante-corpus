@@ -88,7 +88,8 @@ line	token	word	role	arg_line	arg_token
 29	1	vede	obj	29	2
 29	1	vede	obl:in	26	2
 29	1	vede	obl:per	29	6
-30	4	e'	subj	30	5
+30	5	vendemmia	subj	30	4
+30	7	ara	subj	30	4
 31	5	risplendea	subj	32	3
 31	5	risplendea	obl:di	31	3
 32	8	accorsi	subj	32	6

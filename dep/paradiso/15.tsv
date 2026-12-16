@@ -63,7 +63,7 @@ line	token	word	deprel	head_line	head_token
 10	4	sanza	case	10	5
 10	5	termine	obl	10	7
 10	6	si	obj	10	7
-10	7	doglia	nsubj	10	2
+10	7	doglia	csubj	10	2
 11	1	chi	nsubj	10	7
 11	2	per	case	11	3
 11	3	amor	obl	12	5

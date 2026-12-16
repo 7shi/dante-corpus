@@ -498,7 +498,7 @@ line	token	word	deprel	head_line	head_token
 70	1	Or	advmod	70	3
 70	2	ti	iobj	70	3
 70	3	piaccia	root	0	0
-70	4	gradir	nsubj	70	3
+70	4	gradir	csubj	70	3
 70	5	la	det	70	7
 70	6	sua	det:poss	70	7
 70	7	venuta	obj	70	4
@@ -515,7 +515,7 @@ line	token	word	deprel	head_line	head_token
 72	4	per	case	72	5
 72	5	lei	obl	72	7
 72	6	vita	obj	72	7
-72	7	rifiuta	nsubj	72	2
+72	7	rifiuta	csubj	72	2
 73	1	Tu	nsubj	73	3
 73	2	'l	obj	73	3
 73	3	sai	root	0	0
@@ -717,7 +717,7 @@ line	token	word	deprel	head_line	head_token
 98	1	d'	case	98	3
 98	2	alcuna	det	98	3
 98	3	nebbia	obl	97	7
-98	4	andar	nsubj	97	4
+98	4	andar	csubj	97	4
 98	5	dinanzi	advmod	98	4
 98	6	al	case	99	1
 98	7	primo	amod	99	1

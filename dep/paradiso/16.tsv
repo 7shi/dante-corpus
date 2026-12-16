@@ -303,7 +303,7 @@ line	token	word	deprel	head_line	head_token
 43	3	i	det	43	5
 43	4	miei	det:poss	43	5
 43	5	maggiori	obl	43	6
-43	6	udirne	nsubj	43	1
+43	6	udirne	csubj	43	1
 43	7	questo	obj	43	6
 44	1	chi	attr	44	4
 44	2	ei	nsubj	44	4
@@ -315,7 +315,7 @@ line	token	word	deprel	head_line	head_token
 44	8	quivi	obl	44	7
 45	1	più	advmod	45	6
 45	2	è	cop	45	6
-45	3	tacer	nsubj	45	6
+45	3	tacer	csubj	45	6
 45	4	che	mark	45	5
 45	5	ragionare	conj	45	3
 45	6	onesto	conj	43	1
@@ -531,7 +531,7 @@ line	token	word	deprel	head_line	head_token
 75	5	Chiusi	nsubj	74	8
 75	6	e	cc	75	7
 75	7	Sinigaglia	conj	75	5
-76	1	udir	nsubj	77	3
+76	1	udir	csubj	77	3
 76	2	come	mark	76	6
 76	3	le	det	76	4
 76	4	schiatte	nsubj	76	6

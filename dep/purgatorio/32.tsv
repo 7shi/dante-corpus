@@ -454,7 +454,7 @@ line	token	word	deprel	head_line	head_token
 66	3	a	case	66	4
 66	4	cui	obl	66	7
 66	5	pur	advmod	66	7
-66	6	vegghiar	nsubj	66	7
+66	6	vegghiar	csubj	66	7
 66	7	costò	acl:relcl	66	2
 66	8	sì	advmod	66	9
 66	9	caro	xcomp	66	7
@@ -477,7 +477,7 @@ line	token	word	deprel	head_line	head_token
 69	6	l'	det	69	7
 69	7	assonnar	obj	69	9
 69	8	ben	advmod	69	9
-69	9	finga	nsubj	69	4
+69	9	finga	csubj	69	4
 70	1	Però	advmod	70	2
 70	2	trascorro	root	0	0
 70	3	a	case	70	6

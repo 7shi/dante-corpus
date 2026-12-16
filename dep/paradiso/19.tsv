@@ -432,7 +432,7 @@ line	token	word	deprel	head_line	head_token
 63	3	cela	conj	62	4
 63	4	lui	iobj	63	3
 63	5	l'	det	63	6
-63	6	esser	nsubj	63	3
+63	6	esser	csubj	63	3
 63	7	profondo	xcomp	63	6
 64	1	Lume	nsubj	64	3
 64	2	non	advmod	64	3

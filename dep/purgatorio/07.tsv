@@ -298,7 +298,7 @@ line	token	word	deprel	head_line	head_token
 41	1	licito	conj	40	6
 41	2	m'	obl	41	1
 41	3	è	cop	41	1
-41	4	andar	nsubj	41	1
+41	4	andar	csubj	41	1
 41	5	suso	advmod	41	4
 41	6	e	cc	41	7
 41	7	intorno	conj	41	5
@@ -319,7 +319,7 @@ line	token	word	deprel	head_line	head_token
 43	6	il	det	43	7
 43	7	giorno	nsubj	43	5
 44	1	e	cc	44	8
-44	2	andar	nsubj	44	8
+44	2	andar	csubj	44	8
 44	3	sù	advmod	44	2
 44	4	di	case	44	5
 44	5	notte	obl	44	2
@@ -329,7 +329,7 @@ line	token	word	deprel	head_line	head_token
 45	1	però	cc	45	3
 45	2	è	cop	45	3
 45	3	buon	conj	43	2
-45	4	pensar	nsubj	45	3
+45	4	pensar	csubj	45	3
 45	5	di	case	45	7
 45	6	bel	amod	45	7
 45	7	soggiorno	obl	45	4

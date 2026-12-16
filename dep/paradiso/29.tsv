@@ -93,7 +93,7 @@ line	token	word	deprel	head_line	head_token
 13	7	bene	nmod	13	8
 13	8	acquisto	obj	13	3
 14	1	ch'	mark	14	4
-14	2	esser	nsubj	14	4
+14	2	esser	csubj	14	4
 14	3	non	advmod	14	4
 14	4	può	acl:relcl	13	8
 14	5	ma	cc	15	1
@@ -432,7 +432,7 @@ line	token	word	deprel	head_line	head_token
 64	7	sia	cop	64	8
 64	8	certo	ccomp	64	3
 65	1	che	mark	65	6
-65	2	ricever	nsubj	65	6
+65	2	ricever	csubj	65	6
 65	3	la	det	65	4
 65	4	grazia	obj	65	2
 65	5	è	cop	65	6
@@ -611,7 +611,7 @@ line	token	word	deprel	head_line	head_token
 91	5	quanto	det	91	6
 91	6	sangue	obj	91	7
 91	7	costa	ccomp	91	4
-92	1	seminarla	nsubj	91	7
+92	1	seminarla	csubj	91	7
 92	2	nel	case	92	3
 92	3	mondo	obl	92	1
 92	4	e	cc	92	6
@@ -622,7 +622,7 @@ line	token	word	deprel	head_line	head_token
 93	3	con	case	93	4
 93	4	essa	obl	93	6
 93	5	s'	obj	93	6
-93	6	accosta	nsubj	92	6
+93	6	accosta	csubj	92	6
 94	1	Per	mark	94	2
 94	2	apparer	advcl	94	5
 94	3	ciascun	nsubj	94	5
@@ -729,7 +729,7 @@ line	token	word	deprel	head_line	head_token
 108	3	le	obj	108	4
 108	4	scusa	conj	107	1
 108	5	non	advmod	108	6
-108	6	veder	nsubj	108	4
+108	6	veder	csubj	108	4
 108	7	lo	det	108	8
 108	8	danno	obj	108	6
 109	1	Non	advmod	109	2

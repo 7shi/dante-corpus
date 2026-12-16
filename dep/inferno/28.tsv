@@ -423,7 +423,7 @@ line	token	word	deprel	head_line	head_token
 59	6	Noarese	obl	59	2
 60	1	ch'	mark	60	6
 60	2	altrimenti	advmod	60	5
-60	3	acquistar	nsubj	60	6
+60	3	acquistar	csubj	60	6
 60	4	non	advmod	60	5
 60	5	saria	cop	60	6
 60	6	leve	advcl	59	2

@@ -127,6 +127,7 @@ line	token	word	role	arg_line	arg_token
 45	2	fia	subj	45	4
 45	2	fia	iobj	45	3
 45	2	fia	attr	45	1
+45	4	vedervi	obj	45	4
 46	4	credo	subj	0	0
 46	4	credo	ccomp	46	7
 46	7	scendesse	subj	46	6

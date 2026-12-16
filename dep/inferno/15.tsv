@@ -468,7 +468,7 @@ line	token	word	deprel	head_line	head_token
 65	8	sorbi	obl	66	2
 66	1	si	expl	66	2
 66	2	disconvien	advcl	65	2
-66	3	fruttare	nsubj	66	2
+66	3	fruttare	csubj	66	2
 66	4	al	case	66	6
 66	5	dolce	amod	66	6
 66	6	fico	obl	66	3
@@ -746,7 +746,7 @@ line	token	word	deprel	head_line	head_token
 103	2	elli	root	0	0
 103	3	a	case	103	4
 103	4	me	obl	103	2
-103	5	Saper	nsubj	103	9
+103	5	Saper	csubj	103	9
 103	6	d'	case	103	7
 103	7	alcuno	obj	103	5
 103	8	è	cop	103	9
@@ -756,7 +756,7 @@ line	token	word	deprel	head_line	head_token
 104	3	altri	obl	104	6
 104	4	fia	cop	104	5
 104	5	laudabile	conj	103	9
-104	6	tacerci	nsubj	104	5
+104	6	tacerci	csubj	104	5
 105	1	ché	mark	105	5
 105	2	'l	det	105	3
 105	3	tempo	nsubj	105	5
