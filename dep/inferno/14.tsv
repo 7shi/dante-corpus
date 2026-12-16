@@ -1002,7 +1002,7 @@ line	token	word	deprel	head_line	head_token
 139	3	Omai	advmod	139	4
 139	4	è	ccomp	139	2
 139	5	tempo	nsubj	139	4
-139	6	da	case	139	7
+139	6	da	mark	139	7
 139	7	scostarsi	xcomp	139	4
 140	1	dal	case	140	2
 140	2	bosco	obl	139	7

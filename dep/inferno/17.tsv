@@ -29,7 +29,7 @@ line	token	word	deprel	head_line	head_token
 4	3	lo	det	4	5
 4	4	mio	det:poss	4	5
 4	5	duca	nsubj	4	2
-4	6	a	case	4	7
+4	6	a	mark	4	7
 4	7	parlarmi	xcomp	4	2
 5	1	e	cc	5	2
 5	2	accennolle	conj	4	2
@@ -554,7 +554,7 @@ line	token	word	deprel	head_line	head_token
 76	8	crucciasse	ccomp	76	3
 77	1	lui	obj	76	8
 77	2	che	nsubj	77	8
-77	3	di	case	77	5
+77	3	di	mark	77	5
 77	4	poco	advmod	77	5
 77	5	star	xcomp	77	8
 77	6	m'	obj	77	8
@@ -940,7 +940,7 @@ line	token	word	deprel	head_line	head_token
 127	9	l'	det	127	10
 127	10	ali	obl	127	6
 128	1	che	nsubj	129	1
-128	2	sanza	case	128	3
+128	2	sanza	mark	128	3
 128	3	veder	advcl	128	4
 128	4	logoro	acl:relcl	127	3
 128	5	o	discourse	128	6

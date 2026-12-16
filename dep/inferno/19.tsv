@@ -445,7 +445,7 @@ line	token	word	deprel	head_line	head_token
 58	7	color	nsubj	58	6
 58	8	che	nsubj	58	9
 58	9	stanno	acl:relcl	58	7
-59	1	per	case	59	3
+59	1	per	mark	59	3
 59	2	non	advmod	59	3
 59	3	intender	advcl	58	9
 59	4	ciò	obj	59	3
@@ -503,7 +503,7 @@ line	token	word	deprel	head_line	head_token
 66	6	me	obl	66	7
 66	7	richiedi	ccomp	66	2
 67	1	Se	mark	67	8
-67	2	di	case	67	3
+67	2	di	mark	67	3
 67	3	saper	csubj	67	8
 67	4	ch'	mark	67	6
 67	5	i'	nsubj	67	6
@@ -535,7 +535,7 @@ line	token	word	deprel	head_line	head_token
 70	7	orsa	nmod	70	4
 71	1	cupido	amod	70	4
 71	2	sì	advmod	71	1
-71	3	per	case	71	4
+71	3	per	mark	71	4
 71	4	avanzar	xcomp	71	1
 71	5	li	det	71	6
 71	6	orsatti	obj	71	4

@@ -110,7 +110,7 @@ line	token	word	deprel	head_line	head_token
 15	2	fuor	advmod	15	7
 15	3	le	det	15	4
 15	4	pecorelle	obj	15	7
-15	5	a	case	15	6
+15	5	a	mark	15	6
 15	6	pascer	xcomp	15	7
 15	7	caccia	conj	12	2
 16	1	Così	advmod	16	3
@@ -471,7 +471,7 @@ line	token	word	deprel	head_line	head_token
 63	8	pria	nmod	63	6
 64	1	Parlando	advcl	64	2
 64	2	andava	root	0	0
-64	3	per	case	64	5
+64	3	per	mark	64	5
 64	4	non	advmod	64	5
 64	5	parer	advcl	64	2
 64	6	fievole	xcomp	64	5
@@ -507,7 +507,7 @@ line	token	word	deprel	head_line	head_token
 69	1	ma	cc	69	6
 69	2	chi	nsubj	69	6
 69	3	parlava	acl:relcl	69	2
-69	4	ad	case	69	5
+69	4	ad	mark	69	5
 69	5	ire	xcomp	69	7
 69	6	parea	conj	67	2
 69	7	mosso	xcomp	69	6
@@ -673,7 +673,7 @@ line	token	word	deprel	head_line	head_token
 92	3	nude	amod	92	2
 92	4	e	cc	92	5
 92	5	spaventate	conj	92	3
-93	1	sanza	case	93	2
+93	1	sanza	mark	93	2
 93	2	sperar	advcl	92	1
 93	3	pertugio	obj	93	2
 93	4	o	cc	93	5

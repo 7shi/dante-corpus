@@ -61,7 +61,7 @@ line	token	word	deprel	head_line	head_token
 9	6	petraia	nmod	9	3
 10	1	Se	mark	10	7
 10	2	qui	advmod	10	7
-10	3	per	case	10	4
+10	3	per	mark	10	4
 10	4	dimandar	advcl	10	7
 10	5	gente	obj	10	4
 10	6	s'	expl	10	7
@@ -210,7 +210,7 @@ line	token	word	deprel	head_line	head_token
 31	6	non	advmod	31	8
 31	7	si	expl	31	8
 31	8	udisse	advcl	33	1
-32	1	per	case	32	2
+32	1	per	mark	32	2
 32	2	allungarsi	advcl	31	8
 32	3	un'	det	32	4
 32	4	altra	nsubj	33	1
@@ -434,7 +434,7 @@ line	token	word	deprel	head_line	head_token
 62	1	stanno	root	0	0
 62	2	a'	case	62	3
 62	3	perdoni	obl	62	1
-62	4	a	case	62	5
+62	4	a	mark	62	5
 62	5	chieder	xcomp	62	1
 62	6	lor	det:poss	62	7
 62	7	bisogna	obj	62	5
@@ -738,7 +738,7 @@ line	token	word	deprel	head_line	head_token
 103	2	diss'	root	0	0
 103	3	io	nsubj	103	2
 103	4	che	nsubj	103	8
-103	5	per	case	103	6
+103	5	per	mark	103	6
 103	6	salir	advcl	103	8
 103	7	ti	obj	103	8
 103	8	dome	acl:relcl	103	1
@@ -1117,7 +1117,7 @@ line	token	word	deprel	head_line	head_token
 153	2	di	case	153	3
 153	3	speranza	obj	152	6
 153	4	ch'	mark	153	6
-153	5	a	case	153	6
+153	5	a	mark	153	6
 153	6	trovar	advcl	152	6
 153	7	la	det	153	8
 153	8	Diana	obj	153	6

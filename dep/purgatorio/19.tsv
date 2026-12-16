@@ -148,7 +148,7 @@ line	token	word	deprel	head_line	head_token
 21	2	son	cop	21	7
 21	3	di	case	21	4
 21	4	piacere	nmod	21	7
-21	5	a	case	21	6
+21	5	a	mark	21	6
 21	6	sentir	xcomp	21	7
 21	7	piena	conj	19	7
 22	1	Io	nsubj	22	2

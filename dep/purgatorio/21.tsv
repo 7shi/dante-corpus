@@ -433,7 +433,7 @@ line	token	word	deprel	head_line	head_token
 59	6	che	mark	59	8
 59	7	si	expl	59	8
 59	8	mova	conj	59	4
-60	1	per	case	60	2
+60	1	per	mark	60	2
 60	2	salir	advcl	59	8
 60	3	sù	advmod	60	2
 60	4	e	cc	60	7
@@ -450,7 +450,7 @@ line	token	word	deprel	head_line	head_token
 62	1	che	nsubj	63	3
 62	2	tutto	advmod	62	3
 62	3	libero	acl	62	1
-62	4	a	case	62	5
+62	4	a	mark	62	5
 62	5	mutar	xcomp	62	3
 62	6	convento	obj	62	5
 63	1	l'	det	63	2
@@ -910,7 +910,7 @@ line	token	word	deprel	head_line	head_token
 125	6	tu	nsubj	125	7
 125	7	togliesti	acl:relcl	125	3
 126	1	forte	obj	125	7
-126	2	a	case	126	3
+126	2	a	mark	126	3
 126	3	cantar	xcomp	125	7
 126	4	de	case	126	6
 126	5	li	det	126	6
@@ -942,7 +942,7 @@ line	token	word	deprel	head_line	head_token
 130	1	Già	advmod	130	3
 130	2	s'	obj	130	3
 130	3	inchinava	root	0	0
-130	4	ad	case	130	5
+130	4	ad	mark	130	5
 130	5	abbracciar	xcomp	130	3
 130	6	li	det	130	7
 130	7	piedi	obj	130	5

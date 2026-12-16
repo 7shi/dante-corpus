@@ -75,7 +75,7 @@ line	token	word	deprel	head_line	head_token
 11	2	s'	mark	11	4
 11	3	io	nsubj	11	4
 11	4	veggio	ccomp	11	1
-11	5	da	case	11	6
+11	5	da	mark	11	6
 11	6	notar	acl	11	7
 11	7	persona	obj	11	4
 12	1	tra	case	12	3
@@ -225,7 +225,7 @@ line	token	word	deprel	head_line	head_token
 31	5	ebbe	acl:relcl	31	3
 31	6	spazio	obj	31	5
 32	1	già	advmod	31	5
-32	2	di	case	32	3
+32	2	di	mark	32	3
 32	3	bere	acl	31	6
 32	4	a	case	32	5
 32	5	Forlì	obl	32	3
@@ -298,7 +298,7 @@ line	token	word	deprel	head_line	head_token
 40	6	par	acl:relcl	40	2
 40	7	sì	advmod	40	8
 40	8	vaga	xcomp	40	6
-41	1	di	case	41	2
+41	1	di	mark	41	2
 41	2	parlar	xcomp	40	6
 41	3	meco	obl	41	2
 41	4	fa	ccomp	40	3
@@ -509,7 +509,7 @@ line	token	word	deprel	head_line	head_token
 69	2	per	case	69	3
 69	3	magrezza	obl	68	4
 69	4	e	cc	69	6
-69	5	per	case	69	6
+69	5	per	mark	69	6
 69	6	voler	conj	69	3
 69	7	leggera	xcomp	69	6
 70	1	E	cc	73	2
@@ -517,7 +517,7 @@ line	token	word	deprel	head_line	head_token
 70	3	l'	det	70	4
 70	4	uom	nsubj	71	1
 70	5	che	nsubj	70	8
-70	6	di	case	70	7
+70	6	di	mark	70	7
 70	7	trottare	xcomp	70	9
 70	8	è	cop	70	9
 70	9	lasso	acl:relcl	70	4
@@ -588,7 +588,7 @@ line	token	word	deprel	head_line	head_token
 79	4	loco	nsubj	80	9
 79	5	u'	obl	79	9
 79	6	fui	aux:pass	79	9
-79	7	a	case	79	8
+79	7	a	mark	79	8
 79	8	viver	xcomp	79	9
 79	9	posto	acl:relcl	79	4
 80	1	di	case	80	2
@@ -657,7 +657,7 @@ line	token	word	deprel	head_line	head_token
 88	1	Non	advmod	88	2
 88	2	hanno	root	0	0
 88	3	molto	obj	88	2
-88	4	a	case	88	5
+88	4	a	mark	88	5
 88	5	volger	xcomp	88	2
 88	6	quelle	det	88	7
 88	7	ruote	nsubj	88	2
@@ -718,7 +718,7 @@ line	token	word	deprel	head_line	head_token
 95	6	cavalchi	acl:relcl	95	2
 96	1	e	cc	96	2
 96	2	va	conj	94	2
-96	3	per	case	96	4
+96	3	per	mark	96	4
 96	4	farsi	xcomp	96	2
 96	5	onor	obj	96	4
 96	6	del	case	96	8
@@ -820,7 +820,7 @@ line	token	word	deprel	head_line	head_token
 109	6	non	advmod	109	7
 109	7	risponde	conj	109	2
 110	1	ma	cc	111	1
-110	2	per	case	110	3
+110	2	per	mark	110	3
 110	3	fare	advcl	111	1
 110	4	esser	xcomp	110	3
 110	5	ben	advmod	110	8
@@ -855,7 +855,7 @@ line	token	word	deprel	head_line	head_token
 114	6	rifiuta	acl:relcl	113	6
 115	1	Trapassate	root	0	0
 115	2	oltre	advmod	115	1
-115	3	sanza	case	115	4
+115	3	sanza	mark	115	4
 115	4	farvi	advcl	115	1
 115	5	presso	advmod	115	4
 116	1	legno	nsubj	116	2
@@ -996,7 +996,7 @@ line	token	word	deprel	head_line	head_token
 136	1	Drizzai	root	0	0
 136	2	la	det	136	3
 136	3	testa	obj	136	1
-136	4	per	case	136	5
+136	4	per	mark	136	5
 136	5	veder	advcl	136	1
 136	6	chi	nsubj	136	7
 136	7	fossi	ccomp	136	5

@@ -269,7 +269,7 @@ line	token	word	deprel	head_line	head_token
 38	5	poi	advmod	38	4
 38	6	cent'	nummod	38	7
 38	7	anni	obl	38	4
-39	1	sanz'	case	39	2
+39	1	sanz'	mark	39	2
 39	2	arrostarsi	advcl	38	4
 39	3	quando	mark	39	7
 39	4	'l	det	39	5

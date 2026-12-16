@@ -92,7 +92,7 @@ line	token	word	deprel	head_line	head_token
 13	7	in	case	13	8
 13	8	ella	obl	13	6
 14	1	ma	cc	14	6
-14	2	d'	case	14	3
+14	2	d'	mark	14	3
 14	3	esservi	acl	14	8
 14	4	entro	advmod	14	3
 14	5	mi	iobj	14	6
@@ -203,7 +203,7 @@ line	token	word	deprel	head_line	head_token
 29	4	che	mark	30	4
 29	5	unque	advmod	30	4
 29	6	poi	advmod	30	4
-30	1	di	case	30	2
+30	1	di	mark	30	2
 30	2	rïudir	acl	30	6
 30	3	non	advmod	30	4
 30	4	fui	advcl	29	1
@@ -270,7 +270,7 @@ line	token	word	deprel	head_line	head_token
 38	5	d'	case	38	6
 38	6	amor	nmod	38	4
 38	7	che	mark	39	4
-38	8	per	case	38	9
+38	8	per	mark	38	9
 38	9	piacerti	advcl	39	4
 39	1	non	advmod	39	4
 39	2	fia	cop	39	4
@@ -587,7 +587,7 @@ line	token	word	deprel	head_line	head_token
 84	1	che	mark	84	3
 84	2	non	advmod	84	3
 84	3	curasse	acl:relcl	83	6
-84	4	di	case	84	5
+84	4	di	mark	84	5
 84	5	mettere	xcomp	84	3
 84	6	in	case	84	7
 84	7	arca	obl	84	5
@@ -651,7 +651,7 @@ line	token	word	deprel	head_line	head_token
 92	1	poi	advmod	92	2
 92	2	che	mark	92	8
 92	3	parlando	advcl	92	8
-92	4	a	case	92	5
+92	4	a	mark	92	5
 92	5	dubitar	xcomp	92	8
 92	6	m'	obj	92	8
 92	7	hai	aux	92	8
@@ -1035,7 +1035,7 @@ line	token	word	deprel	head_line	head_token
 146	2	che	mark	146	4
 146	3	fia	aux	146	4
 146	4	nato	advcl	145	3
-146	5	a	case	146	6
+146	5	a	mark	146	6
 146	6	cignersi	xcomp	146	4
 146	7	la	det	146	8
 146	8	spada	obj	146	6

@@ -333,10 +333,10 @@ line	token	word	deprel	head_line	head_token
 47	5	la	det	47	6
 47	6	question	obj	47	7
 47	7	propone	advcl	46	9
-48	1	per	case	48	2
+48	1	per	mark	48	2
 48	2	approvarla	advcl	47	7
 48	3	non	advmod	48	5
-48	4	per	case	48	5
+48	4	per	mark	48	5
 48	5	terminarla	conj	48	2
 49	1	così	advmod	49	3
 49	2	m'	obj	49	3
@@ -349,7 +349,7 @@ line	token	word	deprel	head_line	head_token
 50	2	ch'	mark	50	4
 50	3	ella	nsubj	50	4
 50	4	dicea	advcl	49	3
-50	5	per	case	50	6
+50	5	per	mark	50	6
 50	6	esser	advcl	50	4
 50	7	presto	xcomp	50	6
 51	1	a	case	51	3
@@ -529,7 +529,7 @@ line	token	word	deprel	head_line	head_token
 76	5	ci	iobj	76	6
 76	6	convene	root	0	0
 77	1	silogizzar	csubj	76	6
-77	2	sanz'	case	77	3
+77	2	sanz'	mark	77	3
 77	3	avere	advcl	77	1
 77	4	altra	amod	77	5
 77	5	vista	obj	77	3

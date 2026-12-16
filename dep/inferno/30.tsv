@@ -240,7 +240,7 @@ line	token	word	deprel	head_line	head_token
 35	6	ti	iobj	35	7
 35	7	sia	ccomp	34	2
 35	8	fatica	nsubj	35	7
-36	1	a	case	36	2
+36	1	a	mark	36	2
 36	2	dir	acl	35	8
 36	3	chi	nsubj	36	4
 36	4	è	ccomp	36	2
@@ -272,7 +272,7 @@ line	token	word	deprel	head_line	head_token
 39	6	amore	nmod	39	3
 39	7	amica	attr	38	5
 40	1	Questa	nsubj	40	7
-40	2	a	case	40	3
+40	2	a	mark	40	3
 40	3	peccar	xcomp	40	7
 40	4	con	case	40	5
 40	5	esso	obl	40	3
@@ -291,7 +291,7 @@ line	token	word	deprel	head_line	head_token
 42	6	sen	obl	42	7
 42	7	va	acl:relcl	42	3
 42	8	sostenne	advcl	40	7
-43	1	per	case	43	2
+43	1	per	mark	43	2
 43	2	guadagnar	advcl	44	1
 43	3	la	det	43	4
 43	4	donna	obj	43	2
@@ -325,7 +325,7 @@ line	token	word	deprel	head_line	head_token
 47	6	occhio	obj	47	7
 47	7	tenuto	acl:relcl	46	6
 48	1	rivolsilo	root	0	0
-48	2	a	case	48	3
+48	2	a	mark	48	3
 48	3	guardar	xcomp	48	1
 48	4	li	det	48	7
 48	5	altri	amod	48	7
@@ -933,7 +933,7 @@ line	token	word	deprel	head_line	head_token
 127	9	ti	obl	127	10
 127	10	duole	acl:relcl	127	7
 128	1	e	cc	129	2
-128	2	per	case	128	3
+128	2	per	mark	128	3
 128	3	leccar	advcl	129	2
 128	4	lo	det	128	5
 128	5	specchio	obj	128	3
@@ -945,7 +945,7 @@ line	token	word	deprel	head_line	head_token
 129	4	'nvitar	xcomp	129	2
 129	5	molte	amod	129	6
 129	6	parole	obj	129	4
-130	1	Ad	case	130	2
+130	1	Ad	mark	130	2
 130	2	ascoltarli	advcl	130	7
 130	3	er'	cop	130	7
 130	4	io	nsubj	130	7

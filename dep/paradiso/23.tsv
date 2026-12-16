@@ -21,13 +21,13 @@ line	token	word	deprel	head_line	head_token
 3	6	ci	iobj	3	7
 3	7	nasconde	acl:relcl	3	2
 4	1	che	nsubj	7	1
-4	2	per	case	4	3
+4	2	per	mark	4	3
 4	3	veder	advcl	7	1
 4	4	li	det	4	5
 4	5	aspetti	obj	4	3
 4	6	disïati	amod	4	5
 5	1	e	cc	5	3
-5	2	per	case	5	3
+5	2	per	mark	5	3
 5	3	trovar	advcl	7	1
 5	4	lo	det	5	5
 5	5	cibo	obj	5	3
@@ -268,7 +268,7 @@ line	token	word	deprel	head_line	head_token
 40	4	nube	nmod	40	2
 40	5	si	expl	40	6
 40	6	diserra	advcl	44	7
-41	1	per	case	41	2
+41	1	per	mark	41	2
 41	2	dilatarsi	advcl	40	6
 41	3	sì	advmod	41	7
 41	4	che	mark	41	7
@@ -321,7 +321,7 @@ line	token	word	deprel	head_line	head_token
 47	6	possente	xcomp	48	2
 48	1	se'	aux:pass	48	2
 48	2	fatto	advcl	47	3
-48	3	a	case	48	4
+48	3	a	mark	48	4
 48	4	sostener	advcl	48	2
 48	5	lo	det	48	6
 48	6	riso	obj	48	4
@@ -384,7 +384,7 @@ line	token	word	deprel	head_line	head_token
 57	4	dolcissimo	amod	57	2
 57	5	più	advmod	57	6
 57	6	pingue	amod	57	2
-58	1	per	case	58	2
+58	1	per	mark	58	2
 58	2	aiutarmi	advcl	59	3
 58	3	al	case	58	4
 58	4	millesmo	obl	59	3
@@ -563,7 +563,7 @@ line	token	word	deprel	head_line	head_token
 83	4	da	case	83	5
 83	5	raggi	obl	83	1
 83	6	ardenti	amod	83	5
-84	1	sanza	case	84	2
+84	1	sanza	mark	84	2
 84	2	veder	advcl	82	1
 84	3	principio	obj	84	2
 84	4	di	case	84	5
@@ -578,7 +578,7 @@ line	token	word	deprel	head_line	head_token
 86	1	sù	advmod	86	3
 86	2	t'	obj	86	3
 86	3	essaltasti	root	0	0
-86	4	per	case	86	5
+86	4	per	mark	86	5
 86	5	largirmi	advcl	86	3
 86	6	loco	obj	86	5
 87	1	a	case	87	3

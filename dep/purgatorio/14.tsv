@@ -69,7 +69,7 @@ line	token	word	deprel	head_line	head_token
 9	2	fer	conj	8	1
 9	3	li	det	9	4
 9	4	visi	obj	9	2
-9	5	per	case	9	6
+9	5	per	mark	9	6
 9	6	dirmi	advcl	9	2
 9	7	supini	acl	9	4
 10	1	e	cc	10	2
@@ -539,7 +539,7 @@ line	token	word	deprel	head_line	head_token
 74	1	mi	obj	74	2
 74	2	fer	root	0	0
 74	3	voglioso	xcomp	74	2
-74	4	di	case	74	5
+74	4	di	mark	74	5
 74	5	saper	xcomp	74	3
 74	6	lor	det:poss	74	7
 74	7	nomi	obj	74	5
@@ -708,7 +708,7 @@ line	token	word	deprel	head_line	head_token
 95	4	sì	advmod	94	7
 95	5	che	mark	96	4
 95	6	tardi	advmod	96	4
-96	1	per	case	96	2
+96	1	per	mark	96	2
 96	2	coltivare	advcl	96	4
 96	3	omai	advmod	96	4
 96	4	verrebber	advcl	94	7
@@ -849,7 +849,7 @@ line	token	word	deprel	head_line	head_token
 116	6	peggio	advmod	116	3
 116	7	Conio	conj	116	4
 117	1	che	nsubj	117	8
-117	2	di	case	117	3
+117	2	di	mark	117	3
 117	3	figliar	xcomp	117	8
 117	4	tai	det	117	5
 117	5	conti	obj	117	3
@@ -909,11 +909,11 @@ line	token	word	deprel	head_line	head_token
 124	8	mi	obj	124	9
 124	9	diletta	advcl	124	2
 125	1	troppo	advmod	124	9
-125	2	di	case	125	3
+125	2	di	mark	125	3
 125	3	pianger	csubj	124	9
 125	4	più	advmod	125	3
 125	5	che	mark	125	7
-125	6	di	case	125	7
+125	6	di	mark	125	7
 125	7	parlare	conj	125	3
 126	1	sì	advmod	126	3
 126	2	m'	iobj	126	3
@@ -1002,7 +1002,7 @@ line	token	word	deprel	head_line	head_token
 139	6	sasso	attr	139	5
 140	1	e	cc	141	3
 140	2	allor	advmod	141	3
-140	3	per	case	140	4
+140	3	per	mark	140	4
 140	4	ristrignermi	advcl	141	3
 140	5	al	case	140	6
 140	6	poeta	obl	140	4

@@ -192,7 +192,7 @@ line	token	word	deprel	head_line	head_token
 28	5	cose	nsubj	28	4
 29	1	che	nsubj	29	2
 29	2	danno	acl:relcl	28	5
-29	3	a	case	29	4
+29	3	a	mark	29	4
 29	4	dubitar	xcomp	29	2
 29	5	falsa	amod	29	6
 29	6	matera	obj	29	2
@@ -296,7 +296,7 @@ line	token	word	deprel	head_line	head_token
 44	1	potean	ccomp	43	3
 44	2	le	det	44	3
 44	3	mani	nsubj	44	1
-44	4	a	case	44	5
+44	4	a	mark	44	5
 44	5	spendere	xcomp	43	6
 44	6	e	cc	44	7
 44	7	pente'	conj	43	3
@@ -507,7 +507,7 @@ line	token	word	deprel	head_line	head_token
 74	6	ch'	obj	74	8
 74	7	io	nsubj	74	8
 74	8	disegno	acl:relcl	74	5
-75	1	a	case	75	2
+75	1	a	mark	75	2
 75	2	colorare	advcl	75	3
 75	3	stenderò	conj	73	4
 75	4	la	det	75	5
@@ -774,7 +774,7 @@ line	token	word	deprel	head_line	head_token
 116	1	di	case	116	2
 116	2	novo	advmod	116	3
 116	3	attenti	advcl	115	1
-116	4	a	case	116	5
+116	4	a	mark	116	5
 116	5	riguardar	xcomp	116	3
 116	6	dintorno	advmod	116	5
 117	1	liberi	advcl	115	1
@@ -864,7 +864,7 @@ line	token	word	deprel	head_line	head_token
 128	6	lor	det:poss	128	7
 128	7	sermoni	obj	128	4
 129	1	ch'	nsubj	129	5
-129	2	a	case	129	3
+129	2	a	mark	129	3
 129	3	poetar	xcomp	129	5
 129	4	mi	iobj	129	5
 129	5	davano	acl:relcl	128	7

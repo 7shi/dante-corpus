@@ -93,7 +93,7 @@ line	token	word	deprel	head_line	head_token
 12	5	dolor	obl	12	6
 12	6	trafitto	xcomp	12	3
 13	1	così	advmod	15	2
-13	2	per	case	13	4
+13	2	per	mark	13	4
 13	3	non	advmod	13	4
 13	4	aver	advcl	15	2
 13	5	via	obj	13	4
@@ -687,7 +687,7 @@ line	token	word	deprel	head_line	head_token
 95	1	d'	case	95	3
 95	2	entro	fixed	95	1
 95	3	Siratti	obl	94	4
-95	4	a	case	95	5
+95	4	a	mark	95	5
 95	5	guerir	xcomp	94	4
 95	6	de	case	95	8
 95	7	la	det	95	8
@@ -698,7 +698,7 @@ line	token	word	deprel	head_line	head_token
 96	4	questi	nsubj	96	3
 96	5	per	case	96	6
 96	6	maestro	obl	96	3
-97	1	a	case	97	2
+97	1	a	mark	97	2
 97	2	guerir	xcomp	96	3
 97	3	de	case	97	7
 97	4	la	det	97	7

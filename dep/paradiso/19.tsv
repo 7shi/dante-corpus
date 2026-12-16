@@ -212,7 +212,7 @@ line	token	word	deprel	head_line	head_token
 31	4	io	nsubj	31	6
 31	5	m'	obj	31	6
 31	6	apparecchio	ccomp	31	1
-32	1	ad	case	32	2
+32	1	ad	mark	32	2
 32	2	ascoltar	xcomp	31	6
 32	3	sapete	conj	31	1
 32	4	qual	ccomp	32	3
@@ -580,7 +580,7 @@ line	token	word	deprel	head_line	head_token
 83	5	voi	obl	83	7
 83	6	non	advmod	83	7
 83	7	fosse	advcl	84	3
-84	1	da	case	84	2
+84	1	da	mark	84	2
 84	2	dubitar	acl	84	5
 84	3	sarebbe	root	0	0
 84	4	a	case	84	5
@@ -924,9 +924,9 @@ line	token	word	deprel	head_line	head_token
 132	5	lunga	amod	132	6
 132	6	etate	obj	132	3
 133	1	e	cc	134	5
-133	2	a	case	133	3
+133	2	a	mark	133	3
 133	3	dare	advcl	134	5
-133	4	ad	case	133	5
+133	4	ad	mark	133	5
 133	5	intender	xcomp	133	3
 133	6	quanto	nsubj	133	8
 133	7	è	cop	133	8

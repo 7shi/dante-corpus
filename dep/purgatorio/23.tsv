@@ -248,7 +248,7 @@ line	token	word	deprel	head_line	head_token
 36	8	como	advmod	36	7
 37	1	Già	advmod	37	2
 37	2	era	root	0	0
-37	3	in	case	37	4
+37	3	in	mark	37	4
 37	4	ammirar	advcl	37	2
 37	5	che	nsubj	37	8
 37	6	sì	advmod	37	8
@@ -388,7 +388,7 @@ line	token	word	deprel	head_line	head_token
 55	8	morta	attr	55	6
 56	1	mi	iobj	56	2
 56	2	dà	ccomp	57	1
-56	3	di	case	56	4
+56	3	di	mark	56	4
 56	4	pianger	xcomp	56	2
 56	5	mo	advmod	56	2
 56	6	non	advmod	56	7
@@ -472,10 +472,10 @@ line	token	word	deprel	head_line	head_token
 66	7	si	expl	66	8
 66	8	rifà	root	0	0
 66	9	santa	xcomp	66	8
-67	1	Di	case	67	2
+67	1	Di	mark	67	2
 67	2	bere	acl	67	8
 67	3	e	cc	67	5
-67	4	di	case	67	5
+67	4	di	mark	67	5
 67	5	mangiar	conj	67	2
 67	6	n'	obl	67	7
 67	7	accende	root	0	0
@@ -528,7 +528,7 @@ line	token	word	deprel	head_line	head_token
 74	2	menò	acl:relcl	73	3
 74	3	Cristo	obj	74	2
 74	4	lieto	amod	74	3
-74	5	a	case	74	6
+74	5	a	mark	74	6
 74	6	dire	xcomp	74	2
 74	7	Elì	obj	74	6
 75	1	quando	mark	75	3
@@ -569,7 +569,7 @@ line	token	word	deprel	head_line	head_token
 79	6	in	case	79	7
 79	7	te	obl	79	8
 79	8	finita	advcl	82	6
-80	1	di	case	80	2
+80	1	di	mark	80	2
 80	2	peccar	acl	79	5
 80	3	più	advmod	80	2
 80	4	che	mark	80	5
@@ -614,7 +614,7 @@ line	token	word	deprel	head_line	head_token
 85	7	m'	obj	85	9
 85	8	ha	aux	85	9
 85	9	condotto	ccomp	85	2
-86	1	a	case	86	2
+86	1	a	mark	86	2
 86	2	ber	xcomp	85	9
 86	3	lo	det	86	5
 86	4	dolce	amod	86	5
@@ -745,7 +745,7 @@ line	token	word	deprel	head_line	head_token
 103	6	saracine	conj	103	2
 104	1	cui	obl	104	2
 104	2	bisognasse	acl:relcl	103	2
-104	3	per	case	104	4
+104	3	per	mark	104	4
 104	4	farle	advcl	104	2
 104	5	ir	xcomp	104	4
 104	6	coperte	xcomp	104	5
@@ -769,7 +769,7 @@ line	token	word	deprel	head_line	head_token
 107	7	loro	iobj	107	8
 107	8	ammanna	acl:relcl	107	2
 108	1	già	advmod	108	4
-108	2	per	case	108	3
+108	2	per	mark	108	3
 108	3	urlare	advcl	108	4
 108	4	avrian	root	0	0
 108	5	le	det	108	6

@@ -56,7 +56,7 @@ line	token	word	deprel	head_line	head_token
 8	6	s'	expl	8	7
 8	7	apriva	acl:relcl	8	3
 9	1	parlando	advcl	9	6
-9	2	di	case	9	3
+9	2	di	mark	9	3
 9	3	parlare	acl	9	4
 9	4	ardir	obj	9	6
 9	5	mi	iobj	9	6
@@ -130,7 +130,7 @@ line	token	word	deprel	head_line	head_token
 19	3	ch'	nsubj:pass	19	5
 19	4	è	aux:pass	19	5
 19	5	creato	acl:relcl	19	2
-19	6	ad	case	19	7
+19	6	ad	mark	19	7
 19	7	amar	xcomp	19	5
 19	8	presto	advmod	19	7
 20	1	ad	case	20	3
@@ -207,7 +207,7 @@ line	token	word	deprel	head_line	head_token
 29	5	ch'	nsubj	29	6
 29	6	è	aux	29	7
 29	7	nata	acl:relcl	29	4
-29	8	a	case	29	9
+29	8	a	mark	29	9
 29	9	salire	xcomp	29	7
 30	1	là	advmod	29	9
 30	2	dove	obl	30	7
@@ -378,7 +378,7 @@ line	token	word	deprel	head_line	head_token
 51	6	colletta	amod	51	2
 52	1	la	det	52	2
 52	2	qual	nsubj:pass	52	7
-52	3	sanza	case	52	4
+52	3	sanza	mark	52	4
 52	4	operar	advcl	52	7
 52	5	non	advmod	52	7
 52	6	è	aux:pass	52	7
@@ -473,7 +473,7 @@ line	token	word	deprel	head_line	head_token
 64	7	si	expl	64	8
 64	8	piglia	acl:relcl	64	4
 65	1	ragion	obj	64	8
-65	2	di	case	65	3
+65	2	di	mark	65	3
 65	3	meritare	acl	65	1
 65	4	in	case	65	5
 65	5	voi	obl	65	3
@@ -725,7 +725,7 @@ line	token	word	deprel	head_line	head_token
 100	7	montagna	obl	100	2
 101	1	e	cc	102	1
 101	2	Cesare	nsubj	102	1
-101	3	per	case	101	4
+101	3	per	mark	101	4
 101	4	soggiogare	advcl	102	1
 101	5	Ilerda	obj	101	4
 102	1	punse	conj	100	2
@@ -752,7 +752,7 @@ line	token	word	deprel	head_line	head_token
 104	7	appresso	advmod	104	4
 105	1	che	mark	105	7
 105	2	studio	nsubj	105	7
-105	3	di	case	105	5
+105	3	di	mark	105	5
 105	4	ben	advmod	105	5
 105	5	far	acl	105	2
 105	6	grazia	obj	105	5
@@ -773,7 +773,7 @@ line	token	word	deprel	head_line	head_token
 108	2	voi	obl	108	8
 108	3	per	case	108	4
 108	4	tepidezza	obl	108	8
-108	5	in	case	108	7
+108	5	in	mark	108	7
 108	6	ben	advmod	108	7
 108	7	far	advcl	108	8
 108	8	messo	acl	107	5
@@ -828,7 +828,7 @@ line	token	word	deprel	head_line	head_token
 115	2	siam	cop	115	8
 115	3	di	case	115	4
 115	4	voglia	obl	115	8
-115	5	a	case	115	6
+115	5	a	mark	115	6
 115	6	muoverci	acl	115	4
 115	7	sì	advmod	115	8
 115	8	pieni	root	0	0

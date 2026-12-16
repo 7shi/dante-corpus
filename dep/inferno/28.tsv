@@ -39,7 +39,7 @@ line	token	word	deprel	head_line	head_token
 5	8	mente	conj	5	4
 6	1	c'	nsubj	6	2
 6	2	hanno	acl:relcl	5	8
-6	3	a	case	6	5
+6	3	a	mark	6	5
 6	4	tanto	advmod	6	5
 6	5	comprender	acl	6	7
 6	6	poco	amod	6	7
@@ -137,7 +137,7 @@ line	token	word	deprel	head_line	head_token
 19	7	qual	det	19	8
 19	8	mozzo	conj	19	5
 20	1	mostrasse	advcl	20	5
-20	2	d'	case	20	3
+20	2	d'	mark	20	3
 20	3	aequar	xcomp	20	5
 20	4	sarebbe	cop	20	5
 20	5	nulla	root	0	0
@@ -332,10 +332,10 @@ line	token	word	deprel	head_line	head_token
 47	2	'l	det	47	4
 47	3	mio	amod	47	4
 47	4	maestro	nsubj	47	1
-47	5	a	case	47	6
+47	5	a	mark	47	6
 47	6	tormentarlo	advcl	46	9
 48	1	ma	cc	49	6
-48	2	per	case	48	3
+48	2	per	mark	48	3
 48	3	dar	advcl	49	7
 48	4	lui	iobj	48	3
 48	5	esperïenza	obj	48	3
@@ -377,7 +377,7 @@ line	token	word	deprel	head_line	head_token
 53	2	arrestaron	acl:relcl	52	4
 53	3	nel	case	53	4
 53	4	fosso	obl	53	2
-53	5	a	case	53	6
+53	5	a	mark	53	6
 53	6	riguardarmi	xcomp	53	2
 54	1	per	case	54	2
 54	2	maraviglia	obl	53	6
@@ -432,7 +432,7 @@ line	token	word	deprel	head_line	head_token
 61	3	l'	det	61	5
 61	4	un	det	61	5
 61	5	piè	nsubj	61	8
-61	6	per	case	61	7
+61	6	per	mark	61	7
 61	7	girsene	xcomp	61	8
 61	8	sospese	advcl	62	3
 62	1	Mäometto	nsubj	62	3
@@ -441,7 +441,7 @@ line	token	word	deprel	head_line	head_token
 62	4	esta	det	62	5
 62	5	parola	obj	62	3
 63	1	indi	advmod	63	7
-63	2	a	case	63	3
+63	2	a	mark	63	3
 63	3	partirsi	xcomp	63	7
 63	4	in	case	63	5
 63	5	terra	obl	63	7
@@ -715,7 +715,7 @@ line	token	word	deprel	head_line	head_token
 101	7	strozza	obl	101	4
 102	1	Curïo	nsubj	100	4
 102	2	ch'	nsubj	102	7
-102	3	a	case	102	4
+102	3	a	mark	102	4
 102	4	dir	xcomp	102	7
 102	5	fu	cop	102	7
 102	6	così	advmod	102	7
@@ -807,7 +807,7 @@ line	token	word	deprel	head_line	head_token
 114	1	sanza	case	114	3
 114	2	più	advmod	114	3
 114	3	prova	obl	113	6
-114	4	di	case	114	5
+114	4	di	mark	114	5
 114	5	contarla	acl	113	7
 114	6	solo	advmod	114	5
 115	1	se	mark	115	6

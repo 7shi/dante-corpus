@@ -616,7 +616,7 @@ line	token	word	deprel	head_line	head_token
 83	3	animo	nmod	82	7
 83	4	col	case	83	5
 83	5	viso	obl	82	5
-83	6	d'	case	83	7
+83	6	d'	mark	83	7
 83	7	esser	acl	82	7
 83	8	meco	obl	83	7
 84	1	ma	cc	84	2
@@ -637,7 +637,7 @@ line	token	word	deprel	head_line	head_token
 85	8	bieco	amod	85	7
 86	1	mi	obj	86	2
 86	2	rimiraron	root	0	0
-86	3	sanza	case	86	4
+86	3	sanza	mark	86	4
 86	4	far	advcl	86	2
 86	5	parola	obj	86	4
 87	1	poi	advmod	87	3
@@ -793,7 +793,7 @@ line	token	word	deprel	head_line	head_token
 106	5	un	det	106	6
 106	6	uom	nsubj:pass	106	4
 106	7	solingo	amod	106	6
-107	1	per	case	107	2
+107	1	per	mark	107	2
 107	2	conservar	advcl	105	7
 107	3	sua	det:poss	107	4
 107	4	pace	obj	107	2
@@ -959,7 +959,7 @@ line	token	word	deprel	head_line	head_token
 130	3	amendue	amod	130	2
 130	4	possiamo	aux	130	5
 130	5	uscirci	acl:relcl	129	8
-131	1	sanza	case	131	2
+131	1	sanza	mark	131	2
 131	2	costrigner	advcl	130	5
 131	3	de	case	131	5
 131	4	li	det	131	5
@@ -970,7 +970,7 @@ line	token	word	deprel	head_line	head_token
 132	3	d'	case	132	5
 132	4	esto	det	132	5
 132	5	fondo	obl	132	2
-132	6	a	case	132	7
+132	6	a	mark	132	7
 132	7	dipartirci	xcomp	132	2
 133	1	Rispuose	root	0	0
 133	2	adunque	advmod	133	1

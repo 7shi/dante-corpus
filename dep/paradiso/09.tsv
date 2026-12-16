@@ -317,7 +317,7 @@ line	token	word	deprel	head_line	head_token
 44	4	Adice	conj	44	2
 44	5	richiude	acl:relcl	43	6
 45	1	né	cc	45	7
-45	2	per	case	45	3
+45	2	per	mark	45	3
 45	3	esser	advcl	45	7
 45	4	battuta	xcomp	45	3
 45	5	ancor	advmod	45	7
@@ -336,7 +336,7 @@ line	token	word	deprel	head_line	head_token
 47	4	che	obj	47	6
 47	5	Vincenza	nsubj	47	6
 47	6	bagna	acl:relcl	47	3
-48	1	per	case	48	2
+48	1	per	mark	48	2
 48	2	essere	advcl	47	1
 48	3	al	case	48	4
 48	4	dover	obl	48	2

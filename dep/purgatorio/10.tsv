@@ -80,7 +80,7 @@ line	token	word	deprel	head_line	head_token
 11	2	'l	det	11	3
 11	3	duca	nsubj	11	1
 11	4	mio	amod	11	3
-11	5	in	case	11	6
+11	5	in	mark	11	6
 11	6	accostarsi	advcl	10	4
 12	1	or	advmod	12	2
 12	2	quinci	obl	11	6
@@ -110,7 +110,7 @@ line	token	word	deprel	head_line	head_token
 15	2	al	case	15	3
 15	3	letto	obl	15	1
 15	4	suo	det:poss	15	3
-15	5	per	case	15	6
+15	5	per	mark	15	6
 15	6	ricorcarsi	advcl	15	1
 16	1	che	mark	16	3
 16	2	noi	nsubj	16	3
@@ -291,7 +291,7 @@ line	token	word	deprel	head_line	head_token
 41	4	imaginata	advcl	40	1
 41	5	quella	nsubj:pass	41	4
 42	1	ch'	nsubj	42	7
-42	2	ad	case	42	3
+42	2	ad	mark	42	3
 42	3	aprir	advcl	42	7
 42	4	l'	det	42	6
 42	5	alto	amod	42	6
@@ -692,7 +692,7 @@ line	token	word	deprel	head_line	head_token
 97	2	io	nsubj	97	4
 97	3	mi	expl	97	4
 97	4	dilettava	advcl	101	1
-97	5	di	case	97	6
+97	5	di	mark	97	6
 97	6	guardare	xcomp	97	4
 98	1	l'	det	98	2
 98	2	imagini	obj	97	6
@@ -731,11 +731,11 @@ line	token	word	deprel	head_line	head_token
 103	2	occhi	nsubj	105	6
 103	3	miei	amod	103	2
 103	4	ch'	nsubj	103	8
-103	5	a	case	103	6
+103	5	a	mark	103	6
 103	6	mirare	xcomp	103	8
 103	7	eran	cop	103	8
 103	8	contenti	acl:relcl	103	2
-104	1	per	case	104	2
+104	1	per	mark	104	2
 104	2	veder	advcl	103	8
 104	3	novitadi	obj	104	2
 104	4	ond'	obl	104	7
@@ -759,7 +759,7 @@ line	token	word	deprel	head_line	head_token
 107	1	di	case	107	3
 107	2	buon	amod	107	3
 107	3	proponimento	obl	106	8
-107	4	per	case	107	5
+107	4	per	mark	107	5
 107	5	udire	advcl	106	8
 108	1	come	mark	108	3
 108	2	Dio	nsubj	108	3
@@ -916,7 +916,7 @@ line	token	word	deprel	head_line	head_token
 129	6	formazion	nsubj	129	7
 129	7	falla	acl:relcl	129	3
 130	1	Come	advmod	132	2
-130	2	per	case	130	3
+130	2	per	mark	130	3
 130	3	sostentar	advcl	132	2
 130	4	solaio	obj	130	3
 130	5	o	cc	130	6

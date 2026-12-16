@@ -32,7 +32,7 @@ line	token	word	deprel	head_line	head_token
 5	3	e	cc	5	4
 5	4	fiso	advmod	5	5
 5	5	riguardai	conj	1	1
-6	1	per	case	6	2
+6	1	per	mark	6	2
 6	2	conoscer	advcl	5	5
 6	3	lo	det	6	4
 6	4	loco	obj	6	2
@@ -169,7 +169,7 @@ line	token	word	deprel	head_line	head_token
 25	1	Quivi	advmod	26	2
 25	2	secondo	mark	26	2
 25	3	che	mark	26	2
-25	4	per	case	25	5
+25	4	per	mark	25	5
 25	5	ascoltare	advcl	26	2
 26	1	non	advmod	26	2
 26	2	avea	advcl	28	2
@@ -322,7 +322,7 @@ line	token	word	deprel	head_line	head_token
 46	5	segnore	vocative	46	4
 47	1	comincia'	root	0	0
 47	2	io	nsubj	47	1
-47	3	per	case	47	4
+47	3	per	mark	47	4
 47	4	voler	advcl	47	1
 47	5	esser	cop	47	6
 47	6	certo	xcomp	47	4

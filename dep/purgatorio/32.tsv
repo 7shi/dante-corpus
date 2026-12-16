@@ -7,7 +7,7 @@ line	token	word	deprel	head_line	head_token
 1	6	fissi	root	0	0
 1	7	e	cc	1	8
 1	8	attenti	conj	1	6
-2	1	a	case	2	2
+2	1	a	mark	2	2
 2	2	disbramarsi	xcomp	1	8
 2	3	la	det	2	5
 2	4	decenne	amod	2	5
@@ -27,7 +27,7 @@ line	token	word	deprel	head_line	head_token
 4	5	quindi	advmod	4	6
 4	6	avien	root	0	0
 4	7	parete	obj	4	6
-5	1	di	case	5	3
+5	1	di	mark	5	3
 5	2	non	advmod	5	3
 5	3	caler	acl	4	7
 5	4	così	advmod	6	3
@@ -133,7 +133,7 @@ line	token	word	deprel	head_line	head_token
 19	2	sotto	case	19	4
 19	3	li	det	19	4
 19	4	scudi	obl	20	1
-19	5	per	case	19	6
+19	5	per	mark	19	6
 19	6	salvarsi	advcl	20	1
 20	1	volgesi	advcl	23	4
 20	2	schiera	nsubj	20	1
@@ -502,7 +502,7 @@ line	token	word	deprel	head_line	head_token
 72	7	che	obj	72	8
 72	8	fai	conj	72	6
 73	1	Quali	advmod	77	3
-73	2	a	case	73	3
+73	2	a	mark	73	3
 73	3	veder	xcomp	73	1
 73	4	de'	case	73	5
 73	5	fioretti	obj	73	3
@@ -641,7 +641,7 @@ line	token	word	deprel	head_line	head_token
 92	10	era	advcl	92	2
 93	1	quella	nsubj	92	10
 93	2	ch'	nsubj	93	8
-93	3	ad	case	93	5
+93	3	ad	mark	93	5
 93	4	altro	obj	93	5
 93	5	intender	xcomp	93	8
 93	6	m'	obj	93	8

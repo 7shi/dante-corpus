@@ -193,7 +193,7 @@ line	token	word	deprel	head_line	head_token
 28	5	se	expl	28	7
 28	6	ne	obl	28	7
 28	7	coglie	root	0	0
-29	1	per	case	29	2
+29	1	per	mark	29	2
 29	2	trïunfare	advcl	28	7
 29	3	o	cc	29	4
 29	4	cesare	obl	29	2
@@ -590,7 +590,7 @@ line	token	word	deprel	head_line	head_token
 85	6	sì	advmod	85	7
 85	7	com'	advmod	85	4
 85	8	io	nsubj	85	4
-86	1	a	case	86	2
+86	1	a	mark	86	2
 86	2	quïetarmi	xcomp	85	4
 86	3	l'	det	86	4
 86	4	animo	obj	86	2
@@ -892,7 +892,7 @@ line	token	word	deprel	head_line	head_token
 128	7	l'	det	128	8
 128	8	arte	nmod	128	5
 129	1	perch'	mark	129	7
-129	2	a	case	129	3
+129	2	a	mark	129	3
 129	3	risponder	xcomp	129	7
 129	4	la	det	129	5
 129	5	materia	nsubj	129	6

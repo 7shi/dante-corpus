@@ -561,7 +561,7 @@ line	token	word	deprel	head_line	head_token
 80	1	di'	ccomp	78	1
 80	2	che	mark	80	3
 80	3	facesti	acl:relcl	79	3
-80	4	per	case	80	5
+80	4	per	mark	80	5
 80	5	venire	advcl	80	3
 80	6	a	case	80	7
 80	7	proda	obl	80	5
@@ -656,7 +656,7 @@ line	token	word	deprel	head_line	head_token
 93	1	non	advmod	93	3
 93	2	s'	obj	93	3
 93	3	apparecchi	ccomp	92	6
-93	4	a	case	93	5
+93	4	a	mark	93	5
 93	5	grattarmi	xcomp	93	3
 93	6	la	det	93	7
 93	7	tigna	obj	93	5
@@ -671,7 +671,7 @@ line	token	word	deprel	head_line	head_token
 95	2	stralunava	acl:relcl	94	4
 95	3	li	det	95	4
 95	4	occhi	obj	95	2
-95	5	per	case	95	6
+95	5	per	mark	95	6
 95	6	fedire	advcl	95	2
 96	1	disse	root	0	0
 96	2	Fatti	ccomp	96	1
@@ -736,7 +736,7 @@ line	token	word	deprel	head_line	head_token
 104	5	è	advcl	104	3
 104	6	nostro	det:poss	104	7
 104	7	uso	nsubj	104	5
-105	1	di	case	105	2
+105	1	di	mark	105	2
 105	2	fare	acl	104	7
 105	3	allor	advmod	105	8
 105	4	che	mark	105	8
@@ -824,7 +824,7 @@ line	token	word	deprel	head_line	head_token
 116	6	la	det	116	7
 116	7	ripa	nsubj	116	5
 116	8	scudo	attr	116	5
-117	1	a	case	117	2
+117	1	a	mark	117	2
 117	2	veder	advcl	116	1
 117	3	se	mark	117	9
 117	4	tu	nsubj	117	9
@@ -851,7 +851,7 @@ line	token	word	deprel	head_line	head_token
 120	1	quel	appos	119	1
 120	2	prima	advmod	119	8
 120	3	ch'	nsubj	120	9
-120	4	a	case	120	6
+120	4	a	mark	120	6
 120	5	ciò	obj	120	6
 120	6	fare	xcomp	120	9
 120	7	era	cop	120	9
@@ -958,7 +958,7 @@ line	token	word	deprel	head_line	head_token
 135	1	che	mark	135	3
 135	2	quei	nsubj	135	3
 135	3	campasse	ccomp	134	5
-135	4	per	case	135	5
+135	4	per	mark	135	5
 135	5	aver	advcl	135	3
 135	6	la	det	135	7
 135	7	zuffa	obj	135	5
@@ -990,7 +990,7 @@ line	token	word	deprel	head_line	head_token
 139	5	bene	advmod	139	6
 139	6	sparvier	root	0	0
 139	7	grifagno	amod	139	6
-140	1	ad	case	140	2
+140	1	ad	mark	140	2
 140	2	artigliar	acl	139	6
 140	3	ben	advmod	140	2
 140	4	lui	obj	140	2

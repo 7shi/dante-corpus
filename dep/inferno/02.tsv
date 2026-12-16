@@ -799,12 +799,12 @@ line	token	word	deprel	head_line	head_token
 109	5	mai	advmod	109	4
 109	6	persone	nsubj	109	4
 109	7	ratte	amod	109	6
-110	1	a	case	110	2
+110	1	a	mark	110	2
 110	2	far	xcomp	109	7
 110	3	lor	det:poss	110	4
 110	4	pro	obj	110	2
 110	5	o	cc	110	7
-110	6	a	case	110	7
+110	6	a	mark	110	7
 110	7	fuggir	conj	110	2
 110	8	lor	det:poss	110	9
 110	9	danno	obj	110	7

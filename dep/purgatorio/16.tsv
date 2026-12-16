@@ -34,7 +34,7 @@ line	token	word	deprel	head_line	head_token
 5	6	ci	obj	5	7
 5	7	coperse	acl:relcl	5	3
 6	1	né	cc	6	3
-6	2	a	case	6	3
+6	2	a	mark	6	3
 6	3	sentir	conj	4	4
 6	4	di	case	6	7
 6	5	così	advmod	6	6
@@ -70,11 +70,11 @@ line	token	word	deprel	head_line	head_token
 10	6	a	case	10	8
 10	7	sua	det:poss	10	8
 10	8	guida	obl	10	4
-11	1	per	case	11	3
+11	1	per	mark	11	3
 11	2	non	advmod	11	3
 11	3	smarrirsi	advcl	10	4
 11	4	e	cc	11	7
-11	5	per	case	11	7
+11	5	per	mark	11	7
 11	6	non	advmod	11	7
 11	7	dar	advcl	10	4
 11	8	di	case	11	9
@@ -225,7 +225,7 @@ line	token	word	deprel	head_line	head_token
 31	5	che	nsubj	31	7
 31	6	ti	obj	31	7
 31	7	mondi	acl:relcl	31	4
-32	1	per	case	32	2
+32	1	per	mark	32	2
 32	2	tornar	advcl	31	7
 32	3	bella	xcomp	32	2
 32	4	a	case	32	5
@@ -882,12 +882,12 @@ line	token	word	deprel	head_line	head_token
 119	3	lasciasse	advcl	118	5
 119	4	per	case	119	5
 119	5	vergogna	obl	118	5
-120	1	di	case	120	2
+120	1	di	mark	120	2
 120	2	ragionar	acl	119	5
 120	3	coi	case	120	4
 120	4	buoni	obl	120	2
 120	5	o	cc	120	7
-120	6	d'	case	120	7
+120	6	d'	mark	120	7
 120	7	appressarsi	conj	120	2
 121	1	Ben	advmod	121	3
 121	2	v'	obl	121	3

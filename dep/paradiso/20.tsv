@@ -166,7 +166,7 @@ line	token	word	deprel	head_line	head_token
 24	6	penètra	acl:relcl	24	4
 25	1	così	advmod	26	6
 25	2	rimosso	advcl	26	6
-25	3	d'	case	25	4
+25	3	d'	mark	25	4
 25	4	aspettare	xcomp	25	2
 25	5	indugio	obj	25	4
 26	1	quel	det	26	2
@@ -576,7 +576,7 @@ line	token	word	deprel	head_line	head_token
 84	1	per	case	84	2
 84	2	ch'	mark	84	6
 84	3	io	nsubj	84	6
-84	4	di	case	84	5
+84	4	di	mark	84	5
 84	5	coruscar	acl	84	8
 84	6	vidi	advcl	83	2
 84	7	gran	amod	84	8
@@ -593,10 +593,10 @@ line	token	word	deprel	head_line	head_token
 86	3	segno	nsubj	86	5
 86	4	mi	iobj	86	5
 86	5	rispuose	root	0	0
-87	1	per	case	87	3
+87	1	per	mark	87	3
 87	2	non	advmod	87	3
 87	3	tenermi	advcl	86	5
-87	4	in	case	87	5
+87	4	in	mark	87	5
 87	5	ammirar	advcl	87	3
 87	6	sospeso	xcomp	87	3
 88	1	Io	nsubj	88	2
@@ -764,7 +764,7 @@ line	token	word	deprel	head_line	head_token
 110	3	fatti	acl	110	2
 110	4	a	case	110	5
 110	5	Dio	obl	110	3
-110	6	per	case	110	7
+110	6	per	mark	110	7
 110	7	suscitarla	advcl	110	3
 111	1	sì	advmod	111	7
 111	2	che	mark	111	7
@@ -925,7 +925,7 @@ line	token	word	deprel	head_line	head_token
 133	3	mortali	appos	133	2
 133	4	tenetevi	root	0	0
 133	5	stretti	xcomp	133	4
-134	1	a	case	134	2
+134	1	a	mark	134	2
 134	2	giudicar	xcomp	133	4
 134	3	ché	mark	135	2
 134	4	noi	nsubj	135	2

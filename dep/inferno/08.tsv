@@ -390,7 +390,7 @@ line	token	word	deprel	head_line	head_token
 52	4	molto	advmod	52	6
 52	5	sarei	cop	52	6
 52	6	vago	ccomp	52	2
-53	1	di	case	53	2
+53	1	di	mark	53	2
 53	2	vederlo	xcomp	52	6
 53	3	attuffare	xcomp	53	2
 53	4	in	case	53	6
@@ -570,7 +570,7 @@ line	token	word	deprel	head_line	head_token
 78	6	ferro	attr	78	7
 78	7	fosse	ccomp	78	4
 79	1	Non	advmod	79	2
-79	2	sanza	case	79	4
+79	2	sanza	mark	79	4
 79	3	prima	advmod	79	4
 79	4	far	advcl	80	1
 79	5	grande	amod	79	6
@@ -624,7 +624,7 @@ line	token	word	deprel	head_line	head_token
 86	5	maestro	nsubj	86	6
 86	6	fece	root	0	0
 86	7	segno	obj	86	6
-87	1	di	case	87	2
+87	1	di	mark	87	2
 87	2	voler	acl	86	7
 87	3	lor	iobj	87	4
 87	4	parlar	xcomp	87	2

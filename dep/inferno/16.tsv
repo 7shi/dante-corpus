@@ -228,7 +228,7 @@ line	token	word	deprel	head_line	head_token
 31	5	tuo	det:poss	31	6
 31	6	animo	obj	31	7
 31	7	pieghi	ccomp	30	1
-32	1	a	case	32	2
+32	1	a	mark	32	2
 32	2	dirne	xcomp	31	7
 32	3	chi	attr	32	5
 32	4	tu	nsubj	32	5
@@ -594,7 +594,7 @@ line	token	word	deprel	head_line	head_token
 82	7	bui	amod	82	6
 83	1	e	cc	83	2
 83	2	torni	conj	82	3
-83	3	a	case	83	4
+83	3	a	mark	83	4
 83	4	riveder	xcomp	83	2
 83	5	le	det	83	7
 83	6	belle	amod	83	7
@@ -618,7 +618,7 @@ line	token	word	deprel	head_line	head_token
 86	3	la	det	86	4
 86	4	rota	obj	86	2
 86	5	e	cc	87	2
-86	6	a	case	86	7
+86	6	a	mark	86	7
 86	7	fuggirsi	advcl	87	2
 87	1	ali	obj	87	2
 87	2	sembiar	conj	86	2
@@ -663,7 +663,7 @@ line	token	word	deprel	head_line	head_token
 92	9	sì	advmod	92	10
 92	10	vicino	advcl	91	7
 93	1	che	mark	93	7
-93	2	per	case	93	3
+93	2	per	mark	93	3
 93	3	parlar	advcl	93	7
 93	4	saremmo	aux:pass	93	7
 93	5	a	case	93	6

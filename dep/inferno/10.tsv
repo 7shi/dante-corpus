@@ -133,7 +133,7 @@ line	token	word	deprel	head_line	head_token
 20	4	cuor	obj	19	6
 20	5	se	mark	20	8
 20	6	non	advmod	20	8
-20	7	per	case	20	8
+20	7	per	mark	20	8
 20	8	dicer	advcl	19	6
 20	9	poco	advmod	20	8
 21	1	e	cc	21	10
@@ -298,7 +298,7 @@ line	token	word	deprel	head_line	head_token
 43	1	Io	nsubj	44	3
 43	2	ch'	nsubj	43	3
 43	3	era	cop	43	6
-43	4	d'	case	43	5
+43	4	d'	mark	43	5
 43	5	ubidir	xcomp	43	6
 43	6	disideroso	acl:relcl	43	1
 44	1	non	advmod	44	3
@@ -391,7 +391,7 @@ line	token	word	deprel	head_line	head_token
 55	4	come	mark	56	1
 55	5	talento	obj	56	1
 56	1	avesse	advcl	55	3
-56	2	di	case	56	3
+56	2	di	mark	56	3
 56	3	veder	xcomp	56	1
 56	4	s'	mark	56	6
 56	5	altri	nsubj	56	6

@@ -359,7 +359,7 @@ line	token	word	deprel	head_line	head_token
 50	1	gittato	root	0	0
 50	2	mi	obj	50	1
 50	3	sarei	aux	50	1
-50	4	per	case	50	5
+50	4	per	mark	50	5
 50	5	rinfrescarmi	advcl	50	1
 51	1	tant'	advmod	51	2
 51	2	era	advcl	50	1
@@ -372,7 +372,7 @@ line	token	word	deprel	head_line	head_token
 52	2	dolce	amod	52	3
 52	3	padre	nsubj	53	5
 52	4	mio	det	52	3
-52	5	per	case	52	6
+52	5	per	mark	52	6
 52	6	confortarmi	advcl	53	5
 53	1	pur	advmod	53	4
 53	2	di	case	53	3
@@ -639,7 +639,7 @@ line	token	word	deprel	head_line	head_token
 89	6	io	nsubj	89	5
 89	7	le	det	89	8
 89	8	stelle	obj	89	5
-90	1	di	case	90	3
+90	1	di	mark	90	3
 90	2	lor	nsubj	90	3
 90	3	solere	acl	89	8
 90	4	e	cc	90	6
@@ -756,7 +756,7 @@ line	token	word	deprel	head_line	head_token
 105	7	giorno	obl	105	5
 106	1	Ell'	nsubj	106	2
 106	2	è	root	0	0
-106	3	d'	case	106	8
+106	3	d'	mark	106	8
 106	4	i	det	106	7
 106	5	suoi	det:poss	106	7
 106	6	belli	amod	106	7

@@ -20,7 +20,7 @@ line	token	word	deprel	head_line	head_token
 3	5	colmo	obj	3	3
 3	6	quando	mark	4	1
 4	1	restammo	advcl	3	3
-4	2	per	case	4	3
+4	2	per	mark	4	3
 4	3	veder	xcomp	4	1
 4	4	l'	det	4	6
 4	5	altra	amod	4	6
@@ -48,7 +48,7 @@ line	token	word	deprel	head_line	head_token
 8	4	la	det	8	6
 8	5	tenace	amod	8	6
 8	6	pece	obj	8	1
-9	1	a	case	9	2
+9	1	a	mark	9	2
 9	2	rimpalmare	xcomp	8	1
 9	3	i	det	9	4
 9	4	legni	obj	9	2
@@ -170,7 +170,7 @@ line	token	word	deprel	head_line	head_token
 25	6	uom	obl	25	3
 25	7	cui	iobj	25	8
 25	8	tarda	acl:relcl	25	6
-26	1	di	case	26	2
+26	1	di	mark	26	2
 26	2	veder	xcomp	25	8
 26	3	quel	obj	26	2
 26	4	che	obj	26	7
@@ -183,7 +183,7 @@ line	token	word	deprel	head_line	head_token
 27	4	sùbita	amod	27	3
 27	5	sgagliarda	acl:relcl	25	6
 28	1	che	nsubj	28	5
-28	2	per	case	28	3
+28	2	per	mark	28	3
 28	3	veder	advcl	28	5
 28	4	non	advmod	28	5
 28	5	indugia	acl:relcl	25	6
@@ -832,7 +832,7 @@ line	token	word	deprel	head_line	head_token
 115	5	di	case	115	7
 115	6	questi	det	115	7
 115	7	miei	obj	115	2
-116	1	a	case	116	2
+116	1	a	mark	116	2
 116	2	riguardar	xcomp	115	2
 116	3	s'	mark	116	7
 116	4	alcun	nsubj	116	7

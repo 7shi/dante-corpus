@@ -149,7 +149,7 @@ line	token	word	deprel	head_line	head_token
 21	3	ali	nmod	20	2
 21	4	aperte	amod	21	3
 21	5	e	cc	21	8
-21	6	a	case	21	7
+21	6	a	mark	21	7
 21	7	calare	xcomp	21	8
 21	8	intesa	conj	19	6
 22	1	ed	cc	22	4
@@ -549,7 +549,7 @@ line	token	word	deprel	head_line	head_token
 76	6	gradi	conj	76	3
 76	7	di	case	76	8
 76	8	sotto	nmod	76	6
-77	1	per	case	77	2
+77	1	per	mark	77	2
 77	2	gire	acl	76	6
 77	3	ad	case	77	4
 77	4	essa	obl	77	2

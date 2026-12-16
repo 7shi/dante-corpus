@@ -170,7 +170,7 @@ line	token	word	deprel	head_line	head_token
 23	6	percosso	xcomp	22	3
 24	1	per	mark	24	9
 24	2	che	mark	24	9
-24	3	a	case	24	4
+24	3	a	mark	24	4
 24	4	fuggir	xcomp	24	9
 24	5	la	det	24	7
 24	6	mia	det:poss	24	7
@@ -227,7 +227,7 @@ line	token	word	deprel	head_line	head_token
 31	1	Tosto	advmod	31	2
 31	2	sarà	root	0	0
 31	3	ch'	mark	32	3
-31	4	a	case	31	5
+31	4	a	mark	31	5
 31	5	veder	advcl	32	3
 31	6	queste	det	31	7
 31	7	cose	obj	31	5
@@ -240,7 +240,7 @@ line	token	word	deprel	head_line	head_token
 32	7	diletto	nsubj	32	6
 33	1	quanto	advmod	33	6
 33	2	natura	nsubj	33	6
-33	3	a	case	33	4
+33	3	a	mark	33	4
 33	4	sentir	xcomp	33	6
 33	5	ti	obj	33	6
 33	6	dispuose	advcl	32	6
@@ -573,7 +573,7 @@ line	token	word	deprel	head_line	head_token
 81	1	che	nsubj	81	3
 81	2	si	expl	81	3
 81	3	richiudon	acl:relcl	80	8
-81	4	per	case	81	5
+81	4	per	mark	81	5
 81	5	esser	advcl	81	3
 81	6	dolente	xcomp	81	5
 82	1	Com'	mark	82	3
@@ -967,7 +967,7 @@ line	token	word	deprel	head_line	head_token
 135	5	giace	advcl	134	2
 136	1	ma	cc	136	2
 136	2	dimandai	conj	133	2
-136	3	per	case	136	4
+136	3	per	mark	136	4
 136	4	darti	advcl	136	2
 136	5	forza	obj	136	4
 136	6	al	case	136	7

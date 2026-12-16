@@ -18,7 +18,7 @@ line	token	word	deprel	head_line	head_token
 3	6	tutto	obj	3	7
 3	7	seppe	acl:relcl	3	3
 4	1	disse	conj	2	1
-4	2	per	case	4	3
+4	2	per	mark	4	3
 4	3	confortarmi	advcl	4	1
 4	4	Non	advmod	4	6
 4	5	ti	iobj	4	6
@@ -757,7 +757,7 @@ line	token	word	deprel	head_line	head_token
 109	1	E	cc	110	1
 109	2	io	nsubj	110	1
 109	3	che	nsubj	109	7
-109	4	di	case	109	5
+109	4	di	mark	109	5
 109	5	mirare	xcomp	109	7
 109	6	stava	cop	109	7
 109	7	inteso	acl:relcl	109	2

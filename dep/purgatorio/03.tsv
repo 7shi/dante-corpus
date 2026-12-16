@@ -212,7 +212,7 @@ line	token	word	deprel	head_line	head_token
 30	7	raggio	obj	30	9
 30	8	non	advmod	30	9
 30	9	ingombra	acl:relcl	29	8
-31	1	A	case	31	2
+31	1	A	mark	31	2
 31	2	sofferir	advcl	32	5
 31	3	tormenti	obj	31	2
 31	4	caldi	amod	31	3
@@ -495,7 +495,7 @@ line	token	word	deprel	head_line	head_token
 71	8	e	cc	71	9
 71	9	stretti	conj	71	7
 72	1	com'	advmod	72	7
-72	2	a	case	72	3
+72	2	a	mark	72	3
 72	3	guardar	xcomp	72	7
 72	4	chi	nsubj	72	7
 72	5	va	aux	72	6
@@ -596,7 +596,7 @@ line	token	word	deprel	head_line	head_token
 85	2	vid'	root	0	0
 85	3	io	nsubj	85	2
 85	4	muovere	xcomp	85	2
-85	5	a	case	85	6
+85	5	a	mark	85	6
 85	6	venir	xcomp	85	4
 85	7	la	det	85	8
 85	8	testa	nsubj	85	4

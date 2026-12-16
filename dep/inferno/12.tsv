@@ -3,7 +3,7 @@ line	token	word	deprel	head_line	head_token
 1	2	lo	det	1	3
 1	3	loco	nsubj	1	1
 1	4	ov'	obl	2	1
-1	5	a	case	1	6
+1	5	a	mark	1	6
 1	6	scender	xcomp	2	1
 1	7	la	det	1	8
 1	8	riva	obj	1	6
@@ -148,7 +148,7 @@ line	token	word	deprel	head_line	head_token
 20	5	sorella	obl	20	1
 21	1	ma	cc	21	2
 21	2	vassi	conj	20	1
-21	3	per	case	21	4
+21	3	per	mark	21	4
 21	4	veder	advcl	21	2
 21	5	le	det	21	7
 21	6	vostre	det:poss	21	7
@@ -646,7 +646,7 @@ line	token	word	deprel	head_line	head_token
 88	1	Tal	nsubj	88	3
 88	2	si	expl	88	3
 88	3	partì	root	0	0
-88	4	da	case	88	5
+88	4	da	mark	88	5
 88	5	cantare	advcl	88	3
 88	6	alleluia	obj	88	5
 89	1	che	mark	89	3

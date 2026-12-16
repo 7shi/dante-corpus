@@ -605,7 +605,7 @@ line	token	word	deprel	head_line	head_token
 84	6	fero	amod	84	3
 84	7	e	cc	84	8
 84	8	maggio	conj	84	6
-85	1	A	case	85	2
+85	1	A	mark	85	2
 85	2	cigner	advcl	86	4
 85	3	lui	obj	85	2
 85	4	qual	mark	85	6
@@ -775,7 +775,7 @@ line	token	word	deprel	head_line	head_token
 107	6	forte	amod	107	4
 108	1	come	mark	108	6
 108	2	Fïalte	nsubj	108	6
-108	3	a	case	108	4
+108	3	a	mark	108	4
 108	4	scuotersi	xcomp	108	6
 108	5	fu	cop	108	6
 108	6	presto	advcl	106	6
@@ -985,7 +985,7 @@ line	token	word	deprel	head_line	head_token
 135	10	io	conj	135	8
 136	1	Qual	advmod	136	2
 136	2	pare	advcl	139	2
-136	3	a	case	136	4
+136	3	a	mark	136	4
 136	4	riguardar	xcomp	136	2
 136	5	la	det	136	6
 136	6	Carisenda	obj	136	4
@@ -1012,7 +1012,7 @@ line	token	word	deprel	head_line	head_token
 139	7	stava	acl:relcl	139	3
 139	8	a	case	139	9
 139	9	bada	obl	139	7
-140	1	di	case	140	2
+140	1	di	mark	140	2
 140	2	vederlo	acl	139	9
 140	3	chinare	xcomp	140	2
 140	4	e	cc	140	5

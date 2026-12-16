@@ -31,7 +31,7 @@ line	token	word	deprel	head_line	head_token
 5	6	fattore	nsubj	6	2
 6	1	non	advmod	6	2
 6	2	disdegnò	advcl	5	1
-6	3	di	case	6	4
+6	3	di	mark	6	4
 6	4	farsi	xcomp	6	2
 6	5	sua	det:poss	6	6
 6	6	fattura	obj	6	4
@@ -491,14 +491,14 @@ line	token	word	deprel	head_line	head_token
 72	5	futura	amod	72	6
 72	6	gente	obl	72	2
 73	1	ché	mark	75	3
-73	2	per	case	73	3
+73	2	per	mark	73	3
 73	3	tornare	advcl	75	3
 73	4	alquanto	advmod	73	3
 73	5	a	case	73	7
 73	6	mia	det:poss	73	7
 73	7	memoria	obl	73	3
 74	1	e	cc	74	3
-74	2	per	case	74	3
+74	2	per	mark	74	3
 74	3	sonare	advcl	75	3
 74	4	un	det	74	5
 74	5	poco	advmod	74	3
@@ -544,7 +544,7 @@ line	token	word	deprel	head_line	head_token
 79	8	ardito	ccomp	79	3
 80	1	per	case	80	2
 80	2	questo	obl	79	8
-80	3	a	case	80	4
+80	3	a	mark	80	4
 80	4	sostener	xcomp	79	8
 80	5	tanto	advmod	80	4
 80	6	ch'	mark	80	8
@@ -671,7 +671,7 @@ line	token	word	deprel	head_line	head_token
 98	5	attenta	conj	98	2
 99	1	e	cc	99	5
 99	2	sempre	advmod	99	5
-99	3	di	case	99	4
+99	3	di	mark	99	4
 99	4	mirar	xcomp	99	6
 99	5	faceasi	conj	98	1
 99	6	accesa	xcomp	99	5
@@ -852,7 +852,7 @@ line	token	word	deprel	head_line	head_token
 123	3	che	mark	123	5
 123	4	non	advmod	123	5
 123	5	basta	advcl	123	2
-123	6	a	case	123	7
+123	6	a	mark	123	7
 123	7	dicer	xcomp	123	5
 123	8	poco	obj	123	7
 124	1	O	mark	124	2
@@ -925,7 +925,7 @@ line	token	word	deprel	head_line	head_token
 133	6	tutto	advmod	133	8
 133	7	s'	expl	133	8
 133	8	affige	acl:relcl	133	4
-134	1	per	case	134	2
+134	1	per	mark	134	2
 134	2	misurar	advcl	133	8
 134	3	lo	det	134	4
 134	4	cerchio	obj	134	2

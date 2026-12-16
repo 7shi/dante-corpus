@@ -128,7 +128,7 @@ line	token	word	deprel	head_line	head_token
 20	6	io	nsubj	20	7
 20	7	parlo	advcl	21	6
 20	8	teco	obl	20	7
-21	1	ad	case	21	2
+21	1	ad	mark	21	2
 21	2	ascoltarmi	xcomp	21	6
 21	3	tu	nsubj	21	6
 21	4	sie	cop	21	6
@@ -148,7 +148,7 @@ line	token	word	deprel	head_line	head_token
 23	4	non	advmod	23	6
 23	5	t'	obj	23	6
 23	6	attenti	ccomp	23	1
-24	1	a	case	24	2
+24	1	a	mark	24	2
 24	2	domandarmi	xcomp	23	6
 24	3	omai	advmod	24	4
 24	4	venendo	advcl	24	2
@@ -414,7 +414,7 @@ line	token	word	deprel	head_line	head_token
 60	7	la	obj	60	8
 60	8	creò	acl:relcl	59	7
 60	9	santa	xcomp	60	8
-61	1	Per	case	61	2
+61	1	Per	mark	61	2
 61	2	morder	advcl	63	1
 61	3	quella	obj	61	2
 61	4	in	case	61	5
@@ -936,7 +936,7 @@ line	token	word	deprel	head_line	head_token
 136	5	più	advmod	136	6
 136	6	lungo	amod	136	7
 136	7	spazio	obj	136	3
-137	1	da	case	137	2
+137	1	da	mark	137	2
 137	2	scrivere	acl	136	7
 137	3	i'	nsubj	137	5
 137	4	pur	advmod	137	5

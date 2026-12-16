@@ -292,7 +292,7 @@ line	token	word	deprel	head_line	head_token
 41	6	tosto	advmod	41	7
 41	7	dissi	conj	41	2
 42	1	Già	advmod	42	7
-42	2	di	case	42	3
+42	2	di	mark	42	3
 42	3	veder	acl	42	7
 42	4	costui	obj	42	3
 42	5	non	advmod	42	7
@@ -301,7 +301,7 @@ line	token	word	deprel	head_line	head_token
 43	1	Per	mark	43	8
 43	2	ch'	mark	43	8
 43	3	ïo	nsubj	43	8
-43	4	a	case	43	5
+43	4	a	mark	43	5
 43	5	figurarlo	advcl	43	8
 43	6	i	det	43	7
 43	7	piedi	obj	43	8
@@ -392,7 +392,7 @@ line	token	word	deprel	head_line	head_token
 55	5	la	det	55	6
 55	6	Ghisolabella	obj	56	1
 56	1	condussi	acl:relcl	55	3
-56	2	a	case	56	3
+56	2	a	mark	56	3
 56	3	far	xcomp	56	1
 56	4	la	det	56	5
 56	5	voglia	obj	56	3
@@ -425,7 +425,7 @@ line	token	word	deprel	head_line	head_token
 60	5	son	aux:pass	60	7
 60	6	ora	advmod	60	7
 60	7	apprese	advcl	59	7
-61	1	a	case	61	2
+61	1	a	mark	61	2
 61	2	dicer	xcomp	60	7
 61	3	sipa	obj	61	2
 61	4	tra	case	61	5
@@ -515,7 +515,7 @@ line	token	word	deprel	head_line	head_token
 73	7	vaneggia	acl:relcl	73	4
 74	1	di	case	74	2
 74	2	sotto	obl	73	7
-74	3	per	case	74	4
+74	3	per	mark	74	4
 74	4	dar	advcl	73	7
 74	5	passo	obj	74	4
 74	6	a	case	74	8
@@ -774,7 +774,7 @@ line	token	word	deprel	head_line	head_token
 110	1	loco	nsubj	109	9
 110	2	a	mark	110	3
 110	3	veder	xcomp	109	9
-110	4	sanza	case	110	5
+110	4	sanza	mark	110	5
 110	5	montare	advcl	110	3
 110	6	al	case	110	7
 110	7	dosso	obl	110	5
@@ -840,7 +840,7 @@ line	token	word	deprel	head_line	head_token
 118	6	tu	nsubj	118	8
 118	7	sì	advmod	118	8
 118	8	gordo	ccomp	118	3
-119	1	di	case	119	2
+119	1	di	mark	119	2
 119	2	riguardar	xcomp	118	8
 119	3	più	advmod	119	2
 119	4	me	obj	119	2

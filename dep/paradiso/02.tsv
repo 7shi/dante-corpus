@@ -7,7 +7,7 @@ line	token	word	deprel	head_line	head_token
 1	6	piccioletta	amod	1	7
 1	7	barca	obl	1	4
 2	1	desiderosi	acl	1	2
-2	2	d'	case	2	3
+2	2	d'	mark	2	3
 2	3	ascoltar	xcomp	2	1
 2	4	seguiti	acl	1	2
 3	1	dietro	advmod	2	4
@@ -18,7 +18,7 @@ line	token	word	deprel	head_line	head_token
 3	6	cantando	advcl	3	7
 3	7	varca	acl:relcl	3	4
 4	1	tornate	root	0	0
-4	2	a	case	4	3
+4	2	a	mark	4	3
 4	3	riveder	xcomp	4	1
 4	4	li	det	4	6
 4	5	vostri	det:poss	4	6
@@ -262,7 +262,7 @@ line	token	word	deprel	head_line	head_token
 40	4	più	advmod	40	1
 40	5	il	det	40	6
 40	6	disio	nsubj	40	3
-41	1	di	case	41	2
+41	1	di	mark	41	2
 41	2	veder	acl	40	6
 41	3	quella	det	41	4
 41	4	essenza	obj	41	2
@@ -555,7 +555,7 @@ line	token	word	deprel	head_line	head_token
 82	3	è	root	0	0
 82	4	però	cc	82	5
 82	5	è	conj	82	3
-82	6	da	case	82	7
+82	6	da	mark	82	7
 82	7	vedere	xcomp	82	5
 83	1	de	case	83	3
 83	2	l'	det	83	3

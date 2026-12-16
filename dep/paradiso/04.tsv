@@ -142,14 +142,14 @@ line	token	word	deprel	head_line	head_token
 20	4	per	case	20	6
 20	5	qual	amod	20	6
 20	6	ragione	obl	21	4
-21	1	di	case	21	2
+21	1	di	mark	21	2
 21	2	meritar	acl	21	6
 21	3	mi	iobj	21	4
 21	4	scema	ccomp	19	2
 21	5	la	det	21	6
 21	6	misura	obj	21	4
 22	1	Ancor	advmod	22	5
-22	2	di	case	22	3
+22	2	di	mark	22	3
 22	3	dubitar	acl	22	6
 22	4	ti	iobj	22	5
 22	5	dà	root	0	0
@@ -262,7 +262,7 @@ line	token	word	deprel	head_line	head_token
 38	3	spera	nsubj:pass	37	6
 38	4	lor	nmod	38	3
 38	5	ma	cc	38	7
-38	6	per	case	38	7
+38	6	per	mark	38	7
 38	7	far	conj	37	6
 38	8	segno	obj	38	7
 39	1	de	case	39	3
@@ -684,7 +684,7 @@ line	token	word	deprel	head_line	head_token
 100	4	frate	vocative	100	5
 100	5	addivenne	root	0	0
 101	1	che	mark	102	2
-101	2	per	case	101	3
+101	2	per	mark	101	3
 101	3	fuggir	advcl	102	2
 101	4	periglio	obj	101	3
 101	5	contra	case	101	6
@@ -711,7 +711,7 @@ line	token	word	deprel	head_line	head_token
 104	5	propria	amod	104	6
 104	6	madre	obj	104	7
 104	7	spense	acl:relcl	103	2
-105	1	per	case	105	3
+105	1	per	mark	105	3
 105	2	non	advmod	105	3
 105	3	perder	advcl	105	6
 105	4	pietà	obj	105	3
@@ -838,7 +838,7 @@ line	token	word	deprel	head_line	head_token
 121	7	profonda	ccomp	119	1
 122	1	che	mark	122	2
 122	2	basti	advcl	121	7
-122	3	a	case	122	4
+122	3	a	mark	122	4
 122	4	render	xcomp	122	2
 122	5	voi	iobj	122	4
 122	6	grazia	obj	122	4

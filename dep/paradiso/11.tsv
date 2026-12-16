@@ -695,7 +695,7 @@ line	token	word	deprel	head_line	head_token
 102	7	'l	obj	102	8
 102	8	seguiro	acl:relcl	102	5
 103	1	e	cc	103	3
-103	2	per	case	103	3
+103	2	per	mark	103	3
 103	3	trovare	advcl	102	1
 103	4	a	case	103	5
 103	5	conversione	obl	103	3
@@ -704,7 +704,7 @@ line	token	word	deprel	head_line	head_token
 104	2	la	det	104	3
 104	3	gente	obj	103	3
 104	4	e	cc	104	7
-104	5	per	case	104	7
+104	5	per	mark	104	7
 104	6	non	advmod	104	7
 104	7	stare	advcl	102	1
 104	8	indarno	advmod	104	7
@@ -744,7 +744,7 @@ line	token	word	deprel	head_line	head_token
 109	7	ben	obl	109	8
 109	8	sortillo	acl:relcl	109	3
 110	1	piacque	advcl	113	1
-110	2	di	case	110	3
+110	2	di	mark	110	3
 110	3	trarlo	xcomp	110	1
 110	4	suso	advmod	110	3
 110	5	a	case	110	7
@@ -809,7 +809,7 @@ line	token	word	deprel	head_line	head_token
 118	7	degno	amod	119	1
 119	1	collega	attr	119	2
 119	2	fu	acl:relcl	118	5
-119	3	a	case	119	4
+119	3	a	mark	119	4
 119	4	mantener	xcomp	118	7
 119	5	la	det	119	6
 119	6	barca	obj	119	4

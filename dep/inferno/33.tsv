@@ -347,7 +347,7 @@ line	token	word	deprel	head_line	head_token
 48	3	a'	case	48	5
 48	4	mie'	det:poss	48	5
 48	5	figliuoi	nmod	48	2
-48	6	sanza	case	48	7
+48	6	sanza	mark	48	7
 48	7	far	advcl	47	7
 48	8	motto	obj	48	7
 49	1	Io	nsubj	49	3
@@ -458,7 +458,7 @@ line	token	word	deprel	head_line	head_token
 64	1	Queta'	root	0	0
 64	2	mi	expl	64	1
 64	3	allor	advmod	64	1
-64	4	per	case	64	6
+64	4	per	mark	64	6
 64	5	non	advmod	64	6
 64	6	farli	advcl	64	1
 64	7	più	advmod	64	8

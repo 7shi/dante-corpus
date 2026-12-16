@@ -171,7 +171,7 @@ line	token	word	deprel	head_line	head_token
 25	5	qui	advmod	25	7
 25	6	si	expl	25	7
 25	7	moia	advcl	25	3
-26	1	per	case	26	2
+26	1	per	mark	26	2
 26	2	viver	advcl	25	7
 26	3	colà	advmod	26	2
 26	4	sù	advmod	26	2
@@ -302,7 +302,7 @@ line	token	word	deprel	head_line	head_token
 45	1	più	advmod	45	2
 45	2	grata	root	0	0
 45	3	fia	cop	45	2
-45	4	per	case	45	5
+45	4	per	mark	45	5
 45	5	esser	advcl	45	2
 45	6	tutta	advmod	45	7
 45	7	quanta	xcomp	45	5
@@ -418,7 +418,7 @@ line	token	word	deprel	head_line	head_token
 62	5	l'	det	62	6
 62	6	altro	conj	62	3
 62	7	coro	nsubj	61	3
-62	8	a	case	62	9
+62	8	a	mark	62	9
 62	9	dicer	xcomp	61	3
 62	10	Amme	obj	62	9
 63	1	che	mark	63	3
@@ -561,7 +561,7 @@ line	token	word	deprel	head_line	head_token
 82	4	occhi	nsubj	82	2
 82	5	miei	det:poss	82	4
 82	6	virtute	obj	82	2
-83	1	a	case	83	2
+83	1	a	mark	83	2
 83	2	rilevarsi	acl	82	6
 83	3	e	cc	83	4
 83	4	vidimi	conj	82	2
@@ -847,7 +847,7 @@ line	token	word	deprel	head_line	head_token
 123	1	che	nsubj	123	3
 123	2	mi	obj	123	3
 123	3	rapiva	acl:relcl	122	7
-123	4	sanza	case	123	5
+123	4	sanza	mark	123	5
 123	5	intender	advcl	123	3
 123	6	l'	det	123	7
 123	7	inno	obj	123	5

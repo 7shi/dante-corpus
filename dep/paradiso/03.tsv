@@ -23,7 +23,7 @@ line	token	word	deprel	head_line	head_token
 3	6	aspetto	obj	2	6
 4	1	e	cc	6	1
 4	2	io	nsubj	6	1
-4	3	per	case	4	4
+4	3	per	mark	4	4
 4	4	confessar	advcl	6	1
 4	5	corretto	xcomp	4	4
 4	6	e	cc	4	7
@@ -37,7 +37,7 @@ line	token	word	deprel	head_line	head_token
 6	1	leva'	conj	2	6
 6	2	il	det	6	3
 6	3	capo	obj	6	1
-6	4	a	case	6	5
+6	4	a	mark	6	5
 6	5	proferer	advcl	6	1
 6	6	più	advmod	6	7
 6	7	erto	xcomp	6	5
@@ -51,7 +51,7 @@ line	token	word	deprel	head_line	head_token
 8	3	me	obj	7	5
 8	4	tanto	advmod	8	5
 8	5	stretto	xcomp	7	5
-8	6	per	case	8	7
+8	6	per	mark	8	7
 8	7	vedersi	advcl	7	5
 9	1	che	mark	9	7
 9	2	di	case	9	4
@@ -143,7 +143,7 @@ line	token	word	deprel	head_line	head_token
 20	2	stimando	advcl	21	8
 20	3	specchiati	amod	20	4
 20	4	sembianti	obj	20	2
-21	1	per	case	21	2
+21	1	per	mark	21	2
 21	2	veder	advcl	21	8
 21	3	di	case	21	4
 21	4	cui	obj	21	5
@@ -245,7 +245,7 @@ line	token	word	deprel	head_line	head_token
 34	7	parea	acl:relcl	34	5
 34	8	più	advmod	34	9
 34	9	vaga	xcomp	34	7
-35	1	di	case	35	2
+35	1	di	mark	35	2
 35	2	ragionar	xcomp	34	9
 35	3	drizza'	root	0	0
 35	4	mi	obj	35	3
@@ -455,11 +455,11 @@ line	token	word	deprel	head_line	head_token
 65	3	più	advmod	65	4
 65	4	alto	amod	65	5
 65	5	loco	obj	65	1
-66	1	per	case	66	3
+66	1	per	mark	66	3
 66	2	più	advmod	66	3
 66	3	vedere	advcl	65	1
 66	4	e	cc	66	7
-66	5	per	case	66	7
+66	5	per	mark	66	7
 66	6	più	advmod	66	7
 66	7	farvi	conj	66	3
 66	8	amici	obj	66	7
@@ -736,7 +736,7 @@ line	token	word	deprel	head_line	head_token
 102	6	conforma	acl:relcl	101	6
 103	1	Dal	case	103	2
 103	2	mondo	obl	104	1
-103	3	per	case	103	4
+103	3	per	mark	103	4
 103	4	seguirla	advcl	104	1
 103	5	giovinetta	vocative	104	1
 104	1	fuggi'	root	0	0

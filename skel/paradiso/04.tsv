@@ -95,7 +95,6 @@ line	token	word	role	arg_line	arg_token
 37	3	mostraro	subj	0	0
 37	3	mostraro	obj	37	2
 37	6	sortita	subj	38	3
-38	7	far	subj	38	3
 38	7	far	obj	38	8
 39	7	salita	subj	39	4
 40	3	conviensi	subj	40	2

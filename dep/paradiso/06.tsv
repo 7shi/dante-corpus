@@ -263,7 +263,7 @@ line	token	word	deprel	head_line	head_token
 36	1	che	obl	36	3
 36	2	Pallante	nsubj	36	3
 36	3	morì	acl:relcl	35	7
-36	4	per	case	36	5
+36	4	per	mark	36	5
 36	5	darli	advcl	36	3
 36	6	regno	obj	36	5
 37	1	Tu	nsubj	37	2
@@ -643,7 +643,7 @@ line	token	word	deprel	head_line	head_token
 89	8	i'	nsubj	89	9
 89	9	dico	acl:relcl	89	6
 90	1	gloria	obj	89	2
-90	2	di	case	90	3
+90	2	di	mark	90	3
 90	3	far	acl	90	1
 90	4	vendetta	obj	90	3
 90	5	a	case	90	8
@@ -663,7 +663,7 @@ line	token	word	deprel	head_line	head_token
 92	1	poscia	advmod	92	7
 92	2	con	case	92	3
 92	3	Tito	obl	92	7
-92	4	a	case	92	5
+92	4	a	mark	92	5
 92	5	far	xcomp	92	7
 92	6	vendetta	obj	92	5
 92	7	corse	conj	91	4
@@ -970,7 +970,7 @@ line	token	word	deprel	head_line	head_token
 136	5	le	det	136	6
 136	6	parole	nsubj	136	4
 136	7	biece	amod	136	6
-137	1	a	case	137	2
+137	1	a	mark	137	2
 137	2	dimandar	xcomp	136	4
 137	3	ragione	obj	137	2
 137	4	a	case	137	6

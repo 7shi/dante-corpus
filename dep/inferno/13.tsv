@@ -410,7 +410,7 @@ line	token	word	deprel	head_line	head_token
 57	2	ïo	nsubj	57	8
 57	3	un	det	57	4
 57	4	poco	advmod	57	8
-57	5	a	case	57	6
+57	5	a	mark	57	6
 57	6	ragionar	xcomp	57	8
 57	7	m'	obj	57	8
 57	8	inveschi	advcl	56	9
@@ -630,7 +630,7 @@ line	token	word	deprel	head_line	head_token
 87	3	ancor	advmod	87	5
 87	4	ti	iobj	87	5
 87	5	piaccia	conj	85	7
-88	1	di	case	88	2
+88	1	di	mark	88	2
 88	2	dirne	csubj	87	5
 88	3	come	mark	88	7
 88	4	l'	det	88	5

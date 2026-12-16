@@ -489,7 +489,7 @@ line	token	word	deprel	head_line	head_token
 70	4	e	cc	70	5
 70	5	forte	conj	70	3
 70	6	arnese	appos	70	2
-71	1	da	case	71	2
+71	1	da	mark	71	2
 71	2	fronteggiar	acl	70	6
 71	3	Bresciani	obj	71	2
 71	4	e	cc	71	5
@@ -586,7 +586,7 @@ line	token	word	deprel	head_line	head_token
 84	5	abitanti	nmod	84	6
 84	6	nuda	amod	83	2
 85	1	Lì	obl	86	1
-85	2	per	case	85	3
+85	2	per	mark	85	3
 85	3	fuggire	advcl	86	1
 85	4	ogne	det	85	5
 85	5	consorzio	obj	85	3

@@ -37,7 +37,7 @@ line	token	word	deprel	head_line	head_token
 6	1	qual	nsubj	6	3
 6	2	temon	obj	6	3
 6	3	gira	advcl	5	8
-6	4	per	case	6	5
+6	4	per	mark	6	5
 6	5	venire	advcl	6	3
 6	6	a	case	6	7
 6	7	porto	obl	6	5
@@ -234,7 +234,7 @@ line	token	word	deprel	head_line	head_token
 36	4	stupor	obl	36	6
 36	5	tremando	advcl	36	6
 36	6	affranto	ccomp	35	3
-37	1	sanza	case	37	5
+37	1	sanza	mark	37	5
 37	2	de	case	37	4
 37	3	li	det	37	4
 37	4	occhi	nmod	37	7
@@ -299,7 +299,7 @@ line	token	word	deprel	head_line	head_token
 45	6	elli	nsubj	45	8
 45	7	è	cop	45	8
 45	8	afflitto	advcl	44	5
-46	1	per	case	46	2
+46	1	per	mark	46	2
 46	2	dicere	xcomp	43	1
 46	3	a	case	46	4
 46	4	Virgilio	obl	46	2

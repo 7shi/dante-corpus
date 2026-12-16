@@ -212,7 +212,7 @@ line	token	word	deprel	head_line	head_token
 31	3	poco	advmod	31	4
 31	4	sovra	case	31	5
 31	5	noi	obl	31	9
-31	6	a	case	31	7
+31	6	a	mark	31	7
 31	7	star	xcomp	31	9
 31	8	si	obj	31	9
 31	9	venne	root	0	0
@@ -805,7 +805,7 @@ line	token	word	deprel	head_line	head_token
 111	1	punto	advmod	111	2
 111	2	non	advmod	111	7
 111	3	fu	aux:pass	111	7
-111	4	da	case	111	6
+111	4	da	mark	111	6
 111	5	me	nsubj	111	6
 111	6	guardare	advcl	111	7
 111	7	sciolta	root	0	0

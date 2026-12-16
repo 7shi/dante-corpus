@@ -792,7 +792,7 @@ line	token	word	deprel	head_line	head_token
 116	4	i	det	116	6
 116	5	tuoi	det:poss	116	6
 116	6	martìri	nsubj	117	4
-117	1	a	case	117	2
+117	1	a	mark	117	2
 117	2	lagrimar	xcomp	117	4
 117	3	mi	obj	117	4
 117	4	fanno	ccomp	116	2
@@ -840,7 +840,7 @@ line	token	word	deprel	head_line	head_token
 123	8	dottore	nsubj	123	5
 124	1	Ma	advmod	126	1
 124	2	s'	mark	125	5
-124	3	a	case	124	4
+124	3	a	mark	124	4
 124	4	conoscer	acl	125	7
 124	5	la	det	124	7
 124	6	prima	amod	124	7

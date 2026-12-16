@@ -186,7 +186,7 @@ line	token	word	deprel	head_line	head_token
 26	6	non	advmod	26	8
 26	7	s'	expl	26	8
 26	8	attenta	conj	25	8
-27	1	di	case	27	2
+27	1	di	mark	27	2
 27	2	domandar	xcomp	26	8
 27	3	sì	advmod	27	7
 27	4	del	case	27	5
@@ -205,7 +205,7 @@ line	token	word	deprel	head_line	head_token
 29	3	margherite	nmod	28	3
 29	4	innanzi	advmod	29	5
 29	5	fessi	conj	25	2
-30	1	per	case	30	2
+30	1	per	mark	30	2
 30	2	far	advcl	29	5
 30	3	di	case	30	4
 30	4	sé	obl	30	2
@@ -514,7 +514,7 @@ line	token	word	deprel	head_line	head_token
 72	6	sì	advmod	72	7
 72	7	carca	xcomp	72	3
 73	1	Ma	cc	73	6
-73	2	per	case	73	3
+73	2	per	mark	73	3
 73	3	salirla	advcl	73	6
 73	4	mo	advmod	73	6
 73	5	nessun	nsubj	73	6
@@ -673,7 +673,7 @@ line	token	word	deprel	head_line	head_token
 95	8	Dio	nsubj	95	9
 95	9	volse	advcl	96	1
 96	1	mirabile	root	0	0
-96	2	a	case	96	3
+96	2	a	mark	96	3
 96	3	veder	xcomp	96	1
 96	4	che	mark	96	7
 96	5	qui	advmod	96	7

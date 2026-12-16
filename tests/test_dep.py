@@ -1200,3 +1200,22 @@ def test_np_head_violations_flag_a_bare_infinitive_but_not_a_substantivized_one(
 
     rows[1].append(dep.DepRow(1, 0, "lo", "det", 1, 1))  # an article on the infinitive
     assert dep.np_head_violations(spans, rows, morph_rows) == []
+
+
+def test_infinitive_marker_violations_want_mark_on_a_bare_infinitive_and_case_on_an_articled_one():
+    """Purg. 1:19 *d'amar conforta*: *d'* on the bare *amar* is `mark`; *al veder* takes `case`
+    (dep/CORRECTIONS.md pattern 31)."""
+    from dante_corpus.morph import MorphRow
+    morph_rows = {1: [MorphRow(word="d'", pos="preposition"),
+                      MorphRow(word="amar", pos="verb", mood="infinitive"),
+                      MorphRow(word="al", pos="preposition+article"),
+                      MorphRow(word="veder", pos="verb", mood="infinitive")]}
+    rows = [dep.DepRow(1, 1, "d'", "case", 1, 2), dep.DepRow(1, 2, "amar", "xcomp", 0, 0),
+            dep.DepRow(1, 3, "al", "case", 1, 4), dep.DepRow(1, 4, "veder", "advcl", 1, 2)]
+    found = dep._infinitive_marker_violations(rows, morph_rows)
+    assert len(found) == 1 and "expected mark" in found[0].detail and "1.1" in found[0].detail
+
+    rows[0] = dep.DepRow(1, 1, "d'", "mark", 1, 2)
+    rows[2] = dep.DepRow(1, 3, "al", "mark", 1, 4)
+    found = dep._infinitive_marker_violations(rows, morph_rows)
+    assert len(found) == 1 and "expected case" in found[0].detail and "1.3" in found[0].detail

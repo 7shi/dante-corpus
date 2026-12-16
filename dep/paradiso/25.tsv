@@ -398,7 +398,7 @@ line	token	word	deprel	head_line	head_token
 56	1	vegna	ccomp	55	4
 56	2	in	case	56	3
 56	3	Ierusalemme	obl	56	1
-56	4	per	case	56	5
+56	4	per	mark	56	5
 56	5	vedere	advcl	56	1
 57	1	anzi	cc	57	7
 57	2	che	mark	57	7
@@ -413,7 +413,7 @@ line	token	word	deprel	head_line	head_token
 58	4	punti	obj	61	3
 58	5	che	nsubj:pass	59	2
 58	6	non	advmod	58	8
-58	7	per	case	58	8
+58	7	per	mark	58	8
 58	8	sapere	advcl	59	2
 59	1	son	aux:pass	59	2
 59	2	dimandati	acl:relcl	58	4
@@ -839,7 +839,7 @@ line	token	word	deprel	head_line	head_token
 116	2	la	det	116	3
 116	3	vista	obj	116	1
 116	4	sua	det:poss	116	3
-116	5	di	case	116	6
+116	5	di	mark	116	6
 116	6	stare	xcomp	116	1
 116	7	attenta	xcomp	116	6
 117	1	poscia	advmod	117	5
@@ -856,7 +856,7 @@ line	token	word	deprel	head_line	head_token
 118	6	e	cc	118	8
 118	7	s'	obj	118	8
 118	8	argomenta	conj	118	5
-119	1	di	case	119	2
+119	1	di	mark	119	2
 119	2	vedere	xcomp	118	8
 119	3	eclissar	xcomp	119	2
 119	4	lo	det	119	5
@@ -864,7 +864,7 @@ line	token	word	deprel	head_line	head_token
 119	6	un	det	119	7
 119	7	poco	advmod	119	3
 120	1	che	nsubj	120	6
-120	2	per	case	120	3
+120	2	per	mark	120	3
 120	3	veder	advcl	120	6
 120	4	non	advmod	120	6
 120	5	vedente	xcomp	120	6
@@ -884,7 +884,7 @@ line	token	word	deprel	head_line	head_token
 122	5	Perché	mark	122	7
 122	6	t'	obj	122	7
 122	7	abbagli	ccomp	122	3
-123	1	per	case	123	2
+123	1	per	mark	123	2
 123	2	veder	advcl	122	7
 123	3	cosa	obj	123	2
 123	4	che	nsubj	123	7
@@ -958,7 +958,7 @@ line	token	word	deprel	head_line	head_token
 132	8	spiro	nmod	132	5
 133	1	sì	advmod	133	2
 133	2	come	mark	135	3
-133	3	per	case	133	4
+133	3	per	mark	133	4
 133	4	cessar	advcl	135	3
 133	5	fatica	obj	133	4
 133	6	o	cc	133	7
@@ -991,7 +991,7 @@ line	token	word	deprel	head_line	head_token
 137	4	per	mark	137	5
 137	5	veder	xcomp	137	3
 137	6	Beatrice	obj	137	5
-138	1	per	case	138	3
+138	1	per	mark	138	3
 138	2	non	advmod	138	3
 138	3	poter	advcl	136	7
 138	4	veder	xcomp	138	3

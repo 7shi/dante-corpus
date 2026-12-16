@@ -374,7 +374,7 @@ line	token	word	deprel	head_line	head_token
 51	7	piè	obl	51	9
 51	8	mi	obl	51	9
 51	9	fue	advcl	50	4
-52	1	A	case	52	2
+52	1	A	mark	52	2
 52	2	seder	xcomp	52	4
 52	3	ci	expl	52	4
 52	4	ponemmo	root	0	0
@@ -388,7 +388,7 @@ line	token	word	deprel	head_line	head_token
 53	6	saliti	acl:relcl	53	3
 54	1	che	nsubj	54	2
 54	2	suole	acl:relcl	53	3
-54	3	a	case	54	4
+54	3	a	mark	54	4
 54	4	riguardar	xcomp	54	5
 54	5	giovare	xcomp	54	2
 54	6	altrui	iobj	54	5
@@ -704,7 +704,7 @@ line	token	word	deprel	head_line	head_token
 98	5	sonò	root	0	0
 98	6	Forse	advmod	99	7
 99	1	che	mark	99	7
-99	2	di	case	99	3
+99	2	di	mark	99	3
 99	3	sedere	xcomp	99	7
 99	4	in	case	99	5
 99	5	pria	obl	99	3

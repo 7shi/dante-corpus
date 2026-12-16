@@ -716,7 +716,7 @@ line	token	word	deprel	head_line	head_token
 101	5	creatura	obl	100	7
 102	1	che	nsubj	102	6
 102	2	solo	advmod	102	5
-102	3	in	case	102	5
+102	3	in	mark	102	5
 102	4	lui	obj	102	5
 102	5	vedere	advcl	102	6
 102	6	ha	acl:relcl	101	5
@@ -770,7 +770,7 @@ line	token	word	deprel	head_line	head_token
 110	1	si	obj	110	2
 110	2	specchia	advcl	113	1
 110	3	quasi	advmod	110	5
-110	4	per	case	110	5
+110	4	per	mark	110	5
 110	5	vedersi	advcl	110	2
 110	6	addorno	xcomp	110	5
 111	1	quando	mark	111	2

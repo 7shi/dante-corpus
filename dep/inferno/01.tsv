@@ -263,7 +263,7 @@ line	token	word	deprel	head_line	head_token
 36	1	ch'	mark	36	8
 36	2	i'	nsubj	36	8
 36	3	fui	aux	36	8
-36	4	per	case	36	5
+36	4	per	mark	36	5
 36	5	ritornar	advcl	36	8
 36	6	più	advmod	36	7
 36	7	volte	obl	36	8
@@ -578,7 +578,7 @@ line	token	word	deprel	head_line	head_token
 79	8	fonte	conj	79	5
 80	1	che	nsubj	80	2
 80	2	spandi	acl:relcl	79	8
-80	3	di	case	80	4
+80	3	di	mark	80	4
 80	4	parlar	acl	80	7
 80	5	sì	advmod	80	6
 80	6	largo	amod	80	7

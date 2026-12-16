@@ -109,7 +109,7 @@ line	token	word	deprel	head_line	head_token
 15	2	mai	advmod	14	7
 15	3	la	det	15	4
 15	4	cima	obj	14	7
-15	5	per	case	15	6
+15	5	per	mark	15	6
 15	6	soffiar	advcl	14	7
 15	7	di	case	15	8
 15	8	venti	nmod	15	6
@@ -246,7 +246,7 @@ line	token	word	deprel	head_line	head_token
 33	7	vera	amod	33	8
 33	8	carne	ccomp	32	2
 34	1	Se	mark	34	7
-34	2	per	case	34	3
+34	2	per	mark	34	3
 34	3	veder	advcl	34	7
 34	4	la	det	34	6
 34	5	sua	det:poss	34	6
@@ -470,7 +470,7 @@ line	token	word	deprel	head_line	head_token
 65	1	del	case	65	2
 65	2	beneficio	obl	64	6
 65	3	tuo	det:poss	65	2
-65	4	sanza	case	65	5
+65	4	sanza	mark	65	5
 65	5	giurarlo	advcl	64	6
 66	1	pur	advmod	66	2
 66	2	che	mark	66	5

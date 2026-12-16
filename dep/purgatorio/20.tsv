@@ -150,7 +150,7 @@ line	token	word	deprel	head_line	head_token
 21	2	fa	advcl	20	4
 21	3	donna	nsubj	21	2
 21	4	che	nsubj	21	7
-21	5	in	case	21	6
+21	5	in	mark	21	6
 21	6	parturir	advcl	21	7
 21	7	sia	acl:relcl	21	3
 22	1	e	cc	22	2
@@ -198,7 +198,7 @@ line	token	word	deprel	head_line	head_token
 29	3	mi	expl	29	4
 29	4	trassi	advcl	28	6
 29	5	oltre	advmod	29	4
-29	6	per	case	29	7
+29	6	per	mark	29	7
 29	7	aver	advcl	29	4
 29	8	contezza	obj	29	7
 30	1	di	case	30	3
@@ -253,7 +253,7 @@ line	token	word	deprel	head_line	head_token
 38	1	s'	mark	38	3
 38	2	io	nsubj	38	3
 38	3	ritorno	advcl	37	2
-38	4	a	case	38	5
+38	4	a	mark	38	5
 38	5	compiér	xcomp	38	3
 38	6	lo	det	38	7
 38	7	cammin	obj	38	5
@@ -657,7 +657,7 @@ line	token	word	deprel	head_line	head_token
 94	5	sarò	cop	94	7
 94	6	io	nsubj	94	7
 94	7	lieto	root	0	0
-95	1	a	case	95	2
+95	1	a	mark	95	2
 95	2	veder	xcomp	94	7
 95	3	la	det	95	4
 95	4	vendetta	obj	95	2
@@ -828,7 +828,7 @@ line	token	word	deprel	head_line	head_token
 119	2	l'	det	119	3
 119	3	affezion	obl	118	2
 119	4	ch'	nsubj	119	8
-119	5	ad	case	119	6
+119	5	ad	mark	119	6
 119	6	ir	xcomp	119	8
 119	7	ci	obj	119	8
 119	8	sprona	acl:relcl	119	3
@@ -1018,7 +1018,7 @@ line	token	word	deprel	head_line	head_token
 146	1	mi	obj	146	2
 146	2	fé	root	0	0
 146	3	desideroso	xcomp	146	2
-146	4	di	case	146	5
+146	4	di	mark	146	5
 146	5	sapere	xcomp	146	3
 147	1	se	mark	147	8
 147	2	la	det	147	3

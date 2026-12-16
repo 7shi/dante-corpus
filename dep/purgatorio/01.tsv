@@ -1,5 +1,5 @@
 line	token	word	deprel	head_line	head_token
-1	1	Per	case	1	2
+1	1	Per	mark	1	2
 1	2	correr	advcl	1	5
 1	3	miglior	amod	1	4
 1	4	acque	obj	1	2
@@ -122,7 +122,7 @@ line	token	word	deprel	head_line	head_token
 19	2	bel	amod	19	3
 19	3	pianeto	nsubj	20	1
 19	4	che	nsubj	19	7
-19	5	d'	case	19	6
+19	5	d'	mark	19	6
 19	6	amar	xcomp	19	7
 19	7	conforta	acl:relcl	19	3
 20	1	faceva	root	0	0
@@ -179,7 +179,7 @@ line	token	word	deprel	head_line	head_token
 27	2	che	mark	27	3
 27	3	privato	advcl	26	3
 27	4	se'	cop	27	3
-27	5	di	case	27	6
+27	5	di	mark	27	6
 27	6	mirar	xcomp	27	3
 27	7	quelle	obj	27	6
 28	1	Com'	mark	28	7
@@ -423,7 +423,7 @@ line	token	word	deprel	head_line	head_token
 60	2	molto	advmod	60	3
 60	3	poco	amod	60	4
 60	4	tempo	nsubj	60	7
-60	5	a	case	60	6
+60	5	a	mark	60	6
 60	6	volger	xcomp	60	7
 60	7	era	advcl	59	9
 61	1	Sì	advmod	61	4
@@ -479,7 +479,7 @@ line	token	word	deprel	head_line	head_token
 67	5	tratto	advcl	67	7
 67	6	saria	cop	67	7
 67	7	lungo	root	0	0
-67	8	a	case	67	9
+67	8	a	mark	67	9
 67	9	dirti	xcomp	67	7
 68	1	de	case	68	3
 68	2	l'	det	68	3
@@ -490,10 +490,10 @@ line	token	word	deprel	head_line	head_token
 68	7	m'	obj	68	8
 68	8	aiuta	acl:relcl	68	5
 69	1	conducerlo	xcomp	68	8
-69	2	a	case	69	3
+69	2	a	mark	69	3
 69	3	vederti	xcomp	69	1
 69	4	e	cc	69	6
-69	5	a	case	69	6
+69	5	a	mark	69	6
 69	6	udirti	conj	69	3
 70	1	Or	advmod	70	3
 70	2	ti	iobj	70	3
@@ -797,7 +797,7 @@ line	token	word	deprel	head_line	head_token
 109	5	sù	advmod	109	7
 109	6	mi	expl	109	7
 109	7	levai	conj	109	2
-110	1	sanza	case	110	2
+110	1	sanza	mark	110	2
 110	2	parlare	advcl	109	7
 110	3	e	cc	110	6
 110	4	tutto	advmod	110	6
@@ -884,7 +884,7 @@ line	token	word	deprel	head_line	head_token
 122	1	pugna	acl:relcl	121	4
 122	2	col	case	122	3
 122	3	sole	obl	122	1
-122	4	per	case	122	5
+122	4	per	mark	122	5
 122	5	essere	advcl	122	1
 122	6	in	case	122	7
 122	7	parte	obl	122	5
@@ -948,7 +948,7 @@ line	token	word	deprel	head_line	head_token
 131	7	acque	obj	131	5
 132	1	omo	nsubj	131	5
 132	2	che	nsubj	132	7
-132	3	di	case	132	4
+132	3	di	mark	132	4
 132	4	tornar	xcomp	132	7
 132	5	sia	cop	132	7
 132	6	poscia	advmod	132	7

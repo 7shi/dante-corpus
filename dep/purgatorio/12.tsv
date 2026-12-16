@@ -532,7 +532,7 @@ line	token	word	deprel	head_line	head_token
 78	2	è	conj	77	3
 78	3	più	advmod	78	2
 78	4	tempo	nsubj	78	2
-78	5	di	case	78	6
+78	5	di	mark	78	6
 78	6	gir	acl	78	4
 78	7	sì	advmod	78	8
 78	8	sospeso	advmod	78	6
@@ -543,7 +543,7 @@ line	token	word	deprel	head_line	head_token
 79	5	che	nsubj	79	7
 79	6	s'	expl	79	7
 79	7	appresta	acl:relcl	79	4
-80	1	per	case	80	2
+80	1	per	mark	80	2
 80	2	venir	advcl	79	7
 80	3	verso	case	80	4
 80	4	noi	obl	80	2
@@ -588,7 +588,7 @@ line	token	word	deprel	head_line	head_token
 85	6	ammonir	nmod	85	7
 85	7	uso	root	0	0
 86	1	pur	advmod	86	4
-86	2	di	case	86	4
+86	2	di	mark	86	4
 86	3	non	advmod	86	4
 86	4	perder	acl	85	7
 86	5	tempo	obj	86	4
@@ -646,7 +646,7 @@ line	token	word	deprel	head_line	head_token
 95	1	o	mark	95	2
 95	2	gente	vocative	96	6
 95	3	umana	amod	95	2
-95	4	per	case	95	5
+95	4	per	mark	95	5
 95	5	volar	xcomp	95	7
 95	6	sù	advmod	95	5
 95	7	nata	acl	95	2
@@ -680,7 +680,7 @@ line	token	word	deprel	head_line	head_token
 100	2	a	case	100	3
 100	3	man	obl	103	2
 100	4	destra	amod	100	3
-100	5	per	case	100	6
+100	5	per	mark	100	6
 100	6	salire	advcl	103	2
 100	7	al	case	100	8
 100	8	monte	obj	100	6

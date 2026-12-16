@@ -36,7 +36,7 @@ line	token	word	deprel	head_line	head_token
 5	4	com'	mark	5	6
 5	5	è	cop	5	6
 5	6	degno	advcl	4	1
-6	1	di	case	6	2
+6	1	di	mark	6	2
 6	2	render	xcomp	5	6
 6	3	grazie	obj	6	2
 6	4	al	case	6	7
@@ -133,7 +133,7 @@ line	token	word	deprel	head_line	head_token
 19	1	Nostra	det:poss	19	2
 19	2	virtù	obj	20	2
 19	3	che	nsubj	19	7
-19	4	di	case	19	5
+19	4	di	mark	19	5
 19	5	legger	xcomp	19	7
 19	6	s'	obj	19	7
 19	7	adona	acl:relcl	19	2
@@ -368,7 +368,7 @@ line	token	word	deprel	head_line	head_token
 50	6	il	det	50	7
 50	7	passo	obj	50	5
 51	1	possibile	amod	50	7
-51	2	a	case	51	3
+51	2	a	mark	51	3
 51	3	salir	xcomp	51	1
 51	4	persona	nsubj	51	3
 51	5	viva	amod	51	4
@@ -402,14 +402,14 @@ line	token	word	deprel	head_line	head_token
 55	8	noma	conj	55	4
 56	1	guardere'	root	0	0
 56	2	io	nsubj	56	1
-56	3	per	case	56	4
+56	3	per	mark	56	4
 56	4	veder	advcl	56	1
 56	5	s'	mark	56	8
 56	6	i'	nsubj	56	8
 56	7	'l	obj	56	8
 56	8	conosco	xcomp	56	4
 57	1	e	cc	57	3
-57	2	per	case	57	3
+57	2	per	mark	57	3
 57	3	farlo	conj	56	4
 57	4	pietoso	xcomp	57	3
 57	5	a	case	57	7
@@ -931,7 +931,7 @@ line	token	word	deprel	head_line	head_token
 125	4	cotal	amod	125	5
 125	5	moneta	obj	125	6
 125	6	rende	conj	124	1
-126	1	a	case	126	2
+126	1	a	mark	126	2
 126	2	sodisfar	xcomp	125	6
 126	3	chi	obj	126	2
 126	4	è	cop	126	8

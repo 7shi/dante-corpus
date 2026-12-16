@@ -392,7 +392,10 @@ def validate_unit(
     complement or modifier is a clause: `ccomp`/`xcomp`, `advcl`, `acl`, CORRECTIONS.md
     pattern 26; Layer 2-aware); and a Layer-2 verb as `appos` or `attr`, or as `amod` with a
     person or an argument of its own (an appositive or predicative clause is `acl`/`ccomp`, an
-    adnominal verb with arguments `acl`, CORRECTIONS.md pattern 27; Layer 2-aware).
+    adnominal verb with arguments `acl`, CORRECTIONS.md pattern 27; Layer 2-aware); and a
+    preposition on an infinitive labelled against its article (`mark` on a bare infinitive,
+    `case` on a substantivized one, `_infinitive_marker_violations`, CORRECTIONS.md pattern 31;
+    Layer 2-aware).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -535,6 +538,7 @@ def validate_unit(
     )
     violations.extend(_cut_function_word_violations(all_rows))
     violations.extend(_subject_agreement_violations(all_rows, morph_rows))
+    violations.extend(_infinitive_marker_violations(all_rows, morph_rows))
 
     return violations
 
@@ -629,6 +633,35 @@ def _cut_function_word_violations(all_rows: list[DepRow]) -> list[Violation]:
                           f"{head_pos[0]}.{head_pos[1]} by [{words}]")
             )
     return violations
+
+
+def _infinitive_marker_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
+) -> list[Violation]:
+    """A preposition on an infinitive is `mark` when the infinitive is bare and `case` when it is
+    substantivized: an article fused into the preposition (*al*, *del*) or a `det`, `det:poss`,
+    `amod` or `nummod` dependent (CORRECTIONS.md pattern 31; Layer 2-aware)."""
+    if morph_rows is None:
+        return []
+    substantive = {(r.head_line, r.head_token) for r in all_rows if r.deprel in _SUBSTANTIVE_DEPRELS}
+    out = []
+    for row in all_rows:
+        if row.deprel not in ("case", "mark"):
+            continue
+        own = _morph_at(morph_rows, row.line, row.token)
+        head = _morph_at(morph_rows, row.head_line, row.head_token)
+        if own is None or head is None or own.pos.split("+")[0] != "preposition":
+            continue
+        if head.mood != "infinitive":
+            continue
+        articled = "article" in own.pos or (row.head_line, row.head_token) in substantive
+        expected = "case" if articled else "mark"
+        if row.deprel != expected:
+            kind = "a substantivized" if articled else "a bare"
+            out.append(Violation(row.line, "tag",
+                                 f"{row.deprel} {row.line}.{row.token} {row.word!r} on {kind} infinitive "
+                                 f"{row.head_line}.{row.head_token} (expected {expected})"))
+    return out
 
 
 def _morph_at(

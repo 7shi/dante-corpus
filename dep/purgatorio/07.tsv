@@ -53,7 +53,7 @@ line	token	word	deprel	head_line	head_token
 8	2	ciel	obj	8	3
 8	3	perdei	conj	7	3
 8	4	che	mark	8	7
-8	5	per	case	8	7
+8	5	per	mark	8	7
 8	6	non	advmod	8	7
 8	7	aver	acl	7	8
 8	8	fé	obj	8	7
@@ -139,7 +139,7 @@ line	token	word	deprel	head_line	head_token
 20	1	S'	mark	20	9
 20	2	io	nsubj	20	9
 20	3	son	cop	20	9
-20	4	d'	case	20	5
+20	4	d'	mark	20	5
 20	5	udir	xcomp	20	9
 20	6	le	det	20	8
 20	7	tue	det:poss	20	8
