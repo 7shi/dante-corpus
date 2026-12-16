@@ -9,7 +9,7 @@ Canonical predicate ↔ argument tuples binding Layers 1–4 (`tokens`, `morph/`
 Each document in `skel/` has a single, distinct role:
 
 - **[`ARCHITECTURE.md`](ARCHITECTURE.md)** — **Current implementation & design**: purpose, data model, cross-layer derivation/canonicalization pipeline, `dante_corpus/skel/` & `skel/` module architecture, verification gates, and portability seams.
-- **[`RULES.md`](RULES.md)** / **[`RULES-ja.md`](RULES-ja.md)** — **Descriptive grammar specification**: all 28 active rules (`D1`–`D16`, `S1`–`S4`, `N1`–`N4`, `V1`–`V4`) with live corpus firing counts and auto-extracted verbatim *Divina Commedia* citations (English & Japanese).
+- **[`RULES.md`](RULES.md)** / **[`RULES-ja.md`](RULES-ja.md)** — **Descriptive grammar specification**: all 29 active rules (`D1`–`D16`, `S1`–`S4`, `N1`–`N4`, `V1`–`V5`) with live corpus firing counts and auto-extracted verbatim *Divina Commedia* citations (English & Japanese).
 - **[`HISTORY.md`](HISTORY.md)** — **Construction & restructuring history**: narrative overview of Phases 4–8 (initial LLM generation, cross-layer calibration of Layers 2–4, modular refactoring) and the December 2026 canonicalization (`76e3c8d`).
 - **[`CORRECTIONS.md`](CORRECTIONS.md)** — **LLM correction log**: pattern summary of the `76e3c8d` canonicalization pass, manual Phase 7 edits, and upstream cross-layer retag records.
 

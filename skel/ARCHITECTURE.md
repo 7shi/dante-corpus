@@ -3,7 +3,7 @@
 This document describes the **purpose, data model, processing pipeline, and module architecture** of Layer 5 (`skel/`), the canonical predicate-argument skeleton of the *Divina Commedia*.
 
 For related documents with distinct roles:
-- **Descriptive grammar specification** (all 28 rules with live corpus counts and verified verse examples): [`RULES.md`](RULES.md) / [`RULES-ja.md`](RULES-ja.md)
+- **Descriptive grammar specification** (all 29 rules with live corpus counts and verified verse examples): [`RULES.md`](RULES.md) / [`RULES-ja.md`](RULES-ja.md)
 - **Construction & restructuring history** (Phases 4–8 and the 2026-12-07 canonicalization): [`HISTORY.md`](HISTORY.md)
 - **LLM correction log** (manual edits, upstream retags, and canonicalization diff patterns): [`CORRECTIONS.md`](CORRECTIONS.md)
 - **Quick reference & CLI usage**: [`README.md`](README.md)
@@ -66,7 +66,7 @@ flowchart LR
     P["Layer 4: dep/<br/>UD dependency trees"] --> D
     D --> CAN["canonicalize_unit()<br/>Merge canonical structure +<br/>validated S1–S3 subjects"]
     OLD["Existing skel/*.tsv<br/>(S1–S3 subject resolutions)"] --> CAN
-    N["Layer 3: np/<br/>NP spans &amp; heads"] --> V["validate_unit()<br/>Hard &amp; Soft gates (V1–V4)"]
+    N["Layer 3: np/<br/>NP spans &amp; heads"] --> V["validate_unit()<br/>Hard &amp; Soft gates (V1–V5)"]
     CAN --> V
     V --> TSV["Frozen skel/&lt;canticle&gt;/NN.tsv<br/>(100 cantos, 0 hard / 0 soft)"]
     TSV --> API["Canto.skel() /<br/>dante-corpus text skel"]
@@ -96,7 +96,7 @@ The implementation is split into a pure, model-free core library (`dante_corpus/
 | `__init__.py` | Public API re-exports (`SkelRow`, `SkelTuple`, `SkelArg`, `derive_unit`, `canonicalize_unit`, `validate_unit`, `tuples_canto`, `antecedent`, `pro_drop_features`, `proposition`, `arg_np`, `arg_entity`, `RULES`). |
 | `models.py` | Frozen dataclasses (`SkelRow`, `SkelArg`, `SkelTuple`, `Repair`), closed role constants, `LanguagePack` / `ItalianLanguagePack`, and `GrammarContext`. |
 | `derive.py` | Deterministic derivation (`derive_unit`), 100-canto canonicalization (`canonicalize_unit`), control/adnominal subject candidate search, and coordination/NP-head normalization helpers. |
-| `registry.py` | Declarative `Rule` / `RuleRegistry` (`RULES`) registering all 28 active rules (`D1`–`D16`, `S1`–`S4`, `N1`–`N4`, `V1`–`V4`) with runtime firing-site tracking and toggle support for census runs. |
+| `registry.py` | Declarative `Rule` / `RuleRegistry` (`RULES`) registering all 29 active rules (`D1`–`D16`, `S1`–`S4`, `N1`–`N4`, `V1`–`V5`) with runtime firing-site tracking and toggle support for census runs. |
 | `rules.py` | Divergence evaluation and subject-authority logic (`_apply_subj_authority`, `_case_corroborated_role`, normalization passes) wired directly to `RULES`. |
 | `validate.py` | Entry point `validate_unit()` orchestrating Hard structural checks (`V1`), Soft admissibility/consistency gates (`V2`–`V4`), and derivation comparison. |
 | `repairs.py` | Deterministic zero-model repair proposals (`_find_repairs`: Tier A mechanical label fixes, Tier B agreement-gated repairs). |

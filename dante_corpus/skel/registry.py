@@ -413,6 +413,16 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "ja_name": "複数代名詞融合トークン（二重接語）の複数ロール認可",
         "ja_description": "2つの代名詞が融合したトークン（gliel', faccel 等）について、case アネックスの複数スロット（dative+accusative 等）が裏付ける場合に限り同一述語での2ロール充足を認可する。",
     },
+    {
+        "id": "V5",
+        "name": "reflexive_clitic_subject_gate",
+        "kind": "membership",
+        "branch": "3.1",
+        "ud_formulation": "role == subj and arg != (0,0) => not (deprel(arg) ~ expl* and case(arg) ~ reflexive*)",
+        "description": "An overt subject never cites a reflexive `expl` clitic (*si*, *mi*, *ti*): the clitic stays out of argument slots, and the subject is overt elsewhere or pro-dropped. A clitic fused onto an infinitive that is itself a clausal subject (`nsubj`) is not affected.",
+        "ja_name": "再帰接語の主語化禁止ゲート",
+        "ja_description": "顕在主語（subj）は再帰の expl 接語（si, mi, ti）を指してはならない。接語は項スロットに入らず、主語は別に顕在するかゼロ主語となる。接語が融合した不定詞そのものが節主語（nsubj）となる場合は対象外。",
+    },
 ]
 
 for _entry in _RULES_CATALOG:

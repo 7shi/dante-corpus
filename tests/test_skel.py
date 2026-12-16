@@ -5587,3 +5587,42 @@ def test_rule_bi_obj_leg_reads_infinitive_from_mood_or_legacy_tense():
     for feats in ("infinitive", "infinitive ", " infinitive"):
         assert _accusative_and_infinitive((1, 1), (1, 2), "obj", idx, {(1, 3): feats.strip()})
     assert not _accusative_and_infinitive((1, 1), (1, 2), "obj", idx, {(1, 3): "gerund"})
+
+
+# --- V5: reflexive clitic as subject ---------------------------------------------------
+
+
+def _corpus_unit(canticle, number, line_no):
+    """The parse unit holding `line_no`, with its committed Layer 2-5 rows."""
+    lines = api.canto(canticle, number).lines()
+    nos_all, texts_all = [line.no for line in lines], [line.text for line in lines]
+    unit = next(u for u in dep.sentence_groups(nos_all, texts_all, dep.MAX_UNIT_LINES) if line_no in u)
+    texts = [texts_all[nos_all.index(no)] for no in unit]
+    dep_all, morph_all = dep.load_dep(canticle, number), morph.load_morph(canticle, number)
+    case_all, skel_all = case.load_case(canticle, number), skel.load_skel(canticle, number)
+    pick = lambda d: {no: list(d.get(no, ())) for no in unit}  # noqa: E731
+    return unit, texts, pick(skel_all), pick(dep_all), pick(morph_all), pick(case_all)
+
+
+def _reflexive_subject_details(rows_by_line, unit, texts, dep_rows, morph_rows, case_rows):
+    violations = skel.validate_unit(unit, texts, rows_by_line, morph_rows=morph_rows,
+                                    dep_rows=dep_rows, case_rows=case_rows)
+    return [v.detail for v in violations if v.detail.startswith("subj on reflexive clitic")]
+
+
+def test_validate_unit_flags_subject_on_reflexive_clitic():
+    # Purg. 15:92 "come qui si tacque": the committed tuple is tacque subj ∅; citing si is V5.
+    unit, texts, rows, dep_rows, morph_rows, case_rows = _corpus_unit("purgatorio", 15, 92)
+    assert not _reflexive_subject_details(rows, unit, texts, dep_rows, morph_rows, case_rows)
+    rows[92] = [r if (r.token, r.role) != (7, "subj") else skel.SkelRow(92, 7, "tacque", "subj", 92, 6)
+                for r in rows[92]]
+    details = _reflexive_subject_details(rows, unit, texts, dep_rows, morph_rows, case_rows)
+    assert details == ["subj on reflexive clitic: 92.7 tacque subj (92, 6) si"]
+
+
+def test_validate_unit_accepts_fused_clitic_infinitive_subject():
+    # Inf. 16:90 "parve di partirsi": the infinitive is the clausal subject (dep nsubj).
+    unit, texts, rows, dep_rows, morph_rows, case_rows = _corpus_unit("inferno", 16, 90)
+    assert any(r.token == 5 and r.role == "subj" and (r.arg_line, r.arg_token) == (90, 7)
+               for r in rows[90])
+    assert not _reflexive_subject_details(rows, unit, texts, dep_rows, morph_rows, case_rows)

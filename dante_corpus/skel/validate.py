@@ -66,6 +66,39 @@ def _dual_role_violations(
     return violations
 
 
+def _reflexive_subject_violations(
+    all_rows: list[SkelRow],
+    dep_rows: dict[int, list[DepRow]],
+    case_rows: dict[int, list[CaseRow]] | None,
+) -> list[Violation]:
+    """**Rule V5**: an overt `subj` never cites a reflexive `expl` clitic (*si*, *mi*, *ti*)."""
+    deprel_by_position = {(r.line, r.token): r.deprel for rows in dep_rows.values() for r in rows}
+    word_by_position = {(r.line, r.token): r.word for rows in dep_rows.values() for r in rows}
+    case_by_position = (
+        {(r.line, r.token): r.case for rows in case_rows.values() for r in rows}
+        if case_rows is not None else None
+    )
+    violations: list[Violation] = []
+    for row in all_rows:
+        if row.token == 0 or row.role != "subj":
+            continue
+        arg = (row.arg_line, row.arg_token)
+        if arg == (0, 0):
+            continue
+        RULES.record_hit("V5", arg)
+        if not deprel_by_position.get(arg, "").startswith("expl"):
+            continue
+        if case_by_position is not None and not case_by_position.get(arg, "").startswith("reflexive"):
+            continue
+        violations.append(Violation(
+            row.line, "tag",
+            f"subj on reflexive clitic: {row.line}.{row.token} {row.word} subj {arg} "
+            f"{word_by_position.get(arg, '')}",
+            role="subj", arg=arg, predicate=(row.line, row.token),
+        ))
+    return violations
+
+
 def validate_unit(
     nos: list[int],
     texts: list[str],
@@ -192,6 +225,9 @@ def validate_unit(
             violations.append(
                 Violation(row.line, "tag", f"argument {arg} for role {row.role} heads no NP/pronoun/predicate")
             )
+
+    if dep_rows is not None and RULES.is_enabled("V5"):
+        violations.extend(_reflexive_subject_violations(all_rows, dep_rows, case_rows))
 
     if morph_rows is not None and RULES.is_enabled("V3"):
         violations.extend(_dual_role_violations(all_rows, morph_rows, case_rows))

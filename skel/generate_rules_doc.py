@@ -155,7 +155,7 @@ TAXONOMY = [
                     "トークン境界と語形一致、節補部参照先の実在性、名詞句・代名詞・副詞的斜格の認容性、"
                     "および単一トークンの二重役割禁止（二重接語融合トークンの認可を含む）。"
                 ),
-                "rules": ["V1", "V2", "V3", "V4"],
+                "rules": ["V1", "V2", "V3", "V4", "V5"],
             },
         ],
     },
@@ -303,27 +303,27 @@ def render_doc(results_by_id: dict[str, dict[str, object]], cache: CantoLookupCa
     lines.append("```mermaid")
     lines.append("flowchart TD")
     if en:
-        lines.append('    ROOT["Layer 5 Canonical Rule Engine (28 Active Rules)"]')
+        lines.append('    ROOT["Layer 5 Canonical Rule Engine (29 Active Rules)"]')
         lines.append('    ROOT --> P1["Part 1: Canonical Derivation (D1-D16)"]')
         lines.append('    ROOT --> P2["Part 2: Subject Resolution & Normalization (S1-S4, N1-N4)"]')
-        lines.append('    ROOT --> P3["Part 3: Structural Integrity Gates (V1-V4)"]')
+        lines.append('    ROOT --> P3["Part 3: Structural Integrity Gates (V1-V5)"]')
         lines.append('    P1 --> B11["1.1 Predicate & Copula Unification: D1, D2, D3, D4, D5, D6"]')
         lines.append('    P1 --> B12["1.2 Core, Oblique & Clitic Arguments: D7, D8, D9, D10, D11, D12"]')
         lines.append('    P1 --> B13["1.3 Subject Inheritance, Pro-Drop & Gapping: D13, D14, D15, D16"]')
         lines.append('    P2 --> B21["2.1 Subject Authority & Control: S1, S2, S3, S4"]')
         lines.append('    P2 --> B22["2.2 Span & Preposition Normalization: N1, N2, N3, N4"]')
-        lines.append('    P3 --> B31["3.1 Coordinate, Admissibility & Dual-Role Gates: V1, V2, V3, V4"]')
+        lines.append('    P3 --> B31["3.1 Coordinate, Admissibility & Dual-Role Gates: V1, V2, V3, V4, V5"]')
     else:
-        lines.append('    ROOT["第5層 正規ルールエンジン（全28稼働規則）"]')
+        lines.append('    ROOT["第5層 正規ルールエンジン（全29稼働規則）"]')
         lines.append('    ROOT --> P1["第1部：正規骨格導出規則 (D1-D16)"]')
         lines.append('    ROOT --> P2["第2部：主語解決・レイヤー間正規化 (S1-S4, N1-N4)"]')
-        lines.append('    ROOT --> P3["第3部：構造整合性・認容性ゲート (V1-V4)"]')
+        lines.append('    ROOT --> P3["第3部：構造整合性・認容性ゲート (V1-V5)"]')
         lines.append('    P1 --> B11["1.1 述語同定とコピュラ統一: D1, D2, D3, D4, D5, D6"]')
         lines.append('    P1 --> B12["1.2 中核項・斜格・接語代名詞項: D7, D8, D9, D10, D11, D12"]')
         lines.append('    P1 --> B13["1.3 等位主語継承・ゼロ主語・省略節: D13, D14, D15, D16"]')
         lines.append('    P2 --> B21["2.1 ゼロ主語・コントロール・分詞主語解決: S1, S2, S3, S4"]')
         lines.append('    P2 --> B22["2.2 名詞句・等位構造・複合前置詞正規化: N1, N2, N3, N4"]')
-        lines.append('    P3 --> B31["3.1 座標・認容性・二重ロール検証: V1, V2, V3, V4"]')
+        lines.append('    P3 --> B31["3.1 座標・認容性・二重ロール検証: V1, V2, V3, V4, V5"]')
     lines.append("```\n")
     lines.append("---\n")
 

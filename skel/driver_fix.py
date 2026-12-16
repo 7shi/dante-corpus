@@ -102,6 +102,9 @@ _HINT_PHRASING = {
     "dual_role": "one token has been given TWO roles ('{role}' and '{given_role}') for the "
                  "predicate '{word}' ({line}.{token}) — one token fills one role, unless it is a "
                  "fused clitic (gliel' = gli + lo, sen = si + ne)",
+    "reflexive_subject": "the predicate '{word}' ({line}.{token}) has a reflexive clitic (si, mi, "
+                         "ti) as its 'subj' — a reflexive clitic fills no argument slot; the "
+                         "subject is written elsewhere or unwritten (pro-drop)",
 }
 
 

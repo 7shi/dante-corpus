@@ -3,7 +3,7 @@
 **ダンテ『神曲』コーパス — 翻訳・解釈向け正規化述語・項構造仕様**
 
 > **コーパス検証状態**: 『神曲』全100歌において **ハード違反 0 件 / ソフト違反 0 件** を達成。
-> **正規ルールカタログ**: **全 28 規則**（実コーパス発火確認済 28/28 件・**休眠ルール 0 件**・全例文原文自動抽出）。
+> **正規ルールカタログ**: **全 29 規則**（実コーパス発火確認済 29/29 件・**休眠ルール 0 件**・全例文原文自動抽出）。
 
 ---
 
@@ -23,16 +23,16 @@
 
 ```mermaid
 flowchart TD
-    ROOT["第5層 正規ルールエンジン（全28稼働規則）"]
+    ROOT["第5層 正規ルールエンジン（全29稼働規則）"]
     ROOT --> P1["第1部：正規骨格導出規則 (D1-D16)"]
     ROOT --> P2["第2部：主語解決・レイヤー間正規化 (S1-S4, N1-N4)"]
-    ROOT --> P3["第3部：構造整合性・認容性ゲート (V1-V4)"]
+    ROOT --> P3["第3部：構造整合性・認容性ゲート (V1-V5)"]
     P1 --> B11["1.1 述語同定とコピュラ統一: D1, D2, D3, D4, D5, D6"]
     P1 --> B12["1.2 中核項・斜格・接語代名詞項: D7, D8, D9, D10, D11, D12"]
     P1 --> B13["1.3 等位主語継承・ゼロ主語・省略節: D13, D14, D15, D16"]
     P2 --> B21["2.1 ゼロ主語・コントロール・分詞主語解決: S1, S2, S3, S4"]
     P2 --> B22["2.2 名詞句・等位構造・複合前置詞正規化: N1, N2, N3, N4"]
-    P3 --> B31["3.1 座標・認容性・二重ロール検証: V1, V2, V3, V4"]
+    P3 --> B31["3.1 座標・認容性・二重ロール検証: V1, V2, V3, V4, V5"]
 ```
 
 ---
@@ -385,6 +385,17 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
   - *天国篇 (Paradiso)* 5:41 `e fermalvi entro; ché non fa scïenza,`  
   Token `41.2` **`fermalvi`** (lemma=`fermare+lo+vi`, pos=`verb+pronoun+pronoun`, deprel=`conj`, case=`accusative+locative`) — 正規出力タプル: `41.2 fermalvi(subj=∅, obj=[+lo] (41.2), obl=[+lo] (41.2))`
 
+#### 規則 `V5`: 再帰接語の主語化禁止ゲート (`reflexive_clitic_subject_gate`)
+
+- **種別**: `membership` | **コーパス実発火数**: **12,107 件** | **無効化時の違反増加**: 0 件
+- **形式条件**: `role == subj and arg != (0,0) => not (deprel(arg) ~ expl* and case(arg) ~ reflexive*)`
+- **仕様解説**: 顕在主語（subj）は再帰の expl 接語（si, mi, ti）を指してはならない。接語は項スロットに入らず、主語は別に顕在するかゼロ主語となる。接語が融合した不定詞そのものが節主語（nsubj）となる場合は対象外。
+- **実コーパス発火例（原文自動抽出）**:
+  - *地獄篇 (Inferno)* 1:3 `ché la diritta via era smarrita.`  
+  Token `3.4` **`via`** (lemma=`via`, pos=`noun`, deprel=`nsubj:pass`) — 正規出力タプル: `3.6 smarrita(subj=[la diritta via] (3.4))`
+  - *地獄篇 (Inferno)* 1:5 `esta selva selvaggia e aspra e forte`  
+  Token `5.2` **`selva`** (lemma=`selva`, pos=`noun`, deprel=`nsubj`) — 正規出力タプル: `4.6 era(subj=[esta selva selvaggia e aspra e forte] (5.2), attr=qual (4.5))`
+
 ---
 
 ## 総合規則索引 (Master Rule Index)
@@ -419,3 +430,4 @@ UD中核項・節補部・前置詞斜格のロール写像、および `case/` 
 | `V2` | 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,973 | 0 | `inferno 1:1.2` | すべての非ゼロ項が、Layer 3 名詞句主要部・代名詞・ユニット内述語・副詞的斜格・UD項位置のいずれかとして文法的に認容される位置にあることを検証する。 |
 | `V3` | 同一述語における同一トークンの二重ロール禁止ゲート | `single_role_per_argument_gate` | `dual_role` | 3.1 | 33,910 | 0 | `inferno 1:1.2` | V4 で認可される複数代名詞融合形を除き、1つのトークンが同一述語に対して複数の異なる役割（subj と obj 等）を同時に担う自己矛盾を禁止する。 |
 | `V4` | 複数代名詞融合トークン（二重接語）の複数ロール認可 | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 4 | 4 | `inferno 16:111.1` | 2つの代名詞が融合したトークン（gliel', faccel 等）について、case アネックスの複数スロット（dative+accusative 等）が裏付ける場合に限り同一述語での2ロール充足を認可する。 |
+| `V5` | 再帰接語の主語化禁止ゲート | `reflexive_clitic_subject_gate` | `membership` | 3.1 | 12,107 | 0 | `inferno 1:3.4` | 顕在主語（subj）は再帰の expl 接語（si, mi, ti）を指してはならない。接語は項スロットに入らず、主語は別に顕在するかゼロ主語となる。接語が融合した不定詞そのものが節主語（nsubj）となる場合は対象外。 |

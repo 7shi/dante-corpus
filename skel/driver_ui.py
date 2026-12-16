@@ -70,6 +70,8 @@ def _violation_class(v: morph.Violation) -> str:
         return prefix
     if prefix == "dual_role":
         return "dual_role"
+    if prefix == "subj on reflexive clitic":
+        return "reflexive_subject"
     if "heads no NP" in v.detail:
         return "membership"
     if "not in frozen vocabulary" in v.detail:

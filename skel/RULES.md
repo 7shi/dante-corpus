@@ -3,7 +3,7 @@
 **Dante Corpus — Canonical Predicate-Argument Skeleton Specification**
 
 > **Corpus Verification**: **0 hard / 0 soft violations** across all 100 cantos of the *Divina Commedia*.
-> **Canonical Rule Catalog**: **28 active rules** (28/28 firing on live corpus data; **0 dormant rules**).
+> **Canonical Rule Catalog**: **29 active rules** (29/29 firing on live corpus data; **0 dormant rules**).
 
 ---
 
@@ -23,16 +23,16 @@ Layer 5 (`Canto.skel()` / `dante-corpus text skel`) provides a **single, normali
 
 ```mermaid
 flowchart TD
-    ROOT["Layer 5 Canonical Rule Engine (28 Active Rules)"]
+    ROOT["Layer 5 Canonical Rule Engine (29 Active Rules)"]
     ROOT --> P1["Part 1: Canonical Derivation (D1-D16)"]
     ROOT --> P2["Part 2: Subject Resolution & Normalization (S1-S4, N1-N4)"]
-    ROOT --> P3["Part 3: Structural Integrity Gates (V1-V4)"]
+    ROOT --> P3["Part 3: Structural Integrity Gates (V1-V5)"]
     P1 --> B11["1.1 Predicate & Copula Unification: D1, D2, D3, D4, D5, D6"]
     P1 --> B12["1.2 Core, Oblique & Clitic Arguments: D7, D8, D9, D10, D11, D12"]
     P1 --> B13["1.3 Subject Inheritance, Pro-Drop & Gapping: D13, D14, D15, D16"]
     P2 --> B21["2.1 Subject Authority & Control: S1, S2, S3, S4"]
     P2 --> B22["2.2 Span & Preposition Normalization: N1, N2, N3, N4"]
-    P3 --> B31["3.1 Coordinate, Admissibility & Dual-Role Gates: V1, V2, V3, V4"]
+    P3 --> B31["3.1 Coordinate, Admissibility & Dual-Role Gates: V1, V2, V3, V4, V5"]
 ```
 
 ---
@@ -385,6 +385,17 @@ Enforcing token bounds, clausal predicate targets, nominal/adverbial slot admiss
   - *Paradiso* 5:41 `e fermalvi entro; ché non fa scïenza,`  
   Token `41.2` **`fermalvi`** (lemma=`fermare+lo+vi`, pos=`verb+pronoun+pronoun`, deprel=`conj`, case=`accusative+locative`) — Served tuple: `41.2 fermalvi(subj=∅, obj=[+lo] (41.2), obl=[+lo] (41.2))`
 
+#### Rule `V5`: `reflexive_clitic_subject_gate`
+
+- **Category**: `membership` | **Corpus Firing Count**: **12,107** occurrences | **Removal Impact**: 0 violations
+- **Formal Condition**: `role == subj and arg != (0,0) => not (deprel(arg) ~ expl* and case(arg) ~ reflexive*)`
+- **Specification**: An overt subject never cites a reflexive `expl` clitic (*si*, *mi*, *ti*): the clitic stays out of argument slots, and the subject is overt elsewhere or pro-dropped. A clitic fused onto an infinitive that is itself a clausal subject (`nsubj`) is not affected.
+- **Verified Corpus Examples**:
+  - *Inferno* 1:3 `ché la diritta via era smarrita.`  
+  Token `3.4` **`via`** (lemma=`via`, pos=`noun`, deprel=`nsubj:pass`) — Served tuple: `3.6 smarrita(subj=[la diritta via] (3.4))`
+  - *Inferno* 1:5 `esta selva selvaggia e aspra e forte`  
+  Token `5.2` **`selva`** (lemma=`selva`, pos=`noun`, deprel=`nsubj`) — Served tuple: `4.6 era(subj=[esta selva selvaggia e aspra e forte] (5.2), attr=qual (4.5))`
+
 ---
 
 ## Master Rule Index
@@ -419,3 +430,4 @@ Enforcing token bounds, clausal predicate targets, nominal/adverbial slot admiss
 | `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,973 | 0 | `inferno 1:1.2` | Every non-null core or oblique argument must head a Layer-3 NP, be a pronoun/relativizer, be an in-unit predicate, or occupy a licensed adverbial/UD argument position. |
 | `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 33,910 | 0 | `inferno 1:1.2` | Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`. |
 | `V4` | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 4 | 4 | `inferno 16:111.1` | Tokens fusing two distinct-participant pronouns (`gliel'`, `faccel`, `dammelo`) corroborated by multi-slot `case/` values legitimately fill two argument roles on one predicate. |
+| `V5` | `reflexive_clitic_subject_gate` | `membership` | 3.1 | 12,107 | 0 | `inferno 1:3.4` | An overt subject never cites a reflexive `expl` clitic (*si*, *mi*, *ti*): the clitic stays out of argument slots, and the subject is overt elsewhere or pro-dropped. A clitic fused onto an infinitive that is itself a clausal subject (`nsubj`) is not affected. |
