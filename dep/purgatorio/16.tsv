@@ -180,11 +180,11 @@ line	token	word	deprel	head_line	head_token
 25	2	tu	nsubj	25	3
 25	3	chi	root	0	0
 25	4	se'	cop	25	3
-25	5	che	mark	25	9
+25	5	che	nsubj	25	9
 25	6	'l	det	25	8
 25	7	nostro	det:poss	25	8
 25	8	fummo	obj	25	9
-25	9	fendi	advcl	25	3
+25	9	fendi	acl:relcl	25	2
 26	1	e	cc	26	4
 26	2	di	case	26	3
 26	3	noi	obl	26	4

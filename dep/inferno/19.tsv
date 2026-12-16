@@ -967,14 +967,14 @@ line	token	word	deprel	head_line	head_token
 128	7	de	case	128	9
 128	8	l'	det	128	9
 128	9	arco	nmod	128	6
-129	1	che	mark	129	8
+129	1	che	nsubj	129	8
 129	2	dal	case	129	6
 129	3	quarto	amod	129	6
 129	4	al	case	129	6
 129	5	quinto	amod	129	6
 129	6	argine	obl	129	8
 129	7	è	cop	129	8
-129	8	tragetto	advcl	128	3
+129	8	tragetto	acl:relcl	128	9
 130	1	Quivi	advmod	130	3
 130	2	soavemente	advmod	130	3
 130	3	spuose	root	0	0

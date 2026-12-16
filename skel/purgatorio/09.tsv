@@ -358,7 +358,7 @@ line	token	word	role	arg_line	arg_token
 120	8	fu'	subj	120	7
 120	8	fu'	attr	120	9
 121	7	falla	subj	121	3
-122	4	volga	subj	122	1
+122	4	volga	subj	121	3
 122	4	volga	obl:per	122	8
 123	1	diss'	subj	123	2
 123	1	diss'	ccomp	123	7

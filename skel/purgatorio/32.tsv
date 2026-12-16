@@ -342,7 +342,7 @@ line	token	word	role	arg_line	arg_token
 128	8	disse	ccomp	129	6
 129	6	se'	subj	0	0
 129	6	se'	attr	129	7
-130	2	parve	subj	130	5
+130	2	parve	subj	0	0
 130	2	parve	ccomp	130	9
 130	2	parve	obl:a	130	4
 130	9	aprisse	subj	130	7

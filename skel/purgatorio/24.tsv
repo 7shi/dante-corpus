@@ -312,7 +312,7 @@ line	token	word	role	arg_line	arg_token
 96	2	va	xcomp	96	4
 96	4	farsi	subj	95	2
 96	4	farsi	obj	96	5
-97	3	partì	subj	97	1
+97	3	partì	subj	0	0
 97	3	partì	obl:da	97	5
 97	3	partì	obl:con	97	8
 98	3	rimasi	subj	98	2

@@ -673,8 +673,8 @@ line	token	word	deprel	head_line	head_token
 97	2	di	case	97	4
 97	3	giusto	amod	97	4
 97	4	voler	obl	97	8
-97	5	lo	det	97	4
-97	6	suo	det:poss	97	4
+97	5	lo	det	97	6
+97	6	suo	nsubj	97	8
 97	7	si	expl	97	8
 97	8	face	advcl	96	5
 98	1	veramente	advmod	98	7

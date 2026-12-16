@@ -811,13 +811,13 @@ line	token	word	deprel	head_line	head_token
 116	1	Michele	nsubj	116	3
 116	2	Scotto	flat	116	1
 116	3	fu	root	0	0
-116	4	che	mark	117	5
+116	4	che	nsubj	117	5
 116	5	veramente	advmod	117	5
 117	1	de	case	117	4
 117	2	le	det	117	4
 117	3	magiche	amod	117	4
 117	4	frode	nmod	117	7
-117	5	seppe	advcl	116	3
+117	5	seppe	acl:relcl	116	1
 117	6	'l	det	117	7
 117	7	gioco	obj	117	5
 118	1	Vedi	root	0	0

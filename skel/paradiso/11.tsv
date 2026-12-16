@@ -59,7 +59,7 @@ line	token	word	role	arg_line	arg_token
 22	8	ricerna	subj	24	2
 22	8	ricerna	obl:in	23	8
 23	0			0	0
-24	9	sterna	subj	24	4
+24	9	sterna	subj	24	2
 24	9	sterna	obl:a	24	7
 25	3	dissi	subj	0	0
 25	3	dissi	ccomp	25	7

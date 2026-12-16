@@ -367,7 +367,7 @@ line	token	word	role	arg_line	arg_token
 128	4	fé	obl:a	128	8
 129	4	ingrossò	subj	127	1
 129	4	ingrossò	obj	129	3
-129	6	convenne	subj	129	5
+129	6	convenne	subj	0	0
 130	3	giacëa	subj	130	2
 130	7	caccia	subj	130	1
 130	7	caccia	obj	130	5

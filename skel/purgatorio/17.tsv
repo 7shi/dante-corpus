@@ -136,7 +136,7 @@ line	token	word	role	arg_line	arg_token
 50	2	riguardar	obj	50	3
 50	4	era	subj	50	3
 50	6	parlava	subj	50	5
-51	4	posa	subj	51	1
+51	4	posa	subj	49	5
 51	8	raffronta	subj	0	0
 51	8	raffronta	obj	51	7
 52	8	grava	subj	52	5
@@ -303,7 +303,7 @@ line	token	word	role	arg_line	arg_token
 110	6	esser	obl:da	110	8
 111	3	odiare	obj	111	2
 111	7	deciso	subj	111	5
-112	1	Resta	subj	113	1
+112	1	Resta	subj	0	0
 112	1	Resta	ccomp	113	7
 112	3	dividendo	subj	0	0
 112	5	stimo	subj	0	0

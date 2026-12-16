@@ -220,10 +220,11 @@ line	token	word	role	arg_line	arg_token
 90	3	trasvolar	subj	89	5
 90	3	trasvolar	obl:per	90	6
 91	5	visto	subj	91	3
-92	6	sospese	subj	91	1
+91	5	visto	obj	91	2
+92	6	sospese	subj	91	5
 92	6	sospese	obj	92	5
 92	6	sospese	obl:di	92	3
-93	3	mostrò	subj	91	1
+93	3	mostrò	subj	91	5
 93	3	mostrò	obj	93	7
 93	3	mostrò	iobj	93	2
 94	7	discese	subj	94	4
@@ -375,7 +376,7 @@ line	token	word	role	arg_line	arg_token
 146	6	oltrarti	subj	0	0
 147	1	orando	subj	0	0
 147	1	orando	obj	147	2
-147	3	conven	subj	147	4
+147	3	conven	subj	0	0
 147	3	conven	ccomp	147	6
 147	6	impetri	subj	148	1
 147	6	impetri	obl:da	148	3

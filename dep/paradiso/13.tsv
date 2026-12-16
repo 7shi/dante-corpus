@@ -855,7 +855,7 @@ line	token	word	deprel	head_line	head_token
 118	6	volte	obl	118	7
 118	7	piega	ccomp	118	3
 119	1	l'	det	119	2
-119	2	oppinïon	obj	118	7
+119	2	oppinïon	nsubj	118	7
 119	3	corrente	amod	119	2
 119	4	in	case	119	6
 119	5	falsa	amod	119	6

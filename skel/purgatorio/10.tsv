@@ -386,7 +386,7 @@ line	token	word	role	arg_line	arg_token
 136	2	è	ccomp	136	7
 136	7	eran	subj	0	0
 136	7	eran	attr	136	8
-137	3	avien	subj	137	2
+137	3	avien	subj	0	0
 137	3	avien	obj	137	4
 137	3	avien	obl:a	137	8
 138	5	avea	subj	0	0

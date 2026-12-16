@@ -135,7 +135,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	lor	loro	pronoun		pl.	3			apocope
 18	la	la	article	f.	sg.				
 18	fretta	fretta	noun	f.	sg.				
-19	Ricominciar	ricominciare	verb					infinitive	apocope
+19	Ricominciar	ricominciare	verb		pl.	3	remote past	indicative	apocope
 19	come	come	conjunction						
 19	noi	noi	pronoun		pl.	1			
 19	restammo	restare	verb		pl.	1	remote past	indicative	
@@ -554,7 +554,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 77	inteser	intendere	verb		pl.	3	remote past	indicative	apocope
 77	per	per	preposition						
 77	risposta	risposta	noun	f.	sg.				
-78	guardar	guardare	verb					infinitive	apocope
+78	guardar	guardare	verb		pl.	3	remote past	indicative	apocope
 78	l'	lo	article	m.	sg.				elision
 78	un	uno	numeral	m.	sg.				
 78	l'	lo	article	m.	sg.				elision
@@ -621,7 +621,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 86	a	a	preposition						
 86	fuggirsi	fuggirsi	verb					infinitive	reflexive
 87	ali	a+le	preposition+article	f.	pl.				contraction
-87	sembiar	sembrare	verb					infinitive	apocope
+87	sembiar	sembrare	verb		pl.	3	remote past	indicative	apocope
 87	le	lo	article	f.	pl.				
 87	gambe	gamba	noun	f.	pl.				
 87	loro	loro	pronoun		pl.	3			

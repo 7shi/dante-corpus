@@ -1006,8 +1006,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 142	foro	foro	noun	m.	sg.				
 142	divino	divino	adjective	m.	sg.				
 143	allora	allora	adverb						
-143	tal	tale	adjective	m.	sg.				apocope
-143	che	che	conjunction						
+143	tal	tale	adjective	m.	sg.				apocope, RELCL_HEAD
+143	che	che	relative pronoun		sg.				
 143	palese	palese	adjective	m.	sg.				
 143	e	e	conjunction						
 143	coverto	coperto	adjective	m.	sg.				archaic

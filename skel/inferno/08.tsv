@@ -9,7 +9,7 @@ line	token	word	role	arg_line	arg_token
 3	5	andar	obl:per	4	3
 4	6	vedemmo	subj	0	0
 4	6	vedemmo	xcomp	4	7
-4	7	porre	subj	4	5
+4	7	porre	subj	0	0
 4	7	porre	obj	4	4
 5	6	render	subj	5	3
 5	6	render	obj	5	7

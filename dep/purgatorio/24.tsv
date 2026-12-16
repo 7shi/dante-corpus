@@ -1103,8 +1103,8 @@ line	token	word	deprel	head_line	head_token
 149	6	mover	xcomp	149	5
 149	7	la	det	149	8
 149	8	piuma	obj	149	6
-150	1	che	mark	150	2
-150	2	fé	advcl	149	5
+150	1	che	nsubj	150	2
+150	2	fé	acl:relcl	149	8
 150	3	sentir	xcomp	150	2
 150	4	d'	case	150	5
 150	5	ambrosïa	obl	150	3

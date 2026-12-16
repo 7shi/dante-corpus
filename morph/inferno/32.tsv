@@ -339,7 +339,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	pur	pure	adverb						apocope
 46	dentro	dentro	adverb						
 46	molli	molle	adjective	m.	pl.				
-47	gocciar	gocciolare	verb					infinitive	apocope
+47	gocciar	gocciolare	verb		pl.	3	remote past	indicative	apocope
 47	su	su	adverb						
 47	per	per	preposition						
 47	le	la	article	f.	pl.				

@@ -68,7 +68,7 @@ line	token	word	role	arg_line	arg_token
 27	1	diss'	subj	27	2
 27	1	diss'	ccomp	25	2
 27	1	diss'	ccomp	27	4
-27	4	pare	subj	27	7
+27	4	pare	subj	0	0
 27	4	pare	xcomp	27	8
 27	4	pare	obl	27	6
 27	8	mosso	subj	0	0

@@ -620,7 +620,7 @@ line	token	word	deprel	head_line	head_token
 86	5	e	cc	87	2
 86	6	a	mark	86	7
 86	7	fuggirsi	advcl	87	2
-87	1	ali	obj	87	2
+87	1	ali	attr	87	2
 87	2	sembiar	conj	86	2
 87	3	le	det	87	4
 87	4	gambe	nsubj	87	2

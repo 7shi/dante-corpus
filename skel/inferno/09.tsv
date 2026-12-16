@@ -63,7 +63,7 @@ line	token	word	role	arg_line	arg_token
 21	1	faccia	obj	21	3
 21	8	vado	subj	21	7
 21	8	vado	obl:per	21	6
-22	2	è	subj	22	3
+22	2	è	subj	0	0
 22	2	è	attr	22	1
 22	2	è	ccomp	23	1
 23	1	congiurato	subj	0	0

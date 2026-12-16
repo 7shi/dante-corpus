@@ -53,8 +53,8 @@ line	token	word	role	arg_line	arg_token
 18	1	gridaro	obl:a	17	6
 18	1	gridaro	obl:a	18	3
 18	5	è	subj	18	7
-19	5	impruna	subj	19	1
-19	5	impruna	obj	21	2
+19	5	impruna	subj	21	2
+19	5	impruna	obj	19	2
 19	5	impruna	obl	19	4
 19	5	impruna	obl:con	20	3
 20	0			0	0
@@ -260,7 +260,7 @@ line	token	word	role	arg_line	arg_token
 88	2	elli	obl:a	88	4
 88	7	è	subj	88	6
 88	7	è	attr	88	8
-89	7	è	subj	89	1
+89	7	è	subj	88	6
 89	7	è	attr	89	8
 89	7	è	obl:a	89	4
 90	5	va	subj	90	3

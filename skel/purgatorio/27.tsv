@@ -226,7 +226,7 @@ line	token	word	role	arg_line	arg_token
 76	4	ruminando	obl:a	79	4
 77	3	state	attr	77	4
 77	3	state	obl:sopra	78	3
-78	7	pranse	subj	78	5
+78	7	pranse	subj	77	2
 79	9	ferve	subj	79	8
 80	1	guardate	obl:da	80	3
 81	1	poggiato	subj	80	4

@@ -1009,7 +1009,7 @@ line	token	word	deprel	head_line	head_token
 139	7	divise	advcl	141	7
 140	1	quell'	det	140	2
 140	2	ombre	obj	139	7
-140	3	che	mark	140	7
+140	3	che	nsubj	140	7
 140	4	veder	xcomp	140	7
 140	5	più	advmod	140	7
 140	6	non	advmod	140	7

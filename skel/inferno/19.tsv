@@ -136,7 +136,7 @@ line	token	word	role	arg_line	arg_token
 49	2	stava	obl:come	49	5
 49	7	confessa	subj	49	6
 49	7	confessa	obj	50	3
-50	8	fitto	subj	50	6
+50	8	fitto	subj	50	3
 51	1	richiama	subj	50	4
 51	1	richiama	obj	51	2
 51	7	cessa	subj	51	6

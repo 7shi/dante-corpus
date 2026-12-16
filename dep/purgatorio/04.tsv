@@ -132,8 +132,8 @@ line	token	word	deprel	head_line	head_token
 18	5	è	ccomp	18	1
 18	6	vostro	det:poss	18	7
 18	7	dimando	nsubj	18	5
-19	1	Maggiore	advmod	19	5
-19	2	aperta	conj	19	1
+19	1	Maggiore	amod	19	2
+19	2	aperta	obj	19	5
 19	3	molte	det	19	4
 19	4	volte	obl	19	5
 19	5	impruna	root	0	0
@@ -144,7 +144,7 @@ line	token	word	deprel	head_line	head_token
 20	5	sue	det:poss	20	6
 20	6	spine	nmod	20	3
 21	1	l'	det	21	2
-21	2	uom	obj	19	5
+21	2	uom	nsubj	19	5
 21	3	de	case	21	5
 21	4	la	det	21	5
 21	5	villa	nmod	21	2

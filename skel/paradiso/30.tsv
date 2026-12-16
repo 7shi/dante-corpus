@@ -204,7 +204,7 @@ line	token	word	role	arg_line	arg_token
 80	2	è	attr	80	3
 80	2	è	ccomp	81	4
 80	2	è	obl:da	80	6
-81	4	viste	subj	81	1
+81	4	viste	subj	0	0
 81	4	viste	obj	81	7
 82	2	è	subj	82	3
 82	7	rua	subj	82	4
@@ -362,9 +362,8 @@ line	token	word	role	arg_line	arg_token
 141	2	muor	obl:per	141	4
 141	6	caccia	subj	141	1
 141	6	caccia	obj	141	9
-142	2	fia	subj	0	0
+142	2	fia	subj	143	2
 142	2	fia	attr	142	3
-142	2	fia	attr	143	2
 142	2	fia	obl:in	142	5
 143	0			0	0
 144	2	anderà	subj	143	3

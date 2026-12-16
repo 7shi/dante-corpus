@@ -30,7 +30,7 @@ line	token	word	role	arg_line	arg_token
 10	7	udìe	subj	10	3
 10	7	udìe	obl:per	11	5
 11	0			0	0
-12	6	parturìe	subj	12	2
+12	6	parturìe	subj	10	3
 12	6	parturìe	obj	12	3
 13	5	è	subj	13	4
 13	5	è	attr	13	6

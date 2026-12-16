@@ -240,7 +240,7 @@ line	token	word	role	arg_line	arg_token
 86	2	rupper	obj	86	4
 86	7	fuggirsi	subj	0	0
 87	2	sembiar	subj	87	4
-87	2	sembiar	obj	87	1
+87	2	sembiar	attr	87	1
 88	6	dirsi	subj	88	2
 89	6	spariti	subj	89	4
 90	5	parve	subj	90	7

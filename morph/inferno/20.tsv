@@ -647,7 +647,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	elesse	eleggere	verb		sg.	3	remote past	indicative	
 93	Mantüa	Mantova	noun	f.	sg.				archaic
 93	l'	la	pronoun	f.	sg.				elision
-93	appellar	appellare	verb					infinitive	apocope
+93	appellar	appellare	verb		pl.	3	remote past	indicative	apocope
 93	sanz'	senza	preposition						elision
 93	altra	altro	adjective	f.	sg.				
 93	sorte	sorte	noun	f.	sg.				
@@ -811,7 +811,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	Michele	Michele	proper noun	m.	sg.				
 116	Scotto	Scotto	proper noun	m.	sg.				
 116	fu	essere	verb		sg.	3	remote past	indicative	
-116	che	che	conjunction						
+116	che	che	relative pronoun		sg.				
 116	veramente	veramente	adverb						
 117	de	di	preposition						archaic
 117	le	le	article	f.	pl.				

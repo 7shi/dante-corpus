@@ -991,7 +991,7 @@ line	token	word	deprel	head_line	head_token
 140	3	fede	obj	139	9
 140	4	per	case	140	5
 140	5	essempro	obl	139	9
-140	6	ch'	mark	140	7
+140	6	ch'	nsubj	140	7
 140	7	aia	acl:relcl	140	5
 141	1	la	det	141	3
 141	2	sua	det:poss	141	3

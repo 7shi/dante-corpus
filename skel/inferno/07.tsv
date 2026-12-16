@@ -218,7 +218,7 @@ line	token	word	role	arg_line	arg_token
 78	1	ordinò	obj	78	3
 78	1	ordinò	ccomp	79	2
 78	1	ordinò	obl:a	77	4
-79	2	permutasse	subj	79	1
+79	2	permutasse	subj	78	3
 79	2	permutasse	obj	79	6
 79	2	permutasse	obl:a	79	4
 79	2	permutasse	obl:di	80	2
@@ -338,7 +338,7 @@ line	token	word	role	arg_line	arg_token
 120	5	dice	subj	120	3
 120	5	dice	iobj	120	4
 120	5	dice	ccomp	120	9
-120	9	aggira	subj	120	7
+120	9	aggira	subj	120	3
 120	9	aggira	obl	120	6
 121	1	Fitti	obl:in	121	3
 121	4	dicon	subj	0	0

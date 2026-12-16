@@ -252,7 +252,7 @@ line	token	word	role	arg_line	arg_token
 97	2	distinta	obl:da	98	1
 98	2	biancheggia	subj	99	1
 98	2	biancheggia	obl:tra	98	4
-99	4	fa	subj	99	3
+99	4	fa	subj	99	1
 99	4	fa	obj	99	7
 99	4	fa	xcomp	99	5
 99	5	dubbiar	subj	99	7

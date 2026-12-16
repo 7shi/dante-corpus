@@ -1006,13 +1006,13 @@ line	token	word	deprel	head_line	head_token
 142	5	foro	obl	142	2
 142	6	divino	amod	142	5
 143	1	allora	advmod	142	2
-143	2	tal	attr	142	2
-143	3	che	mark	144	2
+143	2	tal	nsubj	142	2
+143	3	che	nsubj	144	2
 143	4	palese	advmod	144	2
 143	5	e	cc	143	6
 143	6	coverto	conj	143	4
 144	1	non	advmod	144	2
-144	2	anderà	advcl	143	2
+144	2	anderà	acl:relcl	143	2
 144	3	con	case	144	4
 144	4	lui	obl	144	2
 144	5	per	case	144	7

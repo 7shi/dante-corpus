@@ -30,7 +30,7 @@ line	token	word	role	arg_line	arg_token
 10	6	saria	obl:per	10	8
 11	2	foss'	subj	11	3
 11	7	esser	subj	0	0
-11	8	dee	subj	11	5
+11	8	dee	subj	0	0
 11	8	dee	xcomp	11	7
 12	4	graverà	subj	0	0
 12	4	graverà	iobj	12	3

@@ -1031,10 +1031,10 @@ line	token	word	deprel	head_line	head_token
 145	4	a	case	145	6
 145	5	la	det	145	6
 145	6	religïone	obl	145	3
-146	1	tal	advmod	146	4
-146	2	che	mark	146	4
+146	1	tal	obj	145	3
+146	2	che	nsubj	146	4
 146	3	fia	aux	146	4
-146	4	nato	advcl	145	3
+146	4	nato	acl:relcl	146	1
 146	5	a	mark	146	6
 146	6	cignersi	xcomp	146	4
 146	7	la	det	146	8

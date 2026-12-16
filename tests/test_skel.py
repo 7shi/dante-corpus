@@ -4884,6 +4884,13 @@ def test_s1_refuses_a_subject_that_disagrees_with_the_verb():
     assert any(v.detail.startswith("extra_arg") for v in _pro_drop_fixture("Nesso", "proper noun", "", "sg."))
 
 
+def test_s1_refuses_a_function_word_as_the_antecedent():
+    # A conjunction `che` has no person to disagree with, but it is not a nominal (paradiso 7:81
+    # "per che del lume suo poco s'imbianca" once named it as the subject).
+    assert any(v.detail.startswith("extra_arg")
+               for v in _pro_drop_fixture("che", "conjunction", "", "", deprel="mark"))
+
+
 def test_s1_accepts_a_subject_that_agrees():
     assert _pro_drop_fixture("tu", "pronoun", "2", "sg.", deprel="nsubj") == []
 

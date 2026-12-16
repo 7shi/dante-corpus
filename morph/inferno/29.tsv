@@ -456,7 +456,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 63	per	per	preposition						
 63	fermo	fermo	adjective	m.	sg.				
 64	si	si	pronoun		sg.	3			reflexive
-64	ristorar	ristorare	verb					infinitive	apocope
+64	ristorar	ristorare	verb		pl.	3	remote past	indicative	apocope
 64	di	di	preposition						
 64	seme	seme	noun	m.	sg.				
 64	di	di	preposition						
@@ -848,8 +848,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	fece	fare	verb		sg.	3	remote past	indicative	
 117	ardere	ardere	verb					infinitive	infinitive
 117	a	a	preposition						
-117	tal	tale	adjective	m.	sg.				
-117	che	che	conjunction						
+117	tal	tale	adjective	m.	sg.				RELCL_HEAD
+117	che	che	relative pronoun		sg.				
 117	l'	lo	pronoun	m.	sg.				elision
 117	avea	avere	verb		sg.	3	imperfect	indicative	
 117	per	per	preposition						

@@ -707,7 +707,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 103	corpi	corpo	noun	m.	pl.				
 103	suoi	suo	adjective	m.	pl.				
 103	non	non	adverb						
-103	uscir	uscire	verb					infinitive	apocope
+103	uscir	uscire	verb		pl.	3	remote past	indicative	apocope
 103	come	come	conjunction						
 103	credi	credere	verb		sg.	2	present	indicative	
 104	Gentili	gentile	noun	m.	pl.				
@@ -790,7 +790,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 114	credette	credere	verb		sg.	3	remote past	indicative	
 114	in	in	preposition						
 114	lui	lui	pronoun	m.	sg.	3			
-114	che	che	conjunction						
+114	che	che	relative pronoun		sg.				
 114	potëa	potere	verb		sg.	3	imperfect	indicative	archaic
 114	aiutarla	aiutare+la	verb+pronoun					infinitive	enclitic
 115	e	e	conjunction						

@@ -157,7 +157,7 @@ line	token	word	role	arg_line	arg_token
 57	0			0	0
 58	6	lava	subj	58	4
 58	6	lava	obl:di	59	2
-59	5	è	subj	59	4
+59	5	è	subj	59	2
 59	5	è	attr	59	6
 59	5	è	obl:con	59	8
 60	7	aspettava	subj	58	3
@@ -379,7 +379,7 @@ line	token	word	role	arg_line	arg_token
 130	6	diparte	obl:da	131	4
 131	6	vien	subj	131	7
 131	6	vien	obl:da	132	4
-132	7	rende	subj	132	5
+132	7	rende	subj	131	7
 132	7	rende	obl:a	132	9
 133	2	generata		0	0
 134	2	farebbe	subj	133	1
@@ -416,6 +416,7 @@ line	token	word	role	arg_line	arg_token
 144	3	avria	obj	144	4
 145	3	torcete	subj	145	2
 145	3	torcete	obl:a	145	6
+145	3	torcete	obj	146	1
 146	4	nato	subj	146	2
 146	4	nato	xcomp	146	6
 146	6	cignersi	obj	146	8

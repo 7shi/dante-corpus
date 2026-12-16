@@ -255,7 +255,7 @@ line	token	word	role	arg_line	arg_token
 83	1	Lascian'	subj	0	0
 83	1	Lascian'	xcomp	83	2
 83	2	andar		0	0
-83	7	voluto	subj	84	1
+83	7	voluto	subj	0	0
 83	7	voluto	ccomp	84	3
 83	7	voluto	obl:in	83	5
 84	3	mostri	subj	84	2

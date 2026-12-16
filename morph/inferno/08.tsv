@@ -169,7 +169,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 22	grande	grande	adjective	m.	sg.				
 22	inganno	inganno	noun	m.	sg.				
 22	ascolta	ascoltare	verb		sg.	3	present	indicative	
-23	che	che	conjunction						
+23	che	che	relative pronoun		sg.				
 23	li	gli	pronoun	m.	sg.				
 23	sia	essere	verb		sg.	3	present	subjunctive	
 23	fatto	fare	verb	m.	sg.		past	participle	

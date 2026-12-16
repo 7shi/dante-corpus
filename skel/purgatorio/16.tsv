@@ -68,7 +68,7 @@ line	token	word	role	arg_line	arg_token
 25	4	se'	attr	25	3
 25	9	fendi	subj	25	5
 25	9	fendi	obj	25	8
-26	4	parli	subj	0	0
+26	4	parli	subj	25	5
 26	4	parli	obl:di	26	3
 27	1	partissi	subj	26	8
 27	1	partissi	obj	27	4

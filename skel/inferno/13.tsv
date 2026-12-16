@@ -338,7 +338,7 @@ line	token	word	role	arg_line	arg_token
 115	2	ecco	obl:da	115	7
 116	1	nudi	subj	115	3
 116	4	fuggendo	subj	115	3
-117	5	rompieno	subj	117	1
+117	5	rompieno	subj	115	3
 117	5	rompieno	obj	117	7
 117	5	rompieno	obl:di	117	4
 118	1	Quel	subj	0	0

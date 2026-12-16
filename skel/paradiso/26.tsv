@@ -312,7 +312,7 @@ line	token	word	role	arg_line	arg_token
 109	2	vuogli	xcomp	109	3
 109	3	udir	subj	0	0
 109	3	udir	obj	109	4
-109	5	è	subj	109	6
+109	5	è	subj	0	0
 109	5	è	ccomp	109	9
 109	9	puose	subj	109	7
 109	9	puose	obj	109	8
@@ -371,7 +371,7 @@ line	token	word	role	arg_line	arg_token
 131	6	lascia	xcomp	132	2
 132	2	fare	subj	0	0
 132	2	fare	obl:a	132	4
-132	8	abbella	subj	132	6
+132	8	abbella	subj	0	0
 132	8	abbella	iobj	132	7
 133	4	scendessi	subj	133	3
 133	4	scendessi	obl:a	133	8

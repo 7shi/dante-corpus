@@ -30,7 +30,8 @@ line	token	word	role	arg_line	arg_token
 10	9	lagna	obl:come	11	3
 11	6	sa	subj	11	4
 11	6	sa	ccomp	11	9
-11	9	faccia	subj	11	7
+11	9	faccia	subj	0	0
+11	9	faccia	obj	11	7
 12	2	riede	subj	0	0
 12	6	ringavagna	subj	12	5
 13	1	veggendo	subj	0	0

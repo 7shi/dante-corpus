@@ -301,7 +301,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 46	d'	di	preposition						elision
 46	un	uno	article	m.	sg.				indefinite
 46	atto	atto	noun	m.	sg.				
-46	uscir	uscire	verb					infinitive	apocope
+46	uscir	uscire	verb		pl.	3	remote past	indicative	apocope
 46	cose	cosa	noun	f.	pl.				
 46	diverse	diverso	adjective	f.	pl.				
 47	ch'	che	conjunction						elision

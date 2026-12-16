@@ -180,7 +180,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 25	tu	tu	pronoun		sg.	2			
 25	chi	chi	pronoun						
 25	se'	essere	verb		sg.	2	present	indicative	apocope
-25	che	che	conjunction						
+25	che	che	relative pronoun		sg.				
 25	'l	il	article	m.	sg.				elision
 25	nostro	nostro	adjective	m.	sg.				
 25	fummo	fumo	noun	m.	sg.				archaic
@@ -240,7 +240,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	secondi	secondare	verb		sg.	2	present	indicative	
 34	Io	io	pronoun		sg.	1			
 34	ti	ti	pronoun		sg.	2			
-34	seguiterò	seguire	verb		sg.	1	future	indicative	
+34	seguiterò	seguitare	verb		sg.	1	future	indicative	
 34	quanto	quanto	adverb						
 34	mi	mi	pronoun		sg.	1			
 34	lece	licere	verb		sg.	3	present	indicative	archaic
@@ -557,7 +557,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 75	malizia	malizia	noun	f.	sg.				
 76	e	e	conjunction						
 76	libero	libero	adjective	m.	sg.				
-76	voler	volere	verb					infinitive	apocope, RELCL_HEAD
+76	voler	volere	noun	m.	sg.				apocope
 76	che	che	relative pronoun						
 76	se	se	conjunction						
 76	fatica	fatica	noun	f.	sg.				

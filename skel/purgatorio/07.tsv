@@ -97,7 +97,7 @@ line	token	word	role	arg_line	arg_token
 31	2	sto	obl:con	31	5
 32	3	morsi	subj	31	5
 32	3	morsi	obl:da	32	2
-33	2	fosser	subj	33	1
+33	2	fosser	subj	31	5
 33	2	fosser	attr	33	7
 33	2	fosser	obl:da	33	6
 34	2	sto	subj	34	3

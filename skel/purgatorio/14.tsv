@@ -393,7 +393,7 @@ line	token	word	role	arg_line	arg_token
 136	7	ebbe	obl:da	136	3
 137	2	ecco	subj	137	4
 137	2	ecco	obl:con	137	8
-138	2	somigliò	subj	138	1
+138	2	somigliò	subj	137	4
 138	2	somigliò	obj	138	3
 138	6	segua	subj	138	4
 139	2	sono	subj	139	1

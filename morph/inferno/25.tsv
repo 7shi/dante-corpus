@@ -293,7 +293,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 40	seguette	seguire	verb		sg.	3	remote past	indicative	
 41	come	come	conjunction						
 41	suol	solere	verb		sg.	1	present	indicative	apocope
-41	seguitar	seguire	verb					infinitive	apocope
+41	seguitar	seguitare	verb					infinitive	apocope
 41	per	per	preposition						
 41	alcun	alcun	adjective	m.	sg.				
 41	caso	caso	noun	m.	sg.				
@@ -444,7 +444,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 60	sue	suo	adjective	f.	pl.				
 61	Poi	poi	adverb						
 61	s'	si	pronoun		pl.	3			elision
-61	appiccar	appiccare	verb					infinitive	apocope
+61	appiccar	appiccare	verb		pl.	3	remote past	indicative	apocope
 61	come	come	conjunction						
 61	di	di	preposition						
 61	calda	caldo	adjective	f.	sg.				
@@ -452,7 +452,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 62	fossero	essere	verb		pl.	3	imperfect	subjunctive	
 62	stati	essere	verb	m.	pl.		past	participle	
 62	e	e	conjunction						
-62	mischiar	mischiare	verb					infinitive	apocope
+62	mischiar	mischiare	verb		pl.	3	remote past	indicative	apocope
 62	lor	loro	pronoun		pl.				apocope
 62	colore	colore	noun	m.	sg.				
 63	né	né	conjunction						
@@ -772,7 +772,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 106	seco	sé+con	pronoun+preposition		sg.	3			archaic
 106	stesse	stesso	adjective	f.	pl.				
 107	s'	si	pronoun		sg.	3			elision
-107	appiccar	appiccare	verb					infinitive	apocope
+107	appiccar	appiccare	verb		pl.	3	remote past	indicative	apocope
 107	sì	sì	adverb						
 107	che	che	conjunction						
 107	'n	in	preposition						elision
@@ -920,7 +920,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 125	in	in	preposition						
 125	là	là	adverb						
 125	venne	venire	verb		sg.	3	remote past	indicative	
-126	uscir	uscire	verb					infinitive	apocope
+126	uscir	uscire	verb		pl.	3	remote past	indicative	apocope
 126	li	i	article	m.	pl.				archaic
 126	orecchi	orecchio	noun	m.	pl.				
 126	de	di	preposition						archaic
@@ -1073,7 +1073,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 146	animo	animo	noun	m.	sg.				
 146	smagato	smagato	adjective	m.	sg.				
 147	non	non	adverb						
-147	poter	potere	verb					infinitive	apocope
+147	poter	potere	verb		pl.	3	remote past	indicative	apocope
 147	quei	quello	adjective	m.	pl.				
 147	fuggirsi	fuggire	verb					infinitive	reflexive
 147	tanto	tanto	adverb						

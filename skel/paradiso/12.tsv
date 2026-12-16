@@ -161,7 +161,7 @@ line	token	word	role	arg_line	arg_token
 66	3	dovea	xcomp	66	2
 67	3	fosse	subj	65	6
 67	3	fosse	ccomp	67	5
-67	5	era	subj	67	4
+67	5	era	subj	65	6
 67	5	era	obl:in	67	7
 68	3	mosse	subj	68	4
 68	3	mosse	xcomp	68	6

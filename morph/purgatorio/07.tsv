@@ -263,7 +263,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	l'	le	article	f.	pl.				elision
 36	altre	altro	adjective	f.	pl.				
 36	e	e	conjunction						
-36	seguir	seguire	verb					infinitive	apocope
+36	seguir	seguire	verb		pl.	3	remote past	indicative	apocope
 36	tutte	tutto	adjective	f.	pl.				
 36	quante	quanto	adjective	f.	pl.				
 37	Ma	ma	conjunction						

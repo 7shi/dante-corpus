@@ -83,7 +83,7 @@ line	token	word	deprel	head_line	head_token
 11	4	che	nsubj	11	6
 11	5	non	advmod	11	6
 11	6	sa	acl:relcl	11	3
-11	7	che	mark	11	9
+11	7	che	obj	11	9
 11	8	si	expl	11	9
 11	9	faccia	ccomp	11	6
 12	1	poi	advmod	12	2

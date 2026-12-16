@@ -97,7 +97,7 @@ line	token	word	role	arg_line	arg_token
 34	2	drizza	obl:a	34	6
 34	10	ragiona	subj	34	7
 35	0			0	0
-36	3	creata	subj	36	1
+36	3	creata	subj	35	2
 36	4	fu	subj	35	2
 36	4	fu	attr	36	5
 37	8	sbandita	subj	37	7
@@ -215,11 +215,11 @@ line	token	word	role	arg_line	arg_token
 80	2	falla	obj	80	2
 80	2	falla	xcomp	80	3
 80	3	dissimìle	obl:a	80	6
-81	8	imbianca	subj	81	2
+81	8	imbianca	subj	79	7
 81	8	imbianca	obl:di	81	4
-82	7	rivene	subj	81	2
+82	7	rivene	subj	79	7
 82	7	rivene	obl:in	82	4
-83	3	rïempie	subj	81	2
+83	3	rïempie	subj	79	7
 83	3	rïempie	obl:contro	84	3
 83	3	rïempie	obl:con	84	6
 83	6	vòta	subj	83	5

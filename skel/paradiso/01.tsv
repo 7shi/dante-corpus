@@ -357,7 +357,7 @@ line	token	word	role	arg_line	arg_token
 126	5	drizza	subj	126	1
 126	5	drizza	obj	126	2
 126	5	drizza	obl:in	126	7
-127	2	è	subj	127	3
+127	2	è	subj	0	0
 127	2	è	attr	127	1
 127	2	è	ccomp	130	6
 127	8	accorda	subj	127	5

@@ -967,7 +967,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	e	e	conjunction						
 131	più	più	adverb						
 131	ci	ci	pronoun		pl.	1			
-131	portar	portare	verb					infinitive	apocope
+131	portar	portare	verb		pl.	3	remote past	indicative	apocope
 131	oltre	oltre	adverb						
 132	contemplando	contemplare	verb					gerund	
 132	ciascun	ciascuno	pronoun	m.	sg.				apocope
@@ -1103,7 +1103,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 149	mover	muovere	verb					infinitive	apocope
 149	la	la	article	f.	sg.				
 149	piuma	piuma	noun	f.	sg.				
-150	che	che	conjunction						
+150	che	che	relative pronoun		sg.				
 150	fé	fare	verb		sg.	3	remote past	indicative	
 150	sentir	sentire	verb					infinitive	apocope
 150	d'	di	preposition						elision

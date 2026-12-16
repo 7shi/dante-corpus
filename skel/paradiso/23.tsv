@@ -125,7 +125,7 @@ line	token	word	role	arg_line	arg_token
 46	7	son	attr	46	6
 47	3	vedute	subj	47	1
 47	3	vedute	obj	47	4
-48	2	fatto	subj	47	5
+48	2	fatto	subj	47	1
 48	2	fatto	attr	47	6
 48	4	sostener	obj	48	6
 49	2	era	subj	49	1

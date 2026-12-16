@@ -991,7 +991,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 140	fede	fede	noun	f.	sg.				
 140	per	per	preposition						
 140	essempro	esempio	noun	m.	sg.				archaic
-140	ch'	che	conjunction						elision
+140	ch'	che	relative pronoun		sg.				elision
 140	aia	avere	verb		sg.	3	present	subjunctive	archaic
 141	la	la	article	f.	sg.				
 141	sua	suo	adjective	f.	sg.				

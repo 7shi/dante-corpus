@@ -602,10 +602,10 @@ line	token	word	deprel	head_line	head_token
 90	5	quella	det	90	6
 90	6	altezza	obl	90	3
 91	1	che	mark	92	6
-91	2	quantunque	mark	91	5
+91	2	quantunque	obj	91	5
 91	3	io	nsubj	91	5
 91	4	avea	aux	91	5
-91	5	visto	advcl	92	6
+91	5	visto	csubj	92	6
 91	6	davante	advmod	91	5
 92	1	di	case	92	3
 92	2	tanta	det	92	3

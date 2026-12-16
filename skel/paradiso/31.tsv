@@ -49,7 +49,7 @@ line	token	word	role	arg_line	arg_token
 22	5	è	subj	22	3
 22	5	è	attr	22	6
 22	5	è	obl:per	23	3
-23	6	è	subj	23	5
+23	6	è	subj	23	3
 23	6	è	attr	23	7
 24	6	essere	subj	24	3
 24	6	essere	attr	24	7
@@ -71,7 +71,7 @@ line	token	word	role	arg_line	arg_token
 32	7	cuopra	subj	32	1
 32	7	cuopra	obl	32	3
 32	7	cuopra	obl:di	32	5
-33	1	rotante	subj	32	1
+33	1	rotante	subj	32	5
 33	1	rotante	obl:con	33	4
 33	7	è	subj	33	6
 33	7	è	attr	33	8

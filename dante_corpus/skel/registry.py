@@ -298,9 +298,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "subject_authority",
         "branch": "2.1",
         "ud_formulation": "derived subj == (0, 0) licensed to resolve to concrete in-unit nominal/pronoun unless subject_agreement == 'disagree'",
-        "description": "Where mechanical derivation yields only pro-drop `∅`, the skeleton licenses a concrete in-unit subject token when grammatically resolved, but not one that Layer 2 says disagrees with the verb in person or number (a vocative addressee, the speaker of a quoted imperative); a clausal subject is not tested.",
+        "description": "Where mechanical derivation yields only pro-drop `∅`, the skeleton licenses a concrete in-unit subject token when grammatically resolved, but not one that Layer 2 says disagrees with the verb in person or number (a vocative addressee, the speaker of a quoted imperative), nor one that Layer 4 attaches as a function word (`mark`, `advmod`, `cc`, `case`, `det`, `aux`: a conjunction *che*, a comparative *tal*); a clausal subject is not tested for agreement.",
         "ja_name": "ゼロ主語（∅）の文内具体主語への解決認可",
-        "ja_description": "機械導出がゼロ主語（0, 0）となる箇所において、同一ユニット内に文脈・統語上特定可能な具体主語トークンがある場合はその解決値を認可する。ただし Layer 2 で動詞と人称・数が一致しない主語（命令形の呼びかけ相手、引用された命令の話者など）は認可しない。節主語は判定しない。",
+        "ja_description": "機械導出がゼロ主語（0, 0）となる箇所において、同一ユニット内に文脈・統語上特定可能な具体主語トークンがある場合はその解決値を認可する。ただし Layer 2 で動詞と人称・数が一致しない主語（命令形の呼びかけ相手、引用された命令の話者など）や、Layer 4 が機能語（`mark`・`advmod`・`cc`・`case`・`det`・`aux`。接続詞の che、比較の tal など）として付ける語は認可しない。節主語は一致を判定しない。",
     },
     {
         "id": "S2",

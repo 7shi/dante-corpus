@@ -47,7 +47,7 @@ line	token	word	role	arg_line	arg_token
 18	2	tenevan	subj	18	1
 18	2	tenevan	obj	18	3
 18	2	tenevan	obl:a	18	7
-19	8	raccoglie	subj	19	2
+19	8	raccoglie	subj	0	0
 19	8	raccoglie	obl:di	19	4
 19	8	raccoglie	obl:in	19	6
 19	8	raccoglie	obl:per	20	3
@@ -319,7 +319,7 @@ line	token	word	role	arg_line	arg_token
 110	8	impregna	obl:di	110	5
 111	4	girando		0	0
 111	6	scuote	subj	111	2
-112	7	è	subj	112	6
+112	7	è	subj	112	4
 112	7	è	attr	112	8
 112	7	è	obl:per	113	2
 113	7	concepe	subj	112	4

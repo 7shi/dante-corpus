@@ -505,7 +505,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	viso	viso	noun	m.	sg.				
 73	mio	mio	adjective	m.	sg.				
 73	s'	si	pronoun		pl.	3			elision
-73	affisar	affissare	verb					infinitive	apocope
+73	affisar	affissare	verb		pl.	3	remote past	indicative	apocope
 73	quelle	quello	adjective	f.	pl.				
 74	anime	anima	noun	f.	pl.				
 74	fortunate	fortunato	adjective	f.	pl.				

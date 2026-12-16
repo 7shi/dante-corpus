@@ -228,7 +228,7 @@ line	token	word	role	arg_line	arg_token
 84	6	cresce	subj	84	4
 84	7	amando	subj	0	0
 85	5	resplende	subj	83	2
-86	3	conduce	subj	86	1
+86	3	conduce	subj	83	2
 86	3	conduce	obj	86	2
 86	3	conduce	obl:per	86	7
 87	5	discende	subj	87	4

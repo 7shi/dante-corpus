@@ -148,7 +148,7 @@ line	token	word	role	arg_line	arg_token
 53	4	potremo	subj	0	0
 54	4	è	subj	54	3
 54	4	è	attr	54	7
-54	10	stanzi	subj	54	8
+54	10	stanzi	subj	0	0
 55	3	sie	subj	0	0
 55	6	tornar	subj	56	1
 55	7	vedrai	subj	0	0

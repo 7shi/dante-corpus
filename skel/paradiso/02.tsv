@@ -348,9 +348,9 @@ line	token	word	role	arg_line	arg_token
 121	6	vanno	subj	121	2
 121	6	vanno	obl:di	122	6
 122	3	vedi	subj	122	2
-123	4	prendono	subj	123	1
+123	4	prendono	subj	121	2
 123	4	prendono	obl:di	123	3
-123	8	fanno	subj	123	1
+123	8	fanno	subj	121	2
 123	8	fanno	obl:di	123	7
 124	1	Riguarda	subj	0	0
 124	1	Riguarda	ccomp	124	7

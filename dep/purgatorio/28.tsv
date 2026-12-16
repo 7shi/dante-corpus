@@ -820,7 +820,7 @@ line	token	word	deprel	head_line	head_token
 117	6	appiglia	advcl	115	2
 118	1	E	cc	118	2
 118	2	saper	root	0	0
-118	3	dei	case	119	8
+118	3	dei	aux	118	2
 118	4	che	mark	119	8
 118	5	la	det	118	6
 118	6	campagna	nsubj	119	8

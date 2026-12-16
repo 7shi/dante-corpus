@@ -1031,8 +1031,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 145	a	a	preposition						
 145	la	lo/la	article	f.	sg.				
 145	religïone	religione	noun	f.	sg.				archaic
-146	tal	tale	adjective		sg.				
-146	che	che	conjunction						
+146	tal	tale	adjective		sg.				RELCL_HEAD
+146	che	che	relative pronoun		sg.				
 146	fia	essere	verb		sg.	3	future	indicative	archaic
 146	nato	nascere	verb	m.	sg.		past	participle	
 146	a	a	preposition						

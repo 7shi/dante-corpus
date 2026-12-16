@@ -849,9 +849,9 @@ line	token	word	deprel	head_line	head_token
 117	1	ardere	xcomp	116	7
 117	2	a	case	117	3
 117	3	tal	obl	117	1
-117	4	che	mark	117	6
+117	4	che	nsubj	117	6
 117	5	l'	obj	117	6
-117	6	avea	advcl	117	1
+117	6	avea	acl:relcl	117	3
 117	7	per	case	117	8
 117	8	figliuolo	obl	117	6
 118	1	Ma	advmod	120	1
