@@ -275,7 +275,7 @@ line	token	word	role	arg_line	arg_token
 98	1	Asperges	subj	0	0
 98	1	Asperges	obj	98	2
 98	5	udissi	subj	0	0
-98	5	udissi	obj	98	1
+98	5	udissi	ccomp	98	1
 99	3	so	subj	0	0
 99	3	so	xcomp	99	4
 99	4	rimembrar	subj	0	0

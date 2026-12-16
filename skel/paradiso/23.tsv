@@ -35,7 +35,6 @@ line	token	word	role	arg_line	arg_token
 13	3	veggendola	attr	13	5
 14	1	fecimi	subj	0	0
 14	1	fecimi	obj	14	1
-14	1	fecimi	obl	14	3
 14	3	è	subj	14	4
 14	3	è	attr	14	2
 14	6	disïando		0	0

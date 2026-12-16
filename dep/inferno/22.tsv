@@ -885,7 +885,7 @@ line	token	word	deprel	head_line	head_token
 124	4	di	case	124	5
 124	5	colpa	obl	124	7
 124	6	fu	aux:pass	124	7
-124	7	compunto	obl	126	3
+124	7	compunto	root	0	0
 125	1	ma	cc	125	2
 125	2	quei	conj	124	3
 125	3	più	advmod	124	7
@@ -896,7 +896,7 @@ line	token	word	deprel	head_line	head_token
 125	8	difetto	obl	125	6
 126	1	però	advmod	126	3
 126	2	si	expl	126	3
-126	3	mosse	root	0	0
+126	3	mosse	parataxis	124	7
 126	4	e	cc	126	5
 126	5	gridò	conj	126	3
 126	6	Tu	nsubj	126	8
@@ -991,7 +991,7 @@ line	token	word	deprel	head_line	head_token
 139	6	sparvier	root	0	0
 139	7	grifagno	amod	139	6
 140	1	ad	case	140	2
-140	2	artigliar	xcomp	139	6
+140	2	artigliar	acl	139	6
 140	3	ben	advmod	140	2
 140	4	lui	obj	140	2
 140	5	e	cc	141	1

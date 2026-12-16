@@ -95,7 +95,7 @@ line	token	word	deprel	head_line	head_token
 13	1	così	advmod	15	2
 13	2	per	case	13	4
 13	3	non	advmod	13	4
-13	4	aver	obl	15	2
+13	4	aver	advcl	15	2
 13	5	via	obj	13	4
 13	6	né	cc	13	7
 13	7	forame	conj	13	5

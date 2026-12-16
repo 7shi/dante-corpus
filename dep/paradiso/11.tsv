@@ -111,7 +111,7 @@ line	token	word	deprel	head_line	head_token
 17	4	avea	aux	17	5
 17	5	parlato	acl:relcl	16	7
 17	6	sorridendo	advcl	17	5
-18	1	incominciar	obj	16	3
+18	1	incominciar	xcomp	16	3
 18	2	faccendosi	advcl	18	1
 18	3	più	advmod	18	4
 18	4	mera	xcomp	18	2
@@ -755,8 +755,8 @@ line	token	word	deprel	head_line	head_token
 111	3	meritò	acl:relcl	110	7
 111	4	nel	case	111	6
 111	5	suo	det:poss	111	6
-111	6	farsi	obl	111	3
-111	7	pusillo	amod	111	6
+111	6	farsi	advcl	111	3
+111	7	pusillo	xcomp	111	6
 112	1	a'	case	112	2
 112	2	frati	iobj	113	1
 112	3	suoi	det:poss	112	2

@@ -540,7 +540,7 @@ line	token	word	deprel	head_line	head_token
 74	2	fer	root	0	0
 74	3	voglioso	xcomp	74	2
 74	4	di	case	74	5
-74	5	saper	obl	74	3
+74	5	saper	xcomp	74	3
 74	6	lor	det:poss	74	7
 74	7	nomi	obj	74	5
 75	1	e	cc	75	4
@@ -566,7 +566,7 @@ line	token	word	deprel	head_line	head_token
 77	6	mi	obj	77	7
 77	7	deduca	ccomp	77	3
 78	1	nel	case	78	2
-78	2	fare	obl	77	7
+78	2	fare	advcl	77	7
 78	3	a	case	78	4
 78	4	te	obl	78	2
 78	5	ciò	obj	78	2
@@ -709,7 +709,7 @@ line	token	word	deprel	head_line	head_token
 95	5	che	mark	96	4
 95	6	tardi	advmod	96	4
 96	1	per	case	96	2
-96	2	coltivare	obl	96	4
+96	2	coltivare	advcl	96	4
 96	3	omai	advmod	96	4
 96	4	verrebber	advcl	94	7
 96	5	meno	advmod	96	4
@@ -850,7 +850,7 @@ line	token	word	deprel	head_line	head_token
 116	7	Conio	conj	116	4
 117	1	che	nsubj	117	8
 117	2	di	case	117	3
-117	3	figliar	obl	117	8
+117	3	figliar	xcomp	117	8
 117	4	tai	det	117	5
 117	5	conti	obj	117	3
 117	6	più	advmod	117	8

@@ -214,7 +214,6 @@ line	token	word	role	arg_line	arg_token
 85	4	commendo	subj	85	3
 85	4	commendo	obj	85	6
 86	7	fue	subj	86	4
-86	7	fue	obl	87	4
 87	2	fia	subj	86	4
 87	4	fu	subj	87	3
 87	4	fu	obl:in	87	8

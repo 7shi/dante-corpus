@@ -239,7 +239,7 @@ line	token	word	role	arg_line	arg_token
 87	5	sostegnon	obj	87	6
 87	5	sostegnon	obl:di	87	4
 88	2	vedrai	subj	88	1
-88	2	vedrai	obj	89	2
+88	2	vedrai	ccomp	89	2
 89	2	dipartiti	subj	87	1
 89	2	dipartiti	obl:da	88	7
 90	5	martelli	subj	90	3

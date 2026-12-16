@@ -8,7 +8,7 @@ line	token	word	deprel	head_line	head_token
 1	7	e	cc	1	8
 1	8	attenti	conj	1	6
 2	1	a	case	2	2
-2	2	disbramarsi	obl	1	8
+2	2	disbramarsi	xcomp	1	8
 2	3	la	det	2	5
 2	4	decenne	amod	2	5
 2	5	sete	obj	2	2
@@ -29,7 +29,7 @@ line	token	word	deprel	head_line	head_token
 4	7	parete	obj	4	6
 5	1	di	case	5	3
 5	2	non	advmod	5	3
-5	3	caler	nmod	4	7
+5	3	caler	acl	4	7
 5	4	così	advmod	6	3
 5	5	lo	det	5	7
 5	6	santo	amod	5	7
@@ -442,7 +442,7 @@ line	token	word	deprel	head_line	head_token
 64	3	potessi	aux	64	4
 64	4	ritrar	advcl	68	1
 64	5	come	mark	64	6
-64	6	assonnaro	obj	64	4
+64	6	assonnaro	ccomp	64	4
 65	1	li	det	65	2
 65	2	occhi	nsubj	64	6
 65	3	spietati	amod	65	2
@@ -468,7 +468,7 @@ line	token	word	deprel	head_line	head_token
 68	2	com'	mark	68	5
 68	3	io	nsubj	68	5
 68	4	m'	expl	68	5
-68	5	addormentai	obj	68	1
+68	5	addormentai	ccomp	68	1
 69	1	ma	cc	69	4
 69	2	qual	advmod	69	3
 69	3	vuol	advcl	69	4
@@ -643,7 +643,7 @@ line	token	word	deprel	head_line	head_token
 93	2	ch'	nsubj	93	8
 93	3	ad	case	93	5
 93	4	altro	obj	93	5
-93	5	intender	obl	93	8
+93	5	intender	xcomp	93	8
 93	6	m'	obj	93	8
 93	7	avea	aux	93	8
 93	8	chiuso	acl:relcl	93	1
@@ -910,7 +910,7 @@ line	token	word	deprel	head_line	head_token
 129	3	mia	amod	129	2
 129	4	com'	advmod	129	7
 129	5	mal	advmod	129	7
-129	6	se'	obj	129	7
+129	6	se'	cop	129	7
 129	7	carca	ccomp	128	8
 130	1	Poi	advmod	130	2
 130	2	parve	root	0	0

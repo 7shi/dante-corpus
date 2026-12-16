@@ -461,7 +461,7 @@ line	token	word	deprel	head_line	head_token
 69	6	le	iobj	69	7
 69	7	sortiro	acl:relcl	69	2
 70	1	Sanza	case	70	2
-70	2	risponder	obl	70	6
+70	2	risponder	advcl	70	6
 70	3	li	det	70	4
 70	4	occhi	obj	70	6
 70	5	sù	advmod	70	6
@@ -581,7 +581,7 @@ line	token	word	deprel	head_line	head_token
 87	1	che	obj	87	4
 87	2	di	case	87	3
 87	3	ciò	obl	87	4
-87	4	fare	xcomp	87	7
+87	4	fare	acl	87	7
 87	5	avei	acl:relcl	86	8
 87	6	la	det	87	7
 87	7	potestate	obj	87	5
@@ -661,7 +661,7 @@ line	token	word	deprel	head_line	head_token
 98	7	sguardo	obj	98	5
 99	1	più	advmod	98	5
 99	2	al	case	99	3
-99	3	montar	obl	98	5
+99	3	montar	advcl	98	5
 99	4	per	case	99	6
 99	5	lo	det	99	6
 99	6	raggio	obl	99	3
@@ -924,12 +924,12 @@ line	token	word	deprel	head_line	head_token
 136	3	io	nsubj	136	4
 136	4	avessi	advcl	137	5
 136	5	in	case	136	6
-136	6	dir	obl	136	4
+136	6	dir	advcl	136	4
 136	7	tanta	amod	136	8
 136	8	divizia	obj	136	4
 137	1	quanta	amod	136	8
 137	2	ad	case	137	3
-137	3	imaginar	obl	137	1
+137	3	imaginar	xcomp	137	1
 137	4	non	advmod	137	5
 137	5	ardirei	conj	133	1
 138	1	lo	det	138	3

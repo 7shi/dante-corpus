@@ -26,8 +26,9 @@ line	token	word	role	arg_line	arg_token
 8	2	frutti	obl:a	8	5
 8	8	rodo	subj	8	7
 8	8	rodo	obj	8	6
+9	1	parlar		0	0
 9	4	vedrai	subj	0	0
-9	4	vedrai	obj	9	1
+9	4	vedrai	xcomp	9	1
 10	3	so	subj	10	1
 10	3	so	ccomp	10	6
 10	6	se'	subj	10	5
@@ -278,8 +279,9 @@ line	token	word	role	arg_line	arg_token
 92	5	fascia	obj	92	4
 93	2	volta	subj	92	4
 93	2	volta	obl:in	93	4
+94	5	pianger		0	0
 94	7	lascia	subj	94	2
-94	7	lascia	obj	94	5
+94	7	lascia	xcomp	94	5
 95	5	truova	subj	95	4
 95	5	truova	obj	95	10
 95	5	truova	obl:in	95	9

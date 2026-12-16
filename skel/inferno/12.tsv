@@ -126,14 +126,15 @@ line	token	word	role	arg_line	arg_token
 42	6	è	subj	42	7
 42	6	è	obl:per	42	5
 42	8	creda	subj	42	7
-42	8	creda	obj	43	7
+42	8	creda	xcomp	43	7
 43	7	converso	subj	43	4
 43	7	converso	obl	43	2
 43	7	converso	obl:in	43	6
 44	0			0	0
 45	5	fece	subj	44	7
-45	5	fece	obj	45	6
+45	5	fece	xcomp	45	6
 45	5	fece	obl:in	44	4
+45	6	riverso		0	0
 46	2	ficca	subj	0	0
 46	2	ficca	obj	46	4
 46	2	ficca	obl:a	46	6

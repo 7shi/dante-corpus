@@ -424,7 +424,7 @@ line	token	word	role	arg_line	arg_token
 140	6	parea	subj	141	1
 140	6	parea	obl	140	5
 141	1	udire	subj	0	0
-141	1	udire	obj	140	4
+141	1	udire	ccomp	140	4
 141	1	udire	obl:in	141	3
 142	6	rendea	subj	143	1
 142	6	rendea	obj	142	2

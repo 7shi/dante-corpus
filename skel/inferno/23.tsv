@@ -258,7 +258,7 @@ line	token	word	role	arg_line	arg_token
 93	4	se'	subj	93	3
 93	4	se'	attr	93	2
 93	6	avere	subj	0	0
-93	6	avere	obj	93	1
+93	6	avere	xcomp	93	1
 93	6	avere	obl:in	93	8
 94	2	io	subj	0	0
 94	2	io	ccomp	94	7

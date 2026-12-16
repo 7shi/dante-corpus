@@ -606,7 +606,7 @@ line	token	word	deprel	head_line	head_token
 84	7	e	cc	84	8
 84	8	maggio	conj	84	6
 85	1	A	case	85	2
-85	2	cigner	obl	86	4
+85	2	cigner	advcl	86	4
 85	3	lui	obj	85	2
 85	4	qual	mark	85	6
 85	5	che	mark	85	6
@@ -1013,7 +1013,7 @@ line	token	word	deprel	head_line	head_token
 139	8	a	case	139	9
 139	9	bada	obl	139	7
 140	1	di	case	140	2
-140	2	vederlo	nmod	139	9
+140	2	vederlo	acl	139	9
 140	3	chinare	xcomp	140	2
 140	4	e	cc	140	5
 140	5	fu	conj	139	2

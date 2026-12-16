@@ -298,7 +298,6 @@ line	token	word	role	arg_line	arg_token
 101	1	visse	subj	101	2
 101	3	assentirei	subj	0	0
 101	3	assentirei	obj	101	5
-101	3	assentirei	obl	100	4
 102	4	deggio	subj	0	0
 102	4	deggio	obl:a	102	7
 103	1	Volser	subj	103	2
@@ -354,8 +353,8 @@ line	token	word	role	arg_line	arg_token
 118	6	aver	obj	118	7
 118	6	aver	xcomp	119	4
 119	2	dice	subj	117	5
-119	2	dice	obj	118	6
 119	2	dice	iobj	119	1
+119	2	dice	ccomp	118	6
 119	4	parlar	subj	0	0
 119	6	parla	subj	0	0
 119	8	digli	subj	0	0

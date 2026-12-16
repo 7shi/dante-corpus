@@ -496,7 +496,7 @@ line	token	word	deprel	head_line	head_token
 68	6	mestieri	obj	68	5
 68	7	al	case	68	9
 68	8	suo	det:poss	68	9
-68	9	campare	obl	68	5
+68	9	campare	advcl	68	5
 69	1	l'	obj	69	2
 69	2	aiuta	conj	67	2
 69	3	sì	advmod	69	8
@@ -646,7 +646,7 @@ line	token	word	deprel	head_line	head_token
 89	2	hanno	acl:relcl	88	7
 89	3	potenza	obj	89	2
 89	4	di	mark	89	5
-89	5	fare	xcomp	89	3
+89	5	fare	acl	89	3
 89	6	altrui	iobj	89	5
 89	7	male	obj	89	5
 90	1	de	case	90	3

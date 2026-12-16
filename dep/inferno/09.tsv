@@ -775,7 +775,7 @@ line	token	word	deprel	head_line	head_token
 107	3	ch'	nsubj	107	4
 107	4	avea	acl:relcl	107	2
 107	5	di	case	107	6
-107	6	riguardar	xcomp	107	7
+107	6	riguardar	acl	107	7
 107	7	disio	obj	107	4
 108	1	la	det	108	2
 108	2	condizion	obj	107	6

@@ -31,6 +31,7 @@ line	token	word	role	arg_line	arg_token
 12	4	vagheggia	obl:da	12	7
 13	4	accorsi	subj	13	1
 13	4	accorsi	obj	13	6
+14	3	esservi	obl	14	3
 14	6	fé	subj	15	2
 14	6	fé	obj	14	8
 14	6	fé	iobj	14	5

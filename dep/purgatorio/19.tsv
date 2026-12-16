@@ -565,7 +565,7 @@ line	token	word	deprel	head_line	head_token
 79	2	voi	nsubj	79	3
 79	3	venite	advcl	81	4
 79	4	dal	case	79	5
-79	5	giacer	obl	79	3
+79	5	giacer	advcl	79	3
 79	6	sicuri	advmod	79	5
 80	1	e	cc	80	2
 80	2	volete	conj	79	3
@@ -652,7 +652,7 @@ line	token	word	deprel	head_line	head_token
 91	2	Spirto	vocative	93	1
 91	3	in	case	91	4
 91	4	cui	obl	91	6
-91	5	pianger	obj	91	6
+91	5	pianger	csubj	91	6
 91	6	matura	acl:relcl	91	2
 92	1	quel	nsubj	91	6
 92	2	sanza	case	92	4
@@ -999,7 +999,7 @@ line	token	word	deprel	head_line	head_token
 140	3	tua	det:poss	140	4
 140	4	stanza	nsubj	140	7
 140	5	mio	det:poss	140	6
-140	6	pianger	obj	140	7
+140	6	pianger	ccomp	140	7
 140	7	disagia	advcl	139	1
 141	1	col	case	141	2
 141	2	qual	obl	141	3

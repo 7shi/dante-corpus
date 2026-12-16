@@ -316,7 +316,7 @@ line	token	word	deprel	head_line	head_token
 43	4	mondo	nsubj	43	7
 43	5	in	case	43	6
 43	6	caòsso	obl	43	7
-43	7	converso	obj	42	8
+43	7	converso	xcomp	42	8
 44	1	e	cc	45	5
 44	2	in	case	44	4
 44	3	quel	det	44	4
@@ -329,7 +329,7 @@ line	token	word	deprel	head_line	head_token
 45	3	altrove	advmod	45	5
 45	4	tal	det	45	6
 45	5	fece	conj	41	1
-45	6	riverso	obj	45	5
+45	6	riverso	xcomp	45	5
 46	1	Ma	cc	46	2
 46	2	ficca	root	0	0
 46	3	li	det	46	4
@@ -647,7 +647,7 @@ line	token	word	deprel	head_line	head_token
 88	2	si	expl	88	3
 88	3	partì	root	0	0
 88	4	da	case	88	5
-88	5	cantare	obl	88	3
+88	5	cantare	advcl	88	3
 88	6	alleluia	obj	88	5
 89	1	che	mark	89	3
 89	2	mi	iobj	89	3

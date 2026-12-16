@@ -200,7 +200,7 @@ line	token	word	role	arg_line	arg_token
 66	7	richiedi	subj	0	0
 66	7	richiedi	obj	66	4
 66	7	richiedi	obl:a	66	6
-67	3	saper	obj	67	6
+67	3	saper	ccomp	67	6
 67	6	sia	subj	67	5
 67	8	cal	subj	67	3
 67	8	cal	iobj	67	7

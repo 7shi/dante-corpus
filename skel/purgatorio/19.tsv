@@ -287,8 +287,8 @@ line	token	word	role	arg_line	arg_token
 90	7	fenno	xcomp	90	5
 91	1	dicendo	subj	0	0
 91	1	dicendo	ccomp	93	1
+91	6	matura	subj	91	5
 91	6	matura	subj	92	1
-91	6	matura	obj	91	5
 91	6	matura	obl:in	91	4
 92	7	tornar	subj	0	0
 92	7	tornar	obl:a	92	6
@@ -444,8 +444,9 @@ line	token	word	role	arg_line	arg_token
 139	4	vo'	ccomp	139	8
 139	8	arresti	subj	0	0
 139	8	arresti	obj	139	7
+140	6	pianger		0	0
 140	7	disagia	subj	140	4
-140	7	disagia	obj	140	6
+140	7	disagia	ccomp	140	6
 141	3	maturo	subj	140	4
 141	3	maturo	obj	141	4
 141	3	maturo	obl:con	141	2

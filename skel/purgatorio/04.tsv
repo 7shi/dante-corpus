@@ -124,7 +124,7 @@ line	token	word	role	arg_line	arg_token
 43	5	cominciai	ccomp	44	4
 44	4	volgiti	subj	0	0
 44	6	rimira	subj	0	0
-44	6	rimira	obj	45	3
+44	6	rimira	ccomp	45	3
 45	3	rimango	subj	45	2
 45	3	rimango	attr	45	4
 45	7	restai	subj	0	0
@@ -213,7 +213,7 @@ line	token	word	role	arg_line	arg_token
 72	5	carreggiar	subj	72	6
 72	5	carreggiar	obj	72	1
 73	1	vedrai	subj	0	0
-73	1	vedrai	obj	73	5
+73	1	vedrai	ccomp	73	5
 73	5	convien	subj	0	0
 73	5	convien	ccomp	73	7
 73	5	convien	obl:a	73	4
@@ -343,7 +343,7 @@ line	token	word	role	arg_line	arg_token
 114	8	se'	subj	0	0
 114	8	se'	attr	114	9
 115	1	Conobbi	subj	0	0
-115	1	Conobbi	obj	115	4
+115	1	Conobbi	ccomp	115	4
 115	4	era	subj	115	3
 116	3	avacciava	subj	116	1
 116	3	avacciava	obj	116	8
@@ -359,7 +359,7 @@ line	token	word	role	arg_line	arg_token
 119	1	dicendo	subj	0	0
 119	1	dicendo	ccomp	119	4
 119	4	veduto	subj	0	0
-119	4	veduto	obj	120	7
+119	4	veduto	ccomp	120	7
 120	7	mena	subj	119	7
 120	7	mena	obj	120	6
 120	7	mena	obl:da	120	3

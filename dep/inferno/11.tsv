@@ -622,7 +622,7 @@ line	token	word	deprel	head_line	head_token
 88	6	questi	det	88	7
 88	7	felli	obl	89	2
 89	1	sien	aux	89	2
-89	2	dipartiti	obj	88	2
+89	2	dipartiti	ccomp	88	2
 89	3	e	cc	90	5
 89	4	perché	mark	90	5
 89	5	men	advmod	89	6

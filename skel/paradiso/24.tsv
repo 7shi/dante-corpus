@@ -313,7 +313,7 @@ line	token	word	role	arg_line	arg_token
 111	8	fatta	attr	111	9
 112	1	Finito	subj	112	2
 113	1	risonò	subj	112	5
-113	1	risonò	obj	113	7
+113	1	risonò	ccomp	113	7
 113	1	risonò	obl:per	113	4
 113	1	risonò	obl:in	114	3
 113	7	laudamo	subj	0	0
@@ -399,7 +399,8 @@ line	token	word	role	arg_line	arg_token
 140	1	credo	obj	139	8
 140	1	credo	attr	140	3
 141	2	soffera	subj	0	0
-141	2	soffera	obj	141	4
+141	2	soffera	ccomp	141	4
+141	4	sono	subj	0	0
 142	0			0	0
 143	3	tocco	subj	143	2
 143	3	tocco	obj	143	1

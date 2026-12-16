@@ -187,7 +187,7 @@ line	token	word	deprel	head_line	head_token
 26	9	ingegno	nmod	26	7
 27	1	qual	obj	27	3
 27	2	io	nsubj	27	3
-27	3	divenni	obj	26	1
+27	3	divenni	ccomp	26	1
 27	4	d'	case	27	5
 27	5	uno	obl	27	9
 27	6	e	cc	27	8
@@ -739,7 +739,7 @@ line	token	word	deprel	head_line	head_token
 101	6	fui	cop	101	7
 101	7	dritto	advcl	101	3
 102	1	a	case	102	2
-102	2	trarmi	obl	102	8
+102	2	trarmi	xcomp	102	8
 102	3	d'	case	102	4
 102	4	erro	obl	102	2
 102	5	un	det	102	6

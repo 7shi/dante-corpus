@@ -349,7 +349,6 @@ line	token	word	role	arg_line	arg_token
 119	3	eclissar	obj	119	5
 120	6	diventa	subj	120	1
 120	6	diventa	attr	120	5
-120	6	diventa	obl:per	120	3
 121	3	fec'	subj	121	4
 121	3	fec'	attr	121	1
 121	3	fec'	obl:a	121	8

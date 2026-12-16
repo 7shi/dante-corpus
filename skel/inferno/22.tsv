@@ -391,7 +391,6 @@ line	token	word	role	arg_line	arg_token
 125	6	fu	attr	125	5
 125	6	fu	obl:di	125	8
 126	3	mosse	subj	0	0
-126	3	mosse	obl:di	124	7
 126	5	gridò	subj	0	0
 126	5	gridò	ccomp	126	8
 126	8	giunto	subj	126	6

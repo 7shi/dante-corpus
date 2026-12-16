@@ -303,7 +303,7 @@ line	token	word	deprel	head_line	head_token
 45	2	grata	root	0	0
 45	3	fia	cop	45	2
 45	4	per	case	45	5
-45	5	esser	obl	45	2
+45	5	esser	advcl	45	2
 45	6	tutta	advmod	45	7
 45	7	quanta	xcomp	45	5
 46	1	per	case	46	2
@@ -761,7 +761,7 @@ line	token	word	deprel	head_line	head_token
 110	4	scintillando	advcl	110	2
 110	5	forte	advmod	110	4
 111	1	nel	case	111	2
-111	2	congiugnersi	obl	110	4
+111	2	congiugnersi	advcl	110	4
 111	3	insieme	advmod	111	2
 111	4	e	cc	111	6
 111	5	nel	case	111	6
@@ -848,7 +848,7 @@ line	token	word	deprel	head_line	head_token
 123	2	mi	obj	123	3
 123	3	rapiva	acl:relcl	122	7
 123	4	sanza	case	123	5
-123	5	intender	obl	123	3
+123	5	intender	advcl	123	3
 123	6	l'	det	123	7
 123	7	inno	obj	123	5
 124	1	Ben	advmod	124	3

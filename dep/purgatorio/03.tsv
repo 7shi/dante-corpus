@@ -130,7 +130,7 @@ line	token	word	deprel	head_line	head_token
 19	6	paura	obl	19	3
 20	1	d'	case	20	3
 20	2	essere	aux:pass	20	3
-20	3	abbandonato	nmod	19	6
+20	3	abbandonato	acl	19	6
 20	4	quand'	mark	20	6
 20	5	io	nsubj	20	6
 20	6	vidi	advcl	19	3

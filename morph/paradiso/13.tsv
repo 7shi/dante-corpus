@@ -758,7 +758,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 106	e	e	conjunction						
 106	se	se	conjunction						
 106	al	a+il	preposition+article	m.	sg.				contraction
-106	surse	surgere	verb		sg.	3	remote past	indicative	Latin, quoted
+106	surse	surgere	noun						Latin, quoted (mention)
 106	drizzi	drizzare	verb		sg.	2	present	indicative	
 106	li	lo	article	m.	pl.				archaic
 106	occhi	occhio	noun	m.	pl.				

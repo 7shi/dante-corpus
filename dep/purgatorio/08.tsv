@@ -50,7 +50,7 @@ line	token	word	deprel	head_line	head_token
 7	5	render	xcomp	7	3
 7	6	vano	attr	7	5
 8	1	l'	det	8	2
-8	2	udire	obj	7	5
+8	2	udire	ccomp	7	5
 8	3	e	cc	8	5
 8	4	a	mark	8	5
 8	5	mirare	conj	7	5
@@ -61,7 +61,7 @@ line	token	word	deprel	head_line	head_token
 9	1	surta	amod	8	6
 9	2	che	nsubj	9	5
 9	3	l'	det	9	4
-9	4	ascoltar	obj	9	5
+9	4	ascoltar	ccomp	9	5
 9	5	chiedea	acl:relcl	8	6
 9	6	con	case	9	7
 9	7	mano	obl	9	5
@@ -555,7 +555,7 @@ line	token	word	deprel	head_line	head_token
 77	4	foco	nsubj	77	7
 77	5	d'	case	77	6
 77	6	amor	nmod	77	4
-77	7	dura	obj	76	7
+77	7	dura	ccomp	76	7
 78	1	se	mark	78	10
 78	2	l'	det	78	3
 78	3	occhio	nsubj	78	10
@@ -752,7 +752,7 @@ line	token	word	deprel	head_line	head_token
 103	7	non	advmod	103	8
 103	8	posso	conj	103	3
 104	1	come	mark	104	2
-104	2	mosser	obj	103	3
+104	2	mosser	ccomp	103	3
 104	3	li	det	104	4
 104	4	astor	nsubj	104	2
 104	5	celestïali	amod	104	4
@@ -807,7 +807,7 @@ line	token	word	deprel	head_line	head_token
 111	3	fu	aux:pass	111	7
 111	4	da	case	111	6
 111	5	me	nsubj	111	6
-111	6	guardare	obl	111	7
+111	6	guardare	advcl	111	7
 111	7	sciolta	root	0	0
 112	1	Se	mark	113	1
 112	2	la	det	112	3

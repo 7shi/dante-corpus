@@ -57,7 +57,7 @@ line	token	word	deprel	head_line	head_token
 8	7	apriva	acl:relcl	8	3
 9	1	parlando	advcl	9	6
 9	2	di	case	9	3
-9	3	parlare	nmod	9	4
+9	3	parlare	acl	9	4
 9	4	ardir	obj	9	6
 9	5	mi	iobj	9	6
 9	6	porse	root	0	0
@@ -338,7 +338,7 @@ line	token	word	deprel	head_line	head_token
 46	5	Quanto	det	46	6
 46	6	ragion	obj	46	8
 46	7	qui	advmod	46	8
-46	8	vede	obj	47	1
+46	8	vede	ccomp	47	1
 47	1	dir	xcomp	47	3
 47	2	ti	iobj	47	1
 47	3	poss'	ccomp	46	2
@@ -379,7 +379,7 @@ line	token	word	deprel	head_line	head_token
 52	1	la	det	52	2
 52	2	qual	nsubj:pass	52	7
 52	3	sanza	case	52	4
-52	4	operar	obl	52	7
+52	4	operar	advcl	52	7
 52	5	non	advmod	52	7
 52	6	è	aux:pass	52	7
 52	7	sentita	acl:relcl	51	2
@@ -474,7 +474,7 @@ line	token	word	deprel	head_line	head_token
 64	8	piglia	acl:relcl	64	4
 65	1	ragion	obj	64	8
 65	2	di	case	65	3
-65	3	meritare	xcomp	65	1
+65	3	meritare	acl	65	1
 65	4	in	case	65	5
 65	5	voi	obl	65	3
 65	6	secondo	mark	66	6
@@ -518,7 +518,7 @@ line	token	word	deprel	head_line	head_token
 71	8	s'	obj	71	9
 71	9	accende	acl:relcl	71	3
 72	1	di	mark	72	2
-72	2	ritenerlo	xcomp	72	7
+72	2	ritenerlo	acl	72	7
 72	3	è	root	0	0
 72	4	in	case	72	5
 72	5	voi	obl	72	3
@@ -775,7 +775,7 @@ line	token	word	deprel	head_line	head_token
 108	4	tepidezza	obl	108	8
 108	5	in	case	108	7
 108	6	ben	advmod	108	7
-108	7	far	obl	108	4
+108	7	far	advcl	108	8
 108	8	messo	acl	107	5
 109	1	questi	nsubj	109	9
 109	2	che	nsubj	109	3
@@ -829,7 +829,7 @@ line	token	word	deprel	head_line	head_token
 115	3	di	case	115	4
 115	4	voglia	obl	115	8
 115	5	a	case	115	6
-115	6	muoverci	xcomp	115	4
+115	6	muoverci	acl	115	4
 115	7	sì	advmod	115	8
 115	8	pieni	root	0	0
 116	1	che	mark	116	4
@@ -883,7 +883,7 @@ line	token	word	deprel	head_line	head_token
 123	3	fia	cop	123	2
 123	4	d'	case	123	6
 123	5	avere	aux	123	6
-123	6	avuta	obl	123	2
+123	6	avuta	xcomp	123	2
 123	7	possa	obj	123	6
 124	1	perché	mark	126	2
 124	2	suo	det	124	3

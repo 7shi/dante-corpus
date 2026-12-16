@@ -581,7 +581,7 @@ line	token	word	deprel	head_line	head_token
 83	6	non	advmod	83	7
 83	7	fosse	advcl	84	3
 84	1	da	case	84	2
-84	2	dubitar	xcomp	84	5
+84	2	dubitar	acl	84	5
 84	3	sarebbe	root	0	0
 84	4	a	case	84	5
 84	5	maraviglia	obl	84	3

@@ -106,7 +106,6 @@ line	token	word	role	arg_line	arg_token
 38	2	arresta	subj	37	4
 38	4	giace	subj	37	4
 38	4	giace	obl	38	7
-38	4	giace	obl:senza	39	2
 39	7	feggia	subj	39	5
 39	7	feggia	obj	39	6
 40	2	va	subj	0	0
@@ -138,8 +137,8 @@ line	token	word	role	arg_line	arg_token
 48	6	mostra	obj	48	8
 49	0			0	0
 50	1	rispuos'	subj	50	2
-50	1	rispuos'	obj	50	5
 50	1	rispuos'	iobj	50	3
+50	1	rispuos'	ccomp	50	5
 50	5	smarri'	subj	0	0
 50	5	smarri'	obl:in	49	7
 50	5	smarri'	obl:in	50	8

@@ -572,7 +572,7 @@ line	token	word	deprel	head_line	head_token
 79	1	Non	advmod	79	2
 79	2	sanza	case	79	4
 79	3	prima	advmod	79	4
-79	4	far	obl	80	1
+79	4	far	advcl	80	1
 79	5	grande	amod	79	6
 79	6	aggirata	obj	79	4
 80	1	venimmo	root	0	0
@@ -714,7 +714,7 @@ line	token	word	deprel	head_line	head_token
 99	7	stette	acl:relcl	99	3
 100	1	non	advmod	100	3
 100	2	mi	obj	100	3
-100	3	lasciar	obj	100	4
+100	3	lasciar	ccomp	100	4
 100	4	diss'	root	0	0
 100	5	io	nsubj	100	4
 100	6	così	advmod	100	7

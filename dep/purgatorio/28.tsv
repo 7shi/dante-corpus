@@ -162,11 +162,11 @@ line	token	word	deprel	head_line	head_token
 24	4	ond'	obl	24	7
 24	5	io	nsubj	24	7
 24	6	mi	expl	24	7
-24	7	'ntrassi	obj	24	3
+24	7	'ntrassi	ccomp	24	3
 25	1	ed	cc	25	6
 25	2	ecco	advmod	25	6
 25	3	più	advmod	25	4
-25	4	andar	obj	25	6
+25	4	andar	xcomp	25	6
 25	5	mi	iobj	25	6
 25	6	tolse	conj	22	4
 25	7	un	det	25	8
@@ -310,7 +310,7 @@ line	token	word	deprel	head_line	head_token
 46	2	in	case	46	3
 46	3	voglia	obl	46	1
 46	4	di	case	46	5
-46	5	trarreti	xcomp	46	3
+46	5	trarreti	acl	46	3
 46	6	avanti	advmod	46	5
 47	1	diss'	root	0	0
 47	2	io	nsubj	47	1

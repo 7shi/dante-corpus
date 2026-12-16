@@ -81,7 +81,7 @@ line	token	word	deprel	head_line	head_token
 11	3	duca	nsubj	11	1
 11	4	mio	amod	11	3
 11	5	in	case	11	6
-11	6	accostarsi	obl	10	4
+11	6	accostarsi	advcl	10	4
 12	1	or	advmod	12	2
 12	2	quinci	obl	11	6
 12	3	or	advmod	12	4
@@ -111,7 +111,7 @@ line	token	word	deprel	head_line	head_token
 15	3	letto	obl	15	1
 15	4	suo	det:poss	15	3
 15	5	per	case	15	6
-15	6	ricorcarsi	obl	15	1
+15	6	ricorcarsi	advcl	15	1
 16	1	che	mark	16	3
 16	2	noi	nsubj	16	3
 16	3	fossimo	advcl	15	1

@@ -680,7 +680,7 @@ line	token	word	deprel	head_line	head_token
 101	9	uom	nsubj:pass	102	6
 101	10	fue	aux:pass	102	6
 102	1	da	case	102	2
-102	2	poter	obl	102	6
+102	2	poter	advcl	102	6
 102	3	sodisfar	xcomp	102	2
 102	4	per	case	102	5
 102	5	sé	obl	102	3

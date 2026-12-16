@@ -71,7 +71,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 10	nidi	nido	noun	m.	pl.				
 10	fanno	fare	verb		pl.	3	present	indicative	
 11	che	che	relative pronoun		pl.				
-11	cacciar	cacciare	verb					infinitive	apocope
+11	cacciar	cacciare	verb		pl.	3	remote past	indicative	apocope
 11	de	di	preposition						archaic
 11	le	lo	article	f.	pl.				
 11	Strofade	Strofade	noun	f.	pl.				proper name
@@ -641,7 +641,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	questi	questo	adjective	m.	pl.				
 89	nocchi	nocchio	noun	m.	pl.				
 89	e	e	conjunction						
-89	dinne	di+ne	preposition+pronoun						contraction
+89	dinne	dire+ne	verb+pronoun		sg.	2	present	imperative	clitic
 89	se	se	conjunction						
 89	tu	tu	pronoun		sg.	2			
 89	puoi	potere	verb		sg.	2	present	indicative	

@@ -74,10 +74,10 @@ line	token	word	deprel	head_line	head_token
 11	1	più	advmod	11	5
 11	2	e	cc	11	3
 11	3	più	conj	11	1
-11	4	fossi	obj	11	5
+11	4	fossi	nsubj	11	5
 11	5	cingon	advcl	12	5
 11	6	li	det	11	7
-11	7	castelli	nsubj	11	5
+11	7	castelli	obj	11	5
 12	1	la	det	12	2
 12	2	parte	nsubj	12	5
 12	3	dove	advmod	12	4
@@ -293,7 +293,7 @@ line	token	word	deprel	head_line	head_token
 41	7	dissi	conj	41	2
 42	1	Già	advmod	42	7
 42	2	di	case	42	3
-42	3	veder	obl	42	7
+42	3	veder	acl	42	7
 42	4	costui	obj	42	3
 42	5	non	advmod	42	7
 42	6	son	cop	42	7

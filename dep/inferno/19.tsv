@@ -507,7 +507,7 @@ line	token	word	deprel	head_line	head_token
 67	3	saper	csubj	67	8
 67	4	ch'	mark	67	6
 67	5	i'	nsubj	67	6
-67	6	sia	obj	67	3
+67	6	sia	ccomp	67	3
 67	7	ti	iobj	67	8
 67	8	cal	advcl	69	1
 67	9	cotanto	advmod	67	8

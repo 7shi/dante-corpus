@@ -289,7 +289,7 @@ line	token	word	role	arg_line	arg_token
 108	1	rappresentare	obl:a	108	5
 109	3	dipinge	subj	109	2
 109	6	ha	subj	109	1
-109	6	ha	obj	109	9
+109	6	ha	ccomp	109	9
 109	9	guidi	subj	109	7
 109	9	guidi	obj	109	8
 110	3	guida	subj	110	2

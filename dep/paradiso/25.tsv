@@ -414,7 +414,7 @@ line	token	word	deprel	head_line	head_token
 58	5	che	nsubj:pass	59	2
 58	6	non	advmod	58	8
 58	7	per	case	58	8
-58	8	sapere	obl	59	2
+58	8	sapere	advcl	59	2
 59	1	son	aux:pass	59	2
 59	2	dimandati	acl:relcl	58	4
 59	3	ma	cc	59	2
@@ -840,7 +840,7 @@ line	token	word	deprel	head_line	head_token
 116	3	vista	obj	116	1
 116	4	sua	det:poss	116	3
 116	5	di	case	116	6
-116	6	stare	obl	116	1
+116	6	stare	xcomp	116	1
 116	7	attenta	xcomp	116	6
 117	1	poscia	advmod	117	5
 117	2	che	mark	117	5
@@ -865,7 +865,7 @@ line	token	word	deprel	head_line	head_token
 119	7	poco	advmod	119	3
 120	1	che	nsubj	120	6
 120	2	per	case	120	3
-120	3	veder	obl	120	6
+120	3	veder	advcl	120	6
 120	4	non	advmod	120	6
 120	5	vedente	xcomp	120	6
 120	6	diventa	acl:relcl	118	3
@@ -885,7 +885,7 @@ line	token	word	deprel	head_line	head_token
 122	6	t'	obj	122	7
 122	7	abbagli	ccomp	122	3
 123	1	per	case	123	2
-123	2	veder	obl	122	7
+123	2	veder	advcl	122	7
 123	3	cosa	obj	123	2
 123	4	che	nsubj	123	7
 123	5	qui	advmod	123	7

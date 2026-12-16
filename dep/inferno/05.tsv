@@ -705,7 +705,7 @@ line	token	word	deprel	head_line	head_token
 103	3	a	case	103	4
 103	4	nullo	obl	103	7
 103	5	amato	amod	103	4
-103	6	amar	obj	103	7
+103	6	amar	xcomp	103	7
 103	7	perdona	acl:relcl	103	1
 104	1	mi	obj	104	2
 104	2	prese	root	0	0

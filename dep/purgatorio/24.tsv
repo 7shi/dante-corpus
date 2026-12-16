@@ -226,7 +226,7 @@ line	token	word	deprel	head_line	head_token
 31	6	spazio	obj	31	5
 32	1	già	advmod	31	5
 32	2	di	case	32	3
-32	3	bere	xcomp	31	6
+32	3	bere	acl	31	6
 32	4	a	case	32	5
 32	5	Forlì	obl	32	3
 32	6	con	case	32	8
@@ -518,7 +518,7 @@ line	token	word	deprel	head_line	head_token
 70	4	uom	nsubj	71	1
 70	5	che	nsubj	70	8
 70	6	di	case	70	7
-70	7	trottare	obl	70	9
+70	7	trottare	xcomp	70	9
 70	8	è	cop	70	9
 70	9	lasso	acl:relcl	70	4
 71	1	lascia	advcl	73	2
@@ -589,7 +589,7 @@ line	token	word	deprel	head_line	head_token
 79	5	u'	obl	79	9
 79	6	fui	aux:pass	79	9
 79	7	a	case	79	8
-79	8	viver	obl	79	9
+79	8	viver	xcomp	79	9
 79	9	posto	acl:relcl	79	4
 80	1	di	case	80	2
 80	2	giorno	obl	80	9
@@ -821,7 +821,7 @@ line	token	word	deprel	head_line	head_token
 109	7	risponde	conj	109	2
 110	1	ma	cc	111	1
 110	2	per	case	110	3
-110	3	fare	obl	111	1
+110	3	fare	advcl	111	1
 110	4	esser	xcomp	110	3
 110	5	ben	advmod	110	8
 110	6	la	det	110	7
@@ -918,7 +918,7 @@ line	token	word	deprel	head_line	head_token
 124	4	Ebrei	conj	121	5
 124	5	ch'	nsubj	124	9
 124	6	al	case	124	7
-124	7	ber	obl	124	9
+124	7	ber	advcl	124	9
 124	8	si	expl	124	9
 124	9	mostrar	acl:relcl	124	4
 124	10	molli	xcomp	124	9

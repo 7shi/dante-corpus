@@ -218,9 +218,10 @@ line	token	word	role	arg_line	arg_token
 68	4	raffrettò	obl:per	69	3
 68	4	raffrettò	obl:per	69	6
 69	6	voler	attr	69	7
+70	7	trottare		0	0
 70	8	è	subj	70	5
 70	8	è	attr	70	9
-70	8	è	obl:di	70	7
+70	8	è	xcomp	70	7
 71	1	lascia	subj	70	4
 71	1	lascia	xcomp	71	2
 71	2	andar	subj	71	4

@@ -314,7 +314,7 @@ line	token	word	role	arg_line	arg_token
 115	6	risponda	subj	115	5
 115	6	risponda	obl:a	116	7
 116	1	dicea	subj	0	0
-116	1	dicea	obj	115	3
+116	1	dicea	ccomp	115	3
 116	1	dicea	obl:tra	116	3
 117	8	seconda	subj	117	3
 117	8	seconda	obj	117	1

@@ -15,7 +15,7 @@ line	token	word	role	arg_line	arg_token
 5	7	ridire	subj	6	5
 5	7	ridire	obj	5	6
 6	2	sa	subj	6	5
-6	2	sa	obj	5	7
+6	2	sa	xcomp	5	7
 6	4	può	subj	6	5
 6	9	discende	subj	6	5
 6	9	discende	obl:di	6	7
@@ -191,8 +191,9 @@ line	token	word	role	arg_line	arg_token
 69	3	fé	obj	69	2
 69	3	fé	attr	69	4
 69	3	fé	obl:in	69	6
+70	1	Trasumanar		0	0
 70	2	significar	subj	0	0
-70	2	significar	obj	70	1
+70	2	significar	xcomp	70	1
 71	3	poria	subj	70	2
 71	3	poria	obl:per	70	4
 71	7	basti	subj	71	6
@@ -367,9 +368,10 @@ line	token	word	role	arg_line	arg_token
 127	8	accorda	obl	128	2
 127	8	accorda	obl:a	128	5
 128	0			0	0
+129	3	risponder		0	0
 129	6	è	subj	129	5
 129	6	è	attr	129	7
-129	6	è	obl:a	129	3
+129	6	è	xcomp	129	3
 130	6	diparte	subj	131	3
 130	6	diparte	obl:da	130	4
 131	5	ha	subj	131	4

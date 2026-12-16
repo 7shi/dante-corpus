@@ -335,7 +335,7 @@ line	token	word	deprel	head_line	head_token
 48	5	salmo	nmod	48	2
 48	6	è	aux:pass	48	8
 48	7	poscia	advmod	48	8
-48	8	scripto	obl	47	1
+48	8	scripto	advcl	47	1
 49	1	Poi	advmod	49	2
 49	2	fece	root	0	0
 49	3	il	det	49	4
@@ -416,7 +416,7 @@ line	token	word	deprel	head_line	head_token
 60	2	la	det	60	3
 60	3	via	obj	60	1
 60	4	di	case	60	5
-60	5	gire	nmod	60	3
+60	5	gire	acl	60	3
 60	6	al	case	60	7
 60	7	monte	obl	60	5
 61	1	E	cc	61	3
@@ -491,7 +491,7 @@ line	token	word	deprel	head_line	head_token
 71	2	la	det	71	3
 71	3	gente	nsubj	71	1
 71	4	per	case	71	5
-71	5	udir	obl	71	1
+71	5	udir	advcl	71	1
 71	6	novelle	obj	71	5
 72	1	e	cc	72	6
 72	2	di	mark	72	3
@@ -871,7 +871,7 @@ line	token	word	deprel	head_line	head_token
 125	6	pastura	obl	125	3
 126	1	queti	amod	125	2
 126	2	sanza	case	126	3
-126	3	mostrar	obl	128	2
+126	3	mostrar	advcl	128	2
 126	4	l'	det	126	6
 126	5	usato	amod	126	6
 126	6	orgoglio	obj	126	3

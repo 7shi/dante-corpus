@@ -110,7 +110,7 @@ line	token	word	deprel	head_line	head_token
 15	3	la	det	15	4
 15	4	cima	obj	14	7
 15	5	per	case	15	6
-15	6	soffiar	obl	14	7
+15	6	soffiar	advcl	14	7
 15	7	di	case	15	8
 15	8	venti	nmod	15	6
 16	1	ché	mark	17	5
@@ -328,7 +328,7 @@ line	token	word	deprel	head_line	head_token
 45	3	va	ccomp	44	5
 45	4	e	cc	45	7
 45	5	in	case	45	6
-45	6	andando	obl	45	7
+45	6	andando	advcl	45	7
 45	7	ascolta	conj	45	3
 46	1	O	vocative	46	2
 46	2	anima	vocative	48	1
@@ -412,7 +412,7 @@ line	token	word	deprel	head_line	head_token
 57	3	disio	obl	57	8
 57	4	di	case	57	5
 57	5	sé	nmod	57	3
-57	6	veder	xcomp	57	3
+57	6	veder	acl	57	3
 57	7	n'	obj	57	8
 57	8	accora	acl:relcl	56	5
 58	1	E	cc	58	2

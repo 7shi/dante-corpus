@@ -284,7 +284,6 @@ line	token	word	role	arg_line	arg_token
 102	2	posson	subj	100	6
 102	6	son	subj	100	6
 102	6	son	attr	102	7
-102	6	son	obl:a	102	5
 103	7	vonno	subj	103	4
 103	7	vonno	obj	103	6
 104	2	chiaman	subj	103	3

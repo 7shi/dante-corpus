@@ -148,13 +148,13 @@ line	token	word	deprel	head_line	head_token
 21	5	nona	amod	21	6
 21	6	bolgia	nmod	21	2
 21	7	sozzo	amod	21	2
-22	1	Già	advmod	22	2
-22	2	veggia	root	0	0
-22	3	per	case	22	4
-22	4	mezzul	obl	22	2
-22	5	perdere	nmod	22	4
+22	1	Già	advmod	23	8
+22	2	veggia	nsubj	23	8
+22	3	per	mark	22	5
+22	4	mezzul	obj	22	5
+22	5	perdere	advcl	23	8
 22	6	o	cc	22	7
-22	7	lulla	conj	22	5
+22	7	lulla	conj	22	4
 23	1	com'	mark	23	8
 23	2	io	nsubj	23	3
 23	3	vidi	advcl	23	8
@@ -162,7 +162,7 @@ line	token	word	deprel	head_line	head_token
 23	5	così	advmod	23	8
 23	6	non	advmod	23	8
 23	7	si	expl	23	8
-23	8	pertugia	advcl	22	2
+23	8	pertugia	root	0	0
 24	1	rotto	acl	23	4
 24	2	dal	case	24	3
 24	3	mento	obl	24	1
@@ -808,7 +808,7 @@ line	token	word	deprel	head_line	head_token
 114	2	più	advmod	114	3
 114	3	prova	obl	113	6
 114	4	di	case	114	5
-114	5	contarla	xcomp	113	7
+114	5	contarla	acl	113	7
 114	6	solo	advmod	114	5
 115	1	se	mark	115	6
 115	2	non	advmod	115	6
@@ -827,7 +827,7 @@ line	token	word	deprel	head_line	head_token
 117	2	l'	det	117	3
 117	3	asbergo	obl	116	7
 117	4	del	case	117	5
-117	5	sentirsi	nmod	117	3
+117	5	sentirsi	acl	117	3
 117	6	pura	xcomp	117	5
 118	1	Io	nsubj	118	2
 118	2	vidi	root	0	0

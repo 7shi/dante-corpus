@@ -208,7 +208,7 @@ line	token	word	deprel	head_line	head_token
 30	2	mi	iobj	30	3
 30	3	fece	acl:relcl	29	3
 30	4	in	case	30	5
-30	5	volgermi	obl	30	3
+30	5	volgermi	advcl	30	3
 30	6	al	case	30	8
 30	7	suo	det:poss	30	8
 30	8	dove	obl	30	5
@@ -300,7 +300,7 @@ line	token	word	deprel	head_line	head_token
 42	3	grazia	obl	41	1
 42	4	non	advmod	42	6
 42	5	per	case	42	6
-42	6	esser	obl	41	1
+42	6	esser	advcl	41	1
 42	7	degna	xcomp	42	6
 43	1	e	cc	43	8
 43	2	come	mark	43	4
@@ -634,7 +634,7 @@ line	token	word	deprel	head_line	head_token
 90	6	che	nsubj	90	7
 90	7	traligna	acl:relcl	90	3
 91	1	non	advmod	91	2
-91	2	dispensare	obj	94	1
+91	2	dispensare	ccomp	94	1
 91	3	o	cc	91	4
 91	4	due	obj	91	2
 91	5	o	cc	91	6
@@ -661,7 +661,7 @@ line	token	word	deprel	head_line	head_token
 94	6	errante	amod	94	5
 95	1	licenza	conj	91	2
 95	2	di	case	95	3
-95	3	combatter	xcomp	95	1
+95	3	combatter	acl	95	1
 95	4	per	case	95	6
 95	5	lo	det	95	6
 95	6	seme	obl	95	3
@@ -859,7 +859,7 @@ line	token	word	deprel	head_line	head_token
 123	2	leggerebbe	acl:relcl	122	5
 123	3	I'	nsubj	123	5
 123	4	mi	expl	123	5
-123	5	son	obj	123	2
+123	5	son	ccomp	123	2
 123	6	quel	attr	123	5
 123	7	ch'	obj	123	9
 123	8	i'	nsubj	123	9

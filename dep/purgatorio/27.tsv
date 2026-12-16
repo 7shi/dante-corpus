@@ -483,7 +483,7 @@ line	token	word	deprel	head_line	head_token
 68	1	che	cc	69	1
 68	2	'l	det	68	3
 68	3	sol	nsubj	68	4
-68	4	corcar	obj	69	1
+68	4	corcar	ccomp	69	1
 68	5	per	case	68	7
 68	6	l'	det	68	7
 68	7	ombra	obl	68	4

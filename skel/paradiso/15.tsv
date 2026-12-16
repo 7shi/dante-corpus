@@ -21,9 +21,10 @@ line	token	word	role	arg_line	arg_token
 8	5	darmi	iobj	8	5
 9	4	pregassi	subj	9	2
 9	4	pregassi	obj	9	3
+9	6	tacer		0	0
 9	7	fur	subj	8	3
 9	7	fur	attr	9	8
-9	7	fur	obl:a	9	6
+9	7	fur	xcomp	9	6
 10	2	è	subj	10	7
 10	7	doglia	subj	11	1
 10	7	doglia	obj	10	6

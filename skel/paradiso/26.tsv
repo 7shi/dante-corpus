@@ -265,6 +265,7 @@ line	token	word	role	arg_line	arg_token
 95	3	parli	iobj	95	2
 95	5	vedi	subj	95	4
 95	5	vedi	obj	95	7
+96	3	udirti	obj	96	3
 96	7	dico	subj	95	4
 96	7	dico	obj	96	6
 96	7	dico	obl:per	96	3

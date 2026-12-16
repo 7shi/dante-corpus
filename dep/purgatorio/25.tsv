@@ -79,7 +79,7 @@ line	token	word	deprel	head_line	head_token
 11	1	per	case	11	2
 11	2	voglia	obl	10	6
 11	3	di	case	11	4
-11	4	volare	nmod	11	2
+11	4	volare	acl	11	2
 11	5	e	cc	11	8
 11	6	non	advmod	11	8
 11	7	s'	obj	11	8
@@ -101,7 +101,7 @@ line	token	word	deprel	head_line	head_token
 13	7	e	cc	13	8
 13	8	spenta	conj	13	6
 14	1	di	case	14	2
-14	2	dimandar	nmod	13	5
+14	2	dimandar	acl	13	5
 14	3	venendo	advcl	13	2
 14	4	infino	advmod	14	3
 14	5	a	case	14	7
@@ -157,7 +157,7 @@ line	token	word	deprel	head_line	head_token
 21	3	l'	det	21	4
 21	4	uopo	nsubj	21	8
 21	5	di	case	21	6
-21	6	nodrir	nmod	21	4
+21	6	nodrir	acl	21	4
 21	7	non	advmod	21	8
 21	8	tocca	advcl	20	6
 22	1	Se	mark	22	3
@@ -343,7 +343,7 @@ line	token	word	deprel	head_line	head_token
 47	7	l'	det	47	8
 47	8	altro	conj	47	2
 47	9	a	case	47	10
-47	10	fare	xcomp	47	8
+47	10	fare	acl	47	8
 48	1	per	case	48	4
 48	2	lo	det	48	4
 48	3	perfetto	amod	48	4
@@ -871,7 +871,7 @@ line	token	word	deprel	head_line	head_token
 122	6	cantando	advcl	122	5
 123	1	che	nsubj	123	5
 123	2	di	case	123	3
-123	3	volger	obl	123	6
+123	3	volger	xcomp	123	6
 123	4	mi	obj	123	5
 123	5	fé	acl:relcl	121	2
 123	6	caler	xcomp	123	5

@@ -126,7 +126,6 @@ line	token	word	role	arg_line	arg_token
 44	9	preso	subj	44	4
 44	9	preso	obj	44	8
 45	1	caduto	subj	0	0
-45	1	caduto	obl:senza	45	6
 46	6	vide	subj	46	4
 46	6	vide	obj	46	5
 46	6	vide	attr	46	8
@@ -141,9 +140,9 @@ line	token	word	role	arg_line	arg_token
 48	8	è	obl	48	6
 49	3	rispuos'	subj	49	4
 49	3	rispuos'	ccomp	50	1
+49	6	udirti	obj	49	6
 50	1	son	subj	50	2
 50	1	son	attr	50	4
-50	1	son	obl:per	49	6
 50	8	era	subj	0	0
 50	8	era	iobj	50	7
 50	8	era	attr	50	9
@@ -200,8 +199,6 @@ line	token	word	role	arg_line	arg_token
 67	4	facci	subj	0	0
 67	4	facci	obj	67	8
 67	4	facci	iobj	67	3
-67	8	niego	subj	67	3
-67	8	niego	obj	67	7
 68	7	vegna	subj	68	4
 69	1	vedi	subj	0	0
 69	1	vedi	ccomp	69	8

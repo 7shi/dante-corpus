@@ -178,8 +178,8 @@ line	token	word	role	arg_line	arg_token
 59	8	'nvita	obj	59	7
 59	8	'nvita	xcomp	59	6
 60	2	dimmi	subj	58	7
-60	2	dimmi	obj	60	5
 60	2	dimmi	iobj	60	2
+60	2	dimmi	ccomp	60	5
 60	5	sai	subj	60	4
 60	5	sai	ccomp	60	8
 60	8	verranno	subj	61	2

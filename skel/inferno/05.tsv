@@ -300,8 +300,9 @@ line	token	word	role	arg_line	arg_token
 102	4	tolta	iobj	102	2
 102	10	offende	subj	102	7
 102	10	offende	obj	102	9
+103	6	amar		0	0
 103	7	perdona	subj	103	2
-103	7	perdona	obj	103	6
+103	7	perdona	xcomp	103	6
 103	7	perdona	obl:a	103	4
 104	2	prese	subj	103	1
 104	2	prese	obj	104	1

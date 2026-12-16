@@ -284,7 +284,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	acquisto	acquisto	noun	m.	sg.				
 43	d'	di	preposition						elision
 43	esto	questo	adjective	m.	sg.				archaic
-43	viver	vivere	verb					infinitive	apocope
+43	viver	vivere	noun	m.	sg.				apocope
 43	lieto	lieto	adjective	m.	sg.				
 44	e	e	conjunction						
 44	Sisto	Sisto	proper noun	m.	sg.				

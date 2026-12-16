@@ -490,7 +490,7 @@ line	token	word	deprel	head_line	head_token
 70	8	e	cc	70	9
 70	9	urge	conj	70	7
 71	1	d'	mark	71	2
-71	2	aver	xcomp	70	3
+71	2	aver	acl	70	3
 71	3	notizia	obj	71	2
 71	4	di	case	71	5
 71	5	ciò	nmod	71	3
@@ -697,7 +697,7 @@ line	token	word	deprel	head_line	head_token
 99	1	dammi	root	0	0
 99	2	virtù	obj	99	1
 99	3	a	mark	99	4
-99	4	dir	xcomp	99	2
+99	4	dir	acl	99	2
 99	5	com'	mark	99	8
 99	6	ïo	nsubj	99	8
 99	7	il	obj	99	8
@@ -718,7 +718,7 @@ line	token	word	deprel	head_line	head_token
 102	2	solo	advmod	102	5
 102	3	in	case	102	5
 102	4	lui	obj	102	5
-102	5	vedere	obl	102	6
+102	5	vedere	advcl	102	6
 102	6	ha	acl:relcl	101	5
 102	7	la	det	102	9
 102	8	sua	det:poss	102	9

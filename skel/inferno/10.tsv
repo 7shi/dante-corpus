@@ -339,7 +339,7 @@ line	token	word	role	arg_line	arg_token
 110	1	dissi	subj	0	0
 110	1	dissi	ccomp	110	3
 110	3	direte	subj	0	0
-110	3	direte	obj	111	9
+110	3	direte	ccomp	111	9
 110	3	direte	obl:a	110	7
 111	9	congiunto	subj	111	4
 111	9	congiunto	obl:con	111	7
@@ -350,7 +350,7 @@ line	token	word	role	arg_line	arg_token
 113	1	fate	iobj	113	2
 113	1	fate	xcomp	113	3
 113	3	saper	subj	113	2
-113	3	saper	obj	113	6
+113	3	saper	ccomp	113	6
 113	6	fei	subj	0	0
 113	6	fei	obj	113	5
 113	8	pensava	subj	0	0

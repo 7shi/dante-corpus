@@ -786,7 +786,7 @@ line	token	word	deprel	head_line	head_token
 113	4	spere	obl	113	1
 113	5	un	det	113	7
 113	6	Dio	obj	113	7
-113	7	laudamo	obj	113	1
+113	7	laudamo	ccomp	113	1
 114	1	ne	case	114	3
 114	2	la	det	114	3
 114	3	melode	obl	113	1
@@ -984,7 +984,7 @@ line	token	word	deprel	head_line	head_token
 141	1	che	mark	141	2
 141	2	soffera	advcl	140	1
 141	3	congiunto	advmod	141	2
-141	4	sono	obj	141	2
+141	4	sono	ccomp	141	2
 141	5	ed	cc	141	6
 141	6	este	conj	141	4
 142	1	De	case	142	4

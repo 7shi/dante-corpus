@@ -99,7 +99,6 @@ line	token	word	role	arg_line	arg_token
 35	2	'mpediva	subj	32	2
 35	2	'mpediva	obj	35	6
 36	8	vòlto	subj	36	2
-36	8	vòlto	obl:per	36	5
 36	8	vòlto	obl	36	7
 37	2	era	subj	37	1
 37	2	era	obl:da	37	4
@@ -156,7 +155,7 @@ line	token	word	role	arg_line	arg_token
 56	2	giugne	subj	56	4
 56	6	perder	obj	56	7
 56	8	face	subj	56	5
-56	8	face	obj	56	6
+56	8	face	xcomp	56	6
 57	6	piange	subj	57	1
 57	6	piange	obl:in	57	5
 57	9	attrista	subj	57	1

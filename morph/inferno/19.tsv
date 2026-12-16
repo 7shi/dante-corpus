@@ -418,7 +418,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	tosto	tosto	adverb						
 55	di	di	preposition						
 55	quell'	quello	pronoun	m.	sg.				elision
-55	aver	avere	verb					infinitive	apocope
+55	aver	avere	noun	m.	sg.				apocope
 55	sazio	sazio	adjective	m.	sg.				
 56	per	per	preposition						
 56	lo	lo	article	m.	sg.				

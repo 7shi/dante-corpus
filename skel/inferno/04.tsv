@@ -75,7 +75,6 @@ line	token	word	role	arg_line	arg_token
 24	7	cigne	obj	24	6
 25	0			0	0
 26	2	avea	subj	26	3
-26	2	avea	obl:per	25	5
 26	2	avea	obl:di	26	7
 27	5	facevan	subj	27	1
 27	5	facevan	obj	27	3

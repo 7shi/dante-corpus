@@ -934,7 +934,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 137	ardirei	ardire	verb		sg.	1	present	conditional	
 138	lo	lo	article	m.	sg.				
 138	minimo	minimo	adjective	m.	sg.				
-138	tentar	tentare	verb					infinitive	apocope
+138	tentar	tentare	noun	m.	sg.				apocope
 138	di	di	preposition						
 138	sua	suo	adjective	f.	sg.				
 138	delizia	delizia	noun	f.	sg.				

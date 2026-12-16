@@ -150,7 +150,7 @@ line	token	word	deprel	head_line	head_token
 21	4	aperte	amod	21	3
 21	5	e	cc	21	8
 21	6	a	case	21	7
-21	7	calare	obl	21	8
+21	7	calare	xcomp	21	8
 21	8	intesa	conj	19	6
 22	1	ed	cc	22	4
 22	2	esser	xcomp	22	4
@@ -1016,7 +1016,7 @@ line	token	word	deprel	head_line	head_token
 140	1	e	cc	140	6
 140	2	Te	obj	140	4
 140	3	Deum	appos	140	2
-140	4	laudamus	obj	141	1
+140	4	laudamus	ccomp	141	1
 140	5	mi	obl	140	6
 140	6	parea	conj	139	3
 141	1	udire	csubj	140	6

@@ -263,7 +263,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 39	maraviglia	maraviglia	noun	f.	sg.				
 39	tutto	tutto	adjective	m.	sg.				
 39	altro	altro	adjective	m.	sg.				
-39	pensare	pensare	verb					infinitive	
+39	pensare	pensare	noun	m.	sg.				
 40	una	uno	article	f.	sg.				indefinite
 40	donna	donna	noun	f.	sg.				
 40	soletta	soletta	adjective	f.	sg.				archaic

@@ -36,7 +36,7 @@ line	token	word	deprel	head_line	head_token
 5	7	non	advmod	5	8
 5	8	puote	advcl	5	4
 6	1	sanza	case	6	2
-6	2	gustar	obl	5	8
+6	2	gustar	advcl	5	8
 6	3	di	case	6	4
 6	4	lui	obj	6	2
 6	5	chi	nsubj	5	8
@@ -494,7 +494,7 @@ line	token	word	deprel	head_line	head_token
 66	7	vista	obl	66	8
 66	8	lucenti	conj	66	2
 67	1	così	advmod	68	1
-67	2	cinger	obj	68	1
+67	2	cinger	xcomp	68	1
 67	3	la	det	67	4
 67	4	figlia	obj	67	2
 67	5	di	case	67	6
@@ -639,7 +639,7 @@ line	token	word	deprel	head_line	head_token
 86	7	scala	obl	86	3
 87	1	u'	obl	87	5
 87	2	sanza	case	87	3
-87	3	risalir	obl	87	5
+87	3	risalir	advcl	87	5
 87	4	nessun	nsubj	87	5
 87	5	discende	acl:relcl	86	7
 88	1	qual	mark	88	3
@@ -971,7 +971,7 @@ line	token	word	deprel	head_line	head_token
 131	7	Riccardo	conj	131	2
 132	1	che	nsubj	132	7
 132	2	a	case	132	3
-132	3	considerar	obl	132	7
+132	3	considerar	advcl	132	7
 132	4	fu	cop	132	7
 132	5	più	advmod	132	7
 132	6	che	mark	132	7
@@ -995,7 +995,7 @@ line	token	word	deprel	head_line	head_token
 134	9	pensieri	obl	135	5
 135	1	gravi	amod	134	9
 135	2	a	case	135	3
-135	3	morir	obl	135	6
+135	3	morir	xcomp	135	6
 135	4	li	obl	135	5
 135	5	parve	acl:relcl	134	6
 135	6	venir	csubj	135	5

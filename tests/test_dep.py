@@ -446,6 +446,34 @@ def test_validate_unit_flags_a_verb_as_nominal_subject():
     assert tags() == []
 
 
+def test_validate_unit_flags_a_verb_as_nominal_complement():
+    from dante_corpus.morph import MorphRow
+    nos, texts = [1], ["rigiunse al letto suo per ricorcarsi"]
+    rows = [
+        dep.DepRow(1, 1, "rigiunse", "root", 0, 0),
+        dep.DepRow(1, 2, "al", "case", 1, 3),
+        dep.DepRow(1, 3, "letto", "obl", 1, 1),
+        dep.DepRow(1, 4, "suo", "det:poss", 1, 3),
+        dep.DepRow(1, 5, "per", "mark", 1, 6),
+        dep.DepRow(1, 6, "ricorcarsi", "obl", 1, 1),  # Purg. 10:15 before pattern 26
+    ]
+    morph_rows = {1: [MorphRow(word="rigiunse", pos="verb", person="3", number="sg.",
+                               tense="remote past", mood="indicative"),
+                      MorphRow(word="al", pos="preposition+article"),
+                      MorphRow(word="letto", pos="noun", gender="m.", number="sg."),
+                      MorphRow(word="suo", pos="adjective"),
+                      MorphRow(word="per", pos="preposition"),
+                      MorphRow(word="ricorcarsi", pos="verb+pronoun", mood="infinitive")]}
+
+    def tags():
+        return [v for v in dep.validate_unit(nos, texts, _unit(rows), morph_rows=morph_rows)
+                if "heads a clause" in v.detail]
+
+    assert len(tags()) == 1 and "'ricorcarsi' as obl" in tags()[0].detail
+    rows[5] = dep.DepRow(1, 6, "ricorcarsi", "advcl", 1, 1)
+    assert tags() == []
+
+
 def test_validate_unit_flags_a_coordinator_cut_off_from_its_conjunct():
     nos, texts = [1], ["indi donne gridavano e mariti"]
     rows = [

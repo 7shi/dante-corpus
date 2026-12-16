@@ -316,7 +316,7 @@ line	token	word	deprel	head_line	head_token
 46	3	il	det	46	4
 46	4	seme	obj	46	1
 46	5	del	case	46	6
-46	6	piangere	nmod	46	4
+46	6	piangere	acl	46	4
 46	7	e	cc	46	8
 46	8	ascolta	conj	46	1
 47	1	sì	advmod	47	2
@@ -678,7 +678,7 @@ line	token	word	deprel	head_line	head_token
 97	5	la	det	97	7
 97	6	beata	amod	97	7
 97	7	riva	obl	97	2
-98	1	Asperges	obj	98	5
+98	1	Asperges	ccomp	98	5
 98	2	me	obj	98	1
 98	3	sì	advmod	98	4
 98	4	dolcemente	advmod	98	5

@@ -134,7 +134,7 @@ line	token	word	deprel	head_line	head_token
 19	2	virtù	obj	20	2
 19	3	che	nsubj	19	7
 19	4	di	case	19	5
-19	5	legger	obl	19	7
+19	5	legger	xcomp	19	7
 19	6	s'	obj	19	7
 19	7	adona	acl:relcl	19	2
 20	1	non	advmod	20	2
@@ -403,7 +403,7 @@ line	token	word	deprel	head_line	head_token
 56	1	guardere'	root	0	0
 56	2	io	nsubj	56	1
 56	3	per	case	56	4
-56	4	veder	obl	56	1
+56	4	veder	advcl	56	1
 56	5	s'	mark	56	8
 56	6	i'	nsubj	56	8
 56	7	'l	obj	56	8

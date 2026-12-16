@@ -968,7 +968,7 @@ line	token	word	deprel	head_line	head_token
 134	5	solicito	amod	134	3
 134	6	risponde	conj	133	2
 135	1	sanza	case	135	2
-135	2	chiamare	obl	134	6
+135	2	chiamare	advcl	134	6
 135	3	e	cc	135	4
 135	4	grida	conj	133	2
 135	5	I'	nsubj	135	7
@@ -1082,7 +1082,7 @@ line	token	word	deprel	head_line	head_token
 150	9	piume	obl	150	4
 151	1	ma	cc	151	7
 151	2	con	case	151	3
-151	3	dar	obl	151	7
+151	3	dar	advcl	151	7
 151	4	volta	obj	151	3
 151	5	suo	det:poss	151	6
 151	6	dolore	obj	151	7

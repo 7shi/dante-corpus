@@ -45,7 +45,6 @@ line	token	word	role	arg_line	arg_token
 14	0			0	0
 15	1	rigiunse	subj	14	5
 15	1	rigiunse	obl:a	15	3
-15	1	rigiunse	obl:per	15	6
 16	3	fossimo	subj	16	2
 16	3	fossimo	obl	16	4
 17	3	fummo	subj	0	0

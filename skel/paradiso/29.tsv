@@ -290,7 +290,6 @@ line	token	word	role	arg_line	arg_token
 113	6	accender	obj	113	8
 114	4	fero	subj	0	0
 114	4	fero	obj	114	5
-114	4	fero	obl:a	113	4
 115	3	va	subj	0	0
 115	3	va	xcomp	116	2
 115	3	va	obl:con	115	5

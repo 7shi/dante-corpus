@@ -508,7 +508,7 @@ line	token	word	deprel	head_line	head_token
 72	8	concedi	ccomp	72	4
 73	1	ch'	mark	73	3
 73	2	i'	nsubj	73	3
-73	3	sappia	obj	72	8
+73	3	sappia	ccomp	72	8
 73	4	quali	nsubj	73	5
 73	5	sono	ccomp	73	3
 73	6	e	cc	74	2
@@ -634,7 +634,7 @@ line	token	word	deprel	head_line	head_token
 90	6	io	nsubj	90	9
 90	7	non	advmod	90	9
 90	8	mi	expl	90	9
-90	9	partiva	obj	90	4
+90	9	partiva	ccomp	90	4
 91	1	disse	root	0	0
 91	2	Per	case	91	4
 91	3	altra	amod	91	4

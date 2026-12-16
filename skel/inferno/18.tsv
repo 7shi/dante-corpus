@@ -21,8 +21,8 @@ line	token	word	role	arg_line	arg_token
 9	3	distinto	obj	9	8
 9	3	distinto	obl:in	9	6
 10	0			0	0
-11	5	cingon	subj	11	7
-11	5	cingon	obj	11	4
+11	5	cingon	subj	11	4
+11	5	cingon	obj	11	7
 11	5	cingon	obl:per	10	4
 12	4	son	subj	0	0
 12	5	rende	subj	12	2
@@ -112,7 +112,6 @@ line	token	word	role	arg_line	arg_token
 42	3	veder	obj	42	4
 42	6	son	subj	0	0
 42	6	son	attr	42	7
-42	6	son	obl:di	42	3
 43	5	figurarlo	subj	0	0
 43	5	figurarlo	obj	43	5
 43	8	affissi	subj	43	3

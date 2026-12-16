@@ -915,7 +915,7 @@ line	token	word	deprel	head_line	head_token
 124	6	vedea	advcl	124	2
 124	7	davanti	advmod	124	6
 125	1	lo	det	125	2
-125	2	scendere	obj	124	2
+125	2	scendere	ccomp	124	2
 125	3	e	cc	125	5
 125	4	'l	det	125	5
 125	5	girar	conj	125	2
@@ -941,7 +941,7 @@ line	token	word	deprel	head_line	head_token
 127	10	ali	obl	127	6
 128	1	che	nsubj	129	1
 128	2	sanza	case	128	3
-128	3	veder	obl	128	4
+128	3	veder	advcl	128	4
 128	4	logoro	acl:relcl	127	3
 128	5	o	discourse	128	6
 128	6	uccello	obj	128	4

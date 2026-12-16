@@ -451,7 +451,7 @@ line	token	word	deprel	head_line	head_token
 62	2	tutto	advmod	62	3
 62	3	libero	acl	62	1
 62	4	a	case	62	5
-62	5	mutar	obl	62	3
+62	5	mutar	xcomp	62	3
 62	6	convento	obj	62	5
 63	1	l'	det	63	2
 63	2	alma	obj	63	3
@@ -720,7 +720,7 @@ line	token	word	deprel	head_line	head_token
 100	1	E	cc	101	3
 100	2	per	mark	100	4
 100	3	esser	aux	100	4
-100	4	vivuto	obl	101	3
+100	4	vivuto	advcl	101	3
 100	5	di	case	100	6
 100	6	là	obl	100	4
 100	7	quando	mark	101	1
@@ -735,7 +735,7 @@ line	token	word	deprel	head_line	head_token
 102	4	deggio	advcl	101	3
 102	5	al	case	102	7
 102	6	mio	det:poss	102	7
-102	7	uscir	obl	102	4
+102	7	uscir	advcl	102	4
 102	8	di	case	102	9
 102	9	bando	nmod	102	7
 103	1	Volser	root	0	0
@@ -855,7 +855,7 @@ line	token	word	deprel	head_line	head_token
 118	3	maestro	obl	117	9
 118	4	e	cc	119	2
 118	5	Non	advmod	118	6
-118	6	aver	obj	119	2
+118	6	aver	ccomp	119	2
 118	7	paura	obj	118	6
 119	1	mi	iobj	119	2
 119	2	dice	conj	115	10

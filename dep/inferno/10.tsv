@@ -788,7 +788,7 @@ line	token	word	deprel	head_line	head_token
 111	6	co'	case	111	7
 111	7	vivi	obl	111	9
 111	8	ancor	advmod	111	9
-111	9	congiunto	obj	110	3
+111	9	congiunto	ccomp	110	3
 112	1	e	cc	113	1
 112	2	s'	mark	112	9
 112	3	i'	nsubj	112	9
@@ -803,7 +803,7 @@ line	token	word	deprel	head_line	head_token
 113	3	saper	xcomp	113	1
 113	4	che	mark	113	6
 113	5	'l	obj	113	6
-113	6	fei	obj	113	3
+113	6	fei	ccomp	113	3
 113	7	perché	mark	113	8
 113	8	pensava	advcl	113	6
 114	1	già	advmod	113	8

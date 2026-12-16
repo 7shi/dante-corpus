@@ -111,7 +111,7 @@ line	token	word	deprel	head_line	head_token
 15	3	le	det	15	4
 15	4	pecorelle	obj	15	7
 15	5	a	case	15	6
-15	6	pascer	obl	15	7
+15	6	pascer	xcomp	15	7
 15	7	caccia	conj	12	2
 16	1	Così	advmod	16	3
 16	2	mi	obj	16	3
@@ -225,7 +225,7 @@ line	token	word	deprel	head_line	head_token
 31	2	era	root	0	0
 31	3	via	nsubj	31	2
 31	4	da	case	31	5
-31	5	vestito	obl	31	2
+31	5	vestito	advcl	31	2
 31	6	di	case	31	7
 31	7	cappa	obl	31	5
 32	1	ché	mark	33	1

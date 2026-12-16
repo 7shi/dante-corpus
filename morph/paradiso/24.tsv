@@ -709,7 +709,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 102	mai	mai	adverb						
 102	né	né	conjunction						
 102	batte	battere	verb		sg.	3	present	indicative	
-102	incude	incudire	verb		sg.	3	present	indicative	
+102	incude	incude	noun	f.	sg.				archaic
 103	Risposto	rispondere	verb	m.	sg.		past	participle	past participle
 103	fummi	essere+mi	verb+pronoun		sg.	3	remote past	indicative	contraction
 103	Dì	dire	verb		sg.	2	present	imperative	

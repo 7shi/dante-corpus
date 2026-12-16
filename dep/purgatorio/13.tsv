@@ -62,7 +62,7 @@ line	token	word	deprel	head_line	head_token
 10	1	Se	mark	10	7
 10	2	qui	advmod	10	7
 10	3	per	case	10	4
-10	4	dimandar	obl	10	7
+10	4	dimandar	advcl	10	7
 10	5	gente	obj	10	4
 10	6	s'	expl	10	7
 10	7	aspetta	advcl	11	5
@@ -739,7 +739,7 @@ line	token	word	deprel	head_line	head_token
 103	3	io	nsubj	103	2
 103	4	che	nsubj	103	8
 103	5	per	case	103	6
-103	6	salir	obl	103	8
+103	6	salir	advcl	103	8
 103	7	ti	obj	103	8
 103	8	dome	acl:relcl	103	1
 104	1	se	mark	104	4
@@ -1118,7 +1118,7 @@ line	token	word	deprel	head_line	head_token
 153	3	speranza	obj	152	6
 153	4	ch'	mark	153	6
 153	5	a	case	153	6
-153	6	trovar	obl	152	6
+153	6	trovar	advcl	152	6
 153	7	la	det	153	8
 153	8	Diana	obj	153	6
 154	1	ma	cc	154	4

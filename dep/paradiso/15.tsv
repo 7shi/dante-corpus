@@ -54,7 +54,7 @@ line	token	word	deprel	head_line	head_token
 9	3	le	obj	9	4
 9	4	pregassi	ccomp	8	6
 9	5	a	case	9	6
-9	6	tacer	obl	9	8
+9	6	tacer	xcomp	9	8
 9	7	fur	cop	9	8
 9	8	concorde	acl:relcl	8	2
 10	1	Bene	advmod	10	2
@@ -983,7 +983,7 @@ line	token	word	deprel	head_line	head_token
 141	1	tanto	mark	141	6
 141	2	per	mark	141	4
 141	3	bene	advmod	141	4
-141	4	ovrar	xcomp	141	8
+141	4	ovrar	acl	141	8
 141	5	li	obl	141	6
 141	6	venni	advcl	140	4
 141	7	in	case	141	8

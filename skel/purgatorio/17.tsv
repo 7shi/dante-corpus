@@ -297,7 +297,7 @@ line	token	word	role	arg_line	arg_token
 107	5	volger	obl:da	106	8
 108	5	son	subj	108	7
 108	5	son	obl:da	108	3
-109	3	intender	obj	110	6
+109	3	intender	ccomp	110	6
 109	6	può	subj	0	0
 109	6	può	xcomp	109	3
 110	4	stante	obl:per	110	3

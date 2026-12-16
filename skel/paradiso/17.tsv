@@ -276,7 +276,7 @@ line	token	word	role	arg_line	arg_token
 105	4	vuol	subj	105	1
 105	7	ama	subj	105	1
 106	2	veggio	subj	0	0
-106	2	veggio	obj	106	7
+106	2	veggio	ccomp	106	7
 106	7	sprona	subj	107	2
 106	7	sprona	xcomp	107	7
 106	7	sprona	obl:verso	107	4
@@ -318,8 +318,9 @@ line	token	word	role	arg_line	arg_token
 119	1	temo	subj	116	2
 119	1	temo	xcomp	119	3
 119	3	perder	subj	0	0
-119	3	perder	obj	119	4
+119	3	perder	xcomp	119	4
 119	3	perder	obl:tra	119	6
+119	4	viver		0	0
 120	4	chiameranno	subj	120	1
 120	4	chiameranno	obj	120	3
 120	4	chiameranno	attr	120	5

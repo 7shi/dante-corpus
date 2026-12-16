@@ -104,7 +104,7 @@ line	token	word	deprel	head_line	head_token
 14	6	'l	det	14	8
 14	7	suo	det:poss	14	8
 14	8	voler	nsubj	15	1
-14	9	piacermi	xcomp	14	8
+14	9	piacermi	acl	14	8
 15	1	significava	conj	14	4
 15	2	nel	case	15	3
 15	3	chiarir	obl	15	1
@@ -318,7 +318,7 @@ line	token	word	deprel	head_line	head_token
 44	5	richiude	acl:relcl	43	6
 45	1	né	cc	45	7
 45	2	per	case	45	3
-45	3	esser	obl	45	7
+45	3	esser	advcl	45	7
 45	4	battuta	xcomp	45	3
 45	5	ancor	advmod	45	7
 45	6	si	expl	45	7

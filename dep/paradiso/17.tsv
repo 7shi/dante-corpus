@@ -591,7 +591,7 @@ line	token	word	deprel	head_line	head_token
 83	6	virtute	nmod	83	2
 84	1	in	case	84	3
 84	2	non	advmod	84	3
-84	3	curar	obl	83	1
+84	3	curar	advcl	83	1
 84	4	d'	case	84	5
 84	5	argento	obl	84	3
 84	6	né	cc	84	8
@@ -697,7 +697,7 @@ line	token	word	deprel	head_line	head_token
 99	3	là	obl	98	4
 99	4	che	mark	99	6
 99	5	'l	det	99	6
-99	6	punir	obl	99	3
+99	6	punir	advcl	99	3
 99	7	di	case	99	9
 99	8	lor	det:poss	99	9
 99	9	perfidie	obj	99	6
@@ -745,7 +745,7 @@ line	token	word	deprel	head_line	head_token
 106	4	mio	amod	106	3
 106	5	sì	advmod	106	6
 106	6	come	mark	106	7
-106	7	sprona	obj	106	2
+106	7	sprona	ccomp	106	2
 107	1	lo	det	107	2
 107	2	tempo	nsubj	106	7
 107	3	verso	case	107	4
@@ -848,7 +848,7 @@ line	token	word	deprel	head_line	head_token
 119	1	temo	conj	114	8
 119	2	di	mark	119	3
 119	3	perder	xcomp	119	1
-119	4	viver	obj	119	3
+119	4	viver	xcomp	119	3
 119	5	tra	case	119	6
 119	6	coloro	obl	119	3
 120	1	che	nsubj	120	4

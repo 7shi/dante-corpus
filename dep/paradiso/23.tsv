@@ -91,7 +91,7 @@ line	token	word	deprel	head_line	head_token
 13	7	vaga	conj	13	5
 14	1	fecimi	root	0	0
 14	2	qual	xcomp	14	3
-14	3	è	obl	14	1
+14	3	è	advcl	14	1
 14	4	quei	nsubj	14	3
 14	5	che	nsubj	15	2
 14	6	disïando	advcl	15	2
@@ -564,7 +564,7 @@ line	token	word	deprel	head_line	head_token
 83	5	raggi	obl	83	1
 83	6	ardenti	amod	83	5
 84	1	sanza	case	84	2
-84	2	veder	obl	82	1
+84	2	veder	advcl	82	1
 84	3	principio	obj	84	2
 84	4	di	case	84	5
 84	5	folgóri	nmod	84	3
@@ -805,7 +805,7 @@ line	token	word	deprel	head_line	head_token
 118	6	miei	det:poss	118	5
 118	7	potenza	obj	118	3
 119	1	di	mark	119	2
-119	2	seguitar	xcomp	118	7
+119	2	seguitar	acl	118	7
 119	3	la	det	119	5
 119	4	coronata	amod	119	5
 119	5	fiamma	obj	119	2

@@ -30,7 +30,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 4	per	per	preposition						
 4	li	lo	article	m.	pl.				archaic
 4	empi	empio	adjective	m.	pl.				
-4	giri	girare	verb		sg.	2	present	subjunctive	
+4	giri	giro	noun	m.	pl.				
 5	mi	mi	pronoun		sg.	1			
 5	volvi	volgere	verb		sg.	2	remote past	indicative	
 5	cominciai	cominciare	verb		sg.	1	remote past	indicative	

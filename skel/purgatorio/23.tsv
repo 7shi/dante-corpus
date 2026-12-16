@@ -37,7 +37,7 @@ line	token	word	role	arg_line	arg_token
 13	9	odo	subj	13	8
 13	9	odo	obj	13	7
 14	1	comincia'	subj	14	2
-14	1	comincia'	obj	13	5
+14	1	comincia'	ccomp	13	5
 14	7	vanno	subj	14	6
 14	7	vanno	xcomp	15	5
 15	5	solvendo	subj	14	6
@@ -162,8 +162,8 @@ line	token	word	role	arg_line	arg_token
 56	2	dà	iobj	56	1
 56	2	dà	obl:di	56	4
 57	1	rispuos'	subj	57	2
-57	1	rispuos'	obj	56	2
 57	1	rispuos'	iobj	57	3
+57	1	rispuos'	ccomp	56	2
 57	4	veggendola	subj	0	0
 57	4	veggendola	obj	57	4
 57	4	veggendola	obj	57	6
@@ -277,7 +277,6 @@ line	token	word	role	arg_line	arg_token
 92	6	amai	obj	92	4
 93	5	è	subj	92	2
 93	5	è	attr	93	7
-93	5	è	obl	93	4
 94	0			0	0
 95	6	è	subj	94	3
 95	6	è	attr	95	7
@@ -318,7 +317,6 @@ line	token	word	role	arg_line	arg_token
 107	8	ammanna	iobj	107	7
 108	4	avrian	subj	0	0
 108	4	avrian	obj	108	6
-108	4	avrian	obl:per	108	3
 109	8	inganna	subj	109	4
 109	8	inganna	obj	109	7
 110	2	fien	subj	111	1

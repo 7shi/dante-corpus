@@ -188,7 +188,7 @@ line	token	word	role	arg_line	arg_token
 67	2	cinger	subj	0	0
 67	2	cinger	obj	67	4
 68	1	vedem	subj	64	1
-68	1	vedem	obj	67	2
+68	1	vedem	xcomp	67	2
 68	6	è	subj	68	5
 68	6	è	attr	68	7
 69	3	ritenga	subj	0	0
@@ -362,7 +362,6 @@ line	token	word	role	arg_line	arg_token
 131	0			0	0
 132	4	fu	subj	132	1
 132	4	fu	attr	132	7
-132	4	fu	obl:a	132	3
 133	5	ritorna	subj	133	8
 133	5	ritorna	obl	133	2
 133	5	ritorna	obl:a	133	4

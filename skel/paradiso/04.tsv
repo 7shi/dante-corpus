@@ -36,7 +36,7 @@ line	token	word	role	arg_line	arg_token
 16	2	disse	subj	13	3
 16	2	disse	ccomp	16	4
 16	4	veggio	subj	16	3
-16	4	veggio	obj	16	8
+16	4	veggio	ccomp	16	8
 16	8	tira	subj	17	4
 16	8	tira	obj	16	7
 17	0			0	0

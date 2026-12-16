@@ -199,8 +199,8 @@ line	token	word	role	arg_line	arg_token
 72	4	dissi	subj	72	3
 72	4	dissi	ccomp	72	8
 72	8	concedi	subj	0	0
-72	8	concedi	obj	73	3
 72	8	concedi	iobj	72	7
+72	8	concedi	ccomp	73	3
 73	3	sappia	subj	73	2
 73	3	sappia	ccomp	73	5
 73	5	sono	subj	73	4
@@ -257,7 +257,7 @@ line	token	word	role	arg_line	arg_token
 89	5	son	subj	89	4
 89	5	son	attr	89	6
 90	4	vide	subj	0	0
-90	4	vide	obj	90	9
+90	4	vide	ccomp	90	9
 90	9	partiva	subj	90	6
 91	1	disse	subj	0	0
 91	1	disse	ccomp	92	1

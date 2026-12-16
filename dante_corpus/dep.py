@@ -255,6 +255,10 @@ def _quote_contexts(nos: list[int], texts: list[str]) -> dict[tuple[int, int], t
     return out
 
 
+# A verb in a nominal slot heads a clause: the clausal label for each (CORRECTIONS.md pattern 26).
+_VERB_CLAUSE_LABEL = {"obj": "ccomp or xcomp", "obl": "advcl or xcomp", "nmod": "acl"}
+
+
 def _extra_roots_tolerated(roots: list[DepRow], nos: list[int], texts: list[str]) -> bool:
     """Whether several roots in one unit are each a sentence of their own across a quote edge.
 
@@ -376,7 +380,9 @@ def validate_unit(
     `_cut_function_word_violations`); and a Layer-2 verb as `advmod` (a gerund or participle is a
     clause, `advcl`, CORRECTIONS.md pattern 24; Layer 2-aware); and a Layer-2 verb as `nsubj` or
     `nsubj:pass` (a verb heading a subject is a clausal subject, `csubj`, CORRECTIONS.md
-    pattern 25; Layer 2-aware).
+    pattern 25; Layer 2-aware); and a Layer-2 verb as `obj`, `obl` or `nmod` (a verb heading a
+    complement or modifier is a clause: `ccomp`/`xcomp`, `advcl`, `acl`, CORRECTIONS.md
+    pattern 26; Layer 2-aware).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -464,6 +470,14 @@ def validate_unit(
                     Violation(row.line, "tag",
                               f"verb {row.line}.{row.token} {row.word!r} as {row.deprel} "
                               f"(a verb heading a subject is a clause: c{row.deprel[1:]})")
+                )
+        if row.deprel in _VERB_CLAUSE_LABEL and morph_rows is not None:
+            own = _morph_at(morph_rows, row.line, row.token)
+            if own is not None and own.pos.split("+")[0] == "verb":
+                violations.append(
+                    Violation(row.line, "tag",
+                              f"verb {row.line}.{row.token} {row.word!r} as {row.deprel} "
+                              f"(a verb heads a clause: {_VERB_CLAUSE_LABEL[row.deprel]})")
                 )
 
     obj_children: dict[tuple[int, int], list[DepRow]] = {}

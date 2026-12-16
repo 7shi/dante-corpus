@@ -430,7 +430,7 @@ line	token	word	deprel	head_line	head_token
 60	2	dimmi	conj	59	2
 60	3	se	mark	60	5
 60	4	tu	nsubj	60	5
-60	5	sai	obj	60	2
+60	5	sai	ccomp	60	2
 60	6	a	case	60	7
 60	7	che	obl	60	8
 60	8	verranno	ccomp	60	5

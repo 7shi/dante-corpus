@@ -187,7 +187,7 @@ line	token	word	deprel	head_line	head_token
 26	7	s'	expl	26	8
 26	8	attenta	conj	25	8
 27	1	di	case	27	2
-27	2	domandar	obl	26	8
+27	2	domandar	xcomp	26	8
 27	3	sì	advmod	27	7
 27	4	del	case	27	5
 27	5	troppo	obj	27	7
@@ -206,7 +206,7 @@ line	token	word	deprel	head_line	head_token
 29	4	innanzi	advmod	29	5
 29	5	fessi	conj	25	2
 30	1	per	case	30	2
-30	2	far	obl	29	5
+30	2	far	advcl	29	5
 30	3	di	case	30	4
 30	4	sé	obl	30	2
 30	5	la	det	30	7

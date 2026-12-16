@@ -308,14 +308,14 @@ line	token	word	role	arg_line	arg_token
 108	7	uscia	subj	108	4
 108	7	uscia	obl:di	108	6
 109	1	Pensa	subj	0	0
-109	1	Pensa	obj	110	2
+109	1	Pensa	ccomp	110	2
 109	8	inizia	subj	109	5
 110	2	procedesse	subj	109	4
 110	5	avresti	subj	110	4
 110	5	avresti	obj	111	3
 111	0			0	0
 112	4	vederai	subj	0	0
-112	4	vederai	obj	113	2
+112	4	vederai	ccomp	113	2
 112	4	vederai	obl:per	112	3
 113	2	era	subj	0	0
 113	2	era	iobj	113	1

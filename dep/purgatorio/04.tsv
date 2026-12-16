@@ -326,7 +326,7 @@ line	token	word	deprel	head_line	head_token
 44	6	rimira	conj	44	4
 45	1	com'	mark	45	3
 45	2	io	nsubj	45	3
-45	3	rimango	obj	44	6
+45	3	rimango	ccomp	44	6
 45	4	sol	xcomp	45	3
 45	5	se	mark	45	7
 45	6	non	advmod	45	7
@@ -517,7 +517,7 @@ line	token	word	deprel	head_line	head_token
 73	2	come	mark	73	5
 73	3	a	case	73	4
 73	4	costui	obl	73	5
-73	5	convien	obj	73	1
+73	5	convien	ccomp	73	1
 73	6	che	mark	73	7
 73	7	vada	ccomp	73	5
 74	1	da	case	74	3
@@ -705,7 +705,7 @@ line	token	word	deprel	head_line	head_token
 98	6	Forse	advmod	99	7
 99	1	che	mark	99	7
 99	2	di	case	99	3
-99	3	sedere	obl	99	7
+99	3	sedere	xcomp	99	7
 99	4	in	case	99	5
 99	5	pria	obl	99	3
 99	6	avrai	aux	99	7
@@ -827,7 +827,7 @@ line	token	word	deprel	head_line	head_token
 115	1	Conobbi	root	0	0
 115	2	allor	advmod	115	1
 115	3	chi	nsubj	115	4
-115	4	era	obj	115	1
+115	4	era	ccomp	115	1
 115	5	e	cc	117	3
 115	6	quella	det	115	7
 115	7	angoscia	nsubj	117	3
@@ -871,7 +871,7 @@ line	token	word	deprel	head_line	head_token
 120	4	sinistro	amod	120	3
 120	5	il	det	120	6
 120	6	carro	obj	120	7
-120	7	mena	obj	119	4
+120	7	mena	ccomp	119	4
 121	1	Li	det	121	2
 121	2	atti	nsubj	122	1
 121	3	suoi	det:poss	121	2

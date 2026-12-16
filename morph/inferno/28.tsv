@@ -149,9 +149,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 21	bolgia	bolgia	noun	f.	sg.				
 21	sozzo	sozzo	adjective	m.	sg.				
 22	Già	già	adverb						
-22	veggia	veggiare	verb		sg.	3	present	indicative	archaic
+22	veggia	veggia	noun	f.	sg.				archaic
 22	per	per	preposition						
-22	mezzul	mezzo+il	noun+article	m.	sg.				contraction
+22	mezzul	mezzule	noun	m.	sg.				apocope
 22	perdere	perdere	verb					infinitive	
 22	o	o	conjunction						
 22	lulla	lulla	noun	f.	sg.				

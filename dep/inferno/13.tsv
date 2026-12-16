@@ -70,8 +70,8 @@ line	token	word	deprel	head_line	head_token
 10	5	lor	det:poss	10	6
 10	6	nidi	obj	10	7
 10	7	fanno	root	0	0
-11	1	che	nsubj	12	6
-11	2	cacciar	obj	12	6
+11	1	che	nsubj	11	2
+11	2	cacciar	acl:relcl	10	4
 11	3	de	case	11	5
 11	4	le	det	11	5
 11	5	Strofade	obl	11	2
@@ -79,10 +79,10 @@ line	token	word	deprel	head_line	head_token
 11	7	Troiani	obj	11	2
 12	1	con	case	12	3
 12	2	tristo	amod	12	3
-12	3	annunzio	obl	12	6
-12	4	di	case	12	5
-12	5	futuro	nmod	12	3
-12	6	danno	acl:relcl	10	4
+12	3	annunzio	obl	11	2
+12	4	di	case	12	6
+12	5	futuro	amod	12	6
+12	6	danno	nmod	12	3
 13	1	Ali	obj	13	2
 13	2	hanno	root	0	0
 13	3	late	amod	13	1
@@ -411,7 +411,7 @@ line	token	word	deprel	head_line	head_token
 57	3	un	det	57	4
 57	4	poco	advmod	57	8
 57	5	a	case	57	6
-57	6	ragionar	obl	57	8
+57	6	ragionar	xcomp	57	8
 57	7	m'	obj	57	8
 57	8	inveschi	advcl	56	9
 58	1	Io	nsubj	58	2
@@ -505,7 +505,7 @@ line	token	word	deprel	head_line	head_token
 70	6	gusto	obl	72	2
 71	1	credendo	advcl	72	2
 71	2	col	case	71	3
-71	3	morir	obl	71	4
+71	3	morir	advcl	71	4
 71	4	fuggir	xcomp	71	1
 71	5	disdegno	obj	71	4
 72	1	ingiusto	xcomp	72	2
@@ -636,7 +636,7 @@ line	token	word	deprel	head_line	head_token
 88	4	l'	det	88	5
 88	5	anima	nsubj	88	7
 88	6	si	obj	88	7
-88	7	lega	obj	88	2
+88	7	lega	ccomp	88	2
 89	1	in	case	89	3
 89	2	questi	det	89	3
 89	3	nocchi	obl	88	7
@@ -652,7 +652,7 @@ line	token	word	deprel	head_line	head_token
 90	5	tai	det	90	6
 90	6	membra	nmod	90	2
 90	7	si	obj	90	8
-90	8	spiega	obj	89	5
+90	8	spiega	ccomp	89	5
 91	1	Allor	advmod	91	2
 91	2	soffiò	root	0	0
 91	3	il	det	91	4

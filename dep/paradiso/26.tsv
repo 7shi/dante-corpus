@@ -144,7 +144,7 @@ line	token	word	deprel	head_line	head_token
 20	5	sùbito	amod	20	6
 20	6	abbarbaglio	obl	20	1
 21	1	di	case	21	2
-21	2	ragionare	obl	21	5
+21	2	ragionare	xcomp	21	5
 21	3	ancor	advmod	21	5
 21	4	mi	obj	21	5
 21	5	mise	root	0	0
@@ -633,7 +633,7 @@ line	token	word	deprel	head_line	head_token
 90	1	un	det	90	2
 90	2	disio	nsubj	89	5
 90	3	di	case	90	4
-90	4	parlare	nmod	90	2
+90	4	parlare	acl	90	2
 90	5	ond'	obl	90	7
 90	6	ïo	nsubj	90	7
 90	7	ardeva	acl:relcl	90	2
@@ -672,7 +672,7 @@ line	token	word	deprel	head_line	head_token
 95	7	voglia	obj	95	5
 96	1	e	cc	96	7
 96	2	per	case	96	3
-96	3	udirti	obl	96	7
+96	3	udirti	advcl	96	7
 96	4	tosto	advmod	96	7
 96	5	non	advmod	96	7
 96	6	la	obj	96	7

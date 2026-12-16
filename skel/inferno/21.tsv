@@ -2,7 +2,7 @@ line	token	word	role	arg_line	arg_token
 1	7	parlando	obj	1	6
 2	5	cantar	obj	2	4
 2	7	cura	subj	0	0
-2	7	cura	obj	2	5
+2	7	cura	xcomp	2	5
 3	1	venimmo	subj	0	0
 3	1	venimmo	obl:di	1	3
 3	3	tenavamo	subj	0	0
@@ -86,7 +86,8 @@ line	token	word	role	arg_line	arg_token
 27	5	sgagliarda	obl	27	2
 28	3	veder	subj	0	0
 28	5	indugia	subj	28	1
-28	5	indugia	obj	28	7
+28	5	indugia	ccomp	28	7
+28	7	partire		0	0
 29	2	vidi	subj	0	0
 29	2	vidi	obj	29	7
 29	2	vidi	xcomp	30	6

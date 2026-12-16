@@ -664,7 +664,7 @@ line	token	word	deprel	head_line	head_token
 92	10	vicino	advcl	91	7
 93	1	che	mark	93	7
 93	2	per	case	93	3
-93	3	parlar	obl	93	7
+93	3	parlar	advcl	93	7
 93	4	saremmo	aux:pass	93	7
 93	5	a	case	93	6
 93	6	pena	advmod	93	7
@@ -813,7 +813,7 @@ line	token	word	deprel	head_line	head_token
 114	7	burrato	obl	114	2
 115	1	E'	cc	115	3
 115	2	pur	advmod	115	3
-115	3	convien	obj	116	1
+115	3	convien	ccomp	116	1
 115	4	che	mark	115	6
 115	5	novità	nsubj	115	6
 115	6	risponda	ccomp	115	3

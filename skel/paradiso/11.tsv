@@ -40,7 +40,7 @@ line	token	word	role	arg_line	arg_token
 15	1	fermossi	subj	0	0
 15	1	fermossi	obl	15	5
 16	3	senti'	subj	16	2
-16	3	senti'	obj	18	1
+16	3	senti'	xcomp	18	1
 16	3	senti'	obl:a	16	7
 17	5	parlato	subj	17	1
 17	5	parlato	iobj	17	3
@@ -287,6 +287,7 @@ line	token	word	role	arg_line	arg_token
 111	3	meritò	subj	111	2
 111	3	meritò	obj	111	1
 111	3	meritò	obl:in	111	6
+111	6	farsi	attr	111	7
 112	0			0	0
 113	1	raccomandò	subj	0	0
 113	1	raccomandò	obj	113	3

@@ -26,6 +26,7 @@ This document classifies those corrections by pattern with representative exampl
 | **14. *se'* a verb** | 2 removed (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 19 | *Inf.* 32:66 `[tosco se']` and `[se']` removed: *se tosco se'* is "if you are Tuscan", *se'* = *sei*. |
 | **15. *atar* a verb** | 1 narrowed (2026-12-16) | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 24 | *Purg.* 11:34 `[loro atar]` → `[loro]`: *atar* is the infinitive *aitare*, *loro* its dative object. |
 | **16. Clausal subjects** | 2 added, 6 removed, 1 widened (2026-12-16) | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 25 | *Inf.* 26:30 `[vendemmia e ara]`, `[vendemmia]`, `[ara]` removed (verbs), `[e']` added; *Purg.* 24:54 `[e']` added; *Par.* 3:79 `[esto beato]` + `[esse]` → `[esto beato esse]`; *Par.* 20:136 `[ènne dolce così fatto scemo]`, `[ènne dolce]` → `[così fatto scemo]`; *Purg.* 11:124 `[Ito]` removed (a participle). |
+| **17. Verbs in nominal slots** | 5 added, 6 removed (2026-12-16) | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 26 | *Inf.* 28:22 `[veggia]` added, `[mezzul perdere o lulla]`, `[mezzul perdere]`, `[perdere o lulla]`, `[perdere]` removed (*perdere* a clause); *Purg.* 23:93 `[bene operare]`, `[bene]` removed (an adverb and a clause); *Inf.* 18:11 `[più e più fossi]`, `[fossi]` added; *Inf.* 26:67 `[l'attender niego]`, `[niego]` added. |
 
 ---
 

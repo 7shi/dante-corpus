@@ -189,7 +189,7 @@ line	token	word	deprel	head_line	head_token
 27	6	consenti	advcl	27	3
 28	1	ché	mark	29	2
 28	2	nel	case	28	3
-28	3	fermar	obl	29	2
+28	3	fermar	advcl	29	2
 28	4	tra	case	28	5
 28	5	Dio	nmod	28	3
 28	6	e	cc	28	8
@@ -514,7 +514,7 @@ line	token	word	deprel	head_line	head_token
 73	1	Siate	root	0	0
 73	2	Cristiani	vocative	73	1
 73	3	a	case	73	4
-73	4	muovervi	obl	73	6
+73	4	muovervi	xcomp	73	6
 73	5	più	advmod	73	6
 73	6	gravi	xcomp	73	1
 74	1	non	advmod	74	2
@@ -778,7 +778,7 @@ line	token	word	deprel	head_line	head_token
 109	7	s'	expl	109	8
 109	8	inizia	acl:relcl	109	4
 110	1	non	advmod	110	2
-110	2	procedesse	obj	109	1
+110	2	procedesse	ccomp	109	1
 110	3	come	mark	110	5
 110	4	tu	nsubj	110	5
 110	5	avresti	advcl	110	2
@@ -795,11 +795,11 @@ line	token	word	deprel	head_line	head_token
 112	6	da	case	112	7
 112	7	questi	obl	113	2
 113	1	m'	iobj	113	2
-113	2	era	obj	112	4
+113	2	era	ccomp	112	4
 113	3	in	case	113	4
 113	4	disio	obl	113	2
 113	5	d'	case	113	6
-113	6	udir	nmod	113	4
+113	6	udir	acl	113	4
 113	7	lor	det:poss	113	8
 113	8	condizioni	obj	113	6
 114	1	sì	advmod	114	2

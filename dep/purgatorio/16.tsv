@@ -883,7 +883,7 @@ line	token	word	deprel	head_line	head_token
 119	4	per	case	119	5
 119	5	vergogna	obl	118	5
 120	1	di	case	120	2
-120	2	ragionar	nmod	119	5
+120	2	ragionar	acl	119	5
 120	3	coi	case	120	4
 120	4	buoni	obl	120	2
 120	5	o	cc	120	7

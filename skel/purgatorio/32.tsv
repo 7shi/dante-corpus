@@ -155,7 +155,7 @@ line	token	word	role	arg_line	arg_token
 63	4	soffersi	subj	61	1
 63	4	soffersi	obj	63	3
 64	4	ritrar	subj	64	2
-64	4	ritrar	obj	64	6
+64	4	ritrar	ccomp	64	6
 64	6	assonnaro	subj	65	2
 65	4	udendo	obl:di	65	6
 66	7	costò	subj	66	6
@@ -164,7 +164,7 @@ line	token	word	role	arg_line	arg_token
 67	6	pinga	subj	67	3
 67	6	pinga	obl:con	67	5
 68	1	disegnerei	subj	0	0
-68	1	disegnerei	obj	68	5
+68	1	disegnerei	ccomp	68	5
 68	1	disegnerei	obl:come	67	2
 68	5	addormentai	subj	68	3
 69	3	vuol	subj	0	0
@@ -337,9 +337,9 @@ line	token	word	role	arg_line	arg_token
 128	3	uscì	obl:di	128	5
 128	8	disse	subj	128	2
 128	8	disse	obj	128	7
-128	8	disse	ccomp	129	7
-129	7	carca	subj	129	2
-129	7	carca	obj	129	6
+128	8	disse	ccomp	129	6
+129	6	se'	subj	0	0
+129	6	se'	attr	129	7
 130	2	parve	subj	130	5
 130	2	parve	ccomp	130	9
 130	2	parve	obl:a	130	4

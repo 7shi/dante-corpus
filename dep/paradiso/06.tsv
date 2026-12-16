@@ -644,7 +644,7 @@ line	token	word	deprel	head_line	head_token
 89	9	dico	acl:relcl	89	6
 90	1	gloria	obj	89	2
 90	2	di	case	90	3
-90	3	far	nmod	90	1
+90	3	far	acl	90	1
 90	4	vendetta	obj	90	3
 90	5	a	case	90	8
 90	6	la	det	90	8

@@ -317,7 +317,7 @@ line	token	word	role	arg_line	arg_token
 100	3	lasciar	subj	0	0
 100	3	lasciar	obj	100	2
 100	4	diss'	subj	100	5
-100	4	diss'	obj	100	3
+100	4	diss'	ccomp	100	3
 100	7	disfatto	subj	100	5
 101	9	negato	subj	101	4
 101	9	negato	obl	101	7

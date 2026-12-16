@@ -113,7 +113,7 @@ line	token	word	deprel	head_line	head_token
 18	1	tal	advmod	18	6
 18	2	che	mark	18	6
 18	3	di	case	18	4
-18	4	balenar	obl	18	6
+18	4	balenar	xcomp	18	6
 18	5	mi	obj	18	6
 18	6	mise	advcl	16	6
 18	7	in	case	18	8

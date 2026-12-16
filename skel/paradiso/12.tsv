@@ -238,7 +238,7 @@ line	token	word	role	arg_line	arg_token
 92	0			0	0
 93	4	sunt	subj	93	3
 94	1	addimandò	subj	0	0
-94	1	addimandò	obj	91	2
+94	1	addimandò	ccomp	91	2
 94	1	addimandò	obl:a	88	4
 95	3	combatter	subj	0	0
 95	3	combatter	obl:contro	94	5
@@ -309,7 +309,7 @@ line	token	word	role	arg_line	arg_token
 122	4	troveria	subj	121	3
 122	4	troveria	obj	122	5
 123	2	leggerebbe	subj	121	3
-123	2	leggerebbe	obj	123	5
+123	2	leggerebbe	ccomp	123	5
 123	2	leggerebbe	obl	123	1
 123	5	son	subj	123	3
 123	5	son	attr	123	6

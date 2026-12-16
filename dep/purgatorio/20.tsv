@@ -151,7 +151,7 @@ line	token	word	deprel	head_line	head_token
 21	3	donna	nsubj	21	2
 21	4	che	nsubj	21	7
 21	5	in	case	21	6
-21	6	parturir	obl	21	7
+21	6	parturir	advcl	21	7
 21	7	sia	acl:relcl	21	3
 22	1	e	cc	22	2
 22	2	seguitar	conj	20	4
@@ -890,7 +890,7 @@ line	token	word	deprel	head_line	head_token
 127	5	cosa	obl	127	3
 127	6	che	nsubj	127	7
 127	7	cada	acl:relcl	127	5
-128	1	tremar	obj	127	3
+128	1	tremar	ccomp	127	3
 128	2	lo	det	128	3
 128	3	monte	nsubj	128	1
 128	4	onde	mark	128	6

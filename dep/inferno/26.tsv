@@ -340,7 +340,7 @@ line	token	word	deprel	head_line	head_token
 45	3	giù	advmod	45	1
 45	4	sanz'	case	45	6
 45	5	esser	aux:pass	45	6
-45	6	urto	obl	45	1
+45	6	urto	advcl	45	1
 46	1	E	cc	47	1
 46	2	'l	det	46	3
 46	3	duca	nsubj	47	1
@@ -370,7 +370,7 @@ line	token	word	deprel	head_line	head_token
 49	3	rispuos'	root	0	0
 49	4	io	nsubj	49	3
 49	5	per	case	49	6
-49	6	udirti	obl	50	4
+49	6	udirti	advcl	50	4
 50	1	son	cop	50	4
 50	2	io	nsubj	50	4
 50	3	più	advmod	50	4

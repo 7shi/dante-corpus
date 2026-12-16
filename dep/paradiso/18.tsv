@@ -186,7 +186,7 @@ line	token	word	deprel	head_line	head_token
 27	1	in	case	27	2
 27	2	lui	obl	27	4
 27	3	di	mark	27	4
-27	4	ragionarmi	xcomp	26	8
+27	4	ragionarmi	acl	26	8
 27	5	ancora	advmod	27	4
 27	6	alquanto	advmod	27	4
 28	1	El	nsubj	28	2
@@ -264,7 +264,7 @@ line	token	word	deprel	head_line	head_token
 37	7	lume	obj	37	2
 37	8	tratto	acl	37	7
 38	1	dal	case	38	2
-38	2	nomar	obl	37	8
+38	2	nomar	advcl	37	8
 38	3	Iosuè	obj	38	2
 38	4	com'	mark	38	7
 38	5	el	nsubj	38	7
@@ -750,7 +750,7 @@ line	token	word	deprel	head_line	head_token
 109	6	ha	root	0	0
 109	7	chi	nsubj	109	9
 109	8	'l	obj	109	9
-109	9	guidi	obj	109	6
+109	9	guidi	ccomp	109	6
 110	1	ma	cc	110	3
 110	2	esso	nsubj	110	3
 110	3	guida	conj	109	6
@@ -839,7 +839,7 @@ line	token	word	deprel	head_line	head_token
 121	7	s'	expl	121	8
 121	8	adiri	advcl	118	4
 122	1	del	case	122	2
-122	2	comperare	obl	121	8
+122	2	comperare	advcl	121	8
 122	3	e	cc	122	4
 122	4	vender	conj	122	2
 122	5	dentro	case	122	7

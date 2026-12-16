@@ -193,7 +193,7 @@ line	token	word	deprel	head_line	head_token
 29	1	che	nsubj	29	2
 29	2	danno	acl:relcl	28	5
 29	3	a	case	29	4
-29	4	dubitar	obl	29	2
+29	4	dubitar	xcomp	29	2
 29	5	falsa	amod	29	6
 29	6	matera	obj	29	2
 30	1	per	case	30	4
@@ -207,7 +207,7 @@ line	token	word	deprel	head_line	head_token
 31	2	tua	det:poss	31	3
 31	3	dimanda	nsubj	31	7
 31	4	tuo	det:poss	31	5
-31	5	creder	obj	31	7
+31	5	creder	ccomp	31	7
 31	6	m'	iobj	31	7
 31	7	avvera	root	0	0
 32	1	esser	xcomp	31	5
@@ -508,7 +508,7 @@ line	token	word	deprel	head_line	head_token
 74	7	io	nsubj	74	8
 74	8	disegno	acl:relcl	74	5
 75	1	a	case	75	2
-75	2	colorare	obl	75	3
+75	2	colorare	advcl	75	3
 75	3	stenderò	conj	73	4
 75	4	la	det	75	5
 75	5	mano	obj	75	3

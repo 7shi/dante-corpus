@@ -34,7 +34,7 @@ line	token	word	deprel	head_line	head_token
 6	4	ciascuna	det	6	5
 6	5	mano	obl	6	2
 7	1	gridò	advcl	4	2
-7	2	Tendiam	obj	7	1
+7	2	Tendiam	ccomp	7	1
 7	3	le	det	7	4
 7	4	reti	obj	7	2
 7	5	sì	mark	7	8
@@ -241,7 +241,7 @@ line	token	word	deprel	head_line	head_token
 35	7	sia	ccomp	34	2
 35	8	fatica	nsubj	35	7
 36	1	a	case	36	2
-36	2	dir	xcomp	35	8
+36	2	dir	acl	35	8
 36	3	chi	nsubj	36	4
 36	4	è	ccomp	36	2
 36	5	pria	advmod	36	10
@@ -298,7 +298,7 @@ line	token	word	deprel	head_line	head_token
 43	5	de	case	43	7
 43	6	la	det	43	7
 43	7	torma	nmod	43	4
-44	1	falsificare	obj	42	8
+44	1	falsificare	xcomp	42	8
 44	2	in	case	44	3
 44	3	sé	obl	44	1
 44	4	Buoso	obj	44	1
@@ -421,7 +421,7 @@ line	token	word	deprel	head_line	head_token
 60	2	elli	nsubj	60	1
 60	3	a	case	60	4
 60	4	noi	obl	60	1
-60	5	guardate	obj	60	1
+60	5	guardate	ccomp	60	1
 60	6	e	cc	60	7
 60	7	attendete	conj	60	5
 61	1	a	case	61	3
@@ -727,7 +727,7 @@ line	token	word	deprel	head_line	head_token
 101	1	forse	advmod	100	8
 101	2	d'	case	101	4
 101	3	esser	aux:pass	101	4
-101	4	nomato	nmod	100	10
+101	4	nomato	acl	100	10
 101	5	sì	advmod	101	6
 101	6	oscuro	xcomp	101	4
 102	1	col	case	102	2

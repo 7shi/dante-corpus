@@ -74,7 +74,7 @@ line	token	word	deprel	head_line	head_token
 10	7	inizio	obj	10	6
 11	1	loro	iobj	10	6
 11	2	a	case	11	3
-11	3	parlar	obl	10	6
+11	3	parlar	xcomp	10	6
 11	4	di	case	11	5
 11	5	me	obl	11	3
 11	6	e	cc	11	7
@@ -100,7 +100,7 @@ line	token	word	deprel	head_line	head_token
 14	6	riguardo	obl	14	3
 15	1	di	case	15	3
 15	2	non	advmod	15	3
-15	3	uscir	nmod	14	6
+15	3	uscir	acl	14	6
 15	4	dove	case	15	7
 15	5	non	advmod	15	7
 15	6	fosser	aux:pass	15	7
@@ -377,7 +377,7 @@ line	token	word	deprel	head_line	head_token
 53	3	anime	vocative	53	1
 53	4	sicure	amod	53	3
 54	1	d'	case	54	2
-54	2	aver	obl	53	4
+54	2	aver	xcomp	53	4
 54	3	quando	mark	54	5
 54	4	che	mark	54	5
 54	5	sia	advcl	54	2
@@ -631,7 +631,7 @@ line	token	word	deprel	head_line	head_token
 90	2	non	advmod	90	3
 90	3	è	conj	88	2
 90	4	di	case	90	5
-90	5	dire	nmod	90	1
+90	5	dire	acl	90	1
 90	6	e	cc	90	8
 90	7	non	advmod	90	8
 90	8	saprei	conj	88	2
@@ -705,7 +705,7 @@ line	token	word	deprel	head_line	head_token
 99	7	leggiadre	conj	99	5
 100	1	e	cc	100	7
 100	2	sanza	case	100	3
-100	3	udire	obl	100	7
+100	3	udire	advcl	100	7
 100	4	e	cc	100	5
 100	5	dir	conj	100	3
 100	6	pensoso	advmod	100	7
@@ -726,7 +726,7 @@ line	token	word	deprel	head_line	head_token
 103	1	Poi	advmod	103	5
 103	2	che	mark	103	5
 103	3	di	case	103	4
-103	4	riguardar	obl	103	5
+103	4	riguardar	xcomp	103	5
 103	5	pasciuto	advcl	104	3
 103	6	fui	aux:pass	103	5
 104	1	tutto	advmod	104	4

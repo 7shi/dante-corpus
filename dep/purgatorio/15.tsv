@@ -171,7 +171,7 @@ line	token	word	deprel	head_line	head_token
 24	1	per	mark	24	9
 24	2	che	mark	24	9
 24	3	a	case	24	4
-24	4	fuggir	obl	24	9
+24	4	fuggir	xcomp	24	9
 24	5	la	det	24	7
 24	6	mia	det:poss	24	7
 24	7	vista	nsubj	24	8
@@ -228,7 +228,7 @@ line	token	word	deprel	head_line	head_token
 31	2	sarà	root	0	0
 31	3	ch'	mark	32	3
 31	4	a	case	31	5
-31	5	veder	obl	32	3
+31	5	veder	advcl	32	3
 31	6	queste	det	31	7
 31	7	cose	obj	31	5
 32	1	non	advmod	32	3
@@ -886,7 +886,7 @@ line	token	word	deprel	head_line	head_token
 124	8	ascolte	advcl	125	3
 125	1	io	nsubj	125	3
 125	2	ti	iobj	125	3
-125	3	dirò	obj	125	4
+125	3	dirò	ccomp	125	4
 125	4	diss'	root	0	0
 125	5	io	nsubj	125	4
 125	6	ciò	obj	125	3

@@ -622,7 +622,7 @@ line	token	word	deprel	head_line	head_token
 87	1	né	cc	87	2
 87	2	fia	conj	86	7
 87	3	qual	nsubj	87	4
-87	4	fu	obl	86	7
+87	4	fu	advcl	86	7
 87	5	in	case	87	8
 87	6	quelle	det	87	8
 87	7	due	nummod	87	8
@@ -691,7 +691,7 @@ line	token	word	deprel	head_line	head_token
 96	5	fosse	advcl	95	8
 97	1	non	advmod	97	3
 97	2	per	case	97	3
-97	3	sapere	obl	94	3
+97	3	sapere	advcl	94	3
 97	4	il	det	97	5
 97	5	numero	obj	97	3
 97	6	in	case	97	7
@@ -930,7 +930,7 @@ line	token	word	deprel	head_line	head_token
 128	6	le	det	128	7
 128	7	Scritture	nmod	128	4
 129	1	in	case	129	2
-129	2	render	obl	128	2
+129	2	render	advcl	128	2
 129	3	torti	attr	129	2
 129	4	li	det	129	6
 129	5	diritti	amod	129	6

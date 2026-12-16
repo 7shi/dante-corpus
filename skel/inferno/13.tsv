@@ -22,9 +22,8 @@ line	token	word	role	arg_line	arg_token
 11	2	cacciar	subj	11	1
 11	2	cacciar	obj	11	7
 11	2	cacciar	obl:di	11	5
-12	6	danno	subj	11	1
-12	6	danno	obj	11	2
-12	6	danno	obl:con	12	3
+11	2	cacciar	obl:con	12	3
+12	0			0	0
 13	2	hanno	subj	0	0
 13	2	hanno	obj	13	1
 14	0			0	0
@@ -260,13 +259,14 @@ line	token	word	role	arg_line	arg_token
 87	5	piaccia	subj	88	2
 87	5	piaccia	iobj	87	4
 88	2	dirne	subj	0	0
-88	2	dirne	obj	88	7
+88	2	dirne	ccomp	88	7
 88	2	dirne	obl	88	2
 88	7	lega	subj	88	5
 88	7	lega	obj	88	6
 88	7	lega	obl:in	89	3
-89	5	dinne	subj	88	2
-89	5	dinne	obj	90	8
+89	5	dinne	subj	0	0
+89	5	dinne	ccomp	90	8
+89	5	dinne	iobj	89	5
 89	8	puoi	subj	89	7
 90	8	spiega	subj	90	2
 90	8	spiega	obj	90	7

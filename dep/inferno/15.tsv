@@ -270,7 +270,7 @@ line	token	word	deprel	head_line	head_token
 38	6	cent'	nummod	38	7
 38	7	anni	obl	38	4
 39	1	sanz'	case	39	2
-39	2	arrostarsi	obl	38	4
+39	2	arrostarsi	advcl	38	4
 39	3	quando	mark	39	7
 39	4	'l	det	39	5
 39	5	foco	nsubj	39	7
@@ -353,7 +353,7 @@ line	token	word	deprel	head_line	head_token
 50	2	io	nsubj	50	1
 50	3	lui	iobj	50	1
 50	4	mi	expl	50	5
-50	5	smarri'	obj	50	1
+50	5	smarri'	ccomp	50	1
 50	6	in	case	50	8
 50	7	una	det	50	8
 50	8	valle	obl	50	5

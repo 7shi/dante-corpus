@@ -15,7 +15,7 @@ line	token	word	deprel	head_line	head_token
 3	1	che	mark	3	8
 3	2	de	case	3	4
 3	3	lo	det	3	4
-3	4	stare	obl	3	8
+3	4	stare	xcomp	3	8
 3	5	a	mark	3	6
 3	6	piangere	xcomp	3	4
 3	7	eran	cop	3	8
@@ -108,7 +108,7 @@ line	token	word	deprel	head_line	head_token
 15	3	avresti	ccomp	13	4
 15	4	ancor	advmod	15	3
 15	5	lo	det	15	6
-15	6	star	obj	15	3
+15	6	star	ccomp	15	3
 15	7	dimesso	xcomp	15	6
 16	1	Parte	root	0	0
 16	2	sen	obl	16	1
@@ -194,7 +194,7 @@ line	token	word	deprel	head_line	head_token
 27	1	e	cc	27	2
 27	2	udi'	conj	24	1
 27	3	'l	det	27	4
-27	4	nominar	obj	27	2
+27	4	nominar	ccomp	27	2
 27	5	Geri	obj	27	4
 27	6	del	case	27	7
 27	7	Bello	nmod	27	5
@@ -249,7 +249,7 @@ line	token	word	deprel	head_line	head_token
 34	6	sen	obl	34	7
 34	7	gio	advcl	34	1
 35	1	sanza	case	35	2
-35	2	parlarmi	obl	34	7
+35	2	parlarmi	advcl	34	7
 35	3	sì	advmod	35	6
 35	4	com'	mark	35	6
 35	5	ïo	nsubj	35	6
@@ -416,7 +416,7 @@ line	token	word	deprel	head_line	head_token
 58	2	credo	root	0	0
 58	3	ch'	mark	59	7
 58	4	a	case	58	5
-58	5	veder	obl	59	7
+58	5	veder	advcl	59	7
 58	6	maggior	amod	58	7
 58	7	tristizia	obj	58	5
 59	1	fosse	cop	59	7
@@ -469,7 +469,7 @@ line	token	word	deprel	head_line	head_token
 65	6	quella	det	65	8
 65	7	oscura	amod	65	8
 65	8	valle	obl	65	4
-66	1	languir	obj	65	4
+66	1	languir	ccomp	65	4
 66	2	li	det	66	3
 66	3	spirti	nsubj	66	1
 66	4	per	case	66	6
@@ -519,13 +519,13 @@ line	token	word	deprel	head_line	head_token
 73	1	Io	nsubj	73	2
 73	2	vidi	root	0	0
 73	3	due	nsubj	73	4
-73	4	sedere	obj	73	2
+73	4	sedere	ccomp	73	2
 73	5	a	case	73	6
 73	6	sé	obl	73	7
 73	7	poggiati	amod	73	4
 74	1	com'	mark	74	5
 74	2	a	case	74	3
-74	3	scaldar	obl	74	5
+74	3	scaldar	advcl	74	5
 74	4	si	expl	74	5
 74	5	poggia	advcl	73	2
 74	6	tegghia	nsubj	74	5
@@ -543,7 +543,7 @@ line	token	word	deprel	head_line	head_token
 76	3	vidi	conj	73	2
 76	4	già	advmod	76	3
 76	5	mai	advmod	76	3
-76	6	menare	obj	76	3
+76	6	menare	xcomp	76	3
 76	7	stregghia	obj	76	6
 77	1	a	case	77	2
 77	2	ragazzo	obl	76	6
@@ -772,7 +772,7 @@ line	token	word	deprel	head_line	head_token
 107	5	fastidiosa	conj	107	3
 107	6	pena	nsubj	108	7
 108	1	di	case	108	2
-108	2	palesarvi	nmod	107	6
+108	2	palesarvi	acl	107	6
 108	3	a	case	108	4
 108	4	me	obl	108	2
 108	5	non	advmod	108	7
@@ -816,7 +816,7 @@ line	token	word	deprel	head_line	head_token
 113	1	I'	nsubj	113	4
 113	2	mi	obj	113	4
 113	3	saprei	aux	113	4
-113	4	levar	obj	112	5
+113	4	levar	ccomp	112	5
 113	5	per	case	113	7
 113	6	l'	det	113	7
 113	7	aere	obl	113	4

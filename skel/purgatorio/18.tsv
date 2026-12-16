@@ -143,8 +143,8 @@ line	token	word	role	arg_line	arg_token
 46	8	vede	subj	0	0
 46	8	vede	obj	46	6
 47	1	dir	subj	47	4
-47	1	dir	obj	46	8
 47	1	dir	iobj	47	2
+47	1	dir	ccomp	46	8
 47	3	poss'	subj	47	4
 47	3	poss'	xcomp	47	1
 47	10	aspetta	subj	48	3
@@ -360,7 +360,7 @@ line	token	word	role	arg_line	arg_token
 122	3	piangerà	subj	122	5
 123	3	fia	subj	122	5
 123	3	fia	attr	123	2
-123	3	fia	obl:di	123	6
+123	3	fia	xcomp	123	6
 123	6	avuta	subj	0	0
 123	6	avuta	obj	123	7
 124	0			0	0

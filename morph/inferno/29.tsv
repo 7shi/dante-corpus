@@ -247,7 +247,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 34	ond'	onde	conjunction						elision
 34	el	egli	pronoun	m.	sg.	3			
 34	sen	si+ne	pronoun+pronoun						contraction
-34	gio	gioia	noun	f.	sg.				apocope
+34	gio	gire	verb		sg.	3	remote past	indicative	archaic
 35	sanza	senza	preposition						archaic
 35	parlarmi	parlare+mi	verb+pronoun					infinitive	clitic
 35	sì	sì	adverb						

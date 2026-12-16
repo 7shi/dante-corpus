@@ -46,7 +46,7 @@ line	token	word	deprel	head_line	head_token
 7	2	sé	obj	7	3
 7	3	rivolge	conj	5	1
 7	4	per	case	7	5
-7	5	veder	obl	7	3
+7	5	veder	advcl	7	3
 7	6	se	mark	8	2
 7	7	'l	det	7	8
 7	8	vetro	nsubj	8	2
@@ -726,7 +726,7 @@ line	token	word	deprel	head_line	head_token
 102	2	posson	conj	100	3
 102	3	quanto	advmod	102	7
 102	4	a	case	102	5
-102	5	veder	obl	102	7
+102	5	veder	advcl	102	7
 102	6	son	cop	102	7
 102	7	soblimi	advcl	102	2
 103	1	Quelli	det	103	3

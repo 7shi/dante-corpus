@@ -38,7 +38,7 @@ line	token	word	deprel	head_line	head_token
 5	4	ti	expl	5	5
 5	5	faresti	ccomp	5	2
 5	6	quale	attr	6	1
-6	1	fu	obl	5	5
+6	1	fu	advcl	5	5
 6	2	Semelè	nsubj	6	1
 6	3	quando	mark	6	6
 6	4	di	case	6	5
@@ -132,7 +132,7 @@ line	token	word	deprel	head_line	head_token
 19	1	Qual	nsubj	19	2
 19	2	savesse	advcl	22	1
 19	3	qual	attr	19	4
-19	4	era	obj	19	2
+19	4	era	ccomp	19	2
 19	5	la	det	19	6
 19	6	pastura	nsubj	19	4
 20	1	del	case	20	2
@@ -152,7 +152,7 @@ line	token	word	deprel	head_line	head_token
 22	1	conoscerebbe	root	0	0
 22	2	quanto	advmod	22	4
 22	3	m'	obl	22	4
-22	4	era	obj	22	1
+22	4	era	ccomp	22	1
 22	5	a	case	22	6
 22	6	grato	attr	22	4
 23	1	ubidire	csubj	22	4
@@ -383,7 +383,7 @@ line	token	word	deprel	head_line	head_token
 54	3	colei	obl	56	6
 54	4	che	nsubj	54	8
 54	5	'l	det	54	6
-54	6	chieder	obj	54	8
+54	6	chieder	ccomp	54	8
 54	7	mi	iobj	54	8
 54	8	concede	acl:relcl	54	3
 55	1	vita	vocative	56	6
@@ -925,7 +925,7 @@ line	token	word	deprel	head_line	head_token
 130	4	e	cc	130	5
 130	5	quindi	conj	130	3
 130	6	chi	nsubj	130	7
-130	7	rincalzi	obj	130	2
+130	7	rincalzi	ccomp	130	2
 131	1	li	det	131	3
 131	2	moderni	amod	131	3
 131	3	pastori	obj	130	7

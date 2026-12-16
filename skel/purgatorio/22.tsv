@@ -88,8 +88,8 @@ line	token	word	role	arg_line	arg_token
 30	6	son	attr	30	7
 31	5	creder	xcomp	32	1
 31	7	avvera	subj	31	3
-31	7	avvera	obj	31	5
 31	7	avvera	iobj	31	6
+31	7	avvera	ccomp	31	5
 32	1	esser	ccomp	32	4
 32	4	fossi	subj	32	3
 32	4	fossi	attr	32	5
@@ -222,7 +222,6 @@ line	token	word	role	arg_line	arg_token
 74	8	disegno	obj	74	6
 75	3	stenderò	subj	0	0
 75	3	stenderò	obj	75	5
-75	3	stenderò	obl:a	75	2
 76	2	era	subj	76	4
 76	2	era	attr	76	7
 76	2	era	obl:di	77	4

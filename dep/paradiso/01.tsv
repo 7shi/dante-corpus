@@ -34,7 +34,7 @@ line	token	word	deprel	head_line	head_token
 5	4	vidi	conj	5	1
 5	5	cose	obj	5	4
 5	6	che	obj	5	7
-5	7	ridire	obj	6	2
+5	7	ridire	xcomp	6	2
 6	1	né	cc	6	2
 6	2	sa	acl:relcl	5	5
 6	3	né	cc	6	4
@@ -481,7 +481,7 @@ line	token	word	deprel	head_line	head_token
 69	8	li	det	69	10
 69	9	altri	amod	69	10
 69	10	dèi	nmod	69	6
-70	1	Trasumanar	obj	70	2
+70	1	Trasumanar	xcomp	70	2
 70	2	significar	csubj	71	3
 70	3	per	case	70	4
 70	4	verba	obl	71	3
@@ -893,7 +893,7 @@ line	token	word	deprel	head_line	head_token
 128	8	arte	nmod	128	5
 129	1	perch'	mark	129	7
 129	2	a	case	129	3
-129	3	risponder	obl	129	7
+129	3	risponder	xcomp	129	7
 129	4	la	det	129	5
 129	5	materia	nsubj	129	6
 129	6	è	cop	129	7
@@ -911,7 +911,7 @@ line	token	word	deprel	head_line	head_token
 131	5	ha	acl:relcl	131	3
 131	6	podere	obj	131	5
 132	1	di	mark	132	2
-132	2	piegar	xcomp	131	6
+132	2	piegar	acl	131	6
 132	3	così	advmod	132	4
 132	4	pinta	acl	131	3
 132	5	in	case	132	7

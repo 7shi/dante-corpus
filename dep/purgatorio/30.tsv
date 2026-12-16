@@ -38,7 +38,7 @@ line	token	word	deprel	head_line	head_token
 6	2	temon	acl:relcl	6	1
 6	3	gira	advcl	5	8
 6	4	per	case	6	5
-6	5	venire	obl	6	3
+6	5	venire	advcl	6	3
 6	6	a	case	6	7
 6	7	porto	obl	6	5
 7	1	fermo	advmod	7	3
@@ -70,7 +70,7 @@ line	token	word	deprel	head_line	head_token
 10	6	da	case	10	7
 10	7	ciel	obl	10	8
 10	8	messo	acl	10	2
-11	1	Veni	obj	11	5
+11	1	Veni	ccomp	11	5
 11	2	sponsa	vocative	11	1
 11	3	de	case	11	4
 11	4	Libano	nmod	11	1
@@ -561,7 +561,7 @@ line	token	word	deprel	head_line	head_token
 83	3	In	case	83	4
 83	4	te	obl	83	6
 83	5	Domine	vocative	83	6
-83	6	speravi	obj	82	7
+83	6	speravi	ccomp	82	7
 84	1	ma	cc	84	6
 84	2	oltre	case	84	3
 84	3	pedes	obl	84	6

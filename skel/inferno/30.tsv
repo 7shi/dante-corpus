@@ -15,7 +15,7 @@ line	token	word	role	arg_line	arg_token
 6	1	andar	xcomp	6	2
 6	2	carcata	obl:da	6	5
 7	1	gridò	subj	0	0
-7	1	gridò	obj	7	2
+7	1	gridò	ccomp	7	2
 7	2	Tendiam	subj	0	0
 7	2	Tendiam	obj	7	4
 7	8	pigli	subj	7	7
@@ -122,7 +122,7 @@ line	token	word	role	arg_line	arg_token
 42	7	va	subj	42	4
 42	7	va	obl	42	6
 42	8	sostenne	subj	42	3
-42	8	sostenne	obj	44	1
+42	8	sostenne	xcomp	44	1
 43	2	guadagnar	subj	0	0
 43	2	guadagnar	obj	43	4
 44	1	falsificare	subj	0	0
@@ -169,8 +169,9 @@ line	token	word	role	arg_line	arg_token
 58	7	siete	obl:in	59	7
 59	3	so	subj	59	4
 60	1	diss'	subj	60	2
-60	1	diss'	obj	60	5
+60	1	diss'	ccomp	60	5
 60	1	diss'	obl:a	60	4
+60	5	guardate	subj	0	0
 60	7	attendete	subj	0	0
 60	7	attendete	obl:a	61	3
 61	0			0	0

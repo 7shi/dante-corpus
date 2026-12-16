@@ -111,7 +111,6 @@ line	token	word	role	arg_line	arg_token
 44	2	rivestita	subj	43	3
 45	3	fia	subj	44	5
 45	3	fia	attr	45	2
-45	3	fia	obl:per	45	5
 45	5	esser	attr	45	7
 46	4	accrescerà	subj	46	5
 46	8	dona	subj	47	6

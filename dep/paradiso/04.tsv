@@ -87,7 +87,7 @@ line	token	word	deprel	head_line	head_token
 12	3	assai	advmod	12	1
 12	4	che	mark	12	6
 12	5	per	case	12	6
-12	6	parlar	obl	12	2
+12	6	parlar	advcl	12	2
 12	7	distinto	advmod	12	6
 13	1	Fé	root	0	0
 13	2	sì	advmod	13	1
@@ -112,7 +112,7 @@ line	token	word	deprel	head_line	head_token
 16	5	ben	advmod	16	4
 16	6	come	mark	16	8
 16	7	ti	obj	16	8
-16	8	tira	obj	16	4
+16	8	tira	ccomp	16	4
 17	1	uno	det	17	4
 17	2	e	cc	17	4
 17	3	altro	det	17	4
@@ -143,14 +143,14 @@ line	token	word	deprel	head_line	head_token
 20	5	qual	amod	20	6
 20	6	ragione	obl	21	4
 21	1	di	case	21	2
-21	2	meritar	nmod	21	6
+21	2	meritar	acl	21	6
 21	3	mi	iobj	21	4
 21	4	scema	ccomp	19	2
 21	5	la	det	21	6
 21	6	misura	obj	21	4
 22	1	Ancor	advmod	22	5
 22	2	di	case	22	3
-22	3	dubitar	nmod	22	6
+22	3	dubitar	acl	22	6
 22	4	ti	iobj	22	5
 22	5	dà	root	0	0
 22	6	cagione	obj	22	5

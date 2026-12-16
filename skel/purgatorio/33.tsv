@@ -4,7 +4,7 @@ line	token	word	role	arg_line	arg_token
 1	4	alternando	obj	2	6
 2	0			0	0
 3	3	incominciaro	subj	3	2
-3	3	incominciaro	obj	1	2
+3	3	incominciaro	ccomp	1	2
 3	5	lagrimando		0	0
 4	0			0	0
 5	2	ascoltava	subj	4	2
@@ -283,8 +283,8 @@ line	token	word	role	arg_line	arg_token
 95	2	rispuose	ccomp	95	5
 95	2	rispuose	ccomp	98	4
 95	5	rammenta	subj	0	0
-95	5	rammenta	obj	96	2
 95	5	rammenta	iobj	95	4
+95	5	rammenta	ccomp	96	2
 96	2	bevesti	subj	0	0
 96	2	bevesti	obl:di	96	4
 97	7	argomenta	subj	0	0

@@ -564,7 +564,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 81	e	e	conjunction						
 81	suol	solere	verb		sg.	3	present	indicative	apocope
 81	di	di	preposition						
-81	state	stare	verb					infinitive	
+81	state	estate	noun	f.	sg.				archaic
 81	talor	talora	adverb						apocope
 81	essere	essere	verb					infinitive	
 81	grama	gramo	adjective	f.	sg.				

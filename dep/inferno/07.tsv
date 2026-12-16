@@ -758,7 +758,7 @@ line	token	word	deprel	head_line	head_token
 109	2	io	nsubj	110	1
 109	3	che	nsubj	109	7
 109	4	di	case	109	5
-109	5	mirare	obl	109	7
+109	5	mirare	xcomp	109	7
 109	6	stava	cop	109	7
 109	7	inteso	acl:relcl	109	2
 110	1	vidi	root	0	0

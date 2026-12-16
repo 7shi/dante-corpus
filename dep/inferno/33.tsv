@@ -56,7 +56,7 @@ line	token	word	deprel	head_line	head_token
 8	6	ch'	obj	8	8
 8	7	i'	nsubj	8	8
 8	8	rodo	acl:relcl	8	5
-9	1	parlar	obj	9	4
+9	1	parlar	xcomp	9	4
 9	2	e	cc	9	3
 9	3	lagrimar	conj	9	1
 9	4	vedrai	root	0	0
@@ -428,7 +428,7 @@ line	token	word	deprel	head_line	head_token
 59	8	per	case	59	9
 59	9	voglia	obl	59	7
 60	1	di	mark	60	2
-60	2	manicar	xcomp	59	9
+60	2	manicar	acl	59	9
 60	3	di	case	60	4
 60	4	sùbito	advmod	60	5
 60	5	levorsi	conj	56	6
@@ -685,7 +685,7 @@ line	token	word	deprel	head_line	head_token
 94	2	pianto	nsubj	94	7
 94	3	stesso	amod	94	2
 94	4	lì	advmod	94	5
-94	5	pianger	obj	94	7
+94	5	pianger	xcomp	94	7
 94	6	non	advmod	94	7
 94	7	lascia	root	0	0
 95	1	e	cc	96	2

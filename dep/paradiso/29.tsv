@@ -86,7 +86,7 @@ line	token	word	deprel	head_line	head_token
 12	9	quando	conj	12	6
 13	1	Non	advmod	13	3
 13	2	per	case	13	3
-13	3	aver	obl	18	2
+13	3	aver	advcl	18	2
 13	4	a	case	13	5
 13	5	sé	obl	13	3
 13	6	di	case	13	7
@@ -359,7 +359,7 @@ line	token	word	deprel	head_line	head_token
 54	1	che	mark	54	7
 54	2	mai	advmod	54	7
 54	3	da	case	54	4
-54	4	circüir	obl	54	7
+54	4	circüir	advcl	54	7
 54	5	non	advmod	54	7
 54	6	si	expl	54	7
 54	7	diparte	advcl	53	5
@@ -761,7 +761,7 @@ line	token	word	deprel	head_line	head_token
 113	1	sì	advmod	112	4
 113	2	ch'	mark	114	4
 113	3	a	case	113	4
-113	4	pugnar	obl	114	4
+113	4	pugnar	advcl	114	4
 113	5	per	case	113	6
 113	6	accender	advcl	113	4
 113	7	la	det	113	8
@@ -949,7 +949,7 @@ line	token	word	deprel	head_line	head_token
 140	2	l'	det	140	3
 140	3	affetto	nsubj	140	1
 140	4	d'	case	140	5
-140	5	amar	nmod	140	7
+140	5	amar	acl	140	7
 140	6	la	det	140	7
 140	7	dolcezza	nsubj	141	4
 141	1	diversamente	advmod	141	4

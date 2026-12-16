@@ -50,11 +50,10 @@ line	token	word	role	arg_line	arg_token
 20	4	sarebbe	attr	20	5
 20	4	sarebbe	xcomp	20	3
 21	0			0	0
-22	2	veggia	subj	0	0
-22	2	veggia	obl:per	22	4
+22	5	perdere	obj	22	4
 23	3	vidi	subj	23	2
 23	3	vidi	obj	23	4
-23	8	pertugia	subj	0	0
+23	8	pertugia	subj	22	2
 24	1	rotto	subj	0	0
 24	1	rotto	obl:da	24	3
 24	7	trulla	subj	0	0

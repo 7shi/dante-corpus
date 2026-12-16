@@ -14,7 +14,6 @@ line	token	word	role	arg_line	arg_token
 5	2	cominciò	ccomp	5	5
 5	2	cominciò	subj	4	2
 5	5	faresti	subj	5	3
-5	5	faresti	obl	6	1
 6	1	fu	subj	6	2
 6	1	fu	attr	5	6
 6	6	fessi	subj	0	0
@@ -50,7 +49,7 @@ line	token	word	role	arg_line	arg_token
 18	6	sarà	attr	18	7
 18	6	sarà	obl:in	18	4
 19	2	savesse	subj	19	1
-19	2	savesse	obj	19	4
+19	2	savesse	ccomp	19	4
 19	4	era	subj	19	6
 19	4	era	attr	19	3
 19	4	era	obl:in	20	6
@@ -58,7 +57,7 @@ line	token	word	role	arg_line	arg_token
 21	4	trasmutai	subj	21	2
 21	4	trasmutai	obl:a	21	7
 22	1	conoscerebbe	subj	19	1
-22	1	conoscerebbe	obj	22	4
+22	1	conoscerebbe	ccomp	22	4
 22	4	era	subj	23	1
 22	4	era	attr	22	6
 22	4	era	obl	22	3
@@ -152,9 +151,10 @@ line	token	word	role	arg_line	arg_token
 53	3	fa	obj	53	2
 53	3	fa	xcomp	53	4
 53	4	degno	obl:di	53	8
+54	6	chieder		0	0
 54	8	concede	subj	54	4
-54	8	concede	obj	54	6
 54	8	concede	iobj	54	7
+54	8	concede	ccomp	54	6
 55	5	stai	subj	55	3
 55	5	stai	attr	55	6
 55	5	stai	obl:dentro	56	5
@@ -362,7 +362,7 @@ line	token	word	role	arg_line	arg_token
 129	1	prendendo	obj	129	3
 129	1	prendendo	obl:da	129	6
 130	2	voglion	subj	0	0
-130	2	voglion	obj	130	7
+130	2	voglion	ccomp	130	7
 130	7	rincalzi	subj	130	6
 130	7	rincalzi	obj	131	3
 131	7	meni	subj	131	5

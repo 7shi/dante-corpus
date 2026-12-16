@@ -10,7 +10,7 @@ line	token	word	deprel	head_line	head_token
 2	2	la	det	2	4
 2	3	mia	det:poss	2	4
 2	4	comedìa	obj	2	5
-2	5	cantar	obj	2	7
+2	5	cantar	xcomp	2	7
 2	6	non	advmod	2	7
 2	7	cura	advcl	1	7
 3	1	venimmo	root	0	0
@@ -188,7 +188,7 @@ line	token	word	deprel	head_line	head_token
 28	4	non	advmod	28	5
 28	5	indugia	acl:relcl	25	6
 28	6	'l	det	28	7
-28	7	partire	obj	28	5
+28	7	partire	ccomp	28	5
 29	1	e	cc	29	2
 29	2	vidi	conj	25	3
 29	3	dietro	case	29	5
