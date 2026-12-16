@@ -90,16 +90,12 @@ line	token	word	role	arg_line	arg_token
 39	6	mutò	subj	39	3
 40	7	allevata	subj	40	4
 40	7	allevata	obl:di	41	2
-40	7	allevata	obl:per	43	3
 41	0			0	0
 42	7	usata	subj	0	0
 42	7	usata	obl:a	42	4
 43	0			0	0
 44	0			0	0
 45	1	sparser	subj	44	2
-45	1	sparser	subj	44	4
-45	1	sparser	subj	44	6
-45	1	sparser	subj	44	8
 45	1	sparser	obj	45	3
 45	1	sparser	obl:dopo	45	6
 46	2	fu	subj	46	4
@@ -221,7 +217,6 @@ line	token	word	role	arg_line	arg_token
 91	6	fé	subj	91	3
 91	6	fé	obj	91	7
 91	6	fé	obl:in	93	2
-91	6	fé	obl:in	93	8
 92	2	pigliare	obj	92	3
 92	5	aver	obj	92	7
 93	0			0	0
@@ -292,7 +287,6 @@ line	token	word	role	arg_line	arg_token
 116	4	son	obl:da	116	7
 117	3	diece	subj	0	0
 117	3	diece	obl:da	117	5
-117	3	diece	obl:da	117	8
 118	5	tegna	subj	118	4
 118	5	tegna	obj	119	3
 118	5	tegna	obj	119	9

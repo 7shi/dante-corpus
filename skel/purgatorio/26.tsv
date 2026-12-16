@@ -330,7 +330,6 @@ line	token	word	role	arg_line	arg_token
 110	7	dimostri	xcomp	111	7
 110	7	dimostri	obl:per	110	6
 110	7	dimostri	obl:in	111	2
-110	7	dimostri	obl:in	111	5
 111	7	avermi	subj	0	0
 111	7	avermi	obj	111	7
 111	7	avermi	attr	111	8

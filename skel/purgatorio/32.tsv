@@ -325,7 +325,6 @@ line	token	word	role	arg_line	arg_token
 125	3	vidi	subj	0	0
 125	3	vidi	obj	125	2
 125	3	vidi	xcomp	125	4
-125	3	vidi	xcomp	126	4
 125	4	scender	subj	125	2
 125	4	scender	obl:in	125	8
 126	4	lasciar	subj	125	2

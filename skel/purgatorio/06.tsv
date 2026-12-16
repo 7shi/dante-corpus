@@ -37,7 +37,6 @@ line	token	word	role	arg_line	arg_token
 12	4	sciogliea	obj	12	3
 12	4	sciogliea	obl:da	12	6
 13	2	era	subj	13	4
-13	2	era	subj	15	3
 14	6	ebbe	subj	13	5
 14	6	ebbe	obj	14	8
 14	6	ebbe	obl:da	13	8

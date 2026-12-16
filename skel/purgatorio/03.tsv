@@ -117,8 +117,6 @@ line	token	word	role	arg_line	arg_token
 42	4	dato	obl:per	42	7
 43	2	dico	subj	43	1
 43	2	dico	obl:di	43	4
-43	2	dico	obl:di	43	7
-43	2	dico	obl:di	44	4
 44	7	chinò	subj	0	0
 44	7	chinò	obj	44	9
 45	4	disse	subj	0	0
@@ -311,8 +309,6 @@ line	token	word	role	arg_line	arg_token
 106	7	guardail	obj	106	7
 107	2	era	subj	106	1
 107	2	era	attr	107	1
-107	2	era	attr	107	4
-107	2	era	attr	107	8
 108	9	diviso	subj	108	7
 108	9	diviso	obj	108	3
 109	6	disdetto	subj	109	2

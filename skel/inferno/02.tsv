@@ -196,7 +196,6 @@ line	token	word	role	arg_line	arg_token
 69	2	aiuta	subj	0	0
 69	2	aiuta	obj	69	1
 69	2	aiuta	obl:con	67	7
-69	2	aiuta	obl:con	68	3
 69	8	consolata	subj	69	5
 69	8	consolata	obl	69	6
 70	2	son	subj	70	1

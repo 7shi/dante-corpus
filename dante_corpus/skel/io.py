@@ -164,6 +164,37 @@ def arg_entity(
     return idx.get((arg.line, arg.token))
 
 
+def arg_conjuncts(
+    arg: SkelArg,
+    children_idx: dict[tuple[int, int], list[DepRow]],
+    morph_idx: "dict[tuple[int, int], MorphRow] | None" = None,
+) -> tuple[tuple[int, int], ...]:
+    """The other members of the coordination `arg` heads, in text order. Derived, never stored.
+
+    The skeleton cites a coordinated argument by its head only (rule N1, CORRECTIONS.md §28); the
+    conjuncts are Layer 4's `conj` dependents of that head, walked transitively. A verb conjunct
+    of a nominal head is not a member (rule CD): Layer 4 has promoted it to a clause of its own.
+    """
+    if (arg.line, arg.token) == (0, 0):
+        return ()
+
+    def is_verb(pos: tuple[int, int]) -> bool:
+        row = morph_idx.get(pos) if morph_idx is not None else None
+        return row is not None and "verb" in row.pos.lower() and "adverb" not in row.pos.lower()
+
+    head_is_verb = is_verb((arg.line, arg.token))
+    found: list[tuple[int, int]] = []
+    frontier = [(arg.line, arg.token)]
+    while frontier:
+        for c in children_idx.get(frontier.pop(), ()):
+            pos = (c.line, c.token)
+            if c.deprel != "conj" or pos in found or (is_verb(pos) and not head_is_verb):
+                continue
+            found.append(pos)
+            frontier.append(pos)
+    return tuple(sorted(found))
+
+
 def children_index(data: dict[int, tuple[DepRow, ...]]) -> dict[tuple[int, int], list[DepRow]]:
     idx: dict[tuple[int, int], list[DepRow]] = {}
     for rows in data.values():

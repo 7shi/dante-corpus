@@ -266,8 +266,6 @@ line	token	word	role	arg_line	arg_token
 101	3	vide	xcomp	102	1
 102	1	venir	obl:da	101	7
 102	1	venir	obl:con	102	3
-102	1	venir	obl:con	102	6
-102	1	venir	obl:con	102	9
 103	4	troverai	subj	0	0
 103	4	troverai	obj	103	3
 103	4	troverai	attr	103	2

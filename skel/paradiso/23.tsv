@@ -170,14 +170,12 @@ line	token	word	role	arg_line	arg_token
 65	8	carca	obj	65	6
 65	8	carca	obl	65	7
 66	2	biasmerebbe	subj	64	2
-66	2	biasmerebbe	subj	65	3
 66	2	biasmerebbe	obj	66	1
 66	6	trema	subj	0	0
 66	6	trema	obl:sotto	66	5
 67	2	è	subj	67	3
 67	2	è	subj	68	1
 67	2	è	obl:da	67	6
-67	2	è	obl:da	69	3
 68	3	fendendo	subj	68	7
 68	4	va	subj	68	7
 68	4	va	obj	68	2
@@ -237,7 +235,6 @@ line	token	word	role	arg_line	arg_token
 89	7	ristrinse	iobj	89	6
 89	7	ristrinse	xcomp	90	4
 89	7	ristrinse	obl	89	2
-89	7	ristrinse	obl	89	4
 90	4	avvisar	subj	90	2
 90	4	avvisar	obj	90	7
 91	7	dipinse	subj	92	2
@@ -352,7 +349,6 @@ line	token	word	role	arg_line	arg_token
 136	2	trïunfa	subj	139	1
 136	2	trïunfa	obl:sotto	136	6
 136	2	trïunfa	obl:di	137	8
-136	2	trïunfa	obl:con	138	8
 137	0			0	0
 138	0			0	0
 139	3	tien	subj	139	2

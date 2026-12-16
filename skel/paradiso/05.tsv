@@ -156,7 +156,6 @@ line	token	word	role	arg_line	arg_token
 55	3	trasmuti	obj	55	4
 55	3	trasmuti	obl:a	55	8
 55	3	trasmuti	obl:per	56	3
-55	3	trasmuti	obl:senza	56	7
 56	0			0	0
 57	0			0	0
 58	4	credi	subj	0	0
@@ -178,7 +177,6 @@ line	token	word	role	arg_line	arg_token
 64	2	prendan	obl:a	64	8
 65	1	siate	subj	64	4
 65	1	siate	attr	65	2
-65	1	siate	attr	65	8
 65	1	siate	obl	66	2
 65	6	far	subj	0	0
 65	6	far	obl:a	65	5
@@ -249,7 +247,6 @@ line	token	word	role	arg_line	arg_token
 87	7	è	attr	87	9
 88	0			0	0
 89	1	puoser	subj	88	3
-89	1	puoser	subj	88	6
 89	1	puoser	obj	89	2
 89	1	puoser	obl:a	89	6
 90	5	avea	subj	90	1
@@ -349,7 +346,6 @@ line	token	word	role	arg_line	arg_token
 122	1	detto	iobj	122	2
 122	1	detto	ccomp	122	7
 122	1	detto	obl:da	121	3
-122	1	detto	obl:da	122	6
 122	7	Dì	subj	0	0
 122	8	dì	subj	0	0
 123	3	credi	subj	0	0

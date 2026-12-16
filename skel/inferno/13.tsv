@@ -10,7 +10,6 @@ line	token	word	role	arg_line	arg_token
 6	4	eran	subj	4	2
 6	4	eran	subj	5	2
 6	4	eran	subj	6	2
-6	4	eran	subj	6	6
 7	2	han	subj	8	2
 7	2	han	obj	7	5
 8	7	hanno	subj	8	4
@@ -293,7 +292,6 @@ line	token	word	role	arg_line	arg_token
 99	2	germoglia	obl:come	99	4
 100	1	Surge	subj	101	2
 100	1	Surge	obl:in	100	3
-100	1	Surge	obl:in	100	6
 101	3	pascendo	subj	101	2
 101	3	pascendo	obl:di	101	8
 102	1	fanno	subj	101	2

@@ -67,7 +67,6 @@ line	token	word	role	arg_line	arg_token
 26	6	venien	obl:verso	26	9
 26	6	venien	obl:di	27	2
 26	6	venien	obl:con	27	4
-26	6	venien	obl:con	27	7
 27	0			0	0
 28	0			0	0
 29	0			0	0
@@ -279,7 +278,6 @@ line	token	word	role	arg_line	arg_token
 99	1	sapere	subj	0	0
 99	1	sapere	obj	98	2
 99	1	sapere	obl:di	98	7
-99	1	sapere	obl:di	99	4
 99	8	assanna	subj	99	5
 99	8	assanna	obl:in	99	7
 100	2	eravam	subj	0	0

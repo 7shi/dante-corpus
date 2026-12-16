@@ -19,7 +19,6 @@ line	token	word	role	arg_line	arg_token
 7	2	sono	obl:a	7	5
 8	0			0	0
 9	7	è	subj	9	1
-9	7	è	subj	9	3
 9	7	è	iobj	9	6
 9	7	è	attr	9	8
 10	0			0	0
@@ -227,7 +226,6 @@ line	token	word	role	arg_line	arg_token
 73	7	sono	obl	73	6
 74	5	sono	subj	74	1
 74	5	sono	subj	74	2
-74	5	sono	subj	74	4
 74	5	sono	attr	75	3
 75	5	hanno	subj	75	4
 75	5	hanno	obj	75	7

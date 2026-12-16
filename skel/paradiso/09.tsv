@@ -278,7 +278,6 @@ line	token	word	role	arg_line	arg_token
 103	5	pente	subj	0	0
 103	8	ride	subj	0	0
 103	8	ride	obl:di	104	4
-103	8	ride	obl:di	105	3
 104	9	torna	subj	104	5
 104	9	torna	obl:a	104	7
 105	5	ordinò	subj	0	0

@@ -59,7 +59,6 @@ line	token	word	role	arg_line	arg_token
 25	2	vid'	subj	25	3
 25	2	vid'	obj	25	4
 25	2	vid'	obl:di	26	4
-25	2	vid'	obl:di	26	7
 25	2	vid'	obl:con	26	10
 26	0			0	0
 27	1	voltando	subj	0	0
@@ -147,13 +146,12 @@ line	token	word	role	arg_line	arg_token
 55	3	verranno	obl:in	55	2
 55	3	verranno	obl:a	55	7
 56	2	resurgeranno	subj	56	1
-56	2	resurgeranno	subj	57	5
 56	2	resurgeranno	obl:di	56	4
 56	2	resurgeranno	obl:con	57	2
 56	2	resurgeranno	obl:con	57	7
 57	0			0	0
 58	0			0	0
-59	2	tolto	subj	58	5
+59	2	tolto	subj	58	2
 59	2	tolto	iobj	59	3
 59	5	posti	subj	58	5
 59	5	posti	obl:a	59	8
@@ -314,7 +312,6 @@ line	token	word	role	arg_line	arg_token
 112	3	percotean	subj	112	1
 112	3	percotean	obj	112	2
 112	3	percotean	obl:con	112	7
-112	3	percotean	obl:con	113	4
 113	0			0	0
 114	1	troncandosi	subj	0	0
 114	1	troncandosi	obl:con	114	3

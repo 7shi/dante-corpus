@@ -87,7 +87,6 @@ line	token	word	role	arg_line	arg_token
 28	2	è	subj	28	1
 28	2	è	attr	28	6
 28	2	è	obl:di	28	8
-28	2	è	obl:di	29	3
 29	0			0	0
 30	2	suonan	subj	29	7
 30	2	suonan	obl	29	5
@@ -186,7 +185,6 @@ line	token	word	role	arg_line	arg_token
 57	6	intriga	obl:con	57	3
 58	3	poria	subj	0	0
 58	3	poria	xcomp	58	6
-58	3	poria	xcomp	59	2
 58	6	tornare	obl:con	58	5
 58	6	tornare	obl:in	58	8
 59	2	passeggiar	obj	59	4
@@ -312,7 +310,6 @@ line	token	word	role	arg_line	arg_token
 98	1	resse	obj	98	3
 98	7	nasce	subj	98	6
 99	10	porta	subj	99	2
-99	10	porta	subj	99	6
 99	10	porta	obj	99	1
 99	10	porta	obl:in	99	4
 99	10	porta	obl:in	99	8

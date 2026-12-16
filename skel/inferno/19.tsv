@@ -26,7 +26,6 @@ line	token	word	role	arg_line	arg_token
 11	2	mostri	subj	11	1
 11	2	mostri	obl:in	11	4
 11	2	mostri	obl:in	11	6
-11	2	mostri	obl:in	11	10
 12	6	comparte	subj	12	5
 13	2	vidi	subj	13	1
 13	2	vidi	obj	14	3
@@ -154,7 +153,6 @@ line	token	word	role	arg_line	arg_token
 55	8	sazio	obl:di	55	7
 56	5	temesti	subj	0	0
 56	5	temesti	xcomp	56	6
-56	5	temesti	xcomp	57	7
 56	5	temesti	obl:per	56	3
 56	6	tòrre	subj	0	0
 56	6	tòrre	obj	57	3

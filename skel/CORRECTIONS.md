@@ -241,3 +241,15 @@ Still open after this inventory: `_ROLE_CANON`, the auxiliary-citation merge, th
 - **Exemptions removed:** the gapped-clause trio (`_undecided_subject_slot`, `_gapped_first_term_argument`, `_gapped_second_term_argument`), `_clausal_complement_flavor`, and with their rows synced `_elided_copula_nominal` (*Purg.* 33:76 *dipinto* `subj='l` removed: its conjunct *scritto* had no row, and `derive` leaves both argumentless) and `_oblique_lemma_refinement` (*Par.* 11:21 *li tuoi pensieri onde cagioni apprendo* `obl:onde` → `obl`: *onde* is not a preposition of *pensieri*, which has no `case`).
 
 Still open: stored rows list conjuncts in 242 places that `N1` collapses onto the head. *Par.* 11:21 keeps Layer 2's noun *cagioni*; read as the verb *cagionare* ("whence you draw your thoughts"), *pensieri* would be its object.
+
+## 28. Coordinated Arguments Cited by the Head (2026-12-16)
+
+`derive` cites a coordinated argument by its head, the first conjunct (dep pattern 15); the stored rows did so in 1120 places but listed the other conjuncts too in about 200, and `N1` (`_collapse_coordination`) merged the two forms in `--check`. With `N1` and `N2` switched off, `--check` reported 241 divergences, all synced to `derive`:
+
+- **Dropped (231):** a conjunct cited beside its head, with the head's role or its own (*Inf.* 12:5 *percosse* `obl:in`/`obl:per` on *dal capo … per le piante*: the conjunct's own preposition stays in Layer 4's `case`).
+- **Re-keyed onto the head (6):** a conjunct cited instead of its head (*Inf.* 7:59 *Mal dare e mal tener … ha tolto* `subj` *tener* → *dare*, *Inf.* 20:77, *Purg.* 20:119, 24:2, *Par.* 4:117), *Purg.* 31:26 after the reparse below.
+- **Reparsed** ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 33): *Inf.* 1:67 *Non omo, omo già fui*, where Layer 4 made the denied *omo* the `attr`, and *Purg.* 31:25 *quai fossi attraversati o quai catene trovasti*, where *fossi* was an auxiliary. *attraversati* now has *fossi* as its subject.
+
+Serving loses nothing: `skel.arg_conjuncts()` returns the other members from Layer 4, and `dante-corpus text skel` shows them after the argument (`conjuncts` in JSON). `N1` and `N2` stay registered for proposals that list conjuncts; on the stored rows neither changes anything.
+
+Found on the way and still open: `S1` accepts any concrete subject where `derive` has `∅`, with no agreement test, and 231 stored subjects disagree with their finite verb in person or number by `dep.subject_agreement` (*Inf.* 2:64 *temo* `subj=amico`, *Inf.* 3:136 *caddi* `subj=terra`, *Purg.* 31:26 *trovasti* `subj=ella`; many are vocatives on imperatives, *Inf.* 12:98 *Torna* `subj=Nesso`).

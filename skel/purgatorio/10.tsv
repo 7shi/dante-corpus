@@ -23,7 +23,6 @@ line	token	word	role	arg_line	arg_token
 7	2	salavam	obl:per	7	5
 8	3	moveva	subj	8	1
 8	3	moveva	obl:di	8	6
-8	3	moveva	obl:di	8	10
 9	2	come	subj	9	4
 9	6	fugge	subj	9	5
 9	9	appressa	subj	9	5
@@ -54,7 +53,6 @@ line	token	word	role	arg_line	arg_token
 19	5	incerti	subj	19	4
 19	5	incerti	obl:di	20	3
 20	4	restammo	subj	19	1
-20	4	restammo	subj	19	4
 20	4	restammo	obl:in	20	8
 21	0			0	0
 22	6	confina	subj	22	8
@@ -257,7 +255,6 @@ line	token	word	role	arg_line	arg_token
 96	8	trova	subj	0	0
 97	4	dilettava	subj	97	2
 97	4	dilettava	xcomp	97	6
-97	4	dilettava	xcomp	99	7
 97	6	guardare	subj	0	0
 97	6	guardare	obj	98	2
 98	0			0	0

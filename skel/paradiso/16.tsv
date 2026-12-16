@@ -93,7 +93,6 @@ line	token	word	role	arg_line	arg_token
 34	1	dissemi	iobj	34	1
 34	1	dissemi	ccomp	38	4
 34	1	dissemi	obl:con	32	3
-34	1	dissemi	obl:con	33	6
 34	7	detto	subj	34	8
 34	7	detto	obl	34	5
 34	7	detto	obl:a	35	2
@@ -113,7 +112,6 @@ line	token	word	role	arg_line	arg_token
 38	4	venne	obl	38	3
 39	2	rinfiammarsi	obl:sotto	39	6
 40	6	nacqui	subj	40	3
-40	6	nacqui	subj	40	5
 40	6	nacqui	obl:in	40	8
 41	3	truova	subj	41	7
 41	3	truova	obl	41	1
@@ -157,7 +155,6 @@ line	token	word	role	arg_line	arg_token
 54	4	aver	subj	53	2
 54	4	aver	obj	54	6
 54	4	aver	obl:a	53	8
-54	4	aver	obl:a	54	3
 55	2	averle	subj	0	0
 55	2	averle	obj	55	2
 55	5	sostener	subj	0	0
@@ -171,7 +168,6 @@ line	token	word	role	arg_line	arg_token
 59	3	stata	subj	58	3
 59	3	stata	attr	59	6
 59	3	stata	attr	60	3
-59	3	stata	attr	60	7
 59	3	stata	obl:a	59	5
 60	0			0	0
 61	3	è	subj	61	2
@@ -303,8 +299,6 @@ line	token	word	role	arg_line	arg_token
 114	4	stando	obl:a	114	6
 115	6	indraca	subj	115	4
 115	6	indraca	obl:dietro	116	3
-115	6	indraca	obl:a	116	7
-115	6	indraca	obl:verso	117	4
 116	4	fugge	subj	116	3
 116	8	mostra	subj	116	7
 116	8	mostra	obj	116	10

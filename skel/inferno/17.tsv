@@ -48,7 +48,6 @@ line	token	word	role	arg_line	arg_token
 19	3	stanno	subj	19	7
 19	3	stanno	obl:a	19	5
 20	3	sono	subj	20	2
-20	3	sono	subj	20	7
 20	3	sono	obl	20	1
 20	3	sono	obl:in	20	5
 20	3	sono	obl:in	20	9
@@ -273,7 +272,6 @@ line	token	word	role	arg_line	arg_token
 97	2	disse	ccomp	97	4
 97	4	moviti	subj	97	3
 98	7	sia	subj	98	2
-98	7	sia	subj	98	6
 98	7	sia	attr	98	8
 99	1	pensa	subj	0	0
 99	1	pensa	obj	99	4
@@ -335,7 +333,6 @@ line	token	word	role	arg_line	arg_token
 117	10	venta	subj	115	1
 117	10	venta	iobj	117	9
 117	10	venta	obl:a	117	5
-117	10	venta	obl:di	117	8
 118	2	sentia	subj	118	1
 118	2	sentia	xcomp	119	1
 118	2	sentia	obl:da	118	6

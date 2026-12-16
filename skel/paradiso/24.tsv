@@ -374,7 +374,6 @@ line	token	word	role	arg_line	arg_token
 131	8	move	obj	131	7
 131	8	move	obl	132	2
 131	8	move	obl:con	132	4
-131	8	move	obl:con	132	7
 132	0			0	0
 133	6	ho	subj	133	7
 133	6	ho	obj	133	9
@@ -385,9 +384,7 @@ line	token	word	role	arg_line	arg_token
 135	6	piove	subj	135	4
 135	6	piove	obl:per	136	2
 135	6	piove	obl:per	136	4
-135	6	piove	obl:per	136	7
 135	6	piove	obl:per	137	3
-135	6	piove	obl:per	137	6
 136	0			0	0
 137	8	scriveste	subj	137	7
 138	7	fé	subj	138	5

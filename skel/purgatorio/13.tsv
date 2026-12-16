@@ -179,7 +179,6 @@ line	token	word	role	arg_line	arg_token
 63	9	avvalla	obl:sopra	63	8
 64	7	pogna	subj	64	4
 64	7	pogna	obl:per	65	5
-64	7	pogna	obl:per	66	4
 65	0			0	0
 66	8	agogna	subj	66	5
 67	7	approda	subj	67	9

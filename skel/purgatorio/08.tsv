@@ -45,7 +45,6 @@ line	token	word	role	arg_line	arg_token
 14	2	uscìo	subj	13	1
 14	2	uscìo	iobj	14	1
 14	2	uscìo	obl:di	14	4
-14	2	uscìo	obl:con	14	9
 15	2	fece	subj	0	0
 15	2	fece	obj	15	3
 15	2	fece	xcomp	15	6
@@ -392,7 +391,6 @@ line	token	word	role	arg_line	arg_token
 128	7	sfregia	obl:di	129	2
 129	0			0	0
 130	6	privilegia	subj	130	1
-130	6	privilegia	subj	130	3
 130	6	privilegia	obj	130	5
 131	8	torca	subj	131	4
 131	8	torca	obj	131	7

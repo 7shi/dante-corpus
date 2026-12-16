@@ -33,7 +33,6 @@ line	token	word	role	arg_line	arg_token
 12	8	fece	subj	12	5
 12	8	fece	obj	12	7
 13	2	ribatte	subj	13	1
-13	2	ribatte	subj	13	6
 13	2	ribatte	obl:da	13	4
 13	2	ribatte	obl:da	13	8
 14	2	fa	subj	14	1
@@ -45,7 +44,6 @@ line	token	word	role	arg_line	arg_token
 16	0			0	0
 17	1	bollia	subj	17	5
 17	1	bollia	obl:per	16	4
-17	1	bollia	obl:per	16	8
 18	2	'nviscava	subj	18	1
 18	2	'nviscava	obj	18	4
 19	2	vedea	subj	19	1
@@ -215,7 +213,6 @@ line	token	word	role	arg_line	arg_token
 69	7	arresta	obj	69	6
 70	1	usciron	subj	70	2
 70	1	usciron	obl:con	67	3
-70	1	usciron	obl:con	67	7
 70	1	usciron	obl:di	70	4
 71	2	volser	subj	71	7
 71	2	volser	obl:contro	71	4

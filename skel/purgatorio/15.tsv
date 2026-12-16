@@ -114,7 +114,6 @@ line	token	word	role	arg_line	arg_token
 39	7	vinci	subj	39	6
 40	0			0	0
 41	2	andavamo	subj	40	3
-41	2	andavamo	subj	40	5
 41	5	pensai	subj	41	4
 41	5	pensai	ccomp	42	2
 41	6	andando	subj	0	0
@@ -355,7 +354,6 @@ line	token	word	role	arg_line	arg_token
 120	8	tenere	obj	120	6
 121	3	venuto	subj	0	0
 121	3	venuto	obl:che	121	7
-121	3	venuto	obl:con	122	7
 121	3	venuto	obl:a	123	2
 122	1	velando	subj	0	0
 122	1	velando	obj	122	3

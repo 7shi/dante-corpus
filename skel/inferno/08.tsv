@@ -126,7 +126,6 @@ line	token	word	role	arg_line	arg_token
 37	2	io	obl:a	37	4
 38	4	rimani	subj	37	2
 38	4	rimani	obl:con	37	6
-38	4	rimani	obl:con	37	9
 39	4	conosco	subj	39	2
 39	4	conosco	obj	39	3
 39	6	sie	subj	39	2

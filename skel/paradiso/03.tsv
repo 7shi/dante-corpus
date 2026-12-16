@@ -29,7 +29,6 @@ line	token	word	role	arg_line	arg_token
 12	8	persi	subj	12	6
 13	1	tornan	subj	13	7
 13	1	tornan	obl:per	10	3
-13	1	tornan	obl:per	11	4
 13	1	tornan	obl:di	13	5
 14	0			0	0
 15	2	vien	subj	14	4

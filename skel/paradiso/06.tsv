@@ -258,7 +258,6 @@ line	token	word	role	arg_line	arg_token
 86	8	mira	subj	82	2
 86	8	mira	obl:in	86	3
 86	8	mira	obl:con	87	2
-86	8	mira	obl:con	87	6
 87	0			0	0
 88	7	spira	subj	88	5
 88	7	spira	iobj	88	6
@@ -295,7 +294,6 @@ line	token	word	role	arg_line	arg_token
 98	3	accusai	subj	98	2
 98	3	accusai	obj	98	1
 98	3	accusai	obl:di	98	5
-98	3	accusai	obl:di	98	9
 99	2	son	subj	99	1
 99	2	son	attr	99	3
 100	0			0	0

@@ -206,7 +206,6 @@ line	token	word	role	arg_line	arg_token
 66	3	posson	subj	65	3
 66	3	posson	xcomp	66	1
 66	3	posson	obl:in	65	6
-66	3	posson	obl:in	65	9
 67	6	facesser	subj	67	2
 67	6	facesser	obj	67	5
 68	4	sarebbe	subj	68	3
@@ -367,7 +366,6 @@ line	token	word	role	arg_line	arg_token
 129	4	convien	subj	0	0
 129	4	convien	ccomp	129	6
 129	6	spiri	subj	127	2
-129	6	spiri	subj	127	5
 129	6	spiri	subj	128	5
 129	6	spiri	obl:da	128	3
 129	6	spiri	obl:da	129	3

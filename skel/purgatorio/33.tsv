@@ -198,7 +198,6 @@ line	token	word	role	arg_line	arg_token
 65	4	esser	obl:per	65	3
 66	5	travolta	obl:in	66	8
 67	3	stati	subj	68	2
-67	3	stati	subj	69	3
 67	3	stati	attr	67	6
 67	3	stati	attr	69	6
 67	3	stati	obl:intorno	68	8

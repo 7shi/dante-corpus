@@ -68,7 +68,6 @@ line	token	word	role	arg_line	arg_token
 24	8	contrista	subj	23	7
 24	8	contrista	obj	24	7
 24	8	contrista	obl:con	24	3
-24	8	contrista	obl:con	24	6
 25	4	è	subj	25	3
 25	4	è	attr	25	9
 26	2	spiace	subj	0	0
@@ -92,7 +91,6 @@ line	token	word	role	arg_line	arg_token
 32	1	far	obj	32	2
 32	3	dico	subj	0	0
 32	3	dico	obl:in	32	5
-32	3	dico	obl:in	32	9
 33	2	udirai	subj	0	0
 33	2	udirai	obl:con	33	5
 34	0			0	0
@@ -113,7 +111,6 @@ line	token	word	role	arg_line	arg_token
 40	3	avere	subj	0	0
 40	3	avere	obj	40	6
 40	3	avere	obl:in	40	5
-40	3	avere	obl:in	41	4
 41	0			0	0
 42	2	convien	subj	0	0
 42	2	convien	ccomp	42	7
@@ -151,7 +148,6 @@ line	token	word	role	arg_line	arg_token
 53	4	usare	subj	53	3
 53	4	usare	obj	52	2
 53	4	usare	obl:in	53	6
-53	4	usare	obl:in	54	3
 53	10	fida	subj	53	7
 53	10	fida	obl:in	53	9
 54	7	imborsa	subj	54	4
@@ -277,7 +273,6 @@ line	token	word	role	arg_line	arg_token
 99	6	prende	subj	99	2
 99	6	prende	obj	99	5
 99	6	prende	obl:di	100	3
-99	6	prende	obl:da	100	7
 100	0			0	0
 101	8	note	subj	101	3
 101	8	note	obj	101	7

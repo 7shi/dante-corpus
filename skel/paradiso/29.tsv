@@ -2,7 +2,6 @@ line	token	word	role	arg_line	arg_token
 1	0			0	0
 2	1	coperti	subj	1	4
 2	1	coperti	obl:di	2	3
-2	1	coperti	obl:di	2	7
 3	1	fanno	subj	1	4
 3	1	fanno	obj	3	6
 3	1	fanno	obl:di	3	4
@@ -14,7 +13,6 @@ line	token	word	role	arg_line	arg_token
 6	1	cambiando	subj	5	4
 6	1	cambiando	obj	6	3
 6	5	dilibra	subj	5	4
-6	5	dilibra	subj	5	7
 6	5	dilibra	obl:da	5	10
 7	0			0	0
 8	2	tacque	subj	8	3
@@ -151,7 +149,6 @@ line	token	word	role	arg_line	arg_token
 60	8	presti	xcomp	60	7
 61	7	essaltate	subj	61	4
 61	7	essaltate	obl:con	62	2
-61	7	essaltate	obl:con	62	7
 62	0			0	0
 63	3	hanno	subj	58	1
 63	3	hanno	obj	63	7
@@ -243,7 +240,6 @@ line	token	word	role	arg_line	arg_token
 95	6	trascorse	obl:da	96	2
 96	7	tace	subj	96	5
 97	2	dice	subj	97	1
-97	2	dice	subj	100	2
 97	2	dice	ccomp	97	7
 97	2	dice	ccomp	102	6
 97	7	ritorse	subj	97	5
@@ -255,7 +251,6 @@ line	token	word	role	arg_line	arg_token
 101	0			0	0
 102	6	rispuose	subj	102	5
 102	6	rispuose	obl:a	101	6
-102	6	rispuose	obl:a	101	10
 103	2	ha	subj	103	3
 103	2	ha	obj	103	5
 104	0			0	0
@@ -291,7 +286,6 @@ line	token	word	role	arg_line	arg_token
 115	3	va	subj	0	0
 115	3	va	xcomp	116	2
 115	3	va	obl:con	115	5
-115	3	va	obl:con	115	8
 116	2	predicare	subj	0	0
 116	8	rida	subj	0	0
 117	1	gonfia	subj	0	0
@@ -313,7 +307,6 @@ line	token	word	role	arg_line	arg_token
 123	5	correrebbe	obl:senza	122	3
 123	5	correrebbe	obl:a	123	3
 124	3	ingrassa	subj	124	7
-124	3	ingrassa	subj	125	2
 124	3	ingrassa	obl:di	124	2
 125	5	sono	subj	125	4
 125	5	sono	attr	125	8

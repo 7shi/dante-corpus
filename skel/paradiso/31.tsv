@@ -203,7 +203,6 @@ line	token	word	role	arg_line	arg_token
 84	1	riconosco	obj	84	3
 84	1	riconosco	obl:di	82	3
 84	1	riconosco	obl:da	83	3
-84	1	riconosco	obl:da	83	8
 85	6	tratto	subj	85	1
 85	6	tratto	obj	85	2
 85	6	tratto	obl:di	85	5
@@ -335,7 +334,6 @@ line	token	word	role	arg_line	arg_token
 133	1	Vidi	subj	0	0
 133	1	Vidi	xcomp	134	1
 133	1	Vidi	obl:a	133	4
-133	1	Vidi	obl:a	133	9
 134	1	ridere	subj	134	3
 135	1	era	subj	134	4
 135	1	era	attr	134	5

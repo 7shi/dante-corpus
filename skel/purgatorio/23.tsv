@@ -131,7 +131,6 @@ line	token	word	role	arg_line	arg_token
 49	3	contendere	subj	0	0
 49	3	contendere	obj	50	6
 49	3	contendere	obl:a	49	7
-49	3	contendere	obl:a	51	3
 50	3	scolora	subj	50	1
 50	3	scolora	iobj	50	2
 50	4	pregava	subj	0	0
@@ -189,7 +188,6 @@ line	token	word	role	arg_line	arg_token
 62	1	cade	subj	62	2
 62	1	cade	obl:di	61	8
 62	1	cade	obl:in	62	5
-62	1	cade	obl:in	62	9
 63	1	rimasa	subj	62	9
 63	7	assottiglio	subj	63	4
 63	7	assottiglio	obj	63	6

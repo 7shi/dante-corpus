@@ -29,8 +29,6 @@ line	token	word	role	arg_line	arg_token
 10	1	imagini	subj	0	0
 10	1	imagini	obj	10	3
 10	1	imagini	xcomp	13	2
-10	1	imagini	xcomp	16	7
-10	1	imagini	xcomp	17	3
 11	3	comincia	subj	11	1
 11	3	comincia	obl:in	11	5
 12	6	va	subj	12	5
@@ -68,7 +66,6 @@ line	token	word	role	arg_line	arg_token
 26	0			0	0
 27	0			0	0
 28	1	Compié	subj	28	3
-28	1	Compié	subj	28	6
 29	2	attesersi	subj	29	7
 29	2	attesersi	obl:a	29	4
 30	1	felicitando	obj	30	2
@@ -111,7 +108,6 @@ line	token	word	role	arg_line	arg_token
 44	1	aver	obj	44	3
 44	6	infuso	subj	44	4
 44	6	infuso	obl:in	37	5
-44	6	infuso	obl:in	40	3
 44	6	infuso	obl:da	45	3
 45	10	fece	subj	45	4
 45	10	fece	obj	45	6
@@ -174,12 +170,10 @@ line	token	word	role	arg_line	arg_token
 65	5	produce	subj	0	0
 65	5	produce	obj	65	4
 65	5	produce	obl:con	66	2
-65	5	produce	obl:senza	66	5
 66	8	movendo	subj	66	7
 67	8	duce	subj	67	6
 67	8	duce	obj	67	7
 68	2	sta	subj	67	2
-68	2	sta	subj	67	6
 68	2	sta	obl:di	68	5
 69	6	traluce	subj	67	2
 69	6	traluce	obl:sotto	68	10
@@ -301,7 +295,6 @@ line	token	word	role	arg_line	arg_token
 113	2	farti	obj	113	2
 113	2	farti	xcomp	113	3
 113	3	mover	obl:come	113	6
-113	3	mover	obl:a	114	3
 114	10	vedi	subj	114	8
 114	10	vedi	obj	114	7
 115	3	è	subj	115	2

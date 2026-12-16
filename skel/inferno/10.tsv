@@ -1,6 +1,5 @@
 line	token	word	role	arg_line	arg_token
 1	3	va	subj	3	3
-1	3	va	subj	3	5
 1	3	va	obl	1	2
 1	3	va	obl:per	1	7
 1	3	va	obl:dopo	3	8
@@ -102,7 +101,6 @@ line	token	word	role	arg_line	arg_token
 34	2	avea	obl:in	34	9
 35	4	ergea	subj	35	2
 35	4	ergea	obl:con	35	6
-35	4	ergea	obl:con	35	10
 36	2	avesse	subj	0	0
 36	2	avesse	obj	36	4
 36	2	avesse	obl:a	36	7

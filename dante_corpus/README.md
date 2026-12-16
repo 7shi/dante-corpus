@@ -87,7 +87,7 @@ All of them, and `SkelArg`, are importable from the package root (`from dante_co
 | `NPSpan` | `np.py` | `line`, `start`, `end`, `head`, `text`, serve-time `np_id`, nested `children` |
 | `DepRow` | `dep.py` | `line`, `token`, `word`, `deprel`, `head_line`, `head_token` (helpers: `index`, `np_role`) |
 | `Phrase` | `phrase.py` | `kind` (`verbal`/`dependent`), `deprel`, `head`, `tokens`, `pieces` (contiguous runs; several when discontinuous); `bracket()` renders them (see Phrase Bracketing below) |
-| `SkelTuple` / `SkelArg` | `skel/` | `line`, `token`, `word`, `skel_id`, `args` (helpers: `antecedent`, `pro_drop_features`, `proposition`, `arg_np`, `arg_entity`, `derive_unit`, `canonicalize_unit`) |
+| `SkelTuple` / `SkelArg` | `skel/` | `line`, `token`, `word`, `skel_id`, `args` (helpers: `antecedent`, `pro_drop_features`, `arg_conjuncts`, `proposition`, `arg_np`, `arg_entity`, `derive_unit`, `canonicalize_unit`) |
 | `EntityMention` | `entity.py` | `start_line`, `start_token`, `end_line`, `end_token`, `text`, `mention_type`, `category`, `canonical` |
 
 ### Phrase Bracketing (`phrase.py`)

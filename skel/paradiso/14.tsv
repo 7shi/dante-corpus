@@ -159,9 +159,7 @@ line	token	word	role	arg_line	arg_token
 62	9	dicer	obj	62	10
 63	3	mostrar	obj	63	4
 63	3	mostrar	obl:per	64	5
-63	3	mostrar	obl:per	64	9
 63	3	mostrar	obl:per	65	3
-63	3	mostrar	obl:per	65	7
 64	0			0	0
 65	9	fuor	subj	65	8
 65	9	fuor	attr	65	10
@@ -289,7 +287,6 @@ line	token	word	role	arg_line	arg_token
 109	0			0	0
 110	2	movien	subj	110	3
 110	2	movien	obl:di	109	2
-110	2	movien	obl:tra	109	8
 110	4	scintillando	subj	110	3
 111	0			0	0
 112	3	veggion	subj	114	2

@@ -46,6 +46,7 @@ The role set is closed and UD-derived (`dante_corpus/skel/models.py`):
 To avoid redundant or stale annotations in TSV files, these properties are derived on demand in `dante_corpus/skel/io.py` and `props.py`:
 - **`antecedent()`**: Resolves a relative-pronoun argument (e.g., `che`) to its antecedent NP span in Layer 3 / Layer 4.
 - **`pro_drop_features()`**: Derives person/number features for a `subj=(0, 0)` slot from the predicate's (or its auxiliary/copula's) Layer-2 morphology.
+- **`arg_conjuncts()`**: The other members of a coordinated argument. The skeleton cites a coordination by its head only, as `derive` does (rule `N1`, [`CORRECTIONS.md`](CORRECTIONS.md) §28); the members are Layer 4's `conj` dependents of the head, walked transitively, without a verb conjunct of a nominal head (rule CD).
 - **`arg_entity()`**: Links an argument to the [`entity/`](../entity/README.md) mention headed at its token, via `entity_head_index()`. A mention's head is a span token that Layer 4 attaches outside the span (modifier relations such as `det`/`amod` are skipped unless nothing else leaves the span); nested mentions sharing a head resolve to the widest (`Nuovo Iasón` → Clemente V, not `Iasón`). Combined with `antecedent()`, a relative clause reaches the referent of its antecedent (*Inf.* 3:60 `fece` → `colui` → Celestino V). Pro-drop `∅` subjects are not resolved (coreference is a non-goal).
 - **`proposition()`** (`props.py`): The predicate's propositional attributes, read off the clause in Layers 2 and 4 and `case/`:
   - **Composite tense & mood**: the finite carrier of the verbal chain (`aux`, `aux:pass`, `cop` children plus the lexical head); an `avere`/`essere` `aux` with a past participle makes it perfect (*era venuto* pluperfect, *fui giunto* past anterior, *è stato vero* present perfect). A modal `aux` (`potere`, `dovere`, `volere`, `solere`) is named.
@@ -93,14 +94,14 @@ The implementation is split into a pure, model-free core library (`dante_corpus/
 
 | Module | Responsibility |
 | :--- | :--- |
-| `__init__.py` | Public API re-exports (`SkelRow`, `SkelTuple`, `SkelArg`, `derive_unit`, `canonicalize_unit`, `validate_unit`, `tuples_canto`, `antecedent`, `pro_drop_features`, `proposition`, `arg_np`, `arg_entity`, `RULES`). |
+| `__init__.py` | Public API re-exports (`SkelRow`, `SkelTuple`, `SkelArg`, `derive_unit`, `canonicalize_unit`, `validate_unit`, `tuples_canto`, `antecedent`, `pro_drop_features`, `arg_conjuncts`, `proposition`, `arg_np`, `arg_entity`, `RULES`). |
 | `models.py` | Frozen dataclasses (`SkelRow`, `SkelArg`, `SkelTuple`, `Repair`), closed role constants, `LanguagePack` / `ItalianLanguagePack`, and `GrammarContext`. |
 | `derive.py` | Deterministic derivation (`derive_unit`), 100-canto canonicalization (`canonicalize_unit`), control/adnominal subject candidate search, and coordination/NP-head normalization helpers. |
 | `registry.py` | Declarative `Rule` / `RuleRegistry` (`RULES`) registering all 29 active rules (`D1`–`D16`, `S1`–`S4`, `N1`–`N4`, `V1`–`V5`) with runtime firing-site tracking and toggle support for census runs. |
 | `rules.py` | Divergence evaluation and subject-authority logic (`_apply_subj_authority`, and normalization passes; since [`CORRECTIONS.md`](CORRECTIONS.md) §27 the only unregistered divergence exemption is the unstored argumentless predicate) wired directly to `RULES`. |
 | `validate.py` | Entry point `validate_unit()` orchestrating Hard structural checks (`V1`), Soft admissibility/consistency gates (`V2`–`V4`), and derivation comparison. |
 | `repairs.py` | Deterministic zero-model repair proposals (`_find_repairs`: Tier A mechanical label fixes, Tier B agreement-gated repairs). |
-| `io.py` | TSV I/O (`load_skel`, `write_skel`), parse-unit chunk resolution, and serve-time helpers (`tuples_canto`, `antecedent`, `pro_drop_features`, `arg_np`, `entity_head_index`, `arg_entity`). |
+| `io.py` | TSV I/O (`load_skel`, `write_skel`), parse-unit chunk resolution, and serve-time helpers (`tuples_canto`, `antecedent`, `pro_drop_features`, `arg_conjuncts`, `arg_np`, `entity_head_index`, `arg_entity`). |
 | `props.py` | Serve-time propositional attributes (`proposition` → `Proposition`: composite tense/mood, voice, polarity, clause link). |
 
 ### Key Internal Abstractions

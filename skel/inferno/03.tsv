@@ -179,7 +179,6 @@ line	token	word	role	arg_line	arg_token
 65	1	erano	subj	64	2
 65	1	erano	attr	65	2
 65	4	stimolati	obl:da	66	2
-65	4	stimolati	obl:da	66	5
 66	7	eran	subj	66	6
 67	2	rigavan	subj	67	1
 67	2	rigavan	obj	67	7

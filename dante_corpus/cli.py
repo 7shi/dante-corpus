@@ -206,12 +206,31 @@ def _skel_rows(
                     out.append(f"        {'link':<8} {link}")
             for arg in t.args:
                 shown = _arg_repr(arg, np_idx, entity_idx)
+                if children_idx is not None:
+                    for c in _skel.arg_conjuncts(arg, children_idx, morph_idx):
+                        shown += " + " + _arg_repr(api.SkelArg(arg.role, *c), np_idx, entity_idx)
                 if (arg.line, arg.token) == (0, 0) and morph_idx is not None and children_idx is not None:
                     feats = _skel.pro_drop_features(t, morph_idx, children_idx)
                     if feats:
                         shown = f"∅ ({feats})"
                 out.append(f"        {arg.role:<8} {shown}")
     return "\n".join(out)
+
+
+def _conjunct_dict(
+    pos: tuple[int, int],
+    np_idx: dict[tuple[int, int], api.NPSpan] | None,
+    entity_idx: dict[tuple[int, int], api.EntityMention] | None,
+) -> dict[str, object]:
+    out: dict[str, object] = {"line": pos[0], "token": pos[1]}
+    span = np_idx.get(pos) if np_idx is not None else None
+    if span is not None:
+        out["np_id"] = span.np_id
+    mention = entity_idx.get(pos) if entity_idx is not None else None
+    if mention is not None:
+        out["entity_id"] = mention.entity_id
+        out["canonical"] = mention.canonical
+    return out
 
 
 def _skel_tuple_to_dict(
@@ -239,6 +258,10 @@ def _skel_tuple_to_dict(
             if mention is not None:
                 data["antecedent"].update(entity_id=mention.entity_id, canonical=mention.canonical)
     for arg_data, arg in zip(data["args"], t.args):
+        if children_idx is not None:
+            conjuncts = _skel.arg_conjuncts(arg, children_idx, morph_idx)
+            if conjuncts:
+                arg_data["conjuncts"] = [_conjunct_dict(c, np_idx, entity_idx) for c in conjuncts]
         if np_idx is not None:
             span = _skel.arg_np(arg, np_idx)
             if span is not None:

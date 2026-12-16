@@ -273,7 +273,6 @@ line	token	word	role	arg_line	arg_token
 100	6	torce	subj	0	0
 100	6	torce	obl:a	100	4
 100	6	torce	obl:con	100	10
-100	6	torce	obl:con	101	3
 100	6	torce	obl:contro	102	3
 100	6	torce	obl:adovra	102	6
 101	7	corre	subj	0	0
@@ -301,7 +300,6 @@ line	token	word	role	arg_line	arg_token
 110	4	stante	obl:per	110	3
 110	6	esser	subj	110	5
 110	6	esser	attr	109	7
-110	6	esser	xcomp	110	4
 110	6	esser	obl:da	110	8
 111	3	odiare	obj	111	2
 111	7	deciso	subj	111	5

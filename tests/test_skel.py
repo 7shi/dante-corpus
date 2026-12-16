@@ -4837,3 +4837,17 @@ def test_derive_unit_rule_d15_reads_a_conjunct_anchored_on_its_parallel_argument
     assert {("obj", 11), ("obl:con", 10)} <= roles
     assert ("subj", 1) in roles and ("subj", 8) not in roles and ("subj", 11) not in roles
     assert any(t == 8 and role in ("xcomp", "attr") for role, t in roles)
+
+
+def test_arg_conjuncts_walks_the_coordination_and_stops_at_a_verb():
+    # "Francesco, Benedetto e Augustino / e altri" (paradiso 32:35-36), all on the first conjunct;
+    # a verb conjunct of a nominal head is a clause of its own (rule CD).
+    rows = [dep.DepRow(1, 2, "Benedetto", "conj", 1, 1), dep.DepRow(1, 4, "Augustino", "conj", 1, 1),
+            dep.DepRow(2, 2, "altri", "conj", 1, 4), dep.DepRow(2, 5, "va", "conj", 1, 1)]
+    children: dict = {}
+    for r in rows:
+        children.setdefault((r.head_line, r.head_token), []).append(r)
+    morph_idx = {(2, 5): morph.MorphRow("va", "andare", "verb", number="sg.", person="3")}
+    arg = skel.SkelArg("subj", 1, 1)
+    assert skel.arg_conjuncts(arg, children, morph_idx) == ((1, 2), (1, 4), (2, 2))
+    assert skel.arg_conjuncts(skel.SkelArg("subj", 0, 0), children, morph_idx) == ()

@@ -257,7 +257,6 @@ line	token	word	role	arg_line	arg_token
 97	2	vidi	subj	0	0
 97	2	vidi	obj	97	5
 97	2	vidi	xcomp	97	3
-97	2	vidi	xcomp	98	9
 97	3	scendere	subj	97	5
 98	1	era	subj	98	3
 98	9	quetarsi	subj	97	5

@@ -13,7 +13,6 @@ line	token	word	role	arg_line	arg_token
 5	8	chiuse	obl:di	5	6
 6	9	colse	subj	3	6
 6	9	colse	obl	6	2
-6	9	colse	obl	6	6
 7	4	vince	subj	7	2
 7	4	vince	obj	7	6
 8	0			0	0
@@ -213,7 +212,6 @@ line	token	word	role	arg_line	arg_token
 85	7	feo	subj	0	0
 85	7	feo	obj	85	5
 85	7	feo	obl:per	82	4
-85	7	feo	obl:per	84	3
 85	7	feo	obl:in	85	3
 86	4	mise	subj	0	0
 86	4	mise	xcomp	86	6
@@ -231,7 +229,6 @@ line	token	word	role	arg_line	arg_token
 91	2	dispensare	obj	91	4
 91	2	dispensare	obl:a	89	4
 91	2	dispensare	obl:per	89	7
-91	2	dispensare	obl:per	90	3
 91	2	dispensare	obl:per	91	8
 92	0			0	0
 93	4	sunt	subj	93	3
@@ -247,7 +244,6 @@ line	token	word	role	arg_line	arg_token
 97	0			0	0
 98	6	mosse	subj	0	0
 98	6	mosse	obl:con	97	3
-98	6	mosse	obl:con	97	6
 98	6	mosse	obl:con	98	3
 98	6	mosse	obl	99	2
 99	6	preme	subj	99	5

@@ -361,7 +361,6 @@ line	token	word	role	arg_line	arg_token
 124	7	andando	obl:per	124	6
 125	4	guardava	subj	125	3
 125	4	guardava	obl:a	125	6
-125	4	guardava	obl:a	125	10
 126	1	compartendo	subj	125	3
 126	1	compartendo	obj	126	3
 127	8	fassi	subj	127	4
@@ -388,7 +387,6 @@ line	token	word	role	arg_line	arg_token
 133	4	tornavano	subj	0	0
 133	4	tornavano	obl:a	133	3
 134	1	gridavano	subj	133	6
-134	1	gridavano	subj	134	3
 134	5	fuor	subj	134	4
 134	5	fuor	attr	134	6
 135	5	imponne	subj	135	2

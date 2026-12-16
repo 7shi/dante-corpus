@@ -52,7 +52,6 @@ line	token	word	role	arg_line	arg_token
 17	0			0	0
 18	8	spedia	subj	18	2
 18	8	spedia	obl:tra	17	3
-18	8	spedia	obl:tra	17	6
 18	8	spedia	obl:senza	18	5
 19	3	dolsi	subj	0	0
 19	7	ridoglio	subj	0	0
@@ -290,16 +289,12 @@ line	token	word	role	arg_line	arg_token
 97	1	vincer	obj	97	7
 97	1	vincer	obl:dentro	97	5
 97	2	potero	subj	94	2
-97	2	potero	subj	94	7
-97	2	potero	subj	95	7
 97	2	potero	xcomp	97	1
 98	3	ebbi	subj	98	2
 98	3	ebbi	obj	98	1
 98	3	ebbi	xcomp	98	5
 98	5	divenir	xcomp	98	8
 98	8	esperto	obl:di	98	7
-98	8	esperto	obl:di	99	4
-98	8	esperto	obl:di	99	8
 99	0			0	0
 100	2	misi	subj	0	0
 100	2	misi	obj	100	3
@@ -315,7 +310,6 @@ line	token	word	role	arg_line	arg_token
 105	8	bagna	subj	105	6
 105	8	bagna	obj	105	4
 106	4	eravam	subj	106	1
-106	4	eravam	subj	106	3
 106	4	eravam	attr	106	5
 107	2	venimmo	subj	0	0
 107	2	venimmo	obl:a	107	5

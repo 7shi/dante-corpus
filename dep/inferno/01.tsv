@@ -489,8 +489,8 @@ line	token	word	deprel	head_line	head_token
 66	9	certo	amod	66	8
 67	1	Rispuosemi	root	0	0
 67	2	Non	advmod	67	3
-67	3	omo	attr	67	6
-67	4	omo	conj	67	3
+67	3	omo	parataxis	67	6
+67	4	omo	attr	67	6
 67	5	già	advmod	67	6
 67	6	fui	ccomp	67	1
 68	1	e	cc	68	5

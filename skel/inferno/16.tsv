@@ -63,7 +63,6 @@ line	token	word	role	arg_line	arg_token
 21	1	fenno	obj	21	3
 22	5	far	subj	22	4
 22	5	far	attr	22	6
-22	5	far	attr	22	8
 23	1	avvisando	obj	23	3
 24	6	battuti	subj	0	0
 24	6	battuti	obl:tra	24	5
@@ -110,7 +109,6 @@ line	token	word	role	arg_line	arg_token
 39	1	fece	subj	38	1
 39	1	fece	obl:in	38	8
 39	1	fece	obl:con	39	3
-39	1	fece	obl:con	39	8
 40	4	appresso	subj	40	3
 40	4	appresso	obl	40	5
 40	4	appresso	obl	40	7

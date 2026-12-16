@@ -12,7 +12,6 @@ line	token	word	role	arg_line	arg_token
 4	2	era	attr	4	1
 4	7	sentito	subj	4	3
 4	7	sentito	obl:da	5	3
-4	7	sentito	obl:da	5	8
 5	0			0	0
 6	6	mutato	subj	6	1
 6	6	mutato	obj	6	7
@@ -89,8 +88,6 @@ line	token	word	role	arg_line	arg_token
 35	2	rispuose	subj	35	4
 35	2	rispuose	ccomp	39	3
 35	2	rispuose	obl:per	31	3
-35	2	rispuose	obl:per	34	4
-35	2	rispuose	obl:con	35	1
 36	0			0	0
 37	0			0	0
 38	7	stende	subj	37	3
@@ -222,7 +219,6 @@ line	token	word	role	arg_line	arg_token
 88	4	aspetta	subj	0	0
 88	4	aspetta	obj	88	3
 88	4	aspetta	obl:a	88	2
-88	4	aspetta	obl:a	88	8
 89	4	trasmutata	subj	89	6
 89	4	trasmutata	obl:per	89	2
 90	1	cambiando	subj	90	3
@@ -301,7 +297,6 @@ line	token	word	role	arg_line	arg_token
 114	8	levaro	subj	114	2
 114	8	levaro	obj	114	7
 114	8	levaro	obl:per	112	4
-114	8	levaro	obl:per	113	4
 115	0			0	0
 116	3	appreso	subj	116	2
 116	3	appreso	obj	116	4

@@ -223,7 +223,7 @@ line	token	word	role	arg_line	arg_token
 76	6	correr	subj	76	4
 76	7	mette	subj	76	4
 76	7	mette	xcomp	76	6
-77	7	chiama	subj	77	5
+77	7	chiama	subj	77	3
 77	7	chiama	obl:a	78	3
 78	5	cade	subj	0	0
 78	5	cade	obl	78	4

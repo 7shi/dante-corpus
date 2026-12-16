@@ -107,7 +107,6 @@ line	token	word	role	arg_line	arg_token
 40	2	esser	attr	40	6
 40	2	esser	obl:da	40	5
 40	2	esser	obl:per	42	3
-40	2	esser	obl:per	42	6
 40	3	convenia	subj	41	1
 40	3	convenia	xcomp	40	2
 41	3	era	subj	41	2

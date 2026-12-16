@@ -84,7 +84,6 @@ line	token	word	role	arg_line	arg_token
 26	6	scende	subj	26	4
 27	3	convien	subj	27	8
 27	3	convien	obl:per	25	5
-27	3	convien	obl:per	26	3
 27	8	'mprenti	subj	27	2
 27	8	'mprenti	obl:in	27	6
 28	9	intende	subj	28	6

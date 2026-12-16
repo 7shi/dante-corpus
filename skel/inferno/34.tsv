@@ -86,7 +86,6 @@ line	token	word	role	arg_line	arg_token
 27	3	divenni	obj	27	1
 27	3	divenni	xcomp	27	9
 27	9	privo	obl:di	27	5
-27	9	privo	obl:di	27	8
 28	0			0	0
 29	5	uscia	subj	28	2
 29	5	uscia	obl:da	29	2
@@ -229,7 +228,6 @@ line	token	word	role	arg_line	arg_token
 79	1	volse	subj	78	2
 79	1	volse	obj	79	3
 79	1	volse	obl:con	78	4
-79	1	volse	obl:con	78	7
 79	6	avea	subj	79	5
 79	6	avea	obj	79	8
 79	6	avea	obl	79	4
@@ -390,7 +388,6 @@ line	token	word	role	arg_line	arg_token
 129	8	è	subj	129	1
 129	8	è	attr	129	9
 129	8	è	obl:per	129	4
-129	8	è	obl:per	129	7
 129	8	è	obl:di	130	3
 130	6	discende	subj	130	4
 130	6	discende	obl:per	131	3

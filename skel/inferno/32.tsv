@@ -70,7 +70,6 @@ line	token	word	role	arg_line	arg_token
 24	1	avea	obj	24	8
 24	1	avea	obl:per	23	9
 25	2	fece	subj	26	4
-25	2	fece	subj	27	2
 25	2	fece	obj	25	8
 25	2	fece	obl:a	25	4
 25	2	fece	obl:in	26	6
@@ -79,7 +78,6 @@ line	token	word	role	arg_line	arg_token
 27	0			0	0
 28	2	era	subj	0	0
 29	4	caduto	subj	28	6
-29	4	caduto	subj	29	6
 29	4	caduto	obl	29	1
 30	7	fatto	subj	0	0
 30	7	fatto	obj	30	8
@@ -104,7 +102,6 @@ line	token	word	role	arg_line	arg_token
 37	5	volta	subj	37	7
 38	0			0	0
 39	5	procaccia	subj	38	4
-39	5	procaccia	subj	38	10
 39	5	procaccia	obj	39	3
 39	5	procaccia	obl:tra	39	2
 40	7	visto	subj	40	2
@@ -164,7 +161,6 @@ line	token	word	role	arg_line	arg_token
 56	6	dichina	subj	56	4
 57	8	fue	subj	56	2
 57	8	fue	obl:di	57	2
-57	8	fue	obl:di	57	7
 58	4	usciro	subj	0	0
 58	4	usciro	obl:di	58	3
 59	2	cercare	subj	0	0

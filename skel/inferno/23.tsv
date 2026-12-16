@@ -112,7 +112,6 @@ line	token	word	role	arg_line	arg_token
 41	1	avendo	subj	40	1
 41	1	avendo	obj	41	8
 41	1	avendo	obl:di	41	4
-41	1	avendo	obl:di	41	7
 42	6	vesta	subj	40	1
 42	6	vesta	obj	42	5
 43	0			0	0
@@ -194,7 +193,6 @@ line	token	word	role	arg_line	arg_token
 73	10	trovi	obj	74	1
 74	9	conosca	subj	74	2
 74	9	conosca	obl:a	74	4
-74	9	conosca	obl:a	74	7
 75	5	andando	subj	0	0
 75	7	movi	subj	0	0
 75	7	movi	obj	75	3
@@ -293,7 +291,6 @@ line	token	word	role	arg_line	arg_token
 103	3	fummo	attr	103	1
 104	0			0	0
 105	1	nomati	subj	104	1
-105	1	nomati	subj	104	4
 105	7	presi	subj	104	1
 105	7	presi	obl:da	105	5
 106	4	tolto	subj	106	6
@@ -398,7 +395,6 @@ line	token	word	role	arg_line	arg_token
 137	2	potrete	xcomp	137	1
 138	2	giace	subj	138	1
 138	2	giace	obl:in	138	4
-138	2	giace	obl:in	138	7
 138	8	soperchia	subj	138	1
 139	3	stette	subj	139	2
 139	3	stette	obl:a	139	7

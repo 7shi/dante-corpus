@@ -1,6 +1,5 @@
 line	token	word	role	arg_line	arg_token
 1	2	eran	subj	1	4
-1	2	eran	subj	2	7
 1	2	eran	attr	1	6
 1	2	eran	obl:a	1	8
 1	2	eran	obl:con	2	9

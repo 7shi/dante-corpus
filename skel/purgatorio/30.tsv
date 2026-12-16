@@ -58,7 +58,6 @@ line	token	word	role	arg_line	arg_token
 30	2	ricadeva	subj	29	1
 30	2	ricadeva	obl:in	30	4
 30	2	ricadeva	obl	30	5
-30	2	ricadeva	obl:di	30	8
 31	4	cinta	subj	32	1
 31	4	cinta	obl:di	31	6
 32	3	apparve	subj	32	1
@@ -298,7 +297,6 @@ line	token	word	role	arg_line	arg_token
 115	2	fu	subj	115	1
 115	2	fu	attr	115	3
 115	2	fu	obl:per	109	4
-115	2	fu	obl:per	112	3
 115	2	fu	obl:in	115	7
 116	0			0	0
 117	1	fatto	subj	116	4
@@ -353,7 +351,6 @@ line	token	word	role	arg_line	arg_token
 135	2	rivocai	subj	0	0
 135	2	rivocai	obj	135	1
 135	2	rivocai	obl:con	134	3
-135	2	rivocai	obl:in	134	6
 135	8	calse	subj	135	7
 135	8	calse	obl:a	135	6
 136	3	cadde	subj	0	0

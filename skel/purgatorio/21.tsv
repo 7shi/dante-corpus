@@ -337,7 +337,6 @@ line	token	word	role	arg_line	arg_token
 114	5	dimostrommi	iobj	114	5
 115	10	preso	subj	115	3
 115	10	preso	obl:di	115	6
-115	10	preso	obl:di	115	9
 116	4	fa	subj	116	2
 116	4	fa	obj	116	3
 116	4	fa	xcomp	116	5

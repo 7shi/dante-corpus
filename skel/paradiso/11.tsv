@@ -9,7 +9,6 @@ line	token	word	role	arg_line	arg_token
 3	7	batter	obl:in	3	6
 4	0			0	0
 5	2	giva	subj	4	1
-5	2	giva	subj	4	6
 5	2	giva	obj	5	1
 5	2	giva	obl:dietro	4	4
 5	2	giva	obl:a	4	8
@@ -17,7 +16,6 @@ line	token	word	role	arg_line	arg_token
 5	5	seguendo	obj	5	6
 6	3	regnar	subj	6	2
 6	3	regnar	obl:per	6	5
-6	3	regnar	obl:per	6	8
 7	3	rubare	subj	7	2
 7	7	negozio	subj	7	5
 8	7	involto	subj	8	1
@@ -200,10 +198,7 @@ line	token	word	role	arg_line	arg_token
 76	0			0	0
 77	0			0	0
 78	1	facieno	subj	76	3
-78	1	facieno	subj	76	8
 78	1	facieno	subj	77	1
-78	1	facieno	subj	77	3
-78	1	facieno	subj	77	6
 78	1	facieno	xcomp	78	2
 78	2	esser	attr	78	3
 79	0			0	0

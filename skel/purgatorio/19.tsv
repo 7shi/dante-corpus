@@ -4,7 +4,6 @@ line	token	word	role	arg_line	arg_token
 2	1	intepidar	obj	2	4
 2	1	intepidar	obl	1	4
 3	1	vinto	obl:da	3	3
-3	1	vinto	obl:da	3	7
 4	0			0	0
 5	1	veggiono	subj	4	3
 5	1	veggiono	obj	4	6

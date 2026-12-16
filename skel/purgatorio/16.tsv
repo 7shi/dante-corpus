@@ -5,7 +5,6 @@ line	token	word	role	arg_line	arg_token
 4	2	fece	subj	1	1
 4	2	fece	obj	4	8
 4	2	fece	obl:a	4	4
-4	2	fece	obl:a	6	3
 5	7	coperse	subj	5	4
 5	7	coperse	obj	5	6
 6	3	sentir	obj	6	7
@@ -44,7 +43,6 @@ line	token	word	role	arg_line	arg_token
 17	1	pregar	subj	16	5
 17	1	pregar	obj	18	2
 17	1	pregar	obl:per	17	3
-17	1	pregar	obl:per	17	6
 18	8	leva	subj	18	5
 18	8	leva	obj	18	7
 19	4	eran	subj	19	7
@@ -189,7 +187,6 @@ line	token	word	role	arg_line	arg_token
 56	7	fa	iobj	56	6
 56	7	fa	attr	56	8
 56	7	fa	obl	57	1
-56	7	fa	obl	57	3
 57	8	accoppio	subj	57	6
 57	8	accoppio	obj	57	7
 58	3	è	subj	58	2
@@ -246,10 +243,8 @@ line	token	word	role	arg_line	arg_token
 74	9	dica	subj	74	7
 74	9	dica	obj	74	8
 75	4	dato	subj	75	1
-75	4	dato	subj	76	3
 75	4	dato	iobj	75	2
 75	4	dato	obl:a	75	6
-75	4	dato	obl:a	75	9
 76	0			0	0
 77	7	dura	subj	76	6
 77	7	dura	obl:in	77	4

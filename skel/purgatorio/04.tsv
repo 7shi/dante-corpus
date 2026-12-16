@@ -62,7 +62,6 @@ line	token	word	role	arg_line	arg_token
 22	3	era	subj	22	1
 22	3	era	attr	22	5
 22	7	salìne	subj	23	2
-22	7	salìne	subj	23	5
 22	7	salìne	obl	22	6
 22	7	salìne	obl	22	7
 23	0			0	0

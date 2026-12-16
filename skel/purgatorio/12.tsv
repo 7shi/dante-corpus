@@ -171,7 +171,6 @@ line	token	word	role	arg_line	arg_token
 61	1	Vedeva	subj	0	0
 61	1	Vedeva	obj	61	2
 61	1	Vedeva	obl:in	61	4
-61	1	Vedeva	obl:in	61	7
 62	5	basso	subj	0	0
 62	5	basso	obl:come	62	4
 63	1	mostrava	subj	63	3
@@ -186,7 +185,6 @@ line	token	word	role	arg_line	arg_token
 66	2	farieno	subj	66	4
 66	2	farieno	xcomp	66	1
 67	7	parean	subj	67	3
-67	7	parean	subj	67	6
 67	7	parean	attr	67	1
 67	7	parean	attr	67	8
 68	2	vide	subj	68	6
@@ -206,7 +204,6 @@ line	token	word	role	arg_line	arg_token
 73	2	era	attr	74	8
 73	2	era	obl:per	73	5
 73	2	era	obl:di	73	7
-73	2	era	obl:di	74	3
 74	0			0	0
 75	3	stimava	subj	75	5
 76	0			0	0

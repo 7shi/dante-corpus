@@ -311,7 +311,7 @@ line	token	word	role	arg_line	arg_token
 116	8	deriva	subj	116	7
 116	8	deriva	obl	116	5
 117	2	puose	subj	117	1
-117	2	puose	obj	117	8
+117	2	puose	obj	117	5
 117	2	puose	obl:in	117	4
 118	0			0	0
 119	1	diss'	subj	119	2
