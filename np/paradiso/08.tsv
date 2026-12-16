@@ -79,7 +79,6 @@ line	start	end	head	text
 28	4	8	4	quei che più innanzi appariro
 28	4	4	4	quei
 29	2	2	2	Osanna
-30	2	2	2	rïudir
 30	6	6	6	disiro
 31	4	5	5	l'un
 31	9	9	9	noi
@@ -98,7 +97,6 @@ line	start	end	head	text
 37	1	1	1	Voi
 37	4	6	6	il terzo ciel
 38	6	6	6	amor
-38	9	9	9	piacerti
 38	9	9	9	+ti
 39	5	8	6	un poco di quïete
 39	5	6	6	un poco
@@ -232,7 +230,7 @@ line	start	end	head	text
 90	2	2	2	'l
 90	6	6	6	Dio
 91	0	0	0	
-92	5	5	5	dubitar
+92	0	0	0	
 93	5	6	6	dolce seme
 93	6	6	6	seme
 94	1	1	1	Questo

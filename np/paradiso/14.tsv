@@ -65,7 +65,7 @@ line	start	end	head	text
 24	6	7	6	mira nota
 24	6	6	6	mira
 25	1	1	1	Qual
-26	2	2	2	viver
+26	0	0	0	
 27	1	6	2	lo refrigerio de l'etterna ploia
 27	1	2	2	lo refrigerio
 27	4	6	6	l'etterna ploia
@@ -113,7 +113,6 @@ line	start	end	head	text
 43	3	6	3	carne glorïosa e santa
 44	3	5	5	la nostra persona
 44	4	5	5	nostra persona
-45	5	7	5	esser tutta quanta
 45	6	7	7	tutta quanta
 46	5	8	5	ciò che ne dona
 46	5	5	5	ciò
@@ -125,7 +124,6 @@ line	start	end	head	text
 48	1	7	1	lume ch'a lui veder ne condiziona
 48	1	1	1	lume
 48	4	4	4	lui
-48	5	5	5	veder
 49	2	3	3	la visïon
 50	2	8	3	l'ardor che di quella s'accende
 50	2	3	3	l'ardor
@@ -235,7 +233,7 @@ line	start	end	head	text
 92	1	4	2	l'ardor del sacrificio
 92	4	4	4	sacrificio
 92	6	6	6	io
-93	1	2	2	esso litare
+93	0	0	0	
 94	3	7	4	tanto lucore e tanto robbi
 94	3	4	4	tanto lucore
 94	6	7	7	tanto robbi
@@ -281,8 +279,6 @@ line	start	end	head	text
 109	7	8	8	la cima
 109	10	11	11	'l basso
 110	3	3	3	lumi
-111	2	3	2	congiugnersi insieme
-111	2	2	2	congiugnersi
 111	2	2	2	+si
 111	6	6	6	trapasso
 112	5	7	5	diritte e torte

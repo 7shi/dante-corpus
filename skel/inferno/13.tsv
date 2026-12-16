@@ -197,7 +197,6 @@ line	token	word	role	arg_line	arg_token
 70	0			0	0
 71	1	credendo	xcomp	71	4
 71	4	fuggir	obj	71	5
-71	4	fuggir	obl:con	71	3
 72	2	fece	subj	70	2
 72	2	fece	obj	72	3
 72	2	fece	attr	72	1

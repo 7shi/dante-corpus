@@ -62,7 +62,6 @@ line	start	end	head	text
 28	1	3	3	Sì rade volte
 28	3	3	3	volte
 28	4	4	4	padre
-29	2	2	2	trïunfare
 29	4	4	4	cesare
 29	6	6	6	poeta
 30	1	7	1	colpa e vergogna de l'umane voglie
@@ -170,8 +169,6 @@ line	start	end	head	text
 69	2	2	2	'l
 69	6	10	6	mar de li altri dèi
 69	8	10	10	li altri dèi
-70	1	1	1	Trasumanar
-70	2	2	2	significar
 70	4	4	4	verba
 71	5	6	6	l'essemplo
 72	2	2	2	cui
@@ -342,7 +339,6 @@ line	start	end	head	text
 128	4	8	5	l'intenzion de l'arte
 128	5	8	5	intenzion de l'arte
 128	7	8	8	l'arte
-129	3	3	3	risponder
 129	4	5	5	la materia
 130	3	4	4	questo corso
 131	2	3	3	la creatura

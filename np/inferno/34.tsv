@@ -11,7 +11,6 @@ line	start	end	head	text
 6	4	9	5	un molin che 'l vento gira
 6	4	5	5	un molin
 6	7	8	8	'l vento
-7	1	1	1	veder
 7	4	7	6	un tal dificio allotta
 7	5	7	6	tal dificio allotta
 7	6	7	6	dificio allotta
@@ -110,7 +109,6 @@ line	start	end	head	text
 43	6	6	6	bianca
 43	8	8	8	gialla
 44	1	2	2	la sinistra
-44	4	4	4	vedere
 45	3	3	3	là
 45	5	6	6	'l Nilo
 46	2	2	2	ciascuna

@@ -166,7 +166,7 @@ line	start	end	head	text
 59	4	8	4	ciò ch'è lor risposto
 59	4	4	4	ciò
 59	7	7	7	lor
-60	4	4	4	risponder
+60	0	0	0	
 61	2	2	2	Virgilio
 61	4	4	4	+gli
 62	3	3	3	colui
@@ -180,7 +180,6 @@ line	start	end	head	text
 65	7	7	7	pianto
 66	4	4	4	che
 66	6	6	6	me
-67	3	6	3	saper ch'i' sia
 67	5	5	5	i'
 68	2	2	2	tu
 68	5	7	6	la ripa corsa
@@ -262,7 +261,6 @@ line	start	end	head	text
 98	4	7	7	la mal tolta moneta
 98	5	7	7	mal tolta moneta
 98	7	7	7	moneta
-99	2	2	2	esser
 99	3	3	3	ti
 99	6	7	6	Carlo ardito
 99	6	6	6	Carlo

@@ -35,9 +35,7 @@ line	start	end	head	text
 14	1	1	1	certi
 14	2	2	2	si
 14	6	6	6	riguardo
-15	2	7	3	non uscir dove non fosser arsi
-15	2	3	3	non uscir
-15	3	3	3	uscir
+15	0	0	0	
 16	2	4	2	tu che vai
 16	2	2	2	tu
 17	5	6	6	li altri
@@ -84,7 +82,6 @@ line	start	end	head	text
 32	4	4	4	+si
 32	5	5	5	una
 32	7	7	7	una
-33	2	2	2	restar
 33	5	6	6	brieve festa
 34	4	6	5	loro schiera bruna
 34	5	6	5	schiera bruna
@@ -95,7 +92,6 @@ line	start	end	head	text
 36	7	8	8	lor fortuna
 37	4	6	5	l'accoglienza amica
 38	3	5	5	'l primo passo
-39	1	1	1	sopragridar
 39	2	2	2	ciascuna
 40	1	3	3	la nova gente
 40	4	6	4	Soddoma e Gomorra
@@ -217,7 +213,6 @@ line	start	end	head	text
 89	4	4	4	nome
 89	7	7	7	chi
 90	1	1	1	tempo
-90	5	5	5	dire
 91	1	1	1	+ti
 91	4	4	4	me
 92	2	3	3	Guido Guinizzelli
@@ -244,13 +239,11 @@ line	start	end	head	text
 98	6	7	7	miei miglior
 99	1	3	1	rime d'amore
 99	3	3	3	amore
-100	3	5	3	udire e dir
-100	3	3	3	udire
-100	5	5	5	dir
+100	0	0	0	
 101	1	2	2	lunga fïata
 101	4	4	4	lui
 102	3	4	4	lo foco
-103	4	4	4	riguardar
+103	0	0	0	
 104	6	7	7	suo servigio
 104	7	7	7	servigio
 105	2	3	3	l'affermar
@@ -342,7 +335,6 @@ line	start	end	head	text
 130	7	8	8	un paternostro
 131	4	4	4	noi
 131	6	7	7	questo mondo
-132	2	3	2	poter peccar
 132	7	7	7	nostro
 133	5	6	5	luogo altrui
 133	5	5	5	luogo

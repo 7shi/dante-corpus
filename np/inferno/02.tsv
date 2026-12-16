@@ -137,7 +137,6 @@ line	start	end	head	text
 47	4	5	5	onrata impresa
 48	2	3	3	falso veder
 48	4	4	4	bestia
-48	6	6	6	ombra
 49	2	3	3	questa tema
 50	3	3	3	io
 50	6	9	6	quel ch'io 'ntesi
@@ -150,7 +149,6 @@ line	start	end	head	text
 52	4	4	4	color
 53	2	2	2	donna
 53	3	3	3	mi
-54	4	4	4	comandare
 54	5	5	5	io
 54	6	6	6	la
 55	2	4	3	li occhi suoi
@@ -320,8 +318,7 @@ line	start	end	head	text
 116	1	2	2	li occhi
 116	2	3	2	occhi lucenti
 116	2	2	2	occhi
-117	6	8	6	venir più presto
-117	6	6	6	venir
+117	0	0	0	
 118	4	4	4	te
 118	7	7	7	ella
 119	4	5	5	quella fiera

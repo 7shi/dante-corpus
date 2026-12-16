@@ -105,8 +105,6 @@ line	start	end	head	text
 40	4	6	5	quelle cose belle
 40	5	6	5	cose belle
 40	5	5	5	cose
-41	4	5	5	bene sperar
-41	5	5	5	sperar
 41	8	8	8	cagione
 42	2	7	3	quella fiera a la gaetta pelle
 42	2	3	3	quella fiera
@@ -146,7 +144,6 @@ line	start	end	head	text
 55	4	4	4	quei
 56	3	8	4	'l tempo che perder lo face
 56	3	4	4	'l tempo
-56	6	6	6	perder
 56	7	7	7	lo
 57	3	5	5	tutti suoi pensier
 58	1	1	1	tal
@@ -210,7 +207,6 @@ line	start	end	head	text
 79	3	3	3	tu
 79	4	5	5	quel Virgilio
 79	7	8	8	quella fonte
-80	4	4	4	parlar
 80	5	7	7	sì largo fiume
 81	2	2	2	io
 81	3	3	3	lui
@@ -324,7 +320,6 @@ line	start	end	head	text
 117	6	6	6	ciascun
 118	3	6	3	color che son contenti
 119	2	2	2	foco
-119	6	6	6	venire
 120	5	7	7	le beate genti
 121	2	3	3	le quai
 121	3	3	3	quai

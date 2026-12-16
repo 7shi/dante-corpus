@@ -296,7 +296,7 @@ line	token	word	deprel	head_line	head_token
 42	2	lo	det	42	3
 42	3	ritenere	obl	41	6
 42	4	avere	aux	42	5
-42	5	inteso	conj	42	3
+42	5	inteso	csubj	41	6
 43	1	Due	nummod	43	2
 43	2	cose	nsubj	43	4
 43	3	si	expl	43	4

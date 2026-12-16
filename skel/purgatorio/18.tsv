@@ -163,7 +163,6 @@ line	token	word	role	arg_line	arg_token
 51	3	ha	obj	51	2
 51	3	ha	obl:in	51	5
 52	7	sentita	subj	52	2
-52	7	sentita	obl:senza	52	4
 53	3	dimostra	subj	52	2
 53	3	dimostra	obl:per	53	7
 53	3	dimostra	obl:per	54	4

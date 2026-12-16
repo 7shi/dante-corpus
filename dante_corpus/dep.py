@@ -896,6 +896,44 @@ def np_role(span: Any, idx: dict[tuple[int, int], DepRow]) -> str:
     return row.deprel if row else ""
 
 
+# An infinitive heads a noun phrase only when substantivized, with an article, a possessive, an
+# adjective or a numeral of its own (`lo sperar`, `suo campare`, `falso veder`). A bare one heads
+# a clause, labeled as one since patterns 25-26, so a Layer-3 span on it reads a clause as a
+# noun phrase (np/CORRECTIONS.md pattern 19).
+_SUBSTANTIVE_DEPRELS = frozenset({"det", "det:poss", "amod", "nummod"})
+
+
+def np_head_violations(
+    spans_by_line: dict[int, Any],
+    rows_by_line: dict[int, "list[DepRow] | tuple[DepRow, ...]"],
+    morph_rows: dict[int, list[MorphRow]],
+) -> list[Violation]:
+    """Soft (`tag`) violations for Layer-3 spans headed by a bare infinitive.
+
+    `spans_by_line` holds `np.NPSpan`s (anything with `.head`/`.text`); clitic mentions
+    (`+lemma`) are skipped. A head is bare when no Layer-4 row hangs on it with a deprel in
+    `_SUBSTANTIVE_DEPRELS`."""
+    substantive = {
+        (row.head_line, row.head_token)
+        for rows in rows_by_line.values() for row in rows
+        if row.deprel in _SUBSTANTIVE_DEPRELS
+    }
+    violations: list[Violation] = []
+    for no, spans in sorted(spans_by_line.items()):
+        rows = morph_rows.get(no) or []
+        for span in spans:
+            if span.text.startswith("+") or not (1 <= span.head <= len(rows)):
+                continue
+            if rows[span.head - 1].mood != "infinitive" or (no, span.head) in substantive:
+                continue
+            violations.append(Violation(
+                no, "tag",
+                f"NP {span.text!r} headed by the bare infinitive {rows[span.head - 1].word!r} "
+                "(a clause; an NP needs an article, possessive, adjective or numeral on it)",
+            ))
+    return violations
+
+
 # --- Artifact I/O --------------------------------------------------------------------
 
 # Tab-separated: one row per alpha token. Rectangular and free of tabs/newlines, so plain TSV

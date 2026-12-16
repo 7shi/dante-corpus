@@ -367,7 +367,6 @@ line	token	word	role	arg_line	arg_token
 133	2	rifiutan	subj	133	1
 133	2	rifiutan	obj	133	5
 134	6	risponde	subj	134	3
-134	6	risponde	obl:senza	135	2
 135	4	grida	subj	134	3
 135	4	grida	ccomp	135	7
 135	7	sobbarco	subj	135	5

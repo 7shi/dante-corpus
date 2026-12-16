@@ -253,7 +253,6 @@ line	token	word	role	arg_line	arg_token
 92	8	era	attr	92	10
 92	8	era	obl	92	7
 93	7	uditi	subj	0	0
-93	7	uditi	obl:per	93	3
 94	5	ha	subj	94	4
 94	5	ha	obj	94	7
 94	5	ha	obl:da	95	3

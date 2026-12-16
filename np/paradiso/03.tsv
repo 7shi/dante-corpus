@@ -88,7 +88,7 @@ line	start	end	head	text
 34	2	2	2	io
 34	4	9	5	l'ombra che parea più vaga
 34	4	5	5	l'ombra
-35	2	2	2	ragionar
+35	0	0	0	
 36	3	7	3	uom cui troppa voglia smaga
 36	3	3	3	uom
 36	5	6	6	troppa voglia
@@ -157,7 +157,6 @@ line	start	end	head	text
 62	5	5	5	ciò
 62	7	7	7	tu
 62	8	8	8	mi
-63	3	3	3	raffigurar
 63	4	4	4	m'
 64	2	2	2	+mi
 64	3	7	3	voi che siete qui felici
@@ -334,4 +333,3 @@ line	start	end	head	text
 129	5	6	6	il viso
 130	2	2	2	ciò
 130	3	3	3	mi
-130	6	6	6	dimandar

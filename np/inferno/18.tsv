@@ -111,7 +111,6 @@ line	start	end	head	text
 40	5	6	5	occhi miei
 40	8	8	8	uno
 41	4	4	4	io
-42	3	4	3	veder costui
 42	4	4	4	costui
 42	7	7	7	digiuno
 43	3	3	3	ïo
@@ -273,7 +272,6 @@ line	start	end	head	text
 98	2	2	2	+questo
 98	5	7	7	la prima valle
 98	6	7	7	prima valle
-99	1	1	1	sapere
 99	4	8	4	color che 'n sé assanna
 99	4	4	4	+coloro
 99	5	5	5	+che
@@ -317,10 +315,6 @@ line	start	end	head	text
 109	8	8	8	+ci
 110	1	7	1	loco a veder sanza montare al dosso
 110	1	1	1	loco
-110	3	7	3	veder sanza montare al dosso
-110	3	3	3	veder
-110	5	7	5	montare al dosso
-110	5	5	5	montare
 110	7	7	7	dosso
 111	2	3	3	l'arco
 111	5	6	6	lo scoglio

@@ -58,7 +58,6 @@ line	token	word	role	arg_line	arg_token
 20	4	chiamar	obl:in	20	7
 21	2	fa	subj	21	3
 21	7	sia	subj	21	4
-21	7	sia	obl:in	21	6
 22	2	seguitar	subj	0	0
 22	2	seguitar	ccomp	22	4
 22	4	fosti	subj	0	0

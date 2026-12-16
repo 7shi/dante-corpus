@@ -24,7 +24,6 @@ line	token	word	role	arg_line	arg_token
 8	7	rividi	obj	9	2
 8	7	rividi	obl:in	9	4
 9	9	era	subj	9	5
-9	9	era	obl:in	9	8
 10	2	pareggiando	subj	0	0
 10	2	pareggiando	obj	10	4
 10	2	pareggiando	obl:con	10	6

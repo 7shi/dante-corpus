@@ -299,7 +299,6 @@ line	token	word	role	arg_line	arg_token
 94	6	è	obl:di	95	3
 95	0			0	0
 96	4	verrebber	subj	0	0
-96	4	verrebber	obl:per	96	2
 97	2	è	subj	97	5
 98	2	Traversaro	subj	0	0
 99	2	Romagnuoli	subj	0	0

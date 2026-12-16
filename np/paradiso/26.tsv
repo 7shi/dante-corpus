@@ -51,8 +51,6 @@ line	start	end	head	text
 19	5	5	5	paura
 20	4	6	6	del sùbito abbarbaglio
 20	5	6	6	sùbito abbarbaglio
-21	1	2	2	di ragionare
-21	2	2	2	ragionare
 21	6	7	7	in cura
 21	7	7	7	cura
 22	5	7	7	più angusto vaglio
@@ -221,7 +219,6 @@ line	start	end	head	text
 90	1	4	2	un disio di parlare
 90	1	2	2	un disio
 90	2	4	2	disio di parlare
-90	4	4	4	parlare
 90	6	6	6	ïo
 91	4	6	4	pomo che maturo
 91	4	4	4	pomo

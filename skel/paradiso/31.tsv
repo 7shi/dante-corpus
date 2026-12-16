@@ -167,7 +167,6 @@ line	token	word	role	arg_line	arg_token
 69	7	sortiro	iobj	69	6
 70	6	levai	subj	0	0
 70	6	levai	obj	70	4
-70	6	levai	obl:senza	70	2
 71	2	vidi	subj	0	0
 71	2	vidi	obj	71	3
 71	6	facea	subj	71	4
@@ -344,7 +343,6 @@ line	token	word	role	arg_line	arg_token
 135	1	era	obl:in	135	4
 136	4	avessi	subj	136	3
 136	4	avessi	obj	136	8
-136	4	avessi	obl:in	136	6
 137	5	ardirei	subj	0	0
 137	5	ardirei	obj	138	3
 138	0			0	0

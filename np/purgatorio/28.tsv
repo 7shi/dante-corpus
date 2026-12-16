@@ -1,9 +1,8 @@
 line	start	end	head	text
-1	4	7	4	cercar dentro e dintorno
+1	0	0	0	
 2	1	6	3	la divina foresta spessa e viva
 3	3	4	4	li occhi
 3	6	8	8	il novo giorno
-4	2	3	3	più aspettar
 4	5	6	6	la riva
 5	2	3	3	la campagna
 6	3	9	4	lo suol che d'ogne parte auliva
@@ -52,7 +51,6 @@ line	start	end	head	text
 23	4	5	4	selva antica
 23	8	8	8	io
 24	5	5	5	io
-25	4	4	4	andar
 25	5	5	5	mi
 25	7	8	8	un rio
 26	2	3	2	'nver' sinistra
@@ -190,7 +188,6 @@ line	start	end	head	text
 73	2	4	2	odio da Leandro
 73	2	2	2	odio
 73	4	4	4	Leandro
-74	2	2	2	mareggiare
 74	4	6	4	Sesto e Abido
 74	4	4	4	Sesto
 74	6	6	6	Abido
@@ -229,7 +226,6 @@ line	start	end	head	text
 88	3	3	3	Io
 89	2	3	3	sua cagion
 89	4	8	4	ciò ch'ammirar ti face
-89	6	6	6	ammirar
 90	3	7	4	la nebbia che ti fiede
 90	3	4	4	la nebbia
 91	1	3	3	Lo sommo Ben
@@ -296,8 +292,6 @@ line	start	end	head	text
 116	2	2	2	questo
 116	4	5	5	alcuna pianta
 117	2	3	2	seme palese
-118	2	3	2	saper dei
-118	2	2	2	saper
 118	5	7	6	la campagna santa
 118	6	7	6	campagna santa
 118	6	6	6	campagna

@@ -374,7 +374,6 @@ line	token	word	role	arg_line	arg_token
 129	6	giace	obl:a	129	4
 130	5	uscirci	subj	130	2
 130	5	uscirci	obl	130	1
-130	5	uscirci	obl:senza	131	2
 131	0			0	0
 132	2	vegnan	subj	132	1
 132	2	vegnan	xcomp	132	7

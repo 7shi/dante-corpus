@@ -325,7 +325,6 @@ line	token	word	role	arg_line	arg_token
 108	1	prendere	obl:a	108	7
 109	2	sparì	subj	0	0
 109	7	levai	subj	109	4
-109	7	levai	obl:senza	110	2
 110	6	ritrassi	subj	109	4
 110	6	ritrassi	obl:a	111	2
 111	9	drizzai	subj	109	4

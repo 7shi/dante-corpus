@@ -37,7 +37,6 @@ line	start	end	head	text
 14	7	7	7	diserto
 15	4	9	4	chi più di gir s'affanna
 15	4	4	4	chi
-15	7	7	7	gir
 16	3	3	3	noi
 16	4	8	5	lo mal ch'avem sofferto
 16	4	5	5	lo mal
@@ -46,7 +45,6 @@ line	start	end	head	text
 18	5	7	7	lo nostro merto
 19	1	7	2	Nostra virtù che di legger s'adona
 19	1	2	2	Nostra virtù
-19	5	5	5	legger
 20	4	6	6	l'antico avversaro
 21	4	8	4	lui che sì la sprona
 21	4	4	4	lui
@@ -71,9 +69,6 @@ line	start	end	head	text
 30	2	3	3	la caligine
 30	5	5	5	mondo
 31	7	7	7	noi
-32	4	6	4	dire e far
-32	4	4	4	dire
-32	6	6	6	far
 32	8	8	8	lor
 33	2	8	2	quei c'hanno al voler buona radice
 33	2	2	2	quei

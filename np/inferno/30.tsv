@@ -363,19 +363,15 @@ line	start	end	head	text
 136	3	3	3	colui
 136	5	6	6	suo dannaggio
 137	1	1	1	che
-137	4	4	4	sognare
 138	3	5	3	quel ch'è
 138	3	3	3	quel
 139	1	1	1	tal
 139	2	2	2	mi
 139	4	4	4	io
-139	7	7	7	parlare
-140	3	3	3	scusarmi
 140	3	3	3	+mi
 141	1	1	1	me
 141	4	4	4	+lo
 141	5	5	5	mi
-141	7	7	7	fare
 142	1	2	2	Maggior difetto
 142	3	4	4	men vergogna
 143	2	3	3	'l maestro
@@ -390,6 +386,5 @@ line	start	end	head	text
 147	3	3	3	genti
 147	5	6	6	simigliante piato
 147	6	6	6	piato
-148	2	4	2	voler ciò udire
 148	3	3	3	ciò
 148	6	7	7	bassa voglia

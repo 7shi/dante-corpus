@@ -3,7 +3,6 @@ line	start	end	head	text
 1	3	3	3	voler
 1	4	4	4	voler
 2	3	5	4	'l piacer mio
-2	7	7	7	piacerli
 2	7	7	7	+gli
 3	3	6	4	l'acqua non sazia
 3	7	8	8	la spugna
@@ -57,9 +56,7 @@ line	start	end	head	text
 17	5	6	6	l'ombre
 17	6	6	6	ombre
 17	8	8	8	i'
-18	2	4	2	piangere e lagnarsi
-18	2	2	2	piangere
-18	4	4	4	lagnarsi
+18	0	0	0	
 19	3	3	3	ventura
 19	5	6	6	Dolce Maria
 19	6	6	6	Maria
@@ -67,7 +64,6 @@ line	start	end	head	text
 20	7	7	7	pianto
 21	3	7	3	donna che in parturir sia
 21	3	3	3	donna
-21	6	6	6	parturir
 22	0	0	0	
 23	6	7	7	quello ospizio
 24	3	6	5	il tuo portato santo
@@ -269,9 +265,7 @@ line	start	end	head	text
 97	6	8	8	quell' unica sposa
 98	2	4	3	lo Spirito Santo
 98	3	4	3	Spirito Santo
-99	1	3	3	verso me volger
 99	2	2	2	me
-99	3	3	3	volger
 99	5	6	6	alcuna chiosa
 100	1	1	1	tanto
 100	5	7	7	tutte nostre prece
@@ -324,7 +318,6 @@ line	start	end	head	text
 118	7	8	8	l'altro
 119	2	8	3	l'affezion ch'ad ir ci sprona
 119	2	3	3	l'affezion
-119	6	6	6	ir
 120	3	3	3	maggiore
 120	7	8	8	minor passo
 120	8	8	8	passo
@@ -394,7 +387,6 @@ line	start	end	head	text
 145	1	2	2	Nulla ignoranza
 145	5	6	6	tanta guerra
 146	3	5	3	desideroso di sapere
-146	5	5	5	sapere
 147	2	4	3	la memoria mia
 147	3	4	3	memoria mia
 147	6	6	6	ciò

@@ -32,7 +32,6 @@ line	start	end	head	text
 13	8	9	9	le genti
 14	3	4	3	torre ferma
 15	3	4	4	la cima
-15	6	8	6	soffiar di venti
 15	8	8	8	venti
 16	3	8	4	l'omo in cui pensier rampolla
 16	3	4	4	l'omo
@@ -118,7 +117,6 @@ line	start	end	head	text
 43	2	6	2	gente che preme a noi
 43	6	6	6	noi
 44	2	2	2	+ti
-44	4	4	4	pregar
 44	6	7	7	'l poeta
 45	6	6	6	andando
 46	2	7	2	anima che vai per esser lieta
@@ -150,9 +148,7 @@ line	start	end	head	text
 57	3	6	3	disio di sé veder
 57	3	5	3	disio di sé
 57	3	3	3	disio
-57	5	6	6	sé veder
 57	5	5	5	sé
-57	6	6	6	veder
 57	7	7	7	n'
 58	2	2	2	io
 58	5	7	6	vostri visi guati
@@ -168,7 +164,6 @@ line	start	end	head	text
 62	6	8	8	sì fatta guida
 63	2	2	2	mondo
 63	4	4	4	mondo
-63	5	5	5	cercar
 64	2	2	2	uno
 64	4	4	4	Ciascun
 65	2	3	2	beneficio tuo

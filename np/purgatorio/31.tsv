@@ -113,7 +113,6 @@ line	start	end	head	text
 46	3	4	4	il seme
 46	4	6	4	seme del piangere
 46	4	4	4	seme
-46	6	6	6	piangere
 47	5	6	6	contraria parte
 47	6	6	6	parte
 48	3	5	4	mia carne sepolta
@@ -213,7 +212,6 @@ line	start	end	head	text
 83	4	4	4	sé
 84	3	4	4	l'altre
 84	7	7	7	ella
-85	2	2	2	penter
 85	7	8	8	l'ortica
 85	8	8	8	ortica
 86	3	5	5	tutte altre cose

@@ -88,7 +88,7 @@ line	token	word	deprel	head_line	head_token
 12	4	che	mark	12	6
 12	5	per	case	12	6
 12	6	parlar	advcl	12	2
-12	7	distinto	advmod	12	6
+12	7	distinto	amod	12	6
 13	1	Fé	root	0	0
 13	2	sì	advmod	13	1
 13	3	Beatrice	nsubj	13	1

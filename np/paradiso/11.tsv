@@ -46,7 +46,6 @@ line	start	end	head	text
 16	6	7	7	quella lumera
 17	1	1	1	che
 17	3	3	3	m'
-18	1	1	1	incominciar
 18	2	2	2	+si
 19	3	3	3	io
 19	5	6	6	suo raggio
@@ -173,7 +172,6 @@ line	start	end	head	text
 65	1	2	2	millecent' anni
 66	3	3	3	costui
 66	7	7	7	invito
-67	3	3	3	udir
 67	5	5	5	la
 68	2	2	2	Amiclate
 68	4	8	4	suon de la sua voce
@@ -182,7 +180,7 @@ line	start	end	head	text
 69	4	6	6	tutto 'l mondo
 69	5	6	6	'l mondo
 69	8	8	8	paura
-70	3	6	3	esser costante né feroce
+70	0	0	0	
 71	4	4	4	Maria
 72	1	1	1	ella
 72	3	3	3	Cristo

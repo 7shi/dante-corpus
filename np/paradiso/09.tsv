@@ -112,7 +112,7 @@ line	start	end	head	text
 44	2	4	2	Tagliamento e Adice
 44	2	2	2	Tagliamento
 44	4	4	4	Adice
-45	3	4	3	esser battuta
+45	0	0	0	
 46	5	5	5	Padova
 46	7	7	7	palude
 47	2	6	3	l'acqua che Vincenza bagna
@@ -285,7 +285,7 @@ line	start	end	head	text
 110	1	1	1	+ti
 110	7	8	8	questa spera
 110	8	8	8	spera
-111	1	1	1	proceder
+111	0	0	0	
 112	1	1	1	Tu
 112	4	4	4	chi
 112	7	8	8	questa lumera

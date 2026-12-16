@@ -64,7 +64,6 @@ line	start	end	head	text
 26	5	5	5	voto
 27	2	2	2	Dio
 27	5	5	5	tu
-28	3	10	3	fermar tra Dio e l'omo il patto
 28	5	8	5	Dio e l'omo
 28	5	5	5	Dio
 28	7	8	8	l'omo
@@ -103,7 +102,6 @@ line	start	end	head	text
 41	2	2	2	+vi
 41	7	7	7	scïenza
 42	2	3	3	lo ritenere
-42	4	5	4	avere inteso
 43	1	2	2	Due cose
 43	6	7	7	l'essenza
 44	2	3	3	questo sacrificio
@@ -117,9 +115,8 @@ line	start	end	head	text
 48	3	4	4	di sopra
 48	5	5	5	si
 49	5	6	6	li Ebrei
-50	2	3	3	l'offerere
 50	6	7	7	alcuna offerta
-51	4	5	4	saver dei
+51	0	0	0	
 52	1	2	2	L'altra
 52	5	5	5	materia
 53	4	4	4	tal
@@ -284,7 +281,6 @@ line	start	end	head	text
 113	7	8	8	lor condizioni
 114	4	5	5	li occhi
 115	2	3	3	bene nato
-115	6	8	6	veder li troni
 115	7	8	8	li troni
 116	1	3	2	del trïunfo etternal
 116	2	3	2	trïunfo etternal

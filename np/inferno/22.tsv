@@ -76,8 +76,6 @@ line	start	end	head	text
 29	5	5	5	Barbariccia
 30	5	6	6	i bollori
 31	5	6	6	il cor
-32	1	2	2	uno aspettar
-32	2	2	2	aspettar
 32	5	5	5	elli
 33	2	3	3	una rana
 33	6	7	7	l'altra
@@ -232,7 +230,6 @@ line	start	end	head	text
 88	5	5	5	Michel
 88	6	6	6	Zanche
 89	2	2	2	Logodoro
-89	5	7	5	dir di Sardigna
 89	7	7	7	Sardigna
 90	1	3	2	le lingue lor
 90	2	3	2	lingue lor
@@ -247,7 +244,6 @@ line	start	end	head	text
 94	2	4	4	'l gran proposto
 94	7	7	7	Farfarello
 95	3	4	4	li occhi
-95	6	6	6	fedire
 96	2	2	2	+ti
 96	4	4	4	costà
 96	5	6	6	malvagio uccello
@@ -360,7 +356,6 @@ line	start	end	head	text
 141	3	6	3	mezzo del bogliente stagno
 141	5	6	6	bogliente stagno
 142	1	3	3	Lo caldo sghermitor
-143	4	4	4	levarsi
 143	6	6	6	neente
 144	4	6	5	l'ali sue
 145	1	1	1	Barbariccia

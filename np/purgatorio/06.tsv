@@ -66,7 +66,7 @@ line	start	end	head	text
 26	2	8	2	ombre che pregar pur ch'altri prieghi
 26	2	2	2	ombre
 26	7	7	7	altri
-27	5	7	6	lor divenir sante
+27	0	0	0	
 28	0	0	0	
 29	2	3	2	luce mia
 29	6	7	7	alcun testo
@@ -346,7 +346,6 @@ line	start	end	head	text
 133	1	1	1	Molti
 133	3	5	5	lo comune incarco
 134	2	5	3	il popol tuo solicito
-135	2	2	2	chiamare
 135	5	5	5	I'
 136	6	6	6	tu
 136	8	9	9	ben onde
@@ -395,6 +394,5 @@ line	start	end	head	text
 149	5	6	6	quella inferma
 150	5	5	5	posa
 150	8	9	9	le piume
-151	3	4	3	dar volta
 151	4	4	4	volta
 151	5	6	6	suo dolore

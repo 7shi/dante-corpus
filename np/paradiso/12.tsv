@@ -66,15 +66,12 @@ line	start	end	head	text
 24	1	1	1	luce
 24	3	6	3	luce gaudïose e blande
 25	3	3	3	punto
-25	6	7	6	voler quetarsi
 25	7	7	7	+si
 26	3	10	4	li occhi ch'al piacer che i move
 26	3	4	4	li occhi
 26	7	10	7	piacer che i move
 26	7	7	7	piacer
 26	9	9	9	i
-27	3	3	3	chiudere
-27	5	5	5	levarsi
 27	5	5	5	+si
 28	2	9	2	cor de l'una de le luci nove
 28	2	2	2	cor
@@ -95,7 +92,6 @@ line	start	end	head	text
 31	3	8	4	L'amor che mi fa bella
 31	3	4	4	L'amor
 31	4	4	4	amor
-32	4	4	4	ragionar
 32	6	8	8	l'altro duca
 32	8	8	8	duca
 33	2	2	2	cui
@@ -234,7 +230,6 @@ line	start	end	head	text
 93	6	6	6	Dei
 94	5	6	5	mondo errante
 95	1	6	1	licenza di combatter per lo seme
-95	3	6	3	combatter per lo seme
 95	5	6	6	lo seme
 96	2	2	2	qual
 96	5	6	6	ventiquattro piante

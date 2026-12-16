@@ -17,9 +17,7 @@ line	start	end	head	text
 6	6	6	6	mi
 7	4	8	4	impresa da pigliare a gabbo
 7	4	4	4	impresa
-7	6	8	6	pigliare a gabbo
 7	8	8	8	gabbo
-8	1	6	1	discriver fondo a tutto l'universo
 8	2	6	2	fondo a tutto l'universo
 8	2	2	2	fondo
 8	4	6	6	tutto l'universo
@@ -44,7 +42,6 @@ line	start	end	head	text
 14	1	1	1	che
 14	4	8	4	loco onde parlare è duro
 14	4	4	4	loco
-14	6	6	6	parlare
 15	1	1	1	mei
 15	5	7	5	pecore o zebe
 15	5	5	5	pecore
@@ -63,7 +60,7 @@ line	start	end	head	text
 18	6	8	8	l'alto muro
 18	7	8	8	alto muro
 18	8	8	8	muro
-19	1	1	1	dicere
+19	0	0	0	
 20	8	9	9	le piante
 21	1	6	2	le teste de' fratei miseri lassi
 21	4	6	4	fratei miseri lassi
@@ -88,13 +85,11 @@ line	start	end	head	text
 29	6	6	6	Pietrapana
 30	5	6	6	l'orlo
 30	8	8	8	cricchi
-31	4	4	4	gracidar
 31	7	8	8	la rana
 32	1	6	2	col muso fuor de l'acqua
 32	1	2	2	col muso
 32	2	6	2	muso fuor de l'acqua
 32	5	6	6	l'acqua
-33	2	5	2	spigolar sovente la villana
 33	4	5	5	la villana
 34	6	6	6	vergogna
 35	2	4	3	l'ombre dolenti

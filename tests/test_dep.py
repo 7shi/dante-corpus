@@ -1181,3 +1181,22 @@ def test_is_fused_non_finite_reads_canonical_and_legacy_rows():
         word="Rispuosemi", lemma="rispondere+mi", pos="verb+pronoun", number="sg.", person="3",
         tense="remote past", mood="indicative"))
     assert not dep._is_fused_non_finite(MorphRow(word="aprire", pos="verb", mood="infinitive"))
+
+
+def test_np_head_violations_flag_a_bare_infinitive_but_not_a_substantivized_one():
+    """Inf. 2:48 *falso veder* is substantivized by its adjective; Par. 5:115 *veder li troni*
+    is a clause (np/CORRECTIONS.md pattern 19)."""
+    from dante_corpus.morph import MorphRow
+    from dante_corpus.np import NPSpan
+    morph_rows = {1: [MorphRow(word="veder", pos="verb", mood="infinitive"),
+                      MorphRow(word="li", pos="article"),
+                      MorphRow(word="troni", pos="noun", gender="m.", number="pl.")]}
+    rows = {1: [dep.DepRow(1, 1, "veder", "csubj", 0, 0),
+                dep.DepRow(1, 2, "li", "det", 1, 3),
+                dep.DepRow(1, 3, "troni", "obj", 1, 1)]}
+    spans = {1: (NPSpan(1, 1, 3, 1, "veder li troni"), NPSpan(1, 2, 3, 3, "li troni"))}
+    found = dep.np_head_violations(spans, rows, morph_rows)
+    assert len(found) == 1 and "'veder li troni'" in found[0].detail
+
+    rows[1].append(dep.DepRow(1, 0, "lo", "det", 1, 1))  # an article on the infinitive
+    assert dep.np_head_violations(spans, rows, morph_rows) == []

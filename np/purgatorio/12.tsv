@@ -16,7 +16,6 @@ line	start	end	head	text
 5	9	10	10	coi remi
 6	3	3	3	ciascun
 6	5	6	6	sua barca
-7	4	4	4	andar
 7	5	5	5	+si
 8	2	3	3	la persona
 8	6	7	7	i pensieri
@@ -62,7 +61,6 @@ line	start	end	head	text
 28	2	2	2	Brïareo
 28	4	5	5	dal telo
 28	5	5	5	telo
-29	1	2	2	celestïal giacer
 29	4	6	6	l'altra parte
 30	3	4	4	la terra
 30	6	8	8	lo mortal gelo
@@ -182,7 +180,6 @@ line	start	end	head	text
 76	2	2	2	colui
 77	4	5	5	la testa
 78	4	8	4	tempo di gir sì sospeso
-78	6	8	6	gir sì sospeso
 79	3	7	4	un angel che s'appresta
 79	3	4	4	un angel
 80	4	4	4	noi
@@ -201,7 +198,6 @@ line	start	end	head	text
 85	4	7	7	del suo ammonir uso
 85	5	6	6	suo ammonir
 85	7	7	7	uso
-86	3	5	4	non perder tempo
 86	5	5	5	tempo
 86	9	9	9	quella
 87	1	1	1	materia
@@ -218,8 +214,6 @@ line	start	end	head	text
 94	2	3	3	questo invito
 94	5	6	6	molto radi
 95	2	3	2	gente umana
-95	5	6	5	volar sù
-95	5	5	5	volar
 96	3	4	4	poco vento
 97	1	1	1	Menocci
 97	3	4	4	la roccia
@@ -260,7 +254,7 @@ line	start	end	head	text
 113	7	7	7	canti
 114	7	8	7	lamenti feroci
 115	5	7	6	li scaglion santi
-116	2	2	2	esser
+116	0	0	0	
 117	3	4	4	lo pian
 118	2	2	2	io
 118	3	3	3	Maestro
@@ -284,7 +278,6 @@ line	start	end	head	text
 126	3	4	3	diletto loro
 126	3	3	3	diletto
 126	4	4	4	loro
-126	5	7	5	esser sù pinti
 127	3	3	3	io
 127	5	7	5	color che vanno
 128	2	8	2	cosa in capo non da lor saputa

@@ -89,7 +89,7 @@ line	start	end	head	text
 31	9	10	10	il sole
 32	2	4	3	l'aguglie mortali
 32	5	5	5	+mi
-33	3	3	3	riguardar
+33	0	0	0	
 34	3	8	4	i fuochi ond' io figura fommi
 34	3	4	4	i fuochi
 34	6	6	6	io
@@ -241,7 +241,6 @@ line	start	end	head	text
 83	6	8	8	del suo peso
 83	7	8	8	suo peso
 84	3	3	3	io
-84	5	5	5	coruscar
 84	7	8	8	gran feste
 85	4	7	5	l'occhio più acceso
 85	4	5	5	l'occhio
@@ -251,7 +250,6 @@ line	start	end	head	text
 86	2	3	3	benedetto segno
 86	3	3	3	segno
 87	3	3	3	+mi
-87	5	5	5	ammirar
 88	1	1	1	Io
 88	4	4	4	tu
 88	6	7	7	queste cose
@@ -409,7 +407,6 @@ line	start	end	head	text
 146	5	7	6	due luci benedette
 146	6	7	6	luci benedette
 146	6	6	6	luci
-147	3	5	3	batter d'occhi
 147	5	5	5	occhi
 147	6	6	6	si
 148	2	3	3	le parole

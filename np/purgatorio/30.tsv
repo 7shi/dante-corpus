@@ -165,7 +165,6 @@ line	start	end	head	text
 55	1	1	1	Dante
 55	3	3	3	Virgilio
 56	0	0	0	
-57	2	2	2	pianger
 57	6	7	7	altra spada
 58	2	2	2	ammiraglio
 58	5	5	5	poppa
@@ -261,10 +260,6 @@ line	start	end	head	text
 93	6	8	8	li etterni giri
 94	6	8	8	le dolci tempre
 94	8	8	8	tempre
-95	1	4	2	lor compatire a me
-95	1	2	2	lor compatire
-95	2	4	2	compatire a me
-95	2	2	2	compatire
 95	4	4	4	me
 96	2	2	2	Donna
 96	5	5	5	lo

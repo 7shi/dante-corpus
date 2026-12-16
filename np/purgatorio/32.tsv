@@ -18,7 +18,6 @@ line	start	end	head	text
 9	6	8	8	un «Troppo fiso
 10	2	7	3	la disposizion ch'a veder èe
 10	2	3	3	la disposizion
-10	6	6	6	veder
 11	2	3	3	li occhi
 11	6	7	7	dal sol
 11	7	7	7	sol
@@ -171,7 +170,6 @@ line	start	end	head	text
 66	1	2	2	li occhi
 66	2	9	2	occhi a cui pur vegghiar costò sì caro
 66	4	4	4	cui
-66	6	6	6	vegghiar
 67	2	6	2	pintor che con essempro pinga
 67	2	2	2	pintor
 67	5	5	5	essempro
@@ -182,7 +180,6 @@ line	start	end	head	text
 71	8	9	9	'l velo
 72	2	2	2	sonno
 72	4	5	5	un chiamar
-73	3	3	3	veder
 73	5	7	5	fioretti del melo
 73	5	5	5	fioretti
 73	7	7	7	melo
@@ -246,9 +243,7 @@ line	start	end	head	text
 92	8	8	8	occhi
 93	1	8	1	quella ch'ad altro intender m'avea chiuso
 93	1	1	1	quella
-93	4	5	5	altro intender
 93	4	4	4	altro
-93	5	5	5	intender
 94	5	7	6	la terra vera
 94	6	7	6	terra vera
 94	6	6	6	terra

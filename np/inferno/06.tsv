@@ -73,7 +73,6 @@ line	start	end	head	text
 28	3	7	4	quel cane ch'abbaiando agogna
 28	3	4	4	quel cane
 29	6	7	7	'l pasto
-30	4	4	4	divorarlo
 30	4	4	4	+lo
 31	1	1	1	cotai
 31	4	6	5	quelle facce lorde
@@ -99,7 +98,6 @@ line	start	end	head	text
 37	5	6	5	tutte quante
 38	3	9	3	una ch'a seder si levò, ratto
 38	3	3	3	una
-38	6	6	6	seder
 39	2	2	2	ella
 39	3	3	3	ci
 39	5	5	5	+si
@@ -164,7 +162,6 @@ line	start	end	head	text
 58	5	7	7	il tuo affanno
 59	1	1	1	mi
 59	1	1	1	mi
-59	6	6	6	lagrimar
 59	7	7	7	mi
 60	2	2	2	+mi
 60	4	4	4	tu
@@ -212,9 +209,7 @@ line	start	end	head	text
 76	6	6	6	suono
 77	2	2	2	io
 77	4	4	4	lui
-78	4	5	5	più parlar
 78	4	4	4	più
-78	5	5	5	parlar
 78	8	8	8	dono
 79	1	4	1	Farinata e 'l Tegghiaio
 79	1	1	1	Farinata
@@ -237,7 +232,6 @@ line	start	end	head	text
 82	8	8	8	li
 83	2	3	3	gran disio
 83	4	4	4	mi
-83	7	7	7	savere
 84	2	3	3	'l ciel
 84	4	4	4	li
 84	7	8	8	lo 'nferno
@@ -303,7 +297,7 @@ line	start	end	head	text
 109	4	4	4	gente
 110	2	3	3	vera perfezion
 110	3	3	3	perfezion
-111	7	7	7	essere
+111	0	0	0	
 112	1	1	1	Noi
 112	4	4	4	tondo
 112	5	6	6	quella strada

@@ -6,7 +6,6 @@ line	start	end	head	text
 1	4	6	4	nobiltà di sangue
 1	4	4	4	nobiltà
 1	6	6	6	sangue
-2	2	4	2	glorïar di te
 2	4	4	4	te
 2	5	6	6	la gente
 3	4	6	5	l'affetto nostro
@@ -127,8 +126,7 @@ line	start	end	head	text
 43	7	7	7	questo
 44	1	1	1	chi
 44	2	2	2	ei
-45	3	3	3	tacer
-45	5	6	5	ragionare onesto
+45	0	0	0	
 46	1	8	2	Tutti color ch'a quel tempo eran ivi
 46	1	2	2	Tutti color
 46	5	6	6	quel tempo

@@ -289,7 +289,6 @@ line	token	word	role	arg_line	arg_token
 99	4	usar	subj	98	8
 99	4	usar	obj	99	1
 100	7	andai	subj	96	4
-100	7	andai	obl:senza	100	3
 101	3	rimirando	subj	0	0
 101	3	rimirando	obj	101	4
 101	3	rimirando	obl	101	2

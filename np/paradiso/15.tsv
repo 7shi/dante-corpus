@@ -101,8 +101,7 @@ line	start	end	head	text
 36	3	4	4	mia gloria
 36	6	8	8	del mio paradiso
 36	7	8	8	mio paradiso
-37	3	3	3	udire
-37	6	6	6	veder
+37	0	0	0	
 38	2	3	3	lo spirto
 38	5	7	6	suo principio cose
 38	5	6	6	suo principio
@@ -373,8 +372,6 @@ line	start	end	head	text
 140	2	2	2	el
 140	6	8	8	la sua milizia
 140	8	8	8	milizia
-141	3	4	4	bene ovrar
-141	4	4	4	ovrar
 141	5	5	5	li
 141	8	8	8	grado
 142	2	2	2	li

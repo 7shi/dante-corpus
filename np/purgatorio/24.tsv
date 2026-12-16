@@ -87,8 +87,6 @@ line	start	end	head	text
 31	2	2	2	messer
 31	3	3	3	Marchese
 31	6	6	6	spazio
-32	3	8	3	bere a Forlì con men secchezza
-32	3	3	3	bere
 32	5	5	5	Forlì
 32	7	8	8	men secchezza
 32	8	8	8	secchezza
@@ -189,11 +187,8 @@ line	start	end	head	text
 68	5	6	6	suo passo
 68	6	6	6	passo
 69	3	3	3	magrezza
-69	6	7	6	voler leggera
-69	6	6	6	voler
 70	3	9	4	l'uom che di trottare è lasso
 70	3	4	4	l'uom
-70	7	7	7	trottare
 71	3	4	4	li compagni
 72	5	8	6	l'affollar del casso
 72	5	6	6	l'affollar
@@ -333,7 +328,6 @@ line	start	end	head	text
 123	5	5	5	petti
 124	3	10	4	li Ebrei ch'al ber si mostrar molli
 124	3	4	4	li Ebrei
-124	6	7	7	al ber
 125	4	4	4	i
 125	6	6	6	Gedeon
 125	7	7	7	compagni

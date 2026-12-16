@@ -51,8 +51,6 @@ line	start	end	head	text
 21	3	3	3	+ti
 22	2	2	2	io
 23	2	2	2	t'
-23	4	7	4	restare a parlar meco
-23	6	7	6	parlar meco
 23	7	7	7	meco
 23	7	7	7	+me
 24	6	6	6	me
@@ -304,9 +302,7 @@ line	start	end	head	text
 117	9	9	9	crini
 118	6	9	6	chi non si pente
 118	6	6	6	chi
-119	2	4	2	pentere e volere
-119	2	2	2	pentere
-119	4	4	4	volere
+119	0	0	0	
 120	2	6	3	la contradizion che nol consente
 120	2	3	3	la contradizion
 120	5	5	5	nol

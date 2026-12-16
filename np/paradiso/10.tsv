@@ -16,7 +16,6 @@ line	start	end	head	text
 4	6	6	6	loco
 5	2	3	3	tant' ordine
 5	3	3	3	ordine
-6	2	4	2	gustar di lui
 6	4	4	4	lui
 6	5	7	5	chi ciò rimira
 6	6	6	6	ciò
@@ -140,8 +139,7 @@ line	start	end	head	text
 43	6	7	7	l'arte
 43	9	10	10	l'uso
 44	2	2	2	+lo
-45	2	2	2	creder
-45	6	6	6	veder
+45	0	0	0	
 46	3	5	4	le fantasie nostre
 46	3	4	4	le fantasie
 46	4	5	4	fantasie nostre
@@ -163,8 +161,6 @@ line	start	end	head	text
 55	1	3	1	Cor di mortal
 55	3	3	3	mortal
 56	2	2	2	divozione
-56	5	7	5	rendersi a Dio
-56	5	5	5	rendersi
 56	5	5	5	+si
 56	7	7	7	Dio
 57	2	5	5	tutto 'l suo gradir
@@ -246,7 +242,6 @@ line	start	end	head	text
 86	2	2	2	ti
 86	6	7	7	quella scala
 86	7	7	7	scala
-87	3	3	3	risalir
 87	4	4	4	nessun
 88	4	9	5	il vin de la sua fiala
 88	4	5	5	il vin
@@ -316,14 +311,12 @@ line	start	end	head	text
 110	3	4	4	tale amor
 110	6	8	8	tutto 'l mondo
 110	7	8	8	'l mondo
-111	6	7	6	saper novella
 111	7	7	7	novella
 112	4	6	6	l'alta mente
 113	1	1	1	saver
 113	6	7	7	'l vero
 113	7	7	7	vero
 113	9	9	9	vero
-114	2	3	2	veder tanto
 114	6	7	7	il secondo
 115	3	7	4	il lume di quel cero
 115	6	7	7	quel cero
@@ -411,4 +404,4 @@ line	start	end	head	text
 146	8	8	8	tempra
 147	3	8	3	dolcezza ch'esser non pò nota
 147	3	3	3	dolcezza
-148	5	5	5	gioir
+148	0	0	0	

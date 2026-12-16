@@ -388,7 +388,6 @@ line	token	word	role	arg_line	arg_token
 123	2	combatter	obl:con	123	5
 124	9	mostrar	subj	124	5
 124	9	mostrar	attr	124	10
-124	9	mostrar	obl:a	124	7
 125	5	volle	subj	125	6
 125	5	volle	obj	125	4
 125	5	volle	attr	125	7

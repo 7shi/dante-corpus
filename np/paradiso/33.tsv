@@ -243,7 +243,6 @@ line	start	end	head	text
 97	2	4	3	la mente mia
 97	3	4	3	mente mia
 98	0	0	0	
-99	4	4	4	mirar
 99	5	5	5	+si
 100	2	4	3	quella luce cotal
 100	3	3	3	luce
@@ -332,7 +331,7 @@ line	start	end	head	text
 135	5	5	5	elli
 136	3	3	3	io
 136	5	7	6	quella vista nova
-137	1	1	1	veder
+137	0	0	0	
 138	1	2	2	l'imago
 138	3	4	4	al cerchio
 139	5	5	5	ciò

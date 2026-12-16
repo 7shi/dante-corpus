@@ -249,7 +249,6 @@ line	token	word	role	arg_line	arg_token
 78	1	drizzate	obj	78	2
 78	1	drizzate	obl:verso	78	6
 79	3	venite	subj	79	2
-79	3	venite	obl:da	79	5
 80	2	volete	subj	79	2
 80	2	volete	xcomp	80	3
 80	3	trovar	subj	0	0

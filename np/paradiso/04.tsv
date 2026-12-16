@@ -50,10 +50,8 @@ line	start	end	head	text
 20	1	2	2	la vïolenza
 20	2	3	2	vïolenza altrui
 20	5	6	6	qual ragione
-21	2	2	2	meritar
 21	3	3	3	mi
 21	5	6	6	la misura
-22	3	3	3	dubitar
 22	4	4	4	ti
 22	6	6	6	cagione
 23	3	4	4	l'anime
@@ -99,7 +97,6 @@ line	start	end	head	text
 38	4	4	4	lor
 38	8	8	8	segno
 39	2	3	3	la celestïal
-40	2	2	2	parlar
 40	5	6	6	vostro ingegno
 40	6	6	6	ingegno
 41	5	5	5	sensato

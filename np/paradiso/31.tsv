@@ -110,9 +110,6 @@ line	start	end	head	text
 41	5	6	6	'l gaudio
 42	1	6	1	libito non udire e starmi muto
 42	1	1	1	libito
-42	2	6	3	non udire e starmi muto
-42	2	3	3	non udire
-42	5	6	5	starmi muto
 42	5	5	5	+mi
 43	3	6	3	peregrin che si ricrea
 43	3	3	3	peregrin
@@ -176,7 +173,6 @@ line	start	end	head	text
 69	2	7	2	trono che suoi merti le sortiro
 69	2	2	2	trono
 69	4	5	5	suoi merti
-70	2	2	2	risponder
 70	3	4	4	li occhi
 71	3	7	3	lei che si facea corona
 71	3	3	3	lei
@@ -241,10 +237,8 @@ line	start	end	head	text
 96	7	7	7	+mi
 97	3	4	4	li occhi
 97	6	7	7	questo giardino
-98	2	3	2	veder lui
 98	3	3	3	lui
 98	6	7	7	lo sguardo
-99	3	7	3	montar per lo raggio divino
 99	5	7	6	lo raggio divino
 100	2	5	3	la regina del cielo
 100	3	5	3	regina del cielo
@@ -307,7 +301,6 @@ line	start	end	head	text
 122	5	5	5	parte
 122	7	8	8	lo stremo
 122	8	8	8	stremo
-123	1	3	1	vincer di lume
 123	3	3	3	lume
 123	4	7	7	tutta l'altra fronte
 123	5	7	7	l'altra fronte
@@ -339,9 +332,8 @@ line	start	end	head	text
 135	6	9	9	tutti li altri santi
 135	7	9	9	li altri santi
 136	3	3	3	io
-136	6	6	6	dir
 136	7	8	8	tanta divizia
-137	3	3	3	imaginar
+137	0	0	0	
 138	1	6	3	lo minimo tentar di sua delizia
 138	2	6	3	minimo tentar di sua delizia
 138	3	6	3	tentar di sua delizia
@@ -359,4 +351,3 @@ line	start	end	head	text
 141	5	5	5	affetto
 141	8	8	8	lei
 142	2	2	2	miei
-142	4	4	4	rimirar

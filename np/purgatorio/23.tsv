@@ -11,7 +11,6 @@ line	start	end	head	text
 4	7	7	7	Figliuole
 5	4	9	5	'l tempo che n'è imposto
 5	4	5	5	'l tempo
-6	3	3	3	compartir
 6	4	4	4	si
 7	1	1	1	Io
 7	3	4	4	'l viso
@@ -20,9 +19,7 @@ line	start	end	head	text
 9	2	3	3	l'andar
 9	4	4	4	mi
 9	7	8	8	nullo costo
-10	3	5	3	piangere e cantar
-10	3	3	3	piangere
-10	5	5	5	cantar
+10	0	0	0	
 11	1	2	1	Labïa mëa
 11	3	3	3	Domine
 11	5	5	5	modo
@@ -61,7 +58,6 @@ line	start	end	head	text
 24	5	6	6	la pelle
 25	6	7	6	buccia strema
 26	1	1	1	Erisittone
-27	2	2	2	digiunar
 27	7	7	7	tema
 28	1	1	1	Io
 28	4	5	4	me stesso
@@ -91,7 +87,6 @@ line	start	end	head	text
 36	2	5	2	quel d'un'acqua
 36	2	2	2	quel
 36	4	5	5	un'acqua
-37	4	4	4	ammirar
 37	7	7	7	li
 38	2	6	3	la cagione ancor non manifesta
 38	2	3	3	la cagione
@@ -138,7 +133,6 @@ line	start	end	head	text
 55	2	3	2	faccia tua
 55	5	5	5	io
 56	1	1	1	mi
-56	4	4	4	pianger
 56	6	8	8	non minor doglia
 56	7	8	8	minor doglia
 57	2	2	2	io
@@ -172,8 +166,6 @@ line	start	end	head	text
 65	6	6	6	misura
 66	2	2	2	fame
 66	5	5	5	sete
-67	2	2	2	bere
-67	5	5	5	mangiar
 67	8	8	8	cura
 68	1	10	2	l'odor ch'esce del pomo e de lo sprazzo
 68	1	2	2	l'odor
@@ -205,7 +197,6 @@ line	start	end	head	text
 79	4	8	5	la possa in te finita
 79	4	5	5	la possa
 79	7	7	7	te
-80	2	3	2	peccar più
 80	6	7	7	l'ora
 81	2	8	3	buon dolor ch'a Dio ne rimarita
 81	2	3	3	buon dolor

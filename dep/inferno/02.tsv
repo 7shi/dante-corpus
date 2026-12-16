@@ -342,11 +342,11 @@ line	token	word	deprel	head_line	head_token
 47	6	lo	obj	47	7
 47	7	rivolve	advcl	46	7
 48	1	come	mark	48	3
-48	2	falso	advmod	48	3
+48	2	falso	amod	48	3
 48	3	veder	advcl	47	7
 48	4	bestia	obj	48	3
-48	5	quand'	case	48	6
-48	6	ombra	obl	48	3
+48	5	quand'	mark	48	6
+48	6	ombra	advcl	48	3
 49	1	Da	case	49	3
 49	2	questa	det	49	3
 49	3	tema	obl	49	8

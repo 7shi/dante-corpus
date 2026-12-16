@@ -130,7 +130,6 @@ line	start	end	head	text
 42	5	7	6	li maggior tui
 43	1	6	1	Io ch'era d'ubidir disideroso
 43	1	1	1	Io
-43	5	5	5	ubidir
 44	2	2	2	gliel
 44	2	2	2	+gli
 44	2	2	2	+lo
@@ -299,7 +298,6 @@ line	start	end	head	text
 111	7	7	7	vivi
 112	3	3	3	i'
 112	7	8	8	la risposta
-113	2	3	3	i saper
 113	5	5	5	'l
 114	3	8	4	l'error che m'avete soluto
 114	3	4	4	l'error

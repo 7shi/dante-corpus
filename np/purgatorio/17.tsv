@@ -16,13 +16,11 @@ line	start	end	head	text
 7	4	6	5	tua imagine leggera
 7	5	6	5	imagine leggera
 7	5	5	5	imagine
-8	2	2	2	giugnere
 8	6	6	6	io
 9	1	4	2	lo sole in pria
 9	1	2	2	lo sole
 9	2	2	2	sole
 9	4	4	4	pria
-9	8	8	8	corcar
 10	3	4	4	i miei
 10	6	7	6	passi fidi
 11	2	3	3	mio maestro
@@ -251,12 +249,9 @@ line	start	end	head	text
 108	6	8	7	le cose tute
 109	7	7	7	diviso
 110	3	3	3	sé
-110	5	6	6	alcuno esser
-110	6	6	6	esser
 110	7	8	8	dal primo
 110	8	8	8	primo
 111	2	2	2	quello
-111	3	3	3	odiare
 111	4	5	5	ogne effetto
 111	5	5	5	effetto
 112	0	0	0	
@@ -311,9 +306,7 @@ line	start	end	head	text
 130	2	3	3	lento amore
 130	3	3	3	amore
 130	5	5	5	lui
-130	6	6	6	veder
 131	3	3	3	lui
-131	4	4	4	acquistar
 131	5	6	6	questa cornice
 131	6	6	6	cornice
 132	2	3	3	giusto penter

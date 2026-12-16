@@ -10,10 +10,8 @@ line	start	end	head	text
 5	4	4	4	ombre
 6	1	3	1	qual di veder
 6	1	1	1	qual
-6	3	3	3	veder
 6	4	6	4	qual di fuggir
 6	4	4	4	qual
-6	6	6	6	fuggir
 6	7	8	8	lo sole
 6	8	8	8	sole
 7	5	6	6	'l fiume
@@ -42,7 +40,6 @@ line	start	end	head	text
 16	3	5	4	un lustro sùbito
 17	2	3	3	tutte parti
 17	5	7	7	la gran foresta
-18	4	4	4	balenar
 18	8	8	8	forse
 19	3	4	4	'l balenar
 20	2	2	2	quel

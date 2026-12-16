@@ -160,8 +160,6 @@ line	start	end	head	text
 58	5	5	5	io
 58	6	7	7	quello strazio
 58	7	7	7	strazio
-59	1	3	1	far di costui
-59	1	1	1	far
 59	3	3	3	costui
 59	5	7	7	le fangose genti
 59	6	7	7	fangose genti
@@ -253,7 +251,6 @@ line	start	end	head	text
 95	4	5	5	le parole
 95	5	6	5	parole maladette
 95	5	5	5	parole
-96	4	4	4	ritornarci
 96	4	4	4	+ci
 97	2	4	3	caro duca mio
 97	3	4	3	duca mio

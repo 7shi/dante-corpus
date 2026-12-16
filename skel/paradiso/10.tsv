@@ -235,7 +235,6 @@ line	token	word	role	arg_line	arg_token
 86	3	conduce	obl:per	86	7
 87	5	discende	subj	87	4
 87	5	discende	obl	87	1
-87	5	discende	obl:senza	87	3
 88	3	negasse	subj	88	1
 88	3	negasse	obj	88	5
 88	3	negasse	iobj	88	2

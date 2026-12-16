@@ -39,7 +39,7 @@ import sys
 from pathlib import Path
 from typing import Sequence
 
-from dante_corpus import api, dep, morph
+from dante_corpus import api, dep, morph, np
 from dante_corpus.harness import (
     CantoContext,
     CorpusRunner,
@@ -376,6 +376,10 @@ def check(canticles: list[str], spec: str | None) -> int:
                     print(f"{canticle} {number}:{v.line} [{v.kind}] {v.detail}", file=sys.stderr)
                     hard += 1
                 for v in soft_vs:
+                    soft += 1
+                    print(f"{canticle} {number}:{v.line} [{v.kind}] {v.detail}", file=sys.stderr)
+            if np.has_np(canticle, number):
+                for v in dep.np_head_violations(np.load_np(canticle, number), data, morph_rows):
                     soft += 1
                     print(f"{canticle} {number}:{v.line} [{v.kind}] {v.detail}", file=sys.stderr)
             if missing:

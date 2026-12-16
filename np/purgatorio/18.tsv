@@ -18,8 +18,6 @@ line	start	end	head	text
 8	2	7	3	timido voler che non s'apriva
 8	2	3	3	timido voler
 8	3	3	3	voler
-9	2	3	3	di parlare
-9	3	3	3	parlare
 9	4	4	4	ardir
 10	2	2	2	io
 10	3	3	3	Maestro
@@ -46,13 +44,11 @@ line	start	end	head	text
 21	6	6	6	atto
 22	1	5	2	Vostra apprensiva da esser verace
 22	1	2	2	Vostra apprensiva
-22	4	5	4	esser verace
 23	2	2	2	intenzione
 23	6	6	6	voi
 23	7	7	7	la
 24	3	4	4	l'animo
 24	6	6	6	essa
-24	7	7	7	volger
 25	6	6	6	lei
 26	1	2	2	quel piegare
 26	4	4	4	amor
@@ -90,7 +86,6 @@ line	start	end	head	text
 41	3	3	3	lui
 41	6	6	6	amor
 42	2	2	2	ciò
-42	7	7	7	dubbiar
 43	3	3	3	amore
 43	8	8	8	noi
 44	2	3	3	l'anima
@@ -113,7 +108,6 @@ line	start	end	head	text
 51	2	2	2	vertute
 51	5	5	5	sé
 52	1	2	2	la qual
-52	4	4	4	operar
 53	7	7	7	effetto
 54	3	4	4	verdi fronde
 54	6	7	6	pianta vita
@@ -139,14 +133,12 @@ line	start	end	head	text
 62	4	5	5	la virtù
 63	3	8	4	l'assenso de' tener la soglia
 63	3	4	4	l'assenso
-63	6	8	6	tener la soglia
 63	7	8	8	la soglia
 64	1	1	1	Quest'
 64	3	4	4	'l principio
 64	4	4	4	principio
 65	1	5	1	ragion di meritare in voi
 65	1	1	1	ragion
-65	3	5	3	meritare in voi
 65	5	5	5	voi
 66	2	5	5	buoni e rei amori
 66	5	5	5	amori
@@ -253,7 +245,6 @@ line	start	end	head	text
 104	2	3	3	poco amor
 104	5	6	6	li altri
 105	2	6	2	studio di ben far grazia
-105	4	6	5	ben far grazia
 105	6	6	6	grazia
 106	1	2	2	O gente
 106	2	2	2	gente
@@ -264,7 +255,6 @@ line	start	end	head	text
 107	5	5	5	indugio
 108	2	2	2	voi
 108	4	4	4	tepidezza
-108	6	7	7	ben far
 109	1	3	1	questi che vive
 109	1	1	1	questi
 109	6	6	6	i'
@@ -282,7 +272,7 @@ line	start	end	head	text
 115	4	6	4	voglia a muoverci
 115	4	4	4	voglia
 115	6	6	6	+ci
-116	2	2	2	restar
+116	0	0	0	
 117	2	2	2	villania
 117	3	4	4	nostra giustizia
 117	4	4	4	giustizia

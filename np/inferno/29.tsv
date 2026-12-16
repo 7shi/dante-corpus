@@ -14,7 +14,6 @@ line	start	end	head	text
 3	3	4	4	lo stare
 3	4	6	4	stare a piangere
 3	4	4	4	stare
-3	6	6	6	piangere
 4	2	2	2	Virgilio
 5	2	4	3	la vista tua
 5	3	4	3	vista tua
@@ -182,7 +181,6 @@ line	start	end	head	text
 73	1	1	1	Io
 73	3	3	3	due
 73	6	6	6	sé
-74	3	3	3	scaldar
 74	6	6	6	tegghia
 74	8	8	8	tegghia
 75	2	2	2	capo
@@ -313,7 +311,6 @@ line	start	end	head	text
 119	7	7	7	mondo
 120	2	2	2	Minòs
 120	4	4	4	cui
-120	5	5	5	fallar
 121	2	2	2	io
 121	5	5	5	poeta
 122	1	6	1	gente sì vana come la sanese
