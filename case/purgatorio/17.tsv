@@ -118,9 +118,9 @@ line	token	word	case
 128	3	si	reflexive
 129	5	lui	accusative
 129	6	ciascun	nominative
-130	5	lui	ablative
+130	5	lui	accusative
 130	7	vi	accusative
-131	3	lui	ablative
+131	3	lui	accusative
 132	4	ve	accusative
 132	5	ne	ablative
 133	4	che	nominative

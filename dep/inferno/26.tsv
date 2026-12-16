@@ -501,7 +501,7 @@ line	token	word	deprel	head_line	head_token
 67	4	facci	ccomp	65	7
 67	5	de	case	67	7
 67	6	l'	det	67	7
-67	7	attender	obj	67	8
+67	7	attender	nmod	67	8
 67	8	niego	obj	67	4
 68	1	fin	mark	68	7
 68	2	che	mark	68	7

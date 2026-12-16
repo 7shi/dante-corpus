@@ -278,7 +278,7 @@ line	token	word	role	arg_line	arg_token
 88	10	siedi	subj	88	9
 88	10	siedi	obl:tra	89	3
 89	0			0	0
-90	6	riedi	subj	88	8
+90	6	riedi	subj	0	0
 90	6	riedi	obl:a	90	4
 91	5	mossi	subj	91	3
 91	9	venni	subj	91	3

@@ -567,7 +567,7 @@ line	token	word	deprel	head_line	head_token
 81	1	d'	case	81	4
 81	2	un	det	81	4
 81	3	quarto	amod	81	4
-81	4	lume	obj	80	4
+81	4	lume	obl	80	4
 81	5	ch'	obj	81	7
 81	6	io	nsubj	81	7
 81	7	vidi	acl:relcl	81	4

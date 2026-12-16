@@ -834,7 +834,7 @@ line	token	word	deprel	head_line	head_token
 117	8	noi	obl	117	9
 117	9	vali	ccomp	117	2
 118	1	O	discourse	118	5
-118	2	tu	nsubj	118	5
+118	2	tu	vocative	118	5
 118	3	che	nsubj	118	4
 118	4	leggi	acl:relcl	118	2
 118	5	udirai	root	0	0

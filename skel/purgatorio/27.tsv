@@ -73,8 +73,8 @@ line	token	word	role	arg_line	arg_token
 26	4	stessi	obl:a	25	9
 26	4	stessi	obl	26	7
 27	4	far	subj	0	0
-27	4	far	obj	27	7
 27	4	far	iobj	27	2
+27	4	far	obl:di	27	7
 28	5	credi	subj	28	3
 28	5	credi	ccomp	28	9
 28	9	inganni	subj	28	7

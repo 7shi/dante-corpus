@@ -373,7 +373,7 @@ line	token	word	deprel	head_line	head_token
 56	4	mia	det:poss	56	5
 56	5	donna	iobj	56	2
 56	6	di	case	56	7
-56	7	cose	obj	56	2
+56	7	cose	obl	56	2
 57	1	di	case	57	2
 57	2	che	obl	57	7
 57	3	la	det	57	4

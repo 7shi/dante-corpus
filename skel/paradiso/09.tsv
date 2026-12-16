@@ -266,7 +266,7 @@ line	token	word	role	arg_line	arg_token
 96	7	fe'	obl:di	96	9
 97	4	arse	subj	97	6
 98	1	noiando	subj	97	6
-98	1	noiando	obj	98	4
+98	1	noiando	obl:a	98	4
 98	1	noiando	obl:di	99	2
 99	6	convenne	subj	0	0
 99	6	convenne	obl:a	99	8

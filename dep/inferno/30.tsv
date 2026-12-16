@@ -855,7 +855,7 @@ line	token	word	deprel	head_line	head_token
 118	1	Ricorditi	ccomp	119	1
 118	2	spergiuro	vocative	118	1
 118	3	del	case	118	4
-118	4	cavallo	obj	118	1
+118	4	cavallo	obl	118	1
 119	1	rispuose	root	0	0
 119	2	quel	nsubj	119	1
 119	3	ch'	nsubj	119	5

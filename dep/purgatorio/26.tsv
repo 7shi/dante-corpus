@@ -106,7 +106,7 @@ line	token	word	deprel	head_line	head_token
 15	6	fosser	aux:pass	15	7
 15	7	arsi	advcl	15	3
 16	1	O	vocative	16	2
-16	2	tu	nsubj	18	1
+16	2	tu	vocative	18	1
 16	3	che	nsubj	16	4
 16	4	vai	acl:relcl	16	2
 16	5	non	advmod	16	7
@@ -638,7 +638,7 @@ line	token	word	deprel	head_line	head_token
 91	1	Farotti	root	0	0
 91	2	ben	advmod	91	1
 91	3	di	case	91	4
-91	4	me	obj	91	5
+91	4	me	obl	91	5
 91	5	volere	xcomp	91	1
 91	6	scemo	xcomp	91	5
 92	1	son	conj	91	1

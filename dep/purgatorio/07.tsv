@@ -779,9 +779,9 @@ line	token	word	deprel	head_line	head_token
 108	1	de	case	108	4
 108	2	la	det	108	4
 108	3	sua	det:poss	108	4
-108	4	palma	obj	107	6
+108	4	palma	obl	107	6
 108	5	sospirando	advcl	107	6
-108	6	letto	amod	108	4
+108	6	letto	obj	107	6
 109	1	Padre	nsubj	109	4
 109	2	e	cc	109	3
 109	3	suocero	conj	109	1

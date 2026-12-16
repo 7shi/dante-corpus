@@ -191,7 +191,7 @@ line	token	word	deprel	head_line	head_token
 27	4	far	ccomp	25	1
 27	5	d'	case	27	7
 27	6	un	det	27	7
-27	7	capel	obj	27	4
+27	7	capel	obl	27	4
 27	8	calvo	amod	27	7
 28	1	E	cc	29	1
 28	2	se	mark	28	5

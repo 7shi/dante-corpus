@@ -53,7 +53,7 @@ line	token	word	role	arg_line	arg_token
 16	4	vai	obl:a	17	6
 16	7	esser	attr	16	9
 17	0			0	0
-18	1	rispondi	subj	16	2
+18	1	rispondi	subj	0	0
 18	1	rispondi	obl:a	18	3
 18	10	ardo	subj	18	4
 18	10	ardo	obl:in	18	6
@@ -263,8 +263,8 @@ line	token	word	role	arg_line	arg_token
 91	1	Farotti	subj	0	0
 91	1	Farotti	obj	91	1
 91	1	Farotti	xcomp	91	5
-91	5	volere	obj	91	4
 91	5	volere	attr	91	6
+91	5	volere	obl:di	91	4
 92	1	son	subj	0	0
 92	1	son	attr	92	2
 92	7	purgo	subj	0	0

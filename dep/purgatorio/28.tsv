@@ -43,7 +43,7 @@ line	token	word	deprel	head_line	head_token
 7	1	Un'	det	7	2
 7	2	aura	nsubj	8	5
 7	3	dolce	amod	7	2
-7	4	sanza	case	7	5
+7	4	sanza	mark	8	1
 7	5	mutamento	obj	8	1
 8	1	avere	acl	7	2
 8	2	in	case	8	3
@@ -299,7 +299,7 @@ line	token	word	deprel	head_line	head_token
 44	5	vo'	aux	44	6
 44	6	credere	advcl	46	1
 44	7	a'	case	44	8
-44	8	sembianti	obj	44	6
+44	8	sembianti	obl	44	6
 45	1	che	nsubj	45	2
 45	2	soglion	acl:relcl	44	8
 45	3	esser	xcomp	45	2

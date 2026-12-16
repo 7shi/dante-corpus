@@ -382,8 +382,8 @@ line	token	word	role	arg_line	arg_token
 124	3	ha	subj	124	5
 124	3	ha	obj	124	2
 125	7	cade	subj	125	5
-125	7	cade	iobj	125	6
 125	7	cade	obl	125	3
+125	7	cade	obl	125	6
 126	6	dea	subj	126	3
 126	6	dea	iobj	126	5
 127	7	rade	subj	127	3

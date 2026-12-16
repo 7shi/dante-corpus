@@ -136,7 +136,7 @@ line	token	word	role	arg_line	arg_token
 52	3	veggi'	subj	52	2
 52	3	veggi'	obj	52	7
 53	0			0	0
-54	6	solver	obj	54	2
+54	6	solver	obl:di	54	2
 54	8	aspetta	subj	0	0
 54	8	aspetta	xcomp	54	6
 54	8	aspetta	obl:con	54	5

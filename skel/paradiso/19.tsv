@@ -387,9 +387,8 @@ line	token	word	role	arg_line	arg_token
 144	3	armasse	obl:di	144	5
 144	8	fascia	subj	144	6
 144	8	fascia	obj	144	7
-145	2	creder	subj	0	0
+145	2	creder	subj	145	4
 145	2	creder	ccomp	147	6
-145	2	creder	obl:di	145	4
 146	0			0	0
 147	6	lamenti	subj	146	3
 147	6	lamenti	obl:per	145	8

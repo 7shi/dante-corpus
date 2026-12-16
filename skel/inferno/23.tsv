@@ -201,7 +201,7 @@ line	token	word	role	arg_line	arg_token
 77	5	gridò	subj	76	2
 77	5	gridò	ccomp	77	6
 77	5	gridò	obl:di	77	2
-77	6	Tenete	subj	78	1
+77	6	Tenete	subj	0	0
 77	6	Tenete	obj	77	8
 78	3	correte	subj	78	2
 78	3	correte	obl:per	78	7

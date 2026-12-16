@@ -274,7 +274,7 @@ line	token	word	role	arg_line	arg_token
 99	3	promise	obj	99	6
 99	3	promise	iobj	99	2
 100	6	salire	subj	0	0
-100	6	salire	obj	100	8
+100	6	salire	obl:a	100	8
 101	2	siede	subj	101	4
 101	6	soggioga	subj	101	5
 101	6	soggioga	obj	102	3

@@ -1,7 +1,7 @@
 line	token	word	role	arg_line	arg_token
 1	2	venne	subj	1	1
 1	2	venne	obl:a	1	4
-1	6	accertarsi	obj	2	2
+1	6	accertarsi	obl:di	2	2
 2	8	udito	subj	2	3
 2	8	udito	obl:a	2	7
 3	4	fa	subj	3	2

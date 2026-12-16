@@ -363,7 +363,7 @@ line	token	word	role	arg_line	arg_token
 117	9	vali	subj	117	4
 117	9	vali	obl:di	117	8
 118	4	leggi	subj	118	3
-118	5	udirai	subj	118	2
+118	5	udirai	subj	0	0
 118	5	udirai	obj	118	7
 119	8	volse	subj	119	1
 119	8	volse	obj	119	7

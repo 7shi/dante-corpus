@@ -553,13 +553,13 @@ line	token	word	deprel	head_line	head_token
 83	4	credendo	conj	83	1
 83	5	dicer	xcomp	83	4
 83	6	vero	obj	83	5
-84	1	ma	cc	84	7
+84	1	ma	cc	84	4
 84	2	ne	case	84	4
 84	3	l'	det	84	4
-84	4	uno	nsubj	84	7
-84	5	è	cop	84	7
+84	4	uno	conj	77	7
+84	5	è	cop	84	4
 84	6	più	advmod	84	7
-84	7	colpa	conj	77	7
+84	7	colpa	nsubj	84	4
 84	8	e	cc	84	10
 84	9	più	advmod	84	10
 84	10	vergogna	conj	84	7

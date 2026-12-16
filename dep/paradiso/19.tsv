@@ -1009,8 +1009,8 @@ line	token	word	deprel	head_line	head_token
 144	8	fascia	acl:relcl	144	5
 145	1	E	cc	145	2
 145	2	creder	root	0	0
-145	3	de'	case	145	4
-145	4	ciascun	obl	145	2
+145	3	de'	aux	145	2
+145	4	ciascun	nsubj	145	2
 145	5	che	mark	147	6
 145	6	già	advmod	147	6
 145	7	per	case	145	8

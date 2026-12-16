@@ -667,7 +667,7 @@ line	token	word	deprel	head_line	head_token
 97	6	omo	nsubj	97	10
 97	7	a	case	97	9
 97	8	l'	det	97	9
-97	9	om	obj	97	10
+97	9	om	obl	97	10
 97	10	sobranza	advcl	97	3
 98	1	ma	cc	98	2
 98	2	vince	conj	96	2

@@ -233,7 +233,7 @@ line	token	word	deprel	head_line	head_token
 33	3	del	case	33	6
 33	4	mio	det:poss	33	6
 33	5	sì	advmod	33	6
-33	6	ben	obj	33	9
+33	6	ben	obl	33	9
 33	7	ci	iobj	33	9
 33	8	si	expl	33	9
 33	9	favella	acl:relcl	32	8
@@ -482,7 +482,7 @@ line	token	word	deprel	head_line	head_token
 69	1	del	case	69	2
 69	2	possessivo	obl	68	6
 69	3	di	case	69	4
-69	4	cui	nsubj	69	5
+69	4	cui	obl	69	5
 69	5	era	acl:relcl	69	2
 69	6	tutto	attr	69	5
 70	1	Domenico	nsubj:pass	70	3

@@ -638,7 +638,7 @@ line	token	word	deprel	head_line	head_token
 86	7	buia	amod	86	6
 87	1	necessità	nsubj	87	4
 87	2	'l	obj	87	4
-87	3	ci	iobj	87	4
+87	3	ci	obl	87	4
 87	4	'nduce	conj	85	4
 87	5	e	cc	87	7
 87	6	non	advmod	87	7

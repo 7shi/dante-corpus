@@ -699,7 +699,7 @@ line	token	word	deprel	head_line	head_token
 98	1	noiando	advcl	97	4
 98	2	e	cc	98	4
 98	3	a	case	98	4
-98	4	Sicheo	obj	98	1
+98	4	Sicheo	obl	98	1
 98	5	e	cc	98	7
 98	6	a	case	98	7
 98	7	Creusa	conj	98	4

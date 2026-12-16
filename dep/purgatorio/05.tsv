@@ -992,7 +992,7 @@ line	token	word	deprel	head_line	head_token
 132	6	secondo	obl	132	1
 133	1	ricorditi	ccomp	132	1
 133	2	di	case	133	3
-133	3	me	obj	133	1
+133	3	me	obl	133	1
 133	4	che	nsubj	133	5
 133	5	son	acl:relcl	133	3
 133	6	la	det	133	7

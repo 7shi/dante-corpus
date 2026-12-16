@@ -263,7 +263,7 @@ line	token	word	role	arg_line	arg_token
 96	2	vince	obj	96	5
 96	2	vince	obl:a	97	3
 97	10	sobranza	subj	97	6
-97	10	sobranza	obj	97	9
+97	10	sobranza	obl:a	97	9
 98	2	vince	subj	96	1
 98	2	vince	obj	98	3
 98	5	vuole	subj	0	0

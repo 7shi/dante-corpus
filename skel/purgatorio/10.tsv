@@ -370,6 +370,7 @@ line	token	word	role	arg_line	arg_token
 133	3	fa	subj	133	2
 133	3	fa	xcomp	134	1
 134	1	nascere	subj	133	8
+134	1	nascere	obl:di	133	6
 134	1	nascere	obl:in	134	3
 134	5	vede	subj	134	3
 134	5	vede	obj	134	4

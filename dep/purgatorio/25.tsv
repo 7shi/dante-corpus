@@ -766,7 +766,7 @@ line	token	word	deprel	head_line	head_token
 108	4	la	det	108	5
 108	5	cagion	attr	108	3
 108	6	di	case	108	7
-108	7	che	obj	108	9
+108	7	che	obl	108	9
 108	8	tu	nsubj	108	9
 108	9	miri	acl:relcl	108	5
 109	1	E	cc	109	3

@@ -936,9 +936,9 @@ line	token	word	deprel	head_line	head_token
 133	1	la	det	133	2
 133	2	qual	nsubj	133	3
 133	3	fa	acl:relcl	131	5
-133	4	del	case	133	8
+133	4	del	case	133	6
 133	5	non	advmod	133	6
-133	6	ver	nmod	133	8
+133	6	ver	obl	134	1
 133	7	vera	amod	133	8
 133	8	rancura	nsubj	134	1
 134	1	nascere	xcomp	133	3

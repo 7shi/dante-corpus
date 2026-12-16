@@ -223,8 +223,8 @@ line	token	word	role	arg_line	arg_token
 78	2	rifulgea	obl:da	78	7
 79	5	vidi	subj	0	0
 80	4	domandai	subj	0	0
-80	4	domandai	obj	81	4
 80	4	domandai	obl	80	3
+80	4	domandai	obl:di	81	4
 81	7	vidi	subj	81	6
 81	7	vidi	obj	81	5
 81	7	vidi	obl:tra	81	9

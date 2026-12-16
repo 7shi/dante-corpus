@@ -404,7 +404,7 @@ line	token	word	deprel	head_line	head_token
 59	4	fatto	nmod	59	2
 59	5	offende	root	0	0
 59	6	a	case	59	7
-59	7	Dio	obj	59	5
+59	7	Dio	obl	59	5
 60	1	che	nsubj	60	8
 60	2	solo	advmod	60	8
 60	3	a	case	60	5

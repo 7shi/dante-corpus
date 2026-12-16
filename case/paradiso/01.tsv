@@ -117,7 +117,7 @@ line	token	word	case
 123	3	si	reflexive
 123	5	quel	nominative
 123	6	c'	nominative
-125	1	cen	locative+ablative
+125	1	cen	accusative+ablative
 126	1	che	nominative
 126	2	ciò	accusative
 126	3	che	accusative

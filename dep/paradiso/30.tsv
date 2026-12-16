@@ -634,7 +634,7 @@ line	token	word	deprel	head_line	head_token
 89	7	parve	conj	82	2
 90	1	di	case	90	3
 90	2	sua	det:poss	90	3
-90	3	lunghezza	nsubj	90	4
+90	3	lunghezza	obl	90	4
 90	4	divenuta	ccomp	89	7
 90	5	tonda	xcomp	90	4
 91	1	Poi	advmod	94	4

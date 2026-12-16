@@ -918,7 +918,7 @@ line	token	word	deprel	head_line	head_token
 125	3	volte	obl	125	7
 125	4	l'	det	125	5
 125	5	anima	nsubj	125	7
-125	6	ci	iobj	125	7
+125	6	ci	obl	125	7
 125	7	cade	advcl	124	3
 126	1	innanzi	advmod	126	6
 126	2	ch'	mark	126	6

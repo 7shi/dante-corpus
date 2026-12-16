@@ -846,7 +846,7 @@ line	token	word	deprel	head_line	head_token
 121	4	che	obj	121	9
 121	5	'l	det	121	6
 121	6	dì	obl	121	9
-121	7	ci	iobj	121	9
+121	7	ci	obl	121	9
 121	8	si	expl	121	9
 121	9	ragiona	acl:relcl	121	3
 122	1	dianzi	advmod	122	3

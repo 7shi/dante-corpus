@@ -121,7 +121,7 @@ line	token	word	role	arg_line	arg_token
 44	2	scaldi	obj	44	1
 44	2	scaldi	obl:a	43	6
 44	6	credere	subj	44	4
-44	6	credere	obj	44	8
+44	6	credere	obl:a	44	8
 45	2	soglion	subj	45	1
 45	2	soglion	xcomp	45	3
 45	3	esser	subj	45	1

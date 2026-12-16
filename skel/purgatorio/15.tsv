@@ -7,7 +7,8 @@ line	token	word	role	arg_line	arg_token
 4	2	pareva	subj	5	3
 4	2	pareva	xcomp	5	7
 4	2	pareva	obl:in	4	6
-5	7	rimaso	subj	5	3
+5	7	rimaso	subj	0	0
+5	7	rimaso	obl:a	5	3
 6	7	era	subj	6	1
 7	5	ferien	subj	7	3
 7	5	ferien	obl	7	4

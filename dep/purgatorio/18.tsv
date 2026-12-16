@@ -351,7 +351,7 @@ line	token	word	deprel	head_line	head_token
 47	10	aspetta	conj	47	3
 48	1	pur	advmod	47	10
 48	2	a	case	48	3
-48	3	Beatrice	nsubj	47	10
+48	3	Beatrice	obl	47	10
 48	4	ch'	nsubj	48	6
 48	5	è	cop	48	6
 48	6	opra	acl:relcl	48	3
@@ -497,7 +497,7 @@ line	token	word	deprel	head_line	head_token
 68	3	d'	case	68	6
 68	4	esta	det	68	6
 68	5	innata	amod	68	6
-68	6	libertate	obj	68	2
+68	6	libertate	obl	68	2
 69	1	però	advmod	69	3
 69	2	moralità	obj	69	3
 69	3	lasciaro	conj	68	2

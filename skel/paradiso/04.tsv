@@ -366,8 +366,8 @@ line	token	word	role	arg_line	arg_token
 133	6	assicura	xcomp	134	5
 134	5	dimandarvi	subj	0	0
 134	5	dimandarvi	obj	134	5
-134	5	dimandarvi	obj	135	4
 134	5	dimandarvi	obl:con	134	2
+134	5	dimandarvi	obl:di	135	4
 135	7	è	subj	135	5
 135	7	è	attr	135	8
 135	7	è	obl	135	6

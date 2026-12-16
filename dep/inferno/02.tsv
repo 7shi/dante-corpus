@@ -904,7 +904,7 @@ line	token	word	deprel	head_line	head_token
 124	6	benedette	amod	124	5
 125	1	curan	advcl	126	8
 125	2	di	case	125	3
-125	3	te	obj	125	1
+125	3	te	obl	125	1
 125	4	ne	case	125	6
 125	5	la	det	125	6
 125	6	corte	obl	125	1

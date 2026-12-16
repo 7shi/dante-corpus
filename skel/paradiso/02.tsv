@@ -5,10 +5,10 @@ line	token	word	role	arg_line	arg_token
 2	3	ascoltar		0	0
 2	4	seguiti	obl:a	3	4
 3	7	varca	subj	3	5
-4	1	tornate	subj	1	2
+4	1	tornate	subj	0	0
 4	1	tornate	xcomp	4	3
 4	3	riveder	obj	4	6
-5	3	mettete	subj	1	2
+5	3	mettete	subj	0	0
 5	3	mettete	obj	5	2
 5	3	mettete	obl:in	5	5
 6	1	perdendo	obj	6	2

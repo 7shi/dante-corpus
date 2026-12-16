@@ -529,7 +529,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 76	a	a	preposition						
 76	correr	correre	verb					infinitive	apocope
 76	mette	mettere	verb		sg.	3	present	indicative	
-76	co	con	preposition						archaic
+76	co	capo	noun	m.	sg.				apocope
 77	non	non	adverb						
 77	più	più	adverb						
 77	Benaco	Benaco	noun	m.	sg.				
@@ -893,7 +893,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 127	tonda	tondo	adjective	f.	sg.				
 128	ben	bene	adverb						apocope
 128	ten	ti+ne	pronoun+pronoun		sg.	2			contraction
-128	de'	di	preposition						elision
+128	de'	dovere	verb		sg.	2	present	indicative	apocope
 128	ricordar	ricordare	verb					infinitive	apocope
 128	ché	ché	conjunction						contraction
 128	non	non	adverb						

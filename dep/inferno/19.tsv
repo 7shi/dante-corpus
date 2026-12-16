@@ -267,7 +267,7 @@ line	token	word	deprel	head_line	head_token
 36	2	lui	obl	36	3
 36	3	saprai	ccomp	34	2
 36	4	di	case	36	5
-36	5	sé	obj	36	3
+36	5	sé	obl	36	3
 36	6	e	cc	36	9
 36	7	de'	case	36	9
 36	8	suoi	det:poss	36	9

@@ -116,12 +116,12 @@ line	token	word	deprel	head_line	head_token
 16	9	mente	obj	16	1
 17	1	e	cc	17	2
 17	2	fa	conj	16	1
-17	3	di	case	17	5
-17	4	quelli	det	17	5
-17	5	specchi	obl	17	2
+17	3	di	case	17	4
+17	4	quelli	obl	17	2
+17	5	specchi	obj	17	2
 17	6	a	case	17	8
 17	7	la	det	17	8
-17	8	figura	obj	17	2
+17	8	figura	obl	17	2
 18	1	che	nsubj	18	7
 18	2	'n	case	18	4
 18	3	questo	det	18	4
@@ -294,7 +294,7 @@ line	token	word	deprel	head_line	head_token
 43	3	che	nsubj	43	8
 43	4	presso	obl	43	8
 43	5	più	advmod	43	8
-43	6	ci	obj	43	8
+43	6	ci	obl	43	8
 43	7	si	expl	43	8
 43	8	ritenne	acl:relcl	43	2
 44	1	si	expl	44	2
@@ -602,7 +602,7 @@ line	token	word	deprel	head_line	head_token
 84	7	m'	obj	84	8
 84	8	inventro	acl:relcl	84	3
 85	1	la	det	85	3
-85	2	cui	case	85	3
+85	2	cui	nmod	85	3
 85	3	virtù	nsubj	86	2
 85	4	col	case	85	6
 85	5	mio	det:poss	85	6

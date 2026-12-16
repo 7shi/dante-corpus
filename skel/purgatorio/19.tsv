@@ -274,7 +274,7 @@ line	token	word	role	arg_line	arg_token
 88	4	potei	subj	88	3
 88	4	potei	xcomp	88	7
 88	7	fare	subj	0	0
-88	7	fare	obj	88	6
+88	7	fare	obl:di	88	6
 88	7	fare	obl:a	88	10
 89	1	trassimi	subj	0	0
 89	1	trassimi	obl:sopra	89	4

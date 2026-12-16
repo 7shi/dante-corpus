@@ -572,7 +572,7 @@ line	token	word	deprel	head_line	head_token
 77	6	Tenete	ccomp	77	5
 77	7	i	det	77	8
 77	8	piedi	obj	77	6
-78	1	voi	nsubj	77	6
+78	1	voi	vocative	77	6
 78	2	che	nsubj	78	3
 78	3	correte	acl:relcl	78	1
 78	4	sì	advmod	78	3

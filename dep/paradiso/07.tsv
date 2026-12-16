@@ -359,7 +359,7 @@ line	token	word	deprel	head_line	head_token
 53	7	un	det	53	8
 53	8	nodo	obl	52	8
 54	1	del	case	54	2
-54	2	qual	obj	54	6
+54	2	qual	obl	54	6
 54	3	con	case	54	5
 54	4	gran	amod	54	5
 54	5	disio	obl	54	8

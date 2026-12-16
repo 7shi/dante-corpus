@@ -891,7 +891,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 124	faccia	faccia	noun	f.	sg.				
 124	di	di	preposition						
 124	menzogna	menzogna	noun	f.	sg.				
-125	de'	di	preposition						elision
+125	de'	dovere	verb		sg.	3	present	indicative	apocope
 125	l'	lo	article	m.	sg.				elision
 125	uom	uomo	noun	m.	sg.				apocope
 125	chiuder	chiudere	verb					infinitive	apocope

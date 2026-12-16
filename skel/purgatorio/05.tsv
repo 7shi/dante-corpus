@@ -405,7 +405,7 @@ line	token	word	role	arg_line	arg_token
 132	1	seguitò	ccomp	133	1
 132	1	seguitò	obl:a	132	6
 133	1	ricorditi	subj	0	0
-133	1	ricorditi	obj	133	3
+133	1	ricorditi	obl:di	133	3
 133	5	son	subj	133	4
 133	5	son	attr	133	7
 134	3	fé	subj	134	1

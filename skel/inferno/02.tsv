@@ -370,7 +370,7 @@ line	token	word	role	arg_line	arg_token
 123	6	hai	obj	123	2
 124	0			0	0
 125	1	curan	subj	124	5
-125	1	curan	obj	125	3
+125	1	curan	obl:di	125	3
 125	1	curan	obl:in	125	6
 126	8	promette	subj	126	4
 126	8	promette	iobj	126	7

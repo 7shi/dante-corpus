@@ -200,7 +200,7 @@ line	token	word	deprel	head_line	head_token
 27	5	de	case	27	8
 27	6	l'	det	27	8
 27	7	orribili	amod	27	8
-27	8	cose	obj	27	4
+27	8	cose	obl	27	4
 28	1	E	cc	29	2
 28	2	l'	det	28	3
 28	3	ombra	nsubj	29	2

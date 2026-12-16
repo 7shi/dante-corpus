@@ -88,7 +88,7 @@ line	token	word	deprel	head_line	head_token
 13	3	m'	expl	13	4
 13	4	accorsi	root	0	0
 13	5	del	case	13	6
-13	6	salire	obj	13	4
+13	6	salire	obl	13	4
 13	7	in	case	13	8
 13	8	ella	obl	13	6
 14	1	ma	cc	14	6

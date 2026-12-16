@@ -256,7 +256,7 @@ line	token	word	role	arg_line	arg_token
 86	4	convien	iobj	86	3
 87	4	'nduce	subj	87	1
 87	4	'nduce	obj	87	2
-87	4	'nduce	iobj	87	3
+87	4	'nduce	obl	87	3
 88	3	partì	subj	88	1
 88	5	cantare	subj	0	0
 88	5	cantare	obj	88	6

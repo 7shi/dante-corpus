@@ -125,8 +125,8 @@ line	token	word	role	arg_line	arg_token
 55	2	volgeami	subj	0	0
 55	2	volgeami	obl:con	55	4
 56	2	domandar	subj	0	0
-56	2	domandar	obj	56	7
 56	2	domandar	iobj	56	5
+56	2	domandar	obl:di	56	7
 57	7	sospesa	subj	57	4
 57	7	sospesa	obl:di	57	2
 58	2	intendëa	subj	58	1

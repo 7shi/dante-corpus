@@ -208,8 +208,8 @@ line	token	word	role	arg_line	arg_token
 83	4	credendo	xcomp	83	5
 83	5	dicer	subj	0	0
 83	5	dicer	obj	83	6
-84	5	è	subj	84	4
-84	5	è	attr	84	7
+84	5	è	subj	84	7
+84	5	è	attr	84	4
 85	3	andate	subj	85	1
 85	3	andate	obl:per	85	7
 86	1	filosofando		0	0

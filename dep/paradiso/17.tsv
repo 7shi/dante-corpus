@@ -6,7 +6,7 @@ line	token	word	deprel	head_line	head_token
 1	5	per	mark	1	6
 1	6	accertarsi	advcl	1	2
 2	1	di	case	2	2
-2	2	ciò	obj	1	6
+2	2	ciò	obl	1	6
 2	3	ch'	nsubj	2	8
 2	4	avëa	aux	2	8
 2	5	incontro	advmod	2	8

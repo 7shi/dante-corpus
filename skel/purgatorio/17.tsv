@@ -352,7 +352,7 @@ line	token	word	role	arg_line	arg_token
 125	4	vo'	subj	0	0
 125	4	vo'	ccomp	125	10
 125	10	intende	subj	125	6
-125	10	intende	obj	125	9
+125	10	intende	obl:di	125	9
 126	2	corre	subj	126	1
 126	2	corre	obl:a	126	4
 126	2	corre	obl:con	126	6

@@ -375,7 +375,7 @@ line	token	word	role	arg_line	arg_token
 120	2	andavam	obl:da	120	4
 120	7	leva	subj	120	5
 121	1	Ricordivi	subj	0	0
-121	1	Ricordivi	obj	121	5
+121	1	Ricordivi	obl:di	121	5
 121	2	dicea	subj	0	0
 121	2	dicea	ccomp	121	1
 122	0			0	0

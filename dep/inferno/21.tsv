@@ -635,7 +635,7 @@ line	token	word	deprel	head_line	head_token
 88	5	a	case	88	6
 88	6	me	iobj	88	3
 88	7	O	vocative	90	6
-88	8	tu	nsubj	90	6
+88	8	tu	vocative	90	6
 88	9	che	nsubj	88	10
 88	10	siedi	acl:relcl	88	8
 89	1	tra	case	89	3

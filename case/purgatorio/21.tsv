@@ -73,7 +73,7 @@ line	token	word	case
 75	5	el	nominative
 75	6	mi	accusative
 77	1	che	nominative
-77	3	vi	locative
+77	3	vi	accusative
 77	7	si	reflexive
 78	2	ci	locative
 78	6	che	ablative

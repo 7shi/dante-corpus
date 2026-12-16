@@ -484,7 +484,7 @@ line	token	word	deprel	head_line	head_token
 66	8	fui	advcl	67	1
 67	1	senti'	conj	64	2
 67	2	mi	expl	67	1
-67	3	presso	case	67	6
+67	3	presso	advmod	67	1
 67	4	quasi	advmod	67	6
 67	5	un	det	67	6
 67	6	muover	obj	67	1
@@ -908,7 +908,7 @@ line	token	word	deprel	head_line	head_token
 125	6	tu	nsubj	125	10
 125	7	de	case	125	9
 125	8	l'	det	125	9
-125	9	altro	obj	125	10
+125	9	altro	obl	125	10
 125	10	intende	ccomp	125	4
 126	1	che	nsubj	126	2
 126	2	corre	acl:relcl	125	9
@@ -940,13 +940,13 @@ line	token	word	deprel	head_line	head_token
 130	1	Se	mark	130	8
 130	2	lento	amod	130	3
 130	3	amore	nsubj	130	8
-130	4	a	case	130	5
+130	4	a	mark	130	6
 130	5	lui	obj	130	6
 130	6	veder	xcomp	130	8
 130	7	vi	obj	130	8
 130	8	tira	advcl	132	6
 131	1	o	cc	131	4
-131	2	a	case	131	3
+131	2	a	mark	131	4
 131	3	lui	obj	131	4
 131	4	acquistar	conj	130	6
 131	5	questa	det	131	6

@@ -748,7 +748,7 @@ line	token	word	deprel	head_line	head_token
 103	4	me	obl	103	2
 103	5	Saper	csubj	103	9
 103	6	d'	case	103	7
-103	7	alcuno	obj	103	5
+103	7	alcuno	obl	103	5
 103	8	è	cop	103	9
 103	9	buono	ccomp	103	2
 104	1	de	case	104	3

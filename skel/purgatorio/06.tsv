@@ -231,8 +231,8 @@ line	token	word	role	arg_line	arg_token
 86	7	guarda	obj	86	6
 86	7	guarda	obl:in	86	9
 87	8	gode	subj	87	3
-87	8	gode	obj	87	7
 87	8	gode	obl:in	87	5
+87	8	gode	obl:di	87	7
 88	2	val	subj	88	1
 88	2	val	ccomp	88	5
 88	5	racconciasse	subj	89	1

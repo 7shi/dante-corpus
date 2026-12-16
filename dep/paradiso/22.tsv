@@ -26,7 +26,7 @@ line	token	word	deprel	head_line	head_token
 4	6	soccorre	acl:relcl	4	4
 5	1	sùbito	advmod	4	6
 5	2	al	case	5	3
-5	3	figlio	obj	4	6
+5	3	figlio	obl	4	6
 5	4	palido	amod	5	3
 5	5	e	cc	5	6
 5	6	anelo	conj	5	4
@@ -62,7 +62,7 @@ line	token	word	deprel	head_line	head_token
 9	1	e	cc	9	7
 9	2	ciò	nsubj	9	7
 9	3	che	nsubj	9	6
-9	4	ci	iobj	9	6
+9	4	ci	obl	9	6
 9	5	si	expl	9	6
 9	6	fa	acl:relcl	9	2
 9	7	vien	conj	8	10
@@ -190,7 +190,7 @@ line	token	word	deprel	head_line	head_token
 27	2	domandar	xcomp	26	8
 27	3	sì	advmod	27	7
 27	4	del	case	27	5
-27	5	troppo	obj	27	7
+27	5	troppo	obl	27	7
 27	6	si	expl	27	7
 27	7	teme	advcl	26	8
 28	1	e	cc	29	5

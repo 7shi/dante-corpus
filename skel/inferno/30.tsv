@@ -345,7 +345,7 @@ line	token	word	role	arg_line	arg_token
 117	2	tu	subj	0	0
 117	2	tu	obl:per	117	4
 118	1	Ricorditi	subj	0	0
-118	1	Ricorditi	obj	118	4
+118	1	Ricorditi	obl:di	118	4
 119	1	rispuose	subj	119	2
 119	1	rispuose	ccomp	118	1
 119	5	infiata	subj	119	3

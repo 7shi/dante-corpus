@@ -311,7 +311,7 @@ line	token	word	role	arg_line	arg_token
 103	2	elli	subj	0	0
 103	2	elli	ccomp	103	8
 103	2	elli	obl:a	103	4
-103	5	Saper	obj	103	7
+103	5	Saper	obl:di	103	7
 103	8	è	subj	103	5
 103	8	è	attr	103	9
 104	4	fia	subj	104	6

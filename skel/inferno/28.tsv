@@ -33,7 +33,7 @@ line	token	word	role	arg_line	arg_token
 13	4	sentio	subj	13	3
 13	4	sentio	obj	13	7
 14	2	contastare	subj	0	0
-14	2	contastare	obj	14	4
+14	2	contastare	obl:a	14	4
 15	9	accoglie	subj	15	3
 15	9	accoglie	subj	15	6
 15	9	accoglie	obl:a	16	2
@@ -157,7 +157,7 @@ line	token	word	role	arg_line	arg_token
 53	6	riguardarmi	obl:per	54	2
 54	3	oblïando	subj	52	5
 54	3	oblïando	obj	54	5
-55	2	dì	subj	56	1
+55	2	dì	subj	0	0
 55	2	dì	ccomp	55	9
 55	2	dì	obl:a	55	5
 55	9	armi	subj	0	0
@@ -212,11 +212,11 @@ line	token	word	role	arg_line	arg_token
 71	4	vidi	obl:in	71	7
 72	6	inganna	subj	72	3
 72	6	inganna	obj	72	5
-73	1	rimembriti	subj	70	4
-73	1	rimembriti	obj	73	3
-74	3	torni	subj	70	4
+73	1	rimembriti	subj	0	0
+73	1	rimembriti	obl:di	73	3
+74	3	torni	subj	0	0
 74	3	torni	xcomp	74	5
-74	5	veder	subj	70	4
+74	5	veder	subj	0	0
 74	5	veder	obj	74	8
 75	6	dichina	subj	75	1
 75	6	dichina	obl:da	75	3
@@ -312,8 +312,8 @@ line	token	word	role	arg_line	arg_token
 106	1	gridò	subj	103	2
 106	1	gridò	ccomp	106	2
 106	2	Ricordera'	subj	0	0
-106	2	Ricordera'	obj	106	6
 106	2	Ricordera'	iobj	106	3
+106	2	Ricordera'	obl:di	106	6
 107	2	disse	subj	107	1
 107	2	disse	ccomp	107	5
 107	5	ha	subj	107	4

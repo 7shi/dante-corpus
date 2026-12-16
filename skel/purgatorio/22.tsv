@@ -66,8 +66,8 @@ line	token	word	role	arg_line	arg_token
 22	3	trovar	obl:tra	23	5
 23	0			0	0
 24	6	fosti	subj	0	0
-24	6	fosti	obj	24	2
 24	6	fosti	attr	24	7
+24	6	fosti	obl:di	24	2
 24	6	fosti	obl:per	24	5
 25	4	mover	obl:a	26	4
 25	5	fenno	subj	25	2

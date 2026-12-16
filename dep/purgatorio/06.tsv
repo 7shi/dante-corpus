@@ -636,7 +636,7 @@ line	token	word	deprel	head_line	head_token
 87	4	in	case	87	5
 87	5	te	obl	87	8
 87	6	di	case	87	7
-87	7	pace	obj	87	8
+87	7	pace	obl	87	8
 87	8	gode	advcl	86	7
 88	1	Che	nsubj	88	2
 88	2	val	root	0	0

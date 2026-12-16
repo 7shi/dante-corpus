@@ -901,7 +901,7 @@ line	token	word	deprel	head_line	head_token
 121	2	dicea	root	0	0
 121	3	d'	case	121	5
 121	4	i	det	121	5
-121	5	maladetti	obj	121	1
+121	5	maladetti	obl	121	1
 122	1	nei	case	122	2
 122	2	nuvoli	obl	122	3
 122	3	formati	amod	121	5

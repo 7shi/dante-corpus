@@ -21,7 +21,7 @@ line	token	word	deprel	head_line	head_token
 4	3	una	det	4	4
 4	4	cornice	nsubj	4	5
 4	5	lega	root	0	0
-5	1	dintorno	case	5	3
+5	1	dintorno	advmod	4	5
 5	2	il	det	5	3
 5	3	poggio	obj	4	5
 5	4	come	case	5	6
@@ -448,8 +448,8 @@ line	token	word	deprel	head_line	head_token
 63	8	altro	obl	63	9
 63	9	avvalla	conj	62	1
 64	1	perché	mark	64	7
-64	2	'n	case	64	4
-64	3	altrui	det:poss	64	4
+64	2	'n	case	64	3
+64	3	altrui	obl	64	7
 64	4	pietà	nsubj	64	7
 64	5	tosto	advmod	64	7
 64	6	si	expl	64	7

@@ -891,7 +891,7 @@ line	token	word	deprel	head_line	head_token
 124	7	faccia	obj	124	6
 124	8	di	case	124	9
 124	9	menzogna	nmod	124	7
-125	1	de'	case	125	3
+125	1	de'	aux	125	4
 125	2	l'	det	125	3
 125	3	uom	nsubj	125	4
 125	4	chiuder	root	0	0

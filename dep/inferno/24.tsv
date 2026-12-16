@@ -602,7 +602,7 @@ line	token	word	deprel	head_line	head_token
 81	7	manifesta	conj	79	2
 82	1	e	cc	82	2
 82	2	vidivi	conj	79	2
-82	3	entro	case	82	5
+82	3	entro	advmod	82	2
 82	4	terribile	amod	82	5
 82	5	stipa	obj	82	2
 83	1	di	case	83	2

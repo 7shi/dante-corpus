@@ -331,8 +331,8 @@ line	token	word	role	arg_line	arg_token
 120	0			0	0
 121	9	ragiona	subj	0	0
 121	9	ragiona	obj	121	4
-121	9	ragiona	iobj	121	7
 121	9	ragiona	obl	121	6
+121	9	ragiona	obl	121	7
 122	3	era	subj	122	4
 122	3	era	attr	122	5
 122	3	era	obl:a	121	3
