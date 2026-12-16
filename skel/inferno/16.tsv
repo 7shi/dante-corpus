@@ -203,6 +203,7 @@ line	token	word	role	arg_line	arg_token
 74	5	generata	obj	74	1
 74	5	generata	obl:in	75	3
 75	9	piagni	subj	75	6
+75	9	piagni	obl	75	8
 76	2	gridai	subj	0	0
 76	2	gridai	obl:con	76	5
 77	6	inteser	subj	77	4

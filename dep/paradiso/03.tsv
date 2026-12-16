@@ -247,10 +247,10 @@ line	token	word	deprel	head_line	head_token
 34	9	vaga	xcomp	34	7
 35	1	di	case	35	2
 35	2	ragionar	obl	34	9
-35	3	drizza'	conj	35	6
+35	3	drizza'	root	0	0
 35	4	mi	obj	35	3
 35	5	e	cc	35	6
-35	6	cominciai	root	0	0
+35	6	cominciai	conj	35	3
 36	1	quasi	advmod	36	3
 36	2	com'	case	36	3
 36	3	uom	obl	35	6

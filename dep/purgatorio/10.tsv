@@ -169,7 +169,7 @@ line	token	word	deprel	head_line	head_token
 23	7	che	nsubj	23	9
 23	8	pur	advmod	23	9
 23	9	sale	acl:relcl	23	6
-24	1	misurrebbe	conj	27	4
+24	1	misurrebbe	root	0	0
 24	2	in	case	24	4
 24	3	tre	nummod	24	4
 24	4	volte	obl	24	1
@@ -196,7 +196,7 @@ line	token	word	deprel	head_line	head_token
 27	1	questa	det	27	2
 27	2	cornice	nsubj	27	4
 27	3	mi	iobj	27	4
-27	4	parea	root	0	0
+27	4	parea	conj	24	1
 27	5	cotale	xcomp	27	4
 28	1	Là	advmod	28	5
 28	2	sù	advmod	28	1

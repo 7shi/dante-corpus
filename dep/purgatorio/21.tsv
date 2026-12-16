@@ -162,12 +162,12 @@ line	token	word	deprel	head_line	head_token
 22	9	segni	obl	22	7
 23	1	che	obj	23	3
 23	2	questi	nsubj	23	3
-23	3	porta	conj	23	8
+23	3	porta	acl:relcl	22	9
 23	4	e	cc	23	8
 23	5	che	obj	23	8
 23	6	l'	det	23	7
 23	7	angel	nsubj	23	8
-23	8	profila	acl:relcl	22	9
+23	8	profila	conj	23	3
 24	1	ben	advmod	24	2
 24	2	vedrai	ccomp	22	3
 24	3	che	mark	24	6

@@ -766,7 +766,7 @@ line	token	word	deprel	head_line	head_token
 112	2	quando	mark	112	5
 112	3	Piccarda	nsubj	112	5
 112	4	quello	obj	112	5
-112	5	spreme	conj	113	5
+112	5	spreme	advcl	113	5
 113	1	de	case	113	3
 113	2	la	det	113	3
 113	3	voglia	obl	113	5
@@ -801,10 +801,10 @@ line	token	word	deprel	head_line	head_token
 117	2	puose	conj	115	1
 117	3	in	case	117	4
 117	4	pace	obl	117	2
-117	5	uno	conj	117	8
+117	5	uno	obj	117	2
 117	6	e	cc	117	8
 117	7	altro	amod	117	8
-117	8	disio	obj	117	2
+117	8	disio	conj	117	5
 118	1	O	mark	118	2
 118	2	amanza	vocative	119	1
 118	3	del	case	118	5

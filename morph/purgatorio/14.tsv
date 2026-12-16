@@ -86,7 +86,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 11	inver'	invero	adverb						apocope
 11	lo	lo	article	m.	sg.				
 11	ciel	cielo	noun	m.	sg.				apocope
-11	ten	tenere	verb		sg.	2	present	indicative	apocope
+11	ten	ti+ne	pronoun+pronoun		sg.	2			contraction
 11	vai	andare	verb		sg.	2	present	indicative	
 12	per	per	preposition						
 12	carità	carità	noun	f.	sg.				

@@ -385,6 +385,22 @@ def test_validate_unit_flags_a_conjunction_in_conj():
     assert _coordinator_tags(rows, morph_rows, text=texts[0]) == []
 
 
+def test_validate_unit_flags_a_case_after_its_head():
+    nos, texts = [1], ["Parole furon queste del mio duca"]
+    rows = [
+        dep.DepRow(1, 1, "Parole", "attr", 1, 2),
+        dep.DepRow(1, 2, "furon", "root", 0, 0),
+        dep.DepRow(1, 3, "queste", "nsubj", 1, 2),
+        dep.DepRow(1, 4, "del", "case", 1, 1),  # Purg. 18:112 before pattern 18
+        dep.DepRow(1, 5, "mio", "det:poss", 1, 6),
+        dep.DepRow(1, 6, "duca", "nmod", 1, 1),
+    ]
+    tags = [v for v in dep.validate_unit(nos, texts, _unit(rows)) if "after its head" in v.detail]
+    assert len(tags) == 1 and "'del'" in tags[0].detail
+    rows[3] = dep.DepRow(1, 4, "del", "case", 1, 6)
+    assert [v for v in dep.validate_unit(nos, texts, _unit(rows)) if "after its head" in v.detail] == []
+
+
 # --- subject agreement (Layer 2-aware soft check) ------------------------------------
 
 

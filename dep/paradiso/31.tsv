@@ -382,11 +382,11 @@ line	token	word	deprel	head_line	head_token
 57	6	era	aux:pass	57	7
 57	7	sospesa	acl:relcl	56	7
 58	1	Uno	nsubj	58	2
-58	2	intendëa	conj	58	6
+58	2	intendëa	root	0	0
 58	3	e	cc	58	6
 58	4	altro	nsubj	58	6
 58	5	mi	iobj	58	6
-58	6	rispuose	root	0	0
+58	6	rispuose	conj	58	2
 59	1	credea	ccomp	58	6
 59	2	veder	xcomp	59	1
 59	3	Beatrice	obj	59	2

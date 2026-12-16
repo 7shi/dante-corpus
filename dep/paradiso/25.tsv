@@ -133,11 +133,11 @@ line	token	word	deprel	head_line	head_token
 18	7	Galizia	nsubj	18	6
 19	1	Sì	advmod	19	2
 19	2	come	advcl	22	2
-19	3	quando	mark	20	9
+19	3	quando	mark	19	7
 19	4	il	det	19	5
 19	5	colombo	nsubj	19	7
 19	6	si	expl	19	7
-19	7	pone	conj	20	9
+19	7	pone	advcl	19	2
 20	1	presso	case	20	3
 20	2	al	fixed	20	1
 20	3	compagno	obl	19	7
@@ -146,7 +146,7 @@ line	token	word	deprel	head_line	head_token
 20	6	a	case	20	8
 20	7	l'	det	20	8
 20	8	altro	obl	20	9
-20	9	pande	advcl	19	2
+20	9	pande	conj	19	7
 21	1	girando	advcl	20	9
 21	2	e	cc	21	3
 21	3	mormorando	conj	21	1
@@ -831,11 +831,11 @@ line	token	word	deprel	head_line	head_token
 115	1	La	det	115	2
 115	2	donna	nsubj	115	4
 115	3	mia	det:poss	115	2
-115	4	così	conj	116	1
+115	4	così	root	0	0
 115	5	né	cc	116	1
 115	6	però	advmod	116	1
 115	7	piùe	advmod	116	1
-116	1	mosser	root	0	0
+116	1	mosser	conj	115	4
 116	2	la	det	116	3
 116	3	vista	obj	116	1
 116	4	sua	det:poss	116	3

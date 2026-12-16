@@ -718,13 +718,13 @@ line	token	word	deprel	head_line	head_token
 100	4	mal	obl	100	6
 100	5	si	expl:pass	100	6
 100	6	torce	conj	99	3
-100	7	o	cc	101	3
+100	7	o	cc	100	10
 100	8	con	case	100	10
 100	9	più	advmod	100	10
 100	10	cura	obl	100	6
 101	1	o	cc	101	3
 101	2	con	case	101	3
-101	3	men	conj	100	4
+101	3	men	conj	100	10
 101	4	che	mark	101	7
 101	5	non	advmod	101	6
 101	6	dee	aux	101	7
@@ -901,9 +901,9 @@ line	token	word	deprel	head_line	head_token
 124	6	di	case	124	7
 124	7	sotto	obl	125	2
 125	1	si	expl	125	2
-125	2	piange	conj	125	4
+125	2	piange	root	0	0
 125	3	or	advmod	125	4
-125	4	vo'	root	0	0
+125	4	vo'	conj	125	2
 125	5	che	mark	125	10
 125	6	tu	nsubj	125	10
 125	7	de	case	125	9

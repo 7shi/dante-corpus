@@ -2316,6 +2316,60 @@ def test_derive_unit_rule_an_does_not_mint_the_gapped_conjunct_as_a_predicate():
     assert not derived[2]
 
 
+def test_derive_unit_rule_d15_fills_slots_from_a_gapped_first_conjunct():
+    # "Elli 'l serpente e quei lui riguardava" (inferno 25:91): the gapped clause comes first,
+    # so it heads the coordination and the full predicate is its `conj` (dep pattern 19).
+    rows = [
+        dep.DepRow(line=1, token=1, word="Elli", deprel="root", head_line=0, head_token=0),
+        dep.DepRow(line=1, token=2, word="serpente", deprel="orphan", head_line=1, head_token=1),
+        dep.DepRow(line=1, token=3, word="e", deprel="cc", head_line=1, head_token=6),
+        dep.DepRow(line=1, token=4, word="quei", deprel="nsubj", head_line=1, head_token=6),
+        dep.DepRow(line=1, token=5, word="lui", deprel="obj", head_line=1, head_token=6),
+        dep.DepRow(line=1, token=6, word="riguardava", deprel="conj", head_line=1, head_token=1),
+    ]
+    morph_rows = {1: [morph.MorphRow(word="Elli", pos="pronoun"),
+                      morph.MorphRow(word="serpente", pos="noun"),
+                      morph.MorphRow(word="e", pos="conjunction"),
+                      morph.MorphRow(word="quei", pos="pronoun"),
+                      morph.MorphRow(word="lui", pos="pronoun"),
+                      morph.MorphRow(word="riguardava", pos="verb", person="3")]}
+    derived = skel.derive_unit([1], {1: rows}, morph_rows)
+    got = {(r.token, r.role, r.arg_token) for r in derived[1]}
+    assert {(6, "subj", 1), (6, "obj", 2), (6, "subj", 4), (6, "obj", 5)} <= got
+    assert not any(r.token == 1 for r in derived[1])
+
+
+def _conjunct_subject(first_pos, second_word, second_lemma, extra=(), cc=True):
+    rows = [
+        dep.DepRow(line=1, token=1, word="omo", deprel="nsubj", head_line=1, head_token=2),
+        dep.DepRow(line=1, token=2, word="first", deprel="root", head_line=0, head_token=0),
+        dep.DepRow(line=1, token=3, word="e", deprel="cc" if cc else "advmod", head_line=1, head_token=4),
+        dep.DepRow(line=1, token=4, word=second_word, deprel="conj", head_line=1, head_token=2),
+        *extra,
+    ]
+    morph_rows = {1: [morph.MorphRow(word="omo", pos="noun"),
+                      morph.MorphRow(word="first", pos=first_pos, person="3" if first_pos == "verb" else ""),
+                      morph.MorphRow(word="e", pos="conjunction" if cc else "adverb"),
+                      morph.MorphRow(word=second_word, lemma=second_lemma, pos="verb", person="3"),
+                      *[morph.MorphRow(word=r.word, pos="verb", person="3") for r in extra]]}
+    derived = skel.derive_unit([1], {1: rows}, morph_rows)
+    return {(r.role, r.arg_line, r.arg_token) for r in derived[1] if r.token == 4}
+
+
+def test_derive_unit_rule_d13_skips_an_impersonal_predicate_with_a_clausal_subject():
+    # "Puote omo avere …; e però … convien che … si penta" (inferno 11:40-42).
+    penta = (dep.DepRow(line=1, token=5, word="penta", deprel="ccomp", head_line=1, head_token=4),)
+    assert ("subj", 1, 1) in _conjunct_subject("verb", "parla", "parlare")
+    assert ("subj", 1, 1) not in _conjunct_subject("verb", "convien", "convenire", penta)
+
+
+def test_derive_unit_rule_d13_skips_a_nominal_donor_across_asyndeton():
+    # "l'altra era d'argento; … con la gialla fece a la porta" (purgatorio 9:118-120).
+    assert ("subj", 1, 1) in _conjunct_subject("adjective", "fece", "fare")
+    assert ("subj", 1, 1) not in _conjunct_subject("adjective", "fece", "fare", cc=False)
+    assert ("subj", 1, 1) in _conjunct_subject("verb", "fece", "fare", cc=False)
+
+
 def test_classify_divergence_rule_aj_accepts_an_object_gapped_from_a_sibling():
     # "biscazza e fonde la sua facultade" (inferno 11:44): the object hangs on the *second*
     # conjunct and is shared back to the first — neither is the other's ancestor.

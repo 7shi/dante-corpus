@@ -418,7 +418,6 @@ line	token	word	role	arg_line	arg_token
 145	2	avvegna	subj	0	0
 145	2	avvegna	ccomp	146	1
 146	1	fossero	subj	145	5
-146	1	fossero	subj	146	5
 146	1	fossero	attr	145	7
 146	1	fossero	attr	146	6
 147	2	poter	subj	147	3

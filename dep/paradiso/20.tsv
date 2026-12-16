@@ -330,8 +330,8 @@ line	token	word	deprel	head_line	head_token
 48	6	de	case	48	8
 48	7	l'	det	48	8
 48	8	opposta	conj	48	4
-49	1	E	cc	52	2
-49	2	quel	nsubj	52	2
+49	1	E	cc	51	2
+49	2	quel	nsubj	51	2
 49	3	che	nsubj	49	4
 49	4	segue	acl:relcl	49	2
 49	5	in	case	49	7
@@ -345,12 +345,12 @@ line	token	word	deprel	head_line	head_token
 50	6	arco	obl	49	4
 50	7	superno	amod	50	6
 51	1	morte	nsubj	51	2
-51	2	indugiò	conj	52	2
+51	2	indugiò	root	0	0
 51	3	per	case	51	5
 51	4	vera	amod	51	5
 51	5	penitenza	obl	51	2
 52	1	ora	advmod	52	2
-52	2	conosce	root	0	0
+52	2	conosce	conj	51	2
 52	3	che	mark	53	3
 52	4	'l	det	52	5
 52	5	giudicio	nsubj	53	3

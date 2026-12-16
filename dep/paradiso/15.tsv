@@ -427,7 +427,7 @@ line	token	word	deprel	head_line	head_token
 60	6	turba	nmod	60	3
 60	7	gaia	amod	60	6
 61	1	Tu	nsubj	61	2
-61	2	credi	conj	68	1
+61	2	credi	root	0	0
 61	3	'l	det	61	4
 61	4	vero	obj	61	2
 61	5	ché	mark	62	4
@@ -479,10 +479,10 @@ line	token	word	deprel	head_line	head_token
 67	5	balda	amod	67	2
 67	6	e	cc	67	7
 67	7	lieta	conj	67	5
-68	1	suoni	root	0	0
+68	1	suoni	conj	61	2
 68	2	la	det	68	3
 68	3	volontà	obj	68	1
-68	4	suoni	conj	68	1
+68	4	suoni	conj	61	2
 68	5	'l	det	68	6
 68	6	disio	obj	68	4
 69	1	a	case	69	2

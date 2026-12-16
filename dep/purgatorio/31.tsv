@@ -156,7 +156,7 @@ line	token	word	deprel	head_line	head_token
 22	6	entro	fixed	22	5
 22	7	i	det	22	9
 22	8	mie'	det:poss	22	9
-22	9	disiri	obl	26	1
+22	9	disiri	obl	25	3
 23	1	che	nsubj	23	3
 23	2	ti	obj	23	3
 23	3	menavano	acl:relcl	22	9
@@ -176,11 +176,11 @@ line	token	word	deprel	head_line	head_token
 24	10	aspiri	ccomp	24	6
 25	1	quai	obl	25	3
 25	2	fossi	aux	25	3
-25	3	attraversati	conj	26	1
+25	3	attraversati	ccomp	22	2
 25	4	o	cc	26	1
 25	5	quai	det	25	6
 25	6	catene	obj	26	1
-26	1	trovasti	ccomp	22	2
+26	1	trovasti	conj	25	3
 26	2	per	case	26	3
 26	3	che	mark	27	1
 26	4	del	case	26	5
@@ -457,11 +457,11 @@ line	token	word	deprel	head_line	head_token
 66	5	ripentuti	conj	64	4
 67	1	tal	obl	67	3
 67	2	mi	expl	67	3
-67	3	stav'	conj	67	7
+67	3	stav'	root	0	0
 67	4	io	nsubj	67	3
 67	5	ed	cc	67	7
 67	6	ella	nsubj	67	7
-67	7	disse	root	0	0
+67	7	disse	conj	67	3
 67	8	Quando	mark	68	5
 68	1	per	case	68	2
 68	2	udir	advcl	68	5
@@ -483,7 +483,7 @@ line	token	word	deprel	head_line	head_token
 70	6	dibarba	root	0	0
 71	1	robusto	amod	71	2
 71	2	cerro	nsubj	70	6
-71	3	o	cc	72	4
+71	3	o	cc	71	7
 71	4	vero	advmod	71	7
 71	5	al	case	71	7
 71	6	nostral	det:poss	71	7
@@ -491,7 +491,7 @@ line	token	word	deprel	head_line	head_token
 72	1	o	cc	72	4
 72	2	vero	advmod	72	4
 72	3	a	case	72	4
-72	4	quel	conj	70	2
+72	4	quel	conj	71	7
 72	5	de	case	72	7
 72	6	la	det	72	7
 72	7	terra	nmod	72	4
@@ -755,7 +755,7 @@ line	token	word	deprel	head_line	head_token
 108	5	per	case	108	7
 108	6	sue	det:poss	108	7
 108	7	ancelle	obl	108	2
-109	1	Merrenti	conj	110	5
+109	1	Merrenti	root	0	0
 109	2	a	case	109	4
 109	3	li	det	109	4
 109	4	occhi	obl	109	1
@@ -767,7 +767,7 @@ line	token	word	deprel	head_line	head_token
 110	2	ch'	nsubj	110	3
 110	3	è	acl:relcl	110	1
 110	4	dentro	advmod	110	3
-110	5	aguzzeranno	root	0	0
+110	5	aguzzeranno	conj	109	1
 110	6	i	det	110	7
 110	7	tuoi	obj	110	5
 111	1	le	det	111	2

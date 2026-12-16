@@ -180,10 +180,10 @@ line	token	word	role	arg_line	arg_token
 64	2	vidi	xcomp	65	1
 65	1	far	subj	64	4
 65	1	far	obj	65	4
-65	1	far	obl	65	3
+65	1	far	obl:di	65	3
 65	8	far	subj	64	4
 65	8	far	obj	65	9
-65	8	far	obl	65	7
+65	8	far	obl:di	65	7
 66	0			0	0
 67	2	cinger	subj	0	0
 67	2	cinger	obj	67	4
@@ -280,10 +280,10 @@ line	token	word	role	arg_line	arg_token
 100	8	vuo'	xcomp	100	7
 100	9	certo	subj	0	0
 100	9	certo	obl:di	100	6
-101	6	ten	subj	0	0
 101	7	vien	subj	0	0
 101	7	vien	obl:di	101	2
 101	7	vien	obl:con	101	9
+101	7	vien	obl	101	6
 102	1	girando	subj	0	0
 102	1	girando	obl:per	102	6
 103	4	esce	subj	103	3

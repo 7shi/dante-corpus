@@ -326,7 +326,7 @@ line	token	word	deprel	head_line	head_token
 45	6	uno	obj	45	10
 45	7	e	cc	45	9
 45	8	l'	det	45	9
-45	9	altro	conj	45	10
+45	9	altro	conj	45	6
 45	10	fece	acl:relcl	45	3
 46	1	e	cc	46	3
 46	2	però	advmod	46	3
@@ -542,13 +542,13 @@ line	token	word	deprel	head_line	head_token
 75	2	luce	nsubj	75	5
 75	3	del	case	75	4
 75	4	suggel	nmod	75	2
-75	5	parrebbe	conj	76	5
+75	5	parrebbe	root	0	0
 75	6	tutta	xcomp	75	5
 76	1	ma	cc	76	5
 76	2	la	det	76	3
 76	3	natura	nsubj	76	5
 76	4	la	obj	76	5
-76	5	dà	root	0	0
+76	5	dà	conj	75	5
 76	6	sempre	advmod	76	5
 76	7	scema	xcomp	76	5
 77	1	similemente	advmod	77	2

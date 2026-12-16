@@ -755,7 +755,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 108	per	per	preposition						
 108	sue	suo	adjective	f.	pl.				
 108	ancelle	ancella	noun	f.	pl.				
-109	Merrenti	merrente	adjective	m.	pl.				
+109	Merrenti	menare+ti	verb+pronoun		pl.	1	future	indicative	enclitic
 109	a	a	preposition						
 109	li	lo	article	m.	pl.				
 109	occhi	occhio	noun	m.	pl.				

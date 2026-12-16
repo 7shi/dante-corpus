@@ -34,7 +34,7 @@ line	token	word	deprel	head_line	head_token
 5	6	onde	obl	5	8
 5	7	li	obj	5	8
 5	8	pasca	acl:relcl	5	5
-6	1	in	case	6	4
+6	1	in	case	6	2
 6	2	che	obl	6	7
 6	3	gravi	amod	6	4
 6	4	labor	nsubj	6	6
@@ -509,7 +509,7 @@ line	token	word	deprel	head_line	head_token
 75	7	buon	amod	75	8
 75	8	cammino	nsubj	75	5
 76	1	Così	advmod	76	2
-76	2	Beatrice	conj	77	6
+76	2	Beatrice	root	0	0
 76	3	e	cc	77	6
 76	4	io	nsubj	77	6
 76	5	che	nsubj	77	2
@@ -521,7 +521,7 @@ line	token	word	deprel	head_line	head_token
 77	3	pronto	acl:relcl	76	4
 77	4	ancora	advmod	77	6
 77	5	mi	obj	77	6
-77	6	rendei	root	0	0
+77	6	rendei	conj	76	2
 78	1	a	case	78	3
 78	2	la	det	78	3
 78	3	battaglia	obl	77	6

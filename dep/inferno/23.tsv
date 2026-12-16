@@ -836,7 +836,7 @@ line	token	word	deprel	head_line	head_token
 112	3	vide	advcl	112	6
 112	4	tutto	advmod	112	6
 112	5	si	expl	112	6
-112	6	distorse	conj	115	2
+112	6	distorse	root	0	0
 113	1	soffiando	advcl	112	6
 113	2	ne	case	113	4
 113	3	la	det	113	4
@@ -853,7 +853,7 @@ line	token	word	deprel	head_line	head_token
 114	8	s'	expl	114	9
 114	9	accorse	acl:relcl	114	3
 115	1	mi	iobj	115	2
-115	2	disse	root	0	0
+115	2	disse	conj	112	6
 115	3	Quel	det	115	4
 115	4	confitto	nsubj	116	1
 115	5	che	obj	115	7

@@ -245,7 +245,7 @@ line	token	word	deprel	head_line	head_token
 33	5	ti	obj	33	6
 33	6	dispuose	advcl	32	6
 34	1	Poi	advmod	34	2
-34	2	giunti	conj	35	4
+34	2	giunti	root	0	0
 34	3	fummo	aux	34	2
 34	4	a	case	34	6
 34	5	l'	det	34	6
@@ -254,7 +254,7 @@ line	token	word	deprel	head_line	head_token
 35	1	con	case	35	3
 35	2	lieta	amod	35	3
 35	3	voce	obl	35	4
-35	4	disse	root	0	0
+35	4	disse	conj	34	2
 35	5	Intrate	ccomp	35	4
 35	6	quinci	advmod	35	5
 36	1	ad	case	36	3
@@ -551,9 +551,9 @@ line	token	word	deprel	head_line	head_token
 77	5	pienamente	advmod	78	2
 78	1	ti	iobj	78	2
 78	2	torrà	conj	77	1
-78	3	questa	conj	78	5
+78	3	questa	det	78	7
 78	4	e	cc	78	7
-78	5	ciascun'	det	78	7
+78	5	ciascun'	conj	78	3
 78	6	altra	amod	78	7
 78	7	brama	obj	78	2
 79	1	Procaccia	root	0	0

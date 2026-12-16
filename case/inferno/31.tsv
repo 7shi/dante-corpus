@@ -101,6 +101,7 @@ line	token	word	case
 119	2	che	nominative
 120	7	si	reflexive
 122	1	mettine	ablative
+122	5	ten	dative+ablative
 124	2	ci	accusative
 125	1	questi	nominative
 125	5	quel	ablative

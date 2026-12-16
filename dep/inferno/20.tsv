@@ -532,9 +532,9 @@ line	token	word	deprel	head_line	head_token
 76	8	co	case	77	3
 77	1	non	advmod	77	3
 77	2	più	advmod	77	3
-77	3	Benaco	conj	77	5
+77	3	Benaco	nsubj	77	7
 77	4	ma	cc	77	5
-77	5	Mencio	nsubj	77	7
+77	5	Mencio	conj	77	3
 77	6	si	expl	77	7
 77	7	chiama	root	0	0
 78	1	fino	advmod	78	3
@@ -891,10 +891,10 @@ line	token	word	deprel	head_line	head_token
 127	5	la	det	127	6
 127	6	luna	nsubj	127	7
 127	7	tonda	conj	124	2
-128	1	ben	advmod	128	2
-128	2	ten	conj	124	2
+128	1	ben	advmod	128	4
+128	2	ten	expl	128	4
 128	3	de'	aux	128	4
-128	4	ricordar	xcomp	128	2
+128	4	ricordar	conj	124	2
 128	5	ché	mark	128	8
 128	6	non	advmod	128	8
 128	7	ti	iobj	128	8

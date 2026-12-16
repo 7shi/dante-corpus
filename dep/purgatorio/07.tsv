@@ -132,7 +132,7 @@ line	token	word	deprel	head_line	head_token
 19	2	merito	nsubj	19	8
 19	3	o	cc	19	5
 19	4	qual	det	19	5
-19	5	grazia	conj	19	8
+19	5	grazia	conj	19	2
 19	6	mi	iobj	19	8
 19	7	ti	obj	19	8
 19	8	mostra	ccomp	16	5

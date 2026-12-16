@@ -65,13 +65,13 @@ line	token	word	deprel	head_line	head_token
 9	3	alcun	det	9	4
 9	4	sermone	obl	9	1
 10	1	Quiv'	advmod	10	2
-10	2	era	conj	12	3
+10	2	era	root	0	0
 10	3	men	xcomp	10	2
-10	4	che	case	10	3
+10	4	che	case	10	5
 10	5	notte	obl	10	3
 10	6	e	cc	10	7
 10	7	men	conj	10	3
-10	8	che	case	10	7
+10	8	che	case	10	9
 10	9	giorno	obl	10	7
 11	1	sì	advmod	11	6
 11	2	che	mark	11	6
@@ -83,7 +83,7 @@ line	token	word	deprel	head_line	head_token
 11	8	poco	advmod	11	7
 12	1	ma	cc	12	3
 12	2	io	nsubj	12	3
-12	3	senti'	root	0	0
+12	3	senti'	conj	10	2
 12	4	sonare	xcomp	12	3
 12	5	un	det	12	7
 12	6	alto	amod	12	7
@@ -331,7 +331,7 @@ line	token	word	deprel	head_line	head_token
 48	1	e	cc	48	8
 48	2	per	case	48	4
 48	3	le	det	48	4
-48	4	coste	obl	46	3
+48	4	coste	orphan	48	8
 48	5	giù	advmod	48	4
 48	6	ambo	det	48	8
 48	7	le	det	48	8
@@ -879,7 +879,7 @@ line	token	word	deprel	head_line	head_token
 122	2	giù	advmod	122	1
 122	3	e	cc	122	6
 122	4	non	advmod	122	6
-122	5	ten	aux	122	6
+122	5	ten	iobj	122	6
 122	6	vegna	conj	122	1
 122	7	schifo	nsubj	122	6
 123	1	dove	mark	123	5

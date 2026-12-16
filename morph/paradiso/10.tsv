@@ -749,7 +749,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 101	al	a+il	preposition+article	m.	sg.				contraction
 101	mio	mio	adjective	m.	sg.				
 101	parlar	parlare	noun	m.	sg.				apocope
-101	ten	tenere	verb		sg.	2	present	imperative	apocope
+101	ten	ti+ne	pronoun+pronoun		sg.	2			contraction
 101	vien	venire	verb		sg.	3	present	indicative	apocope
 101	col	con+il	preposition+article	m.	sg.				contraction
 101	viso	viso	noun	m.	sg.				

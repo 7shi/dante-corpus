@@ -507,8 +507,8 @@ line	token	word	deprel	head_line	head_token
 69	4	col	case	69	6
 69	5	grande	amod	69	6
 69	6	stuolo	conj	69	3
-70	1	E	cc	73	5
-70	2	io	conj	73	5
+70	1	E	cc	70	2
+70	2	io	root	0	0
 70	3	Maestro	vocative	71	7
 70	4	già	advmod	71	7
 70	5	le	det	70	7
@@ -531,7 +531,7 @@ line	token	word	deprel	head_line	head_token
 73	2	Ed	cc	73	5
 73	3	ei	nsubj	73	5
 73	4	mi	iobj	73	5
-73	5	disse	root	0	0
+73	5	disse	conj	70	2
 73	6	Il	det	73	7
 73	7	foco	nsubj	74	6
 73	8	etterno	amod	73	7
@@ -858,12 +858,12 @@ line	token	word	deprel	head_line	head_token
 118	7	le	det	118	8
 118	8	ciglia	conj	118	2
 118	9	avea	aux	118	10
-118	10	rase	conj	119	5
+118	10	rase	root	0	0
 119	1	d'	case	119	3
 119	2	ogne	det	119	3
 119	3	baldanza	obl	118	10
 119	4	e	cc	119	5
-119	5	dicea	root	0	0
+119	5	dicea	conj	118	10
 119	6	ne'	case	119	7
 119	7	sospiri	obl	119	5
 120	1	Chi	nsubj	120	4

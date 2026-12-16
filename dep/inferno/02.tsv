@@ -45,13 +45,13 @@ line	token	word	deprel	head_line	head_token
 6	6	non	advmod	6	7
 6	7	erra	acl:relcl	6	4
 7	1	O	mark	7	2
-7	2	muse	vocative	9	3
+7	2	muse	vocative	7	8
 7	3	o	mark	7	5
 7	4	alto	amod	7	5
-7	5	ingegno	vocative	9	3
+7	5	ingegno	vocative	7	8
 7	6	or	advmod	7	8
 7	7	m'	obj	7	8
-7	8	aiutate	conj	9	3
+7	8	aiutate	root	0	0
 8	1	o	mark	8	2
 8	2	mente	vocative	9	3
 8	3	che	nsubj	8	4
@@ -62,7 +62,7 @@ line	token	word	deprel	head_line	head_token
 8	8	vidi	acl:relcl	8	5
 9	1	qui	advmod	9	3
 9	2	si	expl	9	3
-9	3	parrà	root	0	0
+9	3	parrà	conj	7	8
 9	4	la	det	9	6
 9	5	tua	det:poss	9	6
 9	6	nobilitate	nsubj	9	3
@@ -259,8 +259,8 @@ line	token	word	deprel	head_line	head_token
 35	6	sia	cop	35	7
 35	7	folle	ccomp	35	1
 36	1	Se'	cop	36	2
-36	2	savio	conj	36	3
-36	3	intendi	root	0	0
+36	2	savio	root	0	0
+36	3	intendi	conj	36	2
 36	4	me'	obj	36	3
 36	5	ch'	mark	36	8
 36	6	i'	nsubj	36	8

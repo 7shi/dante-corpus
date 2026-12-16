@@ -134,3 +134,31 @@ Four units then diverged. Two were `dep/` errors, fixed there (pattern 15); `can
 | *Par.* 20:55 `segue` | `obl=(55,9)` dropped |
 
 The other units keep their stored citations of the later conjuncts, which `N1` now folds onto the coordination head. Census against §10: `N1` 365 → 607 firings (removal violations 5 → 239), `D7` 20856 → 20763, `D8` 9408 → 9251, `N4` 1418 → 1399, `D1` 14332 → 14317, `D6` 3034 → 3049, `D4` 512 → 509, `D13` 1173 → 1175, `D2` removal 36 → 40, `S1`/`S2` removal +2, `V2` −11, `V3` −13.
+
+## 12. Gapped Remnant Sync (2026-12-16)
+
+[`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 17 made the remnants of gapped conjuncts `orphan` of the conjunct, where they had hung on the first clause's predicate. The stored arguments that cited them on that predicate became `extra_arg` and were deleted, one row each, without re-canonicalizing the unit (which would also drop validated conjunct arguments such as *Par.* 16:59 `benigna`):
+
+| Position | Dropped |
+| :--- | :--- |
+| *Inf.* 11:35 `danno` | `obl:in=(35,8)` *avere* |
+| *Inf.* 12:1 `Era` | `obl:per=(2,5)` *quel* (now on *tal*) |
+| *Inf.* 25:146 `fossero` | `subj=(146,5)` *animo* |
+| *Inf.* 31:46 `scorgeva` | `obl:per=(48,4)` *coste* |
+| *Purg.* 22:149 `fé` | `obl:con=(150,4)` *sete* |
+| *Purg.* 29:142 `vidi` | `xcomp=(144,1)` *venir* |
+| *Par.* 16:65 `sarieno` | `obl:in=(66,4)` *Valdigrieve* |
+| *Par.* 27:82 `vedea` | `obl:di=(83,6)` *qua* |
+
+The elided clause has no predicate in the skeleton, so its remnants are not arguments; the conjunct itself keeps its citation through the coordination. Full UD promotion (remnant as `conj` of the first predicate) was rejected because `D15` pairs remnants with slots by position. Census against §11: `D15` 13 → 14 (*Purg.* 33:117, whose stored tuple is kept), `D7` 20763 → 20760, `D8` 9251 → 9244, `D1` 14317 → 14315, `D2` 295 → 297, `D6` 3049 → 3048, `S2` 590 → 592, `S3` 155 → 152, `N4` 1399 → 1398, `V2` −7, `V3` −8.
+
+## 13. First-Conjunct Sync (2026-12-16)
+
+[`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) patterns 18–20 moved prepositions, made the first conjunct head its coordination, and re-read `ten` as a clitic. Four derivation changes came with them:
+
+- **`D15` reads backward gapping.** When the gapped clause comes first it heads the coordination, and the full predicate is its `conj`; that predicate's slots are now filled a second time from its head's remnants (*Inf.* 25:91 *Elli 'l serpente e quei lui riguardava*, *Inf.* 19:114, *Purg.* 27:108).
+- **`D13` skips an impersonal predicate** (`convenire`, `bisognare`, `occorrere`) with a clausal complement: *e però … convien che … si penta* (*Inf.* 11:42) no longer takes *omo*.
+- **`D13` stops at a nominal donor across asyndeton.** A verbal conjunct without its own `cc` does not inherit from a non-verbal (copular, adjectival) conjunct: *l'altra era d'argento; … fece a la porta* (*Purg.* 9:120). Censused: 28 inheritances blocked, about 20 of them wrong (*Inf.* 17:41 *parlerò* ← *ragionamenti*, *Purg.* 1:81 *piega* ← *editti*, *Purg.* 21:97 *dico* ← *faville*) and about 7 right (*Inf.* 18:26, 26:110, *Purg.* 19:21, 31:108); the stored tuples keep their subjects either way.
+- **Rule V reads a copular host through its copula.** The control walk looked up the host's derived tuple, which sits on the copula (*Noi siam di voglia a muoverci sì pieni*, *Purg.* 18:115).
+
+Stored tuples were then synced row by row from `skel --check`, never by re-canonicalizing a unit: subjects the inversion now inherits (*Par.* 3:35 *cominciai* ← *io*, *Par.* 21:5 *cominciò* ← *quella*); roles a moved preposition qualifies (*Inf.* 31:10 `obl:che` ×2, *Par.* 10:65 `obl:di` ×2, *Par.* 23:6 `obl:in`); *Purg.* 6:102 `aggia` `obl=(102,7)`; *Purg.* 31:25 `attraversati` `obl:per=(22,9)`; *Purg.* 31:109 `Merrenti` `obj` (its fused `ti`); the `ten` clitics as arguments of their hosts (6) and the two `ten` tuples dropped (*Inf.* 20:128, *Par.* 10:101); dropped *Purg.* 14:63 `priva` `obl:di=(63,7)` (now an orphan) and *Purg.* 29:85 `cantavan` `ccomp=(87,1)` (the second conjunct). Census against §12: `D13` 1175 → 1140, `D14` 4067 → 4102, `D6` 3048 → 3062, `D15` 14 → 16, `D16` 8 → 9, `D5` 7 → 9, `D11` 59 → 63, `S1` 472 → 505, `S2` 592 → 588, `S4` 119 → 110, `N1` 607 → 623.

@@ -86,7 +86,7 @@ line	token	word	deprel	head_line	head_token
 11	4	inver'	case	11	6
 11	5	lo	det	11	6
 11	6	ciel	obl	11	8
-11	7	ten	aux	11	8
+11	7	ten	expl	11	8
 11	8	vai	acl:relcl	10	6
 12	1	per	case	12	2
 12	2	carità	obl	12	4
@@ -454,7 +454,7 @@ line	token	word	deprel	head_line	head_token
 63	2	di	case	63	3
 63	3	vita	obl	63	8
 63	4	e	cc	63	5
-63	5	sé	conj	63	8
+63	5	sé	conj	63	1
 63	6	di	case	63	7
 63	7	pregio	orphan	63	5
 63	8	priva	conj	61	1
@@ -981,7 +981,7 @@ line	token	word	deprel	head_line	head_token
 136	7	ebbe	advcl	137	2
 136	8	triegua	obj	136	7
 137	1	ed	cc	137	2
-137	2	ecco	conj	141	3
+137	2	ecco	root	0	0
 137	3	l'	det	137	4
 137	4	altra	nsubj	137	2
 137	5	con	case	137	8
@@ -1008,7 +1008,7 @@ line	token	word	deprel	head_line	head_token
 140	6	poeta	obl	140	4
 141	1	in	case	141	2
 141	2	destro	obl	141	3
-141	3	feci	root	0	0
+141	3	feci	conj	137	2
 141	4	e	cc	141	6
 141	5	non	advmod	141	6
 141	6	innanzi	conj	141	2

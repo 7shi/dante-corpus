@@ -738,7 +738,7 @@ line	token	word	deprel	head_line	head_token
 102	6	epa	obj	102	4
 102	7	croia	amod	102	6
 103	1	Quella	nsubj	103	2
-103	2	sonò	conj	104	5
+103	2	sonò	root	0	0
 103	3	come	mark	103	4
 103	4	fosse	advcl	103	2
 103	5	un	det	103	6
@@ -747,7 +747,7 @@ line	token	word	deprel	head_line	head_token
 104	2	mastro	appos	104	3
 104	3	Adamo	nsubj	104	5
 104	4	li	iobj	104	5
-104	5	percosse	root	0	0
+104	5	percosse	conj	103	2
 104	6	il	det	104	7
 104	7	volto	obj	104	5
 105	1	col	case	105	2

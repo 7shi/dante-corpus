@@ -544,7 +544,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 75	s'	se	conjunction						elision
 75	a	a	preposition						
 75	parlar	parlare	verb					infinitive	apocope
-75	ten	tenere	verb		sg.	3	present	indicative	apocope
+75	ten	ti+ne	pronoun+pronoun		sg.	2			contraction
 75	prende	prendere	verb		sg.	3	present	indicative	
 76	La	il	article	f.	sg.				
 76	luna	luna	noun	f.	sg.				

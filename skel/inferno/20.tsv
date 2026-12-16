@@ -374,9 +374,8 @@ line	token	word	role	arg_line	arg_token
 127	4	fu	subj	127	6
 127	4	fu	attr	127	7
 127	4	fu	obl	127	3
-128	2	ten	subj	0	0
-128	2	ten	xcomp	128	4
 128	4	ricordar	subj	0	0
+128	4	ricordar	obl	128	2
 128	8	nocque	subj	0	0
 128	8	nocque	iobj	128	7
 128	8	nocque	obl	129	2

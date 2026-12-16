@@ -336,7 +336,7 @@ line	token	word	deprel	head_line	head_token
 46	5	dal	case	46	6
 46	6	foco	obl:agent	46	7
 46	7	coperto	advcl	47	1
-47	1	gittato	conj	50	1
+47	1	gittato	root	0	0
 47	2	mi	expl	47	1
 47	3	sarei	aux	47	1
 47	4	tra	case	47	5
@@ -344,7 +344,7 @@ line	token	word	deprel	head_line	head_token
 47	6	di	case	47	7
 47	7	sotto	obl	47	1
 48	1	e	cc	48	2
-48	2	credo	conj	50	1
+48	2	credo	conj	47	1
 48	3	che	mark	48	8
 48	4	'l	det	48	5
 48	5	dottor	nsubj	48	8
@@ -359,7 +359,7 @@ line	token	word	deprel	head_line	head_token
 49	6	brusciato	advcl	50	1
 49	7	e	cc	49	8
 49	8	cotto	conj	49	6
-50	1	vinse	root	0	0
+50	1	vinse	conj	47	1
 50	2	paura	nsubj	50	1
 50	3	la	det	50	6
 50	4	mia	det:poss	50	6
@@ -538,7 +538,7 @@ line	token	word	deprel	head_line	head_token
 75	5	che	mark	75	9
 75	6	tu	nsubj	75	9
 75	7	già	advmod	75	9
-75	8	ten	aux	75	9
+75	8	ten	expl	75	9
 75	9	piagni	advcl	74	5
 76	1	Così	advmod	76	2
 76	2	gridai	root	0	0
@@ -669,9 +669,9 @@ line	token	word	deprel	head_line	head_token
 93	5	a	case	93	6
 93	6	pena	advmod	93	7
 93	7	uditi	advcl	92	10
-94	1	Come	advmod	100	1
+94	1	Come	advmod	99	8
 94	2	quel	det	94	3
-94	3	fiume	nsubj	100	1
+94	3	fiume	nsubj	99	8
 94	4	c'	nsubj	94	5
 94	5	ha	acl:relcl	94	3
 94	6	proprio	amod	94	7
@@ -708,8 +708,8 @@ line	token	word	deprel	head_line	head_token
 99	5	quel	det	99	6
 99	6	nome	obl	99	7
 99	7	è	cop	99	8
-99	8	vacante	conj	100	1
-100	1	rimbomba	advcl	104	1
+99	8	vacante	advcl	104	1
+100	1	rimbomba	conj	99	8
 100	2	là	advmod	100	1
 100	3	sovra	case	100	5
 100	4	San	amod	100	5

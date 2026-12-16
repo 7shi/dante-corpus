@@ -499,8 +499,8 @@ line	token	word	deprel	head_line	head_token
 69	4	lo	det	69	6
 69	5	tristo	amod	69	6
 69	6	calle	obl	69	2
-70	1	Passo	conj	70	2
-70	2	passo	advmod	70	3
+70	1	Passo	advmod	70	3
+70	2	passo	conj	70	1
 70	3	andavam	root	0	0
 70	4	sanza	case	70	5
 70	5	sermone	obl	70	3

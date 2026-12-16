@@ -5,7 +5,7 @@ Phrase bracketing (`dante_corpus/phrase.py`) is read off `dep/`, so where the br
 cross for no reason the word order explains, the dependency tree is the suspect. This census
 counts the splits and sorts out the classes that point at annotation errors from those that are
 the poem's own word order. It is a report, not a gate: fixes go into the owning layer as patterns
-(`dep/CORRECTIONS.md` 15–16), and conventions that reach zero become soft checks in `dep.py`.
+(`dep/CORRECTIONS.md` 15–17), and conventions that reach zero become soft checks in `dep.py`.
 
 Classes:
 

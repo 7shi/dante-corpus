@@ -694,7 +694,7 @@ line	token	word	deprel	head_line	head_token
 99	8	mortali	appos	99	7
 100	1	Poi	advmod	100	3
 100	2	si	expl	100	3
-100	3	quetaro	conj	103	2
+100	3	quetaro	root	0	0
 100	4	quei	det	100	6
 100	5	lucenti	amod	100	6
 100	6	incendi	nsubj	100	3
@@ -713,7 +713,7 @@ line	token	word	deprel	head_line	head_token
 102	6	mondo	obl	102	2
 102	7	reverendi	attr	102	2
 103	1	esso	nsubj	103	2
-103	2	ricominciò	root	0	0
+103	2	ricominciò	conj	100	3
 103	3	A	case	103	5
 103	4	questo	det	103	5
 103	5	regno	obl	104	2

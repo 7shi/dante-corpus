@@ -86,7 +86,7 @@ line	token	word	deprel	head_line	head_token
 13	1	Io	nsubj	13	4
 13	2	non	advmod	13	4
 13	3	m'	expl	13	4
-13	4	accorsi	conj	14	6
+13	4	accorsi	root	0	0
 13	5	del	case	13	6
 13	6	salire	obj	13	4
 13	7	in	case	13	8
@@ -96,7 +96,7 @@ line	token	word	deprel	head_line	head_token
 14	3	esservi	obl	14	8
 14	4	entro	advmod	14	3
 14	5	mi	iobj	14	6
-14	6	fé	root	0	0
+14	6	fé	conj	13	4
 14	7	assai	advmod	14	8
 14	8	fede	obj	14	6
 15	1	la	det	15	2
@@ -866,13 +866,13 @@ line	token	word	deprel	head_line	head_token
 120	7	vi	iobj	120	8
 120	8	scrive	root	0	0
 121	1	Sì	advmod	121	2
-121	2	venne	conj	122	2
+121	2	venne	root	0	0
 121	3	deducendo	xcomp	121	2
 121	4	infino	advmod	121	3
 121	5	a	case	121	6
 121	6	quici	obl	121	3
 122	1	poscia	advmod	122	2
-122	2	conchiuse	root	0	0
+122	2	conchiuse	conj	121	2
 122	3	Dunque	advmod	123	1
 122	4	esser	nsubj	123	1
 122	5	diverse	attr	122	4

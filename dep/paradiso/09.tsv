@@ -222,7 +222,7 @@ line	token	word	deprel	head_line	head_token
 31	2	una	det	31	3
 31	3	radice	obl	31	4
 31	4	nacqui	root	0	0
-31	5	e	cc	32	3
+31	5	e	cc	31	6
 31	6	io	nsubj	31	4
 31	7	ed	cc	31	8
 31	8	ella	conj	31	6
@@ -828,7 +828,7 @@ line	token	word	deprel	head_line	head_token
 116	3	a	case	116	5
 116	4	nostr'	det:poss	116	5
 116	5	ordine	obl	116	6
-116	6	congiunta	acl	116	1
+116	6	congiunta	advcl	117	7
 117	1	di	case	117	2
 117	2	lei	obl	117	7
 117	3	nel	case	117	5

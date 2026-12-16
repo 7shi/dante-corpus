@@ -102,9 +102,9 @@ line	token	word	role	arg_line	arg_token
 35	3	drizza'	subj	34	2
 35	3	drizza'	obj	35	4
 35	3	drizza'	obl:a	34	5
-35	6	cominciai	subj	0	0
 35	6	cominciai	ccomp	40	3
 35	6	cominciai	obl:come	36	3
+35	6	cominciai	subj	34	2
 36	7	smaga	subj	36	6
 36	7	smaga	obj	36	4
 37	0			0	0

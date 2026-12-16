@@ -281,7 +281,7 @@ line	token	word	deprel	head_line	head_token
 38	6	sereno	obj	38	5
 39	1	né	cc	39	4
 39	2	sol	nsubj	39	3
-39	3	calando	advcl	37	4
+39	3	calando	orphan	39	4
 39	4	nuvole	conj	37	1
 39	5	d'	case	39	6
 39	6	agosto	nmod	39	4

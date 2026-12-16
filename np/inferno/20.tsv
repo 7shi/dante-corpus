@@ -323,7 +323,8 @@ line	start	end	head	text
 126	5	6	6	le spine
 127	3	3	3	iernotte
 127	5	7	6	la luna tonda
-128	0	0	0	
+128	2	2	2	+ti
+128	2	2	2	+ne
 129	1	2	2	alcuna volta
 129	4	6	5	la selva fonda
 130	2	2	2	mi

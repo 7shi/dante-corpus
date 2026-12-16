@@ -1031,12 +1031,12 @@ line	token	word	deprel	head_line	head_token
 141	9	fa	conj	141	5
 141	10	motto	obj	141	9
 142	1	E	cc	142	2
-142	2	vivo	conj	142	7
+142	2	vivo	root	0	0
 142	3	sono	cop	142	2
 142	4	e	cc	142	7
 142	5	però	advmod	142	7
 142	6	mi	iobj	142	7
-142	7	richiedi	root	0	0
+142	7	richiedi	conj	142	2
 143	1	spirito	vocative	142	7
 143	2	eletto	amod	143	1
 143	3	se	mark	143	5

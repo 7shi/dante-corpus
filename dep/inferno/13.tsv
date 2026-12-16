@@ -84,7 +84,7 @@ line	token	word	deprel	head_line	head_token
 12	5	futuro	nmod	12	3
 12	6	danno	acl:relcl	10	4
 13	1	Ali	obj	13	2
-13	2	hanno	conj	15	1
+13	2	hanno	root	0	0
 13	3	late	amod	13	1
 13	4	e	cc	13	5
 13	5	colli	conj	13	1
@@ -99,7 +99,7 @@ line	token	word	deprel	head_line	head_token
 14	6	'l	det	14	8
 14	7	gran	amod	14	8
 14	8	ventre	conj	13	1
-15	1	fanno	root	0	0
+15	1	fanno	conj	13	2
 15	2	lamenti	obj	15	1
 15	3	in	advmod	15	4
 15	4	su	case	15	6
@@ -561,7 +561,7 @@ line	token	word	deprel	head_line	head_token
 78	7	diede	acl:relcl	78	3
 79	1	Un	det	79	2
 79	2	poco	obl	79	3
-79	3	attese	conj	80	1
+79	3	attese	root	0	0
 79	4	e	cc	80	1
 79	5	poi	advmod	80	1
 79	6	Da	case	79	10
@@ -569,7 +569,7 @@ line	token	word	deprel	head_line	head_token
 79	8	el	nsubj	79	10
 79	9	si	expl	79	10
 79	10	tace	advcl	80	7
-80	1	disse	root	0	0
+80	1	disse	conj	79	3
 80	2	'l	det	80	3
 80	3	poeta	nsubj	80	1
 80	4	a	case	80	5
@@ -715,7 +715,7 @@ line	token	word	deprel	head_line	head_token
 99	4	gran	obl	99	2
 99	5	di	case	99	6
 99	6	spelta	nmod	99	4
-100	1	Surge	conj	102	1
+100	1	Surge	root	0	0
 100	2	in	case	100	3
 100	3	vermena	obl	100	1
 100	4	e	cc	100	6
@@ -730,7 +730,7 @@ line	token	word	deprel	head_line	head_token
 101	6	le	det	101	8
 101	7	sue	det:poss	101	8
 101	8	foglie	obl	101	3
-102	1	fanno	root	0	0
+102	1	fanno	conj	100	1
 102	2	dolore	obj	102	1
 102	3	e	cc	102	6
 102	4	al	case	102	5

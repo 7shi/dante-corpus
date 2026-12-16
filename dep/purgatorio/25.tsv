@@ -672,7 +672,7 @@ line	token	word	deprel	head_line	head_token
 94	4	vicin	amod	94	3
 94	5	quivi	advmod	94	7
 94	6	si	expl	94	7
-94	7	mette	conj	99	1
+94	7	mette	root	0	0
 95	1	e	cc	95	9
 95	2	in	case	95	4
 95	3	quella	det	95	4
@@ -681,7 +681,7 @@ line	token	word	deprel	head_line	head_token
 95	6	è	acl:relcl	95	4
 95	7	in	case	95	8
 95	8	lui	obl	95	6
-95	9	suggella	conj	99	1
+95	9	suggella	conj	94	7
 96	1	virtüalmente	advmod	95	9
 96	2	l'	det	96	3
 96	3	alma	obj	95	9
@@ -701,7 +701,7 @@ line	token	word	deprel	head_line	head_token
 98	6	'vunque	mark	98	8
 98	7	si	expl	98	8
 98	8	muta	advcl	98	2
-99	1	segue	root	0	0
+99	1	segue	conj	94	7
 99	2	lo	det	99	3
 99	3	spirto	nsubj	99	1
 99	4	sua	det:poss	99	5

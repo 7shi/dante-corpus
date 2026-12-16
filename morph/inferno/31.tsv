@@ -879,7 +879,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 122	giù	giù	adverb						
 122	e	e	conjunction						
 122	non	non	adverb						
-122	ten	tenere	verb		sg.	2	present	imperative	apocope
+122	ten	ti+ne	pronoun+pronoun		sg.	2			contraction
 122	vegna	venire	verb		sg.	3	present	subjunctive	archaic
 122	schifo	schifo	noun	m.	sg.				
 123	dove	dove	adverb						

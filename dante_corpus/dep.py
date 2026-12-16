@@ -319,7 +319,8 @@ def validate_unit(
     everywhere else: 304 `conj` children of an `obj`); and an `nsubj`/`nsubj:pass` whose Layer-2
     person or number contradicts its finite head's (also Layer 2-aware — see
     `_subject_agreement_violations`); and a coordinator off its own conjunct (see
-    `_coordinator_violations`).
+    `_coordinator_violations`); and a `case` after its head (Italian has prepositions only,
+    CORRECTIONS.md pattern 18).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -408,6 +409,13 @@ def validate_unit(
         )
 
     violations.extend(_coordinator_violations(all_rows, morph_rows))
+    violations.extend(
+        Violation(row.line, "tag",
+                  f"case {row.line}.{row.token} {row.word!r} after its head "
+                  f"{row.head_line}.{row.head_token} (a preposition precedes its nominal)")
+        for row in all_rows
+        if row.deprel == "case" and (0, 0) < (row.head_line, row.head_token) < (row.line, row.token)
+    )
     violations.extend(_subject_agreement_violations(all_rows, morph_rows))
 
     return violations

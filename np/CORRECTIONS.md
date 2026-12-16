@@ -21,6 +21,7 @@ This document classifies those corrections by pattern with representative exampl
 | **9. Enclitic-verb clitic sync** | 98 added (2026-12-15) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 10 | `--fix-clitics` added the `+lemma` mentions of the 94 verbs retagged `verb+pronoun` (`+si` on `scostarsi`, `+mi` on `femmi`; two each on `portandosene`, `vassene`, `ridurlasi`, `Védeisi`) |
 | **10. Voice-pass sync** | 1 added (2026-12-15) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 11 | *Inf.* 19:129 `[tragetto]`, now a noun (*è tragetto*, *is a crossing*) |
 | **11. Relative `che`/`onde` unification sync** | 11 removed, 1 rewritten (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 13 | Dropped the spans headed by a `che` now tagged `conjunction`, as in pattern 2: single-token `[che]` (9), *Inf.* 3:44 `[lor che lamentar li fa sì forte]` (consecutive, not a relative clause), *Purg.* 28:118 `[saper dei che la campagna santa]` (completive). *Purg.* 25:5 `[che che li appaia]` → `[che li appaia]`, headed by the indefinite second `che`. |
+| **12. Bracket census sync** | 14 added (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 17 | *Par.* 26:120 `[sol]`, now a noun; `+ti`/`+ne` mentions for the six `ten` and `+ti` for *Merrenti* (`--fix-clitics`) |
 
 ---
 

@@ -425,7 +425,6 @@ line	token	word	role	arg_line	arg_token
 149	1	fé	obj	149	6
 149	1	fé	attr	149	2
 149	1	fé	obl:con	149	4
-149	1	fé	obl:con	150	4
 150	0			0	0
 151	4	furon	subj	151	1
 151	4	furon	attr	151	6

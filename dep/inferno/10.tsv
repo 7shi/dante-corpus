@@ -352,10 +352,10 @@ line	token	word	deprel	head_line	head_token
 50	2	io	nsubj	50	1
 50	3	lui	iobj	50	1
 50	4	l'	det	50	5
-50	5	una	conj	50	8
+50	5	una	amod	50	9
 50	6	e	cc	50	8
 50	7	l'	det	50	8
-50	8	altra	amod	50	9
+50	8	altra	conj	50	5
 50	9	fïata	obl	49	6
 51	1	ma	cc	51	5
 51	2	i	det	51	3
@@ -733,7 +733,7 @@ line	token	word	deprel	head_line	head_token
 103	5	son	conj	103	3
 103	6	tutto	det	104	2
 103	7	è	cop	103	8
-103	8	vano	conj	105	2
+103	8	vano	root	0	0
 104	1	nostro	det:poss	104	2
 104	2	intelletto	nsubj	103	8
 104	3	e	cc	105	2
@@ -743,7 +743,7 @@ line	token	word	deprel	head_line	head_token
 104	7	ci	iobj	104	8
 104	8	apporta	advcl	105	2
 105	1	nulla	obj	105	2
-105	2	sapem	root	0	0
+105	2	sapem	conj	103	8
 105	3	di	case	105	5
 105	4	vostro	det:poss	105	5
 105	5	stato	obl	105	2

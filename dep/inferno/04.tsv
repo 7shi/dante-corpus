@@ -895,13 +895,13 @@ line	token	word	deprel	head_line	head_token
 132	4	famiglia	obl	132	1
 133	1	Tutti	nsubj	133	3
 133	2	lo	obj	133	3
-133	3	miran	conj	134	2
+133	3	miran	root	0	0
 133	4	tutti	nsubj	133	7
 133	5	onor	obj	133	7
 133	6	li	iobj	133	7
-133	7	fanno	conj	134	2
+133	7	fanno	conj	133	3
 134	1	quivi	obl	134	2
-134	2	vid'	root	0	0
+134	2	vid'	conj	133	3
 134	3	ïo	nsubj	134	2
 134	4	Socrate	obj	134	2
 134	5	e	cc	134	6
@@ -931,7 +931,7 @@ line	token	word	deprel	head_line	head_token
 138	3	e	cc	138	4
 138	4	Zenone	conj	134	4
 139	1	e	cc	139	2
-139	2	vidi	conj	134	2
+139	2	vidi	conj	133	3
 139	3	il	det	139	5
 139	4	buono	amod	139	5
 139	5	accoglitor	obj	139	2
@@ -940,7 +940,7 @@ line	token	word	deprel	head_line	head_token
 140	1	Dïascoride	obj	140	2
 140	2	dico	acl:relcl	139	7
 140	3	e	cc	140	4
-140	4	vidi	conj	134	2
+140	4	vidi	conj	133	3
 140	5	Orfeo	obj	140	4
 141	1	Tulïo	conj	140	5
 141	2	e	cc	141	3

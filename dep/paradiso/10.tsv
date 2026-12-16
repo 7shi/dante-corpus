@@ -477,11 +477,11 @@ line	token	word	deprel	head_line	head_token
 64	6	e	cc	64	7
 64	7	vincenti	conj	64	5
 65	1	far	xcomp	64	2
-65	2	di	case	65	4
+65	2	di	case	65	3
 65	3	noi	obl	65	1
 65	4	centro	obj	65	1
 65	5	e	cc	65	8
-65	6	di	case	65	9
+65	6	di	case	65	7
 65	7	sé	obl	65	8
 65	8	far	conj	65	1
 65	9	corona	obj	65	8
@@ -749,7 +749,7 @@ line	token	word	deprel	head_line	head_token
 101	3	al	case	101	5
 101	4	mio	det:poss	101	5
 101	5	parlar	obl	101	2
-101	6	ten	conj	101	7
+101	6	ten	expl	101	7
 101	7	vien	root	0	0
 101	8	col	case	101	9
 101	9	viso	obl	101	7

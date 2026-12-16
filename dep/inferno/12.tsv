@@ -11,7 +11,7 @@ line	token	word	deprel	head_line	head_token
 2	2	alpestro	attr	1	1
 2	3	e	cc	3	1
 2	4	per	case	2	5
-2	5	quel	obl	1	1
+2	5	quel	obl	3	1
 2	6	che	nsubj	2	8
 2	7	v'	obl	2	8
 2	8	er'	acl:relcl	2	5

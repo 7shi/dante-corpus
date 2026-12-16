@@ -100,7 +100,6 @@ line	token	word	role	arg_line	arg_token
 35	4	danno	obj	34	1
 35	4	danno	iobj	35	3
 35	4	danno	obl:in	35	2
-35	4	danno	obl:in	35	8
 36	0			0	0
 37	7	fiere	subj	37	5
 38	5	tormenta	subj	39	2

@@ -177,6 +177,8 @@ line	start	end	head	text
 74	4	4	4	arbitrio
 75	2	2	2	l'
 75	5	5	5	mente
+75	9	9	9	+ti
+75	9	9	9	+ne
 76	1	2	2	La luna
 76	5	7	6	mezza notte tarda
 76	5	6	6	mezza notte
@@ -283,8 +285,8 @@ line	start	end	head	text
 115	4	4	4	voglia
 115	6	6	6	+ci
 116	2	2	2	restar
-117	3	4	4	nostra giustizia
 117	2	2	2	villania
+117	3	4	4	nostra giustizia
 117	4	4	4	giustizia
 118	1	1	1	Io
 118	3	3	3	abate

@@ -277,6 +277,7 @@ line	token	word	role	arg_line	arg_token
 101	6	sia	attr	101	7
 102	8	aggia	subj	102	5
 102	8	aggia	obj	102	6
+102	8	aggia	obl	102	7
 103	8	sofferto	subj	103	3
 103	8	sofferto	ccomp	105	7
 104	5	distretti	obl:per	104	2

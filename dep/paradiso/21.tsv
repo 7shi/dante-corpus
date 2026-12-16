@@ -27,13 +27,13 @@ line	token	word	deprel	head_line	head_token
 4	1	E	cc	4	4
 4	2	quella	nsubj	4	4
 4	3	non	advmod	4	4
-4	4	ridea	conj	5	2
+4	4	ridea	root	0	0
 4	5	ma	cc	5	2
 4	6	S'	mark	4	8
 4	7	io	nsubj	4	8
 4	8	ridessi	advcl	5	5
 5	1	mi	iobj	5	2
-5	2	cominciò	root	0	0
+5	2	cominciò	conj	4	4
 5	3	tu	nsubj	5	5
 5	4	ti	expl	5	5
 5	5	faresti	ccomp	5	2

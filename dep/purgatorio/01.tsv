@@ -771,7 +771,7 @@ line	token	word	deprel	head_line	head_token
 105	7	seconda	advcl	104	5
 106	1	Poscia	advmod	106	3
 106	2	non	advmod	106	3
-106	3	sia	conj	107	4
+106	3	sia	root	0	0
 106	4	di	case	106	5
 106	5	qua	obl	106	3
 106	6	vostra	det:poss	106	7
@@ -779,7 +779,7 @@ line	token	word	deprel	head_line	head_token
 107	1	lo	det	107	2
 107	2	sol	nsubj	107	4
 107	3	vi	iobj	107	4
-107	4	mosterrà	root	0	0
+107	4	mosterrà	conj	106	3
 107	5	che	nsubj	107	6
 107	6	surge	acl:relcl	107	2
 107	7	omai	advmod	107	6

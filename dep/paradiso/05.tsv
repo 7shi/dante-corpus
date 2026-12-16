@@ -599,7 +599,7 @@ line	token	word	deprel	head_line	head_token
 84	5	piacer	obl	84	6
 84	6	combatte	conj	82	6
 85	1	Così	advmod	85	2
-85	2	Beatrice	conj	86	3
+85	2	Beatrice	root	0	0
 85	3	a	case	85	4
 85	4	me	obl	85	2
 85	5	com'	mark	85	7
@@ -607,7 +607,7 @@ line	token	word	deprel	head_line	head_token
 85	7	scrivo	advcl	85	2
 86	1	poi	advmod	86	3
 86	2	si	expl	86	3
-86	3	rivolse	root	0	0
+86	3	rivolse	conj	85	2
 86	4	tutta	advmod	86	5
 86	5	disïante	obl	86	3
 87	1	a	case	87	3

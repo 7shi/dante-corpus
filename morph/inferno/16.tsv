@@ -538,7 +538,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 75	che	che	conjunction						
 75	tu	tu	pronoun		sg.	2			
 75	già	già	adverb						
-75	ten	tenere	verb		sg.	2	present	subjunctive	apocope
+75	ten	ti+ne	pronoun+pronoun		sg.	2			contraction
 75	piagni	piangere	verb		sg.	2	present	subjunctive	
 76	Così	così	adverb						
 76	gridai	gridare	verb		sg.	1	remote past	indicative	

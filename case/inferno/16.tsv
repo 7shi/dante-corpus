@@ -79,6 +79,7 @@ line	token	word	case
 72	2	ne	ablative
 75	3	te	ablative
 75	6	tu	nominative
+75	8	ten	reflexive+ablative
 77	4	che	nominative
 77	5	ciò	accusative
 78	5	altro	accusative

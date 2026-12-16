@@ -41,6 +41,7 @@ line	token	word	role	arg_line	arg_token
 10	8	fitta	obl:in	11	2
 11	8	vai	subj	10	7
 11	8	vai	obl:in	11	6
+11	8	vai	obl	11	7
 12	4	consola	subj	0	0
 12	4	consola	obj	12	3
 12	4	consola	obl:per	12	2
@@ -196,7 +197,6 @@ line	token	word	role	arg_line	arg_token
 63	8	priva	obj	63	1
 63	8	priva	obj	63	5
 63	8	priva	obl:di	63	3
-63	8	priva	obl:di	63	7
 64	2	esce	subj	0	0
 64	2	esce	obl:di	64	6
 65	1	lasciala	subj	0	0

@@ -535,9 +535,9 @@ line	token	word	deprel	head_line	head_token
 74	5	prima	advmod	74	4
 74	6	rotto	nsubj	74	4
 75	1	pur	advmod	75	2
-75	2	come	case	74	6
+75	2	come	case	75	4
 75	3	un	det	75	4
-75	4	fesso	obl	75	2
+75	4	fesso	obl	74	6
 75	5	che	nsubj	75	7
 75	6	muro	obj	75	7
 75	7	diparte	acl:relcl	75	4
@@ -802,7 +802,7 @@ line	token	word	deprel	head_line	head_token
 112	4	la	det	112	5
 112	5	fronte	obl	112	7
 112	6	mi	iobj	112	7
-112	7	descrisse	conj	114	6
+112	7	descrisse	root	0	0
 113	1	col	case	113	2
 113	2	punton	obl	112	7
 113	3	de	case	113	5
@@ -817,7 +817,7 @@ line	token	word	deprel	head_line	head_token
 114	3	dentro	advmod	114	2
 114	4	queste	det	114	5
 114	5	piaghe	obj	113	9
-114	6	disse	root	0	0
+114	6	disse	conj	112	7
 115	1	Cenere	vocative	117	6
 115	2	o	cc	115	3
 115	3	terra	vocative	117	6
@@ -844,13 +844,13 @@ line	token	word	deprel	head_line	head_token
 118	2	una	nsubj	118	5
 118	3	era	cop	118	5
 118	4	d'	case	118	5
-118	5	oro	conj	120	1
+118	5	oro	root	0	0
 118	6	e	cc	118	11
 118	7	l'	det	118	8
 118	8	altra	nsubj	118	11
 118	9	era	cop	118	11
 118	10	d'	case	118	11
-118	11	argento	conj	120	1
+118	11	argento	conj	118	5
 119	1	pria	advmod	120	1
 119	2	con	case	119	4
 119	3	la	det	119	4
@@ -860,7 +860,7 @@ line	token	word	deprel	head_line	head_token
 119	7	con	case	119	9
 119	8	la	det	119	9
 119	9	gialla	conj	119	4
-120	1	fece	root	0	0
+120	1	fece	conj	118	5
 120	2	a	case	120	4
 120	3	la	det	120	4
 120	4	porta	obl	120	1

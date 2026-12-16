@@ -456,7 +456,7 @@ line	token	word	deprel	head_line	head_token
 63	6	tal	det	63	7
 63	7	baratta	obl	63	4
 64	1	Poscia	advmod	64	2
-64	2	passò	conj	66	3
+64	2	passò	root	0	0
 64	3	di	case	64	4
 64	4	là	obl	64	2
 64	5	dal	case	64	6
@@ -474,7 +474,7 @@ line	token	word	deprel	head_line	head_token
 65	9	sesta	amod	65	8
 66	1	mestier	nsubj	66	3
 66	2	li	iobj	66	3
-66	3	fu	root	0	0
+66	3	fu	conj	64	2
 66	4	d'	mark	66	5
 66	5	aver	xcomp	66	3
 66	6	sicura	amod	66	7

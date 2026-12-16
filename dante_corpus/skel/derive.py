@@ -19,6 +19,9 @@ from .models import (
 from .registry import RULES, rule_active
 
 
+_IMPERSONAL_LEMMAS = frozenset({"convenire", "bisognare", "occorrere"})
+
+
 def is_verb_pos(pos: str) -> bool:
     """True when a Layer-2 `pos` names `verb` as one of its components.
 
@@ -360,6 +363,14 @@ def derive_unit(
                                      (morph_at(c.line, c.token) or MorphRow("")).note.split(",")})
             for c in children.get(clause_pos, ())
         )
+        # An impersonal predicate whose subject is its own clause ("convien che ... si penta",
+        # inferno 11:42) inherits no subject from an earlier conjunct.
+        if (own_morph is not None and own_morph.lemma in _IMPERSONAL_LEMMAS
+                and any(c.deprel in ("ccomp", "csubj") for c in children.get(clause_pos, ()))):
+            _impersonal = True
+        # An asyndetic verbal conjunct does not inherit from a nominal (copular) donor: "l'altra
+        # era d'argento; ... con la gialla fece a la porta" (purgatorio 9:118-120) starts anew.
+        _asyndetic = not any(c.deprel == "cc" for c in children.get(clause_pos, ()))
         if (not has_subj and clause_row.deprel == "conj" and own_is_verb
                 and not _subordinated and not _impersonal and RULES.is_enabled("D13")):
             # Every conjunct attaches to the first one (dep/CORRECTIONS.md pattern 15), so the
@@ -381,6 +392,10 @@ def derive_unit(
                 stop = False
                 for donor in donors:
                     donor_pos = (donor.line, donor.token)
+                    donor_morph = morph_at(donor.line, donor.token)
+                    if _asyndetic and (donor_morph is None or not is_verb_pos(donor_morph.pos)):
+                        stop = True
+                        break
                     inherited = next(
                         (c for c in children.get(donor_pos, ()) if c.deprel in _SUBJ_DEPRELS),
                         None,
@@ -424,11 +439,14 @@ def derive_unit(
 
         # Rule D15 & D16: remnants of gapped conjuncts fill matrix predicate slots.
         if RULES.is_enabled("D15"):
-            for conjunct in sorted(
-                (c for c in children.get(clause_pos, ())
-                 if c.deprel == "conj" and (c.line, c.token) in gapped_conjuncts),
-                key=lambda c: (c.line, c.token),
-            ):
+            gapped_sources = [c for c in children.get(clause_pos, ())
+                              if c.deprel == "conj" and (c.line, c.token) in gapped_conjuncts]
+            # Backward gapping: the gapped clause comes first and so heads the coordination
+            # ("Elli 'l serpente e quei lui riguardava", inferno 25:91).
+            clause_head = (clause_row.head_line, clause_row.head_token)
+            if clause_row.deprel == "conj" and clause_head in gapped_conjuncts:
+                gapped_sources.append(index[clause_head])
+            for conjunct in sorted(gapped_sources, key=lambda c: (c.line, c.token)):
                 RULES.record_hit("D15", (conjunct.line, conjunct.token))
                 slots: list[str] = []
                 null_slots: list[str] = []
@@ -681,6 +699,13 @@ def _control_subject_candidates(
                     and "+pronoun" in head_line_rows[head_pos[1] - 1].pos):
                 candidates.add(head_pos)
         head_rows = derived_by_pred.get(head_pos, ())
+        if not head_rows:
+            # A copular host's tuple sits on its copula ("Noi **siam** di voglia a muoverci sì
+            # pieni", purgatorio 18:115): read the matrix predicate there.
+            cop = next((r for r in dep_index_by_pos.values()
+                        if r.deprel == "cop" and (r.head_line, r.head_token) == head_pos), None)
+            if cop is not None:
+                head_rows = derived_by_pred.get((cop.line, cop.token), ())
         # Rule CJ: the controller Layer 4 labelled `obl`. The three core roles were the whole
         # candidate set, but Italian's controller is often a dative or a genitive that this
         # corpus's Layer 4 writes as an oblique: "s'avacci **lor** divenir **sante**"

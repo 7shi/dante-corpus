@@ -837,9 +837,9 @@ line	token	word	deprel	head_line	head_token
 120	5	spiriti	vocative	120	3
 120	6	lenti	amod	120	5
 121	1	qual	amod	121	2
-121	2	negligenza	conj	121	4
+121	2	negligenza	root	0	0
 121	3	quale	amod	121	4
-121	4	stare	root	0	0
+121	4	stare	conj	121	2
 121	5	è	cop	121	4
 121	6	questo	nsubj	121	4
 122	1	Correte	root	0	0

@@ -73,6 +73,7 @@ line	token	word	role	arg_line	arg_token
 24	10	aspiri	obl:a	24	8
 25	3	attraversati	subj	22	2
 25	3	attraversati	obl	25	1
+25	3	attraversati	obl:per	22	9
 26	1	trovasti	subj	22	2
 26	1	trovasti	obj	25	6
 26	1	trovasti	obl:per	22	9
@@ -314,6 +315,7 @@ line	token	word	role	arg_line	arg_token
 108	2	ordinate	obl:per	108	7
 109	1	Merrenti	subj	111	2
 109	1	Merrenti	obl:a	109	4
+109	1	Merrenti	obj	109	1
 110	3	è	subj	110	2
 110	5	aguzzeranno	subj	111	2
 110	5	aguzzeranno	obj	110	7

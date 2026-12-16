@@ -15,6 +15,7 @@ line	token	word	case
 9	6	dirmi	dative
 10	4	uno	nominative
 10	7	che	nominative
+11	7	ten	reflexive+ablative
 12	3	ne	accusative
 12	6	ne	dative
 13	4	chi	nominative

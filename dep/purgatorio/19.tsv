@@ -917,13 +917,13 @@ line	token	word	deprel	head_line	head_token
 127	6	volea	conj	127	4
 127	7	dire	xcomp	127	6
 128	1	ma	cc	130	3
-128	2	com'	mark	128	8
+128	2	com'	mark	128	4
 128	3	io	nsubj	128	4
-128	4	cominciai	conj	128	8
+128	4	cominciai	advcl	130	3
 128	5	ed	cc	128	8
 128	6	el	nsubj	128	8
 128	7	s'	obj	128	8
-128	8	accorse	advcl	130	3
+128	8	accorse	conj	128	4
 129	1	solo	advmod	129	2
 129	2	ascoltando	advcl	128	8
 129	3	del	case	129	5

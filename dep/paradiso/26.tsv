@@ -836,8 +836,8 @@ line	token	word	deprel	head_line	head_token
 119	3	e	cc	119	4
 119	4	due	nummod	119	5
 119	5	volumi	nmod	120	5
-120	1	di	case	119	5
-120	2	sol	amod	119	5
+120	1	di	case	120	2
+120	2	sol	nmod	119	5
 120	3	desiderai	conj	118	3
 120	4	questo	det	120	5
 120	5	concilio	obj	120	3

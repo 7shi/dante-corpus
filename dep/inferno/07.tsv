@@ -387,10 +387,10 @@ line	token	word	deprel	head_line	head_token
 57	7	crin	obl	56	2
 57	8	mozzi	amod	57	7
 58	1	Mal	advmod	58	2
-58	2	dare	conj	58	5
+58	2	dare	nsubj	59	2
 58	3	e	cc	58	5
 58	4	mal	advmod	58	5
-58	5	tener	nsubj	59	2
+58	5	tener	conj	58	2
 58	6	lo	det	58	7
 58	7	mondo	obj	58	5
 58	8	pulcro	amod	58	7
@@ -714,7 +714,7 @@ line	token	word	deprel	head_line	head_token
 103	1	L'	det	103	2
 103	2	acqua	nsubj	103	4
 103	3	era	cop	103	4
-103	4	buia	conj	105	1
+103	4	buia	root	0	0
 103	5	assai	advmod	103	6
 103	6	più	advmod	103	4
 103	7	che	mark	103	8
@@ -727,7 +727,7 @@ line	token	word	deprel	head_line	head_token
 104	6	l'	det	104	7
 104	7	onde	nmod	104	4
 104	8	bige	amod	104	7
-105	1	intrammo	root	0	0
+105	1	intrammo	conj	103	4
 105	2	giù	advmod	105	1
 105	3	per	case	105	5
 105	4	una	det	105	5

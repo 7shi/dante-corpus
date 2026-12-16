@@ -386,7 +386,7 @@ line	token	word	deprel	head_line	head_token
 57	6	tanto	det	57	7
 57	7	oltraggio	obl	57	2
 58	1	Qual	attr	58	2
-58	2	è	conj	61	2
+58	2	è	root	0	0
 58	3	colüi	nsubj	58	2
 58	4	che	nsubj	58	6
 58	5	sognando	advmod	58	6
@@ -408,7 +408,7 @@ line	token	word	deprel	head_line	head_token
 60	8	non	advmod	60	9
 60	9	riede	conj	60	1
 61	1	cotal	attr	61	2
-61	2	son	root	0	0
+61	2	son	conj	58	2
 61	3	io	nsubj	61	2
 61	4	ché	mark	61	7
 61	5	quasi	advmod	61	7
@@ -869,7 +869,7 @@ line	token	word	deprel	head_line	head_token
 125	4	e	cc	126	4
 125	5	da	case	125	6
 125	6	te	obl	125	7
-125	7	intelletta	acl	124	4
+125	7	intelletta	advcl	126	4
 126	1	e	cc	126	2
 126	2	intendente	conj	125	7
 126	3	te	obj	126	4

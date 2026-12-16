@@ -477,7 +477,7 @@ line	token	word	deprel	head_line	head_token
 70	1	Tre	det	70	2
 70	2	passi	obl	70	4
 70	3	ci	obj	70	4
-70	4	facea	conj	73	6
+70	4	facea	root	0	0
 70	5	il	det	70	6
 70	6	fiume	nsubj	70	4
 70	7	lontani	xcomp	70	4
@@ -498,7 +498,7 @@ line	token	word	deprel	head_line	head_token
 73	3	da	case	73	4
 73	4	Leandro	obl	73	6
 73	5	non	advmod	73	6
-73	6	sofferse	root	0	0
+73	6	sofferse	conj	70	4
 74	1	per	mark	74	2
 74	2	mareggiare	advcl	73	6
 74	3	intra	case	74	4

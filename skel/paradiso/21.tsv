@@ -10,9 +10,9 @@ line	token	word	role	arg_line	arg_token
 3	8	tolto	obl:da	3	5
 4	4	ridea	subj	4	2
 4	8	ridessi	subj	4	7
-5	2	cominciò	subj	0	0
 5	2	cominciò	iobj	5	1
 5	2	cominciò	ccomp	5	5
+5	2	cominciò	subj	4	2
 5	5	faresti	subj	5	3
 5	5	faresti	obl	6	1
 6	1	fu	subj	6	2

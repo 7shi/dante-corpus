@@ -62,14 +62,14 @@ line	token	word	deprel	head_line	head_token
 9	7	ch'	obj	9	9
 9	8	ei	nsubj	9	9
 9	9	pensa	acl:relcl	9	6
-10	1	Così	conj	11	2
+10	1	Così	root	0	0
 10	2	Beatrice	nsubj	10	1
 10	3	e	cc	11	2
 10	4	quelle	det	10	5
 10	5	anime	nsubj	11	2
 10	6	liete	amod	10	5
 11	1	si	expl	11	2
-11	2	fero	root	0	0
+11	2	fero	conj	10	1
 11	3	spere	obj	11	2
 11	4	sopra	case	11	6
 11	5	fissi	amod	11	6

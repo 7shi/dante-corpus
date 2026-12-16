@@ -570,7 +570,7 @@ line	token	word	deprel	head_line	head_token
 83	3	Ulisse	nmod	82	10
 83	4	e	cc	83	9
 83	5	di	case	83	6
-83	6	qua	obl	82	4
+83	6	qua	orphan	83	9
 83	7	presso	case	83	9
 83	8	il	det	83	9
 83	9	lito	conj	82	10

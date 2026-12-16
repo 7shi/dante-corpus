@@ -65,7 +65,7 @@ line	token	word	deprel	head_line	head_token
 10	3	selva	nsubj	10	6
 10	4	l'	expl	10	6
 10	5	è	cop	10	6
-10	6	ghirlanda	conj	12	2
+10	6	ghirlanda	root	0	0
 11	1	intorno	advmod	10	6
 11	2	come	mark	11	4
 11	3	'l	det	11	4
@@ -74,7 +74,7 @@ line	token	word	deprel	head_line	head_token
 11	6	ad	case	11	7
 11	7	essa	obl	11	4
 12	1	quivi	advmod	12	2
-12	2	fermammo	root	0	0
+12	2	fermammo	conj	10	6
 12	3	i	det	12	4
 12	4	passi	obj	12	2
 12	5	a	case	12	6

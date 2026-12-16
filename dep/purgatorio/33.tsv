@@ -92,10 +92,10 @@ line	token	word	deprel	head_line	head_token
 15	9	ristette	acl:relcl	15	7
 16	1	Così	advmod	16	3
 16	2	sen	expl	16	3
-16	3	giva	conj	20	2
+16	3	giva	root	0	0
 16	4	e	cc	16	6
 16	5	non	advmod	16	6
-16	6	credo	conj	20	2
+16	6	credo	conj	16	3
 16	7	che	mark	17	7
 16	8	fosse	aux:pass	17	7
 17	1	lo	det	17	4
@@ -121,7 +121,7 @@ line	token	word	deprel	head_line	head_token
 19	6	più	advmod	19	7
 19	7	tosto	advmod	19	5
 20	1	mi	iobj	20	2
-20	2	disse	root	0	0
+20	2	disse	conj	16	3
 20	3	tanto	advmod	21	6
 20	4	che	mark	21	6
 20	5	s'	mark	20	7
@@ -523,12 +523,12 @@ line	token	word	deprel	head_line	head_token
 75	9	detto	nmod	75	6
 76	1	voglio	root	0	0
 76	2	anco	advmod	76	1
-76	3	e	cc	76	8
-76	4	se	mark	76	8
+76	3	e	cc	76	6
+76	4	se	mark	76	6
 76	5	non	advmod	76	6
-76	6	scritto	conj	76	8
+76	6	scritto	advcl	76	1
 76	7	almen	advmod	76	8
-76	8	dipinto	advcl	76	1
+76	8	dipinto	conj	76	6
 77	1	che	mark	77	5
 77	2	'l	obj	77	5
 77	3	te	iobj	77	5
@@ -767,7 +767,7 @@ line	token	word	deprel	head_line	head_token
 112	3	esse	obl	112	1
 112	4	Ëufratès	obj	113	1
 112	5	e	cc	112	6
-112	6	Tigri	conj	113	1
+112	6	Tigri	conj	112	4
 113	1	veder	nsubj	113	3
 113	2	mi	iobj	113	3
 113	3	parve	root	0	0
@@ -800,7 +800,7 @@ line	token	word	deprel	head_line	head_token
 117	2	un	det	117	3
 117	3	principio	obl	116	8
 117	4	e	cc	117	8
-117	5	sé	obj	116	8
+117	5	sé	orphan	117	8
 117	6	da	case	117	7
 117	7	sé	obl	117	8
 117	8	lontana	conj	116	8
@@ -932,7 +932,7 @@ line	token	word	deprel	head_line	head_token
 136	1	S'	mark	136	3
 136	2	io	nsubj	136	3
 136	3	avessi	advcl	137	5
-136	4	lettor	vocative	141	3
+136	4	lettor	vocative	137	5
 136	5	più	advmod	136	6
 136	6	lungo	amod	136	7
 136	7	spazio	obj	136	3
@@ -940,7 +940,7 @@ line	token	word	deprel	head_line	head_token
 137	2	scrivere	acl	136	7
 137	3	i'	nsubj	137	5
 137	4	pur	advmod	137	5
-137	5	cantere'	conj	141	3
+137	5	cantere'	root	0	0
 137	6	in	case	137	7
 137	7	parte	obl	137	5
 138	1	lo	det	138	3
@@ -966,7 +966,7 @@ line	token	word	deprel	head_line	head_token
 140	5	seconda	amod	140	4
 141	1	non	advmod	141	3
 141	2	mi	obj	141	3
-141	3	lascia	root	0	0
+141	3	lascia	conj	137	5
 141	4	più	advmod	141	3
 141	5	ir	xcomp	141	3
 141	6	lo	det	141	7
