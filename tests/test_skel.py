@@ -361,19 +361,6 @@ def test_validate_unit_divergence_ccomp_double_listing_suppressed():
 # --- _classify_divergence: attr/xcomp double-listing + elided copula (Phase 4) --------
 
 
-def test_classify_divergence_elided_copula_conj_whitelisted():
-    # "mantoani" (1.1) is coordinate (conj) with a real clause and carries no copula token at
-    # all — derive_unit structurally can't produce it, but it's a genuine reading, not an error.
-    derived = {1: []}
-    given = {1: [skel.SkelRow(1, 1, "mantoani", "subj", 1, 4)]}
-    dep_index_by_pos = {
-        (1, 1): dep.DepRow(line=1, token=1, word="mantoani", deprel="conj", head_line=0, head_token=6),
-    }
-    morph_pos_by_position = {(1, 1): "adjective"}
-    violations = skel._classify_divergence(given, derived, dep_index_by_pos, morph_pos_by_position)
-    assert violations == []
-
-
 def test_classify_divergence_amod_extra_tuple_not_whitelisted():
     # A plain NP-internal participial modifier (amod) the LLM wrongly promoted to predicate
     # status — a genuine error, must still flag (not swallowed by the elided-copula whitelist).
@@ -688,18 +675,6 @@ def test_classify_divergence_adverbial_argument_of_nominal_role_still_flagged():
 # --- _classify_divergence: Phase 5f rule L ---------------------------------------------
 
 
-def test_classify_divergence_oblique_lemma_refinement_accepted():
-    # "che nel lago del cor m'era durata": the dative is a clitic fused into the token, so the
-    # dep tree gives it no `case` child and derive_unit can only emit a bare `obl`; the LLM
-    # naming the preposition is strictly more informative.
-    derived = {1: [skel.SkelRow(1, 1, "era", "obl", 1, 2)]}
-    given = {1: [skel.SkelRow(1, 1, "era", "obl:a", 1, 2)]}
-    dep_index_by_pos = {
-        (1, 2): dep.DepRow(line=1, token=2, word="m'", deprel="obl", head_line=1, head_token=1),
-    }
-    assert skel._classify_divergence(given, derived, dep_index_by_pos) == []
-
-
 def test_classify_divergence_cross_lemma_oblique_still_flagged():
     # Both sides name a preposition and they disagree — a real divergence.
     derived = {1: [skel.SkelRow(1, 1, "era", "obl:di", 1, 2)]}
@@ -912,17 +887,6 @@ def test_classify_divergence_nmod_complement_requires_predicate_as_head():
 
 
 # --- Phase 5k: rules P and Q -----------------------------------------------------------
-
-
-def test_classify_divergence_clausal_complement_flavor_accepted_both_ways():
-    # "Fa che tu m'abbracce": Layer 4 tags the complement `xcomp` although its subject is overt,
-    # the LLM calls it `ccomp`. Both say "clausal complement"; only the control judgment differs.
-    derived = {1: [skel.SkelRow(1, 1, "Fa", "xcomp", 1, 4)]}
-    given = {1: [skel.SkelRow(1, 1, "Fa", "ccomp", 1, 4)]}
-    assert skel._classify_divergence(given, derived) == []
-    derived = {1: [skel.SkelRow(1, 1, "par", "ccomp", 1, 4)]}
-    given = {1: [skel.SkelRow(1, 1, "par", "xcomp", 1, 4)]}
-    assert skel._classify_divergence(given, derived) == []
 
 
 def test_classify_divergence_clausal_object_requires_verb_argument():
@@ -1544,8 +1508,8 @@ def _row(line: int, token: int, word: str, deprel: str, head_token: int, head_li
 
 
 def test_classify_divergence_nominal_predicate_without_a_copula_edge_still_flagged():
-    # Without the `cop` edge nothing in the tree asserts a predication there, and the deprel is
-    # outside `_ELIDED_COPULA_DEPRELS`, so the promotion stays a genuine divergence.
+    # Without the `cop` edge nothing in the tree asserts a predication there, so the promotion
+    # stays a genuine divergence.
     derived = {1: [skel.SkelRow(1, 1, "Caccianli", "subj", 1, 3)]}
     given = {1: [skel.SkelRow(1, 1, "Caccianli", "subj", 1, 3),
                  skel.SkelRow(1, 8, "belli", "subj", 0, 0)]}
@@ -1992,20 +1956,6 @@ def test_coordination_head_rule_ap_collapses_an_apposition_onto_its_host():
     assert skel._coordination_head((1, 2), dep_index_by_pos) == (1, 1)
 
 
-def test_classify_divergence_rule_aq_merges_a_citation_on_an_auxiliary():
-    # "ch'altro ne volesse dire" (inferno 13:110): the LLM cites the finite auxiliary, the
-    # derivation the lexical verb Layer 4 made the clause head.
-    derived = {1: [skel.SkelRow(1, 1, "credendo", "ccomp", 1, 3)]}
-    given = {1: [skel.SkelRow(1, 1, "credendo", "ccomp", 1, 2)]}
-    dep_index_by_pos = {
-        (1, 2): dep.DepRow(line=1, token=2, word="volesse", deprel="aux",
-                           head_line=1, head_token=3),
-        (1, 3): dep.DepRow(line=1, token=3, word="dire", deprel="ccomp",
-                           head_line=1, head_token=1),
-    }
-    assert skel._classify_divergence(given, derived, dep_index_by_pos) == []
-
-
 def _comparative_adjunct_fixture(come_pos="conjunction"):
     """"son tre cerchietti … come que' che lassi" (inferno 11:17): the comparison has no verb, so
     Layer 4 can only hang the compared nominal on the main predicate."""
@@ -2321,11 +2271,6 @@ def _two_subject_fixture(named=(1, 3)):
                            head_line=1, head_token=1),
     }
     return given, derived, dep_index_by_pos, {}
-
-
-def test_classify_divergence_rule_ba_accepts_one_of_two_derived_subjects():
-    given, derived, idx, morph_pos = _two_subject_fixture()
-    assert skel._classify_divergence(given, derived, idx, morph_pos) == []
 
 
 def test_classify_divergence_rule_ba_requires_the_llm_to_name_one_of_them():
@@ -3747,10 +3692,6 @@ def _gapped_second_term_fixture(oblique=(2, 4)):
     return skel._classify_divergence(given, derived, None, {})
 
 
-def test_classify_divergence_rule_cw_accepts_the_elided_clauses_own_argument():
-    assert _gapped_second_term_fixture() == []
-
-
 def test_classify_divergence_rule_cw_still_reports_an_argument_before_the_second_subject():
     # An argument on the *first* term's side of the gap is the predicate's own.
     violations = _gapped_second_term_fixture(oblique=(1, 4))
@@ -4086,11 +4027,6 @@ def _gapped_first_term_fixture(cited_subject=(1, 5)):
     given = {1: [skel.SkelRow(1, 8, "guardava", "subj", *cited_subject),
                  skel.SkelRow(1, 8, "guardava", "obl:in", 1, 7)]}
     return skel._classify_divergence(given, derived, None, {})
-
-
-def test_classify_divergence_rule_dh_accepts_the_first_terms_own_argument():
-    assert [v for v in _gapped_first_term_fixture()
-            if v.detail.startswith("missing_arg")] == []
 
 
 def test_classify_divergence_rule_dh_requires_the_llm_to_have_taken_the_last_subject():

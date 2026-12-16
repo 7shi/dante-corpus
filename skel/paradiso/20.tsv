@@ -50,7 +50,7 @@ line	token	word	role	arg_line	arg_token
 23	1	prende	subj	22	3
 23	1	prende	obj	23	3
 23	1	prende	obl:a	22	5
-24	6	penètra	subj	24	4
+24	6	penètra	subj	24	5
 24	6	penètra	obl:a	23	8
 25	2	rimosso	subj	0	0
 25	2	rimosso	xcomp	25	4
@@ -87,7 +87,8 @@ line	token	word	role	arg_line	arg_token
 35	8	scintilla	obl	35	2
 35	8	scintilla	obl:in	35	6
 35	8	scintilla	obl	35	7
-36	6	son	subj	36	8
+36	6	son	subj	36	1
+36	6	son	attr	36	8
 36	6	son	obl:di	34	4
 36	6	son	obl:di	36	5
 37	3	luce	subj	37	2
@@ -129,7 +130,8 @@ line	token	word	role	arg_line	arg_token
 49	4	segue	obl:per	50	6
 50	3	ragiono	subj	0	0
 50	3	ragiono	obl:di	50	2
-51	2	indugiò	subj	51	1
+51	2	indugiò	subj	49	2
+51	2	indugiò	obj	51	1
 51	2	indugiò	obl:per	51	5
 52	2	conosce	subj	49	2
 52	2	conosce	ccomp	53	3

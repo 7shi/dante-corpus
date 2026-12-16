@@ -439,13 +439,25 @@ def derive_unit(
 
         # Rule D15 & D16: remnants of gapped conjuncts fill matrix predicate slots.
         if RULES.is_enabled("D15"):
+            def verb_bearer(gapped: tuple[int, int]) -> "DepRow | None":
+                """The full predicate that supplies a backward-gapped clause its verb: the
+                nearest predicate among its own `conj` children, or None (forward gapping)."""
+                return next((c for c in sorted(children.get(gapped, ()),
+                                                key=lambda c: (c.line, c.token))
+                             if c.deprel == "conj" and (c.line, c.token) in predicate_positions
+                             and (c.line, c.token) not in gapped_conjuncts), None)
+
             gapped_sources = [c for c in children.get(clause_pos, ())
-                              if c.deprel == "conj" and (c.line, c.token) in gapped_conjuncts]
+                              if c.deprel == "conj" and (c.line, c.token) in gapped_conjuncts
+                              and verb_bearer((c.line, c.token)) is None]
             # Backward gapping: the gapped clause comes first and so heads the coordination
-            # ("Elli 'l serpente e quei lui riguardava", inferno 25:91).
+            # ("Elli 'l serpente e quei lui riguardava", inferno 25:91); only the nearest full
+            # predicate supplies its verb, not later conjuncts ("fummavan", 25:93).
             clause_head = (clause_row.head_line, clause_row.head_token)
             if clause_row.deprel == "conj" and clause_head in gapped_conjuncts:
-                gapped_sources.append(index[clause_head])
+                bearer = verb_bearer(clause_head)
+                if bearer is not None and (bearer.line, bearer.token) == clause_pos:
+                    gapped_sources.append(index[clause_head])
             # Anchored gapping: the gapped conjunct hangs on the argument it parallels
             # ("fé savorose ... le ghiande, / e nettare con sete ogne ruscello", purgatorio
             # 22:149-150), so it takes that argument's role and only its orphans are paired.
@@ -905,8 +917,6 @@ def _accept_control_subjects(
             g.pop(g_subj, None)
 
 
-_ELIDED_COPULA_DEPRELS = frozenset({"conj", "appos", "attr"})
-
 _CONJ_WALK_LIMIT = 8
 
 
@@ -1059,27 +1069,6 @@ def _np_head_equivalent(
     return False
 
 
-def _merge_auxiliary_citations(
-    by_arg: dict[tuple[int, int], str], pos: tuple[int, int],
-    dep_index_by_pos: dict[tuple[int, int], DepRow],
-    keep_positions: "set[tuple[int, int]] | frozenset[tuple[int, int]]" = frozenset(),
-) -> dict[tuple[int, int], str]:
-    """Map an argument citation landing on an `aux`/`cop` onto its lexical head unless already matched."""
-    out: dict[tuple[int, int], str] = {}
-    for arg, role in by_arg.items():
-        key = arg
-        if arg != (0, 0) and arg not in keep_positions:
-            row = dep_index_by_pos.get(arg)
-            if row is not None and row.deprel in _AUX_DEPRELS:
-                head = _aux_head(arg, dep_index_by_pos)
-                if head != pos and head != arg:
-                    key = head
-        prev = out.get(key)
-        if prev is None or (_role_rank(role), role) < (_role_rank(prev), prev):
-            out[key] = role
-    return out
-
-
 def _merge_np_head_citations(
     g: dict[tuple[int, int], str], d: dict[tuple[int, int], str],
     np_spans_by_line: dict[int, list[NPSpan]],
@@ -1101,37 +1090,6 @@ def _merge_np_head_citations(
             unmatched_g.remove(match)
             del g[match]
             g[a_d] = role
-
-
-def _adverb_cluster_head(
-    arg: tuple[int, int],
-    dep_index_by_pos: dict[tuple[int, int], DepRow] | None,
-    children_by_pos: dict[tuple[int, int], list[DepRow]] | None,
-    morph_pos_by_position: dict[tuple[int, int], str] | None,
-) -> tuple[int, int] | None:
-    """The head of the adverb-preposition cluster `arg` belongs to, or None — see rule BJ."""
-    if dep_index_by_pos is None or children_by_pos is None or morph_pos_by_position is None:
-        return None
-    row = dep_index_by_pos.get(arg)
-    if row is None:
-        return None
-    head = (row.head_line, row.head_token)
-    host = dep_index_by_pos.get(head)
-    if host is None:
-        return None
-    if host.deprel not in ("advmod", "obl") and not (host.deprel.startswith("obl:") and bool(re.fullmatch(r"obl:[a-zàèéìòù']+", host.deprel))):
-        return None
-    if "adverb" not in morph_pos_by_position.get(head, "").lower():
-        return None
-    if row.deprel in ("nmod", "obl") or (row.deprel.startswith("obl:") and bool(re.fullmatch(r"obl:[a-zàèéìòù']+", row.deprel))):
-        kids = children_by_pos.get(arg, ())
-        if any(k.deprel == "case" for k in kids):
-            return head
-        if not any(k.deprel == "mark" for k in kids):
-            return head
-    if row.deprel == "advmod" and "adverb" in morph_pos_by_position.get(arg, "").lower():
-        return head
-    return None
 
 
 def _aux_head(

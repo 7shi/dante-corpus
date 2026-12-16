@@ -148,13 +148,13 @@ def test_apply_role_mismatch_ignores_an_unanswered_question():
 
 
 def test_apply_role_mismatch_matches_a_row_spelled_differently():
-    """A violation reports the canonical role (`iobj` canonicalizes to `obl:a`), while the
+    """A violation reports the canonical role (`obl:de` canonicalizes to `obl:di`), while the
     committed row holds whatever spelling the model wrote. The splice must still find it."""
     derived = {1: [skel.SkelRow(1, 3, "vede", "obj", 1, 2)]}
-    given = _rows(skel.SkelRow(1, 3, "vede", "iobj", 1, 2))
+    given = _rows(skel.SkelRow(1, 3, "vede", "obl:de", 1, 2))
     vs = [v for v in skel._classify_divergence(given, derived)
           if v.detail.startswith("role_mismatch")]
-    assert vs[0].given_role == "obl:a"  # canonicalized, not the row's own spelling
+    assert vs[0].given_role == "obl:di"  # canonicalized, not the row's own spelling
     assert drv._apply_role_mismatch(_ctx(), vs, given, "Q1: obj")
     assert given[1][0].role == "obj"
 
@@ -731,10 +731,10 @@ def test_is_refusal_reads_each_classs_own_stand_pat_word():
 
 def test_is_refusal_reads_role_mismatch_against_the_artifacts_own_role():
     """`role_mismatch` has no stand-pat word: standing pat is answering the role already there.
-    The comparison is canonicalized, because the violation reports `iobj` as `obl:a`."""
-    _, vs = _role_mismatch_fixture(given_role="iobj", derived_role="obj")
-    assert drv._is_refusal("role_mismatch", vs, "Q1: iobj")
-    assert drv._is_refusal("role_mismatch", vs, "Q1: obl:a")
+    The comparison is canonicalized, because the violation reports `obl:de` as `obl:di`."""
+    _, vs = _role_mismatch_fixture(given_role="obl:de", derived_role="obj")
+    assert drv._is_refusal("role_mismatch", vs, "Q1: obl:de")
+    assert drv._is_refusal("role_mismatch", vs, "Q1: obl:di")
     assert not drv._is_refusal("role_mismatch", vs, "Q1: obj")
 
 

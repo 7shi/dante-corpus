@@ -221,7 +221,6 @@ line	token	word	role	arg_line	arg_token
 75	4	abbaglia	obj	75	3
 76	1	voglio	subj	0	0
 76	1	voglio	ccomp	77	5
-76	8	dipinto	subj	77	2
 77	5	porti	subj	0	0
 77	5	porti	obj	77	2
 77	5	porti	iobj	77	3

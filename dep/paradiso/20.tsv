@@ -247,7 +247,7 @@ line	token	word	deprel	head_line	head_token
 36	5	gradi	obl	36	6
 36	6	son	advcl	32	5
 36	7	li	det	36	8
-36	8	sommi	nsubj	36	6
+36	8	sommi	attr	36	6
 37	1	Colui	nsubj	38	1
 37	2	che	nsubj	37	3
 37	3	luce	acl:relcl	37	1
@@ -344,7 +344,7 @@ line	token	word	deprel	head_line	head_token
 50	5	l'	det	50	6
 50	6	arco	obl	49	4
 50	7	superno	amod	50	6
-51	1	morte	nsubj	51	2
+51	1	morte	obj	51	2
 51	2	indugiò	root	0	0
 51	3	per	case	51	5
 51	4	vera	amod	51	5

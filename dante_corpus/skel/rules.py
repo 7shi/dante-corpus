@@ -9,11 +9,8 @@ from ..dep import DepRow, subject_agreement
 from ..morph import MorphRow, Violation
 from ..np import NPSpan
 from .derive import (
-    _AUX_DEPRELS,
-    _ELIDED_COPULA_DEPRELS,
     _SUBJ_DEPRELS,
     _accept_control_subjects,
-    _adverb_cluster_head,
     _aux_head,
     _case_supports_role,
     _collapse_coordination,
@@ -21,16 +18,13 @@ from .derive import (
     _donor_predicate_disagrees,
     _finite_head_of,
     _inherited_subject,
-    _merge_auxiliary_citations,
     _merge_np_head_citations,
     _prep_stack_nominal,
     is_verb_pos,
 )
 from .models import (
-    OBL_RE,
     SkelRow,
     _canonicalize_role,
-    _normalize_prep_lemma,
 )
 from .registry import RULES, rule_active
 
@@ -129,51 +123,6 @@ def _hosts_child(
     return head == pos or _aux_head(head, dep_index_by_pos) == pos
 
 
-def _undecided_subject_slot(
-    drole: str, arg: tuple[int, int],
-    g: dict[tuple[int, int], str], d: dict[tuple[int, int], str],
-) -> bool:
-    """Rule BA: `derive_unit` gave one predicate **two** subjects, and the LLM named one of them."""
-    if drole != "subj" or arg == (0, 0):
-        return False
-    derived_subjects = [a for a, role in d.items() if role == "subj"]
-    if len(derived_subjects) < 2:
-        return False
-    return any(g.get(a) == "subj" for a in derived_subjects)
-
-
-def _gapped_first_term_argument(
-    arg: tuple[int, int], g: dict[tuple[int, int], str], d: dict[tuple[int, int], str],
-) -> bool:
-    """Rule DH: rule CW's mirror leg — the elided clause is the **first** one."""
-    if arg == (0, 0):
-        return False
-    subjects = sorted(a for a, role in d.items() if role == "subj" and a != (0, 0))
-    return len(subjects) >= 2 and arg < subjects[-1] and g.get(subjects[-1]) == "subj"
-
-
-def _gapped_second_term_argument(
-    arg: tuple[int, int], d: dict[tuple[int, int], str],
-) -> bool:
-    """Rule CW: rule BA's oblique leg — the rest of the elided clause the second subject opens."""
-    if arg == (0, 0):
-        return False
-    subjects = sorted(a for a, role in d.items() if role == "subj" and a != (0, 0))
-    return len(subjects) >= 2 and arg > subjects[-1]
-
-
-def _oblique_lemma_refinement(
-    grole: str, drole: str, arg: tuple[int, int], case_children: set[tuple[int, int]]
-) -> bool:
-    """Rule L: derived bare `obl` vs a given `obl:<lemma>`."""
-    return drole == "obl" and bool(OBL_RE.fullmatch(grole)) and arg not in case_children
-
-
-def _clausal_complement_flavor(grole: str, drole: str) -> bool:
-    """Rule P: `ccomp` against `xcomp` (either way round)."""
-    return {grole, drole} == {"ccomp", "xcomp"}
-
-
 _COMPLEMENT_ROLES = frozenset({"obj", "ccomp", "xcomp"})
 
 
@@ -206,8 +155,8 @@ def _fused_clitic_dual_role(
     tag = morph_pos_by_position.get(arg, "").lower()
     if tag.count("pronoun") < 2:
         return False
-    cg, cd = _canonicalize_role(grole), _canonicalize_role(drole)
-    if {cg, cd} == {"obj", "obl:a"} and (case_by_position is None or arg not in case_by_position):
+    cg, cd = (_canonicalize_role(r) for r in (grole, drole))
+    if {cg, cd} <= {"obj", "iobj", "obl:a"} and "obj" in {cg, cd} and cg != cd and (case_by_position is None or arg not in case_by_position):
         RULES.record_hit("V4", arg)
         return True
     slots = [s for s in (case_by_position or {}).get(arg, "").split(SLOT_SEP) if s]
@@ -243,98 +192,19 @@ def _classify_divergence(
     np_rows: dict[int, list[NPSpan]] | None = None,
 ) -> list[Violation]:
     violations: list[Violation] = []
-    # `mood tense` joined: rule BI looks for "infinitive" in it, which canonical Layer 2 carries
-    # in `mood` (legacy rows carried it in `tense`).
-    morph_tense_by_position: dict[tuple[int, int], str] = {
-        (no, i + 1): f"{row.mood} {row.tense}".strip()
-        for no, rows in (morph_rows or {}).items() for i, row in enumerate(rows)
-    }
-    morph_note_by_position: dict[tuple[int, int], str] = {
-        (no, i + 1): row.note
-        for no, rows in (morph_rows or {}).items() for i, row in enumerate(rows)
-    }
     children_by_pos: dict[tuple[int, int], list[DepRow]] = {}
     for row in (dep_index_by_pos or {}).values():
         if not (row.head_line == 0 and row.head_token == 0):
             children_by_pos.setdefault((row.head_line, row.head_token), []).append(row)
-    case_lemmas: dict[tuple[int, int], set[str]] = {}
-    marker_lemmas: dict[tuple[int, int], set[str]] = {}
-    for row in (dep_index_by_pos or {}).values():
-        if row.deprel in ("case", "mark"):
-            lemma = _normalize_prep_lemma(row.word.lower())
-            marker_lemmas.setdefault((row.head_line, row.head_token), set()).add(lemma)
-            if row.deprel == "case":
-                case_lemmas.setdefault((row.head_line, row.head_token), set()).add(lemma)
-    for row in (dep_index_by_pos or {}).values():
-        if row.deprel != "fixed":
-            continue
-        head = dep_index_by_pos.get((row.head_line, row.head_token))
-        while head is not None and head.deprel == "fixed":
-            head = dep_index_by_pos.get((head.head_line, head.head_token))
-        if head is not None and head.deprel == "case":
-            lemma = _normalize_prep_lemma(row.word.lower())
-            marker_lemmas.setdefault((head.head_line, head.head_token), set()).add(lemma)
-            case_lemmas.setdefault((head.head_line, head.head_token), set()).add(lemma)
-    case_children = set(case_lemmas)
-    for arg in list(case_lemmas):
-        head = _adverb_cluster_head(arg, dep_index_by_pos, children_by_pos, morph_pos_by_position)
-        if head is not None:
-            case_lemmas.setdefault(head, set()).update(case_lemmas[arg])
-    copula_hosts: set[tuple[int, int]] = {
-        (row.head_line, row.head_token)
-        for row in (dep_index_by_pos or {}).values()
-        if row.deprel in _AUX_DEPRELS
-    }
     given_preds = _predicate_positions_in(given)
     derived_preds = _predicate_positions_in(derived)
-
-    double_listed = {
-        (r.arg_line, r.arg_token)
-        for rows in given.values()
-        for r in rows
-        if r.role in ("attr", "xcomp") and (r.arg_line, r.arg_token) != (r.line, r.token)
-    }
-    complement_hosts: dict[tuple[int, int], set[tuple[int, int]]] = {}
-    for rows in given.values():
-        for r in rows:
-            arg_pos = (r.arg_line, r.arg_token)
-            if r.role in ("attr", "xcomp") and arg_pos != (r.line, r.token):
-                complement_hosts.setdefault(arg_pos, set()).add((r.line, r.token))
-
-    def _elided_copula_nominal(pos: tuple[int, int]) -> bool:
-        if dep_index_by_pos is None or morph_pos_by_position is None:
-            return False
-        dep_row = dep_index_by_pos.get(pos)
-        if dep_row is None or dep_row.deprel not in _ELIDED_COPULA_DEPRELS:
-            return False
-        pos_tag = morph_pos_by_position.get(pos, "")
-        return not is_verb_pos(pos_tag)
-
-
-
+    # Argumentless derived predicates are not stored (§18, §19).
     empty_derived = {
         (row.line, row.token)
         for rows in derived.values()
         for row in rows
         if row.token > 0 and not row.role
     }
-    speech_act_nominal = set()
-    if dep_index_by_pos is not None:
-        derived_rows_by_pos: dict[tuple[int, int], list[SkelRow]] = {}
-        for rows in derived.values():
-            for row in rows:
-                if row.token > 0:
-                    derived_rows_by_pos.setdefault((row.line, row.token), []).append(row)
-        for p, rows in derived_rows_by_pos.items():
-            if len(rows) != 1 or rows[0].role != "subj":
-                continue
-            if (rows[0].arg_line, rows[0].arg_token) != (0, 0):
-                continue
-            row = dep_index_by_pos.get(p)
-            if row is None or row.deprel != "parataxis":
-                continue
-            if not is_verb_pos((morph_pos_by_position or {}).get(p, "")):
-                speech_act_nominal.add(p)
     for line, token in sorted(derived_preds - given_preds):
         if (line, token) in empty_derived:
             continue
@@ -343,9 +213,6 @@ def _classify_divergence(
 
 
     for line, token in sorted(given_preds - derived_preds):
-        pos = (line, token)
-        if _elided_copula_nominal(pos):
-            continue
         violations.append(Violation(line, "tag", f"extra_tuple: predicate {line}.{token} not derived",
                                      predicate=(line, token)))
 
@@ -403,8 +270,6 @@ def _classify_divergence(
         if dep_index_by_pos is not None:
             _apply_subj_authority(g, d, pos, derived_by_pred, dep_index_by_pos, given_by_pred,
                                   morph_rows, children_by_pos, np_rows)
-            derived_args = set(d)
-            g = _merge_auxiliary_citations(g, pos, dep_index_by_pos, derived_args | derived_preds)
             if RULES.is_enabled("N3"):
                 merged_prep: dict[tuple[int, int], str] = {}
                 for a, r in g.items():
@@ -420,18 +285,9 @@ def _classify_divergence(
         for arg, drole in sorted(d.items()):
             grole = g.get(arg)
             if grole is None:
-                if _undecided_subject_slot(drole, arg, g, d):
-                    continue
-                if _gapped_second_term_argument(arg, d):
-                    continue
-                if _gapped_first_term_argument(arg, g, d):
-                    continue
                 violations.append(Violation(line, "tag", f"missing_arg: {line}.{token} {drole} {arg}",
                                              role=drole, arg=arg, predicate=pos))
             elif grole != drole:
-                if (_oblique_lemma_refinement(grole, drole, arg, case_children)
-                        or _clausal_complement_flavor(grole, drole)):
-                    continue
                 violations.append(
                     Violation(line, "tag", f"role_mismatch: {line}.{token} arg {arg} {grole!r} vs {drole!r}",
                               role=drole, given_role=grole, arg=arg, predicate=pos)

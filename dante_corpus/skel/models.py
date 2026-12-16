@@ -201,9 +201,6 @@ ItalianLanguagePack = LanguagePack(
 )
 
 
-_ROLE_CANON = {"attr": "xcomp", "iobj": "obl:a"}
-
-
 def _normalize_prep_lemma(lemma: str) -> str:
     return _PREP_LEMMA_NORM.get(lemma, lemma)
 
@@ -212,7 +209,7 @@ def _canonicalize_role(role: str) -> str:
     if OBL_RE.fullmatch(role):
         prep = role.split(":", 1)[1]
         return f"obl:{_normalize_prep_lemma(prep)}"
-    return _ROLE_CANON.get(role, role)
+    return role
 
 
 @dataclass
