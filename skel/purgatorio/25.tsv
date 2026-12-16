@@ -106,6 +106,7 @@ line	token	word	role	arg_line	arg_token
 33	1	discolpi	obj	33	2
 33	6	far	subj	33	5
 33	6	far	ccomp	33	1
+33	6	far	iobj	33	4
 33	7	nego	subj	33	5
 33	7	nego	ccomp	33	6
 33	7	nego	obl	32	3

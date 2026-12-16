@@ -378,6 +378,7 @@ line	token	word	role	arg_line	arg_token
 127	3	stancò	xcomp	127	8
 127	8	distretto	subj	0	0
 127	8	distretto	obl:a	127	7
+127	8	distretto	obj	127	5
 128	3	portò	subj	0	0
 128	3	portò	obj	128	2
 128	3	portò	obl:sopra	128	6

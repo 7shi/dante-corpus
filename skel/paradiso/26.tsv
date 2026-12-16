@@ -290,6 +290,7 @@ line	token	word	role	arg_line	arg_token
 103	2	spirò	ccomp	104	6
 103	5	proferta	subj	104	4
 103	5	proferta	obl:da	104	2
+103	5	proferta	iobj	103	4
 104	6	discerno	subj	0	0
 104	6	discerno	obj	104	4
 105	6	è	subj	105	4

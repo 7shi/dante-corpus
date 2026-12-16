@@ -350,6 +350,21 @@ def derive_unit(
             if croles and rule_active("D10", pos):
                 for cr in croles:
                     pred_args.append(SkelRow(line, token, pred_row.word, cr, line, token))
+        # The same clitic fused onto an `aux`/`aux:pass` (or a `cop` that D3 did not promote) is an
+        # argument of the lexical predicate the auxiliary serves: "per **potert'** ... dire"
+        # (purgatorio 25:33), "**averlo** visto" (purgatorio 3:110). An auxiliary carries no row of
+        # its own, so without this the participant is lost.
+        for aux in children.get(clause_pos, ()):
+            ap = (aux.line, aux.token)
+            if aux.deprel not in _AUX_DEPRELS or ap in cop_host_of or ap not in case_by_pos:
+                continue
+            am = morph_at(*ap)
+            if am is None or not is_verb_pos(am.pos) or "pronoun" not in am.pos.lower():
+                continue
+            croles = _clitic_case_roles(case_by_pos[ap])
+            if croles and rule_active("D10", ap):
+                for cr in croles:
+                    pred_args.append(SkelRow(line, token, pred_row.word, cr, ap[0], ap[1]))
 
         # Rule D13: coordinate shared-subject propagation across unsubordinated verbal conjuncts.
         own_is_verb = is_verb_pos((own_morph or MorphRow("")).pos)

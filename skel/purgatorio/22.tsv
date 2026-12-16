@@ -7,6 +7,7 @@ line	token	word	role	arg_line	arg_token
 3	6	raso	subj	0	0
 3	6	raso	obj	3	5
 3	6	raso	obl:da	3	3
+3	6	raso	iobj	3	1
 4	4	hanno	subj	4	3
 4	4	hanno	obj	4	8
 4	4	hanno	obl:a	4	6

@@ -171,6 +171,7 @@ line	token	word	role	arg_line	arg_token
 69	2	fatta	subj	0	0
 69	2	fatta	obj	69	3
 69	2	fatta	obl:per	69	5
+69	2	fatta	iobj	69	1
 70	0			0	0
 71	1	sarà	subj	70	4
 71	1	sarà	attr	71	3

@@ -227,9 +227,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "derivation",
         "branch": "1.2",
         "ud_formulation": "verb+pronoun with case in {accusative->obj, dative->iobj, ablative/locative->obl}",
-        "description": "Distinct-participant enclitic pronouns fused onto a verb (`Rispuosemi`, `dipartilla`, `faccel`) are derived as self-positioned arguments from the `case/` annex, excluding `reflexive` voice markers.",
+        "description": "Distinct-participant enclitic pronouns fused onto a verb (`Rispuosemi`, `dipartilla`, `faccel`) are derived as self-positioned arguments from the `case/` annex, excluding `reflexive` voice markers; one fused onto an `aux`/`aux:pass` (`averlo visto`, `potert' … far`) is an argument of the predicate the auxiliary serves.",
         "ja_name": "動詞接合代名詞（エンクリティック）項の導出",
-        "ja_description": "動詞に融合した接合代名詞（Rispuosemi, dipartilla, faccel 等）について、case アネックスの格に基づき独立参与者の項（obj, iobj, obl）を導出する（再帰態マーカー reflexive は除外）。",
+        "ja_description": "動詞に融合した接合代名詞（Rispuosemi, dipartilla, faccel 等）について、case アネックスの格に基づき独立参与者の項（obj, iobj, obl）を導出する（再帰態マーカー reflexive は除外）。助動詞（aux/aux:pass）に融合した接語（averlo visto, potert' … far 等）は、その助動詞が仕える述語の項とする。",
     },
     {
         "id": "D11",

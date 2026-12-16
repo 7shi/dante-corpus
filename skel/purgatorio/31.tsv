@@ -133,6 +133,7 @@ line	token	word	role	arg_line	arg_token
 47	2	udirai	ccomp	48	1
 48	1	mover	subj	48	4
 48	1	mover	obl:in	47	6
+48	1	mover	obj	48	2
 49	4	appresentò	subj	49	5
 49	4	appresentò	obj	50	1
 49	4	appresentò	iobj	49	3

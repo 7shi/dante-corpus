@@ -280,6 +280,7 @@ line	token	word	role	arg_line	arg_token
 102	6	batte	obj	102	7
 103	1	Risposto	subj	0	0
 103	1	Risposto	ccomp	103	3
+103	1	Risposto	iobj	103	2
 103	3	Dì	subj	0	0
 103	3	Dì	ccomp	103	6
 103	6	assicura	subj	103	4

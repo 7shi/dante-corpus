@@ -633,6 +633,30 @@ def test_derive_unit_d13_skips_an_impersonal_si_conjunct():
     assert _impersonal_conj_unit("contraction, impersonal")[(1, 5, "subj")] == (0, 0)
 
 
+def _aux_clitic_args(aux_pos: str, aux_case: str):
+    """"d'averlo visto" (purgatorio 3:110): a clitic fused onto the `aux` of a participle."""
+    dep_rows = {1: [
+        dep.DepRow(line=1, token=1, word="averlo", deprel="aux", head_line=1, head_token=2),
+        dep.DepRow(line=1, token=2, word="visto", deprel="root", head_line=0, head_token=0),
+    ]}
+    morph_rows = {1: [
+        morph.MorphRow(word="averlo", pos=aux_pos),
+        morph.MorphRow(word="visto", pos="verb"),
+    ]}
+    case_rows = {1: [case.CaseRow(line=1, token=1, word="averlo", case=aux_case)]}
+    derived = skel.derive_unit([1], dep_rows, morph_rows, case_rows)
+    return {(r.role, r.arg_line, r.arg_token) for rows in derived.values() for r in rows
+            if (r.line, r.token) == (1, 2)}
+
+
+def test_derive_unit_d10_reads_a_clitic_fused_onto_an_aux():
+    assert ("obj", 1, 1) in _aux_clitic_args("verb+pronoun", "accusative")
+    assert ("iobj", 1, 1) in _aux_clitic_args("verb+pronoun", "dative")
+    # A reflexive voice marker introduces no participant; a bare aux carries no clitic.
+    assert all(a[1:] != (1, 1) for a in _aux_clitic_args("verb+pronoun", "reflexive"))
+    assert all(a[1:] != (1, 1) for a in _aux_clitic_args("verb", "accusative"))
+
+
 def test_derive_unit_does_not_promote_coordinating_conjunction():
     derived = _conj_unit("conjunction")
     assert {(r.line, r.token) for rows in derived.values() for r in rows} == {(1, 1)}

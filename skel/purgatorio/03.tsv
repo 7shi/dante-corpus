@@ -313,6 +313,7 @@ line	token	word	role	arg_line	arg_token
 109	6	disdetto	subj	109	2
 109	6	disdetto	xcomp	110	3
 110	3	visto	subj	0	0
+110	3	visto	obj	110	2
 110	6	disse	subj	110	5
 110	6	disse	ccomp	110	8
 110	8	vedi	subj	0	0
