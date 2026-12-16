@@ -60,8 +60,6 @@ line	start	end	head	text
 24	2	2	2	sen
 24	2	2	2	+si
 24	2	2	2	+ne
-24	5	7	7	tutto l'appago
-24	6	7	7	l'appago
 25	4	6	5	sua bocca richiusa
 25	4	5	5	sua bocca
 25	5	6	5	bocca richiusa
@@ -352,7 +350,6 @@ line	start	end	head	text
 135	7	8	8	una podestate
 136	3	6	6	quel santo evangelico suono
 137	1	1	1	che
-137	3	4	4	Neque nubent
 138	5	5	5	io
 139	1	1	1	+ti
 139	1	1	1	+ne

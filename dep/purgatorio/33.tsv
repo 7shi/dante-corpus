@@ -236,12 +236,12 @@ line	token	word	deprel	head_line	head_token
 35	9	colpa	obj	35	8
 35	10	creda	conj	34	1
 36	1	che	mark	36	6
-36	2	vendetta	obj	36	6
+36	2	vendetta	nsubj	36	6
 36	3	di	case	36	4
 36	4	Dio	nmod	36	2
 36	5	non	advmod	36	6
 36	6	teme	ccomp	35	10
-36	7	suppe	conj	36	6
+36	7	suppe	obj	36	6
 37	1	Non	advmod	37	2
 37	2	sarà	root	0	0
 37	3	tutto	det	37	4

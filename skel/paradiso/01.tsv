@@ -212,7 +212,6 @@ line	token	word	role	arg_line	arg_token
 75	9	levasti	subj	75	4
 75	9	levasti	obj	75	8
 75	9	levasti	obl:con	75	7
-76	0			0	0
 76	6	sempiterni	subj	76	5
 76	6	sempiterni	obj	76	4
 77	5	fece	subj	76	3

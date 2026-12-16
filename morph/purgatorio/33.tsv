@@ -241,7 +241,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	Dio	Dio	noun	m.	sg.				
 36	non	non	adverb						
 36	teme	temere	verb		sg.	3	present	indicative	
-36	suppe	supporre	verb		sg.	3	remote past	indicative	archaic
+36	suppe	suppa	noun	f.	pl.				archaic
 37	Non	non	adverb						negation
 37	sarà	essere	verb		sg.	3	future	indicative	
 37	tutto	tutto	adjective	m.	sg.				

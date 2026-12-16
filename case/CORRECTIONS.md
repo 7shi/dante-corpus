@@ -30,6 +30,7 @@ This document classifies those corrections by pattern with representative exampl
 | **18. *e'* as *egli* (2026-12-16)** | 4 rows added, 1 changed | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 25 | The pronoun *e'*, once tagged `essere`, gains its `nominative` row in *Inf.* 2:20, 26:30, *Purg.* 14:4 and 24:54; *Purg.* 24:54 *ch'* `nominative` → `accusative`, the object of *ditta*. |
 | **19. *dinne* (2026-12-16)** | 1 row changed | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 22 | *Inf.* 13:89 *dinne* "tell us", once a preposition + pronoun: the clitic `ablative` → `dative`. |
 | **20. *che t'è giovato* (2026-12-16)** | 1 row changed | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 27 | *Inf.* 13:134 *che t'è giovato di me fare schermo?*: *che* “in what” is the adverbial `obl` of *giovato*, whose subject is the clause *fare schermo*: `nominative` → `accusative`. |
+| **21. *il mi consento* (2026-12-16)** | 1 row added | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 24 | *Inf.* 25:48 *a pena il mi consento*: *il*, now the pronoun *lo*, the `obj` of *consento*: `accusative`. |
 
 ---
 

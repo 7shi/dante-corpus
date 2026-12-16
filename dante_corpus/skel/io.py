@@ -267,6 +267,26 @@ def load_skel(
     return {no: tuple(rows) for no, rows in grouped.items()}
 
 
+def stray_sentinels(
+    canticle: str, number: int, base_dir: Path | None = None
+) -> list[int]:
+    """Line numbers whose artifact carries a `token == 0` sentinel row *and* predicate rows.
+
+    `load_skel` drops sentinels as it reads, so `validate_unit` never sees this conflict on a
+    loaded artifact; `skel.py --check` reads the file through here instead. A stale sentinel
+    is left behind when a later sync adds a predicate to a once predicate-less line.
+    """
+    sentinel: set[int] = set()
+    predicate: set[int] = set()
+    path = _artifact_path(canticle, number, base_dir)
+    for lineno, text in enumerate(path.read_text(encoding="utf-8").splitlines()):
+        if lineno == 0 or not text:
+            continue
+        cells = text.split("\t")
+        (sentinel if int(cells[1]) == 0 else predicate).add(int(cells[0]))
+    return sorted(sentinel & predicate)
+
+
 def tuples_canto(canticle: str, number: int) -> tuple[SkelTuple, ...]:
     """Serve a canto's skeleton as grouped, identified tuples, ordered by (line, token)."""
     data = load_skel(canticle, number)

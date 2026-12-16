@@ -14,6 +14,7 @@ Like `dante_corpus/morph.py`, this stays free of `api` (which imports it) and de
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field, replace as dc_replace
 from pathlib import Path
 
@@ -69,6 +70,20 @@ _CONTENT_POS = ("adjective", "verb", "adverb", "numeral")
 def _can_head_np(pos: str) -> bool:
     p = pos.lower()
     return _is_nominal(p) or any(c in p for c in _CONTENT_POS)
+
+
+# A finite verb (indicative, subjunctive, imperative, conditional) never heads a noun phrase:
+# Dante substantivizes the infinitive (`lo sperar`) and the participle (`i passi`), but a
+# finite form is always a clause, even a quoted one (`Miserere mei`), which Layer 4 reads as
+# `ccomp` (np/CORRECTIONS.md pattern 18).
+_FINITE_MOODS = frozenset({"indicative", "subjunctive", "imperative", "conditional"})
+
+
+def _is_finite_verb(row) -> bool:
+    return (
+        "verb" in re.split(r"[^a-z]+", row.pos.lower())
+        and row.mood.strip().lower() in _FINITE_MOODS
+    )
 
 
 def _needs_np(pos: str, note: str = "") -> bool:
@@ -407,7 +422,7 @@ def validate_line(
     components), in place of the verbatim-substring check (by construction, `"+xxx"` is never
     itself a source substring). Soft checks (only when
     `morph_rows` — the Layer-2 row per token — is supplied, under the frozen policy above):
-    the head token is a content POS (`_can_head_np`), every noun/proper-noun token is the head
+    the head token is a content POS (`_can_head_np`) and not a finite verb (`_is_finite_verb`), every noun/proper-noun token is the head
     of at least one NP (coverage, `_needs_np`), and every clitic mention Layer 2's compound POS
     implies (see `clitic_mentions`) is actually present among `spans` (clitic coverage — catches
     artifacts built before this mechanism existed, or any future regression; `np.py
@@ -452,6 +467,15 @@ def validate_line(
                 pos = morph_rows[span.head - 1].pos
                 violations.append(
                     Violation(line_no, "tag", f"head {tokens[span.head - 1]!r} is {pos!r}, not a content POS")
+                )
+            elif (
+                1 <= span.head <= n
+                and not span.text.startswith("+")
+                and _is_finite_verb(morph_rows[span.head - 1])
+            ):
+                mood = morph_rows[span.head - 1].mood
+                violations.append(
+                    Violation(line_no, "tag", f"head {tokens[span.head - 1]!r} is a finite verb ({mood}), not a noun phrase")
                 )
         heads = {span.head for span in spans}
         for i, row in enumerate(morph_rows, start=1):

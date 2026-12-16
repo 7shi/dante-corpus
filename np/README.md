@@ -31,7 +31,7 @@ line	start	end	head	text
 `--check` validates all committed artifacts offline (`dante_corpus.np.validate_line`):
 
 - **Hard**: Contiguous Layer-1 token runs, `head` inside `[start, end]`, verbatim source substring match (or valid pronoun component in Layer 2 for `+lemma` clitic mentions), and full line coverage (or zero-NP sentinel).
-- **Soft**: Content-word head POS (flagging function-word heads), noun/proper-noun coverage (excluding bare pronouns and tokens carrying Layer-2 `NO_NP` / `CONT_NEXT` flags), and full fused-clitic mention coverage.
+- **Soft**: Content-word head POS (flagging function-word heads and finite verbs: an infinitive or participle may be substantivized, a finite verb heads a clause), noun/proper-noun coverage (excluding bare pronouns and tokens carrying Layer-2 `NO_NP` / `CONT_NEXT` flags), and full fused-clitic mention coverage.
 
 ## Usage
 

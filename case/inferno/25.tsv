@@ -49,6 +49,7 @@ line	token	word	case
 48	2	io	nominative
 48	3	che	nominative
 48	4	'l	accusative
+48	8	il	accusative
 48	9	mi	reflexive
 49	2	io	nominative
 49	6	lor	ablative

@@ -202,8 +202,8 @@ line	start	end	head	text
 76	1	2	2	lo viso
 76	4	4	4	te
 76	4	4	4	+te
-76	6	9	9	quest' altri mal nati
-76	7	9	9	altri mal nati
+76	6	9	7	quest' altri mal nati
+76	7	9	7	altri mal nati
 77	2	2	2	quali
 77	2	2	2	+quale
 77	6	7	7	la faccia
@@ -254,7 +254,6 @@ line	start	end	head	text
 93	1	1	1	che
 93	4	6	6	tutte l'altre
 93	5	6	6	l'altre
-94	1	1	1	Lasciolla
 94	1	1	1	+la
 95	1	2	2	tal colpa
 95	4	5	5	tal martiro

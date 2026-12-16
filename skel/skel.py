@@ -256,6 +256,10 @@ def check(canticles: list[str], spec: str | None) -> int:
             texts_all = [line.text for line in lines]
             missing = [no for no in nos_all if no not in data]
             hard += len(missing)
+            for no in skel.stray_sentinels(canticle, number):
+                print(f"{canticle} {number}:{no} [sentinel] sentinel row coexists with predicate rows",
+                      file=sys.stderr)
+                hard += 1
             for unit in dep.sentence_groups(nos_all, texts_all, dep.MAX_UNIT_LINES):
                 if any(no in missing for no in unit):
                     continue

@@ -40,3 +40,26 @@ def test_validate_line_reports_a_missing_mention_as_soft():
     violations = validate_line(1, "nol", [], [NOL])
     assert [v.kind for v in violations] == ["tag"]
     assert "+lo" in violations[0].detail
+
+
+def test_validate_line_flags_a_finite_verb_head_but_not_an_infinitive():
+    """inferno 20:81 `suol di state` was an NP headed by the auxiliary `suol` (pattern 18):
+    a finite verb heads a clause, while an infinitive (`lo sperar`) may be substantivized."""
+    rows = [
+        MorphRow(word="suol", lemma="solere", pos="verb", mood="indicative"),
+        MorphRow(word="di", lemma="di", pos="preposition"),
+        MorphRow(word="state", lemma="estate", pos="noun"),
+    ]
+    bad = [
+        NPSpan(line=1, start=1, end=3, head=1, text="suol di state"),
+        NPSpan(line=1, start=3, end=3, head=3, text="state"),
+    ]
+    messages = [v.detail for v in validate_line(1, "suol di state", bad, rows)]
+    assert any("finite verb" in m for m in messages)
+
+    good = [NPSpan(line=1, start=3, end=3, head=3, text="state")]
+    assert validate_line(1, "suol di state", good, rows) == []
+
+    infinitive = [MorphRow(word="sperar", lemma="sperare", pos="verb", mood="infinitive")]
+    spans = [NPSpan(line=1, start=1, end=1, head=1, text="sperar")]
+    assert validate_line(1, "sperar", spans, infinitive) == []

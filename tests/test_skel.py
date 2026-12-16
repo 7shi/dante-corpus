@@ -1556,6 +1556,22 @@ def test_load_skel_base_dir_overrides_default_root(tmp_path, monkeypatch):
     assert loaded[2] == (skel.SkelRow(2, 2, "ritrovai", "subj", 0, 0),)
 
 
+def test_stray_sentinels_finds_a_sentinel_beside_predicate_rows(tmp_path):
+    """`load_skel` drops sentinels, so a stale one next to a later-synced predicate is found
+    on the raw file (paradiso 1:76 kept one after the pattern-24 sync)."""
+    path = tmp_path / "paradiso" / "01.tsv"
+    path.parent.mkdir(parents=True)
+    path.write_text(
+        "line\ttoken\tword\trole\targ_line\targ_token\n"
+        "75\t0\t\t\t0\t0\n"
+        "76\t0\t\t\t0\t0\n"
+        "76\t6\tsempiterni\tsubj\t76\t5\n",
+        encoding="utf-8",
+    )
+    assert skel.stray_sentinels("paradiso", 1, base_dir=tmp_path) == [76]
+    assert 76 in skel.load_skel("paradiso", 1, base_dir=tmp_path)
+
+
 def test_tuples_canto_ids(tmp_path, monkeypatch):
     monkeypatch.setattr(skel, "SKEL_DIR", tmp_path)
     rows = [

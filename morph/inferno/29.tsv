@@ -522,7 +522,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 73	sedere	sedere	verb					infinitive	
 73	a	a	preposition						
 73	sé	sé	pronoun						
-73	poggiati	poggiare	adjective	m.	pl.				
+73	poggiati	poggiare	verb	m.	pl.		past	participle	
 74	com'	come	conjunction						elision
 74	a	a	preposition						
 74	scaldar	scaldare	verb					infinitive	apocope
@@ -537,7 +537,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 75	piè	piede	noun	m.	sg.				apocope
 75	di	di	preposition						
 75	schianze	schianza	noun	f.	pl.				
-75	macolati	macolare	adjective	m.	pl.				
+75	macolati	macolare	verb	m.	pl.		past	participle	
 76	e	e	conjunction						
 76	non	non	adverb						
 76	vidi	vedere	verb		sg.	1	remote past	indicative	

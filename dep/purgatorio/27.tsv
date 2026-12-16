@@ -1030,4 +1030,4 @@ line	token	word	deprel	head_line	head_token
 142	6	te	obl	142	7
 142	7	corono	advcl	141	5
 142	8	e	cc	142	9
-142	9	mitrio	conj	142	4
+142	9	mitrio	conj	142	7

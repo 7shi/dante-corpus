@@ -199,3 +199,8 @@ Rows added (20) and changed (1): *Inf.* 11:35 *danno* `obj=ruine`, `obl:in=avere
 ## 21. Verbs as Appositives and Adnominals Sync (2026-12-16)
 
 [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 27 relabels the verbs that `D2` alone made predicates (`appos`, `attr`, `amod` with an argument) as clauses, so each is a clause head (`D1` 14,739 → 14,758; `D2` 32 → 13, the rest `orphan` remnants and verbs coordinated with a nominal). The stored tuples already held these predicates, so only two rows changed where `--check` asked: *Inf.* 13:134 *giovato* `subj=fare` (the clausal subject) and `obl=che`, once `subj=che`; *Purg.* 11:3 *hai* `obl:a=primi` (*ai* the preposition + article, once `avere`).
+
+## 22. NP-Head Census Sync and Stray Sentinels (2026-12-16)
+
+The Layer-2 and Layer-4 fixes of [`../np/CORRECTIONS.md`](../np/CORRECTIONS.md) pattern 18 changed five predicates, synced where `--check` asked: *Purg.* 33:36 *teme* `subj=vendetta`, `obj=suppe` (once `subj=suppe`, with *suppe* a predicate of its own); *Purg.* 30:6 *gira* `obj=temon` (*temon* no longer a predicate); *Purg.* 27:142 *mitrio* `subj=io`, `obj=te` (the object shared with *corono*, added by hand: `D6` passes down the subject only); *Inf.* 29:73, 75 *poggiati* `obl:a=sé`, *macolati* `obl:da=capo`, `obl:a=piè`. Line 75 kept its zero-predicate sentinel beside the new rows, as *Par.* 1:76 had since the pattern-24 sync (§18): `load_skel` drops sentinels as it reads, so `validate_unit`'s check that a sentinel stands alone never saw a stored artifact. Both sentinels are removed, and `skel.py --check` now reads the raw file (`stray_sentinels`) and reports the conflict as hard (0).
+

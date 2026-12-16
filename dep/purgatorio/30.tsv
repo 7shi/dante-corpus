@@ -35,7 +35,7 @@ line	token	word	deprel	head_line	head_token
 5	7	basso	nsubj	5	8
 5	8	face	advcl	4	3
 6	1	qual	nsubj	6	3
-6	2	temon	acl:relcl	6	1
+6	2	temon	obj	6	3
 6	3	gira	advcl	5	8
 6	4	per	case	6	5
 6	5	venire	advcl	6	3

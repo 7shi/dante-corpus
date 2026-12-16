@@ -76,7 +76,6 @@ line	start	end	head	text
 25	5	5	5	tutti
 25	7	7	7	intrambe
 26	6	7	7	le giunte
-27	2	2	2	spezzate
 27	4	6	4	ritorte e strambe
 27	4	4	4	ritorte
 27	6	6	6	strambe
@@ -167,8 +166,6 @@ line	start	end	head	text
 59	4	8	4	ciò ch'è lor risposto
 59	4	4	4	ciò
 59	7	7	7	lor
-60	1	2	2	quasi scornati
-60	2	2	2	scornati
 60	4	4	4	risponder
 61	2	2	2	Virgilio
 61	4	4	4	+gli
@@ -196,7 +193,7 @@ line	start	end	head	text
 72	3	4	4	l'avere
 72	10	10	10	borsa
 73	4	5	4	capo mio
-73	7	9	9	li altri tratti
+73	7	9	8	li altri tratti
 74	3	3	3	me
 75	2	6	3	le fessure de la pietra
 75	2	3	3	le fessure

@@ -66,6 +66,7 @@ from .io import (
     np_head_index,
     pro_drop_features,
     resolve_chunk,
+    stray_sentinels,
     tuples_canto,
     write_skel,
 )
@@ -204,6 +205,7 @@ __all__ = [
     "write_skel",
     "has_skel",
     "load_skel",
+    "stray_sentinels",
     "tuples_canto",
     "artifact_path",
 ]

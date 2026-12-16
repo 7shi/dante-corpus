@@ -140,7 +140,7 @@ line	start	end	head	text
 53	2	4	4	la gran luce
 53	7	7	7	quella
 54	5	7	7	la celeste lasca
-55	1	2	2	turgide fansi
+55	0	0	0	
 56	1	4	4	di suo color ciascuna
 56	2	3	3	suo color
 56	4	4	4	ciascuna
@@ -176,7 +176,6 @@ line	start	end	head	text
 67	2	2	2	pintor
 67	5	5	5	essempro
 68	3	3	3	io
-69	2	3	3	qual vuol
 69	6	7	7	l'assonnar
 70	0	0	0	
 71	4	5	5	un splendor

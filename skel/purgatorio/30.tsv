@@ -7,8 +7,8 @@ line	token	word	role	arg_line	arg_token
 4	3	faceva	obj	4	5
 4	3	faceva	attr	4	6
 5	8	face	subj	5	7
-6	2	temon	subj	0	0
 6	3	gira	subj	6	1
+6	3	gira	obj	6	2
 6	3	gira	obl:per	6	5
 6	5	venire	obl:a	6	7
 7	3	affisse	subj	1	3

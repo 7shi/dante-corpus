@@ -112,9 +112,8 @@ line	token	word	role	arg_line	arg_token
 35	8	ha	obl	35	7
 35	10	creda	subj	35	6
 35	10	creda	ccomp	36	6
-36	6	teme	subj	36	7
-36	6	teme	obj	36	2
-36	7	suppe	subj	35	6
+36	6	teme	subj	36	2
+36	6	teme	obj	36	7
 37	2	sarà	subj	38	2
 37	2	sarà	attr	37	4
 38	4	lasciò	subj	38	3

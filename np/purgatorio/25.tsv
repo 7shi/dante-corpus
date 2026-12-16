@@ -74,7 +74,6 @@ line	start	end	head	text
 33	2	2	2	me
 33	4	4	4	+ti
 33	5	5	5	io
-33	7	7	7	nego
 34	4	6	5	le parole mie
 35	1	1	1	figlio
 35	2	4	3	la mente tua
@@ -267,7 +266,6 @@ line	start	end	head	text
 112	3	4	3	ripa fiamma
 112	3	3	3	ripa
 112	4	4	4	fiamma
-112	7	7	7	balestra
 113	2	3	3	la cornice
 113	5	5	5	fiato
 113	7	7	7	suso

@@ -35,7 +35,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 5	basso	basso	adjective	m.	sg.				
 5	face	fare	verb		sg.	3	present	indicative	archaic
 6	qual	quale	pronoun	m.	sg.				apocope
-6	temon	temere	verb		pl.	3	present	indicative	apocope
+6	temon	timone	noun	m.	sg.				apocope
 6	gira	girare	verb		sg.	3	present	indicative	
 6	per	per	preposition						
 6	venire	venire	verb					infinitive	

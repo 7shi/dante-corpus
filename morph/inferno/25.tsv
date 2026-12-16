@@ -349,7 +349,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 48	vidi	vedere	verb		sg.	1	remote past	indicative	
 48	a	a	preposition						
 48	pena	pena	noun	f.	sg.				
-48	il	il	article	m.	sg.				
+48	il	lo	pronoun	m.	sg.				
 48	mi	mi	pronoun		sg.	1			reflexive
 48	consento	consentire	verb		sg.	1	present	indicative	
 49	Com'	come	conjunction						elision

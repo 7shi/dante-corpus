@@ -102,7 +102,6 @@ line	start	end	head	text
 34	6	6	6	io
 35	3	4	4	la venuta
 35	4	4	4	venuta
-36	1	1	1	Se'
 36	2	2	2	savio
 36	4	4	4	me'
 36	6	6	6	i'
@@ -194,7 +193,6 @@ line	start	end	head	text
 70	3	3	3	Beatrice
 70	4	4	4	che
 71	3	6	3	loco ove tornar disio
-71	5	6	6	tornar disio
 72	1	1	1	amor
 72	4	4	4	che
 73	4	6	5	al segnor mio

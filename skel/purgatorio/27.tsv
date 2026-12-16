@@ -406,3 +406,5 @@ line	token	word	role	arg_line	arg_token
 142	7	corono	subj	142	3
 142	7	corono	obj	142	4
 142	7	corono	obl:sopra	142	6
+142	9	mitrio	subj	142	3
+142	9	mitrio	obj	142	4

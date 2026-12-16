@@ -135,7 +135,7 @@ line	start	end	head	text
 51	5	5	5	centro
 51	7	7	7	tondo
 52	1	9	6	Ciò che non more e ciò che può morire
-52	1	4	4	Ciò che non more
+52	1	4	1	Ciò che non more
 52	6	9	6	ciò che può morire
 53	5	8	5	splendor di quella idea
 53	7	8	8	quella idea
@@ -231,7 +231,7 @@ line	start	end	head	text
 92	5	9	6	la cagion che 'l mosse
 92	5	6	6	la cagion
 92	8	8	8	'l
-93	4	4	4	Chiedi
+93	0	0	0	
 94	6	6	6	tu
 95	4	4	4	el
 95	6	6	6	re

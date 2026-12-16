@@ -522,7 +522,7 @@ line	token	word	deprel	head_line	head_token
 73	4	sedere	ccomp	73	2
 73	5	a	case	73	6
 73	6	sé	obl	73	7
-73	7	poggiati	amod	73	4
+73	7	poggiati	acl	73	3
 74	1	com'	mark	74	5
 74	2	a	case	74	3
 74	3	scaldar	advcl	74	5
@@ -537,7 +537,7 @@ line	token	word	deprel	head_line	head_token
 75	4	piè	obl	75	7
 75	5	di	case	75	6
 75	6	schianze	nmod	75	7
-75	7	macolati	amod	73	4
+75	7	macolati	acl	73	3
 76	1	e	cc	76	3
 76	2	non	advmod	76	3
 76	3	vidi	conj	73	2

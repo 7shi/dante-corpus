@@ -187,7 +187,7 @@ line	start	end	head	text
 66	2	3	3	l'altra
 66	5	6	6	molta offensione
 66	6	6	6	offensione
-67	5	6	6	questa caggia
+67	5	5	5	questa
 68	2	3	3	tre soli
 68	6	7	7	l'altra
 69	2	8	3	la forza di tal che testé piaggia
@@ -291,7 +291,6 @@ line	start	end	head	text
 104	2	2	2	ei
 104	4	6	6	la gran sentenza
 105	2	3	3	fier minori
-105	2	2	2	fier
 105	3	3	3	minori
 106	2	2	2	elli
 106	4	4	4	me
