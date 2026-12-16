@@ -308,7 +308,7 @@ line	token	word	deprel	head_line	head_token
 44	1	chi	attr	44	4
 44	2	ei	nsubj	44	4
 44	3	si	expl	44	4
-44	4	fosser	appos	43	7
+44	4	fosser	acl	43	7
 44	5	e	cc	44	7
 44	6	onde	obl	44	7
 44	7	venner	conj	44	4

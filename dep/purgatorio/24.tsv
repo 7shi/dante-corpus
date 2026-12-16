@@ -149,10 +149,10 @@ line	token	word	deprel	head_line	head_token
 21	3	da	case	21	4
 21	4	lui	nmod	21	2
 21	5	più	advmod	21	9
-21	6	che	mark	21	9
+21	6	che	case	21	8
 21	7	l'	det	21	8
-21	8	altre	obj	21	9
-21	9	trapunta	amod	20	6
+21	8	altre	obl	21	5
+21	9	trapunta	acl	20	6
 22	1	ebbe	conj	19	6
 22	2	la	det	22	4
 22	3	Santa	amod	22	4

@@ -731,7 +731,7 @@ line	token	word	deprel	head_line	head_token
 101	5	fiorentine	amod	101	4
 102	1	l'	det	102	2
 102	2	andar	nsubj:pass	100	6
-102	3	mostrando	xcomp	102	2
+102	3	mostrando	acl	102	2
 102	4	con	case	102	6
 102	5	le	det	102	6
 102	6	poppe	obl	102	3

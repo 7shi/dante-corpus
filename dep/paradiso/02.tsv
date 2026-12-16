@@ -286,7 +286,7 @@ line	token	word	deprel	head_line	head_token
 43	7	per	case	43	8
 43	8	fede	obl	43	6
 44	1	non	advmod	44	2
-44	2	dimostrato	appos	43	4
+44	2	dimostrato	acl	43	4
 44	3	ma	cc	44	7
 44	4	fia	cop	44	7
 44	5	per	case	44	6

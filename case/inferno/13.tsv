@@ -124,7 +124,7 @@ line	token	word	case
 130	1	Presemi	accusative
 131	2	menommi	accusative
 131	5	che	nominative
-134	1	che	nominative
+134	1	che	accusative
 134	2	t'	dative
 134	6	me	ablative
 135	4	io	nominative

@@ -474,6 +474,39 @@ def test_validate_unit_flags_a_verb_as_nominal_complement():
     assert tags() == []
 
 
+def test_validate_unit_flags_a_verb_as_appositive_or_adnominal_with_an_argument():
+    from dante_corpus.morph import MorphRow
+    nos, texts = [1], ["ne li occhi dal sol percossi"]
+    rows = [
+        dep.DepRow(1, 1, "ne", "case", 1, 3),
+        dep.DepRow(1, 2, "li", "det", 1, 3),
+        dep.DepRow(1, 3, "occhi", "root", 0, 0),
+        dep.DepRow(1, 4, "dal", "case", 1, 5),
+        dep.DepRow(1, 5, "sol", "obl", 1, 6),
+        dep.DepRow(1, 6, "percossi", "amod", 1, 3),  # Purg. 32:11 before pattern 27
+    ]
+    morph_rows = {1: [MorphRow(word="ne", pos="preposition"),
+                      MorphRow(word="li", pos="article"),
+                      MorphRow(word="occhi", pos="noun", gender="m.", number="pl."),
+                      MorphRow(word="dal", pos="preposition+article"),
+                      MorphRow(word="sol", pos="noun", gender="m.", number="sg."),
+                      MorphRow(word="percossi", pos="verb", gender="m.", number="pl.",
+                               tense="past", mood="participle")]}
+
+    def tags():
+        return [v for v in dep.validate_unit(nos, texts, _unit(rows), morph_rows=morph_rows)
+                if "heads a clause" in v.detail or "heading a clause" in v.detail]
+
+    assert len(tags()) == 1 and "'percossi' as amod" in tags()[0].detail
+    rows[5] = dep.DepRow(1, 6, "percossi", "appos", 1, 3)
+    assert len(tags()) == 1 and "'percossi' as appos" in tags()[0].detail
+    rows[5] = dep.DepRow(1, 6, "percossi", "acl", 1, 3)
+    assert tags() == []
+    rows[4] = dep.DepRow(1, 5, "sol", "nmod", 1, 3)  # no argument of its own: amod is fine
+    rows[5] = dep.DepRow(1, 6, "percossi", "amod", 1, 3)
+    assert tags() == []
+
+
 def test_validate_unit_flags_a_coordinator_cut_off_from_its_conjunct():
     nos, texts = [1], ["indi donne gridavano e mariti"]
     rows = [

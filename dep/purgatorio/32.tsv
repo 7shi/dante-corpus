@@ -78,7 +78,7 @@ line	token	word	deprel	head_line	head_token
 11	5	testé	advmod	11	8
 11	6	dal	case	11	7
 11	7	sol	obl	11	8
-11	8	percossi	amod	11	3
+11	8	percossi	acl	11	3
 12	1	sanza	case	12	3
 12	2	la	det	12	3
 12	3	vista	obl	12	5

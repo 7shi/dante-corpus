@@ -154,7 +154,7 @@ line	token	word	deprel	head_line	head_token
 21	6	vostre	det:poss	21	7
 21	7	pene	obj	21	4
 22	1	Qual	attr	22	2
-22	2	è	appos	25	6
+22	2	è	advcl	25	1
 22	3	quel	det	22	4
 22	4	toro	nsubj	22	2
 22	5	che	nsubj	22	7

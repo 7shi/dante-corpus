@@ -633,7 +633,7 @@ line	token	word	deprel	head_line	head_token
 89	1	pur	advmod	89	2
 89	2	aspettando	advcl	88	7
 89	3	io	nsubj	89	4
-89	4	fui	appos	90	2
+89	4	fui	acl	90	2
 89	5	la	det	89	7
 89	6	tua	det:poss	89	7
 89	7	radice	attr	89	4

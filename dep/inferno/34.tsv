@@ -150,7 +150,7 @@ line	token	word	deprel	head_line	head_token
 21	7	armi	ccomp	21	2
 22	1	Com'	advmod	22	3
 22	2	io	nsubj	22	3
-22	3	divenni	appos	23	1
+22	3	divenni	acl	23	1
 22	4	allor	advmod	22	3
 22	5	gelato	xcomp	22	3
 22	6	e	cc	22	7

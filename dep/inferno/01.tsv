@@ -481,7 +481,7 @@ line	token	word	deprel	head_line	head_token
 66	1	qual	attr	66	4
 66	2	che	mark	66	4
 66	3	tu	nsubj	66	4
-66	4	sii	appos	65	6
+66	4	sii	advcl	65	4
 66	5	od	cc	66	6
 66	6	ombra	conj	66	1
 66	7	od	cc	66	8

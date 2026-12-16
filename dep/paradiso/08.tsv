@@ -315,7 +315,7 @@ line	token	word	deprel	head_line	head_token
 44	4	e	cc	44	8
 44	5	Deh	discourse	44	7
 44	6	chi	nsubj	44	7
-44	7	siete	attr	44	8
+44	7	siete	ccomp	44	8
 44	8	fue	conj	43	1
 45	1	la	det	45	2
 45	2	voce	nsubj	44	8

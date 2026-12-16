@@ -637,7 +637,7 @@ line	token	word	deprel	head_line	head_token
 89	1	Dunque	advmod	89	4
 89	2	come	advmod	89	4
 89	3	costui	nsubj	89	4
-89	4	fu	appos	90	3
+89	4	fu	ccomp	90	1
 89	5	sanza	case	89	6
 89	6	pare	obl	89	4
 90	1	comincerebber	root	0	0

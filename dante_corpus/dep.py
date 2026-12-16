@@ -258,6 +258,14 @@ def _quote_contexts(nos: list[int], texts: list[str]) -> dict[tuple[int, int], t
 # A verb in a nominal slot heads a clause: the clausal label for each (CORRECTIONS.md pattern 26).
 _VERB_CLAUSE_LABEL = {"obj": "ccomp or xcomp", "obl": "advcl or xcomp", "nmod": "acl"}
 
+# A verb as an appositive or as a predicate nominal heads a clause, as does an adnominal verb
+# with an argument of its own (CORRECTIONS.md pattern 27).
+_VERB_MODIFIER_LABEL = {"appos": "acl", "attr": "ccomp"}
+_VERB_ARGUMENT_DEPRELS = frozenset({
+    "nsubj", "nsubj:pass", "csubj", "csubj:pass", "obj", "iobj", "attr",
+    "xcomp", "ccomp", "obl", "obl:agent",
+})
+
 
 def _extra_roots_tolerated(roots: list[DepRow], nos: list[int], texts: list[str]) -> bool:
     """Whether several roots in one unit are each a sentence of their own across a quote edge.
@@ -382,7 +390,9 @@ def validate_unit(
     `nsubj:pass` (a verb heading a subject is a clausal subject, `csubj`, CORRECTIONS.md
     pattern 25; Layer 2-aware); and a Layer-2 verb as `obj`, `obl` or `nmod` (a verb heading a
     complement or modifier is a clause: `ccomp`/`xcomp`, `advcl`, `acl`, CORRECTIONS.md
-    pattern 26; Layer 2-aware).
+    pattern 26; Layer 2-aware); and a Layer-2 verb as `appos` or `attr`, or as `amod` with a
+    person or an argument of its own (an appositive or predicative clause is `acl`/`ccomp`, an
+    adnominal verb with arguments `acl`, CORRECTIONS.md pattern 27; Layer 2-aware).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -442,6 +452,9 @@ def validate_unit(
             Violation(nos[0], "tag", f"{len(roots)} root tokens in unit {nos[0]}-{nos[-1]}")
         )
 
+    dependents_of: dict[tuple[int, int], list[DepRow]] = {}
+    for row in all_rows:
+        dependents_of.setdefault((row.head_line, row.head_token), []).append(row)
     for row in all_rows:
         if row.deprel not in DEPRELS:
             violations.append(Violation(row.line, "tag", f"deprel {row.deprel!r} not in frozen set"))
@@ -478,6 +491,24 @@ def validate_unit(
                     Violation(row.line, "tag",
                               f"verb {row.line}.{row.token} {row.word!r} as {row.deprel} "
                               f"(a verb heads a clause: {_VERB_CLAUSE_LABEL[row.deprel]})")
+                )
+        if row.deprel in _VERB_MODIFIER_LABEL and morph_rows is not None:
+            own = _morph_at(morph_rows, row.line, row.token)
+            if own is not None and own.pos.split("+")[0] == "verb":
+                violations.append(
+                    Violation(row.line, "tag",
+                              f"verb {row.line}.{row.token} {row.word!r} as {row.deprel} "
+                              f"(a verb heads a clause: {_VERB_MODIFIER_LABEL[row.deprel]})")
+                )
+        if row.deprel == "amod" and morph_rows is not None:
+            own = _morph_at(morph_rows, row.line, row.token)
+            if (own is not None and own.pos.split("+")[0] == "verb"
+                    and (own.person or any(c.deprel in _VERB_ARGUMENT_DEPRELS
+                                           for c in dependents_of.get((row.line, row.token), ())))):
+                violations.append(
+                    Violation(row.line, "tag",
+                              f"verb {row.line}.{row.token} {row.word!r} as amod with an argument "
+                              f"or a person (a verb heading a clause is acl)")
                 )
 
     obj_children: dict[tuple[int, int], list[DepRow]] = {}

@@ -544,7 +544,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 80	rende	rendere	verb		sg.	3	present	indicative	
 80	il	il	article	m.	sg.				
 80	salmo	salmo	noun	m.	sg.				
-80	Delectasti	delectare	verb		sg.	2	remote past	indicative	Latin perfect
+80	Delectasti	delectare	noun						Latin, quoted (mention)
 81	che	che	relative pronoun		sg.				
 81	puote	potere	verb		sg.	3	present	indicative	archaic
 81	disnebbiar	disnebbiare	verb					infinitive	apocope

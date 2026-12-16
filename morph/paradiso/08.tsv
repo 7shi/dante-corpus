@@ -163,7 +163,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 23	o	o	conjunction						
 23	no	no	adverb						
 23	tanto	tanto	adverb						
-23	festini	festinare	verb		pl.	3	imperfect	subjunctive	
+23	festini	festino	adjective	m.	pl.				
 24	che	che	conjunction						
 24	non	non	adverb						
 24	paressero	parere	verb		pl.	3	imperfect	subjunctive	

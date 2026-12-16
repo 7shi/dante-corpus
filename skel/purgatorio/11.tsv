@@ -4,7 +4,7 @@ line	token	word	role	arg_line	arg_token
 2	0			0	0
 3	9	hai	subj	3	8
 3	9	hai	obj	3	1
-3	9	hai	obl:avere	3	4
+3	9	hai	obl:a	3	4
 4	1	laudato	subj	4	5
 4	1	laudato	subj	4	9
 4	1	laudato	obl:da	5	3

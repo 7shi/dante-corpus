@@ -840,7 +840,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 123	dottore	dottore	noun	m.	sg.				
 124	Ma	ma	conjunction						
 124	s'	se	conjunction						elision
-124	a	avere	verb		sg.	3	present	indicative	archaic
+124	a	a	preposition						
 124	conoscer	conoscere	verb					infinitive	apocope
 124	la	lo	article	f.	sg.				
 124	prima	primo	adjective	f.	sg.				

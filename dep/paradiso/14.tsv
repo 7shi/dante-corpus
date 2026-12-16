@@ -126,7 +126,7 @@ line	token	word	deprel	head_line	head_token
 19	2	da	case	19	4
 19	3	più	advmod	19	4
 19	4	letizia	obl	19	5
-19	5	pinti	amod	20	4
+19	5	pinti	acl	20	4
 19	6	e	cc	19	7
 19	7	tratti	conj	19	5
 20	1	a	case	20	3

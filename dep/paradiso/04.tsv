@@ -391,7 +391,7 @@ line	token	word	deprel	head_line	head_token
 57	3	da	mark	57	6
 57	4	non	advmod	57	6
 57	5	esser	aux:pass	57	6
-57	6	derisa	xcomp	57	2
+57	6	derisa	acl	57	2
 58	1	S'	mark	58	3
 58	2	elli	nsubj	58	3
 58	3	intende	advcl	60	6

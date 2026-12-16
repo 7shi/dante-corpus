@@ -538,13 +538,13 @@ line	token	word	deprel	head_line	head_token
 75	4	esperïenza	obj	75	5
 75	5	imbarche	acl:relcl	73	2
 76	1	La	det	76	2
-76	2	gente	nsubj	79	3
+76	2	gente	nsubj	76	8
 76	3	che	nsubj	76	5
 76	4	non	advmod	76	5
 76	5	vien	acl:relcl	76	2
 76	6	con	case	76	7
 76	7	noi	obl	76	5
-76	8	offese	amod	76	2
+76	8	offese	root	0	0
 77	1	di	case	77	2
 77	2	ciò	obl	76	8
 77	3	per	case	77	4
@@ -560,7 +560,7 @@ line	token	word	deprel	head_line	head_token
 78	6	intese	acl:relcl	77	2
 79	1	però	advmod	79	3
 79	2	si	expl	79	3
-79	3	parton	root	0	0
+79	3	parton	parataxis	76	8
 79	4	Soddoma	obj	79	5
 79	5	gridando	advcl	79	3
 80	1	rimproverando	advcl	79	3
