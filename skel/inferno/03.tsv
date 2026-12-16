@@ -106,7 +106,6 @@ line	token	word	role	arg_line	arg_token
 39	9	fuoro	obl:per	39	8
 40	1	Caccianli	subj	40	3
 40	1	Caccianli	obj	40	1
-40	1	Caccianli	obl:per	40	8
 40	6	esser	subj	0	0
 40	6	esser	attr	40	8
 41	6	riceve	subj	41	4
@@ -326,7 +325,7 @@ line	token	word	role	arg_line	arg_token
 116	1	gittansi	obl:di	116	4
 116	1	gittansi	obl:a	116	6
 116	1	gittansi	obl:per	117	2
-116	1	gittansi	obl	117	4
+116	1	gittansi	obl:come	117	4
 117	0			0	0
 118	3	vanno	subj	0	0
 118	3	vanno	obl	118	2

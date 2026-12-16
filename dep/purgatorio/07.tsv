@@ -729,7 +729,7 @@ line	token	word	deprel	head_line	head_token
 101	1	fu	conj	98	1
 101	2	meglio	advmod	101	1
 101	3	assai	advmod	101	2
-101	4	che	mark	101	5
+101	4	che	case	101	5
 101	5	Vincislao	obl	101	1
 101	6	suo	det:poss	101	7
 101	7	figlio	appos	101	5
@@ -925,7 +925,7 @@ line	token	word	deprel	head_line	head_token
 127	8	pianta	nsubj	127	6
 128	1	quanto	mark	129	6
 128	2	più	advmod	129	6
-128	3	che	mark	128	4
+128	3	che	case	128	4
 128	4	Beatrice	obl	129	6
 128	5	e	cc	128	6
 128	6	Margherita	conj	128	4

@@ -305,7 +305,7 @@ line	token	word	role	arg_line	arg_token
 106	7	è	subj	107	1
 106	7	è	attr	106	9
 106	7	è	obl:a	107	4
-106	7	è	obl	107	7
+106	7	è	obl:che	107	7
 107	0			0	0
 108	9	torto	subj	108	3
 108	9	torto	obl:in	108	7

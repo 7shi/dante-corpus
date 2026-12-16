@@ -4891,3 +4891,47 @@ def test_s1_accepts_a_subject_that_agrees():
 def test_s1_leaves_a_clausal_subject_alone():
     # A verb has no person of its own to test, as in `dep`'s agreement check.
     assert _pro_drop_fixture("tornare", "verb", "", "", deprel="csubj") == []
+
+
+def _d16_teco_fixture(teco_case):
+    """"rendili longevi, / ed essi teco le cittadi" (paradiso 18:83-84) in miniature: a gapped
+    conjunct headed by its subject, with the prepositional pronoun *teco* and *cittadi* orphans."""
+    rows = [
+        dep.DepRow(line=1, token=1, word="rendili", deprel="root", head_line=0, head_token=0),
+        dep.DepRow(line=1, token=2, word="longevi", deprel="xcomp", head_line=1, head_token=1),
+        dep.DepRow(line=1, token=3, word="ed", deprel="cc", head_line=1, head_token=4),
+        dep.DepRow(line=1, token=4, word="essi", deprel="conj", head_line=1, head_token=1),
+        dep.DepRow(line=1, token=5, word="teco", deprel="orphan", head_line=1, head_token=4),
+        dep.DepRow(line=1, token=6, word="cittadi", deprel="orphan", head_line=1, head_token=4),
+    ]
+    morph_rows = {1: [morph.MorphRow(word="rendili", pos="verb+pronoun", person="2"),
+                      morph.MorphRow(word="longevi", pos="adjective"),
+                      morph.MorphRow(word="ed", pos="conjunction"),
+                      morph.MorphRow(word="essi", pos="pronoun", person="3"),
+                      morph.MorphRow(word="teco", pos="pronoun+preposition"),
+                      morph.MorphRow(word="cittadi", pos="noun")]}
+    case_rows = [case.CaseRow(1, 1, "rendili", "accusative"), case.CaseRow(1, 4, "essi", "nominative")]
+    if teco_case:
+        case_rows.append(case.CaseRow(1, 5, "teco", teco_case))
+    derived = skel.derive_unit([1], {1: rows}, morph_rows, {1: case_rows})
+    return {(r.role, r.arg_token) for r in derived[1] if r.token == 1}
+
+
+def test_derive_unit_rule_d16_takes_an_ablative_or_locative_remnant_as_obl():
+    # skel/CORRECTIONS.md §31: never a core slot, so essi stays the subject and cittadi the object.
+    for value in ("ablative", "locative"):
+        got = _d16_teco_fixture(value)
+        assert {("subj", 4), ("obl", 5), ("obj", 6)} <= got, (value, got)
+        assert ("subj", 5) not in got and ("obj", 5) not in got
+
+
+def test_arg_conjuncts_gives_none_to_a_clitic_fused_into_its_predicate():
+    # "rendili longevi, / ed essi …" (paradiso 18:83-84): *essi* is a `conj` of the token
+    # *rendili*, but it coordinates the verb, not the clitic *-li* cited as its object.
+    rows = [dep.DepRow(1, 4, "essi", "conj", 1, 1)]
+    children = {(1, 1): rows}
+    morph_idx = {(1, 1): morph.MorphRow("rendili", "rendere+li", "verb+pronoun", person="2"),
+                 (1, 4): morph.MorphRow("essi", "esso", "pronoun", person="3")}
+    arg = skel.SkelArg("obj", 1, 1)
+    assert skel.arg_conjuncts(arg, children, morph_idx) == ((1, 4),)
+    assert skel.arg_conjuncts(arg, children, morph_idx, (1, 1)) == ()

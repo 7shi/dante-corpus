@@ -122,8 +122,8 @@ line	token	word	deprel	head_line	head_token
 18	6	i'	nsubj	18	7
 18	7	son	advcl	18	3
 18	8	più	advmod	18	7
-18	9	ch'	mark	18	10
-18	10	io	obj	18	8
+18	9	ch'	case	18	10
+18	10	io	obl	18	7
 19	1	Per	case	19	3
 19	2	tanti	amod	19	3
 19	3	rivi	obl	19	5
@@ -959,10 +959,10 @@ line	token	word	deprel	head_line	head_token
 137	2	lo	det	137	4
 137	3	giusto	amod	137	4
 137	4	disdegno	obl	139	2
-137	5	che	nsubj	137	7
-137	6	v'	obl	137	7
-137	7	ha	acl:relcl	137	4
-137	8	morti	obj	137	7
+137	5	che	nsubj	137	8
+137	6	v'	obj	137	8
+137	7	ha	aux	137	8
+137	8	morti	acl:relcl	137	4
 138	1	e	cc	138	2
 138	2	puose	conj	137	7
 138	3	fine	obj	138	2

@@ -829,7 +829,7 @@ line	token	word	deprel	head_line	head_token
 117	3	parëa	advcl	116	8
 117	4	s'	mark	117	5
 117	5	era	cop	117	6
-117	6	laico	nsubj	117	3
+117	6	laico	csubj	117	3
 117	7	o	cc	117	8
 117	8	cherco	conj	117	6
 118	1	Quei	nsubj	118	3

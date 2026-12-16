@@ -288,7 +288,7 @@ line	token	word	deprel	head_line	head_token
 38	2	el	nsubj	38	3
 38	3	vedesse	advcl	37	3
 38	4	altro	obj	38	3
-38	5	che	mark	38	7
+38	5	che	case	38	7
 38	6	la	det	38	7
 38	7	fiamma	obl	38	3
 38	8	sola	amod	38	7

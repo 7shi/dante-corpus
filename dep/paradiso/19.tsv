@@ -750,7 +750,7 @@ line	token	word	deprel	head_line	head_token
 107	7	prope	acl:relcl	106	3
 108	1	a	case	108	2
 108	2	lui	obl	107	7
-108	3	che	mark	108	4
+108	3	che	case	108	4
 108	4	tal	obl	107	7
 108	5	che	nsubj	108	7
 108	6	non	advmod	108	7

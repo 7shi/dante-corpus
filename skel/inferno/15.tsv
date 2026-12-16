@@ -268,7 +268,7 @@ line	token	word	role	arg_line	arg_token
 90	8	arrivo	obl:a	90	7
 91	2	vogl'	subj	91	3
 91	2	vogl'	ccomp	91	6
-91	6	sia	subj	93	8
+91	6	sia	subj	93	7
 91	6	sia	attr	91	7
 91	6	sia	obl	91	5
 92	7	garra	subj	92	4

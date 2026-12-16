@@ -126,7 +126,7 @@ line	token	word	deprel	head_line	head_token
 20	1	forsennata	advmod	20	2
 20	2	latrò	root	0	0
 20	3	sì	advmod	20	2
-20	4	come	mark	20	5
+20	4	come	case	20	5
 20	5	cane	obl	20	2
 21	1	tanto	advmod	21	5
 21	2	il	det	21	3
@@ -482,7 +482,7 @@ line	token	word	deprel	head_line	head_token
 68	6	più	advmod	68	8
 68	7	m'	obj	68	8
 68	8	asciuga	advcl	67	3
-69	1	che	mark	69	3
+69	1	che	case	69	3
 69	2	'l	det	69	3
 69	3	male	obl	68	8
 69	4	ond'	obl	69	9
@@ -848,7 +848,7 @@ line	token	word	deprel	head_line	head_token
 117	2	tu	conj	116	4
 117	3	per	case	117	4
 117	4	più	obl	117	2
-117	5	ch'	mark	117	8
+117	5	ch'	case	117	8
 117	6	alcun	det	117	8
 117	7	altro	amod	117	8
 117	8	demonio	obl	117	4
@@ -1043,13 +1043,13 @@ line	token	word	deprel	head_line	head_token
 143	6	tuo	nsubj	143	9
 143	7	non	advmod	143	9
 143	8	è	aux	143	9
-143	9	stato	ccomp	143	1
+143	9	stato	advcl	142	1
 144	1	però	cc	144	6
 144	2	d'	case	144	4
 144	3	ogne	det	144	4
 144	4	trestizia	obl	144	6
 144	5	ti	obj	144	6
-144	6	disgrava	conj	143	9
+144	6	disgrava	conj	142	5
 145	1	E	cc	145	2
 145	2	fa	root	0	0
 145	3	ragion	obj	145	2

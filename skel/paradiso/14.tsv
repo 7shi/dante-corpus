@@ -326,7 +326,7 @@ line	token	word	role	arg_line	arg_token
 124	7	era	obl:di	124	10
 125	5	venìa	subj	125	6
 125	5	venìa	obl:a	125	4
-125	5	venìa	obl:a	126	3
+125	5	venìa	obl:come	126	3
 125	6	Resurgi	subj	0	0
 125	8	Vinci	subj	0	0
 126	6	intende	subj	126	4

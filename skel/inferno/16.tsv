@@ -123,7 +123,7 @@ line	token	word	role	arg_line	arg_token
 44	3	fui	attr	44	1
 45	8	nuoce	subj	45	3
 45	8	nuoce	iobj	45	7
-45	8	nuoce	obl	45	6
+45	8	nuoce	obl:che	45	6
 46	7	coperto	subj	46	2
 46	7	coperto	obl:da	46	6
 47	1	gittato	subj	0	0

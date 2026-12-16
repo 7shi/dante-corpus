@@ -78,7 +78,7 @@ line	token	word	deprel	head_line	head_token
 10	5	lupa	vocative	10	1
 11	1	che	nsubj	11	8
 11	2	più	advmod	11	8
-11	3	che	mark	11	7
+11	3	che	case	11	7
 11	4	tutte	det	11	7
 11	5	l'	det	11	7
 11	6	altre	amod	11	7
@@ -368,7 +368,7 @@ line	token	word	deprel	head_line	head_token
 53	6	meno	advmod	53	5
 54	1	tutti	advmod	53	5
 54	2	fuor	case	54	5
-54	3	ch'	mark	54	5
+54	3	ch'	case	54	5
 54	4	un	det	54	5
 54	5	renduto	obl	53	5
 54	6	in	case	54	7

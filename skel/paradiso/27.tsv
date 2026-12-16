@@ -261,10 +261,10 @@ line	token	word	role	arg_line	arg_token
 107	8	move	subj	106	5
 107	8	move	obj	107	6
 108	2	comincia	subj	106	2
-108	2	comincia	obl:da	108	6
+108	2	comincia	obl:come	108	6
 109	5	ha	subj	109	3
 109	5	ha	obj	109	6
-109	5	ha	obl	110	3
+109	5	ha	obl:che	110	3
 110	8	accende	subj	111	2
 110	8	accende	obl:in	110	6
 111	5	volge	subj	111	3

@@ -80,7 +80,7 @@ line	token	word	role	arg_line	arg_token
 28	8	aombra	subj	28	6
 28	8	aombra	obl	28	3
 29	3	maravigliar	subj	0	0
-29	3	maravigliar	obl:di	29	8
+29	3	maravigliar	obl:che	29	8
 30	9	ingombra	subj	30	1
 30	9	ingombra	obj	30	7
 31	2	sofferir	subj	0	0

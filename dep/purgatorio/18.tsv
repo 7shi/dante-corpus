@@ -245,7 +245,7 @@ line	token	word	deprel	head_line	head_token
 34	4	apparer	root	0	0
 34	5	quant'	mark	34	7
 34	6	è	cop	34	7
-34	7	nascosa	nsubj	34	4
+34	7	nascosa	csubj	34	4
 35	1	la	det	35	2
 35	2	veritate	nsubj	34	7
 35	3	a	case	35	5

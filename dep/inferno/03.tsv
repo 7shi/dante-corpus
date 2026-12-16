@@ -282,11 +282,11 @@ line	token	word	deprel	head_line	head_token
 40	1	Caccianli	root	0	0
 40	2	i	det	40	3
 40	3	ciel	nsubj	40	1
-40	4	per	case	40	8
+40	4	per	mark	40	8
 40	5	non	advmod	40	6
 40	6	esser	cop	40	8
 40	7	men	advmod	40	8
-40	8	belli	obl	40	1
+40	8	belli	advcl	40	1
 41	1	né	cc	41	6
 41	2	lo	det	41	4
 41	3	profondo	amod	41	4
@@ -821,7 +821,7 @@ line	token	word	deprel	head_line	head_token
 116	8	una	conj	116	6
 117	1	per	case	117	2
 117	2	cenni	obl	116	1
-117	3	come	mark	117	4
+117	3	come	case	117	4
 117	4	augel	obl	116	1
 117	5	per	case	117	7
 117	6	suo	det:poss	117	7

@@ -12,8 +12,7 @@ line	token	word	case
 13	1	Io	nominative
 13	4	Questi	nominative
 13	6	noi	ablative
-15	7	lor	nominative
-15	8	nòi	dative
+15	7	lor	dative
 16	8	s'	reflexive
 17	1	ei	nominative
 17	2	ne	ablative
@@ -90,7 +89,7 @@ line	token	word	case
 89	3	e'	nominative
 91	3	me	dative
 91	6	ch'	nominative
-93	2	chi	accusative
+93	2	chi	nominative
 93	3	tu	nominative
 94	2	io	nominative
 94	4	loro	dative

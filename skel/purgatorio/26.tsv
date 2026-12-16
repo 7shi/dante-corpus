@@ -270,7 +270,7 @@ line	token	word	role	arg_line	arg_token
 92	7	purgo	subj	0	0
 92	7	purgo	obj	92	6
 93	3	dolermi	subj	0	0
-93	3	dolermi	obl:a	93	8
+93	3	dolermi	obl:che	93	8
 94	0			0	0
 95	2	fer	subj	95	4
 95	2	fer	xcomp	95	6

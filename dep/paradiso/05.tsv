@@ -459,7 +459,7 @@ line	token	word	deprel	head_line	head_token
 65	6	far	xcomp	65	8
 65	7	non	advmod	65	8
 65	8	bieci	conj	65	2
-66	1	come	mark	66	2
+66	1	come	case	66	2
 66	2	Ieptè	obl	65	1
 66	3	a	case	66	7
 66	4	la	det	66	7

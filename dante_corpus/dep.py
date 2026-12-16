@@ -396,7 +396,9 @@ def validate_unit(
     adnominal verb with arguments `acl`, CORRECTIONS.md pattern 27; Layer 2-aware); and a
     preposition on an infinitive labelled against its article (`mark` on a bare infinitive,
     `case` on a substantivized one, `_infinitive_marker_violations`, CORRECTIONS.md pattern 31;
-    Layer 2-aware).
+    Layer 2-aware); and a comparative *che*/*come* as `mark` on a compared phrase with no verb
+    (`_comparative_marker_violations`, CORRECTIONS.md pattern 38; Layer 2-aware); and a
+    nominal relation on a token carrying a `cop` (`_copular_clause_violations`, pattern 38).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -540,6 +542,8 @@ def validate_unit(
     violations.extend(_cut_function_word_violations(all_rows))
     violations.extend(_subject_agreement_violations(all_rows, morph_rows))
     violations.extend(_infinitive_marker_violations(all_rows, morph_rows))
+    violations.extend(_comparative_marker_violations(all_rows, morph_rows))
+    violations.extend(_copular_clause_violations(all_rows))
 
     return violations
 
@@ -663,6 +667,57 @@ def _infinitive_marker_violations(
                                  f"{row.deprel} {row.line}.{row.token} {row.word!r} on {kind} infinitive "
                                  f"{row.head_line}.{row.head_token} (expected {expected})"))
     return out
+
+
+# Comparative and similative markers: `case` on a compared phrase with no verb of its own
+# (dep/CORRECTIONS.md patterns 12, 18 and 38), `mark` only on a clause.
+_COMPARATIVE_MARKERS = frozenset({"che", "ch'", "come", "com'"})
+_NOMINAL_SLOT_DEPRELS = frozenset({"obl", "nmod", "attr"})
+
+
+def _comparative_marker_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
+) -> list[Violation]:
+    """A comparative *che*/*come* on a compared phrase that is no clause (*più ch'altro*, *come
+    colui che brama*, *come a sito decreto*) is `case`, as Layer 4 has it on 139 *come* phrases:
+    `mark` on a non-verb in `obl`, `nmod` or `attr` is a violation. A gapped comparative clause
+    heads its remnant as `advcl` and keeps `mark` (*Inf.* 23:18 *che 'l cane a quella lievre*)
+    (CORRECTIONS.md pattern 38; Layer 2-aware)."""
+    if morph_rows is None:
+        return []
+    index_map = {(r.line, r.token): r for r in all_rows}
+    out = []
+    for row in all_rows:
+        if row.deprel != "mark" or row.word.lower() not in _COMPARATIVE_MARKERS:
+            continue
+        head_row = index_map.get((row.head_line, row.head_token))
+        head = _morph_at(morph_rows, row.head_line, row.head_token)
+        if head_row is None or head is None or head_row.deprel not in _NOMINAL_SLOT_DEPRELS:
+            continue
+        if head.pos.split("+")[0] == "verb":
+            continue
+        out.append(Violation(row.line, "tag",
+                             f"mark {row.line}.{row.token} {row.word!r} on {head_row.deprel} "
+                             f"{row.head_line}.{row.head_token} {head_row.word!r} with no verb "
+                             f"(a compared phrase takes case)"))
+    return out
+
+
+# A copula makes its predicate a clause: in a nominal slot it is `csubj`, `ccomp` or `advcl`.
+_COPULAR_CLAUSE_LABEL = {"nsubj": "csubj", "nsubj:pass": "csubj:pass", "obj": "ccomp",
+                         "iobj": "ccomp", "obl": "advcl", "nmod": "acl"}
+
+
+def _copular_clause_violations(all_rows: list[DepRow]) -> list[Violation]:
+    """A predicate with a `cop` dependent heads a clause, so it cannot fill a nominal slot (*Inf.*
+    18:117 *non parëa s'era laico o cherco*, `csubj`; *Inf.* 3:40 *per non esser men belli*,
+    `advcl`; *Par.* 11:118 *Pensa … qual fu colui*, `ccomp`) (CORRECTIONS.md pattern 38)."""
+    with_cop = {(r.head_line, r.head_token) for r in all_rows if r.deprel == "cop"}
+    return [Violation(row.line, "tag",
+                      f"{row.deprel} {row.line}.{row.token} {row.word!r} carries a cop "
+                      f"(a copular predicate heads a clause: {_COPULAR_CLAUSE_LABEL[row.deprel]})")
+            for row in all_rows
+            if row.deprel in _COPULAR_CLAUSE_LABEL and (row.line, row.token) in with_cop]
 
 
 def _morph_at(

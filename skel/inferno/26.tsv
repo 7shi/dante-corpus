@@ -108,7 +108,7 @@ line	token	word	role	arg_line	arg_token
 37	8	seguire	obl:con	37	7
 38	3	vedesse	subj	38	2
 38	3	vedesse	obj	38	4
-38	3	vedesse	obl	38	7
+38	3	vedesse	obl:che	38	7
 39	6	salire	subj	38	7
 39	6	salire	obl	39	3
 39	6	salire	obl:in	39	5

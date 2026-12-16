@@ -37,7 +37,7 @@ line	token	word	role	arg_line	arg_token
 14	8	era	subj	0	0
 14	8	era	obl:in	14	5
 15	1	fermossi	subj	0	0
-15	1	fermossi	obl	15	5
+15	1	fermossi	obl:come	15	5
 16	3	senti'	subj	16	2
 16	3	senti'	xcomp	18	1
 16	3	senti'	obl:a	16	7
@@ -287,7 +287,7 @@ line	token	word	role	arg_line	arg_token
 113	1	raccomandò	subj	0	0
 113	1	raccomandò	obj	113	3
 113	1	raccomandò	iobj	112	2
-113	1	raccomandò	obl:a	112	8
+113	1	raccomandò	obl:come	112	8
 114	2	comandò	subj	0	0
 114	2	comandò	ccomp	114	5
 114	5	amassero	subj	0	0
@@ -305,7 +305,7 @@ line	token	word	role	arg_line	arg_token
 117	6	volle	obj	117	8
 117	6	volle	obl:a	117	4
 118	1	Pensa	subj	0	0
-118	1	Pensa	obj	118	3
+118	1	Pensa	ccomp	118	4
 118	4	fu	subj	118	5
 118	4	fu	attr	118	3
 119	2	fu	subj	118	6

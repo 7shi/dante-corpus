@@ -248,7 +248,7 @@ line	token	word	role	arg_line	arg_token
 94	5	è	subj	94	2
 94	5	è	iobj	94	4
 94	5	è	attr	94	7
-94	5	è	obl	95	3
+94	5	è	obl:che	95	3
 95	0			0	0
 96	2	fé	subj	96	1
 96	2	fé	iobj	96	3

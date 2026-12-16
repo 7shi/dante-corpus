@@ -302,7 +302,7 @@ line	token	word	role	arg_line	arg_token
 115	2	ferì	obj	115	4
 115	2	ferì	obl:di	115	8
 116	3	piegò	subj	116	2
-116	3	piegò	obl	116	5
+116	3	piegò	obl:come	116	5
 117	0			0	0
 118	2	vidi	subj	0	0
 118	2	vidi	xcomp	118	3

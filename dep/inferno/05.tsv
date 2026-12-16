@@ -293,7 +293,7 @@ line	token	word	deprel	head_line	head_token
 44	4	conforta	conj	43	10
 44	5	mai	advmod	44	4
 45	1	non	advmod	45	2
-45	2	che	mark	45	4
+45	2	che	case	45	4
 45	3	di	case	45	4
 45	4	posa	nmod	44	2
 45	5	ma	cc	45	8

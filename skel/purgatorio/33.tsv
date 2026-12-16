@@ -234,7 +234,7 @@ line	token	word	role	arg_line	arg_token
 80	6	trasmuta	subj	80	1
 80	6	trasmuta	obj	80	3
 81	1	segnato	subj	81	8
-81	1	segnato	obl	79	5
+81	1	segnato	obl:come	79	5
 81	1	segnato	obl:da	81	5
 82	0			0	0
 83	4	vola	subj	83	2

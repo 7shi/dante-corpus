@@ -306,7 +306,7 @@ line	token	word	deprel	head_line	head_token
 41	4	superba	conj	40	4
 41	5	più	advmod	41	4
 41	6	assai	advmod	41	5
-42	1	che	mark	42	4
+42	1	che	case	42	4
 42	2	da	case	42	4
 42	3	mezzo	nummod	42	4
 42	4	quadrante	obl	41	5

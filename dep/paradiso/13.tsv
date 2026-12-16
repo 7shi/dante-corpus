@@ -869,7 +869,7 @@ line	token	word	deprel	head_line	head_token
 120	7	lega	conj	118	3
 121	1	Vie	obl	121	8
 121	2	più	advmod	121	1
-121	3	che	mark	121	4
+121	3	che	case	121	4
 121	4	'ndarno	obl	121	2
 121	5	da	case	121	6
 121	6	riva	obl	121	8

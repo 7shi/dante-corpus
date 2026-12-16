@@ -619,7 +619,7 @@ line	token	word	deprel	head_line	head_token
 86	7	più	advmod	86	8
 86	8	tarde	advcl	86	2
 87	1	sì	advmod	87	2
-87	2	come	mark	87	3
+87	2	come	case	87	3
 87	3	rota	obl	85	5
 87	4	più	advmod	87	5
 87	5	presso	case	87	8
@@ -1007,7 +1007,7 @@ line	token	word	deprel	head_line	head_token
 138	1	con	case	138	3
 138	2	maggior	amod	138	3
 138	3	chiovi	obl	137	3
-138	4	che	mark	138	7
+138	4	che	case	138	7
 138	5	d'	case	138	7
 138	6	altrui	amod	138	7
 138	7	sermone	obl	138	3

@@ -159,7 +159,7 @@ line	token	word	deprel	head_line	head_token
 24	2	viste	acl	23	8
 24	3	mai	advmod	24	2
 24	4	fuor	advmod	24	2
-24	5	ch'	mark	24	9
+24	5	ch'	case	24	9
 24	6	a	case	24	9
 24	7	la	det	24	9
 24	8	prima	amod	24	9

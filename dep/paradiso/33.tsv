@@ -644,7 +644,7 @@ line	token	word	deprel	head_line	head_token
 94	5	è	cop	94	7
 94	6	maggior	amod	94	7
 94	7	letargo	root	0	0
-95	1	che	mark	95	3
+95	1	che	case	95	3
 95	2	venticinque	nummod	95	3
 95	3	secoli	obl	94	7
 95	4	a	case	95	6

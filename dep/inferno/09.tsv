@@ -484,7 +484,7 @@ line	token	word	deprel	head_line	head_token
 67	1	non	advmod	67	3
 67	2	altrimenti	advmod	67	3
 67	3	fatto	acl	65	2
-67	4	che	mark	67	7
+67	4	che	case	67	7
 67	5	d'	case	67	7
 67	6	un	det	67	7
 67	7	vento	obl	67	3

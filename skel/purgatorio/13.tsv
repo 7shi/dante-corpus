@@ -325,7 +325,7 @@ line	token	word	role	arg_line	arg_token
 110	4	fui	subj	0	0
 110	4	fui	xcomp	111	2
 111	2	lieta	obl:di	110	8
-111	2	lieta	obl:di	111	6
+111	2	lieta	obl:che	111	6
 112	5	creda	subj	112	3
 112	5	creda	ccomp	112	9
 112	9	inganni	subj	112	7

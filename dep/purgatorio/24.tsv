@@ -838,7 +838,7 @@ line	token	word	deprel	head_line	head_token
 112	2	si	expl	112	3
 112	3	partì	root	0	0
 112	4	sì	advmod	112	5
-112	5	come	mark	112	6
+112	5	come	case	112	6
 112	6	ricreduta	obl	112	3
 113	1	e	cc	113	3
 113	2	noi	nsubj	113	3

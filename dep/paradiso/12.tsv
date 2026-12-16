@@ -493,7 +493,7 @@ line	token	word	deprel	head_line	head_token
 70	6	ne	obl	70	7
 70	7	parlo	conj	70	3
 71	1	sì	advmod	71	2
-71	2	come	mark	71	5
+71	2	come	case	71	5
 71	3	de	case	71	5
 71	4	l'	det	71	5
 71	5	agricola	obl	70	7

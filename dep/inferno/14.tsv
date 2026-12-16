@@ -94,7 +94,7 @@ line	token	word	deprel	head_line	head_token
 14	3	altra	amod	14	4
 14	4	foggia	obl	14	5
 14	5	fatta	acl	13	5
-14	6	che	mark	14	7
+14	6	che	case	14	7
 14	7	colei	obl	14	5
 15	1	che	nsubj:pass	15	8
 15	2	fu	aux:pass	15	8
@@ -445,7 +445,7 @@ line	token	word	deprel	head_line	head_token
 65	1	nullo	det	65	2
 65	2	martiro	nsubj	66	1
 65	3	fuor	case	65	7
-65	4	che	mark	65	7
+65	4	che	case	65	7
 65	5	la	det	65	7
 65	6	tua	det:poss	65	7
 65	7	rabbia	obl	66	1
@@ -802,7 +802,7 @@ line	token	word	deprel	head_line	head_token
 112	1	Ciascuna	det	112	2
 112	2	parte	nsubj	112	8
 112	3	fuor	advmod	112	8
-112	4	che	mark	112	6
+112	4	che	case	112	6
 112	5	l'	det	112	6
 112	6	oro	obl	112	8
 112	7	è	cop	112	8

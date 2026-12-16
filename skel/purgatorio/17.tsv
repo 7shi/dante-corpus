@@ -6,7 +6,7 @@ line	token	word	role	arg_line	arg_token
 2	2	colse	obl:in	1	7
 2	7	vedessi	subj	0	0
 2	7	vedessi	obl:per	2	6
-2	7	vedessi	obl	3	6
+2	7	vedessi	obl:che	3	6
 3	0			0	0
 4	0			0	0
 5	2	diradar	subj	4	4
@@ -102,7 +102,7 @@ line	token	word	role	arg_line	arg_token
 38	6	son	attr	38	7
 38	9	lutto	subj	38	8
 38	9	lutto	obl:a	39	5
-38	9	lutto	obl:a	39	10
+38	9	lutto	obl:che	39	10
 39	0			0	0
 40	3	frange	subj	40	5
 41	3	percuote	subj	41	2

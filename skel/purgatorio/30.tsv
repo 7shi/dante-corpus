@@ -15,7 +15,7 @@ line	token	word	role	arg_line	arg_token
 9	3	volse	subj	7	5
 9	3	volse	obj	9	4
 9	3	volse	obl:a	9	2
-9	3	volse	obl:a	9	8
+9	3	volse	obl:come	9	8
 10	8	messo	obl:da	10	7
 11	1	Veni	subj	0	0
 11	5	cantando	ccomp	11	1
@@ -173,7 +173,7 @@ line	token	word	role	arg_line	arg_token
 69	4	parer	attr	69	5
 70	0			0	0
 71	1	continüò	subj	0	0
-71	1	continüò	obl	71	3
+71	1	continüò	obl:come	71	3
 71	5	dice	subj	71	4
 71	5	dice	ccomp	73	1
 71	5	dice	ccomp	73	4

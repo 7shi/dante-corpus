@@ -796,7 +796,7 @@ line	token	word	deprel	head_line	head_token
 107	2	a	case	107	4
 107	3	l'	det	107	4
 107	4	etterno	obl	106	9
-107	5	ch'	mark	107	7
+107	5	ch'	case	107	7
 107	6	un	det	107	7
 107	7	muover	obl	106	9
 107	8	di	case	107	9

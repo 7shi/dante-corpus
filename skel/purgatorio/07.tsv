@@ -318,7 +318,7 @@ line	token	word	role	arg_line	arg_token
 100	2	ebbe	obj	100	3
 101	1	fu	subj	100	1
 101	1	fu	obl:in	100	7
-101	1	fu	obl	101	5
+101	1	fu	obl:che	101	5
 102	6	pasce	subj	102	3
 102	6	pasce	obj	102	2
 103	5	stretto	subj	103	4
@@ -388,7 +388,7 @@ line	token	word	role	arg_line	arg_token
 127	2	è	attr	127	6
 128	0			0	0
 129	6	vanta	subj	129	1
-129	6	vanta	obl	128	4
+129	6	vanta	obl:che	128	4
 129	6	vanta	obl:di	129	3
 130	1	Vedete	subj	0	0
 130	1	Vedete	obj	130	3

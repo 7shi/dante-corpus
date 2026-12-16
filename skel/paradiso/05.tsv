@@ -178,7 +178,7 @@ line	token	word	role	arg_line	arg_token
 64	2	prendan	obl:a	64	8
 65	1	siate	subj	0	0
 65	1	siate	attr	65	2
-65	1	siate	obl	66	2
+65	1	siate	obl:come	66	2
 65	6	far	subj	0	0
 65	6	far	obl:a	65	5
 66	0			0	0

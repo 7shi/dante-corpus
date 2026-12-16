@@ -760,7 +760,7 @@ line	token	word	deprel	head_line	head_token
 106	3	a	case	106	4
 106	4	mal	obl	106	9
 106	5	più	advmod	106	4
-106	6	ch'	mark	106	8
+106	6	ch'	case	106	8
 106	7	a	case	106	8
 106	8	bene	obl	106	9
 106	9	usi	acl:relcl	106	1

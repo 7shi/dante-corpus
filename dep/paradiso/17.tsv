@@ -724,7 +724,7 @@ line	token	word	deprel	head_line	head_token
 102	8	ordita	xcomp	102	7
 103	1	io	nsubj	103	2
 103	2	cominciai	root	0	0
-103	3	come	mark	103	4
+103	3	come	case	103	4
 103	4	colui	obl	103	2
 103	5	che	nsubj	103	6
 103	6	brama	acl:relcl	103	4

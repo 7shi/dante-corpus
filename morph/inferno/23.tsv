@@ -111,7 +111,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 15	credo	credere	verb		sg.	1	present	indicative	
 15	che	che	conjunction						
 15	lor	loro	pronoun		pl.				apocope
-15	nòi	noi	pronoun		pl.	1			archaic
+15	nòi	noiare	verb		sg.	3	present	subjunctive	archaic
 16	Se	se	conjunction						
 16	l'	lo/la	article	f.	sg.				elision
 16	ira	ira	noun	f.	sg.				

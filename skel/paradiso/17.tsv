@@ -264,7 +264,7 @@ line	token	word	role	arg_line	arg_token
 103	2	cominciai	subj	103	1
 103	2	cominciai	obj	104	2
 103	2	cominciai	ccomp	106	2
-103	2	cominciai	obl	103	4
+103	2	cominciai	obl:come	103	4
 103	6	brama	subj	103	5
 104	1	dubitando		0	0
 105	2	vede	subj	105	1

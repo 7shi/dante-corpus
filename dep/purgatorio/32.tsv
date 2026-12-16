@@ -814,7 +814,7 @@ line	token	word	deprel	head_line	head_token
 116	1	ond'	mark	116	3
 116	2	el	nsubj	116	3
 116	3	piegò	advcl	115	2
-116	4	come	mark	116	5
+116	4	come	case	116	5
 116	5	nave	obl	116	3
 116	6	in	case	116	7
 116	7	fortuna	nmod	116	5

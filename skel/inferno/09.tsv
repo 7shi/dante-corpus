@@ -188,7 +188,7 @@ line	token	word	role	arg_line	arg_token
 66	3	tremavano	subj	66	6
 66	3	tremavano	obl:per	66	2
 67	3	fatto	subj	65	2
-67	3	fatto	obl:di	67	7
+67	3	fatto	obl:che	67	7
 68	0			0	0
 69	2	fier	subj	69	1
 69	2	fier	obj	69	4

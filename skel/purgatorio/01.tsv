@@ -59,7 +59,7 @@ line	token	word	role	arg_line	arg_token
 23	6	vidi	subj	22	1
 23	6	vidi	obj	23	8
 24	2	viste	subj	23	8
-24	2	viste	obl:a	24	9
+24	2	viste	obl:che	24	9
 25	1	Goder	subj	25	4
 25	1	Goder	obl:di	25	7
 25	2	pareva	subj	25	4

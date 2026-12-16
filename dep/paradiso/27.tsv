@@ -739,7 +739,7 @@ line	token	word	deprel	head_line	head_token
 107	8	move	conj	106	6
 108	1	quinci	advmod	108	2
 108	2	comincia	ccomp	104	1
-108	3	come	mark	108	6
+108	3	come	case	108	6
 108	4	da	case	108	6
 108	5	sua	det:poss	108	6
 108	6	meta	obl	108	2
@@ -750,7 +750,7 @@ line	token	word	deprel	head_line	head_token
 109	5	ha	conj	108	2
 109	6	altro	obj	109	5
 109	7	dove	appos	109	6
-110	1	che	mark	110	3
+110	1	che	case	110	3
 110	2	la	det	110	3
 110	3	mente	obl	109	5
 110	4	divina	amod	110	3

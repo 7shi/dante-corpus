@@ -1219,3 +1219,35 @@ def test_infinitive_marker_violations_want_mark_on_a_bare_infinitive_and_case_on
     rows[2] = dep.DepRow(1, 3, "al", "mark", 1, 4)
     found = dep._infinitive_marker_violations(rows, morph_rows)
     assert len(found) == 1 and "expected case" in found[0].detail and "1.3" in found[0].detail
+
+
+def test_comparative_marker_violations_want_case_on_a_compared_phrase_with_no_verb():
+    """*come colui che brama*: *come* on the pronoun *colui* (`obl`) is `case`; on a clause
+    head (`advcl`) it stays `mark` (dep/CORRECTIONS.md pattern 38)."""
+    from dante_corpus.morph import MorphRow
+    morph_rows = {1: [MorphRow(word="cominciai", pos="verb", mood="indicative"),
+                      MorphRow(word="come", pos="conjunction"),
+                      MorphRow(word="colui", pos="pronoun")]}
+    rows = [dep.DepRow(1, 1, "cominciai", "root", 0, 0), dep.DepRow(1, 2, "come", "mark", 1, 3),
+            dep.DepRow(1, 3, "colui", "obl", 1, 1)]
+    found = dep._comparative_marker_violations(rows, morph_rows)
+    assert len(found) == 1 and "1.2" in found[0].detail and "'colui'" in found[0].detail
+
+    rows[1] = dep.DepRow(1, 2, "come", "case", 1, 3)
+    assert dep._comparative_marker_violations(rows, morph_rows) == []
+
+    rows[1] = dep.DepRow(1, 2, "come", "mark", 1, 3)
+    rows[2] = dep.DepRow(1, 3, "colui", "advcl", 1, 1)  # a gapped comparative clause
+    assert dep._comparative_marker_violations(rows, morph_rows) == []
+
+
+def test_copular_clause_violations_flag_a_nominal_relation_on_a_copular_predicate():
+    """*non parëa s'era laico*: *laico* carries *era* (`cop`), so it is `csubj`, not `nsubj`
+    (dep/CORRECTIONS.md pattern 38)."""
+    rows = [dep.DepRow(1, 1, "parëa", "root", 0, 0), dep.DepRow(1, 2, "s'", "mark", 1, 4),
+            dep.DepRow(1, 3, "era", "cop", 1, 4), dep.DepRow(1, 4, "laico", "nsubj", 1, 1)]
+    found = dep._copular_clause_violations(rows)
+    assert len(found) == 1 and "csubj" in found[0].detail
+
+    rows[3] = dep.DepRow(1, 4, "laico", "csubj", 1, 1)
+    assert dep._copular_clause_violations(rows) == []

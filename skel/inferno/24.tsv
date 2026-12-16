@@ -83,7 +83,7 @@ line	token	word	role	arg_line	arg_token
 27	2	levando	obl:verso	27	7
 28	4	avvisava	subj	0	0
 28	4	avvisava	obj	28	7
-28	4	avvisava	obl	25	3
+28	4	avvisava	obl:come	25	3
 29	1	dicendo	subj	0	0
 29	1	dicendo	ccomp	29	6
 29	6	aggrappa	subj	0	0
@@ -108,7 +108,7 @@ line	token	word	role	arg_line	arg_token
 35	6	era	subj	35	8
 35	6	era	attr	35	9
 35	6	era	obl:da	34	8
-35	6	era	obl:da	35	5
+35	6	era	obl:che	35	5
 36	2	so	subj	0	0
 36	2	so	obl:di	36	4
 36	9	vinto	subj	36	6
@@ -195,7 +195,7 @@ line	token	word	role	arg_line	arg_token
 62	2	era	subj	62	1
 62	2	era	attr	62	3
 63	2	erto	subj	62	1
-63	2	erto	obl	63	6
+63	2	erto	obl:che	63	6
 64	1	Parlando		0	0
 64	2	andava	subj	0	0
 64	5	parer	attr	64	6

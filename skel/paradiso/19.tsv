@@ -302,7 +302,7 @@ line	token	word	role	arg_line	arg_token
 107	2	saranno	attr	107	7
 107	2	saranno	obl:in	107	4
 107	2	saranno	obl:a	108	2
-107	2	saranno	obl	108	4
+107	2	saranno	obl:che	108	4
 108	7	conosce	subj	108	5
 108	7	conosce	obj	108	8
 109	4	dannerà	subj	109	6

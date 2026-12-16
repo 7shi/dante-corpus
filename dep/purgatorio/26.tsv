@@ -652,7 +652,7 @@ line	token	word	deprel	head_line	head_token
 93	2	ben	advmod	93	3
 93	3	dolermi	advcl	92	7
 93	4	prima	advmod	93	3
-93	5	ch'	mark	93	8
+93	5	ch'	case	93	8
 93	6	a	case	93	8
 93	7	lo	det	93	8
 93	8	stremo	obl	93	3

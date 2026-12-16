@@ -673,7 +673,7 @@ line	token	word	deprel	head_line	head_token
 93	5	come	mark	93	6
 93	6	vuol	advcl	93	7
 93	7	son	cop	93	8
-93	8	presto	nsubj	91	7
+93	8	presto	csubj	91	7
 94	1	Non	advmod	94	3
 94	2	è	cop	94	3
 94	3	nuova	root	0	0

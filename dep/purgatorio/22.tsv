@@ -691,7 +691,7 @@ line	token	word	deprel	head_line	head_token
 102	3	Muse	nsubj	102	4
 102	4	lattar	acl:relcl	101	8
 102	5	più	advmod	102	4
-102	6	ch'	mark	102	7
+102	6	ch'	case	102	7
 102	7	altri	obl	102	4
 102	8	mai	advmod	102	4
 103	1	nel	case	103	3
@@ -967,7 +967,7 @@ line	token	word	deprel	head_line	head_token
 143	4	orrevoli	ccomp	142	4
 143	5	e	cc	143	6
 143	6	intere	conj	143	4
-144	1	ch'	mark	144	5
+144	1	ch'	case	144	5
 144	2	a	case	144	5
 144	3	la	det	144	5
 144	4	sua	det:poss	144	5

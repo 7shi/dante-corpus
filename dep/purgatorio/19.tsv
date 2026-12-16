@@ -290,7 +290,7 @@ line	token	word	deprel	head_line	head_token
 40	4	la	det	40	6
 40	5	mia	det:poss	40	6
 40	6	fronte	obj	40	3
-41	1	come	mark	41	2
+41	1	come	case	41	2
 41	2	colui	obl	40	3
 41	3	che	nsubj	41	8
 41	4	l'	obj	41	8

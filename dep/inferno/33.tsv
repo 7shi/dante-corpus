@@ -568,7 +568,7 @@ line	token	word	deprel	head_line	head_token
 78	3	a	case	78	5
 78	4	l'	det	78	5
 78	5	osso	obl	78	10
-78	6	come	mark	78	9
+78	6	come	case	78	9
 78	7	d'	case	78	9
 78	8	un	det	78	9
 78	9	can	obl	78	10
@@ -715,7 +715,7 @@ line	token	word	deprel	head_line	head_token
 97	6	groppo	obj	97	5
 98	1	e	cc	99	1
 98	2	sì	advmod	98	3
-98	3	come	mark	98	4
+98	3	come	case	98	4
 98	4	visiere	obl	99	1
 98	5	di	case	98	6
 98	6	cristallo	nmod	98	4
@@ -1102,7 +1102,7 @@ line	token	word	deprel	head_line	head_token
 150	3	fu	cop	150	2
 150	4	lui	iobj	150	6
 150	5	esser	cop	150	6
-150	6	villano	nsubj	150	2
+150	6	villano	csubj	150	2
 151	1	Ahi	discourse	153	7
 151	2	Genovesi	vocative	153	7
 151	3	uomini	appos	151	2

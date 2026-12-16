@@ -81,7 +81,7 @@ line	token	word	role	arg_line	arg_token
 31	3	sdegna	obj	31	5
 32	5	vuol	subj	0	0
 32	5	vuol	obj	32	3
-32	5	vuol	obl	33	3
+32	5	vuol	obl:che	33	3
 32	5	vuol	obl:tra	33	6
 33	0			0	0
 34	1	Vedi	subj	0	0

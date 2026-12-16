@@ -291,7 +291,7 @@ line	token	word	role	arg_line	arg_token
 103	8	rivolse	obj	103	7
 104	6	mosse	subj	103	5
 104	6	mosse	obj	104	2
-104	6	mosse	obl	104	5
+104	6	mosse	obl:come	104	5
 105	9	raccolse	subj	103	5
 105	9	raccolse	obj	105	6
 105	9	raccolse	obl:con	105	4
@@ -322,7 +322,7 @@ line	token	word	role	arg_line	arg_token
 113	8	vidi	subj	0	0
 113	8	vidi	obj	114	2
 113	8	vidi	attr	113	9
-113	8	vidi	obl:di	114	7
+113	8	vidi	obl:che	114	7
 114	0			0	0
 115	4	notando	subj	115	1
 115	4	notando	obl	115	2

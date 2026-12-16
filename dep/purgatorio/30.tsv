@@ -58,7 +58,7 @@ line	token	word	deprel	head_line	head_token
 9	2	carro	obl	9	3
 9	3	volse	root	0	0
 9	4	sé	obj	9	3
-9	5	come	mark	9	8
+9	5	come	case	9	8
 9	6	a	case	9	8
 9	7	sua	det:poss	9	8
 9	8	pace	obl	9	3
@@ -471,7 +471,7 @@ line	token	word	deprel	head_line	head_token
 70	5	ancor	advmod	70	6
 70	6	proterva	advmod	71	1
 71	1	continüò	root	0	0
-71	2	come	mark	71	3
+71	2	come	case	71	3
 71	3	colui	obl	71	1
 71	4	che	nsubj	71	5
 71	5	dice	acl:relcl	71	3

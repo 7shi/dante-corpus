@@ -312,7 +312,7 @@ line	token	word	role	arg_line	arg_token
 105	2	promisi	obj	105	4
 106	9	usi	subj	106	1
 106	9	usi	obl:a	106	4
-106	9	usi	obl:a	106	8
+106	9	usi	obl:che	106	8
 107	3	rapiron	subj	106	1
 107	3	rapiron	obj	107	2
 107	3	rapiron	obl:di	107	7

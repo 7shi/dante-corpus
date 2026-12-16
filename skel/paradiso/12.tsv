@@ -174,7 +174,7 @@ line	token	word	role	arg_line	arg_token
 70	3	detto	subj	70	1
 70	7	parlo	subj	70	5
 70	7	parlo	obl	70	6
-70	7	parlo	obl:di	71	5
+70	7	parlo	obl:come	71	5
 71	0			0	0
 72	1	elesse	subj	71	7
 72	1	elesse	obj	71	6

@@ -15,7 +15,7 @@ line	token	word	deprel	head_line	head_token
 2	7	vedessi	acl:relcl	2	3
 3	1	non	advmod	3	2
 3	2	altrimenti	advmod	2	7
-3	3	che	mark	3	6
+3	3	che	case	3	6
 3	4	per	case	3	5
 3	5	pelle	nmod	3	6
 3	6	talpe	obl	2	7
@@ -277,7 +277,7 @@ line	token	word	deprel	head_line	head_token
 39	3	la	det	39	5
 39	4	tua	det:poss	39	5
 39	5	pria	obl	38	9
-39	6	ch'	mark	39	10
+39	6	ch'	case	39	10
 39	7	a	case	39	10
 39	8	l'	det	39	10
 39	9	altrui	det:poss	39	10
@@ -318,7 +318,7 @@ line	token	word	deprel	head_line	head_token
 44	7	percosse	advcl	43	5
 45	1	maggior	amod	43	3
 45	2	assai	advmod	45	1
-45	3	che	mark	45	4
+45	3	che	case	45	4
 45	4	quel	obl	45	1
 45	5	ch'	nsubj	45	6
 45	6	è	acl:relcl	45	4

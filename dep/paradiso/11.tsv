@@ -94,7 +94,7 @@ line	token	word	deprel	head_line	head_token
 14	7	s'	expl	14	8
 14	8	era	acl:relcl	14	1
 15	1	fermossi	root	0	0
-15	2	come	mark	15	5
+15	2	come	case	15	5
 15	3	a	case	15	4
 15	4	candellier	obl	15	5
 15	5	candelo	obl	15	1
@@ -761,7 +761,7 @@ line	token	word	deprel	head_line	head_token
 112	2	frati	iobj	113	1
 112	3	suoi	det:poss	112	2
 112	4	sì	advmod	112	5
-112	5	com'	mark	112	8
+112	5	com'	case	112	8
 112	6	a	case	112	8
 112	7	giuste	amod	112	8
 112	8	rede	obl	113	1
@@ -802,7 +802,7 @@ line	token	word	deprel	head_line	head_token
 117	8	bara	obj	117	6
 118	1	Pensa	root	0	0
 118	2	oramai	advmod	118	1
-118	3	qual	obj	118	1
+118	3	qual	ccomp	118	1
 118	4	fu	cop	118	3
 118	5	colui	nsubj	118	3
 118	6	che	nsubj	119	2

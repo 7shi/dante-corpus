@@ -151,8 +151,8 @@ line	token	word	case
 141	1	me	accusative
 141	4	nol	accusative
 141	5	mi	reflexive
-143	6	tuo	genitive
-144	5	ti	accusative
+143	6	tuo	nominative
+144	5	ti	reflexive
 145	5	io	nominative
 145	6	ti	dative
 146	6	t'	accusative

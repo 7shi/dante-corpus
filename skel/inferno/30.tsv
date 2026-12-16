@@ -50,7 +50,7 @@ line	token	word	role	arg_line	arg_token
 19	7	accorta	obl:di	18	4
 19	7	accorta	obl:in	18	8
 20	2	latrò	subj	16	1
-20	2	latrò	obl	20	5
+20	2	latrò	obl:come	20	5
 21	5	fé	subj	21	3
 21	5	fé	obj	21	7
 21	5	fé	iobj	21	4
@@ -192,7 +192,7 @@ line	token	word	role	arg_line	arg_token
 67	3	stanno	iobj	67	2
 68	8	asciuga	subj	68	3
 68	8	asciuga	obj	68	7
-68	8	asciuga	obl	69	3
+68	8	asciuga	obl:che	69	3
 69	9	discarno	subj	69	5
 69	9	discarno	obj	69	8
 69	9	discarno	obl	69	4
@@ -439,9 +439,8 @@ line	token	word	role	arg_line	arg_token
 142	5	lava	obj	142	4
 143	1	disse	subj	143	3
 143	1	disse	ccomp	142	5
-143	1	disse	ccomp	143	9
 143	9	stato	subj	143	6
-144	6	disgrava	subj	143	6
+144	6	disgrava	subj	0	0
 144	6	disgrava	obj	144	5
 144	6	disgrava	obl:di	144	4
 145	2	fa	subj	0	0

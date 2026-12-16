@@ -69,7 +69,7 @@ line	token	word	role	arg_line	arg_token
 24	9	stava	obl	24	7
 25	3	volsi	subj	0	0
 25	3	volsi	obj	25	2
-25	3	volsi	obl	25	6
+25	3	volsi	obl:come	25	6
 25	8	tarda	subj	0	0
 25	8	tarda	iobj	25	7
 25	8	tarda	xcomp	26	2

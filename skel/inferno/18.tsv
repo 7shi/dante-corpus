@@ -328,7 +328,7 @@ line	token	word	role	arg_line	arg_token
 115	10	cerco	obl:con	115	9
 116	1	vidi	subj	0	0
 116	1	vidi	obj	116	2
-117	3	parëa	subj	117	6
+117	3	parëa	subj	117	5
 117	5	era	subj	116	2
 117	5	era	attr	117	6
 118	3	sgridò	subj	118	1

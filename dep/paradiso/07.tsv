@@ -583,7 +583,7 @@ line	token	word	deprel	head_line	head_token
 86	4	da	case	86	6
 86	5	queste	det	86	6
 86	6	dignitadi	obl	87	5
-87	1	come	mark	87	3
+87	1	come	case	87	3
 87	2	di	case	87	3
 87	3	paradiso	nmod	86	6
 87	4	fu	cop	87	5

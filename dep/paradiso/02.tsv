@@ -481,7 +481,7 @@ line	token	word	deprel	head_line	head_token
 71	4	e	cc	72	1
 71	5	quei	nsubj	72	1
 71	6	for	advmod	72	1
-71	7	ch'	mark	71	8
+71	7	ch'	case	71	8
 71	8	uno	obl	72	1
 72	1	seguiterieno	conj	70	4
 72	2	a	case	72	4
@@ -628,7 +628,7 @@ line	token	word	deprel	head_line	head_token
 92	2	lo	det	92	3
 92	3	raggio	appos	91	5
 92	4	più	advmod	91	8
-92	5	che	mark	92	8
+92	5	che	case	92	8
 92	6	in	case	92	8
 92	7	altre	amod	92	8
 92	8	parti	obl	91	8

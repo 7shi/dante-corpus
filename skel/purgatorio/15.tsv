@@ -343,7 +343,7 @@ line	token	word	role	arg_line	arg_token
 118	7	vedere	obj	118	5
 118	7	vedere	xcomp	119	1
 119	1	far	subj	118	5
-119	1	far	obl	119	4
+119	1	far	obl:come	119	4
 119	9	slega	subj	119	5
 119	9	slega	obl:da	119	7
 120	1	disse	subj	118	2

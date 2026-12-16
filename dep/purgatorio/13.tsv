@@ -794,7 +794,7 @@ line	token	word	deprel	head_line	head_token
 111	1	più	advmod	111	2
 111	2	lieta	xcomp	110	4
 111	3	assai	advmod	111	1
-111	4	che	mark	111	6
+111	4	che	case	111	6
 111	5	di	case	111	6
 111	6	ventura	obl	111	2
 111	7	mia	det:poss	111	6

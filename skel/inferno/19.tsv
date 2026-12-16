@@ -72,11 +72,11 @@ line	token	word	role	arg_line	arg_token
 31	2	è	attr	31	3
 31	7	cruccia	subj	31	5
 31	7	cruccia	obj	31	6
-32	1	guizzando	obl	32	7
+32	1	guizzando	obl:che	32	7
 33	1	diss'	subj	33	2
 33	1	diss'	ccomp	31	2
 33	8	succia	subj	33	7
-33	8	succia	iobj	33	4
+33	8	succia	obj	33	4
 34	2	elli	ccomp	36	3
 34	2	elli	obl:a	34	4
 34	7	vuo'	subj	34	6

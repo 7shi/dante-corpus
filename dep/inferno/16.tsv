@@ -325,7 +325,7 @@ line	token	word	deprel	head_line	head_token
 45	2	fiera	amod	45	3
 45	3	moglie	nsubj	45	8
 45	4	più	advmod	45	8
-45	5	ch'	mark	45	6
+45	5	ch'	case	45	6
 45	6	altro	obl	45	8
 45	7	mi	iobj	45	8
 45	8	nuoce	conj	44	1

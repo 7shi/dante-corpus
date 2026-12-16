@@ -165,7 +165,7 @@ line	token	word	case
 130	4	io	nominative
 131	7	mi	dative
 132	2	i'	nominative
-133	3	colei	vocative
+133	3	colei	nominative
 133	4	che	nominative
 133	5	mi	accusative
 134	2	te	vocative
@@ -176,7 +176,7 @@ line	token	word	case
 136	2	m'	dative
 138	2	i'	nominative
 139	9	ambedue	genitive
-140	1	tu	vocative
-140	3	tu	vocative
-140	6	tu	vocative
+140	1	tu	nominative
+140	3	tu	nominative
+140	6	tu	nominative
 141	2	li	dative

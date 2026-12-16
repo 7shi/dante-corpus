@@ -340,7 +340,7 @@ line	token	word	role	arg_line	arg_token
 126	8	spazia	obl:di	126	2
 127	1	Posasi	subj	0	0
 127	1	Posasi	obl:in	127	3
-127	1	Posasi	obl	127	5
+127	1	Posasi	obl:come	127	5
 128	3	giunto	subj	0	0
 128	3	giunto	obj	128	4
 128	7	giugner	subj	0	0

@@ -103,7 +103,7 @@ line	token	word	role	arg_line	arg_token
 34	5	convien	ccomp	34	8
 34	8	mova	subj	35	2
 34	8	mova	obl:a	31	4
-34	8	mova	obl:in	34	4
+34	8	mova	obl:che	34	4
 34	8	mova	obl:di	35	5
 35	3	amando	subj	35	2
 35	7	cerne	subj	35	6
@@ -177,7 +177,7 @@ line	token	word	role	arg_line	arg_token
 59	8	viva	subj	59	7
 60	4	spera	subj	60	6
 60	4	spera	obj	60	3
-60	4	spera	obl	60	8
+60	4	spera	obl:come	60	8
 61	0			0	0
 62	1	tratto	subj	58	3
 62	1	tratto	obj	62	2

@@ -57,7 +57,7 @@ line	token	word	deprel	head_line	head_token
 9	2	di	case	9	4
 9	3	più	advmod	9	4
 9	4	colpo	obl	8	5
-9	5	che	mark	9	7
+9	5	che	case	9	7
 9	6	soave	amod	9	7
 9	7	vento	obl	8	5
 10	1	per	case	10	2
@@ -383,7 +383,7 @@ line	token	word	deprel	head_line	head_token
 56	3	me	obl	55	1
 56	4	non	advmod	56	5
 56	5	altrimenti	advmod	55	1
-57	1	che	mark	57	2
+57	1	che	case	57	2
 57	2	vergine	obl	56	5
 57	3	che	nsubj	57	7
 57	4	li	det	57	5

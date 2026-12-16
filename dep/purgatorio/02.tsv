@@ -224,7 +224,7 @@ line	token	word	deprel	head_line	head_token
 32	6	né	cc	32	8
 32	7	altro	amod	32	8
 32	8	velo	conj	32	3
-33	1	che	mark	33	3
+33	1	che	case	33	3
 33	2	l'	det	33	3
 33	3	ali	obl	32	5
 33	4	sue	det:poss	33	3
@@ -542,7 +542,7 @@ line	token	word	deprel	head_line	head_token
 79	2	ombre	root	0	0
 79	3	vane	amod	79	2
 79	4	fuor	advmod	79	2
-79	5	che	mark	79	8
+79	5	che	case	79	8
 79	6	ne	case	79	8
 79	7	l'	det	79	8
 79	8	aspetto	obl	79	4

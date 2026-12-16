@@ -298,7 +298,7 @@ line	token	word	role	arg_line	arg_token
 101	5	siam	obl:in	103	3
 102	4	lattar	subj	102	3
 102	4	lattar	obj	102	1
-102	4	lattar	obl	102	7
+102	4	lattar	obl:che	102	7
 103	0			0	0
 104	3	ragioniam	subj	100	1
 104	3	ragioniam	obl	104	2
@@ -404,7 +404,7 @@ line	token	word	role	arg_line	arg_token
 142	2	disse	ccomp	142	4
 142	4	pensava	subj	142	5
 142	4	pensava	ccomp	143	1
-142	4	pensava	obl:a	144	5
+142	4	pensava	obl:che	144	5
 143	1	fosser	subj	143	3
 143	1	fosser	attr	143	4
 144	10	risponde	subj	144	6

@@ -23,7 +23,7 @@ line	token	word	role	arg_line	arg_token
 8	5	feria	obj	8	4
 8	5	feria	obl:per	8	8
 8	5	feria	obl:di	9	4
-8	5	feria	obl	9	7
+8	5	feria	obl:che	9	7
 9	0			0	0
 10	5	tremolando	subj	10	4
 11	3	piegavano	subj	10	4

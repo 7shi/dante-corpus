@@ -178,7 +178,7 @@ line	token	word	deprel	head_line	head_token
 24	6	di	case	24	7
 24	7	piglio	obj	24	5
 25	1	E	cc	28	4
-25	2	come	mark	25	3
+25	2	come	case	25	3
 25	3	quei	obl	28	4
 25	4	ch'	nsubj	25	5
 25	5	adopera	acl:relcl	25	3
@@ -253,7 +253,7 @@ line	token	word	deprel	head_line	head_token
 34	7	quel	det	34	8
 34	8	precinto	obl	35	9
 35	1	più	advmod	35	9
-35	2	che	mark	35	5
+35	2	che	case	35	5
 35	3	da	case	35	5
 35	4	l'	det	35	5
 35	5	altro	obl	35	9
@@ -465,7 +465,7 @@ line	token	word	deprel	head_line	head_token
 63	2	erto	conj	62	3
 63	3	più	advmod	63	2
 63	4	assai	advmod	63	3
-63	5	che	mark	63	6
+63	5	che	case	63	6
 63	6	quel	obl	63	2
 63	7	di	case	63	8
 63	8	pria	nmod	63	6

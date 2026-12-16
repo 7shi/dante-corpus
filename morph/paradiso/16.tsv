@@ -962,7 +962,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 137	che	che	relative pronoun		sg.				
 137	v'	vi	pronoun		pl.	2			elision
 137	ha	avere	verb		sg.	3	present	indicative	
-137	morti	morto	adjective	m.	pl.				
+137	morti	morire	verb	m.	pl.		past	participle	
 138	e	e	conjunction						
 138	puose	porre	verb		sg.	3	remote past	indicative	
 138	fine	fine	noun	m.	sg.				

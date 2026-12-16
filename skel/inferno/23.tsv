@@ -36,6 +36,7 @@ line	token	word	role	arg_line	arg_token
 15	5	credo	subj	0	0
 15	5	credo	ccomp	15	8
 15	8	nòi	subj	0	0
+15	8	nòi	iobj	15	7
 16	9	aggueffa	subj	16	3
 16	9	aggueffa	obl:sopra	16	7
 16	9	aggueffa	obl	16	8
@@ -133,8 +134,8 @@ line	token	word	role	arg_line	arg_token
 50	1	portandosene	obl:per	49	7
 50	1	portandosene	obl	50	1
 50	1	portandosene	obl:sopra	50	6
-50	1	portandosene	obl	51	3
-50	1	portandosene	obl	51	6
+50	1	portandosene	obl:come	51	3
+50	1	portandosene	obl:come	51	6
 51	0			0	0
 52	7	giunti	subj	52	5
 52	7	giunti	obl:a	52	9

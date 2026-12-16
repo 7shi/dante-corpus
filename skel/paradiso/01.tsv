@@ -351,7 +351,7 @@ line	token	word	role	arg_line	arg_token
 124	0			0	0
 125	2	porta	subj	125	4
 125	2	porta	obj	125	1
-125	2	porta	obl:a	124	7
+125	2	porta	obl:come	124	7
 126	4	scocca	subj	0	0
 126	4	scocca	obj	126	3
 126	5	drizza	subj	126	1

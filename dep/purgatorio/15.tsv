@@ -80,7 +80,7 @@ line	token	word	deprel	head_line	head_token
 11	3	splendore	obl	10	6
 11	4	assai	advmod	11	5
 11	5	più	advmod	11	3
-11	6	che	mark	11	8
+11	6	che	case	11	8
 11	7	di	case	11	8
 11	8	prima	obl	11	5
 12	1	e	cc	12	2
@@ -838,7 +838,7 @@ line	token	word	deprel	head_line	head_token
 118	7	vedere	xcomp	118	6
 119	1	far	xcomp	118	7
 119	2	sì	advmod	119	1
-119	3	com'	mark	119	4
+119	3	com'	case	119	4
 119	4	om	obl	119	1
 119	5	che	nsubj	119	9
 119	6	dal	case	119	7

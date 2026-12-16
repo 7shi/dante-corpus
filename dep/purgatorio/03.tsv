@@ -199,7 +199,7 @@ line	token	word	deprel	head_line	head_token
 29	2	ti	expl	29	3
 29	3	maravigliar	root	0	0
 29	4	più	advmod	29	3
-29	5	che	mark	29	8
+29	5	che	case	29	8
 29	6	d'	case	29	8
 29	7	i	det	29	8
 29	8	cieli	obl	29	3

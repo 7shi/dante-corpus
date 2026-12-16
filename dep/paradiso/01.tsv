@@ -856,7 +856,7 @@ line	token	word	deprel	head_line	head_token
 124	1	e	cc	125	2
 124	2	ora	advmod	125	2
 124	3	lì	advmod	125	2
-124	4	come	mark	124	7
+124	4	come	case	124	7
 124	5	a	case	124	7
 124	6	sito	amod	124	7
 124	7	decreto	obl	125	2

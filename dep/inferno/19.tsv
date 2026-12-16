@@ -231,7 +231,7 @@ line	token	word	deprel	head_line	head_token
 31	7	cruccia	acl:relcl	31	3
 32	1	guizzando	advcl	31	7
 32	2	più	advmod	32	1
-32	3	che	mark	32	7
+32	3	che	case	32	7
 32	4	li	det	32	7
 32	5	altri	amod	32	7
 32	6	suoi	det:poss	32	7

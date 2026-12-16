@@ -881,7 +881,7 @@ line	token	word	deprel	head_line	head_token
 127	1	Posasi	root	0	0
 127	2	in	case	127	3
 127	3	esso	obl	127	1
-127	4	come	mark	127	5
+127	4	come	case	127	5
 127	5	fera	obl	127	1
 127	6	in	case	127	7
 127	7	lustra	nmod	127	5

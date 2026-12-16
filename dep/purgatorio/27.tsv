@@ -639,9 +639,9 @@ line	token	word	deprel	head_line	head_token
 89	6	io	nsubj	89	5
 89	7	le	det	89	8
 89	8	stelle	obj	89	5
-90	1	di	mark	90	3
-90	2	lor	nsubj	90	3
-90	3	solere	acl	89	8
+90	1	di	case	90	3
+90	2	lor	det:poss	90	3
+90	3	solere	advcl	90	6
 90	4	e	cc	90	6
 90	5	più	advmod	90	6
 90	6	chiare	amod	89	8

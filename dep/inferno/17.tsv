@@ -759,7 +759,7 @@ line	token	word	deprel	head_line	head_token
 104	1	e	cc	104	6
 104	2	quella	obj	104	6
 104	3	tesa	amod	104	2
-104	4	come	mark	104	5
+104	4	come	case	104	5
 104	5	anguilla	obl	104	6
 104	6	mosse	conj	101	8
 105	1	e	cc	105	9
@@ -832,7 +832,7 @@ line	token	word	deprel	head_line	head_token
 114	1	ogne	det	114	2
 114	2	veduta	obj	113	8
 114	3	fuor	advmod	113	8
-114	4	che	mark	114	7
+114	4	che	case	114	7
 114	5	de	case	114	7
 114	6	la	det	114	7
 114	7	fera	obl	113	8

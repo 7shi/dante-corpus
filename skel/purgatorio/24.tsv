@@ -353,7 +353,7 @@ line	token	word	role	arg_line	arg_token
 111	7	nasconde	subj	109	5
 111	7	nasconde	obj	111	6
 112	3	partì	subj	0	0
-112	3	partì	obl	112	6
+112	3	partì	obl:come	112	6
 113	3	venimmo	subj	113	2
 113	3	venimmo	obl:a	113	6
 114	6	rifiuta	subj	114	1
