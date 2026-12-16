@@ -205,11 +205,8 @@ line	token	word	role	arg_line	arg_token
 70	8	avvinghiai	subj	0	0
 70	8	avvinghiai	obj	70	6
 70	8	avvinghiai	iobj	70	7
-71	3	prese	subj	0	0
-71	3	prese	obj	71	2
-71	3	prese	xcomp	71	8
-71	8	poste	subj	71	2
-71	8	poste	obl:di	71	5
+71	3	prese	subj	71	2
+71	3	prese	obj	71	8
 72	6	aperte	subj	72	4
 73	1	appigliò	subj	0	0
 73	1	appigliò	obj	73	2

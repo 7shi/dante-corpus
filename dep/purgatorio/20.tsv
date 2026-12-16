@@ -988,7 +988,7 @@ line	token	word	deprel	head_line	head_token
 141	4	tremar	nsubj	141	5
 141	5	cessò	advcl	140	6
 141	6	ed	cc	141	8
-141	7	el	obj	141	8
+141	7	el	nsubj	141	8
 141	8	compiési	conj	141	5
 142	1	Poi	advmod	142	2
 142	2	ripigliammo	root	0	0

@@ -1006,7 +1006,7 @@ line	token	word	deprel	head_line	head_token
 136	8	di	case	136	9
 136	9	pena	nmod	136	6
 137	1	ch'	obj	137	3
-137	2	e'	aux	137	3
+137	2	e'	nsubj	137	3
 137	3	sostenea	acl:relcl	136	6
 137	4	ne	case	137	6
 137	5	la	det	137	6

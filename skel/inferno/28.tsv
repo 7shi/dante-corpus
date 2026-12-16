@@ -182,10 +182,9 @@ line	token	word	role	arg_line	arg_token
 62	3	disse	subj	62	1
 62	3	disse	obj	62	5
 62	3	disse	iobj	62	2
-63	3	partirsi	subj	63	6
+63	3	partirsi	subj	62	1
 63	7	distese	subj	62	1
 63	7	distese	obj	63	6
-63	7	distese	xcomp	63	3
 63	7	distese	obl:in	63	5
 64	4	forata	subj	64	3
 64	4	forata	obj	64	7

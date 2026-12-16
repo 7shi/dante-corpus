@@ -903,7 +903,7 @@ line	token	word	deprel	head_line	head_token
 123	4	ciascun	nsubj	123	5
 123	5	cambiava	acl:relcl	122	5
 123	6	muso	obj	123	5
-124	1	Quel	dislocated	124	6
+124	1	Quel	nsubj	124	6
 124	2	ch'	nsubj	124	4
 124	3	era	cop	124	4
 124	4	dritto	acl:relcl	124	1

@@ -119,7 +119,7 @@ line	token	word	case
 121	7	altro	nominative
 123	3	quai	ablative
 123	4	ciascun	nominative
-124	1	Quel	accusative
+124	1	Quel	nominative
 124	2	ch'	nominative
 124	5	il	accusative
 125	5	ch'	nominative

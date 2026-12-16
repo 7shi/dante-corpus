@@ -97,7 +97,7 @@ line	token	word	role	arg_line	arg_token
 34	6	lavar	obj	34	8
 35	2	portar	subj	0	0
 35	2	portar	obj	35	1
-36	2	uscire	subj	35	1
+36	2	uscire	subj	0	0
 36	2	uscire	obl:a	36	6
 37	7	disgrievi	subj	37	3
 37	7	disgrievi	obj	37	6

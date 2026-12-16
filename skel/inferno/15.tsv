@@ -333,12 +333,12 @@ line	token	word	role	arg_line	arg_token
 109	3	va	subj	109	1
 109	3	va	obl	109	2
 109	3	va	obl:con	109	6
-110	7	vedervi	subj	112	1
-110	7	vedervi	obj	110	7
+110	7	vedervi	subj	0	0
+110	7	vedervi	obj	112	1
+110	7	vedervi	obl	110	7
 111	3	avuto	subj	0	0
 111	3	avuto	obj	111	7
 112	2	potei	subj	0	0
-112	2	potei	obj	112	1
 112	2	potei	xcomp	110	7
 113	2	trasmutato	subj	112	3
 113	2	trasmutato	obl:da	112	5

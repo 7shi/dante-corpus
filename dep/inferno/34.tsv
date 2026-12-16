@@ -512,13 +512,13 @@ line	token	word	deprel	head_line	head_token
 70	7	li	iobj	70	8
 70	8	avvinghiai	root	0	0
 71	1	ed	cc	71	3
-71	2	el	obj	71	3
+71	2	el	nsubj	71	3
 71	3	prese	conj	70	8
 71	4	di	case	71	5
-71	5	tempo	obl	71	8
+71	5	tempo	nmod	71	8
 71	6	e	cc	71	7
 71	7	loco	conj	71	5
-71	8	poste	xcomp	71	3
+71	8	poste	obj	71	3
 72	1	e	cc	73	1
 72	2	quando	mark	72	6
 72	3	l'	det	72	4

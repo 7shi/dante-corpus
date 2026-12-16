@@ -242,10 +242,10 @@ line	token	word	role	arg_line	arg_token
 94	2	sedeasi	obl:in	94	6
 94	2	sedeasi	obl:come	95	2
 95	3	lasciata	subj	0	0
-96	2	legar	subj	96	1
+96	2	legar	subj	0	0
+96	2	legar	obj	96	1
 96	2	legar	obl:a	96	7
 96	3	vidi	subj	0	0
-96	3	vidi	obj	96	1
 96	3	vidi	xcomp	96	2
 97	4	facevan	subj	98	3
 97	4	facevan	obj	97	7

@@ -660,7 +660,7 @@ line	token	word	deprel	head_line	head_token
 95	4	lì	advmod	95	3
 95	5	del	case	95	6
 95	6	plaustro	nmod	95	3
-96	1	che	obj	96	3
+96	1	che	obj	96	2
 96	2	legar	xcomp	96	3
 96	3	vidi	acl:relcl	95	6
 96	4	a	case	96	7

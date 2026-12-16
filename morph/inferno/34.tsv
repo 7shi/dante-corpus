@@ -512,13 +512,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 70	li	gli	pronoun		sg.	3			archaic
 70	avvinghiai	avvinghiare	verb		sg.	1	remote past	indicative	
 71	ed	e	conjunction						euphonic
-71	el	lo	pronoun	m.	sg.				archaic
+71	el	egli	pronoun	m.	sg.	3			archaic
 71	prese	prendere	verb		sg.	3	remote past	indicative	
 71	di	di	preposition						
 71	tempo	tempo	noun	m.	sg.				
 71	e	e	conjunction						
 71	loco	luogo	noun	m.	sg.				archaic
-71	poste	porre	verb	f.	pl.		past	participle	
+71	poste	posto	noun	f.	pl.				
 72	e	e	conjunction						
 72	quando	quando	conjunction						
 72	l'	le	article	f.	pl.				elision

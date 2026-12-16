@@ -307,9 +307,9 @@ line	token	word	role	arg_line	arg_token
 110	1	rispuose	subj	110	3
 110	1	rispuose	ccomp	109	2
 110	5	fé	subj	109	6
-110	5	fé	obj	110	4
 110	5	fé	xcomp	110	6
-110	6	mettere	subj	110	4
+110	6	mettere	subj	0	0
+110	6	mettere	obj	110	4
 110	6	mettere	obl:a	110	8
 111	6	mori'	subj	111	5
 111	6	mori'	obl:per	111	4
@@ -335,9 +335,9 @@ line	token	word	role	arg_line	arg_token
 116	4	feci	subj	116	2
 116	4	feci	obj	116	3
 116	7	fece	subj	114	2
-116	7	fece	obj	116	6
 116	7	fece	xcomp	117	1
-117	1	ardere	subj	116	6
+117	1	ardere	subj	0	0
+117	1	ardere	obj	116	6
 117	1	ardere	obl:a	117	3
 117	6	avea	subj	117	4
 117	6	avea	obj	117	5

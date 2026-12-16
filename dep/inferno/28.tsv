@@ -442,7 +442,7 @@ line	token	word	deprel	head_line	head_token
 62	5	parola	obj	62	3
 63	1	indi	advmod	63	7
 63	2	a	mark	63	3
-63	3	partirsi	xcomp	63	7
+63	3	partirsi	advcl	63	7
 63	4	in	case	63	5
 63	5	terra	obl	63	7
 63	6	lo	obj	63	7

@@ -789,7 +789,7 @@ line	token	word	deprel	head_line	head_token
 110	1	rispuose	root	0	0
 110	2	l'	det	110	3
 110	3	un	nsubj	110	1
-110	4	mi	obj	110	5
+110	4	mi	obj	110	6
 110	5	fé	conj	109	2
 110	6	mettere	xcomp	110	5
 110	7	al	case	110	8
@@ -844,7 +844,7 @@ line	token	word	deprel	head_line	head_token
 116	3	nol	obj	116	4
 116	4	feci	advcl	116	7
 116	5	Dedalo	appos	116	3
-116	6	mi	obj	116	7
+116	6	mi	obj	117	1
 116	7	fece	conj	112	1
 117	1	ardere	xcomp	116	7
 117	2	a	case	117	3
