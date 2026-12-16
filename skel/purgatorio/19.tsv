@@ -56,9 +56,10 @@ line	token	word	role	arg_line	arg_token
 20	6	dismago	subj	20	1
 20	6	dismago	obj	20	2
 20	6	dismago	obl:in	20	4
-21	2	son	subj	19	1
+21	2	son	subj	0	0
 21	2	son	attr	21	7
 21	2	son	xcomp	21	6
+21	2	son	obl:di	21	4
 21	6	sentir		0	0
 22	2	volsi	subj	22	1
 22	2	volsi	obj	22	3

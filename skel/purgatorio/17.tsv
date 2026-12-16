@@ -210,9 +210,8 @@ line	token	word	role	arg_line	arg_token
 76	2	eravam	subj	76	1
 76	6	saliva	subj	77	2
 77	5	eravamo	subj	76	1
-77	5	eravamo	xcomp	77	6
-77	6	affissi	subj	76	1
-77	6	affissi	obl:come	78	3
+77	5	eravamo	attr	77	6
+77	5	eravamo	obl:come	78	3
 78	8	arriva	subj	78	4
 78	8	arriva	obl:a	78	7
 79	3	attesi	subj	79	2
@@ -314,9 +313,9 @@ line	token	word	role	arg_line	arg_token
 116	7	brama	ccomp	117	3
 116	7	brama	obl:per	116	6
 117	3	sia	subj	117	2
-117	3	sia	xcomp	117	9
-117	9	messo	obl:di	117	6
-117	9	messo	obl:in	117	8
+117	3	sia	attr	117	9
+117	3	sia	obl:di	117	6
+117	3	sia	obl:in	117	8
 118	1	è	subj	118	2
 119	1	teme	subj	0	0
 119	1	teme	obj	118	3

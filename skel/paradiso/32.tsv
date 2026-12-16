@@ -58,6 +58,7 @@ line	token	word	role	arg_line	arg_token
 22	7	è	subj	22	6
 22	7	è	attr	22	8
 22	7	è	obl	22	4
+22	7	è	obl:di	23	5
 23	7	assisi	subj	24	1
 23	7	assisi	obl:da	22	3
 24	3	credettero	subj	24	2
@@ -143,6 +144,7 @@ line	token	word	role	arg_line	arg_token
 59	5	è	attr	60	7
 59	5	è	obl:a	59	3
 59	5	è	obl:sine	59	7
+59	5	è	obl:tra	60	2
 60	0			0	0
 61	7	pausa	subj	61	6
 61	7	pausa	obl:per	61	4

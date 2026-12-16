@@ -35,7 +35,7 @@ line	token	word	case
 38	4	lor	dative
 39	4	c'	nominative
 42	1	ciò	accusative
-42	2	che	nominative
+42	2	che	accusative
 43	2	questo	ablative
 45	5	altro	accusative
 48	3	altro	accusative

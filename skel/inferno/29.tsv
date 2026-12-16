@@ -167,6 +167,7 @@ line	token	word	role	arg_line	arg_token
 59	1	fosse	obl:in	59	3
 60	2	fu	subj	60	4
 60	2	fu	attr	60	6
+60	2	fu	obl:di	60	8
 61	0			0	0
 62	1	cascaron	subj	61	3
 62	1	cascaron	obl:a	61	7

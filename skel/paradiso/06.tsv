@@ -133,8 +133,8 @@ line	token	word	role	arg_line	arg_token
 42	1	vincendo	obj	42	4
 43	1	Sai	subj	0	0
 43	1	Sai	obj	43	2
-43	6	portato	subj	43	4
-43	6	portato	obj	43	3
+43	5	fé	subj	43	4
+43	5	fé	obj	43	3
 43	6	portato	obl:da	44	1
 43	6	portato	obl	44	2
 44	0			0	0

@@ -169,6 +169,7 @@ line	token	word	role	arg_line	arg_token
 65	1	siate	obl:come	66	2
 65	6	far	subj	0	0
 65	6	far	obl:a	65	5
+65	8	bieci	xcomp	65	6
 66	0			0	0
 67	4	convenia	subj	67	5
 67	4	convenia	obl	67	1
@@ -192,10 +193,9 @@ line	token	word	role	arg_line	arg_token
 72	3	parlar	subj	0	0
 72	3	parlar	obl:di	72	7
 73	1	Siate	subj	0	0
-73	1	Siate	xcomp	73	6
+73	1	Siate	attr	73	6
+73	1	Siate	xcomp	73	4
 73	4	muovervi		0	0
-73	6	gravi	subj	0	0
-73	6	gravi	xcomp	73	4
 74	2	siate	subj	0	0
 74	2	siate	obl:come	74	4
 75	3	crediate	subj	0	0

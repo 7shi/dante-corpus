@@ -662,7 +662,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 92	la	il	article	f.	sg.				
 92	sua	suo	adjective	f.	sg.				
 92	terra	terra	noun	f.	sg.				
-92	fia	fieri	verb		sg.	3	future	indicative	archaic
+92	fia	essere	verb		sg.	3	future	indicative	archaic
 92	di	di	preposition						
 92	doppia	doppio	adjective	f.	sg.				
 92	vesta	veste	noun	f.	sg.				archaic

@@ -646,7 +646,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	ditemi	dire+mi	verb+pronoun		pl.	2	present	imperative	enclitic
 91	ché	perché	conjunction						contraction
 91	mi	mi	pronoun		sg.	1			
-91	fia	fare	verb		sg.	3	future	indicative	archaic
+91	fia	essere	verb		sg.	3	future	indicative	archaic
 91	grazioso	grazioso	adjective	m.	sg.				
 91	e	e	conjunction						
 91	caro	caro	adjective	m.	sg.				

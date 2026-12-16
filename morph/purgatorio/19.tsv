@@ -899,7 +899,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 124	presi	prendere	adjective	m.	pl.				
 125	e	e	conjunction						
 125	quanto	quanto	adverb						
-125	fia	fare	verb		sg.	3	future	indicative	archaic
+125	fia	essere	verb		sg.	3	future	indicative	archaic
 125	piacer	piacere	noun	m.	sg.				apocope
 125	del	di+il	preposition+article	m.	sg.				contraction
 125	giusto	giusto	adjective	m.	sg.				

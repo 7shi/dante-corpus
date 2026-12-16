@@ -160,7 +160,8 @@ line	token	word	role	arg_line	arg_token
 52	1	Discesa	obl:per	52	5
 53	1	trova	subj	0	0
 53	1	trova	obj	53	3
-53	1	trova	attr	53	5
+53	1	trova	xcomp	53	5
+53	5	piene	obl:di	53	7
 54	3	temono	subj	0	0
 54	3	temono	obj	54	4
 54	7	occùpi	subj	54	5

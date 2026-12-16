@@ -1000,7 +1000,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 141	la	lo	article	f.	sg.				
 141	balia	balia	noun	f.	sg.				
 142	E	e	conjunction						
-142	fia	fare	verb		sg.	3	future	indicative	archaic
+142	fia	essere	verb		sg.	3	future	indicative	archaic
 142	prefetto	prefetto	noun	m.	sg.				
 142	nel	in+il	preposition+article	m.	sg.				contraction
 142	foro	foro	noun	m.	sg.				

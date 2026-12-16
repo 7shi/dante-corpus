@@ -620,7 +620,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 85	non	non	adverb						
 85	sare'	essere	verb		sg.	1	present	conditional	apocope
 85	io	io	pronoun		sg.	1			
-85	stato	stare	verb	m.	sg.		past	participle	past participle
+85	stato	essere	verb	m.	sg.		past	participle	past participle
 85	sì	sì	adverb						
 85	cortese	cortese	adjective	m.	sg.				
 86	mentre	mentre	conjunction						
@@ -670,12 +670,12 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	posse	posse	noun	f.	pl.				
 92	com'	come	adverb						elision
 92	poco	poco	adverb						
-92	verde	verde	adjective	m.	sg.				
+92	verde	verde	noun	m.	sg.				
 92	in	in	preposition						
 92	su	su	preposition						
 92	la	la	article	f.	sg.				
 92	cima	cima	noun	f.	sg.				
-92	dura	duro	adjective	f.	sg.				
+92	dura	durare	verb		sg.	3	present	indicative	
 93	se	se	conjunction						
 93	non	non	adverb						
 93	è	essere	verb		sg.	3	present	indicative	

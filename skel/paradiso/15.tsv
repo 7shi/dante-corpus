@@ -219,7 +219,8 @@ line	token	word	role	arg_line	arg_token
 86	5	ingemmi	obj	86	3
 87	3	facci	subj	0	0
 87	3	facci	obj	87	2
-87	3	facci	attr	87	7
+87	3	facci	xcomp	87	7
+87	7	sazio	obl:di	87	6
 88	7	compiacemmi	subj	88	6
 88	7	compiacemmi	obl:in	88	5
 89	2	aspettando		0	0
@@ -298,8 +299,8 @@ line	token	word	role	arg_line	arg_token
 115	2	vidi	obj	115	3
 115	2	vidi	xcomp	116	1
 115	2	vidi	obl:a	117	6
-116	1	esser	subj	115	3
 116	1	esser	attr	116	2
+116	1	esser	obl:a	116	5
 117	0			0	0
 118	4	era	subj	118	3
 118	4	era	attr	118	5

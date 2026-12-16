@@ -258,7 +258,6 @@ line	token	word	role	arg_line	arg_token
 89	4	ebb'	subj	89	5
 89	4	ebb'	obj	89	6
 90	6	fu'	subj	89	5
-90	6	fu'	attr	90	4
 90	6	fu'	attr	90	5
 90	6	fu'	obl:per	90	3
 91	2	mostrando	obj	91	3

@@ -30,7 +30,7 @@ line	token	word	role	arg_line	arg_token
 13	2	vidi	subj	13	1
 13	2	vidi	obj	14	3
 13	2	vidi	obl:per	13	5
-14	1	piena		0	0
+14	1	piena	obl:di	14	6
 15	7	era	subj	15	4
 15	7	era	attr	15	8
 15	7	era	obl:di	15	3
@@ -218,13 +218,13 @@ line	token	word	role	arg_line	arg_token
 72	8	misi	obl:su	72	4
 72	8	misi	obl:in	72	10
 73	6	son	subj	73	8
-73	6	son	xcomp	75	7
+73	6	son	attr	75	7
 73	6	son	obl:di	73	2
+73	6	son	obl:per	75	3
 73	9	tratti	subj	73	8
 74	2	precedetter	subj	74	1
 74	2	precedetter	obj	74	3
-75	7	piatti	subj	73	8
-75	7	piatti	obl:per	75	3
+75	0			0	0
 76	3	cascherò	subj	76	4
 77	1	verrà	subj	77	2
 77	5	credea	subj	77	4

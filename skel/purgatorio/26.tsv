@@ -81,7 +81,6 @@ line	token	word	role	arg_line	arg_token
 25	3	parlava	subj	25	4
 25	3	parlava	iobj	25	2
 25	10	fora	subj	25	8
-25	10	fora	obj	25	9
 25	10	fora	attr	26	2
 26	7	atteso	subj	26	4
 26	7	atteso	obl:a	27	3
@@ -179,6 +178,7 @@ line	token	word	role	arg_line	arg_token
 62	8	alberghi	obj	62	7
 63	2	è	subj	63	1
 63	2	è	attr	63	3
+63	2	è	obl:di	63	5
 63	10	spazia	subj	63	1
 64	1	ditemi	subj	0	0
 64	1	ditemi	iobj	64	1

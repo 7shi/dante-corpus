@@ -176,7 +176,7 @@ line	token	word	deprel	head_line	head_token
 26	2	quella	det	26	5
 26	3	nobil	amod	26	5
 26	4	patrïa	amod	26	5
-26	5	natio	nmod	25	6
+26	5	natio	obl	25	6
 27	1	a	case	27	3
 27	2	la	det	27	3
 27	3	qual	obl	27	7
@@ -290,10 +290,10 @@ line	token	word	deprel	head_line	head_token
 41	7	sdegnoso	advcl	42	2
 42	1	mi	iobj	42	2
 42	2	dimandò	conj	41	1
-42	3	Chi	nsubj	42	4
-42	4	fuor	ccomp	42	2
+42	3	Chi	nsubj	42	6
+42	4	fuor	cop	42	6
 42	5	li	det	42	6
-42	6	maggior	attr	42	4
+42	6	maggior	ccomp	42	2
 42	7	tui	det:poss	42	6
 43	1	Io	nsubj	44	3
 43	2	ch'	nsubj	43	3
@@ -374,7 +374,7 @@ line	token	word	deprel	head_line	head_token
 53	1	un'	det	53	2
 53	2	ombra	nsubj	52	2
 53	3	lungo	amod	53	2
-53	4	questa	nmod	53	3
+53	4	questa	obl	53	3
 53	5	infino	advmod	53	7
 53	6	al	case	53	7
 53	7	mento	nmod	53	2

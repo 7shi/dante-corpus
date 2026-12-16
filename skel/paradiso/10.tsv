@@ -266,9 +266,8 @@ line	token	word	role	arg_line	arg_token
 99	1	è	attr	99	3
 99	6	Thomas	subj	99	5
 100	7	esser	subj	0	0
-100	7	esser	xcomp	100	9
-100	9	certo	subj	0	0
-100	9	certo	obl:di	100	6
+100	7	esser	attr	100	9
+100	7	esser	obl:di	100	6
 101	7	vien	subj	0	0
 101	7	vien	obl:di	101	2
 101	7	vien	obl:con	101	9

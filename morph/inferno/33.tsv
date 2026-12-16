@@ -437,7 +437,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 61	Padre	padre	noun	m.	sg.				
 61	assai	assai	adverb						
 61	ci	ci	pronoun		pl.	1			
-61	fia	fare	verb		sg.	3	future	indicative	archaic
+61	fia	essere	verb		sg.	3	future	indicative	archaic
 61	men	meno	adverb						apocope
 61	doglia	doglia	noun	f.	sg.				
 62	se	se	conjunction						

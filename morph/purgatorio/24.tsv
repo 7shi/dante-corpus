@@ -550,7 +550,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 74	veniva	venire	verb		sg.	3	imperfect	indicative	
 75	dicendo	dire	verb					gerund	gerund
 75	Quando	quando	adverb						
-75	fia	fare	verb		sg.	3	future	indicative	archaic
+75	fia	essere	verb		sg.	3	future	indicative	archaic
 75	ch'	che	conjunction						elision
 75	io	io	pronoun		sg.	1			
 75	ti	ti	pronoun		sg.	2			
@@ -669,7 +669,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 89	ciel	cielo	noun	m.	sg.				apocope
 89	che	che	conjunction						
 89	ti	ti	pronoun		sg.	2			
-89	fia	fare	verb		sg.	3	future	indicative	archaic
+89	fia	essere	verb		sg.	3	future	indicative	archaic
 89	chiaro	chiaro	adjective	m.	sg.				
 90	ciò	ciò	pronoun		sg.				
 90	che	che	relative pronoun		sg.				

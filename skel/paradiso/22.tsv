@@ -1,5 +1,5 @@
 line	token	word	role	arg_line	arg_token
-1	1	Oppresso	subj	0	0
+1	1	Oppresso	obl:di	1	3
 2	2	volsi	subj	0	0
 2	2	volsi	obl:a	1	7
 2	2	volsi	obl:come	2	4
@@ -195,8 +195,9 @@ line	token	word	role	arg_line	arg_token
 70	5	vide	xcomp	71	2
 71	2	porger	obj	71	5
 72	3	apparve	subj	0	0
-72	3	apparve	attr	72	7
+72	3	apparve	xcomp	72	7
 72	3	apparve	obl	72	2
+72	7	carca	obl:di	72	5
 73	3	salirla	subj	0	0
 73	3	salirla	obj	73	3
 73	6	diparte	subj	73	5
@@ -212,6 +213,7 @@ line	token	word	role	arg_line	arg_token
 77	1	fatte	attr	77	3
 78	2	son	subj	78	1
 78	2	son	attr	78	3
+78	2	son	obl:di	78	5
 79	7	tolle	subj	79	3
 79	7	tolle	obl:contro	80	3
 79	7	tolle	obl	80	8

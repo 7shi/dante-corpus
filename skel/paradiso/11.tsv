@@ -138,8 +138,8 @@ line	token	word	role	arg_line	arg_token
 53	5	direbbe	subj	0	0
 54	5	dir	subj	0	0
 55	2	era	subj	0	0
-55	2	era	xcomp	55	5
-55	5	lontan	obl:da	55	8
+55	2	era	attr	55	5
+55	2	era	obl:da	55	8
 56	3	cominciò	subj	56	2
 56	3	cominciò	xcomp	56	5
 56	5	far	obj	56	8

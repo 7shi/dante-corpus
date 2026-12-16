@@ -99,8 +99,8 @@ line	token	word	role	arg_line	arg_token
 38	6	furon	subj	38	4
 38	6	furon	attr	38	7
 39	2	fur	subj	38	4
-39	2	fur	xcomp	39	3
-39	3	fedeli	obl:a	39	5
+39	2	fur	attr	39	3
+39	2	fur	obl:a	39	5
 39	9	fuoro	subj	38	4
 39	9	fuoro	obl:per	39	8
 40	1	Caccianli	subj	40	3
@@ -182,7 +182,7 @@ line	token	word	role	arg_line	arg_token
 67	2	rigavan	obj	67	7
 67	2	rigavan	iobj	67	3
 67	2	rigavan	obl:di	67	5
-68	2	mischiato	subj	68	1
+68	2	mischiato	obl:di	68	4
 69	5	ricolto	subj	68	1
 69	5	ricolto	obl:a	68	7
 69	5	ricolto	obl:da	69	3

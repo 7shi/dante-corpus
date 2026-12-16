@@ -915,7 +915,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 135	da	da	preposition						
 135	me	me	pronoun		sg.	1			
 135	non	non	adverb						
-135	fia	fare	verb		sg.	3	future	indicative	auxiliary
+135	fia	essere	verb		sg.	3	future	indicative	auxiliary
 135	diviso	dividere	verb	m.	sg.		past	participle	
 136	la	lo	article	f.	sg.				
 136	bocca	bocca	noun	f.	sg.				

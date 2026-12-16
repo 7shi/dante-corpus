@@ -841,7 +841,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	teco	te+con	pronoun+preposition		sg.	2			archaic
 116	fui	essere	verb		sg.	1	remote past	indicative	
 117	ancor	ancora	adverb						apocope
-117	fia	fare	verb		sg.	3	future	indicative	archaic
+117	fia	essere	verb		sg.	3	future	indicative	archaic
 117	grave	grave	adjective		sg.				
 117	il	il	article	m.	sg.				
 117	memorar	memorare	noun	m.	sg.				apocope
@@ -923,7 +923,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	sarò	essere	verb		sg.	1	future	indicative	
 128	là	là	adverb						
 128	dove	dove	adverb						
-128	fia	fare	verb		sg.	3	future	indicative	archaic
+128	fia	essere	verb		sg.	3	future	indicative	archaic
 128	Beatrice	Beatrice	noun	f.	sg.				
 129	quivi	quivi	adverb						archaic
 129	convien	convenire	verb		sg.	3	present	indicative	apocope

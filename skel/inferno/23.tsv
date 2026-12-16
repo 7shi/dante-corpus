@@ -184,6 +184,7 @@ line	token	word	role	arg_line	arg_token
 71	1	venìa	obl:per	70	4
 71	6	eravam	subj	71	5
 71	6	eravam	attr	71	7
+71	6	eravam	obl:di	72	2
 71	6	eravam	obl:a	72	5
 72	0			0	0
 73	3	io	subj	0	0
@@ -286,6 +287,7 @@ line	token	word	role	arg_line	arg_token
 100	4	rispuose	obl:a	100	6
 101	1	son	subj	100	8
 101	1	son	attr	101	5
+101	1	son	obl:di	101	3
 102	1	fan	subj	101	8
 102	1	fan	obj	102	6
 102	1	fan	xcomp	102	3

@@ -241,6 +241,7 @@ line	token	word	role	arg_line	arg_token
 83	2	pennelleggia	obj	83	1
 84	3	è	subj	84	2
 84	3	è	attr	84	6
+84	8	mio	obl:in	84	10
 85	5	stato	subj	85	4
 85	5	stato	attr	85	7
 85	5	stato	obl:per	86	8
@@ -256,8 +257,8 @@ line	token	word	role	arg_line	arg_token
 90	5	volsi	obj	90	4
 90	5	volsi	obl:a	90	7
 91	3	gloria	subj	0	0
-92	3	verde	subj	0	0
-92	3	verde	obl:su	92	7
+92	8	dura	subj	92	3
+92	8	dura	obl:in	92	7
 93	4	giunta	subj	0	0
 93	4	giunta	obl:da	93	7
 94	1	Credette	subj	94	2
@@ -277,6 +278,7 @@ line	token	word	role	arg_line	arg_token
 99	7	caccerà	obj	99	3
 99	7	caccerà	obl:di	99	9
 100	2	è	subj	100	5
+100	2	è	obj	100	9
 100	2	è	attr	100	6
 101	5	vien	subj	101	3
 101	9	vien	subj	101	3

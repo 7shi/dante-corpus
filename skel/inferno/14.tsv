@@ -314,10 +314,10 @@ line	token	word	role	arg_line	arg_token
 109	5	è	obl:in	109	4
 110	6	è	subj	110	5
 110	6	è	attr	110	7
-111	2	sta	subj	107	6
-111	2	sta	attr	111	12
-111	2	sta	obl:in	111	5
-111	2	sta	obl:in	111	11
+111	2	sta	subj	0	0
+111	2	sta	xcomp	111	12
+111	12	eretto	obl:in	111	5
+111	12	eretto	obl:in	111	11
 112	7	è	subj	112	2
 112	7	è	attr	112	8
 112	7	è	obl:che	112	6

@@ -84,6 +84,7 @@ line	token	word	role	arg_line	arg_token
 27	2	trarne	obl	27	2
 28	2	è	subj	28	1
 28	2	è	attr	28	6
+29	4	lontan	obl:da	29	6
 29	9	gira	subj	29	7
 30	2	so	subj	0	0
 30	2	so	obj	30	4

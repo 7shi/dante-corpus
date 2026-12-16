@@ -99,8 +99,10 @@ line	token	word	role	arg_line	arg_token
 41	6	apprende	subj	0	0
 41	6	apprende	obj	42	1
 41	6	apprende	obl:da	41	5
-42	3	fa	subj	42	2
-42	3	fa	obj	42	7
+42	3	fa	subj	0	0
+42	3	fa	obj	42	2
+42	3	fa	xcomp	42	7
+42	7	degno	obl:di	42	6
 43	5	condescende	subj	43	4
 43	5	condescende	obl:per	43	2
 43	5	condescende	obl:a	44	3

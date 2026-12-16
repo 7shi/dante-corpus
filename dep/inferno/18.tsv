@@ -799,13 +799,13 @@ line	token	word	deprel	head_line	head_token
 113	4	in	case	113	6
 113	5	uno	det	113	6
 113	6	sterco	obl	113	3
-114	1	che	nsubj	114	7
+114	1	che	nsubj	114	6
 114	2	da	case	114	4
 114	3	li	det	114	4
 114	4	uman	obl	114	7
 114	5	privadi	amod	114	4
-114	6	parea	cop	114	7
-114	7	mosso	acl:relcl	113	6
+114	6	parea	acl:relcl	113	6
+114	7	mosso	xcomp	114	6
 115	1	E	cc	116	1
 115	2	mentre	mark	115	10
 115	3	ch'	mark	115	10

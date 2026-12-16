@@ -194,7 +194,7 @@ line	token	word	role	arg_line	arg_token
 67	6	fui	attr	67	4
 68	5	furon	subj	68	3
 68	5	furon	attr	68	6
-69	0			0	0
+69	1	mantoani	obl:per	69	3
 70	1	Nacqui	subj	0	0
 70	1	Nacqui	obl:sub	70	3
 70	6	fosse	subj	0	0

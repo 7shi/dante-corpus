@@ -84,7 +84,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 12	poi	poi	adverb						
 12	no	no	adverb						
 12	i	io	pronoun		sg.	1			apocope
-12	fia	fieri	verb		sg.	3	future	indicative	archaic
+12	fia	essere	verb		sg.	3	future	indicative	archaic
 12	riguardo	riguardo	noun	m.	sg.				
 13	Così	così	adverb						
 13	'l	lo	article	m.	sg.				elision

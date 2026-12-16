@@ -714,10 +714,10 @@ line	token	word	deprel	head_line	head_token
 104	2	ordine	obj	104	1
 104	3	tra	case	104	4
 104	4	loro	nmod	104	2
-104	5	e	cc	104	7
-104	6	questo	nsubj	104	7
-104	7	è	conj	104	1
-104	8	forma	attr	104	7
+104	5	e	cc	104	8
+104	6	questo	nsubj	104	8
+104	7	è	cop	104	8
+104	8	forma	conj	104	1
 105	1	che	nsubj	105	6
 105	2	l'	det	105	3
 105	3	universo	obj	105	6
@@ -875,8 +875,8 @@ line	token	word	deprel	head_line	head_token
 126	6	in	case	126	7
 126	7	segno	obl	126	5
 126	8	lieto	amod	126	7
-127	1	Vero	attr	127	2
-127	2	è	root	0	0
+127	1	Vero	root	0	0
+127	2	è	cop	127	1
 127	3	che	mark	130	6
 127	4	come	mark	127	8
 127	5	forma	nsubj	127	8
@@ -903,7 +903,7 @@ line	token	word	deprel	head_line	head_token
 130	3	questo	det	130	4
 130	4	corso	obl	130	6
 130	5	si	expl	130	6
-130	6	diparte	ccomp	127	2
+130	6	diparte	ccomp	127	1
 131	1	talor	advmod	130	6
 131	2	la	det	131	3
 131	3	creatura	nsubj	130	6
@@ -932,7 +932,7 @@ line	token	word	deprel	head_line	head_token
 134	6	impeto	nsubj	135	2
 134	7	primo	amod	134	6
 135	1	l'	obj	135	2
-135	2	atterra	conj	127	2
+135	2	atterra	conj	127	1
 135	3	torto	advmod	135	2
 135	4	da	case	135	6
 135	5	falso	amod	135	6
@@ -968,7 +968,7 @@ line	token	word	deprel	head_line	head_token
 139	5	se	mark	140	6
 139	6	privo	acl	140	4
 140	1	d'	case	140	2
-140	2	impedimento	nmod	139	6
+140	2	impedimento	obl	139	6
 140	3	giù	advmod	140	6
 140	4	ti	expl	140	6
 140	5	fossi	aux	140	6

@@ -17,7 +17,7 @@ line	token	word	deprel	head_line	head_token
 2	7	luna	nmod	2	4
 3	1	vinto	advcl	7	2
 3	2	da	case	3	3
-3	3	terra	obl	3	1
+3	3	terra	obl:agent	3	1
 3	4	e	cc	3	7
 3	5	talor	advmod	3	1
 3	6	da	case	3	7
@@ -147,7 +147,7 @@ line	token	word	deprel	head_line	head_token
 21	1	tanto	advmod	21	7
 21	2	son	cop	21	7
 21	3	di	case	21	4
-21	4	piacere	nmod	21	7
+21	4	piacere	obl	21	7
 21	5	a	mark	21	6
 21	6	sentir	xcomp	21	7
 21	7	piena	conj	19	7
@@ -385,7 +385,7 @@ line	token	word	deprel	head_line	head_token
 54	2	amendue	nsubj	54	6
 54	3	da	case	54	5
 54	4	l'	det	54	5
-54	5	angel	obl	54	6
+54	5	angel	obl:agent	54	6
 54	6	sormontati	advcl	53	4
 55	1	E	cc	55	2
 55	2	io	root	0	0

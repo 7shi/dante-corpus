@@ -152,6 +152,7 @@ line	token	word	role	arg_line	arg_token
 52	5	convene	subj	53	1
 53	1	esser	subj	52	4
 53	1	esser	attr	53	2
+53	1	esser	obl:di	53	4
 54	6	son	subj	54	5
 54	6	son	attr	54	7
 54	6	son	obl:di	54	2

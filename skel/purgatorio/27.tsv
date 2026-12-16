@@ -32,8 +32,8 @@ line	token	word	role	arg_line	arg_token
 13	2	disse	iobj	13	1
 13	2	disse	ccomp	10	5
 13	6	fummo	subj	13	4
-13	6	fummo	xcomp	13	7
-13	7	presso	obj	13	5
+13	6	fummo	obj	13	5
+13	6	fummo	attr	13	7
 14	4	divenni	subj	14	3
 14	4	divenni	attr	14	5
 14	8	'ntesi	subj	0	0
@@ -293,6 +293,7 @@ line	token	word	role	arg_line	arg_token
 105	5	siede	obl	105	7
 106	2	è	subj	106	1
 106	2	è	attr	106	9
+106	2	è	xcomp	106	8
 106	8	veder	subj	0	0
 106	8	veder	obj	106	7
 107	5	addornarmi	subj	107	2
@@ -331,6 +332,7 @@ line	token	word	role	arg_line	arg_token
 119	6	furo	attr	119	7
 120	2	fosser	subj	0	0
 120	2	fosser	attr	120	7
+120	2	fosser	obl:di	120	4
 120	2	fosser	obl:a	120	6
 121	6	venne	subj	121	2
 121	6	venne	iobj	121	5

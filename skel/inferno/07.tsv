@@ -298,8 +298,8 @@ line	token	word	role	arg_line	arg_token
 108	0			0	0
 109	5	mirare		0	0
 109	6	stava	subj	109	3
-109	6	stava	attr	109	7
-109	6	stava	xcomp	109	5
+109	6	stava	xcomp	109	7
+109	7	inteso	xcomp	109	5
 110	1	vidi	subj	109	2
 110	1	vidi	obj	110	2
 110	1	vidi	obl:in	110	6

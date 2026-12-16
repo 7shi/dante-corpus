@@ -5,7 +5,8 @@ line	token	word	role	arg_line	arg_token
 3	0			0	0
 4	3	faceva	subj	4	2
 4	3	faceva	obj	4	5
-4	3	faceva	attr	4	6
+4	3	faceva	xcomp	4	6
+4	6	accorto	obl:di	5	3
 5	8	face	subj	5	7
 6	3	gira	subj	6	1
 6	3	gira	obj	6	2
@@ -336,6 +337,7 @@ line	token	word	role	arg_line	arg_token
 128	5	cresciuta	obl	128	6
 129	1	fu'	subj	129	2
 129	1	fu'	attr	129	6
+129	1	fu'	obl:a	129	4
 130	2	volse	subj	0	0
 130	2	volse	obj	130	4
 130	2	volse	obl:per	130	7

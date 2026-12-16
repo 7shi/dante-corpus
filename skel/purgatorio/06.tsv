@@ -214,6 +214,7 @@ line	token	word	role	arg_line	arg_token
 78	0			0	0
 79	4	fu	subj	79	2
 79	4	fu	attr	79	6
+79	4	fu	xcomp	81	2
 79	4	fu	obl:per	80	5
 80	0			0	0
 81	2	fare	obj	81	7
@@ -340,6 +341,7 @@ line	token	word	role	arg_line	arg_token
 124	0			0	0
 125	1	son	subj	124	3
 125	1	son	attr	124	7
+125	1	son	obl:di	125	3
 125	7	diventa	subj	126	2
 125	7	diventa	attr	125	6
 126	4	parteggiando	subj	0	0

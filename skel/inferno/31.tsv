@@ -22,8 +22,8 @@ line	token	word	role	arg_line	arg_token
 9	1	attraversando	subj	0	0
 9	1	attraversando	obl:senza	9	4
 10	2	era	subj	0	0
-10	2	era	xcomp	10	3
-10	3	men	obl:che	10	5
+10	2	era	attr	10	3
+10	2	era	obl:che	10	5
 10	7	men	obl:che	10	9
 11	6	andava	subj	11	4
 11	6	andava	iobj	11	5
@@ -322,7 +322,8 @@ line	token	word	role	arg_line	arg_token
 115	0			0	0
 116	2	fece	subj	116	1
 116	2	fece	obj	116	3
-116	2	fece	attr	116	6
+116	2	fece	xcomp	116	6
+116	6	reda	obl:di	116	5
 117	5	diede	subj	117	2
 117	5	diede	obj	117	7
 117	5	diede	obl:con	117	4

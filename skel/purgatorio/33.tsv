@@ -200,10 +200,9 @@ line	token	word	role	arg_line	arg_token
 66	5	travolta	obl:in	66	8
 67	3	stati	subj	68	2
 67	3	stati	attr	67	6
-67	3	stati	attr	69	6
 67	3	stati	obl:intorno	68	8
 68	0			0	0
-69	0			0	0
+69	6	Piramo	obl:a	69	9
 70	0			0	0
 71	0			0	0
 72	1	conosceresti	subj	0	0
@@ -214,7 +213,7 @@ line	token	word	role	arg_line	arg_token
 73	4	veggio	subj	73	3
 73	4	veggio	obj	73	5
 73	4	veggio	obl:in	73	8
-74	1	fatto	subj	73	5
+74	1	fatto	obl:di	74	3
 74	5	impetrato	subj	73	5
 74	6	tinto	subj	73	5
 75	4	abbaglia	subj	75	6

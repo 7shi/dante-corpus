@@ -252,7 +252,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	Maria	Maria	noun	f.	sg.				
 37	risponder	rispondere	verb					infinitive	apocope
 37	Quanto	quanto	adverb						
-37	fia	fare	verb		sg.	3	future	indicative	archaic
+37	fia	essere	verb		sg.	3	future	indicative	archaic
 37	lunga	lungo	adjective	f.	sg.				
 37	la	lo	article	f.	sg.				
 37	festa	festa	noun	f.	sg.				
@@ -294,14 +294,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 43	glorïosa	glorioso	adjective	f.	sg.				archaic
 43	e	e	conjunction						
 43	santa	santo	adjective	f.	sg.				
-44	fia	fieri	verb		sg.	3	future	indicative	archaic
+44	fia	essere	verb		sg.	3	future	indicative	archaic
 44	rivestita	rivestire	adjective	f.	sg.				
 44	la	il	article	f.	sg.				
 44	nostra	nostro	adjective	f.	sg.				
 44	persona	persona	noun	f.	sg.				
 45	più	più	adverb						
 45	grata	grato	adjective	f.	sg.				
-45	fia	fieri	verb		sg.	3	future	indicative	archaic
+45	fia	essere	verb		sg.	3	future	indicative	archaic
 45	per	per	preposition						
 45	esser	essere	verb					infinitive	apocope
 45	tutta	tutto	adjective	f.	sg.				
@@ -374,7 +374,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 55	già	già	adverb						
 55	ne	ci	pronoun		pl.	1			archaic
 55	cerchia	cerchiare	verb		sg.	3	present	indicative	
-56	fia	fare	verb		sg.	3	future	indicative	archaic
+56	fia	essere	verb		sg.	3	future	indicative	archaic
 56	vinto	vincere	adjective	m.	sg.				
 56	in	in	preposition						
 56	apparenza	apparenza	noun	f.	sg.				

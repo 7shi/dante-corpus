@@ -576,10 +576,10 @@ line	token	word	deprel	head_line	head_token
 81	2	da	case	81	4
 81	3	quella	det	81	4
 81	4	guancia	obl	80	7
-81	5	ond'	obl	81	6
-81	6	è	acl:relcl	81	4
+81	5	ond'	obl	81	8
+81	6	è	cop	81	8
 81	7	più	advmod	81	8
-81	8	leno	xcomp	81	6
+81	8	leno	acl:relcl	81	4
 82	1	per	mark	82	4
 82	2	che	mark	82	4
 82	3	si	expl	82	4

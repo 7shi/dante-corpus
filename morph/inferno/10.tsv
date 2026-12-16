@@ -558,7 +558,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 79	non	non	adverb						
 79	cinquanta	cinquanta	numeral						
 79	volte	volta	noun	f.	pl.				
-79	fia	fare	verb		sg.	3	future	indicative	archaic auxiliary
+79	fia	essere	verb		sg.	3	future	indicative	archaic auxiliary
 79	raccesa	raccendere	verb	f.	sg.		past	participle	
 80	la	lo	article	f.	sg.				
 80	faccia	faccia	noun	f.	sg.				

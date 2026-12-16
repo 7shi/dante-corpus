@@ -265,7 +265,6 @@ line	token	word	role	arg_line	arg_token
 86	4	dice	subj	86	3
 87	2	fu	subj	0	0
 87	2	fu	attr	87	1
-87	2	fu	attr	87	4
 87	2	fu	obl:in	86	9
 88	1	Usa	subj	0	0
 88	1	Usa	obl:con	88	4

@@ -230,6 +230,7 @@ line	token	word	role	arg_line	arg_token
 87	6	far	subj	87	4
 88	4	fu'	subj	88	5
 88	4	fu'	attr	88	6
+88	4	fu'	obl:di	88	3
 89	0			0	0
 90	1	parte	subj	90	3
 90	1	parte	obl	89	5

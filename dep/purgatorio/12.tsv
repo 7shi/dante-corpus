@@ -121,10 +121,10 @@ line	token	word	deprel	head_line	head_token
 18	1	portan	advcl	22	2
 18	2	segnato	amod	18	3
 18	3	quel	obj	18	1
-18	4	ch'	attr	18	6
-18	5	elli	nsubj	18	6
-18	6	eran	acl:relcl	18	3
-18	7	pria	advmod	18	6
+18	4	ch'	acl:relcl	18	3
+18	5	elli	nsubj	18	4
+18	6	eran	cop	18	4
+18	7	pria	advmod	18	4
 19	1	onde	mark	19	6
 19	2	lì	advmod	19	6
 19	3	molte	nummod	19	4
@@ -319,9 +319,9 @@ line	token	word	deprel	head_line	head_token
 47	3	tuo	det:poss	47	4
 47	4	segno	obj	46	7
 47	5	ma	cc	48	2
-47	6	pien	obl	48	2
+47	6	pien	xcomp	48	2
 47	7	di	case	47	8
-47	8	spavento	nmod	47	6
+47	8	spavento	obl	47	6
 48	1	nel	obl	48	2
 48	2	porta	conj	46	5
 48	3	un	det	48	4
@@ -790,7 +790,7 @@ line	token	word	deprel	head_line	head_token
 116	4	parea	conj	115	2
 116	5	troppo	advmod	116	6
 116	6	più	advmod	116	7
-116	7	lieve	attr	116	4
+116	7	lieve	xcomp	116	4
 117	1	che	mark	117	7
 117	2	per	case	117	4
 117	3	lo	det	117	4
@@ -861,9 +861,9 @@ line	token	word	deprel	head_line	head_token
 126	2	fia	cop	126	3
 126	3	diletto	conj	125	6
 126	4	loro	nmod	126	3
-126	5	esser	csubj	126	3
+126	5	esser	cop	126	7
 126	6	sù	advmod	126	7
-126	7	pinti	xcomp	126	5
+126	7	pinti	csubj	126	3
 127	1	Allor	advmod	127	2
 127	2	fec'	root	0	0
 127	3	io	nsubj	127	2

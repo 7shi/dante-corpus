@@ -125,9 +125,9 @@ line	token	word	role	arg_line	arg_token
 46	5	par	ccomp	46	7
 46	7	minacci	subj	0	0
 46	7	minacci	obj	47	4
-47	0			0	0
+47	6	pien	obl:di	47	8
 48	2	porta	subj	48	4
-48	2	porta	obl	47	6
+48	2	porta	xcomp	47	6
 48	2	porta	obl	48	1
 48	9	cacci	subj	48	7
 48	9	cacci	obj	48	8

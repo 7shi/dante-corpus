@@ -866,7 +866,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 123	soglio	solere	verb		sg.	1	present	indicative	archaic
 124	ma	ma	conjunction						
 124	non	non	adverb						
-124	fia	fare	verb		sg.	3	future	indicative	archaic
+124	fia	essere	verb		sg.	3	future	indicative	archaic
 124	da	da	preposition						
 124	Casal	Casale	noun	m.	sg.				apocope
 124	né	né	conjunction						

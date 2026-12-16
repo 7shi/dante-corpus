@@ -219,10 +219,8 @@ line	token	word	role	arg_line	arg_token
 74	7	vanno	subj	74	5
 75	2	paion	subj	74	5
 75	2	paion	xcomp	75	6
-75	6	esser	subj	74	5
-75	6	esser	xcomp	75	7
-75	7	leggeri	subj	74	5
-75	7	leggeri	obl:a	75	5
+75	6	esser	attr	75	7
+75	6	esser	obl:a	75	5
 76	2	elli	subj	0	0
 76	2	elli	ccomp	76	5
 76	2	elli	obl:a	76	4

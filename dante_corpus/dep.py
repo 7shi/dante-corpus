@@ -413,7 +413,12 @@ def validate_unit(
     outside `root`/`conj`/`csubj`/`advcl`/`parataxis` with no finite `aux`
     (`_infinitive_subject_violations`, pattern 46; Layer 2-aware); and an infinitive `xcomp` of
     an impersonal *convenire*/*bisognare* (`_impersonal_infinitive_violations`, pattern 46;
-    Layer 2-aware).
+    Layer 2-aware); and an *essere* heading a nominal or adjectival predicate as `attr`/`xcomp`
+    (the predicate heads and *essere* is its `cop`, `_copula_head_violations`, pattern 47;
+    Layer 2-aware); and an `nmod` on an adjective that is not used as a nominal (a dependent of
+    an adjective is `obl`, `_adjective_nmod_violations`, pattern 47; Layer 2-aware); and an
+    `obl:agent` without a *da*/*per* `case` or off a passive participle (`_agent_violations`,
+    pattern 47; Layer 2-aware).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -566,6 +571,9 @@ def validate_unit(
     violations.extend(_adverb_argument_violations(all_rows, morph_rows))
     violations.extend(_infinitive_subject_violations(all_rows, morph_rows))
     violations.extend(_impersonal_infinitive_violations(all_rows, morph_rows))
+    violations.extend(_copula_head_violations(all_rows, morph_rows))
+    violations.extend(_adjective_nmod_violations(all_rows, morph_rows))
+    violations.extend(_agent_violations(all_rows, morph_rows))
 
     return violations
 
@@ -892,6 +900,116 @@ def _impersonal_infinitive_violations(
     return out
 
 
+# Layer-2 POS heads of a predicate that *essere* serves as `cop` (dep/CORRECTIONS.md pattern 47).
+_COPULA_PREDICATE_POS = frozenset({"adjective", "noun", "pronoun", "proper", "numeral", "relative", "adverb"})
+
+
+def _copula_head_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
+) -> list[Violation]:
+    """A nominal or adjectival predicate of *essere* heads its clause with *essere* as its `cop`
+    (*è cosa dura*, *qual era*, *furon ribelli*); *essere* does not head it as `attr` or `xcomp`.
+    An articled infinitive (*l'esser più bella*) is a substantivized verb and keeps heading its
+    predicate (CORRECTIONS.md pattern 47; Layer 2-aware)."""
+    if morph_rows is None:
+        return []
+    articled = {(r.head_line, r.head_token) for r in all_rows if r.deprel in ("det", "case")}
+    out = []
+    for row in all_rows:
+        if row.deprel not in ("attr", "xcomp"):
+            continue
+        hp = (row.head_line, row.head_token)
+        head = _morph_at(morph_rows, *hp)
+        m = _morph_at(morph_rows, row.line, row.token)
+        if head is None or m is None or hp in articled or head.lemma.split("+")[0] != "essere":
+            continue
+        if re.split(r"[^a-z]+", m.pos.lower())[0] not in _COPULA_PREDICATE_POS:
+            continue
+        out.append(Violation(row.line, "tag",
+                             f"{row.deprel} {row.line}.{row.token} {row.word!r} under essere "
+                             f"{hp[0]}.{hp[1]} (the predicate heads, essere is its cop)"))
+    return out
+
+
+# Relations in which an adjective stands as a nominal and may take an `nmod` (dep/CORRECTIONS.md
+# pattern 47).
+_NOMINAL_SLOT_RELATIONS = frozenset({"nsubj", "nsubj:pass", "obj", "iobj", "obl", "obl:agent", "nmod",
+                                     "appos", "vocative", "orphan", "dislocated"})
+
+
+def _adjective_nmod_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
+) -> list[Violation]:
+    """A nominal dependent of an adjective is `obl` (UD: *pien di sonno*, *tinte di sangue*,
+    *armati di saette*); `nmod` only where the adjective stands as a nominal, with a determiner
+    or in a nominal slot, directly or as a conjunct (*un altro di quelli splendori*, *quel di
+    Brescia*, *O eletti di Dio*) (CORRECTIONS.md pattern 47; Layer 2-aware)."""
+    if morph_rows is None:
+        return []
+    by_pos = {(r.line, r.token): r for r in all_rows}
+    determined = {(r.head_line, r.head_token) for r in all_rows if r.deprel in ("det", "det:poss")}
+
+    def nominal(pos: tuple[int, int]) -> bool:
+        seen = set()
+        while pos in by_pos and pos not in seen:
+            seen.add(pos)
+            row = by_pos[pos]
+            if pos in determined or row.deprel in _NOMINAL_SLOT_RELATIONS:
+                return True
+            if row.deprel != "conj":
+                return False
+            pos = (row.head_line, row.head_token)
+        return False
+
+    out = []
+    for row in all_rows:
+        if row.deprel != "nmod":
+            continue
+        hp = (row.head_line, row.head_token)
+        head = _morph_at(morph_rows, *hp)
+        if head is None or re.split(r"[^a-z]+", head.pos.lower())[0] != "adjective" or nominal(hp):
+            continue
+        out.append(Violation(row.line, "tag",
+                             f"nmod {row.line}.{row.token} {row.word!r} on adjective "
+                             f"{hp[0]}.{hp[1]} {head.word!r} (a dependent of an adjective is obl)"))
+    return out
+
+
+# Prepositions that introduce the agent of a passive (dep/CORRECTIONS.md pattern 47).
+_AGENT_PREPOSITIONS = frozenset({"da", "per"})
+
+
+def _agent_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
+) -> list[Violation]:
+    """The doer of a passive is `obl:agent`, introduced by *da* or *per* (*ombre portate da la
+    detta briga*, *vinto dal sonno*, *per me udita*), on a participle or a verb with
+    `aux:pass`, whether or not an auxiliary is present; a source or place with *da* stays `obl`
+    (*da ciel messo*, *partito da costoro*). Agent and source are told apart by reading; this
+    check holds the form (CORRECTIONS.md pattern 47; Layer 2-aware)."""
+    if morph_rows is None:
+        return []
+    passive = {(r.head_line, r.head_token) for r in all_rows if r.deprel == "aux:pass"}
+    case_of: dict[tuple[int, int], set[str]] = {}
+    for r in all_rows:
+        if r.deprel == "case" and (m := _morph_at(morph_rows, r.line, r.token)) is not None:
+            case_of.setdefault((r.head_line, r.head_token), set()).add(m.lemma.split("+")[0].lower())
+    out = []
+    for row in all_rows:
+        if row.deprel != "obl:agent":
+            continue
+        hp = (row.head_line, row.head_token)
+        head = _morph_at(morph_rows, *hp)
+        verbal = head is not None and head.pos.split("+")[0] == "verb" and (
+            head.mood == "participle" or hp in passive)
+        if verbal and case_of.get((row.line, row.token), set()) & _AGENT_PREPOSITIONS:
+            continue
+        out.append(Violation(row.line, "tag",
+                             f"obl:agent {row.line}.{row.token} {row.word!r} needs a da/per case "
+                             f"on a passive participle (head {hp[0]}.{hp[1]})"))
+    return out
+
+
 # Relations in which an infinitive may carry a subject of its own (dep/CORRECTIONS.md pattern 46).
 _SUBJECT_INFINITIVE_DEPRELS = frozenset({"root", "conj", "csubj", "csubj:pass", "advcl", "parataxis"})
 
@@ -1105,10 +1223,13 @@ def subject_agreement(
         number_undecidable = "quantified subject read as one measure"
     elif (subj_morph.number and head_morph.number
             and subj_morph.number != head_morph.number
-            and any(c.deprel == "attr"
+            and any(c.deprel in ("attr", "xcomp")
                     and (m := _morph_at(morph_rows, c.line, c.token)) is not None
+                    and (c.deprel == "attr" or _is_nominal(m.pos))
                     and m.number == head_morph.number
                     for c in head_children)):
+        # Also a verb of seeming with its predicate nominal as `xcomp` (pattern 47): "quel ch'io
+        # veggio … non mi **sembian** persone" (purgatorio 10:112).
         number_undecidable = "copula agreeing with its predicate nominal"
     elif (subj_morph.number and head_morph.number
             and subj_morph.number != head_morph.number

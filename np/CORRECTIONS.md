@@ -39,6 +39,7 @@ This document classifies those corrections by pattern with representative exampl
 | **27. *i diletti* a pronoun and a verb** | 1 replaced by 2 (2026-12-17) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 35 | *Purg.* 12:83 `[i diletti]` → `[i]` and `[lo 'nvïarci]` (a substantivized infinitive, as *Inf.* 2:68 `[suo campare]`). |
 | **28. *fero* a verb** | 1 narrowed (2026-12-17) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 36 | *Par.* 4:80 `[queste fero]` → `[queste]`. |
 | **29. Follow-ups of dep pattern 46** | 2 added, 2 removed, 1 narrowed (2026-12-17) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 37 | *Par.* 14:18 [*nòi*] removed (a verb); *Par.* 5:38 [*'l cibo rigido c'hai preso*] added (the relative clause now on *cibo*); *Purg.* 25:33 [*nego*] added (a noun); *Purg.* 25:42 [*le vene vane*] → [*le vene*], [*vene vane*] removed (*vane* a verb). |
+| **30. Follow-up of dep pattern 47** | 1 narrowed (2026-12-17) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 38 | *Purg.* 11:92 [*la cima dura*] → [*la cima*] (*dura* a verb, "lasts"). |
 
 ---
 

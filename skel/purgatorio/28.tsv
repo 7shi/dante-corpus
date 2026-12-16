@@ -137,12 +137,12 @@ line	token	word	role	arg_line	arg_token
 49	3	fai	xcomp	49	4
 49	4	rimembrar	ccomp	49	8
 49	8	era	subj	50	1
-49	8	era	subj	51	5
 49	8	era	attr	49	7
-49	8	era	attr	51	6
 49	8	era	obl:in	50	3
 50	5	perdette	subj	51	2
+50	5	perdette	subj	51	5
 50	5	perdette	obj	51	3
+50	5	perdette	obj	51	6
 50	5	perdette	obl	50	4
 51	0			0	0
 52	3	volge	subj	0	0

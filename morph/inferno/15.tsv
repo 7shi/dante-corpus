@@ -513,7 +513,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 72	te	te	pronoun		sg.	2			
 72	ma	ma	conjunction						
 72	lungi	lungi	adverb						
-72	fia	fieri	verb		sg.	3	future	indicative	archaic
+72	fia	essere	verb		sg.	3	future	indicative	archaic
 72	dal	da+il	preposition+article	m.	sg.				contraction
 72	becco	becco	noun	m.	sg.				
 72	l'	la	article	f.	sg.				elision
@@ -754,7 +754,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 104	de	di	preposition						archaic
 104	li	lo	article	m.	pl.				
 104	altri	altro	adjective	m.	pl.				
-104	fia	fieri	verb		sg.	3	future	indicative	archaic
+104	fia	essere	verb		sg.	3	future	indicative	archaic
 104	laudabile	laudabile	adjective		sg.				
 104	tacerci	tacere+ci	verb+pronoun					infinitive	clitic
 105	ché	perché	conjunction						contraction

@@ -624,7 +624,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 88	benefici	beneficio	noun	m.	pl.				
 89	per	per	preposition						
 89	lui	lui	pronoun	m.	sg.	3			
-89	fia	fare	verb		sg.	3	future	indicative	archaic
+89	fia	essere	verb		sg.	3	future	indicative	archaic
 89	trasmutata	trasmutare	verb	f.	sg.		past	participle	
 89	molta	molto	adjective	f.	sg.				
 89	gente	gente	noun	f.	sg.				
@@ -832,7 +832,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 116	ridico	ridire	verb		sg.	1	present	indicative	
 117	a	a	preposition						
 117	molti	molto	adjective	m.	pl.				
-117	fia	fare	verb		sg.	3	future	indicative	archaic
+117	fia	essere	verb		sg.	3	future	indicative	archaic
 117	sapor	sapore	noun	m.	sg.				apocope
 117	di	di	preposition						
 117	forte	forte	adjective	m.	sg.				

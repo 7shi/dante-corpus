@@ -944,7 +944,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 130	per	per	preposition						
 130	lui	lui	pronoun	m.	sg.	3			
 130	ne	ne	pronoun		sg.	3			
-130	fia	fare	verb		sg.	3	future	indicative	archaic
+130	fia	essere	verb		sg.	3	future	indicative	archaic
 130	la	il	article	f.	sg.				
 130	terra	terra	noun	f.	sg.				
 130	aperta	aperto	adjective	f.	sg.				

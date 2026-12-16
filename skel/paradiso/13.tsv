@@ -333,8 +333,8 @@ line	token	word	role	arg_line	arg_token
 129	2	render	obj	129	6
 129	2	render	attr	129	3
 130	2	sien	subj	130	4
-130	2	sien	xcomp	130	7
-130	7	sicure	xcomp	131	2
+130	2	sien	attr	130	7
+130	2	sien	xcomp	131	2
 131	2	giudicar		0	0
 131	4	come	subj	131	5
 131	7	stima	subj	131	6

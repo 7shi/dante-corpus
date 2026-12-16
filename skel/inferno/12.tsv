@@ -8,6 +8,7 @@ line	token	word	role	arg_line	arg_token
 2	1	venimmo	obl	1	4
 2	8	er'	subj	2	6
 2	8	er'	obl	2	7
+3	1	tal	obl:per	2	5
 3	6	sarebbe	subj	3	4
 3	6	sarebbe	attr	3	7
 3	6	sarebbe	obl	3	5
@@ -210,6 +211,7 @@ line	token	word	role	arg_line	arg_token
 72	3	è	attr	72	4
 72	6	fu	subj	72	5
 72	6	fu	attr	72	8
+72	6	fu	obl:di	72	10
 73	4	vanno	subj	0	0
 73	4	vanno	obl:a	73	3
 73	4	vanno	obl:a	73	6
@@ -265,6 +267,7 @@ line	token	word	role	arg_line	arg_token
 89	3	commise	iobj	89	2
 90	2	è	subj	88	1
 90	2	è	attr	90	3
+90	6	anima	subj	90	5
 91	8	movo	subj	91	7
 91	8	movo	obj	92	2
 91	8	movo	obl:per	91	6

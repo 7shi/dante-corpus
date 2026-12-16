@@ -322,8 +322,8 @@ line	token	word	role	arg_line	arg_token
 113	3	attuffata	subj	113	2
 113	3	attuffata	obl:in	113	6
 114	6	parea	subj	114	1
-114	6	parea	attr	114	7
-114	6	parea	obl:da	114	4
+114	6	parea	xcomp	114	7
+114	7	mosso	obl:da	114	4
 115	10	cerco	subj	115	4
 115	10	cerco	obl:con	115	9
 116	1	vidi	subj	0	0

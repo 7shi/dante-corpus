@@ -858,7 +858,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 125	fatica	fatica	noun	f.	sg.				
 125	sentiranno	sentire	verb		pl.	3	future	indicative	
 126	ma	ma	conjunction						
-126	fia	fare	verb		sg.	3	future	indicative	archaic
+126	fia	essere	verb		sg.	3	future	indicative	archaic
 126	diletto	diletto	noun	m.	sg.				
 126	loro	loro	pronoun		pl.	3			
 126	esser	essere	verb					infinitive	apocope

@@ -149,7 +149,7 @@ line	token	word	role	arg_line	arg_token
 55	1	trova'	xcomp	55	3
 55	3	stretto	obl:in	55	6
 56	0			0	0
-57	0			0	0
+57	8	pieno	obl:di	57	7
 58	6	promossa	subj	59	2
 58	6	promossa	obl:a	58	4
 59	0			0	0

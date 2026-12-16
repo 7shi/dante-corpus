@@ -341,10 +341,9 @@ line	token	word	role	arg_line	arg_token
 128	7	detto	subj	128	5
 128	9	stato	subj	128	4
 128	9	stato	attr	128	10
-129	1	esser	subj	127	3
-129	1	esser	xcomp	129	5
-129	5	sicure	subj	127	3
-129	5	sicure	obl:da	129	4
+129	1	esser	subj	0	0
+129	1	esser	attr	129	5
+129	1	esser	obl:da	129	4
 130	0			0	0
 131	4	se'	subj	131	3
 131	4	se'	obl:in	131	2

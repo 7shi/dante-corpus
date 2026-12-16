@@ -331,9 +331,9 @@ line	token	word	role	arg_line	arg_token
 114	6	lega	subj	114	5
 114	6	lega	obj	114	8
 115	3	leva	subj	112	5
-115	7	mira	subj	112	5
-115	7	mira	obl	116	2
-116	0			0	0
+115	7	mira	subj	0	0
+115	7	mira	xcomp	116	2
+116	2	smarrito	obl:di	116	6
 117	4	sofferta	subj	117	2
 117	4	sofferta	obj	117	1
 117	6	guardando	subj	117	2

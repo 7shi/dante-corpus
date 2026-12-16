@@ -162,6 +162,7 @@ line	token	word	role	arg_line	arg_token
 61	5	credete	ccomp	62	3
 62	3	siamo	subj	0	0
 62	3	siamo	attr	62	4
+62	3	siamo	obl:di	62	7
 63	3	siam	subj	63	2
 63	3	siam	attr	63	4
 63	7	siete	subj	63	6

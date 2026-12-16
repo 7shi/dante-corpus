@@ -72,7 +72,8 @@ line	token	word	role	arg_line	arg_token
 24	3	restare	obl:in	24	6
 25	5	fa	subj	25	3
 25	5	fa	obj	25	4
-25	5	fa	attr	25	6
+25	5	fa	xcomp	25	6
+25	6	manifesto	obl:di	26	5
 26	0			0	0
 27	5	fui	subj	0	0
 27	5	fui	attr	27	7

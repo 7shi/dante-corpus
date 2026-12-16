@@ -1424,3 +1424,54 @@ def test_impersonal_infinitive_violations_want_the_infinitive_as_csubj():
     assert flagged("xcomp") == 1
     assert flagged("csubj") == 0
     assert flagged("xcomp", personal=True) == 0
+
+
+def test_copula_head_violations_want_essere_as_the_cop_of_its_predicate():
+    def flagged(deprel, pred_pos="noun", articled=False):
+        rows = [dep.DepRow(line=1, token=1, word="esser", deprel="root", head_line=0, head_token=0),
+                dep.DepRow(line=1, token=2, word="bella", deprel=deprel, head_line=1, head_token=1)]
+        morphs = [MorphRow(word="esser", lemma="essere", pos="verb", mood="infinitive"),
+                  MorphRow(word="bella", lemma="bello", pos=pred_pos, gender="f.", number="sg.")]
+        if articled:
+            rows.insert(0, dep.DepRow(line=1, token=0, word="l'", deprel="det", head_line=1, head_token=1))
+        return len(dep._copula_head_violations(rows, {1: morphs}))
+
+    assert flagged("attr") == 1
+    assert flagged("xcomp", pred_pos="adjective") == 1
+    assert flagged("xcomp", pred_pos="verb") == 0          # a verb predicate is a clause
+    assert flagged("attr", articled=True) == 0             # *l'esser più bella*
+
+
+def test_adjective_nmod_violations_want_obl_unless_the_adjective_is_nominal():
+    def flagged(head_deprel, determined=False):
+        rows = [dep.DepRow(line=1, token=1, word="piena", deprel=head_deprel, head_line=0 if head_deprel == "root" else 1,
+                           head_token=0 if head_deprel == "root" else 4),
+                dep.DepRow(line=1, token=2, word="di", deprel="case", head_line=1, head_token=3),
+                dep.DepRow(line=1, token=3, word="duolo", deprel="nmod", head_line=1, head_token=1),
+                dep.DepRow(line=1, token=4, word="vidi", deprel="root" if head_deprel != "root" else "conj",
+                           head_line=0 if head_deprel != "root" else 1, head_token=0 if head_deprel != "root" else 1)]
+        if determined:
+            rows.append(dep.DepRow(line=1, token=5, word="la", deprel="det", head_line=1, head_token=1))
+        morphs = [MorphRow(word="piena", lemma="pieno", pos="adjective"), MorphRow(word="di", lemma="di", pos="preposition"),
+                  MorphRow(word="duolo", lemma="duolo", pos="noun"), MorphRow(word="vidi", lemma="vedere", pos="verb"),
+                  MorphRow(word="la", lemma="il", pos="article")]
+        return len(dep._adjective_nmod_violations(rows, {1: morphs}))
+
+    assert flagged("xcomp") == 1
+    assert flagged("obj") == 0                     # *un altro di quelli splendori*
+    assert flagged("xcomp", determined=True) == 0  # *la quinta de le luci*
+
+
+def test_agent_violations_want_da_or_per_on_a_passive_participle():
+    def flagged(prep, mood="participle"):
+        rows = [dep.DepRow(line=1, token=1, word="vinto", deprel="root", head_line=0, head_token=0),
+                dep.DepRow(line=1, token=2, word=prep, deprel="case", head_line=1, head_token=3),
+                dep.DepRow(line=1, token=3, word="sonno", deprel="obl:agent", head_line=1, head_token=1)]
+        morphs = [MorphRow(word="vinto", lemma="vincere", pos="verb", mood=mood),
+                  MorphRow(word=prep, lemma=prep, pos="preposition"), MorphRow(word="sonno", lemma="sonno", pos="noun")]
+        return len(dep._agent_violations(rows, {1: morphs}))
+
+    assert flagged("da") == 0
+    assert flagged("per") == 0
+    assert flagged("di") == 1
+    assert flagged("da", mood="indicative") == 1
