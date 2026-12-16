@@ -65,7 +65,7 @@ line	token	word	deprel	head_line	head_token
 10	6	udi'	conj	10	3
 10	7	parlar	xcomp	10	3
 10	8	lo	det	10	9
-10	9	rostro	nsubj	10	7
+10	9	rostro	obj	10	3
 11	1	e	cc	11	2
 11	2	sonar	conj	10	7
 11	3	ne	case	11	5

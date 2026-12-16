@@ -321,7 +321,7 @@ line	token	word	deprel	head_line	head_token
 48	4	venir	xcomp	48	2
 48	5	traendo	advcl	48	4
 48	6	guai	obj	48	5
-49	1	ombre	nsubj	48	4
+49	1	ombre	obj	48	2
 49	2	portate	acl	49	1
 49	3	da	case	49	6
 49	4	la	det	49	6

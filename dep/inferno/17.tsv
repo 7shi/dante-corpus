@@ -796,7 +796,7 @@ line	token	word	deprel	head_line	head_token
 109	3	Icaro	nsubj	110	1
 109	4	misero	amod	109	6
 109	5	le	det	109	6
-109	6	reni	nsubj	110	2
+109	6	reni	obj	110	1
 110	1	sentì	advcl	106	6
 110	2	spennar	xcomp	110	1
 110	3	per	case	110	6
@@ -868,7 +868,7 @@ line	token	word	deprel	head_line	head_token
 118	6	man	obl	118	2
 118	7	destra	amod	118	6
 118	8	il	det	118	9
-118	9	gorgo	nsubj	119	1
+118	9	gorgo	obj	118	2
 119	1	far	xcomp	118	2
 119	2	sotto	case	119	3
 119	3	noi	obl	119	1

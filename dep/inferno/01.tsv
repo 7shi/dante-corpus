@@ -657,7 +657,7 @@ line	token	word	deprel	head_line	head_token
 90	4	fa	advcl	89	1
 90	5	tremar	xcomp	90	4
 90	6	le	det	90	7
-90	7	vene	nsubj	90	5
+90	7	vene	obj	90	4
 90	8	e	cc	90	10
 90	9	i	det	90	10
 90	10	polsi	conj	90	7

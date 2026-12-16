@@ -924,7 +924,7 @@ line	token	word	deprel	head_line	head_token
 133	5	si	expl	133	6
 133	6	può	aux	133	4
 133	7	cadere	xcomp	133	4
-134	1	foco	nsubj	133	7
+134	1	foco	nsubj	133	4
 134	2	di	case	134	3
 134	3	nube	nmod	134	1
 134	4	sì	advmod	135	2

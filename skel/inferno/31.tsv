@@ -29,6 +29,7 @@ line	token	word	role	arg_line	arg_token
 11	6	andava	subj	11	4
 11	6	andava	iobj	11	5
 12	3	senti'	subj	12	2
+12	3	senti'	obj	12	7
 12	3	senti'	xcomp	12	4
 12	4	sonare	subj	12	7
 13	6	fatto	subj	0	0

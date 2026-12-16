@@ -275,6 +275,7 @@ line	token	word	role	arg_line	arg_token
 102	5	esser	obl:per	102	4
 103	0			0	0
 104	1	trovammo	subj	0	0
+104	1	trovammo	obj	104	4
 104	1	trovammo	xcomp	104	2
 104	1	trovammo	obl:di	103	5
 104	2	risonar	subj	104	4

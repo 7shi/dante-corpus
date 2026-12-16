@@ -683,7 +683,7 @@ line	token	word	deprel	head_line	head_token
 99	4	fa	advcl	98	2
 99	5	dubbiar	xcomp	99	4
 99	6	ben	advmod	99	5
-99	7	saggi	nsubj	99	5
+99	7	saggi	obj	99	4
 100	1	sì	advmod	100	2
 100	2	costellati	amod	101	3
 100	3	facean	parataxis	98	2
@@ -743,7 +743,7 @@ line	token	word	deprel	head_line	head_token
 108	3	quell'	det	108	4
 108	4	albor	obl	108	5
 108	5	balenar	xcomp	108	1
-108	6	Cristo	nsubj	108	5
+108	6	Cristo	obj	108	1
 109	1	Di	case	109	2
 109	2	corno	obl	110	2
 109	3	in	case	109	4

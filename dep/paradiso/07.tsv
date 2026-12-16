@@ -22,7 +22,7 @@ line	token	word	deprel	head_line	head_token
 5	4	me	obl	5	2
 5	5	cantare	xcomp	5	2
 5	6	essa	det	5	7
-5	7	sustanza	nsubj	5	5
+5	7	sustanza	nsubj:pass	5	2
 6	1	sopra	case	6	3
 6	2	la	det	6	3
 6	3	qual	obl	6	7

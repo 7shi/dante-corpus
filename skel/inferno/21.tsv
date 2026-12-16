@@ -264,7 +264,7 @@ line	token	word	role	arg_line	arg_token
 85	7	caduto	subj	85	5
 85	7	caduto	obl	85	2
 86	4	lasciò	subj	86	2
-86	4	lasciò	obj	86	3
+86	4	lasciò	obj	86	7
 86	4	lasciò	xcomp	86	5
 86	5	cascar	subj	86	7
 86	5	cascar	obl:a	86	9
@@ -289,6 +289,7 @@ line	token	word	role	arg_line	arg_token
 93	7	tenesser	subj	93	6
 93	7	tenesser	obj	93	8
 94	2	vid'	subj	94	3
+94	2	vid'	obj	94	7
 94	2	vid'	xcomp	94	5
 94	5	temer	subj	94	7
 95	2	uscivan	subj	95	1

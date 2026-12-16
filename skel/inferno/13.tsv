@@ -327,6 +327,7 @@ line	token	word	role	arg_line	arg_token
 112	5	venire	subj	113	3
 112	5	venire	obl:a	113	10
 113	1	sente	subj	112	4
+113	1	sente	obj	113	3
 113	1	sente	xcomp	112	5
 114	2	ode	subj	114	1
 114	2	ode	obj	114	4

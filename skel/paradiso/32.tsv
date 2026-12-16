@@ -209,6 +209,7 @@ line	token	word	role	arg_line	arg_token
 87	6	veder	subj	0	0
 87	6	veder	obj	87	7
 88	2	vidi	subj	88	1
+88	2	vidi	obj	88	6
 88	2	vidi	xcomp	89	1
 88	2	vidi	obl:sopra	88	4
 89	1	piover	subj	88	6
@@ -325,6 +326,7 @@ line	token	word	role	arg_line	arg_token
 131	5	visse	obl:di	131	7
 132	0			0	0
 133	5	vedi	subj	0	0
+133	5	vedi	obj	133	7
 133	5	vedi	xcomp	133	6
 133	6	sedere	subj	133	7
 133	6	sedere	obl:di	133	4

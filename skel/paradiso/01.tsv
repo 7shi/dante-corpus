@@ -375,7 +375,7 @@ line	token	word	role	arg_line	arg_token
 132	2	piegar	subj	0	0
 132	2	piegar	obl:in	132	7
 132	4	pinta	subj	131	3
-133	4	veder	subj	0	0
+133	4	veder	subj	134	1
 133	4	veder	xcomp	133	7
 133	7	cadere	subj	134	1
 134	0			0	0

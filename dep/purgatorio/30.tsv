@@ -640,7 +640,7 @@ line	token	word	deprel	head_line	head_token
 94	6	le	det	94	8
 94	7	dolci	amod	94	8
 94	8	tempre	obl	94	4
-95	1	lor	nsubj	95	2
+95	1	lor	obj	94	4
 95	2	compatire	xcomp	94	4
 95	3	a	case	95	4
 95	4	me	obl	95	2

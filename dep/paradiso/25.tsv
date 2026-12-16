@@ -213,7 +213,7 @@ line	token	word	deprel	head_line	head_token
 31	1	fa	ccomp	28	4
 31	2	risonar	xcomp	31	1
 31	3	la	det	31	4
-31	4	spene	nsubj	31	2
+31	4	spene	obj	31	1
 31	5	in	case	31	7
 31	6	questa	det	31	7
 31	7	altezza	obl	31	2

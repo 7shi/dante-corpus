@@ -148,6 +148,7 @@ line	token	word	role	arg_line	arg_token
 45	6	dubitava	subj	45	5
 45	6	dubitava	obl:per	45	4
 46	3	senti'	subj	46	2
+46	3	senti'	obj	46	6
 46	3	senti'	xcomp	46	4
 46	4	chiavar	subj	46	6
 47	7	guardai	subj	47	6
@@ -219,6 +220,7 @@ line	token	word	role	arg_line	arg_token
 70	7	vedi	subj	70	5
 70	7	vedi	obj	70	6
 71	1	vid'	subj	71	2
+71	1	vid'	obj	71	5
 71	1	vid'	xcomp	71	3
 71	1	vid'	obl:tra	72	4
 71	3	cascar	subj	71	5

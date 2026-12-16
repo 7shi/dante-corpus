@@ -117,7 +117,7 @@ line	token	word	deprel	head_line	head_token
 16	7	rivolto	xcomp	16	6
 17	1	lo	det	17	3
 17	2	glorïoso	amod	17	3
-17	3	essercito	nsubj	16	6
+17	3	essercito	obj	16	1
 17	4	e	cc	17	5
 17	5	tornarsi	conj	16	6
 18	1	col	case	18	2
@@ -782,7 +782,7 @@ line	token	word	deprel	head_line	head_token
 112	3	vidi	advcl	109	2
 112	4	calar	xcomp	112	3
 112	5	l'	det	112	6
-112	6	uccel	nsubj	112	4
+112	6	uccel	obj	112	3
 112	7	di	case	112	8
 112	8	Giove	nmod	112	6
 113	1	per	case	113	3
@@ -838,7 +838,7 @@ line	token	word	deprel	head_line	head_token
 119	2	trïunfal	amod	119	3
 119	3	veiculo	nmod	118	6
 119	4	una	det	119	5
-119	5	volpe	nsubj	118	3
+119	5	volpe	obj	118	2
 120	1	che	nsubj	120	7
 120	2	d'	case	120	4
 120	3	ogne	det	120	4
@@ -929,7 +929,7 @@ line	token	word	deprel	head_line	head_token
 131	6	vidi	conj	130	2
 131	7	uscirne	xcomp	131	6
 131	8	un	det	131	9
-131	9	drago	nsubj	131	7
+131	9	drago	obj	131	6
 132	1	che	nsubj	132	8
 132	2	per	case	132	4
 132	3	lo	det	132	4

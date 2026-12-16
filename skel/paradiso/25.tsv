@@ -83,6 +83,7 @@ line	token	word	role	arg_line	arg_token
 30	6	scrisse	subj	29	6
 30	6	scrisse	obl	29	4
 31	1	fa	subj	0	0
+31	1	fa	obj	31	4
 31	1	fa	xcomp	31	2
 31	2	risonar	subj	31	4
 31	2	risonar	obl:in	31	7

@@ -405,6 +405,7 @@ line	token	word	role	arg_line	arg_token
 134	4	è	attr	134	5
 135	0			0	0
 136	1	fa	subj	135	4
+136	1	fa	obj	136	3
 136	1	fa	xcomp	136	2
 136	1	fa	obl:per	135	2
 136	2	pianger	subj	136	3

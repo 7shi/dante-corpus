@@ -500,7 +500,7 @@ line	token	word	deprel	head_line	head_token
 71	4	di	case	71	5
 71	5	sé	obl	71	3
 71	6	i	det	71	7
-71	7	folli	nsubj	71	3
+71	7	folli	obj	71	2
 71	8	e	cc	71	10
 71	9	i	det	71	10
 71	10	savi	conj	71	7

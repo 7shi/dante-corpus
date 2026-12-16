@@ -367,7 +367,7 @@ line	token	word	deprel	head_line	head_token
 53	3	vidi	advcl	52	4
 53	4	venire	xcomp	53	3
 53	5	un	det	53	6
-53	6	possente	nsubj	53	4
+53	6	possente	obj	53	3
 54	1	con	case	54	2
 54	2	segno	obl	54	5
 54	3	di	case	54	4

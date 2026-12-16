@@ -232,6 +232,7 @@ line	token	word	role	arg_line	arg_token
 77	2	parve	obl:a	77	5
 78	5	parlare	subj	78	4
 78	6	audivi	subj	0	0
+78	6	audivi	obj	78	4
 78	6	audivi	xcomp	78	5
 78	6	audivi	ccomp	83	3
 78	6	audivi	obl:in	78	3

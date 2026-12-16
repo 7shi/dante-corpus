@@ -588,7 +588,7 @@ line	token	word	deprel	head_line	head_token
 88	3	sopra	case	88	4
 88	4	lei	obl	88	2
 88	5	tanta	det	88	6
-88	6	allegrezza	nsubj	89	1
+88	6	allegrezza	obj	88	2
 89	1	piover	xcomp	88	2
 89	2	portata	acl	88	6
 89	3	ne	case	89	5
@@ -898,7 +898,7 @@ line	token	word	deprel	head_line	head_token
 133	4	Pietro	obl	133	6
 133	5	vedi	root	0	0
 133	6	sedere	xcomp	133	5
-133	7	Anna	nsubj	133	6
+133	7	Anna	obj	133	5
 134	1	tanto	advmod	134	2
 134	2	contenta	acl	133	7
 134	3	di	mark	134	4

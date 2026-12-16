@@ -150,6 +150,7 @@ line	token	word	role	arg_line	arg_token
 49	4	son	attr	49	3
 50	0			0	0
 51	1	fan	subj	50	4
+51	1	fan	obj	51	5
 51	1	fan	xcomp	51	4
 51	1	fan	obl:in	50	8
 51	4	favoleggiare	subj	51	5
@@ -258,7 +259,8 @@ line	token	word	role	arg_line	arg_token
 86	2	conviene	subj	86	1
 87	5	passar	subj	87	3
 87	7	lassi	subj	0	0
-87	7	lassi	ccomp	87	5
+87	7	lassi	obj	87	3
+87	7	lassi	xcomp	87	5
 87	7	lassi	obl:da	86	6
 88	7	rifonde	subj	88	5
 89	4	torna	subj	89	3

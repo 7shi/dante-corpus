@@ -607,7 +607,7 @@ line	token	word	deprel	head_line	head_token
 88	1	e	cc	88	2
 88	2	veggi	conj	86	5
 88	3	vostra	det:poss	88	4
-88	4	via	nsubj	89	1
+88	4	via	obj	88	2
 88	5	da	case	88	7
 88	6	la	det	88	7
 88	7	divina	obl	89	1

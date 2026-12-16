@@ -53,7 +53,7 @@ line	token	word	deprel	head_line	head_token
 7	8	rovente	amod	7	6
 8	1	parer	xcomp	7	3
 8	2	la	det	8	3
-8	3	fiamma	nsubj	8	1
+8	3	fiamma	obj	7	3
 8	4	e	cc	9	1
 8	5	pur	advmod	9	1
 8	6	a	case	8	8
@@ -229,7 +229,7 @@ line	token	word	deprel	head_line	head_token
 31	6	farsi	xcomp	31	2
 31	7	presta	xcomp	31	6
 32	1	ciascun'	det	32	2
-32	2	ombra	nsubj	31	6
+32	2	ombra	obj	31	2
 32	3	e	cc	32	4
 32	4	basciarsi	conj	31	6
 32	5	una	obl	32	4
@@ -686,7 +686,7 @@ line	token	word	deprel	head_line	head_token
 97	5	sé	obj	97	4
 97	6	stesso	amod	97	5
 97	7	il	det	97	8
-97	8	padre	nsubj	97	4
+97	8	padre	obj	97	3
 98	1	mio	amod	97	8
 98	2	e	cc	98	7
 98	3	de	case	98	7
@@ -742,7 +742,7 @@ line	token	word	deprel	head_line	head_token
 105	4	che	nsubj	105	5
 105	5	fa	acl:relcl	105	3
 105	6	credere	xcomp	105	5
-105	7	altrui	nsubj	105	6
+105	7	altrui	iobj	105	5
 106	1	Ed	cc	106	2
 106	2	elli	root	0	0
 106	3	a	case	106	4
@@ -846,7 +846,7 @@ line	token	word	deprel	head_line	head_token
 119	4	lascia	conj	119	1
 119	5	dir	xcomp	119	4
 119	6	li	det	119	7
-119	7	stolti	nsubj	119	5
+119	7	stolti	obj	119	4
 120	1	che	mark	120	5
 120	2	quel	nsubj	120	7
 120	3	di	case	120	4

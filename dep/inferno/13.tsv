@@ -807,7 +807,7 @@ line	token	word	deprel	head_line	head_token
 112	5	venire	xcomp	113	1
 113	1	sente	acl:relcl	112	3
 113	2	'l	det	113	3
-113	3	porco	nsubj	112	5
+113	3	porco	obj	113	1
 113	4	e	cc	113	6
 113	5	la	det	113	6
 113	6	caccia	conj	113	3

@@ -197,6 +197,7 @@ line	token	word	role	arg_line	arg_token
 70	2	pianse	obj	70	7
 70	2	pianse	obl	70	1
 71	2	fé	subj	70	3
+71	2	fé	obj	71	7
 71	2	fé	xcomp	71	3
 71	3	pianger	subj	71	7
 71	3	pianger	obl:di	71	5

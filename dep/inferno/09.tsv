@@ -9,7 +9,7 @@ line	token	word	deprel	head_line	head_token
 1	8	pinse	acl:relcl	1	2
 2	1	veggendo	advcl	3	7
 2	2	il	det	2	3
-2	3	duca	nsubj	2	5
+2	3	duca	obj	2	1
 2	4	mio	amod	2	3
 2	5	tornare	xcomp	2	1
 2	6	in	case	2	7
@@ -516,7 +516,7 @@ line	token	word	deprel	head_line	head_token
 72	2	fa	conj	69	2
 72	3	fuggir	xcomp	72	2
 72	4	le	det	72	5
-72	5	fiere	nsubj	72	3
+72	5	fiere	obj	72	2
 72	6	e	cc	72	8
 72	7	li	det	72	8
 72	8	pastori	conj	72	5

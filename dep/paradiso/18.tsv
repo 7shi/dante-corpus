@@ -290,7 +290,7 @@ line	token	word	deprel	head_line	head_token
 41	1	vidi	root	0	0
 41	2	moversi	xcomp	41	1
 41	3	un	det	41	4
-41	4	altro	nsubj	41	2
+41	4	altro	obj	41	1
 41	5	roteando	advcl	41	2
 42	1	e	cc	42	4
 42	2	letizia	nsubj	42	4

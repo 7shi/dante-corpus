@@ -4,6 +4,7 @@ line	token	word	role	arg_line	arg_token
 1	8	pinse	iobj	1	7
 1	8	pinse	obl:di	1	6
 2	1	veggendo	subj	0	0
+2	1	veggendo	obj	2	3
 2	1	veggendo	xcomp	2	5
 2	5	tornare	subj	2	3
 2	5	tornare	obl:in	2	7
@@ -199,6 +200,7 @@ line	token	word	role	arg_line	arg_token
 70	6	porta	subj	69	1
 71	3	va	subj	69	1
 72	2	fa	subj	69	1
+72	2	fa	obj	72	5
 72	2	fa	xcomp	72	3
 72	3	fuggir	subj	72	5
 73	4	sciolse	subj	0	0

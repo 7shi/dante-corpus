@@ -221,11 +221,13 @@ line	token	word	role	arg_line	arg_token
 70	8	è	attr	70	9
 70	8	è	xcomp	70	7
 71	1	lascia	subj	70	4
+71	1	lascia	obj	71	4
 71	1	lascia	xcomp	71	2
 71	2	andar	subj	71	4
 71	7	passeggia	subj	70	4
 72	4	sfoghi	subj	72	6
 73	2	lasciò	subj	74	1
+73	2	lasciò	obj	73	6
 73	2	lasciò	xcomp	73	3
 73	3	trapassar	subj	73	6
 74	6	veniva	subj	74	1
@@ -344,6 +346,7 @@ line	token	word	role	arg_line	arg_token
 108	0			0	0
 109	2	pregano	subj	109	1
 109	7	risponde	subj	109	5
+110	3	fare	obj	110	7
 110	3	fare	xcomp	110	4
 110	4	esser	subj	110	7
 110	4	esser	attr	110	8
@@ -448,6 +451,7 @@ line	token	word	role	arg_line	arg_token
 147	2	impregnata	subj	146	2
 147	2	impregnata	obl:da	147	5
 148	3	senti'	subj	0	0
+148	3	senti'	obj	148	5
 148	3	senti'	iobj	148	2
 148	3	senti'	xcomp	148	6
 148	6	dar	subj	148	5

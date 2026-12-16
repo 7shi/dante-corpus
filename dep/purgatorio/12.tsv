@@ -346,7 +346,7 @@ line	token	word	deprel	head_line	head_token
 51	1	parer	xcomp	50	6
 51	2	lo	det	51	4
 51	3	sventurato	amod	51	4
-51	4	addornamento	nsubj	51	1
+51	4	addornamento	obj	50	6
 52	1	Mostrava	root	0	0
 52	2	come	mark	52	6
 52	3	i	det	52	4

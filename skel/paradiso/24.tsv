@@ -50,6 +50,7 @@ line	token	word	role	arg_line	arg_token
 19	5	notai	obj	19	3
 19	5	notai	obl:di	19	8
 20	1	vid'	subj	20	2
+20	1	vid'	obj	20	5
 20	1	vid'	xcomp	20	3
 20	1	vid'	obl:di	19	2
 20	3	uscire	subj	20	5

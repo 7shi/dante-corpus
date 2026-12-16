@@ -133,7 +133,7 @@ line	token	word	deprel	head_line	head_token
 18	3	parer	xcomp	18	2
 18	4	lo	det	18	6
 18	5	buon	amod	18	6
-18	6	Marzucco	nsubj	18	3
+18	6	Marzucco	obj	18	2
 18	7	forte	xcomp	18	3
 19	1	Vidi	root	0	0
 19	2	conte	appos	19	3
@@ -666,7 +666,7 @@ line	token	word	deprel	head_line	head_token
 92	1	e	cc	92	2
 92	2	lasciar	conj	91	5
 92	3	seder	xcomp	92	2
-92	4	Cesare	nsubj	92	3
+92	4	Cesare	obj	92	2
 92	5	in	case	92	7
 92	6	la	det	92	7
 92	7	sella	obl	92	3

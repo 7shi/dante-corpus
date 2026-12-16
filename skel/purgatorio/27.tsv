@@ -207,7 +207,8 @@ line	token	word	role	arg_line	arg_token
 68	4	corcar	obl:per	68	7
 68	10	spense	subj	68	8
 69	1	sentimmo	subj	69	4
-69	1	sentimmo	ccomp	68	4
+69	1	sentimmo	obj	68	3
+69	1	sentimmo	xcomp	68	4
 70	0			0	0
 71	3	fatto	subj	71	2
 71	3	fatto	obl:in	70	8
@@ -340,6 +341,7 @@ line	token	word	role	arg_line	arg_token
 121	6	venne	obl:di	122	3
 122	0			0	0
 123	4	sentia	subj	0	0
+123	4	sentia	obj	123	7
 123	4	sentia	iobj	123	3
 123	4	sentia	xcomp	123	5
 123	4	sentia	obl:a	122	8

@@ -305,6 +305,7 @@ line	token	word	role	arg_line	arg_token
 108	9	cosse	subj	108	4
 109	0			0	0
 110	1	sentì	subj	109	3
+110	1	sentì	obj	109	6
 110	1	sentì	xcomp	110	2
 110	2	spennar	subj	109	6
 110	2	spennar	obl:per	110	6
@@ -334,6 +335,7 @@ line	token	word	role	arg_line	arg_token
 117	10	venta	iobj	117	9
 117	10	venta	obl:a	117	5
 118	2	sentia	subj	118	1
+118	2	sentia	obj	118	9
 118	2	sentia	xcomp	119	1
 118	2	sentia	obl:da	118	6
 119	1	far	subj	118	9

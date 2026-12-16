@@ -70,6 +70,7 @@ line	token	word	role	arg_line	arg_token
 24	7	volger	subj	24	4
 24	7	volger	obl:a	24	6
 24	8	face	subj	0	0
+24	8	face	obj	24	4
 24	8	face	xcomp	24	7
 25	3	rivolto	subj	0	0
 25	8	piega	subj	0	0

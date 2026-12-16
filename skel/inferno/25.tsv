@@ -315,6 +315,7 @@ line	token	word	role	arg_line	arg_token
 111	2	facea	attr	111	3
 111	2	facea	attr	111	8
 112	2	vidi	subj	112	1
+112	2	vidi	obj	112	5
 112	2	vidi	xcomp	112	3
 112	3	intrar	subj	112	5
 112	3	intrar	obl:per	112	8

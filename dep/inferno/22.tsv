@@ -214,7 +214,7 @@ line	token	word	deprel	head_line	head_token
 31	7	me	iobj	31	9
 31	8	n'	obl	31	9
 31	9	accapriccia	conj	31	2
-32	1	uno	nsubj	32	2
+32	1	uno	obj	31	2
 32	2	aspettar	xcomp	31	2
 32	3	così	advmod	32	2
 32	4	com'	mark	32	6
@@ -689,7 +689,7 @@ line	token	word	deprel	head_line	head_token
 98	2	lo	det	98	3
 98	3	spaürato	nsubj	98	1
 98	4	appresso	advmod	98	1
-99	1	Toschi	nsubj	99	7
+99	1	Toschi	dislocated	99	6
 99	2	o	cc	99	3
 99	3	Lombardi	conj	99	1
 99	4	io	nsubj	99	6
@@ -725,10 +725,10 @@ line	token	word	deprel	head_line	head_token
 103	3	ch'	attr	103	5
 103	4	io	nsubj	103	5
 103	5	son	acl:relcl	103	2
-103	6	ne	obj	103	7
+103	6	ne	nmod	103	9
 103	7	farò	ccomp	98	1
 103	8	venir	xcomp	103	7
-103	9	sette	nsubj	103	8
+103	9	sette	obj	103	7
 104	1	quand'	mark	104	3
 104	2	io	nsubj	104	3
 104	3	suffolerò	advcl	103	7

@@ -97,7 +97,7 @@ line	token	word	deprel	head_line	head_token
 13	6	lascia	conj	13	1
 13	7	dir	xcomp	13	6
 13	8	le	det	13	9
-13	9	genti	nsubj	13	7
+13	9	genti	obj	13	6
 14	1	sta	conj	13	1
 14	2	come	case	14	3
 14	3	torre	obl	14	1

@@ -162,6 +162,7 @@ line	token	word	role	arg_line	arg_token
 52	3	era	attr	52	4
 52	3	era	obl:in	52	7
 53	3	vidi	subj	0	0
+53	3	vidi	obj	53	6
 53	3	vidi	xcomp	53	4
 53	3	vidi	obl	53	2
 53	4	venire	subj	53	6

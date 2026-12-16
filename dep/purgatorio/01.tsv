@@ -946,7 +946,7 @@ line	token	word	deprel	head_line	head_token
 131	5	navicar	xcomp	131	4
 131	6	sue	det:poss	131	7
 131	7	acque	obj	131	5
-132	1	omo	nsubj	131	5
+132	1	omo	obj	131	4
 132	2	che	nsubj	132	7
 132	3	di	mark	132	4
 132	4	tornar	xcomp	132	7

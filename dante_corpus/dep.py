@@ -398,7 +398,9 @@ def validate_unit(
     `case` on a substantivized one, `_infinitive_marker_violations`, CORRECTIONS.md pattern 31;
     Layer 2-aware); and a comparative *che*/*come* as `mark` on a compared phrase with no verb
     (`_comparative_marker_violations`, CORRECTIONS.md pattern 38; Layer 2-aware); and a
-    nominal relation on a token carrying a `cop` (`_copular_clause_violations`, pattern 38).
+    nominal relation on a token carrying a `cop` (`_copular_clause_violations`, pattern 38); and
+    an `nsubj` on an infinitive complement of a causative or perception verb (the causee is
+    the matrix verb's `obj`/`iobj`, `_causee_subject_violations`, pattern 39; Layer 2-aware).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -544,6 +546,7 @@ def validate_unit(
     violations.extend(_infinitive_marker_violations(all_rows, morph_rows))
     violations.extend(_comparative_marker_violations(all_rows, morph_rows))
     violations.extend(_copular_clause_violations(all_rows))
+    violations.extend(_causee_subject_violations(all_rows, morph_rows))
 
     return violations
 
@@ -718,6 +721,43 @@ def _copular_clause_violations(all_rows: list[DepRow]) -> list[Violation]:
                       f"(a copular predicate heads a clause: {_COPULAR_CLAUSE_LABEL[row.deprel]})")
             for row in all_rows
             if row.deprel in _COPULAR_CLAUSE_LABEL and (row.line, row.token) in with_cop]
+
+
+# Causative and perception verbs whose infinitive complement takes its subject from the matrix
+# verb's object (dep/CORRECTIONS.md pattern 39).
+_CAUSEE_MATRIX_LEMMAS = frozenset({"fare", "lasciare", "vedere", "udire", "sentire"})
+
+
+def _causee_subject_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
+) -> list[Violation]:
+    """The causee of an infinitive under a causative or perception verb is the matrix verb's
+    `obj` (or `iobj`), the infinitive its `xcomp` (*Inf.* 1:90 *mi fa tremar le vene*, *Inf.*
+    4:53 *vidi venire un possente*), never the infinitive's `nsubj`. A conjunct infinitive
+    (*ode le bestie, e le frasche stormire*) and one introduced by a `mark` keep their own
+    subject (CORRECTIONS.md pattern 39; Layer 2-aware)."""
+    if morph_rows is None:
+        return []
+    index = {(r.line, r.token): r for r in all_rows}
+    marked = {(r.head_line, r.head_token) for r in all_rows if r.deprel == "mark"}
+    out = []
+    for row in all_rows:
+        if row.deprel not in ("nsubj", "nsubj:pass"):
+            continue
+        inf = index.get((row.head_line, row.head_token))
+        if inf is None or inf.deprel not in ("xcomp", "ccomp") or (inf.line, inf.token) in marked:
+            continue
+        inf_morph = _morph_at(morph_rows, inf.line, inf.token)
+        matrix = _morph_at(morph_rows, inf.head_line, inf.head_token)
+        if inf_morph is None or matrix is None or inf_morph.mood != "infinitive":
+            continue
+        if matrix.pos.split("+")[0] != "verb" or matrix.lemma.split("+")[0] not in _CAUSEE_MATRIX_LEMMAS:
+            continue
+        out.append(Violation(row.line, "tag",
+                             f"{row.deprel} {row.line}.{row.token} {row.word!r} on infinitive "
+                             f"{inf.line}.{inf.token} {inf.word!r} under {matrix.lemma!r} (the causee "
+                             f"is the obj of {inf.head_line}.{inf.head_token})"))
+    return out
 
 
 def _morph_at(

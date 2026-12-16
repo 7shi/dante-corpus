@@ -20,7 +20,7 @@ line	token	word	deprel	head_line	head_token
 3	3	parer	xcomp	3	2
 3	4	dritta	obj	3	3
 3	5	la	det	3	6
-3	6	via	nsubj	3	3
+3	6	via	obj	3	2
 3	7	torta	amod	3	6
 4	1	sonando	advcl	4	3
 4	2	la	obj	4	3
@@ -425,7 +425,7 @@ line	token	word	deprel	head_line	head_token
 60	1	faceva	conj	58	2
 60	2	dir	xcomp	60	1
 60	3	l'	det	60	4
-60	4	un	nsubj	60	2
+60	4	un	obj	60	1
 60	5	No	obj	60	2
 60	6	l'	det	60	7
 60	7	altro	conj	60	4
@@ -940,7 +940,7 @@ line	token	word	deprel	head_line	head_token
 133	5	non	advmod	133	6
 133	6	ver	obl	134	1
 133	7	vera	amod	133	8
-133	8	rancura	nsubj	134	1
+133	8	rancura	obj	133	3
 134	1	nascere	xcomp	133	3
 134	2	'n	case	134	3
 134	3	chi	obl	134	1

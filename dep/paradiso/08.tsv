@@ -330,7 +330,7 @@ line	token	word	deprel	head_line	head_token
 46	4	quale	conj	46	2
 46	5	vid'	root	0	0
 46	6	io	nsubj	46	5
-46	7	lei	nsubj	46	8
+46	7	lei	obj	46	5
 46	8	far	xcomp	46	5
 46	9	piùe	advmod	46	8
 47	1	per	case	47	2

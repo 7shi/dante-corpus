@@ -847,7 +847,7 @@ line	token	word	deprel	head_line	head_token
 117	1	là	advmod	117	2
 117	2	surger	xcomp	116	9
 117	3	nuovo	amod	117	4
-117	4	fummo	nsubj	117	2
+117	4	fummo	obj	116	9
 117	5	del	case	117	6
 117	6	sabbione	nmod	117	4
 118	1	Gente	nsubj	118	2

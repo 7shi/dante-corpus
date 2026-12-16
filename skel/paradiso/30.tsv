@@ -141,6 +141,7 @@ line	token	word	role	arg_line	arg_token
 55	8	venute	subj	56	2
 55	8	venute	obl	55	5
 56	6	compresi	subj	56	5
+56	6	compresi	obj	57	1
 56	6	compresi	xcomp	57	2
 57	2	sormontar	subj	57	1
 57	2	sormontar	obl:di	57	4
@@ -279,6 +280,7 @@ line	token	word	role	arg_line	arg_token
 111	2	è	obl:in	111	4
 112	2	soprastando	obl:a	112	4
 113	1	vidi	subj	0	0
+113	1	vidi	obj	114	1
 113	1	vidi	xcomp	113	2
 113	2	specchiarsi	subj	114	1
 113	2	specchiarsi	obl:in	113	7

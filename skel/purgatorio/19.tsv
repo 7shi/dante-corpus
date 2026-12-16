@@ -235,6 +235,7 @@ line	token	word	role	arg_line	arg_token
 73	1	Adhaesit	subj	73	3
 73	1	Adhaesit	obl	73	2
 74	1	sentia	subj	0	0
+74	1	sentia	obj	74	3
 74	1	sentia	xcomp	74	2
 74	1	sentia	obl:con	74	7
 74	2	dir	subj	74	3

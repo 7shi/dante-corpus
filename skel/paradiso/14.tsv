@@ -254,6 +254,7 @@ line	token	word	role	arg_line	arg_token
 98	2	biancheggia	subj	99	1
 98	2	biancheggia	obl:tra	98	4
 99	4	fa	subj	99	3
+99	4	fa	obj	99	7
 99	4	fa	xcomp	99	5
 99	5	dubbiar	subj	99	7
 100	3	facean	subj	101	3
@@ -281,6 +282,7 @@ line	token	word	role	arg_line	arg_token
 107	8	lasso	subj	107	7
 107	8	lasso	obj	107	6
 108	1	vedendo	subj	0	0
+108	1	vedendo	obj	108	6
 108	1	vedendo	xcomp	108	5
 108	5	balenar	subj	108	6
 108	5	balenar	obl:in	108	4

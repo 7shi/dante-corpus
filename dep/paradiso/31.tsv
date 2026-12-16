@@ -782,7 +782,7 @@ line	token	word	deprel	head_line	head_token
 116	3	veggi	advcl	115	2
 116	4	seder	xcomp	116	3
 116	5	la	det	116	6
-116	6	regina	nsubj	116	4
+116	6	regina	obj	116	3
 117	1	cui	obl	117	5
 117	2	questo	det	117	3
 117	3	regno	nsubj	117	5
@@ -821,7 +821,7 @@ line	token	word	deprel	head_line	head_token
 122	2	li	det	122	3
 122	3	occhi	obl	122	4
 122	4	vidi	conj	118	2
-122	5	parte	nsubj	123	1
+122	5	parte	obj	122	4
 122	6	ne	case	122	8
 122	7	lo	det	122	8
 122	8	stremo	obl	123	1
@@ -907,7 +907,7 @@ line	token	word	deprel	head_line	head_token
 133	9	canti	conj	133	4
 134	1	ridere	xcomp	133	1
 134	2	una	det	134	3
-134	3	bellezza	nsubj	134	1
+134	3	bellezza	obj	133	1
 134	4	che	nsubj	135	1
 134	5	letizia	attr	135	1
 135	1	era	acl:relcl	134	3

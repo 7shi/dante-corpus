@@ -1251,3 +1251,24 @@ def test_copular_clause_violations_flag_a_nominal_relation_on_a_copular_predicat
 
     rows[3] = dep.DepRow(1, 4, "laico", "csubj", 1, 1)
     assert dep._copular_clause_violations(rows) == []
+
+
+def test_causee_subject_violations_want_the_causee_as_the_matrix_object():
+    """*vidi venire un possente*: the causee *possente* is the `obj` of *vidi*, not the `nsubj`
+    of *venire*; a conjunct infinitive keeps its own subject (dep/CORRECTIONS.md pattern 39)."""
+    from dante_corpus.morph import MorphRow
+    morph_rows = {1: [MorphRow(word="vidi", lemma="vedere", pos="verb", mood="indicative"),
+                      MorphRow(word="venire", lemma="venire", pos="verb", mood="infinitive"),
+                      MorphRow(word="un", lemma="uno", pos="article"),
+                      MorphRow(word="possente", lemma="possente", pos="noun")]}
+    rows = [dep.DepRow(1, 1, "vidi", "root", 0, 0), dep.DepRow(1, 2, "venire", "xcomp", 1, 1),
+            dep.DepRow(1, 3, "un", "det", 1, 4), dep.DepRow(1, 4, "possente", "nsubj", 1, 2)]
+    found = dep._causee_subject_violations(rows, morph_rows)
+    assert len(found) == 1 and "'possente'" in found[0].detail and "'vedere'" in found[0].detail
+
+    rows[3] = dep.DepRow(1, 4, "possente", "obj", 1, 1)
+    assert dep._causee_subject_violations(rows, morph_rows) == []
+
+    rows[3] = dep.DepRow(1, 4, "possente", "nsubj", 1, 2)
+    rows[1] = dep.DepRow(1, 2, "venire", "conj", 1, 1)
+    assert dep._causee_subject_violations(rows, morph_rows) == []

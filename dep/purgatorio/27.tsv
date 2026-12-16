@@ -482,8 +482,8 @@ line	token	word	deprel	head_line	head_token
 67	7	saggi	obj	67	5
 68	1	che	cc	69	1
 68	2	'l	det	68	3
-68	3	sol	nsubj	68	4
-68	4	corcar	ccomp	69	1
+68	3	sol	obj	69	1
+68	4	corcar	xcomp	69	1
 68	5	per	case	68	7
 68	6	l'	det	68	7
 68	7	ombra	obl	68	4
@@ -879,7 +879,7 @@ line	token	word	deprel	head_line	head_token
 123	4	sentia	advcl	121	6
 123	5	crescer	xcomp	123	4
 123	6	le	det	123	7
-123	7	penne	nsubj	123	5
+123	7	penne	obj	123	4
 124	1	Come	mark	125	2
 124	2	la	det	124	3
 124	3	scala	nsubj:pass	125	2

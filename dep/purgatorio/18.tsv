@@ -164,7 +164,7 @@ line	token	word	deprel	head_line	head_token
 24	1	sì	advmod	24	8
 24	2	che	mark	24	8
 24	3	l'	det	24	4
-24	4	animo	nsubj	24	7
+24	4	animo	obj	24	8
 24	5	ad	case	24	6
 24	6	essa	obl	24	7
 24	7	volger	xcomp	24	8

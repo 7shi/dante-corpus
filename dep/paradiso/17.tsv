@@ -104,11 +104,11 @@ line	token	word	deprel	head_line	head_token
 14	5	terrene	amod	14	6
 14	6	menti	nsubj	14	3
 15	1	non	advmod	15	2
-15	2	capere	ccomp	14	3
+15	2	capere	xcomp	14	3
 15	3	in	case	15	4
 15	4	trïangol	obl	15	2
 15	5	due	nummod	15	6
-15	6	ottusi	nsubj	15	2
+15	6	ottusi	obj	14	3
 16	1	così	advmod	16	2
 16	2	vedi	advcl	13	8
 16	3	le	det	16	4

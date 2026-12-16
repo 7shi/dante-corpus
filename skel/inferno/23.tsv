@@ -286,6 +286,7 @@ line	token	word	role	arg_line	arg_token
 101	1	son	subj	100	8
 101	1	son	attr	101	5
 102	1	fan	subj	101	8
+102	1	fan	obj	102	6
 102	1	fan	xcomp	102	3
 102	3	cigolar	subj	102	6
 103	3	fummo	subj	0	0
@@ -350,6 +351,7 @@ line	token	word	role	arg_line	arg_token
 123	2	fu	attr	123	7
 123	2	fu	obl:per	123	5
 124	2	vid'	subj	124	3
+124	2	vid'	obj	124	5
 124	2	vid'	xcomp	124	4
 124	4	maravigliar	subj	124	5
 124	4	maravigliar	obl:sopra	125	2

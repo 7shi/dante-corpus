@@ -768,7 +768,7 @@ line	token	word	deprel	head_line	head_token
 102	3	cigolar	xcomp	102	1
 102	4	le	det	102	6
 102	5	lor	det:poss	102	6
-102	6	bilance	nsubj	102	3
+102	6	bilance	obj	102	1
 103	1	Frati	attr	103	3
 103	2	godenti	amod	103	1
 103	3	fummo	root	0	0
@@ -919,7 +919,7 @@ line	token	word	deprel	head_line	head_token
 124	2	vid'	root	0	0
 124	3	io	nsubj	124	2
 124	4	maravigliar	xcomp	124	2
-124	5	Virgilio	nsubj	124	4
+124	5	Virgilio	obj	124	2
 125	1	sovra	case	125	2
 125	2	colui	obl	124	4
 125	3	ch'	nsubj:pass	125	5

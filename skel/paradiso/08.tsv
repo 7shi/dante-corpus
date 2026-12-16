@@ -116,6 +116,7 @@ line	token	word	role	arg_line	arg_token
 44	8	fue	ccomp	44	7
 45	0			0	0
 46	5	vid'	subj	46	6
+46	5	vid'	obj	46	7
 46	5	vid'	xcomp	46	8
 46	8	far	subj	46	7
 46	8	far	obj	46	2

@@ -339,7 +339,7 @@ line	token	word	deprel	head_line	head_token
 51	2	di	case	51	3
 51	3	Cain	obl	51	4
 51	4	favoleggiare	xcomp	51	1
-51	5	altrui	nsubj	51	4
+51	5	altrui	obj	51	1
 52	1	Ella	nsubj	52	2
 52	2	sorrise	root	0	0
 52	3	alquanto	advmod	52	2
@@ -590,9 +590,9 @@ line	token	word	deprel	head_line	head_token
 86	6	onde	obl	87	7
 87	1	lo	det	87	3
 87	2	suo	det:poss	87	3
-87	3	contrario	nsubj	87	5
+87	3	contrario	obj	87	7
 87	4	più	advmod	87	5
-87	5	passar	ccomp	87	7
+87	5	passar	xcomp	87	7
 87	6	non	advmod	87	7
 87	7	lassi	acl:relcl	86	4
 88	1	e	cc	88	7

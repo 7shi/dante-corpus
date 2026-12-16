@@ -41,6 +41,7 @@ line	token	word	role	arg_line	arg_token
 13	1	Vien	subj	0	0
 13	1	Vien	obl	13	2
 13	6	lascia	subj	0	0
+13	6	lascia	obj	13	9
 13	6	lascia	xcomp	13	7
 13	7	dir	subj	13	9
 14	1	sta	subj	0	0

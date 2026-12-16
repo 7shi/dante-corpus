@@ -47,6 +47,7 @@ line	token	word	role	arg_line	arg_token
 20	3	maravigliar	obj	20	2
 20	5	dicend'	subj	20	6
 21	1	vedrai	subj	0	0
+21	1	vedrai	obj	21	4
 21	1	vedrai	xcomp	21	2
 21	2	trascolorar	subj	21	4
 22	3	usurpa	subj	22	2

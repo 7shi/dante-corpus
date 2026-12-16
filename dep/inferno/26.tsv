@@ -585,7 +585,7 @@ line	token	word	deprel	head_line	head_token
 78	1	in	case	78	3
 78	2	questa	det	78	3
 78	3	forma	obl	78	6
-78	4	lui	nsubj	78	5
+78	4	lui	obj	78	6
 78	5	parlare	xcomp	78	6
 78	6	audivi	root	0	0
 79	1	O	vocative	79	2

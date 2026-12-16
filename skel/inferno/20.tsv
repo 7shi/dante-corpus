@@ -284,6 +284,7 @@ line	token	word	role	arg_line	arg_token
 97	3	assenno	obj	97	2
 97	3	assenno	ccomp	99	5
 97	8	odi	subj	97	6
+97	8	odi	obj	98	4
 97	8	odi	xcomp	98	1
 98	1	originar	subj	98	4
 99	5	frodi	subj	99	2

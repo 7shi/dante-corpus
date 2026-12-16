@@ -961,7 +961,7 @@ line	token	word	deprel	head_line	head_token
 130	3	fiammeggiar	xcomp	130	1
 130	4	l'	det	130	6
 130	5	ardente	amod	130	6
-130	6	spiro	nsubj	130	3
+130	6	spiro	obj	130	1
 131	1	d'	case	131	2
 131	2	Isidoro	nmod	130	6
 131	3	di	case	131	4

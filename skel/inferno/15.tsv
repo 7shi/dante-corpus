@@ -351,6 +351,7 @@ line	token	word	role	arg_line	arg_token
 116	5	può	subj	115	6
 116	5	può	xcomp	116	3
 116	9	veggio	subj	116	8
+116	9	veggio	obj	117	4
 116	9	veggio	xcomp	117	2
 117	2	surger	subj	117	4
 118	2	vien	subj	118	1

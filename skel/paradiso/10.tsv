@@ -354,6 +354,7 @@ line	token	word	role	arg_line	arg_token
 129	4	venne	obl:da	128	7
 129	4	venne	obl:a	129	7
 130	1	Vedi	subj	0	0
+130	1	Vedi	obj	130	6
 130	1	Vedi	xcomp	130	3
 130	3	fiammeggiar	subj	130	6
 131	0			0	0

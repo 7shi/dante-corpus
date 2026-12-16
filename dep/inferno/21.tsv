@@ -612,11 +612,11 @@ line	token	word	deprel	head_line	head_token
 85	7	caduto	root	0	0
 86	1	ch'	mark	86	4
 86	2	e'	nsubj	86	4
-86	3	si	obj	86	4
+86	3	si	expl	86	4
 86	4	lasciò	advcl	85	7
 86	5	cascar	xcomp	86	4
 86	6	l'	det	86	7
-86	7	uncino	nsubj	86	5
+86	7	uncino	obj	86	4
 86	8	a'	case	86	9
 86	9	piedi	obl	86	5
 87	1	e	cc	87	2
@@ -682,7 +682,7 @@ line	token	word	deprel	head_line	head_token
 94	4	già	advmod	94	5
 94	5	temer	xcomp	94	2
 94	6	li	det	94	7
-94	7	fanti	nsubj	94	5
+94	7	fanti	obj	94	2
 95	1	ch'	nsubj	95	2
 95	2	uscivan	acl:relcl	94	7
 95	3	patteggiati	advmod	95	2

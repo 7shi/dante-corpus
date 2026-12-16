@@ -979,6 +979,6 @@ line	token	word	deprel	head_line	head_token
 135	8	guerra	conj	135	4
 136	1	fa	acl:relcl	134	5
 136	2	pianger	xcomp	136	1
-136	3	Monferrato	nsubj	136	2
+136	3	Monferrato	obj	136	1
 136	4	e	cc	136	5
 136	5	Canavese	conj	136	3

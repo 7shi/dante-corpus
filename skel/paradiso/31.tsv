@@ -289,6 +289,7 @@ line	token	word	role	arg_line	arg_token
 115	2	guarda	obj	115	4
 115	2	guarda	obl:fino	115	8
 116	3	veggi	subj	0	0
+116	3	veggi	obj	116	6
 116	3	veggi	xcomp	116	4
 116	4	seder	subj	116	6
 117	4	è	subj	117	3
@@ -306,6 +307,7 @@ line	token	word	role	arg_line	arg_token
 121	5	andando	obl:di	121	4
 121	5	andando	obl:a	121	7
 122	4	vidi	subj	118	1
+122	4	vidi	obj	122	5
 122	4	vidi	xcomp	123	1
 122	4	vidi	obl:con	122	3
 123	1	vincer	subj	122	5
@@ -332,6 +334,7 @@ line	token	word	role	arg_line	arg_token
 131	1	vid'	obl:a	130	4
 132	2	distinto	obl:di	132	4
 133	1	Vidi	subj	0	0
+133	1	Vidi	obj	134	3
 133	1	Vidi	xcomp	134	1
 133	1	Vidi	obl:a	133	4
 134	1	ridere	subj	134	3

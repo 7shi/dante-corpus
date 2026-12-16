@@ -118,6 +118,7 @@ line	token	word	role	arg_line	arg_token
 39	10	fatto	subj	0	0
 40	0			0	0
 41	1	vidi	subj	0	0
+41	1	vidi	obj	41	4
 41	1	vidi	xcomp	41	2
 41	1	vidi	obl:a	40	3
 41	2	moversi	subj	41	4

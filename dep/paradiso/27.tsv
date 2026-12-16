@@ -132,7 +132,7 @@ line	token	word	deprel	head_line	head_token
 21	1	vedrai	advcl	20	3
 21	2	trascolorar	xcomp	21	1
 21	3	tutti	det	21	4
-21	4	costoro	nsubj	21	2
+21	4	costoro	obj	21	1
 22	1	Quelli	nsubj	25	1
 22	2	ch'	nsubj	22	3
 22	3	usurpa	acl:relcl	22	1

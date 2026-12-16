@@ -332,7 +332,7 @@ line	token	word	deprel	head_line	head_token
 46	3	senti'	conj	43	2
 46	4	chiavar	xcomp	46	3
 46	5	l'	det	46	6
-46	6	uscio	nsubj	46	4
+46	6	uscio	obj	46	3
 46	7	di	case	46	8
 46	8	sotto	nmod	46	6
 47	1	a	case	47	4
@@ -510,7 +510,7 @@ line	token	word	deprel	head_line	head_token
 71	2	io	nsubj	71	1
 71	3	cascar	xcomp	71	1
 71	4	li	det	71	5
-71	5	tre	nsubj	71	3
+71	5	tre	obj	71	1
 71	6	ad	case	71	7
 71	7	uno	obl	71	3
 71	8	ad	case	71	9

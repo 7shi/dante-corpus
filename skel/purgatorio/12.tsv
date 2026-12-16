@@ -134,6 +134,7 @@ line	token	word	role	arg_line	arg_token
 49	1	Mostrava	subj	0	0
 49	1	Mostrava	obj	49	5
 50	6	fé	subj	50	2
+50	6	fé	obj	51	4
 50	6	fé	xcomp	51	1
 50	6	fé	obl:a	50	5
 51	1	parer	subj	51	4

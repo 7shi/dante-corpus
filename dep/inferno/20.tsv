@@ -680,7 +680,7 @@ line	token	word	deprel	head_line	head_token
 98	1	originar	xcomp	97	8
 98	2	la	det	98	4
 98	3	mia	det:poss	98	4
-98	4	terra	nsubj	98	1
+98	4	terra	obj	97	8
 98	5	altrimenti	advmod	98	1
 99	1	la	det	99	2
 99	2	verità	nsubj	99	5
