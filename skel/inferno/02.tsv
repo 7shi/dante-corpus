@@ -112,7 +112,6 @@ line	token	word	role	arg_line	arg_token
 39	7	tolle	subj	39	5
 39	7	tolle	obl:da	39	4
 40	3	fec'	subj	40	4
-40	3	fec'	obj	40	2
 40	3	fec'	attr	40	1
 40	3	fec'	obl:in	40	8
 41	2	pensando	subj	0	0

@@ -149,8 +149,9 @@ line	token	word	role	arg_line	arg_token
 54	5	mentì	subj	54	7
 54	5	mentì	iobj	54	4
 54	5	mentì	obl:di	54	3
-55	8	sazio	subj	55	2
-55	8	sazio	obl:di	55	7
+55	1	Se'	subj	55	2
+55	1	Se'	attr	55	8
+55	1	Se'	obl:di	55	7
 56	5	temesti	subj	0	0
 56	5	temesti	xcomp	56	6
 56	5	temesti	obl:per	56	3

@@ -746,7 +746,7 @@ line	token	word	deprel	head_line	head_token
 102	5	viso	nmod	102	6
 102	6	stallo	obj	102	1
 103	1	già	advmod	103	3
-103	2	mi	expl	103	3
+103	2	mi	iobj	103	3
 103	3	parea	ccomp	100	2
 103	4	sentire	xcomp	103	3
 103	5	alquanto	amod	103	6
@@ -861,7 +861,7 @@ line	token	word	deprel	head_line	head_token
 117	4	la	det	117	5
 117	5	ghiaccia	nmod	117	2
 117	6	ir	csubj	117	8
-117	7	mi	expl	117	8
+117	7	mi	iobj	117	8
 117	8	convegna	conj	116	1
 118	1	Rispuose	root	0	0
 118	2	adunque	advmod	118	1
@@ -951,7 +951,7 @@ line	token	word	deprel	head_line	head_token
 130	4	il	det	130	5
 130	5	corpo	nsubj:pass	130	9
 130	6	suo	det:poss	130	5
-130	7	l'	expl	130	9
+130	7	l'	iobj	130	9
 130	8	è	aux:pass	130	9
 130	9	tolto	ccomp	129	1
 131	1	da	case	131	3

@@ -412,7 +412,7 @@ line	token	word	deprel	head_line	head_token
 54	5	mentì	root	0	0
 54	6	lo	det	54	7
 54	7	scritto	nsubj	54	5
-55	1	Se'	mark	55	8
+55	1	Se'	cop	55	8
 55	2	tu	nsubj	55	8
 55	3	sì	advmod	55	4
 55	4	tosto	advmod	55	8

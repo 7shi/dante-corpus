@@ -371,10 +371,12 @@ line	token	word	role	arg_line	arg_token
 131	5	prendi	subj	0	0
 131	5	prendi	obj	131	3
 131	5	prendi	obl:per	131	7
-132	1	fuor	obl	132	2
-132	1	fuor	obl:di	132	6
-132	7	fuor	obl	132	8
-132	7	fuor	obl:di	132	11
+132	2	se'	subj	0	0
+132	2	se'	attr	132	1
+132	2	se'	obl:di	132	6
+132	8	se'	subj	0	0
+132	8	se'	attr	132	7
+132	8	se'	obl:di	132	11
 133	1	Vedi	subj	0	0
 133	1	Vedi	obj	133	3
 133	8	riluce	subj	133	4

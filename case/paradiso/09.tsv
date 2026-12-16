@@ -106,7 +106,7 @@ line	token	word	case
 107	4	discernesi	reflexive
 108	2	che	ablative
 108	7	quel	accusative
-110	1	ten	accusative+ablative
+110	1	ten	reflexive+ablative
 110	3	che	nominative
 111	4	mi	dative
 112	1	Tu	nominative

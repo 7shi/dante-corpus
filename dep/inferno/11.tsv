@@ -558,7 +558,7 @@ line	token	word	deprel	head_line	head_token
 78	6	altrove	advmod	78	5
 78	7	mira	root	0	0
 79	1	Non	advmod	79	3
-79	2	ti	expl	79	3
+79	2	ti	iobj	79	3
 79	3	rimembra	root	0	0
 79	4	di	case	79	6
 79	5	quelle	det	79	6

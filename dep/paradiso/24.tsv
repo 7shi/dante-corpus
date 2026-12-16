@@ -256,7 +256,7 @@ line	token	word	deprel	head_line	head_token
 37	6	e	cc	37	7
 37	7	gravi	conj	37	5
 38	1	come	mark	38	3
-38	2	ti	expl	38	3
+38	2	ti	iobj	38	3
 38	3	piace	advcl	37	1
 38	4	intorno	advmod	37	1
 38	5	de	case	38	7
@@ -664,7 +664,7 @@ line	token	word	deprel	head_line	head_token
 95	6	ella	nmod	95	4
 96	1	ogne	det	96	2
 96	2	dimostrazion	nsubj	96	4
-96	3	mi	expl	96	4
+96	3	mi	iobj	96	4
 96	4	pare	advcl	94	7
 96	5	ottusa	attr	96	4
 97	1	Io	nsubj	97	2

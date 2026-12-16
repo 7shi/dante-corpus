@@ -402,7 +402,9 @@ def validate_unit(
     an `nsubj` on an infinitive complement of a causative or perception verb (the causee is
     the matrix verb's `obj`/`iobj`, `_causee_subject_violations`, pattern 39; Layer 2-aware); and
     an `nsubj` on an infinitive `xcomp` of a modal or raising verb heading it (the subject is the
-    finite verb's, `_raised_subject_violations`, pattern 40; Layer 2-aware).
+    finite verb's, `_raised_subject_violations`, pattern 40; Layer 2-aware); and a personal
+    clitic as `expl` on a verb of seeming, pleasing or befitting (a dative experiencer is `iobj`,
+    `_experiencer_dative_violations`, pattern 42; Layer 2-aware).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -550,6 +552,7 @@ def validate_unit(
     violations.extend(_copular_clause_violations(all_rows))
     violations.extend(_causee_subject_violations(all_rows, morph_rows))
     violations.extend(_raised_subject_violations(all_rows, morph_rows))
+    violations.extend(_experiencer_dative_violations(all_rows, morph_rows))
 
     return violations
 
@@ -1154,3 +1157,39 @@ def load_dep(canticle: str, number: int) -> dict[int, tuple[DepRow, ...]]:
                    head_line=int(cells[4]), head_token=int(cells[5]))
         )
     return {no: tuple(rows) for no, rows in grouped.items()}
+
+
+# Verbs whose personal clitic is a dative experiencer, not a reflexive (dep/CORRECTIONS.md
+# pattern 42): *mi parve*, *ti piace*, *mi convien*, *ti rimembra*. Their *si* (impersonal or
+# passive) and a pleonastic *el* stay `expl`.
+_EXPERIENCER_LEMMAS = frozenset({"parere", "sembrare", "piacere", "spiacere", "convenire",
+                                 "rimembrare", "calere", "bisognare", "increscere", "giovare"})
+_PERSONAL_CLITIC_LEMMAS = frozenset({"mi", "ti", "ci", "vi", "gli", "le", "li", "lo", "la", "me", "te"})
+
+
+def _experiencer_dative_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
+) -> list[Violation]:
+    """A personal clitic on a verb of seeming, pleasing or befitting is its dative experiencer,
+    `iobj` (*Inf.* 34:7 *veder mi parve*, *Par.* 24:38 *come ti piace*), as it is 75 times
+    against 11 `expl` before pattern 42; `expl` is for reflexives, ethical datives and
+    pronominal verbs (CORRECTIONS.md pattern 42; Layer 2-aware)."""
+    if morph_rows is None:
+        return []
+    out = []
+    for row in all_rows:
+        if row.deprel != "expl":
+            continue
+        clitic = _morph_at(morph_rows, row.line, row.token)
+        head = _morph_at(morph_rows, row.head_line, row.head_token)
+        if clitic is None or head is None or "pronoun" not in clitic.pos:
+            continue
+        if clitic.lemma not in _PERSONAL_CLITIC_LEMMAS:
+            continue
+        if head.pos.split("+")[0] != "verb" or head.lemma.split("+")[0] not in _EXPERIENCER_LEMMAS:
+            continue
+        out.append(Violation(row.line, "tag",
+                             f"expl {row.line}.{row.token} {row.word!r} on {head.lemma!r} "
+                             f"{row.head_line}.{row.head_token} (a dative experiencer is iobj)"))
+    return out
+

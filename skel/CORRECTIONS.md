@@ -337,3 +337,12 @@ Rule `S1` licensed any stored concrete subject where `derive` has `∅`, unless 
 - **Consecutive, causal and temporal clauses** (35) → the subject named in the unit: *Inf.* 7:79 *ministra … che permutasse*, 13:117 *fuggendo sì forte, / che … rompieno* (*due*), 22:21 (*marinar*), 30:135 (*vergogna*), *Par.* 7:81–83 *per che … s'imbianca* (*la*, human nature), 10:86 (*raggio*), 13:6 (*sereno*), 14:99 (*Galassia*), *Purg.* 7:33 *avante che fosser* (*pargoli*), 33:39 *per che divenne mostro* (*carro*), and the like; *Par.* 7:36 *qual fu creata* (*natura*), 19:91 *Quale … si rigira* (*cicogna*); *Par.* 31:33 *rotante* `subj` *Elice*.
 - **Also synced:** *Inf.* 8:4 *porre* `subj` *i* (*ivi*, an adverb) → `∅`; *Inf.* 16:87 *sembiar* `obj` → `attr` *ali*.
 
+## 37. Arguments on `expl` Clitics (2026-12-17)
+
+Rules `D10`/`D11` turn a clitic Layer 4 attaches as `expl` into an argument when `case/` reads it as a participant, so 66 stored `obl`/`iobj`/`obj` rows named an `expl` token. The 41 `obl` on *sen*/*ten*/*ci*/*vi*/*ne* are the design (*sen va*, *c'è*). The others were read one by one:
+
+- **Dative experiencers** ([`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 42): 15 `iobj` were right and Layer 4 had `expl` where the same verbs take `iobj` elsewhere (*mi parve*, *ti piace*, *ti rimembra*, *l'è tolto*); the stored rows stand. Ethical datives and pronominal verbs stay `expl` (*m'andava*, *m'era … accolto*).
+- **Reflexives stored as objects** ([`../case/CORRECTIONS.md`](../case/CORRECTIONS.md) pattern 31): *Inf.* 2:40 *fec'*, 6:54 *fiacco*, 33:64 *Queta'*, *Par.* 9:110 *porti* lose `obj` on the clitic (*porti* had two objects).
+- **Datives stored as objects**: *Inf.* 26:110 *lasciai* (`obj` *Sibilia*), *Purg.* 20:55 *trova'* (`obj` *freno*), *Inf.* 33:130 *tolto* (a passive) `obj` → `iobj`.
+- ***se'* is *sei*** ([`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 33): *Purg.* 27:132 *fuor* ×2 had `obl` on the verb; the predicates are now the copulas, `subj` `∅`, `attr` *fuor*, `obl:di` *vie*/*arte*. *Inf.* 19:55 *Se'* (`attr` *sazio*), *Purg.* 31:68 *se'* (`subj` `∅`, `attr` *dolente*; *udir* loses its `obj`), *Purg.* 33:128 *usa* loses `obj` *se'*. *Inf.* 34:114 *consunto* replaces *fu* as the predicate.
+

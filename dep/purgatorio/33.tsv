@@ -881,7 +881,7 @@ line	token	word	deprel	head_line	head_token
 128	4	e	cc	129	5
 128	5	come	mark	128	8
 128	6	tu	nsubj	128	8
-128	7	se'	obj	128	8
+128	7	se'	cop	128	8
 128	8	usa	advcl	129	5
 129	1	la	det	129	4
 129	2	tramortita	amod	129	4

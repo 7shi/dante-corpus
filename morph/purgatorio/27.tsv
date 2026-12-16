@@ -943,13 +943,13 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 131	per	per	preposition						
 131	duce	duce	noun	m.	sg.				
 132	fuor	fuori	adverb						apocope
-132	se'	sé	pronoun		sg.				reflexive
+132	se'	essere	verb		sg.	2	present	indicative	apocope
 132	de	di	preposition						archaic
 132	l'	la	article	f.	sg.				elision
 132	erte	erto	adjective	f.	pl.				
 132	vie	via	noun	f.	pl.				
 132	fuor	fuori	adverb						apocope
-132	se'	sé	pronoun		sg.				reflexive
+132	se'	essere	verb		sg.	2	present	indicative	apocope
 132	de	di	preposition						archaic
 132	l'	la	article	f.	sg.				elision
 132	arte	arte	noun	f.	sg.				

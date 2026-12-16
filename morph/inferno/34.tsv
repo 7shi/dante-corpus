@@ -823,7 +823,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 111	i	i	article	m.	pl.				
 111	pesi	peso	noun	m.	pl.				
 112	E	e	conjunction						
-112	se'	sé	pronoun		sg.	3			reflexive
+112	se'	essere	verb		sg.	2	present	indicative	apocope
 112	or	ora	adverb						apocope
 112	sotto	sotto	preposition						
 112	l'	il	article	m.	sg.				elision
@@ -844,7 +844,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 114	'l	il	article	m.	sg.				elision
 114	cui	cui	relative pronoun						
 114	colmo	colmo	noun	m.	sg.				
-114	consunto	consumare	adjective	m.	sg.				past participle
+114	consunto	consumare	verb	m.	sg.		past	participle	
 115	fu	essere	verb		sg.	3	remote past	indicative	
 115	l'	lo	article	m.	sg.				elision
 115	uom	uomo	noun	m.	sg.				apocope

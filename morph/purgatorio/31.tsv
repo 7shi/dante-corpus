@@ -465,7 +465,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	Quando	quando	conjunction						
 68	per	per	preposition						
 68	udir	udire	verb					infinitive	apocope
-68	se'	sé	pronoun		sg.	3			reflexive
+68	se'	essere	verb		sg.	2	present	indicative	apocope
 68	dolente	dolente	adjective		sg.				
 68	alza	alzare	verb		sg.	2	present	imperative	
 68	la	lo	article	f.	sg.				

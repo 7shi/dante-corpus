@@ -339,8 +339,8 @@ line	token	word	role	arg_line	arg_token
 113	3	contraposto	obl:a	113	5
 114	1	coverchia	subj	113	9
 114	1	coverchia	obj	113	6
-115	1	fu	subj	115	3
-115	1	fu	obl:sotto	114	6
+114	7	consunto	subj	115	3
+114	7	consunto	obl:sotto	114	6
 115	5	nacque	subj	115	4
 115	7	visse	subj	115	4
 115	7	visse	obl:senza	115	9

@@ -158,7 +158,6 @@ line	token	word	role	arg_line	arg_token
 53	0			0	0
 54	3	vedi	subj	54	2
 54	8	fiacco	subj	0	0
-54	8	fiacco	obj	54	7
 54	8	fiacco	obl:a	54	6
 55	6	son	subj	55	2
 55	6	son	attr	55	7

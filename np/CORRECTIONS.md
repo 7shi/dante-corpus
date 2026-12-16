@@ -34,6 +34,7 @@ This document classifies those corrections by pattern with representative exampl
 | **22. Forms exposed by accusative subjects** | 2 added (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 29 | *Inf.* 34:71 `[di tempo e loco poste]` and `[poste]`, the noun's span shaped like *Inf.* 23:148 `[le poste de le care piante]`. |
 | **23. Forms exposed by minority-case roles** | 1 added, 3 removed, 1 reshaped (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 30 | *Inf.* 23:15 `[lor nòi]` → `[lor]` and `[nòi]` removed (a verb); *Purg.* 27:90 `[lor]` → `[lor solere]` with `[solere]`, the substantivized infinitive's span as *Inf.* 2:68 `[suo campare]`; *Par.* 16:137 `[morti]` removed (a participle). |
 | **24. *lece* a verb** | 2 removed (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 31 | *Inf.* 13:54 `[li lece]` and `[lece]` removed (*lece* is the verb *licere*, *li* a dative pronoun). |
+| **25. *se'* a verb** | 3 removed, 1 narrowed (2026-12-17) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 33 | *Purg.* 31:68 `[se' dolente]` and `[se']`, *Purg.* 33:128 `[se']` removed; *Inf.* 34:112 `[l'emisperio giunto]` → `[l'emisperio]`. |
 
 ---
 

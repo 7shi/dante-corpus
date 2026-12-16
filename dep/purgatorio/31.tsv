@@ -19,7 +19,7 @@ line	token	word	deprel	head_line	head_token
 3	2	pur	advmod	3	7
 3	3	per	case	3	4
 3	4	taglio	obl	3	7
-3	5	m'	expl	3	7
+3	5	m'	iobj	3	7
 3	6	era	aux	3	7
 3	7	paruto	acl:relcl	2	3
 3	8	acro	xcomp	3	7
@@ -462,11 +462,11 @@ line	token	word	deprel	head_line	head_token
 67	5	ed	cc	67	7
 67	6	ella	nsubj	67	7
 67	7	disse	conj	67	3
-67	8	Quando	mark	68	5
+67	8	Quando	mark	68	4
 68	1	per	mark	68	2
-68	2	udir	advcl	68	5
-68	3	se'	obj	68	2
-68	4	dolente	amod	68	3
+68	2	udir	advcl	68	4
+68	3	se'	cop	68	4
+68	4	dolente	advcl	68	5
 68	5	alza	ccomp	67	7
 68	6	la	det	68	7
 68	7	barba	obj	68	5

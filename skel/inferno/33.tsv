@@ -197,7 +197,6 @@ line	token	word	role	arg_line	arg_token
 63	7	spoglia	subj	63	5
 63	7	spoglia	obj	63	6
 64	1	Queta'	subj	0	0
-64	1	Queta'	obj	64	2
 64	6	farli	obj	64	6
 64	6	farli	attr	64	8
 65	6	stemmo	subj	0	0
@@ -398,7 +397,7 @@ line	token	word	role	arg_line	arg_token
 129	7	trade	subj	129	6
 130	2	fec'	subj	130	3
 130	9	tolto	subj	130	5
-130	9	tolto	obj	130	7
+130	9	tolto	iobj	130	7
 130	9	tolto	obl:da	131	3
 131	7	governa	subj	131	4
 131	7	governa	obj	131	6

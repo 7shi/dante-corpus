@@ -881,7 +881,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 128	e	e	conjunction						
 128	come	come	conjunction						
 128	tu	tu	pronoun		sg.	2			
-128	se'	sé	pronoun		sg.	2			elision
+128	se'	essere	verb		sg.	2	present	indicative	apocope
 128	usa	usare	verb		sg.	2	present	indicative	archaic
 129	la	lo	article	f.	sg.				
 129	tramortita	tramortito	adjective	f.	sg.				

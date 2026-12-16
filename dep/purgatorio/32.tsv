@@ -44,7 +44,7 @@ line	token	word	deprel	head_line	head_token
 7	1	quando	mark	7	6
 7	2	per	case	7	3
 7	3	forza	obl	7	6
-7	4	mi	expl	7	6
+7	4	mi	iobj	7	6
 7	5	fu	aux:pass	7	6
 7	6	vòlto	advcl	4	6
 7	7	il	det	7	8

@@ -183,7 +183,8 @@ line	token	word	role	arg_line	arg_token
 67	3	stav'	obl	67	1
 67	7	disse	subj	67	6
 67	7	disse	ccomp	68	5
-68	2	udir	obj	68	3
+68	3	se'	subj	0	0
+68	3	se'	attr	68	4
 68	5	alza	subj	0	0
 68	5	alza	obj	68	7
 69	2	prenderai	subj	0	0

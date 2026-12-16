@@ -723,7 +723,7 @@ line	token	word	deprel	head_line	head_token
 100	6	s'	expl	100	7
 100	7	ammassiccia	acl:relcl	100	2
 101	1	porfido	xcomp	101	3
-101	2	mi	expl	101	3
+101	2	mi	iobj	101	3
 101	3	parea	root	0	0
 101	4	sì	advmod	101	5
 101	5	fiammeggiante	xcomp	101	3

@@ -295,7 +295,6 @@ line	token	word	role	arg_line	arg_token
 109	0			0	0
 110	2	porti	subj	0	0
 110	2	porti	obj	109	6
-110	2	porti	obj	110	1
 110	2	porti	obl	110	1
 110	5	nate	subj	110	3
 110	5	nate	obl:in	110	8

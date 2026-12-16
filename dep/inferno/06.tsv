@@ -62,7 +62,7 @@ line	token	word	deprel	head_line	head_token
 9	3	qualità	conj	9	1
 9	4	mai	advmod	9	7
 9	5	non	advmod	9	7
-9	6	l'	expl	9	7
+9	6	l'	iobj	9	7
 9	7	è	cop	9	8
 9	8	nova	conj	7	2
 10	1	Grandine	nsubj	11	6

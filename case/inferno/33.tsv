@@ -74,7 +74,7 @@ line	token	word	case
 62	7	ne	ablative
 63	5	tu	nominative
 63	6	le	accusative
-64	2	mi	accusative
+64	2	mi	reflexive
 64	6	farli	accusative
 66	6	t'	reflexive
 68	2	mi	dative
@@ -139,7 +139,7 @@ line	token	word	case
 127	3	tu	nominative
 127	6	mi	dative
 130	3	ïo	nominative
-130	7	l'	accusative
+130	7	l'	dative
 131	4	che	nominative
 131	6	il	accusative
 133	1	Ella	nominative

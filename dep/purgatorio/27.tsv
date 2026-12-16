@@ -943,13 +943,13 @@ line	token	word	deprel	head_line	head_token
 131	6	per	case	131	7
 131	7	duce	obl	131	5
 132	1	fuor	conj	131	5
-132	2	se'	expl	132	1
+132	2	se'	cop	132	1
 132	3	de	case	132	6
 132	4	l'	det	132	6
 132	5	erte	amod	132	6
 132	6	vie	obl	132	1
 132	7	fuor	conj	132	1
-132	8	se'	expl	132	7
+132	8	se'	cop	132	7
 132	9	de	case	132	11
 132	10	l'	det	132	11
 132	11	arte	obl	132	7

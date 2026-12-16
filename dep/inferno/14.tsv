@@ -63,7 +63,7 @@ line	token	word	deprel	head_line	head_token
 10	1	La	det	10	3
 10	2	dolorosa	amod	10	3
 10	3	selva	nsubj	10	6
-10	4	l'	expl	10	6
+10	4	l'	iobj	10	6
 10	5	è	cop	10	6
 10	6	ghirlanda	root	0	0
 11	1	intorno	advmod	10	6

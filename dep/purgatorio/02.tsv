@@ -660,7 +660,7 @@ line	token	word	deprel	head_line	head_token
 95	5	quando	advmod	95	9
 95	6	e	cc	95	7
 95	7	cui	obl	95	9
-95	8	li	expl	95	9
+95	8	li	iobj	95	9
 95	9	piace	advcl	95	4
 96	1	più	nummod	96	2
 96	2	volte	obl	96	5

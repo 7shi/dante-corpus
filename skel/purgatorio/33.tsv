@@ -375,7 +375,6 @@ line	token	word	role	arg_line	arg_token
 128	1	menalo	obj	128	1
 128	1	menalo	obl:a	128	3
 128	8	usa	subj	128	6
-128	8	usa	obj	128	7
 129	5	ravviva	subj	0	0
 129	5	ravviva	obj	129	4
 130	6	fa	subj	130	4

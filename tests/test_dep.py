@@ -1293,3 +1293,20 @@ def test_raised_subject_violations_want_the_subject_on_the_modal_head():
     rows[0] = dep.DepRow(1, 2, "esser", "root", 0, 0)
     rows[2] = dep.DepRow(1, 3, "man", "nsubj", 1, 2)
     assert dep._raised_subject_violations(rows, morph_rows) == []
+
+
+def test_experiencer_dative_violations_want_iobj_on_verbs_of_seeming():
+    """*veder mi parve*: *mi* is the dative experiencer of *parve*, `iobj`, not `expl`; *si*
+    stays `expl` (dep/CORRECTIONS.md pattern 42)."""
+    from dante_corpus.morph import MorphRow
+    morph_rows = {1: [MorphRow(word="mi", lemma="mi", pos="pronoun"),
+                      MorphRow(word="parve", lemma="parere", pos="verb", mood="indicative"),
+                      MorphRow(word="si", lemma="si", pos="pronoun")]}
+    rows = [dep.DepRow(1, 1, "mi", "expl", 1, 2), dep.DepRow(1, 2, "parve", "root", 0, 0),
+            dep.DepRow(1, 3, "si", "expl", 1, 2)]
+    found = dep._experiencer_dative_violations(rows, morph_rows)
+    assert len(found) == 1 and "'mi'" in found[0].detail
+
+    rows[0] = dep.DepRow(1, 1, "mi", "iobj", 1, 2)
+    assert dep._experiencer_dative_violations(rows, morph_rows) == []
+
