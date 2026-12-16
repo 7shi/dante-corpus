@@ -148,9 +148,8 @@ line	token	word	role	arg_line	arg_token
 53	6	doma	subj	53	1
 53	6	doma	obj	53	3
 54	2	portar	obj	54	5
-54	3	convienmi	subj	0	0
+54	3	convienmi	subj	54	2
 54	3	convienmi	iobj	54	3
-54	3	convienmi	xcomp	54	2
 55	4	vive	subj	55	2
 55	8	noma	subj	55	2
 56	1	guardere'	subj	56	2

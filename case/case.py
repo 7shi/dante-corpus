@@ -354,6 +354,26 @@ _IMPOSSIBLE = frozenset({("obl", "nominative")})
 _OBLIQUE = ("ablative", "genitive", "locative")
 
 
+# The verified residue against `dep` (case/CORRECTIONS.md, *Verified structural residue*) falls
+# in three kinds; a position outside them is a candidate error, so `--stats` counts it apart.
+_FREE_RELATIVE_LEMMAS = frozenset({"chi", "chiunque", "quanto", "quantunque"})
+_COMPARATIVE_MARKERS = frozenset({"come", "che"})
+
+
+def _residue_kind(row_morph, dep_row, dep_children, morph_rows) -> str:
+    """`free relative`, `Latin quotation`, `comparative standard`, or `` (unclassified)."""
+    if row_morph is not None and row_morph.lemma in _FREE_RELATIVE_LEMMAS:
+        return "free relative"
+    if row_morph is not None and "latin" in row_morph.note.lower():
+        return "Latin quotation"
+    for c in dep_children.get((dep_row.line, dep_row.token), ()):
+        rows = morph_rows.get(c.line, ())
+        m = rows[c.token - 1] if 1 <= c.token <= len(rows) else None
+        if c.deprel == "case" and m is not None and m.lemma in _COMPARATIVE_MARKERS:
+            return "comparative standard"
+    return ""
+
+
 def stats(canticles: list[str], spec: str | None, full: bool = False) -> int:
     census = Counter()
     by_word = Counter()
@@ -374,6 +394,9 @@ def stats(canticles: list[str], spec: str | None, full: bool = False) -> int:
             morph_rows = _morph_rows(canticle, number)
             dep_rows = dep.load_dep(canticle, number) if dep.has_dep(canticle, number) else {}
             dep_idx = {(r.line, r.token): r for rows in dep_rows.values() for r in rows}
+            dep_children: dict = {}
+            for r in dep_idx.values():
+                dep_children.setdefault((r.head_line, r.head_token), []).append(r)
             for no, rows in data.items():
                 by_pos = {index: row.pos
                           for index, row in enumerate(morph_rows.get(no, ()), start=1)}
@@ -391,11 +414,14 @@ def stats(canticles: list[str], spec: str | None, full: bool = False) -> int:
                     for value in row.cases():
                         if value in _OBLIQUE:
                             oblique_by_deprel[(value, dep_row.deprel)] += 1
+                    line_morph = morph_rows.get(row.line, ())
+                    row_morph = line_morph[row.token - 1] if 1 <= row.token <= len(line_morph) else None
+                    kind = _residue_kind(row_morph, dep_row, dep_children, morph_rows)
                     for value in row.cases():
                         if (dep_row.deprel, value) in _IMPOSSIBLE:
                             impossible.append(
                                 f"{canticle} {number}:{row.line}.{row.token} {row.word!r} "
-                                f"case={value} vs dep={dep_row.deprel}")
+                                f"case={value} vs dep={dep_row.deprel} [{kind or 'UNCLASSIFIED'}]")
                     want = _DEP_EXPECTS.get(dep_row.deprel)
                     if want is None:
                         continue
@@ -406,7 +432,7 @@ def stats(canticles: list[str], spec: str | None, full: bool = False) -> int:
                         agree[f"{dep_row.deprel}!"] += 1
                         contradictions.append(
                             f"{canticle} {number}:{row.line}.{row.token} {row.word!r} "
-                            f"case={row.case} vs dep={dep_row.deprel}")
+                            f"case={row.case} vs dep={dep_row.deprel} [{kind or 'UNCLASSIFIED'}]")
 
     print(f"rows: {covered}")
     print(f"vocabulary: {census.most_common()}")
@@ -444,6 +470,9 @@ def stats(canticles: list[str], spec: str | None, full: bool = False) -> int:
         print(f"  {item}")
     if not full and len(impossible) > 20:
         print(f"  ... and {len(impossible) - 20} more")
+    unclassified = sum(item.endswith("[UNCLASSIFIED]") for item in contradictions + impossible)
+    print(f"\nunclassified residue: {unclassified} — outside the verified kinds "
+          f"(free relative, Latin quotation, comparative standard): candidate errors")
     return 0
 
 

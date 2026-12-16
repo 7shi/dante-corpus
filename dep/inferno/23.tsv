@@ -864,7 +864,7 @@ line	token	word	deprel	head_line	head_token
 116	3	Farisei	obj	116	1
 116	4	che	mark	116	5
 116	5	convenia	ccomp	116	1
-117	1	porre	xcomp	116	5
+117	1	porre	csubj	116	5
 117	2	un	det	117	3
 117	3	uom	obj	117	1
 117	4	per	case	117	6

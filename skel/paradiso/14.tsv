@@ -121,8 +121,7 @@ line	token	word	role	arg_line	arg_token
 48	7	condiziona	obj	48	6
 48	7	condiziona	xcomp	48	5
 49	4	crescer	subj	49	3
-49	5	convene	subj	0	0
-49	5	convene	xcomp	49	4
+49	5	convene	subj	49	4
 50	1	crescer	subj	50	3
 50	8	accende	subj	50	4
 50	8	accende	obl:di	50	6
@@ -198,9 +197,9 @@ line	token	word	role	arg_line	arg_token
 80	3	mostrò	iobj	80	1
 80	3	mostrò	attr	79	4
 81	3	lasciar	subj	0	0
-81	3	lasciar	ccomp	81	6
 81	3	lasciar	obl:tra	80	7
-81	6	seguir	subj	81	8
+81	6	seguir	subj	81	4
+81	6	seguir	obj	81	8
 82	2	ripreser	subj	82	4
 82	2	ripreser	obj	82	6
 83	2	rilevarsi	subj	82	4

@@ -39,7 +39,7 @@ line	token	word	deprel	head_line	head_token
 6	1	tua	det:poss	6	2
 6	2	confession	nsubj	6	4
 6	3	conviene	conj	5	2
-6	4	esser	xcomp	6	3
+6	4	esser	csubj	6	3
 6	5	congiunta	xcomp	6	4
 7	1	Era	cop	7	6
 7	2	la	det	7	4

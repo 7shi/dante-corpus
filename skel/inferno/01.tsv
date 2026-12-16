@@ -256,8 +256,7 @@ line	token	word	role	arg_line	arg_token
 90	4	fa	iobj	90	3
 90	4	fa	xcomp	90	5
 90	5	tremar	subj	90	7
-91	3	convien	subj	0	0
-91	3	convien	xcomp	91	4
+91	3	convien	subj	91	4
 91	3	convien	obl:a	91	2
 91	4	tenere	subj	0	0
 91	4	tenere	obj	91	6

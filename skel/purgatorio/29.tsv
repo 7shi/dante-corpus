@@ -9,8 +9,8 @@ line	token	word	role	arg_line	arg_token
 4	6	givan	obl:per	5	4
 5	5	disïando	subj	0	0
 5	5	disïando	xcomp	6	3
-6	3	veder	subj	6	1
-6	6	fuggir	subj	6	4
+6	3	veder	subj	0	0
+6	6	fuggir	subj	0	0
 6	6	fuggir	obj	6	8
 7	3	mosse	subj	0	0
 7	3	mosse	obl:come	4	3

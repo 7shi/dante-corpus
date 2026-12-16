@@ -395,7 +395,7 @@ line	token	word	deprel	head_line	head_token
 54	6	ha	acl:relcl	53	6
 54	7	per	case	54	8
 54	8	confine	obl	54	6
-55	1	udir	xcomp	55	2
+55	1	udir	csubj	55	2
 55	2	convienmi	root	0	0
 55	3	ancor	advmod	55	2
 55	4	come	mark	56	5

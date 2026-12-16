@@ -209,8 +209,7 @@ line	token	word	role	arg_line	arg_token
 78	6	offendesse	obj	78	5
 79	3	proveder	subj	0	0
 79	3	proveder	obl:per	80	2
-79	4	bisogna	subj	0	0
-79	4	bisogna	xcomp	79	3
+79	4	bisogna	subj	79	3
 80	0			0	0
 81	7	pogna	subj	0	0
 81	7	pogna	obl:a	80	10

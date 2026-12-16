@@ -186,8 +186,7 @@ line	token	word	role	arg_line	arg_token
 77	5	aver	obj	77	6
 78	0			0	0
 79	7	compiute	subj	79	5
-80	1	convenne	subj	78	3
-80	1	convenne	xcomp	81	3
+80	1	convenne	subj	81	3
 80	1	convenne	obl:a	80	3
 80	1	convenne	obl:a	80	7
 81	2	circuncidere	subj	0	0

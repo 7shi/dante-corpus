@@ -98,18 +98,16 @@ line	token	word	role	arg_line	arg_token
 30	2	sia	attr	30	4
 31	6	dislego	subj	31	3
 31	6	dislego	obj	31	5
+31	6	dislego	obl	32	3
 32	1	rispuose	subj	32	2
-32	1	rispuose	ccomp	33	7
+32	1	rispuose	ccomp	33	1
 32	6	sie	subj	32	5
 32	6	sie	obl	32	4
-33	1	discolpi	subj	32	5
+33	1	discolpi	subj	33	6
 33	1	discolpi	obj	33	2
 33	6	far	subj	33	5
-33	6	far	ccomp	33	1
+33	6	far	obj	33	7
 33	6	far	iobj	33	4
-33	7	nego	subj	33	5
-33	7	nego	ccomp	33	6
-33	7	nego	obl	32	3
 34	2	cominciò	subj	0	0
 34	2	cominciò	ccomp	36	3
 35	5	guarda	subj	35	3
@@ -132,8 +130,9 @@ line	token	word	role	arg_line	arg_token
 40	1	prende	obl:come	41	4
 41	0			0	0
 42	3	farsi	subj	42	1
-42	3	farsi	obj	42	4
-42	3	farsi	obl:per	42	7
+42	3	farsi	attr	42	4
+42	8	vane	subj	42	1
+42	8	vane	obl:per	42	7
 43	2	digesto	subj	0	0
 43	3	scende	subj	0	0
 43	5	è	subj	44	1

@@ -552,7 +552,7 @@ line	token	word	deprel	head_line	head_token
 78	6	offendesse	advcl	78	2
 79	1	ché	mark	79	4
 79	2	veramente	advmod	79	4
-79	3	proveder	xcomp	79	4
+79	3	proveder	csubj	79	4
 79	4	bisogna	advcl	78	2
 80	1	per	case	80	2
 80	2	lui	obl	79	3

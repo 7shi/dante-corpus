@@ -864,7 +864,7 @@ line	token	word	deprel	head_line	head_token
 121	2	si	expl	121	3
 121	3	convenne	root	0	0
 121	4	lei	obj	121	5
-121	5	lasciar	xcomp	121	3
+121	5	lasciar	csubj	121	3
 121	6	per	case	121	7
 121	7	palma	obl	121	5
 122	1	in	case	122	3

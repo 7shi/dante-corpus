@@ -244,7 +244,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 33	potert'	potere+ti	verb+pronoun					infinitive	elision
 33	io	io	pronoun		sg.	1			
 33	far	fare	verb					infinitive	apocope
-33	nego	negare	verb		sg.	1	present	indicative	
+33	nego	nego	noun	m.	sg.				archaic
 34	Poi	poi	adverb						
 34	cominciò	cominciare	verb		sg.	3	remote past	indicative	
 34	Se	se	conjunction						
@@ -304,7 +304,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 42	per	per	preposition						
 42	le	lo	article	f.	pl.				
 42	vene	vena	noun	f.	pl.				
-42	vane	vano	adjective	f.	pl.				
+42	vane	andare	verb		sg.	3	present	indicative	archaic
 43	Ancor	ancora	adverb						apocope
 43	digesto	digesto	adjective	m.	sg.				
 43	scende	scendere	verb		sg.	3	present	indicative	

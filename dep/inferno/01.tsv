@@ -664,7 +664,7 @@ line	token	word	deprel	head_line	head_token
 91	1	A	case	91	2
 91	2	te	obl	91	3
 91	3	convien	ccomp	92	1
-91	4	tenere	xcomp	91	3
+91	4	tenere	csubj	91	3
 91	5	altro	amod	91	6
 91	6	vïaggio	obj	91	4
 92	1	rispuose	root	0	0

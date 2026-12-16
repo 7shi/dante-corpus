@@ -330,7 +330,7 @@ line	token	word	deprel	head_line	head_token
 49	1	onde	mark	49	5
 49	2	la	det	49	3
 49	3	visïon	nsubj	49	4
-49	4	crescer	xcomp	49	5
+49	4	crescer	csubj	49	5
 49	5	convene	conj	46	4
 50	1	crescer	conj	49	4
 50	2	l'	det	50	3
@@ -550,11 +550,11 @@ line	token	word	deprel	head_line	head_token
 81	1	si	expl	81	2
 81	2	vuol	aux	81	3
 81	3	lasciar	advcl	80	3
-81	4	che	mark	81	6
+81	4	che	nsubj	81	6
 81	5	non	advmod	81	6
-81	6	seguir	ccomp	81	3
+81	6	seguir	acl:relcl	80	7
 81	7	la	det	81	8
-81	8	mente	nsubj	81	6
+81	8	mente	obj	81	6
 82	1	Quindi	advmod	82	2
 82	2	ripreser	root	0	0
 82	3	li	det	82	4

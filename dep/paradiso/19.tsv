@@ -38,10 +38,10 @@ line	token	word	deprel	head_line	head_token
 6	6	lui	obj	6	5
 7	1	E	cc	8	2
 7	2	quel	nsubj	8	2
-7	3	che	nsubj	7	5
+7	3	che	obj	7	6
 7	4	mi	iobj	7	5
 7	5	convien	acl:relcl	7	2
-7	6	ritrar	xcomp	7	5
+7	6	ritrar	csubj	7	5
 7	7	testeso	amod	7	2
 8	1	non	advmod	8	2
 8	2	portò	root	0	0
@@ -355,10 +355,10 @@ line	token	word	deprel	head_line	head_token
 52	1	Dunque	advmod	55	6
 52	2	vostra	det:poss	52	3
 52	3	veduta	nsubj	55	6
-52	4	che	nsubj	52	5
+52	4	che	nsubj	53	1
 52	5	convene	acl:relcl	52	3
-53	1	esser	xcomp	52	5
-53	2	alcun	nsubj	53	1
+53	1	esser	csubj	52	5
+53	2	alcun	xcomp	53	1
 53	3	de'	case	53	4
 53	4	raggi	nmod	53	2
 53	5	de	case	53	7

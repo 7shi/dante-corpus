@@ -973,7 +973,7 @@ line	token	word	deprel	head_line	head_token
 136	6	al	case	136	7
 136	7	piede	obl	136	4
 137	1	così	advmod	137	3
-137	2	frugar	xcomp	137	3
+137	2	frugar	csubj	137	3
 137	3	conviensi	ccomp	136	2
 137	4	i	det	137	5
 137	5	pigri	obj	137	2

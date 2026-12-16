@@ -16,8 +16,7 @@ line	token	word	role	arg_line	arg_token
 5	2	dì	ccomp	5	5
 5	5	è	subj	5	4
 5	5	è	attr	5	6
-6	3	conviene	subj	0	0
-6	3	conviene	xcomp	6	4
+6	3	conviene	subj	6	4
 6	3	conviene	obl:a	5	9
 6	4	esser	subj	6	2
 6	4	esser	attr	6	5

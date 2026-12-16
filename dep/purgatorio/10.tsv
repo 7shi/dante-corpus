@@ -71,7 +71,7 @@ line	token	word	deprel	head_line	head_token
 10	1	Qui	advmod	10	3
 10	2	si	expl	10	3
 10	3	conviene	ccomp	11	1
-10	4	usare	xcomp	10	3
+10	4	usare	csubj	10	3
 10	5	un	det	10	6
 10	6	poco	obj	10	4
 10	7	d'	case	10	8

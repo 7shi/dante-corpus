@@ -365,10 +365,10 @@ line	token	word	deprel	head_line	head_token
 50	1	tanto	advmod	50	3
 50	2	più	advmod	50	3
 50	3	trova	conj	49	1
-50	4	di	mark	50	6
-50	5	can	nsubj	50	6
-50	6	farsi	ccomp	50	3
-50	7	lupi	obj	50	6
+50	4	di	case	50	5
+50	5	can	obj	50	3
+50	6	farsi	xcomp	50	3
+50	7	lupi	xcomp	50	6
 51	1	la	det	51	5
 51	2	maladetta	amod	51	5
 51	3	e	cc	51	4

@@ -93,7 +93,7 @@ line	token	word	deprel	head_line	head_token
 14	1	Qui	advmod	14	3
 14	2	si	expl	14	3
 14	3	convien	ccomp	13	2
-14	4	lasciare	xcomp	14	3
+14	4	lasciare	csubj	14	3
 14	5	ogne	det	14	6
 14	6	sospetto	obj	14	4
 15	1	ogne	det	15	2

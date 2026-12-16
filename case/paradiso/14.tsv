@@ -17,7 +17,6 @@ line	token	word	case
 14	5	voi	ablative
 15	4	ell'	nominative
 18	7	vi	accusative
-18	8	nòi	nominative
 20	4	quei	nominative
 20	5	che	nominative
 25	1	Qual	nominative
@@ -66,6 +65,7 @@ line	token	word	case
 80	1	mi	dative
 80	2	si	reflexive
 81	1	si	reflexive
+81	4	che	nominative
 83	2	rilevarsi	reflexive
 83	4	vidimi	reflexive
 85	2	m'	reflexive

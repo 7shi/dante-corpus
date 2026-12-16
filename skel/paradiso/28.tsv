@@ -161,9 +161,8 @@ line	token	word	role	arg_line	arg_token
 54	6	ha	obj	54	3
 54	6	ha	obl:per	54	8
 55	1	udir	xcomp	56	5
-55	2	convienmi	subj	0	0
+55	2	convienmi	subj	55	1
 55	2	convienmi	iobj	55	2
-55	2	convienmi	xcomp	55	1
 56	5	vanno	subj	55	6
 56	5	vanno	obl:di	56	8
 57	8	contemplo	subj	57	2

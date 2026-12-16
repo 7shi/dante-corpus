@@ -51,8 +51,7 @@ line	token	word	role	arg_line	arg_token
 25	1	insieme	obl:a	25	3
 26	10	move	subj	26	8
 26	10	move	obj	26	9
-27	1	conviene	subj	0	0
-27	1	conviene	xcomp	27	3
+27	1	conviene	subj	27	3
 27	3	chiudere	subj	26	4
 27	3	chiudere	subj	26	5
 27	3	chiudere	obl:a	26	7

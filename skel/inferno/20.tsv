@@ -1,7 +1,6 @@
 line	token	word	role	arg_line	arg_token
-1	5	conven	subj	0	0
+1	5	conven	subj	1	6
 1	5	conven	iobj	1	4
-1	5	conven	xcomp	1	6
 1	6	far	subj	0	0
 1	6	far	obj	1	7
 2	2	dar	subj	0	0

@@ -1,6 +1,7 @@
 """Deterministic tests for Layer 4 dependency parsing/resolution (no model calls)."""
 
 from dante_corpus import api, dep
+from dante_corpus.morph import MorphRow
 
 # Dependencies for Inferno I.1-3, matching PLAN.md's worked example (and dep/dep.py's system
 # prompt). Head Line/Head Token are the authoritative citation; Head Word is a verification
@@ -1330,3 +1331,96 @@ def test_modal_head_violations_want_the_modal_as_aux():
     rows = [dep.DepRow(1, 1, "può", "aux", 1, 3), dep.DepRow(1, 2, "omo", "nsubj", 1, 3),
             dep.DepRow(1, 3, "usare", "root", 0, 0)]
     assert dep._modal_head_violations(rows, morph_rows) == []
+
+
+def _agreement_verdict(rows, morphs, subj, head):
+    dep_rows = [dep.DepRow(line=1, token=i, word=w, deprel=r, head_line=1 if h else 0, head_token=h)
+                for i, (w, r, h) in enumerate(rows, 1)]
+    children = {}
+    for r in dep_rows:
+        children.setdefault((r.head_line, r.head_token), []).append(r)
+    return dep.subject_agreement((1, subj), (1, head), {1: morphs}, children)[0]
+
+
+def test_subject_agreement_leaves_a_clausal_subject_undecidable():
+    # "convien che tu porti" (inferno 3:93): the clause has no person of its own; `adverb` is no verb.
+    rows = [("convien", "root", 0), ("porti", "csubj", 1)]
+    verb = MorphRow(word="porti", pos="verb", number="sg.", person="2", mood="subjunctive")
+    head = MorphRow(word="convien", pos="verb", number="sg.", person="3")
+    assert _agreement_verdict(rows, [head, verb], 2, 1) == "undecidable"
+    adverb = MorphRow(word="porti", pos="adverb", number="sg.", person="2")
+    assert _agreement_verdict(rows, [head, adverb], 2, 1) == "disagree"
+
+
+def test_subject_agreement_leaves_a_gapped_remnant_undecidable():
+    # "si mosse, e io di rietro" (purgatorio 9:69): io heads the orphans of an elided verb.
+    rows = [("mosse", "root", 0), ("io", "conj", 1), ("rietro", "orphan", 2)]
+    morphs = [MorphRow(word="mosse", pos="verb", number="sg.", person="3"),
+              MorphRow(word="io", pos="pronoun", number="sg.", person="1"),
+              MorphRow(word="rietro", pos="adverb")]
+    assert _agreement_verdict(rows, morphs, 2, 1) == "undecidable"
+    assert _agreement_verdict(rows[:2], morphs[:2], 2, 1) == "disagree"
+
+
+def test_subject_agreement_licenses_a_copula_predicate_agreeing_with_its_nominal():
+    # "la sua scrittura fian lettere mozze" (paradiso 19:134), the copula as the predicate.
+    rows = [("scrittura", "nsubj", 3), ("fian", "cop", 3), ("lettere", "root", 0)]
+    morphs = [MorphRow(word="scrittura", pos="noun", number="sg."),
+              MorphRow(word="fian", pos="verb", number="pl.", person="3"),
+              MorphRow(word="lettere", pos="noun", number="pl.")]
+    assert _agreement_verdict(rows, morphs, 1, 2) == "undecidable"
+    morphs[2] = MorphRow(word="lettere", pos="noun", number="sg.")
+    assert _agreement_verdict(rows, morphs, 1, 2) == "disagree"
+
+
+def test_adverb_argument_violations_license_only_nominal_adverbs():
+    rows = [dep.DepRow(line=1, token=1, word="pareggia", deprel="root", head_line=0, head_token=0),
+            dep.DepRow(line=1, token=2, word="mo", deprel="nsubj", head_line=1, head_token=1)]
+
+    def flagged(pos, lemma):
+        morphs = {1: [MorphRow(word="pareggia", pos="verb", number="sg.", person="3"),
+                      MorphRow(word="mo", lemma=lemma, pos=pos)]}
+        return len(dep._adverb_argument_violations(rows, morphs))
+
+    assert flagged("adverb", "mo") == 1      # a word mentioned as a word is a noun
+    assert flagged("noun", "mo") == 0
+    assert flagged("adverb", "poco") == 0    # "poco è più morte": a quantity
+    assert flagged("adverb+pronoun", "mo") == 0
+
+
+def test_infinitive_subject_violations_want_a_controlled_infinitive_subjectless():
+    # "trova di can farsi lupi" (purgatorio 14:50): the dogs are the obj of trova, not farsi's nsubj.
+    def flagged(inf_deprel, with_aux=False):
+        rows = [dep.DepRow(line=1, token=1, word="trova", deprel="root", head_line=0, head_token=0),
+                dep.DepRow(line=1, token=2, word="can", deprel="nsubj", head_line=1, head_token=3),
+                dep.DepRow(line=1, token=3, word="farsi", deprel=inf_deprel, head_line=1, head_token=1)]
+        morphs = [MorphRow(word="trova", pos="verb", number="sg.", person="3", mood="indicative"),
+                  MorphRow(word="can", pos="noun", number="pl."),
+                  MorphRow(word="farsi", pos="verb+pronoun", mood="infinitive")]
+        if with_aux:
+            rows.append(dep.DepRow(line=1, token=4, word="può", deprel="aux", head_line=1, head_token=3))
+            morphs.append(MorphRow(word="può", pos="verb", number="sg.", person="3", mood="indicative"))
+        return len(dep._infinitive_subject_violations(rows, {1: morphs}))
+
+    assert flagged("ccomp") == 1
+    assert flagged("xcomp") == 1
+    assert flagged("csubj") == 0   # "la visïon crescer convene"
+    assert flagged("conj") == 0
+    assert flagged("ccomp", with_aux=True) == 0
+
+
+def test_impersonal_infinitive_violations_want_the_infinitive_as_csubj():
+    def flagged(deprel, personal=False):
+        rows = [dep.DepRow(line=1, token=1, word="convien", deprel="root", head_line=0, head_token=0),
+                dep.DepRow(line=1, token=2, word="tenere", deprel=deprel, head_line=1, head_token=1)]
+        morphs = [MorphRow(word="convien", lemma="convenire", pos="verb", number="sg.", person="3",
+                           mood="indicative"),
+                  MorphRow(word="tenere", lemma="tenere", pos="verb", mood="infinitive")]
+        if personal:
+            rows.append(dep.DepRow(line=1, token=3, word="che", deprel="nsubj", head_line=1, head_token=1))
+            morphs.append(MorphRow(word="che", pos="relative pronoun"))
+        return len(dep._impersonal_infinitive_violations(rows, {1: morphs}))
+
+    assert flagged("xcomp") == 1
+    assert flagged("csubj") == 0
+    assert flagged("xcomp", personal=True) == 0

@@ -159,7 +159,7 @@ line	token	word	deprel	head_line	head_token
 23	7	sì	advmod	23	8
 23	8	pieni	acl	23	3
 24	1	che	mark	24	3
-24	2	passarmen	xcomp	24	3
+24	2	passarmen	csubj	24	3
 24	3	convien	advcl	23	8
 24	4	sanza	case	24	5
 24	5	costrutto	obl	24	2
@@ -410,7 +410,7 @@ line	token	word	deprel	head_line	head_token
 61	4	il	det	61	5
 61	5	paradiso	obj	61	3
 62	1	convien	root	0	0
-62	2	saltar	xcomp	62	1
+62	2	saltar	csubj	62	1
 62	3	lo	det	62	5
 62	4	sacrato	amod	62	5
 62	5	poema	obj	62	2

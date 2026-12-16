@@ -400,8 +400,7 @@ line	token	word	role	arg_line	arg_token
 137	2	frugar	subj	0	0
 137	2	frugar	obj	137	5
 137	2	frugar	xcomp	138	2
-137	3	conviensi	subj	0	0
-137	3	conviensi	xcomp	137	2
+137	3	conviensi	subj	137	2
 138	2	usar	subj	0	0
 138	2	usar	obj	138	4
 138	6	riede	subj	0	0

@@ -121,7 +121,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 18	veder	vedere	noun	m.	sg.				apocope
 18	non	non	adverb						
 18	vi	vi	pronoun		pl.	2			
-18	nòi	noi	pronoun		pl.	1			archaic
+18	nòi	noiare	verb		sg.	3	present	subjunctive	archaic
 19	Come	come	conjunction						
 19	da	da	preposition						
 19	più	più	adverb						
@@ -550,9 +550,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 81	si	si	pronoun		sg.	3			impersonal
 81	vuol	volere	verb		sg.	3	present	indicative	apocope
 81	lasciar	lasciare	verb					infinitive	apocope
-81	che	che	conjunction						
+81	che	che	relative pronoun						
 81	non	non	adverb						
-81	seguir	seguire	verb					infinitive	apocope
+81	seguir	seguire	verb		pl.	3	remote past	indicative	apocope
 81	la	il	article	f.	sg.				
 81	mente	mente	noun	f.	sg.				
 82	Quindi	quindi	adverb						

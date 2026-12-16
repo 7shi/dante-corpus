@@ -67,7 +67,7 @@ line	token	word	role	arg_line	arg_token
 24	3	abbellivan	subj	23	5
 24	3	abbellivan	obl:con	24	6
 25	2	stava	subj	25	1
-25	2	stava	obl	25	4
+25	2	stava	obl:come	25	4
 25	8	repreme	subj	25	5
 25	8	repreme	obj	26	2
 25	8	repreme	obl:in	25	7

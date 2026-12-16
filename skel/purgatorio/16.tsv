@@ -295,13 +295,11 @@ line	token	word	role	arg_line	arg_token
 92	8	corre	obl:a	92	7
 93	6	torce	subj	93	8
 93	6	torce	obj	93	2
-94	2	convenne	subj	0	0
-94	2	convenne	xcomp	94	6
+94	2	convenne	subj	94	6
 94	6	porre	subj	0	0
 94	6	porre	obj	94	3
 94	6	porre	obl:per	94	5
-95	1	convenne	subj	0	0
-95	1	convenne	xcomp	95	3
+95	1	convenne	subj	95	3
 95	3	aver	subj	0	0
 95	3	aver	obj	95	2
 95	5	discernesse	subj	95	4

@@ -172,7 +172,7 @@ line	token	word	deprel	head_line	head_token
 24	6	rai	obl	24	3
 25	1	Io	nsubj	25	2
 25	2	stava	root	0	0
-25	3	come	advmod	25	4
+25	3	come	case	25	4
 25	4	quei	obl	25	2
 25	5	che	nsubj	25	8
 25	6	'n	case	25	7

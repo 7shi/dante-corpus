@@ -50,9 +50,6 @@ def _disagrees(
     """Whether Layer 2 says `subj` disagrees in person or number with the predicate at `pos`."""
     if subj is None or subj == (0, 0) or morph_rows is None or children_by_pos is None:
         return False
-    line_rows = morph_rows.get(subj[0])
-    if line_rows and 1 <= subj[1] <= len(line_rows) and "verb" in line_rows[subj[1] - 1].pos:
-        return False  # a clausal subject has no person/number of its own, as in `dep`'s check
     return (subject_agreement(subj, _finite_head_of(pos, children_by_pos, morph_rows),
                                   morph_rows, children_by_pos)[0] == "disagree")
 

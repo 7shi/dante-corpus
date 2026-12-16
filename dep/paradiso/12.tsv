@@ -183,7 +183,7 @@ line	token	word	deprel	head_line	head_token
 26	10	move	acl:relcl	26	7
 27	1	conviene	advcl	25	1
 27	2	insieme	advmod	27	3
-27	3	chiudere	xcomp	27	1
+27	3	chiudere	csubj	27	1
 27	4	e	cc	27	5
 27	5	levarsi	conj	27	3
 28	1	del	case	28	2

@@ -535,7 +535,7 @@ line	token	word	deprel	head_line	head_token
 80	5	però	advmod	80	7
 80	6	non	advmod	80	7
 80	7	bisogna	conj	77	7
-81	1	rememorar	xcomp	80	7
+81	1	rememorar	csubj	80	7
 81	2	per	case	81	3
 81	3	concetto	obl	81	1
 81	4	diviso	amod	81	3

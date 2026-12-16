@@ -790,8 +790,8 @@ line	token	word	deprel	head_line	head_token
 110	2	per	case	110	3
 110	3	sé	obl	110	4
 110	4	stante	conj	109	7
-110	5	alcuno	nsubj	110	6
-110	6	esser	ccomp	109	3
+110	5	alcuno	nsubj	109	3
+110	6	esser	xcomp	109	3
 110	7	dal	case	110	8
 110	8	primo	obl	110	6
 111	1	da	mark	111	3

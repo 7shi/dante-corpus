@@ -29,6 +29,7 @@ Like `dante_corpus/np.py`, this stays free of `api` (which imports it) and depen
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -406,7 +407,13 @@ def validate_unit(
     clitic as `expl` on a verb of seeming, pleasing or befitting (a dative experiencer is `iobj`,
     `_experiencer_dative_violations`, pattern 42; Layer 2-aware); and a modal (*potere*,
     *dovere*, *volere*, *solere*) heading a bare infinitive as `xcomp` (a modal is the
-    infinitive's `aux`, `_modal_head_violations`, pattern 45; Layer 2-aware).
+    infinitive's `aux`, `_modal_head_violations`, pattern 45; Layer 2-aware); and an adverb in a
+    core argument slot other than a quantity, a pro-sentence or an elliptical *come*
+    (`_adverb_argument_violations`, pattern 46; Layer 2-aware); and an `nsubj` on an infinitive
+    outside `root`/`conj`/`csubj`/`advcl`/`parataxis` with no finite `aux`
+    (`_infinitive_subject_violations`, pattern 46; Layer 2-aware); and an infinitive `xcomp` of
+    an impersonal *convenire*/*bisognare* (`_impersonal_infinitive_violations`, pattern 46;
+    Layer 2-aware).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -556,6 +563,9 @@ def validate_unit(
     violations.extend(_raised_subject_violations(all_rows, morph_rows))
     violations.extend(_experiencer_dative_violations(all_rows, morph_rows))
     violations.extend(_modal_head_violations(all_rows, morph_rows))
+    violations.extend(_adverb_argument_violations(all_rows, morph_rows))
+    violations.extend(_infinitive_subject_violations(all_rows, morph_rows))
+    violations.extend(_impersonal_infinitive_violations(all_rows, morph_rows))
 
     return violations
 
@@ -849,6 +859,111 @@ def _modal_head_violations(
     return out
 
 
+
+# Impersonal verbs whose infinitive is their clausal subject (dep/CORRECTIONS.md pattern 46).
+_IMPERSONAL_INFINITIVE_LEMMAS = frozenset({"convenire", "bisognare"})
+
+
+def _impersonal_infinitive_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
+) -> list[Violation]:
+    """The infinitive of an impersonal *convenire*/*bisognare* is its subject, `csubj` (*A te
+    convien tenere altro vïaggio*, *esser conviene un termine*), not an `xcomp`; with a subject of
+    its own the verb is personal (*che convene esser alcun de' raggi*) (CORRECTIONS.md pattern 46;
+    Layer 2-aware)."""
+    if morph_rows is None:
+        return []
+    with_subject = {(r.head_line, r.head_token) for r in all_rows
+                    if r.deprel.startswith(("nsubj", "csubj"))}
+    out = []
+    for row in all_rows:
+        if row.deprel != "xcomp":
+            continue
+        hp = (row.head_line, row.head_token)
+        head = _morph_at(morph_rows, *hp)
+        m = _morph_at(morph_rows, row.line, row.token)
+        if head is None or m is None or m.mood != "infinitive" or hp in with_subject:
+            continue
+        if head.pos.split("+")[0] != "verb" or head.lemma.split("+")[0] not in _IMPERSONAL_INFINITIVE_LEMMAS:
+            continue
+        out.append(Violation(row.line, "tag",
+                             f"xcomp {row.line}.{row.token} {row.word!r} under impersonal "
+                             f"{head.lemma!r} {hp[0]}.{hp[1]} (its infinitive is its csubj)"))
+    return out
+
+
+# Relations in which an infinitive may carry a subject of its own (dep/CORRECTIONS.md pattern 46).
+_SUBJECT_INFINITIVE_DEPRELS = frozenset({"root", "conj", "csubj", "csubj:pass", "advcl", "parataxis"})
+
+
+def _infinitive_subject_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
+) -> list[Violation]:
+    """An infinitive carries an `nsubj` of its own only as a clause that is not controlled: a
+    historic infinitive or one under *ecco* (`root`), conjoined infinitives each with its subject
+    (`conj`), a clausal subject (*la visïon crescer convene*, `csubj`), an adverbial clause (*per
+    esser … le genti crude*, `advcl`), or one whose modal is its finite `aux`. A controlled
+    `xcomp`/`ccomp` takes its subject from the matrix (the causee as the matrix `obj`, the subject
+    of a passive matrix, pattern 39), and an `acl` is not an infinitive (CORRECTIONS.md pattern
+    46; Layer 2-aware)."""
+    if morph_rows is None:
+        return []
+    index = {(r.line, r.token): r for r in all_rows}
+    finite_aux = {(r.head_line, r.head_token) for r in all_rows
+                  if r.deprel == "aux" and (m := _morph_at(morph_rows, r.line, r.token)) is not None
+                  and m.mood not in _NON_FINITE_MOODS}
+    out = []
+    for row in all_rows:
+        if row.deprel not in ("nsubj", "nsubj:pass"):
+            continue
+        hp = (row.head_line, row.head_token)
+        inf = index.get(hp)
+        m = _morph_at(morph_rows, *hp)
+        if inf is None or m is None or m.mood != "infinitive" or hp in finite_aux:
+            continue
+        if inf.deprel in _SUBJECT_INFINITIVE_DEPRELS:
+            continue
+        out.append(Violation(row.line, "tag",
+                             f"{row.deprel} {row.line}.{row.token} {row.word!r} on infinitive "
+                             f"{inf.line}.{inf.token} {inf.word!r} as {inf.deprel} (a controlled "
+                             f"infinitive takes its subject from the matrix)"))
+    return out
+
+
+# Adverbs that stand for a nominal (dep/CORRECTIONS.md pattern 46): quantities (*poco è più
+# morte*, *tanto poss' io ridire*), the pro-sentences *sì*/*no*/*così* (*fa sì che*, *dir ‘No’*)
+# and an elliptical *come* ("how", *attesi come*).
+_NOMINAL_ADVERB_LEMMAS = frozenset({
+    "poco", "più", "meno", "molto", "tanto", "quanto", "cotanto", "altrettanto", "assai",
+    "troppo", "alquanto", "sì", "no", "così", "come",
+})
+
+
+def _adverb_argument_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
+) -> list[Violation]:
+    """An adverb fills a core argument slot (`nsubj`, `obj`, `iobj`) only as a quantity, a
+    pro-sentence or an elliptical *come* (`_NOMINAL_ADVERB_LEMMAS`); an adverb of degree or
+    manner is `advmod`, a word mentioned as a word is a noun (*‘mo’ e ‘issa’*, *ogne ubi*), and a
+    quoted utterance is `ccomp` (CORRECTIONS.md patterns 43, 46; Layer 2-aware)."""
+    if morph_rows is None:
+        return []
+    out = []
+    for row in all_rows:
+        if row.deprel not in ("nsubj", "nsubj:pass", "obj", "iobj"):
+            continue
+        m = _morph_at(morph_rows, row.line, row.token)
+        if m is None:
+            continue
+        comps = re.split(r"[^a-z]+", m.pos.lower())
+        if comps[0] != "adverb" or "pronoun" in comps or m.lemma in _NOMINAL_ADVERB_LEMMAS:
+            continue
+        out.append(Violation(row.line, "tag",
+                             f"adverb {row.line}.{row.token} {row.word!r} ({m.lemma!r}) as {row.deprel} "
+                             f"(only a quantity, a pro-sentence or an elliptical come stands for a nominal)"))
+    return out
+
+
 def _morph_at(
     morph_rows: dict[int, list[MorphRow]], line: int, token: int
 ) -> MorphRow | None:
@@ -905,6 +1020,16 @@ def subject_agreement(
         return ("undecidable", "no morph row for the subject")
     if _is_fused_non_finite(head_morph) or _is_fused_non_finite(subj_morph):
         return ("undecidable", "fused non-finite token")
+    # A verb heading the subject is a clausal subject (`csubj`), which has no person/number of
+    # its own: "convien che tu **porti**" (inferno 3:93). The test is on the first `pos`
+    # component, so `adverb` is no verb and a fused `pronoun+verb` keeps its pronoun's features.
+    if re.split(r"[^a-z]+", subj_morph.pos.lower())[0] == "verb":
+        return ("undecidable", "clausal subject")
+    # A conjunct whose verb is gapped heads its `orphan` remnants, and rule D15 gives it to the
+    # full predicate as a second subject: "si mosse, e **io** di rietro" (purgatorio 9:69). The
+    # elided verb has the remnant's person, not the full predicate's.
+    if any(c.deprel == "orphan" for c in children.get(subj, ())):
+        return ("undecidable", "remnant of a gapped conjunct")
     if subj_morph.lemma in _ANTECEDENT_PERSON_LEMMAS:
         return ("undecidable", "person comes from the antecedent")
     # Rule CV: a coordination is a **chain**, not a fan. Layer 4 writes "La bella donna … e
@@ -984,6 +1109,15 @@ def subject_agreement(
                     and (m := _morph_at(morph_rows, c.line, c.token)) is not None
                     and m.number == head_morph.number
                     for c in head_children)):
+        number_undecidable = "copula agreeing with its predicate nominal"
+    elif (subj_morph.number and head_morph.number
+            and subj_morph.number != head_morph.number
+            and any(c.deprel == "cop" and (c.line, c.token) == head
+                    and (m := _morph_at(morph_rows, *host)) is not None
+                    and m.number == head_morph.number
+                    for host, kids in children.items() for c in kids)):
+        # The same licence when the predicate is the copula itself (rule D3): "la sua scrittura
+        # **fian** lettere mozze" (paradiso 19:134).
         number_undecidable = "copula agreeing with its predicate nominal"
     elif pl_subj_sg_head and any(
             c.deprel == "expl:impers"

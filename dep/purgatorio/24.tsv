@@ -1031,7 +1031,7 @@ line	token	word	deprel	head_line	head_token
 140	4	qui	advmod	140	6
 140	5	si	expl	140	6
 140	6	convien	ccomp	139	6
-140	7	dar	xcomp	140	6
+140	7	dar	csubj	140	6
 140	8	volta	obj	140	7
 141	1	quinci	advmod	141	3
 141	2	si	expl	141	3

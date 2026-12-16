@@ -37,7 +37,7 @@ line	token	word	role	arg_line	arg_token
 16	3	parean	subj	0	0
 16	3	parean	iobj	16	2
 16	3	parean	attr	16	5
-16	3	parean	obl	17	2
+16	3	parean	obl:che	17	2
 17	4	son	subj	17	3
 17	4	son	obl:in	17	9
 18	1	fatti	obl:per	18	3

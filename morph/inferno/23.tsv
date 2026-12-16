@@ -47,9 +47,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 7	non	non	adverb						
 7	si	si	pronoun		sg.	3			reflexive
 7	pareggia	pareggiare	verb		sg.	3	present	indicative	
-7	mo	mo	adverb						archaic
+7	mo	mo	noun	m.	sg.				archaic
 7	e	e	conjunction						
-7	issa	issa	adverb						archaic
+7	issa	issa	noun	m.	sg.				archaic
 8	che	che	conjunction						
 8	l'	lo	article	m.	sg.				elision
 8	un	uno	pronoun	m.	sg.				

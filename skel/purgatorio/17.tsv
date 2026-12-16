@@ -287,8 +287,8 @@ line	token	word	role	arg_line	arg_token
 107	5	volger	obl:da	106	8
 108	5	son	subj	108	7
 108	5	son	obl:da	108	3
-109	3	intender	subj	0	0
-109	3	intender	ccomp	110	6
+109	3	intender	subj	110	5
+109	3	intender	xcomp	110	6
 110	4	stante	obl:per	110	3
 110	6	esser	subj	110	5
 110	6	esser	attr	109	7

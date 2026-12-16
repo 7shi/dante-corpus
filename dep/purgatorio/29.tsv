@@ -26,10 +26,10 @@ line	token	word	deprel	head_line	head_token
 5	3	salvatiche	amod	5	4
 5	4	ombre	obl	4	6
 5	5	disïando	advcl	4	6
-6	1	qual	nsubj	6	3
+6	1	qual	appos	4	3
 6	2	di	mark	6	3
 6	3	veder	xcomp	5	5
-6	4	qual	nsubj	6	6
+6	4	qual	appos	4	3
 6	5	di	mark	6	6
 6	6	fuggir	conj	6	3
 6	7	lo	det	6	8

@@ -27,8 +27,7 @@ line	token	word	role	arg_line	arg_token
 9	2	come	subj	9	4
 9	6	fugge	subj	9	5
 9	9	appressa	subj	9	5
-10	3	conviene	subj	0	0
-10	3	conviene	xcomp	10	4
+10	3	conviene	subj	10	4
 10	4	usare	subj	0	0
 10	4	usare	obj	10	6
 11	1	cominciò	subj	11	3

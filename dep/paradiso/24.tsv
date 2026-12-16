@@ -846,7 +846,7 @@ line	token	word	deprel	head_line	head_token
 122	1	ma	cc	122	3
 122	2	or	advmod	122	3
 122	3	convien	conj	121	4
-122	4	espremer	xcomp	122	3
+122	4	espremer	csubj	122	3
 122	5	quel	obj	122	4
 122	6	che	obj	122	7
 122	7	credi	acl:relcl	122	5

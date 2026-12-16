@@ -70,6 +70,7 @@ line	start	end	head	text
 33	2	2	2	me
 33	4	4	4	+ti
 33	5	5	5	io
+33	7	7	7	nego
 34	4	6	5	le parole mie
 35	1	1	1	figlio
 35	2	4	3	la mente tua
@@ -93,8 +94,7 @@ line	start	end	head	text
 41	4	4	4	quello
 42	3	3	3	+si
 42	4	4	4	quelle
-42	6	8	7	le vene vane
-42	7	8	7	vene vane
+42	6	7	7	le vene
 42	7	7	7	vene
 43	0	0	0	
 44	0	0	0	

@@ -102,7 +102,7 @@ line	token	word	deprel	head_line	head_token
 13	8	si	expl	13	9
 13	9	creda	ccomp	13	6
 14	1	le	det	14	2
-14	2	condizion	nsubj	14	6
+14	2	condizion	nsubj	13	9
 14	3	di	case	14	4
 14	4	qua	nmod	14	2
 14	5	giù	advmod	14	4

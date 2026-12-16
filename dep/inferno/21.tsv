@@ -176,7 +176,7 @@ line	token	word	deprel	head_line	head_token
 26	4	che	obj	26	7
 26	5	li	iobj	26	6
 26	6	convien	acl:relcl	26	3
-26	7	fuggire	xcomp	26	6
+26	7	fuggire	csubj	26	6
 27	1	e	cc	27	5
 27	2	cui	obl	27	5
 27	3	paura	nsubj	27	5

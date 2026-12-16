@@ -33,7 +33,7 @@ line	token	word	role	arg_line	arg_token
 13	6	par	subj	0	0
 13	6	par	ccomp	13	9
 13	6	par	obl:in	13	5
-13	9	creda	subj	0	0
+13	9	creda	subj	14	2
 13	9	creda	xcomp	14	6
 14	6	trasmutarsi	subj	14	2
 15	2	verrà	subj	0	0

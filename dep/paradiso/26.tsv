@@ -159,8 +159,8 @@ line	token	word	deprel	head_line	head_token
 22	7	vaglio	obl	23	2
 23	1	ti	iobj	23	2
 23	2	conviene	ccomp	22	2
-23	3	schiarar	xcomp	23	2
-23	4	dicer	xcomp	23	5
+23	3	schiarar	csubj	23	2
+23	4	dicer	csubj	23	5
 23	5	convienti	ccomp	22	2
 24	1	chi	nsubj	24	2
 24	2	drizzò	ccomp	23	4
@@ -728,8 +728,8 @@ line	token	word	deprel	head_line	head_token
 104	5	tua	amod	104	4
 104	6	discerno	ccomp	103	2
 104	7	meglio	advmod	104	6
-105	1	che	mark	105	8
-105	2	tu	obl	105	8
+105	1	che	case	105	2
+105	2	tu	obl	104	6
 105	3	qualunque	det	105	4
 105	4	cosa	nsubj	105	8
 105	5	t'	obl	105	8

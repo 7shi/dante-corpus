@@ -68,14 +68,12 @@ line	token	word	role	arg_line	arg_token
 22	2	disse	subj	19	3
 22	2	disse	ccomp	23	2
 22	2	disse	ccomp	23	5
-23	2	conviene	subj	0	0
+23	2	conviene	subj	23	3
 23	2	conviene	iobj	23	1
-23	2	conviene	xcomp	23	3
 23	2	conviene	obl:a	22	7
 23	3	schiarar		0	0
 23	4	dicer	ccomp	24	2
-23	5	convienti	subj	0	0
-23	5	convienti	xcomp	23	4
+23	5	convienti	subj	23	4
 24	2	drizzò	subj	24	1
 24	2	drizzò	obj	24	4
 24	2	drizzò	obl:a	24	8
@@ -293,9 +291,9 @@ line	token	word	role	arg_line	arg_token
 103	5	proferta	iobj	103	4
 104	6	discerno	subj	0	0
 104	6	discerno	obj	104	4
+104	6	discerno	obl:che	105	2
 105	6	è	subj	105	4
 105	6	è	attr	105	8
-105	6	è	obl	105	2
 105	6	è	obl	105	5
 106	4	veggio	subj	106	2
 106	4	veggio	obj	106	3

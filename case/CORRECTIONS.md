@@ -44,6 +44,7 @@ This document classifies those corrections by pattern with representative exampl
 | **32. A relative *che* (2026-12-17)** | 1 row added | [`../skel/CORRECTIONS.md`](../skel/CORRECTIONS.md) §38 | *Purg.* 26:134 *che presso avea* `accusative` (the relative object, [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 34). |
 | **33. *i diletti lo 'nvïarci* (2026-12-17)** | 1 added, 1 removed, 1 value | [`../skel/CORRECTIONS.md`](../skel/CORRECTIONS.md) §39 | *Purg.* 12:83 *i* `dative` added, *lo* (an article, [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 35) removed, *'nvïarci* `dative` → `accusative` (*inviare* takes its object, "send us up"). |
 | **34. Clitics fused on an auxiliary (2026-12-17)** | 2 values | [`../skel/CORRECTIONS.md`](../skel/CORRECTIONS.md) §41 | Read once skel derived them: *Inf.* 23:36 *per volerne prendere* `ablative` → `accusative` (*ne* "us", as *Purg.* 14:12); *Purg.* 22:3 *avendomi dal viso un colpo raso* `accusative` → `dative` (*colpo* is the object, *mi* the person it is erased from). |
+| **35. Follow-ups of dep pattern 46 (2026-12-17)** | 2 added/removed, 3 values | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 46 | *Par.* 14:18 *nòi* removed (a verb); *Par.* 14:81 relative *che* `nominative` added; *Par.* 5:38 *c'* `locative` → `accusative` (the relative object); *Par.* 19:7 *che* `nominative` → `accusative` (the object of *ritrar*); *Purg.* 25:42 *quelle* `accusative` → `nominative` (the predicate of *farsi*). `case.py --stats` now tags each residue position with its kind and counts the unclassified ones (0). |
 
 ---
 
@@ -51,8 +52,8 @@ This document classifies those corrections by pattern with representative exampl
 
 - **No physical merge into `morph/*.tsv` (Step 5)**: `case/` remains a separately hashed Layer-2 sibling extension (matching `np/`, `dep/`, `skel/`) with one row per in-scope token and `+`-joined values for fused tokens. Two attempted full-corpus prompt regenerations were measured and rejected, and `case/case.py`'s prompt was reverted to match the frozen artifact.
 - **Vocabulary (`locative` retained)**: The closed case set is `nominative`, `accusative`, `dative`, `genitive`, `ablative`, `locative`, `reflexive`, `vocative`.
-- **Verified structural residue (~31 contradictions / ~26 impossible pairings against `dep`)**: Intentionally left untouched where `case` and `dep` encode different syntactic scopes rather than errors:
-  - **Accusative-and-infinitive** (*Inf.* 22:32 *vidi uno aspettar*): matrix object (`accusative`) vs. infinitive `nsubj`.
-  - **Fused infinitive + clitic** (*Purg.* 8:45 *vedervi*, *Par.* 29:92 *seminarla*): component-level enclitic case vs. token-level clause `deprel`.
-  - **Free relatives & causative causees** (*Par.* 32:56 *quantunque vedi*, *Par.* 2:51 *altrui*): dual matrix/embedded roles.
-  - **Comparative standards & Latin quotations** (*Purg.* 8:13 *'Te lucis ante'*).
+- **Verified structural residue (10 contradictions / 23 impossible pairings against `dep`, inventoried 2026-12-17)**: Intentionally left untouched where `case` and `dep` encode different syntactic scopes rather than errors. Every remaining position falls in one of three kinds, so a new one outside them is a candidate error:
+  - **Free relatives** (9 contradictions): the pronoun's case is its role inside the relative clause, the `deprel` the clause's role in the matrix: *chi* `nominative` as `obj` (*Inf.* 5:107; *Purg.* 2:99, 3:62, 11:126, 14:123, 17:50; *Par.* 21:105), *Par.* 30:114 *quanto* `nominative` as `obj`, *Par.* 32:56 *quantunque vedi* `accusative` as `nsubj:pass`.
+  - **Latin quotation** (1 contradiction): *Purg.* 8:13 *'Te lucis ante'*, the hymn's object as the quoted subject.
+  - **Comparative standards** (23 impossible pairings): a pronoun in the nominative of the clause it stands for, attached as `obl` with `case` *come*/*che* (*come quei che*, *men ampi … che que' che*, *meglio che tu*); [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) patterns 38 and 46.
+  - The kinds once listed here for accusative-and-infinitive subjects, fused infinitive + clitic tokens and causees no longer occur (dep patterns 25, 39).

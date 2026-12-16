@@ -4,7 +4,7 @@ line	token	word	deprel	head_line	head_token
 1	3	pena	nmod	1	7
 1	4	mi	iobj	1	5
 1	5	conven	root	0	0
-1	6	far	xcomp	1	5
+1	6	far	csubj	1	5
 1	7	versi	obj	1	6
 2	1	e	cc	2	2
 2	2	dar	conj	1	6

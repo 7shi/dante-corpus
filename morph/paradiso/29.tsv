@@ -80,10 +80,10 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 12	s'	si	pronoun		sg.	3			elision
 12	appunta	appuntare	verb		sg.	3	present	indicative	
 12	ogne	ogni	adjective		sg.				archaic
-12	ubi	ubi	adverb						latinism
+12	ubi	ubi	noun	m.	sg.				latinism
 12	e	e	conjunction						
 12	ogne	ogni	adjective		sg.				archaic
-12	quando	quando	adverb						latinism
+12	quando	quando	noun	m.	sg.				latinism
 13	Non	non	adverb						
 13	per	per	preposition						
 13	aver	avere	verb					infinitive	apocope

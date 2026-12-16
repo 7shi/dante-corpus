@@ -539,7 +539,7 @@ line	token	word	deprel	head_line	head_token
 80	7	penne	obl	80	1
 81	1	per	mark	81	2
 81	2	circuncidere	advcl	81	3
-81	3	acquistar	xcomp	80	1
+81	3	acquistar	csubj	80	1
 81	4	virtute	obj	81	3
 82	1	ma	cc	84	6
 82	2	poi	advmod	82	3

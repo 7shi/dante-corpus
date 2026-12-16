@@ -346,7 +346,7 @@ line	token	word	deprel	head_line	head_token
 49	4	morto	xcomp	49	5
 49	5	son	acl:relcl	49	2
 49	6	convien	ccomp	47	1
-49	7	menarlo	xcomp	49	6
+49	7	menarlo	csubj	49	6
 50	1	per	case	50	3
 50	2	lo	det	50	3
 50	3	'nferno	obl	49	7

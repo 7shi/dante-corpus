@@ -267,7 +267,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 38	'l	il	article	m.	sg.				elision
 38	cibo	cibo	noun	m.	sg.				
 38	rigido	rigido	adjective	m.	sg.				
-38	c'	ci	pronoun		pl.	1			elision
+38	c'	che	relative pronoun						elision
 38	hai	avere	verb		sg.	2	present	indicative	
 38	preso	prendere	verb	m.	sg.		past	participle	
 39	richiede	richiedere	verb		sg.	3	present	indicative	

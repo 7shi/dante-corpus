@@ -326,8 +326,7 @@ line	token	word	role	arg_line	arg_token
 116	1	consigliò	subj	115	4
 116	1	consigliò	obj	116	3
 116	1	consigliò	ccomp	116	5
-116	5	convenia	subj	0	0
-116	5	convenia	xcomp	117	1
+116	5	convenia	subj	117	1
 117	1	porre	subj	0	0
 117	1	porre	obj	117	3
 117	1	porre	obl:per	117	6

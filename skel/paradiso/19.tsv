@@ -15,10 +15,10 @@ line	token	word	role	arg_line	arg_token
 6	5	rifrangesse	subj	0	0
 6	5	rifrangesse	obj	6	6
 6	5	rifrangesse	obl:in	6	4
-7	5	convien	subj	7	3
+7	5	convien	subj	7	6
 7	5	convien	iobj	7	4
-7	5	convien	xcomp	7	6
 7	6	ritrar	subj	0	0
+7	6	ritrar	obj	7	3
 8	2	portò	subj	7	2
 8	2	portò	obj	8	3
 8	6	scrisse	subj	7	2
@@ -149,9 +149,9 @@ line	token	word	role	arg_line	arg_token
 51	9	misura	subj	51	1
 51	9	misura	obj	51	6
 51	9	misura	obl:con	51	8
-52	5	convene	subj	52	4
-52	5	convene	xcomp	53	1
-53	1	esser	subj	53	2
+52	5	convene	subj	53	1
+53	1	esser	subj	52	4
+53	1	esser	attr	53	2
 54	6	son	subj	54	5
 54	6	son	attr	54	7
 54	6	son	obl:di	54	2

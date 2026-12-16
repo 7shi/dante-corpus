@@ -75,9 +75,8 @@ line	token	word	role	arg_line	arg_token
 25	8	tarda	xcomp	26	2
 26	2	veder	subj	0	0
 26	2	veder	obj	26	3
-26	6	convien	subj	0	0
+26	6	convien	subj	26	7
 26	6	convien	iobj	26	5
-26	6	convien	xcomp	26	7
 26	7	fuggire	subj	0	0
 26	7	fuggire	obj	26	4
 27	5	sgagliarda	subj	27	3
