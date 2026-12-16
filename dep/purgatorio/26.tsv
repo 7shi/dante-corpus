@@ -1024,7 +1024,7 @@ line	token	word	deprel	head_line	head_token
 143	5	folor	obj	143	2
 144	1	e	cc	144	2
 144	2	vei	conj	142	2
-144	3	jausen	advmod	144	2
+144	3	jausen	advcl	144	2
 144	4	lo	det	144	5
 144	5	joi	obj	144	2
 144	6	qu'	obj	144	7

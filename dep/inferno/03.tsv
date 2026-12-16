@@ -370,7 +370,7 @@ line	token	word	deprel	head_line	head_token
 52	6	una	det	52	7
 52	7	'nsegna	obj	52	5
 53	1	che	nsubj	53	3
-53	2	girando	advmod	53	3
+53	2	girando	advcl	53	3
 53	3	correva	acl:relcl	52	7
 53	4	tanto	advmod	53	5
 53	5	ratta	advmod	53	3

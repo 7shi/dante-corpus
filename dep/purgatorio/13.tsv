@@ -189,7 +189,7 @@ line	token	word	deprel	head_line	head_token
 28	3	voce	nsubj	29	5
 28	4	che	nsubj	28	5
 28	5	passò	acl:relcl	28	3
-28	6	volando	advmod	28	5
+28	6	volando	advcl	28	5
 29	1	Vinum	obj	29	3
 29	2	non	advmod	29	3
 29	3	habent	ccomp	29	5

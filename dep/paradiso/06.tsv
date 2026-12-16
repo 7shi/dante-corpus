@@ -508,7 +508,7 @@ line	token	word	deprel	head_line	head_token
 70	1	Da	case	70	2
 70	2	indi	obl	70	3
 70	3	scese	root	0	0
-70	4	folgorando	advmod	70	3
+70	4	folgorando	advcl	70	3
 70	5	a	case	70	6
 70	6	Iuba	obl	70	3
 71	1	onde	obl	71	3

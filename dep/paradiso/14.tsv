@@ -968,6 +968,6 @@ line	token	word	deprel	head_line	head_token
 139	1	perché	mark	139	3
 139	2	si	expl	139	3
 139	3	fa	advcl	138	6
-139	4	montando	advmod	139	3
+139	4	montando	advcl	139	3
 139	5	più	advmod	139	6
 139	6	sincero	xcomp	139	3

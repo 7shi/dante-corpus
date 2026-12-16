@@ -524,10 +524,10 @@ line	token	word	deprel	head_line	head_token
 76	1	Quando	mark	77	5
 76	2	la	det	76	3
 76	3	rota	nsubj	77	5
-76	4	che	obj	77	1
-76	5	tu	nsubj	77	1
-76	6	sempiterni	advmod	77	1
-77	1	desiderato	acl:relcl	76	3
+76	4	che	obj	76	6
+76	5	tu	nsubj	76	6
+76	6	sempiterni	acl:relcl	76	3
+77	1	desiderato	advcl	76	6
 77	2	a	case	77	3
 77	3	sé	obl	77	5
 77	4	mi	obj	77	5

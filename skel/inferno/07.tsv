@@ -91,11 +91,12 @@ line	token	word	role	arg_line	arg_token
 37	6	dimostra	subj	0	0
 37	6	dimostra	iobj	37	5
 37	6	dimostra	ccomp	38	3
-37	6	dimostra	ccomp	38	9
+37	6	dimostra	ccomp	38	8
 38	3	è	subj	38	4
 38	3	è	attr	38	2
-38	9	cherci	subj	39	1
-38	9	cherci	obl:a	39	5
+38	8	fuor	subj	39	1
+38	8	fuor	attr	38	9
+38	8	fuor	obl:a	39	5
 39	0			0	0
 40	2	elli	subj	0	0
 40	2	elli	ccomp	40	7

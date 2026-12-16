@@ -241,11 +241,11 @@ line	token	word	deprel	head_line	head_token
 34	1	Ben	advmod	34	3
 34	2	si	expl	34	3
 34	3	de'	root	0	0
-34	4	loro	nmod	34	8
-34	5	atar	advmod	34	6
-34	6	lavar	xcomp	34	3
+34	4	loro	iobj	34	5
+34	5	atar	xcomp	34	3
+34	6	lavar	xcomp	34	5
 34	7	le	det	34	8
-34	8	note	nsubj	34	6
+34	8	note	obj	34	6
 35	1	che	obj	35	2
 35	2	portar	acl:relcl	34	8
 35	3	quinci	advmod	35	2

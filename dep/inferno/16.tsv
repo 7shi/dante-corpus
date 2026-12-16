@@ -940,7 +940,7 @@ line	token	word	deprel	head_line	head_token
 130	8	e	cc	130	9
 130	9	scuro	conj	130	7
 131	1	venir	xcomp	130	3
-131	2	notando	advmod	131	1
+131	2	notando	advcl	131	1
 131	3	una	det	131	4
 131	4	figura	obj	130	3
 131	5	in	case	131	6

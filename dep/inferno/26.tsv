@@ -274,7 +274,7 @@ line	token	word	deprel	head_line	head_token
 36	3	cavalli	nsubj	36	7
 36	4	al	case	36	5
 36	5	cielo	obl	36	7
-36	6	erti	advmod	36	7
+36	6	erti	advcl	36	7
 36	7	levorsi	advcl	35	1
 37	1	che	nsubj	37	3
 37	2	nol	obj	37	8

@@ -73,9 +73,9 @@ line	token	word	role	arg_line	arg_token
 24	4	venendo	subj	0	0
 24	4	venendo	obl	24	5
 25	0			0	0
+26	5	parlando	obl	26	1
 26	6	sono	subj	25	4
 26	6	sono	attr	25	6
-26	6	sono	obl	26	1
 27	3	traggon	subj	27	1
 27	3	traggon	obj	27	5
 27	3	traggon	obl:a	27	8

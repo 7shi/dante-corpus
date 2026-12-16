@@ -47,9 +47,9 @@ line	token	word	deprel	head_line	head_token
 7	6	vallon	obl	8	1
 7	7	tondo	amod	7	6
 8	1	venir	xcomp	7	2
-8	2	tacendo	advmod	8	1
+8	2	tacendo	advcl	8	1
 8	3	e	cc	8	4
-8	4	lagrimando	advmod	8	1
+8	4	lagrimando	conj	8	2
 8	5	al	case	8	6
 8	6	passo	obl	8	1
 9	1	che	obj	9	2

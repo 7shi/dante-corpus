@@ -91,9 +91,11 @@ line	token	word	role	arg_line	arg_token
 33	4	hanno	subj	33	3
 33	4	hanno	obj	33	8
 33	4	hanno	obl:a	33	6
-34	3	de'	subj	34	8
-34	3	de'	xcomp	34	6
-34	6	lavar	subj	34	8
+34	3	de'	subj	0	0
+34	3	de'	xcomp	34	5
+34	5	atar	iobj	34	4
+34	5	atar	xcomp	34	6
+34	6	lavar	obj	34	8
 35	2	portar	subj	0	0
 35	2	portar	obj	35	1
 36	2	uscire	subj	35	1

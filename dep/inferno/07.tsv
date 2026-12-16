@@ -259,7 +259,7 @@ line	token	word	deprel	head_line	head_token
 38	5	e	cc	38	9
 38	6	se	mark	38	9
 38	7	tutti	det	39	1
-38	8	fuor	advmod	38	9
+38	8	fuor	cop	38	9
 38	9	cherci	ccomp	37	6
 39	1	questi	nsubj	38	9
 39	2	chercuti	amod	39	1

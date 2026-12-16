@@ -423,7 +423,7 @@ line	token	word	deprel	head_line	head_token
 58	1	E	cc	59	5
 58	2	com'	mark	58	7
 58	3	io	nsubj	58	7
-58	4	riguardando	advmod	58	7
+58	4	riguardando	advcl	58	7
 58	5	tra	case	58	6
 58	6	lor	obl	58	4
 58	7	vegno	advcl	59	5

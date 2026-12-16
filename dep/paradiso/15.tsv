@@ -339,7 +339,7 @@ line	token	word	deprel	head_line	head_token
 49	5	lontano	conj	49	3
 49	6	digiuno	vocative	52	1
 50	1	tratto	amod	49	6
-50	2	leggendo	advmod	50	1
+50	2	leggendo	advcl	50	1
 50	3	del	case	50	5
 50	4	magno	amod	50	5
 50	5	volume	obl	50	2

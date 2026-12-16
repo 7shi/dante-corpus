@@ -598,7 +598,7 @@ line	token	word	deprel	head_line	head_token
 88	4	e	cc	88	5
 88	5	benigno	conj	88	3
 89	1	che	nsubj	89	3
-89	2	visitando	advmod	89	3
+89	2	visitando	advcl	89	3
 89	3	vai	acl:relcl	88	2
 89	4	per	case	89	6
 89	5	l'	det	89	6

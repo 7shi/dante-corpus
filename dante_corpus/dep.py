@@ -373,7 +373,8 @@ def validate_unit(
     `_subject_agreement_violations`); and a coordinator off its own conjunct (see
     `_coordinator_violations`); and a `case` after its head (Italian has prepositions only,
     CORRECTIONS.md pattern 18); and a `cc` or `case` cut off from its head (see
-    `_cut_function_word_violations`).
+    `_cut_function_word_violations`); and a Layer-2 verb as `advmod` (a gerund or participle is a
+    clause, `advcl`, CORRECTIONS.md pattern 24; Layer 2-aware).
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -446,6 +447,14 @@ def validate_unit(
                                   f"acl:relcl head {row.head_line}.{row.head_token} "
                                   f"is {head_row.pos!r}, not nominal")
                     )
+        if row.deprel == "advmod" and morph_rows is not None:
+            own = _morph_at(morph_rows, row.line, row.token)
+            if own is not None and own.pos.split("+")[0] == "verb":
+                violations.append(
+                    Violation(row.line, "tag",
+                              f"verb {row.line}.{row.token} {row.word!r} as advmod "
+                              f"(a non-finite verb is a clause: advcl)")
+                )
 
     obj_children: dict[tuple[int, int], list[DepRow]] = {}
     for row in all_rows:

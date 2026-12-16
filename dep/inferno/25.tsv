@@ -130,7 +130,7 @@ line	token	word	deprel	head_line	head_token
 17	7	di	case	17	8
 17	8	rabbia	obl	17	6
 18	1	venir	xcomp	17	3
-18	2	chiamando	advmod	18	1
+18	2	chiamando	advcl	18	1
 18	3	Ov'	obl	18	4
 18	4	è	ccomp	18	2
 18	5	ov'	obl	18	6
@@ -633,7 +633,7 @@ line	token	word	deprel	head_line	head_token
 87	3	giuso	advmod	87	2
 87	4	innanzi	case	87	5
 87	5	lui	obl	87	2
-87	6	disteso	advmod	87	2
+87	6	disteso	advcl	87	2
 88	1	Lo	det	88	2
 88	2	trafitto	nsubj	88	4
 88	3	'l	obj	88	4

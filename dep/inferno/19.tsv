@@ -561,7 +561,7 @@ line	token	word	deprel	head_line	head_token
 74	1	che	nsubj	74	2
 74	2	precedetter	acl:relcl	73	8
 74	3	me	obj	74	2
-74	4	simoneggiando	advmod	74	2
+74	4	simoneggiando	advcl	74	2
 75	1	per	case	75	3
 75	2	le	det	75	3
 75	3	fessure	obl	75	7

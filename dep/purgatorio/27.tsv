@@ -377,9 +377,9 @@ line	token	word	deprel	head_line	head_token
 53	1	pur	advmod	53	4
 53	2	di	case	53	3
 53	3	Beatrice	obl	53	4
-53	4	ragionando	advmod	53	5
+53	4	ragionando	advcl	53	5
 53	5	andava	root	0	0
-54	1	dicendo	advmod	53	5
+54	1	dicendo	advcl	53	5
 54	2	Li	det	54	3
 54	3	occhi	obj	54	6
 54	4	suoi	det	54	3

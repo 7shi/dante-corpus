@@ -401,6 +401,29 @@ def test_validate_unit_flags_a_case_after_its_head():
     assert [v for v in dep.validate_unit(nos, texts, _unit(rows)) if "after its head" in v.detail] == []
 
 
+def test_validate_unit_flags_a_verb_as_advmod():
+    from dante_corpus.morph import MorphRow
+    nos, texts = [1], ["Da indi scese folgorando"]
+    rows = [
+        dep.DepRow(1, 1, "Da", "case", 1, 2),
+        dep.DepRow(1, 2, "indi", "obl", 1, 3),
+        dep.DepRow(1, 3, "scese", "root", 0, 0),
+        dep.DepRow(1, 4, "folgorando", "advmod", 1, 3),  # Par. 6:70 before pattern 24
+    ]
+    morph_rows = {1: [MorphRow(word="Da", pos="preposition"), MorphRow(word="indi", pos="adverb"),
+                      MorphRow(word="scese", pos="verb", person="3", number="sg.",
+                               tense="remote past", mood="indicative"),
+                      MorphRow(word="folgorando", pos="verb", mood="gerund")]}
+
+    def tags():
+        return [v for v in dep.validate_unit(nos, texts, _unit(rows), morph_rows=morph_rows)
+                if "as advmod" in v.detail]
+
+    assert len(tags()) == 1 and "'folgorando'" in tags()[0].detail
+    rows[3] = dep.DepRow(1, 4, "folgorando", "advcl", 1, 3)
+    assert tags() == []
+
+
 def test_validate_unit_flags_a_coordinator_cut_off_from_its_conjunct():
     nos, texts = [1], ["indi donne gridavano e mariti"]
     rows = [

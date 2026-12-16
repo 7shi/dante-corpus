@@ -15,7 +15,7 @@ line	token	word	deprel	head_line	head_token
 3	3	mio	det:poss	3	4
 3	4	legno	obl	2	4
 3	5	che	nsubj	3	7
-3	6	cantando	advmod	3	7
+3	6	cantando	advcl	3	7
 3	7	varca	acl:relcl	3	4
 4	1	tornate	root	0	0
 4	2	a	case	4	3

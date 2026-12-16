@@ -596,7 +596,7 @@ line	token	word	deprel	head_line	head_token
 82	9	fiori	conj	82	5
 83	1	quindi	advmod	83	5
 83	2	seder	xcomp	83	5
-83	3	cantando	advmod	83	2
+83	3	cantando	advcl	83	2
 83	4	anime	obj	83	5
 83	5	vidi	root	0	0
 84	1	che	nsubj	84	6

@@ -233,7 +233,7 @@ line	token	word	deprel	head_line	head_token
 34	2	sotto	case	34	3
 34	3	lui	obl	34	6
 34	4	così	advmod	34	6
-34	5	cerner	advmod	34	6
+34	5	cerner	xcomp	34	6
 34	6	sortiro	root	0	0
 35	1	Francesco	nsubj	34	6
 35	2	Benedetto	nsubj	34	6
@@ -335,7 +335,7 @@ line	token	word	deprel	head_line	head_token
 49	2	dubbi	root	0	0
 49	3	tu	nsubj	49	2
 49	4	e	cc	49	6
-49	5	dubitando	advmod	49	6
+49	5	dubitando	advcl	49	6
 49	6	sili	conj	49	2
 50	1	ma	cc	50	3
 50	2	io	nsubj	50	3

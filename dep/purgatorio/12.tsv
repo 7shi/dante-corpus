@@ -522,7 +522,7 @@ line	token	word	deprel	head_line	head_token
 76	3	che	nsubj	77	1
 76	4	sempre	advmod	77	1
 76	5	innanzi	advmod	77	1
-76	6	atteso	advmod	77	1
+76	6	atteso	advcl	77	1
 77	1	andava	acl:relcl	76	2
 77	2	cominciò	root	0	0
 77	3	Drizza	ccomp	77	2
@@ -614,7 +614,7 @@ line	token	word	deprel	head_line	head_token
 89	5	faccia	nmod	88	5
 89	6	quale	obj	90	1
 90	1	par	acl:relcl	89	5
-90	2	tremolando	advmod	90	1
+90	2	tremolando	advcl	90	1
 90	3	mattutina	amod	90	4
 90	4	stella	nsubj	90	1
 91	1	Le	det	91	2

@@ -389,7 +389,7 @@ line	token	word	deprel	head_line	head_token
 58	2	è	root	0	0
 58	3	colüi	nsubj	58	2
 58	4	che	nsubj	58	6
-58	5	sognando	advmod	58	6
+58	5	sognando	advcl	58	6
 58	6	vede	acl:relcl	58	3
 59	1	che	mark	60	1
 59	2	dopo	case	59	4
