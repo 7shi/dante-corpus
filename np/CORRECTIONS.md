@@ -23,6 +23,7 @@ This document classifies those corrections by pattern with representative exampl
 | **11. Relative `che`/`onde` unification sync** | 11 removed, 1 rewritten (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 13 | Dropped the spans headed by a `che` now tagged `conjunction`, as in pattern 2: single-token `[che]` (9), *Inf.* 3:44 `[lor che lamentar li fa sì forte]` (consecutive, not a relative clause), *Purg.* 28:118 `[saper dei che la campagna santa]` (completive). *Purg.* 25:5 `[che che li appaia]` → `[che li appaia]`, headed by the indefinite second `che`. |
 | **12. Bracket census sync** | 14 added (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 17 | *Par.* 26:120 `[sol]`, now a noun; `+ti`/`+ne` mentions for the six `ten` and `+ti` for *Merrenti* (`--fix-clitics`) |
 | **13. Bracket census sync, second round** | 1 removed, 1 narrowed (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 18 | *Par.* 19:63 `[èli]` removed (a verb); *Par.* 22:109 `[tanto tratto]` → `[tanto]` (*tratto* a participle) |
+| **14. *se'* a verb** | 2 removed (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 19 | *Inf.* 32:66 `[tosco se']` and `[se']` removed: *se tosco se'* is "if you are Tuscan", *se'* = *sei*. |
 
 ---
 

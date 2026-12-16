@@ -345,7 +345,7 @@ line	token	word	deprel	head_line	head_token
 48	3	nel	case	48	4
 48	4	mezzo	obl	48	2
 48	5	e	cc	48	6
-48	6	tacque	conj	46	3
+48	6	tacque	root	0	0
 48	7	a	case	48	8
 48	8	tanto	obl	48	6
 49	1	Con	case	49	3

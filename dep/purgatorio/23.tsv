@@ -871,7 +871,7 @@ line	token	word	deprel	head_line	head_token
 121	1	e	cc	121	4
 121	2	'l	det	121	3
 121	3	sol	obj	121	4
-121	4	mostrai	conj	118	5
+121	4	mostrai	root	0	0
 121	5	costui	nsubj	122	2
 121	6	per	case	122	1
 121	7	la	det	122	1
@@ -939,7 +939,7 @@ line	token	word	deprel	head_line	head_token
 130	6	mi	iobj	130	7
 130	7	dice	acl:relcl	130	3
 131	1	e	cc	131	2
-131	2	addita'	conj	130	2
+131	2	addita'	root	0	0
 131	3	lo	obj	131	2
 131	4	e	cc	131	7
 131	5	quest'	det	131	6

@@ -170,7 +170,7 @@ line	token	word	role	arg_line	arg_token
 56	0			0	0
 57	1	venimmo	subj	56	4
 57	1	venimmo	obl	57	3
-57	6	montava	subj	57	5
+57	6	montava	subj	0	0
 58	1	Venite	subj	0	0
 59	1	sonò	subj	0	0
 59	1	sonò	ccomp	58	1
@@ -389,12 +389,12 @@ line	token	word	role	arg_line	arg_token
 137	7	fenno	subj	137	1
 137	7	fenno	obj	137	6
 137	7	fenno	xcomp	137	5
-138	1	seder	subj	138	2
-138	3	puoi	subj	138	2
+138	1	seder	subj	0	0
+138	3	puoi	subj	0	0
 138	3	puoi	xcomp	138	1
-138	5	puoi	subj	138	2
+138	5	puoi	subj	0	0
 138	5	puoi	xcomp	138	6
-138	6	andar	subj	138	2
+138	6	andar	subj	0	0
 138	6	andar	obl:tra	138	8
 139	2	aspettar	subj	0	0
 139	2	aspettar	obj	139	4

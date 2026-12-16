@@ -207,7 +207,7 @@ line	token	word	role	arg_line	arg_token
 62	6	dici	obl	62	5
 63	2	aver	subj	0	0
 63	2	aver	obj	63	5
-63	4	può	subj	63	3
+63	4	può	subj	0	0
 63	4	può	xcomp	63	2
 63	6	dimorando		0	0
 64	4	eravam	subj	0	0

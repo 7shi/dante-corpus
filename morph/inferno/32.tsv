@@ -480,9 +480,9 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 65	nomato	nominare	verb	m.	sg.		past	participle	participle
 65	Sassol	Sassolo	proper noun	m.	sg.				apocope
 65	Mascheroni	Mascheroni	proper noun						
-66	se	sé	pronoun		sg.	3			reflexive
+66	se	se	conjunction						
 66	tosco	tosco	adjective	m.	sg.				
-66	se'	sé	pronoun		sg.	3			reflexive
+66	se'	essere	verb		sg.	2	present	indicative	apocope
 66	ben	bene	adverb						apocope
 66	sai	sapere	verb		sg.	2	present	indicative	
 66	omai	ormai	adverb						archaic

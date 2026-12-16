@@ -64,7 +64,7 @@ line	token	word	role	arg_line	arg_token
 20	5	ecco	obj	20	7
 21	2	convien	subj	0	0
 21	2	convien	ccomp	21	7
-21	7	armi	subj	21	6
+21	7	armi	subj	0	0
 21	7	armi	obl:di	21	5
 22	3	divenni	subj	22	2
 22	3	divenni	attr	22	5

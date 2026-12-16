@@ -256,7 +256,7 @@ line	token	word	role	arg_line	arg_token
 91	0			0	0
 92	2	cercavamo	subj	91	5
 92	2	cercavamo	obj	92	1
-92	7	tacque	subj	92	6
+92	7	tacque	subj	0	0
 93	3	pareva	subj	93	2
 93	5	dispario	subj	93	1
 94	3	apparve	subj	94	5

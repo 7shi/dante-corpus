@@ -25,6 +25,7 @@ This document classifies those corrections by pattern with representative exampl
 | **13. Relative `onde` adverbs brought into scope** | 2 rows added (2026-12-16) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 14 | *Purg.* 32:15 *sensibile onde a forza mi rimossi* and *Par.* 11:46 *onde Perugia sente*, `adverb` → `relative pronoun`, take `ablative` as the other relative `onde`. The `cui`/`quale`/`que` retagged from `pronoun` were already in scope; their values stand. |
 | **14. `ten` and *Merrenti* (2026-12-16)** | 7 rows added | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 17 | `ten` = *ti+ne*: `reflexive+ablative` (*ten piagni*, *ten de' ricordar*, *ten vai*, *ten vien*), `dative+ablative` (*non ten vegna schifo*, *s'a parlar ten prende*); *Purg.* 31:109 *Merrenti* `accusative` |
 | **15. *èli* a verb (2026-12-16)** | 1 row removed | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 18 | *Par.* 19:63 *èli* `nominative` dropped: *è lì*, no longer a pronoun |
+| **16. Subjects on reflexive clitics (2026-12-16)** | 2 rows removed, 1 changed | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 19 | *Inf.* 32:66 `se` `nominative` and `se'` `reflexive` dropped (a conjunction and *sei*); *Purg.* 1:90 *me n'usci'* `me` `nominative` → `reflexive`. |
 
 ---
 

@@ -23,7 +23,7 @@ line	token	word	role	arg_line	arg_token
 10	5	fatti	subj	10	6
 10	5	fatti	obl:a	10	3
 11	5	alti	subj	0	0
-12	4	fosse	subj	12	3
+12	4	fosse	subj	0	0
 12	7	félli	subj	12	6
 12	7	félli	obj	12	7
 13	6	rimossi	subj	0	0

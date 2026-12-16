@@ -23,7 +23,7 @@ line	token	word	role	arg_line	arg_token
 8	7	accende	subj	7	5
 8	7	accende	obl:per	7	8
 9	3	veduto	subj	0	0
-9	7	sale	subj	9	6
+9	7	sale	subj	0	0
 10	4	temperasse	subj	0	0
 10	6	splende	subj	7	3
 11	0			0	0

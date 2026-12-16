@@ -417,6 +417,52 @@ def test_validate_unit_flags_a_coordinator_cut_off_from_its_conjunct():
     assert [v for v in dep.validate_unit(nos, texts, _unit(rows)) if "cut off" in v.detail] == []
 
 
+def _root_tags(nos, texts, rows):
+    return [v for v in dep.validate_unit(nos, texts, _unit(rows)) if "root tokens" in v.detail]
+
+
+def test_validate_unit_tolerates_a_root_on_each_side_of_a_quote_it_starts_inside():
+    # Inf. 5:67 — the last sentence of a quote opened in the previous unit, then narration
+    nos, texts = [1], ["Vedi Parìs, Tristano»; e mille ombre mostrommi"]
+    rows = [
+        dep.DepRow(1, 1, "Vedi", "root", 0, 0),
+        dep.DepRow(1, 2, "Parìs", "obj", 1, 1),
+        dep.DepRow(1, 3, "Tristano", "conj", 1, 2),
+        dep.DepRow(1, 4, "e", "cc", 1, 7),
+        dep.DepRow(1, 5, "mille", "nummod", 1, 6),
+        dep.DepRow(1, 6, "ombre", "obj", 1, 7),
+        dep.DepRow(1, 7, "mostrommi", "root", 0, 0),
+    ]
+    assert _root_tags(nos, texts, rows) == []
+
+
+def test_validate_unit_flags_a_second_root_in_a_quote_inside_the_unit():
+    # a quote opened and closed in the unit has its inquit there too: a missed `ccomp`
+    nos, texts = [1], ["e disse: «Vedi Parìs»"]
+    rows = [
+        dep.DepRow(1, 1, "e", "cc", 1, 2),
+        dep.DepRow(1, 2, "disse", "root", 0, 0),
+        dep.DepRow(1, 3, "Vedi", "root", 0, 0),
+        dep.DepRow(1, 4, "Parìs", "obj", 1, 3),
+    ]
+    assert len(_root_tags(nos, texts, rows)) == 1
+    rows[2] = dep.DepRow(1, 3, "Vedi", "ccomp", 1, 2)
+    assert _root_tags(nos, texts, rows) == []
+
+
+def test_validate_unit_flags_two_roots_on_the_same_side_of_a_quote_edge():
+    nos, texts = [1], ["Vedi Parìs»; e tacque e mostrommi"]
+    rows = [
+        dep.DepRow(1, 1, "Vedi", "root", 0, 0),
+        dep.DepRow(1, 2, "Parìs", "obj", 1, 1),
+        dep.DepRow(1, 3, "e", "cc", 1, 4),
+        dep.DepRow(1, 4, "tacque", "root", 0, 0),
+        dep.DepRow(1, 5, "e", "cc", 1, 6),
+        dep.DepRow(1, 6, "mostrommi", "root", 0, 0),
+    ]
+    assert len(_root_tags(nos, texts, rows)) == 1
+
+
 # --- subject agreement (Layer 2-aware soft check) ------------------------------------
 
 

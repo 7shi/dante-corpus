@@ -655,7 +655,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 90	fatta	fare	verb	f.	sg.		past	participle	past participle
 90	fu	essere	verb		sg.	3	remote past	indicative	
 90	quando	quando	conjunction						
-90	me	mi	pronoun		sg.	1			
+90	me	mi	pronoun		sg.	1			reflexive
 90	n'	ne	pronoun						elision
 90	usci'	uscire	verb		sg.	1	remote past	indicative	apocope
 90	fora	fuori	adverb						archaic

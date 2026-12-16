@@ -288,7 +288,7 @@ line	token	word	role	arg_line	arg_token
 103	8	credi	subj	0	0
 104	0			0	0
 105	0			0	0
-106	10	riede	subj	106	9
+106	10	riede	subj	0	0
 106	10	riede	obl	106	7
 106	10	riede	obl:a	107	5
 107	6	tornò	subj	106	3

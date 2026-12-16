@@ -271,7 +271,7 @@ line	token	word	role	arg_line	arg_token
 97	5	broglia	subj	97	3
 98	5	convien	subj	98	4
 98	5	convien	ccomp	98	8
-98	8	paia	subj	98	7
+98	8	paia	subj	0	0
 98	8	paia	obl:per	99	3
 99	5	face	subj	99	9
 99	5	face	obj	99	4

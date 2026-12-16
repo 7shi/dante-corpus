@@ -82,7 +82,7 @@ line	token	word	role	arg_line	arg_token
 32	0			0	0
 33	2	manca	subj	33	4
 33	2	manca	iobj	33	1
-33	8	feo	subj	33	7
+33	8	feo	subj	0	0
 33	8	feo	obl:sotto	33	6
 34	1	surse	subj	34	6
 34	1	surse	obl:in	34	4
@@ -125,7 +125,7 @@ line	token	word	role	arg_line	arg_token
 46	8	fosse	subj	46	7
 47	4	disse	subj	47	3
 47	4	disse	ccomp	47	7
-47	7	monta	subj	47	6
+47	7	monta	subj	0	0
 48	7	rimosse	subj	48	1
 48	7	rimosse	obj	48	6
 48	7	rimosse	obl:da	48	5
@@ -201,7 +201,7 @@ line	token	word	role	arg_line	arg_token
 71	7	segue	obj	71	4
 72	4	apparivan	subj	72	3
 72	4	apparivan	obl:da	72	7
-73	7	dilegue	subj	73	6
+73	7	dilegue	subj	0	0
 74	4	dicea	subj	0	0
 74	4	dicea	ccomp	73	7
 74	4	dicea	obl:tra	74	2

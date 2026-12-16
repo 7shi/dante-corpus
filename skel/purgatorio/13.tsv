@@ -45,7 +45,7 @@ line	token	word	role	arg_line	arg_token
 18	1	dicea	ccomp	17	7
 18	1	dicea	ccomp	18	5
 18	3	condur	subj	0	0
-18	5	vuol	subj	18	4
+18	5	vuol	subj	0	0
 18	5	vuol	xcomp	18	3
 19	2	scaldi	subj	19	1
 19	2	scaldi	obj	19	4
@@ -230,7 +230,7 @@ line	token	word	role	arg_line	arg_token
 80	7	puote	subj	0	0
 80	7	puote	xcomp	80	5
 80	7	puote	obl	80	4
-81	6	inghirlanda	subj	81	5
+81	6	inghirlanda	subj	0	0
 81	6	inghirlanda	obl:da	81	4
 82	6	eran	subj	83	1
 82	6	eran	iobj	82	5

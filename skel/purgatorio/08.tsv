@@ -366,7 +366,7 @@ line	token	word	role	arg_line	arg_token
 121	2	diss'	ccomp	122	4
 122	4	fui	subj	0	0
 122	4	fui	obl:per	121	8
-122	8	dimora	subj	122	7
+122	8	dimora	subj	0	0
 122	8	dimora	obl	122	6
 122	8	dimora	obl:per	123	3
 123	7	sien	subj	123	5

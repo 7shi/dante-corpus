@@ -301,7 +301,7 @@ line	token	word	role	arg_line	arg_token
 107	2	conservar	obj	107	4
 107	6	fummo	subj	104	1
 107	6	fummo	attr	107	7
-108	4	pare	subj	108	3
+108	4	pare	subj	0	0
 108	4	pare	obl:da	108	7
 109	2	cominciai	subj	109	1
 109	2	cominciai	obj	109	7

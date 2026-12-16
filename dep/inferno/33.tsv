@@ -1096,7 +1096,7 @@ line	token	word	deprel	head_line	head_token
 149	5	io	nsubj	149	8
 149	6	non	advmod	149	8
 149	7	gliel'	obj	149	8
-149	8	apersi	conj	149	1
+149	8	apersi	root	0	0
 150	1	e	cc	150	2
 150	2	cortesia	conj	149	8
 150	3	fu	cop	150	2

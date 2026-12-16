@@ -63,7 +63,7 @@ line	token	word	role	arg_line	arg_token
 19	3	apri'	obj	19	5
 20	2	cominciai	subj	0	0
 20	2	cominciai	ccomp	20	6
-20	6	far	subj	20	4
+20	6	far	subj	0	0
 20	6	far	obj	20	7
 21	8	tocca	subj	21	4
 22	3	ammentassi	subj	0	0

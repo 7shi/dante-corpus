@@ -312,7 +312,7 @@ line	token	word	deprel	head_line	head_token
 43	6	e	cc	43	7
 43	7	disse	conj	43	3
 43	8	Come	ccomp	43	7
-44	1	volenci	conj	44	6
+44	1	volenci	root	0	0
 44	2	star	xcomp	44	1
 44	3	di	case	44	4
 44	4	qua	obl	44	2

@@ -287,7 +287,7 @@ line	token	word	role	arg_line	arg_token
 95	5	rammenta	iobj	95	4
 96	2	bevesti	subj	0	0
 96	2	bevesti	obl:di	96	4
-97	7	argomenta	subj	97	6
+97	7	argomenta	subj	0	0
 97	7	argomenta	obl:da	97	5
 98	4	conchiude	subj	98	2
 98	4	conchiude	obj	99	1

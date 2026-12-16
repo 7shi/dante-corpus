@@ -5,7 +5,7 @@ line	token	word	role	arg_line	arg_token
 2	2	volsi	obl:come	2	4
 2	6	ricorre	subj	2	5
 2	6	ricorre	obl	3	2
-3	6	confida	subj	3	5
+3	6	confida	subj	0	0
 4	6	soccorre	subj	4	5
 4	6	soccorre	obj	5	3
 4	6	soccorre	obl:con	6	4

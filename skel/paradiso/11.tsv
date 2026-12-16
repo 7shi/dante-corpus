@@ -35,7 +35,7 @@ line	token	word	role	arg_line	arg_token
 12	3	accolto	obl:in	11	7
 13	5	tornato	subj	13	3
 13	5	tornato	obl:in	14	1
-14	8	era	subj	14	7
+14	8	era	subj	0	0
 14	8	era	obl:in	14	5
 15	1	fermossi	subj	0	0
 15	1	fermossi	obl	15	5

@@ -842,7 +842,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 117	a	a	preposition						
 117	vergognar	vergognarsi	verb					infinitive	apocope
 117	ti	ti	pronoun		sg.	2			reflexive
-117	vien	venire	verb		sg.	3	present	indicative	apocope
+117	vien	venire	verb		sg.	2	present	imperative	apocope
 117	de	di	preposition						archaic
 117	la	lo	article	f.	sg.				
 117	tua	tuo	adjective	f.	sg.				

@@ -136,7 +136,7 @@ line	token	word	role	arg_line	arg_token
 47	6	è	attr	47	7
 48	2	è	subj	48	1
 48	2	è	obl:in	48	4
-48	6	tacque	subj	48	1
+48	6	tacque	subj	0	0
 48	6	tacque	obl:a	48	8
 49	5	fendea	subj	49	6
 49	5	fendea	obj	49	8

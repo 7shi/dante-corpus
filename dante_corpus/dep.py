@@ -225,6 +225,56 @@ def sentence_groups(
     return result
 
 
+_QUOTE_OPEN = "«“‘"
+_QUOTE_CLOSE = "»”’"
+
+
+def _quote_contexts(nos: list[int], texts: list[str]) -> dict[tuple[int, int], tuple[int, int]]:
+    """(line, token) -> its quote context within the unit, as (depth, span).
+
+    Depth is relative to the unit's first character (0), so it goes negative when the unit starts
+    inside a quote and then leaves it; span counts the quotes opened at that depth, so narration
+    on both sides of an embedded quote shares one context while two separate quotes do not.
+    """
+    depth = 0
+    spans: dict[int, int] = {}
+    out: dict[tuple[int, int], tuple[int, int]] = {}
+    for no, text in zip(nos, texts):
+        ti = 0
+        for tok in tokenize(text):
+            if has_alpha(tok):
+                ti += 1
+                out[(no, ti)] = (depth, spans.get(depth, 0))
+                continue
+            for ch in tok:
+                if ch in _QUOTE_OPEN:
+                    depth += 1
+                    spans[depth] = spans.get(depth, 0) + 1
+                elif ch in _QUOTE_CLOSE:
+                    depth -= 1
+    return out
+
+
+def _extra_roots_tolerated(roots: list[DepRow], nos: list[int], texts: list[str]) -> bool:
+    """Whether several roots in one unit are each a sentence of their own across a quote edge.
+
+    A unit is a run of whole lines, so a line holding the last sentence of a quote opened in an
+    earlier unit and then narration (*Vedi Parìs, Tristano»; e più di mille / ombre mostrommi*)
+    puts two independent sentences in one unit. Each may be a root provided every root sits in
+    its own context, and each context is the one the unit starts in or one reached by closing it
+    (depth <= 0, span 0 at depth 0). A quote opened *and* closed inside the unit has its inquit in
+    the unit too, so a root there still counts as a missed `ccomp` (CORRECTIONS.md pattern 22).
+    """
+    ctx = _quote_contexts(nos, texts)
+    seen: set[tuple[int, int]] = set()
+    for row in roots:
+        c = ctx.get((row.line, row.token))
+        if c is None or c in seen or c[0] > 0 or (c[0] == 0 and c[1] != 0):
+            return False
+        seen.add(c)
+    return True
+
+
 # --- Parsing / resolution ------------------------------------------------------------
 
 
@@ -309,7 +359,9 @@ def validate_unit(
     `(line, token)` or is the `(0, 0)` root sentinel, consistently with `deprel == "root"`; no
     token is its own head; the head chain from every token reaches a root with no cycle; the
     unit has at least one root. Soft checks (kind `tag`): more than one root in a unit (expected
-    for `;`/`:`-sub-split long sentences, see `sentence_groups`); `deprel` outside the frozen
+    for `;`/`:`-sub-split long sentences, see `sentence_groups`), unless each root is its own
+    sentence on its own side of a quote edge the unit starts inside (see
+    `_extra_roots_tolerated`); `deprel` outside the frozen
     `DEPRELS` vocabulary; an `acl:relcl` relation whose head token is not a nominal Layer-2 POS
     (only checked when `morph_rows` is supplied, the Layer 2-aware policy PLAN.md calls for
     resolving relative-pronoun antecedents structurally rather than storing them); a predicate
@@ -340,7 +392,7 @@ def validate_unit(
 
     all_rows = [row for no in nos for row in rows_by_line.get(no, [])]
     index_map = {(row.line, row.token): row for row in all_rows}
-    root_count = 0
+    roots: list[DepRow] = []
     for row in all_rows:
         is_root_head = row.head_line == 0 and row.head_token == 0
         if is_root_head != (row.deprel == "root"):
@@ -350,7 +402,7 @@ def validate_unit(
                           f"inconsistent with deprel {row.deprel!r}")
             )
         if is_root_head:
-            root_count += 1
+            roots.append(row)
             continue
         if (row.head_line, row.head_token) not in valid_positions:
             violations.append(
@@ -374,11 +426,11 @@ def validate_unit(
             seen.add(key)
             cur = index_map.get((cur.head_line, cur.head_token))
 
-    if root_count == 0:
+    if not roots:
         violations.append(Violation(nos[0], "root", f"no root token in unit {nos[0]}-{nos[-1]}"))
-    elif root_count > 1:
+    elif len(roots) > 1 and not _extra_roots_tolerated(roots, nos, texts):
         violations.append(
-            Violation(nos[0], "tag", f"{root_count} root tokens in unit {nos[0]}-{nos[-1]}")
+            Violation(nos[0], "tag", f"{len(roots)} root tokens in unit {nos[0]}-{nos[-1]}")
         )
 
     for row in all_rows:

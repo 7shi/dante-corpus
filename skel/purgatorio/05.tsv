@@ -18,7 +18,7 @@ line	token	word	role	arg_line	arg_token
 5	0			0	0
 6	4	par	subj	0	0
 6	4	par	ccomp	6	7
-6	7	conduca	subj	6	6
+6	7	conduca	subj	0	0
 7	3	rivolsi	subj	0	0
 7	3	rivolsi	obj	7	2
 7	3	rivolsi	obl:a	7	5
@@ -258,7 +258,7 @@ line	token	word	role	arg_line	arg_token
 80	3	sovragiunto	obl:a	80	5
 81	2	sarei	subj	0	0
 81	2	sarei	obl:di	81	4
-81	7	spira	subj	81	6
+81	7	spira	subj	0	0
 81	7	spira	obl	81	5
 82	1	Corsi	subj	0	0
 82	1	Corsi	obl:a	82	3

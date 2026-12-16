@@ -269,7 +269,7 @@ line	token	word	role	arg_line	arg_token
 89	5	può	xcomp	89	2
 89	5	può	obl:per	89	8
 90	2	fatta	subj	90	1
-90	7	usci'	subj	90	5
+90	7	usci'	subj	0	0
 90	7	usci'	obl	90	6
 91	7	move	subj	91	3
 91	7	move	obj	91	6

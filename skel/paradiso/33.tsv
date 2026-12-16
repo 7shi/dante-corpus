@@ -269,7 +269,7 @@ line	token	word	role	arg_line	arg_token
 102	1	è	subj	101	2
 102	1	è	subj	102	6
 102	1	è	attr	102	2
-102	6	consenta	subj	102	5
+102	6	consenta	subj	0	0
 103	6	è	subj	103	5
 103	6	è	attr	103	9
 104	3	accoglie	subj	103	4

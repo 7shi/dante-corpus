@@ -318,10 +318,9 @@ line	token	word	role	arg_line	arg_token
 115	8	ama	obj	115	7
 116	8	move	subj	116	6
 116	8	move	obj	116	7
-117	2	vergognar	subj	117	3
+117	2	vergognar	subj	0	0
 117	2	vergognar	obl:di	117	8
 117	4	vien	subj	0	0
-117	4	vien	iobj	117	3
 117	4	vien	xcomp	117	2
 118	5	è	subj	0	0
 118	5	è	iobj	118	4

@@ -121,12 +121,12 @@ line	token	word	role	arg_line	arg_token
 44	3	direi	subj	0	0
 44	3	direi	obj	44	2
 44	3	direi	ccomp	44	7
-44	7	imaginasse	subj	44	6
+44	7	imaginasse	subj	0	0
 45	2	creder		0	0
 45	3	puossi	subj	0	0
 45	3	puossi	xcomp	45	2
 45	6	veder		0	0
-45	8	brami	subj	45	7
+45	8	brami	subj	0	0
 45	8	brami	xcomp	45	6
 46	6	son	subj	46	4
 46	6	son	attr	46	7
@@ -261,9 +261,9 @@ line	token	word	role	arg_line	arg_token
 95	3	mena	subj	95	2
 95	3	mena	obj	95	1
 95	3	mena	obl:per	95	5
-96	4	impingua	subj	96	3
+96	4	impingua	subj	0	0
 96	4	impingua	obl	96	1
-96	8	vaneggia	subj	96	7
+96	8	vaneggia	subj	0	0
 97	4	è	subj	97	2
 97	4	è	attr	97	8
 97	4	è	obl	97	3

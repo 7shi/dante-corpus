@@ -468,7 +468,7 @@ line	token	word	deprel	head_line	head_token
 63	2	quasi	advmod	63	3
 63	3	contentato	advcl	63	5
 63	4	si	expl	63	5
-63	5	tacette	conj	58	2
+63	5	tacette	root	0	0
 64	1	Come	mark	65	5
 64	2	li	det	64	3
 64	3	augei	nsubj	65	5
@@ -662,7 +662,7 @@ line	token	word	deprel	head_line	head_token
 88	6	quelle	det	88	7
 88	7	ruote	nsubj	88	2
 89	1	e	cc	89	2
-89	2	drizzò	conj	88	2
+89	2	drizzò	root	0	0
 89	3	li	det	89	4
 89	4	occhi	obj	89	2
 89	5	al	case	89	6
@@ -670,7 +670,7 @@ line	token	word	deprel	head_line	head_token
 89	7	che	mark	89	10
 89	8	ti	iobj	89	10
 89	9	fia	cop	89	10
-89	10	chiaro	advcl	89	2
+89	10	chiaro	advcl	88	2
 90	1	ciò	nsubj	89	10
 90	2	che	obj	90	7
 90	3	'l	det	90	5

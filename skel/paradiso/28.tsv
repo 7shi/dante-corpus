@@ -327,7 +327,7 @@ line	token	word	role	arg_line	arg_token
 118	3	sberna	obl:con	119	3
 119	5	suonano	subj	119	4
 119	5	suonano	obl:in	120	1
-120	6	interna	subj	120	5
+120	6	interna	subj	0	0
 120	6	interna	obl	120	4
 121	4	son	subj	121	7
 121	4	son	obl:in	121	3

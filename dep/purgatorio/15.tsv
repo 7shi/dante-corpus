@@ -656,7 +656,7 @@ line	token	word	deprel	head_line	head_token
 93	2	che	nsubj	93	3
 93	3	pareva	acl:relcl	93	1
 93	4	prima	advmod	93	3
-93	5	dispario	conj	92	2
+93	5	dispario	root	0	0
 94	1	Indi	advmod	94	3
 94	2	m'	iobj	94	3
 94	3	apparve	root	0	0

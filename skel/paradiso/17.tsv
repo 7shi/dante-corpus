@@ -27,9 +27,9 @@ line	token	word	role	arg_line	arg_token
 9	1	segnata	obl:di	9	6
 10	5	cresca	subj	10	4
 10	5	cresca	obl:per	11	3
-11	7	ausi	subj	11	6
+11	7	ausi	subj	0	0
 11	7	ausi	xcomp	12	2
-12	2	dir	subj	11	6
+12	2	dir	subj	0	0
 12	2	dir	obj	12	4
 12	10	mesca	subj	12	8
 12	10	mesca	obj	12	9
@@ -234,7 +234,7 @@ line	token	word	role	arg_line	arg_token
 91	2	portera'	obl:in	91	7
 92	5	dirai	subj	89	6
 92	5	dirai	obj	92	4
-92	7	disse	subj	88	3
+92	7	disse	subj	0	0
 92	7	disse	obj	92	8
 92	7	disse	obl:a	93	3
 93	5	fier	subj	93	4

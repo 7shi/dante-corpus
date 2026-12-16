@@ -444,7 +444,7 @@ line	token	word	deprel	head_line	head_token
 66	4	al	case	66	5
 66	5	fine	obl	66	6
 66	6	combatteo	acl:relcl	65	8
-67	1	Vedi	conj	68	2
+67	1	Vedi	root	0	0
 67	2	Parìs	obj	67	1
 67	3	Tristano	conj	67	2
 67	4	e	cc	68	2

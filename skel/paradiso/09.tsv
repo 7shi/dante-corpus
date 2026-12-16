@@ -173,14 +173,14 @@ line	token	word	role	arg_line	arg_token
 63	6	paion	subj	63	4
 63	6	paion	attr	63	7
 63	6	paion	obl	63	5
-64	3	tacette	subj	64	2
+64	3	tacette	subj	0	0
 64	5	fecemi	subj	0	0
 64	5	fecemi	obj	64	6
 64	5	fecemi	iobj	64	5
 65	2	fosse	subj	0	0
 65	2	fosse	obl:a	65	5
 65	2	fosse	obl:per	65	8
-66	4	mise	subj	66	3
+66	4	mise	subj	0	0
 66	4	mise	obl:in	66	2
 66	6	era	subj	0	0
 67	6	era	subj	67	4

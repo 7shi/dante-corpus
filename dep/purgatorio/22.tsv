@@ -811,7 +811,7 @@ line	token	word	deprel	head_line	head_token
 121	2	il	det	121	4
 121	3	mio	amod	121	4
 121	4	duca	advcl	115	1
-121	5	Io	expl	121	6
+121	5	Io	nsubj	121	6
 121	6	credo	ccomp	121	4
 121	7	ch'	mark	122	6
 121	8	a	case	121	10

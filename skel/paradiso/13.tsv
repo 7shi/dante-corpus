@@ -262,7 +262,7 @@ line	token	word	role	arg_line	arg_token
 100	7	esse	subj	100	6
 101	6	far	obj	102	1
 101	6	far	obl:di	101	5
-101	8	puote	subj	101	7
+101	8	puote	subj	0	0
 101	8	puote	xcomp	101	6
 102	7	avesse	subj	102	3
 102	7	avesse	obj	102	5

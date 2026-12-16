@@ -65,7 +65,7 @@ line	token	word	role	arg_line	arg_token
 22	4	fosti	attr	22	3
 23	2	veder	subj	0	0
 23	2	veder	obl:per	23	7
-23	4	può	subj	23	3
+23	4	può	subj	0	0
 23	4	può	xcomp	23	2
 24	2	sponesti	subj	0	0
 24	2	sponesti	obj	24	5

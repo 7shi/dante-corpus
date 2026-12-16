@@ -841,7 +841,7 @@ line	token	word	deprel	head_line	head_token
 116	8	move	advcl	117	4
 117	1	a	mark	117	2
 117	2	vergognar	xcomp	117	4
-117	3	ti	iobj	117	4
+117	3	ti	expl	117	4
 117	4	vien	root	0	0
 117	5	de	case	117	8
 117	6	la	det	117	8

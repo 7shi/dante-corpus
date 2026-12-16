@@ -265,7 +265,7 @@ line	token	word	role	arg_line	arg_token
 89	1	tratto	obj	89	2
 89	1	tratto	obl:con	88	3
 89	1	tratto	obl:di	89	6
-89	9	aspetta	subj	89	8
+89	9	aspetta	subj	0	0
 89	9	aspetta	obl	89	7
 90	2	liberato	subj	0	0
 90	2	liberato	obj	90	3
@@ -357,7 +357,7 @@ line	token	word	role	arg_line	arg_token
 119	3	va	obl	119	2
 120	3	mostrò	subj	120	5
 120	3	mostrò	obl	120	1
-121	4	mostrai	subj	118	6
+121	4	mostrai	subj	0	0
 121	4	mostrai	obj	121	3
 122	2	menato	subj	121	5
 122	2	menato	obj	122	3
@@ -390,7 +390,7 @@ line	token	word	role	arg_line	arg_token
 130	2	è	attr	130	3
 130	7	dice	subj	130	4
 130	7	dice	iobj	130	6
-131	2	addita'	subj	130	1
+131	2	addita'	subj	0	0
 131	2	addita'	obj	131	3
 131	7	è	subj	131	6
 131	7	è	attr	131	9

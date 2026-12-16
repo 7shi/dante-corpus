@@ -184,7 +184,8 @@ line	token	word	role	arg_line	arg_token
 63	7	ingombra	obl:con	64	2
 64	7	veggio	subj	64	5
 65	3	nomato	subj	65	4
-66	2	tosco	subj	66	3
+66	3	se'	subj	0	0
+66	3	se'	attr	66	2
 66	5	sai	subj	65	4
 66	5	sai	ccomp	66	8
 66	8	fu	subj	66	7
@@ -379,7 +380,7 @@ line	token	word	role	arg_line	arg_token
 122	0			0	0
 123	2	aprì	subj	123	1
 123	2	aprì	obj	123	3
-123	6	dormia	subj	123	5
+123	6	dormia	subj	0	0
 124	3	partiti	subj	124	1
 124	3	partiti	obl:da	124	6
 125	3	vidi	subj	125	2

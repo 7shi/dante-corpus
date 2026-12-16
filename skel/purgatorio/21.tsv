@@ -164,7 +164,7 @@ line	token	word	role	arg_line	arg_token
 58	1	Tremaci	obl	58	1
 59	1	sentesi	subj	58	4
 59	4	surga	subj	0	0
-59	8	mova	subj	59	7
+59	8	mova	subj	0	0
 60	2	salir	subj	0	0
 60	7	seconda	subj	0	0
 60	7	seconda	obj	60	6
