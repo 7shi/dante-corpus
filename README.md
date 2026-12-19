@@ -21,9 +21,9 @@ This project uses the following Italian text source:
   Morphology, pronoun case, dependencies, noun phrases, predicate arguments and entity
   mentions share one file per canto. Use [EditSession](redesign/INCREMENTAL_UPDATES.md)
   for corrections and `uv run dante-corpus check` for validation.
-- `morph/`, `case/`, `np/`, `dep/`, `skel/`, `entity/` — historical TSV snapshots,
-  drivers and linguistic resources retained for the [migration](redesign/MIGRATION.md).
-  Changes there do not update the integrated corpus.
+- `morph/`, `case/`, `np/`, `dep/`, `skel/`, `entity/` — linguistic resources,
+  prompts, review history and analysis tools. The [retirement record](redesign/RETIREMENT.md)
+  documents the former per-layer files and current replacements.
 - `proper_noun/` — standalone line-by-line proper-noun extraction seed used to bootstrap `entity/` (see [`proper_noun/README.md`](proper_noun/README.md)).
 
 ## Plan

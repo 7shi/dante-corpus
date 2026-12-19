@@ -1,4 +1,4 @@
-"""Driver UI, common dataset accessors, violation classification, and formatted output for Layer 5."""
+"""Skeleton review helpers for violation classes, repairs and reporting."""
 
 from __future__ import annotations
 
@@ -9,56 +9,12 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable
 
-from dante_corpus import api, case, dep, morph, np, skel
+from dante_corpus import morph, skel
 from dante_corpus.tokenizer import has_alpha, tokenize
 
 
 def _alpha_tokens(text: str) -> list[str]:
     return [t for t in tokenize(text) if has_alpha(t)]
-
-
-def _units(lines: tuple[api.Line, ...], size: int) -> list[tuple[api.Line, ...]]:
-    """Group a canto's lines into skeleton parse units (same sentence groups as Layer 4)."""
-    nos = [line.no for line in lines]
-    texts = [line.text for line in lines]
-    by_no = {line.no: line for line in lines}
-    return [tuple(by_no[no] for no in group) for group in dep.sentence_groups(nos, texts, size)]
-
-
-def _load_committed(canticle: str, number: int) -> list[tuple[int, list[skel.SkelRow]]]:
-    """Already-frozen rows for a canto, ordered by line number — the checkpoint to resume from."""
-    if not skel.has_skel(canticle, number):
-        return []
-    data = skel.load_skel(canticle, number)
-    return [(no, list(rows)) for no, rows in sorted(data.items())]
-
-
-def _morph_rows(canticle: str, number: int) -> dict[int, list]:
-    """Layer-2 rows per line, or {} when absent."""
-    if not morph.has_morph(canticle, number):
-        return {}
-    return {no: list(rows) for no, rows in morph.load_morph(canticle, number).items()}
-
-
-def _np_rows(canticle: str, number: int) -> dict[int, list]:
-    """Layer-3 rows per line, or {} when absent."""
-    if not np.has_np(canticle, number):
-        return {}
-    return {no: list(rows) for no, rows in np.load_np(canticle, number).items()}
-
-
-def _dep_rows(canticle: str, number: int) -> dict[int, list]:
-    """Layer-4 rows per line, or {} when absent."""
-    if not dep.has_dep(canticle, number):
-        return {}
-    return {no: list(rows) for no, rows in dep.load_dep(canticle, number).items()}
-
-
-def _case_rows(canticle: str, number: int) -> dict[int, list]:
-    """Layer-2 `case`-annex rows per line, or {} when absent."""
-    if not case.has_case(canticle, number):
-        return {}
-    return {no: list(rows) for no, rows in case.load_case(canticle, number).items()}
 
 
 _DIVERGENCE_KINDS = ("missing_tuple", "extra_tuple", "missing_arg", "extra_arg", "role_mismatch")

@@ -1,5 +1,9 @@
 # dante-corpus Architecture & Dependency Map
 
+> **Historical reference** — The per-layer drivers described here are
+> available at `541aca1`. See the [Stage 7.6 audit](redesign/RETIREMENT.md)
+> for the replacement commands and retained resources.
+
 This document describes the **repository layout, step-by-step layer processing pipeline, build-time and serve-time convergence on `skel/`, inter-directory dependencies, and harness boundary rules** across `dante-corpus`.
 
 For related documentation:
@@ -86,20 +90,20 @@ All layers share a deterministic **1-based `(line, token)` alpha-token coordinat
 
 ### 3.2 Grammatical Stack (`morph/`, `case/`, `np/`, `dep/`)
 
-1. **`morph/` (Layer 2 — Morphology & Lemma)** — [`morph/morph.py`](morph/morph.py), [`dante_corpus/morph.py`](dante_corpus/morph.py)
+1. **`morph/` (Layer 2 — Morphology & Lemma)** — `morph/morph.py`, [`dante_corpus/morph.py`](dante_corpus/morph.py)
    - **Processing**: Chunks verse lines (default 3 lines per LLM call), aligns proposed Markdown tables **1:1 with Layer-1 tokens**, and freezes `lemma`, `pos`, `gender`, `number`, `person`, `tense`, `mood`, and `note` in `morph/<canticle>/NN.tsv`.
    - **Fused forms & cross-layer flags**: Fused contractions and enclitics keep a single row with `+`-decomposed `lemma` and `pos` (`Nel → in+il` / `preposition+article`; `Rispuosemi → rispondere+mi` / `verb+pronoun`). The `note` column also carries machine-readable exemption flags (`NO_NP`, `CONT_NEXT`, `RELCL_HEAD`, `AD_SENSUM`, `FOREIGN`) consumed by downstream soft checks.
    - **Role in `skel/`**: Supplies verbal predicate detection (`is_verb_pos`), finite inflection for pro-drop licensing (`D14`) and subject–verb agreement (`S4`), fused enclitic identification (`D10`), and serve-time `pro_drop_features()`.
 
-2. **`case/` (Layer-2 Annex — Pronoun Case)** — [`case/case.py`](case/case.py), [`dante_corpus/case.py`](dante_corpus/case.py)
+2. **`case/` (Layer-2 Annex — Pronoun Case)** — `case/case.py`, [`dante_corpus/case.py`](dante_corpus/case.py)
    - **Processing**: Mechanically selects every token whose Layer-2 `pos` contains `pronoun` (`case.scope_slots`), highlights targets with `**...**` across whole sentence units (merged up to 12 lines so governing verbs stay in context), and assigns 8 closed cases (`nominative`, `accusative`, `dative`, `genitive`, `ablative`, `locative`, `vocative`, `reflexive`) in sparse `case/<canticle>/NN.tsv` files (`+`-joined per pronoun slot on fused tokens such as `gliel' → dative+accusative`).
    - **Role in `skel/`**: Built **blind to `dep/` and `skel/`**. Deterministically recovers bound `verb+pronoun` enclitics as arguments (`D10`: `accusative → obj`, `dative → iobj`, `ablative/locative → obl`), promotes independent participant `expl` clitics (`D11`, `D12`), and excludes `case=reflexive` voice markers (`mi ritrovai`, `si volse`) from argument slots.
 
-3. **`np/` (Layer 3 — Single-Line Noun Phrases)** — [`np/np.py`](np/np.py), [`dante_corpus/np.py`](dante_corpus/np.py)
+3. **`np/` (Layer 3 — Single-Line Noun Phrases)** — `np/np.py`, [`dante_corpus/np.py`](dante_corpus/np.py)
    - **Processing**: Enumerates all single-line noun phrases (including nested phrases) as `(start, end, head, text)`. Injects Layer-2 function-word hints (`non_content_tokens`) into the prompt so function words are never chosen as `head`, and deterministically synthesizes single-token `+lemma` spans (`clitic_mentions`, e.g., `udirmi → +me`) from Layer-2 compound POS tags. Nesting forests and NP IDs are derived by span containment at serve time.
    - **Role in `skel/`**: Provides prompt context during initial LLM extraction, enforces nominal argument slot admissibility (`V2`), absorbs Layer-3 vs. Layer-4 head divergences within the same phrase (`N2`), and expands argument coordinates into `[NP text]` spans at serve time (`arg_np()`).
 
-4. **`dep/` (Layer 4 — Multi-Line UD Dependency Trees)** — [`dep/dep.py`](dep/dep.py), [`dante_corpus/dep.py`](dante_corpus/dep.py)
+4. **`dep/` (Layer 4 — Multi-Line UD Dependency Trees)** — `dep/dep.py`, [`dante_corpus/dep.py`](dante_corpus/dep.py)
    - **Processing**: Rejoins enjambed verse lines into multi-line sentence parse units (`dep.sentence_groups()`, split on `. ! ?` and sub-split on `; :` up to `MAX_UNIT_LINES = 12`). Presents authoritative numbered `Line.Token Word (POS)` lists to the LLM and records `(deprel, head_line, head_token)` (`0, 0` for `root`), gated on tree well-formedness (in-unit heads, acyclicity, root presence, UD label vocabulary) and soft grammatical checks (nominal `acl:relcl` heads, single `obj`, finite subject–verb agreement).
    - **Role in `skel/`**: Serves as the primary syntactic backbone for `skel.derive_unit()` (predicate identification, core/clausal/oblique attachment, preposition stacks, coordination chains, and control/adnominal walks) and resolves relative-clause antecedents at serve time (`antecedent()`).
    - **Serve-time phrase bracketing**: [`dante_corpus/phrase.py`](dante_corpus/phrase.py) reads nested constituents off the trees (with `morph/` only to tell verbal heads), served by `Canto.phrases()`, `Canto.bracketed()`, and `dante-corpus text phrase`; a discontinuous constituent's pieces are joined by local labels `{n}`. No artifact is stored. Its brackets check every layer below them for structural coherence without semantic judgement (§3.5).
@@ -109,7 +113,7 @@ All layers share a deterministic **1-based `(line, token)` alpha-token coordinat
 1. **`proper_noun/` (Literal Proper-Noun Seed)** — [`proper_noun/proper_noun.py`](proper_noun/proper_noun.py)
    - Extracts literal proper-noun surface strings line by line from `src/` alone (merged from two independent LLM runs adjudicated via [`proper_noun/review.tsv`](proper_noun/review.tsv)). Carries no token coordinates and has no runtime reader in `dante_corpus/`; used solely to seed `entity/`.
 
-2. **`entity/` (Multi-Line Entity Mention Layer)** — [`entity/entity.py`](entity/entity.py), [`entity/gazetteer.py`](entity/gazetteer.py), [`entity/merge.py`](entity/merge.py), [`dante_corpus/entity.py`](dante_corpus/entity.py)
+2. **`entity/` (Multi-Line Entity Mention Layer)** — `entity/entity.py`, [`entity/gazetteer.py`](entity/gazetteer.py), [`entity/merge.py`](entity/merge.py), [`dante_corpus/entity.py`](dante_corpus/entity.py)
    - **Scope**: Token-addressed `(start_line, start_token)..(end_line, end_token)` mentions across verse boundaries covering literal `proper` names, classical/theological `periphrasis` epithets (`quel giusto figliuol d'Anchise → Enea`), and `demonym` groups across 8 categories with normalized Italian `canonical` names.
    - **Multi-stage construction**:
      1. *Deterministic `--bootstrap` seed* ([`entity/gazetteer.py`](entity/gazetteer.py), 0 LLM calls): **Pass 1** aligns `proper_noun/` strings to Layer-1 token coordinates and classifies them against 7 curated dictionaries; **Pass 2** captures lowercase/adjectival demonyms from Layer-2 `morph/` rows (filtering verb/adverb homographs); **Pass 3** walks Layer-4 `dep/` `nmod` edges from proper-noun anchors to expand cross-line relational periphrases; **Pass 4** matches fixed multi-token poetic periphrases without proper-noun anchors.
@@ -120,7 +124,7 @@ All layers share a deterministic **1-based `(line, token)` alpha-token coordinat
 
 Layer 5 integrates all upstream work across three phases (detailed in [`skel/ARCHITECTURE.md`](skel/ARCHITECTURE.md), [`skel/RULES.md`](skel/RULES.md), and [`skel/RULES-ja.md`](skel/RULES-ja.md)):
 
-1. **Phase A — Blind LLM Extraction & Cross-Layer Calibration** ([`skel/driver_build.py`](skel/driver_build.py), [`skel/driver_fix.py`](skel/driver_fix.py))
+1. **Phase A — Blind LLM Extraction & Cross-Layer Calibration** (`skel/driver_build.py`, `skel/driver_fix.py`)
    - During LLM generation and targeted 3-stage `--fix` runs (deterministic repairs → class-targeted micro-prompts → whole-unit fallback), prompts expose **`src/`, `morph/`, and `np/` only**, keeping `dep/` and `case/` hidden.
    - Comparing the LLM's predicate-argument tables against UD-derived `derive_unit()` acted as an upstream error detector across Layers 2–4 (see [`skel/HISTORY.md`](skel/HISTORY.md)) while capturing concrete within-unit pro-drop and non-finite control subjects that syntax trees alone do not encode.
 
@@ -194,13 +198,13 @@ flowchart LR
 
 | Directory | Driver(s) | Build Data Inputs | Check / Audit / Fix Data Inputs | `dante_corpus` Module Imports | Harness Usage Pattern |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`morph/`** | [`morph/morph.py`](morph/morph.py) | `src/` | `src/` | `api`, `morph`, `harness` | `CorpusRunner` + `MorphAdapter` |
+| **`morph/`** | `morph/morph.py` | `src/` | `src/` | `api`, `morph`, `harness` | `CorpusRunner` + `MorphAdapter` |
 | **`proper_noun/`** | [`proper_noun/proper_noun.py`](proper_noun/proper_noun.py) | `src/` | `src/` | `dante_corpus` (`api`), `harness` | `CorpusRunner` + `ProperNounAdapter` |
-| **`case/`** | [`case/case.py`](case/case.py) | `src/`, `morph/` *(required)* | `--check`/`--clean`: `src/`, `morph/`<br>`--stats`: + `dep/` *(optional)* | `api`, `case`, `dep`, `morph`, `tokenizer`, `harness` | `CorpusRunner` + `CaseAdapter` |
-| **`np/`** | [`np/np.py`](np/np.py) | `src/`, `morph/` *(optional)* | `--check`/`--fix-clitics`: `src/`, `morph/`<br>`--fix`: `morph/` *(required)* | `api`, `morph`, `np`, `harness` | `CorpusRunner` + `NpAdapter` |
-| **`dep/`** | [`dep/dep.py`](dep/dep.py) | `src/`, `morph/` *(optional)* | `src/`, `morph/` *(optional)* | `api`, `dep`, `morph`, `tokenizer`, `harness` | `CorpusRunner` + `DepAdapter` |
-| **`skel/`** | [`skel/skel.py`](skel/skel.py), [`driver_build.py`](skel/driver_build.py), [`driver_fix.py`](skel/driver_fix.py), [`driver_ui.py`](skel/driver_ui.py) | Prompt: `src/`, `morph/`, `np/`<br>Validation: + `dep/`, `case/` | `src/`, `morph/`, `np/`, `dep/`, `case/` | `api`, `case`, `dep`, `morph`, `np`, `skel`, `tokenizer`, `harness` | Build: `CorpusRunner` + `SkelAdapter`<br>`--fix`: low-level harness primitives directly |
-| **`entity/`** | [`entity/entity.py`](entity/entity.py), [`gazetteer.py`](entity/gazetteer.py) | `src/`, `proper_noun/`, `morph/`, `dep/` *(required for bootstrap/seed)* | `--check`/`--stats`: `src/`, `morph/`, `entity/`<br>`--index`: `entity/` | `api`, `dep`, `entity`, `morph`, `harness` | `CorpusRunner` + `EntityAdapter` (LLM pass; committed data is the `--merge` of the seed and two LLM runs) |
+| **`case/`** | `case/case.py` | `src/`, `morph/` *(required)* | `--check`/`--clean`: `src/`, `morph/`<br>`--stats`: + `dep/` *(optional)* | `api`, `case`, `dep`, `morph`, `tokenizer`, `harness` | `CorpusRunner` + `CaseAdapter` |
+| **`np/`** | `np/np.py` | `src/`, `morph/` *(optional)* | `--check`/`--fix-clitics`: `src/`, `morph/`<br>`--fix`: `morph/` *(required)* | `api`, `morph`, `np`, `harness` | `CorpusRunner` + `NpAdapter` |
+| **`dep/`** | `dep/dep.py` | `src/`, `morph/` *(optional)* | `src/`, `morph/` *(optional)* | `api`, `dep`, `morph`, `tokenizer`, `harness` | `CorpusRunner` + `DepAdapter` |
+| **`skel/`** | `skel/skel.py`, `driver_build.py`, `driver_fix.py`, [`driver_ui.py`](skel/driver_ui.py) | Prompt: `src/`, `morph/`, `np/`<br>Validation: + `dep/`, `case/` | `src/`, `morph/`, `np/`, `dep/`, `case/` | `api`, `case`, `dep`, `morph`, `np`, `skel`, `tokenizer`, `harness` | Build: `CorpusRunner` + `SkelAdapter`<br>`--fix`: low-level harness primitives directly |
+| **`entity/`** | `entity/entity.py`, [`gazetteer.py`](entity/gazetteer.py) | `src/`, `proper_noun/`, `morph/`, `dep/` *(required for bootstrap/seed)* | `--check`/`--stats`: `src/`, `morph/`, `entity/`<br>`--index`: `entity/` | `api`, `dep`, `entity`, `morph`, `harness` | `CorpusRunner` + `EntityAdapter` (LLM pass; committed data is the `--merge` of the seed and two LLM runs) |
 
 ### Notable Auxiliary Scripts
 - [`proper_noun/aggregate.py`](proper_noun/aggregate.py): Standard-library-only aggregator (`proper_noun/<canticle>/*.tsv` → `proper_noun/proper_noun.tsv`).

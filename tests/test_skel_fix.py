@@ -1,16 +1,7 @@
-"""Deterministic tests for `skel/skel.py`'s `--fix` stages (no model calls).
+"""Offline tests of skeleton review prompts, repairs and proposed changes."""
 
-The build driver is a script rather than a package module, so it is loaded by path — the same
-thing `--fix` itself runs. Only the pure parts are exercised here: the per-class question
-builders, the answer parsers, and the row splices. `_ask_class` (the one function that calls a
-model) is deliberately untested, because everything it does apart from the call is covered by
-the apply tests below.
-"""
-
-import importlib.util
-import sys
+from skel import review as drv
 from collections import Counter
-from pathlib import Path
 
 import pytest
 
@@ -19,13 +10,6 @@ from fixtures.skel_fixtures import (
     make_inferno_5_arg_slot_fixture,
     make_purgatorio_1_adverb_fixture,
 )
-
-_ROOT = Path(__file__).resolve().parent.parent
-_spec = importlib.util.spec_from_file_location("skel_driver", _ROOT / "skel" / "skel.py")
-drv = importlib.util.module_from_spec(_spec)
-sys.modules["skel_driver"] = drv
-_spec.loader.exec_module(drv)
-
 
 # Two lines whose tokenization is obvious, so a test can cite positions by eye:
 #   1.1 la  1.2 donna  1.3 vede    2.1 il  2.2 lume  2.3 chiaro
@@ -528,20 +512,24 @@ def _stub_model(monkeypatch, reply, fixture=None):
     if fixture is None:
         fixture = make_purgatorio_1_adverb_fixture()
     stub = StubGenerate(lambda _messages: reply)
-    written: list = []
-    monkeypatch.setattr(drv.skel, "write_skel", lambda *a, **k: written.append(a))
-    monkeypatch.setattr(drv.skel, "has_skel", lambda c, n: True)
-    monkeypatch.setattr(drv.skel, "load_skel", lambda c, n: {k: list(v) for k, v in fixture.skel_rows.items()})
-    # `_fix_canto` lives in `driver_fix`, which imported the loaders by name: patch them there
-    # too, or the fixture's dep/morph would silently be the live corpus.
-    fix_mod = sys.modules[drv._fix_canto.__module__]
-    for mod in {drv, fix_mod}:
-        monkeypatch.setattr(mod, "_morph_rows", lambda c, n: {k: list(v) for k, v in fixture.morph_rows.items()})
-        monkeypatch.setattr(mod, "_np_rows", lambda c, n: {k: list(v) for k, v in fixture.np_rows.items()})
-        monkeypatch.setattr(mod, "_dep_rows", lambda c, n: {k: list(v) for k, v in fixture.dep_rows.items()})
-        monkeypatch.setattr(mod, "_case_rows", lambda c, n: {k: list(v) for k, v in fixture.case_rows.items()})
+    written = {}
 
     class FakeCanto:
+        def skel_rows(self):
+            return fixture.skel_rows
+
+        def morph(self):
+            return fixture.morph_rows
+
+        def np_rows(self):
+            return fixture.np_rows
+
+        def dep(self):
+            return fixture.dep_rows
+
+        def case(self):
+            return fixture.case_rows
+
         def lines(self):
             return fixture.lines
 
@@ -558,13 +546,13 @@ def _stub_model(monkeypatch, reply, fixture=None):
 # never perturb test assertions.
 def test_fix_canto_asks_only_the_flagged_class_and_keeps_a_refusal_harmless(monkeypatch):
     written, stub = _stub_model(monkeypatch, "Q1: none")
-    stats = drv._fix_canto("purgatorio", 1, stub, whole=False)
+    stats = drv._fix_canto("purgatorio", 1, stub, whole=False, proposals=written)
     assert stats["units:flagged"] == 1
     # One question per flagged unit, keyed to that unit's own class and nothing else.
     assert stats["calls:missing_arg_adverb"] == 1
     assert sum(n for k, n in stats.items() if k.startswith("calls:")) == 1
     assert sum(n for k, n in stats.items() if k.startswith("removed:")) == 0
-    assert written == []                          # "none" changes nothing, so nothing is written
+    assert not written                          # "none" changes nothing, so nothing is written
     # ...and "harmless" is not the same as uninformative: `none` is this class's stand-pat answer,
     # so the call is recorded as a refusal rather than discarded (2026-08-18).
     assert stats["refused:missing_arg_adverb"] == 1
@@ -600,12 +588,12 @@ def test_fix_canto_asks_a_same_slot_pair_as_one_question(monkeypatch):
     assert "90.1" not in question.split("Q1:", 1)[1]   # the derivation's filler stays hidden
 
 
-def test_fix_canto_accepts_a_class_answer_and_commits_it(monkeypatch):
+def test_fix_canto_accepts_a_class_answer_and_proposes_it(monkeypatch):
     written, stub = _stub_model(monkeypatch, "Q1: 100.3")
-    stats = drv._fix_canto("purgatorio", 1, stub, whole=False)
+    stats = drv._fix_canto("purgatorio", 1, stub, whole=False, proposals=written)
     assert stats["removed:missing_arg_adverb"] == 1
     assert stats["units:cleared"] == 1
-    assert written, "an accepted splice must be written back"
+    assert written, "an accepted splice must be proposed"
 
 
 def test_fix_canto_sends_the_class_specific_system_prompt(monkeypatch):
@@ -840,12 +828,5 @@ def test_find_arg_row_fallback_on_single_matching_role():
 
 def test_live_canto_integration():
     """Explicit live-corpus integration check verifying end-to-end I/O compatibility."""
-    assert drv.skel.has_skel("inferno", 1)
-    skel_data = drv.skel.load_skel("inferno", 1)
-    assert len(skel_data) > 0
-    morph_data = drv._morph_rows("inferno", 1)
-    assert len(morph_data) > 0
-    np_data = drv._np_rows("inferno", 1)
-    assert len(np_data) > 0
-    dep_data = drv._dep_rows("inferno", 1)
-    assert len(dep_data) > 0
+    canto = drv.api.canto("inferno", 1)
+    assert canto.skel_rows() and canto.morph() and canto.np_rows() and canto.dep()

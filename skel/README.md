@@ -1,5 +1,10 @@
 # skel — Layer 5: Predicate-Argument Skeleton
 
+> **Storage update** — Accepted annotations live in `annotations/`.
+> Use `make check` at the project root. The per-layer generation commands
+> below describe the historical workflow at `541aca1`. See the
+> [retirement record](../redesign/RETIREMENT.md) for current tools.
+
 Canonical predicate ↔ argument tuples binding Layers 1–4 (`tokens`, `morph/`, `case/`, `np/`, `dep/`) into bare propositions citing **token positions** rather than raw strings or lemmas. This is the raw syntactic skeleton only: **no semantic frame, no discourse coreference, no lexical normalization beyond UD preposition lemmas.** Role labels are UD-derived (`subj`, `obj`, `iobj`, `attr`, `xcomp`, `ccomp`, `obl[:<preposition_lemma>]`).
 
 **Status**: Canonicalized across all 100 cantos (**17,840 canonical tuples**) and verified offline at **0 hard / 0 soft** violations (`make -C skel check`).

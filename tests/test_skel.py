@@ -89,11 +89,11 @@ def test_resolve_chunk_zero_arg_predicate():
 
 
 def _canto1_morph():
-    return morph.load_morph("inferno", 1)
+    return api.canto("inferno", 1).morph()
 
 
 def _canto1_dep():
-    return dep.load_dep("inferno", 1)
+    return api.canto("inferno", 1).dep()
 
 
 def test_derive_unit_inferno_1_1_9():
@@ -4792,12 +4792,13 @@ def test_rule_ei_coordination_leg_still_needs_a_quantifier():
 
 def _corpus_unit(canticle, number, line_no):
     """The parse unit holding `line_no`, with its committed Layer 2-5 rows."""
-    lines = api.canto(canticle, number).lines()
+    canto = api.canto(canticle, number)
+    lines = canto.lines()
     nos_all, texts_all = [line.no for line in lines], [line.text for line in lines]
     unit = next(u for u in dep.sentence_groups(nos_all, texts_all, dep.MAX_UNIT_LINES) if line_no in u)
     texts = [texts_all[nos_all.index(no)] for no in unit]
-    dep_all, morph_all = dep.load_dep(canticle, number), morph.load_morph(canticle, number)
-    case_all, skel_all = case.load_case(canticle, number), skel.load_skel(canticle, number)
+    dep_all, morph_all = canto.dep(), canto.morph()
+    case_all, skel_all = canto.case(), canto.skel_rows()
     pick = lambda d: {no: list(d.get(no, ())) for no in unit}  # noqa: E731
     return unit, texts, pick(skel_all), pick(dep_all), pick(morph_all), pick(case_all)
 

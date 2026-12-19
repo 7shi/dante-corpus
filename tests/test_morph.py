@@ -288,7 +288,7 @@ def test_committed_fused_verbs_follow_the_host_head_rule():
     """Corpus invariant: non-finite fused verbs carry no enclitic person (morph/PLAN.md §3.3)."""
     for canticle, n in (("inferno", 34), ("purgatorio", 33), ("paradiso", 33)):
         for number in range(1, n + 1):
-            for rows in morph.load_morph(canticle, number).values():
+            for rows in api.canto(canticle, number).morph().values():
                 for row in rows:
                     if morph.is_verbal(row.pos) and row.mood in morph.NON_FINITE_MOODS:
                         assert not row.person, (canticle, number, row)
@@ -330,7 +330,7 @@ def test_committed_pronoun_lemmas_follow_the_clitic_form_convention():
     """Corpus invariant: no pronoun lemma departs from the clitic-form convention."""
     for canticle, n in (("inferno", 34), ("purgatorio", 33), ("paradiso", 33)):
         for number in range(1, n + 1):
-            for rows in morph.load_morph(canticle, number).values():
+            for rows in api.canto(canticle, number).morph().values():
                 for row in rows:
                     if "FOREIGN" not in row.note:
                         assert morph.pronoun_lemma_violations(row) == [], (canticle, number, row)

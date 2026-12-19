@@ -1,6 +1,6 @@
 # Corpus Redesign: Pre-annotation, Derivation, and Reusable Workflows
 
-**Status** — Stage 7.5.5 JSONL cutover complete, 2026-12-20. The original baseline is
+**Status** — Stage 7.6 legacy annotation retirement complete, 2026-12-20. The original baseline is
 `5d243c4`. [ARCHITECTURE.md](ARCHITECTURE.md) describes the current system,
 [PLAN.md](PLAN.md) defines the corpus scope, and [HARNESS.md](HARNESS.md)
 documents the existing LLM execution infrastructure.
@@ -273,7 +273,7 @@ each implementation stage. Preserve the distinction between dependency
 their replacements reproduce the accepted analyses or each intentional
 difference has been reviewed and recorded.
 
-The integrated JSONL files are authoritative. Stage 7.6 covers legacy retirement.
+The integrated JSONL files are authoritative. Stage 7.6 [retires per-layer generation and data](redesign/RETIREMENT.md).
 Keep `src/` and `quotes/` unchanged. Scope the migration to Dante. The
 remaining transfer work is an independent, timed review on fresh passages
 as described in the [RVF 2 benchmark](redesign/petrarch/BENCHMARK.md).

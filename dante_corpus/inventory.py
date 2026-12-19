@@ -4,7 +4,7 @@ import argparse
 import json
 from collections import Counter, defaultdict
 
-from . import api, case, dep, morph, np, skel
+from . import api, case, dep, np
 from .italian import reading as _analysis
 from .skel.derive import derive_unit
 
@@ -14,7 +14,7 @@ def _lexicon():
     forms = defaultdict(set)
     tokens = 0
     for number in api.cantos("inferno"):
-        for rows in morph.load_morph("inferno", number).values():
+        for rows in api.canto("inferno", number).morph().values():
             for row in rows:
                 forms[row.word].add(_analysis(row))
                 tokens += 1
@@ -123,12 +123,9 @@ def _complete_corpus():
 
 
 def _load_canto(name, number):
-    lines = api.source_canto(name, number).lines()
-    m = morph.load_morph(name, number)
-    c = case.load_case(name, number)
-    spans = np.load_np(name, number)
-    d = dep.load_dep(name, number)
-    s = skel.load_skel(name, number)
+    canto = api.canto(name, number)
+    lines = canto.lines()
+    m, c, spans, d, s = canto.morph(), canto.case(), canto.np_rows(), canto.dep(), canto.skel_rows()
     numbers = {line.no for line in lines}
     for layer, data in (("morph", m), ("np", spans), ("dep", d), ("skel", s)):
         if data.keys() != numbers:

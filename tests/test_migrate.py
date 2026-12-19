@@ -6,10 +6,13 @@ from redesign import migrate
 @pytest.fixture
 def snapshot(tmp_path, monkeypatch):
     monkeypatch.setattr(migrate, "addresses", lambda: [("inferno", 1), ("paradiso", 20)])
-    folder = tmp_path / "stage"
-    result = migrate.convert(folder)
-    assert result["cantos"] == 2 and result["tsvs"] == 12
-    return folder, result
+    baseline = tmp_path / "baseline"
+    migrate.export_tsv(baseline)
+    with migrate.baseline(baseline):
+        folder = tmp_path / "stage"
+        result = migrate.convert(folder)
+        assert result["cantos"] == 2 and result["tsvs"] == 12
+        yield folder, result
 
 
 def test_restore_and_repeat(snapshot, tmp_path, monkeypatch):
@@ -21,7 +24,7 @@ def test_restore_and_repeat(snapshot, tmp_path, monkeypatch):
     def no_tsv_loader(*args):
         pytest.fail("Verifier attempted to reconstruct the model from TSVs")
 
-    monkeypatch.setattr(migrate.analysis, "load", no_tsv_loader)
+    monkeypatch.setattr(migrate.analysis, "load_tsv", no_tsv_loader)
     target = tmp_path / "restored"
     assert migrate.verify(folder, export=target) == result
     for name, number in migrate.addresses():

@@ -1,8 +1,6 @@
 """case/ pilot, step 0: rebuild the disputed clitic population + a control group.
 
-Run from skel/ (`cd skel && uv run ../case/population.py ../case/population.json`) so
-`import skel as driver` resolves to the Layer-5 build driver. No LLM calls; writes the JSON
-pilot.py consumes.
+Run from the project root with `uv run case/population.py OUTPUT`.
 
 Buckets (case/PLAN.md, *How to rebuild the disputed population*):
   parked   role_mismatch, given `obl:*` / derived `obj`|`subj`, argument has no `case`
@@ -18,30 +16,14 @@ import re
 import sys
 from pathlib import Path
 
-sys.path.insert(0, ".")
-import skel as driver  # noqa: E402
-from dante_corpus import api, dep, skel  # noqa: E402
-from dante_corpus.tokenizer import has_alpha, tokenize  # noqa: E402
+from dante_corpus import api, dep, skel
+from dante_corpus.tokenizer import has_alpha, tokenize
 
-OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "population.json")
+OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "population-current.json")
 
 CLITICS = {"mi", "ti", "si", "ci", "vi", "ne", "lo", "la", "li", "le", "gli",
            "m'", "t'", "s'", "c'", "v'", "n'", "l'"}
 OBL_RE = re.compile(r"obl(:.+)?$")
-
-orig = skel._classify_divergence
-captured: list[tuple] = []
-
-
-def wrapper(given, derived, dep_index_by_pos=None, morph_pos_by_position=None):
-    vs = orig(given, derived, dep_index_by_pos, morph_pos_by_position)
-    captured.append((given, derived, dep_index_by_pos, morph_pos_by_position, vs))
-    return vs
-
-
-skel._classify_divergence = wrapper
-driver.skel._classify_divergence = wrapper
-
 
 def alpha_tokens(text: str) -> list[str]:
     return [t for t in tokenize(text) if has_alpha(t)]
@@ -53,26 +35,28 @@ def main() -> int:
 
     for canticle in api.canticles():
         for number in api.cantos(canticle):
-            data = skel.load_skel(canticle, number)
-            morph_rows = driver._morph_rows(canticle, number)
-            np_rows = driver._np_rows(canticle, number)
-            dep_rows = driver._dep_rows(canticle, number)
-            lines = api.canto(canticle, number).lines()
+            canto = api.canto(canticle, number)
+            data = canto.skel_rows()
+            morph_rows, np_rows, dep_rows = canto.morph(), canto.np_rows(), canto.dep()
+            lines = canto.lines()
             text_by_no = {ln.no: ln.text for ln in lines}
             words = {ln.no: alpha_tokens(ln.text) for ln in lines}
             nos = [ln.no for ln in lines]
             texts = [ln.text for ln in lines]
 
+            dep_index = dep.index(dep_rows)
+            morph_pos = {(no, i): r.pos for no, rows in morph_rows.items()
+                         for i, r in enumerate(rows, 1)}
             for unit in dep.sentence_groups(nos, texts, dep.MAX_UNIT_LINES):
                 if any(no not in data for no in unit):
                     continue
-                captured.clear()
-                driver._classify_violations(
-                    unit, [text_by_no[no] for no in unit],
-                    {no: list(data[no]) for no in unit}, morph_rows, np_rows, dep_rows)
-                if not captured:
-                    continue
-                given, derived, dep_index, morph_pos, vs = captured[-1]
+                given = {no: list(data[no]) for no in unit}
+                edges = {no: dep_rows[no] for no in unit}
+                forms = {no: morph_rows[no] for no in unit}
+                # The pilot measures disagreement before pronoun case is supplied.
+                derived = skel.derive_unit(unit, edges, forms, None)
+                vs = skel.validate_unit(unit, [text_by_no[no] for no in unit],
+                                        given, forms, {no: np_rows[no] for no in unit}, edges)
 
                 def word_at(pos):
                     ws = words.get(pos[0], [])

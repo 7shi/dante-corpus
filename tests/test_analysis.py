@@ -94,9 +94,10 @@ def test_mentions_owned_by_start_line_and_visible_across_units():
 
 
 def test_lossy_import_rejected(tmp_path, monkeypatch):
-    path = tmp_path / "inferno" / "01.tsv"
-    path.parent.mkdir()
-    path.write_bytes(hashes.artifact_bytes("np", "inferno", 1) + b"\n")
-    monkeypatch.setattr(np, "NP_DIR", tmp_path)
+    for layer, data in analysis.load("inferno", 1).export().items():
+        path = tmp_path / layer / "inferno/01.tsv"
+        path.parent.mkdir(parents=True)
+        path.write_bytes(data + (b"\n" if layer == "np" else b""))
+        monkeypatch.setattr(LAYERS[layer], layer.upper() + "_DIR", tmp_path / layer)
     with pytest.raises(ValueError, match="Lossy np"):
         analysis.load_tsv("inferno", 1)

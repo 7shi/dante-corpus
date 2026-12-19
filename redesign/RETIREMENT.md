@@ -1,0 +1,51 @@
+# Stage 7.6 — Retirement of per-layer annotation files
+
+Commit `541aca1` contains both the final six TSVs per canto and the first
+authoritative JSONL tree. It is the reference for the historical drivers,
+their adapter tests and their prompts. The working tree now has one
+accepted annotation file per canto. Source text and quote XML keep their
+existing locations and build commands.
+
+## Consumer audit
+
+| Former use | Current path |
+| --- | --- |
+| Six build targets and their per-layer checkpoints | [Integrated generation](MIGRATION.md#stage-754--validation-and-generation) in a separate draft directory |
+| Layer checks | `make check` or `uv run dante-corpus check`. The six local check targets forward to the integrated check. |
+| Inventory, reconstruction, pre-annotation training, pilot dictionary and storage measurements | JSONL snapshots. The pilot dictionary still excludes Inferno 1. |
+| Rule census, case pilot, skeleton review and corpus tests | `Canto.np_rows()` and `Canto.skel_rows()` expose the accepted rows before nesting or grouping. The other views use the same canto. |
+| Skeleton generation and repair | The [review module](../skel/review.py) retains prompt construction, reply parsing and candidate evaluation in memory. Persist reviewed decisions through [EditSession](INCREMENTAL_UPDATES.md). |
+| Entity comparison and merge | External sets remain explicit inputs. Morphology comes from the integrated corpus. |
+| Catalog generation | `uv run entity/index.py tmp/index.tsv` followed by `cmp tmp/index.tsv entity/index.tsv` |
+| Compatibility and migration | `uv run python -m redesign.migrate export tmp/exports` writes a fresh tree. Build, verify and reader comparisons take an explicit TSV baseline. |
+
+The layer directories retain their prompts, correction records and
+linguistic specifications. The rule registry, derivation code and validators
+remain in the package. The independent proper-noun seed, gazetteer,
+entity review decisions and catalog serve distinct purposes. The catalog
+is derived and can be checked against all 100 cantos. The case pilot's
+saved population and results describe its original experiment.
+
+The six per-canto TSV sets and eight driver files were retired together.
+The skeleton driver had separate build and correction modules in addition
+to its command script. The CLI and TSV writer were removed from that
+workflow. Driver-specific harness tests were retired with those adapters.
+The independent seed driver test, generic harness tests, linguistic tests,
+proposal tests and integrated generation tests remain.
+
+## Independent comparison
+
+From the repository root, choose unused paths under `tmp/`. The archive
+contains only the original 600 files. Keep this baseline separate from
+files exported by the current reader.
+
+```bash
+mkdir tmp/legacy-baseline
+git archive 541aca1 -- 'morph/*/??.tsv' 'case/*/??.tsv' 'dep/*/??.tsv' 'np/*/??.tsv' 'skel/*/??.tsv' 'entity/*/??.tsv' | tar -x -C tmp/legacy-baseline
+uv run python -m redesign.migrate export tmp/current-tsv
+diff -qr tmp/legacy-baseline tmp/current-tsv
+```
+
+At retirement the 600 exports totaled 7,885,778 bytes and matched the
+originals exactly. The regenerated catalog matched all 1,239 entries.
+Later reviewed edits can legitimately change these comparisons.

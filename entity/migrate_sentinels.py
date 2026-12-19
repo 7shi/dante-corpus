@@ -23,12 +23,7 @@ import argparse
 import sys
 from pathlib import Path
 
-_ENTITY_DIR = Path(__file__).resolve().parent
-if str(_ENTITY_DIR) not in sys.path:
-    sys.path.insert(0, str(_ENTITY_DIR))
-
-from dante_corpus import api, entity  # noqa: E402
-from entity import unit_groups  # noqa: E402
+from dante_corpus import api, dep, entity
 
 CANTICLES = ("inferno", "purgatorio", "paradiso")
 
@@ -45,8 +40,8 @@ def present_cantos(base_dir: Path) -> list[tuple[str, int]]:
 
 def migrate_canto(base_dir: Path, canticle: str, number: int, complete: bool, dry_run: bool) -> int:
     """Add missing sentinels to one canto; return how many were added."""
-    lines = api.canto(canticle, number).lines()
-    groups = unit_groups([l.no for l in lines], [l.text for l in lines])
+    lines = api.source_canto(canticle, number).lines()
+    groups = dep.sentence_groups([l.no for l in lines], [l.text for l in lines])
     mentions = entity.load_entities(canticle, number, base_dir=base_dir)
     row_lines = entity.load_row_lines(canticle, number, base_dir=base_dir)
     mention_lines = {m.start_line for m in mentions}

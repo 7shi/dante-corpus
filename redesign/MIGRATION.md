@@ -17,13 +17,18 @@ fresh output directories. The build and export commands refuse existing
 destinations, including incomplete runs.
 
 ```sh
-uv run python -m redesign.migrate build tmp/migration-first
-uv run python -m redesign.migrate build tmp/migration-second
+uv run python -m redesign.migrate export tmp/baseline
+uv run python -m redesign.migrate build tmp/migration-first --baseline tmp/baseline
+uv run python -m redesign.migrate build tmp/migration-second --baseline tmp/baseline
 diff -qr tmp/migration-first/annotations tmp/migration-second/annotations
 cmp tmp/migration-first/manifest.json tmp/migration-second/manifest.json
-uv run python -m redesign.migrate verify tmp/migration-first --export tmp/migration-restored > tmp/migration-report.json
+uv run python -m redesign.migrate verify tmp/migration-first --baseline tmp/baseline --export tmp/migration-restored > tmp/migration-report.json
 cmp tmp/migration-report.json redesign/migration-5d243c4.json
 ```
+
+The example checks the current export round trip. For independent historical
+verification, supply [the original files from Git](RETIREMENT.md) as the
+baseline instead. The archived report applies only to the cutover version.
 
 For an existing snapshot, omit `--export` to verify it without writing
 any files. A successful exit is required. Disregard partial outputs
@@ -114,7 +119,7 @@ to read an isolated annotation tree. [The comparison](read_parity.py)
 exercises both paths against the same source and quotes.
 
 ```sh
-uv run python -m redesign.read_parity tmp/migration-first/annotations
+uv run python -m redesign.read_parity tmp/migration-first/annotations --baseline tmp/baseline
 uv run pytest -q tests/test_jsonl_readers.py
 ```
 
@@ -157,7 +162,7 @@ The six legacy checks also reported zero violations.
 Use a fresh working directory for generation, separate from the verified
 migration tree. Each run handles one canto. The source-only prompt uses
 the pilot's mode A because the mode B dictionary depends on accepted
-Inferno TSVs. Only the operator's explicit run command contacts a model.
+Inferno annotations. Only the operator's explicit run command contacts a model.
 
 ```bash
 uv run python -m redesign.generate plan paradiso 20 --out tmp/drafts
@@ -212,8 +217,7 @@ uv run python -m redesign.migrate export tmp/current-exports
 ```
 
 Export requires a fresh destination and uses only the accepted JSONL
-and source. The older build and verify commands deliberately use the
-historical TSV baseline for migration checks. After a reviewed edit the
+and source. The older build and verify commands deliberately use an
+explicit TSV baseline for migration checks. After a reviewed edit the
 baseline may differ from a current export. Do not regenerate accepted
-files from that baseline. Legacy drivers and low-level TSV utilities
-remain isolated pending the Stage 7.6 consumer and resource audit.
+files from that baseline. See [Stage 7.6](RETIREMENT.md) for the retained TSV utilities.

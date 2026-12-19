@@ -1,5 +1,9 @@
 # skel — Layer 5 Architecture & Design
 
+> **Historical reference** — The per-layer drivers described here are
+> available at `541aca1`. See the [Stage 7.6 audit](../redesign/RETIREMENT.md)
+> for the replacement commands and retained resources.
+
 This document describes the **purpose, data model, processing pipeline, and module architecture** of Layer 5 (`skel/`), the canonical predicate-argument skeleton of the *Divina Commedia*.
 
 For related documents with distinct roles:

@@ -54,7 +54,7 @@ def test_plan_is_isolated(tmp_path, monkeypatch):
         pytest.fail("Read target annotations or sent a request")
 
     monkeypatch.setattr(pilot.analysis, "load", unexpected)
-    load = pilot.morph.load_morph
+    load = pilot.api.canto
     seen = []
 
     def recorded(name, number):
@@ -62,7 +62,7 @@ def test_plan_is_isolated(tmp_path, monkeypatch):
         seen.append(number)
         return load(name, number)
 
-    monkeypatch.setattr(pilot.morph, "load_morph", recorded)
+    monkeypatch.setattr(pilot.api, "canto", recorded)
     for mode in "AB":
         pilot.execute(tmp_path, mode, None, None, 1, 1, unexpected, plan=True)
         if mode == "A":

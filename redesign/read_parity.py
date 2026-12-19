@@ -8,7 +8,7 @@ from io import StringIO
 from pathlib import Path
 
 from dante_corpus import api, cli, hashes
-from .migrate import addresses
+from .migrate import addresses, baseline
 
 VIEWS = ("morph", "case", "np", "dep", "skel", "entities", "phrases", "bracketed", "hashes")
 COMMANDS = ("morph", "case", "np", "dep", "skel", "entity", "phrase", "hash")
@@ -42,9 +42,11 @@ def compare(root, name, number):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
+    parser.add_argument("--baseline", required=True, type=Path)
     corpus = addresses()
-    root = parser.parse_args().root
-    for name, number in corpus:
-        compare(root, name, number)
+    args = parser.parse_args()
+    with baseline(args.baseline):
+        for name, number in corpus:
+            compare(args.root, name, number)
     print(f"{len(corpus)} cantos, {len(corpus)*len(VIEWS)} views, "
           f"{len(corpus)*len(COMMANDS)*2} CLI outputs matched")

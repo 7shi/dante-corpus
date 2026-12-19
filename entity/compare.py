@@ -141,7 +141,7 @@ def build_clusters(
     all_rows: dict[str, list[Row]] = {label: [] for label in dirs}
     for canticle in canticles:
         for number in api.select_cantos(canticle, spec):
-            m_map = morph.load_morph(canticle, number)
+            m_map = api.canto(canticle, number).morph()
             by_span: dict[SpanKey, dict[str, Row]] = defaultdict(dict)
             for label, d in dirs.items():
                 for row in load_set(d, canticle, number, m_map):

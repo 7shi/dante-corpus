@@ -26,7 +26,7 @@ def save(path, text):
 def dictionary():
     return preannotation.Lexicon(
         [(row.word, italian.reading(row)) for row in rows]
-        for n in range(2, 35) for rows in morph.load_morph("inferno", n).values())
+        for n in range(2, 35) for rows in api.canto("inferno", n).morph().values())
 
 
 def groups(source):

@@ -103,12 +103,13 @@ def experiment(encode=encode, decode=decode):
     report = {name: dict(total=Counter(), notes=Counter()) for name in ("tsv", "jsonl")}
     for name in corpus:
         for number in api.cantos(name):
-            original = analysis.load_tsv(name, number)
+            original = analysis.load(name, number)
+            accepted = original.export()
             data = encode(original)
             model = decode(original.source, data)
             tables = model.export()
             for layer, content in tables.items():
-                if content != hashes.tsv_bytes(layer, name, number):
+                if content != accepted[layer]:
                     raise ValueError(f"Lossy {layer} round trip at {name} {number}")
             report["tsv"]["total"].update(files=len(tables), bytes=sum(map(len, tables.values())))
             report["jsonl"]["total"].update(files=1, bytes=len(data))

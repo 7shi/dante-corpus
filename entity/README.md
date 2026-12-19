@@ -1,5 +1,10 @@
 # entity — Entity Mention Layer
 
+> **Storage update** — Accepted annotations live in `annotations/`.
+> Use `make check` at the project root. The per-layer generation commands
+> below describe the historical workflow at `541aca1`. See the
+> [retirement record](../redesign/RETIREMENT.md) for current tools.
+
 Token-addressed, multi-line capable entity mentions across all 100 cantos of Dante's *Divina Commedia*, built for downstream **translation** and **interpretation**.
 
 See [`ARCHITECTURE.md`](ARCHITECTURE.md) for the data model, how the committed data was built (the deterministic `--bootstrap` seed from `proper_noun/` + `morph/` + `dep/` + `gazetteer.py`, two `dante_corpus.harness` LLM runs, and the `--merge` with the review table `review.tsv`), and module architecture. [`CORRECTIONS.md`](CORRECTIONS.md) summarizes the corrections made in the merge.

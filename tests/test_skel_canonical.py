@@ -77,11 +77,11 @@ def test_all_100_cantos_skel_zero_violations_and_no_duplicate_copula_pairs():
             nos_all = [line.no for line in lines]
             texts_all = [line.text for line in lines]
             text_by_no = {line.no: line.text for line in lines}
-            m_map = {k: list(v) for k, v in morph.load_morph(canticle, number).items()}
-            d_map = {k: list(v) for k, v in dep.load_dep(canticle, number).items()}
-            np_map = {k: list(v) for k, v in np.load_np(canticle, number).items()}
-            ca_map = {k: list(v) for k, v in case.load_case(canticle, number).items()}
-            s_map = {k: list(v) for k, v in skel.load_skel(canticle, number).items()}
+            m_map = {k: list(v) for k, v in c.morph().items()}
+            d_map = {k: list(v) for k, v in c.dep().items()}
+            np_map = {k: list(v) for k, v in c.np_rows().items()}
+            ca_map = {k: list(v) for k, v in c.case().items()}
+            s_map = {k: list(v) for k, v in c.skel_rows().items()}
 
             for unit in dep.sentence_groups(nos_all, texts_all, dep.MAX_UNIT_LINES):
                 u_texts = [text_by_no[n] for n in unit]
@@ -110,7 +110,7 @@ def test_all_100_cantos_skel_zero_violations_and_no_duplicate_copula_pairs():
 
 def test_paradiso_20_elliptical_subjects_of_uscir():
     # The two believers are the subjects. The feet belong inside their modifiers.
-    rows = dep.load_dep("paradiso", 20)[105]
+    rows = api.canto("paradiso", 20).dep()[105]
     assert [(r.word, r.deprel, r.head_line, r.head_token) for r in rows
             if r.token in (1, 4, 6, 9, 10)] == [
         ("quel", "nsubj", 103, 6),
@@ -119,10 +119,10 @@ def test_paradiso_20_elliptical_subjects_of_uscir():
         ("passi", "amod", 105, 10),
         ("piedi", "nmod", 105, 6),
     ]
-    forms = morph.load_morph("paradiso", 20)[105]
+    forms = api.canto("paradiso", 20).morph()[105]
     assert [(forms[i].lemma, forms[i].tense) for i in (3, 8)] == [
         ("patire", "future"), ("patire", "past"),
     ]
-    args = skel.load_skel("paradiso", 20)[103]
+    args = api.canto("paradiso", 20).skel_rows()[103]
     assert [(r.arg_line, r.arg_token) for r in args
             if r.token == 6 and r.role == "subj"] == [(105, 1)]

@@ -1,15 +1,19 @@
 # Harness Guide: Writing LLM-in-the-Loop Layer Drivers
 
+> **Historical reference** — The per-layer drivers described here are
+> available at `541aca1`. See the [Stage 7.6 audit](redesign/RETIREMENT.md)
+> for the replacement commands and retained resources.
+
 This document is the practical guide and design reference for writing
 corpus-processing drivers on top of [`dante_corpus/harness/`](dante_corpus/harness/__init__.py).
 
 Every LLM-backed layer build driver in this repository —
-[`morph/morph.py`](morph/morph.py),
-[`case/case.py`](case/case.py),
-[`np/np.py`](np/np.py),
-[`dep/dep.py`](dep/dep.py),
-[`skel/skel.py`](skel/skel.py),
-[`entity/entity.py`](entity/entity.py), and
+`morph/morph.py`,
+`case/case.py`,
+`np/np.py`,
+`dep/dep.py`,
+`skel/skel.py`,
+`entity/entity.py`, and
 [`proper_noun/proper_noun.py`](proper_noun/proper_noun.py) —
 shares the same outer problem: walk up to 100 cantos (thousands of sentence
 units) through an LLM with mechanical validation, mid-run crash durability,
@@ -201,12 +205,12 @@ if __name__ == "__main__":
 
 | Layer | Driver | Prompt File | Notes |
 |---|---|---|---|
-| Morphology | [`morph/morph.py`](morph/morph.py) | [`morph/PROMPT.md`](morph/PROMPT.md) | Fixed-size line chunks, Markdown table alignment |
-| Pronoun case | [`case/case.py`](case/case.py) | [`case/PROMPT.md`](case/PROMPT.md) | Sentence-merged chunks, skips chunks with no pronouns |
-| Noun phrases | [`np/np.py`](np/np.py) | [`np/PROMPT.md`](np/PROMPT.md) | Single `NpAdapter` serving both build and `--fix` |
-| Dependencies | [`dep/dep.py`](dep/dep.py) | [`dep/PROMPT.md`](dep/PROMPT.md) | Single `DepAdapter` serving both build and `--fix` |
-| Skeleton | [`skel/driver_build.py`](skel/driver_build.py) | [`skel/PROMPT.md`](skel/PROMPT.md) | `SkelAdapter` for build; [`skel/driver_fix.py`](skel/driver_fix.py) for 3-stage `--fix` |
-| Entities | [`entity/entity.py`](entity/entity.py) | [`entity/PROMPT.md`](entity/PROMPT.md) | Multi-line spans, gazetteer seed as `UnitSpec.initial` fallback |
+| Morphology | `morph/morph.py` | [`morph/PROMPT.md`](morph/PROMPT.md) | Fixed-size line chunks, Markdown table alignment |
+| Pronoun case | `case/case.py` | [`case/PROMPT.md`](case/PROMPT.md) | Sentence-merged chunks, skips chunks with no pronouns |
+| Noun phrases | `np/np.py` | [`np/PROMPT.md`](np/PROMPT.md) | Single `NpAdapter` serving both build and `--fix` |
+| Dependencies | `dep/dep.py` | [`dep/PROMPT.md`](dep/PROMPT.md) | Single `DepAdapter` serving both build and `--fix` |
+| Skeleton | `skel/driver_build.py` | [`skel/PROMPT.md`](skel/PROMPT.md) | `SkelAdapter` for build; `skel/driver_fix.py` for 3-stage `--fix` |
+| Entities | `entity/entity.py` | [`entity/PROMPT.md`](entity/PROMPT.md) | Multi-line spans, gazetteer seed as `UnitSpec.initial` fallback |
 | Proper nouns | [`proper_noun/proper_noun.py`](proper_noun/proper_noun.py) | [`proper_noun/PROMPT.md`](proper_noun/PROMPT.md) | Multi-section `PROMPT.md` (`# System Prompt` + `# User Prompt Template`) |
 
 ---

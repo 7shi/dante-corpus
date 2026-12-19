@@ -13,7 +13,7 @@ import argparse
 import sys
 import time
 
-from dante_corpus import api, case, dep, morph, np, skel
+from dante_corpus import api, dep, skel
 from dante_corpus.skel import RULES
 
 CANTICHE = ("inferno", "purgatorio", "paradiso")
@@ -40,31 +40,11 @@ class CachedCorpus:
     def load(self) -> None:
         for canticle in CANTICHE:
             for number in api.cantos(canticle):
-                if not skel.has_skel(canticle, number):
-                    continue
-                data = skel.load_skel(canticle, number)
-                morph_rows = (
-                    {no: list(rows) for no, rows in morph.load_morph(canticle, number).items()}
-                    if morph.has_morph(canticle, number)
-                    else {}
-                )
-                np_rows = (
-                    {no: list(rows) for no, rows in np.load_np(canticle, number).items()}
-                    if np.has_np(canticle, number)
-                    else {}
-                )
-                dep_rows = (
-                    {no: list(rows) for no, rows in dep.load_dep(canticle, number).items()}
-                    if dep.has_dep(canticle, number)
-                    else {}
-                )
-                case_rows = (
-                    {no: list(rows) for no, rows in case.load_case(canticle, number).items()}
-                    if case.has_case(canticle, number)
-                    else {}
-                )
-
-                lines = api.canto(canticle, number).lines()
+                canto = api.canto(canticle, number)
+                data = canto.skel_rows()
+                morph_rows, np_rows = canto.morph(), canto.np_rows()
+                dep_rows, case_rows = canto.dep(), canto.case()
+                lines = canto.lines()
                 text_by_no = {line.no: line.text for line in lines}
                 nos_all = [line.no for line in lines]
                 texts_all = [line.text for line in lines]

@@ -4,7 +4,7 @@ import argparse
 import json
 from collections import Counter, defaultdict
 
-from . import api, case, dep, inventory, morph, np
+from . import api, dep, inventory, np
 from .italian import case_key as _case_key, nominal_spans as _nominals
 from .skel.derive import (
     _control_subject_candidates, _coordination_head, _inherited_subject,
@@ -17,8 +17,9 @@ ZERO = (0, 0)
 def _case_lexicon():
     readings = defaultdict(set)
     for n in api.cantos("inferno"):
-        forms = morph.load_morph("inferno", n)
-        for line, rows in case.load_case("inferno", n).items():
+        canto = api.canto("inferno", n)
+        forms = canto.morph()
+        for line, rows in canto.case().items():
             for row in rows:
                 readings[_case_key(forms[line][row.token - 1])].add(row.case)
     return readings

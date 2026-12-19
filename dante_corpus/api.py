@@ -154,14 +154,24 @@ class Canto:
                     if (rows := tuple(t.pronoun for t in line.tokens if t.pronoun))}
         return _case.load_case(self.canticle, self.number)
 
+    def np_rows(self) -> dict[int, tuple[NPSpan, ...]]:
+        """Accepted spans before nesting, grouped by verse."""
+        if self._snapshot is None:
+            return _np.load_np(self.canticle, self.number)
+        return {n: tuple(line.spans) for n, line in self._rows()}
+
+    def skel_rows(self) -> dict[int, tuple[_skel.SkelRow, ...]]:
+        """Accepted predicate rows before grouping into tuples."""
+        if self._snapshot is None:
+            return _skel.load_skel(self.canticle, self.number)
+        return {n: tuple(line.predicates) for n, line in self._rows()}
+
     def np(self) -> tuple[NPSpan, ...]:
         """Frozen Layer-3 noun phrases as a nested forest, ordered by (line, start, -end).
 
         Each span carries its line, token range, head index, verbatim text, a derived id, and
         its nested children (no model call)."""
-        if self._snapshot is not None:
-            return _np.nest_rows({n: tuple(line.spans) for n, line in self._rows()})
-        return _np.nest_canto(self.canticle, self.number)
+        return _np.nest_rows(self.np_rows())
 
     def dep(self) -> dict[int, tuple[DepRow, ...]]:
         """Frozen Layer-4 dependencies: line-number -> per-token DepRows (no model call)."""
@@ -172,9 +182,7 @@ class Canto:
     def skel(self) -> tuple[SkelTuple, ...]:
         """Frozen Layer-5 predicate-argument skeleton: grouped, identified tuples, ordered by
         (line, token) (no model call)."""
-        if self._snapshot is not None:
-            return _skel.tuples_rows({n: tuple(line.predicates) for n, line in self._rows()})
-        return _skel.tuples_canto(self.canticle, self.number)
+        return _skel.tuples_rows(self.skel_rows())
 
     def phrases(self) -> tuple[Phrase, ...]:
         """Serve-time nested constituents derived from Layer 4 (+ Layer 2 for verbal heads),

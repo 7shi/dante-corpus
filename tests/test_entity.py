@@ -237,8 +237,8 @@ def test_all_100_cantos_entity_layer_zero_violations():
             texts = [line.text for line in lines]
             mentions = c.entities()
             violations = entity.validate_entities(
-                nos, texts, mentions, morph.load_morph(canticle, number),
-                dep.load_dep(canticle, number),
+                nos, texts, mentions, c.morph(),
+                c.dep(),
             )
             assert not violations, f"{canticle} {number}: {violations}"
             cantos_checked += 1
@@ -246,76 +246,8 @@ def test_all_100_cantos_entity_layer_zero_violations():
     assert (REPO_ROOT / "entity" / "index.tsv").exists()
 
 
-def test_entity_driver_runs_through_harness_with_stub_and_resume(tmp_path):
-    """Verify `entity/entity.py`'s `EntityAdapter` on real frozen Inferno 1 via `StubGenerate`."""
-    import importlib.util
-    import io
+def test_entity_catalog(tmp_path):
+    from entity.index import build_index
 
-    from dante_corpus.harness import CorpusRunner, RunConfig, StubGenerate, is_log_complete, load_log
-
-    spec = importlib.util.spec_from_file_location("entity_driver", REPO_ROOT / "entity" / "entity.py")
-    assert spec is not None and spec.loader is not None
-    driver = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(driver)
-
-    log_path = tmp_path / "entity.log"
-    adapter = driver.EntityAdapter(base_dir=tmp_path, max_units=2)
-    # Unit 1: turn 1 malformed -> self-corrects on turn 2 with NONE.
-    # Unit 2: succeeds on turn 1 with NONE.
-    stub = StubGenerate(["malformed_line", "NONE", "NONE"])
-    cfg = RunConfig(
-        model="stub:test",
-        max_turns=3,
-        log_path=log_path,
-        use_statusline=False,
-    )
-    report = CorpusRunner().run(
-        [("inferno", 1)],
-        adapter=adapter,
-        config=cfg,
-        generate=stub,
-        stream=io.StringIO(),
-    )
-    assert report.gate_passed is True
-    assert report.units == 2
-    assert report.passed_units == 2
-    assert len(stub.calls) == 3
-    assert is_log_complete(log_path)
-    assert (tmp_path / "inferno" / "01.tsv").exists()
-    unit_recs = [r for r in load_log(log_path) if r["record"] == "unit"]
-    assert len(unit_recs) == 2
-    assert unit_recs[0]["attempts"] == 2
-    assert unit_recs[1]["attempts"] == 1
-
-    # Both units answered NONE: each leaves a sentinel row, which load_entities() skips.
-    assert entity.load_entities("inferno", 1, base_dir=tmp_path) == ()
-    assert len(entity.load_row_lines("inferno", 1, base_dir=tmp_path)) == 2
-
-    # Resume is decided from the TSV alone: with the log gone, settled units still cost
-    # 0 model calls.
-    log_path.unlink()
-    stub2 = StubGenerate([])
-    report2 = CorpusRunner().run(
-        [("inferno", 1)],
-        adapter=adapter,
-        config=cfg,
-        generate=stub2,
-        stream=io.StringIO(),
-    )
-    assert stub2.calls == []
-    assert report2.units == 2
-    assert report2.resumed_units == 2
-
-    # A unit beyond the processed ones is still pending, though the TSV exists.
-    adapter3 = driver.EntityAdapter(base_dir=tmp_path, max_units=3)
-    stub3 = StubGenerate(["NONE"])
-    report3 = CorpusRunner().run(
-        [("inferno", 1)],
-        adapter=adapter3,
-        config=cfg,
-        generate=stub3,
-        stream=io.StringIO(),
-    )
-    assert len(stub3.calls) == 1
-    assert report3.resumed_units == 2
-    assert len(entity.load_row_lines("inferno", 1, base_dir=tmp_path)) == 3
+    path = build_index(tmp_path / "index.tsv")
+    assert path.read_bytes() == (REPO_ROOT / "entity/index.tsv").read_bytes()

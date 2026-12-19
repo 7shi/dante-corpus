@@ -2,6 +2,8 @@
 
 import argparse
 from collections import Counter
+from contextlib import ExitStack, contextmanager
+from unittest.mock import patch
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -10,6 +12,18 @@ from dante_corpus import analysis, hashes, inventory
 from dante_corpus.annotations import AnnotationStore, relative_path
 
 LAYERS = ("morph", "case", "dep", "np", "skel", "entity")
+
+
+@contextmanager
+def baseline(root):
+    """Bind legacy readers to an explicit export in this single-process tool."""
+    from dante_corpus import case, dep, entity, morph, np, skel
+
+    with ExitStack() as stack:
+        for module in (morph, case, dep, np, skel, entity):
+            layer = module.__name__.split(".")[-1]
+            stack.enter_context(patch.object(module, layer.upper() + "_DIR", root / layer))
+        yield
 
 
 def addresses():
@@ -98,15 +112,22 @@ def main():
     parser.add_argument("action", choices=("build", "verify", "export"))
     parser.add_argument("folder", type=Path)
     parser.add_argument("--export", type=Path, help="Fresh directory for restored TSVs on verify")
+    parser.add_argument("--baseline", type=Path, help="TSV tree for build or verify")
     args = parser.parse_args()
+    if args.action == "export" and args.baseline:
+        parser.error("export reads the current JSONL tree")
+    if args.action != "export" and not args.baseline:
+        parser.error("build and verify require --baseline pointing to a TSV tree")
     if args.export and args.action != "verify":
         parser.error("--export requires verify")
     if args.action == "export":
         result = export_tsv(args.folder)
-    elif args.action == "build":
-        result = convert(args.folder)
     else:
-        result = verify(args.folder, export=args.export)
+        with baseline(args.baseline):
+            if args.action == "build":
+                result = convert(args.folder)
+            else:
+                result = verify(args.folder, export=args.export)
     print(json.dumps(result, indent=2, sort_keys=True))
 
 

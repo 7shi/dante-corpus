@@ -15,7 +15,13 @@ def store(tmp_path):
 
 
 def test_cli_and_api_parity(store):
-    compare(store.root, "paradiso", 20)
+    from redesign.migrate import baseline, write_new
+
+    root = store.root / "export"
+    for layer, data in store.read("paradiso", 20).model.export().items():
+        write_new(root / layer / "paradiso/20.tsv", data)
+    with baseline(root):
+        compare(store.root, "paradiso", 20)
 
 
 def test_jsonl_has_no_tsv_dependency(store, monkeypatch):

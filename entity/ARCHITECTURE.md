@@ -1,5 +1,9 @@
 # entity — Entity Mention Layer Architecture & Design
 
+> **Historical reference** — The per-layer drivers described here are
+> available at `541aca1`. See the [Stage 7.6 audit](../redesign/RETIREMENT.md)
+> for the replacement commands and retained resources.
+
 This document describes the **purpose, data model, how the committed data was built (deterministic seed, two LLM runs, rule-based merge with a review table), the LLM path, and module architecture** of the Entity Mention Layer (`entity/`).
 
 For related documents:
@@ -143,7 +147,7 @@ uv run entity/entity.py inferno purgatorio paradiso --merge bootstrap gemma4 qwe
 
 ## 4. LLM Refinement Path (`dante_corpus.harness`)
 
-[`entity.py`](entity.py) also implements `EntityAdapter` on top of `dante_corpus.harness.CorpusRunner` for LLM extraction/refinement (used for the two runs in §3) (`uv run entity/entity.py <canticle> -m <model>`):
+`entity.py` also implements `EntityAdapter` on top of `dante_corpus.harness.CorpusRunner` for LLM extraction/refinement (used for the two runs in §3) (`uv run entity/entity.py <canticle> -m <model>`):
 
 - **Parse units**: Sentence groups from `dep.sentence_groups()` (aligned with Layer 4/5 units).
 - **Seeding**: `EntityAdapter.load_canto()` computes the deterministic bootstrap mentions as `UnitSpec.initial` and presents them in the user prompt alongside the numbered token stream so the model can keep, refine, or add mentions using [`PROMPT.md`](PROMPT.md).
@@ -171,7 +175,7 @@ Both modes write the same 8-column `EntityMention` TSV schema and pass the same 
 | :--- | :--- |
 | [`dante_corpus/entity.py`](../dante_corpus/entity.py) | Pure runtime library (free of `api` and `harness`): `EntityMention`, closed vocabularies, `alpha_token_offsets()`, `expected_span_text()`, `align_line_substring()`, scope rules (`trim_span()`, `mention_issues()`, `is_non_name_group()`), `mention_tokens()` / `mention_exits()`, `validate_entities()`, `load_entities()`, `write_entities()`. |
 | [`entity/gazetteer.py`](gazetteer.py) | Curated Dante entity dictionaries, relational/classic periphrasis tables, `classify_proper_surface()`, and `extract_canto_mentions_bootstrap()`. |
-| [`entity/entity.py`](entity.py) | CLI driver (`--bootstrap`, `--check`, `--stats`, `--index`, `--compare`, `--merge`, and `-m MODEL` harness runs) plus `EntityAdapter` and `load_proper_noun_seed()`. |
+| `entity/entity.py` | CLI driver (`--bootstrap`, `--check`, `--stats`, `--index`, `--compare`, `--merge`, and `-m MODEL` harness runs) plus `EntityAdapter` and `load_proper_noun_seed()`. |
 | [`entity/compare.py`](compare.py) | Aligns several entity sets by span and classifies the clusters (`--compare` report; input to the merge). |
 | [`entity/merge.py`](merge.py) | Builds the adopted data from the seed, the model sets, and `review.tsv` (§3.2). |
 | [`entity/review.tsv`](review.tsv) | Review decisions applied by the merge (one row per decided candidate, with a note). |

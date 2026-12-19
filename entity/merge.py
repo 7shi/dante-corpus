@@ -128,7 +128,7 @@ def build_candidates(
             lines = api.canto(cl.canticle, cl.canto).lines()
             cantos[key] = (
                 {l.no: l.text for l in lines},
-                morph.load_morph(cl.canticle, cl.canto),
+                api.canto(cl.canticle, cl.canto).morph(),
             )
         text_by_line, m_map = cantos[key]
         if base in cl.rows:
