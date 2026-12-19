@@ -247,6 +247,7 @@ Stage 4 adds [incremental updates and recoverable saves](redesign/INCREMENTAL_UP
 Stage 5 covers [pre-annotation and reviewed reconstruction on Dante](redesign/TRANSFER.md). See also the [Petrarch pilot](redesign/petrarch/README.md).
 Stage 6 compares [verse JSONL](redesign/STORAGE.md) and [token JSONL](redesign/TOKEN_STORAGE.md) with TSVs. Token JSONL is the migration target.
 Stage 7 starts with the [Inferno 1 cold-start pilot](redesign/BOOTSTRAP.md) before changing any authoritative files.
+Stage 7.2 [reviews generated structures and entities](redesign/REFINE.md) with the token analyses held fixed.
 
 | Stage | Deliverable | Evidence needed to proceed |
 | --- | --- | --- |
