@@ -444,7 +444,7 @@ line	token	word	deprel	head_line	head_token
 62	7	ne	case	62	9
 62	8	la	det	62	9
 62	9	pianta	conj	62	5
-63	1	rimasa	acl	62	9
+63	1	rimasa	amod	62	9
 63	2	dietro	advmod	63	1
 63	3	ond'	obl	63	7
 63	4	io	nsubj	63	7

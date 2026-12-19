@@ -237,7 +237,6 @@ line	token	word	role	arg_line	arg_token
 87	5	guardando	obj	87	7
 88	2	divenn'	subj	88	3
 88	2	divenn'	obl:a	88	6
-88	7	porte	subj	88	6
 89	4	fé	subj	89	2
 89	4	fé	obj	89	7
 89	4	fé	iobj	89	3

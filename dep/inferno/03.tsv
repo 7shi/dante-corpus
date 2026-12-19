@@ -67,7 +67,7 @@ line	token	word	deprel	head_line	head_token
 10	5	oscuro	amod	10	4
 11	1	vid'	root	0	0
 11	2	ïo	nsubj	11	1
-11	3	scritte	acl	10	2
+11	3	scritte	xcomp	11	1
 11	4	al	case	11	5
 11	5	sommo	obl	11	1
 11	6	d'	case	11	8

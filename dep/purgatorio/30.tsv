@@ -730,7 +730,7 @@ line	token	word	deprel	head_line	head_token
 106	4	risposta	nsubj	106	5
 106	5	è	advcl	102	1
 106	6	con	case	106	8
-106	7	più	amod	106	8
+106	7	più	advmod	106	8
 106	8	cura	obl	106	5
 107	1	che	mark	107	3
 107	2	m'	obj	107	3

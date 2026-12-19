@@ -644,7 +644,7 @@ line	token	word	deprel	head_line	head_token
 88	4	a	case	88	6
 88	5	le	det	88	6
 88	6	parole	obl	88	2
-88	7	porte	acl	88	6
+88	7	porte	amod	88	6
 89	1	ma	cc	89	4
 89	2	vergogna	nsubj	89	4
 89	3	mi	iobj	89	4

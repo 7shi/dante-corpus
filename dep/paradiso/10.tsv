@@ -466,7 +466,7 @@ line	token	word	deprel	head_line	head_token
 63	2	mente	obj	63	7
 63	3	unita	amod	63	2
 63	4	in	case	63	6
-63	5	più	amod	63	6
+63	5	più	advmod	63	6
 63	6	cose	obl	63	7
 63	7	divise	advcl	61	8
 64	1	Io	nsubj	64	2

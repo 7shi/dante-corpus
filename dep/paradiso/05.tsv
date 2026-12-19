@@ -970,7 +970,7 @@ line	token	word	deprel	head_line	head_token
 135	5	vapori	nmod	135	2
 135	6	spessi	amod	135	5
 136	1	per	case	136	3
-136	2	più	amod	136	3
+136	2	più	advmod	136	3
 136	3	letizia	obl	136	7
 136	4	sì	advmod	136	7
 136	5	mi	iobj	136	7

@@ -208,7 +208,7 @@ line	token	word	deprel	head_line	head_token
 30	2	Siete	ccomp	30	1
 30	3	voi	nsubj	30	2
 30	4	qui	advmod	30	2
-30	5	ser	amod	30	6
+30	5	ser	nmod	30	6
 30	6	Brunetto	vocative	30	2
 31	1	E	cc	31	2
 31	2	quelli	root	0	0
@@ -728,7 +728,7 @@ line	token	word	deprel	head_line	head_token
 100	6	parlando	advcl	100	7
 100	7	vommi	root	0	0
 101	1	con	case	101	3
-101	2	ser	appos	101	3
+101	2	ser	nmod	101	3
 101	3	Brunetto	obl	100	7
 101	4	e	cc	101	5
 101	5	dimando	conj	100	7

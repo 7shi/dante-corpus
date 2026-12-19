@@ -494,7 +494,7 @@ line	token	word	deprel	head_line	head_token
 67	4	mi	obj	67	5
 67	5	metti	advcl	68	1
 67	6	in	case	67	8
-67	7	più	amod	67	8
+67	7	più	advmod	67	8
 67	8	sermoni	obl	67	5
 68	1	sappi	root	0	0
 68	2	ch'	mark	68	6

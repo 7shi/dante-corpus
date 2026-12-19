@@ -569,7 +569,7 @@ line	token	word	deprel	head_line	head_token
 81	2	ei	nsubj	81	3
 81	3	rispuose	root	0	0
 81	4	Fu	ccomp	81	3
-81	5	frate	appos	81	6
+81	5	frate	nmod	81	6
 81	6	Gomita	nsubj	81	4
 82	1	quel	appos	81	6
 82	2	di	case	82	3

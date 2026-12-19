@@ -280,7 +280,7 @@ line	token	word	deprel	head_line	head_token
 38	7	valle	obj	38	8
 38	8	mostra	acl:relcl	37	5
 39	1	se	mark	39	5
-39	2	più	amod	39	3
+39	2	più	advmod	39	3
 39	3	lume	nsubj	39	5
 39	4	vi	obl	39	5
 39	5	fosse	advcl	38	8

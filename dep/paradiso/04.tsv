@@ -417,7 +417,7 @@ line	token	word	deprel	head_line	head_token
 61	1	Questo	det	61	2
 61	2	principio	nsubj	61	5
 61	3	male	advmod	61	4
-61	4	inteso	acl	61	2
+61	4	inteso	amod	61	2
 61	5	torse	root	0	0
 62	1	già	advmod	61	5
 62	2	tutto	det	62	4
@@ -760,7 +760,7 @@ line	token	word	deprel	head_line	head_token
 111	3	ritrae	advcl	110	7
 111	4	cadere	xcomp	110	7
 111	5	in	case	111	7
-111	6	più	amod	111	7
+111	6	più	advmod	111	7
 111	7	affanno	obl	111	4
 112	1	Però	advmod	114	7
 112	2	quando	mark	112	5

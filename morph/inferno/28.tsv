@@ -783,8 +783,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 110	duol	duolo	noun	m.	sg.				apocope
 110	con	con	preposition						
 110	duolo	duolo	noun	m.	sg.				
-111	sen	senza	preposition						apocope
-111	gio	gioia	noun	f.	sg.				apocope
+111	sen	si+ne	pronoun+pronoun		sg.	3			contraction
+111	gio	gire	verb		sg.	3	remote past	indicative	archaic
 111	come	come	conjunction						
 111	persona	persona	noun	f.	sg.				
 111	trista	triste	adjective	f.	sg.				archaic

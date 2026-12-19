@@ -926,8 +926,8 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 132	oggi	oggi	adverb						
 132	colui	colui	pronoun	m.	sg.				
 132	che	che	relative pronoun	m.	sg.				
-132	la	la	article	f.	sg.				
-132	fascia	fascia	noun	f.	sg.				
+132	la	la	pronoun	f.	sg.	3			
+132	fascia	fasciare	verb		sg.	3	present	indicative	
 132	col	con+il	preposition+article	m.	sg.				contraction
 132	fregio	fregio	noun	m.	sg.				
 133	Già	già	adverb						

@@ -70,7 +70,7 @@ line	token	word	role	arg_line	arg_token
 24	6	è	obl:di	24	2
 24	10	aspiri	subj	0	0
 24	10	aspiri	obl:a	24	8
-25	3	attraversati	subj	25	2
+25	0			0	0
 26	1	trovasti	subj	0	0
 26	1	trovasti	obj	25	2
 26	1	trovasti	obl:per	22	9

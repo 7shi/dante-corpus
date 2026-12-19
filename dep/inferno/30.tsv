@@ -744,7 +744,7 @@ line	token	word	deprel	head_line	head_token
 103	5	un	det	103	6
 103	6	tamburo	advcl	103	2
 104	1	e	cc	104	5
-104	2	mastro	appos	104	3
+104	2	mastro	nmod	104	3
 104	3	Adamo	nsubj	104	5
 104	4	li	iobj	104	5
 104	5	percosse	conj	103	2

@@ -443,7 +443,7 @@ line	token	word	deprel	head_line	head_token
 67	1	Sì	advmod	67	6
 67	2	come	mark	67	6
 67	3	di	case	67	4
-67	4	vapor	nmod	67	6
+67	4	vapor	obl	67	6
 67	5	gelati	amod	67	4
 67	6	fiocca	advcl	70	3
 68	1	in	case	68	2

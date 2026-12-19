@@ -512,7 +512,7 @@ line	token	word	deprel	head_line	head_token
 71	4	e	cc	72	3
 71	5	però	advmod	72	3
 71	6	con	case	71	8
-71	7	più	amod	71	8
+71	7	più	advmod	71	8
 71	8	arte	obl	72	3
 72	1	non	advmod	72	3
 72	2	ti	obj	72	3

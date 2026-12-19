@@ -119,7 +119,7 @@ line	token	word	deprel	head_line	head_token
 16	2	su	fixed	16	1
 16	3	le	det	16	4
 16	4	man	obl	16	7
-16	5	commesse	acl	16	4
+16	5	commesse	amod	16	4
 16	6	mi	obj	16	7
 16	7	protesi	root	0	0
 17	1	guardando	advcl	16	7
@@ -741,7 +741,7 @@ line	token	word	deprel	head_line	head_token
 103	8	addorno	root	0	0
 104	1	ma	cc	104	8
 104	2	mia	det:poss	104	3
-104	3	suora	appos	104	4
+104	3	suora	nmod	104	4
 104	4	Rachel	nsubj	104	8
 104	5	mai	advmod	104	8
 104	6	non	advmod	104	8

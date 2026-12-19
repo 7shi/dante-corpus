@@ -207,7 +207,7 @@ line	token	word	deprel	head_line	head_token
 31	1	La	det	31	2
 31	2	parte	nsubj	33	3
 31	3	in	case	31	4
-31	4	me	obl	31	2
+31	4	me	nmod	31	2
 31	5	che	nsubj	31	6
 31	6	vede	acl:relcl	31	2
 31	7	e	cc	31	8

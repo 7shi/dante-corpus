@@ -383,7 +383,7 @@ line	token	word	deprel	head_line	head_token
 52	4	ampia	amod	52	5
 52	5	fossa	obj	52	2
 52	6	in	case	52	7
-52	7	arco	obl	52	5
+52	7	arco	obl	52	8
 52	8	torta	amod	52	5
 53	1	come	case	53	2
 53	2	quella	obl	52	2

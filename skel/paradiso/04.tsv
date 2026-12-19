@@ -154,7 +154,6 @@ line	token	word	role	arg_line	arg_token
 59	0			0	0
 60	6	percuote	subj	0	0
 60	6	percuote	obl:in	60	5
-61	4	inteso	subj	61	2
 61	5	torse	subj	61	2
 61	5	torse	obj	62	4
 62	0			0	0

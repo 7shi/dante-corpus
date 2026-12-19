@@ -923,7 +923,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 129	abate	abate	noun	m.	sg.				
 129	del	di+il	preposition+article	m.	sg.				contraction
 129	collegio	collegio	noun	m.	sg.				
-130	falli	fallo	noun	m.	pl.				
+130	falli	fare+li	verb+pronoun		sg.	2	present	imperative	contraction
 130	per	per	preposition						
 130	me	me	pronoun		sg.	1			
 130	un	uno	article	m.	sg.				

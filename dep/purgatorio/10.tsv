@@ -973,7 +973,7 @@ line	token	word	deprel	head_line	head_token
 137	8	dosso	obl	137	3
 138	1	e	cc	139	2
 138	2	qual	nsubj	139	2
-138	3	più	amod	138	4
+138	3	più	advmod	138	4
 138	4	pazïenza	obj	138	5
 138	5	avea	acl:relcl	138	2
 138	6	ne	case	138	8

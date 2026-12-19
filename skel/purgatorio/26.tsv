@@ -390,6 +390,7 @@ line	token	word	role	arg_line	arg_token
 129	3	è	obl:in	129	2
 130	1	falli	subj	0	0
 130	1	falli	obj	130	5
+130	1	falli	iobj	130	1
 130	1	falli	obl:per	130	3
 131	2	bisogna	subj	0	0
 131	2	bisogna	obl:a	131	4

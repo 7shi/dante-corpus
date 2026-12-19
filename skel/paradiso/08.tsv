@@ -374,7 +374,7 @@ line	token	word	role	arg_line	arg_token
 131	6	vien	obl:da	132	4
 132	7	rende	subj	131	7
 132	7	rende	obl:a	132	9
-133	2	generata		0	0
+133	0			0	0
 134	2	farebbe	subj	133	1
 134	2	farebbe	obj	133	5
 134	2	farebbe	obl:a	134	5

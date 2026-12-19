@@ -22,6 +22,7 @@ line	token	word	role	arg_line	arg_token
 10	0			0	0
 11	1	vid'	subj	11	2
 11	1	vid'	obj	10	2
+11	1	vid'	xcomp	11	3
 11	1	vid'	obl:a	11	5
 11	3	scritte		0	0
 12	3	io	subj	0	0

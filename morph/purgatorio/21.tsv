@@ -150,7 +150,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 21	sua	suo	adjective	f.	sg.				
 21	scala	scala	noun	f.	sg.				
 21	tanto	tanto	adverb						
-21	scorte	scorta	noun	f.	pl.				
+21	scorte	scorgere	verb	f.	pl.		past	participle	
 22	E	e	conjunction						
 22	'l	il	article	m.	sg.				elision
 22	dottor	dottore	noun	m.	sg.				apocope
@@ -681,7 +681,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 94	Al	a+il	preposition+article	m.	sg.				contraction
 94	mio	mio	adjective	m.	sg.				
 94	ardor	ardore	noun	m.	sg.				apocope
-94	fuor	fuori	adverb						apocope
+94	fuor	essere	verb		pl.	3	remote past	indicative	apocope
 94	seme	seme	noun	m.	sg.				
 94	le	lo	article	f.	pl.				
 94	faville	favilla	noun	f.	pl.				

@@ -154,7 +154,7 @@ line	token	word	deprel	head_line	head_token
 22	3	dentro	advmod	22	6
 22	4	da	case	22	6
 22	5	la	det	22	6
-22	6	Muda	obl	22	2
+22	6	Muda	nmod	22	2
 23	1	la	det	23	2
 23	2	qual	nsubj	23	5
 23	3	per	case	23	4
@@ -622,7 +622,7 @@ line	token	word	deprel	head_line	head_token
 85	1	Che	mark	87	6
 85	2	se	mark	85	6
 85	3	'l	det	85	4
-85	4	conte	appos	85	5
+85	4	conte	nmod	85	5
 85	5	Ugolino	nsubj	85	6
 85	6	aveva	advcl	87	6
 85	7	voce	obj	85	6
@@ -867,7 +867,7 @@ line	token	word	deprel	head_line	head_token
 118	2	adunque	advmod	118	1
 118	3	I'	nsubj	118	6
 118	4	son	cop	118	6
-118	5	frate	amod	118	6
+118	5	frate	nmod	118	6
 118	6	Alberigo	ccomp	118	1
 119	1	i'	nsubj	119	3
 119	2	son	cop	119	3
@@ -1008,7 +1008,7 @@ line	token	word	deprel	head_line	head_token
 137	5	Doria	appos	137	4
 137	6	e	cc	138	2
 137	7	son	aux	138	2
-137	8	più	amod	137	9
+137	8	più	advmod	137	9
 137	9	anni	nsubj	138	2
 138	1	poscia	advmod	138	2
 138	2	passati	conj	137	4

@@ -948,7 +948,7 @@ line	token	word	deprel	head_line	head_token
 136	2	profeta	appos	136	1
 136	3	e	cc	137	1
 136	4	'l	det	137	1
-136	5	metropolitano	amod	137	1
+136	5	metropolitano	nmod	137	1
 137	1	Crisostomo	conj	133	1
 137	2	e	cc	137	3
 137	3	Anselmo	conj	133	1
@@ -987,7 +987,7 @@ line	token	word	deprel	head_line	head_token
 143	4	infiammata	amod	143	5
 143	5	cortesia	nsubj	143	2
 144	1	di	case	144	3
-144	2	fra	flat	144	3
+144	2	fra	nmod	144	3
 144	3	Tommaso	nmod	143	5
 144	4	e	cc	144	7
 144	5	'l	det	144	7

@@ -42,7 +42,6 @@ line	token	word	role	arg_line	arg_token
 15	2	è	attr	15	1
 15	9	messo	subj	15	4
 15	9	messo	obl:in	15	7
-16	5	commesse		0	0
 16	7	protesi	subj	0	0
 16	7	protesi	obj	16	6
 16	7	protesi	obl:in	16	4

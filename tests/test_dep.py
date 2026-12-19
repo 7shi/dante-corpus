@@ -1475,3 +1475,30 @@ def test_agent_violations_want_da_or_per_on_a_passive_participle():
     assert flagged("per") == 0
     assert flagged("di") == 1
     assert flagged("da", mood="indicative") == 1
+
+
+def test_nominal_modifier_violations():
+    def check(word, pos, relation, head, child=None, comparison=False):
+        rows = [dep.DepRow(1, 1, word, relation, 1, 2)]
+        morphs = [MorphRow(word=word, lemma=word, pos=pos,
+                           mood="participle" if pos == "verb" else ""),
+                  MorphRow(word=head, lemma=head, pos="noun")]
+        children = {}
+        if child:
+            children[1, 1] = [dep.DepRow(1, 3, "più", child, 1, 1)]
+        if comparison:
+            children[1, 3] = [dep.DepRow(1, 4, "altre", "obl", 1, 3)]
+        return dep._nominal_modifier_violations(rows, {1: morphs}, children)
+
+    assert check("più", "adverb", "amod", "fame")
+    assert not check("più", "adverb", "advmod", "fame")
+    assert not check("troppo", "adjective", "amod", "disir")
+    for relation in ("amod", "appos", "flat"):
+        assert check("ser", "noun", relation, "Brunetto")
+    assert not check("ser", "noun", "nmod", "Brunetto")
+    assert not check("donna", "noun", "appos", "guida")
+    assert check("commesse", "verb", "acl", "man")
+    assert check("mossa", "verb", "acl", "neve", "advmod")
+    for child in ("obl", "aux:pass", "obj", "advcl"):
+        assert not check("mossa", "verb", "acl", "neve", child)
+    assert not check("trapunta", "verb", "acl", "faccia", "advmod", True)

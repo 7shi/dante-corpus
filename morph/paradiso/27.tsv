@@ -445,7 +445,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 67	di	di	preposition						
 67	vapor	vapore	noun	m.	pl.				apocope
 67	gelati	gelato	adjective	m.	pl.				
-67	fiocca	fiocca	noun	f.	sg.				
+67	fiocca	fioccare	verb		sg.	3	present	indicative	
 68	in	in	preposition						
 68	giuso	giù	adverb						archaic
 68	l'	lo	article	m.	sg.				elision

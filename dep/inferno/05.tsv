@@ -13,7 +13,7 @@ line	token	word	deprel	head_line	head_token
 2	7	cinghia	acl:relcl	2	3
 3	1	e	cc	3	4
 3	2	tanto	advmod	3	3
-3	3	più	amod	3	4
+3	3	più	advmod	3	4
 3	4	dolor	conj	2	6
 3	5	che	nsubj	3	6
 3	6	punge	acl:relcl	3	4

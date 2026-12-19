@@ -491,7 +491,7 @@ line	token	word	deprel	head_line	head_token
 72	2	freno	appos	71	2
 72	3	a	case	72	5
 72	4	tutti	det	72	5
-72	5	orgogli	obl	72	2
+72	5	orgogli	nmod	72	2
 72	6	umani	amod	72	5
 73	1	più	advmod	73	2
 73	2	odio	obj	73	6

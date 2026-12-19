@@ -722,7 +722,7 @@ line	token	word	deprel	head_line	head_token
 99	3	'l	det	99	4
 99	4	pasto	obl	99	5
 99	5	ha	conj	98	4
-99	6	più	amod	99	7
+99	6	più	advmod	99	7
 99	7	fame	obj	99	5
 99	8	che	mark	99	9
 99	9	pria	advmod	99	5

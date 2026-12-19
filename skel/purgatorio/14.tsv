@@ -283,9 +283,7 @@ line	token	word	role	arg_line	arg_token
 88	5	è	attr	88	7
 89	0			0	0
 90	1	fatto	subj	89	7
-90	1	fatto	xcomp	90	4
-90	4	reda	subj	89	7
-90	4	reda	obl:di	90	8
+90	1	fatto	attr	90	4
 91	8	fatto	subj	91	6
 91	8	fatto	attr	91	9
 91	8	fatto	obl:tra	92	3
@@ -307,7 +305,6 @@ line	token	word	role	arg_line	arg_token
 101	0			0	0
 102	1	verga	subj	101	5
 102	1	verga	obl:in	101	3
-102	1	verga	obl:di	102	5
 103	3	maravigliar	obj	103	2
 103	6	piango	subj	103	5
 104	2	rimembro	subj	0	0

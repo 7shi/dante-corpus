@@ -190,8 +190,7 @@ line	token	word	role	arg_line	arg_token
 75	4	fa	subj	74	1
 75	4	fa	obj	75	3
 75	4	fa	obl:in	75	6
-76	6	condotti		0	0
-77	2	vinti		0	0
+76	0			0	0
 77	3	ritornaro	subj	76	1
 77	3	ritornaro	obl:a	77	6
 78	7	rotti	subj	78	6
@@ -242,7 +241,7 @@ line	token	word	role	arg_line	arg_token
 94	2	sedeasi	subj	0	0
 94	2	sedeasi	obl:in	94	6
 94	2	sedeasi	obl:come	95	2
-95	3	lasciata	subj	0	0
+95	3	lasciata	obl:di	95	6
 96	2	legar	subj	0	0
 96	2	legar	obj	96	1
 96	2	legar	obl:a	96	7

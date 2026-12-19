@@ -122,7 +122,7 @@ line	token	word	deprel	head_line	head_token
 17	9	arco	conj	17	6
 18	1	e	cc	18	9
 18	2	con	case	18	4
-18	3	men	amod	18	4
+18	3	men	advmod	18	4
 18	4	foga	obl	18	9
 18	5	l'	det	18	6
 18	6	asta	nsubj	18	9
@@ -176,7 +176,7 @@ line	token	word	deprel	head_line	head_token
 24	10	aspiri	ccomp	24	6
 25	1	quai	det	25	2
 25	2	fossi	obj	26	1
-25	3	attraversati	acl	25	2
+25	3	attraversati	amod	25	2
 25	4	o	cc	25	6
 25	5	quai	det	25	6
 25	6	catene	conj	25	2
@@ -407,7 +407,7 @@ line	token	word	deprel	head_line	head_token
 58	8	giuso	obl	58	4
 59	1	ad	mark	59	2
 59	2	aspettar	advcl	58	4
-59	3	più	amod	59	4
+59	3	più	advmod	59	4
 59	4	colpo	obj	59	2
 59	5	o	cc	59	6
 59	6	pargoletta	nsubj	58	4
@@ -472,7 +472,7 @@ line	token	word	deprel	head_line	head_token
 68	7	barba	obj	68	5
 69	1	e	cc	69	2
 69	2	prenderai	conj	68	5
-69	3	più	amod	69	4
+69	3	più	advmod	69	4
 69	4	doglia	obj	69	2
 69	5	riguardando	advcl	69	2
 70	1	Con	case	70	2

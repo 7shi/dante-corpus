@@ -477,7 +477,7 @@ line	token	word	deprel	head_line	head_token
 66	8	mi	obj	66	9
 66	9	ammanta	acl:relcl	66	6
 67	1	né	cc	67	5
-67	2	più	amod	67	3
+67	2	più	advmod	67	3
 67	3	amor	nsubj	67	5
 67	4	mi	obj	67	5
 67	5	fece	conj	65	1
@@ -485,7 +485,7 @@ line	token	word	deprel	head_line	head_token
 67	7	più	advmod	67	8
 67	8	presta	xcomp	67	5
 68	1	ché	mark	68	8
-68	2	più	amod	68	5
+68	2	più	advmod	68	5
 68	3	e	cc	68	4
 68	4	tanto	conj	68	2
 68	5	amor	nsubj	68	8

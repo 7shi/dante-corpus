@@ -527,7 +527,7 @@ line	token	word	deprel	head_line	head_token
 76	3	Giovanni	conj	76	1
 76	4	e	cc	76	5
 76	5	Iacopo	conj	76	1
-76	6	condotti	acl	76	1
+76	6	condotti	amod	76	1
 77	1	e	cc	77	2
 77	2	vinti	conj	76	6
 77	3	ritornaro	root	0	0
@@ -576,7 +576,7 @@ line	token	word	deprel	head_line	head_token
 84	4	passi	obl	83	5
 84	5	lungo	case	84	7
 84	6	'l	det	84	7
-84	7	fiume	obl	84	4
+84	7	fiume	nmod	84	4
 84	8	pria	advmod	83	5
 85	1	E	cc	85	5
 85	2	tutto	advmod	85	4
@@ -659,7 +659,7 @@ line	token	word	deprel	head_line	head_token
 95	3	lasciata	acl	95	2
 95	4	lì	advmod	95	3
 95	5	del	case	95	6
-95	6	plaustro	nmod	95	3
+95	6	plaustro	obl	95	3
 96	1	che	obj	96	2
 96	2	legar	xcomp	96	3
 96	3	vidi	acl:relcl	95	6
@@ -1001,7 +1001,7 @@ line	token	word	deprel	head_line	head_token
 141	6	la	det	141	7
 141	7	bocca	nsubj	141	3
 141	8	aperta	xcomp	141	3
-142	1	Trasformato	acl	142	4
+142	1	Trasformato	advcl	143	1
 142	2	così	advmod	142	1
 142	3	'l	det	142	4
 142	4	dificio	nsubj	143	1

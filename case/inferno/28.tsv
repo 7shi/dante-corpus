@@ -101,6 +101,7 @@ line	token	word	case
 109	2	io	nominative
 109	3	li	dative
 110	3	elli	nominative
+111	1	sen	reflexive+ablative
 112	2	io	nominative
 113	5	io	nominative
 114	5	contarla	accusative

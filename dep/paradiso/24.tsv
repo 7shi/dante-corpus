@@ -127,7 +127,7 @@ line	token	word	deprel	head_line	head_token
 19	4	io	nsubj	19	5
 19	5	notai	acl:relcl	19	2
 19	6	di	case	19	8
-19	7	più	amod	19	8
+19	7	più	advmod	19	8
 19	8	carezza	obl	19	5
 20	1	vid'	root	0	0
 20	2	ïo	nsubj	20	1
@@ -141,7 +141,7 @@ line	token	word	deprel	head_line	head_token
 21	3	vi	obl	21	4
 21	4	lasciò	advcl	20	1
 21	5	di	case	21	7
-21	6	più	amod	21	7
+21	6	più	advmod	21	7
 21	7	chiarezza	obj	21	4
 22	1	e	cc	23	2
 22	2	tre	nummod	22	3

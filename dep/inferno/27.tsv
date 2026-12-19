@@ -654,7 +654,7 @@ line	token	word	deprel	head_line	head_token
 90	1	né	cc	90	2
 90	2	mercatante	obj	92	1
 90	3	in	case	90	4
-90	4	terra	obl	90	2
+90	4	terra	nmod	90	2
 90	5	di	case	90	6
 90	6	Soldano	nmod	90	4
 91	1	né	cc	91	3

@@ -338,6 +338,7 @@ line	token	word	role	arg_line	arg_token
 131	6	rauni	subj	132	2
 131	6	rauni	obl:con	131	4
 132	5	fascia	subj	132	3
+132	5	fascia	obj	132	4
 132	5	fascia	obl:con	132	7
 133	2	eran	subj	133	3
 134	3	saria	subj	134	4

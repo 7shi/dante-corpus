@@ -899,7 +899,7 @@ line	token	word	deprel	head_line	head_token
 126	6	il	det	126	7
 126	7	ver	nsubj	126	5
 126	8	con	case	126	10
-126	9	più	amod	126	10
+126	9	più	advmod	126	10
 126	10	persone	obl	126	5
 127	1	Or	advmod	130	1
 127	2	se	mark	127	4

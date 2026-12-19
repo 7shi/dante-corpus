@@ -742,7 +742,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 98	i	il	article	m.	pl.				
 98	due	due	numeral	m.	pl.				RELCL_HEAD
 99	che	che	relative pronoun	m.	pl.				
-99	fuor	fuori	adverb						apocope
+99	fuor	essere	verb		pl.	3	remote past	indicative	apocope
 99	del	di+il	preposition+article	m.	sg.				contraction
 99	mondo	mondo	noun	m.	sg.				
 99	sì	sì	adverb						

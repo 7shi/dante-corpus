@@ -215,7 +215,7 @@ line	token	word	deprel	head_line	head_token
 33	2	disïoso	acl	31	2
 33	3	ancora	advmod	33	2
 33	4	a	case	33	6
-33	5	più	amod	33	6
+33	5	più	advmod	33	6
 33	6	letizie	obl	33	2
 34	1	dinanzi	case	34	3
 34	2	a	case	34	3
@@ -879,7 +879,7 @@ line	token	word	deprel	head_line	head_token
 126	3	parea	conj	122	1
 126	4	neve	xcomp	126	3
 126	5	testé	advmod	126	6
-126	6	mossa	acl	126	4
+126	6	mossa	amod	126	4
 127	1	e	cc	127	3
 127	2	or	advmod	127	3
 127	3	parëan	conj	122	1

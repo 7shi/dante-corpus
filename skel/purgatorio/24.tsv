@@ -317,8 +317,8 @@ line	token	word	role	arg_line	arg_token
 98	3	rimasi	subj	98	2
 98	3	rimasi	obl:in	98	5
 98	3	rimasi	obl:con	98	9
-99	7	marescalchi	subj	99	1
-99	7	marescalchi	obl	99	2
+99	2	fuor	subj	99	1
+99	2	fuor	attr	99	7
 100	6	intrato	subj	0	0
 100	6	intrato	obl:a	100	5
 101	6	fero	subj	101	3

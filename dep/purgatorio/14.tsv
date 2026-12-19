@@ -665,7 +665,7 @@ line	token	word	deprel	head_line	head_token
 90	5	poi	advmod	90	1
 90	6	del	case	90	8
 90	7	suo	det:poss	90	8
-90	8	valore	obl	90	4
+90	8	valore	nmod	90	4
 91	1	E	cc	91	8
 91	2	non	advmod	91	8
 91	3	pur	advmod	91	8
@@ -747,10 +747,10 @@ line	token	word	deprel	head_line	head_token
 101	6	di	case	101	7
 101	7	Fosco	nmod	101	5
 102	1	verga	root	0	0
-102	2	gentil	advmod	102	1
+102	2	gentil	amod	102	1
 102	3	di	case	102	5
 102	4	picciola	amod	102	5
-102	5	gramigna	obl	102	1
+102	5	gramigna	nmod	102	1
 103	1	Non	advmod	103	3
 103	2	ti	obj	103	3
 103	3	maravigliar	root	0	0

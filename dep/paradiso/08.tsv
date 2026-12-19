@@ -949,7 +949,7 @@ line	token	word	deprel	head_line	head_token
 132	8	a	case	132	9
 132	9	Marte	obl	132	7
 133	1	Natura	nsubj	134	2
-133	2	generata	acl	133	1
+133	2	generata	amod	133	1
 133	3	il	det	133	5
 133	4	suo	det:poss	133	5
 133	5	cammino	obj	134	2

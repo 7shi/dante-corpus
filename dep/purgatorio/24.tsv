@@ -219,7 +219,7 @@ line	token	word	deprel	head_line	head_token
 30	5	molte	amod	30	6
 30	6	genti	obj	30	2
 31	1	Vidi	root	0	0
-31	2	messer	appos	31	3
+31	2	messer	nmod	31	3
 31	3	Marchese	obj	31	1
 31	4	ch'	nsubj	31	5
 31	5	ebbe	acl:relcl	31	3
@@ -230,7 +230,7 @@ line	token	word	deprel	head_line	head_token
 32	4	a	case	32	5
 32	5	Forlì	obl	32	3
 32	6	con	case	32	8
-32	7	men	amod	32	8
+32	7	men	advmod	32	8
 32	8	secchezza	obl	32	3
 33	1	e	cc	33	4
 33	2	sì	advmod	33	4
@@ -742,9 +742,9 @@ line	token	word	deprel	head_line	head_token
 98	8	i	det	98	9
 98	9	due	obl	98	3
 99	1	che	nsubj	99	7
-99	2	fuor	obl	99	7
+99	2	fuor	cop	99	7
 99	3	del	case	99	4
-99	4	mondo	nmod	99	2
+99	4	mondo	nmod	99	7
 99	5	sì	advmod	99	6
 99	6	gran	amod	99	7
 99	7	marescalchi	acl:relcl	98	9
@@ -1127,7 +1127,7 @@ line	token	word	deprel	head_line	head_token
 153	1	nel	case	153	2
 153	2	petto	obl	153	7
 153	3	lor	det:poss	153	2
-153	4	troppo	amod	153	5
+153	4	troppo	advmod	153	5
 153	5	disir	obj	153	7
 153	6	non	advmod	153	7
 153	7	fuma	advcl	151	6

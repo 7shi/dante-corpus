@@ -415,7 +415,7 @@ line	token	word	deprel	head_line	head_token
 59	5	San	amod	59	6
 59	6	Pietro	nmod	59	3
 59	7	a	case	59	8
-59	8	Roma	obl	59	3
+59	8	Roma	nmod	59	3
 60	1	e	cc	60	5
 60	2	a	case	60	4
 60	3	sua	det:poss	60	4
@@ -792,7 +792,7 @@ line	token	word	deprel	head_line	head_token
 110	3	v'	obl	110	4
 110	4	era	conj	109	2
 110	5	mestier	nsubj	110	4
-110	6	più	amod	110	5
+110	6	più	advmod	110	5
 110	7	che	case	110	9
 110	8	la	det	110	9
 110	9	dotta	obl	110	6

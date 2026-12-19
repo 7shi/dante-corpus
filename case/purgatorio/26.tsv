@@ -142,6 +142,7 @@ line	token	word	case
 127	3	tu	nominative
 128	3	ti	dative
 129	2	quale	ablative
+130	1	falli	dative
 130	3	me	ablative
 131	4	noi	dative
 133	6	altrui	dative

@@ -681,7 +681,7 @@ line	token	word	deprel	head_line	head_token
 94	1	Al	case	94	3
 94	2	mio	det:poss	94	3
 94	3	ardor	obl	94	5
-94	4	fuor	advmod	94	5
+94	4	fuor	cop	94	5
 94	5	seme	root	0	0
 94	6	le	det	94	7
 94	7	faville	nsubj	94	5

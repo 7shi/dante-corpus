@@ -282,7 +282,7 @@ line	token	word	deprel	head_line	head_token
 39	1	fece	conj	36	1
 39	2	col	case	39	3
 39	3	senno	obl	39	1
-39	4	assai	amod	39	3
+39	4	assai	advmod	39	3
 39	5	e	cc	39	8
 39	6	con	case	39	8
 39	7	la	det	39	8

@@ -387,7 +387,7 @@ line	token	word	deprel	head_line	head_token
 55	1	Or	advmod	55	2
 55	2	dì	root	0	0
 55	3	a	case	55	5
-55	4	fra	appos	55	5
+55	4	fra	nmod	55	5
 55	5	Dolcin	obl	55	2
 55	6	dunque	advmod	55	2
 55	7	che	mark	55	9
@@ -543,7 +543,7 @@ line	token	word	deprel	head_line	head_token
 76	7	da	case	76	8
 76	8	Fano	nmod	76	5
 77	1	a	case	77	3
-77	2	messer	appos	77	3
+77	2	messer	nmod	77	3
 77	3	Guido	conj	76	5
 77	4	e	cc	77	7
 77	5	anco	advmod	77	7
@@ -783,7 +783,7 @@ line	token	word	deprel	head_line	head_token
 110	5	duol	obj	110	4
 110	6	con	case	110	7
 110	7	duolo	obl	110	4
-111	1	sen	aux	111	2
+111	1	sen	expl	111	2
 111	2	gio	advcl	109	4
 111	3	come	case	111	4
 111	4	persona	obl	111	2

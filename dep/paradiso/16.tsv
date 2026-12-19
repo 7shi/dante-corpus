@@ -926,7 +926,7 @@ line	token	word	deprel	head_line	head_token
 132	1	oggi	advmod	131	6
 132	2	colui	nsubj	131	6
 132	3	che	nsubj	132	5
-132	4	la	det	132	5
+132	4	la	obj	132	5
 132	5	fascia	acl:relcl	132	2
 132	6	col	case	132	7
 132	7	fregio	obl	132	5

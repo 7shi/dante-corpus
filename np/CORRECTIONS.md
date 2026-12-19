@@ -40,6 +40,7 @@ This document classifies those corrections by pattern with representative exampl
 | **28. *fero* a verb** | 1 narrowed (2026-12-17) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 36 | *Par.* 4:80 `[queste fero]` → `[queste]`. |
 | **29. Follow-ups of dep pattern 46** | 2 added, 2 removed, 1 narrowed (2026-12-17) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 37 | *Par.* 14:18 [*nòi*] removed (a verb); *Par.* 5:38 [*'l cibo rigido c'hai preso*] added (the relative clause now on *cibo*); *Purg.* 25:33 [*nego*] added (a noun); *Purg.* 25:42 [*le vene vane*] → [*le vene*], [*vene vane*] removed (*vane* a verb). |
 | **30. Follow-up of dep pattern 47** | 1 narrowed (2026-12-17) | [`../morph/CORRECTIONS.md`](../morph/CORRECTIONS.md) pattern 38 | *Purg.* 11:92 [*la cima dura*] → [*la cima*] (*dura* a verb, "lasts"). |
+| **31. Spans affected by verbal readings (2026-12-19)** | 8 removed, 3 added | [dep pattern 48](../dep/CORRECTIONS.md) | Removed spans headed by *gio*, *fascia*, *invidie*, *fiocca*, *scorte* and *falli*. Added *+si* and *+ne* on *sen* and *+li* on *falli* (morph pattern 39). |
 
 ---
 

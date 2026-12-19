@@ -190,7 +190,7 @@ line	token	word	deprel	head_line	head_token
 26	3	persone	conj	25	5
 26	4	in	case	26	6
 26	5	divina	amod	26	6
-26	6	natura	obl	26	3
+26	6	natura	nmod	26	3
 27	1	e	cc	27	5
 27	2	in	case	27	4
 27	3	una	det	27	4
@@ -1004,10 +1004,10 @@ line	token	word	deprel	head_line	head_token
 138	9	foce	nmod	138	6
 139	1	Non	advmod	139	2
 139	2	creda	root	0	0
-139	3	donna	amod	139	4
+139	3	donna	nmod	139	4
 139	4	Berta	nsubj	139	2
 139	5	e	cc	139	7
-139	6	ser	amod	139	7
+139	6	ser	nmod	139	7
 139	7	Martino	conj	139	4
 140	1	per	mark	140	2
 140	2	vedere	advcl	139	2

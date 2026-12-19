@@ -324,7 +324,6 @@ line	token	word	role	arg_line	arg_token
 125	5	fatte	obl:di	125	4
 126	3	parea	subj	126	2
 126	3	parea	attr	126	4
-126	6	mossa	subj	126	4
 127	3	parëan	subj	0	0
 127	3	parëan	xcomp	127	7
 127	7	tratte	subj	0	0

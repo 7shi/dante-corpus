@@ -684,7 +684,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 97	a'	a+i	preposition+article	m.	pl.				contraction
 97	tuoi	tuo	adjective	m.	pl.				
 97	vicini	vicino	noun	m.	pl.				
-97	invidie	invidia	noun	f.	pl.				
+97	invidie	invidiare	verb		sg.	2	present	subjunctive	
 98	poscia	poscia	adverb						
 98	che	che	conjunction						
 98	s'	si	pronoun		sg.	3			elision

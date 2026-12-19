@@ -149,6 +149,7 @@ line	token	word	role	arg_line	arg_token
 66	8	ascondo	subj	66	6
 66	8	ascondo	obj	66	5
 67	6	fiocca	subj	68	4
+67	6	fiocca	obl:di	67	4
 67	6	fiocca	obl:in	68	2
 68	0			0	0
 69	9	tocca	subj	68	8

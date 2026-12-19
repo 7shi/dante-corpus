@@ -418,7 +418,8 @@ def validate_unit(
     Layer 2-aware); and an `nmod` on an adjective that is not used as a nominal (a dependent of
     an adjective is `obl`, `_adjective_nmod_violations`, pattern 47; Layer 2-aware); and an
     `obl:agent` without a *da*/*per* `case` or off a passive participle (`_agent_violations`,
-    pattern 47; Layer 2-aware).
+    pattern 47; Layer 2-aware). Pattern 48 checks quantity adverbs, simple participles
+    and personal titles on nominal heads.
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -573,6 +574,7 @@ def validate_unit(
     violations.extend(_impersonal_infinitive_violations(all_rows, morph_rows))
     violations.extend(_copula_head_violations(all_rows, morph_rows))
     violations.extend(_adjective_nmod_violations(all_rows, morph_rows))
+    violations.extend(_nominal_modifier_violations(all_rows, morph_rows, dependents_of))
     violations.extend(_agent_violations(all_rows, morph_rows))
 
     return violations
@@ -935,6 +937,48 @@ def _copula_head_violations(
 # pattern 47).
 _NOMINAL_SLOT_RELATIONS = frozenset({"nsubj", "nsubj:pass", "obj", "iobj", "obl", "obl:agent", "nmod",
                                      "appos", "vocative", "orphan", "dislocated"})
+
+
+_QUANTITY_ADVERBS = frozenset({"più", "meno", "assai", "troppo", "tanto"})
+_PERSONAL_TITLES = frozenset({
+    "ser", "frate", "fra", "messer", "mastro", "conte", "giudice", "donna",
+    "metropolitano", "suora",
+})
+
+
+def _nominal_modifier_violations(
+    all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None,
+    children: dict[tuple[int, int], list[DepRow]],
+) -> list[Violation]:
+    """Check adnominal modifiers and preposed personal titles (pattern 48)."""
+    if morph_rows is None:
+        return []
+    out = []
+    for row in all_rows:
+        if row.deprel not in {"amod", "acl", "flat", "appos"}:
+            continue
+        pos = row.line, row.token
+        hp = row.head_line, row.head_token
+        own = _morph_at(morph_rows, *pos)
+        head = _morph_at(morph_rows, *hp)
+        if not own or not head or head.pos not in {"noun", "proper noun"}:
+            continue
+        expected = None
+        if row.deprel == "amod" and own.pos == "adverb" and own.lemma in _QUANTITY_ADVERBS:
+            expected = "advmod"
+        elif (own.pos == "noun" and row.word.lower() in _PERSONAL_TITLES
+              and pos < hp and head.word[:1].isupper()):
+            expected = "nmod"
+        elif row.deprel == "acl" and own.pos == "verb" and own.mood == "participle":
+            # A degree modifier may itself introduce a comparison (più che l'altre).
+            if all(c.deprel == "conj" or (c.deprel == "advmod" and
+                   not children.get((c.line, c.token))) for c in children.get(pos, ())):
+                expected = "amod"
+        if expected:
+            out.append(Violation(row.line, "tag",
+                                 f"{row.deprel} {row.line}.{row.token} {row.word!r} "
+                                 f"on {head.word!r} should be {expected}"))
+    return out
 
 
 def _adjective_nmod_violations(
