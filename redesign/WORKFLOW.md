@@ -147,7 +147,7 @@ accepted corrections. Compare incremental and full previews, resolve
 violations and explicitly review protected differences. Check the source
 and annotation snapshot again before committing a save. A failed or
 interrupted write must leave a recoverable accepted version. Reopen the
-canto and verify an empty preview. Run all six checks and the full tests.
+canto and verify an empty preview. Run `make check` for all six views and `uv run pytest -q` for the full suite.
 Report automatic completion, deferred items and post-review results
 separately.
 
@@ -158,5 +158,5 @@ separately.
 | 7.6 | Retire old annotation files and drivers only after checking direct path consumers, prompts, rules, history and entity resources. Keep one writable authority. |
 | 7.7 | Update the public workflow and architecture, verify a fresh checkout and rerun all checks. |
 
-The Stage 7.4 conversion can proceed independently of cloud experiments.
+The [fresh checkout checks](VERIFICATION.md) complete the migration.
 The current pilot scores do not justify regenerating accepted annotations.

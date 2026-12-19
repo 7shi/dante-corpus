@@ -83,3 +83,17 @@ def test_check_canto_spec_reports_the_first_bad_canticle():
     assert api.check_canto_spec(["inferno"], "1,33-") is None
     assert "purgatorio" in api.check_canto_spec(["inferno", "purgatorio"], "34")
     assert api.check_canto_spec(["inferno"], "1-x")
+
+
+def test_check_requires_a_complete_source_tree(tmp_path, monkeypatch, capsys):
+    from dante_corpus import cli
+
+    monkeypatch.setattr(api, "SRC_DIR", tmp_path)
+    assert cli.main(["check"]) == 1
+    assert "no source cantos" in capsys.readouterr().err
+    directory = tmp_path / "inferno"
+    directory.mkdir()
+    (directory / "01.txt").write_text("Incomplete checkout\n")
+    for args in (["check"], ["check", "inferno"]):
+        assert cli.main(args) == 1
+        assert "Expected cantos 1-34" in capsys.readouterr().err

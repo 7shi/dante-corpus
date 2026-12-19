@@ -115,7 +115,7 @@ def _compare_skeleton(name, number, lines, d, m, c, s, predicates, differences):
 
 def _complete_corpus():
     # A partial source checkout would silently change both training and evaluation.
-    corpus = {"inferno": 34, "purgatorio": 33, "paradiso": 33}
+    corpus = api.CANTO_COUNTS.copy()
     for name, count in corpus.items():
         if api.cantos(name) != tuple(range(1, count + 1)):
             raise ValueError(f"Expected cantos 1 through {count} for {name}")

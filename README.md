@@ -1,60 +1,78 @@
 # dante-corpus
 
-Queryable corpus package for Dante's Divine Comedy.
+Query and edit the Italian text of Dante’s *Divina Commedia*. All 100
+cantos have reviewed annotations for morphology, pronoun case, dependency
+syntax, noun phrases, predicate arguments and entity mentions. Each canto
+has one accepted [token file](annotations/inferno/01.jsonl).
 
-This project uses the following Italian text source:
+## First checkout
 
-- [La Divina Commedia di Dante: Complete by Dante Alighieri | Project Gutenberg](https://www.gutenberg.org/ebooks/1000)
-
-## Layout
-
-- `dante_corpus/` — Python package (`api.py`, `tokenizer.py`, layer modules, `skel/`, `cli.py`)
-- `src/` — normalized Italian source text, one `.txt` per canto. The normalization separates
-  **quotation marks** (guillemets `«»` marking speech) from **elisions** (contractions like
-  `l'altra`), and standardizes elision apostrophes to **U+0027** (ASCII `'`) throughout, so
-  tokenization can split on apostrophes without confusing them with speech delimiters.
-- `quotes/` — per-canticle XML that captures the **nested structure of speech** (who quotes
-  whom, embedded reported speech). Generated from the guillemet spans in `src/` by
-  `quotes/quotes.py` (see [`quotes/README.md`](quotes/README.md)); consumed by dante-analyze for
-  speaker/edge attribution.
-- `annotations/<canticle>/NN.jsonl` — authoritative token annotations for all 100 cantos.
-  Morphology, pronoun case, dependencies, noun phrases, predicate arguments and entity
-  mentions share one file per canto. Use [EditSession](redesign/INCREMENTAL_UPDATES.md)
-  for corrections and `uv run dante-corpus check` for validation.
-- `morph/`, `case/`, `np/`, `dep/`, `skel/`, `entity/` — linguistic resources,
-  prompts, review history and analysis tools. The [retirement record](redesign/RETIREMENT.md)
-  documents the former per-layer files and current replacements.
-- `proper_noun/` — standalone line-by-line proper-noun extraction seed used to bootstrap `entity/` (see [`proper_noun/README.md`](proper_noun/README.md)).
-
-## Plan
-
-[PLAN.md](PLAN.md) lays out the architecture of the corpus package: normalized Italian source text,
-nested speech quotes, the **canonicalized grammatical-analysis stack** (`morph`, `case`, `np`, `dep`,
-`skel`), and the **entity mention layer** (`entity`) built to support translation and interpretation.
-
-[ARCHITECTURE.md](ARCHITECTURE.md) maps the repository layout, inter-directory data and module
-dependencies across all seven harness-using layers (`morph/`, `proper_noun/`, `case/`, `np/`,
-`dep/`, `skel/`, `entity/`), and the boundary between `dante_corpus/` and `dante_corpus/harness/`.
-
-[HARNESS.md](HARNESS.md) is the guide and design reference for writing harness-compliant layer
-build drivers on `dante_corpus/harness/` — `PROMPT.md` management, `LayerAdapter` / `CorpusRunner`,
-live-run observability, artifact-based resume, streaming JSONL logs, and deterministic testing.
-
-## Usage
-
-See [`dante_corpus/README.md`](dante_corpus/README.md) for the full CLI and API reference.
+Use Python 3.10 or later, uv, Make and wget. Run from the repository root
+on a POSIX system.
 
 ```bash
-uv run dante-corpus list canticles
-uv run dante-corpus list cantos inferno
-uv run dante-corpus text lines inferno 1:1-3
-uv run dante-corpus text tokens inferno 1
-uv run dante-corpus text phrase inferno 1:1-3
-uv run dante-corpus text skel inferno 1:67-78
-uv run dante-corpus text entity inferno 1:70-78
-uv run dante-corpus quote show inferno 1 --format xml
-uv run dante-corpus canto show inferno 1 --format json
+uv sync --locked
+make
+make check
+uv run pytest -q
 ```
+
+The first build downloads [Project Gutenberg ebook 1000](https://www.gutenberg.org/ebooks/1000)
+to `src/pg1000.txt` if absent. It splits the text into cantos and builds
+the nested speech records in `quotes/`. With dependencies installed and
+that file cached, the same commands work offline. No API key is needed.
+The accepted `annotations/` files are tracked in Git and survive a rebuild.
+
+## Read a passage
+
+```bash
+uv run dante-corpus text lines paradiso 20:103-105
+uv run dante-corpus text skel paradiso 20:103-105
+uv run dante-corpus text entity inferno 1:74 --format json
+uv run dante-corpus hash paradiso 20
+```
+
+```python
+from dante_corpus import canto
+
+passage = canto("paradiso", 20)
+print(passage.line(105).text)
+for edge in passage.dep()[105]:
+    print(edge.word, edge.deprel, edge.head_line, edge.head_token)
+```
+
+The first word on line 105 depends on token 6 of line 103. A query can
+display a single verse while the annotation retains the cross-line link.
+See the [CLI and Python reference](dante_corpus/README.md) for more views.
+
+## Correct or generate annotations
+
+- **Correct accepted data.** Open an [editing session](redesign/INCREMENTAL_UPDATES.md)
+  for the canto. Edit related decisions together, inspect the preview and
+  resolve protected choices before saving. Check the affected canto with
+  `uv run dante-corpus check paradiso -c 20` and inspect the Git diff.
+- **Try a fresh analysis.** Follow the [draft workflow](redesign/MIGRATION.md#stage-754--validation-and-generation).
+  Plan and replay work offline. Only an explicit generation run contacts a
+  model. Keep the draft directory separate from the accepted tree.
+- **Export for an older consumer.** Run
+  `uv run python -m redesign.migrate export tmp/current-exports` with a
+  fresh destination. The six TSVs per canto are disposable views.
+
+## Repository guide
+
+| Path | Purpose |
+| --- | --- |
+| `src/`, `quotes/` | Text normalization and nested speech extraction |
+| `annotations/` | One [token-v1 JSONL](redesign/TOKEN_STORAGE.md) file per canto |
+| `dante_corpus/` | Readers, validators, linguistic rules, editing and CLI |
+| `redesign/` | Generation, evaluation and compatibility tools |
+| `morph/`, `case/`, `np/`, `dep/`, `skel/`, `entity/` | Linguistic resources, prompts, correction history and audit tools |
+| `proper_noun/` | Independent historical seed for entity annotation |
+
+[Architecture](ARCHITECTURE.md) describes the current data flow.
+[REDESIGN.md](REDESIGN.md) records the decisions and experiments behind it.
+The [retirement record](redesign/RETIREMENT.md) maps historical commands
+to their replacements.
 
 ## Use from another project
 
@@ -71,14 +89,6 @@ uv add --editable /path/to/dante-corpus
 That keeps `dante-corpus` as a normal package dependency while the repository still
 lives locally outside the consuming project. Run `make` first so the source tree already
 contains the materialized source text and quote XML that the editable install will read.
-
-## Build assets
-
-Source text and quote XML are materialized relative to this repository:
-
-```bash
-make
-```
 
 ## Downstream Projects
 

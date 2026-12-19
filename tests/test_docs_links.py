@@ -15,6 +15,7 @@ can be checked offline, and a test that needs the network is a test that gets
 skipped.
 """
 
+import os
 import re
 from pathlib import Path
 
@@ -29,11 +30,24 @@ SKIP_DIRS = {".git", ".venv", "node_modules", "__pycache__"}
 
 def markdown_files(root: Path) -> list[Path]:
     """Every tracked-looking `.md` file under `root`, tooling directories excluded."""
-    return sorted(
-        path
-        for path in root.rglob("*.md")
-        if not any(part in SKIP_DIRS or part.startswith(".") for part in path.relative_to(root).parts)
-    )
+    files = []
+    for directory, subdirs, names in os.walk(root):
+        current = Path(directory)
+        subdirs[:] = [
+            name for name in subdirs
+            if name not in SKIP_DIRS and not name.startswith(".")
+            and not (current == root and name == "tmp")
+        ]
+        files.extend(current / name for name in names if name.endswith(".md"))
+    return sorted(files)
+
+
+def test_only_root_scratch_directory_is_excluded(tmp_path):
+    for directory in ("tmp/cache", "docs/tmp"):
+        folder = tmp_path / directory
+        folder.mkdir(parents=True)
+        (folder / "README.md").write_text("[missing](missing.md)", encoding="utf-8")
+    assert markdown_files(tmp_path) == [tmp_path / "docs/tmp/README.md"]
 
 
 def broken_links(root: Path) -> list[str]:

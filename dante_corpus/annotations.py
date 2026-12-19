@@ -13,7 +13,7 @@ from ._transaction import Conflict
 
 def relative_path(canticle: str, number: int) -> Path:
     if (canticle not in api.VALID_CANTICLES or type(number) is not int
-            or not 1 <= number <= (34 if canticle == "inferno" else 33)):
+            or not 1 <= number <= api.CANTO_COUNTS[canticle]):
         raise ValueError(f"Invalid canto {canticle} {number}")
     return Path(canticle) / f"{number:02d}.jsonl"
 

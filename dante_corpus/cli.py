@@ -332,7 +332,7 @@ def build_parser() -> argparse.ArgumentParser:
     roots = parser.add_subparsers(dest="root", required=True)
 
     check = roots.add_parser("check", help="Validate all six views of JSONL")
-    check.add_argument("canticle", nargs="?", choices=api.canticles())
+    check.add_argument("canticle", nargs="?", choices=api.VALID_CANTICLES)
     check.add_argument("-c", "--cantos")
 
     list_parser = roots.add_parser("list")
@@ -581,8 +581,12 @@ def _handle_check(args: argparse.Namespace) -> int:
         raise ValueError("-c requires a canticle")
     store = AnnotationStore(args.annotation_root)
     checked = failed = 0
-    for name in (args.canticle,) if args.canticle else api.canticles():
-        for number in api.select_cantos(name, args.cantos):
+    for name in (args.canticle,) if args.canticle else api.VALID_CANTICLES:
+        numbers = api.select_cantos(name, args.cantos)
+        count = api.CANTO_COUNTS[name]
+        if args.cantos is None and numbers != tuple(range(1, count + 1)):
+            raise ValueError(f"Incomplete {name} source tree. Expected cantos 1-{count}. Run make.")
+        for number in numbers:
             checked += 1
             try:
                 problems = validate(store.read(name, number).model)

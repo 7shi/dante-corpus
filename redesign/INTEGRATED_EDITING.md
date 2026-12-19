@@ -56,9 +56,10 @@ are a serialization preview and have not passed the grammatical checks.
   empty predicates and argument coordinates. Replacing the accepted
   predicates during import or preview would lose those choices.
 - **Source remains read-only.** `model.source` exposes the original
-  `api.Canto`. Its methods read the files on disk. They do not reflect
-  pending changes. Tokenization, text, quotes and the proper-noun seed are
-  outside the six editable annotation TSVs.
+  `api.Canto`. During an editing session, queries on this object show the
+  accepted snapshot while the working model carries pending changes.
+  Tokenization, text, quotes and the proper-noun seed remain separate
+  from the accepted token file.
 
 ## Lossless adapters
 

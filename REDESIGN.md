@@ -1,6 +1,6 @@
 # Corpus Redesign: Pre-annotation, Derivation, and Reusable Workflows
 
-**Status** — Stage 7.6 legacy annotation retirement complete, 2026-12-20. The original baseline is
+**Status** — Stage 7.7 workflow and checkout verification complete, 2026-12-20. The original baseline is
 `5d243c4`. [ARCHITECTURE.md](ARCHITECTURE.md) describes the current system,
 [PLAN.md](PLAN.md) defines the corpus scope, and [HARNESS.md](HARNESS.md)
 documents the existing LLM execution infrastructure.
@@ -249,7 +249,7 @@ Stage 6 compares [verse JSONL](redesign/STORAGE.md) and [token JSONL](redesign/T
 Stage 7.1 starts with the [Inferno 1 cold-start pilot](redesign/BOOTSTRAP.md) before changing any authoritative files.
 Stage 7.2 [reviews generated structures and entities](redesign/REFINE.md) with the token analyses held fixed.
 Stage 7.3 defines the [construction and correction workflow](redesign/WORKFLOW.md) and migration gates.
-Stage 7.4 [stages all 100 cantos and verifies their exports](redesign/MIGRATION.md). The TSVs remain authoritative.
+Stage 7.4 [stages all 100 cantos and verifies their exports](redesign/MIGRATION.md). The TSVs were still authoritative at that stage.
 Stage 7.5.1 introduces the [JSONL file store](redesign/MIGRATION.md#stage-751--jsonl-file-access) used by the migration runner.
 Stage 7.5.2 adds [opt-in JSONL queries](dante_corpus/README.md#reading-staged-jsonl) and a [reader comparison](redesign/read_parity.py).
 Stage 7.5.3 supports [editing and recovery on isolated JSONL snapshots](redesign/INCREMENTAL_UPDATES.md#editing-a-jsonl-copy).
@@ -274,6 +274,7 @@ their replacements reproduce the accepted analyses or each intentional
 difference has been reviewed and recorded.
 
 The integrated JSONL files are authoritative. Stage 7.6 [retires per-layer generation and data](redesign/RETIREMENT.md).
+Stage 7.7 documents the [current architecture](ARCHITECTURE.md) and [fresh checkout checks](redesign/VERIFICATION.md).
 Keep `src/` and `quotes/` unchanged. Scope the migration to Dante. The
 remaining transfer work is an independent, timed review on fresh passages
 as described in the [RVF 2 benchmark](redesign/petrarch/BENCHMARK.md).

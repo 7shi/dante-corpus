@@ -2,7 +2,7 @@
 
 **Decision for Stage 7.** Adopt one UTF-8 JSON Lines file per canto under
 `annotations/<canticle>/NN.jsonl`, with one accepted analysis per token.
-The six TSVs per canto remain authoritative during this experiment.
+The [cutover](MIGRATION.md#stage-755--cutover) made these files authoritative.
 Do not maintain two editable copies. Leave `src/`, `quotes/` and the
 corpus-wide entity catalog outside the token files.
 
@@ -124,8 +124,7 @@ acceptable for a 17 MB corpus given the priority on integrated editing.
 Retain compact TSV export for consumers and use field-level previews for
 review. No prompt savings are assumed.
 
-Before switching readers or removing TSVs, Stage 7 must verify public
-queries, byte-compatible exports and hashes, six validators, concurrent
-edits, recovery, generation checkpoints and protected decisions. Only
-then switch the annotation source of truth and retire redundant writers.
-The project remains specific to the Divine Comedy.
+The [migration](MIGRATION.md) verified the public queries, exports, hashes,
+validators, recovery and generation checkpoints. [Stage 7.6](RETIREMENT.md)
+retired the redundant per-layer files. The project remains specific to
+the Divine Comedy.

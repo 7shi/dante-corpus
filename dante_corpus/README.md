@@ -1,8 +1,9 @@
 # dante_corpus
 
-Python library and CLI serving the Italian source text of Dante's *Divina Commedia*, quote trees, the frozen grammatical analysis stack (`morph/`, `case/`, `np/`, `dep/`, `skel/`), the Entity Mention Layer (`entity/`), and per-canto SHA-256 content hashes — all offline with zero model calls at query time.
-
----
+The Python API and CLI read six views of the same accepted canto.
+Queries run offline. Complete the [first checkout](../README.md#first-checkout)
+before using the examples. Prefix CLI commands with `uv run` outside
+the activated environment.
 
 ## CLI
 
@@ -46,11 +47,11 @@ annotations/ <canticle>/NN.jsonl  All six annotation views, one record per token
 ```python
 canticles() -> tuple[str, ...]
 cantos(canticle: str) -> tuple[int, ...]
-canto(canticle: str, number: int) -> Canto
+canto(canticle: str, number: int, *, annotation_root=None) -> Canto
 ref(spec: str) -> tuple[Line, ...]        # e.g. "inferno 1:1-12"
 ```
 
-Shared `-c`/`--canto` selection helpers for build drivers: `CANTO_SPEC_HELP`, `parse_canto_spec(spec)`, `select_cantos(canticle, spec)`, and `check_canto_spec(canticles, spec)`.
+The check command accepts `-c` or `--cantos` after a canticle name. Selection helpers include `CANTO_SPEC_HELP`, `parse_canto_spec(spec)`, `select_cantos(canticle, spec)`, and `check_canto_spec(canticles, spec)`.
 
 ### `Canto` Methods
 
@@ -61,11 +62,13 @@ c.lines(start=1, end=None) -> tuple[Line, ...]
 c.quotes()   -> tuple[QuoteSpan, ...]
 c.morph()    -> dict[int, tuple[MorphRow, ...]]
 c.case()     -> dict[int, tuple[CaseRow, ...]]
-c.np()       -> tuple[NPSpan, ...]
+c.np()       -> tuple[NPSpan, ...]        # nested forest
+c.np_rows()  -> dict[int, tuple[NPSpan, ...]]  # flat spans
 c.dep()      -> dict[int, tuple[DepRow, ...]]
-c.phrases()  -> tuple[Phrase, ...]         # serve-time, from dep/ (+ morph/)
+c.phrases()  -> tuple[Phrase, ...]         # serve-time, from dependencies and morphology
 c.bracketed() -> dict[int, str]           # line -> text with nested brackets
 c.skel()     -> tuple[SkelTuple, ...]
+c.skel_rows() -> dict[int, tuple[SkelRow, ...]]  # before grouping
 c.entities() -> tuple[EntityMention, ...]
 c.hashes()   -> dict[str, str]            # layer -> sha256
 ```
@@ -88,7 +91,7 @@ All of them, and `SkelArg`, are importable from the package root (`from dante_co
 
 ### Phrase Bracketing (`phrase.py`)
 
-`Canto.phrases()` / `Canto.bracketed()` / `dante-corpus text phrase` read nested constituents off the `dep/` tree at serve time (no artifact; `morph/` only tells verbal heads apart). Under a clause head every dependent is bracketed, even a single word, and the head with its `aux`/`aux:pass`/`cop` forms one verbal constituent; under a nominal head `case`/`det` and single-word modifiers stay bare; `mark`/`cc` stay bare everywhere; the sentence unit itself is not bracketed.
+`Canto.phrases()` / `Canto.bracketed()` / `dante-corpus text phrase` read nested constituents off the dependency tree at query time, using morphology to identify verbal heads. Under a clause head every dependent is bracketed, even a single word, and the head with its `aux`/`aux:pass`/`cop` forms one verbal constituent; under a nominal head `case`/`det` and single-word modifiers stay bare; `mark`/`cc` stay bare everywhere; the sentence unit itself is not bracketed.
 
 ```text
 1: (Nel mezzo (del cammin (di nostra vita)))
@@ -112,9 +115,16 @@ Labels are allocated over the whole canto, so a line range may show brackets ope
 
 ---
 
-## Generic LLM Execution Framework (`harness/`)
+## Editing and review
 
-`dante_corpus.harness` is a self-contained, corpus-agnostic LLM-in-the-loop execution framework (enforced to import nothing else from `dante_corpus` by `tests/test_harness_boundary.py`). Layer build drivers declare prompts in `PROMPT.md`, plug in a `LayerAdapter`, and run through `CorpusRunner` + `add_harness_args` to inherit all standing patterns automatically (stateful `llm7shi` Client, structured `<verdict>` retry loop, `HarnessStatusLine`, per-unit durability, resume from the layer's own artifacts, streaming JSONL logs, `RunReport`, and `StubGenerate` deterministic testing); see `dante_corpus/harness/__init__.py` and [`../HARNESS.md`](../HARNESS.md).
+Use [EditSession](../redesign/INCREMENTAL_UPDATES.md) to propose corrections.
+A preview includes changes across all six logical views. Only a reviewed
+save writes the selected JSONL file. Open a new canto object after a save
+to see the accepted changes.
+
+The [generation runner](../redesign/generate.py) produces separate drafts.
+The [harness](../HARNESS.md) supports the independent proper-noun seed
+driver and retains the history of the earlier per-layer experiments.
 
 ## Reading staged JSONL
 
@@ -150,7 +160,7 @@ paths, `hashes.artifact_path` addresses the default JSONL file for all six views
 
 ## Checking staged JSONL
 
-Select the complete tree, a canticle or specific cantos. The command checks the source alignment
+A full check requires all 100 source cantos. A canticle check requires every canto in that canticle. Use `-c` to check a selection. The command checks the source alignment
 and all six annotation views without falling back to TSV files. Missing,
 unreadable or invalid cantos produce diagnostics and a nonzero exit status.
 

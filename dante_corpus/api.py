@@ -29,7 +29,8 @@ SkelTuple = _skel.SkelTuple
 EntityMention = _entity.EntityMention
 Phrase = _phrase.Phrase
 
-VALID_CANTICLES = ("inferno", "purgatorio", "paradiso")
+CANTO_COUNTS = {"inferno": 34, "purgatorio": 33, "paradiso": 33}
+VALID_CANTICLES = tuple(CANTO_COUNTS)
 REF_RE = re.compile(
     r"^(?P<canticle>inferno|purgatorio|paradiso)\s+"
     r"(?P<canto>\d+)"
