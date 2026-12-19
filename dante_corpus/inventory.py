@@ -5,11 +5,8 @@ import json
 from collections import Counter, defaultdict
 
 from . import api, case, dep, morph, np, skel
+from .italian import reading as _analysis
 from .skel.derive import derive_unit
-
-
-def _analysis(row: morph.MorphRow) -> tuple[str, ...]:
-    return (row.lemma, row.pos, row.gender, row.number, row.person, row.tense, row.mood)
 
 
 def _lexicon():

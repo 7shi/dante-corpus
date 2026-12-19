@@ -5,16 +5,13 @@ import json
 from collections import Counter, defaultdict
 
 from . import api, case, dep, inventory, morph, np
+from .italian import case_key as _case_key, nominal_spans as _nominals
 from .skel.derive import (
     _control_subject_candidates, _coordination_head, _inherited_subject,
     _np_head_equivalent, derive_unit,
 )
 
 ZERO = (0, 0)
-
-
-def _case_key(row):
-    return row.word, row.lemma, row.pos
 
 
 def _case_lexicon():
@@ -25,31 +22,6 @@ def _case_lexicon():
             for row in rows:
                 readings[_case_key(forms[line][row.token - 1])].add(row.case)
     return readings
-
-
-def _nominals(rows, edges):
-    """Propose bare nominal heads and contiguous, line-local modifier spans."""
-    children = defaultdict(list)
-    for edge in edges:
-        if edge.head_line == edge.line and edge.deprel in {
-            "amod", "det", "det:poss", "nummod", "flat", "compound", "nmod"
-        }:
-            children[edge.head_token].append(edge.token)
-    result = set()
-    for token, row in enumerate(rows, 1):
-        if row.pos not in {"noun", "proper noun", "pronoun", "relative pronoun"}:
-            continue
-        result.add((token, token, token))
-        members = set()
-        stack = [token]
-        while stack:
-            child = stack.pop()
-            if child not in members:
-                members.add(child)
-                stack.extend(children[child])
-        if max(members) - min(members) + 1 == len(members):
-            result.add((min(members), max(members), token))
-    return result
 
 
 def _subject_evidence(pos, stored, derived, index, choices, unresolved, spans):

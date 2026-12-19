@@ -1,0 +1,98 @@
+{
+  "paradiso": {
+    "case": {
+      "abstained": 2925,
+      "conflict": 34,
+      "matched": 1376,
+      "total": 4335
+    },
+    "dep": {
+      "abstained": 31830,
+      "conflict": 24,
+      "matched": 1555,
+      "total": 33409
+    },
+    "morph": {
+      "abstained": 15178,
+      "conflict": 1017,
+      "matched": 17214,
+      "total": 33409
+    },
+    "morph_basis": {
+      "ambiguous": 9923,
+      "neighbor": 2627,
+      "unique": 15604,
+      "unseen": 5255
+    },
+    "morph_matches": {
+      "neighbor": 2338,
+      "unique": 14876
+    },
+    "np": {
+      "matched": 8564,
+      "proposed_only": 5884,
+      "stored_only": 3547
+    },
+    "preserved": {
+      "entity_decisions": 1062,
+      "notes": 8241
+    },
+    "skel": {
+      "matched": 11215,
+      "proposed_only": 376,
+      "stored_only": 707
+    },
+    "verified": {
+      "cantos": 33,
+      "files": 198
+    }
+  },
+  "purgatorio": {
+    "case": {
+      "abstained": 3071,
+      "conflict": 24,
+      "matched": 1373,
+      "total": 4468
+    },
+    "dep": {
+      "abstained": 32447,
+      "conflict": 21,
+      "matched": 1585,
+      "total": 34053
+    },
+    "morph": {
+      "abstained": 14952,
+      "conflict": 1006,
+      "matched": 18095,
+      "total": 34053
+    },
+    "morph_basis": {
+      "ambiguous": 10275,
+      "neighbor": 2727,
+      "unique": 16374,
+      "unseen": 4677
+    },
+    "morph_matches": {
+      "neighbor": 2467,
+      "unique": 15628
+    },
+    "np": {
+      "matched": 8782,
+      "proposed_only": 5416,
+      "stored_only": 3223
+    },
+    "preserved": {
+      "entity_decisions": 876,
+      "notes": 8865
+    },
+    "skel": {
+      "matched": 12368,
+      "proposed_only": 434,
+      "stored_only": 870
+    },
+    "verified": {
+      "cantos": 33,
+      "files": 198
+    }
+  }
+}
