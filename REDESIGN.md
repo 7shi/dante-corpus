@@ -1,6 +1,6 @@
 # Corpus Redesign: Pre-annotation, Derivation, and Reusable Workflows
 
-**Status** — Design proposal, 2026-12-19. Measurements refer to commit
+**Status** — Stage 7.3 workflow defined, 2026-12-20. The original baseline is
 `5d243c4`. [ARCHITECTURE.md](ARCHITECTURE.md) describes the current system,
 [PLAN.md](PLAN.md) defines the corpus scope, and [HARNESS.md](HARNESS.md)
 documents the existing LLM execution infrastructure.
@@ -80,8 +80,8 @@ Keep the dictionary fixed while processing both other canticles.
 
 Agreement rates use proposed tokens as the denominator. Even this restricted
 lookup disagrees on 1,474 complete analyses. Retain the alternatives and
-allow review of apparently unambiguous forms. Transfer to another author,
-period, or spelling system remains unmeasured.
+allow review of apparently unambiguous forms. The [Petrarch pilot](redesign/petrarch/README.md) separately evaluates
+transfer to another author.
 
 ### Case and noun phrases
 
@@ -246,8 +246,9 @@ Stage 3 introduces [integrated editing in memory](redesign/INTEGRATED_EDITING.md
 Stage 4 adds [incremental updates and recoverable saves](redesign/INCREMENTAL_UPDATES.md).
 Stage 5 covers [pre-annotation and reviewed reconstruction on Dante](redesign/TRANSFER.md). See also the [Petrarch pilot](redesign/petrarch/README.md).
 Stage 6 compares [verse JSONL](redesign/STORAGE.md) and [token JSONL](redesign/TOKEN_STORAGE.md) with TSVs. Token JSONL is the migration target.
-Stage 7 starts with the [Inferno 1 cold-start pilot](redesign/BOOTSTRAP.md) before changing any authoritative files.
+Stage 7.1 starts with the [Inferno 1 cold-start pilot](redesign/BOOTSTRAP.md) before changing any authoritative files.
 Stage 7.2 [reviews generated structures and entities](redesign/REFINE.md) with the token analyses held fixed.
+Stage 7.3 defines the [construction and correction workflow](redesign/WORKFLOW.md) and migration gates.
 
 | Stage | Deliverable | Evidence needed to proceed |
 | --- | --- | --- |
@@ -265,7 +266,7 @@ each implementation stage. Preserve the distinction between dependency
 their replacements reproduce the accepted analyses or each intentional
 difference has been reviewed and recorded.
 
-The six annotation TSVs per canto remain authoritative until Stage 7.
+The six annotation TSVs per canto remain authoritative until the Stage 7.5 cutover.
 Keep `src/` and `quotes/` unchanged. Scope the migration to Dante. The
 remaining transfer work is an independent, timed review on fresh passages
 as described in the [RVF 2 benchmark](redesign/petrarch/BENCHMARK.md).
