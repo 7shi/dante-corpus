@@ -33,9 +33,19 @@ class AnnotationStore:
     def path(self, canticle: str, number: int) -> Path:
         return self.root / relative_path(canticle, number)
 
+    def journal(self, canticle: str, number: int) -> Path:
+        return self.path(canticle, number).with_name(f".{number:02d}.jsonl.edit-journal")
+
+    def _check_pending(self, canticle, number):
+        journal = self.journal(canticle, number)
+        if journal.exists():
+            raise Conflict(f"Unfinished save. Recover {journal} before editing")
+
     def read(self, canticle: str, number: int) -> Snapshot:
         path = self.path(canticle, number)
+        self._check_pending(canticle, number)
         data = path.read_bytes()
+        self._check_pending(canticle, number)
         source = api.canto(canticle, number)
         try:
             model = token_storage.decode(source, data)
@@ -55,6 +65,7 @@ class AnnotationStore:
         fd = os.open(path.parent, os.O_RDONLY | os.O_DIRECTORY)
         try:
             fcntl.flock(fd, fcntl.LOCK_EX)
+            self._check_pending(name, number)
             if api.canto(name, number).lines() != model.source.lines():
                 raise Conflict(f"Source changed for {path}")
             current = path.read_bytes() if path.exists() else None

@@ -4,6 +4,7 @@ import sys
 from pathlib import Path
 
 from . import api
+from ._transaction import Conflict
 from . import case as _case
 from . import dep as _dep
 from . import skel as _skel
@@ -583,7 +584,7 @@ def main(argv: list[str] | None = None) -> int:
             return _handle_quote(args)
         if args.root == "canto":
             return _handle_canto(args)
-    except (FileNotFoundError, ValueError) as exc:
+    except (FileNotFoundError, ValueError, Conflict) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 1
 

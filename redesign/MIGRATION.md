@@ -109,7 +109,6 @@ tests/test_migrate.py` for focused tests.
 
 | Remaining step | Deliverable |
 | --- | --- |
-| 7.5.3 | Connect editing sessions and test conflicts, interruption and recovery end to end. |
 | 7.5.4 | Adapt validators and generation checkpoints to the integrated store. |
 | 7.5.5 | Recheck the input snapshot, place the 100 files and switch readers and writers together. |
 
@@ -141,3 +140,15 @@ readers or editing sessions.
 The Stage 7.5.1 snapshot matched the TSV checkout on all 100 cantos,
 including 900 API view comparisons, 100 independent hash comparisons
 and 1,600 CLI output comparisons.
+
+## Stage 7.5.3 — Editing and recovery
+
+The [same session interface](INCREMENTAL_UPDATES.md#editing-a-jsonl-copy)
+now accepts an explicit JSONL root. Its preview compares logical layer
+exports. The only annotation file replaced is the selected canto's JSONL.
+The TSV checkout remains authoritative. Use a separate copy when testing
+edits because a changed snapshot will no longer match its migration manifest.
+
+Opening each of the 100 staged cantos in a JSONL session produced the
+same hashes as the TSV checkout. With no edits, all 100 full previews
+returned no changes, protected conflicts or validation issues.

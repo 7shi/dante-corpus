@@ -117,3 +117,65 @@ full previews, a cross-line edit and reload, clitic refresh, invalid cases,
 hard and soft violations, protected arguments, stale plans and files,
 failure on the second replacement, failed rollback, refusal to overwrite
 a third version, and repeatable recovery.
+
+## Editing a JSONL copy
+
+Stage 7.5.3 adds an optional `annotation_root` to `EditSession` and
+`recover`. Without it the original TSV workflow applies. To try the
+cross-line example without touching a verified snapshot, copy one canto
+to a fresh temporary directory. Run this example once per directory.
+
+```python
+from pathlib import Path
+from dante_corpus import analysis
+from dante_corpus.annotations import AnnotationStore
+from dante_corpus.editing import EditSession
+
+root = Path("tmp/edit-example/annotations")
+AnnotationStore(root).write(analysis.load("paradiso", 20), expected=None)
+session = EditSession("paradiso", 20, annotation_root=root)
+unit = session.model.unit(105)
+unit.token(105, 1).attach("conj", (105, 6))
+unit.token(105, 6).attach("nsubj", (103, 6))
+plan = session.preview()
+assert plan == session.preview(full=True)
+assert plan.changed == ("dep", "skel")
+print(plan.diff)
+```
+
+After inspecting the hypothetical change, `session.save(plan)` would
+replace only `tmp/edit-example/annotations/paradiso/20.jsonl`. The paths
+in the diff label the logical TSV exports. The session revalidates the
+preview, checks explicit decisions to keep protected groups, serializes
+the refreshed candidate and verifies all six exports before writing.
+Queries on `session.model.source` show the accepted snapshot while the
+editor's pending changes live on the model. Reacquire token references
+after a successful save.
+
+The transaction locks the canticle directory and checks both the raw
+source and the original JSONL bytes, even for a no-op save. A changed
+canto uses one atomic replacement. A short-lived journal records the old
+and new bytes so that a failure after replacement can still be rolled
+back. The journal for this example is `paradiso/.20.jsonl.edit-journal`
+under the selected root. An interrupted transaction blocks new sessions,
+snapshot reads and low-level writes for that canto pending recovery.
+Other cantos and the TSV tree have separate journals.
+
+After inspecting an interrupted save, use the same root for recovery.
+
+```python
+from dante_corpus.editing import recover
+
+restored = recover("paradiso", 20, annotation_root=root)
+```
+
+Recovery restores the previous version and returns true, or returns false
+when there is no pending journal. If the file matches neither recorded
+version, it preserves both the external file and the journal for manual
+reconciliation. Open a new session after recovery. The lock protects
+cooperating processes on a local POSIX filesystem. External writers must
+coordinate separately.
+
+[JSONL integration tests](../tests/test_jsonl_editing.py) cover cross-line
+propagation, layer hashes, protected choices, invalid and stale changes,
+a concurrent session, rollback after replacement and interrupted rollback.

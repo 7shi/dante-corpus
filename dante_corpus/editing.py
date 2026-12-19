@@ -4,10 +4,12 @@ from __future__ import annotations
 
 from collections import defaultdict
 from copy import deepcopy
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from difflib import unified_diff
+from pathlib import Path
 
-from . import _transaction, analysis, case, dep, entity, hashes, morph, np, skel
+from . import _transaction, analysis, case, dep, entity, hashes, morph, np, skel, token_storage
+from .annotations import AnnotationStore
 from ._transaction import Conflict, recover
 from .skel.models import _row_sort_key
 
@@ -132,23 +134,34 @@ def _check(model, original, full):
 class EditSession:
     """A single-canto edit. Preview is pure and save requires the reviewed preview."""
 
-    def __init__(self, canticle: str, number: int):
+    def __init__(self, canticle: str, number: int, *, annotation_root: Path | None = None):
+        self._root = Path(annotation_root).resolve() if annotation_root is not None else None
         self._reload(canticle, number)
 
     def _reload(self, canticle, number):
-        with _transaction._locked(canticle, number) as (_, journal):
+        with _transaction._locked(canticle, number, annotation_root=self._root) as (_, journal):
             if journal.exists():
                 raise Conflict(f"Unfinished save. Recover {journal} before editing")
             self._source = hashes.artifact_bytes("text", canticle, number)
-            self._original = analysis.load(canticle, number)
+            if self._root is None:
+                self._original = analysis.load(canticle, number)
+            else:
+                snapshot = AnnotationStore(self._root).read(canticle, number)
+                self._raw = snapshot.data
+                self._original = snapshot.model
             self._before = self._original.export()
             self.model = deepcopy(self._original)
+            if self._root is not None:
+                # Source queries expose the loaded snapshot, never unsaved edits or TSVs.
+                source = replace(self.model.source, _analysis=self._original)
+                self.model = replace(self.model, source=source)
 
     def _plan(self, full):
         if any(not skel.RULES.is_enabled(rule.id) for rule in skel.RULES.all_rules()):
             raise RuntimeError("Cannot edit with disabled skeleton rules")
-        candidate = deepcopy(self.model)
-        if tuple(line.source for unit in candidate.units for line in unit.lines) != self._original.source.lines():
+        candidate = deepcopy(replace(self.model, source=replace(self.model.source, _analysis=None)))
+        if (candidate.source != self._original.source or
+                tuple(line.source for unit in candidate.units for line in unit.lines) != self._original.source.lines()):
             raise ValueError("Source edits require token realignment")
         candidate.export()  # Check row ownership before running the linguistic checks.
         issues, reviews = _check(candidate, self._original, full)
@@ -161,7 +174,7 @@ class EditSession:
             chunks.extend(unified_diff(self._before[layer].decode().splitlines(True),
                                        output[layer].decode().splitlines(True),
                                        "a/" + filename, "b/" + filename))
-        return Preview("".join(chunks), changed, reviews, issues), output
+        return Preview("".join(chunks), changed, reviews, issues), output, candidate
 
     def preview(self, *, full=False) -> Preview:
         """Compare the proposed export with the loaded files. Full mode refreshes every unit."""
@@ -169,7 +182,7 @@ class EditSession:
 
     def save(self, reviewed: Preview, *, keep: tuple[Review, ...] = ()) -> None:
         """Revalidate and commit the reviewed changes. Explicitly keep any protected choices."""
-        plan, output = self._plan(False)
+        plan, output, candidate = self._plan(False)
         if plan != reviewed:
             raise Conflict("Pending edits changed after preview")
         if plan.violations:
@@ -177,6 +190,13 @@ class EditSession:
         if plan.reviews != keep:
             raise Conflict("Resolve protected choices or specify the reviewed items to keep")
         source = self._original.source
-        _transaction.commit(source.canticle, source.number, self._before, output, self._source)
+        if self._root is None:
+            _transaction.commit(source.canticle, source.number, self._before, output, self._source)
+        else:
+            data = token_storage.encode(candidate) if plan.changed else self._raw
+            if token_storage.decode(source, data).export() != output:
+                raise ValueError("JSONL does not reproduce the reviewed layer changes")
+            _transaction.commit(source.canticle, source.number, {"jsonl": self._raw},
+                                {"jsonl": data}, self._source, annotation_root=self._root)
         if plan.changed:
             self._reload(source.canticle, source.number)
