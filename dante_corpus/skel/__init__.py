@@ -55,6 +55,7 @@ from .io import (
     resolve_chunk,
     stray_sentinels,
     tuples_canto,
+    tuples_rows,
     write_skel,
 )
 from .models import (

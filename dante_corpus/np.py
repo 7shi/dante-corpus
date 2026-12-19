@@ -524,7 +524,10 @@ def nest(spans: list[NPSpan]) -> tuple[NPSpan, ...]:
 
 def nest_canto(canticle: str, number: int) -> tuple[NPSpan, ...]:
     """Serve a canto's NPs as a nested forest with stable ids, ordered by (line, start, -end)."""
-    data = load_np(canticle, number)
+    return nest_rows(load_np(canticle, number))
+
+
+def nest_rows(data: dict[int, tuple[NPSpan, ...]]) -> tuple[NPSpan, ...]:
     roots: list[NPSpan] = []
     for no in sorted(data):
         spans = sorted(data[no], key=lambda s: (s.start, -s.end))

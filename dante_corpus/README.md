@@ -119,3 +119,36 @@ Labels are allocated over the whole canto, so a line range may show brackets ope
 ## Generic LLM Execution Framework (`harness/`)
 
 `dante_corpus.harness` is a self-contained, corpus-agnostic LLM-in-the-loop execution framework (enforced to import nothing else from `dante_corpus` by `tests/test_harness_boundary.py`). Layer build drivers declare prompts in `PROMPT.md`, plug in a `LayerAdapter`, and run through `CorpusRunner` + `add_harness_args` to inherit all standing patterns automatically (stateful `llm7shi` Client, structured `<verdict>` retry loop, `HarnessStatusLine`, per-unit durability, resume from the layer's own artifacts, streaming JSONL logs, `RunReport`, and `StubGenerate` deterministic testing); see `dante_corpus/harness/__init__.py` and [`../HARNESS.md`](../HARNESS.md).
+
+## Reading staged JSONL
+
+During migration the default source for annotations remains the six TSV
+layers. To read a [staged tree](../redesign/MIGRATION.md), point at the
+directory containing `inferno/`, `purgatorio/` and `paradiso/`. Place the
+global CLI option before the command.
+
+```bash
+uv run dante-corpus --annotation-root tmp/migration-first/annotations text skel paradiso 20:103-105
+uv run dante-corpus --annotation-root tmp/migration-first/annotations hash paradiso 20 --format json
+```
+
+```python
+from pathlib import Path
+from dante_corpus import canto, hashes
+
+root = Path("tmp/migration-first/annotations")
+c = canto("paradiso", 20, annotation_root=root)
+assert c.hashes() == hashes.canto_hashes("paradiso", 20, annotation_root=root)
+print(c.dep()[105][0])
+```
+
+A JSONL-backed canto pins its six annotation views to the version read
+when opened. Open another canto object to see later file changes. Missing
+or invalid snapshots raise an error. Text and quote data still come from
+the normal source directories.
+
+The optional `annotation_root` keyword also applies to `artifact_bytes`,
+`artifact_hash` and `canto_hashes`. Each annotation hash covers the same
+TSV byte stream as before, including ordering and layout. For physical
+paths, `hashes.artifact_path` still addresses legacy artifacts and
+`AnnotationStore(root).path(canticle, number)` addresses the JSONL file.

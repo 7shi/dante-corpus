@@ -323,7 +323,10 @@ def stray_sentinels(
 
 def tuples_canto(canticle: str, number: int) -> tuple[SkelTuple, ...]:
     """Serve a canto's skeleton as grouped, identified tuples, ordered by (line, token)."""
-    data = load_skel(canticle, number)
+    return tuples_rows(load_skel(canticle, number))
+
+
+def tuples_rows(data: dict[int, tuple[SkelRow, ...]]) -> tuple[SkelTuple, ...]:
     result: list[SkelTuple] = []
     for no in sorted(data):
         by_token: dict[int, list[SkelRow]] = {}

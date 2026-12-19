@@ -66,7 +66,7 @@ snapshot or maintain two writable authorities.
 [AnnotationStore](../dante_corpus/annotations.py) owns paths and disk
 operations. The [token codec](../dante_corpus/token_storage.py) handles
 serialization independently of the verse JSONL experiment. The migration
-runner uses both. Public queries, the CLI, hash providers and EditSession
+runner uses both. Public queries, the CLI, hash providers and EditSession by default
 still use the accepted TSVs. Keep the checkout's default annotation
 directory unpopulated until cutover.
 
@@ -109,7 +109,35 @@ tests/test_migrate.py` for focused tests.
 
 | Remaining step | Deliverable |
 | --- | --- |
-| 7.5.2 | Read through the API, CLI and layer hashes from a staged JSONL root and compare against TSV results. |
 | 7.5.3 | Connect editing sessions and test conflicts, interruption and recovery end to end. |
 | 7.5.4 | Adapt validators and generation checkpoints to the integrated store. |
 | 7.5.5 | Recheck the input snapshot, place the 100 files and switch readers and writers together. |
+
+## Stage 7.5.2 — Read parity
+
+Use the [staged query option](../dante_corpus/README.md#reading-staged-jsonl)
+to read an isolated annotation tree. [The comparison](read_parity.py)
+exercises both paths against the same source and quotes.
+
+```sh
+uv run python -m redesign.read_parity tmp/migration-first/annotations
+uv run pytest -q tests/test_jsonl_readers.py
+```
+
+Each canto contributes nine API comparisons (six layers, phrases,
+bracketed text and hashes), a separate check of the module-level hash
+provider, and sixteen CLI comparisons (seven annotation queries and
+the hash command in text and JSON). The runner captures the CLI entry
+point's stdout in process. The focused tests also make the TSVs unavailable
+to the staged reader, exercise a line range, and change one note in an
+isolated JSONL file. Only the morphology hash should change on reopening.
+
+The NP forest and predicate tuple formatters now accept decoded rows
+directly. Dependency and morphology indexes, case slots and entity links
+used by the CLI all come from the selected canto. Snapshot selection
+is local to the call so a comparison cannot accidentally switch other
+readers or editing sessions.
+
+The Stage 7.5.1 snapshot matched the TSV checkout on all 100 cantos,
+including 900 API view comparisons, 100 independent hash comparisons
+and 1,600 CLI output comparisons.

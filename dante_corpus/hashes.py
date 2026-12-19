@@ -63,8 +63,17 @@ def _canto_element(data: bytes, number: int) -> bytes | None:
     return data[start : close + len(b"</canto>")] if close >= 0 else None
 
 
-def artifact_bytes(layer: str, canticle: str, number: int) -> bytes | None:
+def _exports(root, canticle, number):
+    from .annotations import AnnotationStore
+
+    return AnnotationStore(root).read(canticle, number).model.export()
+
+
+def artifact_bytes(layer: str, canticle: str, number: int, *,
+                   annotation_root: Path | None = None) -> bytes | None:
     """The bytes one canto x layer artifact is hashed over, or None when it does not exist."""
+    if annotation_root is not None and layer in _ARTIFACT_PATH:
+        return _exports(annotation_root, canticle, number)[layer]
     path = artifact_path(layer, canticle, number)
     if not path.exists():
         return None
@@ -72,19 +81,29 @@ def artifact_bytes(layer: str, canticle: str, number: int) -> bytes | None:
     return _canto_element(data, number) if layer == "quotes" else data
 
 
-def artifact_hash(layer: str, canticle: str, number: int) -> str:
+def artifact_hash(layer: str, canticle: str, number: int, *,
+                  annotation_root: Path | None = None) -> str:
     """sha256 hex digest of one canto x layer artifact's bytes."""
-    data = artifact_bytes(layer, canticle, number)
+    data = artifact_bytes(layer, canticle, number, annotation_root=annotation_root)
     if data is None:
         raise FileNotFoundError(f"{layer} artifact for {canticle} {number}")
     return hashlib.sha256(data).hexdigest()
 
 
-def canto_hashes(canticle: str, number: int) -> dict[str, str]:
+def canto_hashes(canticle: str, number: int, *, annotation_root: Path | None = None) -> dict[str, str]:
     """{layer: sha256} for every layer whose artifact currently exists for this canto."""
+    exports = None if annotation_root is None else _exports(annotation_root, canticle, number)
+    return from_exports(canticle, number, exports)
+
+
+def from_exports(canticle: str, number: int, exports: dict[str, bytes] | None) -> dict[str, str]:
+    """Hash all annotation streams from one snapshot, keeping text and quotes external."""
     result: dict[str, str] = {}
     for layer in LAYERS:
-        data = artifact_bytes(layer, canticle, number)
+        if exports is not None and layer in _ARTIFACT_PATH:
+            data = exports[layer]
+        else:
+            data = artifact_bytes(layer, canticle, number)
         if data is not None:
             result[layer] = hashlib.sha256(data).hexdigest()
     return result

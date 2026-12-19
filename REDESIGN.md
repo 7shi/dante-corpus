@@ -1,6 +1,6 @@
 # Corpus Redesign: Pre-annotation, Derivation, and Reusable Workflows
 
-**Status** — Stage 7.5.1 JSONL storage implemented, 2026-12-20. The original baseline is
+**Status** — Stage 7.5.2 JSONL readers implemented, 2026-12-20. The original baseline is
 `5d243c4`. [ARCHITECTURE.md](ARCHITECTURE.md) describes the current system,
 [PLAN.md](PLAN.md) defines the corpus scope, and [HARNESS.md](HARNESS.md)
 documents the existing LLM execution infrastructure.
@@ -251,6 +251,7 @@ Stage 7.2 [reviews generated structures and entities](redesign/REFINE.md) with t
 Stage 7.3 defines the [construction and correction workflow](redesign/WORKFLOW.md) and migration gates.
 Stage 7.4 [stages all 100 cantos and verifies their exports](redesign/MIGRATION.md). The TSVs remain authoritative.
 Stage 7.5.1 introduces the [JSONL file store](redesign/MIGRATION.md#stage-751--jsonl-file-access) used by the migration runner.
+Stage 7.5.2 adds [opt-in JSONL queries](dante_corpus/README.md#reading-staged-jsonl) and a [reader comparison](redesign/read_parity.py).
 
 | Stage | Deliverable | Evidence needed to proceed |
 | --- | --- | --- |
