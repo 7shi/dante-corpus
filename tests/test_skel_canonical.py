@@ -106,3 +106,23 @@ def test_all_100_cantos_skel_zero_violations_and_no_duplicate_copula_pairs():
                                 f"Duplicate copula+nominal predicate pair at {canticle} {number} "
                                 f"{t.line}.{t.token} -> {a.line}.{a.token}"
                             )
+
+
+def test_paradiso_20_elliptical_subjects_of_uscir():
+    # The two believers are the subjects. The feet belong inside their modifiers.
+    rows = dep.load_dep("paradiso", 20)[105]
+    assert [(r.word, r.deprel, r.head_line, r.head_token) for r in rows
+            if r.token in (1, 4, 6, 9, 10)] == [
+        ("quel", "nsubj", 103, 6),
+        ("passuri", "nmod", 105, 1),
+        ("quel", "conj", 105, 1),
+        ("passi", "amod", 105, 10),
+        ("piedi", "nmod", 105, 6),
+    ]
+    forms = morph.load_morph("paradiso", 20)[105]
+    assert [(forms[i].lemma, forms[i].tense) for i in (3, 8)] == [
+        ("patire", "future"), ("patire", "past"),
+    ]
+    args = skel.load_skel("paradiso", 20)[103]
+    assert [(r.arg_line, r.arg_token) for r in args
+            if r.token == 6 and r.role == "subj"] == [(105, 1)]

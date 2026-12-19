@@ -654,7 +654,7 @@ line	token	word	deprel	head_line	head_token
 90	5	ornar	xcomp	90	2
 90	6	di	case	90	7
 90	7	mirto	obl	90	5
-91	1	Stazio	attr	91	8
+91	1	Stazio	xcomp	91	8
 91	2	la	det	91	3
 91	3	gente	nsubj	91	8
 91	4	ancor	advmod	91	8

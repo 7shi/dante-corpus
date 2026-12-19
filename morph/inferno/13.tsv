@@ -261,7 +261,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 37	or	ora	adverb						apocope
 37	siam	essere	verb		pl.	1	present	indicative	apocope
 37	fatti	fare	verb	m.	pl.		past	participle	
-37	sterpi	sterpo	adjective	m.	pl.				
+37	sterpi	sterpo	noun	m.	pl.				
 38	ben	bene	adverb						apocope
 38	dovrebb'	dovere	verb		sg.	3	present	conditional	elision
 38	esser	essere	verb					infinitive	apocope

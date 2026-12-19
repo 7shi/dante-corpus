@@ -554,7 +554,7 @@ line	token	word	deprel	head_line	head_token
 77	4	speranza	conj	77	2
 77	5	fa	acl:relcl	76	2
 77	6	men	advmod	77	7
-77	7	duri	attr	77	5
+77	7	duri	xcomp	77	5
 78	1	drizzate	root	0	0
 78	2	noi	obj	78	1
 78	3	verso	case	78	6
@@ -1030,7 +1030,7 @@ line	token	word	deprel	head_line	head_token
 144	3	lei	obj	144	2
 144	4	per	case	144	5
 144	5	essempro	obl	144	2
-144	6	malvagia	attr	144	2
+144	6	malvagia	xcomp	144	2
 145	1	e	cc	145	8
 145	2	questa	nsubj	145	8
 145	3	sola	amod	145	2

@@ -354,9 +354,10 @@ line	token	word	role	arg_line	arg_token
 138	7	disposta	subj	138	5
 139	6	ammalia	subj	139	4
 139	6	ammalia	obj	139	5
-140	2	fatti	subj	0	0
+140	1	simili	obl:a	140	6
+140	2	fatti	subj	139	3
 140	2	fatti	obj	140	3
-140	2	fatti	attr	140	1
+140	2	fatti	xcomp	140	1
 141	2	muor	subj	141	1
 141	2	muor	obl:per	141	4
 141	6	caccia	subj	141	1

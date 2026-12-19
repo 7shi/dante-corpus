@@ -296,8 +296,8 @@ line	token	word	deprel	head_line	head_token
 41	4	io	nsubj	41	5
 41	5	pensai	conj	41	2
 41	6	andando	advcl	41	5
-42	1	prode	amod	42	2
-42	2	acquistar	ccomp	41	5
+42	1	prode	obj	42	2
+42	2	acquistar	xcomp	41	5
 42	3	ne	case	42	5
 42	4	le	det	42	5
 42	5	parole	obl	42	2

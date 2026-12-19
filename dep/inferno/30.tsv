@@ -1011,7 +1011,7 @@ line	token	word	deprel	head_line	head_token
 138	7	non	advmod	138	8
 138	8	fosse	advcl	138	9
 138	9	agogna	advcl	137	3
-139	1	tal	attr	139	3
+139	1	tal	xcomp	139	3
 139	2	mi	expl	139	3
 139	3	fec'	root	0	0
 139	4	io	nsubj	139	3

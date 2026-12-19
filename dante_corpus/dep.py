@@ -63,10 +63,8 @@ def canon_header(header: str) -> str | None:
 # treebanks; measure-then-freeze — see dep/README.md and PLAN.md). `punct`/`goeswith`/`clf`/
 # `list`/`reparandum` are excluded: punctuation is never tokenized here. `dep` is kept as the
 # generic escape hatch UD itself defines for a relation that resists closed-set classification.
-# `attr` (non-UD, spaCy-style) is kept too: measured across the full 100-canto build it was the
-# model's single dominant, systematic label for predicate-nominal/adjective complements of a
-# copula (340 of 637 soft violations, an order of magnitude above any other off-vocabulary
-# label) — frozen in as a one-time adjustment rather than left as permanent noise.
+# Keep legacy `attr` readable. New analyses use `xcomp` for secondary predicates
+# and attach copulas to their predicates (patterns 47 and 49).
 DEPRELS = frozenset({
     "acl", "acl:relcl", "advcl", "advmod", "amod", "appos", "attr",
     "aux", "aux:pass", "case", "cc", "ccomp", "compound", "conj", "cop",
@@ -269,6 +267,16 @@ _VERB_ARGUMENT_DEPRELS = frozenset({
 })
 
 
+def _nominal_participle(row: DepRow, morph: MorphRow, children: list[DepRow]) -> bool:
+    """A participle can stand for an elided noun in a PP (Par. 20:105, d'i passuri)."""
+    if row.deprel != "nmod" or morph.mood != "participle":
+        return False
+    labels = {child.deprel for child in children}
+    return {"case", "det"} <= labels and not labels.intersection(
+        _VERB_ARGUMENT_DEPRELS | {"aux", "aux:pass", "mark", "cop"}
+    )
+
+
 def _extra_roots_tolerated(roots: list[DepRow], nos: list[int], texts: list[str]) -> bool:
     """Whether several roots in one unit are each a sentence of their own across a quote edge.
 
@@ -419,7 +427,8 @@ def validate_unit(
     an adjective is `obl`, `_adjective_nmod_violations`, pattern 47; Layer 2-aware); and an
     `obl:agent` without a *da*/*per* `case` or off a passive participle (`_agent_violations`,
     pattern 47; Layer 2-aware). Pattern 48 checks quantity adverbs, simple participles
-    and personal titles on nominal heads.
+    and personal titles on nominal heads. Pattern 49 flags legacy attr labels and
+    recognizes a determined participle heading a prepositional phrase under ellipsis.
     """
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
@@ -511,9 +520,15 @@ def validate_unit(
                               f"verb {row.line}.{row.token} {row.word!r} as {row.deprel} "
                               f"(a verb heading a subject is a clause: c{row.deprel[1:]})")
                 )
+        if row.deprel == "attr":
+            violations.append(Violation(
+                row.line, "tag", f"legacy attr {row.line}.{row.token} {row.word!r} "
+                "(use xcomp for a secondary predicate or cop on a copula)"
+            ))
         if row.deprel in _VERB_CLAUSE_LABEL and morph_rows is not None:
             own = _morph_at(morph_rows, row.line, row.token)
-            if own is not None and own.pos.split("+")[0] == "verb":
+            if (own is not None and own.pos.split("+")[0] == "verb"
+                    and not _nominal_participle(row, own, dependents_of.get((row.line, row.token), []))):
                 violations.append(
                     Violation(row.line, "tag",
                               f"verb {row.line}.{row.token} {row.word!r} as {row.deprel} "

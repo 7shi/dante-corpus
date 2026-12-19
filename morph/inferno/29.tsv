@@ -109,7 +109,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 15	ancor	ancora	adverb						apocope
 15	lo	lo	article	m.	sg.				
 15	star	stare	verb					infinitive	apocope
-15	dimesso	dimesso	adjective	m.	sg.				
+15	dimesso	dimettere	verb	m.	sg.		past	participle	
 16	Parte	partire	verb		sg.	3	remote past	indicative	archaic
 16	sen	si+ne	pronoun+pronoun						contraction
 16	giva	andare	verb		sg.	3	imperfect	indicative	archaic

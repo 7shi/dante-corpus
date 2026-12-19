@@ -302,11 +302,14 @@ line	start	end	head	text
 104	1	1	1	Gentili
 104	3	3	3	Cristiani
 104	5	6	6	ferma fede
-105	1	10	10	quel d'i passuri e quel d'i passi piedi
+105	1	10	1	quel d'i passuri e quel d'i passi piedi
 105	1	4	1	quel d'i passuri
+105	1	1	1	quel
 105	3	4	4	i passuri
-105	6	10	10	quel d'i passi piedi
-105	8	9	9	i passi
+105	6	10	6	quel d'i passi piedi
+105	6	6	6	quel
+105	8	10	10	i passi piedi
+105	9	10	10	passi piedi
 105	10	10	10	piedi
 106	2	6	3	l'una de lo 'nferno
 106	2	3	3	l'una

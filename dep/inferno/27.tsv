@@ -678,7 +678,7 @@ line	token	word	deprel	head_line	head_token
 93	5	suoi	det:poss	93	6
 93	6	cinti	obj	93	3
 93	7	più	advmod	93	8
-93	8	macri	attr	93	3
+93	8	macri	xcomp	93	3
 94	1	Ma	advmod	96	3
 94	2	come	mark	94	4
 94	3	Costantin	obj	94	4

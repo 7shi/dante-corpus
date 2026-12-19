@@ -478,7 +478,7 @@ line	token	word	deprel	head_line	head_token
 67	4	mondo	obl	67	6
 67	5	li	obj	67	6
 67	6	chiama	root	0	0
-67	7	orbi	attr	67	6
+67	7	orbi	xcomp	67	6
 68	1	gent'	nsubj	68	3
 68	2	è	cop	68	3
 68	3	avara	conj	67	6

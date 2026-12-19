@@ -985,7 +985,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 139	v'	vi	pronoun		pl.	2			elision
 139	ammalia	ammaliare	verb		sg.	3	present	indicative	
 140	simili	simile	adjective		pl.				
-140	fatti	fatto	noun	m.	pl.				
+140	fatti	fare	verb	m.	pl.		past	participle	
 140	v'	vi	pronoun		pl.	2			elision
 140	ha	avere	verb		sg.	3	present	indicative	
 140	al	a+il	preposition+article	m.	sg.				contraction

@@ -71,7 +71,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 10	fede	fede	noun	f.	sg.				
 10	che	che	relative pronoun	f.	sg.				
 10	fa	fare	verb		sg.	3	present	indicative	
-10	conte	conto	noun	m.	sg.				apocope
+10	conte	conto	adjective	f.	pl.				
 11	l'	le	article	f.	pl.				elision
 11	anime	anima	noun	f.	pl.				
 11	a	a	preposition						

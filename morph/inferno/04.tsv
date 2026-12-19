@@ -255,14 +255,14 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 36	tu	tu	pronoun		sg.	2			
 36	credi	credere	verb		sg.	2	present	indicative	
 37	e	e	conjunction						
-37	s'	si	pronoun		pl.	3			elision
+37	s'	se	conjunction						elision
 37	e'	essi	pronoun	m.	pl.	3			apocope
 37	furon	essere	verb		pl.	3	remote past	indicative	apocope
 37	dinanzi	dinanzi	adverb						
 37	al	a+il	preposition+article	m.	sg.				contraction
 37	cristianesmo	cristianesmo	noun	m.	sg.				
 38	non	non	adverb						
-38	adorar	adorare	verb					infinitive	apocope
+38	adorar	adorare	verb		pl.	3	remote past	indicative	apocope
 38	debitamente	debitamente	adverb						
 38	a	a	preposition						
 38	Dio	Dio	noun	m.	sg.				

@@ -296,7 +296,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 41	io	io	pronoun		sg.	1			
 41	pensai	pensare	verb		sg.	1	remote past	indicative	
 41	andando	andare	verb					gerund	
-42	prode	prodo	adjective	m.	sg.				archaic
+42	prode	prode	noun	m.	sg.				archaic
 42	acquistar	acquistare	verb					infinitive	apocope
 42	ne	in	preposition						archaic
 42	le	le	article	f.	pl.				

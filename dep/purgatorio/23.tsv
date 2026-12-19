@@ -385,7 +385,7 @@ line	token	word	deprel	head_line	head_token
 55	5	io	nsubj	55	6
 55	6	lagrimai	acl:relcl	55	2
 55	7	già	advmod	55	8
-55	8	morta	attr	55	6
+55	8	morta	xcomp	55	6
 56	1	mi	iobj	56	2
 56	2	dà	ccomp	57	1
 56	3	di	mark	56	4

@@ -763,7 +763,7 @@ line	token	word	deprel	head_line	head_token
 101	6	fero	advcl	103	1
 101	7	a	case	101	8
 101	8	lui	obl	101	6
-101	9	seguaci	attr	101	6
+101	9	seguaci	xcomp	101	6
 102	1	come	mark	101	6
 102	2	la	det	102	3
 102	3	mente	nsubj	101	6
@@ -928,7 +928,7 @@ line	token	word	deprel	head_line	head_token
 125	4	i	obj	125	5
 125	5	volle	advcl	124	9
 125	6	Gedeon	nsubj	125	5
-125	7	compagni	attr	125	5
+125	7	compagni	xcomp	125	5
 126	1	quando	mark	126	4
 126	2	inver'	case	126	3
 126	3	Madïan	obl	126	4

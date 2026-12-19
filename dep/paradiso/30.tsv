@@ -980,11 +980,11 @@ line	token	word	deprel	head_line	head_token
 138	7	disposta	advcl	138	1
 139	1	La	det	139	3
 139	2	cieca	amod	139	3
-139	3	cupidigia	nsubj	140	4
+139	3	cupidigia	nsubj	140	2
 139	4	che	nsubj	139	6
 139	5	v'	obj	139	6
 139	6	ammalia	acl:relcl	139	3
-140	1	simili	attr	140	2
+140	1	simili	xcomp	140	2
 140	2	fatti	root	0	0
 140	3	v'	obj	140	2
 140	4	ha	aux	140	2

@@ -371,7 +371,7 @@ line	token	word	deprel	head_line	head_token
 49	5	là	advmod	49	3
 49	6	sù	advmod	49	5
 49	7	gran	amod	49	8
-49	8	regi	attr	49	3
+49	8	regi	xcomp	49	3
 50	1	che	nsubj	50	3
 50	2	qui	advmod	50	3
 50	3	staranno	acl:relcl	49	8

@@ -331,6 +331,7 @@ line	token	word	role	arg_line	arg_token
 123	8	tira	obl:a	123	6
 124	2	se'	subj	124	1
 124	2	se'	attr	124	4
+124	2	se'	obl:a	124	8
 125	1	cominciò	subj	125	2
 125	1	cominciò	ccomp	124	2
 126	1	aver	subj	125	4

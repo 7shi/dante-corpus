@@ -764,7 +764,7 @@ line	token	word	deprel	head_line	head_token
 103	4	tu	nsubj	103	3
 103	5	più	advmod	103	3
 103	6	se	mark	103	8
-103	7	vecchia	attr	103	8
+103	7	vecchia	xcomp	103	8
 103	8	scindi	advcl	103	3
 104	1	da	case	104	2
 104	2	te	obl	103	8

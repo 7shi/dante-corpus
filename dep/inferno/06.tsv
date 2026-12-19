@@ -211,7 +211,7 @@ line	token	word	deprel	head_line	head_token
 30	5	intende	advcl	29	3
 30	6	e	cc	30	7
 30	7	pugna	conj	30	5
-31	1	cotai	attr	31	3
+31	1	cotai	xcomp	31	3
 31	2	si	expl	31	3
 31	3	fecer	root	0	0
 31	4	quelle	det	31	5
@@ -373,7 +373,7 @@ line	token	word	deprel	head_line	head_token
 52	2	cittadini	appos	52	1
 52	3	mi	obj	52	4
 52	4	chiamaste	root	0	0
-52	5	Ciacco	attr	52	4
+52	5	Ciacco	xcomp	52	4
 53	1	per	case	53	4
 53	2	la	det	53	4
 53	3	dannosa	amod	53	4

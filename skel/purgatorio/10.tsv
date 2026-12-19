@@ -155,8 +155,9 @@ line	token	word	role	arg_line	arg_token
 61	0			0	0
 62	4	imaginato	subj	62	1
 62	4	imaginato	obl	62	2
+63	7	discordi	obl:a	63	3
 63	8	fensi	subj	62	6
-63	8	fensi	attr	63	7
+63	8	fensi	xcomp	63	7
 63	8	fensi	obl:a	61	3
 64	2	precedeva	subj	65	5
 64	2	precedeva	obl:a	64	5

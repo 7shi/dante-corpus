@@ -918,7 +918,7 @@ line	token	word	deprel	head_line	head_token
 132	2	nulla	det	132	3
 132	3	promession	obj	132	4
 132	4	rendono	acl:relcl	131	1
-132	5	intera	attr	132	4
+132	5	intera	xcomp	132	4
 133	1	Né	cc	133	6
 133	2	l'	det	133	3
 133	3	impetrare	csubj	133	6

@@ -118,7 +118,7 @@ line	token	word	deprel	head_line	head_token
 18	1	mi	iobj	18	2
 18	2	facieno	root	0	0
 18	3	stimar	xcomp	18	2
-18	4	veloci	attr	18	3
+18	4	veloci	xcomp	18	3
 18	5	e	cc	18	6
 18	6	lente	conj	18	4
 19	1	Di	case	19	2
@@ -773,7 +773,7 @@ line	token	word	deprel	head_line	head_token
 111	6	ora	advmod	111	7
 111	7	è	aux:pass	111	8
 111	8	fatta	conj	111	4
-111	9	pruno	attr	111	8
+111	9	pruno	xcomp	111	8
 112	1	Finito	advcl	113	1
 112	2	questo	nsubj	112	1
 112	3	l'	det	112	5

@@ -437,9 +437,9 @@ LABEL_ALIASES = {
     "refl": "expl:pass",
     "reflex": "expl:pass",
     "pron": "expl:pass",
-    "pred": "attr",
-    "predadj": "attr",
-    "acomp": "attr",
+    "pred": "xcomp",
+    "predadj": "xcomp",
+    "acomp": "xcomp",
     "obj:comp": "xcomp",
     "obj:pred": "xcomp",
 }

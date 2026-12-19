@@ -47,6 +47,7 @@ This document classifies those corrections by pattern with representative exampl
 | **35. Follow-ups of dep pattern 46 (2026-12-17)** | 2 added/removed, 3 values | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 46 | *Par.* 14:18 *nòi* removed (a verb); *Par.* 14:81 relative *che* `nominative` added; *Par.* 5:38 *c'* `locative` → `accusative` (the relative object); *Par.* 19:7 *che* `nominative` → `accusative` (the object of *ritrar*); *Purg.* 25:42 *quelle* `accusative` → `nominative` (the predicate of *farsi*). `case.py --stats` now tags each residue position with its kind and counts the unclassified ones (0). |
 | **36. Follow-ups of dep pattern 47 (2026-12-17)** | 1 value | [`../dep/CORRECTIONS.md`](../dep/CORRECTIONS.md) pattern 47 | *Par.* 4:42 *ciò che fa poscia d'intelletto degno* ("what it then makes worthy of the intellect"): *che* `nominative` → `accusative`, the object of *fa* with *degno* its `xcomp`. |
 | **37. Clitics recovered from verbal readings (2026-12-19)** | 3 rows added | [dep pattern 48](../dep/CORRECTIONS.md) | *Inf.* 28:111 *sen* is `reflexive+ablative`, *Par.* 16:132 *la* is `accusative`, and *Purg.* 26:130 *falli* carries a `dative` recipient. |
+| **38. Subjects and determiners (2026-12-19)** | 2 added, 2 removed | [dep pattern 49](../dep/CORRECTIONS.md) | Both *quel* at *Par.* 20:105 are nominative. Removed the reflexive on conditional *s'* (*Inf.* 4:37) and the ablative on the determiner *quel* (*Inf.* 16:3). |
 
 ---
 

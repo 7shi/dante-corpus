@@ -95,7 +95,7 @@ line	token	word	deprel	head_line	head_token
 13	4	rispuos'	root	0	0
 13	5	io	nsubj	13	4
 13	6	appresso	advmod	13	4
-14	1	atteso	advcl	15	3
+14	1	atteso	advcl	15	7
 14	2	a	case	14	4
 14	3	la	det	14	4
 14	4	cagion	obl	14	1
@@ -103,13 +103,13 @@ line	token	word	deprel	head_line	head_token
 14	6	ch'	obl	14	8
 14	7	io	nsubj	14	8
 14	8	guardava	acl:relcl	14	4
-15	1	forse	advmod	15	3
-15	2	m'	iobj	15	3
-15	3	avresti	ccomp	13	4
-15	4	ancor	advmod	15	3
+15	1	forse	advmod	15	7
+15	2	m'	iobj	15	7
+15	3	avresti	aux	15	7
+15	4	ancor	advmod	15	7
 15	5	lo	det	15	6
-15	6	star	ccomp	15	3
-15	7	dimesso	xcomp	15	6
+15	6	star	ccomp	15	7
+15	7	dimesso	ccomp	13	4
 16	1	Parte	root	0	0
 16	2	sen	obl	16	1
 16	3	giva	advcl	16	1
@@ -599,7 +599,7 @@ line	token	word	deprel	head_line	head_token
 84	4	pesce	conj	83	4
 84	5	che	nsubj	84	9
 84	6	più	advmod	84	7
-84	7	larghe	attr	84	9
+84	7	larghe	xcomp	84	9
 84	8	l'	obj	84	9
 84	9	abbia	acl:relcl	84	4
 85	1	O	mark	85	2

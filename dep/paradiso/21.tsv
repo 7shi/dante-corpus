@@ -573,7 +573,7 @@ line	token	word	deprel	head_line	head_token
 80	5	fece	acl:relcl	79	7
 80	6	il	det	80	7
 80	7	lume	obj	80	5
-80	8	centro	attr	80	5
+80	8	centro	xcomp	80	5
 81	1	girando	advcl	80	5
 81	2	sé	obj	81	1
 81	3	come	case	81	5

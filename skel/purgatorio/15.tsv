@@ -114,9 +114,9 @@ line	token	word	role	arg_line	arg_token
 40	0			0	0
 41	2	andavamo	subj	40	3
 41	5	pensai	subj	41	4
-41	5	pensai	ccomp	42	2
+41	5	pensai	xcomp	42	2
 41	6	andando	subj	0	0
-42	2	acquistar	subj	0	0
+42	2	acquistar	obj	42	1
 42	2	acquistar	obl:in	42	5
 43	2	dirizza'	subj	41	4
 43	2	dirizza'	obj	43	3

@@ -261,7 +261,7 @@ line	token	word	deprel	head_line	head_token
 37	4	or	advmod	37	6
 37	5	siam	aux:pass	37	6
 37	6	fatti	conj	37	1
-37	7	sterpi	attr	37	6
+37	7	sterpi	xcomp	37	6
 38	1	ben	advmod	38	8
 38	2	dovrebb'	aux	38	8
 38	3	esser	cop	38	8

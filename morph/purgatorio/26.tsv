@@ -641,7 +641,7 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 91	me	me	pronoun		sg.	1			
 91	volere	volere	verb					infinitive	
 91	scemo	scemo	adjective	m.	sg.				
-92	son	sono	verb		sg.	1	present	indicative	apocope
+92	son	essere	verb		sg.	1	present	indicative	apocope
 92	Guido	Guido	noun	m.	sg.				proper name
 92	Guinizzelli	Guinizzelli	noun	m.	sg.				proper name
 92	e	e	conjunction						

@@ -944,7 +944,7 @@ line	token	word	deprel	head_line	head_token
 129	2	io	nsubj	129	4
 129	3	'l	obj	129	4
 129	4	vidi	advcl	128	2
-129	5	uomo	attr	129	4
+129	5	uomo	xcomp	129	4
 129	6	di	case	129	7
 129	7	sangue	nmod	129	5
 129	8	e	cc	129	10

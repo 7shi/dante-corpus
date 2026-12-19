@@ -686,7 +686,7 @@ line	token	word	deprel	head_line	head_token
 95	4	c'	nsubj	95	5
 95	5	hanno	acl:relcl	95	3
 95	6	Italia	obj	95	5
-95	7	morta	attr	95	5
+95	7	morta	xcomp	95	5
 96	1	sì	advmod	96	7
 96	2	che	mark	96	7
 96	3	tardi	advmod	96	7

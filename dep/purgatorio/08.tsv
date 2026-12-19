@@ -48,7 +48,7 @@ line	token	word	deprel	head_line	head_token
 7	3	incominciai	advcl	1	1
 7	4	a	mark	7	5
 7	5	render	xcomp	7	3
-7	6	vano	attr	7	5
+7	6	vano	xcomp	7	5
 8	1	l'	det	8	2
 8	2	udire	ccomp	7	5
 8	3	e	cc	8	5

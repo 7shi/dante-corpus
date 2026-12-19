@@ -758,7 +758,7 @@ line	token	word	deprel	head_line	head_token
 108	4	lui	obj	108	3
 108	5	di	case	108	6
 108	6	sé	obl	108	3
-108	7	pareglio	attr	108	3
+108	7	pareglio	xcomp	108	3
 109	1	Tu	nsubj	109	3
 109	2	vuogli	aux	109	3
 109	3	udir	root	0	0

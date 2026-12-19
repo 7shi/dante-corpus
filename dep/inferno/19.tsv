@@ -436,7 +436,7 @@ line	token	word	deprel	head_line	head_token
 57	6	di	mark	57	7
 57	7	farne	conj	56	6
 57	8	strazio	obj	57	7
-58	1	Tal	attr	58	3
+58	1	Tal	xcomp	58	3
 58	2	mi	expl	58	3
 58	3	fec'	root	0	0
 58	4	io	nsubj	58	3

@@ -716,15 +716,15 @@ line	word	lemma	pos	gender	number	person	tense	mood	note
 104	in	in	preposition						
 104	ferma	fermo	adjective	f.	sg.				
 104	fede	fede	noun	f.	sg.				
-105	quel	quello	adjective	m.	sg.				
+105	quel	quello	pronoun	m.	sg.				
 105	d'	di	preposition						elision
 105	i	i	article	m.	pl.				
-105	passuri	passare	verb	m.	pl.		future	participle	
+105	passuri	patire	verb	m.	pl.		future	participle	
 105	e	e	conjunction						
-105	quel	quello	adjective	m.	sg.				
+105	quel	quello	pronoun	m.	sg.				
 105	d'	di	preposition						elision
 105	i	i	article	m.	pl.				
-105	passi	passare	verb	m.	pl.		past	participle	
+105	passi	patire	verb	m.	pl.		past	participle	
 105	piedi	piede	noun	m.	pl.				
 106	Ché	che	conjunction						archaic
 106	l'	la	article	f.	sg.				elision

@@ -671,7 +671,7 @@ line	token	word	deprel	head_line	head_token
 95	4	che	nsubj	95	6
 95	5	s'	expl	95	6
 95	6	appella	acl:relcl	94	6
-95	7	Creta	attr	95	6
+95	7	Creta	xcomp	95	6
 96	1	sotto	case	96	4
 96	2	'l	det	96	4
 96	3	cui	nmod	96	4

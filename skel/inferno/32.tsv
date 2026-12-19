@@ -155,8 +155,9 @@ line	token	word	role	arg_line	arg_token
 54	7	specchi	obj	54	6
 54	7	specchi	obl:in	54	5
 55	3	saper	subj	0	0
-55	3	saper	attr	55	4
+55	3	saper	ccomp	55	5
 55	5	son	subj	55	7
+55	5	son	attr	55	4
 56	6	dichina	subj	56	4
 57	8	fue	subj	56	2
 57	8	fue	obl:di	57	2

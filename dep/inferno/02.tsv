@@ -234,7 +234,7 @@ line	token	word	deprel	head_line	head_token
 32	6	Paulo	conj	32	3
 32	7	sono	cop	32	3
 33	1	me	appos	33	9
-33	2	degno	attr	33	1
+33	2	degno	xcomp	33	10
 33	3	a	case	33	4
 33	4	ciò	obl	33	2
 33	5	né	cc	33	6
@@ -288,7 +288,7 @@ line	token	word	deprel	head_line	head_token
 39	5	tutto	nsubj	39	7
 39	6	si	expl	39	7
 39	7	tolle	advcl	38	5
-40	1	tal	attr	40	3
+40	1	tal	xcomp	40	3
 40	2	mi	expl	40	3
 40	3	fec'	root	0	0
 40	4	ïo	nsubj	40	3

@@ -458,7 +458,7 @@ line	token	word	deprel	head_line	head_token
 67	1	Nel	case	67	3
 67	2	suo	det:poss	67	3
 67	3	aspetto	obl	67	7
-67	4	tal	attr	67	7
+67	4	tal	xcomp	67	7
 67	5	dentro	advmod	67	7
 67	6	mi	expl	67	7
 67	7	fei	root	0	0
@@ -843,7 +843,7 @@ line	token	word	deprel	head_line	head_token
 122	5	'l	det	122	6
 122	6	ciel	obj	122	4
 122	7	sempre	advmod	122	8
-122	8	quïeto	attr	122	4
+122	8	quïeto	xcomp	122	4
 123	1	nel	case	123	2
 123	2	qual	obl	123	4
 123	3	si	expl	123	4

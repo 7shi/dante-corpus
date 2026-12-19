@@ -18,13 +18,13 @@ line	token	word	deprel	head_line	head_token
 2	8	altro	amod	2	9
 2	9	giro	obl	2	5
 3	1	simile	amod	1	9
-3	2	a	case	3	3
-3	3	quel	obl	3	1
+3	2	a	case	3	8
+3	3	quel	det	3	8
 3	4	che	obj	3	7
 3	5	l'	det	3	6
 3	6	arnie	nsubj	3	7
-3	7	fanno	acl:relcl	3	3
-3	8	rombo	attr	3	7
+3	7	fanno	acl:relcl	3	8
+3	8	rombo	obl	3	1
 4	1	quando	mark	4	6
 4	2	tre	nummod	4	3
 4	3	ombre	nsubj	4	6

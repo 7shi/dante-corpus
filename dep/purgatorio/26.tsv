@@ -641,8 +641,8 @@ line	token	word	deprel	head_line	head_token
 91	4	me	obl	91	5
 91	5	volere	xcomp	91	1
 91	6	scemo	xcomp	91	5
-92	1	son	conj	91	1
-92	2	Guido	attr	92	1
+92	1	son	cop	92	2
+92	2	Guido	conj	91	1
 92	3	Guinizzelli	appos	92	2
 92	4	e	cc	92	7
 92	5	già	advmod	92	7
@@ -1009,9 +1009,9 @@ line	token	word	deprel	head_line	head_token
 141	8	a	case	141	9
 141	9	vos	obl	141	10
 141	10	cobrire	xcomp	141	5
-142	1	Ieu	nsubj	142	2
-142	2	sui	root	0	0
-142	3	Arnaut	attr	142	2
+142	1	Ieu	nsubj	142	3
+142	2	sui	cop	142	3
+142	3	Arnaut	root	0	0
 142	4	que	nsubj	142	5
 142	5	plor	acl:relcl	142	3
 142	6	e	cc	142	7

@@ -931,7 +931,7 @@ line	token	word	deprel	head_line	head_token
 128	7	Scritture	nmod	128	4
 129	1	in	mark	129	2
 129	2	render	advcl	128	2
-129	3	torti	attr	129	2
+129	3	torti	xcomp	129	2
 129	4	li	det	129	6
 129	5	diritti	amod	129	6
 129	6	volti	obj	129	2

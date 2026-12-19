@@ -706,7 +706,7 @@ line	token	word	deprel	head_line	head_token
 102	8	con	case	102	9
 102	9	igne	conj	102	3
 103	1	e	cc	104	1
-103	2	quali	attr	103	4
+103	2	quali	xcomp	103	4
 103	3	i	obj	103	4
 103	4	troverai	advcl	104	1
 103	5	ne	case	103	8
@@ -1068,7 +1068,7 @@ line	token	word	deprel	head_line	head_token
 153	3	l'	det	153	4
 153	4	andar	obj	153	2
 153	5	più	advmod	153	6
-153	6	interdetto	attr	153	2
+153	6	interdetto	xcomp	153	2
 154	1	fermandosi	advcl	153	1
 154	2	ivi	advmod	154	1
 154	3	con	case	154	6

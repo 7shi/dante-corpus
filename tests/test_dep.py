@@ -1502,3 +1502,25 @@ def test_nominal_modifier_violations():
     for child in ("obl", "aux:pass", "obj", "advcl"):
         assert not check("mossa", "verb", "acl", "neve", child)
     assert not check("trapunta", "verb", "acl", "faccia", "advmod", True)
+
+
+def test_legacy_attr_is_readable_but_flagged():
+    rows = [dep.DepRow(1, 1, "vidi", "root", 0, 0),
+            dep.DepRow(1, 2, "spenta", "attr", 1, 1)]
+    errors = dep.validate_unit([1], ["vidi spenta"], _unit(rows))
+    assert [(e.kind, "legacy attr" in e.detail) for e in errors] == [("tag", True)]
+    rows[1] = dep.DepRow(1, 2, "spenta", "xcomp", 1, 1)
+    assert not dep.validate_unit([1], ["vidi spenta"], _unit(rows))
+
+
+def test_nominal_participle_in_elliptical_prepositional_phrase():
+    row = dep.DepRow(1, 4, "passuri", "nmod", 1, 1)
+    morph = MorphRow(word="passuri", pos="verb", mood="participle")
+    children = [dep.DepRow(1, 2, "d'", "case", 1, 4),
+                dep.DepRow(1, 3, "i", "det", 1, 4)]
+    assert dep._nominal_participle(row, morph, children)
+    assert not dep._nominal_participle(row, morph, children[:1])
+    assert not dep._nominal_participle(row, morph, children[1:])
+    for label in ("obj", "aux:pass", "mark"):
+        extra = dep.DepRow(1, 5, "x", label, 1, 4)
+        assert not dep._nominal_participle(row, morph, children + [extra])

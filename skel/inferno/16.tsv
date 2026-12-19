@@ -7,7 +7,6 @@ line	token	word	role	arg_line	arg_token
 2	5	cadea	obl:in	2	9
 3	7	fanno	subj	3	6
 3	7	fanno	obj	3	4
-3	7	fanno	attr	3	8
 4	6	partiro	subj	4	3
 4	6	partiro	obj	4	5
 5	1	correndo	subj	4	3

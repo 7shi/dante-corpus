@@ -542,7 +542,7 @@ line	token	word	deprel	head_line	head_token
 76	6	badia	acl:relcl	76	2
 77	1	fatte	root	0	0
 77	2	sono	aux:pass	77	1
-77	3	spelonche	attr	77	1
+77	3	spelonche	xcomp	77	1
 77	4	e	cc	78	3
 77	5	le	det	78	1
 77	6	cocolle	amod	78	1
@@ -882,10 +882,10 @@ line	token	word	deprel	head_line	head_token
 123	6	sé	obl	123	8
 123	7	la	obj	123	8
 123	8	tira	acl:relcl	123	2
-124	1	Tu	nsubj	124	2
-124	2	se'	ccomp	125	1
+124	1	Tu	nsubj	124	4
+124	2	se'	cop	124	4
 124	3	sì	advmod	124	4
-124	4	presso	attr	124	2
+124	4	presso	ccomp	125	1
 124	5	a	case	124	8
 124	6	l'	det	124	8
 124	7	ultima	amod	124	8
@@ -895,7 +895,7 @@ line	token	word	deprel	head_line	head_token
 125	3	che	mark	126	1
 125	4	tu	nsubj	126	1
 125	5	dei	aux	126	1
-126	1	aver	advcl	124	2
+126	1	aver	advcl	124	4
 126	2	le	det	126	3
 126	3	luci	obj	126	1
 126	4	tue	det:poss	126	3

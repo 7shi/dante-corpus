@@ -73,7 +73,7 @@ def _can_head_np(pos: str) -> bool:
 
 
 # A finite verb (indicative, subjunctive, imperative, conditional) never heads a noun phrase:
-# Dante substantivizes the infinitive (`lo sperar`) and the participle (`i passi`), but a
+# Dante substantivizes the infinitive (`lo sperar`) and the participle (`i passuri`), but a
 # finite form is always a clause, even a quoted one (`Miserere mei`), which Layer 4 reads as
 # `ccomp` (np/CORRECTIONS.md pattern 18).
 _FINITE_MOODS = frozenset({"indicative", "subjunctive", "imperative", "conditional"})

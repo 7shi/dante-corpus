@@ -17,7 +17,7 @@ line	token	word	deprel	head_line	head_token
 3	4	sangue	obl	3	6
 3	5	Cristo	nsubj	3	6
 3	6	fece	acl:relcl	2	5
-3	7	sposa	attr	3	6
+3	7	sposa	xcomp	3	6
 4	1	ma	cc	10	4
 4	2	l'	det	4	3
 4	3	altra	nsubj	10	4
@@ -39,7 +39,7 @@ line	token	word	deprel	head_line	head_token
 6	4	che	nsubj	6	6
 6	5	la	obj	6	6
 6	6	fece	acl:relcl	6	3
-6	7	cotanta	attr	6	6
+6	7	cotanta	xcomp	6	6
 7	1	sì	advmod	10	4
 7	2	come	case	7	3
 7	3	schiera	obl	10	4

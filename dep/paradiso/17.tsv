@@ -21,7 +21,7 @@ line	token	word	deprel	head_line	head_token
 3	6	padri	obj	3	4
 3	7	ai	case	3	8
 3	8	figli	obl	3	4
-3	9	scarsi	attr	3	4
+3	9	scarsi	xcomp	3	4
 4	1	tal	root	0	0
 4	2	era	cop	4	1
 4	3	io	nsubj	4	1
@@ -636,7 +636,7 @@ line	token	word	deprel	head_line	head_token
 91	1	e	cc	91	2
 91	2	portera'	conj	88	4
 91	3	ne	obl	91	2
-91	4	scritto	attr	91	2
+91	4	scritto	xcomp	91	2
 91	5	ne	case	91	7
 91	6	la	det	91	7
 91	7	mente	obl	91	2
@@ -855,7 +855,7 @@ line	token	word	deprel	head_line	head_token
 120	2	questo	det	120	3
 120	3	tempo	obj	120	4
 120	4	chiameranno	acl:relcl	119	6
-120	5	antico	attr	120	4
+120	5	antico	xcomp	120	4
 121	1	La	det	121	2
 121	2	luce	nsubj	122	6
 121	3	in	case	121	4

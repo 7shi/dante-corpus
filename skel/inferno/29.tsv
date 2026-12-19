@@ -37,15 +37,15 @@ line	token	word	role	arg_line	arg_token
 12	9	vedi	subj	12	7
 12	9	vedi	obj	12	6
 13	4	rispuos'	subj	13	5
-13	4	rispuos'	ccomp	15	3
+13	4	rispuos'	ccomp	15	7
 14	1	atteso	subj	13	2
 14	1	atteso	obl:a	14	4
 14	8	guardava	subj	14	7
 14	8	guardava	obl:per	14	6
-15	3	avresti	subj	0	0
-15	3	avresti	iobj	15	2
-15	3	avresti	ccomp	15	6
-15	6	star	attr	15	7
+15	6	star		0	0
+15	7	dimesso	subj	0	0
+15	7	dimesso	iobj	15	2
+15	7	dimesso	ccomp	15	6
 16	1	Parte	subj	17	2
 16	1	Parte	obl	16	2
 16	3	giva	subj	17	2
