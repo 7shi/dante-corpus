@@ -116,13 +116,37 @@ def _compare_skeleton(name, number, lines, d, m, c, s, predicates, differences):
                                         stored=left[key], derived=right[key]))
 
 
-def measure(details=False):
-    """Return JSON-compatible counts and optional discrepancies grouped by canto."""
+def _complete_corpus():
     # A partial source checkout would silently change both training and evaluation.
     corpus = {"inferno": 34, "purgatorio": 33, "paradiso": 33}
     for name, count in corpus.items():
         if api.cantos(name) != tuple(range(1, count + 1)):
             raise ValueError(f"Expected cantos 1 through {count} for {name}")
+    return corpus
+
+
+def _load_canto(name, number):
+    lines = api.canto(name, number).lines()
+    m = morph.load_morph(name, number)
+    c = case.load_case(name, number)
+    spans = np.load_np(name, number)
+    d = dep.load_dep(name, number)
+    s = skel.load_skel(name, number)
+    numbers = {line.no for line in lines}
+    for layer, data in (("morph", m), ("np", spans), ("dep", d), ("skel", s)):
+        if data.keys() != numbers:
+            raise ValueError(f"Incomplete or unexpected {layer} lines in {name} {number}")
+    if not c.keys() <= numbers:
+        raise ValueError(f"Unexpected case lines in {name} {number}")
+    for line in lines:
+        if len(m[line.no]) != len(line.tokens):
+            raise ValueError(f"Token count mismatch at {(name, number, line.no)}")
+    return lines, m, c, spans, d, s
+
+
+def measure(details=False):
+    """Return JSON-compatible counts and optional discrepancies grouped by canto."""
+    corpus = _complete_corpus()
     training_tokens, lexicon = _lexicon()
     morphology = {}
     cases = Counter(stored=0, generated=0, differing_lines=0)
@@ -141,24 +165,11 @@ def measure(details=False):
         if name != "inferno":
             morphology[name] = scores
         for number in api.cantos(name):
-            lines = api.canto(name, number).lines()
-            m = morph.load_morph(name, number)
-            c = case.load_case(name, number)
-            spans = np.load_np(name, number)
-            d = dep.load_dep(name, number)
-            s = skel.load_skel(name, number)
-            numbers = {line.no for line in lines}
-            for layer, data in (("morph", m), ("np", spans), ("dep", d), ("skel", s)):
-                if data.keys() != numbers:
-                    raise ValueError(f"Incomplete or unexpected {layer} lines in {name} {number}")
-            if not c.keys() <= numbers:
-                raise ValueError(f"Unexpected case lines in {name} {number}")
+            lines, m, c, spans, d, s = _load_canto(name, number)
             for line in lines:
                 no = line.no
                 rows = m[no]
                 address = (name, number, no)
-                if len(rows) != len(line.tokens):
-                    raise ValueError(f"Token count mismatch at {address}")
                 if name != "inferno":
                     _score_forms(rows, address, lexicon, scores, differences)
                 _compare_cases(rows, c.get(no, ()), address, cases, differences)

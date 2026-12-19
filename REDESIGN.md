@@ -241,6 +241,7 @@ cross-work performance separately from within-work reconstruction.
 
 Stage 1 is documented in the [field inventory](redesign/INVENTORY.md), with a
 [reproducible baseline](redesign/baseline-5d243c4.json) for the reference corpus.
+Stage 2 records [reconstruction experiments and review decisions](redesign/RECONSTRUCTION.md).
 
 | Stage | Deliverable | Evidence needed to proceed |
 | --- | --- | --- |
