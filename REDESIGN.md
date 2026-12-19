@@ -1,6 +1,6 @@
 # Corpus Redesign: Pre-annotation, Derivation, and Reusable Workflows
 
-**Status** — Stage 7.3 workflow defined, 2026-12-20. The original baseline is
+**Status** — Stage 7.4 conversion verified, 2026-12-20. The original baseline is
 `5d243c4`. [ARCHITECTURE.md](ARCHITECTURE.md) describes the current system,
 [PLAN.md](PLAN.md) defines the corpus scope, and [HARNESS.md](HARNESS.md)
 documents the existing LLM execution infrastructure.
@@ -249,6 +249,7 @@ Stage 6 compares [verse JSONL](redesign/STORAGE.md) and [token JSONL](redesign/T
 Stage 7.1 starts with the [Inferno 1 cold-start pilot](redesign/BOOTSTRAP.md) before changing any authoritative files.
 Stage 7.2 [reviews generated structures and entities](redesign/REFINE.md) with the token analyses held fixed.
 Stage 7.3 defines the [construction and correction workflow](redesign/WORKFLOW.md) and migration gates.
+Stage 7.4 [stages all 100 cantos and verifies their exports](redesign/MIGRATION.md). The TSVs remain authoritative.
 
 | Stage | Deliverable | Evidence needed to proceed |
 | --- | --- | --- |
