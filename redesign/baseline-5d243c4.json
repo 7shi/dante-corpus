@@ -1,0 +1,42 @@
+{
+  "case_positions": {
+    "differing_lines": 0,
+    "generated": 13461,
+    "stored": 13461
+  },
+  "clitics": {
+    "differing_lines": 112,
+    "extra": 160,
+    "generated": 846,
+    "missing": 0,
+    "stored": 1006
+  },
+  "inferno_tokens": 34139,
+  "morphology": {
+    "paradiso": {
+      "all_equal": 14876,
+      "lemma_pos_equal": 15054,
+      "proposed": 15604,
+      "tokens": 33409
+    },
+    "purgatorio": {
+      "all_equal": 15628,
+      "lemma_pos_equal": 15834,
+      "proposed": 16374,
+      "tokens": 34053
+    }
+  },
+  "skeleton": {
+    "derived": 17765,
+    "derived_only": 139,
+    "equal": 15240,
+    "extra_stored_subject": 1289,
+    "order_only": 15,
+    "other_content": 16,
+    "stored": 17626,
+    "stored_only": 0,
+    "subject_replaced": 593,
+    "subject_vs_empty_role": 473,
+    "units": 3477
+  }
+}

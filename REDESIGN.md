@@ -239,6 +239,9 @@ cross-work performance separately from within-work reconstruction.
 
 ## Migration plan
 
+Stage 1 is documented in the [field inventory](redesign/INVENTORY.md), with a
+[reproducible baseline](redesign/baseline-5d243c4.json) for the reference corpus.
+
 | Stage | Deliverable | Evidence needed to proceed |
 | --- | --- | --- |
 | 1. Inventory | Field-by-field map of inputs, independent choices, and consumers | Reproducible baselines for the measurements above |
