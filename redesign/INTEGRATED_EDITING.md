@@ -96,9 +96,11 @@ rejection of lossy input.
 
 ## Boundary with Stage 4
 
+[Stage 4](INCREMENTAL_UPDATES.md) supplies the review and save session around this model.
+
 The model permits intermediate states, including incomplete grammatical
 edits. Serialization checks structural alignment and TSV cell boundaries.
 It does not resolve conflicts, validate every linguistic constraint, update
 dependent annotations automatically or write into the working tree.
-Stage 4 must compare the effects of edits, validate affected units and
-provide recoverable multi-file saves before enabling persistent editing.
+Stage 4 compares the effects of edits, validates affected units and
+provides recoverable multi-file saves.

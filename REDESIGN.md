@@ -243,6 +243,7 @@ Stage 1 is documented in the [field inventory](redesign/INVENTORY.md), with a
 [reproducible baseline](redesign/baseline-5d243c4.json) for the reference corpus.
 Stage 2 records [reconstruction experiments and review decisions](redesign/RECONSTRUCTION.md).
 Stage 3 introduces [integrated editing in memory](redesign/INTEGRATED_EDITING.md) and lossless TSV adapters.
+Stage 4 adds [incremental updates and recoverable saves](redesign/INCREMENTAL_UPDATES.md).
 
 | Stage | Deliverable | Evidence needed to proceed |
 | --- | --- | --- |
