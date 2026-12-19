@@ -1,12 +1,14 @@
-"""Stage 6 token JSONL candidate. No checkout writes or annotation reads."""
+"""Canonical token-v1 JSONL codec for complete Dante cantos."""
 
 import json
+from hashlib import sha256
 
-from . import analysis, case, dep, entity, morph, np, skel, storage
+from . import analysis, case, dep, entity, morph, np, skel
 
 
 def _source(source):
-    return ["token-v1", *storage._header(source)[1:]]
+    text = "\n".join(line.text for line in source.lines())
+    return ["token-v1", source.canticle, source.number, sha256(text.encode()).hexdigest()]
 
 
 def _span(text, offsets, start, end):
@@ -67,7 +69,7 @@ def encode(model):
     result = []
     for unit in model.units:
         for line in unit.lines:
-            result.extend(storage._json(row) for row in _records(model, line, texts))
+            result.extend(json.dumps(row, ensure_ascii=False, separators=(",", ":")) for row in _records(model, line, texts))
     return ("\n".join(result) + "\n").encode()
 
 

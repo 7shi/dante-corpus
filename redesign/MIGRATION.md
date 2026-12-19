@@ -60,3 +60,56 @@ The staged files and restored exports are disposable local artifacts.
 Before cutover, recheck the manifest against the current checkout and
 regenerate from accepted data if it has changed. Do not publish a stale
 snapshot or maintain two writable authorities.
+
+## Stage 7.5.1 — JSONL file access
+
+[AnnotationStore](../dante_corpus/annotations.py) owns paths and disk
+operations. The [token codec](../dante_corpus/token_storage.py) handles
+serialization independently of the verse JSONL experiment. The migration
+runner uses both. Public queries, the CLI, hash providers and EditSession
+still use the accepted TSVs. Keep the checkout's default annotation
+directory unpopulated until cutover.
+
+For example, after building the first snapshot above, read it with
+
+```python
+from pathlib import Path
+from dante_corpus.annotations import AnnotationStore
+
+store = AnnotationStore(Path("tmp/migration-first/annotations"))
+snapshot = store.read("paradiso", 20)
+assert snapshot.model.unit(105).token(105, 1).form.word == "quel"
+```
+
+The default root comes from `_paths.ANNOTATIONS_DIR`. Explicit roots let
+migration and tests work on isolated copies. Addresses are restricted
+to the 100 Dante cantos. A missing JSONL raises an error. Silent fallback
+to TSV could hide incomplete conversion.
+
+The returned snapshot pairs a mutable analysis with its original bytes.
+For a fresh destination, `store.write(model, expected=None)` requires an
+absent file. For an existing one, pass `expected=snapshot.data`. The store
+checks canonical encoding and lossless export, then locks the canticle
+directory, compares the current source lines and expected bytes, and
+atomically replaces the file only if the bytes changed. A stale snapshot
+raises `Conflict`. After a successful write, use the returned snapshot
+for subsequent edits.
+
+The lock coordinates cooperating writers on local POSIX filesystems.
+A failure before replacement leaves the old file in place. A directory
+sync failure after replacement can leave the new file visible. Reopen
+before retrying. Linguistic validation, review, stale preview checks
+and recovery belong to the editing layer. This low-level interface
+does not authorize publishing a draft or modifying a verified snapshot.
+
+A new build using the store matched both the Stage 7.4 annotation tree
+and manifest byte for byte. All 600 TSV exports matched the accepted
+files and hashes. Run `uv run pytest -q tests/test_annotations.py
+tests/test_migrate.py` for focused tests.
+
+| Remaining step | Deliverable |
+| --- | --- |
+| 7.5.2 | Read through the API, CLI and layer hashes from a staged JSONL root and compare against TSV results. |
+| 7.5.3 | Connect editing sessions and test conflicts, interruption and recovery end to end. |
+| 7.5.4 | Adapt validators and generation checkpoints to the integrated store. |
+| 7.5.5 | Recheck the input snapshot, place the 100 files and switch readers and writers together. |

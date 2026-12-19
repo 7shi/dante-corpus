@@ -6,7 +6,8 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
-from dante_corpus import analysis, api, hashes, inventory, token_storage
+from dante_corpus import analysis, hashes, inventory
+from dante_corpus.annotations import AnnotationStore, relative_path
 
 LAYERS = ("morph", "case", "dep", "np", "skel", "entity")
 
@@ -14,10 +15,6 @@ LAYERS = ("morph", "case", "dep", "np", "skel", "entity")
 def addresses():
     return [(name, number) for name, count in inventory._complete_corpus().items()
             for number in range(1, count + 1)]
-
-
-def relative(name, number):
-    return Path(name) / f"{number:02d}.jsonl"
 
 
 def write_new(path, data):
@@ -30,9 +27,10 @@ def convert(folder):
     """Generate into a fresh staging tree. Never update an existing snapshot."""
     corpus = addresses()
     folder.mkdir(parents=True, exist_ok=False)
+    store = AnnotationStore(folder / "annotations")
     for name, number in corpus:
         model = analysis.load(name, number)
-        write_new(folder / "annotations" / relative(name, number), token_storage.encode(model))
+        store.write(model, expected=None)
     return verify(folder, record=True)
 
 
@@ -40,7 +38,8 @@ def verify(folder, *, record=False, export=None):
     """Read from disk, compare each layer and optionally restore a separate tree."""
     corpus = addresses()
     root = folder / "annotations"
-    expected = {relative(name, number) for name, number in corpus}
+    store = AnnotationStore(root)
+    expected = {relative_path(name, number) for name, number in corpus}
     actual = {p.relative_to(root) for p in root.rglob("*.jsonl")}
     if actual != expected:
         raise ValueError(f"Unexpected file set: missing={expected-actual}, extra={actual-expected}")
@@ -52,19 +51,15 @@ def verify(folder, *, record=False, export=None):
     entries = {}
     counts = Counter()
     for name, number in corpus:
-        path = relative(name, number)
-        raw = (root / path).read_bytes()
-        source = api.canto(name, number)
-        try:
-            model = token_storage.decode(source, raw)
-        except ValueError as exc:
-            raise ValueError(f"{path}: {exc}") from exc
+        path = relative_path(name, number)
+        snapshot = store.read(name, number)
+        model, raw = snapshot.model, snapshot.data
         output = model.export()
         if set(output) != set(LAYERS):
             raise ValueError(f"Unexpected layers for {path}")
         entry = dict(jsonl=sha256(raw).hexdigest(), source=hashes.artifact_hash("text", name, number))
         counts.update(cantos=1, tokens=len(raw.splitlines()), units=len(model.units),
-                      lines=len(source.lines()), jsonl_bytes=len(raw))
+                      lines=len(model.source.lines()), jsonl_bytes=len(raw))
         for layer in LAYERS:
             data = output[layer]
             if export is not None:
