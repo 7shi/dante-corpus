@@ -106,5 +106,6 @@ depend on corrected inputs and cannot estimate unattended accuracy.
 The large NP surplus warrants review before automating span acceptance.
 
 Step 5.5 now includes a [Petrarch pilot](petrarch/README.md) on RVF 1.
-Step 5.6 still needs independent evaluation and a timed comparison of
-review effort and cost on separate passages.
+Step 5.6 compares [two proposal policies on RVF 2](petrarch/BENCHMARK.md)
+against a reference prepared before seeing the proposals. Independent
+human review, timing and cost comparisons remain open.

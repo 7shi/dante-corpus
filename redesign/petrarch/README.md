@@ -85,3 +85,6 @@ the article to the nominalized infinitive `conoscer` in line 13. These
 local hints leave the long-distance structure of the opening octave
 unresolved. This pilot covers morphology and downstream hints only.
 Full six-layer annotation, independent scoring, time and cost remain open.
+
+The [RVF 2 benchmark](BENCHMARK.md) uses a separate passage to compare
+proposal policies against a reference prepared before viewing suggestions.
