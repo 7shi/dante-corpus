@@ -244,7 +244,7 @@ Stage 1 is documented in the [field inventory](redesign/INVENTORY.md), with a
 Stage 2 records [reconstruction experiments and review decisions](redesign/RECONSTRUCTION.md).
 Stage 3 introduces [integrated editing in memory](redesign/INTEGRATED_EDITING.md) and lossless TSV adapters.
 Stage 4 adds [incremental updates and recoverable saves](redesign/INCREMENTAL_UPDATES.md).
-Stage 5 covers [pre-annotation and reviewed reconstruction on Dante](redesign/TRANSFER.md). The cross-work pilot remains open.
+Stage 5 covers [pre-annotation and reviewed reconstruction on Dante](redesign/TRANSFER.md). See also the [Petrarch pilot](redesign/petrarch/README.md).
 
 | Stage | Deliverable | Evidence needed to proceed |
 | --- | --- | --- |

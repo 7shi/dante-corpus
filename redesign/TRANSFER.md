@@ -105,6 +105,6 @@ checks lossless integration after simulated review. Downstream scores
 depend on corrected inputs and cannot estimate unattended accuracy.
 The large NP surplus warrants review before automating span acceptance.
 
-Steps 5.5 and 5.6 remain open. Select a separate work, reserve evaluation
-passages, and measure per-field quality, reviewer effort, time and cost
-against a baseline. This replay supplies no human timing or savings estimate.
+Step 5.5 now includes a [Petrarch pilot](petrarch/README.md) on RVF 1.
+Step 5.6 still needs independent evaluation and a timed comparison of
+review effort and cost on separate passages.
