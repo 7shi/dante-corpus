@@ -27,7 +27,7 @@ def test_restore_and_repeat(snapshot, tmp_path, monkeypatch):
     for name, number in migrate.addresses():
         for layer in migrate.LAYERS:
             path = target / layer / name / f"{number:02d}.tsv"
-            assert path.read_bytes() == migrate.hashes.artifact_bytes(layer, name, number)
+            assert path.read_bytes() == migrate.hashes.tsv_bytes(layer, name, number)
     with pytest.raises(FileExistsError):
         migrate.verify(folder, export=target)
     with pytest.raises(FileExistsError):
@@ -54,3 +54,14 @@ def test_reject_wrong_manifest_and_incomplete_tree(snapshot):
     (folder / "annotations/inferno/01.jsonl").rename(folder / "annotations/inferno/99.jsonl")
     with pytest.raises(ValueError, match="Unexpected file set"):
         migrate.verify(folder)
+
+
+def test_export_current_tree(tmp_path, monkeypatch):
+    monkeypatch.setattr(migrate, "addresses", lambda: [("inferno", 1)])
+    monkeypatch.setattr(migrate.hashes, "tsv_bytes", lambda *_: pytest.fail("Legacy read"))
+    target = tmp_path / "exports"
+    assert migrate.export_tsv(target)["tsvs"] == 6
+    for layer, data in migrate.analysis.load("inferno", 1).export().items():
+        assert (target / layer / "inferno/01.tsv").read_bytes() == data
+    with pytest.raises(FileExistsError):
+        migrate.export_tsv(target)

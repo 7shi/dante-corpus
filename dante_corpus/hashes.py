@@ -1,15 +1,7 @@
 """Content hashes for corpus artifacts.
 
-Every canto x layer artifact is content-addressed by the sha256 of its file bytes, so a
-consumer can record exactly which parse a derived artifact annotated and recompute only what a
-regeneration actually changed (PLAN.md "Downstream Verification Loop": findings carry these
-hashes). Regenerating one canto changes only that canto's hash for the layers touched — nothing
-else downstream is invalidated. Quotes live in one XML file per canticle, so their hash covers
-only the bytes of that canto's `<canto n="N">` element, keeping it canto-granular too.
-
-This module is intentionally thin and stays free of `api`: it dispatches to each layer
-module's own `artifact_path` alias (added alongside `morph.py`/`np.py`/`dep.py`/`skel.py`'s
-existing `_artifact_path`), so path ownership stays with the layer that defines the artifact.
+Annotation hashes cover the logical TSV exports of one JSONL snapshot.
+Text hashes cover the source file and quote hashes cover one canto element.
 """
 
 from __future__ import annotations
@@ -47,7 +39,8 @@ def artifact_path(layer: str, canticle: str, number: int) -> Path:
     if layer == "quotes":
         return QUOTES_DIR / f"{canticle}.xml"
     if layer in _ARTIFACT_PATH:
-        return _ARTIFACT_PATH[layer](canticle, number)
+        from .annotations import AnnotationStore
+        return AnnotationStore().path(canticle, number)
     raise ValueError(f"unknown layer: {layer}")
 
 
@@ -72,7 +65,7 @@ def _exports(root, canticle, number):
 def artifact_bytes(layer: str, canticle: str, number: int, *,
                    annotation_root: Path | None = None) -> bytes | None:
     """The bytes one canto x layer artifact is hashed over, or None when it does not exist."""
-    if annotation_root is not None and layer in _ARTIFACT_PATH:
+    if layer in _ARTIFACT_PATH:
         return _exports(annotation_root, canticle, number)[layer]
     path = artifact_path(layer, canticle, number)
     if not path.exists():
@@ -92,8 +85,18 @@ def artifact_hash(layer: str, canticle: str, number: int, *,
 
 def canto_hashes(canticle: str, number: int, *, annotation_root: Path | None = None) -> dict[str, str]:
     """{layer: sha256} for every layer whose artifact currently exists for this canto."""
-    exports = None if annotation_root is None else _exports(annotation_root, canticle, number)
+    exports = _exports(annotation_root, canticle, number)
     return from_exports(canticle, number, exports)
+
+
+def tsv_bytes(layer, canticle, number):
+    return _ARTIFACT_PATH[layer](canticle, number).read_bytes()
+
+
+def legacy_hashes(canticle, number):
+    return from_exports(canticle, number, {
+        layer: tsv_bytes(layer, canticle, number) for layer in _ARTIFACT_PATH
+    })
 
 
 def from_exports(canticle: str, number: int, exports: dict[str, bytes] | None) -> dict[str, str]:

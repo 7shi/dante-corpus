@@ -143,4 +143,4 @@ def test_case_is_an_appended_hash_layer():
     # Appending must not reorder the existing layers — no existing artifact hash moves.
     assert hashes.LAYERS[:5] == ("text", "morph", "np", "dep", "skel")
     assert hashes.LAYERS[5] == "case"
-    assert hashes.artifact_path("case", "inferno", 1).name == "01.tsv"
+    assert hashes.artifact_path("case", "inferno", 1).name == "01.jsonl"

@@ -149,18 +149,13 @@ class EditSession:
             if journal.exists():
                 raise Conflict(f"Unfinished save. Recover {journal} before editing")
             self._source = hashes.artifact_bytes("text", canticle, number)
-            if self._root is None:
-                self._original = analysis.load(canticle, number)
-            else:
-                snapshot = AnnotationStore(self._root).read(canticle, number)
-                self._raw = snapshot.data
-                self._original = snapshot.model
+            snapshot = AnnotationStore(self._root).read(canticle, number)
+            self._raw = snapshot.data
+            self._original = snapshot.model
             self._before = self._original.export()
             self.model = deepcopy(self._original)
-            if self._root is not None:
-                # Source queries expose the loaded snapshot, never unsaved edits or TSVs.
-                source = replace(self.model.source, _analysis=self._original)
-                self.model = replace(self.model, source=source)
+            source = replace(self.model.source, _analysis=self._original)
+            self.model = replace(self.model, source=source)
 
     def _plan(self, full):
         if any(not skel.RULES.is_enabled(rule.id) for rule in skel.RULES.all_rules()):
@@ -196,13 +191,10 @@ class EditSession:
         if plan.reviews != keep:
             raise Conflict("Resolve protected choices or specify the reviewed items to keep")
         source = self._original.source
-        if self._root is None:
-            _transaction.commit(source.canticle, source.number, self._before, output, self._source)
-        else:
-            data = token_storage.encode(candidate) if plan.changed else self._raw
-            if token_storage.decode(source, data).export() != output:
-                raise ValueError("JSONL does not reproduce the reviewed layer changes")
-            _transaction.commit(source.canticle, source.number, {"jsonl": self._raw},
-                                {"jsonl": data}, self._source, annotation_root=self._root)
+        data = token_storage.encode(candidate) if plan.changed else self._raw
+        if token_storage.decode(source, data).export() != output:
+            raise ValueError("JSONL does not reproduce the reviewed layer changes")
+        _transaction.commit(source.canticle, source.number, {"jsonl": self._raw},
+                            {"jsonl": data}, self._source, annotation_root=self._root)
         if plan.changed:
             self._reload(source.canticle, source.number)

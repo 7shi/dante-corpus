@@ -128,8 +128,13 @@ class CantoAnalysis:
 
 
 def load(canticle: str, number: int) -> CantoAnalysis:
+    from .annotations import AnnotationStore
+    return AnnotationStore().read(canticle, number).model
+
+
+def load_tsv(canticle: str, number: int) -> CantoAnalysis:
     """Read a complete canto through the existing readers, preserving TSV layout."""
-    source = api.canto(canticle, number)
+    source = replace(api.source_canto(canticle, number), _legacy=True)
     forms = source.morph()
     edges = source.dep()
     cases = source.case()
@@ -152,7 +157,7 @@ def load(canticle: str, number: int) -> CantoAnalysis:
     groups = dep.sentence_groups(list(lines), [item.source.text for item in lines.values()])
     units = tuple(AnalysisUnit(canticle, number, tuple(lines[i] for i in group)) for group in groups)
     widths = {}
-    path = hashes.artifact_path("morph", canticle, number)
+    path = morph.artifact_path(canticle, number)
     coords = ((no, i) for no, line in lines.items() for i in range(1, len(line.tokens) + 1))
     for pos, raw in zip(coords, path.read_bytes().splitlines()[1:], strict=True):
         width = raw.count(b"\t") + 1
@@ -162,6 +167,6 @@ def load(canticle: str, number: int) -> CantoAnalysis:
     # The legacy readers intentionally accept some noncanonical encodings.
     # Reject anything we cannot reproduce before allowing edits to that canto.
     for name, data in analysis.export().items():
-        if data != hashes.artifact_bytes(name, canticle, number):
+        if data != hashes.tsv_bytes(name, canticle, number):
             raise ValueError(f"Lossy {name} import for {canticle} {number}")
     return analysis

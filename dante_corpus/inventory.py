@@ -123,7 +123,7 @@ def _complete_corpus():
 
 
 def _load_canto(name, number):
-    lines = api.canto(name, number).lines()
+    lines = api.source_canto(name, number).lines()
     m = morph.load_morph(name, number)
     c = case.load_case(name, number)
     spans = np.load_np(name, number)

@@ -7,6 +7,7 @@ Python library and CLI serving the Italian source text of Dante's *Divina Commed
 ## CLI
 
 ```bash
+dante-corpus check [<canticle> [-c <selection>]]
 dante-corpus list canticles
 dante-corpus list cantos <canticle>
 
@@ -33,12 +34,7 @@ dante-corpus hash        inferno 1
 ```text
 src/       <canticle>/NN.txt    Italian source lines (one line per file line)
 quotes/    <canticle>.xml       Speech-quote tree (see quotes/README.md)
-morph/     <canticle>/NN.tsv    Layer 2: per-token morphology + lemma (see morph/README.md)
-case/      <canticle>/NN.tsv    Layer-2 annex: pronoun case, sparse (see case/README.md)
-np/        <canticle>/NN.tsv    Layer 3: single-line noun phrases (see np/README.md)
-dep/       <canticle>/NN.tsv    Layer 4: UD dependency trees (see dep/README.md)
-skel/      <canticle>/NN.tsv    Layer 5: canonical predicate-argument skeleton (see skel/README.md)
-entity/    <canticle>/NN.tsv    Entity mentions: proper nouns, periphrases, demonyms (see entity/README.md)
+annotations/ <canticle>/NN.jsonl  All six annotation views, one record per token
 ```
 
 ---
@@ -122,8 +118,7 @@ Labels are allocated over the whole canto, so a line range may show brackets ope
 
 ## Reading staged JSONL
 
-During migration the default source for annotations remains the six TSV
-layers. To read a [staged tree](../redesign/MIGRATION.md), point at the
+The default annotation root is `annotations/`. To read a [staged tree](../redesign/MIGRATION.md), point at the
 directory containing `inferno/`, `purgatorio/` and `paradiso/`. Place the
 global CLI option before the command.
 
@@ -150,17 +145,16 @@ the normal source directories.
 The optional `annotation_root` keyword also applies to `artifact_bytes`,
 `artifact_hash` and `canto_hashes`. Each annotation hash covers the same
 TSV byte stream as before, including ordering and layout. For physical
-paths, `hashes.artifact_path` still addresses legacy artifacts and
+paths, `hashes.artifact_path` addresses the default JSONL file for all six views and
 `AnnotationStore(root).path(canticle, number)` addresses the JSONL file.
 
 ## Checking staged JSONL
 
-Select the complete tree, a canticle or specific cantos. The explicit
-root is required during migration. The command checks the source alignment
+Select the complete tree, a canticle or specific cantos. The command checks the source alignment
 and all six annotation views without falling back to TSV files. Missing,
 unreadable or invalid cantos produce diagnostics and a nonzero exit status.
 
 ```bash
-uv run dante-corpus --annotation-root tmp/migration-first/annotations check
+uv run dante-corpus check
 uv run dante-corpus --annotation-root tmp/migration-first/annotations check inferno -c 1-3
 ```

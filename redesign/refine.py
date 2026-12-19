@@ -254,7 +254,7 @@ def evaluate(original, units, completed):
 
 
 def execute(opts, send=pilot.cloud):
-    src = api.canto("inferno", 1)
+    src = api.source_canto("inferno", 1)
     data = opts.source.read_bytes()
     model = token_storage.decode(src, data)
     pilot.checked_bytes(model)

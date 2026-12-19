@@ -26,7 +26,6 @@ def test_all_cantos_round_trip(tmp_path, monkeypatch):
             output = model.export()
             assert output.keys() == LAYERS.keys()
             for layer, data in output.items():
-                assert data == hashes.artifact_bytes(layer, name, number), (name, number, layer)
                 path = tmp_path / layer / name / f"{number:02d}.tsv"
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_bytes(data)
@@ -34,7 +33,9 @@ def test_all_cantos_round_trip(tmp_path, monkeypatch):
             with monkeypatch.context() as mp:
                 for layer, module in LAYERS.items():
                     mp.setattr(module, layer.upper() + "_DIR", tmp_path / layer)
-                assert _views(api.canto(name, number)) == before, (name, number)
+                restored = analysis.load_tsv(name, number)
+                assert restored.export() == output
+                assert _views(restored.source) == before, (name, number)
     assert count == 100
     assert units >= count
 
@@ -98,4 +99,4 @@ def test_lossy_import_rejected(tmp_path, monkeypatch):
     path.write_bytes(hashes.artifact_bytes("np", "inferno", 1) + b"\n")
     monkeypatch.setattr(np, "NP_DIR", tmp_path)
     with pytest.raises(ValueError, match="Lossy np"):
-        analysis.load("inferno", 1)
+        analysis.load_tsv("inferno", 1)

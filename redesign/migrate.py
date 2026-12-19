@@ -29,7 +29,7 @@ def convert(folder):
     folder.mkdir(parents=True, exist_ok=False)
     store = AnnotationStore(folder / "annotations")
     for name, number in corpus:
-        model = analysis.load(name, number)
+        model = analysis.load_tsv(name, number)
         store.write(model, expected=None)
     return verify(folder, record=True)
 
@@ -67,8 +67,7 @@ def verify(folder, *, record=False, export=None):
                 write_new(target, data)
                 data = target.read_bytes()
             digest = sha256(data).hexdigest()
-            if (data != hashes.artifact_bytes(layer, name, number) or
-                    digest != hashes.artifact_hash(layer, name, number)):
+            if data != hashes.tsv_bytes(layer, name, number):
                 raise ValueError(f"TSV or hash mismatch: {path} {layer}")
             entry[layer] = digest
             counts.update(tsvs=1, tsv_bytes=len(data))
@@ -81,15 +80,30 @@ def verify(folder, *, record=False, export=None):
     return dict(counts, manifest_sha256=sha256(payload).hexdigest())
 
 
+def export_tsv(folder):
+    """Export the current JSONL tree without consulting the migration baseline."""
+    folder.mkdir(parents=True, exist_ok=False)
+    store = AnnotationStore()
+    counts = Counter()
+    for name, number in addresses():
+        model = store.read(name, number).model
+        for layer, data in model.export().items():
+            write_new(folder / layer / name / f"{number:02d}.tsv", data)
+            counts.update(tsvs=1, tsv_bytes=len(data))
+    return dict(counts)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("build", "verify"))
+    parser.add_argument("action", choices=("build", "verify", "export"))
     parser.add_argument("folder", type=Path)
     parser.add_argument("--export", type=Path, help="Fresh directory for restored TSVs on verify")
     args = parser.parse_args()
-    if args.action == "build":
-        if args.export:
-            parser.error("--export requires verify")
+    if args.export and args.action != "verify":
+        parser.error("--export requires verify")
+    if args.action == "export":
+        result = export_tsv(args.folder)
+    elif args.action == "build":
         result = convert(args.folder)
     else:
         result = verify(args.folder, export=args.export)

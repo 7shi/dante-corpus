@@ -97,8 +97,18 @@ class Canto:
     _lines: tuple[Line, ...]
     _analysis: "CantoAnalysis | None" = field(default=None, repr=False, compare=False)
 
+    _annotation_root: Path | None = field(default=None, repr=False, compare=False)
+    _legacy: bool = field(default=False, repr=False, compare=False)
+
+    @cached_property
+    def _snapshot(self):
+        if self._legacy or self._analysis is not None:
+            return self._analysis
+        from .annotations import AnnotationStore
+        return AnnotationStore(self._annotation_root).read(self.canticle, self.number).model
+
     def _rows(self):
-        for unit in self._analysis.units:
+        for unit in self._snapshot.units:
             for line in unit.lines:
                 yield line.source.no, line
 
@@ -108,7 +118,7 @@ class Canto:
                   "np": _np.has_np, "entity": _entity.has_entities, "skel": _skel.has_skel}
         if layer not in checks:
             raise ValueError(f"Unknown annotation layer: {layer}")
-        return self._analysis is not None or checks[layer](self.canticle, self.number)
+        return self._snapshot is not None or checks[layer](self.canticle, self.number)
 
     def line(self, number: int) -> Line:
         if not 1 <= number <= len(self._lines):
@@ -131,7 +141,7 @@ class Canto:
 
     def morph(self) -> dict[int, tuple[MorphRow, ...]]:
         """Frozen Layer-2 morphology: line-number -> per-token MorphRows (no model call)."""
-        if self._analysis is not None:
+        if self._snapshot is not None:
             return {n: tuple(t.form for t in line.tokens) for n, line in self._rows()}
         return _morph.load_morph(self.canticle, self.number)
 
@@ -139,7 +149,7 @@ class Canto:
         """Frozen pronoun case (the Layer-2 annex): line-number -> CaseRows (no model call).
 
         Sparse — only pronoun-POS tokens carry a row, so a line without one has no key."""
-        if self._analysis is not None:
+        if self._snapshot is not None:
             return {n: rows for n, line in self._rows()
                     if (rows := tuple(t.pronoun for t in line.tokens if t.pronoun))}
         return _case.load_case(self.canticle, self.number)
@@ -149,20 +159,20 @@ class Canto:
 
         Each span carries its line, token range, head index, verbatim text, a derived id, and
         its nested children (no model call)."""
-        if self._analysis is not None:
+        if self._snapshot is not None:
             return _np.nest_rows({n: tuple(line.spans) for n, line in self._rows()})
         return _np.nest_canto(self.canticle, self.number)
 
     def dep(self) -> dict[int, tuple[DepRow, ...]]:
         """Frozen Layer-4 dependencies: line-number -> per-token DepRows (no model call)."""
-        if self._analysis is not None:
+        if self._snapshot is not None:
             return {n: tuple(t.edge for t in line.tokens) for n, line in self._rows()}
         return _dep.load_dep(self.canticle, self.number)
 
     def skel(self) -> tuple[SkelTuple, ...]:
         """Frozen Layer-5 predicate-argument skeleton: grouped, identified tuples, ordered by
         (line, token) (no model call)."""
-        if self._analysis is not None:
+        if self._snapshot is not None:
             return _skel.tuples_rows({n: tuple(line.predicates) for n, line in self._rows()})
         return _skel.tuples_canto(self.canticle, self.number)
 
@@ -181,16 +191,16 @@ class Canto:
     def entities(self) -> tuple[EntityMention, ...]:
         """Frozen Entity Mention Layer: single- and multi-line proper nouns, periphrases, and
         demonyms ordered by (start_line, start_token, end_line, end_token) (no model call)."""
-        if self._analysis is not None:
+        if self._snapshot is not None:
             return _entity.assign_ids([m for _, line in self._rows() for m in line.mentions])
         return _entity.load_entities(self.canticle, self.number)
 
     def hashes(self) -> dict[str, str]:
         """Content hash (sha256) of every layer artifact that exists for this canto, keyed by
         layer name (`text`/`morph`/`np`/`dep`/`skel`/`case`/`entity`/`quotes`; see `hashes.py`)."""
-        if self._analysis is not None:
-            return _hashes.from_exports(self.canticle, self.number, self._analysis.export())
-        return _hashes.canto_hashes(self.canticle, self.number)
+        if self._snapshot is not None:
+            return _hashes.from_exports(self.canticle, self.number, self._snapshot.export())
+        return _hashes.legacy_hashes(self.canticle, self.number)
 
     def to_dict(self) -> dict[str, object]:
         return {
@@ -308,13 +318,15 @@ def _load_lines(canticle: str, number: int) -> tuple[Line, ...]:
 
 
 def canto(canticle: str, number: int, *, annotation_root: Path | None = None) -> Canto:
-    """Read a canto, optionally pinning all annotations to one JSONL snapshot."""
-    if annotation_root is not None:
-        from .annotations import AnnotationStore
+    """Pin one JSONL snapshot for all annotation views."""
+    from .annotations import AnnotationStore
 
-        model = AnnotationStore(annotation_root).read(canticle, number).model
-        return Canto(canticle, number, model.source.lines(), model)
+    model = AnnotationStore(annotation_root).read(canticle, number).model
+    return Canto(canticle, number, model.source.lines(), model)
 
+
+def source_canto(canticle: str, number: int) -> Canto:
+    """Load only text. Annotation queries resolve the default snapshot lazily."""
     _check_canticle(canticle)
     return Canto(
         canticle=canticle,
@@ -378,7 +390,7 @@ def ref(spec: str) -> tuple[Line, ...]:
     if not match:
         raise ValueError(f"invalid reference: {spec}")
 
-    selected_canto = canto(match.group("canticle"), int(match.group("canto")))
+    selected_canto = source_canto(match.group("canticle"), int(match.group("canto")))
     start_text = match.group("start")
     if start_text is None:
         return selected_canto.lines()

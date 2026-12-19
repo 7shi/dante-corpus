@@ -8,7 +8,7 @@ from collections import Counter, defaultdict
 from dataclasses import replace
 from pathlib import Path
 
-from . import analysis, api, case, dep, entity, hashes, inventory, italian, morph, np
+from . import analysis, api, case, entity, inventory, italian, morph, np
 from .skel.models import _row_sort_key
 
 
@@ -16,9 +16,8 @@ def _training():
     if api.cantos("inferno") != tuple(range(1, 35)):
         raise ValueError("Training requires all 34 Inferno cantos")
     for n in api.cantos("inferno"):
-        forms = morph.load_morph("inferno", n)
-        cases = case.load_case("inferno", n)
-        edges = dep.load_dep("inferno", n)
+        canto = api.canto("inferno", n)
+        forms, cases, edges = canto.morph(), canto.case(), canto.dep()
         for no, rows in forms.items():
             yield rows, cases.get(no, ()), edges[no]
 
@@ -133,9 +132,10 @@ def evaluate():
         scores = defaultdict(Counter)
         for number in api.cantos(name):
             reference = analysis.load(name, number)
+            accepted = reference.export()
             rebuilt = replay(reference, rules, scores)
             for layer, data in rebuilt.export().items():
-                if data != hashes.artifact_bytes(layer, name, number):
+                if data != accepted[layer]:
                     raise ValueError(f"Reconstruction mismatch: {layer} {name} {number}")
                 scores["verified"]["files"] += 1
             scores["verified"]["cantos"] += 1

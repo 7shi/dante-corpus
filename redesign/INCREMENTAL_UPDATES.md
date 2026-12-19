@@ -33,7 +33,7 @@ Do not publish this hypothetical reading.
 
 For an actual reviewed edit, `session.save(plan)` replays the preview,
 rejects stale plans, checks for concurrent file changes, then replaces
-only changed TSVs. On success, reacquire unit and token references from
+the selected JSONL file if changed. On success, reacquire unit and token references from
 `session.model`. The session reloads the accepted state. A second preview
 without further edits yields an empty diff. Saving here concerns the
 working tree only. Git operations remain separate.
@@ -61,7 +61,7 @@ token. For each changed group compare four values.
 The exact comparison preserves previously adjudicated subjects, omissions
 and order differences. It is a conservative proxy for provenance. An
 independent judgment that happened to match the old output cannot be
-identified from the existing TSVs. Inspect automatic changes in the diff.
+identified from the accepted snapshot. Inspect automatic changes in the diff.
 
 A review records the layer, line, token and proposed replacement rows.
 To accept a proposal, edit that group in the model and preview again.
@@ -85,43 +85,25 @@ copula and nominal predicate pairs are rejected. Resolve all reported
 violations and preview again. Structural import or serialization errors can
 raise immediately. No validation result establishes linguistic correctness.
 
-Persistence targets a local POSIX filesystem with directory locks, atomic
-file replacement and directory synchronization. Sessions coordinate through
-an advisory lock on the morphology directory of the canticle. An open
-session holds no lock while a reviewer is thinking. Before writing, compare
-the source and all six TSVs with the imported snapshot, including untouched
-layers. A mismatch requires reopening and reconciling the changes.
-
-A save writes a synchronized journal beside the morphology TSV containing
-the old and proposed bytes of changed files. Each replacement is staged in
-the destination directory. After checking the resulting files, removing
-the journal completes the transaction. A write failure triggers rollback.
-If a process stops during replacement or rollback, another session refuses
-to open that canto until recovery. After inspecting the interrupted save,
-call `editing.recover(canticle, number)` from `dante_corpus.editing` to restore
-the original versions. The function returns false if no journal exists.
-Recovery first checks every recorded file and stops if any contains a third
-version. Preserve the journal and reconcile those external edits manually.
-
-Only cooperating sessions take the lock. Other readers can see a mixture
-of file versions during replacement, and an external writer can race with
-the checks. Avoid simultaneous edits through legacy drivers. Recovery
-covers a single canto. Source realignment, multiple cantos in one operation,
-and transparent snapshot isolation for external readers remain out of scope.
+Persistence targets a local POSIX filesystem. The session locks the
+canticle directory during import and save. Before writing, it compares
+the source and complete JSONL file with the imported versions. A mismatch
+requires reopening and reconciling the changes. The recovery protocol
+below applies to both the default tree and isolated copies. External
+writers must cooperate with the lock. Each transaction covers one canto.
 
 ## Verification
 
-Run `uv run pytest -q tests/test_editing.py`. The tests redirect every
-annotation layer to a temporary checkout. They cover incremental versus
+Run `uv run pytest -q tests/test_editing.py`. The tests redirect the annotation root to a temporary checkout. They cover incremental versus
 full previews, a cross-line edit and reload, clitic refresh, invalid cases,
 hard and soft violations, protected arguments, stale plans and files,
-failure on the second replacement, failed rollback, refusal to overwrite
+failure after replacement, failed rollback, refusal to overwrite
 a third version, and repeatable recovery.
 
 ## Editing a JSONL copy
 
 Stage 7.5.3 adds an optional `annotation_root` to `EditSession` and
-`recover`. Without it the original TSV workflow applies. To try the
+`recover`. Both default to `annotations/`. To try the
 cross-line example without touching a verified snapshot, copy one canto
 to a fresh temporary directory. Run this example once per directory.
 
@@ -159,7 +141,7 @@ and new bytes so that a failure after replacement can still be rolled
 back. The journal for this example is `paradiso/.20.jsonl.edit-journal`
 under the selected root. An interrupted transaction blocks new sessions,
 snapshot reads and low-level writes for that canto pending recovery.
-Other cantos and the TSV tree have separate journals.
+Each canto has a separate journal.
 
 After inspecting an interrupted save, use the same root for recovery.
 

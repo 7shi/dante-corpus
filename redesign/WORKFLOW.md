@@ -9,8 +9,8 @@ contact a model.
 This document specifies the target workflow. The [bootstrap](BOOTSTRAP.md)
 and [refinement](REFINE.md) runners implement experiments on Inferno 1.
 [EditSession](INCREMENTAL_UPDATES.md) handles current corrections against
-the six TSVs. The [token JSONL codec](TOKEN_STORAGE.md) is a verified
-migration candidate. The repository still reads and writes TSVs.
+the [token JSONL files](TOKEN_STORAGE.md) in `annotations/`. See the
+[cutover record](MIGRATION.md#stage-755--cutover) for compatibility exports.
 
 ## Three starting points
 

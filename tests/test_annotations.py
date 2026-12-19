@@ -43,7 +43,7 @@ def test_source_change_and_failed_replace(tmp_path, monkeypatch):
     snapshot = store.write(model, expected=None)
     path = store.path("paradiso", 20)
     with monkeypatch.context() as mp:
-        mp.setattr(api, "canto", lambda *_: replace(model.source, _lines=model.source.lines(1, 3)))
+        mp.setattr(api, "source_canto", lambda *_: replace(model.source, _lines=model.source.lines(1, 3)))
         with pytest.raises(Conflict, match="Source"):
             store.write(model, expected=snapshot.data)
     first = model.unit(1).token(1, 1)

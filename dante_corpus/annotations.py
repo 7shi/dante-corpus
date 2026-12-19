@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import fcntl
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 from . import _paths, _transaction, analysis, api, token_storage
@@ -46,7 +46,7 @@ class AnnotationStore:
         self._check_pending(canticle, number)
         data = path.read_bytes()
         self._check_pending(canticle, number)
-        source = api.canto(canticle, number)
+        source = replace(api.source_canto(canticle, number), _annotation_root=self.root)
         try:
             model = token_storage.decode(source, data)
         except ValueError as exc:
@@ -58,7 +58,8 @@ class AnnotationStore:
         name, number = model.source.canticle, model.source.number
         path = self.path(name, number)
         data = token_storage.encode(model)
-        restored = token_storage.decode(model.source, data)
+        source = replace(model.source, _analysis=None, _legacy=False, _annotation_root=self.root)
+        restored = token_storage.decode(source, data)
         if restored.export() != model.export():
             raise ValueError(f"Lossy annotation conversion for {path}")
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -66,7 +67,7 @@ class AnnotationStore:
         try:
             fcntl.flock(fd, fcntl.LOCK_EX)
             self._check_pending(name, number)
-            if api.canto(name, number).lines() != model.source.lines():
+            if api.source_canto(name, number).lines() != model.source.lines():
                 raise Conflict(f"Source changed for {path}")
             current = path.read_bytes() if path.exists() else None
             if current != expected:

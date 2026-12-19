@@ -9,7 +9,7 @@ from . import bootstrap as pilot
 
 def review(root, mode):
     folder = root / mode
-    source = pilot.api.canto("inferno", 1)
+    source = pilot.api.source_canto("inferno", 1)
     edits = json.loads((folder / "review-edits.json").read_text(encoding="utf-8"))
     units = []
     for i, nos in enumerate(pilot.groups(source), 1):

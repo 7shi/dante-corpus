@@ -2,7 +2,7 @@ from dataclasses import replace
 
 import pytest
 
-from dante_corpus import analysis, api, case, cli, dep, entity, hashes, morph, np, skel
+from dante_corpus import _paths, analysis, api, case, cli, dep, entity, hashes, morph, np, skel
 from dante_corpus.annotations import AnnotationStore
 from redesign.read_parity import VIEWS, compare, render
 
@@ -60,3 +60,22 @@ def test_missing_jsonl_does_not_fall_back(tmp_path, capsys):
         api.canto("inferno", 1, annotation_root=tmp_path)
     assert cli.main(["--annotation-root", str(tmp_path), "hash", "inferno", "1"]) == 1
     assert "01.jsonl" in capsys.readouterr().err
+
+
+def test_default_tree_is_authoritative(store, monkeypatch, capsys):
+    address = "paradiso", 20
+    snapshot = store.read(*address)
+    token = snapshot.model.unit(1).token(1, 1)
+    token.form = replace(token.form, note="Independent JSONL edit")
+    store.write(snapshot.model, expected=snapshot.data)
+    assert store.read(*address).model.source.morph()[1][0] == token.form
+    monkeypatch.setattr(_paths, "ANNOTATIONS_DIR", store.root)
+    assert api.canto(*address).morph()[1][0] == token.form
+    assert analysis.load(*address).unit(1).token(1, 1).form == token.form
+    assert hashes.canto_hashes(*address) == api.canto(*address).hashes()
+    assert cli.main(["check", "paradiso", "-c", "20"]) == 0
+    with pytest.raises(FileNotFoundError):
+        api.canto("inferno", 1)
+    assert cli.main(["check", "inferno", "-c", "1"]) == 1
+    assert "01.jsonl" in capsys.readouterr().err
+    assert api.ref("inferno 1:1")[0].text.startswith("Nel mezzo")

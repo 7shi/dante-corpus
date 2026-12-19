@@ -1,6 +1,6 @@
 # Corpus Redesign: Pre-annotation, Derivation, and Reusable Workflows
 
-**Status** — Stage 7.5.4 JSONL validation and generation implemented, 2026-12-20. The original baseline is
+**Status** — Stage 7.5.5 JSONL cutover complete, 2026-12-20. The original baseline is
 `5d243c4`. [ARCHITECTURE.md](ARCHITECTURE.md) describes the current system,
 [PLAN.md](PLAN.md) defines the corpus scope, and [HARNESS.md](HARNESS.md)
 documents the existing LLM execution infrastructure.
@@ -255,6 +255,8 @@ Stage 7.5.2 adds [opt-in JSONL queries](dante_corpus/README.md#reading-staged-js
 Stage 7.5.3 supports [editing and recovery on isolated JSONL snapshots](redesign/INCREMENTAL_UPDATES.md#editing-a-jsonl-copy).
 Stage 7.5.4 adds [integrated validation and resumable draft generation](redesign/MIGRATION.md#stage-754--validation-and-generation).
 
+Stage 7.5.5 makes [one JSONL file per canto](redesign/MIGRATION.md#stage-755--cutover) authoritative for reads and edits.
+
 | Stage | Deliverable | Evidence needed to proceed |
 | --- | --- | --- |
 | 1. Inventory | Field-by-field map of inputs, independent choices, and consumers | Reproducible baselines for the measurements above |
@@ -271,7 +273,7 @@ each implementation stage. Preserve the distinction between dependency
 their replacements reproduce the accepted analyses or each intentional
 difference has been reviewed and recorded.
 
-The six annotation TSVs per canto remain authoritative until the Stage 7.5 cutover.
+The integrated JSONL files are authoritative. Stage 7.6 covers legacy retirement.
 Keep `src/` and `quotes/` unchanged. Scope the migration to Dante. The
 remaining transfer work is an independent, timed review on fresh passages
 as described in the [RVF 2 benchmark](redesign/petrarch/BENCHMARK.md).

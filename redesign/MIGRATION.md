@@ -3,9 +3,11 @@
 [Runner](migrate.py) · [Tests](../tests/test_migrate.py) ·
 [Results](migration-5d243c4.json) · [Token contract](TOKEN_STORAGE.md)
 
+**Current storage** — See the [Stage 7.5.5 cutover](#stage-755--cutover) for current commands. Earlier stages record the migration history.
+
 The conversion preserves the accepted Dante analysis. It reads the six
 TSV layers and the source text. It runs no inference, imports no pilot
-answers and leaves the public readers and writers on TSVs. Source text,
+answers and writes only to a fresh directory. Source text,
 quotes and the entity catalog stay in place.
 
 ## Reproduce the staged conversion
@@ -66,9 +68,7 @@ snapshot or maintain two writable authorities.
 [AnnotationStore](../dante_corpus/annotations.py) owns paths and disk
 operations. The [token codec](../dante_corpus/token_storage.py) handles
 serialization independently of the verse JSONL experiment. The migration
-runner uses both. Public queries, the CLI, hash providers and EditSession by default
-still use the accepted TSVs. Keep the checkout's default annotation
-directory unpopulated until cutover.
+runner uses both. At this stage public reads and edits still used TSVs.
 
 For example, after building the first snapshot above, read it with
 
@@ -107,10 +107,6 @@ and manifest byte for byte. All 600 TSV exports matched the accepted
 files and hashes. Run `uv run pytest -q tests/test_annotations.py
 tests/test_migrate.py` for focused tests.
 
-| Remaining step | Deliverable |
-| --- | --- |
-| 7.5.5 | Recheck the input snapshot, place the 100 files and switch readers and writers together. |
-
 ## Stage 7.5.2 — Read parity
 
 Use the [staged query option](../dante_corpus/README.md#reading-staged-jsonl)
@@ -145,7 +141,7 @@ and 1,600 CLI output comparisons.
 The [same session interface](INCREMENTAL_UPDATES.md#editing-a-jsonl-copy)
 now accepts an explicit JSONL root. Its preview compares logical layer
 exports. The only annotation file replaced is the selected canto's JSONL.
-The TSV checkout remains authoritative. Use a separate copy when testing
+The TSV checkout was still authoritative at this stage. Use a separate copy when testing
 edits because a changed snapshot will no longer match its migration manifest.
 
 Opening each of the 100 staged cantos in a JSONL session produced the
@@ -194,3 +190,30 @@ An offline replay of copied Inferno 1 mode A histories with the canto
 identity added to the configuration reproduced 32 valid units out of 34.
 With the original review edits, all 34 passed and the 993-token file
 matched the pilot's reviewed JSONL byte for byte.
+
+## Stage 7.5.5 — Cutover
+
+The authoritative files now live at `annotations/<canticle>/NN.jsonl`.
+A fresh conversion matched the Stage 7.5.1 tree and manifest byte for
+byte. The manifest SHA-256 was
+`56a5c28120b873cd21b45b34e49412a5d7822c284eca4d7ce9c5b6f6628e43c9`.
+All 100 cantos passed the integrated checks. The independent export
+reproduced 600 TSV files totaling 7,885,778 bytes exactly.
+
+The public canto API, CLI, analysis loader, hashes, edits and recovery
+use the same default store. Missing snapshots fail closed so a stale
+TSV cannot hide an incomplete checkout. Source-only operations, including
+draft generation, read the text independently. Each logical hash still
+covers one exported view so a correction leaves unrelated hashes stable.
+
+```bash
+uv run dante-corpus check
+uv run python -m redesign.migrate export tmp/current-exports
+```
+
+Export requires a fresh destination and uses only the accepted JSONL
+and source. The older build and verify commands deliberately use the
+historical TSV baseline for migration checks. After a reviewed edit the
+baseline may differ from a current export. Do not regenerate accepted
+files from that baseline. Legacy drivers and low-level TSV utilities
+remain isolated pending the Stage 7.6 consumer and resource audit.

@@ -230,7 +230,7 @@ def checked_bytes(candidate):
 
 
 def execute(root, mode, model, limit, attempts, budget, send=cloud, plan=False):
-    source = api.canto("inferno", 1)
+    source = api.source_canto("inferno", 1)
     lexicon = dictionary() if mode == "B" else None
     return generate(source, root / mode, mode, model, limit, attempts, budget, send, plan, lexicon)
 

@@ -28,7 +28,7 @@ def execute(root, canticle, number, action, model=None, limit=None, attempts=3,
             raise ValueError("run requires --model")
     elif action != "plan":
         raise ValueError(f"Unknown action {action}")
-    return bootstrap.generate(api.canto(canticle, number), folder, "A", model, limit,
+    return bootstrap.generate(api.source_canto(canticle, number), folder, "A", model, limit,
                               attempts, budget, send, action == "plan",
                               store=AnnotationStore(root / "annotations"), edits=edits)
 

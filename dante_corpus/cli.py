@@ -331,7 +331,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--annotation-root", type=Path, help="Read annotations from a token JSONL tree")
     roots = parser.add_subparsers(dest="root", required=True)
 
-    check = roots.add_parser("check", help="Validate all six views of staged JSONL")
+    check = roots.add_parser("check", help="Validate all six views of JSONL")
     check.add_argument("canticle", nargs="?", choices=api.canticles())
     check.add_argument("-c", "--cantos")
 
@@ -553,7 +553,7 @@ def _handle_hash(args: argparse.Namespace) -> int:
 def _handle_quote(args: argparse.Namespace) -> int:
     if args.action == "show":
         if args.format == "json":
-            _dump_json([quote.to_dict() for quote in api.canto(args.canticle, args.canto).quotes()])
+            _dump_json([quote.to_dict() for quote in api.source_canto(args.canticle, args.canto).quotes()])
         else:
             print(api.quote_xml(args.canticle, args.canto))
         return 0
@@ -561,7 +561,7 @@ def _handle_quote(args: argparse.Namespace) -> int:
 
 
 def _handle_canto(args: argparse.Namespace) -> int:
-    selected = api.canto(args.canticle, args.canto)
+    selected = api.source_canto(args.canticle, args.canto)
     if args.action == "show":
         if args.format == "json":
             _dump_json(selected.to_dict())
@@ -577,8 +577,6 @@ def _handle_check(args: argparse.Namespace) -> int:
     from .annotations import AnnotationStore
     from .editing import validate
 
-    if args.annotation_root is None:
-        raise ValueError("check requires --annotation-root")
     if args.cantos and not args.canticle:
         raise ValueError("-c requires a canticle")
     store = AnnotationStore(args.annotation_root)

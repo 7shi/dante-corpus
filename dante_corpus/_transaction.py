@@ -50,17 +50,12 @@ def _replace(path: Path, data: bytes):
 def _locked(name, number, *, annotation_root=None):
     if name not in api.VALID_CANTICLES or type(number) is not int or number not in api.cantos(name):
         raise ValueError(f"Invalid canto {name} {number}")
-    if annotation_root is None:
-        paths = {layer: hashes.artifact_path(layer, name, number) for layer in LAYERS}
-        directory = paths["morph"].parent
-        journal = directory / f".{number:02d}.edit-journal"
-    else:
-        from .annotations import AnnotationStore
+    from .annotations import AnnotationStore
 
-        store = AnnotationStore(annotation_root)
-        paths = {"jsonl": store.path(name, number)}
-        directory = paths["jsonl"].parent
-        journal = store.journal(name, number)
+    store = AnnotationStore(annotation_root)
+    paths = {"jsonl": store.path(name, number)}
+    directory = paths["jsonl"].parent
+    journal = store.journal(name, number)
     fd = os.open(directory, os.O_RDONLY | os.O_DIRECTORY)
     try:
         fcntl.flock(fd, fcntl.LOCK_EX)

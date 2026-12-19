@@ -1,6 +1,8 @@
 """Compare public TSV and JSONL readers across all 100 cantos."""
 
 import argparse
+from dataclasses import replace
+from unittest.mock import patch
 from contextlib import redirect_stdout
 from io import StringIO
 from pathlib import Path
@@ -20,7 +22,7 @@ def render(argv):
 
 
 def compare(root, name, number):
-    original = api.canto(name, number)
+    original = replace(api.source_canto(name, number), _legacy=True)
     staged = api.canto(name, number, annotation_root=root)
     for view in VIEWS:
         if getattr(original, view)() != getattr(staged, view)():
@@ -31,7 +33,9 @@ def compare(root, name, number):
         prefix = ["hash"] if command == "hash" else ["text", command]
         for fmt in ("text", "json"):
             args = [*prefix, name, str(number), "--format", fmt]
-            if render(args) != render(["--annotation-root", str(root), *args]):
+            with patch.object(api, "canto", return_value=original):
+                expected = render(args)
+            if expected != render(["--annotation-root", str(root), *args]):
                 raise ValueError(f"CLI mismatch for {args}")
 
 

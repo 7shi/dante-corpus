@@ -4,18 +4,16 @@ from dataclasses import replace
 
 import pytest
 
-from dante_corpus import _transaction, case, dep, editing, entity, hashes, morph, np, skel
+from dante_corpus import _paths, _transaction, api, editing
 
 
 @pytest.fixture
 def checkout(tmp_path, monkeypatch):
-    for layer, module in (("morph", morph), ("case", case), ("dep", dep),
-                          ("np", np), ("skel", skel), ("entity", entity)):
-        for name, number in (("inferno", 1), ("paradiso", 20)):
-            target = tmp_path / layer / name / f"{number:02d}.tsv"
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_bytes(hashes.artifact_bytes(layer, name, number))
-        monkeypatch.setattr(module, layer.upper() + "_DIR", tmp_path / layer)
+    for name, number in (("inferno", 1), ("paradiso", 20)):
+        target = tmp_path / name / f"{number:02d}.jsonl"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes((_paths.ANNOTATIONS_DIR / name / target.name).read_bytes())
+    monkeypatch.setattr(_paths, "ANNOTATIONS_DIR", tmp_path)
     return tmp_path
 
 
@@ -88,19 +86,19 @@ def test_protected_arguments_are_never_overwritten(checkout):
     with pytest.raises(editing.Conflict):
         session.save(plan)
     session.save(plan, keep=plan.reviews)
-    assert skel.load_skel("paradiso", 20)[103][0].arg_token == 1
+    assert next(l for l in session.model.unit(103).lines if l.source.no == 103).predicates[0].arg_token == 1
 
 
 def test_unrelated_concurrent_edit_blocks_save(checkout):
     session = _edit()
     plan = session.preview()
-    path = checkout / "case/paradiso/20.tsv"
+    path = checkout / "paradiso/20.jsonl"
     modified = path.read_bytes() + b"\n"
     path.write_bytes(modified)
     with pytest.raises(editing.Conflict, match="changed since import"):
         session.save(plan)
     assert path.read_bytes() == modified
-    assert dep.load_dep("paradiso", 20)[105][0].deprel == "nsubj"
+    assert session.model.source.dep()[105][0].deprel == "nsubj"
 
 
 @pytest.mark.parametrize("interrupt_rollback", [False, True])
@@ -113,7 +111,8 @@ def test_interrupted_save(checkout, monkeypatch, interrupt_rollback):
 
     def inject(path, data):
         nonlocal failed
-        if path == checkout / "skel/paradiso/20.tsv":
+        if not failed and path == checkout / "paradiso/20.jsonl":
+            replace_file(path, data)
             failed = True
             raise OSError("write failed")
         if failed and interrupt_rollback:
@@ -127,7 +126,7 @@ def test_interrupted_save(checkout, monkeypatch, interrupt_rollback):
     if interrupt_rollback:
         with pytest.raises(editing.Conflict, match="Unfinished"):
             editing.EditSession("paradiso", 20)
-        path = checkout / "dep/paradiso/20.tsv"
+        path = checkout / "paradiso/20.jsonl"
         changed = path.read_bytes()
         path.write_bytes(b"external edit")
         with pytest.raises(editing.Conflict, match="Unexpected contents"):
