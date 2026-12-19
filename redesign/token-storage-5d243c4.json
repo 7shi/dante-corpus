@@ -1,0 +1,85 @@
+{
+  "before_sha256": {
+    "case": "f97ea0db0a9d18c1bffb52bd2d4088d0715a537c6e08388c8851562f996af6ce",
+    "dep": "973dc5f3dfbe2bc4e0bc96b5769973f43303e9470709cf1eefb7aefd473af83a",
+    "entity": "aadac0aeedfd3bddef21af621f7c6038c2698f38c30f444c5fcd916e93bcd345",
+    "morph": "2c477a155ce376621e8c2f1b5d6f799239aefdefd2b5f039f6ac642d5574eecc",
+    "np": "d480f64110466908dc058f0a4cf3716e2d800201ecf348aacf585689573fed10",
+    "skel": "b214439e222fb01b6fa8aacc223d8b955e5f6d452b824e378f50b6ee43b54f22"
+  },
+  "benchmark": {
+    "jsonl": {
+      "notes": {
+        "diff_bytes": 53506,
+        "diff_lines": 200,
+        "files": 100,
+        "replacement_bytes": 17050357
+      },
+      "subjects": {
+        "diff_bytes": 1638,
+        "diff_lines": 6,
+        "files": 1,
+        "replacement_bytes": 173672
+      },
+      "total": {
+        "bytes": 17048667,
+        "files": 100
+      }
+    },
+    "tsv": {
+      "notes": {
+        "diff_bytes": 7564,
+        "diff_lines": 200,
+        "files": 100,
+        "replacement_bytes": 3705072
+      },
+      "subjects": {
+        "diff_bytes": 136,
+        "diff_lines": 6,
+        "files": 2,
+        "replacement_bytes": 30467
+      },
+      "total": {
+        "bytes": 7885778,
+        "files": 600
+      }
+    }
+  },
+  "replayed": true,
+  "token": {
+    "change": {
+      "diff_bytes": 3429,
+      "diff_lines": 18,
+      "files": 1,
+      "replacement_bytes": 173672
+    },
+    "context": {
+      "bytes": 4018,
+      "rows": 24
+    }
+  },
+  "tsv": {
+    "change": {
+      "diff_bytes": 1047,
+      "diff_lines": 37,
+      "files": 5,
+      "replacement_bytes": 79676
+    },
+    "context": {
+      "bytes": 1898,
+      "rows": 69
+    }
+  },
+  "verse": {
+    "change": {
+      "diff_bytes": 3853,
+      "diff_lines": 4,
+      "files": 1,
+      "replacement_bytes": 111915
+    },
+    "context": {
+      "bytes": 2570,
+      "rows": 3
+    }
+  }
+}

@@ -245,7 +245,7 @@ Stage 2 records [reconstruction experiments and review decisions](redesign/RECON
 Stage 3 introduces [integrated editing in memory](redesign/INTEGRATED_EDITING.md) and lossless TSV adapters.
 Stage 4 adds [incremental updates and recoverable saves](redesign/INCREMENTAL_UPDATES.md).
 Stage 5 covers [pre-annotation and reviewed reconstruction on Dante](redesign/TRANSFER.md). See also the [Petrarch pilot](redesign/petrarch/README.md).
-Stage 6 records the [storage comparison and decision](redesign/STORAGE.md) to keep TSVs behind the integrated editor.
+Stage 6 compares [verse JSONL](redesign/STORAGE.md) and [token JSONL](redesign/TOKEN_STORAGE.md) with TSVs. Token JSONL is the migration target.
 
 | Stage | Deliverable | Evidence needed to proceed |
 | --- | --- | --- |
@@ -254,7 +254,8 @@ Stage 6 records the [storage comparison and decision](redesign/STORAGE.md) to ke
 | 3. Integrated editing | An in-memory unit with adapters for today's TSVs | Unedited round trips preserve file bytes, public API results, and [per-layer hashes](dante_corpus/hashes.py) |
 | 4. Incremental updates | Recompute dependencies, preview changes, and save related edits together | Replay representative corrections, verify idempotence and recovery, and compare incremental results with a full rebuild |
 | 5. Transfer | A pilot on another work using the same engine | Held-out quality, review effort, and costs measured against a baseline |
-| 6. Storage decision | Evaluate consolidated files or a database against the existing adapters | A demonstrated benefit that justifies migration and a tested compatibility path |
+| 6. Storage decision | Select a representation for accepted decisions | Reversible exports and a measured editing benefit |
+| 7. Migration | Adopt one token JSONL file per canto and retire legacy annotation storage | Equivalent public views, checks, recovery, hashes and reviewed edits before cutover |
 
 Keep all six layer checks at zero violations and run the full test suite for
 each implementation stage. Preserve the distinction between dependency
@@ -262,6 +263,7 @@ each implementation stage. Preserve the distinction between dependency
 their replacements reproduce the accepted analyses or each intentional
 difference has been reviewed and recorded.
 
-The storage experiment leaves the existing files authoritative. The
+The six annotation TSVs per canto remain authoritative until Stage 7.
+Keep `src/` and `quotes/` unchanged. Scope the migration to Dante. The
 remaining transfer work is an independent, timed review on fresh passages
 as described in the [RVF 2 benchmark](redesign/petrarch/BENCHMARK.md).

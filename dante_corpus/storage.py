@@ -97,7 +97,8 @@ def _change(before, after):
     return counts
 
 
-def experiment():
+def experiment(encode=encode, decode=decode):
+    """Measure any candidate codec against the same TSV edits and byte checks."""
     corpus = inventory._complete_corpus()
     report = {name: dict(total=Counter(), notes=Counter()) for name in ("tsv", "jsonl")}
     for name in corpus:

@@ -1,6 +1,7 @@
-# Stage 6 — Storage decision
+# Stage 6.1 — Verse JSONL experiment
 
-**Keep the six TSV layers as the authoritative annotations.** Continue to
+**Provisional decision for the verse format.** Keep TSVs in use pending the
+[token-level comparison and final decision](TOKEN_STORAGE.md). Continue to
 edit related decisions together through [EditSession](INCREMENTAL_UPDATES.md).
 Use its preview to review dependent changes and its recoverable save to
 publish them. No data migration, dual writes or new runtime dependency
