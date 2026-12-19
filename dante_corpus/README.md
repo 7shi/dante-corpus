@@ -152,3 +152,15 @@ The optional `annotation_root` keyword also applies to `artifact_bytes`,
 TSV byte stream as before, including ordering and layout. For physical
 paths, `hashes.artifact_path` still addresses legacy artifacts and
 `AnnotationStore(root).path(canticle, number)` addresses the JSONL file.
+
+## Checking staged JSONL
+
+Select the complete tree, a canticle or specific cantos. The explicit
+root is required during migration. The command checks the source alignment
+and all six annotation views without falling back to TSV files. Missing,
+unreadable or invalid cantos produce diagnostics and a nonzero exit status.
+
+```bash
+uv run dante-corpus --annotation-root tmp/migration-first/annotations check
+uv run dante-corpus --annotation-root tmp/migration-first/annotations check inferno -c 1-3
+```

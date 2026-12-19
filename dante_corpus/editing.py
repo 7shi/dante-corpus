@@ -131,6 +131,12 @@ def _check(model, original, full):
     return tuple(issues), tuple(reviews)
 
 
+def validate(model: analysis.CantoAnalysis) -> tuple[str, ...]:
+    """Run the full preview checks on an existing integrated canto."""
+    issues, reviews = _check(model, model, True)
+    return issues + tuple(map(str, reviews))
+
+
 class EditSession:
     """A single-canto edit. Preview is pure and save requires the reviewed preview."""
 

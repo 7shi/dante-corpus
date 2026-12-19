@@ -53,8 +53,8 @@ A separate check redirected the six legacy readers to the restored TSV
 tree and compared the [Stage 3 views](../tests/test_analysis.py) for all
 100 cantos. Morphology, case, dependencies, nominal spans, predicates,
 entities, phrases, bracketed output and hashes agreed. This verifies
-the export path. Direct JSONL-backed API and CLI reads, concurrent edits,
-recovery and generation checkpoints remain Stage 7.5 work.
+the export path. Stage 7.5 covers direct JSONL reads, editing,
+recovery and generation checkpoints.
 
 The staged files and restored exports are disposable local artifacts.
 Before cutover, recheck the manifest against the current checkout and
@@ -109,7 +109,6 @@ tests/test_migrate.py` for focused tests.
 
 | Remaining step | Deliverable |
 | --- | --- |
-| 7.5.4 | Adapt validators and generation checkpoints to the integrated store. |
 | 7.5.5 | Recheck the input snapshot, place the 100 files and switch readers and writers together. |
 
 ## Stage 7.5.2 — Read parity
@@ -152,3 +151,46 @@ edits because a changed snapshot will no longer match its migration manifest.
 Opening each of the 100 staged cantos in a JSONL session produced the
 same hashes as the TSV checkout. With no edits, all 100 full previews
 returned no changes, protected conflicts or validation issues.
+
+## Stage 7.5.4 — Validation and generation
+
+The [check command](../dante_corpus/README.md#checking-staged-jsonl) runs
+the full editing checks on each decoded canto. All 100 staged cantos passed.
+The six legacy checks also reported zero violations.
+
+Use a fresh working directory for generation, separate from the verified
+migration tree. Each run handles one canto. The source-only prompt uses
+the pilot's mode A because the mode B dictionary depends on accepted
+Inferno TSVs. Only the operator's explicit run command contacts a model.
+
+```bash
+uv run python -m redesign.generate plan paradiso 20 --out tmp/drafts
+uv run python -m redesign.generate run paradiso 20 --out tmp/drafts --model "$MODEL" --max-calls 3
+uv run python -m redesign.generate replay paradiso 20 --out tmp/drafts
+uv run dante-corpus --annotation-root tmp/drafts/annotations check paradiso -c 20
+```
+
+Repeat run with the same model to continue. The default lifetime limit
+is three attempts per unit. Raise it with `--attempts` if appropriate.
+Use `--units N` to select the first N units. Run and replay exit nonzero
+if any selected unit remains unresolved. Inspect the validated count
+and the draft path separately when selecting only part of a canto.
+
+Keep one writer per checkpoint directory. Each numbered history under
+`checkpoints/paradiso/20/` retains replies and feedback. The configuration
+binds them to the canto, model and prompt digest. Replay revalidates the
+latest replies offline. For manual corrections before draft creation,
+put a mapping such as `{"1.1":{"note":"contraction"}}` in
+`review-edits.json` beside the histories. Replay the entire canto.
+This keeps original replies available and prevents further calls from
+changing the inputs to reviewed decisions.
+
+Only a complete validated canto can create `annotations/paradiso/20.jsonl`.
+Repeated identical output is safe. Different output cannot overwrite an
+existing draft. Continue corrections through an editing session once
+the draft exists. Linguistic review remains necessary before acceptance.
+
+An offline replay of copied Inferno 1 mode A histories with the canto
+identity added to the configuration reproduced 32 valid units out of 34.
+With the original review edits, all 34 passed and the 993-token file
+matched the pilot's reviewed JSONL byte for byte.

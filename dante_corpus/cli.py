@@ -331,6 +331,10 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--annotation-root", type=Path, help="Read annotations from a token JSONL tree")
     roots = parser.add_subparsers(dest="root", required=True)
 
+    check = roots.add_parser("check", help="Validate all six views of staged JSONL")
+    check.add_argument("canticle", nargs="?", choices=api.canticles())
+    check.add_argument("-c", "--cantos")
+
     list_parser = roots.add_parser("list")
     list_sub = list_parser.add_subparsers(dest="action", required=True)
     list_sub.add_parser("canticles")
@@ -569,11 +573,38 @@ def _handle_canto(args: argparse.Namespace) -> int:
     raise ValueError(f"unknown canto action: {args.action}")
 
 
+def _handle_check(args: argparse.Namespace) -> int:
+    from .annotations import AnnotationStore
+    from .editing import validate
+
+    if args.annotation_root is None:
+        raise ValueError("check requires --annotation-root")
+    if args.cantos and not args.canticle:
+        raise ValueError("-c requires a canticle")
+    store = AnnotationStore(args.annotation_root)
+    checked = failed = 0
+    for name in (args.canticle,) if args.canticle else api.canticles():
+        for number in api.select_cantos(name, args.cantos):
+            checked += 1
+            try:
+                problems = validate(store.read(name, number).model)
+            except (OSError, ValueError, Conflict) as exc:
+                problems = (str(exc),)
+            if problems:
+                failed += 1
+                for problem in problems:
+                    print(f"{name} {number}: {problem}", file=sys.stderr)
+    print(f"Checked {checked} cantos, {failed} failed")
+    return int(bool(failed))
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
 
     try:
+        if args.root == "check":
+            return _handle_check(args)
         if args.root == "list":
             return _handle_list(args)
         if args.root == "text":

@@ -1,3 +1,4 @@
+from dataclasses import replace
 import json
 
 import pytest
@@ -111,3 +112,55 @@ def test_repeated_tenseless_mood(mood):
     row["tense"] = "past"
     pilot.normalize(row)
     assert row["tense"] == "past"
+
+
+def test_integrated_generation(tmp_path, monkeypatch, capsys):
+    from dante_corpus import cli
+    from dante_corpus.annotations import AnnotationStore, Conflict
+    from redesign import generate
+
+    reference = pilot.analysis.load("inferno", 1)
+    replies = iter(simulated_reply(unit) for unit in reference.units)
+    monkeypatch.setattr(pilot.analysis, "load", lambda *_: pytest.fail("TSV read"))
+    store = AnnotationStore(tmp_path / "annotations")
+    path = store.path("inferno", 1)
+
+    def run(action, **kwargs):
+        return generate.execute(tmp_path, "inferno", 1, action, "fake",
+                                send=lambda *_: (next(replies), {}), **kwargs)
+
+    assert run("run", budget=1)["validated"] == 1
+    assert run("replay")["validated"] == 1
+    assert not path.exists()
+    assert run("run", budget=100)["calls"] == len(reference.units) - 1
+    assert run("replay")["calls"] == 0
+    args = ["--annotation-root", str(store.root), "check", "inferno", "-c"]
+    assert cli.main(args + ["1"]) == 0
+    assert cli.main(args + ["1-2"]) == 1
+    assert "inferno 2" in capsys.readouterr().err
+    snapshot = store.read("inferno", 1)
+    token = snapshot.model.unit(1).token(1, 1)
+    token.form = replace(token.form, note="Reviewed")
+    edited = store.write(snapshot.model, expected=snapshot.data)
+    with pytest.raises(Conflict):
+        run("replay")
+    assert path.read_bytes() == edited.data
+    edits = tmp_path / "checkpoints/inferno/01/review-edits.json"
+    edits.write_text('{"1.1":{"note":"Reviewed"}}')
+    assert run("replay")["calls"] == 0
+    with pytest.raises(ValueError, match="review edits"):
+        run("run")
+
+
+def test_other_canto_checkpoint(tmp_path):
+    from redesign import generate
+
+    reply = simulated_reply(pilot.analysis.load("paradiso", 20).units[0])
+    result = generate.execute(tmp_path, "paradiso", 20, "run", "fake", limit=1,
+                              send=lambda *_: (reply, {}))
+    assert result["validated"] == 1
+    config = tmp_path / "checkpoints/paradiso/20/config.json"
+    assert json.loads(config.read_text())["number"] == 20
+    config.write_text(config.read_text().replace("paradiso", "inferno"))
+    with pytest.raises(ValueError, match="Changed model"):
+        generate.execute(tmp_path, "paradiso", 20, "replay")

@@ -119,7 +119,7 @@ def parse_reply(reply):
     return json.loads(text)
 
 
-def build(lines, reply):
+def build(lines, reply, canticle="inferno", number=1):
     rows = parse_reply(reply)
     if not isinstance(rows, list) or len(rows) != sum(len(s.tokens) for s in lines):
         raise ValueError("Return exactly one object per source token")
@@ -182,7 +182,7 @@ def build(lines, reply):
         spans.sort(key=lambda s: (s.start, -s.end, s.head))
         result.append(analysis.AnalysisLine(src, tuple(tokens), spans, [], mentions, True))
 
-    unit = analysis.AnalysisUnit("inferno", 1, tuple(result))
+    unit = analysis.AnalysisUnit(canticle, number, tuple(result))
     nos = list(texts)
     edges = {s.source.no: [t.edge for t in s.tokens] for s in result}
     forms = {s.source.no: [t.form for t in s.tokens] for s in result}
@@ -195,7 +195,7 @@ def build(lines, reply):
         for i in range(1, len(line.tokens) + 1):
             defaults = [r for r in derived.get(no, ()) if r.token == i]
             line.predicates.extend(overrides.get((no, i), defaults))
-    model = analysis.CantoAnalysis(api.Canto("inferno", 1, tuple(lines)), (unit,), {})
+    model = analysis.CantoAnalysis(api.Canto(canticle, number, tuple(lines)), (unit,), {})
     issues, reviews = editing._check(model, model, False)
     if issues or reviews:
         raise ValueError(str((issues[:12], reviews)))
@@ -212,17 +212,17 @@ def cloud(model, message):
     return response.text, {k: getattr(usage, k, None) for k in ("input_tokens", "output_tokens")}
 
 
-def attempt(lines, reply):
+def attempt(lines, reply, canticle="inferno", number=1):
     try:
-        return build(lines, reply), None
+        return build(lines, reply, canticle, number), None
     except (ValueError, KeyError, TypeError, IndexError, AttributeError) as exc:
         return None, f"{type(exc).__name__}: {exc}"[:2500]
 
 
 def checked_bytes(candidate):
-    issues, reviews = editing._check(candidate, candidate, True)
-    if issues or reviews:
-        raise ValueError((issues, reviews))
+    issues = editing.validate(candidate)
+    if issues:
+        raise ValueError(issues)
     data = token_storage.encode(candidate)
     if token_storage.decode(candidate.source, data).export() != candidate.export():
         raise ValueError("Lossy candidate")
@@ -231,9 +231,26 @@ def checked_bytes(candidate):
 
 def execute(root, mode, model, limit, attempts, budget, send=cloud, plan=False):
     source = api.canto("inferno", 1)
-    units = groups(source)
     lexicon = dictionary() if mode == "B" else None
-    folder = root / mode
+    return generate(source, root / mode, mode, model, limit, attempts, budget, send, plan, lexicon)
+
+
+def apply_edits(reply, nos, edits):
+    """Consume edits for this unit while preserving the original checkpoint."""
+    if any(key.split(".")[0] in {str(n) for n in nos} for key in edits):
+        rows = parse_reply(reply)
+        for row in rows:
+            key = ".".join(map(str, row["id"]))
+            if key in edits:
+                row.update(edits.pop(key))
+        reply = dump(rows)
+    return reply
+
+
+def generate(source, folder, mode, model, limit, attempts, budget, send, plan,
+             lexicon=None, store=None, edits=None):
+    units = groups(source)
+    identity = source.canticle, source.number
     folder.mkdir(parents=True, exist_ok=True)
     accepted, calls = [], 0
     initial = [dict(line=s.no, token=i, word=w) for s in source.lines()
@@ -244,7 +261,11 @@ def execute(root, mode, model, limit, attempts, budget, send=cloud, plan=False):
         tasks.append((lines, prompt(lines, lexicon)))
     fingerprint = sha256(dump([message for _, message in tasks]).encode()).hexdigest()
     config = dict(mode=mode, model=model, fingerprint=fingerprint, version=1)
+    if store is not None:
+        config.update(canticle=source.canticle, number=source.number)
     manifest = folder / "config.json"
+    if not manifest.exists() and any(folder.glob("[0-9][0-9][0-9].json")):
+        raise ValueError(f"Missing checkpoint configuration in {folder}")
     if plan and manifest.exists():
         config["model"] = json.loads(manifest.read_text())["model"]
     if manifest.exists() and json.loads(manifest.read_text()) != config:
@@ -261,7 +282,10 @@ def execute(root, mode, model, limit, attempts, budget, send=cloud, plan=False):
         history = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
         unit = None
         if history:
-            unit, error = attempt(lines, history[-1]["reply"])
+            previous = history[-1]["reply"]
+            if edits:
+                previous = apply_edits(previous, units[index - 1], edits)
+            unit, error = attempt(lines, previous, *identity)
         while unit is None and len(history) < attempts and calls < budget:
             message = base
             if history:
@@ -273,7 +297,7 @@ def execute(root, mode, model, limit, attempts, budget, send=cloud, plan=False):
             reply, usage = send(model, message)
             elapsed = time.monotonic() - start
             calls += 1
-            unit, error = attempt(lines, reply)
+            unit, error = attempt(lines, reply, *identity)
             history.append(dict(reply=reply, error=error, seconds=elapsed, usage=usage,
                                 input_bytes=len(message.encode()), output_bytes=len(reply.encode())))
             save(path, dump(history))
@@ -281,13 +305,21 @@ def execute(root, mode, model, limit, attempts, budget, send=cloud, plan=False):
                 print(error[:300], file=sys.stderr)
         if unit:
             accepted.append(unit)
+    if edits:
+        raise ValueError(f"Unused edits: {list(edits)}")
     status = dict(mode=mode, units=len(tasks), tokens=len(initial), calls=calls,
                   validated=len(accepted), selected=len(tasks[:limit]),
                   initial_prompt_bytes=sum(len(p.encode()) for _, p in tasks[:limit]))
     if len(accepted) == len(tasks):
         candidate = analysis.CantoAnalysis(source, tuple(accepted), {})
         data = checked_bytes(candidate)
-        save(folder / "candidate.jsonl", data.decode())
+        if store is None:
+            save(folder / "candidate.jsonl", data.decode())
+        else:
+            path = store.path(*identity)
+            if not path.exists() or store.read(*identity).data != data:
+                store.write(candidate, expected=None)
+            status["draft"] = str(path)
     return status
 
 

@@ -15,13 +15,7 @@ def review(root, mode):
     for i, nos in enumerate(pilot.groups(source), 1):
         history = json.loads((folder / f"{i:03}.json").read_text(encoding="utf-8"))
         reply = history[-1]["reply"]
-        if any(key.split(".")[0] in {str(n) for n in nos} for key in edits):
-            rows = pilot.parse_reply(reply)
-            for row in rows:
-                key = ".".join(map(str, row["id"]))
-                if key in edits:
-                    row.update(edits.pop(key))
-            reply = pilot.dump(rows)
+        reply = pilot.apply_edits(reply, nos, edits)
         units.append(pilot.build(source.lines(nos[0], nos[-1]), reply))
     if edits:
         raise ValueError(f"Unused edits: {list(edits)}")
