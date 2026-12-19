@@ -16,3 +16,6 @@ src/purgatorio/
 src/paradiso/
 quotes/*.xml
 *.log
+
+# Temporary files
+/tmp/
