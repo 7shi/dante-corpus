@@ -245,6 +245,7 @@ Stage 2 records [reconstruction experiments and review decisions](redesign/RECON
 Stage 3 introduces [integrated editing in memory](redesign/INTEGRATED_EDITING.md) and lossless TSV adapters.
 Stage 4 adds [incremental updates and recoverable saves](redesign/INCREMENTAL_UPDATES.md).
 Stage 5 covers [pre-annotation and reviewed reconstruction on Dante](redesign/TRANSFER.md). See also the [Petrarch pilot](redesign/petrarch/README.md).
+Stage 6 records the [storage comparison and decision](redesign/STORAGE.md) to keep TSVs behind the integrated editor.
 
 | Stage | Deliverable | Evidence needed to proceed |
 | --- | --- | --- |
@@ -261,7 +262,6 @@ each implementation stage. Preserve the distinction between dependency
 their replacements reproduce the accepted analyses or each intentional
 difference has been reviewed and recorded.
 
-The first implementation task is a repeatable, read-only reconstruction
-report. Begin with skeleton subjects and the extra clitic mentions. These
-two experiments exercise both missing and surplus information and can guide
-the choice of what editors will need to maintain.
+The storage experiment leaves the existing files authoritative. The
+remaining transfer work is an independent, timed review on fresh passages
+as described in the [RVF 2 benchmark](redesign/petrarch/BENCHMARK.md).
