@@ -1,28 +1,22 @@
 # Harness Guide: Writing LLM-in-the-Loop Layer Drivers
 
-> **Historical reference** — The per-layer drivers described here are
-> available at `541aca1`. See the [Stage 7.6 audit](redesign/RETIREMENT.md)
-> for the replacement commands and retained resources.
+Use this guide for **every new script that calls a model**, including
+annotation review and knowledge-assisted correction. The current
+[review driver](tools/review/driver.py), [prompts](tools/review/PROMPT.md),
+[Makefile](tools/review/Makefile) and [offline tests](tests/test_review_driver.py)
+show the complete structure. See [KNOWLEDGE.md](KNOWLEDGE.md) for the
+Dante-specific review workflow.
 
-This document is the practical guide and design reference for writing
-corpus-processing drivers on top of [`dante_corpus/harness/`](dante_corpus/harness/__init__.py).
+A driver lives outside `dante_corpus/`. It supplies a `LayerAdapter` for
+the task and uses `CorpusRunner`, `add_harness_args` and `config_from_args`.
+The adapter may work with multiple annotation views in a single unit.
+It owns parsing, domain checks, checkpoint identity and persistence.
+The harness owns model access, retries, progress and telemetry.
 
-Every LLM-backed layer build driver in this repository —
-`morph/morph.py`,
-`case/case.py`,
-`np/np.py`,
-`dep/dep.py`,
-`skel/skel.py`,
-`entity/entity.py`, and
-[`proper_noun/proper_noun.py`](proper_noun/proper_noun.py) —
-shares the same outer problem: walk up to 100 cantos (thousands of sentence
-units) through an LLM with mechanical validation, mid-run crash durability,
-a unified live progress UI (progress bar, streamed output, separators, and
-summaries), cost/latency telemetry, and deterministic tests.
-
-Instead of re-implementing those concerns in every script, **`dante_corpus.harness`
-implements them once**. A layer driver supplies a `PROMPT.md` file and a small
-`LayerAdapter`; everything else is automatic.
+The original six per-layer drivers are available at `541aca1`. See the
+[retirement record](redesign/RETIREMENT.md). The earlier pilot scripts
+are historical experiments with their own request loops. Do not use
+those loops as templates for new drivers.
 
 ---
 
@@ -201,7 +195,13 @@ if __name__ == "__main__":
     sys.exit(main())
 ```
 
-### Reference drivers in this repository
+### Current drivers
+
+- [Annotation review](tools/review/driver.py) processes a complete dependency
+  unit and saves findings independently of the accepted corpus.
+- [Proper nouns](proper_noun/proper_noun.py) builds the separate historical seed.
+
+### Historical driver examples at `541aca1`
 
 | Layer | Driver | Prompt File | Notes |
 |---|---|---|---|
@@ -487,7 +487,7 @@ def test_my_layer_adapter_with_self_correction_and_resume(tmp_path):
 
 See [`tests/test_drivers_harness.py`](tests/test_drivers_harness.py) and
 [`tests/test_harness_apparatus.py`](tests/test_harness_apparatus.py) for full
-examples covering all seven drivers.
+examples of the independent seed driver and shared execution machinery.
 
 ---
 
