@@ -602,8 +602,8 @@
 {"line":87,"token":4,"word":"conio","lemma":"conio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[87,8]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":87,"token":5,"word":"nulla","lemma":"nulla","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[87,8]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":87,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[87,8]}}
-{"line":87,"token":7,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[87,8]}}
-{"line":87,"token":8,"word":"inforsa","lemma":"inforsare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[86,4]},"predicate":[{"role":"subj","target":[87,5]},{"role":"obj","target":[87,7]},{"role":"iobj","target":[87,6]},{"role":"obl:in","target":[87,4]}]}
+{"line":87,"token":7,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[87,8]}}
+{"line":87,"token":8,"word":"inforsa","lemma":"inforsare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[86,4]},"predicate":[{"role":"subj","target":[87,5]},{"role":"iobj","target":[87,6]},{"role":"obl:in","target":[87,4]}]}
 {"line":88,"token":1,"word":"Appresso","lemma":"appresso","pos":"adverb","dep":{"rel":"advmod","head":[88,2]}}
 {"line":88,"token":2,"word":"uscì","lemma":"uscire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[88,5]}]}
 {"line":88,"token":3,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[88,5]}}
@@ -732,8 +732,8 @@
 {"line":106,"token":1,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[106,5]},"checkpoint":true}
 {"line":106,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[106,3]}}
 {"line":106,"token":3,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[106,5]},"np":[{"start":2,"end":3,"order":0}]}
-{"line":106,"token":4,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[106,5]}}
-{"line":106,"token":5,"word":"rivolse","lemma":"rivolgersi","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[107,1]},"predicate":[{"role":"subj","target":[106,3]},{"role":"obj","target":[106,4]},{"role":"obl:a","target":[106,7]}]}
+{"line":106,"token":4,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[106,5]}}
+{"line":106,"token":5,"word":"rivolse","lemma":"rivolgersi","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[107,1]},"predicate":[{"role":"subj","target":[106,3]},{"role":"obl:a","target":[106,7]}]}
 {"line":106,"token":6,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[106,7]}}
 {"line":106,"token":7,"word":"cristianesmo","lemma":"cristianesimo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[106,5]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[106,7],"type":"proper","category":"GROUP","canonical":"Cristianesimo","order":0}]}
 {"line":107,"token":1,"word":"diss'","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[107,2]},{"role":"ccomp","target":[106,5]},{"role":"ccomp","target":[108,1]}]}

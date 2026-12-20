@@ -1,6 +1,7 @@
 # Annotation history
 
-See the [paired review follow-up](REVIEW_PILOT.md) for corrections after the layer histories.
+See the [paired review follow-up](REVIEW_PILOT.md) and the
+[reflexive review](REFLEXIVES.md) for corrections after the layer histories.
 
 Start with the [current conventions](../rules/ANNOTATION.md) and
 [worked examples](../pitfalls/README.md). Use the [inventory](../INVENTORY.md)

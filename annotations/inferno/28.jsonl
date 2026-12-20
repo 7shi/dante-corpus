@@ -372,8 +372,8 @@
 {"line":52,"token":6,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[52,8]}}
 {"line":52,"token":7,"word":"l'","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[52,8]},"np":[{"start":7,"end":7,"order":4}]}
 {"line":52,"token":8,"word":"udiro","lemma":"udire","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[53,2]},"predicate":[{"role":"subj","target":[52,5]},{"role":"obj","target":[52,7]}]}
-{"line":53,"token":1,"word":"s'","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[53,2]}}
-{"line":53,"token":2,"word":"arrestaron","lemma":"arrestare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[52,4]},"predicate":[{"role":"subj","target":[52,5]},{"role":"obj","target":[53,1]},{"role":"xcomp","target":[53,6]},{"role":"obl:in","target":[53,4]}]}
+{"line":53,"token":1,"word":"s'","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[53,2]}}
+{"line":53,"token":2,"word":"arrestaron","lemma":"arrestare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[52,4]},"predicate":[{"role":"subj","target":[52,5]},{"role":"xcomp","target":[53,6]},{"role":"obl:in","target":[53,4]}]}
 {"line":53,"token":3,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[53,4]}}
 {"line":53,"token":4,"word":"fosso","lemma":"fosso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[53,2]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":53,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[53,6]}}
@@ -746,8 +746,8 @@
 {"line":105,"token":7,"word":"faccia","lemma":"faccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[105,5]},"np":[{"start":6,"end":8,"order":1}]}
 {"line":105,"token":8,"word":"sozza","lemma":"sozzo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[105,5]}}
 {"line":106,"token":1,"word":"gridò","lemma":"gridare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[103,2]},{"role":"ccomp","target":[106,2]}],"checkpoint":true}
-{"line":106,"token":2,"word":"Ricordera'","lemma":"ricordare","pos":"verb","number":"sg.","person":"2","tense":"future","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[106,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[106,3]},{"role":"obl:di","target":[106,6]}]}
-{"line":106,"token":3,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["reflexive"],"dep":{"rel":"iobj","head":[106,2]}}
+{"line":106,"token":2,"word":"Ricordera'","lemma":"ricordare","pos":"verb","number":"sg.","person":"2","tense":"future","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[106,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[106,6]}]}
+{"line":106,"token":3,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["reflexive"],"dep":{"rel":"expl","head":[106,2]}}
 {"line":106,"token":4,"word":"anche","lemma":"anche","pos":"adverb","dep":{"rel":"advmod","head":[106,2]}}
 {"line":106,"token":5,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[106,6]}}
 {"line":106,"token":6,"word":"Mosca","lemma":"Mosca","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[106,2]},"np":[{"start":5,"end":6,"order":0},{"start":6,"end":6,"order":1}],"entities":[{"end":[106,6],"type":"proper","category":"PERSON","canonical":"Mosca","order":0}]}

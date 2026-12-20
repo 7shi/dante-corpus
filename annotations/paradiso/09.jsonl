@@ -572,12 +572,12 @@
 {"line":80,"token":6,"word":"dimanda","lemma":"dimanda","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[80,3]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":81,"token":1,"word":"s'","lemma":"se","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[81,4]}}
 {"line":81,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[81,4]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":81,"token":3,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[81,4]}}
-{"line":81,"token":4,"word":"intuassi","lemma":"intuire","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[80,3]},"predicate":[{"role":"subj","target":[81,2]},{"role":"obj","target":[81,3]},{"role":"ccomp","target":[81,8]}]}
+{"line":81,"token":3,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[81,4]}}
+{"line":81,"token":4,"word":"intuassi","lemma":"intuire","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[80,3]},"predicate":[{"role":"subj","target":[81,2]},{"role":"ccomp","target":[81,8]}]}
 {"line":81,"token":5,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[81,8]}}
 {"line":81,"token":6,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[81,8]},"np":[{"start":6,"end":6,"order":1}]}
-{"line":81,"token":7,"word":"t'","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[81,8]}}
-{"line":81,"token":8,"word":"inmii","lemma":"inmiarsi","pos":"verb","number":"sg.","person":"2","tense":"imperfect","mood":"subjunctive","note":"archaic","dep":{"rel":"ccomp","head":[81,4]},"predicate":[{"role":"subj","target":[81,6]},{"role":"obj","target":[81,7]}]}
+{"line":81,"token":7,"word":"t'","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[81,8]}}
+{"line":81,"token":8,"word":"inmii","lemma":"inmiarsi","pos":"verb","number":"sg.","person":"2","tense":"imperfect","mood":"subjunctive","note":"archaic","dep":{"rel":"ccomp","head":[81,4]},"predicate":[{"role":"subj","target":[81,6]}]}
 {"line":82,"token":1,"word":"La","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[82,3]},"entities":[{"end":[82,9],"type":"periphrasis","category":"PLACE","canonical":"Mar Mediterraneo","order":0}],"checkpoint":true}
 {"line":82,"token":2,"word":"maggior","lemma":"maggiore","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[82,3]}}
 {"line":82,"token":3,"word":"valle","lemma":"valle","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[86,3]},"np":[{"start":1,"end":9,"order":0},{"start":1,"end":3,"order":1}]}
@@ -680,8 +680,8 @@
 {"line":95,"token":8,"word":"cielo","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[96,4]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":96,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[96,2]}}
 {"line":96,"token":2,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[96,4]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":96,"token":3,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[96,4]}}
-{"line":96,"token":4,"word":"imprenta","lemma":"imprentare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[94,3]},"predicate":[{"role":"subj","target":[95,8]},{"role":"obj","target":[96,3]},{"role":"obl:di","target":[96,2]}]}
+{"line":96,"token":3,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[96,4]}}
+{"line":96,"token":4,"word":"imprenta","lemma":"imprentare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[94,3]},"predicate":[{"role":"subj","target":[95,8]},{"role":"obl:di","target":[96,2]}]}
 {"line":96,"token":5,"word":"com'","lemma":"come","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[96,7]}}
 {"line":96,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[96,7]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":96,"token":7,"word":"fe'","lemma":"fare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[96,4]},"predicate":[{"role":"subj","target":[96,6]},{"role":"obl:di","target":[96,9]}]}

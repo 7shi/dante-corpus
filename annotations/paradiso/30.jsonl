@@ -450,8 +450,8 @@
 {"line":65,"token":2,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[65,4]}}
 {"line":65,"token":3,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","dep":{"rel":"det","head":[65,4]}}
 {"line":65,"token":4,"word":"parte","lemma":"parte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[65,6]},"np":[{"start":3,"end":4,"order":0}]}
-{"line":65,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[65,6]}}
-{"line":65,"token":6,"word":"mettien","lemma":"mettere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[64,4]},"predicate":[{"role":"subj","target":[64,5]},{"role":"obj","target":[65,5]},{"role":"obl:di","target":[65,4]},{"role":"obl:in","target":[65,8]}]}
+{"line":65,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[65,6]}}
+{"line":65,"token":6,"word":"mettien","lemma":"mettere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[64,4]},"predicate":[{"role":"subj","target":[64,5]},{"role":"obl:di","target":[65,4]},{"role":"obl:in","target":[65,8]}]}
 {"line":65,"token":7,"word":"ne'","lemma":"in+i","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[65,8]}}
 {"line":65,"token":8,"word":"fiori","lemma":"fiore","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[65,6]},"np":[{"start":7,"end":8,"order":1},{"start":8,"end":8,"order":2}]}
 {"line":66,"token":1,"word":"quasi","lemma":"quasi","pos":"adverb","dep":{"rel":"advmod","head":[66,2]}}
@@ -766,8 +766,8 @@
 {"line":109,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[109,8]}}
 {"line":109,"token":7,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[109,8]}}
 {"line":109,"token":8,"word":"imo","lemma":"imo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[109,5]},"np":[{"start":7,"end":8,"order":3}]}
-{"line":110,"token":1,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[110,2]}}
-{"line":110,"token":2,"word":"specchia","lemma":"specchiarsi","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[113,1]},"predicate":[{"role":"subj","target":[109,3]},{"role":"obj","target":[110,1]},{"role":"obl:in","target":[109,5]}]}
+{"line":110,"token":1,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[110,2]}}
+{"line":110,"token":2,"word":"specchia","lemma":"specchiarsi","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[113,1]},"predicate":[{"role":"subj","target":[109,3]},{"role":"obl:in","target":[109,5]}]}
 {"line":110,"token":3,"word":"quasi","lemma":"quasi","pos":"adverb","dep":{"rel":"advmod","head":[110,5]}}
 {"line":110,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[110,5]}}
 {"line":110,"token":5,"word":"vedersi","lemma":"vedere+si","pos":"verb+pronoun","mood":"infinitive","note":"reflexive","case":["reflexive"],"dep":{"rel":"advcl","head":[110,2]},"np":[{"start":5,"end":5,"order":0,"text":"+si"}],"predicate":[{"role":"attr","target":[110,6]}]}
@@ -834,8 +834,8 @@
 {"line":118,"token":9,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[118,10]}}
 {"line":118,"token":10,"word":"altezza","lemma":"altezza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[118,6]},"np":[{"start":9,"end":10,"order":2}]}
 {"line":119,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[119,3]}}
-{"line":119,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[119,3]}}
-{"line":119,"token":3,"word":"smarriva","lemma":"smarrire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[118,2]},{"role":"obj","target":[119,2]},{"role":"obl:in","target":[118,6]}]}
+{"line":119,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[119,3]}}
+{"line":119,"token":3,"word":"smarriva","lemma":"smarrire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[118,2]},{"role":"obl:in","target":[118,6]}]}
 {"line":119,"token":4,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[119,6]}}
 {"line":119,"token":5,"word":"tutto","lemma":"tutto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[119,6]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":119,"token":6,"word":"prendeva","lemma":"prendere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[119,3]},"predicate":[{"role":"subj","target":[118,2]},{"role":"obj","target":[120,2]}]}

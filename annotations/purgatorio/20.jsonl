@@ -306,9 +306,9 @@
 {"line":45,"token":3,"word":"buon","lemma":"buono","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[45,4]}}
 {"line":45,"token":4,"word":"frutto","lemma":"frutto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[45,8]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":45,"token":5,"word":"rado","lemma":"rado","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[45,4]}}
-{"line":45,"token":6,"word":"se","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[45,8]}}
+{"line":45,"token":6,"word":"se","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[45,8]}}
 {"line":45,"token":7,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[45,8]}}
-{"line":45,"token":8,"word":"schianta","lemma":"schiantare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[43,3]},"predicate":[{"role":"subj","target":[45,4]},{"role":"obj","target":[45,6]},{"role":"obl","target":[45,7]}]}
+{"line":45,"token":8,"word":"schianta","lemma":"schiantare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[43,3]},"predicate":[{"role":"subj","target":[45,4]},{"role":"obl","target":[45,7]}]}
 {"line":46,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[47,4]},"checkpoint":true}
 {"line":46,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[47,1]}}
 {"line":46,"token":3,"word":"Doagio","lemma":"Doagio","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"nsubj","head":[47,1]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[46,3],"type":"proper","category":"PLACE","canonical":"Douai","order":0}]}

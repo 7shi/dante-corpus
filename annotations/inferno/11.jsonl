@@ -242,7 +242,7 @@
 {"line":33,"token":3,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[33,5]}}
 {"line":33,"token":4,"word":"aperta","lemma":"aperto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[33,5]}}
 {"line":33,"token":5,"word":"ragione","lemma":"ragione","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[33,2]},"np":[{"start":4,"end":5,"order":0},{"start":5,"end":5,"order":1}]}
-{"line":34,"token":1,"word":"Morte","lemma":"morte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[35,4]},"np":[{"start":1,"end":6,"order":0},{"start":1,"end":1,"order":1}]}
+{"line":34,"token":1,"word":"Morte","lemma":"morte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj:pass","head":[35,4]},"np":[{"start":1,"end":6,"order":0},{"start":1,"end":1,"order":1}]}
 {"line":34,"token":2,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[34,3]}}
 {"line":34,"token":3,"word":"forza","lemma":"forza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[34,1]},"np":[{"start":3,"end":6,"order":2},{"start":3,"end":3,"order":3}]}
 {"line":34,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[34,5]}}
@@ -250,8 +250,8 @@
 {"line":34,"token":6,"word":"dogliose","lemma":"dolgioso","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[34,5]}}
 {"line":35,"token":1,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[35,2]}}
 {"line":35,"token":2,"word":"prossimo","lemma":"prossimo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[35,4]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":35,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"iobj","head":[35,4]}}
-{"line":35,"token":4,"word":"danno","lemma":"dare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[34,1]},{"role":"obj","target":[36,1]},{"role":"iobj","target":[35,3]},{"role":"obl:in","target":[35,2]},{"role":"obl:in","target":[35,8]}]}
+{"line":35,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[35,4]}}
+{"line":35,"token":4,"word":"danno","lemma":"dare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[34,1]},{"role":"subj","target":[36,1]},{"role":"obl:in","target":[35,2]},{"role":"obl:in","target":[35,8]}]}
 {"line":35,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[36,1]}}
 {"line":35,"token":6,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[35,8]}}
 {"line":35,"token":7,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[35,8]}}
@@ -658,8 +658,8 @@
 {"line":94,"token":3,"word":"dietro","lemma":"dietro","pos":"adverb","dep":{"rel":"obl","head":[94,7]}}
 {"line":94,"token":4,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[94,5]}}
 {"line":94,"token":5,"word":"poco","lemma":"poco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[94,7]},"np":[{"start":4,"end":5,"order":0}]}
-{"line":94,"token":6,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[94,7]}}
-{"line":94,"token":7,"word":"rivolvi","lemma":"rivolgersi","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[95,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[94,6]},{"role":"obl:in","target":[94,3]},{"role":"obl","target":[94,5]}]}
+{"line":94,"token":6,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[94,7]}}
+{"line":94,"token":7,"word":"rivolvi","lemma":"rivolgersi","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[95,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[94,3]},{"role":"obl","target":[94,5]}]}
 {"line":95,"token":1,"word":"diss'","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[95,2]},{"role":"ccomp","target":[94,7]}]}
 {"line":95,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[95,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":95,"token":3,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"obl","head":[95,5]}}

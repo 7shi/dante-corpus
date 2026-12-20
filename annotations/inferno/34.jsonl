@@ -128,8 +128,8 @@
 {"line":19,"token":1,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[19,2]}}
 {"line":19,"token":2,"word":"innanzi","lemma":"innanzi","pos":"adverb","dep":{"rel":"obl","head":[19,5]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":19,"token":3,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[19,5]},"np":[{"start":3,"end":3,"order":1}]}
-{"line":19,"token":4,"word":"si","lemma":"si","pos":"pronoun","note":"impersonal","case":["reflexive"],"dep":{"rel":"obj","head":[19,5]},"np":[{"start":4,"end":4,"order":2}]}
-{"line":19,"token":5,"word":"tolse","lemma":"togliere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[19,4]},{"role":"iobj","target":[19,3]},{"role":"obl:di","target":[19,2]}]}
+{"line":19,"token":4,"word":"si","lemma":"si","pos":"pronoun","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[19,5]},"np":[{"start":4,"end":4,"order":2}]}
+{"line":19,"token":5,"word":"tolse","lemma":"togliere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[19,3]},{"role":"obl:di","target":[19,2]}]}
 {"line":19,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[19,7]}}
 {"line":19,"token":7,"word":"fé","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[19,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[19,8]}]}
 {"line":19,"token":8,"word":"restarmi","lemma":"restare+mi","pos":"verb+pronoun","mood":"infinitive","note":"clitic","case":["accusative"],"dep":{"rel":"xcomp","head":[19,7]},"np":[{"start":8,"end":8,"order":3,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[19,8]}]}
@@ -728,8 +728,8 @@
 {"line":100,"token":4,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[100,6]}}
 {"line":100,"token":5,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[100,6]}}
 {"line":100,"token":6,"word":"abisso","lemma":"abisso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[100,8]},"np":[{"start":5,"end":6,"order":1}]}
-{"line":100,"token":7,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[100,8]}}
-{"line":100,"token":8,"word":"divella","lemma":"divellare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[102,8]},"width":9,"predicate":[{"role":"subj","target":[100,3]},{"role":"obj","target":[100,7]},{"role":"obl:di","target":[100,6]}]}
+{"line":100,"token":7,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[100,8]}}
+{"line":100,"token":8,"word":"divella","lemma":"divellare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[102,8]},"width":9,"predicate":[{"role":"subj","target":[100,3]},{"role":"obl:di","target":[100,6]}]}
 {"line":101,"token":1,"word":"maestro","lemma":"maestro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[102,8]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":101,"token":2,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[101,1]}}
 {"line":101,"token":3,"word":"diss'","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"elision","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[101,4]},{"role":"ccomp","target":[102,8]}]}
@@ -786,8 +786,8 @@
 {"line":107,"token":6,"word":"centro","lemma":"centro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[107,4]},"np":[{"start":6,"end":6,"order":0}]}
 {"line":107,"token":7,"word":"ov'","lemma":"ove","pos":"adverb","note":"elision","dep":{"rel":"obl","head":[107,10]}}
 {"line":107,"token":8,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[107,10]},"np":[{"start":8,"end":8,"order":1}]}
-{"line":107,"token":9,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[107,10]}}
-{"line":107,"token":10,"word":"presi","lemma":"prendere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[107,6]},"predicate":[{"role":"subj","target":[107,8]},{"role":"obj","target":[107,9]},{"role":"obl","target":[107,7]},{"role":"obl:a","target":[108,2]}]}
+{"line":107,"token":9,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[107,10]}}
+{"line":107,"token":10,"word":"presi","lemma":"prendere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[107,6]},"predicate":[{"role":"subj","target":[107,8]},{"role":"obl","target":[107,7]},{"role":"obl:a","target":[108,2]}]}
 {"line":108,"token":1,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[108,2]},"checkpoint":true}
 {"line":108,"token":2,"word":"pel","lemma":"pelo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[107,10]},"np":[{"start":2,"end":9,"order":0}]}
 {"line":108,"token":3,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[108,4]}}

@@ -86,8 +86,8 @@
 {"line":12,"token":4,"word":"ciò","lemma":"ciò","pos":"pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[12,3]},"np":[{"start":4,"end":8,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":12,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[12,8]}}
 {"line":12,"token":6,"word":"quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"advmod","head":[12,8]}}
-{"line":12,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[12,8]}}
-{"line":12,"token":8,"word":"pispiglia","lemma":"pispigliare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[12,4]},"predicate":[{"role":"subj","target":[12,5]},{"role":"obj","target":[12,7]}]}
+{"line":12,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[12,8]}}
+{"line":12,"token":8,"word":"pispiglia","lemma":"pispigliare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[12,4]},"predicate":[{"role":"subj","target":[12,5]}]}
 {"line":13,"token":1,"word":"Vien","lemma":"venire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[13,2]}],"checkpoint":true}
 {"line":13,"token":2,"word":"dietro","lemma":"dietro","pos":"adverb","dep":{"rel":"obl","head":[13,1]}}
 {"line":13,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[13,4]}}
@@ -371,8 +371,8 @@
 {"line":51,"token":4,"word":"deh","lemma":"deh","pos":"interjection","dep":{"rel":"discourse","head":[51,8]}}
 {"line":51,"token":5,"word":"perché","lemma":"perché","pos":"adverb","dep":{"rel":"advmod","head":[51,8]}}
 {"line":51,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[51,8]}}
-{"line":51,"token":7,"word":"t'","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[51,8]},"np":[{"start":7,"end":7,"order":0}]}
-{"line":51,"token":8,"word":"arresti","lemma":"arrestarsi","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"reflexive","dep":{"rel":"conj","head":[51,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[51,7]}]}
+{"line":51,"token":7,"word":"t'","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[51,8]},"np":[{"start":7,"end":7,"order":0}]}
+{"line":51,"token":8,"word":"arresti","lemma":"arrestarsi","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"reflexive","dep":{"rel":"conj","head":[51,3]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":52,"token":1,"word":"Noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[52,7]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":52,"token":2,"word":"fummo","lemma":"essere","pos":"verb","number":"pl.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[52,7]},"predicate":[{"role":"subj","target":[52,1]},{"role":"attr","target":[52,7]},{"role":"obl:per","target":[52,6]}]}
 {"line":52,"token":3,"word":"tutti","lemma":"tutto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"advmod","head":[52,7]},"np":[{"start":3,"end":3,"order":1}]}

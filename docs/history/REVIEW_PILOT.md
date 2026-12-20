@@ -50,11 +50,9 @@ Of the ten weak forms, nine serve as markers. Keep the reflexive case
 slot, attach by `expl` and remove the corresponding predicate argument.
 This includes *si raccolse* at Purgatorio 8:62. The pronoun in *si
 rispuosero* at Inferno 25:103.2 carries an explicit reciprocal note.
-Preserve that reading pending a separate review of reciprocal roles.
-
-A separate investigation should address the 341 direct and 18 indirect
-object edges with a single reflexive slot. Case alone cannot decide
-whether a participant has an independent role.
+The [follow-up review](REFLEXIVES.md) assigns this reciprocal an
+indirect role. It also covers the 341 direct and 18 indirect objects
+with a single reflexive slot at `07f3689` and the reciprocal in Par. 10:9.
 
 ## The flame and the consequence
 

@@ -174,9 +174,9 @@
 {"line":23,"token":4,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[22,6]},"predicate":[{"role":"subj","target":[23,1]},{"role":"obl","target":[23,2]}]}
 {"line":23,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[23,9]}}
 {"line":23,"token":6,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[23,9]}}
-{"line":23,"token":7,"word":"se","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[23,9]}}
+{"line":23,"token":7,"word":"se","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[23,9]}}
 {"line":23,"token":8,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[23,9]},"np":[{"start":8,"end":8,"order":1}]}
-{"line":23,"token":9,"word":"rammarca","lemma":"rammarcare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[22,7]},"predicate":[{"role":"subj","target":[22,4]},{"role":"obj","target":[23,7]},{"role":"obl","target":[23,8]}]}
+{"line":23,"token":9,"word":"rammarca","lemma":"rammarcare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[22,7]},"predicate":[{"role":"subj","target":[22,4]},{"role":"obl","target":[23,8]}]}
 {"line":24,"token":1,"word":"fecesi","lemma":"fare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"contraction","case":["reflexive"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[24,2]},{"role":"obl:in","target":[24,5]}],"checkpoint":true}
 {"line":24,"token":2,"word":"Flegïàs","lemma":"Flegias","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[24,1]},"np":[{"start":2,"end":2,"order":1}],"entities":[{"end":[24,2],"type":"proper","category":"CREATURE","canonical":"Flegias","order":0}]}
 {"line":24,"token":3,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[24,5]}}
@@ -458,8 +458,8 @@
 {"line":63,"token":1,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[63,2]}}
 {"line":63,"token":2,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[63,5]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":63,"token":3,"word":"medesmo","lemma":"medesimo","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[63,2]}}
-{"line":63,"token":4,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[63,5]}}
-{"line":63,"token":5,"word":"volvea","lemma":"volgere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[61,2]},"predicate":[{"role":"subj","target":[62,4]},{"role":"obj","target":[63,4]},{"role":"obl:in","target":[63,2]},{"role":"obl:con","target":[63,7]}]}
+{"line":63,"token":4,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[63,5]}}
+{"line":63,"token":5,"word":"volvea","lemma":"volgere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[61,2]},"predicate":[{"role":"subj","target":[62,4]},{"role":"obl:in","target":[63,2]},{"role":"obl:con","target":[63,7]}]}
 {"line":63,"token":6,"word":"co'","lemma":"con+i","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[63,7]}}
 {"line":63,"token":7,"word":"denti","lemma":"dente","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[63,5]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":64,"token":1,"word":"Quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"obl","head":[64,3]},"checkpoint":true}

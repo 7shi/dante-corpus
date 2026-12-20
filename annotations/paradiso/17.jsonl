@@ -94,8 +94,8 @@
 {"line":13,"token":4,"word":"mia","lemma":"mio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[13,3]}}
 {"line":13,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[13,8]}}
 {"line":13,"token":6,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[13,8]}}
-{"line":13,"token":7,"word":"t'","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"elision","case":["reflexive"],"dep":{"rel":"iobj","head":[13,8]}}
-{"line":13,"token":8,"word":"insusi","lemma":"insusare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[13,3]},"predicate":[{"role":"subj","target":[13,5]},{"role":"iobj","target":[13,7]}]}
+{"line":13,"token":7,"word":"t'","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[13,8]}}
+{"line":13,"token":8,"word":"insusi","lemma":"insusare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[13,3]},"predicate":[{"role":"subj","target":[13,5]}]}
 {"line":14,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[16,2]}}
 {"line":14,"token":2,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"mark","head":[14,3]}}
 {"line":14,"token":3,"word":"veggion","lemma":"vedere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[16,2]},"predicate":[{"role":"subj","target":[14,6]},{"role":"obj","target":[15,6]},{"role":"xcomp","target":[15,2]}]}

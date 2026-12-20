@@ -1557,6 +1557,12 @@ def _experiencer_dative_violations(
             continue
         if head.pos.split("+")[0] != "verb" or head.lemma.split("+")[0] not in _EXPERIENCER_LEMMAS:
             continue
+        # Personal rimembrarsi (Inf. 16:12, i' me ne rimembri) contrasts
+        # with the dative experiencer in ti rimembra (Inf. 11:79).
+        if (head.lemma == "rimembrare" and head.person in {"1", "2"}
+                and head.person == clitic.person and head.number
+                and head.number == clitic.number):
+            continue
         out.append(Violation(row.line, "tag",
                              f"expl {row.line}.{row.token} {row.word!r} on {head.lemma!r} "
                              f"{row.head_line}.{row.head_token} (a dative experiencer is iobj)"))

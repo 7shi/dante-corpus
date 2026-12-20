@@ -80,3 +80,53 @@ def test_locative_has_a_finite_governor_at_paradiso_10_148():
         "insemprare", "verb", "indicative", "present", "3", "sg.")
     assert {(r.role, r.arg_token) for r in canto.skel_rows()[148] if r.token == 7} == {
         ("subj", 5), ("obl", 4)}
+
+
+def test_reviewed_reflexives_and_reciprocals():
+    import csv
+    import json
+    from itertools import groupby
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1]
+    with (root / "docs/history/reflexives.tsv").open(encoding="utf-8") as stream:
+        sites = list(csv.DictReader(stream, delimiter="\t"))
+    assert len({(r["part"], r["canto"], r["line"], r["token"]) for r in sites}) == 361
+    for (part, number), group in groupby(sites, lambda r: (r["part"], r["canto"])):
+        path = root / "annotations" / part / f"{int(number):02}.jsonl"
+        with path.open(encoding="utf-8") as stream:
+            rows = {(r["line"], r["token"]): r for r in map(json.loads, stream)}
+        for site in group:
+            key = int(site["line"]), int(site["token"])
+            row = rows[key]
+            head = rows[tuple(row["dep"]["head"])]
+            assert (row["word"], head["word"]) == (site["form"], site["head"]), site
+            assert row["case"] == [site["case"]], site
+            assert row["dep"]["rel"] == site["rel"], site
+            roles = [a["role"] for a in head.get("predicate", []) if tuple(a["target"]) == key]
+            expected = [] if site["rel"].startswith("expl") else [site["rel"]]
+            assert roles == expected, site
+
+
+def test_personal_rimembrarsi_and_dative_rimembrare():
+    rows = [dep.DepRow(1, 1, "ti", "expl", 1, 2), dep.DepRow(1, 2, "rimembra", "root", 0, 0)]
+    clitic = morph.MorphRow("ti", "ti", "pronoun", number="sg.", person="2")
+    head = morph.MorphRow("rimembra", "rimembrare", "verb", number="sg.", person="3")
+    assert dep._experiencer_dative_violations(rows, {1: [clitic, head]})
+    personal = replace(head, word="rimembri", person="2")
+    assert not dep._experiencer_dative_violations(rows, {1: [clitic, personal]})
+    assert dep._experiencer_dative_violations(rows, {1: [clitic, replace(personal, number="pl.")]})
+
+
+def test_reflexive_context_and_passive_subjects():
+    for part, number, line, token, person in (
+        ("inferno", 9, 60, 8, "3"),
+        ("paradiso", 25, 85, 9, "2"),
+        ("purgatorio", 25, 28, 8, "2"),
+    ):
+        assert api.canto(part, number).morph()[line][token - 1].person == person
+    canto = api.canto("inferno", 11)
+    assert canto.dep()[34][0].deprel == "nsubj:pass"
+    assert [(r.role, r.arg_line, r.arg_token) for r in canto.skel_rows()[35]
+            if r.token == 4 and r.role in {"subj", "obj", "iobj"}] == [
+                ("subj", 34, 1), ("subj", 36, 1)]

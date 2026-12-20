@@ -318,8 +318,8 @@
 {"line":46,"token":5,"word":"li","lemma":"lo","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[46,6]}}
 {"line":46,"token":6,"word":"occhi","lemma":"occhio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[46,7]},"np":[{"start":5,"end":6,"order":0}]}
 {"line":46,"token":7,"word":"apersi","lemma":"aprire","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[46,6]}]}
-{"line":47,"token":1,"word":"guarda'","lemma":"guardare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[46,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[47,2]}]}
-{"line":47,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[47,1]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":47,"token":1,"word":"guarda'","lemma":"guardare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[46,7]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":47,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[47,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":47,"token":3,"word":"innanzi","lemma":"innanzi","pos":"adverb","dep":{"rel":"advmod","head":[47,1]}}
 {"line":47,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[47,5]}}
 {"line":47,"token":5,"word":"vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[46,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[47,6]}]}
@@ -533,8 +533,8 @@
 {"line":75,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[75,5]}}
 {"line":75,"token":2,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[75,5]}}
 {"line":75,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[75,5]},"np":[{"start":3,"end":3,"order":0}]}
-{"line":75,"token":4,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[75,5]}}
-{"line":75,"token":5,"word":"volsi","lemma":"volgere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[75,3]},{"role":"obj","target":[75,4]},{"role":"obl:a","target":[75,8]}]}
+{"line":75,"token":4,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[75,5]}}
+{"line":75,"token":5,"word":"volsi","lemma":"volgere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[75,3]},{"role":"obl:a","target":[75,8]}]}
 {"line":75,"token":6,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[75,8]}}
 {"line":75,"token":7,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[75,8]}}
 {"line":75,"token":8,"word":"consiglio","lemma":"consiglio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[75,5]},"np":[{"start":7,"end":9,"order":1},{"start":8,"end":9,"order":2}]}

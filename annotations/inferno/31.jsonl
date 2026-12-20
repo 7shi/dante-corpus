@@ -502,8 +502,8 @@
 {"line":71,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[71,8]}}
 {"line":71,"token":5,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[71,6]}}
 {"line":71,"token":6,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[71,8]},"np":[{"start":6,"end":6,"order":1}]}
-{"line":71,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[71,8]}}
-{"line":71,"token":8,"word":"disfoga","lemma":"disfogare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[71,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[71,7]},{"role":"obl:con","target":[71,6]}]}
+{"line":71,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[71,8]}}
+{"line":71,"token":8,"word":"disfoga","lemma":"disfogare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[71,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[71,6]}]}
 {"line":72,"token":1,"word":"quand'","lemma":"quando","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[72,7]}}
 {"line":72,"token":2,"word":"ira","lemma":"ira","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[72,7]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":72,"token":3,"word":"o","lemma":"o","pos":"conjunction","dep":{"rel":"cc","head":[72,5]}}
@@ -905,8 +905,8 @@
 {"line":125,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[125,9]}}
 {"line":125,"token":9,"word":"brama","lemma":"bramare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[125,5]},"predicate":[{"role":"subj","target":[125,6]}]}
 {"line":126,"token":1,"word":"però","lemma":"perciò","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[126,3]}}
-{"line":126,"token":2,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[126,3]}}
-{"line":126,"token":3,"word":"china","lemma":"chinare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[124,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[126,2]}]}
+{"line":126,"token":2,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[126,3]}}
+{"line":126,"token":3,"word":"china","lemma":"chinare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[124,3]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":126,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[126,6]}}
 {"line":126,"token":5,"word":"non","lemma":"non","pos":"adverb","note":"negation","dep":{"rel":"advmod","head":[126,6]}}
 {"line":126,"token":6,"word":"torcer","lemma":"torcere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"conj","head":[126,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[126,8]}]}

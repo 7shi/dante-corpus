@@ -52,12 +52,12 @@
 {"line":8,"token":5,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[8,6]}}
 {"line":8,"token":6,"word":"carne","lemma":"carne","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[8,3]},"np":[{"start":5,"end":6,"order":3}]}
 {"line":8,"token":7,"word":"involto","lemma":"involto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[8,1]},"predicate":[{"role":"subj","target":[8,1]}]}
-{"line":9,"token":1,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[9,2]}}
-{"line":9,"token":2,"word":"affaticava","lemma":"affaticare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[5,2]},"predicate":[{"role":"subj","target":[8,1]},{"role":"obj","target":[9,1]},{"role":"obl:in","target":[8,3]}]}
+{"line":9,"token":1,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[9,2]}}
+{"line":9,"token":2,"word":"affaticava","lemma":"affaticare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[5,2]},"predicate":[{"role":"subj","target":[8,1]},{"role":"obl:in","target":[8,3]}]}
 {"line":9,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[9,4]}}
 {"line":9,"token":4,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[9,6]},"np":[{"start":4,"end":4,"order":0}]}
-{"line":9,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[9,6]}}
-{"line":9,"token":6,"word":"dava","lemma":"dare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[5,2]},"predicate":[{"role":"subj","target":[9,4]},{"role":"obj","target":[9,5]},{"role":"obl:a","target":[9,9]}]}
+{"line":9,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[9,6]}}
+{"line":9,"token":6,"word":"dava","lemma":"dare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[5,2]},"predicate":[{"role":"subj","target":[9,4]},{"role":"obl:a","target":[9,9]}]}
 {"line":9,"token":7,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[9,9]}}
 {"line":9,"token":8,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[9,9]}}
 {"line":9,"token":9,"word":"ozio","lemma":"ozio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[9,6]},"np":[{"start":8,"end":9,"order":1}]}
@@ -784,8 +784,8 @@
 {"line":115,"token":5,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[115,6]}}
 {"line":115,"token":6,"word":"anima","lemma":"anima","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[116,1]},"np":[{"start":2,"end":7,"order":0},{"start":5,"end":7,"order":2}]}
 {"line":115,"token":7,"word":"preclara","lemma":"preclaro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[115,6]}}
-{"line":116,"token":1,"word":"mover","lemma":"muovere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"conj","head":[113,1]},"predicate":[{"role":"subj","target":[115,6]},{"role":"obj","target":[116,2]},{"role":"obl:di","target":[115,4]}]}
-{"line":116,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[116,1]}}
+{"line":116,"token":1,"word":"mover","lemma":"muovere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"conj","head":[113,1]},"predicate":[{"role":"subj","target":[115,6]},{"role":"obl:di","target":[115,4]}]}
+{"line":116,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[116,1]}}
 {"line":116,"token":3,"word":"volle","lemma":"volere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"aux","head":[116,1]}}
 {"line":116,"token":4,"word":"tornando","lemma":"tornare","pos":"verb","mood":"gerund","note":"gerund","dep":{"rel":"advcl","head":[116,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[116,7]}]}
 {"line":116,"token":5,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[116,7]}}

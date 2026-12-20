@@ -23,8 +23,8 @@
 {"line":4,"token":5,"word":"vostri","lemma":"vostro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[4,6]}}
 {"line":4,"token":6,"word":"liti","lemma":"lito","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[4,3]},"np":[{"start":4,"end":6,"order":0},{"start":5,"end":6,"order":1}]}
 {"line":5,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[5,3]}}
-{"line":5,"token":2,"word":"vi","lemma":"vi","pos":"pronoun","number":"pl.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[5,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":5,"token":3,"word":"mettete","lemma":"mettere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[4,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[5,2]},{"role":"obl:in","target":[5,5]}]}
+{"line":5,"token":2,"word":"vi","lemma":"vi","pos":"pronoun","number":"pl.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[5,3]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":5,"token":3,"word":"mettete","lemma":"mettere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[4,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[5,5]}]}
 {"line":5,"token":4,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[5,5]}}
 {"line":5,"token":5,"word":"pelago","lemma":"pelago","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[5,3]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":5,"token":6,"word":"ché","lemma":"che","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[6,3]}}
@@ -103,8 +103,8 @@
 {"line":16,"token":5,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[16,6]}}
 {"line":16,"token":6,"word":"Colco","lemma":"Colco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[16,4]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[16,6],"type":"proper","category":"PLACE","canonical":"Colchide","order":1}]}
 {"line":17,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[17,3]}}
-{"line":17,"token":2,"word":"s'","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[17,3]}}
-{"line":17,"token":3,"word":"ammiraron","lemma":"ammirare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[16,2]},{"role":"obj","target":[17,2]}]}
+{"line":17,"token":2,"word":"s'","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[17,3]}}
+{"line":17,"token":3,"word":"ammiraron","lemma":"ammirare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[16,2]}]}
 {"line":17,"token":4,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[17,6]}}
 {"line":17,"token":5,"word":"voi","lemma":"voi","pos":"pronoun","number":"pl.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[17,6]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":17,"token":6,"word":"farete","lemma":"fare","pos":"verb","number":"pl.","person":"2","tense":"future","mood":"indicative","dep":{"rel":"advcl","head":[17,3]},"predicate":[{"role":"subj","target":[17,5]}]}
@@ -966,8 +966,8 @@
 {"line":141,"token":5,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[141,4]},"np":[{"start":5,"end":7,"order":1}]}
 {"line":141,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[141,7]}}
 {"line":141,"token":7,"word":"voi","lemma":"voi","pos":"pronoun","number":"pl.","person":"2","case":["ablative"],"dep":{"rel":"obl","head":[141,4]},"np":[{"start":7,"end":7,"order":2}]}
-{"line":141,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[141,9]}}
-{"line":141,"token":9,"word":"lega","lemma":"legare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[139,3]},"predicate":[{"role":"subj","target":[139,1]},{"role":"obj","target":[141,8]},{"role":"obl:in","target":[141,2]}]}
+{"line":141,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[141,9]}}
+{"line":141,"token":9,"word":"lega","lemma":"legare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[139,3]},"predicate":[{"role":"subj","target":[139,1]},{"role":"obl:in","target":[141,2]}]}
 {"line":142,"token":1,"word":"Per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[142,3]},"checkpoint":true}
 {"line":142,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[142,3]}}
 {"line":142,"token":3,"word":"natura","lemma":"natura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[143,7]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":4,"order":1},{"start":3,"end":4,"order":2},{"start":3,"end":3,"order":3}]}

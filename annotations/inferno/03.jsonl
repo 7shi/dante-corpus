@@ -141,8 +141,8 @@
 {"line":20,"token":3,"word":"volto","lemma":"volto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[19,10]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":20,"token":4,"word":"ond'","lemma":"onde","pos":"relative pronoun","note":"elision","case":["ablative"],"dep":{"rel":"obl","head":[20,7]}}
 {"line":20,"token":5,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[20,7]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":20,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[20,7]}}
-{"line":20,"token":7,"word":"confortai","lemma":"confortare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[20,3]},"predicate":[{"role":"subj","target":[20,5]},{"role":"obj","target":[20,6]},{"role":"obl","target":[20,4]}]}
+{"line":20,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[20,7]}}
+{"line":20,"token":7,"word":"confortai","lemma":"confortare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[20,3]},"predicate":[{"role":"subj","target":[20,5]},{"role":"obl","target":[20,4]}]}
 {"line":21,"token":1,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[21,2]}}
 {"line":21,"token":2,"word":"mise","lemma":"mettere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[21,1]},{"role":"obl:a","target":[21,7]}]}
 {"line":21,"token":3,"word":"dentro","lemma":"dentro","pos":"adverb","dep":{"rel":"advmod","head":[21,2]}}
@@ -486,8 +486,8 @@
 {"line":70,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[70,5]}}
 {"line":70,"token":5,"word":"riguardar","lemma":"riguardare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[70,8]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":70,"token":6,"word":"oltre","lemma":"oltre","pos":"adverb","dep":{"rel":"advmod","head":[70,5]}}
-{"line":70,"token":7,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[70,8]},"np":[{"start":7,"end":7,"order":0}]}
-{"line":70,"token":8,"word":"diedi","lemma":"dare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[71,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[70,7]},{"role":"xcomp","target":[70,5]}]}
+{"line":70,"token":7,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[70,8]},"np":[{"start":7,"end":7,"order":0}]}
+{"line":70,"token":8,"word":"diedi","lemma":"dare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[71,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[70,5]}]}
 {"line":71,"token":1,"word":"vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[71,2]},{"role":"obl:a","target":[71,5]}]}
 {"line":71,"token":2,"word":"genti","lemma":"gente","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[71,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":71,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[71,5]}}
@@ -568,8 +568,8 @@
 {"line":81,"token":3,"word":"fiume","lemma":"fiume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[81,7]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":81,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[81,5]}}
 {"line":81,"token":5,"word":"parlar","lemma":"parlare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[81,3]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":81,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[81,7]},"np":[{"start":6,"end":6,"order":2}]}
-{"line":81,"token":7,"word":"trassi","lemma":"trarre","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[81,6]},{"role":"obl:con","target":[79,4]},{"role":"obl:a","target":[81,3]}]}
+{"line":81,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[81,7]},"np":[{"start":6,"end":6,"order":2}]}
+{"line":81,"token":7,"word":"trassi","lemma":"trarre","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[79,4]},{"role":"obl:a","target":[81,3]}]}
 {"line":82,"token":1,"word":"Ed","lemma":"e","pos":"conjunction","note":"euphonic","dep":{"rel":"cc","head":[82,5]}}
 {"line":82,"token":2,"word":"ecco","lemma":"ecco","pos":"adverb","dep":{"rel":"advmod","head":[82,5]}}
 {"line":82,"token":3,"word":"verso","lemma":"verso","pos":"preposition","dep":{"rel":"case","head":[82,4]}}
@@ -661,8 +661,8 @@
 {"line":94,"token":4,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":4,"end":4,"order":1}],"predicate":[{"role":"subj","target":[94,3]},{"role":"ccomp","target":[94,8]},{"role":"ccomp","target":[95,1]}]}
 {"line":94,"token":5,"word":"Caron","lemma":"Caronte","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"vocative","head":[94,8]},"np":[{"start":5,"end":5,"order":2}],"entities":[{"end":[94,5],"type":"proper","category":"CREATURE","canonical":"Caronte","order":0}]}
 {"line":94,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[94,8]}}
-{"line":94,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[94,8]}}
-{"line":94,"token":8,"word":"crucciare","lemma":"crucciare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[94,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[94,7]}]}
+{"line":94,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[94,8]}}
+{"line":94,"token":8,"word":"crucciare","lemma":"crucciare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[94,4]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":95,"token":1,"word":"vuolsi","lemma":"volere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"contraction","case":["reflexive"],"dep":{"rel":"ccomp","head":[94,4]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[95,3]}]}
 {"line":95,"token":2,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[95,1]}}
 {"line":95,"token":3,"word":"colà","lemma":"colà","pos":"adverb","dep":{"rel":"obl","head":[95,1]}}

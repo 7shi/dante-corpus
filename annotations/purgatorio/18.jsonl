@@ -514,8 +514,8 @@
 {"line":71,"token":5,"word":"dentro","lemma":"dentro","pos":"adverb","dep":{"rel":"advmod","head":[71,9]}}
 {"line":71,"token":6,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[71,7]}}
 {"line":71,"token":7,"word":"voi","lemma":"voi","pos":"pronoun","number":"pl.","person":"2","case":["ablative"],"dep":{"rel":"obl","head":[71,9]},"np":[{"start":7,"end":7,"order":3}]}
-{"line":71,"token":8,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[71,9]}}
-{"line":71,"token":9,"word":"accende","lemma":"accendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[71,3]},"predicate":[{"role":"subj","target":[71,4]},{"role":"obj","target":[71,8]},{"role":"obl:a","target":[71,7]}]}
+{"line":71,"token":8,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[71,9]}}
+{"line":71,"token":9,"word":"accende","lemma":"accendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[71,3]},"predicate":[{"role":"subj","target":[71,4]},{"role":"obl:a","target":[71,7]}]}
 {"line":72,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[72,2]}}
 {"line":72,"token":2,"word":"ritenerlo","lemma":"ritenere+lo","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["accusative"],"dep":{"rel":"acl","head":[72,7]},"np":[{"start":2,"end":2,"order":0,"text":"+lo"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[72,2]}]}
 {"line":72,"token":3,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[72,7]},{"role":"obl:in","target":[72,5]}]}

@@ -574,8 +574,8 @@
 {"line":84,"token":7,"word":"alta","lemma":"alto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[84,8]}}
 {"line":84,"token":8,"word":"salute","lemma":"salute","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[83,5]},"np":[{"start":6,"end":8,"order":1}]}
 {"line":85,"token":1,"word":"Ben","lemma":"bene","pos":"adverb","dep":{"rel":"advmod","head":[85,3]},"checkpoint":true}
-{"line":85,"token":2,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[85,3]}}
-{"line":85,"token":3,"word":"accors'","lemma":"accorgersi","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[85,4]},{"role":"obj","target":[85,2]},{"role":"ccomp","target":[85,9]},{"role":"obl:per","target":[86,4]}]}
+{"line":85,"token":2,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[85,3]}}
+{"line":85,"token":3,"word":"accors'","lemma":"accorgersi","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[85,4]},{"role":"ccomp","target":[85,9]},{"role":"obl:per","target":[86,4]}]}
 {"line":85,"token":4,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[85,3]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":85,"token":5,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[85,9]}}
 {"line":85,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[85,9]},"np":[{"start":6,"end":6,"order":1}]}
@@ -851,8 +851,8 @@
 {"line":123,"token":6,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[123,7]}}
 {"line":123,"token":7,"word":"inno","lemma":"inno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[123,5]},"np":[{"start":6,"end":7,"order":0},{"start":7,"end":7,"order":1}]}
 {"line":124,"token":1,"word":"Ben","lemma":"bene","pos":"adverb","dep":{"rel":"advmod","head":[124,3]},"checkpoint":true}
-{"line":124,"token":2,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[124,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":124,"token":3,"word":"accors'","lemma":"accorgersi","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[124,4]},{"role":"obj","target":[124,2]},{"role":"ccomp","target":[124,7]}]}
+{"line":124,"token":2,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[124,3]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":124,"token":3,"word":"accors'","lemma":"accorgersi","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[124,4]},{"role":"ccomp","target":[124,7]}]}
 {"line":124,"token":4,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[124,3]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":124,"token":5,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[124,7]}}
 {"line":124,"token":6,"word":"elli","lemma":"egli","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[124,7]},"np":[{"start":6,"end":6,"order":2}]}
@@ -877,8 +877,8 @@
 {"line":126,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[126,8]}}
 {"line":126,"token":8,"word":"ode","lemma":"udire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[126,6]},"predicate":[{"role":"subj","target":[126,4]}]}
 {"line":127,"token":1,"word":"Ïo","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[127,3]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
-{"line":127,"token":2,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[127,3]}}
-{"line":127,"token":3,"word":"innamorava","lemma":"innamorare","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[127,1]},{"role":"obj","target":[127,2]}]}
+{"line":127,"token":2,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[127,3]}}
+{"line":127,"token":3,"word":"innamorava","lemma":"innamorare","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[127,1]}]}
 {"line":127,"token":4,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[127,3]}}
 {"line":127,"token":5,"word":"quinci","lemma":"quinci","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[127,3]}}
 {"line":128,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[128,6]}}

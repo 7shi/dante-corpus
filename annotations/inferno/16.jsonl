@@ -28,8 +28,8 @@
 {"line":4,"token":2,"word":"tre","lemma":"tre","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[4,3]}}
 {"line":4,"token":3,"word":"ombre","lemma":"ombra","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[4,6]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":4,"token":4,"word":"insieme","lemma":"insieme","pos":"adverb","dep":{"rel":"advmod","head":[4,6]}}
-{"line":4,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[4,6]}}
-{"line":4,"token":6,"word":"partiro","lemma":"partire","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[1,2]},"predicate":[{"role":"subj","target":[4,3]},{"role":"obj","target":[4,5]}]}
+{"line":4,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[4,6]}}
+{"line":4,"token":6,"word":"partiro","lemma":"partire","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[1,2]},"predicate":[{"role":"subj","target":[4,3]}]}
 {"line":5,"token":1,"word":"correndo","lemma":"correre","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[4,6]},"predicate":[{"role":"subj","target":[4,3]},{"role":"obl:di","target":[5,4]}]}
 {"line":5,"token":2,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[5,4]}}
 {"line":5,"token":3,"word":"una","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[5,4]}}
@@ -83,9 +83,9 @@
 {"line":12,"token":4,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[12,3]}}
 {"line":12,"token":5,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[12,9]}}
 {"line":12,"token":6,"word":"i'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[12,9]},"np":[{"start":6,"end":6,"order":2}]}
-{"line":12,"token":7,"word":"me","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[12,9]},"np":[{"start":7,"end":7,"order":3}]}
+{"line":12,"token":7,"word":"me","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[12,9]},"np":[{"start":7,"end":7,"order":3}]}
 {"line":12,"token":8,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[12,9]}}
-{"line":12,"token":9,"word":"rimembri","lemma":"rimembrare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"csubj","head":[12,3]},"predicate":[{"role":"subj","target":[12,6]},{"role":"obj","target":[12,7]},{"role":"obl","target":[12,8]}]}
+{"line":12,"token":9,"word":"rimembri","lemma":"rimembrare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"csubj","head":[12,3]},"predicate":[{"role":"subj","target":[12,6]},{"role":"obl","target":[12,8]}]}
 {"line":13,"token":1,"word":"A","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[13,4]},"checkpoint":true}
 {"line":13,"token":2,"word":"le","lemma":"lo","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[13,4]}}
 {"line":13,"token":3,"word":"lor","lemma":"loro","pos":"adjective","number":"pl.","dep":{"rel":"det:poss","head":[13,4]}}

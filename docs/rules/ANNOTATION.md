@@ -64,7 +64,7 @@ and creates no pronoun slot by itself.
 | `ablative` | Does it express source, separation or another oblique relation? |
 | `locative` | Does it locate the event or participant? |
 | `vocative` | Is it used in direct address? |
-| `reflexive` | Is it a reflexive marker without a distinct participant? |
+| `reflexive` | Does it refer back to the subject, mark reciprocity or belong to the verb? |
 
 Choose by clause and sense. Slot validation checks coverage, order,
 spelling, arity and vocabulary. It cannot decide the intended participant.
@@ -102,6 +102,12 @@ A locative *dove* or *dov'* filling a place argument in a subordinate
 clause takes `obl` on its predicate. Keep a reflexive marker without a
 distinct participant as `expl` and omit it from the argument list. Check
 for a stressed prepositional pronoun or a reciprocal reading first.
+
+Case and dependency answer different questions. Keep `reflexive` for
+a patient, beneficiary or reciprocal partner that refers back to the
+subject. Record its actual role as `obj` or `iobj` in both dependency
+and predicate views. Passive *si* takes `expl:pass` and contributes no
+argument. See the [reflexive review](../history/REFLEXIVES.md).
 
 ## Nominal spans
 

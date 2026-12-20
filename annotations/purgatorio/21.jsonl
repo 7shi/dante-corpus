@@ -876,8 +876,8 @@
 {"line":121,"token":3,"word":"Forse","lemma":"forse","pos":"adverb","dep":{"rel":"advmod","head":[121,7]}}
 {"line":121,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[121,7]}}
 {"line":121,"token":5,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[121,7]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":121,"token":6,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[121,7]}}
-{"line":121,"token":7,"word":"maravigli","lemma":"maravigliarsi","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[121,2]},"predicate":[{"role":"subj","target":[121,5]},{"role":"obj","target":[121,6]},{"role":"obl:di","target":[122,4]}]}
+{"line":121,"token":6,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[121,7]}}
+{"line":121,"token":7,"word":"maravigli","lemma":"maravigliarsi","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[121,2]},"predicate":[{"role":"subj","target":[121,5]},{"role":"obl:di","target":[122,4]}]}
 {"line":122,"token":1,"word":"antico","lemma":"antico","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[122,2]}}
 {"line":122,"token":2,"word":"spirto","lemma":"spirito","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"vocative","head":[121,7]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":122,"token":3,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[122,4]}}
@@ -891,7 +891,7 @@
 {"line":123,"token":4,"word":"ammirazion","lemma":"ammirazione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[123,8]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":123,"token":5,"word":"vo'","lemma":"volere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[121,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[123,8]}]}
 {"line":123,"token":6,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[123,8]}}
-{"line":123,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["reflexive"],"dep":{"rel":"obj","head":[123,8]},"np":[{"start":7,"end":7,"order":1}]}
+{"line":123,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["accusative"],"dep":{"rel":"obj","head":[123,8]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":123,"token":8,"word":"pigli","lemma":"pigliare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"xcomp","head":[123,5]},"width":9,"predicate":[{"role":"subj","target":[123,4]},{"role":"obj","target":[123,7]}]}
 {"line":124,"token":1,"word":"Questi","lemma":"questo","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[125,3]},"np":[{"start":1,"end":8,"order":0},{"start":1,"end":1,"order":1}],"entities":[{"end":[124,8],"type":"periphrasis","category":"PERSON","canonical":"Virgilio","order":0}],"checkpoint":true}
 {"line":124,"token":2,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[124,3]}}
@@ -939,8 +939,8 @@
 {"line":129,"token":5,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["genitive"],"dep":{"rel":"obl","head":[129,6]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":129,"token":6,"word":"dicesti","lemma":"dire","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[129,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[129,3]},{"role":"obl:di","target":[129,5]}]}
 {"line":130,"token":1,"word":"Già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[130,3]},"checkpoint":true}
-{"line":130,"token":2,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[130,3]}}
-{"line":130,"token":3,"word":"inchinava","lemma":"inchinarsi","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[130,2]},{"role":"xcomp","target":[130,5]},{"role":"obl:a","target":[131,3]}]}
+{"line":130,"token":2,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[130,3]}}
+{"line":130,"token":3,"word":"inchinava","lemma":"inchinarsi","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[130,5]},{"role":"obl:a","target":[131,3]}]}
 {"line":130,"token":4,"word":"ad","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[130,5]}}
 {"line":130,"token":5,"word":"abbracciar","lemma":"abbracciare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[130,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[130,7]}]}
 {"line":130,"token":6,"word":"li","lemma":"lo","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[130,7]}}

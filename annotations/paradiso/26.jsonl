@@ -23,8 +23,8 @@
 {"line":4,"token":2,"word":"Intanto","lemma":"intanto","pos":"adverb","dep":{"rel":"advmod","head":[4,6]}}
 {"line":4,"token":3,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[4,6]}}
 {"line":4,"token":4,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[4,6]},"np":[{"start":4,"end":4,"order":0}]}
-{"line":4,"token":5,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[4,6]}}
-{"line":4,"token":6,"word":"risense","lemma":"risentire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"advcl","head":[6,6]},"predicate":[{"role":"subj","target":[4,4]},{"role":"obj","target":[4,5]},{"role":"obl:di","target":[5,3]}]}
+{"line":4,"token":5,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[4,6]}}
+{"line":4,"token":6,"word":"risense","lemma":"risentire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"advcl","head":[6,6]},"predicate":[{"role":"subj","target":[4,4]},{"role":"obl:di","target":[5,3]}]}
 {"line":5,"token":1,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[5,3]}}
 {"line":5,"token":2,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[5,3]}}
 {"line":5,"token":3,"word":"vista","lemma":"vista","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[4,6]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":3,"order":1}]}
@@ -371,8 +371,8 @@
 {"line":53,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[53,5]}}
 {"line":53,"token":5,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[53,3]},"np":[{"start":5,"end":5,"order":2}],"entities":[{"end":[53,5],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":1}]}
 {"line":53,"token":6,"word":"anzi","lemma":"anzi","pos":"adverb","dep":{"rel":"cc","head":[53,8]}}
-{"line":53,"token":7,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[53,8]}}
-{"line":53,"token":8,"word":"accorsi","lemma":"accorgersi","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[52,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[53,7]},{"role":"ccomp","target":[54,3]}]}
+{"line":53,"token":7,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[53,8]}}
+{"line":53,"token":8,"word":"accorsi","lemma":"accorgersi","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[52,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[54,3]}]}
 {"line":54,"token":1,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"advmod","head":[54,3]}}
 {"line":54,"token":2,"word":"volea","lemma":"volere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[54,3]}}
 {"line":54,"token":3,"word":"menar","lemma":"menare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"ccomp","head":[53,8]},"predicate":[{"role":"subj","target":[54,5]}]}

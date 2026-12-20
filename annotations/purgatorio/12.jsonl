@@ -350,8 +350,8 @@
 {"line":52,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[52,6]}}
 {"line":52,"token":3,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[52,4]}}
 {"line":52,"token":4,"word":"figli","lemma":"figlio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[52,6]},"np":[{"start":3,"end":4,"order":0}]}
-{"line":52,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[52,6]}}
-{"line":52,"token":6,"word":"gittaro","lemma":"gettare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[52,1]},"predicate":[{"role":"subj","target":[52,4]},{"role":"obj","target":[52,5]},{"role":"obl:sopra","target":[53,2]},{"role":"obl:da","target":[53,5]}]}
+{"line":52,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[52,6]}}
+{"line":52,"token":6,"word":"gittaro","lemma":"gettare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[52,1]},"predicate":[{"role":"subj","target":[52,4]},{"role":"obl:sopra","target":[53,2]},{"role":"obl:da","target":[53,5]}]}
 {"line":53,"token":1,"word":"sovra","lemma":"sopra","pos":"preposition","note":"variant","dep":{"rel":"case","head":[53,2]},"checkpoint":true}
 {"line":53,"token":2,"word":"Sennacherìb","lemma":"Sennacherìb","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[52,6]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[53,2],"type":"proper","category":"PERSON","canonical":"Sennacherib","order":0}]}
 {"line":53,"token":3,"word":"dentro","lemma":"dentro","pos":"adverb","dep":{"rel":"advmod","head":[52,6]}}

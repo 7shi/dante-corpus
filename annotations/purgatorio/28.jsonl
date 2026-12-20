@@ -291,8 +291,8 @@
 {"line":43,"token":6,"word":"raggi","lemma":"raggio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[44,2]},"np":[{"start":6,"end":8,"order":1}]}
 {"line":43,"token":7,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[43,8]}}
 {"line":43,"token":8,"word":"amore","lemma":"amore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[43,6]},"np":[{"start":8,"end":8,"order":2}]}
-{"line":44,"token":1,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[44,2]}}
-{"line":44,"token":2,"word":"scaldi","lemma":"scaldare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[43,3]},"predicate":[{"role":"subj","target":[43,4]},{"role":"obj","target":[44,1]},{"role":"obl:a","target":[43,6]}]}
+{"line":44,"token":1,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[44,2]}}
+{"line":44,"token":2,"word":"scaldi","lemma":"scaldare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[43,3]},"predicate":[{"role":"subj","target":[43,4]},{"role":"obl:a","target":[43,6]}]}
 {"line":44,"token":3,"word":"s'","lemma":"se","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[44,6]}}
 {"line":44,"token":4,"word":"i'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[44,5]}}
 {"line":44,"token":5,"word":"vo'","lemma":"volere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[44,6]}}
@@ -346,8 +346,8 @@
 {"line":51,"token":5,"word":"ella","lemma":"ella","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"conj","head":[50,5]},"np":[{"start":5,"end":5,"order":3}]}
 {"line":51,"token":6,"word":"primavera","lemma":"primavera","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"orphan","head":[51,5]},"np":[{"start":6,"end":6,"order":4}]}
 {"line":52,"token":1,"word":"Come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[52,3]},"checkpoint":true}
-{"line":52,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[52,3]}}
-{"line":52,"token":3,"word":"volge","lemma":"volgere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[55,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[52,2]},{"role":"obl:con","target":[52,6]}]}
+{"line":52,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[52,3]}}
+{"line":52,"token":3,"word":"volge","lemma":"volgere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[55,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[52,6]}]}
 {"line":52,"token":4,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[52,6]}}
 {"line":52,"token":5,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[52,6]}}
 {"line":52,"token":6,"word":"piante","lemma":"pianta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[52,3]},"np":[{"start":5,"end":7,"order":0},{"start":5,"end":6,"order":1},{"start":6,"end":7,"order":2},{"start":6,"end":6,"order":3}]}

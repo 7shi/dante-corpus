@@ -193,8 +193,8 @@
 {"line":29,"token":4,"word":"l'","lemma":"le","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[29,5]}}
 {"line":29,"token":5,"word":"arche","lemma":"arca","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[29,2]},"np":[{"start":4,"end":5,"order":1}]}
 {"line":29,"token":6,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"cc","head":[29,8]}}
-{"line":29,"token":7,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[29,8]}}
-{"line":29,"token":8,"word":"accostai","lemma":"accostare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[28,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[29,7]},{"role":"obl:a","target":[30,6]}]}
+{"line":29,"token":7,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[29,8]}}
+{"line":29,"token":8,"word":"accostai","lemma":"accostare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[28,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[30,6]}]}
 {"line":30,"token":1,"word":"temendo","lemma":"temere","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[29,8]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":30,"token":2,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[30,3]}}
 {"line":30,"token":3,"word":"poco","lemma":"poco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[30,4]},"np":[{"start":2,"end":3,"order":0}]}
@@ -855,11 +855,11 @@
 {"line":120,"token":5,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[120,7]}}
 {"line":120,"token":6,"word":"li","lemma":"i","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[120,7]}}
 {"line":120,"token":7,"word":"altri","lemma":"altro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[120,9]},"np":[{"start":6,"end":7,"order":2},{"start":7,"end":7,"order":3}]}
-{"line":120,"token":8,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["reflexive"],"dep":{"rel":"iobj","head":[120,9]}}
-{"line":120,"token":9,"word":"taccio","lemma":"tacere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[118,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[120,8]},{"role":"obl:di","target":[120,7]}]}
+{"line":120,"token":8,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["reflexive"],"dep":{"rel":"expl","head":[120,9]}}
+{"line":120,"token":9,"word":"taccio","lemma":"tacere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[118,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[120,7]}]}
 {"line":121,"token":1,"word":"Indi","lemma":"indi","pos":"adverb","dep":{"rel":"advmod","head":[121,3]},"checkpoint":true}
-{"line":121,"token":2,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[121,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":121,"token":3,"word":"ascose","lemma":"ascondere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[121,2]}]}
+{"line":121,"token":2,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[121,3]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":121,"token":3,"word":"ascose","lemma":"ascondere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":121,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[122,2]}}
 {"line":121,"token":5,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[122,2]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":121,"token":6,"word":"inver'","lemma":"in+verso","pos":"preposition+noun","gender":"m.","number":"sg.","note":"contraction, NO_NP","dep":{"rel":"case","head":[122,1]}}

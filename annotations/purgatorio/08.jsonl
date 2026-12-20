@@ -213,8 +213,8 @@
 {"line":31,"token":5,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[31,9]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":31,"token":6,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[31,7]}}
 {"line":31,"token":7,"word":"star","lemma":"stare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[31,9]},"predicate":[{"role":"subj","target":[0,0]}]}
-{"line":31,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[31,9]}}
-{"line":31,"token":9,"word":"venne","lemma":"venire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[31,2]},{"role":"obj","target":[31,8]},{"role":"xcomp","target":[31,7]},{"role":"obl:sopra","target":[31,5]}]}
+{"line":31,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[31,9]}}
+{"line":31,"token":9,"word":"venne","lemma":"venire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[31,2]},{"role":"xcomp","target":[31,7]},{"role":"obl:sopra","target":[31,5]}]}
 {"line":32,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[32,4]}}
 {"line":32,"token":2,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[32,3]}}
 {"line":32,"token":3,"word":"altro","lemma":"altro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[32,4]},"np":[{"start":2,"end":3,"order":0}]}
@@ -229,8 +229,8 @@
 {"line":33,"token":4,"word":"gente","lemma":"gente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[33,8]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":33,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[33,6]}}
 {"line":33,"token":6,"word":"mezzo","lemma":"mezzo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[33,8]},"np":[{"start":6,"end":6,"order":1}]}
-{"line":33,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[33,8]}}
-{"line":33,"token":8,"word":"contenne","lemma":"contenere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[32,4]},"predicate":[{"role":"subj","target":[33,4]},{"role":"obj","target":[33,7]},{"role":"obl:in","target":[33,6]}]}
+{"line":33,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[33,8]}}
+{"line":33,"token":8,"word":"contenne","lemma":"contenere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[32,4]},"predicate":[{"role":"subj","target":[33,4]},{"role":"obl:in","target":[33,6]}]}
 {"line":34,"token":1,"word":"Ben","lemma":"bene","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[34,2]},"checkpoint":true}
 {"line":34,"token":2,"word":"discernëa","lemma":"discernere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[34,6]},{"role":"obl:in","target":[34,4]}]}
 {"line":34,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[34,4]}}

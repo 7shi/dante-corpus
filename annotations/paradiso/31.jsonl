@@ -496,8 +496,8 @@
 {"line":75,"token":3,"word":"mare","lemma":"mare","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[75,7]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":75,"token":4,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[75,5]}}
 {"line":75,"token":5,"word":"giù","lemma":"giù","pos":"adverb","dep":{"rel":"advmod","head":[75,7]}}
-{"line":75,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[75,7]}}
-{"line":75,"token":7,"word":"abbandona","lemma":"abbandonare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[74,1]},"predicate":[{"role":"subj","target":[75,1]},{"role":"obj","target":[75,6]},{"role":"obl:in","target":[75,3]}]}
+{"line":75,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[75,7]}}
+{"line":75,"token":7,"word":"abbandona","lemma":"abbandonare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[74,1]},"predicate":[{"role":"subj","target":[75,1]},{"role":"obl:in","target":[75,3]}]}
 {"line":76,"token":1,"word":"quanto","lemma":"quanto","pos":"adverb","dep":{"rel":"advmod","head":[74,6]},"checkpoint":true}
 {"line":76,"token":2,"word":"lì","lemma":"lì","pos":"adverb","dep":{"rel":"advmod","head":[74,6]}}
 {"line":76,"token":3,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[76,4]}}

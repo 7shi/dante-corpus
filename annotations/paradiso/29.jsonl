@@ -117,8 +117,8 @@
 {"line":17,"token":6,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[17,8]}}
 {"line":17,"token":7,"word":"i","lemma":"gli","pos":"pronoun","number":"sg.","person":"3","note":"archaic","case":["dative"],"dep":{"rel":"iobj","head":[17,8]},"np":[{"start":7,"end":7,"order":0}]}
 {"line":17,"token":8,"word":"piacque","lemma":"piacere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[18,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[17,7]}]}
-{"line":18,"token":1,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[18,2]},"checkpoint":true}
-{"line":18,"token":2,"word":"aperse","lemma":"aprirsi","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"reflexive","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[18,8]},{"role":"obj","target":[18,1]},{"role":"obl:in","target":[18,5]}]}
+{"line":18,"token":1,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[18,2]},"checkpoint":true}
+{"line":18,"token":2,"word":"aperse","lemma":"aprirsi","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"reflexive","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[18,8]},{"role":"obl:in","target":[18,5]}]}
 {"line":18,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[18,5]}}
 {"line":18,"token":4,"word":"nuovi","lemma":"nuovo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[18,5]}}
 {"line":18,"token":5,"word":"amor","lemma":"amore","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"obl","head":[18,2]},"np":[{"start":4,"end":5,"order":0},{"start":5,"end":5,"order":1}]}
@@ -620,8 +620,8 @@
 {"line":93,"token":2,"word":"umilmente","lemma":"umilmente","pos":"adverb","dep":{"rel":"advmod","head":[93,6]}}
 {"line":93,"token":3,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[93,4]}}
 {"line":93,"token":4,"word":"essa","lemma":"esso","pos":"pronoun","gender":"f.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[93,6]},"np":[{"start":4,"end":4,"order":2}]}
-{"line":93,"token":5,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[93,6]}}
-{"line":93,"token":6,"word":"accosta","lemma":"accostare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"csubj","head":[92,6]},"predicate":[{"role":"subj","target":[93,1]},{"role":"obj","target":[93,5]},{"role":"obl:con","target":[93,4]}]}
+{"line":93,"token":5,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[93,6]}}
+{"line":93,"token":6,"word":"accosta","lemma":"accostare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"csubj","head":[92,6]},"predicate":[{"role":"subj","target":[93,1]},{"role":"obl:con","target":[93,4]}]}
 {"line":94,"token":1,"word":"Per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[94,2]}}
 {"line":94,"token":2,"word":"apparer","lemma":"apparire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[94,5]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":94,"token":3,"word":"ciascun","lemma":"ciascuno","pos":"pronoun","gender":"m.","number":"sg.","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[94,5]},"np":[{"start":3,"end":3,"order":0}]}

@@ -495,8 +495,8 @@
 {"line":67,"token":4,"word":"faticoso","lemma":"faticoso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[67,5]}}
 {"line":67,"token":5,"word":"manto","lemma":"manto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":3,"end":5,"order":0},{"start":5,"end":5,"order":1}],"predicate":[{"role":"","target":[0,0]}]}
 {"line":68,"token":1,"word":"Noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[68,3]},"np":[{"start":1,"end":1,"order":0},{"start":1,"end":1,"order":1,"text":"+noi"}],"checkpoint":true}
-{"line":68,"token":2,"word":"ci","lemma":"ci","pos":"pronoun","number":"pl.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[68,3]},"np":[{"start":2,"end":2,"order":2,"text":"+ci"}]}
-{"line":68,"token":3,"word":"volgemmo","lemma":"volgere","pos":"verb","number":"pl.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[68,1]},{"role":"obj","target":[68,2]},{"role":"obl:a","target":[68,7]},{"role":"obl:con","target":[69,2]}]}
+{"line":68,"token":2,"word":"ci","lemma":"ci","pos":"pronoun","number":"pl.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[68,3]},"np":[{"start":2,"end":2,"order":2,"text":"+ci"}]}
+{"line":68,"token":3,"word":"volgemmo","lemma":"volgere","pos":"verb","number":"pl.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[68,1]},{"role":"obl:a","target":[68,7]},{"role":"obl:con","target":[69,2]}]}
 {"line":68,"token":4,"word":"ancor","lemma":"ancora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[68,3]}}
 {"line":68,"token":5,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[68,3]}}
 {"line":68,"token":6,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[68,7]}}
@@ -640,8 +640,8 @@
 {"line":86,"token":4,"word":"far","lemma":"fare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[86,2]},"predicate":[{"role":"obj","target":[86,5]}]}
 {"line":86,"token":5,"word":"parola","lemma":"parola","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[86,4]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":87,"token":1,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[87,3]}}
-{"line":87,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[87,3]},"np":[{"start":2,"end":2,"order":0},{"start":2,"end":2,"order":1,"text":"+si"}]}
-{"line":87,"token":3,"word":"volsero","lemma":"volgere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[86,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[87,2]},{"role":"obl:in","target":[87,5]}]}
+{"line":87,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[87,3]},"np":[{"start":2,"end":2,"order":0},{"start":2,"end":2,"order":1,"text":"+si"}]}
+{"line":87,"token":3,"word":"volsero","lemma":"volgere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[86,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[87,5]}]}
 {"line":87,"token":4,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[87,5]}}
 {"line":87,"token":5,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[87,3]},"np":[{"start":5,"end":5,"order":2},{"start":5,"end":5,"order":3,"text":"+sé"}]}
 {"line":87,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[87,7]}}

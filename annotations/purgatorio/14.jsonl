@@ -562,8 +562,8 @@
 {"line":77,"token":3,"word":"vuo'","lemma":"volere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[77,1]},"predicate":[{"role":"subj","target":[77,2]},{"role":"ccomp","target":[77,7]}]}
 {"line":77,"token":4,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[77,7]}}
 {"line":77,"token":5,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[77,7]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":77,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[77,7]}}
-{"line":77,"token":7,"word":"deduca","lemma":"dedurre","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[77,3]},"predicate":[{"role":"subj","target":[77,5]},{"role":"obj","target":[77,6]}]}
+{"line":77,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[77,7]}}
+{"line":77,"token":7,"word":"deduca","lemma":"dedurre","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[77,3]},"predicate":[{"role":"subj","target":[77,5]}]}
 {"line":78,"token":1,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[78,2]}}
 {"line":78,"token":2,"word":"fare","lemma":"fare","pos":"verb","mood":"infinitive","dep":{"rel":"advcl","head":[77,7]},"predicate":[{"role":"obj","target":[78,5]},{"role":"obl:a","target":[78,4]}]}
 {"line":78,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[78,4]}}
@@ -751,8 +751,8 @@
 {"line":102,"token":4,"word":"picciola","lemma":"picciolo","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[102,5]}}
 {"line":102,"token":5,"word":"gramigna","lemma":"gramigna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[102,1]},"np":[{"start":4,"end":5,"order":2},{"start":5,"end":5,"order":3}]}
 {"line":103,"token":1,"word":"Non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[103,3]},"checkpoint":true}
-{"line":103,"token":2,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[103,3]}}
-{"line":103,"token":3,"word":"maravigliar","lemma":"maravigliarsi","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"obj","target":[103,2]}]}
+{"line":103,"token":2,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[103,3]}}
+{"line":103,"token":3,"word":"maravigliar","lemma":"maravigliarsi","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"","target":[0,0]}]}
 {"line":103,"token":4,"word":"s'","lemma":"se","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[103,6]}}
 {"line":103,"token":5,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[103,6]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":103,"token":6,"word":"piango","lemma":"piangere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[103,3]},"predicate":[{"role":"subj","target":[103,5]}]}

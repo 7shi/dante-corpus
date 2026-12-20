@@ -488,8 +488,8 @@
 {"line":69,"token":5,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[69,9]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":69,"token":6,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[69,7]}}
 {"line":69,"token":7,"word":"volto","lemma":"volto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[69,9]},"np":[{"start":7,"end":7,"order":3}]}
-{"line":69,"token":8,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[69,9]}}
-{"line":69,"token":9,"word":"discarno","lemma":"discarnare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[69,3]},"width":9,"predicate":[{"role":"subj","target":[69,5]},{"role":"obj","target":[69,8]},{"role":"obl","target":[69,4]},{"role":"obl:in","target":[69,7]}]}
+{"line":69,"token":8,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[69,9]}}
+{"line":69,"token":9,"word":"discarno","lemma":"discarnare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[69,3]},"width":9,"predicate":[{"role":"subj","target":[69,5]},{"role":"obl","target":[69,4]},{"role":"obl:in","target":[69,7]}]}
 {"line":70,"token":1,"word":"La","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[70,3]},"checkpoint":true}
 {"line":70,"token":2,"word":"rigida","lemma":"rigido","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[70,3]}}
 {"line":70,"token":3,"word":"giustizia","lemma":"giustizia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[71,1]},"np":[{"start":1,"end":6,"order":0},{"start":1,"end":3,"order":1}]}
@@ -1026,8 +1026,8 @@
 {"line":141,"token":2,"word":"tuttavia","lemma":"tuttavia","pos":"adverb","dep":{"rel":"advmod","head":[140,5]}}
 {"line":141,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[141,6]}}
 {"line":141,"token":4,"word":"nol","lemma":"non+lo","pos":"adverb+pronoun","gender":"m.","number":"sg.","note":"contraction","case":["accusative"],"dep":{"rel":"obj","head":[141,7]},"np":[{"start":4,"end":4,"order":1,"text":"+lo"}]}
-{"line":141,"token":5,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[141,6]},"np":[{"start":5,"end":5,"order":2}]}
-{"line":141,"token":6,"word":"credea","lemma":"credere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[140,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[141,5]},{"role":"xcomp","target":[141,7]}]}
+{"line":141,"token":5,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[141,6]},"np":[{"start":5,"end":5,"order":2}]}
+{"line":141,"token":6,"word":"credea","lemma":"credere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[140,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[141,7]}]}
 {"line":141,"token":7,"word":"fare","lemma":"fare","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[141,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[141,4]}]}
 {"line":142,"token":1,"word":"Maggior","lemma":"maggiore","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[142,2]},"checkpoint":true}
 {"line":142,"token":2,"word":"difetto","lemma":"difetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[142,5]},"np":[{"start":1,"end":2,"order":0}]}
@@ -1047,8 +1047,8 @@
 {"line":144,"token":2,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[144,4]}}
 {"line":144,"token":3,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","note":"archaic","dep":{"rel":"det","head":[144,4]}}
 {"line":144,"token":4,"word":"trestizia","lemma":"trestizia","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[144,6]},"np":[{"start":3,"end":4,"order":0}]}
-{"line":144,"token":5,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["reflexive"],"dep":{"rel":"obj","head":[144,6]}}
-{"line":144,"token":6,"word":"disgrava","lemma":"disgravare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[142,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[144,5]},{"role":"obl:di","target":[144,4]}]}
+{"line":144,"token":5,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["reflexive"],"dep":{"rel":"expl","head":[144,6]}}
+{"line":144,"token":6,"word":"disgrava","lemma":"disgravare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[142,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[144,4]}]}
 {"line":145,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[145,2]},"checkpoint":true}
 {"line":145,"token":2,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[145,3]}]}
 {"line":145,"token":3,"word":"ragion","lemma":"ragione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[145,2]},"np":[{"start":3,"end":3,"order":0}]}

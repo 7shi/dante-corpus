@@ -401,8 +401,8 @@
 {"line":56,"token":6,"word":"porto","lemma":"porto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[56,3]},"np":[{"start":5,"end":6,"order":0}]}
 {"line":57,"token":1,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[57,4]}}
 {"line":57,"token":2,"word":"ben","lemma":"bene","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[57,4]}}
-{"line":57,"token":3,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[57,4]}}
-{"line":57,"token":4,"word":"accorsi","lemma":"accorgersi","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[56,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[57,3]},{"role":"obl:in","target":[57,7]}]}
+{"line":57,"token":3,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[57,4]}}
+{"line":57,"token":4,"word":"accorsi","lemma":"accorgersi","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[56,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[57,7]}]}
 {"line":57,"token":5,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[57,7]}}
 {"line":57,"token":6,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[57,7]}}
 {"line":57,"token":7,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[57,4]},"np":[{"start":6,"end":8,"order":0}]}
@@ -609,8 +609,8 @@
 {"line":85,"token":3,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[85,7]}}
 {"line":85,"token":4,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[85,5]}}
 {"line":85,"token":5,"word":"uom","lemma":"uomo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[85,7]},"np":[{"start":4,"end":5,"order":0}]}
-{"line":85,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[85,7]}}
-{"line":85,"token":7,"word":"etterna","lemma":"etternare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[85,2]},"predicate":[{"role":"subj","target":[85,5]},{"role":"obj","target":[85,6]}]}
+{"line":85,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[85,7]}}
+{"line":85,"token":7,"word":"etterna","lemma":"etternare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[85,2]},"predicate":[{"role":"subj","target":[85,5]}]}
 {"line":86,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[87,1]}}
 {"line":86,"token":2,"word":"quant'","lemma":"quanto","pos":"adverb","note":"elision","dep":{"rel":"advmod","head":[86,5]}}
 {"line":86,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[86,5]},"np":[{"start":3,"end":3,"order":0}]}
