@@ -507,7 +507,7 @@
 {"line":71,"token":5,"word":"su","lemma":"su","pos":"adverb","dep":{"rel":"advmod","head":[71,6]}}
 {"line":71,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[71,7]}}
 {"line":71,"token":7,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[71,4]},"np":[{"start":7,"end":8,"order":3}],"entities":[{"end":[71,8],"type":"periphrasis","category":"PLACE","canonical":"Italia","order":0}]}
-{"line":71,"token":8,"word":"latina","lemma":"latino","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[71,7]}}
+{"line":71,"token":8,"word":"latina","lemma":"latino","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[71,7]},"entities":[{"end":[71,8],"type":"demonym","category":"GROUP","canonical":"Latini","order":1}]}
 {"line":72,"token":1,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[72,6]}}
 {"line":72,"token":2,"word":"troppa","lemma":"troppo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[72,3]}}
 {"line":72,"token":3,"word":"simiglianza","lemma":"simiglianza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[72,6]},"np":[{"start":2,"end":3,"order":0}]}

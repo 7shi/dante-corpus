@@ -231,9 +231,11 @@ COSMOLOGICAL_LEMMAS = frozenset({"sole", "luna", "terra", "cielo", "mondo"})
 _JOINED = re.compile(r"\s(?:e|ed)\s+[A-ZÀ-Ý]")
 
 
-def _leading_strip_pos(mention_type: str) -> frozenset[str]:
-    """POS values that may not open a span: prepositions always, articles for names."""
-    if mention_type == "periphrasis":
+def _leading_strip_pos(m: EntityMention) -> frozenset[str]:
+    """Keep function words intrinsic to a verbatim work title or incipit."""
+    if m.mention_type == "proper" and m.category == "WORK" and m.text == m.canonical:
+        return frozenset()
+    if m.mention_type == "periphrasis":
         return _PREPOSITION_POS
     return _PREPOSITION_POS | _ARTICLE_POS
 
@@ -262,12 +264,12 @@ def trim_span(
 ) -> EntityMention:
     """Drop leading prepositions (and, for `proper`/`demonym`, articles) from the start line.
 
-    At least one token of the start line is kept. Returns `m` unchanged if nothing is dropped
-    or the span cannot be aligned with morphology.
+    Keep verbatim work titles intact and retain at least one token of the start line.
+    Return `m` unchanged if nothing is dropped or the span cannot be aligned.
     """
     rows = morph_by_line.get(m.start_line, ())
     last = m.end_token if m.start_line == m.end_line else len(rows)
-    strip = _leading_strip_pos(m.mention_type)
+    strip = _leading_strip_pos(m)
     st = m.start_token
     while st < last and st <= len(rows) and rows[st - 1].pos in strip:
         st += 1
@@ -336,7 +338,7 @@ def mention_issues(
 ) -> list[str]:
     """Form and scope problems of one mention (empty if none); each item is a short reason.
 
-    - span opens with a preposition (or, for a name, an article);
+    - span opens with a preposition or a name with an article outside a verbatim work title;
     - a one-word `GROUP` name that morphology tags as an adverb or verb (`indi`, `perse`);
     - a role noun or deictic description: a `periphrasis` whose only content word is a
       lowercase noun (`'l duca`, `la donna`), or a `PERSON` periphrasis of a possessive other
@@ -355,7 +357,7 @@ def mention_issues(
     rows = span_morph_rows(m, morph_by_line)
     if not rows:
         return issues
-    if rows[0].pos in _leading_strip_pos(m.mention_type):
+    if rows[0].pos in _leading_strip_pos(m):
         issues.append(f"span {m.text!r} starts with {rows[0].pos} {rows[0].word!r}")
     if m.mention_type in ("proper", "demonym"):
         if is_non_name_group(m, morph_by_line):

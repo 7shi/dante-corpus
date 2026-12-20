@@ -197,7 +197,7 @@
 {"line":28,"token":7,"word":"innanzi","lemma":"innanzi","pos":"adverb","dep":{"rel":"advmod","head":[28,8]}}
 {"line":28,"token":8,"word":"appariro","lemma":"apparire","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[28,4]},"predicate":[{"role":"subj","target":[28,5]}]}
 {"line":29,"token":1,"word":"sonava","lemma":"sonare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[22,5]},"predicate":[{"role":"subj","target":[29,2]},{"role":"obl:dentro","target":[28,4]}]}
-{"line":29,"token":2,"word":"Osanna","lemma":"osanna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[29,1]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":29,"token":2,"word":"Osanna","lemma":"osanna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[29,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[29,2],"type":"proper","category":"WORK","canonical":"Osanna","order":0}]}
 {"line":29,"token":3,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[29,1]}}
 {"line":29,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[30,4]}}
 {"line":29,"token":5,"word":"unque","lemma":"unque","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[30,4]}}

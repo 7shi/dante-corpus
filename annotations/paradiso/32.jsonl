@@ -627,8 +627,8 @@
 {"line":94,"token":6,"word":"lì","lemma":"lì","pos":"adverb","dep":{"rel":"advmod","head":[94,7]}}
 {"line":94,"token":7,"word":"discese","lemma":"discendere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[94,3]},"predicate":[{"role":"subj","target":[94,4]}]}
 {"line":95,"token":1,"word":"cantando","lemma":"cantare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[96,7]},"predicate":[{"role":"subj","target":[94,3]},{"role":"obj","target":[95,2]}],"checkpoint":true}
-{"line":95,"token":2,"word":"Ave","lemma":"ave","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[95,1]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":95,"token":3,"word":"Maria","lemma":"Maria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[95,1]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[95,3],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
+{"line":95,"token":2,"word":"Ave","lemma":"ave","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[95,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[95,3],"type":"proper","category":"WORK","canonical":"Ave Maria","order":0}]}
+{"line":95,"token":3,"word":"Maria","lemma":"Maria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[95,2]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[95,3],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":1}]}
 {"line":95,"token":4,"word":"gratïa","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"appos","head":[95,3]},"np":[{"start":4,"end":5,"order":2},{"start":4,"end":4,"order":3}]}
 {"line":95,"token":5,"word":"plena","lemma":"pieno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[95,4]}}
 {"line":96,"token":1,"word":"dinanzi","lemma":"dinanzi","pos":"adverb","dep":{"rel":"advmod","head":[96,7]}}

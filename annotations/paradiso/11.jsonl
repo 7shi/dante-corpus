@@ -712,7 +712,7 @@
 {"line":105,"token":3,"word":"frutto","lemma":"frutto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[105,1]},"np":[{"start":3,"end":7,"order":0}]}
 {"line":105,"token":4,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[105,7]}}
 {"line":105,"token":5,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[105,7]}}
-{"line":105,"token":6,"word":"italica","lemma":"italico","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[105,7]}}
+{"line":105,"token":6,"word":"italica","lemma":"italico","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[105,7]},"entities":[{"end":[105,6],"type":"demonym","category":"GROUP","canonical":"Italiani","order":0}]}
 {"line":105,"token":7,"word":"erba","lemma":"erba","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[105,3]},"np":[{"start":5,"end":7,"order":1}]}
 {"line":106,"token":1,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[106,3]},"checkpoint":true}
 {"line":106,"token":2,"word":"crudo","lemma":"crudo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[106,3]}}

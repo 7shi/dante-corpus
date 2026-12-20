@@ -894,7 +894,7 @@
 {"line":123,"token":1,"word":"Certo","lemma":"certo","pos":"adverb","dep":{"rel":"advmod","head":[123,4]},"checkpoint":true}
 {"line":123,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[123,4]}}
 {"line":123,"token":3,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[123,4]}}
-{"line":123,"token":4,"word":"francesca","lemma":"francesca","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":3,"end":4,"order":0}],"predicate":[{"role":"subj","target":[0,0]}],"entities":[{"end":[123,4],"type":"proper","category":"PERSON","canonical":"Francesca da Rimini","order":0}]}
+{"line":123,"token":4,"word":"francesca","lemma":"francesca","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":3,"end":4,"order":0}],"predicate":[{"role":"subj","target":[0,0]}],"entities":[{"end":[123,4],"type":"demonym","category":"GROUP","canonical":"Francesi","order":0}]}
 {"line":123,"token":5,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[123,7]}}
 {"line":123,"token":6,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[123,7]}}
 {"line":123,"token":7,"word":"assai","lemma":"assai","pos":"adverb","dep":{"rel":"advmod","head":[123,4]}}

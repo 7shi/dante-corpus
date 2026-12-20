@@ -227,7 +227,7 @@
 {"line":33,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[32,8]}}
 {"line":33,"token":2,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[33,7]}}
 {"line":33,"token":3,"word":"ogne","lemma":"ogni","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[33,4]}}
-{"line":33,"token":4,"word":"musa","lemma":"musa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[33,7]},"np":[{"start":3,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
+{"line":33,"token":4,"word":"musa","lemma":"musa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[33,7]},"np":[{"start":3,"end":4,"order":0},{"start":4,"end":4,"order":1}],"entities":[{"end":[33,4],"type":"proper","category":"DEITY","canonical":"Muse","order":0}]}
 {"line":33,"token":5,"word":"ne","lemma":"ne","pos":"pronoun","case":["ablative"],"dep":{"rel":"obl","head":[33,7]}}
 {"line":33,"token":6,"word":"sarebbe","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","dep":{"rel":"cop","head":[33,7]},"predicate":[{"role":"subj","target":[33,4]},{"role":"attr","target":[33,7]},{"role":"obl","target":[33,5]}]}
 {"line":33,"token":7,"word":"opima","lemma":"opimo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advcl","head":[32,8]}}
@@ -492,7 +492,7 @@
 {"line":70,"token":2,"word":"vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[70,1]},{"role":"obj","target":[71,2]},{"role":"xcomp","target":[72,1]},{"role":"obl:in","target":[70,6]}]}
 {"line":70,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[70,6]}}
 {"line":70,"token":4,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[70,6]}}
-{"line":70,"token":5,"word":"giovïal","lemma":"gioviale","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[70,6]}}
+{"line":70,"token":5,"word":"giovïal","lemma":"gioviale","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[70,6]},"entities":[{"end":[70,5],"type":"proper","category":"ASTRONOMY","canonical":"Giove","order":0}]}
 {"line":70,"token":6,"word":"facella","lemma":"facella","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[70,2]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":71,"token":1,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[71,2]}}
 {"line":71,"token":2,"word":"sfavillar","lemma":"sfavillare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[70,2]},"np":[{"start":1,"end":8,"order":0},{"start":1,"end":5,"order":1},{"start":1,"end":2,"order":2}]}

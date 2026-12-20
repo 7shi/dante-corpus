@@ -459,7 +459,7 @@
 {"line":67,"token":6,"word":"errante","lemma":"errante","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[67,5]}}
 {"line":68,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[69,3]},"checkpoint":true}
 {"line":68,"token":2,"word":"Rifëo","lemma":"Rifëo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[69,3]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[68,3],"type":"proper","category":"PERSON","canonical":"Rifeo","order":0}]}
-{"line":68,"token":3,"word":"Troiano","lemma":"troiano","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[68,2]}}
+{"line":68,"token":3,"word":"Troiano","lemma":"troiano","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[68,2]},"entities":[{"end":[68,3],"type":"demonym","category":"GROUP","canonical":"Troiani","order":1}]}
 {"line":68,"token":4,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[68,6]}}
 {"line":68,"token":5,"word":"questo","lemma":"questo","pos":"adjective","gender":"m.","number":"sg.","note":"demonstrative","dep":{"rel":"det","head":[68,6]}}
 {"line":68,"token":6,"word":"tondo","lemma":"tondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[69,3]},"np":[{"start":5,"end":6,"order":1}]}

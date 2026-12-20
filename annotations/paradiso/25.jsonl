@@ -700,7 +700,7 @@
 {"line":97,"token":6,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[97,8]}}
 {"line":97,"token":7,"word":"este","lemma":"questo","pos":"adjective","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[97,8]}}
 {"line":97,"token":8,"word":"parole","lemma":"parola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[97,5]},"np":[{"start":7,"end":8,"order":1}]}
-{"line":98,"token":1,"word":"Sperent","lemma":"sperare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic, FOREIGN","dep":{"rel":"csubj","head":[98,9]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[98,3]}]}
+{"line":98,"token":1,"word":"Sperent","lemma":"sperare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic, FOREIGN","dep":{"rel":"csubj","head":[98,9]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[98,3]}],"entities":[{"end":[98,3],"type":"proper","category":"WORK","canonical":"Sperent in te","order":0}]}
 {"line":98,"token":2,"word":"in","lemma":"in","pos":"preposition","note":"FOREIGN","dep":{"rel":"case","head":[98,3]}}
 {"line":98,"token":3,"word":"te","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","note":"FOREIGN","case":["ablative"],"dep":{"rel":"obl","head":[98,1]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":98,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[98,5]}}

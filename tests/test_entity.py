@@ -273,3 +273,25 @@ def test_proper_noun_cli(capsys):
     assert json.loads(capsys.readouterr().out) == [
         m.to_dict() for m in api.canto("inferno", 1).proper_nouns() if 67 <= m.start_line <= 74
     ]
+
+
+def test_work_incipit_preserves_intrinsic_preposition():
+    canto = api.canto("purgatorio", 2)
+    psalm, = (m for m in canto.proper_nouns() if m.start_line == 46 and m.category == "WORK")
+    assert psalm.text == "In exitu Isräel de Aegypto"
+    assert entity.trim_span(psalm, {46: canto.line(46).text}, canto.morph()) == psalm
+    assert not entity.mention_issues(psalm, canto.morph())
+
+    outside = EntityMention(1, 1, 1, 2, "in Genesi", "proper", "WORK", "Genesi")
+    forms = {1: _rows(("in", "in", "preposition"), ("Genesi", "Genesi", "noun"))}
+    assert entity.trim_span(outside, {1: outside.text}, forms).text == "Genesi"
+    assert entity.mention_issues(outside, forms)
+
+
+def test_demonym_inside_bishop_description():
+    canto = api.canto("inferno", 20)
+    names = [(m.text, m.canonical) for m in canto.proper_nouns()
+             if m.start_line in (67, 68) and m.mention_type == "demonym"]
+    assert names == [("trentino", "Trentini"), ("veronese", "Veronesi")]
+    assert any(m.start_line == 67 and m.end_line == 68 and m.canonical == "Vescovo di Trento"
+               for m in canto.entities())

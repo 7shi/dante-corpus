@@ -717,7 +717,7 @@
 {"line":104,"token":1,"word":"onde","lemma":"onde","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[104,6]},"checkpoint":true}
 {"line":104,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[104,3]},"entities":[{"end":[104,4],"type":"periphrasis","category":"GROUP","canonical":"Chiesa","order":0}]}
 {"line":104,"token":3,"word":"orto","lemma":"orto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[104,6]},"np":[{"start":2,"end":4,"order":0}]}
-{"line":104,"token":4,"word":"catolico","lemma":"catolico","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[104,3]}}
+{"line":104,"token":4,"word":"catolico","lemma":"catolico","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[104,3]},"entities":[{"end":[104,4],"type":"demonym","category":"GROUP","canonical":"Cattolici","order":1}]}
 {"line":104,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[104,6]}}
 {"line":104,"token":6,"word":"riga","lemma":"rigare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[103,7]},"predicate":[{"role":"subj","target":[104,3]},{"role":"obl","target":[104,1]}]}
 {"line":105,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[105,6]}}
@@ -969,9 +969,9 @@
 {"line":139,"token":5,"word":"lucemi","lemma":"luce+mi","pos":"noun+pronoun","gender":"f.","number":"sg.","person":"1","note":"contraction","case":["accusative"],"dep":{"rel":"obj","head":[139,6]},"np":[{"start":5,"end":5,"order":1,"text":"+mi"}]}
 {"line":139,"token":6,"word":"dallato","lemma":"dare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"conj","head":[139,2]},"predicate":[{"role":"subj","target":[140,3]},{"role":"obj","target":[139,5]}]}
 {"line":140,"token":1,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[140,3]},"checkpoint":true}
-{"line":140,"token":2,"word":"calavrese","lemma":"calavrese","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[140,3]}}
+{"line":140,"token":2,"word":"calavrese","lemma":"calavrese","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[140,3]},"entities":[{"end":[140,2],"type":"demonym","category":"GROUP","canonical":"Calabresi","order":0}]}
 {"line":140,"token":3,"word":"abate","lemma":"abate","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[139,6]},"np":[{"start":1,"end":3,"order":1},{"start":2,"end":3,"order":3},{"start":3,"end":3,"order":5}]}
-{"line":140,"token":4,"word":"Giovacchino","lemma":"Giovacchino","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[140,3]},"np":[{"start":1,"end":4,"order":0},{"start":2,"end":4,"order":2},{"start":3,"end":4,"order":4},{"start":4,"end":4,"order":6}],"entities":[{"end":[140,4],"type":"proper","category":"PERSON","canonical":"Giovacchino","order":0}]}
+{"line":140,"token":4,"word":"Giovacchino","lemma":"Giovacchino","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[140,3]},"np":[{"start":1,"end":4,"order":0},{"start":2,"end":4,"order":2},{"start":3,"end":4,"order":4},{"start":4,"end":4,"order":6}],"entities":[{"end":[140,4],"type":"proper","category":"PERSON","canonical":"Giovacchino","order":1}]}
 {"line":141,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[141,2]}}
 {"line":141,"token":2,"word":"spirito","lemma":"spirito","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[141,4]},"np":[{"start":2,"end":3,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":141,"token":3,"word":"profetico","lemma":"profetico","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[141,2]}}

@@ -656,7 +656,7 @@
 {"line":96,"token":5,"word":"l'","lemma":"lo","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[96,6]}}
 {"line":96,"token":6,"word":"ombra","lemma":"ombra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[96,4]},"np":[{"start":5,"end":8,"order":1}]}
 {"line":96,"token":7,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[96,8]}}
-{"line":96,"token":8,"word":"Argo","lemma":"Argo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[96,6]},"np":[{"start":8,"end":8,"order":2}],"entities":[{"end":[96,8],"type":"proper","category":"CREATURE","canonical":"Argo","order":1}]}
+{"line":96,"token":8,"word":"Argo","lemma":"Argo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[96,6]},"np":[{"start":8,"end":8,"order":2}],"entities":[{"end":[96,8],"type":"proper","category":"OTHER","canonical":"Argo (nave)","order":1}]}
 {"line":97,"token":1,"word":"Così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[98,1]},"checkpoint":true}
 {"line":97,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[97,3]}}
 {"line":97,"token":3,"word":"mente","lemma":"mente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[98,1]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":4,"order":1},{"start":3,"end":4,"order":2}]}

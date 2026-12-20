@@ -587,7 +587,7 @@
 {"line":87,"token":4,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[87,6]}}
 {"line":87,"token":5,"word":"li","lemma":"lo","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[87,6]}}
 {"line":87,"token":6,"word":"venti","lemma":"vento","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[87,3]},"np":[{"start":5,"end":7,"order":0},{"start":6,"end":7,"order":1},{"start":6,"end":6,"order":2}]}
-{"line":87,"token":7,"word":"schiavi","lemma":"schiavo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[87,6]}}
+{"line":87,"token":7,"word":"schiavi","lemma":"schiavo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[87,6]},"entities":[{"end":[87,7],"type":"demonym","category":"GROUP","canonical":"Slavi","order":0}]}
 {"line":88,"token":1,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[88,6]}}
 {"line":88,"token":2,"word":"liquefatta","lemma":"liquefatto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl","head":[85,3]},"predicate":[{"role":"subj","target":[85,3]}]}
 {"line":88,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[88,4]}}

@@ -997,7 +997,7 @@
 {"line":135,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[135,2]},"checkpoint":true}
 {"line":135,"token":2,"word":"Pirro","lemma":"Pirro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[134,2]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[135,2],"type":"proper","category":"PERSON","canonical":"Pirro","order":0}]}
 {"line":135,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[135,4]}}
-{"line":135,"token":4,"word":"Sesto","lemma":"Sesto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[134,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[135,4],"type":"proper","category":"PLACE","canonical":"Sesto","order":1}]}
+{"line":135,"token":4,"word":"Sesto","lemma":"Sesto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[134,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[135,4],"type":"proper","category":"PERSON","canonical":"Sesto","order":1}]}
 {"line":135,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[135,8]}}
 {"line":135,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[135,7]}}
 {"line":135,"token":7,"word":"etterno","lemma":"eterno","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[135,8]},"np":[{"start":7,"end":7,"order":2}]}

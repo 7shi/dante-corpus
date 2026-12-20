@@ -519,7 +519,7 @@
 {"line":72,"token":1,"word":"ove","lemma":"ove","pos":"adverb","dep":{"rel":"advmod","head":[72,2]}}
 {"line":72,"token":2,"word":"sentia","lemma":"sentire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[71,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[72,5]}]}
 {"line":72,"token":3,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[72,5]}}
-{"line":72,"token":4,"word":"pompeana","lemma":"pompeano","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[72,5]}}
+{"line":72,"token":4,"word":"pompeana","lemma":"pompeano","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[72,5]},"entities":[{"end":[72,4],"type":"proper","category":"PERSON","canonical":"Pompeo","order":0}]}
 {"line":72,"token":5,"word":"tuba","lemma":"tuba","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[72,2]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":73,"token":1,"word":"Di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[73,2]}}
 {"line":73,"token":2,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[74,7]},"np":[{"start":2,"end":7,"order":0}]}
@@ -676,7 +676,7 @@
 {"line":94,"token":2,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[94,6]}}
 {"line":94,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[94,4]},"entities":[{"end":[94,5],"type":"periphrasis","category":"GROUP","canonical":"Longobardi","order":0}]}
 {"line":94,"token":4,"word":"dente","lemma":"dente","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[94,6]},"np":[{"start":3,"end":5,"order":0}]}
-{"line":94,"token":5,"word":"longobardo","lemma":"longobardo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[94,4]}}
+{"line":94,"token":5,"word":"longobardo","lemma":"longobardo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[94,4]},"entities":[{"end":[94,5],"type":"demonym","category":"GROUP","canonical":"Longobardi","order":1}]}
 {"line":94,"token":6,"word":"morse","lemma":"mordere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[96,5]},"predicate":[{"role":"subj","target":[94,4]},{"role":"obj","target":[95,3]}]}
 {"line":95,"token":1,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[95,3]},"checkpoint":true}
 {"line":95,"token":2,"word":"Santa","lemma":"santo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[95,3]},"entities":[{"end":[95,3],"type":"proper","category":"GROUP","canonical":"Chiesa","order":0}]}

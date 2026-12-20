@@ -212,12 +212,12 @@
 {"line":31,"token":5,"word":"su","lemma":"su","pos":"preposition","dep":{"rel":"case","head":[32,2]}}
 {"line":31,"token":6,"word":"la","lemma":"lo/la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[32,2]}}
 {"line":31,"token":7,"word":"lieta","lemma":"lieto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[32,2]},"np":[{"start":6,"end":7,"order":1}]}
-{"line":32,"token":1,"word":"delfica","lemma":"delfico","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[32,2]},"entities":[{"end":[32,2],"type":"periphrasis","category":"DEITY","canonical":"Apollo","order":0}],"checkpoint":true}
+{"line":32,"token":1,"word":"delfica","lemma":"delfico","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[32,2]},"entities":[{"end":[32,1],"type":"proper","category":"PLACE","canonical":"Delfi","order":0},{"end":[32,2],"type":"periphrasis","category":"DEITY","canonical":"Apollo","order":1}],"checkpoint":true}
 {"line":32,"token":2,"word":"deïtà","lemma":"divinità","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[31,2]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":32,"token":3,"word":"dovria","lemma":"dovere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","note":"apocope","dep":{"rel":"aux","head":[31,2]}}
 {"line":32,"token":4,"word":"la","lemma":"lo/la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[32,5]}}
 {"line":32,"token":5,"word":"fronda","lemma":"fronda","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[31,2]},"np":[{"start":4,"end":5,"order":1}]}
-{"line":33,"token":1,"word":"peneia","lemma":"peneio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[32,5]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":33,"token":1,"word":"peneia","lemma":"peneio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[32,5]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[33,1],"type":"proper","category":"DEITY","canonical":"Peneo","order":0}]}
 {"line":33,"token":2,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[33,6]}}
 {"line":33,"token":3,"word":"alcun","lemma":"alcuno","pos":"pronoun","gender":"m.","number":"sg.","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[33,6]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":33,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[33,5]}}

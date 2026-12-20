@@ -495,7 +495,7 @@
 {"line":71,"token":3,"word":"cortesia","lemma":"cortesia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":6,"order":0}]}
 {"line":71,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[71,6]}}
 {"line":71,"token":5,"word":"gran","lemma":"grande","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[71,6]},"entities":[{"end":[71,6],"type":"periphrasis","category":"PERSON","canonical":"Bartolomeo della Scala","order":0}]}
-{"line":71,"token":6,"word":"Lombardo","lemma":"Lombardo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[71,3]},"np":[{"start":5,"end":6,"order":1}]}
+{"line":71,"token":6,"word":"Lombardo","lemma":"Lombardo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[71,3]},"np":[{"start":5,"end":6,"order":1}],"entities":[{"end":[71,6],"type":"demonym","category":"GROUP","canonical":"Lombardi","order":1}]}
 {"line":72,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[72,6]}}
 {"line":72,"token":2,"word":"'n","lemma":"in","pos":"preposition","note":"elision","dep":{"rel":"case","head":[72,5]}}
 {"line":72,"token":3,"word":"su","lemma":"su","pos":"preposition","dep":{"rel":"fixed","head":[72,2]}}

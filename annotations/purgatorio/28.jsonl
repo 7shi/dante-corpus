@@ -137,7 +137,7 @@
 {"line":20,"token":9,"word":"Chiassi","lemma":"Chiassi","pos":"proper noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[20,7]},"np":[{"start":9,"end":9,"order":3}],"entities":[{"end":[20,9],"type":"proper","category":"PLACE","canonical":"Classe (Ravenna)","order":0}]}
 {"line":21,"token":1,"word":"quand'","lemma":"quando","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[21,5]},"checkpoint":true}
 {"line":21,"token":2,"word":"Ëolo","lemma":"Eolo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[21,5]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[21,2],"type":"proper","category":"DEITY","canonical":"Eolo","order":0}]}
-{"line":21,"token":3,"word":"scilocco","lemma":"scirocco","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[21,5]},"np":[{"start":3,"end":3,"order":1}]}
+{"line":21,"token":3,"word":"scilocco","lemma":"scirocco","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[21,5]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[21,3],"type":"proper","category":"DEITY","canonical":"Scirocco","order":1}]}
 {"line":21,"token":4,"word":"fuor","lemma":"fuori","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[21,5]}}
 {"line":21,"token":5,"word":"discioglie","lemma":"disciogliere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[19,8]},"predicate":[{"role":"subj","target":[21,2]},{"role":"obj","target":[21,3]}]}
 {"line":22,"token":1,"word":"Già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[22,4]},"checkpoint":true}

@@ -72,9 +72,9 @@
 {"line":10,"token":5,"word":"cantar","lemma":"cantare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"conj","head":[10,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[11,1]}]}
 {"line":10,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[10,7]}}
 {"line":10,"token":7,"word":"udìe","lemma":"udire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[10,3]},{"role":"obl:per","target":[11,5]}]}
-{"line":11,"token":1,"word":"Labïa","lemma":"labia","pos":"noun","gender":"f.","number":"pl.","note":"Latin","dep":{"rel":"obj","head":[10,5]},"np":[{"start":1,"end":2,"order":0}],"checkpoint":true}
+{"line":11,"token":1,"word":"Labïa","lemma":"labia","pos":"noun","gender":"f.","number":"pl.","note":"Latin","dep":{"rel":"obj","head":[10,5]},"np":[{"start":1,"end":2,"order":0}],"entities":[{"end":[11,3],"type":"proper","category":"WORK","canonical":"Labïa mëa, Domine","order":0}],"checkpoint":true}
 {"line":11,"token":2,"word":"mëa","lemma":"meus","pos":"adjective","gender":"f.","number":"pl.","note":"Latin","dep":{"rel":"det:poss","head":[11,1]}}
-{"line":11,"token":3,"word":"Domine","lemma":"dominus","pos":"noun","gender":"m.","number":"sg.","note":"Latin vocative","dep":{"rel":"vocative","head":[10,5]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[11,3],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":11,"token":3,"word":"Domine","lemma":"dominus","pos":"noun","gender":"m.","number":"sg.","note":"Latin vocative","dep":{"rel":"vocative","head":[11,1]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[11,3],"type":"proper","category":"DEITY","canonical":"Dio","order":1}]}
 {"line":11,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[11,5]}}
 {"line":11,"token":5,"word":"modo","lemma":"modo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[10,7]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":12,"token":1,"word":"tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[11,5]},"np":[{"start":1,"end":1,"order":0}]}

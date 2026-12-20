@@ -826,7 +826,7 @@
 {"line":117,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[117,5]}}
 {"line":117,"token":5,"word":"dispoglia","lemma":"dispogliare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[116,3]},"predicate":[{"role":"subj","target":[117,3]},{"role":"obj","target":[117,1]}]}
 {"line":118,"token":1,"word":"perpetüalemente","lemma":"perpetualmente","pos":"adverb","note":"archaic spelling","dep":{"rel":"advmod","head":[118,3]}}
-{"line":118,"token":2,"word":"Osanna","lemma":"osanna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[118,3]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":118,"token":2,"word":"Osanna","lemma":"osanna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[118,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[118,2],"type":"proper","category":"WORK","canonical":"Osanna","order":0}]}
 {"line":118,"token":3,"word":"sberna","lemma":"sbernare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[115,3]},{"role":"obj","target":[118,2]},{"role":"obl:con","target":[119,3]}]}
 {"line":119,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[119,3]}}
 {"line":119,"token":2,"word":"tre","lemma":"tre","pos":"numeral","dep":{"rel":"nummod","head":[119,3]}}

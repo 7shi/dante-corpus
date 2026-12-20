@@ -139,16 +139,28 @@ name of origin. Classify the referent as `PERSON`, `DEITY`, `CREATURE`,
 `PLACE`, `GROUP`, `ASTRONOMY`, `WORK` or `OTHER`.
 
 Classify the expression in its verse before assigning a canonical name.
-A conventional name can be lowercase, as with the celestial body `sole`
-or the realm `inferno`. Distinguish the planet from the element in
-Paradiso I (`terra` at 91 and 117 respectively). Keep names of origin
-such as `lombardi` under `demonym` regardless of case.
+A conventional name can be lowercase, as with the celestial body *sole*
+or the realm *inferno*. Distinguish the planet from the element in
+Paradiso I (*terra* at 91 and 117 respectively). Keep names of origin
+such as *lombardi* under `demonym` regardless of case.
 
-Use `periphrasis` for numbered divisions such as `secondo girone` and
-descriptions such as `orribil sabbione` or `Figliuol di Dio`. Omit a bare
+Include an adjective when it identifies a specific origin, affiliation
+or named referent. For example, *trentino* in Inferno XX.67 identifies
+origin (`demonym`, Trentini) inside a description of the bishop. In
+Paradiso XVIII.70, *giovïal* identifies the planet Giove (`proper`,
+`ASTRONOMY`). Keep independently meaningful mentions inside a longer
+span. A surname inside a full name need not be a separate mention.
+
+A sung incipit can identify a work. Preserve a leading function word
+when it belongs to the canonical title, as in *In exitu Isräel de Aegypto*
+(Purgatorio II.46). Check that vocatives within the quotation attach
+inside it. A quoted utterance alone does not establish a work title.
+
+Use `periphrasis` for numbered divisions such as *secondo girone* and
+descriptions such as *orribil sabbione* or *Figliuol di Dio*. Omit a bare
 species or class noun even when the narrative gives it symbolic weight.
-For example, Inferno I.32 introduces a `lonza`, while XVI.108 identifies
-the beast by its distinctive coat (`la lonza a la pelle dipinta`).
+For example, Inferno I.32 introduces a *lonza*, while XVI.108 identifies
+the beast by its distinctive coat (*la lonza a la pelle dipinta*).
 
 Check for duplicate spans, leading prepositions and articles before names.
 A role, possessive description or address alone may fail to identify an

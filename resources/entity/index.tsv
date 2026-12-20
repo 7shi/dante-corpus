@@ -93,7 +93,8 @@ Aretini	GROUP	4	demonym,periphrasis	Aretin | Aretini | Botoli	i:22:5.2 i:30:31.3
 Aretusa	PERSON	1	proper	Aretusa	i:25:97.6
 Arezzo	PLACE	1	proper	Arezzo	i:29:109.4
 Argia	PERSON	1	proper	Argia	pu:22:110.4
-Argo	CREATURE	2	proper	Argo	pu:29:95.10 pa:33:96.8
+Argo	CREATURE	1	proper	Argo	pu:29:95.10
+Argo (nave)	OTHER	1	proper	Argo	pa:33:96.8
 Argonauti	GROUP	1	periphrasis	Que' glorïosi	pa:2:16.1-2
 Arianna	PERSON	1	periphrasis	la figliuola di Minoi	pa:13:14.3-6
 Ariete	ASTRONOMY	4	periphrasis,proper	Arïete | Montone | migliore stella	pu:8:134.7 pa:1:40.6-7 pa:28:117.3 pa:29:2.3
@@ -127,6 +128,7 @@ Aurora	DEITY	3	periphrasis,proper	Aurora | La concubina di Titone antico | la ch
 Austria	PLACE	1	proper	Osterlicchi	i:32:26.6
 Austro	DEITY	1	proper	Austro	pu:32:99.8
 Avarizia	OTHER	1	periphrasis	sacra fame de l'oro	pu:22:40.7-41.3
+Ave Maria	WORK	2	proper	Ave Maria | Ave, Maria	pa:3:121.6-122.1 pa:32:95.2-3
 Aventino	PLACE	1	proper	Aventino	i:25:26.7
 Averroè	PERSON	2	periphrasis,proper	Averoìs | più savio di te	i:4:144.1 pu:25:63.2-5
 Avicenna	PERSON	1	proper	Avicenna	i:4:143.2
@@ -167,7 +169,7 @@ Bisenzio	PLACE	1	proper	Bisenzo	i:32:56.4
 Bocca	PERSON	1	proper	Bocca	i:32:106.8
 Boemia	PLACE	2	periphrasis,proper	Boemme | regno di Praga	pa:19:117.4-6 pa:19:125.9
 Bologna	PLACE	3	periphrasis,proper	Bologna | nostro avaro seno	i:18:63.5-7 i:23:142.9 pu:14:100.3
-Bolognesi	GROUP	2	demonym	bolognese | bolognesi	i:18:58.7 i:23:103.5
+Bolognesi	GROUP	3	demonym	Bolognese | bolognese | bolognesi	i:18:58.7 i:23:103.5 pu:11:83.4
 Bonagiunta Orbicciani	PERSON	2	proper	Bonagiunta | Bonagiunta da Lucca	pu:24:19.7 pu:24:20.1-3
 Bonaventura	PERSON	2	periphrasis,proper	Bonaventura | l'una de le luci nove	pa:12:28.4-9 pa:12:127.6
 Bonconte	PERSON	1	proper	Bonconte	pu:5:88.7
@@ -206,6 +208,7 @@ Cahors	PLACE	1	proper	Caorsa	i:11:50.7
 Caifa	PERSON	2	periphrasis	colui ch'era disteso in croce | un, crucifisso in terra con tre pali	i:23:111.1-7 i:23:125.2-7
 Caina	PLACE	2	proper	Caina	i:5:107.1 i:32:58.8
 Caino	PERSON	2	proper	Cain | Caino	i:20:126.3 pa:2:51.3
+Calabresi	GROUP	1	demonym	calavrese	pa:12:140.2
 Calboli	PLACE	1	proper	Calboli	pu:14:89.5
 Calcabrina	CREATURE	2	proper	Calcabrina	i:21:118.6 i:22:133.2
 Calcante	PERSON	1	proper	Calcanta	i:20:110.7
@@ -259,6 +262,7 @@ Catellini	GROUP	1	proper	Catellini	pa:16:88.8
 Catona	PLACE	1	proper	Catona	pa:8:62.8
 Catone	PERSON	3	periphrasis,proper	Caton | il veglio onesto | santo petto	i:14:15.6 pu:1:80.2-3 pu:2:119.7-9
 Cattolica	PLACE	1	proper	Cattolica	i:28:80.6
+Cattolici	GROUP	1	demonym	catolico	pa:12:104.4
 Cecilio	PERSON	1	proper	Cecilio	pu:22:98.1
 Cecina	PLACE	1	proper	Cecina	i:13:9.2
 Celestino V	PERSON	1	periphrasis	colui che fece per viltade il gran rifiuto	i:3:59.7-60.7
@@ -346,6 +350,7 @@ Deianira	PERSON	1	proper	Deianira	i:12:68.6
 Deidamia	PERSON	2	proper	Deïdamia | Deïdamìa	i:26:62.1 pu:22:114.6
 Deifile	PERSON	1	proper	Deïfile	pu:22:110.2
 Delectasti (Salmo 91)	WORK	1	proper	Delectasti	pu:28:80.6
+Delfi	PLACE	1	proper	delfica	pa:1:32.1
 Della Pressa	GROUP	1	proper	Pressa	pa:16:100.4
 Della Sannella	GROUP	1	proper	Sannella	pa:16:92.5
 Delo	PLACE	1	proper	Delo	pu:20:130.7
@@ -485,11 +490,11 @@ Fortuna	DEITY	7	periphrasis,proper	Fortuna | colei ch'è tanto posta in croce | 
 Fossa quinta	PLACE	1	periphrasis	fossa quinta	i:23:56.5-6
 Fotin	PERSON	1	proper	Fotin	i:11:9.4
 Fra Dolcino	PERSON	1	proper	Dolcin	i:28:55.5
-Francesca da Rimini	PERSON	2	proper	Francesca | francesca	i:5:116.3 i:29:123.4
+Francesca da Rimini	PERSON	1	proper	Francesca	i:5:116.3
 Francescani	GROUP	3	demonym,periphrasis	cordigliero | frati minor | la gente poverella	i:23:3.2-3 i:27:67.9 pa:11:94.3-5
 Francesco d'Accorso	PERSON	1	proper	Francesco d'Accorso	i:15:110.2-4
 Francesco de' Cavalcanti	PERSON	1	periphrasis	quel che tu, Gaville, piagni	i:25:151.4-8
-Francesi	GROUP	2	demonym	Franceschi	i:27:44.3 i:32:115.7
+Francesi	GROUP	3	demonym	Franceschi | francesca	i:27:44.3 i:29:123.4 i:32:115.7
 Francia	PLACE	5	proper	Francia	i:19:87.7 pu:7:109.8 pu:20:51.5 pu:20:71.8 pa:15:120.3
 Franco Bolognese	PERSON	1	proper	Franco Bolognese	pu:11:83.3-4
 Frate Alberigo	PERSON	3	periphrasis,proper	Alberigo | peggiore spirto di Romagna | quel da le frutta del mal orto	i:33:118.6 i:33:119.3-9 i:33:154.3-6
@@ -551,7 +556,7 @@ Giovanna d'Aza	PERSON	1	proper	Giovanna	pa:12:80.5
 Giovanna Visconti	PERSON	1	proper	Giovanna	pu:8:71.3
 Giovanni	PERSON	1	proper	Giovanni	pa:4:29.5
 Giovanni Evangelista	PERSON	6	periphrasis,proper	Giovanni | Vangelista | colui che giacque sopra 'l petto del nostro pellicano | l'aguglia di Cristo | quei che vide tutti i tempi gravi	i:19:106.7 pu:29:105.1 pu:32:76.3 pa:25:112.3-113.3 pa:26:53.2-5 pa:32:127.2-8
-Giove	ASTRONOMY	6	periphrasis,proper	Giove | Iove | dolce stella | il sesto lume | la temprata stella sesta	pa:18:68.5-69.1 pa:18:95.5 pa:18:115.2-3 pa:20:17.5-7 pa:22:145.7 pa:27:14.3
+Giove	ASTRONOMY	7	periphrasis,proper	Giove | Iove | dolce stella | giovïal | il sesto lume | la temprata stella sesta	pa:18:68.5-69.1 pa:18:70.5 pa:18:95.5 pa:18:115.2-3 pa:20:17.5-7 pa:22:145.7 pa:27:14.3
 Giove	DEITY	6	proper	Giove	i:14:52.2 i:31:45.1 i:31:92.7 pu:29:120.3 pu:32:112.8 pa:4:62.8
 Giovenale	PERSON	1	proper	Giovenale	pu:22:14.6
 Giuda Iscariota	PERSON	6	periphrasis,proper	Giuda | Giuda Scarïotto | Quell' anima là sù c'ha maggior pena	i:9:27.8 i:31:143.3 i:34:61.1-8 i:34:62.5-6 pu:20:74.5 pu:21:84.6
@@ -576,7 +581,7 @@ Gorgona	PLACE	1	proper	Gorgona	i:33:82.6
 Governolo	PLACE	1	proper	Governol	i:20:78.3
 Graffiacane	CREATURE	2	proper	Graffiacan | Graffiacane	i:21:122.4 i:22:34.2
 Graziano	PERSON	1	proper	Grazïan	pa:10:104.2
-Greci	GROUP	10	demonym	Greci | Greco | gente argolica | greci | greco	i:26:75.4 i:28:84.6-7 i:30:98.7 i:30:122.3 pu:9:39.5 pu:22:88.7 pu:22:108.1 pa:5:69.7 pa:16:89.2 pa:20:57.7
+Greci	GROUP	11	demonym	Greci | Greco | gente argolica | greci | greco	i:26:75.4 i:28:84.6-7 i:30:98.7 i:30:122.3 pu:9:39.5 pu:22:88.7 pu:22:101.8 pu:22:108.1 pa:5:69.7 pa:16:89.2 pa:20:57.7
 Grecia	PLACE	1	proper	Grecia	i:20:108.3
 Gregorio	PERSON	2	proper	Gregorio	pu:10:75.2 pa:28:133.2
 Grifone	CREATURE	3	periphrasis	l'animal binato | la biforme fera | la doppia fiera	pu:31:122.1-3 pu:32:47.5-7 pu:32:96.5-7
@@ -616,8 +621,9 @@ Icaro	PERSON	1	proper	Icaro	i:17:109.3
 Iefte	PERSON	1	proper	Ieptè	pa:5:66.2
 Ifigenia	PERSON	1	proper	Efigènia	pa:5:70.3
 Illuminato	PERSON	1	proper	Illuminato	pa:12:130.1
-Impero	PLACE	1	proper	'mperio	pu:6:105.6
+Impero	PLACE	2	proper	'mperio | impero	i:2:20.11 pu:6:105.6
 Importuni	GROUP	1	proper	Importuni	pa:16:133.5
+In exitu Isräel de Aegypto	WORK	1	proper	In exitu Isräel de Aegypto	pu:2:46.1-5
 India	PLACE	1	proper	Indïa	i:14:32.2
 Indiani	GROUP	2	demonym	Indi	pu:32:41.9 pa:29:101.10
 Indo	PLACE	2	proper	Indo	pu:26:21.5 pa:19:71.3
@@ -639,8 +645,10 @@ Ismeno	PLACE	1	proper	Ismeno	pu:18:91.3
 Israele	PLACE	1	proper	Isräel	pu:2:46.3
 Isère	PLACE	1	proper	Isara	pa:6:59.1
 Italia	PLACE	19	periphrasis,proper	'l giardin de lo 'mperio | Ausonia | Italia | bel paese là dove 'l sì suona | dolce terra latina | dolore ostello | donna di province | nave sanza nocchiere in gran tempesta | terra latina	i:1:106.4 i:9:114.2 i:20:61.3 i:27:26.5-27.1 i:28:71.7-8 i:33:80.2-8 pu:6:76.3 pu:6:76.5-6 pu:6:77.1-6 pu:6:78.2-4 pu:6:105.2-6 pu:6:124.5 pu:7:95.6 pu:13:96.4 pu:20:67.4 pu:30:86.5 pa:8:61.5 pa:21:106.5 pa:30:137.8
+Italiani	GROUP	2	demonym	italica	pa:9:26.1 pa:11:105.6
 Iuba	PERSON	1	proper	Iuba	pa:6:70.6
 La Turbie	PLACE	1	proper	Turbìa	pu:3:49.4
+Labïa mëa, Domine	WORK	1	proper	Labïa mëa, Domine	pu:23:11.1-3
 Lachesi	DEITY	2	periphrasis,proper	Làchesis | lei che dì e notte fila	pu:21:25.3-8 pu:25:79.2
 Lago di Bolsena	PLACE	1	proper	Bolsena	pu:24:24.4
 Lago di Garda (Benaco)	PLACE	4	periphrasis,proper	Benaco | detto laco	i:20:63.6 i:20:66.6-7 i:20:74.6 i:20:77.3
@@ -652,7 +660,7 @@ Lano	PERSON	1	proper	Lano	i:13:120.2
 Lapi	GROUP	1	proper	Lapi	pa:29:103.5
 Lapo Salterello	PERSON	1	proper	Lapo Salterello	pa:15:128.4-5
 Laterano	PLACE	2	proper	Laterano	i:27:86.5 pa:31:35.3
-Latini	GROUP	7	demonym	Latin | Latino | latina | latino	i:22:65.6 i:27:33.6 i:29:88.4 i:29:91.1 pu:7:16.4 pu:11:58.3 pu:13:92.9
+Latini	GROUP	9	demonym	Latin | Latino | latina | latino	i:22:65.6 i:27:27.1 i:27:33.6 i:28:71.8 i:29:88.4 i:29:91.1 pu:7:16.4 pu:11:58.3 pu:13:92.9
 Latino	PERSON	1	proper	Latino	i:4:125.8
 Latona	DEITY	4	proper	Latona	pu:20:131.3 pa:10:67.6 pa:22:139.5 pa:29:1.6
 Lavinia	PERSON	3	proper	Lavina	i:4:126.3 pu:17:37.7 pa:6:3.6
@@ -679,8 +687,8 @@ Lizio	PERSON	1	proper	Lizio	pu:14:97.5
 Loderingo	PERSON	1	proper	Loderingo	i:23:104.5
 Logudoro	PLACE	1	proper	Logodoro	i:22:89.2
 Loira (Era)	PLACE	1	proper	Era	pa:6:59.4
-Lombardi	GROUP	5	demonym	Lombardi | Lombardo | lombarda | lombardi | lombardo	i:1:68.6 i:22:99.3 i:27:20.7 pu:6:61.6 pu:16:46.1
-Longobardi	GROUP	1	periphrasis	il dente longobardo	pa:6:94.3-5
+Lombardi	GROUP	7	demonym	Lombardi | Lombardo | lombarda | lombardi | lombardo	i:1:68.6 i:22:99.3 i:27:20.7 pu:6:61.6 pu:16:46.1 pu:16:126.4 pa:17:71.6
+Longobardi	GROUP	2	demonym,periphrasis	il dente longobardo | longobardo	pa:6:94.3-5 pa:6:94.5
 Lonza	CREATURE	2	periphrasis	la lonza a la pelle dipinta | quella fiera a la gaetta pelle	i:1:42.2-7 i:16:108.2-7
 Lorenzo	PERSON	1	proper	Lorenzo	pa:4:83.3
 Luca	PERSON	1	proper	Luca	pu:21:7.7
@@ -712,9 +720,9 @@ Malebranche	CREATURE	4	proper	Malebranche	i:21:37.6 i:22:100.4 i:23:23.3 i:33:14
 Manfredi	PERSON	2	periphrasis,proper	Manfredi | nepote di Costanza	pu:3:112.6 pu:3:113.1-3
 Manto	PERSON	5	periphrasis,proper	Manto | colei che 'l loco prima elesse | la figlia di Tiresia | la vergine cruda | quella che ricuopre le mammelle	i:20:52.2-6 i:20:55.1 i:20:82.3-5 i:20:92.3-8 pu:22:113.2-5
 Mantova	PLACE	4	periphrasis,proper	Mantüa | loco ond' io fui | villa mantoana	i:20:93.1 pu:6:72.1 pu:7:18.5-8 pu:18:83.4-5
-Mantovani	GROUP	4	demonym	Mantoano | mantoana | mantoani	i:1:69.1 i:2:58.4 pu:6:74.3 pu:18:83.5
+Mantovani	GROUP	5	demonym	Mantoan | Mantoano | mantoana | mantoani	i:1:69.1 i:2:58.4 pu:6:74.3 pu:7:86.3 pu:18:83.5
 Maometto	PERSON	2	proper	Mäometto	i:28:31.5 i:28:62.1
-Mar Adriatico	PLACE	1	periphrasis	lito adriano	pa:21:123.6-7
+Mar Adriatico	PLACE	2	periphrasis,proper	adriano | lito adriano	pa:21:123.6-7 pa:21:123.7
 Mar Mediterraneo	PLACE	1	periphrasis	La maggior valle in che l'acqua si spanda	pa:9:82.1-9
 Mar Rosso	PLACE	2	periphrasis,proper	Mar Rosso | lito rubro	i:24:90.8-9 pa:6:79.6-7
 Marcabò	PLACE	1	proper	Marcabò	i:28:75.5
@@ -786,7 +794,7 @@ Moronto	PERSON	1	proper	Moronto	pa:15:136.1
 Mosca	PERSON	2	proper	Mosca	i:6:80.6 i:28:106.6
 Mosè	PERSON	5	proper	Moïsè	i:4:57.2 pu:32:80.3 pa:4:29.1 pa:24:136.2 pa:26:41.4
 Musa (Pegasea)	DEITY	1	proper	Pegasëa	pa:18:82.3
-Muse	DEITY	6	periphrasis,proper	Muse | muse | nostre muse | sacrosante Vergini	i:2:7.2 pu:1:8.3 pu:22:102.3 pu:29:37.2-3 pa:2:9.3 pa:12:7.5-6
+Muse	DEITY	7	periphrasis,proper	Muse | musa | muse | nostre muse | sacrosante Vergini	i:2:7.2 pu:1:8.3 pu:22:102.3 pu:29:37.2-3 pa:2:9.3 pa:12:7.5-6 pa:18:33.4
 Muzio	PERSON	1	proper	Muzio	pa:4:84.3
 Nabuccodonosor	PERSON	1	proper	Nabuccodonosor	pa:4:14.1
 Naiadi	DEITY	1	proper	Naiade	pu:33:49.7
@@ -839,7 +847,7 @@ Ormanni	GROUP	1	proper	Ormanni	pa:16:89.3
 Orse	ASTRONOMY	2	proper	Orse	pu:4:65.4 pa:2:9.7
 Orsini	GROUP	1	demonym	orsatti	i:19:71.6
 Orso	PERSON	1	proper	Orso	pu:6:19.3
-Osanna	WORK	1	proper	Osanna	pu:29:51.7
+Osanna	WORK	3	proper	Osanna	pu:29:51.7 pa:8:29.2 pa:28:118.2
 Ottava Bolgia	PLACE	1	periphrasis	ottava bolgia	i:26:32.2-3
 Ottaviano degli Ubaldini	PERSON	1	periphrasis	'l Cardinale	i:10:120.2-3
 Ottocaro II di Boemia	PERSON	1	proper	Ottacchero	pu:7:100.1
@@ -867,6 +875,7 @@ Parnaso	PLACE	4	proper	Parnaso	pu:22:65.2 pu:28:141.3 pu:31:141.3 pa:1:16.8
 Pasifae	PERSON	2	periphrasis,proper	Pasife | colei che s'imbestiò ne le 'mbestiate schegge	pu:26:41.8 pu:26:86.6-87.7
 Pater noster	WORK	1	proper	paternostro	pu:26:130.8
 Penelope	PERSON	1	proper	Penelopè	i:26:96.4
+Peneo	DEITY	1	proper	peneia	pa:1:33.1
 Persiani	GROUP	1	demonym	Perse	pa:19:112.5
 Persio	PERSON	1	proper	Persio	pu:22:100.3
 Perugia	PLACE	2	proper	Perugia	pa:6:75.4 pa:11:46.2
@@ -917,7 +926,7 @@ Polimnia	DEITY	1	proper	Polimnïa	pa:23:56.2
 Polissena	PERSON	1	proper	Polissena	i:30:17.4
 Polluce	PERSON	1	proper	Poluce	pu:4:61.8
 Polo antartico	ASTRONOMY	3	periphrasis	l'altro polo | polo di qua	i:26:127.6-8 pu:1:23.2-4 pu:8:90.4-6
-Pompeo	PERSON	1	proper	Pompeo	pa:6:53.3
+Pompeo	PERSON	2	proper	Pompeo | pompeana	pa:6:53.3 pa:6:72.4
 Ponte Rubaconte	PLACE	1	proper	Rubaconte	pu:12:102.5
 Ponthieu	PLACE	1	proper	Pontì	pu:20:66.1
 Porta del Purgatorio	PLACE	2	periphrasis	la porta di san Pietro | quella regge sacra	i:1:134.5-9 pu:9:134.4-6
@@ -936,7 +945,7 @@ Prisciano	PERSON	1	proper	Priscian	i:15:109.1
 Procne	PERSON	1	periphrasis	lei che mutò forma ne l'uccel ch'a cantar più si diletta	pu:17:19.5-20.9
 Proserpina	DEITY	3	periphrasis,proper	Proserpina | la donna che qui regge | la regina de l'etterno pianto	i:9:44.2-7 i:10:80.4-8 pu:28:50.1
 Provenza	PLACE	1	proper	Proenza	pu:7:126.4
-Provenzali	GROUP	1	demonym	Provenzai	pa:6:130.3
+Provenzali	GROUP	2	demonym	Provenzai | provenzale	pu:20:61.6 pa:6:130.3
 Provenzan Salvani	PERSON	2	periphrasis,proper	Colui che del cammin sì poco piglia dinanzi a me | Provenzan Salvani	pu:11:109.1-110.3 pu:11:121.4-5
 Puccio Sciancato	PERSON	2	periphrasis,proper	Puccio Sciancato | quel che sol, di tre compagni che venner prima, non era mutato	i:25:148.6-7 i:25:149.3-150.6
 Puglia	PLACE	2	proper	Puglia	i:28:9.2 pu:7:126.2
@@ -999,6 +1008,7 @@ Salmi	WORK	1	proper	salmi	pa:24:136.7
 Salomone	PERSON	2	periphrasis	l'alta mente | re, che chiese senno	pa:10:112.4-6 pa:13:95.6-9
 Salve Regina	WORK	1	proper	Salve, Regina	pu:7:82.1-2
 Samaritana	PERSON	1	periphrasis	la femminetta samaritana	pu:21:2.7-3.1
+Samaritani	GROUP	1	demonym	samaritana	pu:21:3.1
 Samuel	PERSON	1	proper	Samuel	pa:4:29.2
 San Benedetto	PERSON	1	proper	Benedetto	pa:32:35.2
 San Benedetto dell'Alpe	PLACE	1	proper	San Benedetto	i:16:100.4-5
@@ -1041,6 +1051,7 @@ Savio (fiume)	PLACE	1	proper	Savio	i:27:52.5
 Scarmiglione	CREATURE	1	proper	Scarmiglione	i:21:105.5
 Scipione l'Africano	PERSON	4	proper	Affricano | Scipio | Scipïon | Scipïone	i:31:116.3 pu:29:116.2 pa:6:53.1 pa:27:61.7
 Sciro	PLACE	1	proper	Schiro	pu:9:37.7
+Scirocco	DEITY	1	proper	scilocco	pu:28:21.3
 Scorpione	ASTRONOMY	2	periphrasis,proper	Scorpio | freddo animale che con la coda percuote la gente	pu:9:5.5-6.7 pu:25:3.9
 Scotto	PERSON	1	proper	Scotto	pa:19:122.4
 Secondo cerchio	PLACE	1	periphrasis	cerchio secondo	i:11:57.3-4
@@ -1055,11 +1066,12 @@ Senigallia	PLACE	1	proper	Sinigaglia	pa:16:75.7
 Senna	PLACE	2	proper	Senna	pa:6:59.7 pa:19:118.8
 Sennaar	PLACE	1	proper	Sennaàr	pu:12:36.3
 Sennacherib	PERSON	1	proper	Sennacherìb	pu:12:53.2
-Serafini	DEITY	4	periphrasis,proper	Serafi | Serafin | Serafini | quei fuochi pii che di sei ali facen la coculla	pa:4:28.3 pa:8:27.6 pa:9:77.5-78.7 pa:28:99.4
+Serafini	DEITY	5	periphrasis,proper	Serafi | Serafin | Serafini | quei fuochi pii che di sei ali facen la coculla | serafin	pa:4:28.3 pa:8:27.6 pa:9:77.5-78.7 pa:21:92.2 pa:28:99.4
 Serchio	PLACE	1	proper	Serchio	i:21:49.7
 Serpente	CREATURE	1	periphrasis	la mala striscia	pu:8:100.7-9
 Serse	PERSON	2	proper	Serse	pu:28:71.6 pa:8:124.8
-Sesto	PLACE	2	proper	Sesto	i:12:135.4 pu:28:74.4
+Sesto	PERSON	1	proper	Sesto	i:12:135.4
+Sesto	PLACE	1	proper	Sesto	pu:28:74.4
 Sesto giro	PLACE	1	periphrasis	sesto giro	pu:22:2.8-9
 Sestri Levante	PLACE	1	proper	Sïestri	pu:19:100.2
 Settima bolgia	PLACE	1	periphrasis	la settima zavorra	i:25:142.4-6
@@ -1069,6 +1081,7 @@ Sfinge	CREATURE	1	proper	Sfinge	pu:33:47.4
 Sibilla	PERSON	1	proper	Sibilla	pa:33:66.6
 Sicheo	PERSON	2	proper	Sicheo	i:5:62.7 pa:9:98.4
 Sicilia	PLACE	4	periphrasis,proper	Cicilia | Trinacria | l'isola del foco	i:12:108.3 pu:3:116.5 pa:8:67.4 pa:19:131.5-8
+Siciliani	GROUP	1	demonym	cicilian	i:27:7.4
 Siena	PLACE	4	proper	Siena	i:29:109.8 pu:5:134.1 pu:11:111.6 pu:11:123.3
 Sigieri	PERSON	1	proper	Sigieri	pa:10:136.7
 Signa	PLACE	1	proper	Signa	pa:16:56.8
@@ -1085,6 +1098,7 @@ Sismondi	GROUP	1	proper	Sismondi	i:33:32.3
 Sisto	PERSON	1	proper	Sisto	pa:27:44.2
 Siviglia	PLACE	2	proper	Sibilia | Sobilia	i:20:126.2 i:26:110.7
 Sizii	GROUP	1	proper	Sizii	pa:16:108.4
+Slavi	GROUP	1	demonym	schiavi	pu:30:87.7
 Socrate	PERSON	1	proper	Socrate	i:4:134.4
 Sodoma	PLACE	3	proper	Soddoma	i:11:50.5 pu:26:40.4 pu:26:79.4
 Soldanieri	GROUP	1	proper	Soldanieri	pa:16:93.2
@@ -1095,6 +1109,7 @@ Sorgue	PLACE	1	proper	Sorga	pa:8:59.8
 Spagna	PLACE	4	proper	Ispagna | Spagna	i:26:103.10 pu:18:102.7 pa:6:64.3 pa:19:125.4
 Spagnoli	GROUP	1	demonym	Spani	pa:29:101.6
 Sparta (Lacedemone)	PLACE	1	proper	Lacedemona	pu:6:139.3
+Sperent in te	WORK	1	proper	Sperent in te	pa:25:98.1-3
 Spirito Santo	DEITY	12	periphrasis,proper	Santo Spiro | Spirito Santo | l'Amore | l'Etterno Spiro | l'ardente Spirto	pu:20:98.3-4 pa:3:53.6-7 pa:10:1.6-7 pa:11:98.5-7 pa:14:76.5-6 pa:19:101.3-4 pa:20:38.6-7 pa:21:128.3-4 pa:24:92.3-4 pa:24:138.3-5 pa:27:1.7-8 pa:29:41.6-7
 Statua di Marte	OTHER	1	periphrasis	quella pietra scema che guarda 'l ponte	pa:16:145.4-146.4
 Stazio	PERSON	8	proper	Stazio	pu:21:91.1 pu:22:25.3 pu:24:119.5 pu:25:29.3 pu:25:32.2 pu:27:47.2 pu:32:29.2 pu:33:134.7
@@ -1167,13 +1182,14 @@ Toscani	GROUP	12	demonym	Toscano | Toschi | Tosco | tosca | tosco	i:10:22.2 i:22
 Tours	PLACE	1	proper	Torso	pu:24:23.2
 Traiano	PERSON	3	periphrasis,proper	La prima vita del ciglio | Traiano | colui che più al becco mi s'accosta	pu:10:76.4 pa:20:44.1-8 pa:20:100.1-5
 Traversari	GROUP	1	proper	Traversara	pu:14:107.3
+Trentini	GROUP	1	demonym	trentino	i:20:67.8
 Trento	PLACE	1	proper	Trento	i:12:5.4
 Tresor (Brunetto Latini)	WORK	1	proper	Tesoro	i:15:119.5
 Trespiano	PLACE	1	proper	Trespiano	pa:16:54.3
 Trinità	DEITY	5	periphrasis	tre persone etterne | tre persone in divina natura | trina luce | una essenza sì una e sì trina | una sustanza in tre persone	pu:3:36.3-7 pa:13:26.2-6 pa:24:139.4-6 pa:24:140.2-8 pa:31:28.2-3
 Tristano	PERSON	1	proper	Tristano	i:5:67.3
 Troia	PLACE	6	proper	Ilïón | Troia	i:1:74.7 i:1:75.5 i:30:98.9 i:30:114.7 pu:12:61.2 pu:12:62.2
-Troiani	GROUP	5	demonym	Troian | Troiani | troiane	i:13:11.7 i:28:10.3 i:30:14.4 i:30:22.7 pa:15:126.3
+Troiani	GROUP	6	demonym	Troian | Troiani | Troiano | troiane	i:13:11.7 i:28:10.3 i:30:14.4 i:30:22.7 pa:15:126.3 pa:20:68.3
 Troni	DEITY	2	proper	Troni	pa:9:61.6 pa:28:104.3
 Tronto	PLACE	1	proper	Tronto	pa:8:63.3
 Turchi	GROUP	1	demonym	Turchi	i:17:17.7
@@ -1220,6 +1236,7 @@ Veneziani	GROUP	1	demonym	Viniziani	i:21:7.6
 Ventiquattro seniori	GROUP	1	periphrasis	ventiquattro seniori	pu:29:83.1-2
 Vercelli	PLACE	1	proper	Vercelli	i:28:75.3
 Verona	PLACE	2	proper	Verona	i:15:122.4 pu:18:118.8
+Veronesi	GROUP	1	demonym	veronese	i:20:68.8
 Veronica	PERSON	1	proper	Veronica	pa:31:104.5
 Verucchio	PLACE	1	proper	Verrucchio	i:27:46.9
 Vescovo di Trento	PERSON	1	periphrasis	'l trentino pastore	i:20:67.7-68.1

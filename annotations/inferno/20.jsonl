@@ -466,7 +466,7 @@
 {"line":67,"token":5,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[67,6]}}
 {"line":67,"token":6,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"obl","head":[69,1]}}
 {"line":67,"token":7,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[68,1]},"entities":[{"end":[68,1],"type":"periphrasis","category":"PERSON","canonical":"Vescovo di Trento","order":0}]}
-{"line":67,"token":8,"word":"trentino","lemma":"trentino","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[68,1]},"np":[{"start":7,"end":8,"order":2}]}
+{"line":67,"token":8,"word":"trentino","lemma":"trentino","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[68,1]},"np":[{"start":7,"end":8,"order":2}],"entities":[{"end":[67,8],"type":"demonym","category":"GROUP","canonical":"Trentini","order":1}]}
 {"line":68,"token":1,"word":"pastore","lemma":"pastore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[69,1]},"np":[{"start":1,"end":8,"order":0},{"start":1,"end":1,"order":1}],"checkpoint":true}
 {"line":68,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[68,3]}}
 {"line":68,"token":3,"word":"quel","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[68,1]},"np":[{"start":3,"end":5,"order":2}]}
@@ -474,7 +474,7 @@
 {"line":68,"token":5,"word":"Brescia","lemma":"Brescia","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[68,3]},"np":[{"start":5,"end":5,"order":3}],"entities":[{"end":[68,5],"type":"proper","category":"PLACE","canonical":"Brescia","order":0}]}
 {"line":68,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[68,8]}}
 {"line":68,"token":7,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[68,8]}}
-{"line":68,"token":8,"word":"veronese","lemma":"veronese","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[68,1]},"np":[{"start":7,"end":8,"order":4}]}
+{"line":68,"token":8,"word":"veronese","lemma":"veronese","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[68,1]},"np":[{"start":7,"end":8,"order":4}],"entities":[{"end":[68,8],"type":"demonym","category":"GROUP","canonical":"Veronesi","order":1}]}
 {"line":69,"token":1,"word":"segnar","lemma":"segnare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"acl:relcl","head":[67,4]},"predicate":[{"role":"subj","target":[68,1]},{"role":"obl","target":[67,6]}]}
 {"line":69,"token":2,"word":"poria","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","note":"archaic","dep":{"rel":"aux","head":[69,1]}}
 {"line":69,"token":3,"word":"s'","lemma":"se","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[69,5]}}

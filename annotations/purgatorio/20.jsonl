@@ -421,7 +421,7 @@
 {"line":61,"token":3,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[61,5]}}
 {"line":61,"token":4,"word":"gran","lemma":"grande","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[61,5]}}
 {"line":61,"token":5,"word":"dota","lemma":"dote","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[62,5]},"np":[{"start":3,"end":6,"order":0}]}
-{"line":61,"token":6,"word":"provenzale","lemma":"provenzale","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[61,5]}}
+{"line":61,"token":6,"word":"provenzale","lemma":"provenzale","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[61,5]},"entities":[{"end":[61,6],"type":"demonym","category":"GROUP","canonical":"Provenzali","order":0}]}
 {"line":62,"token":1,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[62,2]}}
 {"line":62,"token":2,"word":"sangue","lemma":"sangue","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[62,5]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":62,"token":3,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[62,2]}}

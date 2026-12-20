@@ -146,7 +146,7 @@
 {"line":20,"token":8,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[20,11]}}
 {"line":20,"token":9,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[20,11]}}
 {"line":20,"token":10,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[20,11]}}
-{"line":20,"token":11,"word":"impero","lemma":"impero","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[20,7]},"np":[{"start":10,"end":11,"order":3},{"start":11,"end":11,"order":4}]}
+{"line":20,"token":11,"word":"impero","lemma":"impero","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[20,7]},"np":[{"start":10,"end":11,"order":3},{"start":11,"end":11,"order":4}],"entities":[{"end":[20,11],"type":"proper","category":"PLACE","canonical":"Impero","order":1}]}
 {"line":21,"token":1,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[21,4]},"checkpoint":true}
 {"line":21,"token":2,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[21,4]}}
 {"line":21,"token":3,"word":"empireo","lemma":"empireo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[21,4]},"entities":[{"end":[21,4],"type":"proper","category":"PLACE","canonical":"Empireo","order":0}]}
