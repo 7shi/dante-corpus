@@ -21,3 +21,8 @@ dante-corpus = "dante_corpus.cli:main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]

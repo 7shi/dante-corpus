@@ -1,4 +1,4 @@
-"""Layer 5 predicate-argument derivation engine."""
+"""Predicate and argument derivation."""
 
 from __future__ import annotations
 
@@ -23,16 +23,16 @@ _IMPERSONAL_LEMMAS = frozenset({"convenire", "bisognare", "occorrere"})
 
 
 def is_verb_pos(pos: str) -> bool:
-    """True when a Layer-2 `pos` names `verb` as one of its components.
+    """True when a morphology `pos` names `verb` as one of its components.
 
-    A plain substring test would match **`adverb`**: Layer 2's `pos` is a `+`-joined list of
+    A plain substring test would match **`adverb`**: the morphology view's `pos` is a `+`-joined list of
     components (`verb`, `adverb`, `verb+pronoun`, `conjunction+pronoun+verb`), so the test has to
     be on component boundaries."""
     return "verb" in re.split(r"[^a-z]+", pos.lower())
 
 
 # A token is a predicate if it is a clause head (rule 1) or a non-auxiliary verb that itself
-# takes an argument-bearing dependent (rule 2) — see the module docstring and PLAN.md. Both
+# takes an argument-bearing dependent (rule 2) — see the module docstring. Both
 # rules are UD-deprel-driven so they cover the corpus's two frozen copular styles alike: a
 # copula-as-root clause (`è` root, `cosa` attr) and a UD-style adjectival/nominal predicate
 # (`amara` head, `è` cop child).
@@ -53,13 +53,10 @@ def _prep_lemma(row: MorphRow) -> str:
 
 
 def _case_supports_role(case_value: str, role: str) -> bool:
-    """Whether the `case/` annex's value for an argument position is compatible with a Layer-5
-    role label. The mapping between the two frozen vocabularies is the obvious one and nothing
-    external enters it — both were authored by a model reading the Italian alone (see PLAN.md's
-    *Neutrality check*).
+    """Whether a case slot supports the proposed predicate role.
 
     `obl:a` is deliberately compatible with `dative` **and** with the locative/ablative values:
-    Italian `a` marks both the indirect object and a place ("a Roma"), so the annex cannot
+    Italian `a` marks both the indirect object and a place ("a Roma"), so the case slot cannot
     adjudicate between two oblique flavors there. A fused value (`a+b`, `SLOT_SEP`-joined for a
     fused token like `gliel'`) matches nothing, so a fused position decides nothing."""
     if role == "subj":
@@ -76,10 +73,10 @@ def _case_supports_role(case_value: str, role: str) -> bool:
 
 
 def _clitic_case_roles(case_value: str) -> list[str]:
-    """Map distinct-participant pronoun `case/` slots onto canonical Layer-5 roles.
+    """Map distinct-participant pronoun case slots onto canonical predicate roles.
 
-    `reflexive` and `vocative` introduce no distinct argument participant (see `case/README.md`)
-    and therefore yield no argument row.
+    Case alone contributes no role for `reflexive` or `vocative`.
+    Explicit reflexive objects retain the role on their dependency edge.
     """
     roles: list[str] = []
     for slot in (case_value or "").split(SLOT_SEP):
@@ -98,7 +95,7 @@ def derive_unit(
     morph_rows_by_line: dict[int, "list[MorphRow] | tuple[MorphRow, ...]"],
     case_rows_by_line: "dict[int, list[CaseRow] | tuple[CaseRow, ...]] | None" = None,
 ) -> dict[int, list[SkelRow]]:
-    """Mechanically derive the canonical Layer-5 skeleton for one parse unit from Layers 2, 4, and `case/`."""
+    """Mechanically derive the canonical skeleton for one parse unit from morphology, dependencies and case."""
     all_rows = [row for no in nos for row in dep_rows_by_line.get(no, ())]
     index = {(row.line, row.token): row for row in all_rows}
     children: dict[tuple[int, int], list[DepRow]] = {}
@@ -369,7 +366,7 @@ def derive_unit(
         # Rule D13: coordinate shared-subject propagation across unsubordinated verbal conjuncts.
         own_is_verb = is_verb_pos((own_morph or MorphRow("")).pos)
         _subordinated = any(c.deprel == "mark" for c in children.get(clause_pos, ()))
-        # An impersonal `si` (`expl:impers`, or `expl` flagged `impersonal` in Layer 2) makes the
+        # An impersonal `si` (`expl:impers`, or `expl` flagged `impersonal` in morphology) makes the
         # conjunct subjectless: "Toscana sonò tutta; e ora ... sen pispiglia" (purgatorio 11:111).
         _impersonal = any(
             c.deprel == "expl:impers"
@@ -388,7 +385,7 @@ def derive_unit(
         _asyndetic = not any(c.deprel == "cc" for c in children.get(clause_pos, ()))
         if (not has_subj and clause_row.deprel == "conj" and own_is_verb
                 and not _subordinated and not _impersonal and RULES.is_enabled("D13")):
-            # Every conjunct attaches to the first one (dep/CORRECTIONS.md pattern 15), so the
+            # Every conjunct attaches to the first one (docs/history/dep/CORRECTIONS.md pattern 15), so the
             # donors are the earlier sibling conjuncts, nearest first, then the first conjunct;
             # a donor with a `mark` (a subordinated conjunct) ends the search. A nested
             # coordination continues from its first conjunct into the outer one.
@@ -601,10 +598,10 @@ def canonicalize_unit(
     np_rows_by_line: "dict[int, list[NPSpan] | tuple[NPSpan, ...]] | None" = None,
     case_rows_by_line: "dict[int, list[CaseRow] | tuple[CaseRow, ...]] | None" = None,
 ) -> dict[int, list[SkelRow]]:
-    """Build the canonical Layer-5 rows for one parse unit.
+    """Build the canonical predicate rows for one parse unit.
 
     Combines deterministic canonical derivation (`derive_unit`, including unified verb-headed
-    copulas, complete `ccomp`/`xcomp` clausal complements, and `case/`-corroborated fused and
+    copulas, complete `ccomp`/`xcomp` clausal complements, and case-corroborated fused and
     expletive participant clitics) with validated concrete subject resolutions from
     `existing_rows_by_line`.
     """
@@ -752,7 +749,7 @@ def _control_subject_candidates(
             # Rule CE: the antecedent and the relative pronoun of its own relative clause are
             # one referent, so either of them names this participle's subject. "O superbi
             # cristian … **che**, de la vista de la mente **infermi**, fidanza avete"
-            # (purgatorio 10:122): Layer 4 hangs both `infermi` and `avete` on `cristian` as
+            # (purgatorio 10:122): the dependency analysis hangs both `infermi` and `avete` on `cristian` as
             # `acl:relcl`, and the LLM — reading a relative clause with a depictive inside it —
             # gives the depictive the clause's own subject, the relative `che`. Rule V's walk
             # reaches the antecedent and stops one edge short of the pronoun that stands for it.
@@ -770,7 +767,7 @@ def _control_subject_candidates(
             )
         # Rule CF: the controller a fused clitic hides. "anzi ad aprir ch'a **tenerla** serrata"
         # (purgatorio 9:128): the object controlling `serrata` is the `la` inside `tenerla`, and
-        # Layer 1 gives it no position of its own — the only citation for it is the host token,
+        # the tokenizer gives it no position of its own — the only citation for it is the host token,
         # which is what the LLM writes and what rules AL and AS already read as two roles on one
         # position. Rule V collects the matrix predicate's derived `obj`, but a clitic fused into
         # the verb never becomes one, so object control across this edge had no candidate at all.
@@ -788,15 +785,11 @@ def _control_subject_candidates(
                         if r.deprel == "cop" and (r.head_line, r.head_token) == head_pos), None)
             if cop is not None:
                 head_rows = derived_by_pred.get((cop.line, cop.token), ())
-        # Rule CJ: the controller Layer 4 labelled `obl`. The three core roles were the whole
-        # candidate set, but Italian's controller is often a dative or a genitive that this
-        # corpus's Layer 4 writes as an oblique: "s'avacci **lor** divenir **sante**"
-        # (purgatorio 6:27), where the possessor of the nominalized infinitive is the subject of
-        # its predicate adjective; "**detto n'**avea **beati**" (22:5), object control whose
-        # object is the `ne` clitic Layer 4 marks `obl`; "dandole biasmo" (inferno 7:93). The
-        # role name is Layer 4's notation for the edge, not a claim that an oblique cannot
-        # control — and this set is an *acceptance*, never an assertion, so widening it accepts
-        # a reading the tree leaves open rather than asserting one.
+        # Rule CJ allows an oblique controller alongside core arguments.
+        # In "s'avacci **lor** divenir **sante**" (Purg. 6:27) the possessor
+        # controls the predicate adjective. In "**detto n'**avea **beati**"
+        # (Purg. 22:5) the clitic ne is attached as obl. These are possible
+        # subject readings. The edge alone does not establish control.
         candidates.update(
             (row.arg_line, row.arg_token)
             for row in head_rows
@@ -837,7 +830,7 @@ def _finite_head_of(
     """The token that actually carries `pos`'s person/number: itself, or — for a non-finite
     predicate like `vedere` in "là i **potrai** vedere" — its `aux`/`cop` child. Mirrors the
     finiteness test `derive_unit`'s step 4 (pro-drop) already runs, so subject-agreement checks
-    on a periphrastic predicate look at the token Layer 2 actually marked person/tense on."""
+    on a periphrastic predicate look at the token morphology actually marked person/tense on."""
     own_morph = None
     line_rows = morph_rows.get(pos[0])
     if line_rows and 1 <= pos[1] <= len(line_rows):
@@ -862,7 +855,7 @@ def _donor_predicate_disagrees(
 ) -> bool:
     """Rule DO: rule AG's test, asked of the two *predicates* instead of the subject nominal.
 
-    Rule AG drops a `conj`-inherited subject whose Layer-2 person/number contradicts the
+    Rule AG drops a `conj`-inherited subject whose morphology person/number contradicts the
     predicate it lands on. That catches nothing when the inherited nominal has no person of its
     own to contradict with — a third-person noun agrees with every third-person verb, and 461 of
     the 1370 candidates are undecidable for exactly this reason. But two finite verbs sharing one
@@ -870,10 +863,10 @@ def _donor_predicate_disagrees(
     number, whatever the nominal is: "Cunizza **fui** chiamata … a me medesma **indulgo** la
     cagion di mia sorte, e non mi **noia**" (paradiso 9:35), where step 3 walks a chain of 1sg
     verbs onto a 3sg one and hands `noia` the subject of "I was called". Whoever vexes is not
-    whoever forgives, and no reading of Layer 2 makes it so.
+    whoever forgives, and no reading of morphology makes it so.
 
     The donor is the predicate the inherited nominal is actually a child of, read through
-    `_finite_head_of` at both ends so a periphrasis is compared on the word Layer 2 marked. Both
+    `_finite_head_of` at both ends so a periphrasis is compared on the word morphology marked. Both
     ends must carry person *and* number — an unmarked form concludes nothing, exactly as
     "undecidable" does in `subject_agreement`.
     """
@@ -950,7 +943,7 @@ def _coordination_head(
 
     Rule AP walks `appos` with them. An apposition is the same argument named a second time —
     "onde omicide e ciascun che mal fiere, guastatori e predon, **tutti** tormenta lo giron
-    primo" (inferno 11:38), where `tutti` sums up the coordination it is appositive to. Layer 4
+    primo" (inferno 11:38), where `tutti` sums up the coordination it is appositive to. The dependency analysis
     records the second naming as `appos` off the first, exactly as it records a conjunct as
     `conj`, and neither is a second argument of the verb; the LLM cites whichever of the two
     reads as the argument. Collapsing them together is the same notation normalization rule C
@@ -1000,14 +993,14 @@ def _collapse_coordination(
 
     "si ciberà di terra e di sapïenza" — the LLM lists both conjuncts as `obj`, `derive_unit`
     reads only the predicate's direct children and so sees the first only. Enumerating conjuncts
-    on the derived side instead was measured net-zero (PLAN.md Rule A): the LLM's own enumeration
+    on the derived side instead was measured net-zero: the LLM's own enumeration
     is inconsistent, so the divergence is a notation mismatch and normalization is the
     instrument. Roles are preserved, so a genuine role disagreement still surfaces.
 
     **Rule DE** decides *whose* role survives when the head is cited too. Coordination in this
     corpus is not always of like with like: a conjunct carries its own `case` marker as readily as
     it shares the head's, and 98 `conj` nominals corpus-wide have one whose lemma differs — "la
-    flagellò **dal capo** infin **le piante**" (purgatorio 32:156), where Layer 4 hangs `piante`
+    flagellò **dal capo** infin **le piante**" (purgatorio 32:156), where the dependency analysis hangs `piante`
     off `capo` as a `conj` with `infin` as its own `case`. The LLM names both, correctly, with
     two different prepositions; the collapse then had to pick one by role rank and picked the
     conjunct's, so the position the derivation reports with the *head's* preposition came back a
@@ -1068,15 +1061,12 @@ def _distinctly_marked_conjunct(
 def _np_head_equivalent(
     a: tuple[int, int], b: tuple[int, int], np_spans_by_line: dict[int, list[NPSpan]]
 ) -> bool:
-    """Rule AI: whether two argument citations are the same Layer-3 noun phrase named twice.
+    """Rule AI: whether two argument citations are the same noun phrase named twice.
 
-    Layer 3's `head` and Layer 4's attachment point are computed independently and do not always
-    land on the same token of one NP. `SYSTEM_PROMPT` tells the model to "prefer a noun phrase's
-    head token", so the LLM cites Layer 3's head and `derive_unit` cites whatever Layer 4 hung the
-    argument edge on — "Qui con **più di mille** giaccio" (inferno 10:118), where the NP
-    `[più di mille]` has `head=più` and Layer 4 attaches `mille`. One argument then costs two
-    violations, a `missing_arg` and an `extra_arg`, without either side having read the line
-    differently.
+    The head of a nominal span can differ from its dependency attachment.
+    In "Qui con più di mille giaccio" (Inf. 10:118), the span has head
+    `più` while the dependency attaches `mille`. Matching by coordinate
+    alone would flag both a missing and an extra argument.
 
     True only when both positions lie inside a single NP span **and** one of them is that span's
     head: two tokens that merely share a line, or two nominals inside one span neither of which is

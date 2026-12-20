@@ -1,0 +1,10 @@
+{
+  "cantos": 100,
+  "jsonl_bytes": 17048667,
+  "lines": 14233,
+  "manifest_sha256": "56a5c28120b873cd21b45b34e49412a5d7822c284eca4d7ce9c5b6f6628e43c9",
+  "tokens": 101601,
+  "tsv_bytes": 7885778,
+  "tsvs": 600,
+  "units": 3477
+}

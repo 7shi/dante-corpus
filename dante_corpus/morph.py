@@ -1,15 +1,7 @@
-"""Layer 2 of the grammatical stack: per-token morphology + lemma.
+"""Morphology and lemma for each token in the accepted canto.
 
-A local LLM proposes a Markdown *word table* per chunk of source lines (structured
-JSON-schema output is unreliable at local-LLM scale; see PLAN.md). This module parses,
-normalizes, and **aligns** that table to the deterministic Layer-1 tokens
-(`tokenizer.tokenize`) so that every token receives exactly one morphology row.
-
-The table parsing (`read_table`/`fix_cell`) and the line-bucketing aligner (`split_table`)
-are ports of the proven logic in the `dante-llm` project (`dantetool/common.py`), adapted to
-operate on the corpus's own source lines. Nothing here is imported across repositories.
-
-This module stays free of `api` (which imports it) and depends only on `tokenizer`/`_paths`.
+The JSONL record stores the host's features. Table parsing and alignment
+helpers check proposed analyses against deterministic source tokens.
 """
 
 from __future__ import annotations
@@ -18,7 +10,7 @@ import re
 from dataclasses import dataclass, replace as dc_replace
 from pathlib import Path
 
-from ._paths import MORPH_DIR
+from ._paths import tsv_path as artifact_path
 from .tokenizer import has_alpha, tokenize
 
 # --- Table columns -----------------------------------------------------------------
@@ -50,7 +42,7 @@ def canon_header(header: str) -> str | None:
 
 # Every feature column has a closed vocabulary, enforced as hard (`vocab`) violations by
 # `validate_line` — the *measure-then-freeze* closure of `pos`, `mood`, and `tense` completed
-# in morph/PLAN.md §3, after which membership is purely formal.
+# in docs/history/morph/PLAN.md §3, after which membership is purely formal.
 CLOSED_TAGS: dict[str, set[str]] = {
     "gender": {"m.", "f.", "n."},
     "number": {"sg.", "pl."},
@@ -96,7 +88,7 @@ def _note_flags(note: str) -> set[str]:
 
 
 def feature_violations(row: "MorphRow") -> list[str]:
-    """Closed-vocabulary and feature-consistency problems of one row (morph/PLAN.md §3).
+    """Closed-vocabulary and feature-consistency problems of one row (docs/history/morph/PLAN.md §3).
 
     The formal problems of `formal_feature_violations` plus the pronoun lemma convention
     (`pronoun_lemma_violations`), which `FOREIGN` rows are exempt from.
@@ -164,7 +156,7 @@ def formal_feature_violations(row: "MorphRow") -> list[str]:
 # `se ne` -> `si`, `ce`/`ve` -> `ci`/`vi`, Dante's dative `li`/`i` -> `gli`, accusative `il` -> `lo`,
 # `ne` meaning *us* -> `ci`. A tonic oblique keeps its own form (`me`, `te`, `sé`, `noi`, `voi`,
 # also in `meco` = `me+con`), and a subject pronoun its nominative (`io`, `tu`, `egli`). Person and
-# case are therefore not in the lemma: `clitic_features` and `case/` supply them.
+# case are therefore not in the lemma: `clitic_features` and the case view supply them.
 ATONIC_CLITIC_LEMMAS = frozenset({"mi", "ti", "ci", "vi", "si", "lo", "la", "li", "le", "gli",
                                   "ne", "loro"})
 _ATONIC_ONLY = frozenset({"mi", "ti", "ci", "vi", "si"})   # never after a preposition
@@ -211,7 +203,7 @@ def pronoun_lemma_violations(row: "MorphRow") -> list[str]:
 # token's stored features are its verbal host's (`feature_violations`); its enclitics' features
 # are recovered from the decomposed lemma here instead of from extra columns. Readings the form
 # leaves open stay empty: reflexive `si`/`sé` takes its antecedent's number, `ne` is partitive or
-# first plural, `ci`/`vi` locative or personal (`case/` tells them apart: see `clitic_features`).
+# first plural, `ci`/`vi` locative or personal (the case view tells them apart: see `clitic_features`).
 _CLITIC_FEATURES: dict[str, tuple[str, str, str]] = {
     "mi": ("1", "sg.", ""), "me": ("1", "sg.", ""),
     "ti": ("2", "sg.", ""), "te": ("2", "sg.", ""),
@@ -235,7 +227,7 @@ def clitic_features(lemma_part: str, case: str = "") -> tuple[str, str, str]:
     """`(person, number, gender)` of one pronoun component of a fused token's `lemma`.
 
     `lemma_part` is one `+`-separated component (`mi` of `rispondere+mi`). Unknown lemmas give
-    `("", "", "")`. With the component's `case/` value, a locative/ablative/genitive `ci`, `vi`,
+    `("", "", "")`. With the component's case value, a locative/ablative/genitive `ci`, `vi`,
     or `ne` (adverbial *there*, *thence*) also gives empty features.
     """
     part = lemma_part.strip().lower()
@@ -475,11 +467,16 @@ class Violation:
     detail: str
     # Structured payload for divergence violations (skel.py's `_classify_divergence`), so
     # `--stats`-style aggregation doesn't need to regex-parse `detail`. Unused (None) by every
-    # other layer's Violations.
+    # other views' violations.
     role: str | None = None
     given_role: str | None = None  # role_mismatch only: the given (LLM) side's role
     arg: tuple[int, int] | None = None
     predicate: tuple[int, int] | None = None
+
+
+# These attested spellings are remote past. Apocope can hide either
+# rispuosi or rispuose, so the subject still determines the person.
+_REPLY_FORMS = {"rispuos'", "rispuosi", "rispuose", "rispuoser", "rispuosero", "rispuosemi"}
 
 
 def validate_line(line_no: int, source_text: str, rows: list[MorphRow]) -> list[Violation]:
@@ -488,7 +485,7 @@ def validate_line(line_no: int, source_text: str, rows: list[MorphRow]) -> list[
     Hard checks (structural bar): one row per token, in order, each row's word a verbatim
     token; closed-tag membership for gender/number/person (`vocab`) and the closed `pos` /
     `(mood, tense)` / feature-consistency rules of `formal_feature_violations` (`feature`).
-    Soft checks (`tag`): the pronoun lemma convention (`pronoun_lemma_violations`). Returns all
+    Soft checks (`tag`): pronoun lemmas and the remote past of rispondere. Returns all
     violations found.
     """
     tokens = [t for t in tokenize(source_text) if has_alpha(t)]
@@ -510,6 +507,11 @@ def validate_line(line_no: int, source_text: str, rows: list[MorphRow]) -> list[
         for problem in formal_feature_violations(row):
             violations.append(Violation(line_no, "feature", f"{problem} for {row.word!r}"))
         if "FOREIGN" not in _note_flags(row.note):
+            if row.word.lower() in _REPLY_FORMS and (
+                row.lemma.split("+")[0] != "rispondere" or not is_verbal(row.pos)
+                or (row.mood, row.tense) != ("indicative", "remote past")
+            ):
+                violations.append(Violation(line_no, "tag", f"{row.word!r} requires rispondere, indicative remote past"))
             for problem in pronoun_lemma_violations(row):
                 violations.append(Violation(line_no, "tag", f"{problem} for {row.word!r}"))
     return violations
@@ -584,19 +586,12 @@ def fix_aligned_words(
 
 # The artifact is a tab-separated table: a `line` column plus the nine `COLUMNS`, one row
 # per token. The data is fully rectangular and contains no tabs or newlines, so plain TSV
-# round-trips without quoting and keeps git diffs token-granular (see PLAN.md).
+# round-trips without quoting and preserves one row per token in exports.
 _TSV_HEADER = ("line", *COLUMNS)
 
 
-def _artifact_path(canticle: str, number: int) -> Path:
-    return MORPH_DIR / canticle / f"{number:02d}.tsv"
-
-
-artifact_path = _artifact_path
-
-
-def write_morph(canticle: str, number: int, lines: list[tuple[int, list[MorphRow]]]) -> Path:
-    path = _artifact_path(canticle, number)
+def write_morph(canticle: str, number: int, lines: list[tuple[int, list[MorphRow]]], *, base_dir: Path) -> Path:
+    path = artifact_path(canticle, number, base_dir)
     path.parent.mkdir(parents=True, exist_ok=True)
     out = ["\t".join(_TSV_HEADER)]
     for no, rows in lines:
@@ -606,13 +601,13 @@ def write_morph(canticle: str, number: int, lines: list[tuple[int, list[MorphRow
     return path
 
 
-def has_morph(canticle: str, number: int) -> bool:
-    return _artifact_path(canticle, number).exists()
+def has_morph(canticle: str, number: int, *, base_dir: Path) -> bool:
+    return artifact_path(canticle, number, base_dir).exists()
 
 
-def load_morph(canticle: str, number: int) -> dict[int, tuple[MorphRow, ...]]:
+def load_morph(canticle: str, number: int, *, base_dir: Path) -> dict[int, tuple[MorphRow, ...]]:
     """Load a frozen morphology artifact: line-number -> MorphRows. No model call."""
-    path = _artifact_path(canticle, number)
+    path = artifact_path(canticle, number, base_dir)
     if not path.exists():
         raise FileNotFoundError(path)
     grouped: dict[int, list[MorphRow]] = {}

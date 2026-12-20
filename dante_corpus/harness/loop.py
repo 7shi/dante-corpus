@@ -1,4 +1,4 @@
-"""Generic bounded unit-execution loop with structured error feedback (`HARNESS.md` §3, §7).
+"""Generic bounded unit-execution loop with structured error feedback (`docs/HARNESS.md` §4).
 
 Layer-agnostic: the value type `T` can be any layer's representation (list of
 `EntityMention`, dict of `CaseRow`, `DepRow`, `SkelRow`, etc.). The loop owns:
@@ -7,12 +7,12 @@ Layer-agnostic: the value type `T` can be any layer's representation (list of
   fixed-context iteration, or once at unit start when `reset_per_turn=False`).
 - Per-call `request_context(...)` tagging so `llm_request` / `llm_response`
   records join cleanly to the unit.
-- Non-raising error discipline (§7): parse failures and validation violations
+- Non-raising error discipline (§4): parse failures and validation violations
   never raise across the loop boundary; they are formatted into structured
   feedback and handed back to the model for self-correction.
 - Refusal-is-identity: a failed attempt never overwrites an already-accepted
   value (or `initial`).
-- Per-turn wall-clock timing (`turn_seconds`) and one-line live progress (§4).
+- Per-turn wall-clock timing (`turn_seconds`) and one-line live progress (§5).
 """
 
 from __future__ import annotations
@@ -261,7 +261,7 @@ def run_unit_loop(
 
         try:
             parsed, parse_err = parse(str(reply or ""), unit)
-        except Exception as exc:  # §7: never raise across the loop boundary
+        except Exception as exc:  # §4: never raise across the loop boundary
             parsed, parse_err = None, f"{type(exc).__name__}: {exc}"
 
         if parse_err or parsed is None:

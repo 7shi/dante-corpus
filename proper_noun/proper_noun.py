@@ -5,7 +5,7 @@ one row per Italian line.
 Drives `dante_corpus.harness.CorpusRunner` via `ProperNounAdapter`, preserving
 the verbatim-substring alignment, variable-length TSV format, per-group disk
 durability (append when extending, sorted rewrite when filling a gap), and
-missing-line resume while inheriting all `HARNESS.md` standing patterns
+missing-line resume while inheriting all `docs/HARNESS.md` standing patterns
 (stateful `llm7shi` Client, `<verdict>` retry feedback, `HarnessStatusLine`,
 streaming JSONL logs, and `RunReport`).
 """

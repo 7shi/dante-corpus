@@ -89,11 +89,11 @@ def test_resolve_chunk_zero_arg_predicate():
 
 
 def _canto1_morph():
-    return morph.load_morph("inferno", 1)
+    return api.canto("inferno", 1).morph()
 
 
 def _canto1_dep():
-    return dep.load_dep("inferno", 1)
+    return api.canto("inferno", 1).dep()
 
 
 def test_derive_unit_inferno_1_1_9():
@@ -255,7 +255,7 @@ def test_validate_unit_membership_accepts_np_head():
 def test_validate_unit_membership_accepts_relative_pronoun_mistagged_conjunction():
     from dante_corpus.morph import MorphRow
 
-    # "che" mistagged conjunction (see morph/CORRECTIONS.md) still counts as a pronoun by word form.
+    # "che" mistagged conjunction (see docs/history/morph/CORRECTIONS.md) still counts as a pronoun by word form.
     nos, texts = [1], ["mezzo che"]
     rows = [skel.SkelRow(1, 1, "mezzo", "obj", 1, 2)]
     morph_rows = {1: [MorphRow(word="mezzo", pos="noun"), MorphRow(word="che", pos="conjunction")]}
@@ -326,17 +326,23 @@ def test_validate_unit_divergence_role_mismatch():
     assert any("role_mismatch" in v.detail for v in violations)
 
 
-def test_validate_unit_divergence_normalizes_attr_xcomp_and_prep_variants():
+def test_attr_and_xcomp_are_distinct_for_the_same_target():
+    derived = {33: [skel.SkelRow(33, 10, "crede", "xcomp", 33, 2)]}
+    given = {33: [skel.SkelRow(33, 10, "crede", "attr", 33, 2)]}
+    violations = skel._classify_divergence(given, derived)
+    assert any(v.given_role == "attr" and v.role == "xcomp" and v.arg == (33, 2)
+               for v in violations)
+
+
+def test_validate_unit_divergence_keeps_distinct_prepositions():
     nos, texts, dep_data, morph_data = _unit_1_3()
     rows = _unit([
         skel.SkelRow(2, 2, "ritrovai", "subj", 0, 0),
-        skel.SkelRow(2, 2, "ritrovai", "attr", 1, 2),  # derived: xcomp — should canonicalize equal
-        skel.SkelRow(2, 2, "ritrovai", "obl:sanza", 2, 5),  # derived: obl:per — genuine mismatch survives
+        skel.SkelRow(2, 2, "ritrovai", "obl:sanza", 2, 5),
     ])
     violations = skel.validate_unit(nos, texts, rows, morph_rows=morph_data, dep_rows=dep_data)
-    details = [v.detail for v in violations]
-    assert not any("attr" in d and "xcomp" in d and "role_mismatch" in d for d in details)
-    assert any("role_mismatch" in d for d in details)  # obl:sanza vs obl:per still a real mismatch
+    assert any(v.given_role == "obl:senza" and v.role == "obl:per" and v.arg == (2, 5)
+               for v in violations)
 
 
 def test_validate_unit_divergence_ccomp_double_listing_suppressed():
@@ -1261,22 +1267,20 @@ def test_validate_unit_clean_matches_derivation():
 # --- artifact I/O ----------------------------------------------------------------------
 
 
-def test_write_load_round_trip(tmp_path, monkeypatch):
-    monkeypatch.setattr(skel, "SKEL_DIR", tmp_path)
+def test_write_load_round_trip(tmp_path):
     rows = [
         skel.SkelRow(2, 2, "ritrovai", "subj", 0, 0),
         skel.SkelRow(2, 2, "ritrovai", "obl:per", 2, 5),
     ]
-    skel.write_skel("inferno", 1, [(1, []), (2, rows)])
-    assert skel.has_skel("inferno", 1)
-    loaded = skel.load_skel("inferno", 1)
+    skel.write_skel("inferno", 1, [(1, []), (2, rows)], base_dir=tmp_path)
+    assert skel.has_skel("inferno", 1, base_dir=tmp_path)
+    loaded = skel.load_skel("inferno", 1, base_dir=tmp_path)
     assert loaded.get(1, ()) == ()  # sentinel line: no predicates
     assert loaded[2] == tuple(sorted(rows, key=skel._row_sort_key))
 
 
-def test_load_skel_base_dir_overrides_default_root(tmp_path, monkeypatch):
-    monkeypatch.setattr(skel, "SKEL_DIR", tmp_path / "empty")
-    assert not skel.has_skel("inferno", 1)  # nothing under the (empty) default root
+def test_load_skel_isolated_directories(tmp_path):
+    assert not skel.has_skel("inferno", 1, base_dir=tmp_path)  # nothing under the (empty) test root
 
     other_root = tmp_path / "other"
     path = other_root / "inferno" / "01.tsv"
@@ -1287,7 +1291,7 @@ def test_load_skel_base_dir_overrides_default_root(tmp_path, monkeypatch):
     )
 
     assert skel.has_skel("inferno", 1, base_dir=other_root)
-    assert not skel.has_skel("inferno", 1)  # default root is unaffected
+    assert not skel.has_skel("inferno", 1, base_dir=tmp_path)  # test root is unaffected
     loaded = skel.load_skel("inferno", 1, base_dir=other_root)
     assert loaded[2] == (skel.SkelRow(2, 2, "ritrovai", "subj", 0, 0),)
 
@@ -1308,15 +1312,14 @@ def test_stray_sentinels_finds_a_sentinel_beside_predicate_rows(tmp_path):
     assert 76 in skel.load_skel("paradiso", 1, base_dir=tmp_path)
 
 
-def test_tuples_canto_ids(tmp_path, monkeypatch):
-    monkeypatch.setattr(skel, "SKEL_DIR", tmp_path)
+def test_tuples_canto_ids(tmp_path):
     rows = [
         skel.SkelRow(2, 2, "ritrovai", "subj", 0, 0),
         skel.SkelRow(2, 2, "ritrovai", "obl:per", 2, 5),
         skel.SkelRow(2, 6, "oscura", "", 0, 0),
     ]
-    skel.write_skel("inferno", 1, [(2, rows)])
-    tuples = skel.tuples_canto("inferno", 1)
+    skel.write_skel("inferno", 1, [(2, rows)], base_dir=tmp_path)
+    tuples = skel.tuples_canto("inferno", 1, base_dir=tmp_path)
     assert [t.skel_id for t in tuples] == ["2.1", "2.2"]
     first = tuples[0]
     assert first.word == "ritrovai" and len(first.args) == 2
@@ -2988,7 +2991,7 @@ def _sibling_subject_fixture(sibling_has_subject=True):
 
 
 def test_derive_unit_rule_ef_inherits_from_the_nearest_earlier_conjunct():
-    # Every conjunct attaches to the first (dep/CORRECTIONS.md pattern 15), so the nearer
+    # Every conjunct attaches to the first (docs/history/dep/CORRECTIONS.md pattern 15), so the nearer
     # sibling, not the first conjunct, is the donor, as the head was in a chained coordination.
     dep_rows, morph_rows = _sibling_subject_fixture()
     derived = skel.derive_unit([1, 2, 3], dep_rows, morph_rows)
@@ -4792,12 +4795,13 @@ def test_rule_ei_coordination_leg_still_needs_a_quantifier():
 
 def _corpus_unit(canticle, number, line_no):
     """The parse unit holding `line_no`, with its committed Layer 2-5 rows."""
-    lines = api.canto(canticle, number).lines()
+    canto = api.canto(canticle, number)
+    lines = canto.lines()
     nos_all, texts_all = [line.no for line in lines], [line.text for line in lines]
     unit = next(u for u in dep.sentence_groups(nos_all, texts_all, dep.MAX_UNIT_LINES) if line_no in u)
     texts = [texts_all[nos_all.index(no)] for no in unit]
-    dep_all, morph_all = dep.load_dep(canticle, number), morph.load_morph(canticle, number)
-    case_all, skel_all = case.load_case(canticle, number), skel.load_skel(canticle, number)
+    dep_all, morph_all = canto.dep(), canto.morph()
+    case_all, skel_all = canto.case(), canto.skel_rows()
     pick = lambda d: {no: list(d.get(no, ())) for no in unit}  # noqa: E731
     return unit, texts, pick(skel_all), pick(dep_all), pick(morph_all), pick(case_all)
 
@@ -4949,7 +4953,7 @@ def _d16_teco_fixture(teco_case):
 
 
 def test_derive_unit_rule_d16_takes_an_ablative_or_locative_remnant_as_obl():
-    # skel/CORRECTIONS.md §31: never a core slot, so essi stays the subject and cittadi the object.
+    # docs/history/skel/CORRECTIONS.md §31: never a core slot, so essi stays the subject and cittadi the object.
     for value in ("ablative", "locative"):
         got = _d16_teco_fixture(value)
         assert {("subj", 4), ("obl", 5), ("obj", 6)} <= got, (value, got)

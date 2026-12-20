@@ -1,4 +1,4 @@
-"""Rich status bar and live-run progress markers (`HARNESS.md` §4).
+"""Rich status bar and live-run progress markers (`docs/HARNESS.md` §5).
 
 `llm7shi.statusline.StatusLine` renders a spinner + completed/total bar that
 coexists with streamed LLM output on one shared Rich console. `HarnessStatusLine`

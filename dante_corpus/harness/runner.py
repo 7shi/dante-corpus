@@ -1,9 +1,6 @@
-"""Corpus-wide LLM execution runner (`HARNESS.md` §4, §5, §6, §9).
+"""Corpus-wide LLM execution runner (`docs/HARNESS.md` §4–5).
 
-Unifies the outer "run every canto and unit through an LLM" skeleton across
-layer build drivers (`entity/`, `case/`, `dep/`, `morph/`, `np/`, `skel/`,
-`proper_noun/`). A layer supplies a `LayerAdapter`; `CorpusRunner` supplies
-everything `HARNESS.md` mandates:
+A task supplies a `LayerAdapter`. The runner provides shared execution.
 
 - Lazy `llm7shi_generate` wiring (model access never runs at import time).
 - `[index/total]` major separators, per-canto `{canticle} {canto}` Rich status
@@ -11,7 +8,7 @@ everything `HARNESS.md` mandates:
   `api_retries` / `api_retry_seconds` tracking.
 - Per-unit settlement durability: `adapter.save_unit()` and `JsonlLog.append()`
   run immediately as each unit settles — never buffered to a canto boundary.
-- Resume from the layer's own output only: `adapter.load_canto()` reports
+- Resume from the task's own output only: `adapter.load_canto()` reports
   which units its artifact already holds (`CantoContext.settled_units`). The
   JSONL log (`JsonlLog`) is an append-only record that never drives skipping.
 - `summary` record per run with summed (never wall-span) timings.
@@ -234,7 +231,7 @@ class CorpusRunner:
                         if not result.passed:
                             canto_passed = False
 
-                        # §5 structural durability: persist the unit to disk immediately.
+                        # §4 structural durability: persist the unit to disk immediately.
                         adapter.save_unit(ctx, unit, result)
 
                         rec = result.to_record()

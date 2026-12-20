@@ -47,14 +47,14 @@ def _disagrees(
     morph_rows: dict[int, list[MorphRow]] | None,
     children_by_pos: "dict[tuple[int, int], list[DepRow]] | None",
 ) -> bool:
-    """Whether Layer 2 says `subj` disagrees in person or number with the predicate at `pos`."""
+    """Whether morphology says `subj` disagrees in person or number with the predicate at `pos`."""
     if subj is None or subj == (0, 0) or morph_rows is None or children_by_pos is None:
         return False
     return (subject_agreement(subj, _finite_head_of(pos, children_by_pos, morph_rows),
                                   morph_rows, children_by_pos)[0] == "disagree")
 
 
-# A word that Layer 4 attaches as one of these is a marker or modifier, not a nominal: a
+# A word that the dependency analysis attaches as one of these is a marker or modifier, not a nominal: a
 # conjunction `che`, a comparative `tal`/`qual`, a determiner. It cannot be a pro-drop antecedent.
 _NON_NOMINAL_DEPRELS = frozenset({"mark", "advmod", "cc", "case", "det", "det:poss", "aux",
                                   "aux:pass", "discourse", "punct"})
@@ -62,7 +62,7 @@ _NON_NOMINAL_DEPRELS = frozenset({"mark", "advmod", "cc", "case", "det", "det:po
 
 def _non_nominal(subj: tuple[int, int],
                  dep_index_by_pos: dict[tuple[int, int], DepRow]) -> bool:
-    """Whether Layer 4 attaches `subj` as a function word rather than as a nominal or a clause."""
+    """Whether the dependency analysis attaches `subj` as a function word rather than as a nominal or a clause."""
     row = dep_index_by_pos.get(subj)
     return row is not None and row.deprel in _NON_NOMINAL_DEPRELS
 
@@ -76,7 +76,7 @@ def _apply_subj_authority(
     children_by_pos: "dict[tuple[int, int], list[DepRow]] | None" = None,
     np_spans_by_line: "dict[int, list[NPSpan]] | None" = None,
 ) -> None:
-    """Mutate `g`/`d` in place: drop the subj arg where PLAN.md's authority model makes the slot
+    """Mutate `g`/`d` in place: drop the subj arg where the subject rules make the slot
     LLM-authoritative (validated against a candidate set) rather than derive-authoritative (exact
     match, the default `by_arg` diff already handles).
     """
@@ -90,7 +90,7 @@ def _apply_subj_authority(
             g.pop(g_subj, None)
             d.pop((0, 0), None)
         elif g_subj is not None:
-            # A concrete subject that Layer 2 says disagrees with the verb is not an antecedent.
+            # A concrete subject that morphology says disagrees with the verb is not an antecedent.
             if (not _disagrees(g_subj, pos, morph_rows, children_by_pos)
                     and not _non_nominal(g_subj, dep_index_by_pos)
                     and rule_active("S1", pos)):
@@ -162,7 +162,7 @@ def _marker_slot_argument(
     dep_index_by_pos: dict[tuple[int, int], DepRow] | None,
     morph_pos_by_position: dict[tuple[int, int], str] | None,
 ) -> bool:
-    """Rule BW: rule BM's mirror leg — an argument Layer 4 parked in this predicate's `mark` slot."""
+    """Rule BW: rule BM's mirror leg — an argument the dependency analysis parked in this predicate's `mark` slot."""
     if dep_index_by_pos is None or morph_pos_by_position is None or arg == (0, 0):
         return False
     row = dep_index_by_pos.get(arg)

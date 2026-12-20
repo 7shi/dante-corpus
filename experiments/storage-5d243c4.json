@@ -1,0 +1,38 @@
+{
+  "jsonl": {
+    "notes": {
+      "diff_bytes": 147090,
+      "diff_lines": 200,
+      "files": 100,
+      "replacement_bytes": 10875009
+    },
+    "subjects": {
+      "diff_bytes": 3924,
+      "diff_lines": 4,
+      "files": 1,
+      "replacement_bytes": 111915
+    },
+    "total": {
+      "bytes": 10874109,
+      "files": 100
+    }
+  },
+  "tsv": {
+    "notes": {
+      "diff_bytes": 7564,
+      "diff_lines": 200,
+      "files": 100,
+      "replacement_bytes": 3705072
+    },
+    "subjects": {
+      "diff_bytes": 136,
+      "diff_lines": 6,
+      "files": 2,
+      "replacement_bytes": 30467
+    },
+    "total": {
+      "bytes": 7885778,
+      "files": 600
+    }
+  }
+}

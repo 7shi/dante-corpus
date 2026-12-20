@@ -1,4 +1,4 @@
-"""Standard CLI flags and config builder for harness-backed drivers (`HARNESS.md` §9)."""
+"""Standard CLI flags and config builder for harness-backed drivers (`docs/HARNESS.md` §5)."""
 
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ def add_harness_args(
     expose_temperature: bool = True,
     default_temperature: float | None = None,
 ) -> argparse.ArgumentParser:
-    """Attach the standing §9 harness flags to a driver's `ArgumentParser`."""
+    """Attach the standard harness flags to a driver's `ArgumentParser`."""
     group = parser.add_argument_group("harness options")
     group.add_argument(
         "-m",

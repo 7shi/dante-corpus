@@ -47,7 +47,7 @@ def test_canon_case_normalizes_to_the_frozen_vocabulary():
     assert case.canon_case("oblique") == "ablative"
     assert case.canon_cell("dative + accusative") == "dative+accusative"
     # The two values added rather than measured — both name a pronoun that fills no slot
-    # of the verb (case/CORRECTIONS.md: *vocative*, *Step 3 smoke test*).
+    # of the verb (docs/history/case/CORRECTIONS.md: *vocative*, *Step 3 smoke test*).
     assert case.canon_case("voc.") == "vocative"
     assert case.canon_case("expletive") == "reflexive"
     assert case.canon_case("impersonal") == "reflexive"
@@ -117,16 +117,13 @@ def test_validate_line_flags_out_of_order_rows():
     assert "count" in kinds
 
 
-def test_write_load_round_trip(tmp_path, monkeypatch):
-    monkeypatch.setattr(case, "CASE_DIR", tmp_path)
-    monkeypatch.setattr(case, "_artifact_path",
-                        lambda canticle, number: tmp_path / canticle / f"{number:02d}.tsv")
+def test_write_load_round_trip(tmp_path):
     rows = [case.CaseRow(2, 1, "mi", "accusative"),
             case.CaseRow(6, 1, "che", "nominative"),
             case.CaseRow(6, 4, "gliel", "dative+accusative")]
-    case.write_case("inferno", 1, [(2, rows[:1]), (6, rows[1:])])
-    assert case.has_case("inferno", 1)
-    loaded = case.load_case("inferno", 1)
+    case.write_case("inferno", 1, [(2, rows[:1]), (6, rows[1:])], base_dir=tmp_path)
+    assert case.has_case("inferno", 1, base_dir=tmp_path)
+    loaded = case.load_case("inferno", 1, base_dir=tmp_path)
     assert loaded[2] == (rows[0],)
     assert loaded[6] == (rows[1], rows[2])
     assert loaded[6][1].cases() == ("dative", "accusative")
@@ -143,4 +140,4 @@ def test_case_is_an_appended_hash_layer():
     # Appending must not reorder the existing layers — no existing artifact hash moves.
     assert hashes.LAYERS[:5] == ("text", "morph", "np", "dep", "skel")
     assert hashes.LAYERS[5] == "case"
-    assert hashes.artifact_path("case", "inferno", 1).name == "01.tsv"
+    assert hashes.artifact_path("case", "inferno", 1).name == "01.jsonl"

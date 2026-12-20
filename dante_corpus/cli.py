@@ -1,14 +1,12 @@
 import argparse
 import json
 import sys
+from pathlib import Path
 
 from . import api
+from ._transaction import Conflict
 from . import case as _case
 from . import dep as _dep
-from . import entity as _entity
-from . import hashes as _hashes
-from . import morph as _morph
-from . import np as _np
 from . import skel as _skel
 
 
@@ -143,7 +141,7 @@ class _PropsView:
 
     def __init__(self, canto: api.Canto, dep_idx, children_idx, morph_idx) -> None:
         self.dep_idx, self.children_idx, self.morph_idx = dep_idx, children_idx, morph_idx
-        self.case_idx = _case.case_index(canto.case()) if _case.has_case(canto.canticle, canto.number) else {}
+        self.case_idx = _case.case_index(canto.case())
         self.ids = {(t.line, t.token): t for t in canto.skel()}
 
     def of(self, t: api.SkelTuple):
@@ -330,7 +328,12 @@ def _add_format_argument(parser: argparse.ArgumentParser, *choices: str, default
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="dante-corpus")
+    parser.add_argument("--annotation-root", type=Path, help="Read annotations from a token JSONL tree")
     roots = parser.add_subparsers(dest="root", required=True)
+
+    check = roots.add_parser("check", help="Validate all six views of JSONL")
+    check.add_argument("canticle", nargs="?", choices=api.VALID_CANTICLES)
+    check.add_argument("-c", "--cantos")
 
     list_parser = roots.add_parser("list")
     list_sub = list_parser.add_subparsers(dest="action", required=True)
@@ -429,9 +432,10 @@ def _handle_text(args: argparse.Namespace) -> int:
             print(_token_rows(lines))
         return 0
 
+    canto_no = int(str(args.reference).split(":")[0])
+    canto = api.canto(args.canticle, canto_no, annotation_root=args.annotation_root)
     if args.action == "morph":
-        canto_no = int(str(args.reference).split(":")[0])
-        data = api.canto(args.canticle, canto_no).morph()
+        data = canto.morph()
         selected = [(line, data.get(line.no, ())) for line in lines]
         if args.format == "json":
             _dump_json(
@@ -442,8 +446,7 @@ def _handle_text(args: argparse.Namespace) -> int:
         return 0
 
     if args.action == "case":
-        canto_no = int(str(args.reference).split(":")[0])
-        data = api.canto(args.canticle, canto_no).case()
+        data = canto.case()
         selected = [(line, data.get(line.no, ())) for line in lines]
         if args.format == "json":
             _dump_json(
@@ -455,11 +458,9 @@ def _handle_text(args: argparse.Namespace) -> int:
         return 0
 
     if args.action == "np":
-        canto_no = int(str(args.reference).split(":")[0])
-        canto = api.canto(args.canticle, canto_no)
         nos = {line.no for line in lines}
         spans = tuple(s for s in canto.np() if s.line in nos)
-        dep_idx = _dep.index(canto.dep()) if _dep.has_dep(args.canticle, canto_no) else None
+        dep_idx = _dep.index(canto.dep())
         if args.format == "json":
             _dump_json([_np_to_dict(span, dep_idx) for span in spans])
         else:
@@ -467,8 +468,6 @@ def _handle_text(args: argparse.Namespace) -> int:
         return 0
 
     if args.action == "dep":
-        canto_no = int(str(args.reference).split(":")[0])
-        canto = api.canto(args.canticle, canto_no)
         data = canto.dep()
         nos = {line.no for line in lines}
         selected = {no: rows for no, rows in data.items() if no in nos}
@@ -482,8 +481,6 @@ def _handle_text(args: argparse.Namespace) -> int:
         return 0
 
     if args.action == "phrase":
-        canto_no = int(str(args.reference).split(":")[0])
-        canto = api.canto(args.canticle, canto_no)
         text = canto.bracketed()
         nos = {line.no for line in lines}
         if args.format == "json":
@@ -499,28 +496,15 @@ def _handle_text(args: argparse.Namespace) -> int:
         return 0
 
     if args.action == "skel":
-        canto_no = int(str(args.reference).split(":")[0])
-        canto = api.canto(args.canticle, canto_no)
         nos = {line.no for line in lines}
         tuples = tuple(t for t in canto.skel() if t.line in nos)
-        np_idx = _skel.np_head_index(canto.np()) if _np.has_np(args.canticle, canto_no) else None
-        dep_idx = _dep.index(canto.dep()) if _dep.has_dep(args.canticle, canto_no) else None
-        morph_idx = (
-            _skel.morph_index(canto.morph()) if _morph.has_morph(args.canticle, canto_no) else None
-        )
-        children_idx = (
-            _skel.children_index(canto.dep()) if _dep.has_dep(args.canticle, canto_no) else None
-        )
-        entity_idx = (
-            _skel.entity_head_index(canto.entities(), canto.dep())
-            if _dep.has_dep(args.canticle, canto_no) and _entity.has_entities(args.canticle, canto_no)
-            else None
-        )
-        props = (
-            _PropsView(canto, dep_idx, children_idx, morph_idx)
-            if dep_idx is not None and morph_idx is not None and children_idx is not None
-            else None
-        )
+        edges = canto.dep()
+        np_idx = _skel.np_head_index(canto.np())
+        dep_idx = _dep.index(edges)
+        morph_idx = _skel.morph_index(canto.morph())
+        children_idx = _skel.children_index(edges)
+        entity_idx = _skel.entity_head_index(canto.entities(), edges)
+        props = _PropsView(canto, dep_idx, children_idx, morph_idx)
         if args.format == "json":
             _dump_json([
                 _skel_tuple_to_dict(t, np_idx, dep_idx, morph_idx, children_idx, entity_idx, props)
@@ -531,8 +515,6 @@ def _handle_text(args: argparse.Namespace) -> int:
         return 0
 
     if args.action == "entity":
-        canto_no = int(str(args.reference).split(":")[0])
-        canto = api.canto(args.canticle, canto_no)
         lo, hi = lines[0].no, lines[-1].no
         mentions = tuple(
             m for m in canto.entities()
@@ -548,7 +530,7 @@ def _handle_text(args: argparse.Namespace) -> int:
 
 
 def _handle_hash(args: argparse.Namespace) -> int:
-    data = api.canto(args.canticle, args.canto).hashes()
+    data = api.canto(args.canticle, args.canto, annotation_root=args.annotation_root).hashes()
     if args.format == "json":
         _dump_json(data)
     else:
@@ -560,7 +542,7 @@ def _handle_hash(args: argparse.Namespace) -> int:
 def _handle_quote(args: argparse.Namespace) -> int:
     if args.action == "show":
         if args.format == "json":
-            _dump_json([quote.to_dict() for quote in api.canto(args.canticle, args.canto).quotes()])
+            _dump_json([quote.to_dict() for quote in api.source_canto(args.canticle, args.canto).quotes()])
         else:
             print(api.quote_xml(args.canticle, args.canto))
         return 0
@@ -568,7 +550,7 @@ def _handle_quote(args: argparse.Namespace) -> int:
 
 
 def _handle_canto(args: argparse.Namespace) -> int:
-    selected = api.canto(args.canticle, args.canto)
+    selected = api.source_canto(args.canticle, args.canto)
     if args.action == "show":
         if args.format == "json":
             _dump_json(selected.to_dict())
@@ -580,11 +562,40 @@ def _handle_canto(args: argparse.Namespace) -> int:
     raise ValueError(f"unknown canto action: {args.action}")
 
 
-def main() -> int:
+def _handle_check(args: argparse.Namespace) -> int:
+    from .annotations import AnnotationStore
+    from .editing import validate
+
+    if args.cantos and not args.canticle:
+        raise ValueError("-c requires a canticle")
+    store = AnnotationStore(args.annotation_root)
+    checked = failed = 0
+    for name in (args.canticle,) if args.canticle else api.VALID_CANTICLES:
+        numbers = api.select_cantos(name, args.cantos)
+        count = api.CANTO_COUNTS[name]
+        if args.cantos is None and numbers != tuple(range(1, count + 1)):
+            raise ValueError(f"Incomplete {name} source tree. Expected cantos 1-{count}. Run make.")
+        for number in numbers:
+            checked += 1
+            try:
+                problems = validate(store.read(name, number).model)
+            except (OSError, ValueError, Conflict) as exc:
+                problems = (str(exc),)
+            if problems:
+                failed += 1
+                for problem in problems:
+                    print(f"{name} {number}: {problem}", file=sys.stderr)
+    print(f"Checked {checked} cantos, {failed} failed")
+    return int(bool(failed))
+
+
+def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
 
     try:
+        if args.root == "check":
+            return _handle_check(args)
         if args.root == "list":
             return _handle_list(args)
         if args.root == "text":
@@ -595,7 +606,7 @@ def main() -> int:
             return _handle_quote(args)
         if args.root == "canto":
             return _handle_canto(args)
-    except (FileNotFoundError, ValueError) as exc:
+    except (FileNotFoundError, ValueError, Conflict) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 1
 

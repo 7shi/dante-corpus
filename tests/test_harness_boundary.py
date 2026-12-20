@@ -94,3 +94,12 @@ def test_the_apparatus_is_importable_on_its_own():
 
     missing = [n for n in apparatus.__all__ if not hasattr(apparatus, n)]
     assert not missing, missing
+
+
+def test_tool_drivers_use_the_harness_instead_of_importing_llm7shi():
+    tools = PACKAGE.parent / "tools"
+    for path in _modules(tools):
+        imports = {name for name, _ in _imported_names(path)}
+        assert not any(name.split(".")[0] == "llm7shi" for name in imports), path
+        if path.name == "driver.py" and path.with_name("PROMPT.md").is_file():
+            assert "dante_corpus.harness" in imports, path

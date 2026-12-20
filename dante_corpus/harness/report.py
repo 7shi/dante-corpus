@@ -1,4 +1,4 @@
-"""Aggregate reporting: machine-readable `metrics()` and human `summary()` (`HARNESS.md` §4, §6).
+"""Aggregate reporting: machine-readable `metrics()` and human `summary()` (`docs/HARNESS.md` §5).
 
 `RunReport` consumes the exact JSONL records streamed by `CorpusRunner`
 (`add_unit` / `add_canto`) for this run, plus `replayed` placeholders for units
@@ -25,7 +25,7 @@ SLOW_TURN_SECONDS = 300.0
 
 @dataclass
 class RunReport:
-    """Aggregates streamed unit and canto records and renders both §6 faces."""
+    """Aggregates streamed unit and canto records and renders both metrics and a summary."""
 
     layer: str = ""
     gate_pass_rate: float = 1.0

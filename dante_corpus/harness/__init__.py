@@ -1,9 +1,7 @@
-"""Generic LLM-in-the-loop corpus processing framework (`HARNESS.md`).
+"""Generic LLM-in-the-loop corpus processing framework (`docs/HARNESS.md`).
 
-`dante_corpus.harness` implements the standing design patterns in
-`HARNESS.md` once so that every layer build driver (`entity/`, `case/`,
-`dep/`, `morph/`, `np/`, `skel/`, `proper_noun/`, ...) gets them automatically
-by plugging in a `LayerAdapter`:
+A task implements `LayerAdapter` to use shared execution and reporting.
+The review task reads complete units and writes independent checkpoints.
 
 - `llm.py` — stateful `llm7shi.Client` adapter (`llm7shi_generate`), quality
   retry, session-boundary spacing, pacing, `max_length` cap, and `token_usage`.
@@ -12,13 +10,13 @@ by plugging in a `LayerAdapter`:
 - `runner.py` — `CorpusRunner` driving cantos and units with per-unit immediate
   persistence, `[index/total]` separators, status bar, and streaming JSONL logs.
 - `log.py` — `JsonlLog` enforcing append+flush durability and a `summary`
-  record per run; write-only (resume is decided from layer artifacts).
+  record per run; write-only (resume is decided from task checkpoints).
 - `report.py` — `RunReport` shipping both `metrics()` and `summary()` with gate
   thresholds and summed per-turn/per-canto timings.
 - `statusline.py` — `HarnessStatusLine` with 429 retry accounting and a two-clock
   display (run elapsed beside the label from `--started-at` or process start,
   canto elapsed at the far right).
-- `cli.py` — standard §9 CLI flags (`add_harness_args`, `config_from_args`).
+- `cli.py` — standard CLI flags (`add_harness_args`, `config_from_args`).
 - `prompts.py` — `load_prompts()` for L1-heading-sectioned `PROMPT.md` files
   with automatic SHA-256 `prompt_digest` recording.
 - `testing.py` — `StubGenerate` for deterministic, zero-network testing.

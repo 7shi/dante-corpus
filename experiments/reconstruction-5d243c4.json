@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "case": {
+      "ambiguous": 5527,
+      "conflict": 58,
+      "matched": 2749,
+      "unseen": 469
+    },
+    "clitics": {
+      "simple_host": 68,
+      "simple_host_with_plain_span": 92
+    },
+    "morph": {
+      "inflection": 384,
+      "lemma": 272,
+      "matched": 30504,
+      "pos": 818
+    },
+    "np_boundaries": {
+      "matched": 25544,
+      "proposed_only": 16857,
+      "stored_only": 9937
+    },
+    "ordinary_np": {
+      "matched": 25509,
+      "proposed_only": 16892,
+      "stored_only": 9972
+    },
+    "singleton_trial": {
+      "absent": 264,
+      "conflict": 192,
+      "matched": 129
+    },
+    "skeleton": {
+      "controller_conjunct": 10,
+      "controller_np": 3,
+      "coordination": 233,
+      "implicit_to_explicit": 360,
+      "multiple_candidates": 448,
+      "omitted_empty_predicate": 139,
+      "order_only": 15,
+      "other_content": 6,
+      "redundant_empty_row": 10,
+      "single_candidate": 129,
+      "stored_implicit": 1035,
+      "unresolved_controller": 137
+    }
+  }
+}

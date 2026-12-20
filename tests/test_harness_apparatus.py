@@ -417,3 +417,17 @@ def test_cli_harness_args_round_trip():
     assert cfg.log_path == "a.log"
     assert cfg.log_append is False
     assert cfg.started_at == 1234.5
+
+
+def test_relocated_annotation_prompts(monkeypatch, tmp_path):
+    """Prompt discovery must work independently of the caller's directory."""
+    from pathlib import Path
+
+    from dante_corpus.harness import load_prompts
+    from tools.skel import review
+
+    root = Path(__file__).resolve().parents[1]
+    monkeypatch.chdir(tmp_path)
+    for name in ("morph", "case", "dep", "np", "entity"):
+        assert load_prompts(root / "docs/history" / name)["System Prompt"]
+    assert review.SYSTEM_PROMPT == load_prompts(root / "tools/skel")["System Prompt"]

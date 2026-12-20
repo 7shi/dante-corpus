@@ -152,18 +152,17 @@ def test_fix_aligned_words_count_mismatch_passthrough():
     assert result[1] == rows  # unchanged
 
 
-def test_write_load_round_trip(tmp_path, monkeypatch):
-    monkeypatch.setattr(morph, "MORPH_DIR", tmp_path)
+def test_write_load_round_trip(tmp_path):
     rows = [morph.MorphRow(word="Nel", lemma="in+il", pos="preposition+article",
                            gender="m.", number="sg.", note="contraction"),
             morph.MorphRow(word="mezzo", lemma="mezzo", pos="noun", gender="m.", number="sg.")]
-    morph.write_morph("inferno", 1, [(1, rows)])
-    assert morph.has_morph("inferno", 1)
-    loaded = morph.load_morph("inferno", 1)
+    morph.write_morph("inferno", 1, [(1, rows)], base_dir=tmp_path)
+    assert morph.has_morph("inferno", 1, base_dir=tmp_path)
+    loaded = morph.load_morph("inferno", 1, base_dir=tmp_path)
     assert loaded[1] == tuple(rows)
 
 
-# --- Closed pos / (mood, tense) / feature checks (morph/PLAN.md §3) --------------------
+# --- Closed pos / (mood, tense) / feature checks (docs/history/morph/PLAN.md §3) --------------------
 
 
 def _row(**kw):
@@ -285,10 +284,10 @@ def test_clitic_features_adverbial_readings_by_case():
 
 
 def test_committed_fused_verbs_follow_the_host_head_rule():
-    """Corpus invariant: non-finite fused verbs carry no enclitic person (morph/PLAN.md §3.3)."""
+    """Corpus invariant: non-finite fused verbs carry no enclitic person (docs/history/morph/PLAN.md §3.3)."""
     for canticle, n in (("inferno", 34), ("purgatorio", 33), ("paradiso", 33)):
         for number in range(1, n + 1):
-            for rows in morph.load_morph(canticle, number).values():
+            for rows in api.canto(canticle, number).morph().values():
                 for row in rows:
                     if morph.is_verbal(row.pos) and row.mood in morph.NON_FINITE_MOODS:
                         assert not row.person, (canticle, number, row)
@@ -330,7 +329,7 @@ def test_committed_pronoun_lemmas_follow_the_clitic_form_convention():
     """Corpus invariant: no pronoun lemma departs from the clitic-form convention."""
     for canticle, n in (("inferno", 34), ("purgatorio", 33), ("paradiso", 33)):
         for number in range(1, n + 1):
-            for rows in morph.load_morph(canticle, number).values():
+            for rows in api.canto(canticle, number).morph().values():
                 for row in rows:
                     if "FOREIGN" not in row.note:
                         assert morph.pronoun_lemma_violations(row) == [], (canticle, number, row)

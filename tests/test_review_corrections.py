@@ -1,0 +1,202 @@
+"""Guard the readings reviewed after the paired pilot at 52e299c."""
+
+from dataclasses import replace
+
+from dante_corpus import api, dep, morph
+
+
+def test_reply_forms_preserve_subject_person():
+    for name, number, line, token, person in (
+        ("inferno", 26, 49, 3, "1"),
+        ("purgatorio", 5, 94, 2, "3"),
+        ("inferno", 19, 89, 4, "1"),
+        ("purgatorio", 13, 106, 4, "3"),
+    ):
+        canto = api.canto(name, number)
+        rows = list(canto.morph()[line])
+        form = rows[token - 1]
+        assert (form.lemma, form.mood, form.tense, form.person) == (
+            "rispondere", "indicative", "remote past", person)
+        rows[token - 1] = replace(form, tense="present")
+        assert any(v.kind == "tag" and "rispondere" in v.detail
+                   for v in morph.validate_line(line, canto.line(line).text, rows))
+
+
+def test_locatives_and_reflexive_markers():
+    sites = {
+        "inferno": {
+            "obl": [(1, 60, 4), (2, 101, 7), (3, 95, 4), (24, 99, 2), (26, 54, 1),
+                    (29, 129, 4), (33, 143, 2)],
+            "expl": [(23, 16, 8), (25, 16, 2), (28, 7, 3)],
+        },
+        "purgatorio": {
+            "obl": [(1, 123, 1), (5, 111, 4), (8, 72, 2), (9, 22, 6), (13, 98, 6),
+                    (20, 24, 1), (23, 96, 4), (23, 128, 5), (26, 15, 4)],
+            "expl": [(4, 112, 2), (8, 62, 6), (9, 63, 8), (14, 5, 6), (18, 127, 10)],
+        },
+        "paradiso": {
+            "obl": [(10, 148, 4), (22, 3, 3), (31, 9, 2), (31, 12, 2)],
+            "expl": [(33, 120, 6)],
+        },
+    }
+    for part, groups in sites.items():
+        for relation, addresses in groups.items():
+            for number, line, token in addresses:
+                canto = api.canto(part, number)
+                edge = canto.dep()[line][token - 1]
+                assert edge.deprel == relation, edge
+                roles = [r.role for r in canto.skel_rows()[edge.head_line]
+                         if r.token == edge.head_token and (r.arg_line, r.arg_token) == (line, token)]
+                if relation == "obl":
+                    assert canto.morph()[line][token - 1].lemma == "dove"
+                    assert roles == ["obl"]
+                else:
+                    assert next(r.case for r in canto.case()[line] if r.token == token) == "reflexive"
+                    assert not roles
+
+
+def test_locative_case_diagnostic():
+    forms = [morph.MorphRow("dove", "dove", "adverb"), morph.MorphRow("era", "essere", "verb")]
+    rows = [dep.DepRow(1, 1, "dove", "case", 1, 2), dep.DepRow(1, 2, "era", "root", 0, 0)]
+    issues = dep.validate_unit([1], ["dove era"], {1: rows}, {1: forms})
+    assert any(v.kind == "tag" and "locative" in v.detail for v in issues)
+
+
+def test_result_clause_and_implicit_subject():
+    canto = api.canto("inferno", 26)
+    marker, verb = canto.dep()[53][2:4]
+    assert (marker.deprel, marker.head_line, marker.head_token) == ("mark", 53, 4)
+    assert (verb.deprel, verb.head_line, verb.head_token) == ("advcl", 52, 7)
+    assert canto.morph()[53][2].pos == "conjunction"
+    assert not any(r.token == 3 for r in canto.case().get(53, ()))
+    assert [(r.arg_line, r.arg_token) for r in canto.skel_rows()[53]
+            if r.token == 4 and r.role == "subj"] == [(0, 0)]
+
+
+def test_locative_has_a_finite_governor_at_paradiso_10_148():
+    canto = api.canto("paradiso", 10)
+    head = canto.morph()[148][6]
+    assert (head.lemma, head.pos, head.mood, head.tense, head.person, head.number) == (
+        "insemprare", "verb", "indicative", "present", "3", "sg.")
+    assert {(r.role, r.arg_token) for r in canto.skel_rows()[148] if r.token == 7} == {
+        ("subj", 5), ("obl", 4)}
+
+
+def test_reviewed_reflexives_and_reciprocals():
+    import csv
+    import json
+    from itertools import groupby
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1]
+    with (root / "docs/history/reflexives.tsv").open(encoding="utf-8") as stream:
+        sites = list(csv.DictReader(stream, delimiter="\t"))
+    assert len({(r["part"], r["canto"], r["line"], r["token"]) for r in sites}) == 361
+    for (part, number), group in groupby(sites, lambda r: (r["part"], r["canto"])):
+        path = root / "annotations" / part / f"{int(number):02}.jsonl"
+        with path.open(encoding="utf-8") as stream:
+            rows = {(r["line"], r["token"]): r for r in map(json.loads, stream)}
+        for site in group:
+            key = int(site["line"]), int(site["token"])
+            row = rows[key]
+            head = rows[tuple(row["dep"]["head"])]
+            assert (row["word"], head["word"]) == (site["form"], site["head"]), site
+            assert row["case"] == [site["case"]], site
+            assert row["dep"]["rel"] == site["rel"], site
+            roles = [a["role"] for a in head.get("predicate", []) if tuple(a["target"]) == key]
+            expected = [] if site["rel"].startswith("expl") else [site["rel"]]
+            assert roles == expected, site
+
+
+def test_personal_rimembrarsi_and_dative_rimembrare():
+    rows = [dep.DepRow(1, 1, "ti", "expl", 1, 2), dep.DepRow(1, 2, "rimembra", "root", 0, 0)]
+    clitic = morph.MorphRow("ti", "ti", "pronoun", number="sg.", person="2")
+    head = morph.MorphRow("rimembra", "rimembrare", "verb", number="sg.", person="3")
+    assert dep._experiencer_dative_violations(rows, {1: [clitic, head]})
+    personal = replace(head, word="rimembri", person="2")
+    assert not dep._experiencer_dative_violations(rows, {1: [clitic, personal]})
+    assert dep._experiencer_dative_violations(rows, {1: [clitic, replace(personal, number="pl.")]})
+
+
+def test_reflexive_context_and_passive_subjects():
+    for part, number, line, token, person in (
+        ("inferno", 9, 60, 8, "3"),
+        ("paradiso", 25, 85, 9, "2"),
+        ("purgatorio", 25, 28, 8, "2"),
+    ):
+        assert api.canto(part, number).morph()[line][token - 1].person == person
+    canto = api.canto("inferno", 11)
+    assert canto.dep()[34][0].deprel == "nsubj:pass"
+    assert [(r.role, r.arg_line, r.arg_token) for r in canto.skel_rows()[35]
+            if r.token == 4 and r.role in {"subj", "obj", "iobj"}] == [
+                ("subj", 34, 1), ("subj", 36, 1)]
+
+
+def test_arguments_recovered_from_expletives():
+    for part, number, line, token, relation, case in (
+        ("inferno", 3, 93, 6, "obj", "accusative"),
+        ("inferno", 9, 49, 4, "iobj", "reflexive"),
+        ("inferno", 12, 79, 2, "iobj", "reflexive"),
+        ("inferno", 22, 39, 5, "obj", "reflexive"),
+        ("inferno", 27, 126, 8, "iobj", "reflexive"),
+        ("inferno", 28, 29, 6, "iobj", "reflexive"),
+        ("inferno", 29, 85, 7, "obj", "reflexive"),
+        ("inferno", 33, 33, 1, "iobj", "reflexive"),
+        ("inferno", 33, 58, 7, "iobj", "reflexive"),
+        ("inferno", 33, 111, 4, "iobj", "dative"),
+        ("inferno", 34, 21, 6, "obj", "reflexive"),
+        ("paradiso", 1, 22, 6, "obj", "reflexive"),
+        ("paradiso", 6, 33, 4, "iobj", "reflexive"),
+        ("paradiso", 17, 100, 4, "obj", "reflexive"),
+        ("paradiso", 31, 71, 5, "iobj", "reflexive"),
+        ("purgatorio", 7, 106, 4, "iobj", "reflexive"),
+        ("purgatorio", 11, 39, 6, "obj", "accusative"),
+    ):
+        canto = api.canto(part, number)
+        edge = canto.dep()[line][token - 1]
+        assert edge.deprel == relation, edge
+        assert next(r.case for r in canto.case()[line] if r.token == token) == case
+        assert [r.role for r in canto.skel_rows()[edge.head_line]
+                if r.token == edge.head_token and (r.arg_line, r.arg_token) == (line, token)
+                ] == [relation]
+
+
+def test_carrier_and_passenger():
+    boat = api.canto("inferno", 3)
+    assert boat.dep()[93][2].deprel == "nsubj"
+    assert boat.morph()[93][6].person == "3"
+    wing = api.canto("purgatorio", 11)
+    assert wing.dep()[39][0].deprel == "nsubj"
+    relative = wing.dep()[39][6]
+    assert (relative.deprel, relative.head_line, relative.head_token) == ("acl:relcl", 38, 7)
+    assert api.canto("purgatorio", 7).dep()[106][6].deprel == "obj"
+    assert api.canto("purgatorio", 17).morph()[73][6].person == "2"
+
+
+def test_reassessed_datives_and_parallel_cities():
+    for part, number, line, token, relation in (
+        ("inferno", 26, 110, 5, "iobj"),
+        ("inferno", 26, 111, 5, "iobj"),
+        ("paradiso", 11, 11, 3, "expl"),
+        ("purgatorio", 12, 2, 1, "expl"),
+        ("purgatorio", 20, 55, 2, "iobj"),
+        ("purgatorio", 20, 151, 2, "expl"),
+    ):
+        canto = api.canto(part, number)
+        edge = canto.dep()[line][token - 1]
+        assert edge.deprel == relation, edge
+        assert next(r.case for r in canto.case()[line] if r.token == token) == "reflexive"
+        roles = [(r.line, r.token, r.role) for rows in canto.skel_rows().values()
+                 for r in rows if (r.arg_line, r.arg_token) == (line, token)]
+        assert roles == ([(edge.head_line, edge.head_token, "iobj")] if relation == "iobj" else [])
+
+    voyage = api.canto("inferno", 26)
+    assert voyage.morph()[111][5].person == "1"
+    for line, token in [(110, 7), (111, 8)]:
+        assert voyage.dep()[line][token - 1].deprel == "obj"
+        assert any(r.role == "obj" and (r.arg_line, r.arg_token) == (line, token)
+                   for r in voyage.skel_rows()[line])
+    sciolto = api.canto("paradiso", 11).dep()[10][5]
+    assert (sciolto.deprel, sciolto.head_line, sciolto.head_token) == ("advcl", 12, 3)
+    found = api.canto("purgatorio", 20).morph()[55][0]
+    assert (found.person, found.tense) == ("1", "remote past")

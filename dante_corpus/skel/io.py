@@ -1,8 +1,10 @@
-"""File serialization/deserialization and serve-time helpers for Layer 5."""
+"""File serialization/deserialization and serve-time helpers for the predicate analysis."""
 
 from __future__ import annotations
 
 from pathlib import Path
+
+from .._paths import tsv_path as artifact_path
 
 from ..dep import DepRow
 from ..entity import EntityMention, mention_exits, mention_tokens
@@ -11,7 +13,6 @@ from ..np import NPSpan
 from ..tokenizer import has_alpha, tokenize
 from .derive import _AUX_DEPRELS
 from .models import (
-    SKEL_DIR,
     SkelArg,
     SkelRow,
     SkelTuple,
@@ -84,7 +85,7 @@ def resolve_chunk(
     return result, mismatches
 
 
-# --- Serve-time joins (Layer 3/4 and entity/ <-> Layer 5) --------------------
+# --- Serve-time joins (spans, dependencies, mentions and predicates) --------------------
 
 
 def _iter_np(spans: tuple[NPSpan, ...]):
@@ -94,7 +95,7 @@ def _iter_np(spans: tuple[NPSpan, ...]):
 
 
 def np_head_index(spans: tuple[NPSpan, ...]) -> dict[tuple[int, int], NPSpan]:
-    """(line, head) -> the widest Layer-3 NP headed there, over the whole nested forest."""
+    """(line, head) -> the widest NP headed there, over the whole nested forest."""
     idx: dict[tuple[int, int], NPSpan] = {}
     for span in _iter_np(spans):
         key = (span.line, span.head)
@@ -109,7 +110,7 @@ def morph_index(data: dict[int, tuple[MorphRow, ...]]) -> dict[tuple[int, int], 
 
 
 def arg_np(arg: SkelArg, idx: dict[tuple[int, int], NPSpan]) -> NPSpan | None:
-    """The maximal Layer-3 NP headed at `arg`'s position, or None. Derived, never stored."""
+    """The maximal NP headed at `arg`'s position, or None. Derived, never stored."""
     return idx.get((arg.line, arg.token))
 
 
@@ -124,7 +125,7 @@ def antecedent(pred: SkelTuple, idx: dict[tuple[int, int], DepRow]) -> tuple[int
 
 
 # Dependency relations of a mention's modifiers: a token attached outside the mention by one of
-# these is not the mention's head (e.g. `quel`/`det` when Layer 4 hangs it on the verb).
+# these is not the mention's head (e.g. `quel`/`det` when the dependency analysis hangs it on the verb).
 _ENTITY_MODIFIER_DEPRELS = frozenset({
     "det", "det:poss", "amod", "advmod", "mark", "case", "cc", "punct", "aux", "aux:pass", "cop",
 })
@@ -136,7 +137,7 @@ def entity_head_index(
 ) -> dict[tuple[int, int], EntityMention]:
     """(line, token) -> the widest entity mention headed there.
 
-    A mention's head is a token of its span that Layer 4 attaches outside the span; modifiers
+    A mention's head is a token of its span that the dependency analysis attaches outside the span; modifiers
     (`_ENTITY_MODIFIER_DEPRELS`) are skipped unless no other token leaves the span. Nested
     mentions sharing a head (`Nuovo Iasón` / `Iasón`) resolve to the widest, like
     `np_head_index`. Tokens inside a mention that are not its head (`rifiuto` in `colui che
@@ -173,8 +174,8 @@ def arg_conjuncts(
     """The other members of the coordination `arg` heads, in text order. Derived, never stored.
 
     The skeleton cites a coordinated argument by its head only (rule N1, CORRECTIONS.md §28); the
-    conjuncts are Layer 4's `conj` dependents of that head, walked transitively. A verb conjunct
-    of a nominal head is not a member (rule CD): Layer 4 has promoted it to a clause of its own. An argument fused into its own predicate's
+    conjuncts are the dependency view's `conj` dependents of that head, walked transitively. A verb conjunct
+    of a nominal head is not a member (rule CD): the dependency analysis has promoted it to a clause of its own. An argument fused into its own predicate's
     token (`pred`, a clitic as in "rendili", paradiso 18:83) has none: that token's `conj`
     dependents coordinate the verb, not the clitic.
     """
@@ -213,7 +214,7 @@ def pro_drop_features(
     children_idx: dict[tuple[int, int], list[DepRow]],
 ) -> str:
     """Person/number of a pro-drop ∅ subject, from the predicate's own morphology or its
-    finite aux/cop child. Not stored — recoverable from Layer 2 + Layer 4 at serve time.
+    finite aux/cop child. Not stored — recoverable from morphology and dependencies at serve time.
     """
     own = morph_idx.get((pred.line, pred.token))
     if own and own.person:
@@ -240,18 +241,8 @@ def pro_drop_features(
 _TSV_HEADER = ("line", "token", "word", "role", "arg_line", "arg_token")
 
 
-def _artifact_path(canticle: str, number: int, base_dir: Path | None = None) -> Path:
-    if base_dir is not None:
-        return base_dir / canticle / f"{number:02d}.tsv"
-    from .. import skel as _skel
-    return _skel.SKEL_DIR / canticle / f"{number:02d}.tsv"
-
-
-artifact_path = _artifact_path
-
-
-def write_skel(canticle: str, number: int, lines: list[tuple[int, list[SkelRow]]]) -> Path:
-    path = _artifact_path(canticle, number)
+def write_skel(canticle: str, number: int, lines: list[tuple[int, list[SkelRow]]], *, base_dir: Path) -> Path:
+    path = artifact_path(canticle, number, base_dir)
     path.parent.mkdir(parents=True, exist_ok=True)
     out = ["\t".join(_TSV_HEADER)]
     for no, rows in lines:
@@ -267,20 +258,19 @@ def write_skel(canticle: str, number: int, lines: list[tuple[int, list[SkelRow]]
     return path
 
 
-def has_skel(canticle: str, number: int, base_dir: Path | None = None) -> bool:
-    return _artifact_path(canticle, number, base_dir).exists()
+def has_skel(canticle: str, number: int, base_dir: Path) -> bool:
+    return artifact_path(canticle, number, base_dir).exists()
 
 
 def load_skel(
-    canticle: str, number: int, base_dir: Path | None = None
+    canticle: str, number: int, base_dir: Path
 ) -> dict[int, tuple[SkelRow, ...]]:
     """Load a frozen skeleton artifact: line-number -> SkelRows (no model call). A `token == 0`
     row is the sentinel (processed, no predicates) and is not returned as data.
 
-    `base_dir` reads from an alternate root laid out like `SKEL_DIR` (e.g. a reconstruction
-    run's output) instead of gold; the default reads gold as always.
+    Supply the directory containing the exported canticle folders.
     """
-    path = _artifact_path(canticle, number, base_dir)
+    path = artifact_path(canticle, number, base_dir)
     if not path.exists():
         raise FileNotFoundError(path)
     grouped: dict[int, list[SkelRow]] = {}
@@ -302,17 +292,17 @@ def load_skel(
 
 
 def stray_sentinels(
-    canticle: str, number: int, base_dir: Path | None = None
+    canticle: str, number: int, base_dir: Path
 ) -> list[int]:
     """Line numbers whose artifact carries a `token == 0` sentinel row *and* predicate rows.
 
     `load_skel` drops sentinels as it reads, so `validate_unit` never sees this conflict on a
-    loaded artifact; `skel.py --check` reads the file through here instead. A stale sentinel
+    loaded artifact; this check reads the external file directly. A stale sentinel
     is left behind when a later sync adds a predicate to a once predicate-less line.
     """
     sentinel: set[int] = set()
     predicate: set[int] = set()
-    path = _artifact_path(canticle, number, base_dir)
+    path = artifact_path(canticle, number, base_dir)
     for lineno, text in enumerate(path.read_text(encoding="utf-8").splitlines()):
         if lineno == 0 or not text:
             continue
@@ -321,9 +311,12 @@ def stray_sentinels(
     return sorted(sentinel & predicate)
 
 
-def tuples_canto(canticle: str, number: int) -> tuple[SkelTuple, ...]:
+def tuples_canto(canticle: str, number: int, *, base_dir: Path) -> tuple[SkelTuple, ...]:
     """Serve a canto's skeleton as grouped, identified tuples, ordered by (line, token)."""
-    data = load_skel(canticle, number)
+    return tuples_rows(load_skel(canticle, number, base_dir=base_dir))
+
+
+def tuples_rows(data: dict[int, tuple[SkelRow, ...]]) -> tuple[SkelTuple, ...]:
     result: list[SkelTuple] = []
     for no in sorted(data):
         by_token: dict[int, list[SkelRow]] = {}

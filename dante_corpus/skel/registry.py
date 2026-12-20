@@ -1,4 +1,4 @@
-"""Layer-5 Canonical Rule Registry and live firing metrics."""
+"""Canonical Rule Registry and live firing metrics."""
 
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ from dataclasses import dataclass
 
 @dataclass(frozen=True)
 class Rule:
-    """A registered Layer-5 canonical derivation, normalization, or integrity rule."""
+    """A registered canonical derivation, normalization, or integrity rule."""
 
     id: str
     name: str
@@ -22,7 +22,7 @@ class Rule:
 
 
 class RuleRegistry:
-    """Registry managing Layer-5 rules, active status, firing counts, and corpus samples."""
+    """Registry managing predicate rules, active status, firing counts, and corpus samples."""
 
     def __init__(self, max_samples: int = 12) -> None:
         self._rules: dict[str, Rule] = {}
@@ -128,7 +128,7 @@ def rule_active(id: str, pos: tuple[int, int] | None = None) -> bool:
     return True
 
 
-# Canonical Layer-5 Rule Catalog (28 rules across 3 Parts / 7 Sub-branches)
+# Canonical predicate rules
 _RULES_CATALOG: list[dict[str, str]] = [
     # --- Part 1: Canonical Skeleton Schema & Derivation (1.1 - 1.3) ---
     {
@@ -137,9 +137,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "derivation",
         "branch": "1.1",
         "ud_formulation": "deprel in {root, ccomp, xcomp, csubj, csubj:pass, advcl, acl, acl:relcl, parataxis}",
-        "description": "Clause-head token initiates a predicate tuple unless filtered or redirected to an overt copula verb.",
+        "description": "Admit a clause head after D5 and D4. Use its promoted copulas when D3 supplies them.",
         "ja_name": "節主要部の述語認定",
-        "ja_description": "節主要部ラベル（root, ccomp, xcomp, csubj, advcl, acl, acl:relcl, parataxis）を持つトークンを述語として認定する。",
+        "ja_description": "D5 と D4 の除外条件を適用した後、節主要部を述語にする。D3 で繋辞が昇格していれば、その繋辞を述語にする。",
     },
     {
         "id": "D2",
@@ -147,9 +147,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "derivation",
         "branch": "1.1",
         "ud_formulation": "is_verb_pos(pos) and deprel not in {aux, aux:pass, cop} and has child in ARG_DEPRELS",
-        "description": "Non-auxiliary verb outside clause-head deprels that governs at least one core or oblique argument is promoted as a predicate.",
+        "description": "After the first coordination pass, add any remaining verb with an argument child unless its relation is auxiliary or copular.",
         "ja_name": "項を支配する非助動詞の述語昇格",
-        "ja_description": "節主要部ラベルを持たない動詞であっても、助動詞・繋辞以外で中核項または斜格項を支配する場合は述語に昇格する。",
+        "ja_description": "最初の等位関係の判定後、項を子に持つ未採用の動詞を加える。助動詞・繋辞の依存関係を持つものは除く。",
     },
     {
         "id": "D3",
@@ -157,19 +157,19 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "derivation",
         "branch": "1.1",
         "ud_formulation": "not is_verb_pos(head) and child.deprel == 'cop' and is_verb_pos(child) -> pred=child, attr=head",
-        "description": "When a non-verbal predicate head carries an overt verbal copula (`cop`), the copula verb becomes the canonical predicate and takes the nominal/adjectival head as `attr`.",
+        "description": "Promote each verbal copula of a nonverbal host and cite the host as attr. Redirect clausal links to the last copula. Its own subject takes precedence over the host’s subject.",
         "ja_name": "繋辞動詞の正規述語昇格（コピュラ構文統一）",
-        "ja_description": "名詞・形容詞等の非動詞主要部が動詞の繋辞（cop）を伴う場合、繋辞動詞を正規述語に昇格させ、補語を attr 項として統一表現する。",
+        "ja_description": "非動詞の主要部に付く各繋辞動詞を昇格させ、主要部を attr とする。節への参照は最後の繋辞に向ける。その繋辞自身の主語を主要部の主語より優先する。",
     },
     {
         "id": "D4",
         "name": "secondary_xcomp_filter",
         "kind": "derivation",
         "branch": "1.1",
-        "ud_formulation": "deprel == 'xcomp' and not is_verb_pos(pos) and no ARG_DEPRELS / _AUX_DEPRELS children",
-        "description": "Bare non-verbal `xcomp` complements (`parea fioco`) remain predicative complements of their matrix verb rather than minting redundant empty predicate tuples.",
+        "ud_formulation": "xcomp + no verbal tag + no child in ARG_DEPRELS or _AUX_DEPRELS -> skip D1",
+        "description": "Skip clause-head promotion for a nonverbal or untagged xcomp without argument or auxiliary children. D7 assigns the final role after copula redirection.",
         "ja_name": "二次述語形容詞・名詞（裸の xcomp）の重複述語抑止",
-        "ja_description": "独自の項や助動詞を持たない非動詞の xcomp 補語（parea fioco の fioco 等）は主節動詞の補語に留め、空の重複述語タプルを生成しない。",
+        "ja_description": "非動詞または形態情報のない xcomp が項・助動詞・繋辞を子に持たなければ、節主要部としての昇格を見送る。繋辞への参照の振り替え後に D7 が最終的な役割を決める。",
     },
     {
         "id": "D5",
@@ -177,9 +177,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "derivation",
         "branch": "1.1",
         "ud_formulation": "(pos == conjunction without args) or (non-verb head of 'orphan' child)",
-        "description": "Argument-less conjunctions attached in clause-head slots and non-verbal heads of gapped `orphan` clauses are excluded from false predicate promotion.",
+        "description": "Skip conjunctions without argument children and nonverbal or untagged heads of orphan dependents in the clause-head pass.",
         "ja_name": "無項接続詞・空所化残余主要部の述語除外",
-        "ja_description": "節主要部位置に置かれた項を持たない接続詞や、動詞省略節（orphan）の非動詞主要部が誤って述語化されるのを防ぐ。",
+        "ja_description": "項を持たない接続詞と、orphan の主要部で非動詞または形態情報のないものを節主要部の候補から除く。",
     },
     {
         "id": "D6",
@@ -187,19 +187,19 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "derivation",
         "branch": "1.1",
         "ud_formulation": "deprel == 'conj' resolving to predicate and (is_verb_pos or has arg/aux child)",
-        "description": "Coordinate `conj` dependents resolving to a clause predicate are promoted when verbal (including pass-2 finite verb conjuncts) or when governing arguments/auxiliaries.",
+        "description": "Follow the coordination chain to a predicate, copular host or clause head. Exclude conjunctions and gapped conjuncts. Nonverbs need an argument or auxiliary child. The second pass admits only person-marked verbs.",
         "ja_name": "等位接続された述語の昇格",
-        "ja_description": "述語に連なる等位要素（conj）のうち、動詞（第2パスの定形動詞を含む）または独自の項・繋辞を持つ要素を述語として昇格させる。",
+        "ja_description": "等位関係を述語・繋辞の主要部・節主要部までたどる。接続詞と動詞省略節の等位項は除く。非動詞には項・助動詞・繋辞のいずれかの子が必要。2回目は人称情報のある動詞に限る。",
     },
     {
         "id": "D7",
         "name": "core_and_clausal_arguments",
         "kind": "derivation",
         "branch": "1.2",
-        "ud_formulation": "nsubj/csubj -> subj; obj -> obj; iobj -> iobj; attr -> attr; xcomp -> xcomp; ccomp -> ccomp",
-        "description": "Direct UD core and clausal dependents map onto canonical skeleton roles, redirecting clausal targets through `D3` copula promotion.",
+        "ud_formulation": "xcomp -> xcomp if predicate else attr, ccomp -> ccomp if predicate else obj",
+        "description": "Map nominal and clausal subjects to subj, including passive variants. Preserve obj and iobj subject to D12. Read legacy attr directly. Redirect clausal targets via D3 before testing membership in the predicate set.",
         "ja_name": "中核項および節補部のロール導出",
-        "ja_description": "UDの中核項（nsubj/csubj→subj, obj, iobj, attr）および節補部（xcomp, ccomp）を正規ロールへ写像し、節補部の参照先は D3 の繋辞昇格に連動させる。",
+        "ja_description": "受動を含む名詞主語・節主語を subj とする。obj と iobj は D12 の補正を除き維持し、旧形式の attr はそのまま読む。D3 で参照先を振り替えた後、述語なら xcomp・ccomp を維持し、述語集合の外ならそれぞれ attr・obj とする。",
     },
     {
         "id": "D8",
@@ -207,9 +207,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "derivation",
         "branch": "1.2",
         "ud_formulation": "deprel in {obl, obl:agent} -> obl:<prep_lemma> (via case child) or bare obl",
-        "description": "Oblique dependents (`obl`, `obl:agent`) carry `obl:<prep>` qualified by their governing preposition lemma, or bare `obl` when preposition-less.",
+        "description": "Use the first case child by token index. Take the first lemma component before + and normalize it. Use plain obl when no lemma is available.",
         "ja_name": "前置詞斜格のレンマ修飾と裸斜格の導出",
-        "ja_description": "斜格項（obl, obl:agent）に前置詞（case 子ノード）がある場合は正規化レンマ付きの obl:<prep> とし、前置詞がない場合は裸の obl とする。",
+        "ja_description": "トークン番号順で最初の case の子から、+ より前の見出し語を取り出して正規化する。見出し語がなければ単独の obl とする。",
     },
     {
         "id": "D9",
@@ -217,9 +217,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "derivation",
         "branch": "1.2",
         "ud_formulation": "non-subj ARG_DEPRELS attached to aux/cop child (or inverted non-verb cop child)",
-        "description": "Arguments attached to an auxiliary/copula token in periphrasis (and inverted non-verbal `cop` complements) are collected onto the governing predicate.",
+        "description": "For a predicate outside the promoted copula path, recover non-subject argument relations absent from its direct children. An inverted nonverbal cop child supplies attr.",
         "ja_name": "助動詞・繋辞側に付着した項の回収",
-        "ja_description": "迂言形の助動詞・繋辞トークンに付着した非主語項（および逆向きに cop 付与された名詞・形容詞補語）を述語本体へ回収する。",
+        "ja_description": "昇格した繋辞以外の述語では、直属の子に同じ依存関係がない主語以外の項を助動詞などから回収する。逆向きに付いた非動詞の cop の子は attr とする。",
     },
     {
         "id": "D10",
@@ -227,9 +227,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "derivation",
         "branch": "1.2",
         "ud_formulation": "verb+pronoun with case in {accusative->obj, dative->iobj, ablative/locative->obl}",
-        "description": "Distinct-participant enclitic pronouns fused onto a verb (`Rispuosemi`, `dipartilla`, `faccel`) are derived as self-positioned arguments from the `case/` annex, excluding `reflexive` voice markers; one fused onto an `aux`/`aux:pass` (`averlo visto`, `potert' … far`) is an argument of the predicate the auxiliary serves.",
+        "description": "Read participant slots on a verb fused with pronouns. Cite the verb itself or the attached auxiliary carrying the pronouns. Skip auxiliaries promoted by D3.",
         "ja_name": "動詞接合代名詞（エンクリティック）項の導出",
-        "ja_description": "動詞に融合した接合代名詞（Rispuosemi, dipartilla, faccel 等）について、case アネックスの格に基づき独立参与者の項（obj, iobj, obl）を導出する（再帰態マーカー reflexive は除外）。助動詞（aux/aux:pass）に融合した接語（averlo visto, potert' … far 等）は、その助動詞が仕える述語の項とする。",
+        "ja_description": "代名詞と融合した動詞の格スロットを読み、述語自身または代名詞を含む助動詞を参照する。D3 で昇格した繋辞は助動詞として扱わない。",
     },
     {
         "id": "D11",
@@ -237,19 +237,19 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "derivation",
         "branch": "1.2",
         "ud_formulation": "deprel == 'expl' with non-reflexive case in {dative->iobj, accusative->obj, ablative/locative->obl}",
-        "description": "Separate `expl`-tagged clitics that `case/` identifies as distinct participants (`sen`, ethical dative `mi`, locative `ci`/`vi`) become arguments, while inherent `reflexive` clitics (`mi ritrovai`) are excluded.",
+        "description": "For an expl child, add one argument per recognized participant slot. Reflexive and vocative slots contribute none.",
         "ja_name": "分離接語（expl）における独立参与者の抽出と再帰接語の統一除外",
-        "ja_description": "Layer 4 で expl とされた接語のうち、case アネックスが独立参加者（与格・対格・奪格・処格）と判定したものを項として復元し、純粋な再帰マーカー（reflexive）は一貫して除外する。",
+        "ja_description": "expl の子について、参与者を示す格スロットごとに項を加える。再帰と呼格のスロットからは項を作らない。",
     },
     {
         "id": "D12",
         "name": "case_corroborated_clitic_role",
         "kind": "derivation",
         "branch": "1.2",
-        "ud_formulation": "pronoun in {obj, iobj} disambiguated by case/ in {accusative->obj, dative->iobj}",
-        "description": "Single-slot pronoun arguments attached as `obj` or `iobj` take their definitive `obj`/`iobj` role from `case/` when Layer 4's accusative/dative label disagrees.",
+        "ud_formulation": "direct object role conflicts with one accusative or dative slot",
+        "description": "Switch obj to iobj for a single dative slot or iobj to obj for a single accusative slot. Multi-slot tokens bypass this correction.",
         "ja_name": "代名詞格アネックスによる直接・間接目的語ロールの確定",
-        "ja_description": "代名詞の obj / iobj について、Layer 4 の依存ラベルと case アネックスの単一格（accusative / dative）が食い違う場合、格アネックスに従ってロールを確定する。",
+        "ja_description": "格スロットが1つだけなら、与格の obj を iobj に、対格の iobj を obj に直す。複数スロットには適用しない。",
     },
     {
         "id": "D13",
@@ -257,9 +257,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "derivation",
         "branch": "1.3",
         "ud_formulation": "unsubordinated verbal conj takes the overt subj of the nearest earlier conjunct (earlier sibling conj nearest first, then the first conjunct, then outward through nested coordination; cut at a mark-bearing conjunct or, for an asyndetic conj, at a non-verbal donor; none for an impersonal-si conj or an impersonal predicate with a clausal complement)",
-        "description": "An unsubordinated verbal `conj` predicate without its own subject inherits the overt subject of the nearest earlier conjunct: the earlier sibling conjuncts nearest first, then the first conjunct (every conjunct attaches to the first), then outward through a nested coordination; a subordinated (`mark`-bearing) conjunct stops the search. A conjunct with an impersonal `si` (`expl:impers`, or `expl` flagged `impersonal` in Layer 2), or an impersonal predicate (`convenire`, `bisognare`, `occorrere`) with a clausal complement, inherits nothing; a conjunct without its own `cc` stops at a non-verbal donor.",
+        "description": "A subjectless verbal conjunct searches earlier siblings before the coordination head. A marked donor stops the search. Exclude marked and impersonal recipients and restrict asyndetic inheritance from nominal donors.",
         "ja_name": "等位動詞間の主語継承と境界遮断",
-        "ja_description": "主語を持たない非従属の等位動詞（conj）は、直前の等位項から顕在主語を継承する。探す順は、手前の兄弟の等位項（近い順）、次に第1等位項（等位項はすべて第1等位項に付く）、さらに入れ子の等位構造の外側である。従属接続詞（mark）を持つ等位項に当たれば継承を遮断する。非人称の si（expl:impers、または Layer 2 で impersonal 指定の expl）を持つ等位動詞や、節補語を持つ非人称述語（convenire、bisognare、occorrere）は継承しない。自身の cc を持たない等位項は、非動詞の供給元で探索を止める。",
+        "ja_description": "主語を欠く等位動詞では、先行する兄弟を近い順に調べてから等位構造の主要部を調べる。mark のある供給元で探索を打ち切る。mark を持つ述語や非人称述語は継承せず、接続詞のない場合は名詞述語からの継承を制限する。",
     },
     {
         "id": "D14",
@@ -267,9 +267,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "derivation",
         "branch": "1.3",
         "ud_formulation": "finite verb (own person or finite aux/cop) without overt/inherited subj -> subj=(0, 0)",
-        "description": "Every finite predicate still lacking an overt or inherited subject receives an explicit pro-drop null subject `subj = (0, 0)` (`∅`).",
+        "description": "If no subject was found, a person feature on the predicate or an auxiliary or copula child of the predicate or host licenses subj at (0, 0).",
         "ja_name": "定形述語におけるゼロ主語（Pro-Drop ∅）の付与",
-        "ja_description": "顕在主語も継承主語も持たない定形述語（自身の活用または定形助動詞により人称を持つもの）に対し、明示的なゼロ主語 subj = (0, 0)（∅）を付与する。",
+        "ja_description": "主語が見つからず、述語自身、または述語かその主要部に付く助動詞・繋辞に人称情報があれば、subj に (0, 0) を与える。",
     },
     {
         "id": "D15",
@@ -279,17 +279,17 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "ud_formulation": "gapped conj + orphan children paired onto matrix argument slots (pro-drop ∅ queued last); a gapped first conjunct fills the slots of its nearest full conj predicate only; a gapped conj of an argument takes that argument's role",
         "description": "Coordinate gapped clauses (`conj` governing `orphan` remnants) fill the matrix predicate's argument slots a second time, matching prepositional slots first and placing `∅` behind overt slots. When the gapped clause comes first it heads the coordination, and its remnants fill the slots of the nearest full predicate among its `conj` children, not of later conjuncts or of the predicate it hangs on. When the gapped conjunct hangs on the argument it parallels, it takes that argument's role and only its orphans are paired, never onto the subject. A prepositional remnant with no parallel slot is an oblique of its own; a verbal remnant pairs only with a clausal slot of its own mood (an article makes it nominal); an adverbial remnant fills no slot.",
         "ja_name": "動詞省略（Gapping）等位節の残余項スロット割り当て",
-        "ja_description": "動詞が省略された等位節（orphan 子ノードを持つ conj）の残余要素を主節述語の項スロットへ再割り当てする（前置詞一致を優先し、ゼロ主語スロットは末尾に回す）。動詞省略節が先に来て等位構造の主要部になる場合は、その conj のうち最も近い完全な述語の項スロットへだけ割り当てる（後続の conj や、省略節が付く述語には割り当てない）。動詞省略節が並行する項に conj として付く場合は、その項の役割を引き継ぎ、orphan だけを（主語以外の）スロットへ割り当てる。対応するスロットのない前置詞付き残余は独自の斜格とし、動詞の残余は同じ法の節スロットとだけ組み（冠詞が付けば名詞扱い）、副詞の残余はスロットを埋めない。",
+        "ja_description": "動詞省略節の残余要素を主節の項に対応させる。前置詞の一致を優先しゼロ主語を最後に回す。省略節が先頭なら最も近い完全な等位述語を使う。対応する項に直接付く等位項はその役割を引き継ぎ、残りの orphan は主語以外に割り当てる。対応のない前置詞句は独立した斜格とする。動詞は同じ法の節に合わせ、冠詞付きなら名詞扱いとし、副詞は割り当てない。",
     },
     {
         "id": "D16",
         "name": "gapped_remnant_case_claim",
         "kind": "derivation",
         "branch": "1.3",
-        "ud_formulation": "gapped remnant with case/ in {nominative->subj, accusative->obj, dative->iobj}",
-        "description": "Before positional slot pairing in `D15`, any gapped remnant with a pronoun `case/` value claims its matching core slot regardless of surface word order.",
+        "ud_formulation": "single slot: ablative or locative -> obl, otherwise unique matching subj, obj or iobj",
+        "description": "Before positional pairing, ignore multi-slot case values. Assign ablative and locative remnants to bare obl. For other values, claim a core slot only if exactly one remaining slot matches.",
         "ja_name": "格アネックスによる省略節残余項のスロット優先確定",
-        "ja_description": "交差配列や倒置を含む動詞省略節において、語順による割り当ての前に case アネックスの格（主格・対格・与格）を用いて残余代名詞のスロットを確定する。",
+        "ja_description": "語順による割り当ての前に単一格の残余要素を調べる。奪格・処格は単独の obl とする。それ以外は適合する中核項の空きがちょうど1つの場合に限り割り当てる。",
     },
     # --- Part 2: Subject Resolution & Cross-Layer Normalization (2.1 - 2.2) ---
     {
@@ -298,9 +298,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "subject_authority",
         "branch": "2.1",
         "ud_formulation": "derived subj == (0, 0) licensed to resolve to concrete in-unit nominal/pronoun unless subject_agreement == 'disagree'",
-        "description": "Where mechanical derivation yields only pro-drop `∅`, the skeleton licenses a concrete in-unit subject token when grammatically resolved, but not one that Layer 2 says disagrees with the verb in person or number (a vocative addressee, the speaker of a quoted imperative), nor one that Layer 4 attaches as a function word (`mark`, `advmod`, `cc`, `case`, `det`, `aux`: a conjunction *che*, a comparative *tal*); a clausal subject is not tested for agreement.",
+        "description": "Compare a derived null subject with an omitted, null or concrete subject. A concrete citation must pass the nominal and agreement checks. Unknown agreement alone does not exclude it.",
         "ja_name": "ゼロ主語（∅）の文内具体主語への解決認可",
-        "ja_description": "機械導出がゼロ主語（0, 0）となる箇所において、同一ユニット内に文脈・統語上特定可能な具体主語トークンがある場合はその解決値を認可する。ただし Layer 2 で動詞と人称・数が一致しない主語（命令形の呼びかけ相手、引用された命令の話者など）や、Layer 4 が機能語（`mark`・`advmod`・`cc`・`case`・`det`・`aux`。接続詞の che、比較の tal など）として付ける語は認可しない。節主語は一致を判定しない。",
+        "ja_description": "導出したゼロ主語に対して、主語の記載なし、ゼロ主語、具体的な参照先を許容する。具体的な参照先には名詞性と一致の検査を行う。一致が不明というだけでは除外しない。",
     },
     {
         "id": "S2",
@@ -308,9 +308,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "subject_authority",
         "branch": "2.1",
         "ud_formulation": "non-finite xcomp/advcl/ccomp inherits controller from matrix {subj, obj, iobj, obl, +pronoun}",
-        "description": "Non-finite predicates (infinitives, gerunds, participles) lacking a local `nsubj` resolve their subject along the governing control/raising chain (including fused-clitic controllers).",
+        "description": "When derivation supplies no subject, test a proposed subject against reachable controllers or the null coordinate. An unresolved search leaves the candidate set open. N1 and N2 can license equivalent citations.",
         "ja_name": "非定形述語のコントロール・繰り上げ主語解決",
-        "ja_description": "局所主語を持たない不定詞・ジェルンディオ・分詞について、主節側のコントロール連鎖（主語・目的語・斜格・接合代名詞）から主語を解決する。",
+        "ja_description": "導出に主語がなければ、提案された主語を到達可能な制御元とゼロ座標に照らす。探索で解決できない場合は候補集合を限定しない。N1・N2 による等価な参照も認める。",
     },
     {
         "id": "S3",
@@ -318,9 +318,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "subject_authority",
         "branch": "2.1",
         "ud_formulation": "deprel in {acl, acl:relcl} -> modified head nominal or co-indexed relative pronoun",
-        "description": "Adnominal participles and reduced relative predicates (`acl`, `acl:relcl`) resolve their subject to the modified head nominal or its co-indexed relative pronoun.",
+        "description": "Use the adnominal control search for acl and acl:relcl, looking through a promoted copula to its host. Check a proposed subject against the resulting candidates.",
         "ja_name": "連体分詞・縮約関係節の被修飾名詞主語解決",
-        "ja_description": "名詞を修飾する分詞節・関係節（acl, acl:relcl）において、被修飾主要部名詞（または同一指標の関係代名詞）を主語として解決する。",
+        "ja_description": "acl・acl:relcl では連体修飾の主語候補を探索する。昇格した繋辞からは主要部に戻り、提案された主語を候補と照合する。",
     },
     {
         "id": "S4",
@@ -328,9 +328,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "subject_authority",
         "branch": "2.1",
         "ud_formulation": "subject_agreement == 'disagree' or donor_predicate_disagrees -> drop D13 inherited subj",
-        "description": "When a coordinate inherited subject (`D13`) clashes in person or number with the target verb or donor verb, the clashing subject is dropped in favor of `∅` or control resolution, whether or not the stored row repeats it; the stored row keeps the same subject only where the target verb itself agrees, and control resolution and the coordination-head match accept only a subject that agrees.",
+        "description": "On an agreement clash, allow a null or absent subject. Retain the inherited citation if only the donor clashes and the target does not disagree.",
         "ja_name": "人称・数不一致による等位継承主語の棄却と再解決",
-        "ja_description": "等位継承された主語（D13）が対象動詞または供給元動詞と人称・数で矛盾する場合、保存行が同じ主語を持つかどうかにかかわらず、誤った継承主語を棄却してゼロ主語（∅）またはコントロール主語へ切り替える。保存行が同じ主語を保てるのは対象動詞自身と一致する場合だけで、コントロール解決と等位主要部の主語一致も一致する主語だけを認める。",
+        "ja_description": "一致に矛盾があればゼロ主語または主語の記載なしを認める。供給元だけに矛盾があり、対象述語とは矛盾しなければ、継承した参照先を維持できる。",
     },
     {
         "id": "N1",
@@ -340,27 +340,27 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "ud_formulation": "walk {conj, appos, flat, compound} within nominal domain to coordination head",
         "description": "Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains.",
         "ja_name": "等位項・同格・複合固有名詞の主要部正規化",
-        "ja_description": "等位接続された名詞項（conj）、同格（appos）、複数語固有名詞（flat）への引用を、節境界を越えない範囲で等位構造の先頭主要部へ正規化する。",
+        "ja_description": "名詞の等位関係・同格・flat・compound を主要部までたどり、節の動詞連鎖に踏み込まない範囲で参照先を正規化する。",
     },
     {
         "id": "N2",
         "name": "np_head_equivalence",
         "kind": "normalization",
         "branch": "2.2",
-        "ud_formulation": "Layer-3 NPSpan(start..end, head) unifies modifier/determiner attachment with NP head",
-        "description": "When Layer 4's dependency edge and Layer 3's `NPSpan.head` land on different tokens of the same noun phrase, citations normalize onto a single canonical head.",
-        "ja_name": "Layer 3 名詞句主要部と Layer 4 依存付着点の等価正規化",
-        "ja_description": "同一の名詞句スパン内で Layer 3 の句主要部（head）と Layer 4 の依存付着トークンが異なる場合、同一項への引用として正規化する。",
+        "ud_formulation": "both citations in [start, end] and one equals NPSpan.head",
+        "description": "Compare two distinct token citations inside a single nominal span on the same line. One citation must be the head of that span.",
+        "ja_name": "名詞句主要部と依存付着点の等価正規化",
+        "ja_description": "同じ行の1つの名詞句に含まれる異なる2位置を比較する。どちらかがその名詞句の主要部である場合に限り等価とする。",
     },
     {
         "id": "N3",
         "name": "multiword_preposition_stack",
         "kind": "normalization",
         "branch": "2.2",
-        "ud_formulation": "case head with fixed child (e.g. dinanzi a, in su, dietro a) -> governing nominal & head lemma",
-        "description": "Complex multi-word prepositions connected via `fixed` edges resolve through the preposition stack to the governing nominal argument and primary preposition lemma.",
-        "ja_name": "複合前置詞スタック（fixed 連鎖）の正規化",
-        "ja_description": "fixed 関係で結ばれた複合前置詞（dinanzi a, in su, dietro a 等）を束ね、支配される名詞主要部と先頭前置詞レンマへ正規化する。",
+        "ud_formulation": "first case marker has a fixed child -> record event only",
+        "description": "Record a fixed child of the selected case marker. D8 still uses the marker lemma when this counter is disabled.",
+        "ja_name": "前置詞標識に付く fixed の計測",
+        "ja_description": "選択した case 標識に fixed の子があることを記録する。この計測を無効にしても D8 は標識の見出し語を使う。",
     },
     {
         "id": "N4",
@@ -368,9 +368,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "normalization",
         "branch": "2.2",
         "ud_formulation": "articulated/archaic prepositions (nel->in, pel->per, sanza->senza, fra->tra, inver'->verso)",
-        "description": "Articulated contractions and archaic poetic preposition spellings normalize onto a closed canonical `obl:<prep>` lemma vocabulary.",
+        "description": "Normalize preposition variants using the lemma table. Count changed spellings and compound lemmas. D8 splits off the first component independently.",
         "ja_name": "冠詞融合・古語前置詞レンマの標準形正規化",
-        "ja_description": "冠詞融合形（nel→in, del→di, pel→per）や詩的異表記（sanza→senza, inver'→verso, fra→tra）を統一された標準 obl:<prep> ロール名へ正規化する。",
+        "ja_description": "対応表で前置詞の異形を正規化する。表記が変わった場合と複合見出し語を数える。先頭成分の切り出しは D8 が独立して行う。",
     },
     # --- Part 3: Structural Integrity & Admissibility Gates (3.1) ---
     {
@@ -379,9 +379,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "integrity",
         "branch": "3.1",
         "ud_formulation": "in-unit bounds & word match; (0,0) only for subj/empty; arg==pred only for verb+pronoun; ccomp/xcomp in preds",
-        "description": "Hard structural gate verifying token coordinates, surface word anchors, `(0, 0)` sentinel placement, fused-verb-only self-citation, and clausal target existence.",
+        "description": "Check sentinel placement, predicate spelling, duplicate rows, self-reference and argument bounds. Require xcomp and ccomp targets to be predicates. Role vocabulary is checked separately.",
         "ja_name": "トークン座標・語形一致・節補部参照先のハード整合性検証",
-        "ja_description": "ユニット内のトークン範囲、表層語形の一致、ゼロ番地 (0,0) の主語限定、自己参照の接合代名詞動詞への限定、および ccomp/xcomp 参照先の述語実在性を厳格に検証する。",
+        "ja_description": "番兵行の配置、述語の語形、重複行、自己参照、項の座標範囲を検査する。xcomp と ccomp は述語を指す必要がある。役割の語彙は別に検査する。",
     },
     {
         "id": "V2",
@@ -389,9 +389,9 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "kind": "membership",
         "branch": "3.1",
         "ud_formulation": "arg in NP_heads | pronouns | predicates | adverbial_obl | ARG_DEPRELS",
-        "description": "Every non-null core or oblique argument must head a Layer-3 NP, be a pronoun/relativizer, be an in-unit predicate, or occupy a licensed adverbial/UD argument position.",
+        "description": "Check non-null subject, object and oblique citations against nominal heads, pronouns, predicates and dependency arguments. Allow supported adverbs, fused forms, auxiliary and coordination links and eligible marker slots. Skip attr and clausal complements.",
         "ja_name": "項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート",
-        "ja_description": "すべての非ゼロ項が、Layer 3 名詞句主要部・代名詞・ユニット内述語・副詞的斜格・UD項位置のいずれかとして文法的に認容される位置にあることを検証する。",
+        "ja_description": "ゼロ座標以外の主語・目的語・斜格を、名詞句主要部、代名詞、述語、依存関係上の項と照合する。条件を満たす副詞、融合形、助動詞・等位関係経由の参照、節標識位置の項も認める。attr と節補部は対象外。",
     },
     {
         "id": "V3",
@@ -408,20 +408,20 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "name": "multi_slot_fused_clitic_license",
         "kind": "dual_role",
         "branch": "3.1",
-        "ud_formulation": "pos.count('pronoun') >= 2 with distinct supporting case/ slots (e.g. dative+accusative)",
-        "description": "Tokens fusing two distinct-participant pronouns (`gliel'`, `faccel`, `dammelo`) corroborated by multi-slot `case/` values legitimately fill two argument roles on one predicate.",
+        "ud_formulation": "multiple pronoun components + compatible role pair and slot evidence when available",
+        "description": "Require at least two pronoun components. Check distinct supporting slots when case data exists. Without a case entry, allow obj paired with iobj or obl:a.",
         "ja_name": "複数代名詞融合トークン（二重接語）の複数ロール認可",
-        "ja_description": "2つの代名詞が融合したトークン（gliel', faccel 等）について、case アネックスの複数スロット（dative+accusative 等）が裏付ける場合に限り同一述語での2ロール充足を認可する。",
+        "ja_description": "代名詞成分が2つ以上あることを要求する。格情報があれば異なるスロットによる裏付けを調べる。格の記載がなければ obj と iobj または obl:a の組を認める。",
     },
     {
         "id": "V5",
         "name": "reflexive_clitic_subject_gate",
         "kind": "membership",
         "branch": "3.1",
-        "ud_formulation": "role == subj and arg != (0,0) => not (deprel(arg) ~ expl* and case(arg) ~ reflexive*)",
-        "description": "An overt subject never cites a reflexive `expl` clitic (*si*, *mi*, *ti*): the clitic stays out of argument slots, and the subject is overt elsewhere or pro-dropped. A clitic fused onto an infinitive that is itself a clausal subject (`nsubj`) is not affected.",
+        "ud_formulation": "overt subject + expl prefix + (missing case table or reflexive prefix) -> violation",
+        "description": "Reject a subject on an expl-prefixed dependency with a reflexive case prefix. Without a case table, reject all expl-prefixed subject citations.",
         "ja_name": "再帰接語の主語化禁止ゲート",
-        "ja_description": "顕在主語（subj）は再帰の expl 接語（si, mi, ti）を指してはならない。接語は項スロットに入らず、主語は別に顕在するかゼロ主語となる。接語が融合した不定詞そのものが節主語（nsubj）となる場合は対象外。",
+        "ja_description": "依存関係が expl で始まり格が reflexive で始まるトークンを主語として認めない。格の表自体がなければ expl で始まるすべての主語参照を退ける。",
     },
 ]
 

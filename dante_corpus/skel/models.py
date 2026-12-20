@@ -1,4 +1,4 @@
-"""Core dataclasses and constants for Layer 5 skeleton."""
+"""Core dataclasses and constants for the predicate skeleton."""
 
 from __future__ import annotations
 
@@ -6,7 +6,6 @@ import dataclasses
 import re
 from dataclasses import dataclass, field
 
-from .._paths import SKEL_DIR
 from ..case import CaseRow
 from ..dep import DepRow, index as dep_index
 from ..morph import MorphRow, Violation
@@ -32,9 +31,9 @@ def canon_header(header: str) -> str | None:
     return _HEADER_ALIASES.get(header.strip().lower())
 
 
-# Frozen role vocabulary (measure-then-freeze, mirrors `dep.DEPRELS`; see PLAN.md). `subj`
+# Frozen role vocabulary (measure-then-freeze, mirrors `dep.DEPRELS`; see docs/rules/ANNOTATION.md). `subj`
 # merges UD `nsubj`/`nsubj:pass`/`csubj`/`csubj:pass` — passivity/clausal-ness is derivable
-# from Layer 4 at serve time, so the skeleton doesn't need separate labels for it. `""` is the
+# from the dependency analysis at serve time, so the skeleton doesn't need separate labels for it. `""` is the
 # zero-argument-predicate marker (see `SkelRow`), not a role.
 ROLES = frozenset({"subj", "obj", "iobj", "attr", "xcomp", "ccomp", "obl"})
 OBL_RE = re.compile(r"obl:[a-zàèéìòù']+")
@@ -133,7 +132,7 @@ def _row_sort_key(row: SkelRow) -> tuple[int, int, int, int]:
 # 1. NP-head relative-pronoun word forms accepted by the membership soft check.
 _REL_PRONOUN_WORDS = frozenset({"che", "ch'", "cui", "qual", "quale", "chi"})
 
-# 2. Preposition normalization map (Layer-4 case-child word forms to canonical lemma).
+# 2. Preposition normalization map (dependency case-child word forms to canonical lemma).
 _PREP_LEMMA_NORM = {
     **{k: "senza" for k in ("sanza", "sanz", "sanz'", "sans")},
     **{k: "sopra" for k in ("sovra", "sovr'", "sovr", "sor", "sovresso")},
@@ -160,7 +159,7 @@ _PREP_LEMMA_NORM = {
 # 3. Clausal relative-pronoun word forms (rules CE, DC, DK).
 _RELATIVE_PRONOUNS = ("che", "ch", "cui", "chi")
 
-# 4. Comparative particles in Layer-4 case slot (rules AK, DM).
+# 4. Comparative particles in dependency case slot (rules AK, DM).
 _COMPARATIVE_PARTICLES = ("come", "com", "qual", "quale", "quali")
 
 # 5. Comparative lemmas (rules AK, DM).
@@ -176,7 +175,7 @@ _LOCATIVE_RELATIVE_LEMMAS = frozenset({"dove", "ove", "onde"})
 
 @dataclass(frozen=True)
 class LanguagePack:
-    """Language-specific constants for Layer 5 skeleton derivation and verification."""
+    """Language-specific constants for the predicate skeleton derivation and verification."""
 
     prep_lemma_norm: dict[str, str]
     rel_pronoun_words: frozenset[str]
@@ -214,7 +213,7 @@ def _canonicalize_role(role: str) -> str:
 
 @dataclass
 class GrammarContext:
-    """Encapsulates multi-layer grammatical annotations (Layers 1-4) for a parse unit."""
+    """Encapsulates the grammatical views for a parse unit."""
 
     nos: list[int]
     texts: list[str]

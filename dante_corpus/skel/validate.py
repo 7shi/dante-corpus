@@ -1,4 +1,4 @@
-"""Validation engine for Layer 5 (hard and soft checks, divergence classification)."""
+"""Validation engine for predicate arguments (hard and soft checks, divergence classification)."""
 
 from __future__ import annotations
 

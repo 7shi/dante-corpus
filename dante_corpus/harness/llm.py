@@ -5,9 +5,9 @@ was removed (2026-09-07): this is the half of that module the fixed-context
 loop actually uses — a `generate(messages) -> text` closure over
 `llm7shi.Client`, plus the request-level observability every live run records.
 
-The adapter policy is `../HARNESS.md` §2: one stateful `Client` per
+The adapter policy is `docs/HARNESS.md` §5: one stateful `Client` per
 session, reused across turns, reset at session boundaries with pacing state
-deliberately surviving (`../stages/03.md` §2.C).
+deliberately surviving.
 
 Every live request flows through `llm7shi_generate`, which reads
 `_LLM_REQUEST_CONTEXT` to stamp its `llm_request` / `llm_response` JSONL pair
@@ -166,7 +166,7 @@ def llm7shi_generate(
     the session runner calls ``transport.reset()`` (forwarded to ``generate.
     reset``), which regenerates the Client instance for the next session.
 
-    **What is sent** (../stages/03.md record S3.7): the transcript verbatim, every
+    **What is sent**: the transcript verbatim, every
     call. Transcript compaction was designed, implemented, measured and
     **removed** — every shape of it (results-only, newest-turn-only, digests)
     bought ≤ 0.5% of the wire while degrading the model's view of its own
@@ -177,7 +177,7 @@ def llm7shi_generate(
     the prefix changes. A repeated call at the same transcript position finds
     the mirror *ahead* and rebuilds, exactly like the old length sync.
 
-    **Pacing (../stages/03.md §2.C)**, at the single send point and deliberately
+    **Pacing**, at the single send point and deliberately
     surviving ``reset()`` (session boundaries are sends too):
 
     - ``min_send_interval`` (seconds, 0 = off): sleep until the last send
@@ -187,7 +187,7 @@ def llm7shi_generate(
     Rate-limit responses (HTTP 429) are handled by `llm7shi.Client`'s own
     backoff (``api_retry_seconds``), not by pre-emptive pacing here.
 
-    **Generation-side runaway cap (``max_length``, ../stages/03.md record S3.10)**:
+    **Generation-side runaway cap (``max_length``)**:
     answer-text characters per call, handed straight to ``Client(max_length=)``
     — the same currency llm7shi counts in, because a stream's chunk is not
     necessarily one token and provider counts land only after the response
@@ -392,7 +392,7 @@ def llm7shi_generate(
         """Session boundary: the next call regenerates the Client instance.
 
         Pacing state (last send start, the shared bucket) deliberately
-        survives — session boundaries are sends too (../stages/03.md §2.C)."""
+        survives — session boundaries are sends too."""
         state["client"] = None
         state["mirrored"] = []
         state["attempts"] = {}

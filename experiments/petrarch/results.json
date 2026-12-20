@@ -1,0 +1,336 @@
+{
+  "conflicts": [
+    [
+      "6.7",
+      "van",
+      {
+        "gender": "",
+        "lemma": "andare",
+        "mood": "indicative",
+        "number": "pl.",
+        "person": "3",
+        "pos": "verb",
+        "tense": "present"
+      },
+      {
+        "gender": "m.",
+        "lemma": "vano",
+        "number": "sg.",
+        "pos": "adjective",
+        "word": "van"
+      }
+    ]
+  ],
+  "hints": [
+    [
+      "1.1",
+      "case_options",
+      [
+        [
+          "nominative",
+          1
+        ]
+      ]
+    ],
+    [
+      "1.2",
+      "case_options",
+      [
+        [
+          "nominative",
+          121
+        ],
+        [
+          "accusative",
+          37
+        ],
+        [
+          "ablative",
+          7
+        ]
+      ]
+    ],
+    [
+      "2.4",
+      "case_options",
+      [
+        [
+          "ablative",
+          7
+        ]
+      ]
+    ],
+    [
+      "2.5",
+      "case_options",
+      [
+        [
+          "nominative",
+          340
+        ]
+      ]
+    ],
+    [
+      "4.8",
+      "case_options",
+      [
+        [
+          "nominative",
+          15
+        ],
+        [
+          "accusative",
+          12
+        ],
+        [
+          "ablative",
+          9
+        ],
+        [
+          "genitive",
+          1
+        ]
+      ]
+    ],
+    [
+      "4.9",
+      "case_options",
+      [
+        [
+          "nominative",
+          121
+        ],
+        [
+          "accusative",
+          37
+        ],
+        [
+          "ablative",
+          7
+        ]
+      ]
+    ],
+    [
+      "4.10",
+      "case_options",
+      [
+        [
+          "nominative",
+          106
+        ]
+      ]
+    ],
+    [
+      "5.4",
+      "edge_proposal",
+      {
+        "deprel": "case",
+        "head_line": 5,
+        "head_token": 5,
+        "line": 5,
+        "token": 4,
+        "word": "in"
+      }
+    ],
+    [
+      "5.5",
+      "case_options",
+      [
+        [
+          "nominative",
+          121
+        ],
+        [
+          "accusative",
+          37
+        ],
+        [
+          "ablative",
+          7
+        ]
+      ]
+    ],
+    [
+      "5.6",
+      "case_options",
+      [
+        [
+          "nominative",
+          340
+        ]
+      ]
+    ],
+    [
+      "7.3",
+      "case_options",
+      [
+        [
+          "nominative",
+          56
+        ],
+        [
+          "ablative",
+          2
+        ],
+        [
+          "accusative",
+          1
+        ],
+        [
+          "dative",
+          1
+        ]
+      ]
+    ],
+    [
+      "7.4",
+      "edge_proposal",
+      {
+        "deprel": "case",
+        "head_line": 7,
+        "head_token": 5,
+        "line": 7,
+        "token": 4,
+        "word": "per"
+      }
+    ],
+    [
+      "9.7",
+      "edge_proposal",
+      {
+        "deprel": "case",
+        "head_line": 9,
+        "head_token": 8,
+        "line": 9,
+        "token": 7,
+        "word": "al"
+      }
+    ],
+    [
+      "11.2",
+      "case_options",
+      [
+        [
+          "ablative",
+          60
+        ],
+        [
+          "dative",
+          45
+        ],
+        [
+          "accusative",
+          15
+        ],
+        [
+          "genitive",
+          2
+        ],
+        [
+          "reflexive",
+          2
+        ],
+        [
+          "vocative",
+          1
+        ]
+      ]
+    ],
+    [
+      "11.4",
+      "case_options",
+      [
+        [
+          "ablative",
+          7
+        ]
+      ]
+    ],
+    [
+      "11.4",
+      "clitics",
+      [
+        "+me"
+      ]
+    ],
+    [
+      "11.5",
+      "case_options",
+      [
+        [
+          "dative",
+          131
+        ],
+        [
+          "accusative",
+          94
+        ],
+        [
+          "reflexive",
+          69
+        ]
+      ]
+    ],
+    [
+      "13.3",
+      "case_options",
+      []
+    ],
+    [
+      "13.3",
+      "clitics",
+      [
+        "+si"
+      ]
+    ],
+    [
+      "13.5",
+      "edge_proposal",
+      {
+        "deprel": "det",
+        "head_line": 13,
+        "head_token": 6,
+        "line": 13,
+        "token": 5,
+        "word": "'l"
+      }
+    ],
+    [
+      "14.2",
+      "case_options",
+      [
+        [
+          "nominative",
+          1
+        ]
+      ]
+    ],
+    [
+      "14.4",
+      "edge_proposal",
+      {
+        "deprel": "case",
+        "head_line": 14,
+        "head_token": 5,
+        "line": 14,
+        "token": 4,
+        "word": "al"
+      }
+    ]
+  ],
+  "normalized": {
+    "ambiguous": 28,
+    "available_without_preference": 27,
+    "matched": 60,
+    "neighbor": 4,
+    "unique": 57,
+    "unseen": 17
+  },
+  "raw_basis": {
+    "ambiguous": 18,
+    "neighbor": 4,
+    "unique": 56,
+    "unseen": 28
+  },
+  "tokens": 106
+}

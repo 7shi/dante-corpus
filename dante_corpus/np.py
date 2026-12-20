@@ -1,15 +1,7 @@
-"""Layer 3 of the grammatical stack: noun-phrase enumeration.
+"""Nominal spans owned by their heads in a canto snapshot.
 
-An LLM proposes, per chunk of source lines, a Markdown table listing *every* noun phrase —
-exhaustively and over-inclusively, including nested NPs (PLAN.md). This module parses that
-table and **aligns** each NP to the deterministic Layer-1 tokens (`tokenizer.tokenize`): an
-NP is a contiguous run of tokens, recorded as 1-based `start`/`end` indices plus a `head`
-token index and the verbatim source `text` it spans. Nesting (parent/children) is *derived*
-deterministically by span containment at serve time, exactly as the quote tree is built in
-`api.py` — it is not stored.
-
-Like `dante_corpus/morph.py`, this stays free of `api` (which imports it) and depends only on
-`tokenizer`/`_paths`/`morph` (the generic Markdown-table parser is reused from `morph`).
+An inclusive span uses one-based verse-local coordinates. The API derives
+the nested forest by containment. Alignment helpers handle proposed spans.
 """
 
 from __future__ import annotations
@@ -18,7 +10,7 @@ import re
 from dataclasses import dataclass, field, replace as dc_replace
 from pathlib import Path
 
-from ._paths import NP_DIR
+from ._paths import tsv_path as artifact_path
 from .morph import MorphRow, Violation, read_table, strip_word_punct
 from .tokenizer import has_alpha, tokenize
 
@@ -39,25 +31,24 @@ def canon_header(header: str) -> str | None:
     return _HEADER_ALIASES.get(header.strip().lower())
 
 
-# Frozen soft-check policy (measured 2026-07-03 over all 100 cantos; see np/README.md *Check*
-# and PLAN.md *Layer 3 check status*):
+# Frozen soft-check policy (measured 2026-07-03 over all 100 cantos; see docs/history/np/README.md):
 #
 # - Coverage ("heads no NP") applies to nouns/proper nouns only. Bare clitic and relative
 #   pronouns were ~96% of the raw coverage misses (`che`, `si`, `mi`, …) and are not noun
-#   phrases — Layer 5 admits arguments that are "Layer-3 NPs or Layer-1 pronoun tokens" — so a
-#   pronoun heading no NP is by policy not a Layer-3 gap.
-# - A noun/proper-noun token whose Layer-2 `note` carries the `NO_NP` flag (comma-separated,
-#   alongside other notes like `apocope`) is also exempt from coverage: Layer 2 tags its part
+#   phrases — the predicate analysis admits arguments that are "NPs or source pronoun tokens" — so a
+#   pronoun heading no NP is by policy not a nominal span gap.
+# - A noun/proper-noun token whose morphology `note` carries the `NO_NP` flag (comma-separated,
+#   alongside other notes like `apocope`) is also exempt from coverage: morphology tags its part
 #   of speech correctly, but the token only ever occurs as part of a fixed idiom (`fin che`,
-#   `'nver'`, `allotta`, …) and never heads a genuine noun phrase — see morph/CORRECTIONS.md.
-# - A noun token whose Layer-2 `note` carries the `CONT_NEXT` flag is exempt from coverage for a
+#   `'nver'`, `allotta`, …) and never heads a genuine noun phrase — see docs/history/morph/CORRECTIONS.md.
+# - A noun token whose morphology `note` carries the `CONT_NEXT` flag is exempt from coverage for a
 #   different structural reason: it is one half of a single word split by an enjambed line break
-#   (e.g. `dia` / `regïon`), so it can never head a same-line NP — Layer 3 spans are single-line
-#   by design (see PLAN.md's Layer 3 *Scope* note) — see morph/CORRECTIONS.md.
+#   (e.g. `dia` / `regïon`), so it can never head a same-line NP — ordinary spans stay on one line
+#   by design (see docs/rules/ANNOTATION.md) — see docs/history/morph/CORRECTIONS.md.
 # - A head may be any content POS: nominal, or adjective/verb/adverb/numeral — Dante
 #   substantivizes all of these (`'l più basso`, `lo sperar`, `un poco`, `l'un de' canti`).
 #   Function-word heads (article, conjunction, preposition, …) stay flagged: they are either
-#   alignment slips or Layer-2 mistags (most are `che` tagged `conjunction` where the model
+#   alignment slips or morphology mistags (most are `che` tagged `conjunction` where the model
 #   correctly read a relative pronoun).
 def _is_nominal(pos: str) -> bool:
     p = pos.lower()
@@ -74,8 +65,8 @@ def _can_head_np(pos: str) -> bool:
 
 # A finite verb (indicative, subjunctive, imperative, conditional) never heads a noun phrase:
 # Dante substantivizes the infinitive (`lo sperar`) and the participle (`i passuri`), but a
-# finite form is always a clause, even a quoted one (`Miserere mei`), which Layer 4 reads as
-# `ccomp` (np/CORRECTIONS.md pattern 18).
+# finite form is always a clause, even a quoted one (`Miserere mei`), which the dependency analysis reads as
+# `ccomp` (docs/history/np/CORRECTIONS.md pattern 18).
 _FINITE_MOODS = frozenset({"indicative", "subjunctive", "imperative", "conditional"})
 
 
@@ -95,9 +86,9 @@ def _needs_np(pos: str, note: str = "") -> bool:
 
 
 def non_content_tokens(text: str, morph_rows: list[MorphRow]) -> list[tuple[str, str]]:
-    """(word, pos) pairs for `text`'s tokens whose Layer-2 POS can never head an NP.
+    """(word, pos) pairs for `text`'s tokens whose morphology POS can never head an NP.
 
-    Used to warn the Layer-3 generation prompt away from picking a function-word token as a
+    Used to warn the nominal span generation prompt away from picking a function-word token as a
     phrase's head (`_can_head_np`), rather than only catching it after the fact in
     `validate_line`.
     """
@@ -139,7 +130,7 @@ class NPSpan:
 
 
 def token_spans(text: str) -> list[tuple[str, int, int]]:
-    """Attach char offsets to each Layer-1 (alpha) token: (token, start_char, end_char).
+    """Attach char offsets to each source (alpha) token: (token, start_char, end_char).
 
     Re-scans `text` token by token with an advancing cursor (the same advance idiom as
     morph's aligner), so repeated tokens map to distinct, in-order offsets. Non-alpha tokens
@@ -167,7 +158,7 @@ def _alpha_tokens(text: str) -> list[str]:
 
 def _tokens_match(word: str, token: str) -> bool:
     """Loose token equality: exact match, or an elision-spelling difference (e.g. `I` / `I'`)
-    that `morph.strip_word_punct` already reconciles for Layer 2."""
+    that `morph.strip_word_punct` already reconciles for morphology."""
     return word == token or strip_word_punct(word, token) is not None
 
 
@@ -257,11 +248,11 @@ def align_chunk(
     ValueError if the table cannot be parsed at all. Every requested line gets an entry (an
     empty list if it has no NPs).
 
-    When `morph_rows` (per-line Layer-2 rows) is supplied, a single-word row labelled with a
+    When `morph_rows` (per-line morphology rows) is supplied, a single-word row labelled with a
     line that has a fused enclitic pronoun (a compound `x+pronoun[+...]` POS, arity >= 2) is
     *not* counted as unalignable even if no matching token exists: the model is correctly
-    naming the bound pronoun, but Layer 1 never tokenized it separately, so it can never align
-    — `clitic_mentions()` already supplies the equivalent span deterministically from Layer 2,
+    naming the bound pronoun, but the tokenizer never tokenized it separately, so it can never align
+    — `clitic_mentions()` already supplies the equivalent span deterministically from morphology,
     making the model's own attempt redundant rather than an error.
     """
     table = read_table(table_text)
@@ -308,7 +299,7 @@ def _parse_int(value: str | None) -> int | None:
     return int(digits) if digits else None
 
 
-# --- Clitic mentions (derived deterministically from Layer 2) ----------------------
+# --- Clitic mentions (derived deterministically from morphology) ----------------------
 
 
 def _mention_lemmas(row: MorphRow) -> tuple[list[str], str]:
@@ -318,7 +309,7 @@ def _mention_lemmas(row: MorphRow) -> tuple[list[str], str]:
     *pronoun* components qualify: `meco` = `pronoun+preposition` / `me+con` bounds one pronoun,
     `me`, and a mention naming `con` names the preposition instead. On any other token the whole
     lemma split is allowed — arity-1 hosts predate `clitic_mentions()` (see `fix_clitics`) and an
-    arity disagreement is a Layer-2 slip this layer does not adjudicate.
+    arity disagreement is a morphology issue outside span validation.
     """
     pos_parts = row.pos.split("+")
     lemma_parts = row.lemma.split("+")
@@ -330,17 +321,17 @@ def _mention_lemmas(row: MorphRow) -> tuple[list[str], str]:
 
 
 def clitic_mentions(line_no: int, tokens: list[str], morph_rows: list[MorphRow]) -> list[NPSpan]:
-    """Bound-pronoun mentions for tokens Layer 2 tagged with a compound `x+pronoun[+...]` POS
+    """Bound-pronoun mentions for tokens morphology tagged with a compound `x+pronoun[+...]` POS
     (e.g. `udirmi` -> lemma `udire+me`, pos `verb+pronoun` — an enclitic fused to a verb with no
-    apostrophe, so Layer 1 never split it into its own token). Unlike ordinary NPs, these are not
-    proposed by the model: they are generated purely from the already-frozen Layer 2 artifact, so
+    apostrophe, so the tokenizer never split it into its own token). Unlike ordinary NPs, these are not
+    proposed by the model: they are generated purely from the accepted morphology, so
     they exist regardless of what the LLM did or didn't align for that line.
 
     Each qualifying component yields a single-token NPSpan whose `text` is `"+"` followed by that
-    component's lemma, copied verbatim from Layer 2 (no surface-form normalization — Layer 2's own
-    `mi`/`me` inconsistency is a Layer-2 concern, not fixed here). Tokens where the pos/lemma
-    `+`-split arity disagrees (a rare Layer-2 data slip) are skipped rather than guessed at. A
-    token whose POS is bare `pronoun` (no `+`, arity 1) is *not* compound — Layer 1 already
+    component's lemma, copied verbatim from morphology (no surface-form normalization — the morphology view's own
+    `mi`/`me` inconsistency is a morphology concern, not fixed here). Tokens where the pos/lemma
+    `+`-split arity disagrees (a rare morphology data slip) are skipped rather than guessed at. A
+    token whose POS is bare `pronoun` (no `+`, arity 1) is *not* compound — the tokenizer already
     tokenized it on its own, so the model can (and does) align an ordinary NP to it; only
     genuine fusions (arity >= 2) get a synthetic mention here, to avoid a redundant "+xxx"
     duplicate of that ordinary NP.
@@ -421,9 +412,9 @@ def validate_line(
     lemmas `_mention_lemmas` admits for the host token (on a genuine fusion, only its *pronoun*
     components), in place of the verbatim-substring check (by construction, `"+xxx"` is never
     itself a source substring). Soft checks (only when
-    `morph_rows` — the Layer-2 row per token — is supplied, under the frozen policy above):
+    `morph_rows` — the morphology row per token — is supplied, under the frozen policy above):
     the head token is a content POS (`_can_head_np`) and not a finite verb (`_is_finite_verb`), every noun/proper-noun token is the head
-    of at least one NP (coverage, `_needs_np`), and every clitic mention Layer 2's compound POS
+    of at least one NP (coverage, `_needs_np`), and every clitic mention the morphology view's compound POS
     implies (see `clitic_mentions`) is actually present among `spans` (clitic coverage — catches
     artifacts built before this mechanism existed, or any future regression; `np.py
     --fix-clitics` backfills them deterministically). Soft violations use kind "tag"; hard ones
@@ -522,9 +513,12 @@ def nest(spans: list[NPSpan]) -> tuple[NPSpan, ...]:
     return tuple(build(r) for r in roots)
 
 
-def nest_canto(canticle: str, number: int) -> tuple[NPSpan, ...]:
+def nest_canto(canticle: str, number: int, *, base_dir: Path) -> tuple[NPSpan, ...]:
     """Serve a canto's NPs as a nested forest with stable ids, ordered by (line, start, -end)."""
-    data = load_np(canticle, number)
+    return nest_rows(load_np(canticle, number, base_dir=base_dir))
+
+
+def nest_rows(data: dict[int, tuple[NPSpan, ...]]) -> tuple[NPSpan, ...]:
     roots: list[NPSpan] = []
     for no in sorted(data):
         spans = sorted(data[no], key=lambda s: (s.start, -s.end))
@@ -538,19 +532,12 @@ def nest_canto(canticle: str, number: int) -> tuple[NPSpan, ...]:
 
 # Tab-separated: a `line` column plus token-index span columns and the verbatim `text`. A
 # processed line with no NPs is stored as a single sentinel row with start==0 (see load_np),
-# so resumption can tell "no NPs here" from "not yet processed". See PLAN.md.
+# so resumption can tell "no NPs here" from "not yet processed".
 _TSV_HEADER = ("line", "start", "end", "head", "text")
 
 
-def _artifact_path(canticle: str, number: int) -> Path:
-    return NP_DIR / canticle / f"{number:02d}.tsv"
-
-
-artifact_path = _artifact_path
-
-
-def write_np(canticle: str, number: int, lines: list[tuple[int, list[NPSpan]]]) -> Path:
-    path = _artifact_path(canticle, number)
+def write_np(canticle: str, number: int, lines: list[tuple[int, list[NPSpan]]], *, base_dir: Path) -> Path:
+    path = artifact_path(canticle, number, base_dir)
     path.parent.mkdir(parents=True, exist_ok=True)
     out = ["\t".join(_TSV_HEADER)]
     for no, spans in lines:
@@ -563,14 +550,14 @@ def write_np(canticle: str, number: int, lines: list[tuple[int, list[NPSpan]]]) 
     return path
 
 
-def has_np(canticle: str, number: int) -> bool:
-    return _artifact_path(canticle, number).exists()
+def has_np(canticle: str, number: int, *, base_dir: Path) -> bool:
+    return artifact_path(canticle, number, base_dir).exists()
 
 
-def load_np(canticle: str, number: int) -> dict[int, tuple[NPSpan, ...]]:
+def load_np(canticle: str, number: int, *, base_dir: Path) -> dict[int, tuple[NPSpan, ...]]:
     """Load a frozen NP artifact: line-number -> NPSpans (no model call). start==0 is the
     zero-NP sentinel: the line is present with an empty tuple."""
-    path = _artifact_path(canticle, number)
+    path = artifact_path(canticle, number, base_dir)
     if not path.exists():
         raise FileNotFoundError(path)
     grouped: dict[int, list[NPSpan]] = {}

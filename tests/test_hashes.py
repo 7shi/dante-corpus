@@ -2,7 +2,9 @@
 
 import hashlib
 
-from dante_corpus import hashes
+import pytest
+
+from dante_corpus import _paths, hashes
 
 
 def test_artifact_path_dispatch(tmp_path, monkeypatch):
@@ -20,13 +22,7 @@ def test_artifact_path_dispatch(tmp_path, monkeypatch):
 def test_artifact_hash_and_canto_hashes(tmp_path, monkeypatch):
     src_dir = tmp_path / "src"
     monkeypatch.setattr(hashes, "SRC_DIR", src_dir)
-    # Isolate every layer's directory so this test sees none of the repo's real artifacts.
-    monkeypatch.setattr(hashes._morph, "MORPH_DIR", tmp_path / "morph")
-    monkeypatch.setattr(hashes._np, "NP_DIR", tmp_path / "np")
-    monkeypatch.setattr(hashes._dep, "DEP_DIR", tmp_path / "dep")
-    monkeypatch.setattr(hashes._skel, "SKEL_DIR", tmp_path / "skel")
-    monkeypatch.setattr(hashes._case, "CASE_DIR", tmp_path / "case")
-    monkeypatch.setattr(hashes._entity, "ENTITY_DIR", tmp_path / "entity")
+    monkeypatch.setattr(_paths, "ANNOTATIONS_DIR", tmp_path / "annotations")
     monkeypatch.setattr(hashes, "QUOTES_DIR", tmp_path / "quotes")
 
     text_path = src_dir / "inferno" / "01.txt"
@@ -36,8 +32,8 @@ def test_artifact_hash_and_canto_hashes(tmp_path, monkeypatch):
     expected = hashlib.sha256(text_path.read_bytes()).hexdigest()
     assert hashes.artifact_hash("text", "inferno", 1) == expected
 
-    data = hashes.canto_hashes("inferno", 1)
-    assert data == {"text": expected}  # morph/np/dep/skel/case artifacts don't exist yet
+    with pytest.raises(FileNotFoundError, match="01.jsonl"):
+        hashes.canto_hashes("inferno", 1)
 
     # Regenerating the file (content change) changes the hash.
     text_path.write_text("Nel mezzo del cammin di nostra vita, altered\n", encoding="utf-8")
