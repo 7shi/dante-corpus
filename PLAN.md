@@ -5,8 +5,8 @@ See the [architecture](ARCHITECTURE.md) for scope and the [review workflow](docs
 ## Annotation review
 
 - Follow up on the [reflexive review](docs/history/REFLEXIVES.md).
-  Examine the six nominative pronouns attached as `expl`. Compare passive,
-  reflexive and impersonal uses of *si* and check fused pronoun slots.
+  Compare passive, reflexive and impersonal uses of *si* and check fused
+  pronoun slots.
 - Check disagreements reported by readers against the source. A report
   should include an address, the observed reading and the proposed
   interpretation. Compare similar constructions before changing a rule.

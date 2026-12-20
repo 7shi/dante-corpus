@@ -128,3 +128,22 @@ Two related dependencies matter for this analysis.
   was received. Attach it as an `advcl` of *accolto*. Both predicates
   have the same implicit subject. The clitic supplies neither the
   subject of *sciolto* nor an indirect object of *accolto*.
+
+### Reassessment of the six nominatives
+
+The six tokens with a single nominative slot and a plain `expl` edge
+at `abde937` were reviewed in context.
+
+| Passage | Decision | Evidence |
+| --- | --- | --- |
+| Inf. 5:92.1 | Keep `expl`. | The second *noi* resumes *noi che tignemmo* (90.1) across the conditional clause. Both denote Francesca and Paolo and agree with first-person plural *pregheremmo*. The earlier *noi* supplies the single subject and *lui* is the object. Compare the resumed *voi* in Par. 3:65. |
+| Inf. 28:7.2 | Keep `expl`. | The masculine singular *el* anticipates the postverbal feminine collective *tutta la gente*, which supplies the subject of *s'aunasse*. The gathering is the condition for the comparison in 19–21. [Treccani's Dante encyclopedia](https://www.treccani.it/enciclopedia/egli_%28Enciclopedia-Dantesca%29/) distinguishes this anticipatory use from the impersonal *El* in Inf. 32:98. |
+| Inf. 32:98.3 | Keep `expl`. | *El* has no personal referent. Third-person singular *converrà* takes the clause headed by *nomi* as subject. *Tu* is the subject within that clause. Compare the impersonal *convien* with a clausal subject in Inf. 3:93. |
+| Inf. 34:61.5 | Read *che*, `nsubj`. | *C'ha maggior pena* modifies *anima*, with *c'*, elided from *che*, as the subject of third-person singular *ha*. Compare *c'hanno il capo di sotto* at 64.5–6. The full description is the subject of *è Giuda Scarïotto*, across the speech attribution. [Princeton Dante Project, Inf. 34:61–67](https://dante.princeton.edu/cgi-bin/dante/DispPoemByTitle.pl?LINE=61-67&SECT=xxxiv.&TITLE=Inf.) |
+| Par. 3:65.2 | Keep `expl`. | The postverbal *voi* resumes *voi che siete qui felici* (64.3), addressing the same blessed souls. Second-person plural *disiderate* has the earlier *voi* as its single subject and *più alto loco* as object. |
+| Par. 26:134.1 | Read *I*, proper noun, `xcomp`. | Adam gives two successive divine names, *I* and *El* (136.2). Both name *il sommo bene*, the overt subject of third-person singular *appellava* and the understood subject of *chiamò*. Both names take skeleton `attr`, as *Creta* does in Inf. 14:95. The name mentions continue to identify Dio. [Princeton Dante Project, Par. 26:134 commentary](https://dante.princeton.edu/cgi-bin/dante/DispCommentByTitOrId.pl?EDIT=1&INP_ID=254525) |
+
+The two naming verbs retain the existing treatment of *si* as a
+participant-free marker, as in *s'appella Creta*. Review the distinction
+between pronominal and passive *si* across comparable constructions in the
+later *si* audit.

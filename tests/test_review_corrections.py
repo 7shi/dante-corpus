@@ -200,3 +200,38 @@ def test_reassessed_datives_and_parallel_cities():
     assert (sciolto.deprel, sciolto.head_line, sciolto.head_token) == ("advcl", 12, 3)
     found = api.canto("purgatorio", 20).morph()[55][0]
     assert (found.person, found.tense) == ("1", "remote past")
+
+
+def test_judas_identification_spans_the_speech_attribution():
+    canto = api.canto("inferno", 34)
+    relative = canto.morph()[61][4]
+    assert (relative.lemma, relative.pos) == ("che", "relative pronoun")
+    for line, token, relation, head_line, head_token in (
+        (61, 5, "nsubj", 61, 6),
+        (61, 6, "acl:relcl", 61, 2),
+        (61, 2, "nsubj", 62, 5),
+        (62, 4, "cop", 62, 5),
+        (62, 5, "ccomp", 62, 1),
+    ):
+        edge = canto.dep()[line][token - 1]
+        assert (edge.deprel, edge.head_line, edge.head_token) == (relation, head_line, head_token)
+    rows = canto.skel_rows()
+    assert [(r.role, r.arg_line, r.arg_token) for r in rows[61] if r.token == 6] == [
+        ("subj", 61, 5), ("obj", 61, 8)]
+    assert [(r.role, r.arg_line, r.arg_token) for r in rows[62] if r.token == 4] == [
+        ("subj", 61, 2), ("attr", 62, 5)]
+    assert [(r.arg_line, r.arg_token) for r in rows[62]
+            if r.token == 1 and r.role == "ccomp"] == [(62, 4)]
+
+
+def test_divine_names_are_predicative_complements():
+    canto = api.canto("paradiso", 26)
+    for line, token, name, verb in [(134, 1, "I", 3), (136, 2, "El", 4)]:
+        form = canto.morph()[line][token - 1]
+        assert (form.lemma, form.pos) == (name, "proper noun")
+        assert all(r.token != token for r in canto.case()[line])
+        edge = canto.dep()[line][token - 1]
+        assert (edge.deprel, edge.head_line, edge.head_token) == ("xcomp", line, verb)
+        assert [(r.role, r.arg_line, r.arg_token) for r in canto.skel_rows()[line]
+                if r.token == verb and r.role in {"subj", "attr"}] == [
+            ("subj", 134, 8), ("attr", line, token)]
