@@ -1,17 +1,13 @@
 #!/usr/bin/env python3
-"""Census all canonical Layer-5 skeleton derivation, normalization, and integrity rules.
-
-Measures across all 100 cantos (3,477 parse units):
-1. Firing Count (exact firing occurrences during 0-violation corpus validation).
-2. Removal Impact (violations raised when the rule is disabled, for divergence/derivation gates).
-3. Authentic corpus sample coordinates collected live at firing time.
-"""
+"""Measure skeleton rule events and validation results on accepted annotations."""
 
 from __future__ import annotations
 
 import argparse
 import sys
 import time
+from collections import Counter
+from dataclasses import dataclass
 
 from dante_corpus import api, dep, skel
 from dante_corpus.skel import RULES
@@ -71,11 +67,42 @@ class CachedCorpus:
                     )
 
 
-def run_census(corpus: CachedCorpus) -> list[dict[str, object]]:
+@dataclass
+class Census:
+    cantos: int
+    units: int
+    violations: Counter[str]
+    results: list[dict[str, object]]
+
+    def summary(self) -> str:
+        enabled = sum(bool(r["enabled"]) for r in self.results)
+        observed = sum(bool(r["hits"]) for r in self.results)
+        kinds = ", ".join(f"{k}={n}" for k, n in sorted(self.violations.items()))
+        detail = f" ({kinds})" if kinds else ""
+        return (
+            f"{self.cantos} cantos, {self.units} units, validation violations={self.violations.total()}{detail}. "
+            f"{len(self.results)} registered, {enabled} enabled, {observed} observed, "
+            f"{enabled - observed} enabled without recorded hits."
+        )
+
+
+def run_census(corpus: CachedCorpus) -> Census:
+    """Measure the full registry, isolating each removal from the baseline."""
+    disabled = [r.id for r in RULES.all_rules() if not RULES.is_enabled(r.id)]
     RULES.reset_disabled()
     RULES.reset_hits()
+    try:
+        return _measure(corpus)
+    finally:
+        RULES.clear_context()
+        RULES.reset_disabled()
+        RULES.reset_hits()
+        for rid in disabled:
+            RULES.disable(rid)
 
-    baseline_violations = 0
+
+def _measure(corpus: CachedCorpus) -> Census:
+    baseline: Counter[str] = Counter()
     for canticle, number, unit, unit_texts, rows_by_line, morph_rows, np_rows, dep_rows, case_rows in corpus.units:
         RULES.set_context(canticle, number)
         v = skel.validate_unit(
@@ -87,16 +114,11 @@ def run_census(corpus: CachedCorpus) -> list[dict[str, object]]:
             dep_rows=dep_rows,
             case_rows=case_rows,
         )
-        baseline_violations += len(v)
+        baseline.update(issue.kind for issue in v)
     RULES.clear_context()
 
-    if baseline_violations != 0:
-        print(
-            f"WARNING: Baseline corpus has {baseline_violations} violations! Expected 0.",
-            file=sys.stderr,
-        )
-
     all_rules = RULES.all_rules()
+    enabled = {r.id: RULES.is_enabled(r.id) for r in all_rules}
     firing_counts = {r.id: RULES.hit_count(r.id) for r in all_rules}
     rule_samples = {r.id: RULES.samples(r.id) for r in all_rules}
 
@@ -119,11 +141,6 @@ def run_census(corpus: CachedCorpus) -> list[dict[str, object]]:
             violations_on_removal += len(v)
 
         hits = firing_counts.get(rule.id, 0)
-        role_type = (
-            "integrity_gate"
-            if rule.kind in ("integrity", "membership", "dual_role") and violations_on_removal == 0
-            else ("active" if hits > 0 else "dormant")
-        )
         results.append(
             {
                 "id": rule.id,
@@ -134,16 +151,15 @@ def run_census(corpus: CachedCorpus) -> list[dict[str, object]]:
                 "ud_formulation": rule.ud_formulation,
                 "hits": hits,
                 "removal_violations": violations_on_removal,
-                "status": role_type,
+                "enabled": enabled[rule.id],
+                "removal_delta": violations_on_removal - baseline.total(),
                 "description": rule.description,
                 "ja_description": rule.ja_description,
                 "samples": rule_samples.get(rule.id, []),
             }
         )
 
-    RULES.reset_disabled()
-    RULES.reset_hits()
-    return results
+    return Census(len({(u[0], u[1]) for u in corpus.units}), len(corpus.units), baseline, results)
 
 
 def print_markdown_table(results: list[dict[str, object]]) -> None:
@@ -175,7 +191,8 @@ def main() -> None:
     results = run_census(corpus)
     print(f"Census completed in {time.perf_counter() - t1:.2f}s.", file=sys.stderr)
 
-    print_markdown_table(results)
+    print(results.summary())
+    print_markdown_table(results.results)
 
 
 if __name__ == "__main__":

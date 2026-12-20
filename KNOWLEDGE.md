@@ -25,7 +25,7 @@ relocation of existing files until references and provenance are mapped.
 
 1. **8.1 [Inventory](docs/INVENTORY.md).** Map all six correction histories to phenomena,
    decisions, passage coordinates, tests and unresolved questions.
-2. **8.2 Audit.** Compare the skeleton registry, implementation, generator
+2. **8.2 [Audit](docs/SKELETON_AUDIT.md).** Compare the skeleton registry, implementation, generator
    and census. Distinguish registered, enabled and observed rules. Measure
    validation results instead of printing a fixed success statement.
 3. **8.3 Predicate specification.** Preserve D, S, N and V identifiers.

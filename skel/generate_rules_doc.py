@@ -15,7 +15,7 @@ _SKEL_DIR = Path(__file__).resolve().parent
 if str(_SKEL_DIR) not in sys.path:
     sys.path.insert(0, str(_SKEL_DIR))
 
-from census_rules import CachedCorpus, run_census  # noqa: E402
+from census_rules import CachedCorpus, Census, run_census  # noqa: E402
 from dante_corpus import api, skel  # noqa: E402
 
 CANTICLE_TITLE_EN = {
@@ -246,26 +246,22 @@ class CantoLookupCache:
         )
 
 
-def render_doc(results_by_id: dict[str, dict[str, object]], cache: CantoLookupCache, lang: str) -> str:
+def render_doc(census: Census, cache: CantoLookupCache, lang: str) -> str:
     en = lang == "en"
     lines: list[str] = []
-    total_rules = len(results_by_id)
-    active_rules = sum(1 for r in results_by_id.values() if int(r["hits"]) > 0)  # type: ignore[arg-type]
+    results_by_id = {str(r["id"]): r for r in census.results}
+    catalog = [rid for part in TAXONOMY for sub in part["subbranches"] for rid in sub["rules"]]
+    if (len(set(catalog)) != len(catalog) or set(catalog) != set(results_by_id)
+            or len(results_by_id) != len(census.results)):
+        raise ValueError("Each registered rule must appear exactly once in the document taxonomy")
 
     if en:
         lines.append("# Layer 5 Canonical Grammar & Skeleton Specification (`skel/RULES.md`)\n")
         lines.append("**Dante Corpus — Canonical Predicate-Argument Skeleton Specification**\n")
-        lines.append(
-            f"> **Corpus Verification**: **0 hard / 0 soft violations** across all 100 cantos of the *Divina Commedia*.\n"
-            f"> **Canonical Rule Catalog**: **{total_rules} active rules** ({active_rules}/{total_rules} firing on live corpus data; **0 dormant rules**).\n"
-        )
     else:
         lines.append("# 第5層 正規文法・述語項構造スケルトン仕様書 (`skel/RULES-ja.md`)\n")
         lines.append("**ダンテ『神曲』コーパス — 翻訳・解釈向け正規化述語・項構造仕様**\n")
-        lines.append(
-            f"> **コーパス検証状態**: 『神曲』全100歌において **ハード違反 0 件 / ソフト違反 0 件** を達成。\n"
-            f"> **正規ルールカタログ**: **全 {total_rules} 規則**（実コーパス発火確認済 {active_rules}/{total_rules} 件・**休眠ルール 0 件**・全例文原文自動抽出）。\n"
-        )
+    lines.append(f"> {census.summary()}\n")
 
     lines.append("---\n")
 
@@ -303,7 +299,7 @@ def render_doc(results_by_id: dict[str, dict[str, object]], cache: CantoLookupCa
     lines.append("```mermaid")
     lines.append("flowchart TD")
     if en:
-        lines.append('    ROOT["Layer 5 Canonical Rule Engine (29 Active Rules)"]')
+        lines.append('    ROOT["Layer 5 Canonical Rule Engine"]')
         lines.append('    ROOT --> P1["Part 1: Canonical Derivation (D1-D16)"]')
         lines.append('    ROOT --> P2["Part 2: Subject Resolution & Normalization (S1-S4, N1-N4)"]')
         lines.append('    ROOT --> P3["Part 3: Structural Integrity Gates (V1-V5)"]')
@@ -314,7 +310,7 @@ def render_doc(results_by_id: dict[str, dict[str, object]], cache: CantoLookupCa
         lines.append('    P2 --> B22["2.2 Span & Preposition Normalization: N1, N2, N3, N4"]')
         lines.append('    P3 --> B31["3.1 Coordinate, Admissibility & Dual-Role Gates: V1, V2, V3, V4, V5"]')
     else:
-        lines.append('    ROOT["第5層 正規ルールエンジン（全29稼働規則）"]')
+        lines.append('    ROOT["第5層 正規ルールエンジン"]')
         lines.append('    ROOT --> P1["第1部：正規骨格導出規則 (D1-D16)"]')
         lines.append('    ROOT --> P2["第2部：主語解決・レイヤー間正規化 (S1-S4, N1-N4)"]')
         lines.append('    ROOT --> P3["第3部：構造整合性・認容性ゲート (V1-V5)"]')
@@ -345,14 +341,14 @@ def render_doc(results_by_id: dict[str, dict[str, object]], cache: CantoLookupCa
                 ja_name = r["ja_name"]
                 rkind = r["kind"]
                 rhits = r["hits"]
-                rrem = r["removal_violations"]
+                rrem = r["removal_delta"]
                 ud_form = r["ud_formulation"]
                 samples: list[tuple[str, int, int, int]] = r["samples"]  # type: ignore[assignment]
 
                 if en:
                     lines.append(f"#### Rule `{rid}`: `{rname}`\n")
                     lines.append(
-                        f"- **Category**: `{rkind}` | **Corpus Firing Count**: **{rhits:,}** occurrences | **Removal Impact**: {rrem:,} violations"
+                        f"- **Category**: `{rkind}` | **Corpus Firing Count**: **{rhits:,}** occurrences | **Change in Violations When Disabled**: {rrem:,} violations"
                     )
                     lines.append(f"- **Formal Condition**: `{ud_form}`")
                     lines.append(f"- **Specification**: {r['description']}")
@@ -376,7 +372,7 @@ def render_doc(results_by_id: dict[str, dict[str, object]], cache: CantoLookupCa
     # Master Rule Index
     if en:
         lines.append("## Master Rule Index\n")
-        lines.append("| ID | Name | Category | Section | Firing Count | Removal Impact | Verified Sample | Summary |")
+        lines.append("| ID | Name | Category | Section | Firing Count | Change in Violations When Disabled | Verified Sample | Summary |")
         lines.append("| :--- | :--- | :--- | :---: | ---: | ---: | :--- | :--- |")
     else:
         lines.append("## 総合規則索引 (Master Rule Index)\n")
@@ -392,12 +388,12 @@ def render_doc(results_by_id: dict[str, dict[str, object]], cache: CantoLookupCa
                 if en:
                     lines.append(
                         f"| `{rid}` | `{r['name']}` | `{r['kind']}` | {sub['sub_id']} | "
-                        f"{int(r['hits']):,} | {int(r['removal_violations']):,} | `{s0}` | {r['description']} |"  # type: ignore[arg-type]
+                        f"{int(r['hits']):,} | {int(r['removal_delta']):,} | `{s0}` | {r['description']} |"  # type: ignore[arg-type]
                     )
                 else:
                     lines.append(
                         f"| `{rid}` | {r['ja_name']} | `{r['name']}` | `{r['kind']}` | {sub['sub_id']} | "
-                        f"{int(r['hits']):,} | {int(r['removal_violations']):,} | `{s0}` | {r['ja_description']} |"  # type: ignore[arg-type]
+                        f"{int(r['hits']):,} | {int(r['removal_delta']):,} | `{s0}` | {r['ja_description']} |"  # type: ignore[arg-type]
                     )
 
     lines.append("")
@@ -413,13 +409,12 @@ def main() -> None:
 
     t1 = time.perf_counter()
     print("Running live rule census & sample extraction...", file=sys.stderr)
-    census_list = run_census(corpus)
-    results_by_id = {str(r["id"]): r for r in census_list}
+    census = run_census(corpus)
     print(f"Census completed in {time.perf_counter() - t1:.2f}s.", file=sys.stderr)
 
     cache = CantoLookupCache()
-    en_md = render_doc(results_by_id, cache, "en")
-    ja_md = render_doc(results_by_id, cache, "ja")
+    en_md = render_doc(census, cache, "en")
+    ja_md = render_doc(census, cache, "ja")
 
     en_path = Path("skel/RULES.md")
     ja_path = Path("skel/RULES-ja.md")
