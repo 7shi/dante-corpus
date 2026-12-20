@@ -73,11 +73,11 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 | `proper_noun/` | Independent historical seed for entity annotation |
 
 [PLAN.md](PLAN.md) defines scope and maintenance priorities.
-[Architecture](ARCHITECTURE.md) describes the current data flow.
+[Architecture](ARCHITECTURE.md) explains the data flow, design decisions
+and [experimental evidence](ARCHITECTURE.md#evidence-behind-the-design).
 [Knowledge and review](KNOWLEDGE.md) connects the conventions, worked
 examples and historical material. Use the [verification guide](docs/VERIFICATION.md)
 to check documentation against the accepted annotations.
-[REDESIGN.md](REDESIGN.md) records the decisions and experiments behind it.
 The [retirement record](redesign/RETIREMENT.md) maps historical commands
 to their replacements.
 

@@ -110,7 +110,8 @@ def test_checker_strips_anchors_and_skips_external_targets(tmp_path):
 
 def test_knowledge_section_links():
     """The knowledge guides use unique, plain-text ATX headings for local links."""
-    guides = [REPO_ROOT / "KNOWLEDGE.md", *(REPO_ROOT / "docs").rglob("*.md")]
+    guides = [REPO_ROOT / "ARCHITECTURE.md", REPO_ROOT / "KNOWLEDGE.md",
+              *(REPO_ROOT / "docs").rglob("*.md")]
     for guide in guides:
         for target in LINK_RE.findall(guide.read_text(encoding="utf-8")):
             path, _, anchor = target.partition("#")

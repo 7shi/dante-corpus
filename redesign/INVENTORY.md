@@ -1,6 +1,6 @@
 # Stage 1 — Field inventory and reconstruction baseline
 
-[Design and migration plan](../REDESIGN.md) · [Reference counts](baseline-5d243c4.json) · [Report implementation](../dante_corpus/inventory.py)
+[Design evidence](../ARCHITECTURE.md#evidence-behind-the-design) · [Reference counts](baseline-5d243c4.json) · [Report implementation](../dante_corpus/inventory.py)
 
 The reference corpus is commit `5d243c4`. The inventory identifies which
 decisions preserved in the integrated model. Stage 1 measured separate

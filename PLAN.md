@@ -55,7 +55,7 @@ Pre-annotation supplies candidates. Keep drafts and review findings apart
 from accepted annotations until a reviewer resolves the decisions.
 Use the [harness](HARNESS.md) for new model calls and the
 [review guide](KNOWLEDGE.md) for context selection. Migration experiments
-and their measured baselines are recorded in [REDESIGN.md](REDESIGN.md).
+and measured baselines are indexed in the [architecture guide](ARCHITECTURE.md#implementation-history).
 
 ## Further work
 

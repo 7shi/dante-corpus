@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Census of phrase-bracket anomalies over all 100 cantos (ARCHITECTURE.md §3.5).
+"""Census of phrase-bracket anomalies over all 100 cantos (ARCHITECTURE.md, Phrase bracketing).
 
-Phrase bracketing (`dante_corpus/phrase.py`) is read off `dep/`, so where the brackets split or
+Phrase bracketing (`dante_corpus/phrase.py`) uses the accepted dependencies, so where the brackets split or
 cross for no reason the word order explains, the dependency tree is the suspect. This census
 counts the splits and sorts out the classes that point at annotation errors from those that are
-the poem's own word order. It is a report, not a gate: fixes go into the owning layer as patterns
-(`docs/history/dep/CORRECTIONS.md` 15–21), and conventions that reach zero become soft checks in `dep.py`.
+the poem's own word order. It is a report, not a gate: reviewed changes belong in the canto snapshot. Historical patterns
+15–21 in `docs/history/dep/CORRECTIONS.md` trace the corresponding checks in `dep.py`.
 
 Classes:
 

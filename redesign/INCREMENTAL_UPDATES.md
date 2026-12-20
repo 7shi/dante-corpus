@@ -1,6 +1,6 @@
 # Editing a canto and recovering a save
 
-[Migration plan](../REDESIGN.md) · [Editing model](INTEGRATED_EDITING.md) ·
+[Architecture](../ARCHITECTURE.md) · [Editing model](INTEGRATED_EDITING.md) ·
 [Session](../dante_corpus/editing.py) · [Transaction](../dante_corpus/_transaction.py) ·
 [Tests](../tests/test_editing.py)
 

@@ -184,7 +184,7 @@ def assign_ids(mentions: list[EntityMention] | tuple[EntityMention, ...]) -> tup
     return tuple(out)
 
 
-# --- Form and scope rules (ARCHITECTURE.md §1 "Scope Rules") -------------------------
+# --- Form and scope rules (docs/rules/ANNOTATION.md, Entity mentions) -------------------------
 #
 # Shared by `validate_entities` (soft checks), the LLM driver, and the merge that built the
 # committed data. They need the morphology rows of the span's lines (`MorphRow`).

@@ -1,4 +1,4 @@
-"""Build the adopted entity data from a seed set and model sets (`entity.py --merge`).
+"""Compare a seed and external model sets to prepare entity review decisions.
 
 The first directory is the seed (the `--bootstrap` output the models were given); the others
 are model runs, the last one preferred where they disagree. Rows are grouped by normalized
@@ -11,7 +11,7 @@ span (`compare.build_clusters`) and each group gets a default decision:
 - models disagree (C), or only some models have it: sent to review unless a scope rule
   rejects it.
 
-Scope rules for model rows (ARCHITECTURE.md §1): `entity.mention_issues` (role nouns, deictic
+Scope rules for model rows (docs/rules/ANNOTATION.md, Entity mentions): `entity.mention_issues` (role nouns, deictic
 descriptions, non-names, canonicals naming several entities) and common cosmological nouns
 (`sole`, `luna`, …) that the seed does not have.
 

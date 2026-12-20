@@ -1,6 +1,6 @@
 # Stage 2 — Reconstruction experiments
 
-[Design](../REDESIGN.md) · [Stage 1 inventory](INVENTORY.md) ·
+[Design evidence](../ARCHITECTURE.md#evidence-behind-the-design) · [Stage 1 inventory](INVENTORY.md) ·
 [Reference results](reconstruction-5d243c4.json) · [Implementation](../dante_corpus/reconstruction.py)
 
 **Decision.** Keep accepted subjects, NP boundaries and heads, pronoun cases

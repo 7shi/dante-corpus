@@ -1,9 +1,34 @@
 # Dante corpus architecture
 
-The repository stores one accepted analysis for each of the 100 cantos of
-the *Divina Commedia*. A token owns the decisions made about it. A sentence
-unit supplies the context for grammar checks. A canto is the boundary for
+The corpus records each accepted linguistic decision once. Each of the
+100 cantos of Dante's *Divina Commedia* has one versioned file at
+`annotations/<canticle>/NN.jsonl`. A token owns a decision, a dependency
+unit supplies its grammatical context, and a canto is the boundary for
 reading, saving and recovery.
+
+Use the [project guide](README.md) to get started, the [maintenance plan](PLAN.md)
+for scope and priorities, and the [annotation conventions](docs/rules/ANNOTATION.md)
+for specific linguistic decisions.
+
+## Why a single analysis
+
+In [Paradiso 20](annotations/paradiso/20.jsonl), *quel d'i passuri e
+quel d'i passi piedi* (105) names two believers. Both are subjects of
+*uscir* two verses earlier. The first phrase omits *piedi*. Reading the
+two occurrences of *quel* as pronouns affects their case, the coordination,
+the analysis of both participles, the nominal spans and the verb's subject.
+
+| Address | Accepted decision | Consequence |
+| --- | --- | --- |
+| 103.6 *uscir* | The stored subject points to 105.1 | The predicate and its argument can occupy different verses. |
+| 105.1 *quel* | Nominative, `nsubj` of 103.6, head of three spans | The same token heads the first phrase and the entire coordination. |
+| 105.6 *quel* | Nominative, `conj` of 105.1 | The second believer participates through coordination. |
+
+The earlier analysis passed a check that permitted equivalent coordination
+members. The [regression test](tests/test_skel_canonical.py) now checks
+the exact addresses. Under the original layout, the correction batch at
+`5d243c4` touched 82 annotation files across five views. The integrated
+editor lets a reviewer see the effects of a reading together before saving.
 
 ## Data flow
 
@@ -34,6 +59,55 @@ each verse. Quote trees describe nested speech and remain independent
 of grammatical analysis. The build regenerates source and quote assets.
 A fresh checkout already contains all accepted annotations.
 
+## From evidence to an accepted reading
+
+| Operation | Responsibility | Example |
+| --- | --- | --- |
+| Preprocessing | Establish the source and its addressable units | Normalize apostrophes and assign token positions |
+| Pre-annotation | Propose analyses from available evidence | Look up a form or suggest a dependency head |
+| Disambiguation | Distinguish competing readings in context | Determine whether *quel* stands alone or modifies a noun |
+| Adjudication | Accept, revise, or reject a reading and record its basis | Confirm the two coordinated subjects |
+| Derivation | Compute consequences of accepted inputs under a specified rule | Expand a fused pronoun into an NP mention |
+| Validation | Check constraints, compare evidence, and identify conflicts | Detect an argument pointing to an obsolete head |
+| Export | Render the accepted analysis for consumers | Expose API views and optional exchange files |
+
+**Pre-annotation** is the project term for proposing annotations before a
+decision. A deterministic dictionary lookup can still produce a tentative
+answer. **Derivation** requires both sufficient accepted inputs and a rule
+that determines the output. The same rule can support both operations when
+its inputs have different levels of certainty.
+
+The [construction workflow](redesign/WORKFLOW.md) applies these operations
+to new drafts and corrections. A missing reply means work is pending.
+An empty review result can mean the review finished without findings.
+In an accepted predicate, an empty role records a predicate without
+arguments, while `subj` with target `[0, 0]` records an implicit subject.
+
+### Creating a draft
+
+1. Freeze source coordinates and reserve evaluation passages before
+   training a [lexicon](dante_corpus/preannotation.py). With no reviewed
+   examples the [generation runner](redesign/generate.py) can start
+   from the source alone.
+2. Review morphology, case and dependency edges in context. Check token
+   coverage and graph structure before using the edges to propose spans
+   and predicate arguments. Keep the reviewer free to reject all candidates.
+3. Review nested spans, ellipsis, subject resolution and entity identity.
+   A case inferred from a dependency cannot independently confirm that
+   dependency. For a blind check, withhold the proposed edge and request a
+   reading from the passage. Evaluate entity boundaries separately from
+   predicate selection.
+4. Keep prompts, responses and feedback in a separate work directory.
+   [Offline replay](redesign/MIGRATION.md#stage-754--validation-and-generation)
+   validates saved answers and can apply explicit edits. A complete validated
+   canto can become a draft snapshot. Acceptance requires linguistic review.
+
+New model-assisted tools use the [harness](HARNESS.md). The
+[review driver](tools/review/driver.py) reads a complete unit, checks
+citations against its snapshot and saves findings separately. The
+[knowledge guide](KNOWLEDGE.md) describes how to select relevant evidence
+without revealing held-out answers.
+
 ## What a token owns
 
 The [token-v1 contract](redesign/TOKEN_STORAGE.md) defines field names,
@@ -51,11 +125,12 @@ against the source and verifies canonical serialization.
 | Ordered roles and argument addresses | Predicate | `skel_rows()` or grouped `skel()` |
 | Mention end, category, type and canonical name | First token of the mention | `entities()` |
 
-For example, in [Paradiso 20](annotations/paradiso/20.jsonl) the record
-at 105.1 carries the pronoun case, the dependency on 103.6 and three
-nominal spans. The subject role belongs to the predicate at 103.6.
-An edit at 105.1 can therefore change a different verse. A mention can
-also extend beyond a unit. Its start determines where it is stored.
+The [in-memory model](redesign/INTEGRATED_EDITING.md) groups aligned tokens
+into lines and analysis units. An address uses canticle, canto, verse and
+token. Verse and token numbers start at one. Regrouping units preserves
+addresses. Changing tokenization requires realigning decisions. Nominal
+spans stay within a verse. Entity mentions can cross a unit boundary,
+so the editor also finds overlapping mentions owned by an earlier unit.
 
 ## Reads and derived views
 
@@ -67,9 +142,6 @@ share the same lifetime. The [TSV importer](redesign/tsv.py) accepts
 an explicit comparison tree for offline migration only. Text-only
 operations use `source_canto` or `ref` and can run before annotations exist.
 
-[analysis.py](dante_corpus/analysis.py) groups aligned tokens into lines
-and dependency units. The [phrase reader](dante_corpus/phrase.py)
-builds constituents from accepted dependencies and morphology on demand.
 Skeleton queries group stored roles. Running the [derivation rules](dante_corpus/skel/derive.py)
 is a separate step used for comparison and correction. A reviewed
 predicate can legitimately differ from the mechanical proposal.
@@ -81,39 +153,150 @@ Text uses the source file bytes. Speech uses the canto element of the
 canticle XML. A single file replacement can therefore leave several
 view hashes unchanged.
 
+The [proposition reader](dante_corpus/skel/props.py) derives grammatical
+attributes and clause links at query time. Dependency `xcomp` and predicate
+role `attr` answer different questions. The [predicate rules](docs/rules/RULES.md)
+and [Japanese edition](docs/rules/RULES-ja.md) describe the mapping.
+The [entity catalog](resources/entity/index.tsv) is a derived index.
+Rebuild and compare it after changing mentions.
+
+### Phrase bracketing
+
+The [phrase reader](dante_corpus/phrase.py) builds constituents on demand
+from dependency edges and morphology. A constituent interrupted by
+another phrase can have multiple pieces. Local labels such as `{0}` join
+the pieces in the [bracketed rendering](dante_corpus/README.md#phrase-bracketing-phrasepy).
+The [bracket census](tools/dep/bracket_census.py) reports unusual splits
+for review. An apparent gap can reflect poetic word order or a misplaced
+dependency. Check the passage before changing a head.
+
 ## Corrections and validation
 
-1. Open an [EditSession](dante_corpus/editing.py). The accepted snapshot
-   stays available while the working model accumulates changes.
-2. Preview the combined edit. The session compares old and new mechanical
-   proposals for predicate groups and clitic mentions. It refreshes groups
-   that previously matched the rules and flags conflicting reviewed choices.
-3. Inspect the JSONL diff and the list of affected views, protected groups and violations. Validation
-   checks token features, pronoun slots, dependency graphs, spans and heads,
-   predicate arguments and entity mentions. A clean check still requires
-   linguistic review.
-4. Save the reviewed preview. The session recomputes the plan, verifies
-   the six exports after encoding, and checks the original source and
-   annotation bytes under a directory lock.
+Open an [EditSession](dante_corpus/editing.py) for one canto. Edit the
+working model while retaining access to the accepted snapshot. A preview
+compares the old and new mechanical proposals for each affected predicate
+group and each host's clitic mentions.
 
-The [transaction](dante_corpus/_transaction.py) uses atomic replacement
-and a synchronized journal on a local POSIX filesystem. An unfinished
-save blocks access to that canto until recovery. Recovery refuses to
-overwrite an unrelated third version. See [editing and recovery](redesign/INCREMENTAL_UPDATES.md)
-for a worked example and the limits of advisory locking.
+| Condition | Preview behavior |
+| --- | --- |
+| The proposal is unchanged, or pending rows already match it | Preserve the pending rows. |
+| The accepted group matched the old proposal and the editor left it untouched | Refresh the group automatically. |
+| A new proposal conflicts with a reviewed exception or an explicit edit | Keep the pending choice visible and request review. |
 
-## Proposals and publication
+An independent judgment can happen to match a rule. The snapshot alone
+cannot establish how a reviewer reached that judgment. Inspect automatic
+changes in the JSONL diff alongside `changed`, `reviews` and `violations`.
+Review ordinary spans and entity boundaries manually. Validation covers
+token features, pronoun slots, dependency graphs, spans and heads,
+predicate arguments and mentions. Resolve violations and inspect each
+protected choice before saving.
 
-[Pre-annotation](dante_corpus/preannotation.py) supplies candidates from
-reviewed examples. The [generation runner](redesign/generate.py) can
-also start with the source alone. It stores prompts, replies and feedback
-per unit in a separate work directory. Offline replay validates saved
-answers and can apply explicit review edits. Only a complete validated
-canto can create a draft snapshot. A draft still needs review before
-acceptance. The [workflow](redesign/WORKFLOW.md) explains which judgments
-require context.
+The session recomputes the plan, verifies that the encoded candidate
+reproduces all six exports, and checks the original source and annotation
+bytes under a directory lock. A stale plan or concurrent edit blocks the
+save. The [transaction](dante_corpus/_transaction.py) uses atomic
+replacement and a synchronized journal on a local POSIX filesystem.
+An interrupted save blocks access until recovery. Recovery refuses to
+overwrite an unrelated third version. After saving, a second preview
+with unchanged inputs should be empty. See the [worked example and
+recovery procedure](redesign/INCREMENTAL_UPDATES.md).
 
-The [entity catalog](resources/entity/index.tsv) is a derived index. Rebuild and
-compare it after changing mentions. The [retirement record](redesign/RETIREMENT.md)
-lists the remaining resources and compatibility tools. The former
-per-layer design is available with `git show 541aca1:ARCHITECTURE.md`.
+## Evidence behind the design
+
+These measurements describe the [reference corpus at `5d243c4`](redesign/baseline-5d243c4.json).
+They measure agreement with stored annotations. Later edits can change
+the totals. The [field inventory](redesign/INVENTORY.md) gives the
+reproduction commands and the [reconstruction study](redesign/RECONSTRUCTION.md)
+classifies disagreements.
+
+### Morphological pre-annotation
+
+The experiment froze a case-sensitive dictionary of 34,139 *Inferno*
+tokens. It proposed a reading only when an exact spelling had one
+distinct combination of lemma, part of speech, gender, number, person,
+tense and mood. Notes were excluded.
+
+| Evaluation text | Tokens | Proposed | Coverage | Lemma and POS agree | All seven fields agree |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| *Purgatorio* | 34,053 | 16,374 | 48.1% | 15,834 (96.7%) | 15,628 (95.4%) |
+| *Paradiso* | 33,409 | 15,604 | 46.7% | 15,054 (96.5%) | 14,876 (95.3%) |
+
+Coverage uses all tokens. Agreement uses proposed tokens. Even a unique
+dictionary entry disagreed with the complete reading on 1,474 tokens
+across the two canticles. Such proposals remain open to review.
+
+### Case and nominal spans
+
+[Pronoun targeting](dante_corpus/case.py) reproduced all 13,461 case
+row positions. This determines where to request a case value. The
+value itself still depends on the reading.
+
+All 846 [generated clitic mentions](dante_corpus/np.py) matched stored
+mentions when compared by start, end, head and text with multiplicity.
+The corpus also contained 160 additional mentions on 112 lines of
+*Inferno* 18 and 23. Of these, 92 shared the coordinates of an ordinary
+span and 68 did not. The [span study](redesign/RECONSTRUCTION.md#nominal-mentions-and-spans)
+also found substantial disagreement over ordinary phrase boundaries.
+The editor therefore protects exceptions and leaves ordinary spans
+under manual control.
+
+### Predicate arguments
+
+For 3,477 units the experiment grouped stored and derived rows by predicate
+coordinate. It compared words, roles and argument addresses with multiplicity,
+retaining zero-argument predicates and excluding empty-line sentinels.
+
+| Comparison | Predicates |
+| --- | ---: |
+| Identical, including row order | 15,240 |
+| Same content, different order | 15 |
+| Present in both, different content | 2,371 |
+| Stored only | 0 |
+| Derived only | 139 |
+| Total stored | 17,626 |
+| Total derived | 17,765 |
+
+Of 2,371 shared predicates with different content, 1,289 had an extra
+stored subject, 593 had a different subject and 473 had a stored subject
+where derivation yielded a zero-argument row. Together these account for
+2,355 differences (99.3%). The [subject study](redesign/RECONSTRUCTION.md#subjects-and-predicate-eligibility)
+examines the remaining 16 differences and the 139 additional derived
+predicates. This is why the editor preserves reviewed subjects and
+omissions even where mechanical derivation offers a valid alternative.
+
+## Transfer beyond Dante
+
+This repository remains specific to the *Commedia*. The [transfer
+experiment](redesign/TRANSFER.md) separates reusable proposal logic from
+[Italian conventions](dante_corpus/italian.py) and edition-specific
+coordinates, spelling and entity identities. The [Petrarch pilot](redesign/petrarch/README.md)
+tests that distinction on another author.
+
+For another work, document the edition and normalization first. Reserve
+whole passages before tuning rules. Where feasible, pilot 100–300
+sentences covering dialogue, variant spellings and difficult constructions.
+Expand the lexicon in reviewed batches. Check counterexamples before
+turning recurring corrections into rules. Audit missing and extra spans
+and predicates, freeze the source, rule, lexicon and decision versions,
+and verify offline reproduction.
+
+Report coverage, agreement by field, unresolved decisions, corrections
+per thousand tokens, review time and model cost separately for within-work
+and cross-work evaluation. The [RVF 2 benchmark](redesign/petrarch/BENCHMARK.md)
+describes the outstanding independent timing study.
+
+## Implementation history
+
+| Decision | Evidence and implementation |
+| --- | --- |
+| 1–2. Identify reproducible fields and independent judgments | [Inventory](redesign/INVENTORY.md) and [reconstruction](redesign/RECONSTRUCTION.md) |
+| 3–4. Edit related decisions together and recover interrupted saves | [Shared model](redesign/INTEGRATED_EDITING.md), [incremental editing](redesign/INCREMENTAL_UPDATES.md) and [round-trip tests](tests/test_analysis.py) |
+| 5. Measure reuse on held-out passages | [Dante transfer](redesign/TRANSFER.md) and [Petrarch](redesign/petrarch/README.md) |
+| 6. Select one record per token for local edits | [Verse experiment](redesign/STORAGE.md) and [token storage comparison](redesign/TOKEN_STORAGE.md) |
+| 7.1–7.3. Exercise construction on Inferno 1 | [Cold start](redesign/BOOTSTRAP.md), [refinement](redesign/REFINE.md) and [workflow](redesign/WORKFLOW.md) |
+| 7.4–7.5. Convert all cantos and switch readers and writers | [Migration record](redesign/MIGRATION.md), [store](dante_corpus/annotations.py), [reader comparison](redesign/read_parity.py) and [isolated editing](redesign/INCREMENTAL_UPDATES.md#editing-a-jsonl-copy) |
+| 7.6–7.7. Retire the former layout and verify a fresh checkout | [Retirement](redesign/RETIREMENT.md) and [checkout verification](redesign/VERIFICATION.md) |
+| 8. Connect rules, correction history and review | [Knowledge guide](KNOWLEDGE.md), [verification](docs/VERIFICATION.md) and [review experiment](tools/review/EXPERIMENT.md) |
+
+Commit `541aca1` preserves the original directories and drivers. For the
+earlier architecture use `git show 541aca1:ARCHITECTURE.md`.

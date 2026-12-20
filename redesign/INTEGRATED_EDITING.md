@@ -1,6 +1,6 @@
 # Integrated editing in memory
 
-[Migration plan](../REDESIGN.md) · [Stage 2 findings](RECONSTRUCTION.md) ·
+[Architecture](../ARCHITECTURE.md) · [Stage 2 findings](RECONSTRUCTION.md) ·
 [Adapter](../dante_corpus/analysis.py) · [Compatibility tests](../tests/test_analysis.py)
 
 ## Working with a passage
