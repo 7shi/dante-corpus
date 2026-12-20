@@ -7,7 +7,7 @@ reviewer evaluates the reasoning and uses [EditSession](../../docs/EDITING.md)
 for any accepted changes.
 
 Choose [review context](../../docs/WORKFLOW.md#select-review-context) before
-running the driver. See the [harness guide](../../HARNESS.md) for implementation
+running the driver. See the [harness guide](../../docs/HARNESS.md) for implementation
 requirements.
 
 ## Preview offline

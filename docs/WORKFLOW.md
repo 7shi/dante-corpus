@@ -147,7 +147,7 @@ Inferno annotations. Only the operator's explicit `run` command contacts a model
 
 The [generation runner](../experiments/generate.py) shares the original
 Inferno pilot request loop to preserve checkpoint behavior. Use the
-[harness](../HARNESS.md) for new model tasks.
+[harness](HARNESS.md) for new model tasks.
 
 ```bash
 uv run python -m experiments.generate plan paradiso 20 --out tmp/drafts

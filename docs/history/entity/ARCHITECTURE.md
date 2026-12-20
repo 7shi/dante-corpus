@@ -12,7 +12,7 @@ For related documents:
 - **Corrections applied when adopting the data**: [`CORRECTIONS.md`](CORRECTIONS.md)
 - **Proper-noun extraction seed**: [`../proper_noun/README.md`](../../../proper_noun/README.md)
 - **Repository-wide architecture & dependencies**: [`../ARCHITECTURE.md`](../../../ARCHITECTURE.md)
-- **Harness framework guide**: [`../HARNESS.md`](../../../HARNESS.md)
+- **Harness framework guide**: [Harness guide](../../HARNESS.md)
 
 ---
 

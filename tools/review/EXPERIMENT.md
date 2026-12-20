@@ -20,7 +20,7 @@ make -C tools/review experiment-score MODEL="$MODEL"
 The plan and score commands are offline. Set `MODEL` to an actual provider
 and model identifier. Keep credentials in the operator's provider setup.
 The two experiment commands send the system prompt, unit text, token
-records and optional notes through the [harness](../../HARNESS.md). The
+records and optional notes through the [harness](../../docs/HARNESS.md). The
 first runs four reviews. Inspect the outputs before continuing. The
 second reuses the first four and runs twelve more. A review can take up
 to three model turns by default. Provider retries can increase request

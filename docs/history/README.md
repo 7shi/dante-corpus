@@ -23,7 +23,7 @@ history. A later decision can supersede an earlier one.
 The original generation drivers and their paths are available at
 `541aca1`. Commands in the historical records may depend on those drivers
 or on former TSV layouts. The [retirement record](migration/RETIREMENT.md)
-lists their replacements. Use [the harness guide](../../HARNESS.md) for new
+lists their replacements. Use [the harness guide](../HARNESS.md) for new
 model calls.
 
 The [case pilot](case/pilot.py) stays with its original population and

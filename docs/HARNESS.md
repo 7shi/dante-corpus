@@ -2,10 +2,10 @@
 
 Use this guide for **every new script that calls a model**, including
 annotation review and knowledge-assisted correction. The current
-[review driver](tools/review/driver.py), [prompts](tools/review/PROMPT.md),
-[Makefile](tools/review/Makefile) and [offline tests](tests/test_review_driver.py)
-show the complete structure. See the [review workflow](docs/WORKFLOW.md#evaluate-a-proposed-reading)
-for linguistic decisions and the [driver instructions](tools/review/README.md)
+[review driver](../tools/review/driver.py), [prompts](../tools/review/PROMPT.md),
+[Makefile](../tools/review/Makefile) and [offline tests](../tests/test_review_driver.py)
+show the complete structure. See the [review workflow](WORKFLOW.md#evaluate-a-proposed-reading)
+for linguistic decisions and the [driver instructions](../tools/review/README.md)
 for running a passage review.
 
 The operator controls credentials and live model runs. Keep deterministic
@@ -18,7 +18,7 @@ It owns parsing, domain checks, checkpoint identity and persistence.
 The harness owns model access, retries, progress and telemetry.
 
 The original six per-layer drivers are available at `541aca1`. See the
-[retirement record](docs/history/migration/RETIREMENT.md). The earlier pilot scripts
+[retirement record](history/migration/RETIREMENT.md). The earlier pilot scripts
 are historical experiments with their own request loops. Do not use
 those loops as templates for new drivers.
 
@@ -52,7 +52,7 @@ driver one uniform terminal UI.
 
 ### Package boundary invariant
 
-[`tests/test_harness_boundary.py`](tests/test_harness_boundary.py) enforces a
+[`tests/test_harness_boundary.py`](../tests/test_harness_boundary.py) enforces a
 strict two-way import boundary via AST inspection:
 
 - **Nothing under `dante_corpus/harness/` may import anything else from
@@ -70,7 +70,7 @@ can inspect all decisions in a dependency unit.
 
 ## 2. Start from the review driver
 
-The [review task](tools/review/driver.py) shows how to build a driver
+The [review task](../tools/review/driver.py) shows how to build a driver
 around a single snapshot. Run its plan and tests offline from the root.
 
 ```sh
@@ -80,10 +80,10 @@ uv run pytest -q tests/test_review_driver.py
 
 | File | Responsibility |
 | --- | --- |
-| [driver.py](tools/review/driver.py) | Implement the adapter and connect the CLI to the harness |
-| [PROMPT.md](tools/review/PROMPT.md) | Keep the system instructions and user template under named headings |
-| [Makefile](tools/review/Makefile) | Provide a dry run and a separate explicit execution target |
-| [test_review_driver.py](tests/test_review_driver.py) | Check retries, citations, checkpoint identity and empty results offline |
+| [driver.py](../tools/review/driver.py) | Implement the adapter and connect the CLI to the harness |
+| [PROMPT.md](../tools/review/PROMPT.md) | Keep the system instructions and user template under named headings |
+| [Makefile](../tools/review/Makefile) | Provide a dry run and a separate explicit execution target |
+| [test_review_driver.py](../tests/test_review_driver.py) | Check retries, citations, checkpoint identity and empty results offline |
 
 ### Read a complete unit
 
@@ -102,15 +102,15 @@ The request for verse 105 includes 103–105. Pass the verses and detached
 records to a `UnitSpec`. A review may question a reading in another verse
 of that unit. Validate each citation against the same snapshot. Save the
 findings separately from accepted annotations. Use an
-[editing session](docs/EDITING.md) for accepted corrections.
+[editing session](EDITING.md) for accepted corrections.
 
 ### Connect the CLI
 
 Use `add_harness_args` and `config_from_args` in the driver entry point.
 Pass the targets, adapter and configuration to `CorpusRunner().run`.
 Return success only when the report's gate passes. For an independent
-seed task see [proper nouns](proper_noun/proper_noun.py). Earlier
-experiments and prompts are indexed in the [history](docs/history/README.md).
+seed task see [proper nouns](../proper_noun/proper_noun.py). Earlier
+experiments and prompts are indexed in the [history](history/README.md).
 
 ## 3. Managing Prompts with `PROMPT.md` (`prompts.py`)
 
@@ -169,7 +169,7 @@ duplicate L1 headings, or lookups of undeclared section names.
 
 ### The bounded loop: fixed context by default
 
-[`dante_corpus/harness/loop.py`](dante_corpus/harness/loop.py) drives each unit
+[`dante_corpus/harness/loop.py`](../dante_corpus/harness/loop.py) drives each unit
 through `run_unit_loop`:
 
 ```text
@@ -328,7 +328,7 @@ export STARTED_AT
 .PRECIOUS: %.log
 ```
 
-See the [review Makefile](tools/review/Makefile) for the command that
+See the [review Makefile](../tools/review/Makefile) for the command that
 passes `--started-at` and `--log` to the module from the repository root.
 
 1. **`.PRECIOUS: %.log` (critical for durability)**: GNU Make deletes the target
@@ -378,8 +378,8 @@ def test_review_adapter_with_self_correction_and_resume(tmp_path):
     assert stub2.calls == []
 ```
 
-See [`tests/test_drivers_harness.py`](tests/test_drivers_harness.py) and
-[`tests/test_harness_apparatus.py`](tests/test_harness_apparatus.py) for full
+See [`tests/test_drivers_harness.py`](../tests/test_drivers_harness.py) and
+[`tests/test_harness_apparatus.py`](../tests/test_harness_apparatus.py) for full
 examples of the independent seed driver and shared execution machinery.
 
 ---

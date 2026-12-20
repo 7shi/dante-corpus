@@ -1,4 +1,4 @@
-"""Streaming JSONL log sink (`HARNESS.md` §5).
+"""Streaming JSONL log sink (`docs/HARNESS.md` §5).
 
 Enforces the standing JSONL log contract automatically for every CLI built on
 `dante_corpus.harness`:

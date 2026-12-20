@@ -1,4 +1,4 @@
-"""Deterministic testing helpers (`HARNESS.md` §8).
+"""Deterministic testing helpers (`docs/HARNESS.md` §7).
 
 `StubGenerate` stands in for `llm7shi_generate`: it returns scripted raw text
 replies through the exact same `generate(messages) -> str` + `.reset()` surface,

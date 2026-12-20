@@ -102,7 +102,7 @@ arguments, while `subj` with target `[0, 0]` records an implicit subject.
    validates saved answers and can apply explicit edits. A complete validated
    canto can become a draft snapshot. Acceptance requires linguistic review.
 
-New model-assisted tools use the [harness](HARNESS.md). The
+New model-assisted tools use the [harness](docs/HARNESS.md). The
 [review driver](tools/review/driver.py) reads a complete unit, checks
 citations against its snapshot and saves findings separately. The
 [review workflow](docs/WORKFLOW.md#select-review-context) describes how to select relevant evidence

@@ -124,7 +124,7 @@ to see the accepted changes.
 
 The [generation runner](../experiments/generate.py) produces separate drafts.
 The [review driver](../tools/review/driver.py) uses the
-[harness](../HARNESS.md) to inspect a complete unit and save findings
+[harness](../docs/HARNESS.md) to inspect a complete unit and save findings
 separately. The independent proper-noun seed also uses the harness.
 
 Use `Canto` for all six accepted views. Low-level TSV helpers such as

@@ -27,6 +27,6 @@ Options:
 - `-m`/`--model`: `llm7shi` model (e.g. `ollama:`, `google:`, `openai:`, `strata:` prefix)
 - `-b`/`--block-size` (default `3`), `--test` (only the first pending group per canto)
 - `-o`/`--out-dir`: directory holding `<canticle>/<NN>.tsv` (default `proper_noun/`); point it elsewhere for a comparison run, e.g. `-o proper_noun/qwen3.8fn`, since a rerun only asks about lines missing from the existing TSVs
-- Harness flags (`--temperature`, default `1.0` here; `--max-turns`, `--log`, `-n`/`--dry-run`, `--force`, ...): see [`../HARNESS.md`](../HARNESS.md) §5
+- Harness flags (`--temperature`, default `1.0` here; `--max-turns`, `--log`, `-n`/`--dry-run`, `--force`, ...): see [`../docs/HARNESS.md`](../docs/HARNESS.md) §5
 
-Requires `dante_corpus`, `llm7shi` (with `statusline` extra), and a configured LLM backend. Runs on `dante_corpus.harness` (see [`../HARNESS.md`](../HARNESS.md)).
+Requires `dante_corpus`, `llm7shi` (with `statusline` extra), and a configured LLM backend. Runs on `dante_corpus.harness` (see [`../docs/HARNESS.md`](../docs/HARNESS.md)).

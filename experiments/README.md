@@ -19,5 +19,5 @@ documents independent checks against historical exports.
 
 The Inferno pilot shares the [generation code](bootstrap.py)
 with the current draft runner. Keep the original prompts fixed for comparisons.
-Use the [harness](../HARNESS.md) for new model tasks. The [paired review
+Use the [harness](../docs/HARNESS.md) for new model tasks. The [paired review
 experiment](../tools/review/EXPERIMENT.md) uses the current review driver.

@@ -1,4 +1,4 @@
-"""Generic LLM-in-the-loop corpus processing framework (`HARNESS.md`).
+"""Generic LLM-in-the-loop corpus processing framework (`docs/HARNESS.md`).
 
 A task implements `LayerAdapter` to use shared execution and reporting.
 The review task reads complete units and writes independent checkpoints.
@@ -16,7 +16,7 @@ The review task reads complete units and writes independent checkpoints.
 - `statusline.py` — `HarnessStatusLine` with 429 retry accounting and a two-clock
   display (run elapsed beside the label from `--started-at` or process start,
   canto elapsed at the far right).
-- `cli.py` — standard §9 CLI flags (`add_harness_args`, `config_from_args`).
+- `cli.py` — standard CLI flags (`add_harness_args`, `config_from_args`).
 - `prompts.py` — `load_prompts()` for L1-heading-sectioned `PROMPT.md` files
   with automatic SHA-256 `prompt_digest` recording.
 - `testing.py` — `StubGenerate` for deterministic, zero-network testing.

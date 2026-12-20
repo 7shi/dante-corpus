@@ -1,4 +1,4 @@
-"""Corpus-wide LLM execution runner (`HARNESS.md` §4, §5, §6, §9).
+"""Corpus-wide LLM execution runner (`docs/HARNESS.md` §4–5).
 
 A task supplies a `LayerAdapter`. The runner provides shared execution.
 
@@ -231,7 +231,7 @@ class CorpusRunner:
                         if not result.passed:
                             canto_passed = False
 
-                        # §5 structural durability: persist the unit to disk immediately.
+                        # §4 structural durability: persist the unit to disk immediately.
                         adapter.save_unit(ctx, unit, result)
 
                         rec = result.to_record()
