@@ -23,7 +23,7 @@ relocation of existing files until references and provenance are mapped.
 
 ## Work sequence
 
-1. **8.1 Inventory.** Map all six correction histories to phenomena,
+1. **8.1 [Inventory](docs/INVENTORY.md).** Map all six correction histories to phenomena,
    decisions, passage coordinates, tests and unresolved questions.
 2. **8.2 Audit.** Compare the skeleton registry, implementation, generator
    and census. Distinguish registered, enabled and observed rules. Measure
