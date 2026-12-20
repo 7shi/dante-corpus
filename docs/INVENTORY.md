@@ -1,5 +1,7 @@
 # Stage 8.1 — Correction history and current decisions
 
+See the [worked examples](pitfalls/README.md) for a diagnostic case for each topic.
+
 Use this index to find the history behind a decision before reviewing a
 passage. The six histories record interventions at different dates.
 A pattern number identifies a source entry, not a live rule. Multiple

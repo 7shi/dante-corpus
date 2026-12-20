@@ -33,7 +33,7 @@ relocation of existing files until references and provenance are mapped.
    `attr` or a separate predicate. Check D4 and D7 together.
 4. **8.4 [Other conventions](docs/rules/ANNOTATION.md).** Document morphology, pronoun slots,
    dependencies, nominal spans, mentions and cross-view checks.
-5. **8.5 Pitfalls.** Give each case a stable identifier, scope, passage,
+5. **8.5 [Pitfalls](docs/pitfalls/README.md).** Give each case a stable identifier, scope, passage,
    misleading reading, diagnosis, accepted analysis, review checklist and
    links to its evidence. Distinguish general, historical Italian,
    Dante-specific and passage-specific observations.
