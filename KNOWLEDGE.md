@@ -7,19 +7,26 @@ current convention and see previous mistakes across all affected views.
 The [integrated annotation store](ARCHITECTURE.md) remains authoritative.
 This plan leaves source text, quotes and accepted annotations in place.
 
-## Proposed organization
+## Repository organization
 
 | Destination | Responsibility |
 | --- | --- |
 | `docs/rules/` | Current conventions, mechanical derivation, normalization, validation and reviewed exceptions |
 | `docs/pitfalls/` | Cross-view cases organized by linguistic phenomenon |
-| `docs/history/` | Original correction records, experiments and migration history |
-| `resources/` | Shared linguistic resources, including entity dictionaries and review decisions |
+| `docs/history/` | Original correction records and experiments. Migration reports remain in `redesign/` |
+| `resources/` | Entity gazetteer, review decisions and derived catalog |
 | `tools/<task>/` | Task-specific driver, prompt, Makefile and optional reference examples |
 
-Keep each driver's executable prompt beside its adapter. Shared knowledge
-can be selected as input without copying it into every prompt. Defer
-relocation of existing files until references and provenance are mapped.
+The [archive map](docs/history/README.md) identifies historical prompts.
+The [skeleton review module](tools/skel/review.py) loads its own adjacent
+prompt. The [generator](tools/skel/generate_rules_doc.py) reads the two
+introductions and writes both specifications in `docs/rules/`. Follow the
+[verification procedure](docs/VERIFICATION.md) after updating them.
+
+The independent proper-noun seed retains its own driver and inputs.
+The six former annotation directories retain their check targets for
+existing callers. The source, quotations and accepted JSONL paths are
+unchanged.
 
 ## Work sequence
 
@@ -28,7 +35,7 @@ relocation of existing files until references and provenance are mapped.
 2. **8.2 [Audit](docs/SKELETON_AUDIT.md).** Compare the skeleton registry, implementation, generator
    and census. Distinguish registered, enabled and observed rules. Measure
    validation results instead of printing a fixed success statement.
-3. **8.3 [Predicate specification](skel/RULES.md).** Preserve D, S, N and V identifiers.
+3. **8.3 [Predicate specification](docs/rules/RULES.md).** Preserve D, S, N and V identifiers.
    Explain the conditions under which a dependency `xcomp` yields a skeleton
    `attr` or a separate predicate. Check D4 and D7 together.
 4. **8.4 [Other conventions](docs/rules/ANNOTATION.md).** Document morphology, pronoun slots,
@@ -39,7 +46,7 @@ relocation of existing files until references and provenance are mapped.
    Dante-specific and passage-specific observations.
 6. **8.6 [Verification](docs/VERIFICATION.md).** Check references, token addresses, quotations,
    examples, rule counts and regression tests against the current corpus.
-7. **8.7 Reorganization.** Move materials after checking links, prompt
+7. **8.7 [Reorganization](docs/history/README.md).** Move materials after checking links, prompt
    discovery, scripts and tests. Preserve the original decision records.
 8. **8.8 Review experiment.** Compare model findings with and without
    selected guidance on the same held-out passages. Keep the model and

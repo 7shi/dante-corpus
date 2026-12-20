@@ -1,6 +1,6 @@
 """Offline tests of skeleton review prompts, repairs and proposed changes."""
 
-from skel import review as drv
+from tools.skel import review as drv
 from collections import Counter
 
 import pytest

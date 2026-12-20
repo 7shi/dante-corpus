@@ -18,8 +18,8 @@ make
 make check
 uv run pytest -q
 mkdir -p tmp
-uv run entity/index.py tmp/catalog.tsv
-cmp entity/index.tsv tmp/catalog.tsv
+uv run tools/entity/index.py tmp/catalog.tsv
+cmp resources/entity/index.tsv tmp/catalog.tsv
 git status --short
 ```
 

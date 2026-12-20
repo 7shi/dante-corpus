@@ -255,7 +255,7 @@ def test_validate_unit_membership_accepts_np_head():
 def test_validate_unit_membership_accepts_relative_pronoun_mistagged_conjunction():
     from dante_corpus.morph import MorphRow
 
-    # "che" mistagged conjunction (see morph/CORRECTIONS.md) still counts as a pronoun by word form.
+    # "che" mistagged conjunction (see docs/history/morph/CORRECTIONS.md) still counts as a pronoun by word form.
     nos, texts = [1], ["mezzo che"]
     rows = [skel.SkelRow(1, 1, "mezzo", "obj", 1, 2)]
     morph_rows = {1: [MorphRow(word="mezzo", pos="noun"), MorphRow(word="che", pos="conjunction")]}
@@ -2994,7 +2994,7 @@ def _sibling_subject_fixture(sibling_has_subject=True):
 
 
 def test_derive_unit_rule_ef_inherits_from_the_nearest_earlier_conjunct():
-    # Every conjunct attaches to the first (dep/CORRECTIONS.md pattern 15), so the nearer
+    # Every conjunct attaches to the first (docs/history/dep/CORRECTIONS.md pattern 15), so the nearer
     # sibling, not the first conjunct, is the donor, as the head was in a chained coordination.
     dep_rows, morph_rows = _sibling_subject_fixture()
     derived = skel.derive_unit([1, 2, 3], dep_rows, morph_rows)
@@ -4956,7 +4956,7 @@ def _d16_teco_fixture(teco_case):
 
 
 def test_derive_unit_rule_d16_takes_an_ablative_or_locative_remnant_as_obl():
-    # skel/CORRECTIONS.md §31: never a core slot, so essi stays the subject and cittadi the object.
+    # docs/history/skel/CORRECTIONS.md §31: never a core slot, so essi stays the subject and cittadi the object.
     for value in ("ablative", "locative"):
         got = _d16_teco_fixture(value)
         assert {("subj", 4), ("obl", 5), ("obj", 6)} <= got, (value, got)

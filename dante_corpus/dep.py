@@ -21,7 +21,7 @@ check that every `acl:relcl` head is a nominal Layer-2 POS — or carries the `R
 its Layer-2 `note` (mirroring `np.py`'s `NO_NP`/`CONT_NEXT` convention), a hand-verified exemption
 for archaic substantivized adjectives/numerals/participles/adverbs (`quel`, `altri`, `due`,
 `eletti`, `là dove`, …) that function as the antecedent despite a non-nominal part of speech (see
-dep/CORRECTIONS.md).
+docs/history/dep/CORRECTIONS.md).
 
 Like `dante_corpus/np.py`, this stays free of `api` (which imports it) and depends only on
 `tokenizer`/`_paths`/`morph` (the generic Markdown-table parser is reused from `morph`).
@@ -60,7 +60,7 @@ def canon_header(header: str) -> str | None:
 
 
 # Frozen vocabulary, a hard check (`vocab`) since the freeze (UD v2 universal relations plus the subtypes used by Italian UD
-# treebanks; measure-then-freeze — see dep/README.md and PLAN.md). `punct`/`goeswith`/`clf`/
+# treebanks; measure-then-freeze — see docs/history/dep/README.md and PLAN.md). `punct`/`goeswith`/`clf`/
 # `list`/`reparandum` are excluded: punctuation is never tokenized here. `dep` is kept as the
 # generic escape hatch UD itself defines for a relation that resists closed-set classification.
 # Keep legacy `attr` readable. New analyses use `xcomp` for secondary predicates
@@ -126,8 +126,8 @@ _QUANTITY_LEMMAS = frozenset({"molto"})
 # Rule CV: the walk limit for collecting a coordination's members (see `subject_agreement`).
 _CONJ_MEMBER_LIMIT = 16
 
-# Layer-2 `note` flags this layer reads, hand-verified per row (see dep/CORRECTIONS.md and
-# morph/CORRECTIONS.md), following `np.py`'s `NO_NP`/`CONT_NEXT` convention:
+# Layer-2 `note` flags this layer reads, hand-verified per row (see docs/history/dep/CORRECTIONS.md and
+# docs/history/morph/CORRECTIONS.md), following `np.py`'s `NO_NP`/`CONT_NEXT` convention:
 #   AD_SENSUM — agreement is notional rather than grammatical at this token, in either direction
 #               (a collective singular under a plural verb, a plural aggregate under a singular
 #               one). Stating it as a rule would need a collective-noun lexicon, which PLAN.md's
@@ -653,7 +653,7 @@ def _cut_function_word_violations(all_rows: list[DepRow]) -> list[Violation]:
 
     The UD shape keeps a coordinator next to its own conjunct and a preposition next to its
     nominal, so material between them that the head does not govern means the head is wrong
-    (the bracket census's `cut-cc` / `cut-case`, `dep/bracket_census.py`). A leaf `advmod`
+    (the bracket census's `cut-cc` / `cut-case`, `tools/dep/bracket_census.py`). A leaf `advmod`
     between them is tolerated (*e nondimeno èli*).
     """
     children: dict[tuple[int, int], list[tuple[int, int]]] = {}
@@ -717,7 +717,7 @@ def _infinitive_marker_violations(
 
 
 # Comparative and similative markers: `case` on a compared phrase with no verb of its own
-# (dep/CORRECTIONS.md patterns 12, 18 and 38), `mark` only on a clause.
+# (docs/history/dep/CORRECTIONS.md patterns 12, 18 and 38), `mark` only on a clause.
 _COMPARATIVE_MARKERS = frozenset({"che", "ch'", "come", "com'"})
 _NOMINAL_SLOT_DEPRELS = frozenset({"obl", "nmod", "attr"})
 
@@ -768,7 +768,7 @@ def _copular_clause_violations(all_rows: list[DepRow]) -> list[Violation]:
 
 
 # Causative and perception verbs whose infinitive complement takes its subject from the matrix
-# verb's object (dep/CORRECTIONS.md pattern 39).
+# verb's object (docs/history/dep/CORRECTIONS.md pattern 39).
 _CAUSEE_MATRIX_LEMMAS = frozenset({"fare", "lasciare", "vedere", "udire", "sentire"})
 
 
@@ -810,7 +810,7 @@ def _causee_subject_violations(
     return out
 
 
-# Raising verbs that head their infinitive: the subject is theirs (dep/CORRECTIONS.md pattern
+# Raising verbs that head their infinitive: the subject is theirs (docs/history/dep/CORRECTIONS.md pattern
 # 40). Since pattern 45 the modals head only an infinitive introduced by a `mark`.
 _RAISING_MATRIX_LEMMAS = frozenset({"dovere", "potere", "volere", "solere", "parere", "sembrare"})
 
@@ -849,7 +849,7 @@ def _raised_subject_violations(
 
 _NON_FINITE_MOODS = frozenset({"", "infinitive", "gerund", "participle"})
 
-# Modals stand as the `aux` of their bare infinitive (dep/CORRECTIONS.md pattern 45); the same
+# Modals stand as the `aux` of their bare infinitive (docs/history/dep/CORRECTIONS.md pattern 45); the same
 # lemmas as `skel/props.py` MODAL_LEMMAS.
 _MODAL_LEMMAS = frozenset({"potere", "dovere", "volere", "solere"})
 
@@ -885,7 +885,7 @@ def _modal_head_violations(
 
 
 
-# Impersonal verbs whose infinitive is their clausal subject (dep/CORRECTIONS.md pattern 46).
+# Impersonal verbs whose infinitive is their clausal subject (docs/history/dep/CORRECTIONS.md pattern 46).
 _IMPERSONAL_INFINITIVE_LEMMAS = frozenset({"convenire", "bisognare"})
 
 
@@ -917,7 +917,7 @@ def _impersonal_infinitive_violations(
     return out
 
 
-# Layer-2 POS heads of a predicate that *essere* serves as `cop` (dep/CORRECTIONS.md pattern 47).
+# Layer-2 POS heads of a predicate that *essere* serves as `cop` (docs/history/dep/CORRECTIONS.md pattern 47).
 _COPULA_PREDICATE_POS = frozenset({"adjective", "noun", "pronoun", "proper", "numeral", "relative", "adverb"})
 
 
@@ -948,7 +948,7 @@ def _copula_head_violations(
     return out
 
 
-# Relations in which an adjective stands as a nominal and may take an `nmod` (dep/CORRECTIONS.md
+# Relations in which an adjective stands as a nominal and may take an `nmod` (docs/history/dep/CORRECTIONS.md
 # pattern 47).
 _NOMINAL_SLOT_RELATIONS = frozenset({"nsubj", "nsubj:pass", "obj", "iobj", "obl", "obl:agent", "nmod",
                                      "appos", "vocative", "orphan", "dislocated"})
@@ -1034,7 +1034,7 @@ def _adjective_nmod_violations(
     return out
 
 
-# Prepositions that introduce the agent of a passive (dep/CORRECTIONS.md pattern 47).
+# Prepositions that introduce the agent of a passive (docs/history/dep/CORRECTIONS.md pattern 47).
 _AGENT_PREPOSITIONS = frozenset({"da", "per"})
 
 
@@ -1069,7 +1069,7 @@ def _agent_violations(
     return out
 
 
-# Relations in which an infinitive may carry a subject of its own (dep/CORRECTIONS.md pattern 46).
+# Relations in which an infinitive may carry a subject of its own (docs/history/dep/CORRECTIONS.md pattern 46).
 _SUBJECT_INFINITIVE_DEPRELS = frozenset({"root", "conj", "csubj", "csubj:pass", "advcl", "parataxis"})
 
 
@@ -1107,7 +1107,7 @@ def _infinitive_subject_violations(
     return out
 
 
-# Adverbs that stand for a nominal (dep/CORRECTIONS.md pattern 46): quantities (*poco è più
+# Adverbs that stand for a nominal (docs/history/dep/CORRECTIONS.md pattern 46): quantities (*poco è più
 # morte*, *tanto poss' io ridire*), the pro-sentences *sì*/*no*/*così* (*fa sì che*, *dir ‘No’*)
 # and an elliptical *come* ("how", *attesi come*).
 _NOMINAL_ADVERB_LEMMAS = frozenset({
@@ -1431,7 +1431,7 @@ def np_role(span: Any, idx: dict[tuple[int, int], DepRow]) -> str:
 # An infinitive heads a noun phrase only when substantivized, with an article, a possessive, an
 # adjective or a numeral of its own (`lo sperar`, `suo campare`, `falso veder`). A bare one heads
 # a clause, labeled as one since patterns 25-26, so a Layer-3 span on it reads a clause as a
-# noun phrase (np/CORRECTIONS.md pattern 19).
+# noun phrase (docs/history/np/CORRECTIONS.md pattern 19).
 _SUBSTANTIVE_DEPRELS = frozenset({"det", "det:poss", "amod", "nummod"})
 
 
@@ -1519,7 +1519,7 @@ def load_dep(canticle: str, number: int) -> dict[int, tuple[DepRow, ...]]:
     return {no: tuple(rows) for no, rows in grouped.items()}
 
 
-# Verbs whose personal clitic is a dative experiencer, not a reflexive (dep/CORRECTIONS.md
+# Verbs whose personal clitic is a dative experiencer, not a reflexive (docs/history/dep/CORRECTIONS.md
 # pattern 42): *mi parve*, *ti piace*, *mi convien*, *ti rimembra*. Their *si* (impersonal or
 # passive) and a pleonastic *el* stay `expl`.
 _EXPERIENCER_LEMMAS = frozenset({"parere", "sembrare", "piacere", "spiacere", "convenire",

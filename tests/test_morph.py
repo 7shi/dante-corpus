@@ -163,7 +163,7 @@ def test_write_load_round_trip(tmp_path, monkeypatch):
     assert loaded[1] == tuple(rows)
 
 
-# --- Closed pos / (mood, tense) / feature checks (morph/PLAN.md §3) --------------------
+# --- Closed pos / (mood, tense) / feature checks (docs/history/morph/PLAN.md §3) --------------------
 
 
 def _row(**kw):
@@ -285,7 +285,7 @@ def test_clitic_features_adverbial_readings_by_case():
 
 
 def test_committed_fused_verbs_follow_the_host_head_rule():
-    """Corpus invariant: non-finite fused verbs carry no enclitic person (morph/PLAN.md §3.3)."""
+    """Corpus invariant: non-finite fused verbs carry no enclitic person (docs/history/morph/PLAN.md §3.3)."""
     for canticle, n in (("inferno", 34), ("purgatorio", 33), ("paradiso", 33)):
         for number in range(1, n + 1):
             for rows in api.canto(canticle, number).morph().values():

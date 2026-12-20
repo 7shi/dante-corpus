@@ -78,7 +78,7 @@ def _case_supports_role(case_value: str, role: str) -> bool:
 def _clitic_case_roles(case_value: str) -> list[str]:
     """Map distinct-participant pronoun `case/` slots onto canonical Layer-5 roles.
 
-    `reflexive` and `vocative` introduce no distinct argument participant (see `case/README.md`)
+    `reflexive` and `vocative` introduce no distinct argument participant (see `docs/history/case/README.md`)
     and therefore yield no argument row.
     """
     roles: list[str] = []
@@ -388,7 +388,7 @@ def derive_unit(
         _asyndetic = not any(c.deprel == "cc" for c in children.get(clause_pos, ()))
         if (not has_subj and clause_row.deprel == "conj" and own_is_verb
                 and not _subordinated and not _impersonal and RULES.is_enabled("D13")):
-            # Every conjunct attaches to the first one (dep/CORRECTIONS.md pattern 15), so the
+            # Every conjunct attaches to the first one (docs/history/dep/CORRECTIONS.md pattern 15), so the
             # donors are the earlier sibling conjuncts, nearest first, then the first conjunct;
             # a donor with a `mark` (a subordinated conjunct) ends the search. A nested
             # coordination continues from its first conjunct into the outer one.

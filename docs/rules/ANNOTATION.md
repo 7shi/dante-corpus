@@ -3,7 +3,7 @@
 Read the [accepted token records](../../annotations/) in the context of a
 complete dependency unit. Each coordinate uses one-based verse and token
 numbers within a canto. The [storage contract](../../redesign/TOKEN_STORAGE.md)
-defines how the views share a record. The [predicate specification](../../skel/RULES.md)
+defines how the views share a record. The [predicate specification](RULES.md)
 covers the resulting argument structure. Use the [history index](../INVENTORY.md)
 to trace a disputed reading to the original interventions.
 
@@ -126,7 +126,7 @@ name of origin. Classify the referent as `PERSON`, `DEITY`, `CREATURE`,
 Check for duplicate spans, leading prepositions and articles before names.
 A role, possessive description or address alone may fail to identify an
 entity. Choose one canonical referent in context and compare it with the
-[catalog decisions](../../entity/review.tsv). A spelling match alone
+[catalog decisions](../../resources/entity/review.tsv). A spelling match alone
 cannot settle an ambiguous name. For each covered token, follow its head.
 More than one link leaving the span triggers review of the boundary and
 parse. The token owning the mention need not be its syntactic head.

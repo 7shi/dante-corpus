@@ -111,7 +111,7 @@ canto can create a draft snapshot. A draft still needs review before
 acceptance. The [workflow](redesign/WORKFLOW.md) explains which judgments
 require context.
 
-The [entity catalog](entity/index.tsv) is a derived index. Rebuild and
+The [entity catalog](resources/entity/index.tsv) is a derived index. Rebuild and
 compare it after changing mentions. The [retirement record](redesign/RETIREMENT.md)
 lists the remaining resources and compatibility tools. The former
 per-layer design is available with `git show 541aca1:ARCHITECTURE.md`.

@@ -18,7 +18,7 @@ General · [Inf. 1:67.6](../../annotations/inferno/01.jsonl) · *fui*
 
 **Review** — Check the token occurrence and D3 redirection. Exclude a duplicate nominal predicate.
 
-[M:38](../../morph/CORRECTIONS.md) · [D:47,49](../../dep/CORRECTIONS.md) · [S:1,43,45](../../skel/CORRECTIONS.md)
+[M:38](../history/morph/CORRECTIONS.md) · [D:47,49](../history/dep/CORRECTIONS.md) · [S:1,43,45](../history/skel/CORRECTIONS.md)
 
 ## PIT-020
 
@@ -36,7 +36,7 @@ General · [Inf. 2:33.2](../../annotations/inferno/02.jsonl) · *degno*
 
 **Review** — Inspect argument and auxiliary children. Test the redirected target against the final predicate set.
 
-[M:40](../../morph/CORRECTIONS.md) · [D:49](../../dep/CORRECTIONS.md) · [S:45](../../skel/CORRECTIONS.md)
+[M:40](../history/morph/CORRECTIONS.md) · [D:49](../history/dep/CORRECTIONS.md) · [S:45](../history/skel/CORRECTIONS.md)
 
 ## PIT-021
 
@@ -54,7 +54,7 @@ General · [Purg. 24:21.9](../../annotations/purgatorio/24.jsonl) · *trapunta*
 
 **Review** — Read across the verse boundary. Compare the antecedent with the S3 subject candidate.
 
-[M:20,22,23,40](../../morph/CORRECTIONS.md) · [C:17,19,20](../../case/CORRECTIONS.md) · [D:24,26,27,48](../../dep/CORRECTIONS.md) · [P:15,17](../../np/CORRECTIONS.md) · [S:18,20,21,44](../../skel/CORRECTIONS.md)
+[M:20,22,23,40](../history/morph/CORRECTIONS.md) · [C:17,19,20](../history/case/CORRECTIONS.md) · [D:24,26,27,48](../history/dep/CORRECTIONS.md) · [P:15,17](../history/np/CORRECTIONS.md) · [S:18,20,21,44](../history/skel/CORRECTIONS.md)
 
 ## PIT-022
 
@@ -72,7 +72,7 @@ Historical Italian · [Purg. 1:19.6](../../annotations/purgatorio/01.jsonl) · *
 
 **Review** — Inspect children for nominal evidence. Distinguish an empty argument list from an absent predicate.
 
-[M:25](../../morph/CORRECTIONS.md) · [C:20](../../case/CORRECTIONS.md) · [D:29,31,49](../../dep/CORRECTIONS.md) · [P:19](../../np/CORRECTIONS.md) · [S:23,25](../../skel/CORRECTIONS.md)
+[M:25](../history/morph/CORRECTIONS.md) · [C:20](../history/case/CORRECTIONS.md) · [D:29,31,49](../history/dep/CORRECTIONS.md) · [P:19](../history/np/CORRECTIONS.md) · [S:23,25](../history/skel/CORRECTIONS.md)
 
 ## PIT-023
 
@@ -90,7 +90,7 @@ Historical Italian · [Purg. 6:102.7](../../annotations/purgatorio/06.jsonl) · 
 
 **Review** — Find a nominal governed by any proposed marker. Check clitic status before normalizing a preposition.
 
-[M:28](../../morph/CORRECTIONS.md) · [C:24](../../case/CORRECTIONS.md) · [D:3,18,35](../../dep/CORRECTIONS.md) · [P:21](../../np/CORRECTIONS.md) · [S:1,30](../../skel/CORRECTIONS.md)
+[M:28](../history/morph/CORRECTIONS.md) · [C:24](../history/case/CORRECTIONS.md) · [D:3,18,35](../history/dep/CORRECTIONS.md) · [P:21](../history/np/CORRECTIONS.md) · [S:1,30](../history/skel/CORRECTIONS.md)
 
 ## PIT-024
 
@@ -108,7 +108,7 @@ General · [Inf. 7:59.5](../../annotations/inferno/07.jsonl) · *posti*
 
 **Review** — Follow the conjunction to the correct member. Compare each subject and oblique separately.
 
-[D:15,16,19,33](../../dep/CORRECTIONS.md) · [S:10,11,13,28](../../skel/CORRECTIONS.md)
+[D:15,16,19,33](../history/dep/CORRECTIONS.md) · [S:10,11,13,28](../history/skel/CORRECTIONS.md)
 
 ## PIT-025
 
@@ -126,7 +126,7 @@ General · [Inf. 25:91.1](../../annotations/inferno/25.jsonl) · *Elli*
 
 **Review** — Check the orphan and pronoun cases. Preserve repeated roles on distinct targets.
 
-[M:26](../../morph/CORRECTIONS.md) · [C:22](../../case/CORRECTIONS.md) · [D:17,30](../../dep/CORRECTIONS.md) · [S:12,17,27](../../skel/CORRECTIONS.md)
+[M:26](../history/morph/CORRECTIONS.md) · [C:22](../history/case/CORRECTIONS.md) · [D:17,30](../history/dep/CORRECTIONS.md) · [S:12,17,27](../history/skel/CORRECTIONS.md)
 
 ## PIT-026
 
@@ -144,7 +144,7 @@ Dante-specific · [Inf. 5:67.1](../../annotations/inferno/05.jsonl) · *Vedi*
 
 **Review** — Locate the speech boundary before merging roots. Check whether either side has another unexplained root.
 
-[M:17,18](../../morph/CORRECTIONS.md) · [D:2,21,22](../../dep/CORRECTIONS.md) · [P:12,13](../../np/CORRECTIONS.md) · [S:14,15](../../skel/CORRECTIONS.md)
+[M:17,18](../history/morph/CORRECTIONS.md) · [D:2,21,22](../history/dep/CORRECTIONS.md) · [P:12,13](../history/np/CORRECTIONS.md) · [S:14,15](../history/skel/CORRECTIONS.md)
 
 ## PIT-027
 
@@ -162,7 +162,7 @@ Passage-specific · [Par. 20:105.4](../../annotations/paradiso/20.jsonl) · *pas
 
 **Review** — Check both nominative slots, the coordination and the plural predicate at 103.6.
 
-[M:40](../../morph/CORRECTIONS.md) · [C:38](../../case/CORRECTIONS.md) · [D:49](../../dep/CORRECTIONS.md) · [P:32](../../np/CORRECTIONS.md) · [S:45](../../skel/CORRECTIONS.md)
+[M:40](../history/morph/CORRECTIONS.md) · [C:38](../history/case/CORRECTIONS.md) · [D:49](../history/dep/CORRECTIONS.md) · [P:32](../history/np/CORRECTIONS.md) · [S:45](../history/skel/CORRECTIONS.md)
 
 ## PIT-028
 
@@ -180,4 +180,4 @@ Passage-specific · [Par. 11:21.5](../../annotations/paradiso/11.jsonl) · *cagi
 
 **Review** — Separate the stored decision from the open question. Reassess the clause before proposing a new predicate.
 
-[D:6,32,33](../../dep/CORRECTIONS.md) · [S:2,24,26,27,28](../../skel/CORRECTIONS.md)
+[D:6,32,33](../history/dep/CORRECTIONS.md) · [S:2,24,26,27,28](../history/skel/CORRECTIONS.md)

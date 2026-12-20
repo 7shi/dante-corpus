@@ -5,7 +5,7 @@ from types import SimpleNamespace
 import pytest
 
 from dante_corpus import skel
-from skel import generate_rules_doc as docs
+from tools.skel import generate_rules_doc as docs
 
 
 def test_census_reports_actual_violations_and_removal_delta(monkeypatch):
@@ -77,7 +77,7 @@ def test_d12_corrects_a_single_conflicting_case_slot():
 def test_published_english_spec_matches_guide_and_registry():
     from pathlib import Path
 
-    directory = Path(__file__).resolve().parents[1] / "skel"
+    directory = Path(__file__).resolve().parents[1] / "docs/rules"
     published = (directory / "RULES.md").read_text(encoding="utf-8")
     assert (directory / "predicate_spec.md").read_text(encoding="utf-8") in published
     sections = published.split("#### Rule `")[1:]
@@ -91,7 +91,7 @@ def test_published_english_spec_matches_guide_and_registry():
 def test_japanese_spec_matches_registry_and_english_evidence():
     from pathlib import Path
 
-    directory = Path(__file__).resolve().parents[1] / "skel"
+    directory = Path(__file__).resolve().parents[1] / "docs/rules"
     ja = (directory / "RULES-ja.md").read_text(encoding="utf-8")
     en = (directory / "RULES.md").read_text(encoding="utf-8")
     assert (directory / "predicate_spec-ja.md").read_text(encoding="utf-8") in ja

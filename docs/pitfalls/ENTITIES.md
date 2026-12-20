@@ -18,7 +18,7 @@ Dante-specific · [Par. 13:40.3](../../annotations/paradiso/13.jsonl) · *quel*
 
 **Review** — Read the identifying clause to its end. Check the outgoing edge and the independent NP boundary.
 
-[E:1,2,3](../../entity/CORRECTIONS.md) · [C:6](../../case/CORRECTIONS.md) · [D:7,8](../../dep/CORRECTIONS.md) · [S:3](../../skel/CORRECTIONS.md)
+[E:1,2,3](../history/entity/CORRECTIONS.md) · [C:6](../history/case/CORRECTIONS.md) · [D:7,8](../history/dep/CORRECTIONS.md) · [S:3](../history/skel/CORRECTIONS.md)
 
 ## PIT-030
 
@@ -36,7 +36,7 @@ Dante-specific · [Par. 6:10.5](../../annotations/paradiso/06.jsonl) · *Iustin�
 
 **Review** — Separate predication from identification. Check both copulas before adding a mention.
 
-[E:1,2,3,4](../../entity/CORRECTIONS.md) · [D:48](../../dep/CORRECTIONS.md)
+[E:1,2,3,4](../history/entity/CORRECTIONS.md) · [D:48](../history/dep/CORRECTIONS.md)
 
 ## PIT-031
 
@@ -54,7 +54,7 @@ Dante-specific · [Inf. 19:17.8](../../annotations/inferno/19.jsonl) · *San*
 
 **Review** — Inspect the setting and preposition. Check the mention owner separately from the argument head.
 
-[E:1,2,3,4](../../entity/CORRECTIONS.md)
+[E:1,2,3,4](../history/entity/CORRECTIONS.md)
 
 ## PIT-032
 
@@ -72,4 +72,4 @@ Dante-specific · [Purg. 11:109.1](../../annotations/purgatorio/11.jsonl) · *Co
 
 **Review** — Trace dependency exits over both verses. Check the relative subject and the continuation before changing the span.
 
-[E:1,3](../../entity/CORRECTIONS.md) · [C:6](../../case/CORRECTIONS.md) · [D:7,8](../../dep/CORRECTIONS.md) · [S:3](../../skel/CORRECTIONS.md)
+[E:1,3](../history/entity/CORRECTIONS.md) · [C:6](../history/case/CORRECTIONS.md) · [D:7,8](../history/dep/CORRECTIONS.md) · [S:3](../history/skel/CORRECTIONS.md)

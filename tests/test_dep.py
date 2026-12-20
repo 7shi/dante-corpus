@@ -1186,7 +1186,7 @@ def test_is_fused_non_finite_reads_canonical_and_legacy_rows():
 
 def test_np_head_violations_flag_a_bare_infinitive_but_not_a_substantivized_one():
     """Inf. 2:48 *falso veder* is substantivized by its adjective; Par. 5:115 *veder li troni*
-    is a clause (np/CORRECTIONS.md pattern 19)."""
+    is a clause (docs/history/np/CORRECTIONS.md pattern 19)."""
     from dante_corpus.morph import MorphRow
     from dante_corpus.np import NPSpan
     morph_rows = {1: [MorphRow(word="veder", pos="verb", mood="infinitive"),
@@ -1205,7 +1205,7 @@ def test_np_head_violations_flag_a_bare_infinitive_but_not_a_substantivized_one(
 
 def test_infinitive_marker_violations_want_mark_on_a_bare_infinitive_and_case_on_an_articled_one():
     """Purg. 1:19 *d'amar conforta*: *d'* on the bare *amar* is `mark`; *al veder* takes `case`
-    (dep/CORRECTIONS.md pattern 31)."""
+    (docs/history/dep/CORRECTIONS.md pattern 31)."""
     from dante_corpus.morph import MorphRow
     morph_rows = {1: [MorphRow(word="d'", pos="preposition"),
                       MorphRow(word="amar", pos="verb", mood="infinitive"),
@@ -1224,7 +1224,7 @@ def test_infinitive_marker_violations_want_mark_on_a_bare_infinitive_and_case_on
 
 def test_comparative_marker_violations_want_case_on_a_compared_phrase_with_no_verb():
     """*come colui che brama*: *come* on the pronoun *colui* (`obl`) is `case`; on a clause
-    head (`advcl`) it stays `mark` (dep/CORRECTIONS.md pattern 38)."""
+    head (`advcl`) it stays `mark` (docs/history/dep/CORRECTIONS.md pattern 38)."""
     from dante_corpus.morph import MorphRow
     morph_rows = {1: [MorphRow(word="cominciai", pos="verb", mood="indicative"),
                       MorphRow(word="come", pos="conjunction"),
@@ -1244,7 +1244,7 @@ def test_comparative_marker_violations_want_case_on_a_compared_phrase_with_no_ve
 
 def test_copular_clause_violations_flag_a_nominal_relation_on_a_copular_predicate():
     """*non parëa s'era laico*: *laico* carries *era* (`cop`), so it is `csubj`, not `nsubj`
-    (dep/CORRECTIONS.md pattern 38)."""
+    (docs/history/dep/CORRECTIONS.md pattern 38)."""
     rows = [dep.DepRow(1, 1, "parëa", "root", 0, 0), dep.DepRow(1, 2, "s'", "mark", 1, 4),
             dep.DepRow(1, 3, "era", "cop", 1, 4), dep.DepRow(1, 4, "laico", "nsubj", 1, 1)]
     found = dep._copular_clause_violations(rows)
@@ -1256,7 +1256,7 @@ def test_copular_clause_violations_flag_a_nominal_relation_on_a_copular_predicat
 
 def test_causee_subject_violations_want_the_causee_as_the_matrix_object():
     """*vidi venire un possente*: the causee *possente* is the `obj` of *vidi*, not the `nsubj`
-    of *venire*; a conjunct infinitive keeps its own subject (dep/CORRECTIONS.md pattern 39)."""
+    of *venire*; a conjunct infinitive keeps its own subject (docs/history/dep/CORRECTIONS.md pattern 39)."""
     from dante_corpus.morph import MorphRow
     morph_rows = {1: [MorphRow(word="vidi", lemma="vedere", pos="verb", mood="indicative"),
                       MorphRow(word="venire", lemma="venire", pos="verb", mood="infinitive"),
@@ -1277,7 +1277,7 @@ def test_causee_subject_violations_want_the_causee_as_the_matrix_object():
 
 def test_raised_subject_violations_want_the_subject_on_the_modal_head():
     """*ben dovrebb' esser la tua man più pia*: *man* is the `nsubj` of *dovrebb'*, which heads
-    *esser* as `xcomp`, not of *esser* (dep/CORRECTIONS.md pattern 40)."""
+    *esser* as `xcomp`, not of *esser* (docs/history/dep/CORRECTIONS.md pattern 40)."""
     from dante_corpus.morph import MorphRow
     morph_rows = {1: [MorphRow(word="dovrebb'", lemma="dovere", pos="verb", mood="conditional"),
                       MorphRow(word="esser", lemma="essere", pos="verb", mood="infinitive"),
@@ -1298,7 +1298,7 @@ def test_raised_subject_violations_want_the_subject_on_the_modal_head():
 
 def test_experiencer_dative_violations_want_iobj_on_verbs_of_seeming():
     """*veder mi parve*: *mi* is the dative experiencer of *parve*, `iobj`, not `expl`; *si*
-    stays `expl` (dep/CORRECTIONS.md pattern 42)."""
+    stays `expl` (docs/history/dep/CORRECTIONS.md pattern 42)."""
     from dante_corpus.morph import MorphRow
     morph_rows = {1: [MorphRow(word="mi", lemma="mi", pos="pronoun"),
                       MorphRow(word="parve", lemma="parere", pos="verb", mood="indicative"),
@@ -1315,7 +1315,7 @@ def test_experiencer_dative_violations_want_iobj_on_verbs_of_seeming():
 
 def test_modal_head_violations_want_the_modal_as_aux():
     """*può l'omo usare*: *può* is the `aux` of *usare*, not its head; a marked infinitive
-    stays an `xcomp` (*vorresti a 'nvitar*) (dep/CORRECTIONS.md pattern 45)."""
+    stays an `xcomp` (*vorresti a 'nvitar*) (docs/history/dep/CORRECTIONS.md pattern 45)."""
     from dante_corpus.morph import MorphRow
     morph_rows = {1: [MorphRow(word="può", lemma="potere", pos="verb", mood="indicative"),
                       MorphRow(word="omo", lemma="uomo", pos="noun"),

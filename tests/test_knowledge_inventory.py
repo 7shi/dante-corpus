@@ -34,7 +34,7 @@ def test_every_history_and_registered_rule_is_indexed():
             linked.update(rules.split())
     assert mapped.keys() == SOURCES.keys()
     for key, directory in SOURCES.items():
-        history = (ROOT / directory / "CORRECTIONS.md").read_text(encoding="utf-8")
+        history = (ROOT / "docs/history" / directory / "CORRECTIONS.md").read_text(encoding="utf-8")
         pattern = r"^## (\d+)\." if key in ("S", "E") else r"^\| \*\*(\d+|[a-z])\."
         assert mapped[key] == set(re.findall(pattern, history, re.MULTILINE)), directory
     assert linked == {rule.id for rule in RULES.all_rules()}
@@ -78,7 +78,7 @@ def test_reported_review_and_inventory_totals():
     import csv
     from collections import Counter
 
-    with (ROOT / "entity/review.tsv").open(encoding="utf-8", newline="") as stream:
+    with (ROOT / "resources/entity/review.tsv").open(encoding="utf-8", newline="") as stream:
         counts = Counter(row["action"] for row in csv.DictReader(stream, delimiter="\t"))
     assert set(counts) == {"keep", "drop"}
     assert f"{counts['keep']} keep and {counts['drop']} drop" in INDEX
@@ -90,7 +90,7 @@ def test_reported_review_and_inventory_totals():
 
 def test_audit_counts_match_published_census():
     audit = (ROOT / "docs/SKELETON_AUDIT.md").read_text(encoding="utf-8")
-    catalog = (ROOT / "skel/RULES.md").read_text(encoding="utf-8")
+    catalog = (ROOT / "docs/rules/RULES.md").read_text(encoding="utf-8")
     lines = catalog.split("## Master Rule Index")[1].splitlines()
     hits = {}
     for line in lines:

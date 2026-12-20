@@ -73,7 +73,7 @@ Divine Comedy, including the existing canticle and canto addressing.
    readings together with their supporting edges. Keep dependency
    `xcomp` and skeleton `attr` distinct.
 6. **Identify entities separately.** Apply the existing
-   [entity conventions](../entity/PROMPT.md). Proper names and demonyms
+   [entity conventions](../docs/history/entity/PROMPT.md). Proper names and demonyms
    cover the name alone. A periphrasis covers the full identifying NP
    without a leading preposition and must identify the referent without
    relying on the scene. Check neighboring lines, canonical name,

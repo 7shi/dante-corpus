@@ -66,7 +66,11 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 | `annotations/` | One [token-v1 JSONL](redesign/TOKEN_STORAGE.md) file per canto |
 | `dante_corpus/` | Readers, validators, linguistic rules, editing and CLI |
 | `redesign/` | Generation, evaluation and compatibility tools |
-| `morph/`, `case/`, `np/`, `dep/`, `skel/`, `entity/` | Linguistic resources, prompts, correction history and audit tools |
+| `docs/rules/` | [Annotation conventions](docs/rules/ANNOTATION.md) and predicate rules in [English](docs/rules/RULES.md) and [Japanese](docs/rules/RULES-ja.md) |
+| `docs/pitfalls/`, `docs/history/` | [Worked examples](docs/pitfalls/README.md) and [original decisions](docs/history/README.md) |
+| `resources/entity/` | Gazetteer, reviewed decisions and derived catalog |
+| `tools/` | [Review driver](tools/review/driver.py), skeleton review, rule census, dependency and entity utilities |
+| `morph/`, `case/`, `np/`, `dep/`, `skel/`, `entity/` | Compatibility Makefiles forwarding `check` to the root |
 | `proper_noun/` | Independent historical seed for entity annotation |
 
 [Architecture](ARCHITECTURE.md) describes the current data flow.

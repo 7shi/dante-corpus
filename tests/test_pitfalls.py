@@ -140,7 +140,7 @@ def test_worked_examples_cover_inventory_and_cite_accepted_tokens():
             for field in ("Possible misreading", "Diagnosis", "Accepted analysis", "Review"):
                 assert re.search(rf"^\*\*{field}\*\* — .+", body, re.M)
             for ref in topics.pop(passage):
-                assert f"[{ref}](../../{SOURCES[ref[0]]}/CORRECTIONS.md)" in body
+                assert f"[{ref}](../history/{SOURCES[ref[0]]}/CORRECTIONS.md)" in body
     assert not topics
     assert ids == set(READINGS)
     assert scopes == {"General", "Historical Italian", "Dante-specific", "Passage-specific"}

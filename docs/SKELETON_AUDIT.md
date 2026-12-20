@@ -1,10 +1,10 @@
 # Stage 8.2 — Skeleton rule audit
 
-The [English catalog](../skel/RULES.md) reports the measured baseline for
+The [English catalog](rules/RULES.md) reports the measured baseline for
 100 cantos and 3,477 parse units. All 29 registered IDs were enabled.
 28 recorded at least one event. Validation returned no violations.
 
-Run `uv run skel/census_rules.py --markdown` from the repository root to
+Run `uv run tools/skel/census_rules.py --markdown` from the repository root to
 repeat the baseline and one additional pass per rule. The census validates
 accepted skeleton rows against the current annotation views. It counts
 violations by kind because the validator returns no severity field.
@@ -22,7 +22,7 @@ disabling a check hides an existing error.
 | V1–V5 | [Validation](../dante_corpus/skel/validate.py) and the V4 exception in rules.py | 5 | 5 |
 
 The [registry](../dante_corpus/skel/registry.py) defines the IDs. The
-[generator](../skel/generate_rules_doc.py) checks that its section lists
+[generator](../tools/skel/generate_rules_doc.py) checks that its section lists
 cover the census exactly once. A hit counts a recorded event during
 validation. One position can contribute multiple events. A zero change
 in violations does not establish that two derived outputs are identical.
@@ -44,6 +44,6 @@ in violations does not establish that two derived outputs are identical.
   outside the predicate set from `xcomp` to `attr` or from `ccomp` to
   `obj`. See the [inventory](INVENTORY.md) for contrasting examples.
 
-Stage 8.3 synchronized the [English](../skel/RULES.md) and
-[Japanese](../skel/RULES-ja.md) specifications. Run
-`uv run skel/generate_rules_doc.py` to generate both from a single census.
+Stage 8.3 synchronized the [English](rules/RULES.md) and
+[Japanese](rules/RULES-ja.md) specifications. Run
+`uv run tools/skel/generate_rules_doc.py` to generate both from a single census.

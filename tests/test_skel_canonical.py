@@ -26,12 +26,12 @@ def test_every_registered_rule_is_wired_in_skel_source():
 
 
 def test_rules_md_and_rules_ja_md_citations_are_authentic():
-    """Every quoted verse line in `skel/RULES.md` and `skel/RULES-ja.md` must match `src/` verbatim."""
+    """Every quoted verse line in `docs/rules/RULES.md` and `docs/rules/RULES-ja.md` must match `src/` verbatim."""
     en_re = re.compile(r"\*(Inferno|Purgatorio|Paradiso)\*\s+(\d+):(\d+)\s+`([^`]+)`")
     ja_re = re.compile(r"\*[^*]*\((Inferno|Purgatorio|Paradiso)\)\*\s+(\d+):(\d+)\s+`([^`]+)`")
 
     for doc_name, pattern in (("RULES.md", en_re), ("RULES-ja.md", ja_re)):
-        doc_path = REPO_ROOT / "skel" / doc_name
+        doc_path = REPO_ROOT / "docs/rules" / doc_name
         text = doc_path.read_text(encoding="utf-8")
         matches = pattern.findall(text)
         assert len(matches) >= len(RULES.all_rules()), (

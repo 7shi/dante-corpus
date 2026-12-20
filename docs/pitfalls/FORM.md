@@ -18,7 +18,7 @@ Historical Italian · [Purg. 33:36.7](../../annotations/purgatorio/33.jsonl) · 
 
 **Review** — Find the finite governor. Check noun coverage and remove any spurious predicate.
 
-[M:1,4,9,16,17,18,20,22,23,24,25,31,33,34,36,39,j](../../morph/CORRECTIONS.md) · [C:5,8,15,17,18,19,21,29,33,37](../../case/CORRECTIONS.md) · [D:9,28](../../dep/CORRECTIONS.md) · [P:2,8,12,13,14,15,18,24,25,26,27,28,31](../../np/CORRECTIONS.md) · [S:4,22](../../skel/CORRECTIONS.md)
+[M:1,4,9,16,17,18,20,22,23,24,25,31,33,34,36,39,j](../history/morph/CORRECTIONS.md) · [C:5,8,15,17,18,19,21,29,33,37](../history/case/CORRECTIONS.md) · [D:9,28](../history/dep/CORRECTIONS.md) · [P:2,8,12,13,14,15,18,24,25,26,27,28,31](../history/np/CORRECTIONS.md) · [S:4,22](../history/skel/CORRECTIONS.md)
 
 ## PIT-002
 
@@ -36,7 +36,7 @@ General · [Inf. 1:59.2](../../annotations/inferno/01.jsonl) · *venendomi*
 
 **Review** — Split the lemma and POS in parallel. Check the bound span and the self-reference.
 
-[M:3,5,7,10,a,b,c,d,e,f,g,i](../../morph/CORRECTIONS.md) · [C:7](../../case/CORRECTIONS.md) · [P:6](../../np/CORRECTIONS.md)
+[M:3,5,7,10,a,b,c,d,e,f,g,i](../history/morph/CORRECTIONS.md) · [C:7](../history/case/CORRECTIONS.md) · [P:6](../history/np/CORRECTIONS.md)
 
 ## PIT-003
 
@@ -54,7 +54,7 @@ Historical Italian · [Inf. 10:23.2](../../annotations/inferno/10.jsonl) · *ten
 
 **Review** — Count pronoun components. Match each span to its lemma and each participant to its role.
 
-[M:2,8](../../morph/CORRECTIONS.md) · [C:4,9,14](../../case/CORRECTIONS.md) · [D:20](../../dep/CORRECTIONS.md) · [P:4,7,9,20](../../np/CORRECTIONS.md)
+[M:2,8](../history/morph/CORRECTIONS.md) · [C:4,9,14](../history/case/CORRECTIONS.md) · [D:20](../history/dep/CORRECTIONS.md) · [P:4,7,9,20](../history/np/CORRECTIONS.md)
 
 ## PIT-004
 
@@ -72,7 +72,7 @@ General · [Inf. 1:20.1](../../annotations/inferno/01.jsonl) · *che*
 
 **Review** — Find the missing role inside the clause. Check the case slot and the predicate citation.
 
-[M:12,13,14,32](../../morph/CORRECTIONS.md) · [C:11,12,13,30,32](../../case/CORRECTIONS.md) · [D:5,11,12,13,41](../../dep/CORRECTIONS.md) · [P:11](../../np/CORRECTIONS.md) · [S:6,7,8,36](../../skel/CORRECTIONS.md)
+[M:12,13,14,32](../history/morph/CORRECTIONS.md) · [C:11,12,13,30,32](../history/case/CORRECTIONS.md) · [D:5,11,12,13,41](../history/dep/CORRECTIONS.md) · [P:11](../history/np/CORRECTIONS.md) · [S:6,7,8,36](../history/skel/CORRECTIONS.md)
 
 ## PIT-005
 
@@ -90,7 +90,7 @@ Dante-specific · [Par. 26:10.7](../../annotations/paradiso/26.jsonl) · *dia*
 
 **Review** — Read the next verse. Verify the continuation before preserving a coverage exception.
 
-[M:5](../../morph/CORRECTIONS.md) · [P:1,2,3,5,18](../../np/CORRECTIONS.md) · [S:22](../../skel/CORRECTIONS.md)
+[M:5](../history/morph/CORRECTIONS.md) · [P:1,2,3,5,18](../history/np/CORRECTIONS.md) · [S:22](../history/skel/CORRECTIONS.md)
 
 ## PIT-006
 
@@ -108,7 +108,7 @@ General · [Inf. 1:3.6](../../annotations/inferno/01.jsonl) · *smarrita*
 
 **Review** — Check the lexical participle, agreement and patient together. Look for an agent separately.
 
-[M:11,h](../../morph/CORRECTIONS.md) · [C:10](../../case/CORRECTIONS.md) · [D:10,47](../../dep/CORRECTIONS.md) · [P:10](../../np/CORRECTIONS.md) · [S:5,43](../../skel/CORRECTIONS.md)
+[M:11,h](../history/morph/CORRECTIONS.md) · [C:10](../history/case/CORRECTIONS.md) · [D:10,47](../history/dep/CORRECTIONS.md) · [P:10](../history/np/CORRECTIONS.md) · [S:5,43](../history/skel/CORRECTIONS.md)
 
 ## PIT-007
 
@@ -126,7 +126,7 @@ Historical Italian · [Inf. 15:30.5](../../annotations/inferno/15.jsonl) · *ser
 
 **Review** — Distinguish bound title from apposition. Inspect the vocative and both span owners.
 
-[M:39](../../morph/CORRECTIONS.md) · [D:48](../../dep/CORRECTIONS.md) · [P:31](../../np/CORRECTIONS.md) · [S:43,44](../../skel/CORRECTIONS.md)
+[M:39](../history/morph/CORRECTIONS.md) · [D:48](../history/dep/CORRECTIONS.md) · [P:31](../history/np/CORRECTIONS.md) · [S:43,44](../history/skel/CORRECTIONS.md)
 
 ## PIT-008
 
@@ -144,4 +144,4 @@ General · [Par. 4:42.7](../../annotations/paradiso/04.jsonl) · *degno*
 
 **Review** — Follow the preposition to its nominal. Apply D4 before D7.
 
-[M:38](../../morph/CORRECTIONS.md) · [C:36](../../case/CORRECTIONS.md) · [D:47](../../dep/CORRECTIONS.md) · [P:30](../../np/CORRECTIONS.md) · [S:43](../../skel/CORRECTIONS.md)
+[M:38](../history/morph/CORRECTIONS.md) · [C:36](../history/case/CORRECTIONS.md) · [D:47](../history/dep/CORRECTIONS.md) · [P:30](../history/np/CORRECTIONS.md) · [S:43](../history/skel/CORRECTIONS.md)

@@ -29,7 +29,7 @@ from .tokenizer import has_alpha, tokenize
 
 # Frozen from the pilot's own answer census (570 calls, `google:gemma-4-31b-it`,
 # 2026-07-30) rather than from a grammar book — the same measure-then-freeze order every
-# other layer used. See `case/CORRECTIONS.md`: accusative 276, dative 252, ablative 28,
+# other layer used. See `docs/history/case/CORRECTIONS.md`: accusative 276, dative 252, ablative 28,
 # nominative 7, genitive 5, locative 2, with no unmapped values. `ablative` is the model's
 # own word for the partitive/locative oblique class (`ne`, `ci`/`vi`); `case/PLAN.md`
 # anticipated `oblique`, and the census overruled it.

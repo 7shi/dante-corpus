@@ -243,11 +243,11 @@ def test_all_100_cantos_entity_layer_zero_violations():
             assert not violations, f"{canticle} {number}: {violations}"
             cantos_checked += 1
     assert cantos_checked == 100
-    assert (REPO_ROOT / "entity" / "index.tsv").exists()
+    assert (REPO_ROOT / "resources/entity/index.tsv").exists()
 
 
 def test_entity_catalog(tmp_path):
-    from entity.index import build_index
+    from tools.entity.index import build_index
 
     path = build_index(tmp_path / "index.tsv")
-    assert path.read_bytes() == (REPO_ROOT / "entity/index.tsv").read_bytes()
+    assert path.read_bytes() == (REPO_ROOT / "resources/entity/index.tsv").read_bytes()

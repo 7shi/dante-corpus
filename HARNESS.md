@@ -205,12 +205,12 @@ if __name__ == "__main__":
 
 | Layer | Driver | Prompt File | Notes |
 |---|---|---|---|
-| Morphology | `morph/morph.py` | [`morph/PROMPT.md`](morph/PROMPT.md) | Fixed-size line chunks, Markdown table alignment |
-| Pronoun case | `case/case.py` | [`case/PROMPT.md`](case/PROMPT.md) | Sentence-merged chunks, skips chunks with no pronouns |
-| Noun phrases | `np/np.py` | [`np/PROMPT.md`](np/PROMPT.md) | Single `NpAdapter` serving both build and `--fix` |
-| Dependencies | `dep/dep.py` | [`dep/PROMPT.md`](dep/PROMPT.md) | Single `DepAdapter` serving both build and `--fix` |
-| Skeleton | `skel/driver_build.py` | [`skel/PROMPT.md`](skel/PROMPT.md) | `SkelAdapter` for build; `skel/driver_fix.py` for 3-stage `--fix` |
-| Entities | `entity/entity.py` | [`entity/PROMPT.md`](entity/PROMPT.md) | Multi-line spans, gazetteer seed as `UnitSpec.initial` fallback |
+| Morphology | `morph/morph.py` | [`docs/history/morph/PROMPT.md`](docs/history/morph/PROMPT.md) | Fixed-size line chunks, Markdown table alignment |
+| Pronoun case | `case/case.py` | [`docs/history/case/PROMPT.md`](docs/history/case/PROMPT.md) | Sentence-merged chunks, skips chunks with no pronouns |
+| Noun phrases | `np/np.py` | [`docs/history/np/PROMPT.md`](docs/history/np/PROMPT.md) | Single `NpAdapter` serving both build and `--fix` |
+| Dependencies | `dep/dep.py` | [`docs/history/dep/PROMPT.md`](docs/history/dep/PROMPT.md) | Single `DepAdapter` serving both build and `--fix` |
+| Skeleton | `skel/driver_build.py` | [`tools/skel/PROMPT.md`](tools/skel/PROMPT.md) | `SkelAdapter` for build; `skel/driver_fix.py` for 3-stage `--fix` |
+| Entities | `entity/entity.py` | [`docs/history/entity/PROMPT.md`](docs/history/entity/PROMPT.md) | Multi-line spans, gazetteer seed as `UnitSpec.initial` fallback |
 | Proper nouns | [`proper_noun/proper_noun.py`](proper_noun/proper_noun.py) | [`proper_noun/PROMPT.md`](proper_noun/PROMPT.md) | Multi-section `PROMPT.md` (`# System Prompt` + `# User Prompt Template`) |
 
 ---

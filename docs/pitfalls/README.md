@@ -15,7 +15,7 @@ patterns across the topic. The token link points to the accepted canto.
 The source line is quoted in full. Read adjacent verses for cross-line links.
 
 See the [annotation guide](../rules/ANNOTATION.md) for editing checks and
-the [predicate specification](../../skel/RULES.md) for rule IDs. These
+the [predicate specification](../rules/RULES.md) for rule IDs. These
 worked answers must be excluded from prompts evaluating the same passages.
 
 ## Form, scope and reference

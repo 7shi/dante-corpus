@@ -47,7 +47,7 @@ def test_canon_case_normalizes_to_the_frozen_vocabulary():
     assert case.canon_case("oblique") == "ablative"
     assert case.canon_cell("dative + accusative") == "dative+accusative"
     # The two values added rather than measured — both name a pronoun that fills no slot
-    # of the verb (case/CORRECTIONS.md: *vocative*, *Step 3 smoke test*).
+    # of the verb (docs/history/case/CORRECTIONS.md: *vocative*, *Step 3 smoke test*).
     assert case.canon_case("voc.") == "vocative"
     assert case.canon_case("expletive") == "reflexive"
     assert case.canon_case("impersonal") == "reflexive"

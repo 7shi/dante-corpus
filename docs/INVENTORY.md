@@ -11,12 +11,12 @@ entries can describe one edit. Counts from different passes overlap.
 
 | Key | Source | Indexed unit |
 | --- | --- | --- |
-| M | [Morphology](../morph/CORRECTIONS.md) | Patterns 1–40 and canonicalization rows a–j |
-| C | [Case](../case/CORRECTIONS.md) | Patterns 1–38 |
-| D | [Dependencies](../dep/CORRECTIONS.md) | Patterns 1–49 |
-| P | [Noun phrases](../np/CORRECTIONS.md) | Patterns 1–32 |
-| S | [Skeleton](../skel/CORRECTIONS.md) | Sections 1–45, including the tables within sections 1–4 |
-| E | [Entities](../entity/CORRECTIONS.md) | Sections 1–4, expanded below |
+| M | [Morphology](history/morph/CORRECTIONS.md) | Patterns 1–40 and canonicalization rows a–j |
+| C | [Case](history/case/CORRECTIONS.md) | Patterns 1–38 |
+| D | [Dependencies](history/dep/CORRECTIONS.md) | Patterns 1–49 |
+| P | [Noun phrases](history/np/CORRECTIONS.md) | Patterns 1–32 |
+| S | [Skeleton](history/skel/CORRECTIONS.md) | Sections 1–45, including the tables within sections 1–4 |
+| E | [Entities](history/entity/CORRECTIONS.md) | Sections 1–4, expanded below |
 
 The 32 topics cover 218 source entries at the granularity above. A section
 can contain multiple tables and individual decisions.
@@ -92,7 +92,7 @@ within each table to preserve their meaning.
 - **E1, rule pass.** Rows 1–4 concern inclusion and exclusion. Rows 5–7
   cover boundaries, canonical spelling and overlap. Check the current
   [mention validator](../dante_corpus/entity.py) separately from historical
-  [merge heuristics](../entity/merge.py).
+  [merge heuristics](../tools/entity/merge.py).
 - **E2, review.** C, the two single-model classes, B and A describe
   candidate provenance. The seven drop categories cover generic readings,
   plural referents, vocatives, variants, directional terms, attributes or
@@ -154,13 +154,13 @@ M40, C38, D49, P32 and S45 describe one correction. Use the
 | S27, Par. 11:21 | Interpretation open | The accepted *cagioni* at 21.5 is a noun. Record the competing verbal analysis for philological review. No automatic change. |
 | Case standing decisions | Accepted scope differences | The historical 10 contradictions and 23 impossible pairings include free relatives, a Latin quotation and comparisons. Recount before publishing current totals. |
 | NP standing note | Local convention | Audit historical single-token +lemma mentions in Inferno 18 and 23 separately from productive fused forms. Do not generalize the historical count of 160. |
-| E2, E4 | Provenance and review pending | The [decision file](../entity/review.tsv) has 567 keep and 448 drop rows. The heading says 566 keep. The table sums to 567. Preserve the original record and flag the discrepancy. Human spot checks remain pending, including *Carlo* at Par. 8:72, *Giovanni* at Par. 4:29 and *Arrigo* at Inf. 6:80. |
+| E2, E4 | Provenance and review pending | The [decision file](../resources/entity/review.tsv) has 567 keep and 448 drop rows. The heading says 566 keep. The table sums to 567. Preserve the original record and flag the discrepancy. Human spot checks remain pending, including *Carlo* at Par. 8:72, *Giovanni* at Par. 4:29 and *Arrigo* at Inf. 6:80. |
 | D49 and S45 | Review method | A minority label in a head-lemma group is a lead. Do not convert a whole group without reading the clauses. |
 
 ## Rule audit follow-up
 
 The [audit](SKELETON_AUDIT.md) accounts for the difference between
-29 registered rules and 28 observed rules. The [predicate specification](../skel/RULES.md)
+29 registered rules and 28 observed rules. The [predicate specification](rules/RULES.md)
 traces D4 and D7 together. The [comparison tests](../tests/test_skel.py)
 check an explicit role conflict and a separate preposition mismatch.
 The [storage contract](../redesign/TOKEN_STORAGE.md) covers the six views.

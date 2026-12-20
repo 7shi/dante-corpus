@@ -73,13 +73,13 @@ def test_every_layer_and_stage_document_is_swept():
     swept = {path.relative_to(REPO_ROOT).as_posix() for path in markdown_files(REPO_ROOT)}
     for expected in (
         "PLAN.md",
-        "entity/README.md",
-        "skel/RULES.md",
-        "skel/RULES-ja.md",
-        "skel/ARCHITECTURE.md",
-        "skel/HISTORY.md",
-        "dep/CORRECTIONS.md",
-        "case/CORRECTIONS.md",
+        "docs/history/entity/README.md",
+        "docs/rules/RULES.md",
+        "docs/rules/RULES-ja.md",
+        "docs/history/skel/ARCHITECTURE.md",
+        "docs/history/skel/HISTORY.md",
+        "docs/history/dep/CORRECTIONS.md",
+        "docs/history/case/CORRECTIONS.md",
         "src/README.md",
     ):
         assert expected in swept, f"{expected} was not swept"

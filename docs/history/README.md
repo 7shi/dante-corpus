@@ -1,0 +1,29 @@
+# Annotation history
+
+Start with the [current conventions](../rules/ANNOTATION.md) and
+[worked examples](../pitfalls/README.md). Use the [inventory](../INVENTORY.md)
+to locate the original interventions. Pattern numbers are local to each
+history. A later decision can supersede an earlier one.
+
+| View | Decisions | Original workflow | Prompt |
+| --- | --- | --- | --- |
+| Morphology | [M](morph/CORRECTIONS.md) | [Notes](morph/README.md) | [Archived](morph/PROMPT.md) |
+| Pronoun case | [C](case/CORRECTIONS.md) | [Notes](case/README.md) | [Archived](case/PROMPT.md) |
+| Dependencies | [D](dep/CORRECTIONS.md) | [Notes](dep/README.md) | [Archived](dep/PROMPT.md) |
+| Nominal spans | [P](np/CORRECTIONS.md) | [Notes](np/README.md) | [Archived](np/PROMPT.md) |
+| Predicate arguments | [S](skel/CORRECTIONS.md) | [Notes](skel/README.md) and [experiments](skel/HISTORY.md) | [Used by the review module](../../tools/skel/PROMPT.md) |
+| Entity mentions | [E](entity/CORRECTIONS.md) | [Notes](entity/README.md) | [Archived](entity/PROMPT.md) |
+
+The original generation drivers and their paths are available at
+`541aca1`. Commands in the historical records may depend on those drivers
+or on former TSV layouts. The [retirement record](../../redesign/RETIREMENT.md)
+lists their replacements. Use [the harness guide](../../HARNESS.md) for new
+model calls.
+
+The [case pilot](case/pilot.py) stays with its original population and
+three sets of saved responses because its defaults resolve files beside the
+script. To summarize the saved experiment offline, run
+`uv run docs/history/case/report.py` from the repository root.
+The [entity decisions](../../resources/entity/review.tsv) remain available
+alongside the [gazetteer](../../resources/entity/gazetteer.py) and
+[derived catalog](../../resources/entity/index.tsv).

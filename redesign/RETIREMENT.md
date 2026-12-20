@@ -14,13 +14,13 @@ existing locations and build commands.
 | Layer checks | `make check` or `uv run dante-corpus check`. The six local check targets forward to the integrated check. |
 | Inventory, reconstruction, pre-annotation training, pilot dictionary and storage measurements | JSONL snapshots. The pilot dictionary still excludes Inferno 1. |
 | Rule census, case pilot, skeleton review and corpus tests | `Canto.np_rows()` and `Canto.skel_rows()` expose the accepted rows before nesting or grouping. The other views use the same canto. |
-| Skeleton generation and repair | The [review module](../skel/review.py) retains prompt construction, reply parsing and candidate evaluation in memory. Persist reviewed decisions through [EditSession](INCREMENTAL_UPDATES.md). |
+| Skeleton generation and repair | The [review module](../tools/skel/review.py) retains prompt construction, reply parsing and candidate evaluation in memory. Persist reviewed decisions through [EditSession](INCREMENTAL_UPDATES.md). |
 | Entity comparison and merge | External sets remain explicit inputs. Morphology comes from the integrated corpus. |
-| Catalog generation | `uv run entity/index.py tmp/index.tsv` followed by `cmp tmp/index.tsv entity/index.tsv` |
+| Catalog generation | `uv run tools/entity/index.py tmp/index.tsv` followed by `cmp tmp/index.tsv resources/entity/index.tsv` |
 | Compatibility and migration | `uv run python -m redesign.migrate export tmp/exports` writes a fresh tree. Build, verify and reader comparisons take an explicit TSV baseline. |
 
-The layer directories retain their prompts, correction records and
-linguistic specifications. The rule registry, derivation code and validators
+The [history index](../docs/history/README.md) locates the preserved prompts
+and correction records. Current specifications live in [docs/rules](../docs/rules/). The rule registry, derivation code and validators
 remain in the package. The independent proper-noun seed, gazetteer,
 entity review decisions and catalog serve distinct purposes. The catalog
 is derived and can be checked against all 100 cantos. The case pilot's

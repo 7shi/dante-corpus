@@ -39,7 +39,7 @@ def canon_header(header: str) -> str | None:
     return _HEADER_ALIASES.get(header.strip().lower())
 
 
-# Frozen soft-check policy (measured 2026-07-03 over all 100 cantos; see np/README.md *Check*
+# Frozen soft-check policy (measured 2026-07-03 over all 100 cantos; see docs/history/np/README.md *Check*
 # and PLAN.md *Layer 3 check status*):
 #
 # - Coverage ("heads no NP") applies to nouns/proper nouns only. Bare clitic and relative
@@ -75,7 +75,7 @@ def _can_head_np(pos: str) -> bool:
 # A finite verb (indicative, subjunctive, imperative, conditional) never heads a noun phrase:
 # Dante substantivizes the infinitive (`lo sperar`) and the participle (`i passuri`), but a
 # finite form is always a clause, even a quoted one (`Miserere mei`), which Layer 4 reads as
-# `ccomp` (np/CORRECTIONS.md pattern 18).
+# `ccomp` (docs/history/np/CORRECTIONS.md pattern 18).
 _FINITE_MOODS = frozenset({"indicative", "subjunctive", "imperative", "conditional"})
 
 

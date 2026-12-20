@@ -5,7 +5,7 @@ guides or after changing the accepted readings.
 
 ```sh
 uv run dante-corpus check
-uv run skel/generate_rules_doc.py --check
+uv run tools/skel/generate_rules_doc.py --check
 uv run pytest -q
 ```
 
@@ -44,7 +44,7 @@ uv run pytest -q tests/test_docs_links.py tests/test_knowledge_inventory.py \
    the original case ID and correction history. A passing check establishes
    consistency with the stored analysis, not philological certainty.
 3. For catalog drift, review changes to the registry, introductions,
-   generator and census. Run `uv run skel/generate_rules_doc.py` to update
+   generator and census. Run `uv run tools/skel/generate_rules_doc.py` to update
    both files once the cause is understood. Inspect the diff and reconcile
    any affected [audit figures](SKELETON_AUDIT.md).
 4. Repeat the checks. Keep external URL availability, historical claims

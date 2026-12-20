@@ -50,7 +50,7 @@ def canon_header(header: str) -> str | None:
 
 # Every feature column has a closed vocabulary, enforced as hard (`vocab`) violations by
 # `validate_line` — the *measure-then-freeze* closure of `pos`, `mood`, and `tense` completed
-# in morph/PLAN.md §3, after which membership is purely formal.
+# in docs/history/morph/PLAN.md §3, after which membership is purely formal.
 CLOSED_TAGS: dict[str, set[str]] = {
     "gender": {"m.", "f.", "n."},
     "number": {"sg.", "pl."},
@@ -96,7 +96,7 @@ def _note_flags(note: str) -> set[str]:
 
 
 def feature_violations(row: "MorphRow") -> list[str]:
-    """Closed-vocabulary and feature-consistency problems of one row (morph/PLAN.md §3).
+    """Closed-vocabulary and feature-consistency problems of one row (docs/history/morph/PLAN.md §3).
 
     The formal problems of `formal_feature_violations` plus the pronoun lemma convention
     (`pronoun_lemma_violations`), which `FOREIGN` rows are exempt from.

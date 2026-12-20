@@ -2,7 +2,7 @@
 
 `proper_noun.py` extracts **literal proper nouns** from Dante's *Divina Commedia* line by line via an LLM (`llm7shi`), writing one variable-length TSV per canto under `proper_noun/<canticle>/NN.tsv`.
 
-> **Note**: For token-addressed, multi-line entity mentions integrated into the `dante_corpus` SDK/CLI (covering proper nouns, periphrases, and demonyms), see [`../entity/README.md`](../entity/README.md).
+> **Note**: For token-addressed, multi-line entity mentions integrated into the `dante_corpus` SDK/CLI (covering proper nouns, periphrases, and demonyms), see [`../entity/README.md`](../docs/history/entity/README.md).
 
 ## Scope & Validation
 
