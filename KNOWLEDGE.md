@@ -48,7 +48,7 @@ unchanged.
    examples, rule counts and regression tests against the current corpus.
 7. **8.7 [Reorganization](docs/history/README.md).** Move materials after checking links, prompt
    discovery, scripts and tests. Preserve the original decision records.
-8. **8.8 Review experiment.** Compare model findings with and without
+8. **8.8 [Review experiment](tools/review/EXPERIMENT.md).** Compare model findings with and without
    selected guidance on the same held-out passages. Keep the model and
    settings fixed. Exclude examples that disclose the held-out answers.
    Measure missed errors, false positives, review time and model usage.
@@ -99,5 +99,7 @@ Use separate output directories for independent repetitions or different
 sampling settings. The module CLI accepts `--out`, `--force`, `--log` and
 the other harness flags. Logs can include prompts and responses.
 
-This driver demonstrates the execution contract. Automatic guide selection
-and the comparative experiment remain future work.
+The [paired review pilot](tools/review/EXPERIMENT.md) reuses this adapter
+for four held-out passages with unchanged and deliberately altered inputs.
+It compares empty notes with a fixed, example-free guide and supports
+offline grading. A live comparison requires an operator-selected model.

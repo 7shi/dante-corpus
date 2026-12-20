@@ -14,3 +14,18 @@ plan:
 
 run:
 	$(REVIEW)
+
+.PHONY: experiment-plan experiment experiment-score
+COUNT ?= 4
+OUT ?= tmp/review-experiment
+EXPERIMENT = cd ../.. && uv run python -m tools.review.experiment --count $(COUNT) --out "$(OUT)" --model "$(MODEL)" --started-at $(STARTED_AT)
+
+experiment-plan:
+	$(EXPERIMENT) --dry-run
+
+experiment:
+	@test "$(origin MODEL)" = "command line" && test -n "$(MODEL)" || { echo 'Supply MODEL=provider:model explicitly'; exit 2; }
+	$(EXPERIMENT)
+
+experiment-score:
+	$(EXPERIMENT) --score-only

@@ -31,6 +31,10 @@ class ReviewAdapter:
     def prompt_digest(self):
         return PROMPTS.digest()
 
+    def prepare_records(self, records):
+        """Customize the detached input before computing its checkpoint identity."""
+        return records
+
     def load_canto(self, canticle, canto, *, force=False):
         snapshot = AnnotationStore().read(canticle, canto)
         try:
@@ -39,7 +43,7 @@ class ReviewAdapter:
             raise ValueError(f"No line {self.line} in {canticle} {canto}") from exc
         verses = {line.source.no: line.source.text for line in lines}
         records = [r for r in map(json.loads, snapshot.data.splitlines()) if r["line"] in verses]
-        payload = dict(canticle=canticle, canto=canto, notes=self.notes, verses=verses, tokens=records)
+        payload = dict(canticle=canticle, canto=canto, notes=self.notes, verses=verses, tokens=self.prepare_records(records))
         unit = UnitSpec(canticle, canto, min(verses), max(verses), payload=payload)
         identity = dict(unit=unit.unit_id, model=self.model, prompt=self.prompt_digest(),
                         input=prompt_digest(self.build_user_prompt(unit, None, None)))
@@ -90,7 +94,7 @@ class ReviewAdapter:
             return
         path, identity = ctx.state
         path.parent.mkdir(parents=True, exist_ok=True)
-        record = dict(identity=identity, findings=result.value)
+        record = dict(identity=identity, findings=result.value, turn_seconds=result.turn_seconds)
         _replace(path, (json.dumps(record, ensure_ascii=False, indent=2) + "\n").encode())
 
 
