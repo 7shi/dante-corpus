@@ -130,3 +130,44 @@ def test_reflexive_context_and_passive_subjects():
     assert [(r.role, r.arg_line, r.arg_token) for r in canto.skel_rows()[35]
             if r.token == 4 and r.role in {"subj", "obj", "iobj"}] == [
                 ("subj", 34, 1), ("subj", 36, 1)]
+
+
+def test_arguments_recovered_from_expletives():
+    for part, number, line, token, relation, case in (
+        ("inferno", 3, 93, 6, "obj", "accusative"),
+        ("inferno", 9, 49, 4, "iobj", "reflexive"),
+        ("inferno", 12, 79, 2, "iobj", "reflexive"),
+        ("inferno", 22, 39, 5, "obj", "reflexive"),
+        ("inferno", 27, 126, 8, "iobj", "reflexive"),
+        ("inferno", 28, 29, 6, "iobj", "reflexive"),
+        ("inferno", 29, 85, 7, "obj", "reflexive"),
+        ("inferno", 33, 33, 1, "iobj", "reflexive"),
+        ("inferno", 33, 58, 7, "iobj", "reflexive"),
+        ("inferno", 33, 111, 4, "iobj", "dative"),
+        ("inferno", 34, 21, 6, "obj", "reflexive"),
+        ("paradiso", 1, 22, 6, "obj", "reflexive"),
+        ("paradiso", 6, 33, 4, "iobj", "reflexive"),
+        ("paradiso", 17, 100, 4, "obj", "reflexive"),
+        ("paradiso", 31, 71, 5, "iobj", "reflexive"),
+        ("purgatorio", 7, 106, 4, "iobj", "reflexive"),
+        ("purgatorio", 11, 39, 6, "obj", "accusative"),
+    ):
+        canto = api.canto(part, number)
+        edge = canto.dep()[line][token - 1]
+        assert edge.deprel == relation, edge
+        assert next(r.case for r in canto.case()[line] if r.token == token) == case
+        assert [r.role for r in canto.skel_rows()[edge.head_line]
+                if r.token == edge.head_token and (r.arg_line, r.arg_token) == (line, token)
+                ] == [relation]
+
+
+def test_carrier_and_passenger():
+    boat = api.canto("inferno", 3)
+    assert boat.dep()[93][2].deprel == "nsubj"
+    assert boat.morph()[93][6].person == "3"
+    wing = api.canto("purgatorio", 11)
+    assert wing.dep()[39][0].deprel == "nsubj"
+    relative = wing.dep()[39][6]
+    assert (relative.deprel, relative.head_line, relative.head_token) == ("acl:relcl", 38, 7)
+    assert api.canto("purgatorio", 7).dep()[106][6].deprel == "obj"
+    assert api.canto("purgatorio", 17).morph()[73][6].person == "2"

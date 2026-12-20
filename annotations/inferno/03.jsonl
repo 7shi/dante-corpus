@@ -650,11 +650,11 @@
 {"line":92,"token":7,"word":"passare","lemma":"passare","pos":"verb","mood":"infinitive","dep":{"rel":"advcl","head":[92,1]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":93,"token":1,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[93,2]}}
 {"line":93,"token":2,"word":"lieve","lemma":"lieve","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[93,3]}}
-{"line":93,"token":3,"word":"legno","lemma":"legno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[93,7]},"np":[{"start":1,"end":3,"order":0}]}
+{"line":93,"token":3,"word":"legno","lemma":"legno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[93,7]},"np":[{"start":1,"end":3,"order":0}]}
 {"line":93,"token":4,"word":"convien","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[91,1]},"predicate":[{"role":"subj","target":[93,7]}]}
 {"line":93,"token":5,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[93,7]}}
-{"line":93,"token":6,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[93,7]}}
-{"line":93,"token":7,"word":"porti","lemma":"portare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"csubj","head":[93,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[93,3]}]}
+{"line":93,"token":6,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"clitic","case":["accusative"],"dep":{"rel":"obj","head":[93,7]}}
+{"line":93,"token":7,"word":"porti","lemma":"portare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"csubj","head":[93,4]},"predicate":[{"role":"subj","target":[93,3]},{"role":"obj","target":[93,6]}]}
 {"line":94,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[94,4]},"checkpoint":true}
 {"line":94,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[94,3]}}
 {"line":94,"token":3,"word":"duca","lemma":"duca","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[94,4]},"np":[{"start":2,"end":3,"order":0}]}

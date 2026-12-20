@@ -907,8 +907,8 @@
 {"line":126,"token":5,"word":"gran","lemma":"grande","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[126,6]}}
 {"line":126,"token":6,"word":"rabbia","lemma":"rabbia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[126,9]},"np":[{"start":5,"end":6,"order":0}]}
 {"line":126,"token":7,"word":"la","lemma":"la","pos":"pronoun","gender":"f.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[126,9]},"np":[{"start":7,"end":7,"order":1}]}
-{"line":126,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[126,9]}}
-{"line":126,"token":9,"word":"morse","lemma":"mordere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[127,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[126,7]},{"role":"obl:per","target":[126,6]}]}
+{"line":126,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"iobj","head":[126,9]}}
+{"line":126,"token":9,"word":"morse","lemma":"mordere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[127,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[126,7]},{"role":"iobj","target":[126,8]},{"role":"obl:per","target":[126,6]}]}
 {"line":127,"token":1,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[124,4]},"predicate":[{"role":"subj","target":[124,6]},{"role":"ccomp","target":[127,3]}]}
 {"line":127,"token":2,"word":"Questi","lemma":"questo","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[127,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":127,"token":3,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[127,1]},"predicate":[{"role":"subj","target":[127,2]},{"role":"obl:di","target":[127,6]}]}

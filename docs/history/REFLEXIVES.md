@@ -50,3 +50,67 @@ These are occurrence-level interpretations. For instance, *mi volsi*
 (Inf. 1:88) marks a turn, while *volse sé* (Purg. 30:9) presents the
 self as an explicit object. The regression test checks each decision
 against the token, its head and the corresponding predicate roles.
+
+## Reverse check of existing expletives
+
+At `f04785f` the previous table accounted for 262 plain `expl` edges.
+The other 1,482 comprised 1,429 single reflexive slots, 29 reflexive
+and ablative pairs, eight locatives, six nominatives, six datives,
+two ablatives and two tokens without case. This was a targeted screen,
+not a manual certification of all 1,482 readings.
+
+For each remaining edge, compare the pronoun with the governing
+predicate and its accepted roles. Inspect first- and second-person
+clitics for disagreement, including unexpected agreement with a verb
+whose subject has been misidentified. Check the 73 single reflexive
+markers whose predicates already had an object for affected possessors.
+Compare other candidates with the patient readings in the first table.
+A fused *sen* can supply an oblique through *ne* even when *se* has
+no independent role.
+
+### Direct objects
+
+- Inf. 3:93 *più lieve legno convien che ti porti*. The boat carries
+  Dante. Restore *legno* as subject and read *porti* as third person.
+- Purg. 11:38–39 *l'ala che … vi lievi*. The wing lifts the addressees.
+  The relative pronoun is the subject and *vi* the accusative object.
+  Attach the relative clause to *ala*.
+- Inf. 29:85, Inf. 34:21 and Par. 1:22 present a person stripping
+  scales from himself, arming himself or lending himself to another.
+  In the last example *mi* already names the recipient of *ti*.
+- In contrast, Purg. 17:73 *perché sì ti dilegue* addresses the fading
+  faculty directly. Correct the verb to second person and keep the marker.
+
+- In Inf. 22:39 the devils call one another by name, allowing Dante
+  to learn their names. In Par. 17:100 the soul presents itself as
+  finished with its task, like *si mostra schivo* in Purg. 2:72.
+
+### Indirect objects
+
+- Inf. 12:79 uses active *ebbe scoperta*. Chiron uncovers his own
+  mouth after pushing his beard aside. Restore *bocca* as object
+  and the owner as indirect object.
+- The Furies cut their own breasts (Inf. 9:49), Minos bites his own
+  tail (Inf. 27:126), a speaker opens his own chest (Inf. 28:29),
+  Ugolino bites his own hands (Inf. 33:58) and the king beats his
+  breast (Purg. 7:106). The body part is the direct object, including
+  the anaphoric *la* and the formerly misidentified subject *il petto*.
+- In Inf. 33:33 the huntsman places the named men in front of himself,
+  as in Purg. 33:13. In Par. 6:33 one faction claims the sign for
+  itself. In Par. 31:71 Beatrice makes a crown for herself from the rays.
+- Inf. 33:110–111 *anime … data v'è l'ultima posta* addresses several
+  souls. The second-person plural recipient already had an indirect
+  role in the skeleton. Align the dependency and morphology.
+
+### Remaining datives
+
+Five more plain expletives had an indirect role through the case
+fallback before this review. Their roles were already present, so
+the search for missing arguments treats them separately.
+
+| Passage | Evidence to check before changing the indirect role |
+| --- | --- |
+| Inf. 26:110 | Compare *mi lasciai Sibilia* with *m'avea lasciata Setta* in the next line. The two cities mark opposite sides of the same journey. |
+| Par. 11:11 | *m'era … accolto* has a first-person auxiliary. Distinguish the speaker's involvement from a separate recipient. |
+| Purg. 12:2 and 20:151 | Both instances of *m'andava* describe the speaker walking. The older policy explicitly kept an ethical dative here. |
+| Purg. 20:55 | *trova'mi … il freno* continues Hugh's first-person narrative. Check the person and tense of *trova'* together with the holder of the reins. |

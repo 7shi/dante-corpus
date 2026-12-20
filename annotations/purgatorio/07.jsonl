@@ -762,10 +762,10 @@
 {"line":106,"token":1,"word":"guardate","lemma":"guardare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[105,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[106,5]}]}
 {"line":106,"token":2,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[106,1]}}
 {"line":106,"token":3,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[106,5]}}
-{"line":106,"token":4,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[106,5]}}
-{"line":106,"token":5,"word":"batte","lemma":"battere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[106,1]},"predicate":[{"role":"subj","target":[106,7]}]}
+{"line":106,"token":4,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"iobj","head":[106,5]}}
+{"line":106,"token":5,"word":"batte","lemma":"battere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[106,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[106,7]},{"role":"iobj","target":[106,4]}]}
 {"line":106,"token":6,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[106,7]}}
-{"line":106,"token":7,"word":"petto","lemma":"petto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[106,5]},"np":[{"start":6,"end":7,"order":0}]}
+{"line":106,"token":7,"word":"petto","lemma":"petto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[106,5]},"np":[{"start":6,"end":7,"order":0}]}
 {"line":107,"token":1,"word":"L'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[107,2]},"checkpoint":true}
 {"line":107,"token":2,"word":"altro","lemma":"altro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[107,6]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":107,"token":3,"word":"vedete","lemma":"vedere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[107,6]}]}

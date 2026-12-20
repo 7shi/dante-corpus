@@ -350,8 +350,8 @@
 {"line":49,"token":1,"word":"Con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[49,3]},"checkpoint":true}
 {"line":49,"token":2,"word":"l'","lemma":"le","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[49,3]}}
 {"line":49,"token":3,"word":"unghie","lemma":"unghia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[49,5]},"np":[{"start":2,"end":3,"order":0}]}
-{"line":49,"token":4,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[49,5]}}
-{"line":49,"token":5,"word":"fendea","lemma":"fendere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[49,6]},{"role":"obj","target":[49,8]},{"role":"obl:con","target":[49,3]}]}
+{"line":49,"token":4,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"iobj","head":[49,5]}}
+{"line":49,"token":5,"word":"fendea","lemma":"fendere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[49,6]},{"role":"obj","target":[49,8]},{"role":"iobj","target":[49,4]},{"role":"obl:con","target":[49,3]}]}
 {"line":49,"token":6,"word":"ciascuna","lemma":"ciascuno","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[49,5]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":49,"token":7,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[49,8]}}
 {"line":49,"token":8,"word":"petto","lemma":"petto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[49,5]},"np":[{"start":7,"end":8,"order":2}]}

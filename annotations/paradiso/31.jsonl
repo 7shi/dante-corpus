@@ -469,8 +469,8 @@
 {"line":71,"token":2,"word":"vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[70,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[71,3]}]}
 {"line":71,"token":3,"word":"lei","lemma":"lei","pos":"pronoun","gender":"f.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[71,2]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":71,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[71,6]}}
-{"line":71,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[71,6]}}
-{"line":71,"token":6,"word":"facea","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[71,3]},"predicate":[{"role":"subj","target":[71,4]},{"role":"obj","target":[71,7]}]}
+{"line":71,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"iobj","head":[71,6]}}
+{"line":71,"token":6,"word":"facea","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[71,3]},"predicate":[{"role":"subj","target":[71,4]},{"role":"obj","target":[71,7]},{"role":"iobj","target":[71,5]}]}
 {"line":71,"token":7,"word":"corona","lemma":"corona","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[71,6]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":72,"token":1,"word":"reflettendo","lemma":"riflettere","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[71,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[72,6]},{"role":"obl:da","target":[72,3]}]}
 {"line":72,"token":2,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[72,3]}}

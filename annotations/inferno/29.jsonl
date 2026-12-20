@@ -607,8 +607,8 @@
 {"line":85,"token":4,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[85,6]}}
 {"line":85,"token":5,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[85,6]}}
 {"line":85,"token":6,"word":"dita","lemma":"dito","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[85,8]},"np":[{"start":5,"end":6,"order":1}]}
-{"line":85,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[85,8]}}
-{"line":85,"token":8,"word":"dismaglie","lemma":"dismagliare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[85,2]},"predicate":[{"role":"subj","target":[85,3]},{"role":"obl:con","target":[85,6]}]}
+{"line":85,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[85,8]}}
+{"line":85,"token":8,"word":"dismaglie","lemma":"dismagliare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[85,2]},"predicate":[{"role":"subj","target":[85,3]},{"role":"obj","target":[85,7]},{"role":"obl:con","target":[85,6]}]}
 {"line":86,"token":1,"word":"cominciò","lemma":"cominciare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[86,3]},{"role":"ccomp","target":[88,1]},{"role":"obl:a","target":[86,7]}]}
 {"line":86,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[86,3]}}
 {"line":86,"token":3,"word":"duca","lemma":"duca","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[86,1]},"np":[{"start":2,"end":4,"order":0}]}

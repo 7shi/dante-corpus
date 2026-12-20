@@ -266,8 +266,8 @@
 {"line":39,"token":2,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[39,7]}}
 {"line":39,"token":3,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[39,6]}}
 {"line":39,"token":4,"word":"e'","lemma":"essi","pos":"pronoun","gender":"m.","number":"pl.","person":"3","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[39,6]},"np":[{"start":4,"end":4,"order":0}]}
-{"line":39,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[39,6]}}
-{"line":39,"token":6,"word":"chiamaro","lemma":"chiamare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[39,7]},"predicate":[{"role":"subj","target":[39,4]}]}
+{"line":39,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reciprocal","case":["reflexive"],"dep":{"rel":"obj","head":[39,6]}}
+{"line":39,"token":6,"word":"chiamaro","lemma":"chiamare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[39,7]},"predicate":[{"role":"subj","target":[39,4]},{"role":"obj","target":[39,5]}]}
 {"line":39,"token":7,"word":"attesi","lemma":"attendere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[37,2]},"predicate":[{"role":"subj","target":[37,1]},{"role":"obj","target":[39,8]}]}
 {"line":39,"token":8,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"obj","head":[39,7]}}
 {"line":40,"token":1,"word":"O","lemma":"O","pos":"interjection","dep":{"rel":"mark","head":[40,2]},"checkpoint":true}
