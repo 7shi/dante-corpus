@@ -814,13 +814,13 @@
 {"line":110,"token":8,"word":"punto","lemma":"punto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[110,6]},"np":[{"start":7,"end":8,"order":2}]}
 {"line":111,"token":1,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[111,2]}}
 {"line":111,"token":2,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[111,4]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":111,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[111,4]}}
+{"line":111,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[111,4]}}
 {"line":111,"token":4,"word":"traggon","lemma":"trarre","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[110,8]},"predicate":[{"role":"subj","target":[111,9]},{"role":"obl:a","target":[111,2]},{"role":"obl:di","target":[111,7]}]}
 {"line":111,"token":5,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[111,7]}}
 {"line":111,"token":6,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","note":"archaic","dep":{"rel":"det","head":[111,7]}}
 {"line":111,"token":7,"word":"parte","lemma":"parte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[111,4]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":111,"token":8,"word":"i","lemma":"i","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[111,9]}}
-{"line":111,"token":9,"word":"pesi","lemma":"peso","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[111,4]},"np":[{"start":8,"end":9,"order":2}]}
+{"line":111,"token":9,"word":"pesi","lemma":"peso","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj:pass","head":[111,4]},"np":[{"start":8,"end":9,"order":2}]}
 {"line":112,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[112,7]}}
 {"line":112,"token":2,"word":"se'","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[112,7]}}
 {"line":112,"token":3,"word":"or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[112,7]}}

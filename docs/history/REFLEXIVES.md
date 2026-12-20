@@ -143,7 +143,49 @@ at `abde937` were reviewed in context.
 | Par. 3:65.2 | Keep `expl`. | The postverbal *voi* resumes *voi che siete qui felici* (64.3), addressing the same blessed souls. Second-person plural *disiderate* has the earlier *voi* as its single subject and *più alto loco* as object. |
 | Par. 26:134.1 | Read *I*, proper noun, `xcomp`. | Adam gives two successive divine names, *I* and *El* (136.2). Both name *il sommo bene*, the overt subject of third-person singular *appellava* and the understood subject of *chiamò*. Both names take skeleton `attr`, as *Creta* does in Inf. 14:95. The name mentions continue to identify Dio. [Princeton Dante Project, Par. 26:134 commentary](https://dante.princeton.edu/cgi-bin/dante/DispCommentByTitOrId.pl?EDIT=1&INP_ID=254525) |
 
-The two naming verbs retain the existing treatment of *si* as a
-participant-free marker, as in *s'appella Creta*. Review the distinction
-between pronominal and passive *si* across comparable constructions in the
-later *si* audit.
+The initial correction left the two naming markers as plain `expl`.
+The follow-up below classifies their voice.
+
+## Voice and fused-slot follow-up
+
+The screen at `1d4bd77` found 1,642 single-component and 186
+multi-component tokens with a pronoun and the lemma *si*, *se* or *sé*.
+Among these were 17 `expl:pass` edges and 176 morphological notes
+including *impersonal*. These counts define the screen. The decisions
+below come from checking the context of selected candidates.
+
+| Reading | Passages | Evidence |
+| --- | --- | --- |
+| Passive naming | Inf. 14:95, Par. 26:134 and 136, Purg. 18:82 | Crete, the supreme good and Pietola receive their names. Use `expl:pass` and a passive subject edge where the patient is overt. *Creta*, *I* and *El* remain predicative names. Compare the passive marker in *Eünoè si chiama* (Purg. 28:131). |
+| Passive agreement | Inf. 12:106, 34:111, Par. 10:71–72, 29:104–105, Purg. 24:137–138 | The mourned harms, drawn weights, celestial joys, preached tales and visible materials supply the plural agreement. They undergo the action. Par. 10:72 has the same joys as its unspoken patient. |
+| Affected possessor | Inf. 24:9 | The farmer hits his own hip. *L'anca* is the object and *si* is `iobj` with reflexive case. Compare the body-part constructions in the reverse check. |
+| Pronominal verbs | Inf. 24:10, Par. 19:147–148 | The farmer and the cities lament. The relative subject at 148, referring to *bestia*, does not move away. Use plain `expl` for the markers of *lagnarsi*, *lamentarsi* and *scostarsi*. |
+| Impersonal | Inf. 3:1–3, Purg. 4:25–26, Purg. 11:111 | The inscription and the ascent describe what people in general do. In *sen pispiglia*, speakers in Siena are generic and *ne* refers to what they whisper about. Preserve the existing impersonal annotation, including its representation on fused forms. |
+
+The 42 *si+ne* tokens all had ordered reflexive and ablative slots.
+Checking the verb and its participants revealed four clear problems.
+
+- Inf. 14:81 *tal per la rena giù sen giva quello*. The brook flows
+  down through the sand. *Giva* is the imperfect of *gire*. Its
+  demonstrative subject and the fused slots already match that reading.
+- Inf. 23:145 *Appresso il duca a gran passi sen gì*. *Appresso* is
+  temporal and Virgil is the subject of *gì*, the third-person singular
+  remote past of *gire*. The participial description at 146 refers to
+  Virgil. [Princeton Dante Project, Inf. 23:119–148](https://dante.princeton.edu/cgi-bin/dante/campuscgi/mpb/GetCantoSection.pl?INP_LEN=30&INP_POEM=Inf&INP_SECT=23&INP_START=119&LANG=2)
+- Inf. 27:2 *già da noi sen gia*. The first *già* locates the action in
+  time. The second form is the imperfect of *gire*, with *la fiamma*
+  inherited as subject. The fused marker and the two prepositional
+  phrases depend on the restored verb.
+- Par. 11:4–5 *Chi dietro a iura e chi ad amforismi sen giva*. The
+  paired *chi* phrases name the people pursuing studies. *Giva* is
+  *gire* and the fused edge is `expl`, with the ablative slot contributing
+  the oblique.
+
+In these passages the reflexive slot stays a verbal marker. D11 reads the
+ablative slot as an oblique on the fused token. The published D11 example
+at Inf. 3:118 shows a serve-time issue: the tuple points to the correct
+token, but its displayed `+si` span shares that coordinate with `+ne`.
+The remaining voice notes and fused verb forms still need contextual
+review. Open questions include how to display the selected component
+and how to represent passive *si* alongside an oblique in mixed forms
+such as Par. 15:18 *nulla sen perde*.

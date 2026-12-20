@@ -1003,7 +1003,7 @@
 {"line":137,"token":2,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[137,6]}}
 {"line":137,"token":3,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[137,6]}}
 {"line":137,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[137,6]}}
-{"line":137,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[137,6]}}
+{"line":137,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[137,6]}}
 {"line":137,"token":6,"word":"videro","lemma":"vedere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[136,1]},"predicate":[{"role":"subj","target":[138,1]},{"role":"obl:in","target":[137,8]}]}
 {"line":137,"token":7,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[137,8]}}
 {"line":137,"token":8,"word":"fornace","lemma":"fornace","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[137,6]},"np":[{"start":8,"end":8,"order":0}]}

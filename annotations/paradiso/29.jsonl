@@ -700,13 +700,13 @@
 {"line":104,"token":1,"word":"quante","lemma":"quanto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[104,4]}}
 {"line":104,"token":2,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[104,3]}}
 {"line":104,"token":3,"word":"fatte","lemma":"fare","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[104,4]}}
-{"line":104,"token":4,"word":"favole","lemma":"favola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[105,4]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":4,"order":1},{"start":4,"end":6,"order":2}]}
+{"line":104,"token":4,"word":"favole","lemma":"favola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj:pass","head":[105,4]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":4,"order":1},{"start":4,"end":6,"order":2}]}
 {"line":104,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[104,6]}}
 {"line":104,"token":6,"word":"anno","lemma":"anno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[105,4]},"np":[{"start":6,"end":6,"order":3}]}
 {"line":105,"token":1,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[105,2]}}
 {"line":105,"token":2,"word":"pergamo","lemma":"pergamo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[105,4]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":105,"token":3,"word":"si","lemma":"si","pos":"pronoun","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[105,4]}}
-{"line":105,"token":4,"word":"gridan","lemma":"gridare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[103,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[104,4]},{"role":"obl:per","target":[104,6]},{"role":"obl:in","target":[105,2]}]}
+{"line":105,"token":3,"word":"si","lemma":"si","pos":"pronoun","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[105,4]}}
+{"line":105,"token":4,"word":"gridan","lemma":"gridare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[103,2]},"predicate":[{"role":"subj","target":[104,4]},{"role":"obl:per","target":[104,6]},{"role":"obl:in","target":[105,2]}]}
 {"line":105,"token":5,"word":"quinci","lemma":"quinci","pos":"adverb","dep":{"rel":"advmod","head":[105,4]}}
 {"line":105,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[105,7]}}
 {"line":105,"token":7,"word":"quindi","lemma":"quindi","pos":"adverb","dep":{"rel":"advmod","head":[105,4]}}

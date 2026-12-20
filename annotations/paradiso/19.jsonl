@@ -1023,7 +1023,7 @@
 {"line":147,"token":2,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[147,4]}}
 {"line":147,"token":3,"word":"lor","lemma":"loro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[147,4]}}
 {"line":147,"token":4,"word":"bestia","lemma":"bestia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[147,6]},"np":[{"start":2,"end":4,"order":0}]}
-{"line":147,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[147,6]}}
+{"line":147,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[147,6]}}
 {"line":147,"token":6,"word":"lamenti","lemma":"lamentare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[145,2]},"predicate":[{"role":"subj","target":[146,3]},{"role":"obl:per","target":[145,8]},{"role":"obl:per","target":[147,4]}]}
 {"line":147,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[147,8]}}
 {"line":147,"token":8,"word":"garra","lemma":"garrire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[147,6]},"predicate":[{"role":"subj","target":[146,3]}]}
@@ -1034,5 +1034,5 @@
 {"line":148,"token":5,"word":"l'","lemma":"lo","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[148,6]}}
 {"line":148,"token":6,"word":"altre","lemma":"altro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[148,3]},"np":[{"start":5,"end":6,"order":2}]}
 {"line":148,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[148,9]}}
-{"line":148,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[148,9]}}
+{"line":148,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[148,9]}}
 {"line":148,"token":9,"word":"scosta","lemma":"scostare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[147,4]},"predicate":[{"role":"subj","target":[148,1]},{"role":"obl:da","target":[148,3]}]}

@@ -15,10 +15,10 @@ entries can describe one edit. Counts from different passes overlap.
 | C | [Case](history/case/CORRECTIONS.md) | Patterns 1–38 |
 | D | [Dependencies](history/dep/CORRECTIONS.md) | Patterns 1–49 |
 | P | [Noun phrases](history/np/CORRECTIONS.md) | Patterns 1–32 |
-| S | [Skeleton](history/skel/CORRECTIONS.md) | Sections 1–45, including the tables within sections 1–4 |
+| S | [Skeleton](history/skel/CORRECTIONS.md) | Sections 1–46, including the tables within sections 1–4 |
 | E | [Entities](history/entity/CORRECTIONS.md) | Sections 1–4, expanded below |
 
-The 32 topics cover 218 source entries at the granularity above. A section
+The 32 topics cover 219 source entries at the granularity above. A section
 can contain multiple tables and individual decisions.
 
 Each row groups related corrections. The passage is a starting point
@@ -72,7 +72,7 @@ The links to code below distinguish the two namespaces.
 | Infinitive boundaries | M:25 C:20 D:29,31,49 P:19 S:23,25 | Separate bare and substantivized infinitives before attaching mark or case. Decide complement type from control and context. | Purg. 1:19 | D1 D7 S2 | dep.infinitive_marker_violations_want_mark_on_a_bare_infinitive_and_case_on_an_articled_one |
 | Preposition stacks | M:28 C:24 D:3,18,35 P:21 S:1,30 | Keep a preposition on its nominal. Trace fixed or stacked elements before normalizing an oblique role. | Purg. 6:102 | D8 N3 N4 | skel.find_repairs_prep_stack_accepts_chained_preposition |
 | Coordination | D:15,16,19,33 S:10,11,13,28 | Attach conjuncts to the first member and cc to its own conjunct. Cite the head once and recover members for display. | Inf. 7:59 | D6 D13 N1 N2 S4 | skel.coordination_head_rule_dt_collapses_a_compound_onto_its_coordination_head |
-| Gapping | M:26 C:22 D:17,30 S:12,17,27 | Verify that the verb is absent. Associate remnants with the matching predicate and inspect the remnant’s case marker. | Inf. 25:91 | D5 D15 D16 | skel.derive_unit_still_promotes_gapped_non_conjunction_conj |
+| Gapping | M:26 C:22 D:17,30 S:12,17,27,46 | Associate remnants with the matching predicate and inspect the remnant’s case marker. Attach a finite quote to the governing speech verb. | Inf. 25:91 | D5 D15 D16 | skel.derive_unit_still_promotes_gapped_non_conjunction_conj |
 | Speech and word order | M:17,18 D:2,21,22 P:12,13 S:14,15 | Inspect discontinuous constituents. A speech boundary can separate roots. A second root within one side still requires review. | Inf. 5:67 | V1 | dep.validate_unit_flags_two_roots_on_the_same_side_of_a_quote_edge |
 | Nominal ellipsis | M:40 C:38 D:49 P:32 S:45 | Recover the missing nominal head locally. Preserve the separate referents of the two coordinated pronouns. | Par. 20:105 | N1 S1 | skel_canonical.paradiso_20_elliptical_subjects_of_uscir |
 | Accepted exceptions | D:6,32,33 S:2,24,26,27,28 | Trace each historical exemption to its disposition. Do not restore removed role equivalences just because an old comparison accepted them. | Par. 11:21 | N1 N2 V1 | skel.classify_divergence_explicit_xcomp_contradicted_still_flagged |

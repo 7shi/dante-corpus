@@ -235,3 +235,70 @@ def test_divine_names_are_predicative_complements():
         assert [(r.role, r.arg_line, r.arg_token) for r in canto.skel_rows()[line]
                 if r.token == verb and r.role in {"subj", "attr"}] == [
             ("subj", 134, 8), ("attr", line, token)]
+
+
+def test_passive_and_affected_possessor_si():
+    for part, number, line, marker, verb, patient in (
+        ("inferno", 12, 106, 2, 3, (106, 6)),
+        ("inferno", 14, 95, 5, 6, (95, 4)),
+        ("inferno", 34, 111, 3, 4, (111, 9)),
+        ("paradiso", 10, 71, 1, 2, (71, 4)),
+        ("paradiso", 10, 72, 4, 6, (0, 0)),
+        ("paradiso", 26, 134, 2, 3, (134, 8)),
+        ("paradiso", 26, 136, 3, 4, (134, 8)),
+        ("paradiso", 29, 105, 3, 4, (104, 4)),
+        ("purgatorio", 18, 82, 7, 8, (83, 1)),
+        ("purgatorio", 24, 137, 5, 6, (138, 1)),
+    ):
+        canto = api.canto(part, number)
+        assert canto.dep()[line][marker - 1].deprel == "expl:pass"
+        assert next(r.case for r in canto.case()[line] if r.token == marker) == "reflexive"
+        args = [r for r in canto.skel_rows()[line] if r.token == verb]
+        assert [(r.arg_line, r.arg_token) for r in args if r.role == "subj"] == [patient]
+        assert all((r.arg_line, r.arg_token) != (line, marker) for r in args)
+
+    farmer = api.canto("inferno", 24)
+    assert farmer.dep()[9][4].deprel == "iobj"
+    assert farmer.dep()[10][7].deprel == "expl"
+    assert {(r.role, r.arg_token) for r in farmer.skel_rows()[9] if r.token == 6} == {
+        ("subj", 4), ("iobj", 5), ("obj", 8)}
+
+
+def test_fused_sen_keeps_its_oblique_slot_with_verbs_of_motion():
+    for part, number, line, token, verb, subject in (
+        ("inferno", 14, 81, 6, 7, (81, 8)),
+        ("inferno", 23, 145, 7, 8, (145, 3)),
+        ("inferno", 27, 2, 9, 10, (1, 7)),
+        ("paradiso", 11, 5, 1, 2, (4, 1)),
+    ):
+        canto = api.canto(part, number)
+        assert canto.morph()[line][verb - 1].lemma == "gire"
+        assert next(r.case for r in canto.case()[line] if r.token == token) == "reflexive+ablative"
+        edge = canto.dep()[line][token - 1]
+        assert (edge.deprel, edge.head_line, edge.head_token) == ("expl", line, verb)
+        args = [r for r in canto.skel_rows()[line] if r.token == verb]
+        assert [(r.arg_line, r.arg_token) for r in args if r.role == "subj"] == [subject]
+        assert [r.role for r in args if (r.arg_line, r.arg_token) == (line, token)] == ["obl"]
+
+
+def test_the_two_senses_report_distinct_replies():
+    canto = api.canto("purgatorio", 10)
+    quote = canto.dep()[60][8]
+    assert (quote.deprel, quote.head_line, quote.head_token) == ("ccomp", 60, 2)
+    speaker = canto.dep()[60][6]
+    assert (speaker.deprel, speaker.head_line, speaker.head_token) == ("conj", 60, 4)
+    args = canto.skel_rows()[60]
+    assert [(r.role, r.arg_token) for r in args if r.token == 2] == [
+        ("subj", 4), ("obj", 5), ("ccomp", 9)]
+    assert [(r.role, r.arg_line, r.arg_token) for r in args if r.token == 9] == [
+        ("subj", 0, 0)]
+
+
+def test_the_two_sides_each_head_a_prepositional_phrase():
+    canto = api.canto("purgatorio", 10)
+    edges = canto.dep()[26]
+    assert (edges[1].deprel, edges[1].head_token) == ("case", 3)
+    assert (edges[5].deprel, edges[5].head_token) == ("case", 8)
+    assert (edges[7].deprel, edges[7].head_token) == ("conj", 3)
+    assert any((r.role, r.arg_line, r.arg_token) == ("obl:da", 26, 3)
+               for r in canto.skel_rows()[27] if r.token == 4)

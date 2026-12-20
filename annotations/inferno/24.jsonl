@@ -63,8 +63,8 @@
 {"line":9,"token":2,"word":"tutta","lemma":"tutto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advmod","head":[9,1]}}
 {"line":9,"token":3,"word":"ond'","lemma":"onde","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[9,6]}}
 {"line":9,"token":4,"word":"ei","lemma":"egli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"archaic","case":["nominative"],"dep":{"rel":"nsubj","head":[9,6]},"np":[{"start":4,"end":4,"order":0}]}
-{"line":9,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[9,6]}}
-{"line":9,"token":6,"word":"batte","lemma":"battere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[8,6]},"predicate":[{"role":"subj","target":[9,4]},{"role":"obj","target":[9,8]}]}
+{"line":9,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"iobj","head":[9,6]}}
+{"line":9,"token":6,"word":"batte","lemma":"battere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[8,6]},"predicate":[{"role":"subj","target":[9,4]},{"role":"obj","target":[9,8]},{"role":"iobj","target":[9,5]}]}
 {"line":9,"token":7,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[9,8]}}
 {"line":9,"token":8,"word":"anca","lemma":"anca","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[9,6]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":10,"token":1,"word":"ritorna","lemma":"ritornare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[8,2]},"predicate":[{"role":"subj","target":[7,2]},{"role":"obl:in","target":[10,3]}]}
@@ -74,7 +74,7 @@
 {"line":10,"token":5,"word":"qua","lemma":"qua","pos":"adverb","dep":{"rel":"advmod","head":[10,9]}}
 {"line":10,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[10,7]}}
 {"line":10,"token":7,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[10,9]}}
-{"line":10,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[10,9]}}
+{"line":10,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[10,9]}}
 {"line":10,"token":9,"word":"lagna","lemma":"lagnare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[8,2]},"predicate":[{"role":"subj","target":[7,2]},{"role":"obl:come","target":[11,3]}]}
 {"line":11,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[11,3]}}
 {"line":11,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[11,3]}}

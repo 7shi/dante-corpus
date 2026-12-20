@@ -404,3 +404,35 @@ At *Par.* 20:103–105 the two occurrences of *quel* refer to the two believers.
 The census grouped non-root edges by head lemma and POS, dependent POS and mood, and the ordered list of the dependent's case and clause markers (first lemma component). Of 32,485 groups, 4,467 had over 10% of their rows outside the most frequent relation. These include ordinary role differences. The review focused on the 73 remaining dependency `attr` rows and the infinitive groups mixing `xcomp` and `ccomp`. Before correction the unmarked adjective groups for *fare* and *vedere* contained 149 and 22 `xcomp` against 23 and 3 `attr`. After correction the corresponding counts are 174 and 25 `xcomp`, including two newly recognized adjectives under *fare*. No dependency `attr` remains.
 
 [Dep pattern 49](../dep/CORRECTIONS.md) preserves the skeleton distinction. A nonverbal complement without a predicate tuple still yields `attr`. A secondary predicate with its own oblique can now yield `xcomp` and a tuple of its own (*Inf.* 2:33 *degno a ciò*, *Purg.* 10:63 *discordi*, *Par.* 30:140 *simili al fantolino*). Nine cantos needed stored changes. Tests cover legacy label handling, promotion of a participle under ellipsis and the exact analysis at *Par.* 20:105.
+
+## 46. The two senses and the bracket census
+
+At *Purg.* 10:58–60 the carved crowd makes Dante's sight and hearing
+give opposite answers. *L'un* and *l'altro* are the speakers. The
+singular subject understood inside *Sì, canta* is the crowd.
+Attach the finite quote to *dir* as `ccomp` and retain *No* as a
+one-word reply. Preserve the speakers in the skeleton by citing the
+head of their coordination. The current annotation records both
+replies on the shared speech predicate.
+The mismatch of quote shapes needs no change to D15's remnant pairing.
+[Princeton Dante Project, Purg. 10](https://dante.princeton.edu/cgi-bin/dante/campuscgi/mpb/GetCantoSection.pl?INP_LEN=200&INP_POEM=Purg&INP_SECT=10&INP_START=1&LANG=2)
+
+The [bracket census](../../../tools/dep/bracket_census.py) flagged 80
+lines with overlapping gaps at `1d4bd77`. The flags were screened against
+the verses and selected dependency units were inspected in context.
+Two clear attachments changed.
+
+- *Purg.* 10:26 *or dal sinistro e or dal destro fianco*. Read each
+  *dal* with its own conjunct. *Sinistro* heads the first phrase
+  with *fianco* understood. The second conjunct retains its overt noun.
+- *Inf.* 21:139 *del cul fatto trombetta*. Attach *del cul* to
+  *fatto* as the material from which the trumpet is made. The
+  skeleton records `obl:di`.
+  [Princeton Dante Project, Inf. 21:123–139](https://dante.princeton.edu/cgi-bin/dante/campuscgi/mpb/GetCantoSection.pl?INP_LEN=17&INP_POEM=Inf&INP_SECT=21&INP_START=123&LANG=2)
+
+The rerun reports 78 flagged lines, with zero cut coordinators and
+zero cut prepositions. The flag at *Purg.* 10:60 remains because the
+two sense names intervene around the quoted material. *Purg.* 6:103
+also keeps its flag. Its coordinated subject comes between the
+auxiliary and participle. The remaining flags are candidates for
+contextual review.

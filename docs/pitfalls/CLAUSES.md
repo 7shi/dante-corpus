@@ -124,9 +124,9 @@ General · [Inf. 25:91.1](../../annotations/inferno/25.jsonl) · *Elli*
 
 **Accepted analysis** — Use *riguardava* at 91.7 for both pairs. Keep subjects 91.1 and 91.5 and objects 91.3 and 91.6.
 
-**Review** — Check the orphan and pronoun cases. Preserve repeated roles on distinct targets.
+**Review** — Check the orphan and pronoun cases. Preserve repeated roles on distinct targets. Compare the finite quote under a shared speech verb in Purg. 10:60.
 
-[M:26](../history/morph/CORRECTIONS.md) · [C:22](../history/case/CORRECTIONS.md) · [D:17,30](../history/dep/CORRECTIONS.md) · [S:12,17,27](../history/skel/CORRECTIONS.md)
+[M:26](../history/morph/CORRECTIONS.md) · [C:22](../history/case/CORRECTIONS.md) · [D:17,30](../history/dep/CORRECTIONS.md) · [S:12,17,27,46](../history/skel/CORRECTIONS.md)
 
 ## PIT-026
 

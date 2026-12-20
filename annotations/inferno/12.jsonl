@@ -781,11 +781,11 @@
 {"line":105,"token":9,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[105,10]}}
 {"line":105,"token":10,"word":"piglio","lemma":"piglio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[105,8]},"np":[{"start":10,"end":10,"order":2}]}
 {"line":106,"token":1,"word":"Quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"advmod","head":[106,3]}}
-{"line":106,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[106,3]}}
+{"line":106,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[106,3]}}
 {"line":106,"token":3,"word":"piangon","lemma":"piangere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[106,6]}]}
 {"line":106,"token":4,"word":"li","lemma":"lo","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[106,6]}}
 {"line":106,"token":5,"word":"spietati","lemma":"spietato","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[106,6]}}
-{"line":106,"token":6,"word":"danni","lemma":"danno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[106,3]},"np":[{"start":4,"end":6,"order":0}]}
+{"line":106,"token":6,"word":"danni","lemma":"danno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj:pass","head":[106,3]},"np":[{"start":4,"end":6,"order":0}]}
 {"line":107,"token":1,"word":"quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"advmod","head":[107,2]},"checkpoint":true}
 {"line":107,"token":2,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[106,3]},"predicate":[{"role":"subj","target":[107,3]}]}
 {"line":107,"token":3,"word":"Alessandro","lemma":"Alessandro","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[107,2]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[107,3],"type":"proper","category":"PERSON","canonical":"Alessandro Magno","order":0}]}

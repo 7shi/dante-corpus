@@ -4,16 +4,17 @@ See the [architecture](ARCHITECTURE.md) for scope and the [review workflow](docs
 
 ## Annotation review
 
-- Follow up on the [reflexive review](docs/history/REFLEXIVES.md).
-  Compare passive, reflexive and impersonal uses of *si* and check fused
-  pronoun slots.
+- Follow up on the [voice and fused-slot review](docs/history/REFLEXIVES.md#voice-and-fused-slot-follow-up).
+  Check the remaining voice notes and fused verb forms in context.
+  Review mixed fused markers and the displayed component of a
+  token-level argument.
 - Check disagreements reported by readers against the source. A report
   should include an address, the observed reading and the proposed
   interpretation. Compare similar constructions before changing a rule.
-- Revisit the finite remnant in Purgatorio 10:60 and check overlapping
-  gaps with the [bracket census](tools/dep/bracket_census.py). The
-  [dependency history](docs/history/dep/CORRECTIONS.md) records earlier
-  decisions about coordination and discontinuous constituents.
+- Continue screening overlapping gaps with the
+  [bracket census](tools/dep/bracket_census.py). The
+  [review of Purgatorio 10](docs/history/skel/CORRECTIONS.md#46-the-two-senses-and-the-bracket-census)
+  records the finite quote and the first two attachment corrections.
 
 ## Evaluation
 

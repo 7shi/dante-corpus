@@ -1063,15 +1063,15 @@
 {"line":144,"token":6,"word":"padre","lemma":"padre","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[144,4]},"np":[{"start":6,"end":8,"order":3}],"entities":[{"end":[144,8],"type":"periphrasis","category":"CREATURE","canonical":"Lucifero","order":0}]}
 {"line":144,"token":7,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[144,8]}}
 {"line":144,"token":8,"word":"menzogna","lemma":"menzogna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[144,6]},"np":[{"start":8,"end":8,"order":4}]}
-{"line":145,"token":1,"word":"Appresso","lemma":"appresso","pos":"preposition","dep":{"rel":"case","head":[145,3]},"checkpoint":true}
+{"line":145,"token":1,"word":"Appresso","lemma":"appresso","pos":"adverb","dep":{"rel":"advmod","head":[145,8]},"checkpoint":true}
 {"line":145,"token":2,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[145,3]}}
-{"line":145,"token":3,"word":"duca","lemma":"duca","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[145,8]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":145,"token":3,"word":"duca","lemma":"duca","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[145,8]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":145,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[145,6]}}
 {"line":145,"token":5,"word":"gran","lemma":"grande","pos":"adjective","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"amod","head":[145,6]}}
 {"line":145,"token":6,"word":"passi","lemma":"passo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[145,8]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":145,"token":7,"word":"sen","lemma":"si+ne","pos":"pronoun+pronoun","note":"contraction","case":["reflexive","ablative"],"dep":{"rel":"expl","head":[145,8]},"np":[{"start":7,"end":7,"order":2,"text":"+ne"},{"start":7,"end":7,"order":3,"text":"+si"}]}
-{"line":145,"token":8,"word":"gì","lemma":"già","pos":"adverb","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:appresso","target":[145,3]},{"role":"obl:a","target":[145,6]},{"role":"obl","target":[145,7]}]}
-{"line":146,"token":1,"word":"turbato","lemma":"turbare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[145,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[146,5]},{"role":"obl:in","target":[146,7]}]}
+{"line":145,"token":8,"word":"gì","lemma":"gire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[145,3]},{"role":"obl:a","target":[145,6]},{"role":"obl","target":[145,7]}]}
+{"line":146,"token":1,"word":"turbato","lemma":"turbare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[145,3]},"predicate":[{"role":"subj","target":[145,3]},{"role":"obl:di","target":[146,5]},{"role":"obl:in","target":[146,7]}]}
 {"line":146,"token":2,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[146,3]}}
 {"line":146,"token":3,"word":"poco","lemma":"poco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[146,1]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":146,"token":4,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[146,5]}}
