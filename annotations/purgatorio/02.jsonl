@@ -420,7 +420,7 @@
 {"line":60,"token":7,"word":"monte","lemma":"monte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[60,5]},"np":[{"start":6,"end":7,"order":3},{"start":7,"end":7,"order":4}]}
 {"line":61,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[61,3]},"checkpoint":true}
 {"line":61,"token":2,"word":"Virgilio","lemma":"Virgilio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[61,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[61,2],"type":"proper","category":"PERSON","canonical":"Virgilio","order":0}]}
-{"line":61,"token":3,"word":"rispuose","lemma":"rispuovere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[61,2]},{"role":"ccomp","target":[61,5]}]}
+{"line":61,"token":3,"word":"rispuose","lemma":"rispondere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[61,2]},{"role":"ccomp","target":[61,5]}]}
 {"line":61,"token":4,"word":"Voi","lemma":"voi","pos":"pronoun","number":"pl.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[61,5]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":61,"token":5,"word":"credete","lemma":"credere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[61,3]},"predicate":[{"role":"subj","target":[61,4]},{"role":"ccomp","target":[62,3]}]}
 {"line":62,"token":1,"word":"forse","lemma":"forse","pos":"adverb","dep":{"rel":"advmod","head":[61,5]}}

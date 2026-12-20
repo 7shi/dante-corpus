@@ -482,13 +482,18 @@ class Violation:
     predicate: tuple[int, int] | None = None
 
 
+# These attested spellings are remote past. Apocope can hide either
+# rispuosi or rispuose, so the subject still determines the person.
+_REPLY_FORMS = {"rispuos'", "rispuosi", "rispuose", "rispuoser", "rispuosero", "rispuosemi"}
+
+
 def validate_line(line_no: int, source_text: str, rows: list[MorphRow]) -> list[Violation]:
     """Check that `rows` align 1:1 to the deterministic tokens of `source_text`.
 
     Hard checks (structural bar): one row per token, in order, each row's word a verbatim
     token; closed-tag membership for gender/number/person (`vocab`) and the closed `pos` /
     `(mood, tense)` / feature-consistency rules of `formal_feature_violations` (`feature`).
-    Soft checks (`tag`): the pronoun lemma convention (`pronoun_lemma_violations`). Returns all
+    Soft checks (`tag`): pronoun lemmas and the remote past of rispondere. Returns all
     violations found.
     """
     tokens = [t for t in tokenize(source_text) if has_alpha(t)]
@@ -510,6 +515,11 @@ def validate_line(line_no: int, source_text: str, rows: list[MorphRow]) -> list[
         for problem in formal_feature_violations(row):
             violations.append(Violation(line_no, "feature", f"{problem} for {row.word!r}"))
         if "FOREIGN" not in _note_flags(row.note):
+            if row.word.lower() in _REPLY_FORMS and (
+                row.lemma.split("+")[0] != "rispondere" or not is_verbal(row.pos)
+                or (row.mood, row.tense) != ("indicative", "remote past")
+            ):
+                violations.append(Violation(line_no, "tag", f"{row.word!r} requires rispondere, indicative remote past"))
             for problem in pronoun_lemma_violations(row):
                 violations.append(Violation(line_no, "tag", f"{problem} for {row.word!r}"))
     return violations

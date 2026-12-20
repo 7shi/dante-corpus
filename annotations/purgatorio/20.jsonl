@@ -164,8 +164,8 @@
 {"line":23,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[23,7]}}
 {"line":23,"token":6,"word":"quello","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","note":"demonstrative","dep":{"rel":"det","head":[23,7]}}
 {"line":23,"token":7,"word":"ospizio","lemma":"ospizio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[23,2]},"np":[{"start":6,"end":7,"order":0}]}
-{"line":24,"token":1,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"case","head":[24,2]},"checkpoint":true}
-{"line":24,"token":2,"word":"sponesti","lemma":"spondere","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[23,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[24,5]}]}
+{"line":24,"token":1,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"obl","head":[24,2]},"checkpoint":true}
+{"line":24,"token":2,"word":"sponesti","lemma":"spondere","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[23,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[24,5]},{"role":"obl","target":[24,1]}]}
 {"line":24,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[24,5]},"entities":[{"end":[24,6],"type":"periphrasis","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":24,"token":4,"word":"tuo","lemma":"tuo","pos":"adjective","gender":"m.","number":"sg.","note":"possessive","dep":{"rel":"amod","head":[24,5]}}
 {"line":24,"token":5,"word":"portato","lemma":"portato","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[24,2]},"np":[{"start":3,"end":6,"order":0}]}

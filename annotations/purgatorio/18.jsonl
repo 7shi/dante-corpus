@@ -288,7 +288,7 @@
 {"line":40,"token":6,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[40,8]}}
 {"line":40,"token":7,"word":"seguace","lemma":"seguace","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[40,8]}}
 {"line":40,"token":8,"word":"ingegno","lemma":"ingegno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[40,3]},"np":[{"start":5,"end":8,"order":2}]}
-{"line":41,"token":1,"word":"rispuos'","lemma":"rispuocere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[41,2]},{"role":"iobj","target":[41,3]},{"role":"ccomp","target":[41,7]}]}
+{"line":41,"token":1,"word":"rispuos'","lemma":"rispondere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[41,2]},{"role":"iobj","target":[41,3]},{"role":"ccomp","target":[41,7]}]}
 {"line":41,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[41,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":41,"token":3,"word":"lui","lemma":"lui","pos":"pronoun","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[41,1]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":41,"token":4,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["dative"],"dep":{"rel":"iobj","head":[41,7]}}
@@ -917,8 +917,8 @@
 {"line":127,"token":7,"word":"o","lemma":"o","pos":"conjunction","dep":{"rel":"cc","head":[127,11]}}
 {"line":127,"token":8,"word":"s'","lemma":"se","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[127,11]}}
 {"line":127,"token":9,"word":"ei","lemma":"egli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"archaic","case":["nominative"],"dep":{"rel":"nsubj","head":[127,11]},"np":[{"start":9,"end":9,"order":1}]}
-{"line":127,"token":10,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obl","head":[127,11]}}
-{"line":127,"token":11,"word":"tacque","lemma":"tacere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[127,6]},"predicate":[{"role":"subj","target":[127,9]},{"role":"obl","target":[127,10]}]}
+{"line":127,"token":10,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[127,11]}}
+{"line":127,"token":11,"word":"tacque","lemma":"tacere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[127,6]},"predicate":[{"role":"subj","target":[127,9]}]}
 {"line":128,"token":1,"word":"tant'","lemma":"tanto","pos":"adverb","note":"elision","dep":{"rel":"advmod","head":[128,8]}}
 {"line":128,"token":2,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"aux","head":[128,8]}}
 {"line":128,"token":3,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[128,8]}}

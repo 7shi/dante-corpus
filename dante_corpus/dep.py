@@ -575,6 +575,15 @@ def validate_unit(
         for row in all_rows
         if row.deprel == "case" and (0, 0) < (row.head_line, row.head_token) < (row.line, row.token)
     )
+    # A locative relative inside a clause cannot mark a nominal complement.
+    # Keep other readings (advmod, mark) distinct from this repair.
+    if morph_rows is not None:
+        for row in all_rows:
+            if row.deprel != "case":
+                continue
+            form = _morph_at(morph_rows, row.line, row.token)
+            if form and form.lemma == "dove" and form.pos == "adverb":
+                violations.append(Violation(row.line, "tag", f"locative {row.word!r} cannot be a case marker"))
     violations.extend(_cut_function_word_violations(all_rows))
     violations.extend(_subject_agreement_violations(all_rows, morph_rows))
     violations.extend(_infinitive_marker_violations(all_rows, morph_rows))

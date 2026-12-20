@@ -623,7 +623,7 @@
 {"line":86,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[86,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":86,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[86,4]}}
 {"line":86,"token":4,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"obl","head":[86,1]}}
-{"line":86,"token":5,"word":"rispuose","lemma":"rispuovere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[86,7]},{"role":"ccomp","target":[86,1]}]}
+{"line":86,"token":5,"word":"rispuose","lemma":"rispondere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[86,7]},{"role":"ccomp","target":[86,1]}]}
 {"line":86,"token":6,"word":"quello","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","note":"demonstrative","dep":{"rel":"det","head":[86,7]}}
 {"line":86,"token":7,"word":"spirto","lemma":"spirito","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[86,5]},"np":[{"start":6,"end":7,"order":1},{"start":7,"end":7,"order":2}]}
 {"line":87,"token":1,"word":"famoso","lemma":"famoso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[86,2]},"predicate":[{"role":"subj","target":[86,2]},{"role":"obl:con","target":[87,6]}]}

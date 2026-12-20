@@ -473,7 +473,7 @@
 {"line":62,"token":8,"word":"credi","lemma":"credere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[62,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[62,7]}]}
 {"line":63,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[63,3]}}
 {"line":63,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[63,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":63,"token":3,"word":"rispuosi","lemma":"rispuovere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[61,3]},"predicate":[{"role":"subj","target":[63,2]}]}
+{"line":63,"token":3,"word":"rispuosi","lemma":"rispondere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[61,3]},"predicate":[{"role":"subj","target":[63,2]}]}
 {"line":63,"token":4,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[63,8]}}
 {"line":63,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[63,6]}}
 {"line":63,"token":6,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"obl","head":[63,8]},"np":[{"start":6,"end":6,"order":1}]}
@@ -674,7 +674,7 @@
 {"line":89,"token":1,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[89,4]}}
 {"line":89,"token":2,"word":"i'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[89,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":89,"token":3,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[89,4]}}
-{"line":89,"token":4,"word":"rispuosi","lemma":"rispondere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[88,10]},"predicate":[{"role":"subj","target":[89,2]},{"role":"obj","target":[89,5]},{"role":"ccomp","target":[90,4]},{"role":"obl:a","target":[89,8]}]}
+{"line":89,"token":4,"word":"rispuosi","lemma":"rispondere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[88,10]},"predicate":[{"role":"subj","target":[89,2]},{"role":"obj","target":[89,5]},{"role":"ccomp","target":[90,4]},{"role":"obl:a","target":[89,8]}]}
 {"line":89,"token":5,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[89,4]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":89,"token":6,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[89,8]}}
 {"line":89,"token":7,"word":"questo","lemma":"questo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[89,8]}}

@@ -1088,7 +1088,7 @@
 {"line":148,"token":1,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[148,7]}}
 {"line":148,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[148,7]}}
 {"line":148,"token":3,"word":"colà","lemma":"colà","pos":"adverb","dep":{"rel":"obl","head":[147,8]}}
-{"line":148,"token":4,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"case","head":[148,7]}}
+{"line":148,"token":4,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"obl","head":[148,7]}}
 {"line":148,"token":5,"word":"gioir","lemma":"gioire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"csubj","head":[148,7]}}
 {"line":148,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[148,7]}}
-{"line":148,"token":7,"word":"insempra","lemma":"insempre","pos":"adverb","note":"archaic","dep":{"rel":"advcl","head":[147,8]},"predicate":[{"role":"subj","target":[148,5]}]}
+{"line":148,"token":7,"word":"insempra","lemma":"insemprare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[147,8]},"predicate":[{"role":"subj","target":[148,5]},{"role":"obl","target":[148,4]}]}

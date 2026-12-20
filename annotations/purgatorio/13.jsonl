@@ -697,9 +697,9 @@
 {"line":98,"token":3,"word":"alquanto","lemma":"alquanto","pos":"adverb","dep":{"rel":"advmod","head":[98,2]}}
 {"line":98,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[98,8]}}
 {"line":98,"token":5,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[98,8]}}
-{"line":98,"token":6,"word":"dov'","lemma":"dove","pos":"adverb","note":"elision","dep":{"rel":"case","head":[98,8]}}
+{"line":98,"token":6,"word":"dov'","lemma":"dove","pos":"adverb","note":"elision","dep":{"rel":"obl","head":[98,8]}}
 {"line":98,"token":7,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[98,8]},"np":[{"start":7,"end":7,"order":0}]}
-{"line":98,"token":8,"word":"stava","lemma":"stare","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[98,2]},"predicate":[{"role":"subj","target":[98,7]}]}
+{"line":98,"token":8,"word":"stava","lemma":"stare","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[98,2]},"predicate":[{"role":"subj","target":[98,7]},{"role":"obl","target":[98,6]}]}
 {"line":99,"token":1,"word":"ond'","lemma":"onde","pos":"conjunction","note":"elision","dep":{"rel":"advmod","head":[99,4]}}
 {"line":99,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[99,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":99,"token":3,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[99,8]}}
@@ -759,7 +759,7 @@
 {"line":106,"token":1,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[106,3]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":106,"token":2,"word":"fui","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[106,3]},"predicate":[{"role":"subj","target":[106,1]},{"role":"attr","target":[106,3]}]}
 {"line":106,"token":3,"word":"sanese","lemma":"sanese","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"ccomp","head":[106,4]},"entities":[{"end":[106,3],"type":"demonym","category":"GROUP","canonical":"Senesi","order":0}]}
-{"line":106,"token":4,"word":"rispuose","lemma":"rispuondere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[106,2]}]}
+{"line":106,"token":4,"word":"rispuose","lemma":"rispondere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[106,2]}]}
 {"line":106,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[107,2]}}
 {"line":106,"token":6,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[107,1]}}
 {"line":106,"token":7,"word":"questi","lemma":"questo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[107,1]},"np":[{"start":7,"end":7,"order":1}]}

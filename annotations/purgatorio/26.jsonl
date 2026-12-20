@@ -100,10 +100,10 @@
 {"line":15,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[15,3]}}
 {"line":15,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[15,3]}}
 {"line":15,"token":3,"word":"uscir","lemma":"uscire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"acl","head":[14,6]}}
-{"line":15,"token":4,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"case","head":[15,7]}}
+{"line":15,"token":4,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"obl","head":[15,7]}}
 {"line":15,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[15,7]}}
 {"line":15,"token":6,"word":"fosser","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"subjunctive","note":"apocope","dep":{"rel":"aux:pass","head":[15,7]}}
-{"line":15,"token":7,"word":"arsi","lemma":"ardere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","note":"past participle","dep":{"rel":"advcl","head":[15,3]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":15,"token":7,"word":"arsi","lemma":"ardere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","note":"past participle","dep":{"rel":"advcl","head":[15,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[15,4]}]}
 {"line":16,"token":1,"word":"O","lemma":"O","pos":"interjection","dep":{"rel":"vocative","head":[16,2]},"checkpoint":true}
 {"line":16,"token":2,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["vocative"],"dep":{"rel":"vocative","head":[18,1]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":16,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[16,4]}}

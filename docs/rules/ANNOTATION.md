@@ -43,6 +43,10 @@ clause, a modifier and a substantivized form. Preserve a justified
 `FOREIGN` note. It relaxes the formal feature checks except atomic POS
 membership. Token alignment and other validation still apply.
 
+For *rispuos'*, check the subject before assigning person. The truncated
+form can represent first or third person. Both take *rispondere* and the
+indicative remote past. See the [pilot follow-up](../history/REVIEW_PILOT.md).
+
 ## Pronoun slots
 
 [Case scope](../../dante_corpus/case.py) counts POS components ending in
@@ -93,6 +97,11 @@ also checks the relation vocabulary and selected combinations with morphology.
   of an infinitive before treating a clause marker as a preposition.
   Resolve a nominal modifier against its noun and an oblique against
   its governing predicate.
+
+A locative *dove* or *dov'* filling a place argument in a subordinate
+clause takes `obl` on its predicate. Keep a reflexive marker without a
+distinct participant as `expl` and omit it from the argument list. Check
+for a stressed prepositional pronoun or a reciprocal reading first.
 
 ## Nominal spans
 

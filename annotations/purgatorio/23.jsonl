@@ -393,7 +393,7 @@
 {"line":56,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[56,7]}}
 {"line":56,"token":7,"word":"minor","lemma":"minore","pos":"adjective","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[56,8]}}
 {"line":56,"token":8,"word":"doglia","lemma":"doglia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[56,2]},"np":[{"start":6,"end":8,"order":1},{"start":7,"end":8,"order":2}]}
-{"line":57,"token":1,"word":"rispuos'","lemma":"rispondere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[57,2]},{"role":"iobj","target":[57,3]},{"role":"ccomp","target":[56,2]}]}
+{"line":57,"token":1,"word":"rispuos'","lemma":"rispondere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[57,2]},{"role":"iobj","target":[57,3]},{"role":"ccomp","target":[56,2]}]}
 {"line":57,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[57,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":57,"token":3,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[57,1]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":57,"token":4,"word":"veggendola","lemma":"vedere+la","pos":"verb+pronoun","mood":"gerund","note":"enclitic","case":["accusative"],"dep":{"rel":"advcl","head":[57,1]},"np":[{"start":4,"end":4,"order":2,"text":"+la"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[57,4]},{"role":"obj","target":[57,6]}]}
@@ -690,10 +690,10 @@
 {"line":96,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"case","head":[96,3]},"checkpoint":true}
 {"line":96,"token":2,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[96,3]}}
 {"line":96,"token":3,"word":"Barbagia","lemma":"Barbagia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[95,7]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[96,3],"type":"proper","category":"PLACE","canonical":"Barbagia","order":0}]}
-{"line":96,"token":4,"word":"dov'","lemma":"dove","pos":"adverb","note":"elision","dep":{"rel":"case","head":[96,7]}}
+{"line":96,"token":4,"word":"dov'","lemma":"dove","pos":"adverb","note":"elision","dep":{"rel":"obl","head":[96,7]}}
 {"line":96,"token":5,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[96,7]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":96,"token":6,"word":"la","lemma":"la","pos":"pronoun","gender":"f.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[96,7]}}
-{"line":96,"token":7,"word":"lasciai","lemma":"lasciare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[96,3]},"predicate":[{"role":"subj","target":[96,5]},{"role":"obj","target":[96,6]}]}
+{"line":96,"token":7,"word":"lasciai","lemma":"lasciare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[96,3]},"predicate":[{"role":"subj","target":[96,5]},{"role":"obj","target":[96,6]},{"role":"obl","target":[96,4]}]}
 {"line":97,"token":1,"word":"O","lemma":"O","pos":"interjection","dep":{"rel":"mark","head":[97,3]},"checkpoint":true}
 {"line":97,"token":2,"word":"dolce","lemma":"dolce","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[97,3]}}
 {"line":97,"token":3,"word":"frate","lemma":"frate","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[97,5]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
@@ -921,8 +921,8 @@
 {"line":128,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[128,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":128,"token":3,"word":"sarò","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"future","mood":"indicative","dep":{"rel":"advcl","head":[127,2]},"predicate":[{"role":"subj","target":[128,2]}]}
 {"line":128,"token":4,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[128,3]}}
-{"line":128,"token":5,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"case","head":[128,6]}}
-{"line":128,"token":6,"word":"fia","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[128,4]},"predicate":[{"role":"subj","target":[128,7]}]}
+{"line":128,"token":5,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"obl","head":[128,6]}}
+{"line":128,"token":6,"word":"fia","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[128,4]},"predicate":[{"role":"subj","target":[128,7]},{"role":"obl","target":[128,5]}]}
 {"line":128,"token":7,"word":"Beatrice","lemma":"Beatrice","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[128,6]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[128,7],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":129,"token":1,"word":"quivi","lemma":"quivi","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[129,2]}}
 {"line":129,"token":2,"word":"convien","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[127,2]},"predicate":[{"role":"subj","target":[129,6]}]}

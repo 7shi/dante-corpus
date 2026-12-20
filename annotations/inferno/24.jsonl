@@ -715,14 +715,14 @@
 {"line":98,"token":6,"word":"'l","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[98,7]},"np":[{"start":6,"end":6,"order":3}]}
 {"line":98,"token":7,"word":"trafisse","lemma":"trafiggere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[98,4]},"predicate":[{"role":"subj","target":[98,5]},{"role":"obj","target":[98,6]}]}
 {"line":99,"token":1,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[99,9]}}
-{"line":99,"token":2,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"case","head":[99,9]}}
+{"line":99,"token":2,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"obl","head":[99,9]}}
 {"line":99,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[99,4]}}
 {"line":99,"token":4,"word":"collo","lemma":"collo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[99,9]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":99,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[99,7]}}
 {"line":99,"token":6,"word":"le","lemma":"le","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[99,7]}}
 {"line":99,"token":7,"word":"spalle","lemma":"spalla","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[99,9]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":99,"token":8,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[99,9]}}
-{"line":99,"token":9,"word":"annoda","lemma":"annodare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[98,7]},"predicate":[{"role":"subj","target":[99,4]},{"role":"obl:a","target":[99,7]}]}
+{"line":99,"token":9,"word":"annoda","lemma":"annodare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[98,7]},"predicate":[{"role":"subj","target":[99,4]},{"role":"obl","target":[99,2]},{"role":"obl:a","target":[99,7]}]}
 {"line":100,"token":1,"word":"Né","lemma":"né","pos":"conjunction","dep":{"rel":"advmod","head":[100,9]},"checkpoint":true}
 {"line":100,"token":2,"word":"O","lemma":"o","pos":"noun","number":"sg.","dep":{"rel":"nsubj","head":[100,9]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":100,"token":3,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[100,4]}}

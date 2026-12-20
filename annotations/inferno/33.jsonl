@@ -371,7 +371,7 @@
 {"line":52,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[52,3]}}
 {"line":52,"token":3,"word":"lagrimai","lemma":"lagrimare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[52,6]},{"role":"obl","target":[53,3]}]}
 {"line":52,"token":4,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[52,5]}}
-{"line":52,"token":5,"word":"rispuos'","lemma":"rispuocere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[52,3]},"predicate":[{"role":"subj","target":[52,6]}]}
+{"line":52,"token":5,"word":"rispuos'","lemma":"rispondere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[52,3]},"predicate":[{"role":"subj","target":[52,6]}]}
 {"line":52,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[52,5]},"np":[{"start":6,"end":6,"order":0}]}
 {"line":53,"token":1,"word":"tutto","lemma":"tutto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[53,3]}}
 {"line":53,"token":2,"word":"quel","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[53,3]}}
@@ -1048,8 +1048,8 @@
 {"line":142,"token":6,"word":"de'","lemma":"di+i","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[142,7]}}
 {"line":142,"token":7,"word":"Malebranche","lemma":"Malebranche","pos":"proper noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[142,2]},"np":[{"start":7,"end":7,"order":3}],"entities":[{"end":[142,7],"type":"proper","category":"CREATURE","canonical":"Malebranche","order":0}]}
 {"line":143,"token":1,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[144,4]}}
-{"line":143,"token":2,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"case","head":[143,3]}}
-{"line":143,"token":3,"word":"bolle","lemma":"bollire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[142,2]},"predicate":[{"role":"subj","target":[143,6]}]}
+{"line":143,"token":2,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"obl","head":[143,3]}}
+{"line":143,"token":3,"word":"bolle","lemma":"bollire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[142,2]},"predicate":[{"role":"subj","target":[143,6]},{"role":"obl","target":[143,2]}]}
 {"line":143,"token":4,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[143,6]}}
 {"line":143,"token":5,"word":"tenace","lemma":"tenace","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[143,6]}}
 {"line":143,"token":6,"word":"pece","lemma":"pece","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[143,3]},"np":[{"start":4,"end":6,"order":0},{"start":5,"end":6,"order":1},{"start":6,"end":6,"order":2}]}

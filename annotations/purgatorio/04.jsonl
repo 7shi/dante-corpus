@@ -799,8 +799,8 @@
 {"line":111,"token":5,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[111,6]}}
 {"line":111,"token":6,"word":"serocchia","lemma":"serocchia","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"advcl","head":[110,6]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":112,"token":1,"word":"Allor","lemma":"allora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[112,3]},"checkpoint":true}
-{"line":112,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obl","head":[112,3]}}
-{"line":112,"token":3,"word":"volse","lemma":"volgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[112,2]},{"role":"obl:a","target":[112,5]}]}
+{"line":112,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[112,3]}}
+{"line":112,"token":3,"word":"volse","lemma":"volgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[112,5]}]}
 {"line":112,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[112,5]}}
 {"line":112,"token":5,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"obl","head":[112,3]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":112,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[112,7]}}

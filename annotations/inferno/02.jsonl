@@ -734,9 +734,9 @@
 {"line":101,"token":4,"word":"venne","lemma":"venire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[101,2]},"predicate":[{"role":"subj","target":[100,1]},{"role":"obl:a","target":[101,6]}]}
 {"line":101,"token":5,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[101,6]}}
 {"line":101,"token":6,"word":"loco","lemma":"luogo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[101,4]},"np":[{"start":6,"end":9,"order":0},{"start":6,"end":6,"order":1}]}
-{"line":101,"token":7,"word":"dov'","lemma":"dove","pos":"adverb","note":"elision","dep":{"rel":"case","head":[101,9]}}
+{"line":101,"token":7,"word":"dov'","lemma":"dove","pos":"adverb","note":"elision","dep":{"rel":"obl","head":[101,9]}}
 {"line":101,"token":8,"word":"i'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[101,9]},"np":[{"start":8,"end":8,"order":2}]}
-{"line":101,"token":9,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"acl:relcl","head":[101,6]},"predicate":[{"role":"subj","target":[101,8]}]}
+{"line":101,"token":9,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"acl:relcl","head":[101,6]},"predicate":[{"role":"subj","target":[101,8]},{"role":"obl","target":[101,7]}]}
 {"line":102,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[102,3]},"checkpoint":true}
 {"line":102,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["reflexive"],"dep":{"rel":"expl","head":[102,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":102,"token":3,"word":"sedea","lemma":"sedere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[101,6]},"predicate":[{"role":"subj","target":[102,1]},{"role":"obl:con","target":[102,7]}]}

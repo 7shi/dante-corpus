@@ -91,6 +91,10 @@ misses, false positives and human time per arm. Compare paired readings
 and report the raw counts. Four probes are too few to generalize to the
 entire poem. Keep further passages separate if revising the guide.
 
+The following results refer to the corpus at `52e299c`. Subsequent
+[corrections](../../docs/history/REVIEW_PILOT.md) changed two pilot units.
+Use the original checkout and saved artifacts to reproduce these scores.
+
 ## First passage results
 
 The initial run used `chatgpt:gpt-6-luna` with provider defaults for

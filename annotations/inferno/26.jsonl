@@ -366,7 +366,7 @@
 {"line":48,"token":9,"word":"inceso","lemma":"inceso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl:relcl","head":[48,5]}}
 {"line":49,"token":1,"word":"Maestro","lemma":"maestro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[49,3]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":49,"token":2,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[49,1]}}
-{"line":49,"token":3,"word":"rispuos'","lemma":"rispuovere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[49,4]},{"role":"ccomp","target":[50,1]}]}
+{"line":49,"token":3,"word":"rispuos'","lemma":"rispondere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[49,4]},{"role":"ccomp","target":[50,1]}]}
 {"line":49,"token":4,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[49,3]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":49,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[49,6]}}
 {"line":49,"token":6,"word":"udirti","lemma":"udire+ti","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["accusative"],"dep":{"rel":"advcl","head":[50,4]},"np":[{"start":6,"end":6,"order":2,"text":"+ti"}],"predicate":[{"role":"obj","target":[49,6]}]}
@@ -397,18 +397,18 @@
 {"line":52,"token":9,"word":"diviso","lemma":"dividere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[52,7]}}
 {"line":53,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[53,2]}}
 {"line":53,"token":2,"word":"sopra","lemma":"sopra","pos":"adverb","dep":{"rel":"obl","head":[52,7]}}
-{"line":53,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[53,4]}}
-{"line":53,"token":4,"word":"par","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[52,1]},"predicate":[{"role":"subj","target":[53,3]},{"role":"xcomp","target":[53,5]}]}
+{"line":53,"token":3,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[53,4]}}
+{"line":53,"token":4,"word":"par","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[52,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[53,5]}]}
 {"line":53,"token":5,"word":"surger","lemma":"sorgere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[53,4]},"predicate":[{"role":"obl:di","target":[53,8]}]}
 {"line":53,"token":6,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[53,8]}}
 {"line":53,"token":7,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[53,8]}}
 {"line":53,"token":8,"word":"pira","lemma":"pira","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[53,5]},"np":[{"start":7,"end":8,"order":0}]}
-{"line":54,"token":1,"word":"dov'","lemma":"dove","pos":"adverb","note":"elision","dep":{"rel":"case","head":[54,6]},"checkpoint":true}
+{"line":54,"token":1,"word":"dov'","lemma":"dove","pos":"adverb","note":"elision","dep":{"rel":"obl","head":[54,6]},"checkpoint":true}
 {"line":54,"token":2,"word":"Eteòcle","lemma":"Eteocle","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj:pass","head":[54,6]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[54,2],"type":"proper","category":"PERSON","canonical":"Eteocle","order":0}]}
 {"line":54,"token":3,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[54,4]}}
 {"line":54,"token":4,"word":"fratel","lemma":"fratello","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[54,6]},"np":[{"start":3,"end":4,"order":1},{"start":4,"end":4,"order":2}]}
 {"line":54,"token":5,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"aux:pass","head":[54,6]}}
-{"line":54,"token":6,"word":"miso","lemma":"mettere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","note":"archaic","dep":{"rel":"acl:relcl","head":[53,8]},"predicate":[{"role":"subj","target":[54,2]},{"role":"obl:con","target":[54,4]}]}
+{"line":54,"token":6,"word":"miso","lemma":"mettere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","note":"archaic","dep":{"rel":"acl:relcl","head":[53,8]},"predicate":[{"role":"subj","target":[54,2]},{"role":"obl","target":[54,1]},{"role":"obl:con","target":[54,4]}]}
 {"line":55,"token":1,"word":"Rispuose","lemma":"rispondere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[55,7]},{"role":"obl:a","target":[55,3]}]}
 {"line":55,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[55,3]}}
 {"line":55,"token":3,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"obl","head":[55,1]},"np":[{"start":3,"end":3,"order":0}]}
