@@ -1,5 +1,8 @@
 # Annotation history
 
+For the storage transition, see the [conversion](migration/MIGRATION.md),
+[retirement](migration/RETIREMENT.md) and [checkout checks](migration/VERIFICATION.md).
+
 See the [paired review follow-up](REVIEW_PILOT.md) and the
 [reflexive review](REFLEXIVES.md) for corrections after the layer histories.
 
@@ -19,7 +22,7 @@ history. A later decision can supersede an earlier one.
 
 The original generation drivers and their paths are available at
 `541aca1`. Commands in the historical records may depend on those drivers
-or on former TSV layouts. The [retirement record](../../redesign/RETIREMENT.md)
+or on former TSV layouts. The [retirement record](migration/RETIREMENT.md)
 lists their replacements. Use [the harness guide](../../HARNESS.md) for new
 model calls.
 

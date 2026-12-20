@@ -1,6 +1,6 @@
 import json
 
-from redesign.petrarch import benchmark, evaluate
+from experiments.petrarch import benchmark, evaluate
 
 
 def test_petrarch_reports():

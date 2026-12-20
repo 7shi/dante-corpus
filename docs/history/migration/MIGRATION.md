@@ -1,7 +1,7 @@
 # Stage 7.4 — Offline conversion of all 100 cantos
 
-[Runner](migrate.py) · [Tests](../tests/test_migrate.py) ·
-[Results](migration-5d243c4.json) · [Token contract](TOKEN_STORAGE.md)
+[Runner](../../../tools/migration/migrate.py) · [Tests](../../../tests/test_migrate.py) ·
+[Results](migration-5d243c4.json) · [Token contract](../../TOKEN_STORAGE.md)
 
 **Current storage** — See the [Stage 7.5.5 cutover](#stage-755--cutover) for current commands. Earlier stages record the migration history.
 
@@ -17,18 +17,18 @@ fresh output directories. The build and export commands refuse existing
 destinations, including incomplete runs.
 
 ```sh
-uv run python -m redesign.migrate export tmp/baseline
-uv run python -m redesign.migrate build tmp/migration-first --baseline tmp/baseline
-uv run python -m redesign.migrate build tmp/migration-second --baseline tmp/baseline
+uv run python -m tools.migration.migrate export tmp/baseline
+uv run python -m tools.migration.migrate build tmp/migration-first --baseline tmp/baseline
+uv run python -m tools.migration.migrate build tmp/migration-second --baseline tmp/baseline
 diff -qr tmp/migration-first/annotations tmp/migration-second/annotations
 cmp tmp/migration-first/manifest.json tmp/migration-second/manifest.json
-uv run python -m redesign.migrate verify tmp/migration-first --baseline tmp/baseline --export tmp/migration-restored > tmp/migration-report.json
-cmp tmp/migration-report.json redesign/migration-5d243c4.json
+uv run python -m tools.migration.migrate verify tmp/migration-first --baseline tmp/baseline --export tmp/migration-restored > tmp/migration-report.json
 ```
 
 The example checks the current export round trip. For independent historical
 verification, supply [the original files from Git](RETIREMENT.md) as the
-baseline instead. The archived report applies only to the cutover version.
+baseline instead. Only for that version, compare the report with
+`cmp tmp/migration-report.json docs/history/migration/migration-5d243c4.json`.
 
 For an existing snapshot, omit `--export` to verify it without writing
 any files. A successful exit is required. Disregard partial outputs
@@ -57,7 +57,7 @@ dependency units. All 600 restored TSVs matched byte for byte and by hash.
 The JSONL files total 17,048,667 bytes and the TSVs total 7,885,778 bytes.
 
 A separate check redirected the six legacy readers to the restored TSV
-tree and compared the [Stage 3 views](../tests/test_analysis.py) for all
+tree and compared the [Stage 3 views](../../../tests/test_analysis.py) for all
 100 cantos. Morphology, case, dependencies, nominal spans, predicates,
 entities, phrases, bracketed output and hashes agreed. This verifies
 the export path. Stage 7.5 covers direct JSONL reads, editing,
@@ -70,8 +70,8 @@ snapshot or maintain two writable authorities.
 
 ## Stage 7.5.1 — JSONL file access
 
-[AnnotationStore](../dante_corpus/annotations.py) owns paths and disk
-operations. The [token codec](../dante_corpus/token_storage.py) handles
+[AnnotationStore](../../../dante_corpus/annotations.py) owns paths and disk
+operations. The [token codec](../../../dante_corpus/token_storage.py) handles
 serialization independently of the verse JSONL experiment. The migration
 runner uses both. At this stage public reads and edits still used TSVs.
 
@@ -114,14 +114,14 @@ tests/test_migrate.py` for focused tests.
 
 ## Stage 7.5.2 — Read parity
 
-Use the [staged query option](../dante_corpus/README.md#reading-staged-jsonl)
-to read an isolated annotation tree. [The comparison](read_parity.py)
+Use the [staged query option](../../../dante_corpus/README.md#reading-staged-jsonl)
+to read an isolated annotation tree. [The comparison](../../../tools/migration/read_parity.py)
 imports the explicit baseline into an in-memory model and compares its
 views with the selected JSONL snapshot against the same source and quotes.
 The public reader always uses the integrated model.
 
 ```sh
-uv run python -m redesign.read_parity tmp/migration-first/annotations --baseline tmp/baseline
+uv run python -m tools.migration.read_parity tmp/migration-first/annotations --baseline tmp/baseline
 uv run pytest -q tests/test_jsonl_readers.py
 ```
 
@@ -145,7 +145,7 @@ and 1,600 CLI output comparisons.
 
 ## Stage 7.5.3 — Editing and recovery
 
-The [same session interface](INCREMENTAL_UPDATES.md#editing-a-jsonl-copy)
+The [same session interface](../../EDITING.md#editing-a-jsonl-copy)
 now accepts an explicit JSONL root. Its preview compares the accepted and proposed
 JSONL records and lists the affected views. The only annotation file replaced is the selected canto's JSONL.
 The TSV checkout was still authoritative at this stage. Use a separate copy when testing
@@ -157,41 +157,12 @@ returned no changes, protected conflicts or validation issues.
 
 ## Stage 7.5.4 — Validation and generation
 
-The [check command](../dante_corpus/README.md#checking-staged-jsonl) runs
+The [check command](../../../dante_corpus/README.md#checking-staged-jsonl) runs
 the full editing checks on each decoded canto. All 100 staged cantos passed.
 The six legacy checks also reported zero violations.
 
-Use a fresh working directory for generation, separate from the verified
-migration tree. Each run handles one canto. The source-only prompt uses
-the pilot's mode A because the mode B dictionary depends on accepted
-Inferno annotations. Only the operator's explicit run command contacts a model.
-
-```bash
-uv run python -m redesign.generate plan paradiso 20 --out tmp/drafts
-uv run python -m redesign.generate run paradiso 20 --out tmp/drafts --model "$MODEL" --max-calls 3
-uv run python -m redesign.generate replay paradiso 20 --out tmp/drafts
-uv run dante-corpus --annotation-root tmp/drafts/annotations check paradiso -c 20
-```
-
-Repeat run with the same model to continue. The default lifetime limit
-is three attempts per unit. Raise it with `--attempts` if appropriate.
-Use `--units N` to select the first N units. Run and replay exit nonzero
-if any selected unit remains unresolved. Inspect the validated count
-and the draft path separately when selecting only part of a canto.
-
-Keep one writer per checkpoint directory. Each numbered history under
-`checkpoints/paradiso/20/` retains replies and feedback. The configuration
-binds them to the canto, model and prompt digest. Replay revalidates the
-latest replies offline. For manual corrections before draft creation,
-put a mapping such as `{"1.1":{"note":"contraction"}}` in
-`review-edits.json` beside the histories. Replay the entire canto.
-This keeps original replies available and prevents further calls from
-changing the inputs to reviewed decisions.
-
-Only a complete validated canto can create `annotations/paradiso/20.jsonl`.
-Repeated identical output is safe. Different output cannot overwrite an
-existing draft. Continue corrections through an editing session once
-the draft exists. Linguistic review remains necessary before acceptance.
+See the [generation workflow](../../WORKFLOW.md#validation-and-generation) for
+draft creation, validation and offline replay.
 
 An offline replay of copied Inferno 1 mode A histories with the canto
 identity added to the configuration reproduced 32 valid units out of 34.
@@ -215,7 +186,7 @@ covers one exported view so a correction leaves unrelated hashes stable.
 
 ```bash
 uv run dante-corpus check
-uv run python -m redesign.migrate export tmp/current-exports
+uv run python -m tools.migration.migrate export tmp/current-exports
 ```
 
 Export requires a fresh destination and uses only the accepted JSONL
@@ -223,3 +194,36 @@ and source. The older build and verify commands deliberately use an
 explicit TSV baseline for migration checks. After a reviewed edit the
 baseline may differ from a current export. Do not regenerate accepted
 files from that baseline. See [Stage 7.6](RETIREMENT.md) for the retained TSV utilities.
+
+## Lossless adapters
+
+The [offline TSV importer](../../../tools/migration/tsv.py) supplies typed values for comparison. Import retains the original row
+order, entity checkpoint lines and widths of short morphology rows. Of the
+101,601 morphology rows at the reference revision, 38 omit trailing empty
+columns. A short row keeps its width until an edit supplies a value in an
+omitted column. The adapter then writes the complete row.
+
+The export reconstructs each file from the model with the existing column
+names and UTF-8 line endings. It emits empty-line sentinels for NP and
+skeleton data and preserves entity checkpoints. It never sorts argument
+rows or substitutes derived IDs for stored coordinates. This avoids changes
+to file hashes from harmless-looking formatting or ordering changes.
+
+Import compares a full serialization with the original bytes before returning
+the model. This extra pass catches unsupported layouts and data loss that a
+permissive reader might otherwise hide. Unsupported input fails explicitly.
+The adapter cannot create a new corpus from partial files.
+
+## Compatibility gate
+
+Run `uv run pytest -q tests/test_analysis.py`. The all-canto test serializes
+all six views for 100 cantos (600 files), compares the bytes directly and
+writes the results under pytest's temporary directory. It then imports that explicit directory and compares the public morphology,
+case, dependency, nested NP, skeleton, entity, phrase and bracket views and
+the view hashes with the original checkout. Source and quotes remain
+at their original paths.
+
+Focused tests cover shared cross-line edits, case removal and restoration,
+the distinction between a derived subject and a stored subject, short
+morphology rows, invalid cell separators, overlapping entity mentions and
+rejection of lossy input.

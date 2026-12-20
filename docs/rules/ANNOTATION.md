@@ -2,7 +2,7 @@
 
 Read the [accepted token records](../../annotations/) in the context of a
 complete dependency unit. Each coordinate uses one-based verse and token
-numbers within a canto. The [storage contract](../../redesign/TOKEN_STORAGE.md)
+numbers within a canto. The [storage contract](../TOKEN_STORAGE.md)
 defines how the views share a record. The [predicate specification](RULES.md)
 covers the resulting argument structure. Use the [history index](../INVENTORY.md)
 to trace a disputed reading to the original interventions.

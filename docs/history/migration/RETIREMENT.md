@@ -10,17 +10,17 @@ existing locations and build commands.
 
 | Former use | Current path |
 | --- | --- |
-| Six build targets and their per-layer checkpoints | [Integrated generation](MIGRATION.md#stage-754--validation-and-generation) in a separate draft directory |
+| Six build targets and their per-layer checkpoints | [Integrated generation](../../WORKFLOW.md#validation-and-generation) in a separate draft directory |
 | Layer checks | `make check` or `uv run dante-corpus check`. Run from the repository root. The forwarding Makefiles have been removed. |
 | Inventory, reconstruction, pre-annotation training, pilot dictionary and storage measurements | JSONL snapshots. The pilot dictionary still excludes Inferno 1. |
 | Rule census, case pilot, skeleton review and corpus tests | `Canto.np_rows()` and `Canto.skel_rows()` expose the accepted rows before nesting or grouping. The other views use the same canto. |
-| Skeleton generation and repair | The [review module](../tools/skel/review.py) retains prompt construction, reply parsing and candidate evaluation in memory. Persist reviewed decisions through [EditSession](INCREMENTAL_UPDATES.md). |
+| Skeleton generation and repair | The [review module](../../../tools/skel/review.py) retains prompt construction, reply parsing and candidate evaluation in memory. Persist reviewed decisions through [EditSession](../../EDITING.md). |
 | Entity comparison and merge | External sets remain explicit inputs. Morphology comes from the integrated corpus. |
 | Catalog generation | `uv run tools/entity/index.py tmp/index.tsv` followed by `cmp tmp/index.tsv resources/entity/index.tsv` |
-| Compatibility and migration | `uv run python -m redesign.migrate export tmp/exports` writes a fresh tree. Build, verify and reader comparisons take an explicit TSV baseline. |
+| Compatibility and migration | `uv run python -m tools.migration.migrate export tmp/exports` writes a fresh tree. Build, verify and reader comparisons take an explicit TSV baseline. |
 
-The [history index](../docs/history/README.md) locates the preserved prompts
-and correction records. Current specifications live in [docs/rules](../docs/rules/). The rule registry, derivation code and validators
+The [history index](../README.md) locates the preserved prompts
+and correction records. Current specifications live in [docs/rules](../../rules). The rule registry, derivation code and validators
 remain in the package. The independent proper-noun seed, gazetteer,
 entity review decisions and catalog serve distinct purposes. The catalog
 is derived and can be checked against all 100 cantos. The case pilot's
@@ -40,12 +40,12 @@ removed. Their validators and row types remain available through the
 package. The CLI and Python API use a single snapshot. No view has an
 implicit TSV directory.
 
-Use `uv run python -m redesign.migrate export tmp/current-tsv` for
+Use `uv run python -m tools.migration.migrate export tmp/current-tsv` for
 exchange. The low-level TSV helpers require an explicit `base_dir` for
-one view. The [importer](tsv.py) takes a complete baseline tree with
+one view. The [importer](../../../tools/migration/tsv.py) takes a complete baseline tree with
 six view directories. Only migration and comparison tools import that
 tree. They pass the selected paths directly, without modifying package
-globals. The [reader comparison](read_parity.py) now compares views
+globals. The [reader comparison](../../../tools/migration/read_parity.py) now compares views
 of the imported model against those of a JSONL snapshot.
 
 ## Independent comparison
@@ -59,7 +59,7 @@ with a fresh export of the same revision.
 ```bash
 mkdir tmp/legacy-baseline
 git archive 541aca1 -- 'morph/*/??.tsv' 'case/*/??.tsv' 'dep/*/??.tsv' 'np/*/??.tsv' 'skel/*/??.tsv' 'entity/*/??.tsv' | tar -x -C tmp/legacy-baseline
-uv run python -m redesign.migrate export tmp/current-tsv
+uv run python -m tools.migration.migrate export tmp/current-tsv
 diff -qr tmp/legacy-baseline tmp/current-tsv
 ```
 

@@ -61,9 +61,9 @@ Run from the repository root. The first command is deterministic. The
 last command adds machine-dependent timings to stdout.
 
 ```sh
-uv run python -m redesign.petrarch.benchmark > tmp/rvf02-results.json
-cmp tmp/rvf02-results.json redesign/petrarch/results02.json
-uv run python -m redesign.petrarch.benchmark --repeats 100
+uv run python -m experiments.petrarch.benchmark > tmp/rvf02-results.json
+cmp tmp/rvf02-results.json experiments/petrarch/results02.json
+uv run python -m experiments.petrarch.benchmark --repeats 100
 ```
 
 One local run took 0.637 seconds to load Inferno and build the rules.

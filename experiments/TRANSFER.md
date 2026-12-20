@@ -68,7 +68,7 @@ count against agreement. These narrow rules prioritize reviewable hints.
 
 ```sh
 uv run python -m dante_corpus.transfer evaluate > tmp/transfer.json
-cmp tmp/transfer.json redesign/transfer-5d243c4.json
+cmp tmp/transfer.json experiments/transfer-5d243c4.json
 ```
 
 The [reference report](transfer-5d243c4.json) records each target separately.

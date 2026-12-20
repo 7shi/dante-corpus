@@ -3,7 +3,7 @@
 > **Storage update** — Accepted annotations live in `annotations/`.
 > Use `make check` at the project root. The per-layer generation commands
 > below describe the historical workflow at `541aca1`. See the
-> [retirement record](../../../redesign/RETIREMENT.md) for current tools.
+> [retirement record](../migration/RETIREMENT.md) for current tools.
 
 Token-addressed, multi-line capable entity mentions across all 100 cantos of Dante's *Divina Commedia*, built for downstream **translation** and **interpretation**.
 

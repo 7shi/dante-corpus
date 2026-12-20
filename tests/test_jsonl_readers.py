@@ -4,7 +4,7 @@ import pytest
 
 from dante_corpus import _paths, analysis, api, case, cli, dep, entity, hashes, morph, np, skel
 from dante_corpus.annotations import AnnotationStore
-from redesign.read_parity import VIEWS, compare, render
+from tools.migration.read_parity import VIEWS, compare, render
 
 
 @pytest.fixture
@@ -15,7 +15,7 @@ def store(tmp_path):
 
 
 def test_cli_and_api_parity(store):
-    from redesign.migrate import write_new
+    from tools.migration.migrate import write_new
 
     root = store.root / "export"
     for layer, data in store.read("paradiso", 20).model.export().items():

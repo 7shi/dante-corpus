@@ -1,7 +1,7 @@
 # entity — Entity Mention Layer Architecture & Design
 
 > **Historical reference** — The per-layer drivers described here are
-> available at `541aca1`. See the [Stage 7.6 audit](../../../redesign/RETIREMENT.md)
+> available at `541aca1`. See the [Stage 7.6 audit](../migration/RETIREMENT.md)
 > for the replacement commands and retained resources.
 
 This document describes the **purpose, data model, how the committed data was built (deterministic seed, two LLM runs, rule-based merge with a review table), the LLM path, and module architecture** of the Entity Mention Layer (`entity/`).

@@ -3,7 +3,7 @@ import json
 
 import pytest
 
-from redesign import bootstrap as pilot
+from experiments import bootstrap as pilot
 
 
 def simulated_reply(unit):
@@ -80,7 +80,7 @@ def test_full_offline_replay(tmp_path):
     candidate = pilot.token_storage.decode(reference.source, data)
     assert candidate.export()["dep"] == reference.export()["dep"]
     assert pilot.score(tmp_path)["A"]["usage"]["input_tokens"] is None
-    from redesign.review_bootstrap import review
+    from experiments.review_bootstrap import review
     edits = tmp_path / "A/review-edits.json"
     edits.write_text('{"1.1":{"note":"reviewed"}}')
     updated = review(tmp_path, "A")
@@ -117,7 +117,7 @@ def test_repeated_tenseless_mood(mood):
 def test_integrated_generation(tmp_path, monkeypatch, capsys):
     from dante_corpus import cli
     from dante_corpus.annotations import AnnotationStore, Conflict
-    from redesign import generate
+    from experiments import generate
 
     reference = pilot.analysis.load("inferno", 1)
     replies = iter(simulated_reply(unit) for unit in reference.units)
@@ -153,7 +153,7 @@ def test_integrated_generation(tmp_path, monkeypatch, capsys):
 
 
 def test_other_canto_checkpoint(tmp_path):
-    from redesign import generate
+    from experiments import generate
 
     reply = simulated_reply(pilot.analysis.load("paradiso", 20).units[0])
     result = generate.execute(tmp_path, "paradiso", 20, "run", "fake", limit=1,

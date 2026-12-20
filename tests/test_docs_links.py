@@ -9,10 +9,9 @@ repository — and that only surfaced because the harness stage files were being
 renamed at the time. This test is the sweep that ran then, kept so the next
 rename or retirement fails here instead of years later.
 
-Scope, deliberately narrow: link *targets* that name a path. Anchors (`#...`)
-are stripped rather than verified, and external URLs are not fetched — neither
-can be checked offline, and a test that needs the network is a test that gets
-skipped.
+The repository sweep checks relative paths. A separate check verifies section
+links in guides and experiment reports with plain Markdown headings.
+External URLs are skipped so both checks work offline.
 """
 
 import os
@@ -73,6 +72,11 @@ def test_every_layer_and_stage_document_is_swept():
     swept = {path.relative_to(REPO_ROOT).as_posix() for path in markdown_files(REPO_ROOT)}
     for expected in (
         "PLAN.md",
+        "docs/EDITING.md",
+        "docs/WORKFLOW.md",
+        "docs/TOKEN_STORAGE.md",
+        "docs/history/migration/MIGRATION.md",
+        "experiments/README.md",
         "docs/history/entity/README.md",
         "docs/rules/RULES.md",
         "docs/rules/RULES-ja.md",
@@ -110,8 +114,12 @@ def test_checker_strips_anchors_and_skips_external_targets(tmp_path):
 
 def test_knowledge_section_links():
     """The knowledge guides use unique, plain-text ATX headings for local links."""
-    guides = [REPO_ROOT / "ARCHITECTURE.md", REPO_ROOT / "KNOWLEDGE.md",
-              *(REPO_ROOT / "docs").rglob("*.md")]
+    guides = [
+        *REPO_ROOT.glob("*.md"),
+        REPO_ROOT / "dante_corpus/README.md",
+        *(REPO_ROOT / "docs").rglob("*.md"),
+        *(REPO_ROOT / "experiments").rglob("*.md"),
+    ]
     for guide in guides:
         for target in LINK_RE.findall(guide.read_text(encoding="utf-8")):
             path, _, anchor = target.partition("#")

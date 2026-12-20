@@ -1,6 +1,6 @@
 # Editing a canto and recovering a save
 
-[Architecture](../ARCHITECTURE.md) · [Editing model](INTEGRATED_EDITING.md) ·
+[Architecture](../ARCHITECTURE.md) · [Workflow](WORKFLOW.md) ·
 [Session](../dante_corpus/editing.py) · [Transaction](../dante_corpus/_transaction.py) ·
 [Tests](../tests/test_editing.py)
 
@@ -8,7 +8,7 @@
 
 Open one canto through `EditSession`. Its `model` holds the integrated token analysis.
 Make related changes together and inspect a preview. This example reverses
-the two subjects from the Stage 3 demonstration for inspection only.
+the two subjects in Paradiso 20.105 for inspection only.
 
 ```python
 from dante_corpus.editing import EditSession
@@ -37,6 +37,32 @@ the selected JSONL file if changed. On success, reacquire unit and token referen
 `session.model`. The session reloads the accepted state. A second preview
 without further edits yields an empty diff. Saving here concerns the
 working tree only. Git operations remain separate.
+
+## Ownership and decisions
+
+- **Canto as the import and export boundary.** Consumers hash entire canto
+  files and entity mentions may cross analysis units. Loading the full canto
+  preserves those boundaries while keeping routine token edits local.
+- **Unit as the editing context.** An `AnalysisUnit` groups consecutive
+  `AnalysisLine` objects. Each line owns an ordered tuple of tokens and the
+  editable lists `spans`, `predicates` and `mentions`. A mention belongs to its
+  start line. `model.mentions_at(line)` finds overlaps across unit boundaries
+  without duplicating the stored mention.
+- **One entry per token.** Each `TokenAnalysis` holds the existing typed
+  `form` and `edge` and an optional `pronoun` case row. Replace immutable
+  row values with `dataclasses.replace`, use `attach` for an edge, or use
+  `set_case` to set the full case string. Passing `None` removes the case
+  row in memory. A fused form still occupies a single coordinate.
+- **Accepted and derived values stay separate.** `unit.derive()` passes
+  the current dependency, morphology and case data to the existing
+  skeleton rules. Reconstruction tests found valid differences in subject selection,
+  empty predicates and argument coordinates. Replacing the accepted
+  predicates during import or preview would lose those choices.
+- **Source remains read-only.** `model.source` exposes the original
+  `api.Canto`. During an editing session, queries on this object show the
+  accepted snapshot while the working model carries pending changes.
+  Tokenization, text, quotes and the proper-noun seed remain separate
+  from the accepted token file.
 
 ## Update policy
 
@@ -70,7 +96,7 @@ pass `keep=plan.reviews` to `session.save(plan, keep=plan.reviews)`.
 This acknowledges only the listed decisions. Hard and soft validation
 failures still block saving. An empty proposal means removing the group.
 
-The Stage 2 experiments did not establish sufficiently reliable automatic
+The reconstruction experiments did not establish sufficiently reliable automatic
 rules for ordinary NP boundaries, ambiguous case values, independent
 subjects or entity identity. Those choices remain editable. Use
 `TokenAnalysis.set_case` for case values and the line lists for spans,
@@ -115,15 +141,10 @@ from dante_corpus.editing import EditSession
 root = Path("tmp/edit-example/annotations")
 AnnotationStore(root).write(analysis.load("paradiso", 20), expected=None)
 session = EditSession("paradiso", 20, annotation_root=root)
-unit = session.model.unit(105)
-unit.token(105, 1).attach("conj", (105, 6))
-unit.token(105, 6).attach("nsubj", (103, 6))
-plan = session.preview()
-assert plan == session.preview(full=True)
-assert plan.changed == ("dep", "skel")
-print(plan.diff)
 ```
 
+Continue with the [preview example](#workflow) starting at
+`unit = session.model.unit(105)`. Keep the session bound to the copy.
 After inspecting the hypothetical change, `session.save(plan)` would
 replace only `tmp/edit-example/annotations/paradiso/20.jsonl`. The diff uses the canonical
 `annotations/paradiso/20.jsonl` label even for an isolated copy.

@@ -3,7 +3,7 @@ import json
 
 import pytest
 
-from redesign import refine as r
+from experiments import refine as r
 
 
 @pytest.fixture

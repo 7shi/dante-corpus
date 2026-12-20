@@ -1,7 +1,7 @@
 import pytest
 
 from dante_corpus import analysis
-from redesign import migrate
+from tools.migration import migrate
 
 
 @pytest.fixture

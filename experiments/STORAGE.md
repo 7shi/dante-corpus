@@ -1,8 +1,8 @@
 # Stage 6.1 — Verse JSONL experiment
 
 **Provisional decision for the verse format.** Keep TSVs in use pending the
-[token-level comparison and final decision](TOKEN_STORAGE.md). Continue to
-edit related decisions together through [EditSession](INCREMENTAL_UPDATES.md).
+[token-level comparison and final decision](../docs/TOKEN_STORAGE.md). Continue to
+edit related decisions together through [EditSession](../docs/EDITING.md).
 Use its preview to review dependent changes and its recoverable save to
 publish them. No data migration, dual writes or new runtime dependency
 are needed.
@@ -45,7 +45,7 @@ as the [inventory](INVENTORY.md). Run from the repository root.
 
 ```sh
 uv run python -m dante_corpus.storage > tmp/storage.json
-cmp tmp/storage.json redesign/storage-5d243c4.json
+cmp tmp/storage.json experiments/storage-5d243c4.json
 uv run pytest -q tests/test_storage.py
 ```
 
@@ -63,7 +63,7 @@ uv run pytest -q tests/test_storage.py
 
 The first scenario independently appends ` [review]` to the first token's
 note in each canto. The second starts from the untouched model and replays
-the [Stage 4 subject swap](INCREMENTAL_UPDATES.md) at line 105. Incremental
+the [Stage 4 subject swap](../docs/EDITING.md) at line 105. Incremental
 refresh also changes the predicate on line 103. This hypothetical change
 tests propagation without revising the accepted reading.
 

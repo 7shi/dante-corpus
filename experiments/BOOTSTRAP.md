@@ -1,7 +1,7 @@
 # Stage 7.1 — Build Inferno 1 from source
 
-[Runner](bootstrap.py) · [Offline tests](../tests/test_bootstrap.py) ·
-[Token schema](TOKEN_STORAGE.md)
+[Runner](../experiments/bootstrap.py) · [Offline tests](../tests/test_bootstrap.py) ·
+[Token schema](../docs/TOKEN_STORAGE.md)
 
 The goal is to measure the gap between a source-only start and a start
 with lexical hints. Keep the accepted corpus read-only. Run from the
@@ -18,9 +18,9 @@ Only `run` calls the model. First inspect prompts and run one unit
 per arm. Use one process at a time per output directory.
 
 ```sh
-uv run python -m redesign.bootstrap plan
-uv run python -m redesign.bootstrap run --model "${MODEL:?Set MODEL first}" --units 1
-uv run python -m redesign.bootstrap score
+uv run python -m experiments.bootstrap plan
+uv run python -m experiments.bootstrap run --model "${MODEL:?Set MODEL first}" --units 1
+uv run python -m experiments.bootstrap score
 ```
 
 Inspect `tmp/bootstrap/A/001.json` and `tmp/bootstrap/B/001.json`.
@@ -40,8 +40,8 @@ Completed units and exhausted attempts are skipped. The caps count client
 calls. Provider transport retries and billing are outside the runner.
 
 ```sh
-uv run python -m redesign.bootstrap run --model "${MODEL:?Set MODEL first}" --max-calls 102
-uv run python -m redesign.bootstrap score
+uv run python -m experiments.bootstrap run --model "${MODEL:?Set MODEL first}" --max-calls 102
+uv run python -m experiments.bootstrap score
 ```
 
 Use `--mode A` or `--mode B` to isolate one arm. Use a smaller
@@ -207,7 +207,7 @@ fields, with arrays replaced as a whole. For example,
 response files they review. Run from the same checkout with
 
 ```sh
-uv run python -m redesign.review_bootstrap
+uv run python -m experiments.review_bootstrap
 ```
 
 The command checks every unit, validates the complete canto, checks the

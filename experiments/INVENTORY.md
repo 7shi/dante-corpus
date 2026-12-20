@@ -25,7 +25,7 @@ baseline, use an explicit output path outside the annotation directories.
 ```sh
 mkdir -p tmp
 uv run python -m dante_corpus.inventory > tmp/inventory.json
-diff -u redesign/baseline-5d243c4.json tmp/inventory.json
+diff -u experiments/baseline-5d243c4.json tmp/inventory.json
 ```
 
 Run the report from code that includes the inventory module. The reference
@@ -65,7 +65,7 @@ Consumers below are the principal internal uses, in addition to export.
 | Token number and surface word | Derived from normalized text and the versioned [tokenizer](../dante_corpus/tokenizer.py). Keep the original spelling. | All six annotation layers |
 | Parse-unit line membership | Derived from punctuation and the line limit in [sentence_groups](../dante_corpus/dep.py). | Case context, dependency checks and skeleton derivation |
 | Quote XML `id`, `line`, `col`, `marker`, optional `head` and nesting | Derived by the [quote scanner](../quotes/quotes.py) after speech and elision have been distinguished. Preserve editorial exceptions to normalization. | Quote API and downstream speech analysis |
-| Proper-noun seed line and literal names | Source line plus decisions about literal mentions. Keep the [seed](../proper_noun/) separate from entity identity. | Entity bootstrap |
+| Proper-noun seed line and literal names | Source line plus decisions about literal mentions. Keep the [seed](../proper_noun) separate from entity identity. | Entity bootstrap |
 
 ### Token decisions
 

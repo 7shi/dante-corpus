@@ -47,15 +47,15 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 
 ## Correct or generate annotations
 
-- **Correct accepted data.** Open an [editing session](redesign/INCREMENTAL_UPDATES.md)
+- **Correct accepted data.** Open an [editing session](docs/EDITING.md)
   for the canto. Edit related decisions together, inspect the preview and
   resolve protected choices before saving. Check the affected canto with
   `uv run dante-corpus check paradiso -c 20` and inspect the Git diff.
-- **Try a fresh analysis.** Follow the [draft workflow](redesign/MIGRATION.md#stage-754--validation-and-generation).
+- **Try a fresh analysis.** Follow the [draft workflow](docs/WORKFLOW.md#validation-and-generation).
   Plan and replay work offline. Only an explicit generation run contacts a
   model. Keep the draft directory separate from the accepted tree.
 - **Export for an older consumer.** Run
-  `uv run python -m redesign.migrate export tmp/current-exports` with a
+  `uv run python -m tools.migration.migrate export tmp/current-exports` with a
   fresh destination. The six TSVs per canto are disposable views.
 
 ## Repository guide
@@ -63,22 +63,23 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 | Path | Purpose |
 | --- | --- |
 | `src/`, `quotes/` | Text normalization and nested speech extraction |
-| `annotations/` | One [token-v1 JSONL](redesign/TOKEN_STORAGE.md) file per canto |
+| `annotations/` | One [token-v1 JSONL](docs/TOKEN_STORAGE.md) file per canto |
 | `dante_corpus/` | Readers, validators, linguistic rules, editing and CLI |
-| `redesign/` | Generation, evaluation and compatibility tools |
+| `tools/migration/` | [Offline TSV conversion and comparison](docs/history/migration/MIGRATION.md) |
+| `experiments/` | [Draft generation](docs/WORKFLOW.md), [evaluation scripts and historical results](experiments/README.md) |
 | `docs/rules/` | [Annotation conventions](docs/rules/ANNOTATION.md) and predicate rules in [English](docs/rules/RULES.md) and [Japanese](docs/rules/RULES-ja.md) |
 | `docs/pitfalls/`, `docs/history/` | [Worked examples](docs/pitfalls/README.md) and [original decisions](docs/history/README.md) |
 | `resources/entity/` | Gazetteer, reviewed decisions and derived catalog |
 | `tools/` | [Review driver](tools/review/driver.py), skeleton review, rule census, dependency and entity utilities |
 | `proper_noun/` | Independent historical seed for entity annotation |
 
-[PLAN.md](PLAN.md) defines scope and maintenance priorities.
+[PLAN.md](PLAN.md) lists maintenance priorities.
 [Architecture](ARCHITECTURE.md) explains the data flow, design decisions
 and [experimental evidence](ARCHITECTURE.md#evidence-behind-the-design).
 [Knowledge and review](KNOWLEDGE.md) connects the conventions, worked
 examples and historical material. Use the [verification guide](docs/VERIFICATION.md)
 to check documentation against the accepted annotations.
-The [retirement record](redesign/RETIREMENT.md) maps historical commands
+The [retirement record](docs/history/migration/RETIREMENT.md) maps historical commands
 to their replacements.
 
 ## Use from another project

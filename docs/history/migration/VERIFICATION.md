@@ -34,9 +34,9 @@ The original TSVs must come from revision `541aca1` for this comparison.
 Use a fresh export directory.
 
 ```bash
-uv run python -m redesign.migrate export tmp/verification-export
+uv run python -m tools.migration.migrate export tmp/verification-export
 diff -qr tmp/legacy-baseline tmp/verification-export
-uv run python -m redesign.read_parity annotations --baseline tmp/legacy-baseline
+uv run python -m tools.migration.read_parity annotations --baseline tmp/legacy-baseline
 ```
 
 These comparisons document migration fidelity. After an accepted edit,

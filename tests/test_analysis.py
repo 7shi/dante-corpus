@@ -5,7 +5,7 @@ from dataclasses import replace
 import pytest
 
 from dante_corpus import analysis, api, entity, hashes
-from redesign.tsv import load_tsv
+from tools.migration.tsv import load_tsv
 
 
 def _views(canto):

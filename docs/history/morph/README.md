@@ -3,7 +3,7 @@
 > **Storage update** — Accepted annotations live in `annotations/`.
 > Use `make check` at the project root. The per-layer generation commands
 > below describe the historical workflow at `541aca1`. See the
-> [retirement record](../../../redesign/RETIREMENT.md) for current tools.
+> [retirement record](../migration/RETIREMENT.md) for current tools.
 
 Per-token **morphology and lemma** (lemma, POS, gender, number, person, tense, mood, note) across all 100 cantos of the *Divina Commedia*. Annotates only what the Italian grammar determines; interpretive judgments stay downstream (see [`../PLAN.md`](../../../PLAN.md)).
 

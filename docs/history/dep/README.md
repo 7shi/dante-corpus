@@ -3,7 +3,7 @@
 > **Storage update** — Accepted annotations live in `annotations/`.
 > Use `make check` at the project root. The per-layer generation commands
 > below describe the historical workflow at `541aca1`. See the
-> [retirement record](../../../redesign/RETIREMENT.md) for current tools.
+> [retirement record](../migration/RETIREMENT.md) for current tools.
 
 Syntactic dependency trees (Universal Dependencies v2 labels) across multi-line sentence parse units for all 100 cantos of the *Divina Commedia*. Exposes clause structure without interpretive judgments (coreference, entity roles, or semantic frames stay downstream; see [`../PLAN.md`](../../../PLAN.md)).
 

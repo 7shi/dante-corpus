@@ -19,9 +19,9 @@ Only `run` sends model requests. Use the provider configuration from
 Stage 7.1 and keep credentials out of model identifiers and files.
 
 ```sh
-uv run python -m redesign.refine plan
-uv run python -m redesign.refine run --model "${MODEL:?Set MODEL first}" --units 1 --max-calls 6
-uv run python -m redesign.refine score --units 1
+uv run python -m experiments.refine plan
+uv run python -m experiments.refine run --model "${MODEL:?Set MODEL first}" --units 1 --max-calls 6
+uv run python -m experiments.refine score --units 1
 ```
 
 Inspect the attempts and errors in `tmp/refine/B/001-structure.json` and
@@ -30,16 +30,16 @@ more informative test, extend to five units (up to 24 new calls for four
 additional units when the first unit has passed or exhausted its attempts).
 
 ```sh
-uv run python -m redesign.refine run --model "${MODEL:?Set MODEL first}" --units 5 --max-calls 24
-uv run python -m redesign.refine score --units 5
+uv run python -m experiments.refine run --model "${MODEL:?Set MODEL first}" --units 5 --max-calls 24
+uv run python -m experiments.refine score --units 5
 ```
 
 To finish the canto, omit `--units`. The following example limits each
 invocation to 12 additional calls. Repeat in batches as needed.
 
 ```sh
-uv run python -m redesign.refine run --model "${MODEL:?Set MODEL first}" --max-calls 12
-uv run python -m redesign.refine score
+uv run python -m experiments.refine run --model "${MODEL:?Set MODEL first}" --max-calls 12
+uv run python -m experiments.refine score
 ```
 
 The default cap is two new client calls per invocation across both tasks.

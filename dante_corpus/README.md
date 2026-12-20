@@ -117,24 +117,24 @@ Labels are allocated over the whole canto, so a line range may show brackets ope
 
 ## Editing and review
 
-Use [EditSession](../redesign/INCREMENTAL_UPDATES.md) to propose corrections.
+Use [EditSession](../docs/EDITING.md) to propose corrections.
 A preview includes changes across all six logical views. Only a reviewed
 save writes the selected JSONL file. Open a new canto object after a save
 to see the accepted changes.
 
-The [generation runner](../redesign/generate.py) produces separate drafts.
+The [generation runner](../experiments/generate.py) produces separate drafts.
 The [review driver](../tools/review/driver.py) uses the
 [harness](../HARNESS.md) to inspect a complete unit and save findings
 separately. The independent proper-noun seed also uses the harness.
 
 Use `Canto` for all six accepted views. Low-level TSV helpers such as
 `load_morph` require an explicit `base_dir` pointing to a single exported
-view. Use the [migration CLI](../redesign/MIGRATION.md) to exchange a
+view. Use the [migration CLI](../docs/history/migration/MIGRATION.md) to exchange a
 complete tree. No package constant points to a per-view directory.
 
 ## Reading staged JSONL
 
-The default annotation root is `annotations/`. To read a [staged tree](../redesign/MIGRATION.md), point at the
+The default annotation root is `annotations/`. To read a [staged tree](../docs/history/migration/MIGRATION.md), point at the
 directory containing `inferno/`, `purgatorio/` and `paradiso/`. Place the
 global CLI option before the command.
 

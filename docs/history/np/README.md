@@ -3,7 +3,7 @@
 > **Storage update** — Accepted annotations live in `annotations/`.
 > Use `make check` at the project root. The per-layer generation commands
 > below describe the historical workflow at `541aca1`. See the
-> [retirement record](../../../redesign/RETIREMENT.md) for current tools.
+> [retirement record](../migration/RETIREMENT.md) for current tools.
 
 Exhaustive, over-inclusive enumeration of single-line noun phrases (including nested phrases) across all 100 cantos of the *Divina Commedia*. Lists every syntactic NP candidate without making interpretive entity or coreference judgments (see [`../PLAN.md`](../../../PLAN.md)).
 

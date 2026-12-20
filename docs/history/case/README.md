@@ -3,7 +3,7 @@
 > **Storage update** — Accepted annotations live in `annotations/`.
 > Use `make check` at the project root. The per-layer generation commands
 > below describe the historical workflow at `541aca1`. See the
-> [retirement record](../../../redesign/RETIREMENT.md) for current tools.
+> [retirement record](../migration/RETIREMENT.md) for current tools.
 
 Grammatical case for every pronoun and fused clitic component in the *Divina Commedia* — the one morphological feature omitted by [`morph/`](../morph/README.md). Kept as a permanent sibling extension rather than merged into `morph/*.tsv` so provenance stays clear and `morph/` content hashes remain untouched.
 

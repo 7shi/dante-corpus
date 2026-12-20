@@ -1,4 +1,4 @@
-# Stage 8.2 — Skeleton rule audit
+# Skeleton rule audit
 
 The [English catalog](rules/RULES.md) reports the measured baseline for
 100 cantos and 3,477 parse units. All 29 registered IDs were enabled.
@@ -37,13 +37,13 @@ in violations does not establish that two derived outputs are identical.
 - N3 (158 hits) records a fixed child of a case marker. The caller ignores
   the return value of `rule_active`. Disabling N3 suppresses the event
   while the ordinary preposition path continues to select the head lemma.
-  Describe this as instrumentation in the next specification.
+  Treat this count as instrumentation.
 - V1, V2, V3 and V5 check accepted rows. Disabling each yielded zero
   violations. V4 licenses a dual role and disabling it yielded three.
-- D4 and D7 need a joint explanation in stage 8.3. D7 maps a target
+- Read D4 and D7 together. D7 maps a target
   outside the predicate set from `xcomp` to `attr` or from `ccomp` to
   `obj`. See the [inventory](INVENTORY.md) for contrasting examples.
 
-Stage 8.3 synchronized the [English](rules/RULES.md) and
+The generator synchronizes the [English](rules/RULES.md) and
 [Japanese](rules/RULES-ja.md) specifications. Run
 `uv run tools/skel/generate_rules_doc.py` to generate both from a single census.

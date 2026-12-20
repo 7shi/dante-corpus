@@ -1,35 +1,23 @@
 # Building and correcting Dante annotations
 
-**Decision.** Use the same integrated token model for initial analysis,
+Use the same integrated token model for initial analysis,
 correction and review. Save accepted linguistic decisions, including
 reviewed spans and predicate arguments. Recompute proposals when their
 inputs change. An ordinary read must never regenerate a judgment or
 contact a model.
 
-Use [the generation runner](MIGRATION.md#stage-754--validation-and-generation) for new drafts. The [bootstrap](BOOTSTRAP.md)
-and [refinement](REFINE.md) runners implement experiments on Inferno 1.
-[EditSession](INCREMENTAL_UPDATES.md) handles current corrections against
-the [token JSONL files](TOKEN_STORAGE.md) in `annotations/`. See the
-[cutover record](MIGRATION.md#stage-755--cutover) for compatibility exports.
-
-## Three starting points
-
-| Task | Starting state | First operation |
-| --- | --- | --- |
-| New analysis | Frozen source, no accepted rows | Tokenize and create a draft with one record per coordinate |
-| Correction | Accepted canto and its source revision | Open the affected dependency unit and inspect related mentions |
-| Migration | Explicit external TSV baseline | Convert and compare offline, preserving all decisions |
-
-Migration runs **no inference**. It never substitutes a pilot draft for
-an existing canto. Keep `src/` and `quotes/` unchanged. The scope is the
-Divine Comedy, including the existing canticle and canto addressing.
+For a new canto, follow the [generation commands](#validation-and-generation).
+For a correction, open an [editing session](EDITING.md) on the
+accepted [token records](TOKEN_STORAGE.md). Keep source and quotation files
+fixed. The [migration record](history/migration/MIGRATION.md) covers importing an external
+TSV baseline.
 
 ## Units and ownership
 
 - **Token** — one editable owner at a one-based line and token coordinate.
   Keep the spelling fixed. The owner carries its morphology, case slots,
   dependency, NP spans headed there, predicate rows and mentions starting
-  there. Follow the [record contract](TOKEN_STORAGE.md#62-record-contract).
+  there. Follow the [record contract](TOKEN_STORAGE.md#record-contract).
 - **Dependency unit** — the context for syntactic analysis and derivation.
   Use `dep.sentence_groups`. A single verse can omit the governing verb.
   Present the entire unit when requesting a correction.
@@ -50,8 +38,7 @@ Divine Comedy, including the existing canticle and canto addressing.
 2. **Pre-annotate.** Start without a dictionary when none exists. Otherwise
    collect exact-form alternatives from a frozen set of accepted passages.
    Exclude the evaluation passage and keep tentative choices reversible.
-   Never train on unreviewed model output. The first-canto pilot used
-   Inferno 2–34 for B. For a genuine cold start, establish an initial
+   Never train on unreviewed model output. For a genuine cold start, establish an initial
    reviewed batch before making a dictionary available to later batches.
 3. **Resolve morphology, case and syntax together.** Ask for contextual
    readings, pronoun case slots and dependency heads across the unit.
@@ -68,18 +55,18 @@ Divine Comedy, including the existing canticle and canto addressing.
    and previously reviewed clitics.
 5. **Derive predicate arguments.** Use morphology, case and dependencies
    as inputs to `AnalysisUnit.derive()`. On a new passage seed the draft
-   with this baseline. On a correction use the merge below. Review
+   with this baseline. On a correction use the [update policy](EDITING.md#update-policy). Review
    unresolved subjects, ellipsis, nonlocal arguments and conflicting
    readings together with their supporting edges. Keep dependency
    `xcomp` and skeleton `attr` distinct.
 6. **Identify entities separately.** Apply the existing
-   [entity conventions](../docs/history/entity/PROMPT.md). Proper names and demonyms
+   [entity conventions](rules/ANNOTATION.md). Proper names and demonyms
    cover the name alone. A periphrasis covers the full identifying NP
    without a leading preposition and must identify the referent without
    relying on the scene. Check neighboring lines, canonical name,
    category, mention type and dependency head. Escalate an apparent
    boundary conflict to syntax review. Preserve cross-unit mentions
-   during editing. The pilot cannot create a new cross-unit mention.
+   during editing. Check cross-unit mentions manually after generation.
 7. **Reconcile, validate and preview.** Run the shared cycle below.
    Only a reviewed candidate can be promoted. Keep identifiers and
    corpus-wide entity indexes consistent with accepted mentions.
@@ -102,17 +89,12 @@ format corrections separate from linguistic decisions.
 | Predicate or argument override | Agreement with the supporting syntax and any protected reading |
 | Entity bounds or identity | Surface, external head, scope and catalog consistency |
 
-For derived predicate groups and clitics, compare the old mechanical
-result, previously accepted value, pending value and new mechanical
-result. Apply the [Stage 4 merge](INCREMENTAL_UPDATES.md) only where
-the old baseline matched the accepted group and no independent edit
-intervenes. If the pending value already matches the new result, keep it.
-Surface remaining conflicts with both readings and their evidence.
-Ordinary NPs and entity decisions require explicit review.
+Follow the [update policy](EDITING.md#update-policy) for derived
+predicate groups and clitics. Review ordinary NPs and entities explicitly.
 
 For example, changing the head of the coordination on Paradiso 20.105
 must expose the subject of *uscir* on 103.6 in the same preview.
-The [historical replay](TOKEN_STORAGE.md#64-editing-and-correction-evidence)
+The [historical replay](../experiments/TOKEN_BENCHMARK.md#64-editing-and-correction-evidence)
 shows this propagation. Conversely, the failed 58.3 predicate patch in
 Inferno 1 illustrates when to reopen the underlying syntax. Repeatedly
 editing an argument while its governing analysis stays fixed can leave
@@ -124,39 +106,49 @@ accepted state, record the unresolved proposal and queue it for review.
 A deferred patch remains visible in the review record. Passing validators
 does not resolve the linguistic question.
 
-## Evidence for the decisions
+Before publishing, compare incremental and full previews, review protected
+choices and resolve violations. Reopen the saved canto and verify an empty
+preview. Run `make check` and `uv run pytest -q`. Report automatic completion,
+deferred items and post-review results separately.
 
-| Observation | Consequence |
-| --- | --- |
-| On 795 paired tokens, B gained 46 full morphology matches but lost 20 dependency matches. Total input volume was 2.17 times A. | Keep dictionary hints optional. Test compact suggestions before making them the default. |
-| NP F1 went from 51.5% to 65.7% with mechanical union and 67.7% after selection. Selection removed 92 false positives at a cost of 34 matches relative to union. | Measure precision and recall separately. Prioritize uncertain spans for review and retain rejected alternatives in the experiment log. |
-| Predicate F1 rounded to 77.2% before and after review with fixed syntax. | Derive first and focus model calls on conflicts. Test joint syntax and argument repair separately. |
-| Exact entity F1 rose from 39.2% to 47.9%. On automatically accepted tasks, identity improved while span F1 declined. | Replace the pilot's minimal-phrase instruction with the corpus convention in future prompts. Score identity, boundaries and complete mentions independently. |
+## Validation and generation
 
-See the [paired comparison](BOOTSTRAP.md#complete-inferno-1-run) and
-[full refinement results](REFINE.md#full-b-run). The latter include seven
-deferred patches. One canto cannot establish expected savings or human
-review effort. The compact dictionary, targeted review and revised entity
-prompt are design choices awaiting evaluation. Keep the original pilot
-prompts frozen for replay.
+Use a fresh working directory for generation, separate from the accepted
+corpus. Each run handles one canto. The source-only prompt uses
+the pilot's mode A because the mode B dictionary depends on accepted
+Inferno annotations. Only the operator's explicit `run` command contacts a model.
 
-## Publication and migration gates
+The [generation runner](../experiments/generate.py) shares the original
+Inferno pilot request loop to preserve checkpoint behavior. Use the
+[harness](../HARNESS.md) for new model tasks.
 
-Today, use the [editing workflow](INCREMENTAL_UPDATES.md#workflow) for
-accepted corrections. Compare incremental and full previews, resolve
-violations and explicitly review protected differences. Check the source
-and annotation snapshot again before committing a save. A failed or
-interrupted write must leave a recoverable accepted version. Reopen the
-canto and verify an empty preview. Run `make check` for all six views and `uv run pytest -q` for the full suite.
-Report automatic completion, deferred items and post-review results
-separately.
+```bash
+uv run python -m experiments.generate plan paradiso 20 --out tmp/drafts
+uv run python -m experiments.generate run paradiso 20 --out tmp/drafts --model "$MODEL" --max-calls 3
+uv run python -m experiments.generate replay paradiso 20 --out tmp/drafts
+uv run dante-corpus --annotation-root tmp/drafts/annotations check paradiso -c 20
+```
 
-| Stage | Deliverable and acceptance check |
-| --- | --- |
-| 7.4 | Generate 100 token files in an isolated location. Decode using source text alone and recover all 600 TSV byte streams and layer hashes. Verify deterministic regeneration. |
-| 7.5 | Switch consumers and writers together after testing API and CLI parity, incremental edits, validation, stale writes, recovery and resumable generation. Preserve a compatible TSV exporter. |
-| 7.6 | Retire old annotation files and drivers only after checking direct path consumers, prompts, rules, history and entity resources. Keep one writable authority. |
-| 7.7 | Update the public workflow and architecture, verify a fresh checkout and rerun all checks. |
+Repeat `run` with the same model to continue. The default lifetime limit
+is three attempts per unit. Raise it with `--attempts` if appropriate.
+Use `--units N` to select the first N units. Run and replay exit nonzero
+if any selected unit remains unresolved. Inspect the validated count
+and the draft path separately when selecting only part of a canto.
 
-The [fresh checkout checks](VERIFICATION.md) complete the migration.
-The current pilot scores do not justify regenerating accepted annotations.
+Keep one writer per checkpoint directory. Each numbered history under
+`checkpoints/paradiso/20/` retains replies and feedback. The configuration
+binds them to the canto, model and prompt digest. Replay revalidates the
+latest replies offline. For manual corrections before draft creation,
+put a mapping such as `{"1.1":{"note":"contraction"}}` in
+`review-edits.json` beside the histories. Replay the entire canto.
+This keeps original replies available and prevents further calls from
+changing the inputs to reviewed decisions.
+
+Only a complete validated canto can create `tmp/drafts/annotations/paradiso/20.jsonl`.
+Repeated identical output is safe. Different output cannot overwrite an
+existing draft. Open the [draft for editing](EDITING.md#editing-a-jsonl-copy)
+with `annotation_root=Path("tmp/drafts/annotations")`. Skip the copy step
+when the draft already exists. Review its readings before acceptance.
+
+See the [Inferno experiments](../experiments/BOOTSTRAP.md) and [refinement results](../experiments/REFINE.md)
+for evidence on dictionary hints and model review.

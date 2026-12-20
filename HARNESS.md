@@ -14,7 +14,7 @@ It owns parsing, domain checks, checkpoint identity and persistence.
 The harness owns model access, retries, progress and telemetry.
 
 The original six per-layer drivers are available at `541aca1`. See the
-[retirement record](redesign/RETIREMENT.md). The earlier pilot scripts
+[retirement record](docs/history/migration/RETIREMENT.md). The earlier pilot scripts
 are historical experiments with their own request loops. Do not use
 those loops as templates for new drivers.
 
@@ -98,7 +98,7 @@ The request for verse 105 includes 103–105. Pass the verses and detached
 records to a `UnitSpec`. A review may question a reading in another verse
 of that unit. Validate each citation against the same snapshot. Save the
 findings separately from accepted annotations. Use an
-[editing session](redesign/INCREMENTAL_UPDATES.md) for accepted corrections.
+[editing session](docs/EDITING.md) for accepted corrections.
 
 ### Connect the CLI
 

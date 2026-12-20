@@ -15,7 +15,7 @@ Run from the repository root with the same prerequisites as Stage 1.
 ```sh
 mkdir -p tmp
 uv run python -m dante_corpus.reconstruction > tmp/reconstruction.json
-diff -u redesign/reconstruction-5d243c4.json tmp/reconstruction.json
+diff -u experiments/reconstruction-5d243c4.json tmp/reconstruction.json
 uv run python -m dante_corpus.reconstruction --details > tmp/review.json
 ```
 

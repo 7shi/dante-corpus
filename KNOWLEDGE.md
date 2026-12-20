@@ -1,57 +1,28 @@
-# Stage 8 — Dante annotation knowledge
+# Reviewing Dante annotations
 
-## Purpose
+## Evaluate a proposed reading
 
-A reviewer should be able to start with a linguistic problem, find the
-current convention and see previous mistakes across all affected views.
-The [integrated annotation store](ARCHITECTURE.md) remains authoritative.
-This plan leaves source text, quotes and accepted annotations in place.
+1. Locate the canto, line and token. Read the complete dependency unit
+   and check mentions that cross its boundaries. Record the current
+   reading and the proposed alternative.
+2. Check the [annotation conventions](docs/rules/ANNOTATION.md) and
+   predicate rules in [English](docs/rules/RULES.md) or
+   [Japanese](docs/rules/RULES-ja.md). Use the [skeleton audit](docs/SKELETON_AUDIT.md)
+   to distinguish mechanical predictions from reviewed exceptions.
+3. Compare [worked examples](docs/pitfalls/README.md) and consult the
+   [inventory](docs/INVENTORY.md) and [decision history](docs/history/README.md)
+   for context. Check historical claims against the current token records.
+4. Inspect the [affected fields](docs/WORKFLOW.md#shared-correction-cycle)
+   together. Preview accepted corrections in an [editing session](docs/EDITING.md).
+   Keep unresolved findings separate. Follow the [verification guide](docs/VERIFICATION.md)
+   when updating rules, examples or tests.
 
-## Repository organization
+## Select review context
 
-| Destination | Responsibility |
-| --- | --- |
-| `docs/rules/` | Current conventions, mechanical derivation, normalization, validation and reviewed exceptions |
-| `docs/pitfalls/` | Cross-view cases organized by linguistic phenomenon |
-| `docs/history/` | Original correction records and experiments. Migration reports remain in `redesign/` |
-| `resources/` | Entity gazetteer, review decisions and derived catalog |
-| `tools/<task>/` | Task-specific driver, prompt, Makefile and optional reference examples |
-
-The [archive map](docs/history/README.md) identifies historical prompts.
-The [skeleton review module](tools/skel/review.py) loads its own adjacent
-prompt. The [generator](tools/skel/generate_rules_doc.py) reads the two
-introductions and writes both specifications in `docs/rules/`. Follow the
-[verification procedure](docs/VERIFICATION.md) after updating them.
-
-The independent proper-noun seed retains its own driver and inputs.
-The six former annotation directories retain their check targets for
-existing callers. The source, quotations and accepted JSONL paths are
-unchanged.
-
-## Work sequence
-
-1. **8.1 [Inventory](docs/INVENTORY.md).** Map all six correction histories to phenomena,
-   decisions, passage coordinates, tests and unresolved questions.
-2. **8.2 [Audit](docs/SKELETON_AUDIT.md).** Compare the skeleton registry, implementation, generator
-   and census. Distinguish registered, enabled and observed rules. Measure
-   validation results instead of printing a fixed success statement.
-3. **8.3 [Predicate specification](docs/rules/RULES.md).** Preserve D, S, N and V identifiers.
-   Explain the conditions under which a dependency `xcomp` yields a skeleton
-   `attr` or a separate predicate. Check D4 and D7 together.
-4. **8.4 [Other conventions](docs/rules/ANNOTATION.md).** Document morphology, pronoun slots,
-   dependencies, nominal spans, mentions and cross-view checks.
-5. **8.5 [Pitfalls](docs/pitfalls/README.md).** Give each case a stable identifier, scope, passage,
-   misleading reading, diagnosis, accepted analysis, review checklist and
-   links to its evidence. Distinguish general, historical Italian,
-   Dante-specific and passage-specific observations.
-6. **8.6 [Verification](docs/VERIFICATION.md).** Check references, token addresses, quotations,
-   examples, rule counts and regression tests against the current corpus.
-7. **8.7 [Reorganization](docs/history/README.md).** Move materials after checking links, prompt
-   discovery, scripts and tests. Preserve the original decision records.
-8. **8.8 [Review experiment](tools/review/EXPERIMENT.md).** Compare model findings with and without
-   selected guidance on the same held-out passages. Keep the model and
-   settings fixed. Exclude examples that disclose the held-out answers.
-   Measure missed errors, false positives, review time and model usage.
+Supply only guidance relevant to the construction. For an independent
+evaluation, exclude examples and historical notes that reveal the answer.
+Keep the passage, model and settings fixed when comparing guides. Record
+missed errors, false positives, review time and usage.
 
 ## Model execution contract
 
@@ -69,12 +40,12 @@ inventory, validation and document generation remain offline.
 - Test with `StubGenerate`. The operator controls credentials and live
   model runs. Keep proposed findings separate from accepted annotations.
 
-## Reference implementation
+## Run a passage review
 
 The [review adapter](tools/review/driver.py) takes one verse and selects its
 complete dependency unit. It sends the entire supplied guide, source verses
 and token records. It checks the cited coordinates and spelling. A human
-reviewer evaluates the reasoning and uses [EditSession](redesign/INCREMENTAL_UPDATES.md)
+reviewer evaluates the reasoning and uses [EditSession](docs/EDITING.md)
 for any accepted changes.
 
 Run an offline preview from the repository root.

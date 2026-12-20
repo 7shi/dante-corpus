@@ -4,7 +4,7 @@ from dataclasses import replace
 import pytest
 
 from dante_corpus import analysis, storage, token_storage
-from redesign import token_benchmark
+from experiments import token_benchmark
 
 
 def test_token_round_trip_preserves_empty_and_nonempty_arguments():

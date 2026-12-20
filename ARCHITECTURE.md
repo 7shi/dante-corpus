@@ -7,7 +7,7 @@ unit supplies its grammatical context, and a canto is the boundary for
 reading, saving and recovery.
 
 Use the [project guide](README.md) to get started, the [maintenance plan](PLAN.md)
-for scope and priorities, and the [annotation conventions](docs/rules/ANNOTATION.md)
+for pending work, and the [annotation conventions](docs/rules/ANNOTATION.md)
 for specific linguistic decisions.
 
 ## Why a single analysis
@@ -77,7 +77,7 @@ answer. **Derivation** requires both sufficient accepted inputs and a rule
 that determines the output. The same rule can support both operations when
 its inputs have different levels of certainty.
 
-The [construction workflow](redesign/WORKFLOW.md) applies these operations
+The [construction workflow](docs/WORKFLOW.md) applies these operations
 to new drafts and corrections. A missing reply means work is pending.
 An empty review result can mean the review finished without findings.
 In an accepted predicate, an empty role records a predicate without
@@ -87,7 +87,7 @@ arguments, while `subj` with target `[0, 0]` records an implicit subject.
 
 1. Freeze source coordinates and reserve evaluation passages before
    training a [lexicon](dante_corpus/preannotation.py). With no reviewed
-   examples the [generation runner](redesign/generate.py) can start
+   examples the [generation runner](experiments/generate.py) can start
    from the source alone.
 2. Review morphology, case and dependency edges in context. Check token
    coverage and graph structure before using the edges to propose spans
@@ -98,7 +98,7 @@ arguments, while `subj` with target `[0, 0]` records an implicit subject.
    reading from the passage. Evaluate entity boundaries separately from
    predicate selection.
 4. Keep prompts, responses and feedback in a separate work directory.
-   [Offline replay](redesign/MIGRATION.md#stage-754--validation-and-generation)
+   [Offline replay](docs/WORKFLOW.md#validation-and-generation)
    validates saved answers and can apply explicit edits. A complete validated
    canto can become a draft snapshot. Acceptance requires linguistic review.
 
@@ -110,7 +110,7 @@ without revealing held-out answers.
 
 ## What a token owns
 
-The [token-v1 contract](redesign/TOKEN_STORAGE.md) defines field names,
+The [token-v1 contract](docs/TOKEN_STORAGE.md) defines field names,
 ordering and exceptions. Each line in a JSONL file represents one token.
 The first record also identifies the canto, schema and normalized source
 digest. [Decoding](dante_corpus/token_storage.py) checks the token sequence
@@ -125,7 +125,7 @@ against the source and verifies canonical serialization.
 | Ordered roles and argument addresses | Predicate | `skel_rows()` or grouped `skel()` |
 | Mention end, category, type and canonical name | First token of the mention | `entities()` |
 
-The [in-memory model](redesign/INTEGRATED_EDITING.md) groups aligned tokens
+The [in-memory model](docs/EDITING.md) groups aligned tokens
 into lines and analysis units. An address uses canticle, canto, verse and
 token. Verse and token numbers start at one. Regrouping units preserves
 addresses. Changing tokenization requires realigning decisions. Nominal
@@ -138,7 +138,7 @@ so the editor also finds overlapping mentions owned by an earlier unit.
 snapshot. Opening a new object reflects subsequent saves. An explicit
 `annotation_root` selects an isolated tree for that call. Missing or
 invalid snapshots fail without consulting old exports. All six views
-share the same lifetime. The [TSV importer](redesign/tsv.py) accepts
+share the same lifetime. The [TSV importer](tools/migration/tsv.py) accepts
 an explicit comparison tree for offline migration only. Text-only
 operations use `source_canto` or `ref` and can run before annotations exist.
 
@@ -199,14 +199,14 @@ replacement and a synchronized journal on a local POSIX filesystem.
 An interrupted save blocks access until recovery. Recovery refuses to
 overwrite an unrelated third version. After saving, a second preview
 with unchanged inputs should be empty. See the [worked example and
-recovery procedure](redesign/INCREMENTAL_UPDATES.md).
+recovery procedure](docs/EDITING.md).
 
 ## Evidence behind the design
 
-These measurements describe the [reference corpus at `5d243c4`](redesign/baseline-5d243c4.json).
+These measurements describe the [reference corpus at `5d243c4`](experiments/baseline-5d243c4.json).
 They measure agreement with stored annotations. Later edits can change
-the totals. The [field inventory](redesign/INVENTORY.md) gives the
-reproduction commands and the [reconstruction study](redesign/RECONSTRUCTION.md)
+the totals. The [field inventory](experiments/INVENTORY.md) gives the
+reproduction commands and the [reconstruction study](experiments/RECONSTRUCTION.md)
 classifies disagreements.
 
 ### Morphological pre-annotation
@@ -235,7 +235,7 @@ All 846 [generated clitic mentions](dante_corpus/np.py) matched stored
 mentions when compared by start, end, head and text with multiplicity.
 The corpus also contained 160 additional mentions on 112 lines of
 *Inferno* 18 and 23. Of these, 92 shared the coordinates of an ordinary
-span and 68 did not. The [span study](redesign/RECONSTRUCTION.md#nominal-mentions-and-spans)
+span and 68 did not. The [span study](experiments/RECONSTRUCTION.md#nominal-mentions-and-spans)
 also found substantial disagreement over ordinary phrase boundaries.
 The editor therefore protects exceptions and leaves ordinary spans
 under manual control.
@@ -259,7 +259,7 @@ retaining zero-argument predicates and excluding empty-line sentinels.
 Of 2,371 shared predicates with different content, 1,289 had an extra
 stored subject, 593 had a different subject and 473 had a stored subject
 where derivation yielded a zero-argument row. Together these account for
-2,355 differences (99.3%). The [subject study](redesign/RECONSTRUCTION.md#subjects-and-predicate-eligibility)
+2,355 differences (99.3%). The [subject study](experiments/RECONSTRUCTION.md#subjects-and-predicate-eligibility)
 examines the remaining 16 differences and the 139 additional derived
 predicates. This is why the editor preserves reviewed subjects and
 omissions even where mechanical derivation offers a valid alternative.
@@ -267,9 +267,9 @@ omissions even where mechanical derivation offers a valid alternative.
 ## Transfer beyond Dante
 
 This repository remains specific to the *Commedia*. The [transfer
-experiment](redesign/TRANSFER.md) separates reusable proposal logic from
+experiment](experiments/TRANSFER.md) separates reusable proposal logic from
 [Italian conventions](dante_corpus/italian.py) and edition-specific
-coordinates, spelling and entity identities. The [Petrarch pilot](redesign/petrarch/README.md)
+coordinates, spelling and entity identities. The [Petrarch pilot](experiments/petrarch/README.md)
 tests that distinction on another author.
 
 For another work, document the edition and normalization first. Reserve
@@ -282,20 +282,20 @@ and verify offline reproduction.
 
 Report coverage, agreement by field, unresolved decisions, corrections
 per thousand tokens, review time and model cost separately for within-work
-and cross-work evaluation. The [RVF 2 benchmark](redesign/petrarch/BENCHMARK.md)
+and cross-work evaluation. The [RVF 2 benchmark](experiments/petrarch/BENCHMARK.md)
 describes the outstanding independent timing study.
 
 ## Implementation history
 
 | Decision | Evidence and implementation |
 | --- | --- |
-| 1–2. Identify reproducible fields and independent judgments | [Inventory](redesign/INVENTORY.md) and [reconstruction](redesign/RECONSTRUCTION.md) |
-| 3–4. Edit related decisions together and recover interrupted saves | [Shared model](redesign/INTEGRATED_EDITING.md), [incremental editing](redesign/INCREMENTAL_UPDATES.md) and [round-trip tests](tests/test_analysis.py) |
-| 5. Measure reuse on held-out passages | [Dante transfer](redesign/TRANSFER.md) and [Petrarch](redesign/petrarch/README.md) |
-| 6. Select one record per token for local edits | [Verse experiment](redesign/STORAGE.md) and [token storage comparison](redesign/TOKEN_STORAGE.md) |
-| 7.1–7.3. Exercise construction on Inferno 1 | [Cold start](redesign/BOOTSTRAP.md), [refinement](redesign/REFINE.md) and [workflow](redesign/WORKFLOW.md) |
-| 7.4–7.5. Convert all cantos and switch readers and writers | [Migration record](redesign/MIGRATION.md), [store](dante_corpus/annotations.py), [reader comparison](redesign/read_parity.py) and [isolated editing](redesign/INCREMENTAL_UPDATES.md#editing-a-jsonl-copy) |
-| 7.6–7.7. Retire the former layout and verify a fresh checkout | [Retirement](redesign/RETIREMENT.md) and [checkout verification](redesign/VERIFICATION.md) |
+| 1–2. Identify reproducible fields and independent judgments | [Inventory](experiments/INVENTORY.md) and [reconstruction](experiments/RECONSTRUCTION.md) |
+| 3–4. Edit related decisions together and recover interrupted saves | [Shared model](docs/EDITING.md#ownership-and-decisions), [incremental editing](docs/EDITING.md#update-policy) and [round-trip tests](tests/test_analysis.py) |
+| 5. Measure reuse on held-out passages | [Dante transfer](experiments/TRANSFER.md) and [Petrarch](experiments/petrarch/README.md) |
+| 6. Select one record per token for local edits | [Verse experiment](experiments/STORAGE.md) and [token storage comparison](experiments/TOKEN_BENCHMARK.md) |
+| 7.1–7.3. Exercise construction on Inferno 1 | [Cold start](experiments/BOOTSTRAP.md), [refinement](experiments/REFINE.md) and [workflow](docs/WORKFLOW.md) |
+| 7.4–7.5. Convert all cantos and switch readers and writers | [Migration record](docs/history/migration/MIGRATION.md), [store](dante_corpus/annotations.py), [reader comparison](tools/migration/read_parity.py) and [isolated editing](docs/EDITING.md#editing-a-jsonl-copy) |
+| 7.6–7.7. Retire the former layout and verify a fresh checkout | [Retirement](docs/history/migration/RETIREMENT.md) and [checkout verification](docs/history/migration/VERIFICATION.md) |
 | 8. Connect rules, correction history and review | [Knowledge guide](KNOWLEDGE.md), [verification](docs/VERIFICATION.md) and [review experiment](tools/review/EXPERIMENT.md) |
 
 Commit `541aca1` preserves the original directories and drivers. For the

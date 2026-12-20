@@ -38,8 +38,8 @@ code. It makes no claim over third-party rights.
 Run the following from the repository root to reproduce [the report](results.json).
 
 ```sh
-uv run python -m redesign.petrarch.evaluate > tmp/rvf01-results.json
-cmp tmp/rvf01-results.json redesign/petrarch/results.json
+uv run python -m experiments.petrarch.evaluate > tmp/rvf01-results.json
+cmp tmp/rvf01-results.json experiments/petrarch/results.json
 ```
 
 The driver uses the frozen Inferno rules from commit `e817e9f`. It generates
