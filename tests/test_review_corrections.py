@@ -432,3 +432,11 @@ def test_remaining_passive_and_impersonal_fused_verbs_and_par1():
         form = canto.morph()[line][tok - 1]
         assert (form.lemma, form.pos) == ("in", "preposition")
         assert all(r.token != tok for r in canto.case().get(line, ()))
+
+    # Independent discovery from the holdout review pilot: Purg. 2:76.6 `trarresi` is an infinitive.
+    purg2 = api.canto("purgatorio", 2)
+    trarresi = purg2.morph()[76][5]
+    assert (trarresi.lemma, trarresi.pos, trarresi.mood, trarresi.person, trarresi.tense) == (
+        "trarre+si", "verb+pronoun", "infinitive", "", "",
+    )
+    assert next(r.case for r in purg2.case()[76] if r.token == 6) == "reflexive"

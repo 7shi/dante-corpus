@@ -16,9 +16,10 @@ run:
 	$(REVIEW)
 
 .PHONY: experiment-plan experiment experiment-score
+SUITE ?= pilot
 COUNT ?= 4
 OUT ?= tmp/review-experiment
-EXPERIMENT = cd ../.. && uv run python -m tools.review.experiment --count $(COUNT) --out "$(OUT)" --model "$(MODEL)" --started-at $(STARTED_AT)
+EXPERIMENT = cd ../.. && uv run python -m tools.review.experiment --suite $(SUITE) --count $(COUNT) --out "$(OUT)" --model "$(MODEL)" --started-at $(STARTED_AT)
 
 experiment-plan:
 	$(EXPERIMENT) --dry-run

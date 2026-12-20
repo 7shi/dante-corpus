@@ -194,3 +194,60 @@ This small run cannot establish a speed advantage or a general accuracy
 gain. Keep this batch as a fixed reference. For a fresh evaluation,
 explain the null coordinate explicitly and require a separate pass over
 passive auxiliary and subject labels. Use new held-out passages.
+
+## Holdout expansion (`--suite holdout`)
+
+[GUIDE.md](GUIDE.md) now states the `[0,0]` implicit-subject convention
+explicitly and requires a dedicated pass over passive auxiliaries
+(`aux:pass`), passive subjects (`nsubj:pass`, `csubj:pass`) and passive
+`expl:pass` markers. Four fresh held-out probes — outside both the
+initial pilot and the [worked case set](../../docs/pitfalls/README.md) —
+evaluate this revised guide:
+
+| Unit | Token | Field | Accepted | Injected |
+| --- | --- | --- | --- | --- |
+| Inferno 12:31–33 | 32.6 è | Dependency relation | aux:pass | aux |
+| Paradiso 8:64–66 | 64.1 Fulgeami | Pronoun case | dative | accusative |
+| Purgatorio 2:76–78 | 77.2 abbracciarmi | Infinitive person | absent | 1 |
+| Inferno 9:16–18 | 18.1 che | Pronoun case | nominative | accusative |
+
+```sh
+make -C tools/review experiment-plan SUITE=holdout
+make -C tools/review experiment SUITE=holdout MODEL="$MODEL"
+make -C tools/review experiment-score SUITE=holdout MODEL="$MODEL"
+```
+
+### Holdout results
+
+All 16 holdout reviews completed in one turn each using `chatgpt:gpt-6-luna`
+with provider defaults, prompt digest `447a62e386e9` and revised guide
+digest `270ae9446ebb` (on the corpus at `4380b6b`). Blind grading was
+performed by the assistant on the exported TSV before inspecting per-arm
+files (human review time and provider token usage were unavailable).
+
+| Passage | Baseline detection | Guided detection | Baseline unsupported (control / altered) | Guided unsupported (control / altered) |
+| --- | --- | --- | ---: | ---: |
+| Inferno 12 | Miss | Hit | 0 / 0 | 0 / 0 |
+| Paradiso 8 | Miss | Hit | 1 / 0 | 0 / 0 |
+| Purgatorio 2 | Miss | Miss | 3 / 3 | 1 / 2 |
+| Inferno 9 | Hit | Hit | 0 / 0 | 0 / 0 |
+
+| Measure | Baseline | Guided |
+| --- | ---: | ---: |
+| Correct diagnoses of injected errors | 1/4 | 3/4 |
+| Controls with any finding | 2/4 | 1/4 |
+| Unsupported findings (`false_positives`) | 7 | 3 |
+| Total model turn time in seconds (8 turns each) | 85.676 | 79.481 |
+
+- **Passive auxiliary detection**: Guided diagnosed `aux:pass` on
+  *Inferno* 12:32.6 *è* (missed by Baseline), addressing the gap seen in
+  the initial pilot.
+- **Reduced false positives**: Explicit `[0,0]` guidance cut unsupported
+  findings from 7 to 3 (including zero false positives on *Paradiso* 8:66.6
+  *abbandona*). On *Purgatorio* 2:77.2 *abbracciarmi*, Guided flagged the
+  right token for `[0,0]` rather than injected `person="1"`, so blind grading
+  scored it as a miss (`reviewed_misses=1`).
+- **Independent discovery**: Both arms independently flagged *Purgatorio*
+  2:76.6 *trarresi* (stored as finite `remote past indicative` instead of
+  infinitive `trarre+si`). After recording this batch, *trarresi* was
+  corrected to infinitive `verb+pronoun` (`reflexive`) via `EditSession`.

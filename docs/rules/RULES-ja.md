@@ -247,7 +247,7 @@ flowchart TD
 
 #### 規則 `D14`: 定形述語におけるゼロ主語（Pro-Drop ∅）の付与 (`finite_pro_drop_subject`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **4,105 件** | **無効化による違反数の変化**: 92 件
+- **種別**: `derivation` | **コーパス実発火数**: **4,104 件** | **無効化による違反数の変化**: 92 件
 - **形式条件**: `finite verb (own person or finite aux/cop) without overt/inherited subj -> subj=(0, 0)`
 - **仕様解説**: 主語が見つからず、述語自身、または述語かその主要部に付く助動詞・繋辞に人称情報があれば、subj に (0, 0) を与える。
 - **記録された用例**
@@ -290,7 +290,7 @@ flowchart TD
 
 #### 規則 `S1`: ゼロ主語（∅）の文内具体主語への解決認可 (`pro_drop_referent_resolution`)
 
-- **種別**: `subject_authority` | **コーパス実発火数**: **359 件** | **無効化による違反数の変化**: 718 件
+- **種別**: `subject_authority` | **コーパス実発火数**: **358 件** | **無効化による違反数の変化**: 716 件
 - **形式条件**: `derived subj == (0, 0) licensed to resolve to concrete in-unit nominal/pronoun unless subject_agreement == 'disagree'`
 - **仕様解説**: 導出したゼロ主語に対して、主語の記載なし、ゼロ主語、具体的な参照先を許容する。具体的な参照先には名詞性と一致の検査を行う。一致が不明というだけでは除外しない。
 - **記録された用例**
@@ -312,7 +312,7 @@ flowchart TD
 
 #### 規則 `S3`: 連体分詞・縮約関係節の被修飾名詞主語解決 (`adnominal_participle_subject`)
 
-- **種別**: `subject_authority` | **コーパス実発火数**: **150 件** | **無効化による違反数の変化**: 207 件
+- **種別**: `subject_authority` | **コーパス実発火数**: **151 件** | **無効化による違反数の変化**: 208 件
 - **形式条件**: `deprel in {acl, acl:relcl} -> modified head nominal or co-indexed relative pronoun`
 - **仕様解説**: acl・acl:relcl では連体修飾の主語候補を探索する。昇格した繋辞からは主要部に戻り、提案された主語を候補と照合する。
 - **記録された用例**
@@ -464,12 +464,12 @@ N1・N2 は参照先を比較し、N3 は fixed の子を計測し、N4 は見�
 | `D11` | 分離接語（expl）における独立参与者の抽出と再帰接語の統一除外 | `expletive_clitic_participants` | `derivation` | 1.2 | 46 | 46 | `inferno 3:118.2` | expl・expl:pass・expl:impers の子について、参与者を示す格スロットごとに項を加える。再帰と呼格のスロットからは項を作らない。 |
 | `D12` | 代名詞格アネックスによる直接・間接目的語ロールの確定 | `case_corroborated_clitic_role` | `derivation` | 1.2 | 0 | 0 | `-` | 格スロットが1つだけなら、与格の obj を iobj に、対格の iobj を obj に直す。複数スロットには適用しない。 |
 | `D13` | 等位動詞間の主語継承と境界遮断 | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,110 | 0 | `inferno 1:24.8` | 主語を欠く等位動詞では、先行する兄弟を近い順に調べてから等位構造の主要部を調べる。mark のある供給元で探索を打ち切る。mark を持つ述語や非人称述語は継承せず、接続詞のない場合は名詞述語からの継承を制限する。 |
-| `D14` | 定形述語におけるゼロ主語（Pro-Drop ∅）の付与 | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,105 | 92 | `inferno 1:2.2` | 主語が見つからず、述語自身、または述語かその主要部に付く助動詞・繋辞に人称情報があれば、subj に (0, 0) を与える。 |
+| `D14` | 定形述語におけるゼロ主語（Pro-Drop ∅）の付与 | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,104 | 92 | `inferno 1:2.2` | 主語が見つからず、述語自身、または述語かその主要部に付く助動詞・繋辞に人称情報があれば、subj に (0, 0) を与える。 |
 | `D15` | 動詞省略（Gapping）等位節の残余項スロット割り当て | `gapped_conjunct_remnants` | `derivation` | 1.3 | 25 | 34 | `inferno 11:36.1` | 動詞省略節の残余要素を主節の項に対応させる。前置詞の一致を優先しゼロ主語を最後に回す。省略節が先頭なら最も近い完全な等位述語を使う。対応する項に直接付く等位項はその役割を引き継ぎ、残りの orphan は主語以外に割り当てる。対応のない前置詞句は独立した斜格とする。動詞は同じ法の節に合わせ、冠詞付きなら名詞扱いとし、副詞は割り当てない。 |
 | `D16` | 格アネックスによる省略節残余項のスロット優先確定 | `gapped_remnant_case_claim` | `derivation` | 1.3 | 8 | 4 | `inferno 19:114.4` | 語順による割り当ての前に単一格の残余要素を調べる。奪格・処格は単独の obl とする。それ以外は適合する中核項の空きがちょうど1つの場合に限り割り当てる。 |
-| `S1` | ゼロ主語（∅）の文内具体主語への解決認可 | `pro_drop_referent_resolution` | `subject_authority` | 2.1 | 359 | 718 | `inferno 1:121.8` | 導出したゼロ主語に対して、主語の記載なし、ゼロ主語、具体的な参照先を許容する。具体的な参照先には名詞性と一致の検査を行う。一致が不明というだけでは除外しない。 |
+| `S1` | ゼロ主語（∅）の文内具体主語への解決認可 | `pro_drop_referent_resolution` | `subject_authority` | 2.1 | 358 | 716 | `inferno 1:121.8` | 導出したゼロ主語に対して、主語の記載なし、ゼロ主語、具体的な参照先を許容する。具体的な参照先には名詞性と一致の検査を行う。一致が不明というだけでは除外しない。 |
 | `S2` | 非定形述語のコントロール・繰り上げ主語解決 | `non_finite_control_resolution` | `subject_authority` | 2.1 | 580 | 1,557 | `inferno 1:23.1` | 導出に主語がなければ、提案された主語を到達可能な制御元とゼロ座標に照らす。探索で解決できない場合は候補集合を限定しない。N1・N2 による等価な参照も認める。 |
-| `S3` | 連体分詞・縮約関係節の被修飾名詞主語解決 | `adnominal_participle_subject` | `subject_authority` | 2.1 | 150 | 207 | `inferno 1:17.1` | acl・acl:relcl では連体修飾の主語候補を探索する。昇格した繋辞からは主要部に戻り、提案された主語を候補と照合する。 |
+| `S3` | 連体分詞・縮約関係節の被修飾名詞主語解決 | `adnominal_participle_subject` | `subject_authority` | 2.1 | 151 | 208 | `inferno 1:17.1` | acl・acl:relcl では連体修飾の主語候補を探索する。昇格した繋辞からは主要部に戻り、提案された主語を候補と照合する。 |
 | `S4` | 人称・数不一致による等位継承主語の棄却と再解決 | `coordinate_agreement_override` | `subject_authority` | 2.1 | 234 | 398 | `inferno 2:56.2` | 一致に矛盾があればゼロ主語または主語の記載なしを認める。供給元だけに矛盾があり、対象述語とは矛盾しなければ、継承した参照先を維持できる。 |
 | `N1` | 等位項・同格・複合固有名詞の主要部正規化 | `coordination_head_collapse` | `normalization` | 2.2 | 503 | 7 | `inferno 1:68.6` | 名詞の等位関係・同格・flat・compound を主要部までたどり、節の動詞連鎖に踏み込まない範囲で参照先を正規化する。 |
 | `N2` | 名詞句主要部と依存付着点の等価正規化 | `np_head_equivalence` | `normalization` | 2.2 | 3 | 3 | `purgatorio 30:25.5` | 同じ行の1つの名詞句に含まれる異なる2位置を比較する。どちらかがその名詞句の主要部である場合に限り等価とする。 |

@@ -10,9 +10,15 @@ owning that field.
   its host's address. Compare an accusative with the direct object and a
   dative with the indirect object. Reflexive markers can have a nominal
   span without adding a participant.
-- Check the auxiliary, lexical participle and patient together. Distinguish
-  passive voice from a compound active tense. A passive subject and passive
-  auxiliary should describe the same reading.
+- Make a dedicated pass over passive auxiliaries and subjects. Check the
+  auxiliary, lexical participle and patient together to distinguish passive
+  voice from a compound active tense. When a participle takes a passive
+  subject (`nsubj:pass` or `csubj:pass`), verify that its auxiliary is
+  labeled `aux:pass` rather than plain `aux`, and that a passive reflexive
+  marker uses `expl:pass`.
+- A finite predicate without an overt subject normally records an implicit
+  pro-drop subject at `[0,0]`. Do not flag `[0,0]` as an error unless an
+  overt subject in the same unit should replace it.
 - For a relative pronoun, find the role it fills inside its own clause.
   A free relative can have a different role in the matrix clause.
 - A clausal complement in the predicate record must cite a predicate.

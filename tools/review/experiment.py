@@ -30,6 +30,13 @@ PROBES = (
     Probe("paradiso", 3, 1, 3, "che", "case", ["nominative"], ["accusative"]),
     Probe("inferno", 26, 49, 6, "udirti", "person", None, "2"),
 )
+HOLDOUT_PROBES = (
+    Probe("inferno", 12, 32, 6, "è", "dep.rel", "aux:pass", "aux"),
+    Probe("paradiso", 8, 64, 1, "Fulgeami", "case", ["dative"], ["accusative"]),
+    Probe("purgatorio", 2, 77, 2, "abbracciarmi", "person", None, "1"),
+    Probe("inferno", 9, 18, 1, "che", "case", ["nominative"], ["accusative"]),
+)
+SUITES = {"pilot": PROBES, "holdout": HOLDOUT_PROBES}
 GUIDE = Path(__file__).with_name("GUIDE.md").read_text(encoding="utf-8").strip()
 
 
@@ -56,13 +63,19 @@ class Trial(ReviewAdapter):
         return records
 
 
-def trials(config, out, count):
+def trials(config, out, count, *, suite="pilot"):
+    if suite not in SUITES:
+        raise ValueError(f"Unknown probe suite: {suite}")
+    probes = SUITES[suite]
+    if not 1 <= count <= len(probes):
+        raise ValueError(f"Count must be between 1 and {len(probes)} for suite {suite}")
     settings = dict(model=config.model, temperature=config.temperature, max_turns=config.max_turns,
-                    max_length=config.max_length, prompt=PROMPTS.digest(), guide=prompt_digest(GUIDE))
+                    max_length=config.max_length, prompt=PROMPTS.digest(), guide=prompt_digest(GUIDE),
+                    suite=suite)
     if not GUIDE:
         raise ValueError("Missing experimental guidance")
     root = out / prompt_digest(json.dumps(settings, sort_keys=True))
-    for index, probe in enumerate(PROBES[:count]):
+    for index, probe in enumerate(probes[:count]):
         # Alternate presentation order. Neither condition label enters the payload.
         for seeded in (bool(index % 2), not bool(index % 2)):
             first = bool(index % 2) ^ seeded
@@ -109,9 +122,9 @@ def summarize(rows):
     return summary
 
 
-def run(config, out, count, *, score_only=False, generate=None):
+def run(config, out, count, *, score_only=False, generate=None, suite="pilot"):
     rows = []
-    jobs = list(trials(config, out, count))
+    jobs = list(trials(config, out, count, suite=suite))
     # Preflight all expected readings before the first paid call.
     pending = []
     for trial in jobs:
@@ -138,7 +151,7 @@ def run(config, out, count, *, score_only=False, generate=None):
         rows.append(measure(trial, path))
     if config.dry_run:
         return
-    result = dict(model=config.model, temperature=config.temperature, max_length=config.max_length,
+    result = dict(suite=suite, model=config.model, temperature=config.temperature, max_length=config.max_length,
                   max_turns=config.max_turns, guide=prompt_digest(GUIDE), prompt=PROMPTS.digest(),
                   summary=summarize(rows), trials=rows)
     batch = prompt_digest(json.dumps([row["artifact"] for row in rows]))[:12]
@@ -203,7 +216,8 @@ def grade(report_path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=Path("tmp/review-experiment"))
-    parser.add_argument("--count", type=int, choices=range(1, len(PROBES) + 1), default=len(PROBES))
+    parser.add_argument("--suite", choices=sorted(SUITES), default="pilot")
+    parser.add_argument("--count", type=int, default=4)
     parser.add_argument("--grade", type=Path, help="Read a comparison JSON and its completed TSV offline")
     parser.add_argument("--score-only", action="store_true")
     add_harness_args(parser, default_model=None)
@@ -221,7 +235,7 @@ def main():
     if args.max_turns < 1 or (args.dry_run and args.score_only):
         parser.error("Use positive --max-turns and select only one offline mode")
     try:
-        run(config_from_args(args), args.out, args.count, score_only=args.score_only)
+        run(config_from_args(args), args.out, args.count, score_only=args.score_only, suite=args.suite)
     except (OSError, ValueError) as exc:
         parser.error(str(exc))
 

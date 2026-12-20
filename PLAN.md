@@ -16,12 +16,14 @@ See the [architecture](ARCHITECTURE.md) for scope and the [review workflow](docs
 
 ## Evaluation
 
-- Expand the [paired review pilot](tools/review/EXPERIMENT.md) with independent
-  passages and measure reviewer time alongside missed errors and false positives.
+- The [paired review pilot](tools/review/EXPERIMENT.md) was expanded with
+  four fresh held-out passages (`--suite holdout`) under the revised
+  [guide](tools/review/GUIDE.md) (3/4 vs 1/4 diagnoses, 3 vs 7 unsupported
+  findings, and one independent corpus fix at *Purg.* 2:76.6 *trarresi*).
 - Keep experiments on transfer separate from Dante's accepted text.
   The [Petrarch benchmark](experiments/petrarch/BENCHMARK.md) and its
   harness-backed [timing study driver](experiments/petrarch/TIMING_STUDY.md)
-  support offline and live operator timing comparisons on fresh passages.
+  record the RVF 3–4 pilot comparison on fresh passages.
 
 ## Consumer responsibilities
 

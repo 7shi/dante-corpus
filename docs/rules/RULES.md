@@ -269,7 +269,7 @@ Look for a shared subject before inserting a null one. Pair gapped remnants afte
 
 #### Rule `D14`: `finite_pro_drop_subject`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **4,105** occurrences | **Change in Violations When Disabled**: 92 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **4,104** occurrences | **Change in Violations When Disabled**: 92 violations
 - **Formal Condition**: `finite verb (own person or finite aux/cop) without overt/inherited subj -> subj=(0, 0)`
 - **Specification**: If no subject was found, a person feature on the predicate or an auxiliary or copula child of the predicate or host licenses subj at (0, 0).
 - **Recorded examples**:
@@ -312,7 +312,7 @@ Check the derived subject first. A null coordinate, a missing role and an inheri
 
 #### Rule `S1`: `pro_drop_referent_resolution`
 
-- **Category**: `subject_authority` | **Corpus Firing Count**: **359** occurrences | **Change in Violations When Disabled**: 718 violations
+- **Category**: `subject_authority` | **Corpus Firing Count**: **358** occurrences | **Change in Violations When Disabled**: 716 violations
 - **Formal Condition**: `derived subj == (0, 0) licensed to resolve to concrete in-unit nominal/pronoun unless subject_agreement == 'disagree'`
 - **Specification**: Compare a derived null subject with an omitted, null or concrete subject. A concrete citation must pass the nominal and agreement checks. Unknown agreement alone does not exclude it.
 - **Recorded examples**:
@@ -334,7 +334,7 @@ Check the derived subject first. A null coordinate, a missing role and an inheri
 
 #### Rule `S3`: `adnominal_participle_subject`
 
-- **Category**: `subject_authority` | **Corpus Firing Count**: **150** occurrences | **Change in Violations When Disabled**: 207 violations
+- **Category**: `subject_authority` | **Corpus Firing Count**: **151** occurrences | **Change in Violations When Disabled**: 208 violations
 - **Formal Condition**: `deprel in {acl, acl:relcl} -> modified head nominal or co-indexed relative pronoun`
 - **Specification**: Use the adnominal control search for acl and acl:relcl, looking through a promoted copula to its host. Check a proposed subject against the resulting candidates.
 - **Recorded examples**:
@@ -486,12 +486,12 @@ Check structural integrity before interpreting a difference from the derived row
 | `D11` | `expletive_clitic_participants` | `derivation` | 1.2 | 46 | 46 | `inferno 3:118.2` | For an expl, expl:pass or expl:impers child, add one argument per recognized participant slot. Reflexive and vocative slots contribute none. |
 | `D12` | `case_corroborated_clitic_role` | `derivation` | 1.2 | 0 | 0 | `-` | Switch obj to iobj for a single dative slot or iobj to obj for a single accusative slot. Multi-slot tokens bypass this correction. |
 | `D13` | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,110 | 0 | `inferno 1:24.8` | A subjectless verbal conjunct searches earlier siblings before the coordination head. A marked donor stops the search. Exclude marked and impersonal recipients and restrict asyndetic inheritance from nominal donors. |
-| `D14` | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,105 | 92 | `inferno 1:2.2` | If no subject was found, a person feature on the predicate or an auxiliary or copula child of the predicate or host licenses subj at (0, 0). |
+| `D14` | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,104 | 92 | `inferno 1:2.2` | If no subject was found, a person feature on the predicate or an auxiliary or copula child of the predicate or host licenses subj at (0, 0). |
 | `D15` | `gapped_conjunct_remnants` | `derivation` | 1.3 | 25 | 34 | `inferno 11:36.1` | Coordinate gapped clauses (`conj` governing `orphan` remnants) fill the matrix predicate's argument slots a second time, matching prepositional slots first and placing `∅` behind overt slots. When the gapped clause comes first it heads the coordination, and its remnants fill the slots of the nearest full predicate among its `conj` children, not of later conjuncts or of the predicate it hangs on. When the gapped conjunct hangs on the argument it parallels, it takes that argument's role and only its orphans are paired, never onto the subject. A prepositional remnant with no parallel slot is an oblique of its own; a verbal remnant pairs only with a clausal slot of its own mood (an article makes it nominal); an adverbial remnant fills no slot. |
 | `D16` | `gapped_remnant_case_claim` | `derivation` | 1.3 | 8 | 4 | `inferno 19:114.4` | Before positional pairing, ignore multi-slot case values. Assign ablative and locative remnants to bare obl. For other values, claim a core slot only if exactly one remaining slot matches. |
-| `S1` | `pro_drop_referent_resolution` | `subject_authority` | 2.1 | 359 | 718 | `inferno 1:121.8` | Compare a derived null subject with an omitted, null or concrete subject. A concrete citation must pass the nominal and agreement checks. Unknown agreement alone does not exclude it. |
+| `S1` | `pro_drop_referent_resolution` | `subject_authority` | 2.1 | 358 | 716 | `inferno 1:121.8` | Compare a derived null subject with an omitted, null or concrete subject. A concrete citation must pass the nominal and agreement checks. Unknown agreement alone does not exclude it. |
 | `S2` | `non_finite_control_resolution` | `subject_authority` | 2.1 | 580 | 1,557 | `inferno 1:23.1` | When derivation supplies no subject, test a proposed subject against reachable controllers or the null coordinate. An unresolved search leaves the candidate set open. N1 and N2 can license equivalent citations. |
-| `S3` | `adnominal_participle_subject` | `subject_authority` | 2.1 | 150 | 207 | `inferno 1:17.1` | Use the adnominal control search for acl and acl:relcl, looking through a promoted copula to its host. Check a proposed subject against the resulting candidates. |
+| `S3` | `adnominal_participle_subject` | `subject_authority` | 2.1 | 151 | 208 | `inferno 1:17.1` | Use the adnominal control search for acl and acl:relcl, looking through a promoted copula to its host. Check a proposed subject against the resulting candidates. |
 | `S4` | `coordinate_agreement_override` | `subject_authority` | 2.1 | 234 | 398 | `inferno 2:56.2` | On an agreement clash, allow a null or absent subject. Retain the inherited citation if only the donor clashes and the target does not disagree. |
 | `N1` | `coordination_head_collapse` | `normalization` | 2.2 | 503 | 7 | `inferno 1:68.6` | Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains. |
 | `N2` | `np_head_equivalence` | `normalization` | 2.2 | 3 | 3 | `purgatorio 30:25.5` | Compare two distinct token citations inside a single nominal span on the same line. One citation must be the head of that span. |

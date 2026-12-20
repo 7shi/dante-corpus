@@ -8,7 +8,7 @@ from pathlib import Path
 import pytest
 
 from dante_corpus.harness import RunConfig, StubGenerate
-from tools.review.experiment import GUIDE, PROBES, grade, run, trials
+from tools.review.experiment import GUIDE, HOLDOUT_PROBES, PROBES, grade, run, trials
 
 CONFIG = RunConfig(model="stub:test", use_statusline=False, temperature=0)
 FINDING = json.dumps([dict(line=1, token=1, word="Ruppemi", reason="Check dative.")])
@@ -87,3 +87,23 @@ def test_retry_costs_and_incomplete_usage(tmp_path):
     assert rescored["summary"]["guided"]["total_tokens"] == 50
     assert rescored["summary"]["guided"]["thought_tokens"] is None
     assert len(stub.calls) == 5
+
+
+def test_holdout_suite_blinding_and_offline_run(tmp_path):
+    pilot_cantos = {(p.canticle, p.canto) for p in PROBES}
+    holdout_cantos = {(p.canticle, p.canto) for p in HOLDOUT_PROBES}
+    assert len(holdout_cantos) == 4
+    assert pilot_cantos.isdisjoint(holdout_cantos)
+
+    jobs = list(trials(CONFIG, tmp_path, len(HOLDOUT_PROBES), suite="holdout"))
+    assert len(jobs) == 16
+    for job in jobs:
+        p = job.probe
+        unit, = job.load_canto(p.canticle, p.canto).units
+        row, = [r for r in unit.payload["tokens"] if (r["line"], r["token"]) == (p.line, p.token)]
+        field = row["dep"]["rel"] if p.field == "dep.rel" else row.get(p.field)
+        assert field == (p.change if job.seeded else p.original)
+
+    result = run(CONFIG, tmp_path, len(HOLDOUT_PROBES), generate=StubGenerate(["[]"] * 16), suite="holdout")
+    assert result["suite"] == "holdout"
+    assert all(r["misses"] == 4 for r in result["summary"].values())
