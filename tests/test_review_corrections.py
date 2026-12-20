@@ -416,3 +416,19 @@ def test_remaining_passive_and_impersonal_fused_verbs_and_par1():
     ):
         canto = api.canto(part, number)
         assert "impersonal" in canto.morph()[line][tok - 1].note
+
+    # Remaining local `men`/`ten`/`ne` fixes.
+    purg16 = api.canto("purgatorio", 16)
+    assert purg16.dep()[38][4].deprel == "expl"
+    assert any((r.role, r.arg_line, r.arg_token) == ("obl", 38, 5) for r in purg16.skel_rows()[38] if r.token == 6)
+    inf27 = api.canto("inferno", 27)
+    assert inf27.dep()[21][2].deprel == "expl"
+    assert any((r.role, r.arg_line, r.arg_token) == ("obl", 21, 3) for r in inf27.skel_rows()[21] if r.token == 4)
+    par28 = api.canto("paradiso", 28)
+    assert par28.dep()[5][4].deprel == "obl"
+    assert any((r.role, r.arg_line, r.arg_token) == ("obl", 5, 5) for r in par28.skel_rows()[5] if r.token == 6)
+    for part, number, line, tok in (("paradiso", 14, 4, 1), ("purgatorio", 23, 44, 2)):
+        canto = api.canto(part, number)
+        form = canto.morph()[line][tok - 1]
+        assert (form.lemma, form.pos) == ("in", "preposition")
+        assert all(r.token != tok for r in canto.case().get(line, ()))

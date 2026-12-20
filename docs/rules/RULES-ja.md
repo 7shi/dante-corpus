@@ -170,7 +170,7 @@ flowchart TD
 
 #### 規則 `D7`: 中核項および節補部のロール導出 (`core_and_clausal_arguments`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **19,798 件** | **無効化による違反数の変化**: 11,805 件
+- **種別**: `derivation` | **コーパス実発火数**: **19,797 件** | **無効化による違反数の変化**: 11,804 件
 - **形式条件**: `xcomp -> xcomp if predicate else attr, ccomp -> ccomp if predicate else obj`
 - **仕様解説**: 受動を含む名詞主語・節主語を subj とする。obj と iobj は D12 の補正を除き維持し、旧形式の attr はそのまま読む。D3 で参照先を振り替えた後、述語なら xcomp・ccomp を維持し、述語集合の外ならそれぞれ attr・obj とする。
 - **記録された用例**
@@ -181,7 +181,7 @@ flowchart TD
 
 #### 規則 `D8`: 前置詞斜格のレンマ修飾と裸斜格の導出 (`prepositional_oblique_qualification`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **9,225 件** | **無効化による違反数の変化**: 9,226 件
+- **種別**: `derivation` | **コーパス実発火数**: **9,226 件** | **無効化による違反数の変化**: 9,227 件
 - **形式条件**: `deprel in {obl, obl:agent} -> obl:<prep_lemma> (via case child) or bare obl`
 - **仕様解説**: トークン番号順で最初の case の子から、+ より前の見出し語を取り出して正規化する。見出し語がなければ単独の obl とする。
 - **記録された用例**
@@ -214,7 +214,7 @@ flowchart TD
 
 #### 規則 `D11`: 分離接語（expl）における独立参与者の抽出と再帰接語の統一除外 (`expletive_clitic_participants`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **44 件** | **無効化による違反数の変化**: 44 件
+- **種別**: `derivation` | **コーパス実発火数**: **46 件** | **無効化による違反数の変化**: 46 件
 - **形式条件**: `deprel in {expl, expl:pass, expl:impers} with non-reflexive case in {dative->iobj, accusative->obj, ablative/locative->obl}`
 - **仕様解説**: expl・expl:pass・expl:impers の子について、参与者を示す格スロットごとに項を加える。再帰と呼格のスロットからは項を作らない。
 - **記録された用例**
@@ -371,7 +371,7 @@ N1・N2 は参照先を比較し、N3 は fixed の子を計測し、N4 は見�
 
 #### 規則 `N4`: 冠詞融合・古語前置詞レンマの標準形正規化 (`preposition_lemma_canonicalization`)
 
-- **種別**: `normalization` | **コーパス実発火数**: **1,411 件** | **無効化による違反数の変化**: 0 件
+- **種別**: `normalization` | **コーパス実発火数**: **1,409 件** | **無効化による違反数の変化**: 0 件
 - **形式条件**: `articulated/archaic prepositions (nel->in, pel->per, sanza->senza, fra->tra, inver'->verso)`
 - **仕様解説**: 対応表で前置詞の異形を正規化する。表記が変わった場合と複合見出し語を数える。先頭成分の切り出しは D8 が独立して行う。
 - **記録された用例**
@@ -403,7 +403,7 @@ N1・N2 は参照先を比較し、N3 は fixed の子を計測し、N4 は見�
 
 #### 規則 `V2`: 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート (`nominal_and_adverbial_admissibility`)
 
-- **種別**: `membership` | **コーパス実発火数**: **28,204 件** | **無効化による違反数の変化**: 0 件
+- **種別**: `membership` | **コーパス実発火数**: **28,206 件** | **無効化による違反数の変化**: 0 件
 - **形式条件**: `arg in NP_heads | pronouns | predicates | adverbial_obl | ARG_DEPRELS`
 - **仕様解説**: ゼロ座標以外の主語・目的語・斜格を、名詞句主要部、代名詞、述語、依存関係上の項と照合する。条件を満たす副詞、融合形、助動詞・等位関係経由の参照、節標識位置の項も認める。attr と節補部は対象外。
 - **記録された用例**
@@ -414,7 +414,7 @@ N1・N2 は参照先を比較し、N3 は fixed の子を計測し、N4 は見�
 
 #### 規則 `V3`: 同一述語における同一トークンの二重ロール禁止ゲート (`single_role_per_argument_gate`)
 
-- **種別**: `dual_role` | **コーパス実発火数**: **32,957 件** | **無効化による違反数の変化**: 0 件
+- **種別**: `dual_role` | **コーパス実発火数**: **32,959 件** | **無効化による違反数の変化**: 0 件
 - **形式条件**: `|roles(pred, arg)| <= 1 unless licensed by V4 multi-slot fused clitic`
 - **仕様解説**: V4 で認可される複数代名詞融合形を除き、1つのトークンが同一述語に対して複数の異なる役割（subj と obj 等）を同時に担う自己矛盾を禁止する。
 - **記録された用例**
@@ -457,11 +457,11 @@ N1・N2 は参照先を比較し、N3 は fixed の子を計測し、N4 は見�
 | `D4` | 二次述語形容詞・名詞（裸の xcomp）の重複述語抑止 | `secondary_xcomp_filter` | `derivation` | 1.1 | 509 | 511 | `inferno 1:51.7` | 非動詞または形態情報のない xcomp が項・助動詞・繋辞を子に持たなければ、節主要部としての昇格を見送る。繋辞への参照の振り替え後に D7 が最終的な役割を決める。 |
 | `D5` | 無項接続詞・空所化残余主要部の述語除外 | `connective_and_orphan_filter` | `derivation` | 1.1 | 11 | 1 | `inferno 19:114.4` | 項を持たない接続詞と、orphan の主要部で非動詞または形態情報のないものを節主要部の候補から除く。 |
 | `D6` | 等位接続された述語の昇格 | `coordinate_predicate_promotion` | `derivation` | 1.1 | 2,995 | 415 | `inferno 1:9.1` | 等位関係を述語・繋辞の主要部・節主要部までたどる。接続詞と動詞省略節の等位項は除く。非動詞には項・助動詞・繋辞のいずれかの子が必要。2回目は人称情報のある動詞に限る。 |
-| `D7` | 中核項および節補部のロール導出 | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,798 | 11,805 | `inferno 1:3.4` | 受動を含む名詞主語・節主語を subj とする。obj と iobj は D12 の補正を除き維持し、旧形式の attr はそのまま読む。D3 で参照先を振り替えた後、述語なら xcomp・ccomp を維持し、述語集合の外ならそれぞれ attr・obj とする。 |
-| `D8` | 前置詞斜格のレンマ修飾と裸斜格の導出 | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,225 | 9,226 | `inferno 1:1.2` | トークン番号順で最初の case の子から、+ より前の見出し語を取り出して正規化する。見出し語がなければ単独の obl とする。 |
+| `D7` | 中核項および節補部のロール導出 | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,797 | 11,804 | `inferno 1:3.4` | 受動を含む名詞主語・節主語を subj とする。obj と iobj は D12 の補正を除き維持し、旧形式の attr はそのまま読む。D3 で参照先を振り替えた後、述語なら xcomp・ccomp を維持し、述語集合の外ならそれぞれ attr・obj とする。 |
+| `D8` | 前置詞斜格のレンマ修飾と裸斜格の導出 | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,226 | 9,227 | `inferno 1:1.2` | トークン番号順で最初の case の子から、+ より前の見出し語を取り出して正規化する。見出し語がなければ単独の obl とする。 |
 | `D9` | 助動詞・繋辞側に付着した項の回収 | `auxiliary_stranded_arguments` | `derivation` | 1.2 | 2 | 2 | `inferno 16:105.4` | 昇格した繋辞以外の述語では、直属の子に同じ依存関係がない主語以外の項を助動詞などから回収する。逆向きに付いた非動詞の cop の子は attr とする。 |
 | `D10` | 動詞接合代名詞（エンクリティック）項の導出 | `fused_enclitic_arguments` | `derivation` | 1.2 | 402 | 403 | `inferno 1:59.2` | 代名詞と融合した動詞の格スロットを読み、述語自身または代名詞を含む助動詞を参照する。D3 で昇格した繋辞は助動詞として扱わない。 |
-| `D11` | 分離接語（expl）における独立参与者の抽出と再帰接語の統一除外 | `expletive_clitic_participants` | `derivation` | 1.2 | 44 | 44 | `inferno 3:118.2` | expl・expl:pass・expl:impers の子について、参与者を示す格スロットごとに項を加える。再帰と呼格のスロットからは項を作らない。 |
+| `D11` | 分離接語（expl）における独立参与者の抽出と再帰接語の統一除外 | `expletive_clitic_participants` | `derivation` | 1.2 | 46 | 46 | `inferno 3:118.2` | expl・expl:pass・expl:impers の子について、参与者を示す格スロットごとに項を加える。再帰と呼格のスロットからは項を作らない。 |
 | `D12` | 代名詞格アネックスによる直接・間接目的語ロールの確定 | `case_corroborated_clitic_role` | `derivation` | 1.2 | 0 | 0 | `-` | 格スロットが1つだけなら、与格の obj を iobj に、対格の iobj を obj に直す。複数スロットには適用しない。 |
 | `D13` | 等位動詞間の主語継承と境界遮断 | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,110 | 0 | `inferno 1:24.8` | 主語を欠く等位動詞では、先行する兄弟を近い順に調べてから等位構造の主要部を調べる。mark のある供給元で探索を打ち切る。mark を持つ述語や非人称述語は継承せず、接続詞のない場合は名詞述語からの継承を制限する。 |
 | `D14` | 定形述語におけるゼロ主語（Pro-Drop ∅）の付与 | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,105 | 92 | `inferno 1:2.2` | 主語が見つからず、述語自身、または述語かその主要部に付く助動詞・繋辞に人称情報があれば、subj に (0, 0) を与える。 |
@@ -474,9 +474,9 @@ N1・N2 は参照先を比較し、N3 は fixed の子を計測し、N4 は見�
 | `N1` | 等位項・同格・複合固有名詞の主要部正規化 | `coordination_head_collapse` | `normalization` | 2.2 | 503 | 7 | `inferno 1:68.6` | 名詞の等位関係・同格・flat・compound を主要部までたどり、節の動詞連鎖に踏み込まない範囲で参照先を正規化する。 |
 | `N2` | 名詞句主要部と依存付着点の等価正規化 | `np_head_equivalence` | `normalization` | 2.2 | 3 | 3 | `purgatorio 30:25.5` | 同じ行の1つの名詞句に含まれる異なる2位置を比較する。どちらかがその名詞句の主要部である場合に限り等価とする。 |
 | `N3` | 前置詞標識に付く fixed の計測 | `multiword_preposition_stack` | `normalization` | 2.2 | 158 | 0 | `inferno 4:7.4` | 選択した case 標識に fixed の子があることを記録する。この計測を無効にしても D8 は標識の見出し語を使う。 |
-| `N4` | 冠詞融合・古語前置詞レンマの標準形正規化 | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,411 | 0 | `inferno 1:1.1` | 対応表で前置詞の異形を正規化する。表記が変わった場合と複合見出し語を数える。先頭成分の切り出しは D8 が独立して行う。 |
+| `N4` | 冠詞融合・古語前置詞レンマの標準形正規化 | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,409 | 0 | `inferno 1:1.1` | 対応表で前置詞の異形を正規化する。表記が変わった場合と複合見出し語を数える。先頭成分の切り出しは D8 が独立して行う。 |
 | `V1` | トークン座標・語形一致・節補部参照先のハード整合性検証 | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,628 | 0 | `inferno 1:2.2` | 番兵行の配置、述語の語形、重複行、自己参照、項の座標範囲を検査する。xcomp と ccomp は述語を指す必要がある。役割の語彙は別に検査する。 |
-| `V2` | 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,204 | 0 | `inferno 1:1.2` | ゼロ座標以外の主語・目的語・斜格を、名詞句主要部、代名詞、述語、依存関係上の項と照合する。条件を満たす副詞、融合形、助動詞・等位関係経由の参照、節標識位置の項も認める。attr と節補部は対象外。 |
-| `V3` | 同一述語における同一トークンの二重ロール禁止ゲート | `single_role_per_argument_gate` | `dual_role` | 3.1 | 32,957 | 0 | `inferno 1:1.2` | V4 で認可される複数代名詞融合形を除き、1つのトークンが同一述語に対して複数の異なる役割（subj と obj 等）を同時に担う自己矛盾を禁止する。 |
+| `V2` | 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,206 | 0 | `inferno 1:1.2` | ゼロ座標以外の主語・目的語・斜格を、名詞句主要部、代名詞、述語、依存関係上の項と照合する。条件を満たす副詞、融合形、助動詞・等位関係経由の参照、節標識位置の項も認める。attr と節補部は対象外。 |
+| `V3` | 同一述語における同一トークンの二重ロール禁止ゲート | `single_role_per_argument_gate` | `dual_role` | 3.1 | 32,959 | 0 | `inferno 1:1.2` | V4 で認可される複数代名詞融合形を除き、1つのトークンが同一述語に対して複数の異なる役割（subj と obj 等）を同時に担う自己矛盾を禁止する。 |
 | `V4` | 複数代名詞融合トークン（二重接語）の複数ロール認可 | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 3 | 3 | `inferno 16:111.1` | 代名詞成分が2つ以上あることを要求する。格情報があれば異なるスロットによる裏付けを調べる。格の記載がなければ obj と iobj または obl:a の組を認める。 |
 | `V5` | 再帰接語の主語化禁止ゲート | `reflexive_clitic_subject_gate` | `membership` | 3.1 | 11,766 | 0 | `inferno 1:3.4` | 依存関係が expl で始まり格が reflexive で始まるトークンを主語として認めない。格の表自体がなければ expl で始まるすべての主語参照を退ける。 |

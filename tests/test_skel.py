@@ -1501,11 +1501,11 @@ def test_cli_text_skel_fused_component_spans(capsys):
     obl = next(a for a in perde["args"] if a["role"] == "obl")
     assert (obl["line"], obl["token"], obl.get("np_id")) == (18, 2, "18.3")
 
-    # Purgatorio 16:38 (`men vo`): unsupported role on reflexive+ablative stays token-level.
+    # Purgatorio 16:38 (`men vo`): ablative `ne` supplies `obl` (`+ne`).
     assert cli.main(["text", "skel", "purgatorio", "16:38", "--format", "json"]) == 0
     vo = next(t for t in json.loads(capsys.readouterr().out) if t["word"] == "vo")
-    obj = next(a for a in vo["args"] if a["role"] == "obj")
-    assert (obj["line"], obj["token"]) == (38, 5) and "np_id" not in obj
+    obl = next(a for a in vo["args"] if a["role"] == "obl")
+    assert (obl["line"], obl["token"], obl.get("np_id")) == (38, 5, "38.3")
 
 
 def test_d11_expl_pass_and_impers_oblique():

@@ -300,9 +300,9 @@
 {"line":43,"token":6,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[43,7]}}
 {"line":43,"token":7,"word":"viso","lemma":"viso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[43,5]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":44,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[44,8]}}
-{"line":44,"token":2,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"case","head":[44,4]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":44,"token":2,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[44,4]}}
 {"line":44,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[44,4]}}
-{"line":44,"token":4,"word":"voce","lemma":"voce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[44,8]},"np":[{"start":3,"end":5,"order":1}]}
+{"line":44,"token":4,"word":"voce","lemma":"voce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[44,8]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":44,"token":5,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[44,4]}}
 {"line":44,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[44,8]}}
 {"line":44,"token":7,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[44,8]},"predicate":[{"role":"subj","target":[45,1]},{"role":"iobj","target":[44,6]},{"role":"attr","target":[44,8]},{"role":"obl:in","target":[44,4]}]}

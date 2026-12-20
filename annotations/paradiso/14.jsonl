@@ -22,7 +22,7 @@
 {"line":3,"token":5,"word":"fuori","lemma":"fuori","pos":"adverb","dep":{"rel":"advmod","head":[3,4]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":3,"token":6,"word":"o","lemma":"o","pos":"conjunction","dep":{"rel":"cc","head":[3,7]}}
 {"line":3,"token":7,"word":"dentro","lemma":"dentro","pos":"adverb","dep":{"rel":"advmod","head":[3,4]},"np":[{"start":7,"end":7,"order":1}]}
-{"line":4,"token":1,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","note":"partitive","case":["ablative"],"dep":{"rel":"case","head":[4,4]}}
+{"line":4,"token":1,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[4,4]}}
 {"line":4,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[4,4]}}
 {"line":4,"token":3,"word":"mia","lemma":"mio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[4,4]}}
 {"line":4,"token":4,"word":"mente","lemma":"mente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[4,5]},"np":[{"start":2,"end":4,"order":0},{"start":3,"end":4,"order":1}]}
