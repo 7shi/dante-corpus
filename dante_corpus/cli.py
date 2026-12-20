@@ -412,6 +412,10 @@ def build_parser() -> argparse.ArgumentParser:
     text_entity.add_argument("canticle")
     text_entity.add_argument("reference", help="canto or canto:start-end")
     _add_format_argument(text_entity, "text", "json", default="text")
+    names = text_sub.add_parser("proper-noun", help="Show proper names and demonyms")
+    names.add_argument("canticle")
+    names.add_argument("reference", help="canto or canto:start-end")
+    _add_format_argument(names, "text", "json", "tsv", default="text")
 
     hash_parser = roots.add_parser("hash")
     hash_parser.add_argument("canticle")
@@ -552,10 +556,19 @@ def _handle_text(args: argparse.Namespace) -> int:
             ))
         return 0
 
-    if args.action == "entity":
+    if args.action in ("entity", "proper-noun"):
+        source = canto.proper_nouns() if args.action == "proper-noun" else canto.entities()
+        if args.format == "tsv":
+            by_line = {line.no: [] for line in lines}
+            for mention in source:
+                if mention.start_line in by_line:
+                    by_line[mention.start_line].append(mention.text)
+            for number, names in by_line.items():
+                print(number, *names, sep="\t")
+            return 0
         lo, hi = lines[0].no, lines[-1].no
         mentions = tuple(
-            m for m in canto.entities()
+            m for m in source
             if m.start_line <= hi and m.end_line >= lo
         )
         if args.format == "json":

@@ -802,7 +802,7 @@
 {"line":120,"token":1,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[120,7]},"predicate":[{"role":"subj","target":[118,2]},{"role":"attr","target":[120,7]}],"checkpoint":true}
 {"line":120,"token":2,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[120,4]}}
 {"line":120,"token":3,"word":"esta","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"det","head":[120,4]}}
-{"line":120,"token":4,"word":"rosa","lemma":"rosa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[120,7]},"np":[{"start":3,"end":4,"order":0}],"entities":[{"end":[120,4],"type":"proper","category":"PLACE","canonical":"Candida rosa","order":0}]}
+{"line":120,"token":4,"word":"rosa","lemma":"rosa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[120,7]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":120,"token":5,"word":"quasi","lemma":"quasi","pos":"adverb","dep":{"rel":"advmod","head":[120,6]}}
 {"line":120,"token":6,"word":"due","lemma":"due","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[120,7]}}
 {"line":120,"token":7,"word":"radici","lemma":"radice","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"root","head":[0,0]},"np":[{"start":6,"end":7,"order":1}]}

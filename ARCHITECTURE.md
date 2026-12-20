@@ -142,6 +142,12 @@ share the same lifetime. The [TSV importer](tools/migration/tsv.py) accepts
 an explicit comparison tree for offline migration only. Text-only
 operations use `source_canto` or `ref` and can run before annotations exist.
 
+`Canto.proper_nouns()` selects `proper` and `demonym` mentions from
+`Canto.entities()` after entity IDs have been assigned. The CLI command
+`text proper-noun --format tsv` groups their surface forms by starting
+verse, retaining empty verses. Correct the entity mentions in an
+`EditSession`. The entity digest covers the inputs to this derived view.
+
 Skeleton queries group stored roles. Running the [derivation rules](dante_corpus/skel/derive.py)
 is a separate step used for comparison and correction. A reviewed
 predicate can legitimately differ from the mechanical proposal.

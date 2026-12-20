@@ -785,7 +785,7 @@
 {"line":113,"token":1,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[113,2]},"checkpoint":true}
 {"line":113,"token":2,"word":"petto","lemma":"petto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[113,6]},"np":[{"start":2,"end":4,"order":0}]}
 {"line":113,"token":3,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[113,4]}}
-{"line":113,"token":4,"word":"grifon","lemma":"grifone","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[113,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[113,4],"type":"proper","category":"CREATURE","canonical":"Grifone","order":0}]}
+{"line":113,"token":4,"word":"grifon","lemma":"grifone","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[113,2]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":113,"token":5,"word":"seco","lemma":"sé+con","pos":"pronoun+preposition","number":"sg.","person":"3","note":"archaic","case":["ablative"],"dep":{"rel":"obl","head":[113,6]},"np":[{"start":5,"end":5,"order":2},{"start":5,"end":5,"order":3,"text":"+sé"}]}
 {"line":113,"token":6,"word":"menarmi","lemma":"menare+mi","pos":"verb+pronoun","mood":"infinitive","note":"enclitic, apocope","case":["accusative"],"dep":{"rel":"conj","head":[112,3]},"np":[{"start":6,"end":6,"order":4,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[113,6]},{"role":"obl:a","target":[113,2]},{"role":"obl","target":[113,5]}]}
 {"line":114,"token":1,"word":"ove","lemma":"ove","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[114,3]},"checkpoint":true}
@@ -833,7 +833,7 @@
 {"line":120,"token":2,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[120,6]}}
 {"line":120,"token":3,"word":"sopra","lemma":"sopra","pos":"preposition","dep":{"rel":"case","head":[120,5]}}
 {"line":120,"token":4,"word":"'l","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[120,5]}}
-{"line":120,"token":5,"word":"grifone","lemma":"grifone","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[120,6]},"np":[{"start":4,"end":5,"order":0}],"entities":[{"end":[120,5],"type":"proper","category":"CREATURE","canonical":"Grifone","order":0}]}
+{"line":120,"token":5,"word":"grifone","lemma":"grifone","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[120,6]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":120,"token":6,"word":"stavan","lemma":"stare","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[119,6]},"predicate":[{"role":"subj","target":[120,1]},{"role":"attr","target":[120,7]},{"role":"obl:sopra","target":[120,5]}]}
 {"line":120,"token":7,"word":"saldi","lemma":"saldo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"xcomp","head":[120,6]}}
 {"line":121,"token":1,"word":"Come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[122,6]}}

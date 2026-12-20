@@ -692,7 +692,7 @@
 {"line":98,"token":2,"word":"cui","lemma":"cui","pos":"relative pronoun","gender":"m.","number":"sg.","case":["genitive"],"dep":{"rel":"nmod","head":[98,3]}}
 {"line":98,"token":3,"word":"nome","lemma":"nome","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[98,6]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":98,"token":4,"word":"ne'","lemma":"in+i","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[98,5]}}
-{"line":98,"token":5,"word":"dèi","lemma":"dio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[98,6]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[98,5],"type":"proper","category":"DEITY","canonical":"Dèi pagani","order":0}]}
+{"line":98,"token":5,"word":"dèi","lemma":"dio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[98,6]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":98,"token":6,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[97,9]},"predicate":[{"role":"subj","target":[98,8]},{"role":"obl:di","target":[98,3]},{"role":"obl:in","target":[98,5]}]}
 {"line":98,"token":7,"word":"tanta","lemma":"tanto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[98,8]}}
 {"line":98,"token":8,"word":"lite","lemma":"lite","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[98,6]},"np":[{"start":7,"end":8,"order":2}]}

@@ -138,6 +138,18 @@ name, `periphrasis` for an identifying description and `demonym` for a
 name of origin. Classify the referent as `PERSON`, `DEITY`, `CREATURE`,
 `PLACE`, `GROUP`, `ASTRONOMY`, `WORK` or `OTHER`.
 
+Classify the expression in its verse before assigning a canonical name.
+A conventional name can be lowercase, as with the celestial body `sole`
+or the realm `inferno`. Distinguish the planet from the element in
+Paradiso I (`terra` at 91 and 117 respectively). Keep names of origin
+such as `lombardi` under `demonym` regardless of case.
+
+Use `periphrasis` for numbered divisions such as `secondo girone` and
+descriptions such as `orribil sabbione` or `Figliuol di Dio`. Omit a bare
+species or class noun even when the narrative gives it symbolic weight.
+For example, Inferno I.32 introduces a `lonza`, while XVI.108 identifies
+the beast by its distinctive coat (`la lonza a la pelle dipinta`).
+
 Check for duplicate spans, leading prepositions and articles before names.
 A role, possessive description or address alone may fail to identify an
 entity. Choose one canonical referent in context and compare it with the

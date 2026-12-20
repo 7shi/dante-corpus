@@ -13,6 +13,7 @@ dante-corpus list canticles
 dante-corpus list cantos <canticle>
 
 dante-corpus text lines|tokens|morph|case|np|dep|phrase|skel|entity <canticle> <reference> [--format text|json]
+dante-corpus text proper-noun <canticle> <reference> [--format text|json|tsv]
 dante-corpus quote show <canticle> <canto> [--format xml|json]
 dante-corpus canto show <canticle> <canto> [--format text|json]
 dante-corpus hash <canticle> <canto> [--format text|json]
@@ -25,6 +26,7 @@ dante-corpus text morph  inferno 1:1-2
 dante-corpus text phrase inferno 1:1-3
 dante-corpus text skel   inferno 1:67-78
 dante-corpus text entity inferno 1:70-78 --format json
+dante-corpus text proper-noun inferno 1:67-74 --format tsv
 dante-corpus hash        inferno 1
 ```
 
@@ -70,8 +72,20 @@ c.bracketed() -> dict[int, str]           # line -> text with nested brackets
 c.skel()     -> tuple[SkelTuple, ...]
 c.skel_rows() -> dict[int, tuple[SkelRow, ...]]  # before grouping
 c.entities() -> tuple[EntityMention, ...]
+c.proper_nouns() -> tuple[EntityMention, ...]
 c.hashes()   -> dict[str, str]            # view -> sha256
 ```
+
+`c.proper_nouns()` filters `c.entities()` to `proper` and `demonym`, preserving
+source order, repeated occurrences and entity IDs. Use `m.text` for the
+surface form and `m.canonical` for the normalized name. A name inside a
+periphrasis is included when it has its own mention.
+
+`text proper-noun` supports the same text and JSON output as `text entity`.
+With `--format tsv`, each verse gets one headerless row containing its
+number and the surface forms that start there, separated by tabs. Verses
+without names get just the number. The data comes from the current
+annotations, so values can differ from the retired `proper_noun/` files in Git history.
 
 ### Core Data Types
 
@@ -125,7 +139,7 @@ to see the accepted changes.
 The [generation runner](../experiments/generate.py) produces separate drafts.
 The [review driver](../tools/review/driver.py) uses the
 [harness](../docs/HARNESS.md) to inspect a complete unit and save findings
-separately. The independent proper-noun seed also uses the harness.
+separately.
 
 Use `Canto` for all six accepted views. Low-level TSV helpers such as
 `load_morph` require an explicit `base_dir` pointing to a single exported

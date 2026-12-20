@@ -188,6 +188,10 @@ class Canto:
         demonyms ordered by (start_line, start_token, end_line, end_token) (no model call)."""
         return _entity.assign_ids([m for _, line in self._rows() for m in line.mentions])
 
+    def proper_nouns(self) -> tuple[EntityMention, ...]:
+        """Return proper names and demonyms in source order with their original entity IDs."""
+        return tuple(m for m in self.entities() if m.mention_type in ("proper", "demonym"))
+
     def hashes(self) -> dict[str, str]:
         """Content hashes (SHA-256) for this canto, keyed by view name (`text`/`morph`/`np`/`dep`/`skel`/`case`/`entity`/`quotes`; see `hashes.py`)."""
         return _hashes.from_exports(self.canticle, self.number, self._snapshot.export())

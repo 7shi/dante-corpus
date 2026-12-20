@@ -61,8 +61,9 @@ working tree only. Git operations remain separate.
 - **Source remains read-only.** `model.source` exposes the original
   `api.Canto`. During an editing session, queries on this object show the
   accepted snapshot while the working model carries pending changes.
-  Tokenization, text, quotes and the proper-noun seed remain separate
-  from the accepted token file.
+  Tokenization, text and quotes remain separate from the accepted token file.
+  To correct proper names, edit the owning line's `mentions`. Reopen the
+  canto after saving to read the updated `proper_nouns()` result.
 
 ## Update policy
 

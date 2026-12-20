@@ -259,7 +259,7 @@
 {"line":37,"token":4,"word":"furon","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[38,2]},"predicate":[{"role":"subj","target":[37,3]},{"role":"obl","target":[37,5]}]}
 {"line":37,"token":5,"word":"dinanzi","lemma":"dinanzi","pos":"adverb","dep":{"rel":"obl","head":[37,4]}}
 {"line":37,"token":6,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[37,7]}}
-{"line":37,"token":7,"word":"cristianesmo","lemma":"cristianesmo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[37,5]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[37,7],"type":"proper","category":"GROUP","canonical":"Cristianesimo","order":0}]}
+{"line":37,"token":7,"word":"cristianesmo","lemma":"cristianesmo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[37,5]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":38,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[38,2]},"checkpoint":true}
 {"line":38,"token":2,"word":"adorar","lemma":"adorare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[33,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[38,5]}]}
 {"line":38,"token":3,"word":"debitamente","lemma":"debitamente","pos":"adverb","dep":{"rel":"advmod","head":[38,2]}}

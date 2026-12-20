@@ -778,7 +778,7 @@
 {"line":105,"token":2,"word":"O","lemma":"oh","pos":"interjection","dep":{"rel":"vocative","head":[105,8]}}
 {"line":105,"token":3,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["vocative"],"dep":{"rel":"vocative","head":[105,8]},"np":[{"start":3,"end":5,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":105,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[105,5]}}
-{"line":105,"token":5,"word":"ciel","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[105,3]},"np":[{"start":5,"end":5,"order":2}],"entities":[{"end":[105,5],"type":"proper","category":"PLACE","canonical":"Cielo (Paradiso)","order":0}]}
+{"line":105,"token":5,"word":"ciel","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[105,3]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":105,"token":6,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[105,8]}}
 {"line":105,"token":7,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[105,8]}}
 {"line":105,"token":8,"word":"privi","lemma":"privare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[105,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[105,7]}]}

@@ -251,3 +251,25 @@ def test_entity_catalog(tmp_path):
 
     path = build_index(tmp_path / "index.tsv")
     assert path.read_bytes() == (REPO_ROOT / "resources/entity/index.tsv").read_bytes()
+
+
+def test_proper_nouns_preserve_nested_entity_ids():
+    canto = api.canto("paradiso", 27)
+    names = [m for m in canto.proper_nouns() if m.start_line == 24]
+    assert [m.text for m in names] == ["Dio"]
+    assert names == [m for m in canto.entities() if m.start_line == 24 and m.text == "Dio"]
+
+
+def test_proper_noun_cli(capsys):
+    from dante_corpus import cli
+
+    args = ["text", "proper-noun", "inferno", "1:67-74"]
+    assert cli.main(args + ["--format", "tsv"]) == 0
+    assert capsys.readouterr().out == (
+        "67\n68\tlombardi\n69\tmantoani\n70\tIulio\n71\tRoma\tAugusto\n"
+        "72\n73\n74\tAnchise\tTroia\n"
+    )
+    assert cli.main(args + ["--format", "json"]) == 0
+    assert json.loads(capsys.readouterr().out) == [
+        m.to_dict() for m in api.canto("inferno", 1).proper_nouns() if 67 <= m.start_line <= 74
+    ]

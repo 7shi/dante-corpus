@@ -36,7 +36,7 @@
 {"line":6,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[6,7]}}
 {"line":6,"token":3,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[6,6]}}
 {"line":6,"token":4,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[6,6]}}
-{"line":6,"token":5,"word":"terza","lemma":"terzo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[6,6]},"entities":[{"end":[6,6],"type":"proper","category":"PLACE","canonical":"Terza bolgia","order":0}]}
+{"line":6,"token":5,"word":"terza","lemma":"terzo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[6,6]},"entities":[{"end":[6,6],"type":"periphrasis","category":"PLACE","canonical":"Terza bolgia","order":0}]}
 {"line":6,"token":6,"word":"bolgia","lemma":"bolgia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[6,7]},"np":[{"start":4,"end":6,"order":0},{"start":5,"end":6,"order":1},{"start":6,"end":6,"order":2}]}
 {"line":6,"token":7,"word":"state","lemma":"stare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[5,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[6,6]}]}
 {"line":7,"token":1,"word":"Già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[8,1]},"checkpoint":true}

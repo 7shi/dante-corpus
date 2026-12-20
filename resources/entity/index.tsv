@@ -190,7 +190,7 @@ Brisso	PERSON	1	proper	Brisso	pa:13:125.4
 Bruges	PLACE	2	proper	Bruggia	i:15:4.6 pu:20:46.7
 Brunetto Latini	PERSON	3	proper	Brunetto | Brunetto Latino	i:15:30.6 i:15:32.2-3 i:15:101.3
 Bugia (Béjaïa)	PLACE	1	proper	Buggea	pa:9:92.1
-Bulicame	PLACE	2	proper	Bulicame | bulicame	i:12:128.2 i:14:79.3
+Bulicame	PLACE	1	proper	Bulicame	i:14:79.3
 Buondelmonte	PERSON	1	proper	Buondelmonte	pa:16:140.2
 Buondelmonti	GROUP	1	proper	Buondelmonti	pa:16:66.6
 Buoso	PERSON	1	proper	Buoso	i:25:140.9
@@ -222,7 +222,7 @@ Campi Elisi	PLACE	1	proper	Eliso	pa:15:27.3
 Campo Piceno	PLACE	1	proper	Campo Picen	i:24:148.2-3
 Canavese	PLACE	1	proper	Canavese	pu:7:136.5
 Cancro	ASTRONOMY	1	proper	Cancro	pa:25:101.5
-Candida rosa	PLACE	5	periphrasis,proper	candida rosa | gran fior | la rosa sempiterna | questo fior venusto | rosa	pa:30:124.4-6 pa:31:1.5-6 pa:31:10.2-3 pa:32:120.4 pa:32:126.3-5
+Candida rosa	PLACE	4	periphrasis	candida rosa | gran fior | la rosa sempiterna | questo fior venusto	pa:30:124.4-6 pa:31:1.5-6 pa:31:10.2-3 pa:32:126.3-5
 Caorsini	GROUP	1	demonym	Caorsini	pa:27:58.4
 Capaneo	PERSON	3	periphrasis,proper	Capaneo | l'un d'i sette regi | quel che cadde a Tebe giù da' muri	i:14:63.2 i:14:68.4-9 i:25:15.2-9
 Capo Passero (Pachino)	PLACE	1	proper	Pachino	pa:8:68.2
@@ -262,7 +262,6 @@ Cattolica	PLACE	1	proper	Cattolica	i:28:80.6
 Cecilio	PERSON	1	proper	Cecilio	pu:22:98.1
 Cecina	PLACE	1	proper	Cecina	i:13:9.2
 Celestino V	PERSON	1	periphrasis	colui che fece per viltade il gran rifiuto	i:3:59.7-60.7
-Centauri	CREATURE	1	proper	centauri	i:12:56.2
 Centro della Terra	PLACE	1	periphrasis	'l punto al qual si traggon d'ogne parte i pesi	i:34:110.7-111.9
 Ceprano	PLACE	1	proper	Ceperan	i:28:16.2
 Cerbero	CREATURE	6	periphrasis,proper	Cerbero | fiera crudele e diversa | gran vermo	i:6:13.1 i:6:13.2-5 i:6:22.4 i:6:22.6-7 i:6:32.4 i:9:98.1
@@ -284,7 +283,6 @@ Ciacco	PERSON	2	proper	Ciacco	i:6:52.5 i:6:58.4
 Cianfa	PERSON	1	proper	Cianfa	i:25:43.2
 Cianghella	PERSON	1	proper	Cianghella	pa:15:128.2
 Cicerone	PERSON	1	proper	Tulïo	i:4:141.1
-Cielo (Paradiso)	PLACE	2	proper	ciel	pu:1:91.5 pu:5:105.5
 Cimabue	PERSON	1	proper	Cimabue	pu:11:94.2
 Cincinnato	PERSON	1	proper	Cincinnato	pa:15:129.4
 Ciotto	PERSON	1	proper	Ciotto	pa:19:127.3
@@ -328,7 +326,6 @@ Crasso	PERSON	1	proper	Crasso	pu:20:116.5
 Creta	PLACE	2	proper	Creta | Creti	i:12:12.4 i:14:95.7
 Creusa	PERSON	1	proper	Creusa	pa:9:98.7
 Crisostomo	PERSON	1	proper	Crisostomo	pa:12:137.1
-Cristianesimo	GROUP	2	proper	cristianesmo	i:4:37.7 pa:24:106.7
 Cristiani	GROUP	13	demonym	Cristian | Cristiani | Cristiano | cristian | cristiana | cristiani | cristiano	i:27:88.6 pu:10:121.3 pu:20:44.4 pu:22:73.7 pu:22:90.5 pa:5:73.2 pa:10:119.5 pa:12:56.4 pa:15:135.3 pa:19:109.3 pa:20:104.3 pa:24:52.3 pa:27:48.7
 Croazia	PLACE	1	proper	Croazia	pa:31:103.7
 Cunio	PLACE	1	proper	Conio	pu:14:116.7
@@ -357,7 +354,7 @@ Demofoonte	PERSON	1	proper	Demofoonte	pa:9:101.3
 Demoni	GROUP	1	periphrasis	cacciati del ciel	i:9:91.2-4
 Diana	DEITY	6	periphrasis,proper	Delia | Diana | Trivïa | la figlia di Latona	pu:13:153.8 pu:25:131.3 pu:29:78.8 pa:10:67.3-6 pa:22:139.2-5 pa:23:26.1
 Didone	PERSON	4	periphrasis,proper	Dido | colei che s'ancise amorosa | la figlia di Belo	i:5:61.4-8 i:5:85.8 pa:8:9.9 pa:9:97.5-8
-Dio	DEITY	274	periphrasis,proper	'l pïo Padre | Alfa e O | Amore | Colui che mai non vide cosa nova | Colui che volse il sesto | Colui lo cui saver tutto trascende | Dei | Deo | Deus | Deï | Dio | Domine | El | Elì | Elïòs | I | Iddio | La prima luce | Lo sommo Ben | Padre nostro | Patris mei | Quei che dipinge lì | Quell' uno e due e tre | Quello infinito e ineffabil bene | Segnor mio | Sol | alto fattore | amor che 'l ciel governi | avversario d'ogne male | chi tutto discerne | colui ch'a tanto ben sortillo | colui ch'ogne torto disgrava | colui che 'l cinge | colui che la 'nnamora | colui che qui ne cerne | colui che sì nasconde lo suo primo perché | colui che ti fece | colui che tutto move | colui che tutto vede | divina podestate | divino 'ntelletto | etterno valore | fonte ond' ogne ver deriva | giusto Sire | giusto rege | il nostro Sire | il primo amore | il re de l'universo | il sommo bene | il sommo duce | l'alta luce | l'alta provedenza | l'altissimo lume | l'alto Padre | l'alto Sire | l'alto Sol | l'alto amor | l'alto lume | l'amor che move il sole e l'altre stelle | l'amor divino | l'etterna fontana | l'etterna luce | l'etterno amore | l'etterno fonte | l'etterno lume | l'etterno piacere | l'etterno spiro | l'etterno valor | l'ortolano etterno | l'ultima salute | la Virtù | la bontà infinita | la destra del cielo | la divina bontade | la divina bontà | la favilla pura | la luce etterna | la mente ch'è da sé perfetta | la mente divina | la mente in che s'inizia tuo moto e tua virtute | la mente profonda | la prima cagion | la prima equalità | la somma beninanza | la somma essenza | la supprema possanza | la verace luce | la virtù divina | la viva giustizia | lieto fattore | lo 'mperador che sempre regna | lo bene di là dal qual non è a che s'aspiri | lo motor primo | lo nostro Imperadore | lo primo e ineffabile Valore | lo rege etterno | luce etterna | lui che tutto giuggia | lume che per tutto il ciel si spazia | prima virtù | primo amante | primo amor | primo amore | primo ben | primo foco | primo vero | punto fisso | quei che la dà | quei che leva quando e cui li piace | quei che puote | quei che vede e puote | quei che volontier perdona | quel Segnor | quel bene che non ha fine e sé con sé misura | quel ch'è primo | quel valor che l'uno e l'altro fece | quello imperador che là sù regna | sol che sempre verna | somma luce | somma sapïenza | sommo ben | sommo bene | sommo duce | sommo rege | trino e uno | valor ch'ordinò e provide | valore infinito | verace autore | verace speglio | vero ben | viva luce etterna | vivo lume | vivo raggio	i:1:39.6-8 i:1:124.2-7 i:1:131.3 i:2:16.4-7 i:2:91.5 i:2:103.5 i:3:4.5-6 i:3:5.3-4 i:3:6.2-3 i:3:6.6-7 i:3:39.5 i:3:63.2 i:3:103.2 i:3:108.6 i:3:122.8 i:4:38.5 i:5:36.3-5 i:5:91.4-8 i:7:19.4 i:7:73.1-6 i:8:60.2 i:10:102.5-7 i:11:26.4 i:11:31.2 i:11:51.4 i:11:74.5 i:11:84.2 i:11:96.1-3 i:11:100.2-3 i:11:105.6 i:12:119.7 i:14:16.4 i:14:70.1 i:19:2.5 i:19:10.2-3 i:20:19.2 i:23:55.2-4 i:24:119.4 i:25:3.3 i:25:14.5 i:29:56.2-4 pu:2:29.5 pu:2:95.2-9 pu:2:123.7 pu:3:32.3-4 pu:3:120.3-6 pu:3:122.2-4 pu:3:126.3 pu:3:134.5-7 pu:4:129.4 pu:5:56.5 pu:5:104.4 pu:6:42.5 pu:6:93.6 pu:7:5.7 pu:7:26.3-5 pu:7:123.1-4 pu:8:12.4 pu:8:66.5 pu:8:68.5-69.4 pu:9:104.4 pu:10:42.4-6 pu:10:44.3 pu:10:94.1-7 pu:10:108.2 pu:11:1.2-3 pu:11:71.6 pu:11:90.7 pu:13:86.4-6 pu:13:117.4 pu:13:122.3 pu:13:124.4 pu:13:146.7 pu:14:79.4 pu:14:151.4-6 pu:15:67.1-5 pu:15:72.5-6 pu:15:112.3-5 pu:15:132.3-5 pu:16:18.4 pu:16:32.5-8 pu:16:40.3 pu:16:89.5-6 pu:16:108.8 pu:16:123.2 pu:16:141.1 pu:17:97.6-7 pu:19:63.1-3 pu:19:76.4 pu:19:92.6 pu:19:113.2 pu:19:125.6-7 pu:20:48.6-9 pu:20:94.2-3 pu:20:136.5 pu:21:13.5 pu:21:20.6 pu:21:72.2-3 pu:21:83.2-3 pu:22:66.4 pu:23:11.3 pu:23:58.5 pu:23:74.7 pu:23:81.6 pu:23:91.4 pu:25:70.1-3 pu:27:6.5 pu:27:24.7 pu:27:58.3-4 pu:28:91.1-3 pu:28:125.6 pu:30:83.5 pu:30:142.4 pu:31:23.6-24.10 pu:31:139.4-6 pu:33:1.1 pu:33:36.4 pu:33:44.3 pu:33:59.7 pu:33:71.4 pa:1:1.4-7 pa:1:62.4-6 pa:1:74.2-6 pa:1:105.5 pa:1:107.3-4 pa:2:29.5 pa:2:42.5 pa:2:131.2-4 pa:3:32.2-4 pa:3:69.7-8 pa:3:75.4-8 pa:3:90.2-3 pa:3:108.1 pa:4:36.6-8 pa:4:45.3 pa:4:96.6-7 pa:4:116.4-8 pa:4:118.4-5 pa:4:123.2-6 pa:5:8.5-7 pa:5:19.5 pa:5:27.2 pa:5:28.5 pa:5:118.2-9 pa:6:4.10 pa:6:11.5-6 pa:6:23.2 pa:6:88.2-4 pa:6:111.2 pa:7:1.3 pa:7:30.6 pa:7:47.3 pa:7:56.3 pa:7:80.5-6 pa:7:91.3 pa:7:103.3 pa:7:109.1-3 pa:7:115.5 pa:7:119.8 pa:7:143.1-3 pa:8:90.6 pa:8:101.3-9 pa:9:62.5 pa:9:73.1 pa:9:105.3-7 pa:10:3.1-5 pa:10:50.2-4 pa:10:53.3 pa:10:56.7 pa:10:140.8 pa:11:20.4-6 pa:11:109.3-8 pa:12:17.5 pa:12:40.2-6 pa:12:93.6 pa:12:132.5 pa:13:33.4 pa:13:45.2-10 pa:13:54.4-6 pa:13:80.3-4 pa:14:28.1-6 pa:14:47.4-6 pa:14:89.7 pa:14:96.5 pa:15:6.2-5 pa:15:29.2 pa:15:47.5-7 pa:15:56.2-5 pa:15:74.2-4 pa:16:143.2 pa:17:33.4 pa:18:4.6 pa:18:6.3-7 pa:18:109.1-4 pa:18:118.5-119.5 pa:18:129.4-6 pa:19:40.3-7 pa:19:50.5-51.9 pa:19:87.5-6 pa:20:65.4-5 pa:20:77.2-4 pa:20:110.5 pa:20:122.7 pa:20:132.2-4 pa:20:134.6 pa:20:138.5 pa:21:50.4-7 pa:21:87.1-3 pa:21:92.5 pa:21:114.4 pa:22:80.5 pa:22:83.7 pa:22:95.8 pa:23:114.5 pa:23:137.2 pa:24:4.5 pa:24:113.6 pa:24:130.8 pa:25:11.4 pa:25:41.1-3 pa:25:63.5 pa:25:72.6-7 pa:25:90.5 pa:26:17.1-3 pa:26:18.3 pa:26:38.5-7 pa:26:40.5-6 pa:26:48.6 pa:26:56.8 pa:26:65.2-4 pa:26:84.3-4 pa:26:106.6-7 pa:26:109.7 pa:26:134.1 pa:26:134.6-8 pa:26:136.2 pa:27:36.3-5 pa:27:57.4 pa:27:61.2-4 pa:27:105.2 pa:27:110.2-4 pa:27:114.1-4 pa:28:38.4-6 pa:28:95.2-3 pa:28:128.8 pa:29:18.6-8 pa:29:21.4 pa:29:77.5 pa:29:136.1-3 pa:29:143.2-4 pa:30:41.3-4 pa:30:97.4 pa:30:122.3 pa:30:126.5-8 pa:30:145.6 pa:31:5.4-7 pa:31:93.5-7 pa:31:107.5 pa:32:71.4-6 pa:32:93.5 pa:32:113.8 pa:32:142.6-7 pa:33:27.4-6 pa:33:40.4 pa:33:43.3-5 pa:33:54.2-4 pa:33:67.2-3 pa:33:77.2-3 pa:33:81.5-6 pa:33:83.5-7 pa:33:110.3-4 pa:33:116.2-4 pa:33:124.2-3 pa:33:145.1-10
+Dio	DEITY	275	periphrasis,proper	'l pïo Padre | Alfa e O | Amore | Colui che mai non vide cosa nova | Colui che volse il sesto | Colui lo cui saver tutto trascende | Dei | Deo | Deus | Deï | Dio | Domine | El | Elì | Elïòs | I | Iddio | La prima luce | Lo sommo Ben | Padre nostro | Patris mei | Quei che dipinge lì | Quell' uno e due e tre | Quello infinito e ineffabil bene | Segnor mio | Sol | alto fattore | amor che 'l ciel governi | avversario d'ogne male | chi tutto discerne | colui ch'a tanto ben sortillo | colui ch'ogne torto disgrava | colui che 'l cinge | colui che la 'nnamora | colui che qui ne cerne | colui che sì nasconde lo suo primo perché | colui che ti fece | colui che tutto move | colui che tutto vede | divina podestate | divino 'ntelletto | etterno valore | fonte ond' ogne ver deriva | giusto Sire | giusto rege | il nostro Sire | il primo amore | il re de l'universo | il sommo bene | il sommo duce | l'alta luce | l'alta provedenza | l'altissimo lume | l'alto Padre | l'alto Sire | l'alto Sol | l'alto amor | l'alto lume | l'amor che move il sole e l'altre stelle | l'amor divino | l'etterna fontana | l'etterna luce | l'etterno amore | l'etterno fonte | l'etterno lume | l'etterno piacere | l'etterno spiro | l'etterno valor | l'ortolano etterno | l'ultima salute | la Virtù | la bontà infinita | la destra del cielo | la divina bontade | la divina bontà | la favilla pura | la luce etterna | la mente ch'è da sé perfetta | la mente divina | la mente in che s'inizia tuo moto e tua virtute | la mente profonda | la prima cagion | la prima equalità | la somma beninanza | la somma essenza | la supprema possanza | la verace luce | la virtù divina | la viva giustizia | lieto fattore | lo 'mperador che sempre regna | lo bene di là dal qual non è a che s'aspiri | lo motor primo | lo nostro Imperadore | lo primo e ineffabile Valore | lo rege etterno | luce etterna | lui che tutto giuggia | lume che per tutto il ciel si spazia | prima virtù | primo amante | primo amor | primo amore | primo ben | primo foco | primo vero | punto fisso | quei che la dà | quei che leva quando e cui li piace | quei che puote | quei che vede e puote | quei che volontier perdona | quel Segnor | quel bene che non ha fine e sé con sé misura | quel ch'è primo | quel valor che l'uno e l'altro fece | quello imperador che là sù regna | sol che sempre verna | somma luce | somma sapïenza | sommo ben | sommo bene | sommo duce | sommo rege | trino e uno | valor ch'ordinò e provide | valore infinito | verace autore | verace speglio | vero ben | viva luce etterna | vivo lume | vivo raggio	i:1:39.6-8 i:1:124.2-7 i:1:131.3 i:2:16.4-7 i:2:91.5 i:2:103.5 i:3:4.5-6 i:3:5.3-4 i:3:6.2-3 i:3:6.6-7 i:3:39.5 i:3:63.2 i:3:103.2 i:3:108.6 i:3:122.8 i:4:38.5 i:5:36.3-5 i:5:91.4-8 i:7:19.4 i:7:73.1-6 i:8:60.2 i:10:102.5-7 i:11:26.4 i:11:31.2 i:11:51.4 i:11:74.5 i:11:84.2 i:11:96.1-3 i:11:100.2-3 i:11:105.6 i:12:119.7 i:14:16.4 i:14:70.1 i:19:2.5 i:19:10.2-3 i:20:19.2 i:23:55.2-4 i:24:119.4 i:25:3.3 i:25:14.5 i:29:56.2-4 pu:2:29.5 pu:2:95.2-9 pu:2:123.7 pu:3:32.3-4 pu:3:120.3-6 pu:3:122.2-4 pu:3:126.3 pu:3:134.5-7 pu:4:129.4 pu:5:56.5 pu:5:104.4 pu:6:42.5 pu:6:93.6 pu:7:5.7 pu:7:26.3-5 pu:7:123.1-4 pu:8:12.4 pu:8:66.5 pu:8:68.5-69.4 pu:9:104.4 pu:10:42.4-6 pu:10:44.3 pu:10:94.1-7 pu:10:108.2 pu:11:1.2-3 pu:11:71.6 pu:11:90.7 pu:13:86.4-6 pu:13:117.4 pu:13:122.3 pu:13:124.4 pu:13:146.7 pu:14:79.4 pu:14:151.4-6 pu:15:67.1-5 pu:15:72.5-6 pu:15:112.3-5 pu:15:132.3-5 pu:16:18.4 pu:16:32.5-8 pu:16:40.3 pu:16:89.5-6 pu:16:108.8 pu:16:123.2 pu:16:141.1 pu:17:97.6-7 pu:19:63.1-3 pu:19:76.4 pu:19:92.6 pu:19:113.2 pu:19:125.6-7 pu:20:48.6-9 pu:20:94.2-3 pu:20:136.5 pu:21:13.5 pu:21:20.6 pu:21:72.2-3 pu:21:83.2-3 pu:22:66.4 pu:23:11.3 pu:23:58.5 pu:23:74.7 pu:23:81.6 pu:23:91.4 pu:25:70.1-3 pu:27:6.5 pu:27:24.7 pu:27:58.3-4 pu:28:91.1-3 pu:28:125.6 pu:30:83.5 pu:30:142.4 pu:31:23.6-24.10 pu:31:139.4-6 pu:33:1.1 pu:33:36.4 pu:33:44.3 pu:33:59.7 pu:33:71.4 pa:1:1.4-7 pa:1:62.4-6 pa:1:74.2-6 pa:1:105.5 pa:1:107.3-4 pa:2:29.5 pa:2:42.5 pa:2:131.2-4 pa:3:32.2-4 pa:3:69.7-8 pa:3:75.4-8 pa:3:90.2-3 pa:3:108.1 pa:4:36.6-8 pa:4:45.3 pa:4:96.6-7 pa:4:116.4-8 pa:4:118.4-5 pa:4:123.2-6 pa:5:8.5-7 pa:5:19.5 pa:5:27.2 pa:5:28.5 pa:5:118.2-9 pa:6:4.10 pa:6:11.5-6 pa:6:23.2 pa:6:88.2-4 pa:6:111.2 pa:7:1.3 pa:7:30.6 pa:7:47.3 pa:7:56.3 pa:7:80.5-6 pa:7:91.3 pa:7:103.3 pa:7:109.1-3 pa:7:115.5 pa:7:119.8 pa:7:143.1-3 pa:8:90.6 pa:8:101.3-9 pa:9:62.5 pa:9:73.1 pa:9:105.3-7 pa:10:3.1-5 pa:10:50.2-4 pa:10:53.3 pa:10:56.7 pa:10:140.8 pa:11:20.4-6 pa:11:109.3-8 pa:12:17.5 pa:12:40.2-6 pa:12:93.6 pa:12:132.5 pa:13:33.4 pa:13:45.2-10 pa:13:54.4-6 pa:13:80.3-4 pa:14:28.1-6 pa:14:47.4-6 pa:14:89.7 pa:14:96.5 pa:15:6.2-5 pa:15:29.2 pa:15:47.5-7 pa:15:56.2-5 pa:15:74.2-4 pa:16:143.2 pa:17:33.4 pa:18:4.6 pa:18:6.3-7 pa:18:109.1-4 pa:18:118.5-119.5 pa:18:129.4-6 pa:19:40.3-7 pa:19:50.5-51.9 pa:19:87.5-6 pa:20:65.4-5 pa:20:77.2-4 pa:20:110.5 pa:20:122.7 pa:20:132.2-4 pa:20:134.6 pa:20:138.5 pa:21:50.4-7 pa:21:87.1-3 pa:21:92.5 pa:21:114.4 pa:22:80.5 pa:22:83.7 pa:22:95.8 pa:23:114.5 pa:23:137.2 pa:24:4.5 pa:24:113.6 pa:24:130.8 pa:25:11.4 pa:25:41.1-3 pa:25:63.5 pa:25:72.6-7 pa:25:90.5 pa:26:17.1-3 pa:26:18.3 pa:26:38.5-7 pa:26:40.5-6 pa:26:48.6 pa:26:56.8 pa:26:65.2-4 pa:26:84.3-4 pa:26:106.6-7 pa:26:109.7 pa:26:134.1 pa:26:134.6-8 pa:26:136.2 pa:27:24.7 pa:27:36.3-5 pa:27:57.4 pa:27:61.2-4 pa:27:105.2 pa:27:110.2-4 pa:27:114.1-4 pa:28:38.4-6 pa:28:95.2-3 pa:28:128.8 pa:29:18.6-8 pa:29:21.4 pa:29:77.5 pa:29:136.1-3 pa:29:143.2-4 pa:30:41.3-4 pa:30:97.4 pa:30:122.3 pa:30:126.5-8 pa:30:145.6 pa:31:5.4-7 pa:31:93.5-7 pa:31:107.5 pa:32:71.4-6 pa:32:93.5 pa:32:113.8 pa:32:142.6-7 pa:33:27.4-6 pa:33:40.4 pa:33:43.3-5 pa:33:54.2-4 pa:33:67.2-3 pa:33:77.2-3 pa:33:81.5-6 pa:33:83.5-7 pa:33:110.3-4 pa:33:116.2-4 pa:33:124.2-3 pa:33:145.1-10
 Dio Padre	DEITY	1	proper	Padre	pa:27:1.2
 Diogene	PERSON	1	proper	Dïogenès	i:4:137.1
 Diomede	PERSON	1	proper	Dïomede	i:26:56.3
@@ -379,7 +376,7 @@ Draghignazzo	CREATURE	2	proper	Draghignazzo	i:21:121.5 i:22:73.1
 Duera	GROUP	1	proper	Duera	i:32:116.7
 Durazzo	PLACE	1	proper	Durazzo	pa:6:65.3
 DXV	PERSON	2	periphrasis	messo di Dio | un cinquecento diece e cinque	pu:33:43.3-7 pu:33:44.1-3
-Dèi pagani	DEITY	3	periphrasis,proper	dèi | dèi falsi e bugiardi	i:1:72.5-8 i:31:95.7 pu:15:98.5
+Dèi pagani	DEITY	1	periphrasis	dèi falsi e bugiardi	i:1:72.5-8
 Ebrei	GROUP	7	demonym,periphrasis	Ebree | Ebrei | la gente a cui il mar s'aperse | la gente che perdé Ierusalemme | la gente ingrata, mobile e retrosa	pu:4:83.5 pu:18:134.2-9 pu:23:29.1-5 pu:24:124.4 pa:5:49.6 pa:32:17.5 pa:32:132.1-6
 Ebro	PLACE	2	proper	Ebro | Ibero	pu:27:3.2 pa:9:89.2
 Ecuba	PERSON	1	proper	Ecuba	i:30:16.1
@@ -484,8 +481,8 @@ Folo	CREATURE	1	proper	Folo	i:12:72.4
 Fonte Branda	PLACE	1	proper	Fonte Branda	i:30:78.2-3
 Forese	PERSON	3	proper	Forese	pu:23:48.6 pu:23:76.5 pu:24:74.1
 Forlì	PLACE	2	proper	Forlì	i:16:99.3 pu:24:32.5
-Fortuna	DEITY	8	periphrasis,proper	Fortuna | colei ch'è tanto posta in croce | fortuna | general ministra e duce	i:7:62.9 i:7:68.2 i:7:78.2-5 i:7:91.3-9 i:13:98.4 i:15:93.4 i:15:95.3 pa:16:84.6
-Fossa quinta	PLACE	1	proper	fossa quinta	i:23:56.5-6
+Fortuna	DEITY	7	periphrasis,proper	Fortuna | colei ch'è tanto posta in croce | fortuna | general ministra e duce	i:7:62.9 i:7:68.2 i:7:78.2-5 i:7:91.3-9 i:15:93.4 i:15:95.3 pa:16:84.6
+Fossa quinta	PLACE	1	periphrasis	fossa quinta	i:23:56.5-6
 Fotin	PERSON	1	proper	Fotin	i:11:9.4
 Fra Dolcino	PERSON	1	proper	Dolcin	i:28:55.5
 Francesca da Rimini	PERSON	2	proper	Francesca | francesca	i:5:116.3 i:29:123.4
@@ -542,7 +539,7 @@ Gianni Schicchi	PERSON	1	proper	Gianni Schicchi	i:30:32.6-7
 Giano	DEITY	1	proper	Giano	pa:6:81.5
 Giasone	PERSON	3	proper	Iasón	i:18:86.3 i:19:85.2 pa:2:18.2
 Gigante	CREATURE	1	periphrasis	quel feroce drudo	pu:32:155.4-6
-Giganti	GROUP	4	periphrasis,proper	Giganti | giganti | i figli de la terra	i:31:31.7 i:31:95.3 i:31:121.4-8 pu:12:33.6
+Giganti	GROUP	2	periphrasis,proper	Giganti | i figli de la terra	i:31:121.4-8 pu:12:33.6
 Ginevra	PERSON	1	proper	Ginevra	pa:16:15.6
 Giocasta	PERSON	1	proper	Giocasta	pu:22:56.6
 Giordano	PLACE	2	proper	Iordan	pu:18:135.3 pa:22:94.2
@@ -579,16 +576,16 @@ Gorgona	PLACE	1	proper	Gorgona	i:33:82.6
 Governolo	PLACE	1	proper	Governol	i:20:78.3
 Graffiacane	CREATURE	2	proper	Graffiacan | Graffiacane	i:21:122.4 i:22:34.2
 Graziano	PERSON	1	proper	Grazïan	pa:10:104.2
-Greci	GROUP	9	demonym	Greci | gente argolica | greci | greco	i:26:75.4 i:28:84.6-7 i:30:98.7 pu:9:39.5 pu:22:88.7 pu:22:108.1 pa:5:69.7 pa:16:89.2 pa:20:57.7
+Greci	GROUP	10	demonym	Greci | Greco | gente argolica | greci | greco	i:26:75.4 i:28:84.6-7 i:30:98.7 i:30:122.3 pu:9:39.5 pu:22:88.7 pu:22:108.1 pa:5:69.7 pa:16:89.2 pa:20:57.7
 Grecia	PLACE	1	proper	Grecia	i:20:108.3
 Gregorio	PERSON	2	proper	Gregorio	pu:10:75.2 pa:28:133.2
-Grifone	CREATURE	10	periphrasis,proper	grifon | grifone | l'animal binato | la biforme fera | la doppia fiera	pu:29:108.6 pu:30:8.5 pu:31:113.4 pu:31:120.5 pu:31:122.1-3 pu:32:26.3 pu:32:43.3 pu:32:47.5-7 pu:32:89.5 pu:32:96.5-7
+Grifone	CREATURE	3	periphrasis	l'animal binato | la biforme fera | la doppia fiera	pu:31:122.1-3 pu:32:47.5-7 pu:32:96.5-7
 Gualandi	GROUP	1	proper	Gualandi	i:33:32.1
 Gualdo Tadino	PLACE	1	proper	Gualdo	pa:11:48.6
 Gualdrada	PERSON	1	proper	Gualdrada	i:16:37.6
 Gualterotti	GROUP	1	proper	Gualterotti	pa:16:133.3
 Guascogna	PLACE	1	proper	Guascogna	pu:20:66.6
-Guasconi	GROUP	1	demonym	Guaschi	pa:27:58.6
+Guasconi	GROUP	2	demonym	Guaschi | Guasco	pa:17:82.5 pa:27:58.6
 Gubbio	PLACE	1	proper	Agobbio	pu:11:80.4
 Guelfi	GROUP	1	demonym	Guelfi	pa:6:107.2
 Guelfi Bianchi	GROUP	1	demonym	Bianco	i:24:150.4
@@ -663,7 +660,6 @@ Leandro	PERSON	1	proper	Leandro	pu:28:73.4
 Learco	PERSON	1	proper	Learco	i:30:10.7
 Leda	PERSON	1	proper	Leda	pa:27:98.5
 Lemno	PLACE	1	proper	Lenno	i:18:88.7
-Leone	CREATURE	1	proper	leone	i:1:45.8
 Leone (costellazione)	ASTRONOMY	2	proper	Leon | Leone	pa:16:37.3 pa:21:14.6
 Lerici	PLACE	1	proper	Lerice	pu:3:49.2
 Lete	PLACE	10	periphrasis,proper	Letè | bel fiume | fiume sacro | quella, che nulla nasconde	i:14:131.3 i:14:136.1 pu:26:108.2 pu:28:30.3-6 pu:28:62.7-8 pu:28:130.2 pu:30:143.2 pu:31:1.8-9 pu:33:96.4 pu:33:123.5
@@ -685,18 +681,18 @@ Logudoro	PLACE	1	proper	Logodoro	i:22:89.2
 Loira (Era)	PLACE	1	proper	Era	pa:6:59.4
 Lombardi	GROUP	5	demonym	Lombardi | Lombardo | lombarda | lombardi | lombardo	i:1:68.6 i:22:99.3 i:27:20.7 pu:6:61.6 pu:16:46.1
 Longobardi	GROUP	1	periphrasis	il dente longobardo	pa:6:94.3-5
-Lonza	CREATURE	3	periphrasis,proper	la lonza a la pelle dipinta | lonza | quella fiera a la gaetta pelle	i:1:32.2 i:1:42.2-7 i:16:108.2-7
+Lonza	CREATURE	2	periphrasis	la lonza a la pelle dipinta | quella fiera a la gaetta pelle	i:1:42.2-7 i:16:108.2-7
 Lorenzo	PERSON	1	proper	Lorenzo	pa:4:83.3
 Luca	PERSON	1	proper	Luca	pu:21:7.7
 Lucano	PERSON	2	proper	Lucano	i:4:90.8 i:25:94.2
 Lucca	PLACE	3	proper	Lucca	i:18:122.6 i:33:30.6 pu:24:35.11
-Lucifero	CREATURE	19	periphrasis,proper	'l perverso che cadde di qua sù | 'l primo superbo | Belzebù | Dite | Lo 'mperador del doloroso regno | Lucifero | Satàn | antico avversaro | colui che fu nobil creato più ch'altra creatura | colui che tu vedesti da tutti i pesi del mondo costretto | diavol | la creatura ch'ebbe il bel sembiante | padre di menzogna | vermo reo	i:7:1.2 i:7:1.4 i:11:65.7 i:12:39.3 i:23:143.2 i:23:144.6-8 i:31:143.1 i:34:18.1-7 i:34:20.2 i:34:28.1-5 i:34:89.1 i:34:108.4-5 i:34:127.6 pu:11:20.5-6 pu:12:25.2-26.4 pu:14:146.3-4 pa:19:46.6-8 pa:27:26.8-27.5 pa:29:56.3-57.7
+Lucifero	CREATURE	18	periphrasis,proper	'l perverso che cadde di qua sù | 'l primo superbo | Belzebù | Dite | Lo 'mperador del doloroso regno | Lucifero | Satàn | antico avversaro | colui che fu nobil creato più ch'altra creatura | colui che tu vedesti da tutti i pesi del mondo costretto | la creatura ch'ebbe il bel sembiante | padre di menzogna | vermo reo	i:7:1.2 i:7:1.4 i:11:65.7 i:12:39.3 i:23:144.6-8 i:31:143.1 i:34:18.1-7 i:34:20.2 i:34:28.1-5 i:34:89.1 i:34:108.4-5 i:34:127.6 pu:11:20.5-6 pu:12:25.2-26.4 pu:14:146.3-4 pa:19:46.6-8 pa:27:26.8-27.5 pa:29:56.3-57.7
 Lucio Giunio Bruto	PERSON	1	proper	Bruto	i:4:127.3
 Lucrezia	PERSON	2	proper	Lucrezia	i:4:128.1 pa:6:41.4
 Luigi	PERSON	1	proper	Luigi	pu:20:50.9
 Luna	ASTRONOMY	8	periphrasis,proper	l'etterna margarita | la prima stella | la spera più tarda | luna | quel ciel c'ha minor li cerchi sui	i:2:78.2-9 i:26:131.8 pu:10:14.8 pu:19:2.7 pa:1:115.8 pa:2:30.6-8 pa:2:34.4-6 pa:3:51.4-7
 Luni	PLACE	2	proper	Luni	i:20:47.5 pa:16:73.4
-Lupa	CREATURE	3	periphrasis,proper	antica lupa | la bestia sanza pace | lupa	i:1:49.3 i:1:58.4-7 pu:20:10.4-5
+Lupa	CREATURE	2	periphrasis	antica lupa | la bestia sanza pace	i:1:58.4-7 pu:20:10.4-5
 Lérida (Ilerda)	PLACE	1	proper	Ilerda	pu:18:101.5
 Maccabei	GROUP	1	proper	Maccabei	i:19:86.2
 Maccario	PERSON	1	proper	Maccario	pa:22:49.3
@@ -844,7 +840,7 @@ Orse	ASTRONOMY	2	proper	Orse	pu:4:65.4 pa:2:9.7
 Orsini	GROUP	1	demonym	orsatti	i:19:71.6
 Orso	PERSON	1	proper	Orso	pu:6:19.3
 Osanna	WORK	1	proper	Osanna	pu:29:51.7
-Ottava Bolgia	PLACE	1	proper	ottava bolgia	i:26:32.2-3
+Ottava Bolgia	PLACE	1	periphrasis	ottava bolgia	i:26:32.2-3
 Ottaviano degli Ubaldini	PERSON	1	periphrasis	'l Cardinale	i:10:120.2-3
 Ottocaro II di Boemia	PERSON	1	proper	Ottacchero	pu:7:100.1
 Ovidio	PERSON	2	proper	Ovidio	i:4:90.1 i:25:97.7
@@ -977,6 +973,7 @@ Roberto il Guiscardo	PERSON	2	proper	Ruberto Guiscardo	i:28:14.4-5 pa:18:48.5-6
 Roboamo	PERSON	1	proper	Roboàm	pu:12:46.2
 Rodano	PLACE	3	proper	Rodano	i:9:112.6 pa:6:60.5 pa:8:59.2
 Rodolfo I d'Asburgo	PERSON	2	proper	Ridolfo | Rodolfo	pu:7:94.1 pa:8:72.8
+Rodopei	GROUP	1	demonym	Rodopëa	pa:9:100.3
 Roma	PLACE	19	periphrasis,proper	Roma | lo loco santo	i:1:71.4 i:2:20.7 i:2:23.4-6 i:14:105.2 i:31:59.8 pu:6:112.6 pu:16:106.2 pu:16:127.7 pu:18:80.9 pu:21:89.7 pu:29:115.3 pu:32:102.3 pa:6:57.5 pa:9:140.2 pa:15:126.8 pa:16:10.6 pa:24:63.4 pa:27:62.3 pa:31:34.2
 Romagna	PLACE	4	proper	Romagna	i:27:37.1 i:33:154.6 pu:5:69.4 pu:15:44.7
 Romagnoli	GROUP	2	demonym	Romagnuoli	i:27:28.3 pu:14:99.2
@@ -990,7 +987,7 @@ Rue du Fouarre (Vico degli Strami)	PLACE	1	proper	Vico de li Strami	pa:10:137.4-
 Ruggieri	PERSON	1	proper	Ruggieri	i:33:14.6
 Rupe Tarpea	PLACE	1	proper	Tarpëa	pu:9:137.1
 Rut	PERSON	1	periphrasis	colei che fu bisava al cantor	pa:32:10.6-11.5
-Sabbione	PLACE	1	proper	orribil sabbione	i:13:19.6-7
+Sabbione	PLACE	1	periphrasis	orribil sabbione	i:13:19.6-7
 Sabellio	PERSON	1	proper	Sabellio	pa:13:127.3
 Sabello	PERSON	1	proper	Sabello	i:25:95.3
 Sabini	GROUP	1	demonym	Sabine	pa:6:40.10
@@ -1047,7 +1044,7 @@ Sciro	PLACE	1	proper	Schiro	pu:9:37.7
 Scorpione	ASTRONOMY	2	periphrasis,proper	Scorpio | freddo animale che con la coda percuote la gente	pu:9:5.5-6.7 pu:25:3.9
 Scotto	PERSON	1	proper	Scotto	pa:19:122.4
 Secondo cerchio	PLACE	1	periphrasis	cerchio secondo	i:11:57.3-4
-Secondo girone	PLACE	3	periphrasis,proper	secondo giron | secondo girone	i:11:41.8-42.1 i:13:17.5-6 i:14:5.2-3
+Secondo girone	PLACE	3	periphrasis	secondo giron | secondo girone	i:11:41.8-42.1 i:13:17.5-6 i:14:5.2-3
 Selva oscura	PLACE	1	periphrasis	selva selvaggia e aspra e forte	i:1:5.2-7
 Semele	PERSON	2	proper	Semelè	i:30:2.2 pa:21:6.2
 Semifonte	PLACE	1	proper	Simifonti	pa:16:62.6
@@ -1060,7 +1057,7 @@ Sennaar	PLACE	1	proper	Sennaàr	pu:12:36.3
 Sennacherib	PERSON	1	proper	Sennacherìb	pu:12:53.2
 Serafini	DEITY	4	periphrasis,proper	Serafi | Serafin | Serafini | quei fuochi pii che di sei ali facen la coculla	pa:4:28.3 pa:8:27.6 pa:9:77.5-78.7 pa:28:99.4
 Serchio	PLACE	1	proper	Serchio	i:21:49.7
-Serpente	CREATURE	2	periphrasis,proper	la mala striscia | serpente	pu:8:100.7-9 pu:32:32.6
+Serpente	CREATURE	1	periphrasis	la mala striscia	pu:8:100.7-9
 Serse	PERSON	2	proper	Serse	pu:28:71.6 pa:8:124.8
 Sesto	PLACE	2	proper	Sesto	i:12:135.4 pu:28:74.4
 Sesto giro	PLACE	1	periphrasis	sesto giro	pu:22:2.8-9
@@ -1133,9 +1130,9 @@ Tegghiaio Aldobrandi	PERSON	1	proper	Tegghiaio Aldobrandi	i:16:41.2-3
 Temi	DEITY	1	proper	Temi	pu:33:47.2
 Tempio	PLACE	1	proper	Tempio	pu:20:93.3
 Terenzio	PERSON	1	proper	Terrenzio	pu:22:97.4
-Terra	ASTRONOMY	4	periphrasis,proper	Terra | mondo errante | terra	pu:29:119.6 pa:1:91.5 pa:1:117.3 pa:20:67.5-6
+Terra	ASTRONOMY	3	periphrasis,proper	Terra | mondo errante | terra	pu:29:119.6 pa:1:91.5 pa:20:67.5-6
 Terra Santa	PLACE	1	proper	Terra Santa	pa:9:125.6-7
-Terza bolgia	PLACE	1	proper	terza bolgia	i:19:6.5-6
+Terza bolgia	PLACE	1	periphrasis	terza bolgia	i:19:6.5-6
 Terzo cerchio	PLACE	1	periphrasis	terzo cerchio	i:6:7.4-5
 Teseo	PERSON	3	periphrasis,proper	'l duca d'Atene | Tesëo	i:9:54.5 i:12:17.6-9 pu:24:123.1
 Teti	DEITY	1	proper	Teti	pu:22:113.7
@@ -1226,6 +1223,7 @@ Verona	PLACE	2	proper	Verona	i:15:122.4 pu:18:118.8
 Veronica	PERSON	1	proper	Veronica	pa:31:104.5
 Verucchio	PLACE	1	proper	Verrucchio	i:27:46.9
 Vescovo di Trento	PERSON	1	periphrasis	'l trentino pastore	i:20:67.7-68.1
+Vexilla regis prodeunt	WORK	1	proper	Vexilla regis prodeunt	i:34:1.1-3
 Via Lattea	ASTRONOMY	1	proper	Galassia	pa:14:99.1
 Vicenza	PLACE	1	proper	Vincenza	pa:9:47.5
 Virgilio	PERSON	54	periphrasis,proper	'l cantor de' buccolici carmi | Questi che guida in alto li occhi miei | Virgilio | colui che l'ha qua sù condotto | colui da cu' io tolsi lo bello stilo | famoso saggio | gloria di Latin | il dolce pedagogo | l'alto dottore | la fida compagna | la scorta mia saputa e fida | le fidate spalle | li altri poeti onore e lume | lo più che padre | magnanimo quell' ombra | mar di tutto 'l senno | nostra maggior musa | pregio etterno del loco ond' io fui | quei che m'era ad ogne uopo soccorso | quel savio gentil | quella fonte che spandi di parlar sì largo fiume | sol che sani ogne vista turbata | virtù somma	i:1:79.5 i:1:79.7-80.7 i:1:82.3-8 i:1:86.4-87.3 i:1:89.4-5 i:2:44.3-5 i:7:3.2-4 i:8:7.6-10 i:10:4.2-3 i:11:91.2-7 i:19:61.2 i:23:124.5 i:29:4.2 i:31:133.1 pu:2:61.2 pu:3:4.5-7 pu:3:74.1 pu:6:67.2 pu:7:7.3 pu:7:16.2-4 pu:7:18.2-8 pu:8:42.4-6 pu:8:64.4 pu:10:53.5 pu:12:3.5-7 pu:13:79.1 pu:16:8.2-7 pu:18:2.1-3 pu:18:130.2-9 pu:19:28.2 pu:19:28.3 pu:21:14.6 pu:21:101.2 pu:21:103.2 pu:21:124.1-8 pu:21:125.3 pu:22:10.2 pu:22:57.2-6 pu:23:4.1-4 pu:23:130.1 pu:24:119.3 pu:27:20.2 pu:27:118.1 pu:27:126.4 pu:29:56.3 pu:30:46.4 pu:30:49.2 pu:30:50.3 pu:30:51.1 pu:30:55.3 pu:30:140.3-9 pa:15:26.4-6 pa:17:19.6 pa:26:118.6

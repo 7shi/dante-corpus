@@ -881,7 +881,7 @@
 {"line":121,"token":9,"word":"crepa","lemma":"crepare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[121,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[121,8]},{"role":"obl","target":[121,7]}]}
 {"line":122,"token":1,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[122,3]},{"role":"ccomp","target":[121,3]}],"checkpoint":true}
 {"line":122,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[122,3]}}
-{"line":122,"token":3,"word":"Greco","lemma":"greco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[122,1]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":122,"token":3,"word":"Greco","lemma":"greco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[122,1]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[122,3],"type":"demonym","category":"GROUP","canonical":"Greci","order":0}]}
 {"line":122,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[122,5]}}
 {"line":122,"token":5,"word":"lingua","lemma":"lingua","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[121,6]},"np":[{"start":4,"end":5,"order":1}]}
 {"line":122,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[122,8]}}

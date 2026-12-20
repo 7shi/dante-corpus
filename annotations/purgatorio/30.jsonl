@@ -50,7 +50,7 @@
 {"line":8,"token":2,"word":"prima","lemma":"prima","pos":"adverb","dep":{"rel":"advmod","head":[8,1]}}
 {"line":8,"token":3,"word":"tra","lemma":"tra","pos":"preposition","dep":{"rel":"case","head":[8,5]}}
 {"line":8,"token":4,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[8,5]}}
-{"line":8,"token":5,"word":"grifone","lemma":"grifone","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[8,1]},"np":[{"start":4,"end":7,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":5,"order":2}],"entities":[{"end":[8,5],"type":"proper","category":"CREATURE","canonical":"Grifone","order":0}]}
+{"line":8,"token":5,"word":"grifone","lemma":"grifone","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[8,1]},"np":[{"start":4,"end":7,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
 {"line":8,"token":6,"word":"ed","lemma":"e","pos":"conjunction","note":"euphonic","dep":{"rel":"cc","head":[8,7]}}
 {"line":8,"token":7,"word":"esso","lemma":"esso","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"conj","head":[8,5]},"np":[{"start":7,"end":7,"order":3}]}
 {"line":9,"token":1,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[9,2]}}

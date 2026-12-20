@@ -108,8 +108,8 @@ findings separately from accepted annotations. Use an
 
 Use `add_harness_args` and `config_from_args` in the driver entry point.
 Pass the targets, adapter and configuration to `CorpusRunner().run`.
-Return success only when the report's gate passes. For an independent
-seed task see [proper nouns](../proper_noun/proper_noun.py). Earlier
+Return success only when the report's gate passes. See the
+[review driver](../tools/review/driver.py) for an example. Earlier
 experiments and prompts are indexed in the [history](history/README.md).
 
 ## 3. Managing Prompts with `PROMPT.md` (`prompts.py`)
@@ -251,7 +251,7 @@ the following without writing a line of boilerplate:
 
 Unifying the terminal UI across every task driver is a primary goal of the
 harness: whether an operator runs `morph`, `case`, `np`, `dep`, `skel`,
-`entity`, or `proper_noun`, the display layout, progress bar, clocks, and
+or `entity`, the display layout, progress bar, clocks, and
 turn-by-turn feedback look and behave identically. Drivers must **never**
 instantiate `llm7shi.statusline.StatusLine` directly or write ad-hoc progress
 `print()` calls during a run — `CorpusRunner` owns the entire console lifecycle:
@@ -378,9 +378,9 @@ def test_review_adapter_with_self_correction_and_resume(tmp_path):
     assert stub2.calls == []
 ```
 
-See [`tests/test_drivers_harness.py`](../tests/test_drivers_harness.py) and
+See [`tests/test_review_driver.py`](../tests/test_review_driver.py) and
 [`tests/test_harness_apparatus.py`](../tests/test_harness_apparatus.py) for full
-examples of the independent seed driver and shared execution machinery.
+examples of the review driver and shared execution machinery.
 
 ---
 

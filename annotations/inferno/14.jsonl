@@ -28,7 +28,7 @@
 {"line":4,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[4,7]}}
 {"line":4,"token":7,"word":"parte","lemma":"partire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[4,4]},"predicate":[{"role":"subj","target":[5,3]},{"role":"obl","target":[4,5]},{"role":"obl:da","target":[5,5]}]}
 {"line":5,"token":1,"word":"lo","lemma":"lo","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[5,3]},"checkpoint":true}
-{"line":5,"token":2,"word":"secondo","lemma":"secondo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[5,3]},"entities":[{"end":[5,3],"type":"proper","category":"PLACE","canonical":"Secondo girone","order":0}]}
+{"line":5,"token":2,"word":"secondo","lemma":"secondo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[5,3]},"entities":[{"end":[5,3],"type":"periphrasis","category":"PLACE","canonical":"Secondo girone","order":0}]}
 {"line":5,"token":3,"word":"giron","lemma":"giro","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[4,7]},"np":[{"start":1,"end":5,"order":0},{"start":1,"end":3,"order":1},{"start":3,"end":3,"order":2}]}
 {"line":5,"token":4,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[5,5]}}
 {"line":5,"token":5,"word":"terzo","lemma":"terzo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[4,7]},"np":[{"start":5,"end":5,"order":3}]}

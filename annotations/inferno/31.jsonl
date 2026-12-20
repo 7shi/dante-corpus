@@ -217,7 +217,7 @@
 {"line":31,"token":4,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[31,1]},"predicate":[{"role":"subj","target":[31,5]}]}
 {"line":31,"token":5,"word":"torri","lemma":"torre","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[31,4]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":31,"token":6,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[31,7]}}
-{"line":31,"token":7,"word":"giganti","lemma":"gigante","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[31,5]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[31,7],"type":"proper","category":"GROUP","canonical":"Giganti","order":0}]}
+{"line":31,"token":7,"word":"giganti","lemma":"gigante","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[31,5]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":32,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[32,2]}}
 {"line":32,"token":2,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[31,4]},"predicate":[{"role":"subj","target":[31,5]},{"role":"obl:in","target":[32,4]}]}
 {"line":32,"token":3,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[32,4]}}
@@ -682,11 +682,11 @@
 {"line":94,"token":8,"word":"prove","lemma":"prova","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[94,5]},"np":[{"start":6,"end":8,"order":2}]}
 {"line":95,"token":1,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[95,4]},"checkpoint":true}
 {"line":95,"token":2,"word":"i","lemma":"lo","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[95,3]}}
-{"line":95,"token":3,"word":"giganti","lemma":"gigante","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[95,4]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[95,3],"type":"proper","category":"GROUP","canonical":"Giganti","order":0}]}
+{"line":95,"token":3,"word":"giganti","lemma":"gigante","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[95,4]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":95,"token":4,"word":"fer","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[94,5]},"predicate":[{"role":"subj","target":[95,3]},{"role":"obj","target":[95,5]},{"role":"obl:a","target":[95,7]}]}
 {"line":95,"token":5,"word":"paura","lemma":"paura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[95,4]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":95,"token":6,"word":"a'","lemma":"a+i","pos":"preposition+article","gender":"m.","number":"pl.","note":"elision","dep":{"rel":"case","head":[95,7]}}
-{"line":95,"token":7,"word":"dèi","lemma":"dio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[95,4]},"np":[{"start":7,"end":7,"order":2}],"entities":[{"end":[95,7],"type":"proper","category":"DEITY","canonical":"Dèi pagani","order":1}]}
+{"line":95,"token":7,"word":"dèi","lemma":"dio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[95,4]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":96,"token":1,"word":"le","lemma":"lo","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[96,2]}}
 {"line":96,"token":2,"word":"braccia","lemma":"braccio","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[96,9]},"np":[{"start":1,"end":5,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":96,"token":3,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[96,5]}}

@@ -10,7 +10,7 @@ For related documents:
 - **Quick reference, schema, and CLI usage**: [`README.md`](README.md)
 - **LLM prompt specification**: [`PROMPT.md`](PROMPT.md)
 - **Corrections applied when adopting the data**: [`CORRECTIONS.md`](CORRECTIONS.md)
-- **Proper-noun extraction seed**: [`../proper_noun/README.md`](../../../proper_noun/README.md)
+- **Proper-noun extraction seed**: Retired. Read the original instructions with `git show 37936fc:proper_noun/README.md`. For current queries see the [API and CLI](../../../dante_corpus/README.md).
 - **Repository-wide architecture & dependencies**: [`../ARCHITECTURE.md`](../../../ARCHITECTURE.md)
 - **Harness framework guide**: [Harness guide](../../HARNESS.md)
 

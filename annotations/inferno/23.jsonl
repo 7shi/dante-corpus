@@ -418,7 +418,7 @@
 {"line":56,"token":2,"word":"ministri","lemma":"ministro","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[56,1]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":56,"token":3,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[56,5]}}
 {"line":56,"token":4,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[56,5]}}
-{"line":56,"token":5,"word":"fossa","lemma":"fossa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[56,2]},"np":[{"start":4,"end":6,"order":2},{"start":5,"end":6,"order":3},{"start":5,"end":5,"order":4}],"entities":[{"end":[56,6],"type":"proper","category":"PLACE","canonical":"Fossa quinta","order":0}]}
+{"line":56,"token":5,"word":"fossa","lemma":"fossa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[56,2]},"np":[{"start":4,"end":6,"order":2},{"start":5,"end":6,"order":3},{"start":5,"end":5,"order":4}],"entities":[{"end":[56,6],"type":"periphrasis","category":"PLACE","canonical":"Fossa quinta","order":0}]}
 {"line":56,"token":6,"word":"quinta","lemma":"quinto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[56,5]}}
 {"line":57,"token":1,"word":"poder","lemma":"potere","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[57,7]},"np":[{"start":1,"end":4,"order":0},{"start":1,"end":1,"order":1}]}
 {"line":57,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[57,3]}}
@@ -1049,7 +1049,7 @@
 {"line":142,"token":8,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[142,9]}}
 {"line":142,"token":9,"word":"Bologna","lemma":"Bologna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[142,7]},"np":[{"start":9,"end":9,"order":2}],"entities":[{"end":[142,9],"type":"proper","category":"PLACE","canonical":"Bologna","order":0}]}
 {"line":143,"token":1,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[143,2]},"checkpoint":true}
-{"line":143,"token":2,"word":"diavol","lemma":"diavolo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[143,3]},"np":[{"start":1,"end":2,"order":1}],"entities":[{"end":[143,2],"type":"proper","category":"CREATURE","canonical":"Lucifero","order":0}]}
+{"line":143,"token":2,"word":"diavol","lemma":"diavolo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[143,3]},"np":[{"start":1,"end":2,"order":1}]}
 {"line":143,"token":3,"word":"vizi","lemma":"vizio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[142,7]},"np":[{"start":1,"end":4,"order":0},{"start":3,"end":4,"order":2}]}
 {"line":143,"token":4,"word":"assai","lemma":"assai","pos":"adverb","dep":{"rel":"advmod","head":[143,3]}}
 {"line":143,"token":5,"word":"tra","lemma":"tra","pos":"preposition","dep":{"rel":"case","head":[143,6]}}

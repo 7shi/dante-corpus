@@ -237,7 +237,7 @@
 {"line":31,"token":4,"word":"tutta","lemma":"tutto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[32,3]}}
 {"line":31,"token":5,"word":"risplendea","lemma":"risplendere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[32,3]},{"role":"obl:di","target":[31,3]}]}
 {"line":32,"token":1,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[32,3]},"checkpoint":true}
-{"line":32,"token":2,"word":"ottava","lemma":"ottavo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[32,3]},"entities":[{"end":[32,3],"type":"proper","category":"PLACE","canonical":"Ottava Bolgia","order":0}]}
+{"line":32,"token":2,"word":"ottava","lemma":"ottavo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[32,3]},"entities":[{"end":[32,3],"type":"periphrasis","category":"PLACE","canonical":"Ottava Bolgia","order":0}]}
 {"line":32,"token":3,"word":"bolgia","lemma":"bolgia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[31,5]},"np":[{"start":1,"end":3,"order":0}]}
 {"line":32,"token":4,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[32,8]}}
 {"line":32,"token":5,"word":"com'","lemma":"come","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[32,8]}}

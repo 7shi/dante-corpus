@@ -152,9 +152,9 @@
 {"line":24,"token":2,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[24,3]}}
 {"line":24,"token":3,"word":"presenza","lemma":"presenza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[23,8]},"np":[{"start":2,"end":7,"order":0}]}
 {"line":24,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[24,5]}}
-{"line":24,"token":5,"word":"Figliuol","lemma":"figliuolo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[24,3]},"np":[{"start":5,"end":7,"order":1}],"entities":[{"end":[24,7],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
+{"line":24,"token":5,"word":"Figliuol","lemma":"figliuolo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[24,3]},"np":[{"start":5,"end":7,"order":1}],"entities":[{"end":[24,7],"type":"periphrasis","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":24,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[24,7]}}
-{"line":24,"token":7,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[24,5]},"np":[{"start":7,"end":7,"order":2}]}
+{"line":24,"token":7,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[24,5]},"np":[{"start":7,"end":7,"order":2}],"entities":[{"end":[24,7],"type":"proper","category":"DEITY","canonical":"Dio","order":1}]}
 {"line":25,"token":1,"word":"fatt'","lemma":"fare","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[22,1]},{"role":"obj","target":[25,6]},{"role":"obl:di","target":[25,4]}]}
 {"line":25,"token":2,"word":"ha","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[25,1]}}
 {"line":25,"token":3,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[25,4]}}

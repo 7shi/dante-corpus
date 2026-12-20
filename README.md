@@ -29,6 +29,7 @@ The accepted `annotations/` files are tracked in Git and survive a rebuild.
 uv run dante-corpus text lines paradiso 20:103-105
 uv run dante-corpus text skel paradiso 20:103-105
 uv run dante-corpus text entity inferno 1:74 --format json
+uv run dante-corpus text proper-noun inferno 1 --format tsv
 uv run dante-corpus hash paradiso 20
 ```
 
@@ -43,6 +44,8 @@ for edge in passage.dep()[105]:
 
 The first word on line 105 depends on token 6 of line 103. A query can
 display a single verse while the annotation retains the cross-line link.
+Use `passage.proper_nouns()` for proper names and demonyms in verse order.
+The TSV command above derives one row per verse from accepted entity mentions.
 See the [CLI and Python reference](dante_corpus/README.md) for more views.
 
 ## Correct or generate annotations
@@ -71,7 +74,6 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 | `docs/pitfalls/`, `docs/history/` | [Worked examples](docs/pitfalls/README.md) and [original decisions](docs/history/README.md) |
 | `resources/entity/` | Gazetteer, reviewed decisions and derived catalog |
 | `tools/` | [Passage review](tools/review/README.md), skeleton review, rule census, dependency and entity utilities |
-| `proper_noun/` | Independent historical seed for entity annotation |
 
 [PLAN.md](PLAN.md) lists maintenance priorities.
 [Architecture](ARCHITECTURE.md) explains the data flow, design decisions

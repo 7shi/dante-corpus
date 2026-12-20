@@ -65,7 +65,6 @@ Consumers below are the principal internal uses, in addition to export.
 | Token number and surface word | Derived from normalized text and the versioned [tokenizer](../dante_corpus/tokenizer.py). Keep the original spelling. | All six annotation layers |
 | Parse-unit line membership | Derived from punctuation and the line limit in [sentence_groups](../dante_corpus/dep.py). | Case context, dependency checks and skeleton derivation |
 | Quote XML `id`, `line`, `col`, `marker`, optional `head` and nesting | Derived by the [quote scanner](../quotes/quotes.py) after speech and elision have been distinguished. Preserve editorial exceptions to normalization. | Quote API and downstream speech analysis |
-| Proper-noun seed line and literal names | Source line plus decisions about literal mentions. Keep the [seed](../proper_noun) separate from entity identity. | Entity bootstrap |
 
 ### Token decisions
 
@@ -90,9 +89,10 @@ Consumers below are the principal internal uses, in addition to export.
 | [skel](../dante_corpus/skel/derive.py) · `line`, `token`, `word` | Review predicate selection against morphology, dependencies and case. Derive the word from the selected token. | Predicate grouping, tuple IDs and propositions |
 | `role` | Review the derived relation, including preposition-specific obliques. A dependency `xcomp` can yield a skeleton `attr`. | Argument interpretation and validation |
 | `arg_line`, `arg_token` | Review subject selection, coordination, control and omitted arguments. Preserve the accepted target even when a validator accepts an alternative. | NP and entity joins, antecedents and pro-drop features |
-| [entity](../dante_corpus/entity.py) · `start_line`, `start_token`, `end_line`, `end_token` | Decision on mention extent, possibly across lines. Seed names and syntax supply evidence. | Mention indexing, overlap checks and argument joins |
+| [entity](../dante_corpus/entity.py) · `start_line`, `start_token`, `end_line`, `end_token` | Decision on mention extent, possibly across lines. Source wording and syntax supply evidence. | Mention indexing, overlap checks and argument joins |
 | `text` | Derived from the accepted boundaries and normalized source. | Alignment and display |
 | `mention_type`, `category`, `canonical` | Decisions on mention form, semantic class and identity. Keep periphrases and ambiguous references reviewable. | Entity lookup, grouping and downstream interpretation |
+| Proper names and demonyms | [Canto.proper_nouns()](../dante_corpus/README.md) selects accepted entity mentions in source order. | CLI display and TSV export |
 
 Processed empty lines in NP, skeleton and entity files carry export sentinels.
 Keep them distinct from unprocessed lines. A real predicate with an empty
