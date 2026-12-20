@@ -28,10 +28,10 @@ relocation of existing files until references and provenance are mapped.
 2. **8.2 [Audit](docs/SKELETON_AUDIT.md).** Compare the skeleton registry, implementation, generator
    and census. Distinguish registered, enabled and observed rules. Measure
    validation results instead of printing a fixed success statement.
-3. **8.3 Predicate specification.** Preserve D, S, N and V identifiers.
+3. **8.3 [Predicate specification](skel/RULES.md).** Preserve D, S, N and V identifiers.
    Explain the conditions under which a dependency `xcomp` yields a skeleton
    `attr` or a separate predicate. Check D4 and D7 together.
-4. **8.4 Other conventions.** Document morphology, pronoun slots,
+4. **8.4 [Other conventions](docs/rules/ANNOTATION.md).** Document morphology, pronoun slots,
    dependencies, nominal spans, mentions and cross-view checks.
 5. **8.5 Pitfalls.** Give each case a stable identifier, scope, passage,
    misleading reading, diagnosis, accepted analysis, review checklist and
