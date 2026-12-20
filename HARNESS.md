@@ -4,8 +4,12 @@ Use this guide for **every new script that calls a model**, including
 annotation review and knowledge-assisted correction. The current
 [review driver](tools/review/driver.py), [prompts](tools/review/PROMPT.md),
 [Makefile](tools/review/Makefile) and [offline tests](tests/test_review_driver.py)
-show the complete structure. See [KNOWLEDGE.md](KNOWLEDGE.md) for the
-Dante-specific review workflow.
+show the complete structure. See the [review workflow](docs/WORKFLOW.md#evaluate-a-proposed-reading)
+for linguistic decisions and the [driver instructions](tools/review/README.md)
+for running a passage review.
+
+The operator controls credentials and live model runs. Keep deterministic
+inventory, validation and document generation offline.
 
 A driver lives outside `dante_corpus/`. It supplies a `LayerAdapter` for
 the task and uses `CorpusRunner`, `add_harness_args` and `config_from_args`.

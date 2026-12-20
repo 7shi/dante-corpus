@@ -105,7 +105,7 @@ arguments, while `subj` with target `[0, 0]` records an implicit subject.
 New model-assisted tools use the [harness](HARNESS.md). The
 [review driver](tools/review/driver.py) reads a complete unit, checks
 citations against its snapshot and saves findings separately. The
-[knowledge guide](KNOWLEDGE.md) describes how to select relevant evidence
+[review workflow](docs/WORKFLOW.md#select-review-context) describes how to select relevant evidence
 without revealing held-out answers.
 
 ## What a token owns
@@ -296,7 +296,7 @@ describes the outstanding independent timing study.
 | 7.1–7.3. Exercise construction on Inferno 1 | [Cold start](experiments/BOOTSTRAP.md), [refinement](experiments/REFINE.md) and [workflow](docs/WORKFLOW.md) |
 | 7.4–7.5. Convert all cantos and switch readers and writers | [Migration record](docs/history/migration/MIGRATION.md), [store](dante_corpus/annotations.py), [reader comparison](tools/migration/read_parity.py) and [isolated editing](docs/EDITING.md#editing-a-jsonl-copy) |
 | 7.6–7.7. Retire the former layout and verify a fresh checkout | [Retirement](docs/history/migration/RETIREMENT.md) and [checkout verification](docs/history/migration/VERIFICATION.md) |
-| 8. Connect rules, correction history and review | [Knowledge guide](KNOWLEDGE.md), [verification](docs/VERIFICATION.md) and [review experiment](tools/review/EXPERIMENT.md) |
+| 8. Connect rules, correction history and review | [Review workflow](docs/WORKFLOW.md#evaluate-a-proposed-reading), [verification](docs/VERIFICATION.md) and [review experiment](tools/review/EXPERIMENT.md) |
 
 Commit `541aca1` preserves the original directories and drivers. For the
 earlier architecture use `git show 541aca1:ARCHITECTURE.md`.

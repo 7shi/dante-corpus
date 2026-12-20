@@ -117,6 +117,7 @@ def test_knowledge_section_links():
     guides = [
         *REPO_ROOT.glob("*.md"),
         REPO_ROOT / "dante_corpus/README.md",
+        REPO_ROOT / "tools/review/README.md",
         *(REPO_ROOT / "docs").rglob("*.md"),
         *(REPO_ROOT / "experiments").rglob("*.md"),
     ]

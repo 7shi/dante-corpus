@@ -1,6 +1,6 @@
 # Maintenance priorities
 
-See the [architecture](ARCHITECTURE.md) for scope and the [review guide](KNOWLEDGE.md) for evaluating proposed changes.
+See the [architecture](ARCHITECTURE.md) for scope and the [review workflow](docs/WORKFLOW.md#evaluate-a-proposed-reading) for evaluating proposed changes.
 
 ## Annotation review
 

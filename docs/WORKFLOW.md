@@ -7,8 +7,8 @@ inputs change. An ordinary read must never regenerate a judgment or
 contact a model.
 
 For a new canto, follow the [generation commands](#validation-and-generation).
-For a correction, open an [editing session](EDITING.md) on the
-accepted [token records](TOKEN_STORAGE.md). Keep source and quotation files
+For a correction, [evaluate the proposed reading](#evaluate-a-proposed-reading)
+against the accepted [token records](TOKEN_STORAGE.md). Keep source and quotation files
 fixed. The [migration record](history/migration/MIGRATION.md) covers importing an external
 TSV baseline.
 
@@ -70,6 +70,33 @@ TSV baseline.
 7. **Reconcile, validate and preview.** Run the shared cycle below.
    Only a reviewed candidate can be promoted. Keep identifiers and
    corpus-wide entity indexes consistent with accepted mentions.
+
+## Evaluate a proposed reading
+
+1. Locate the canto, line and token. Read the complete dependency unit
+   and check mentions that cross its boundaries. Record the current
+   reading and the proposed alternative.
+2. Check the [annotation conventions](rules/ANNOTATION.md) and
+   predicate rules in [English](rules/RULES.md) or
+   [Japanese](rules/RULES-ja.md). Use the [skeleton audit](SKELETON_AUDIT.md)
+   to distinguish mechanical predictions from reviewed exceptions.
+3. Compare [worked examples](pitfalls/README.md) and consult the
+   [inventory](INVENTORY.md) and [decision history](history/README.md)
+   for context. Check historical claims against the current token records.
+4. Inspect the [affected fields](#shared-correction-cycle)
+   together. Preview accepted corrections in an [editing session](EDITING.md).
+   Keep unresolved findings separate. Follow the [verification guide](VERIFICATION.md)
+   when updating rules, examples or tests.
+
+### Select review context
+
+Supply only guidance relevant to the construction. For an independent
+evaluation, exclude examples and historical notes that reveal the answer.
+Keep the passage, model and settings fixed when comparing guides. Record
+missed errors, false positives, review time and usage.
+
+For model-assisted review, follow the [passage review instructions](../tools/review/README.md).
+Check each finding against the source before applying the correction cycle below.
 
 ## Shared correction cycle
 
