@@ -854,7 +854,7 @@
 {"line":120,"token":1,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[120,3]}}
 {"line":120,"token":2,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[120,3]}}
 {"line":120,"token":3,"word":"errar","lemma":"errare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[119,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:per","target":[120,6]}]}
-{"line":120,"token":4,"word":"potrebbesi","lemma":"potere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"conditional","note":"enclitic","case":["reflexive"],"dep":{"rel":"aux","head":[120,3]},"np":[{"start":4,"end":4,"order":0,"text":"+si"}]}
+{"line":120,"token":4,"word":"potrebbesi","lemma":"potere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"conditional","note":"enclitic, impersonal","case":["reflexive"],"dep":{"rel":"aux","head":[120,3]},"np":[{"start":4,"end":4,"order":0,"text":"+si"}]}
 {"line":120,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[120,6]}}
 {"line":120,"token":6,"word":"poco","lemma":"poco","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[120,3]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":121,"token":1,"word":"Summae","lemma":"summae","pos":"adjective","gender":"f.","number":"sg.","note":"Latin","dep":{"rel":"amod","head":[121,2]},"entities":[{"end":[121,3],"type":"proper","category":"WORK","canonical":"Summae Deus clementiae","order":0}],"checkpoint":true}

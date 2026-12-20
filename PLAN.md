@@ -4,17 +4,15 @@ See the [architecture](ARCHITECTURE.md) for scope and the [review workflow](docs
 
 ## Annotation review
 
-- Follow up on the [voice and fused-slot review](docs/history/REFLEXIVES.md#voice-and-fused-slot-follow-up).
-  Check the remaining voice notes and fused verb forms in context.
-  Review mixed fused markers and the displayed component of a
-  token-level argument.
 - Check disagreements reported by readers against the source. A report
   should include an address, the observed reading and the proposed
   interpretation. Compare similar constructions before changing a rule.
-- Continue screening overlapping gaps with the
-  [bracket census](tools/dep/bracket_census.py). The
-  [review of Purgatorio 10](docs/history/skel/CORRECTIONS.md#46-the-two-senses-and-the-bracket-census)
-  records the finite quote and the first two attachment corrections.
+- The [voice and fused-slot follow-up](docs/history/REFLEXIVES.md#voice-and-fused-slot-follow-up)
+  and the [bracket-census triage](docs/history/skel/CORRECTIONS.md#46-the-two-senses-and-the-bracket-census)
+  resolved read-time component span selection, passive/impersonal D11
+  obliques, remaining passive voice notes on separate and fused `si`
+  forms, and seven overlapping-gap attachment errors (70 hyperbaton and
+  quoted-speech flags remain).
 
 ## Evaluation
 

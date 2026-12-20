@@ -434,5 +434,29 @@ The rerun reports 78 flagged lines, with zero cut coordinators and
 zero cut prepositions. The flag at *Purg.* 10:60 remains because the
 two sense names intervene around the quoted material. *Purg.* 6:103
 also keeps its flag. Its coordinated subject comes between the
-auxiliary and participle. The remaining flags are candidates for
-contextual review.
+auxiliary and participle.
+
+A full triage of the 78 flagged lines identified seven further attachment
+errors affecting predicate arguments or referents, reducing the overlapping-gap
+count to 70 (with zero cut coordinators and zero cut prepositions):
+
+- *Par.* 14:100–101 *facean nel profondo Marte quei raggi il venerabil segno*:
+  attach *nel* and adjectival *profondo* to *Marte* (`obl`), and promote
+  *il venerabil segno* from `appos` to `obj` of *facean*.
+- *Par.* 27:43–45 *ma per acquisto d'esto viver lieto ... sparser lo sangue*:
+  attach *ma* and *acquisto* to *sparser* (`cc`, `obl`) rather than *sangue*
+  on line 41.
+- *Inf.* 28:58–59 *che stretta di neve non rechi*: tag *stretta* as a noun
+  subject (`nsubj`) of *rechi* with *neve* as `nmod`.
+- *Purg.* 3:37–40 *State contenti ... e disïar vedeste*: coordinate *vedeste*
+  with the main clause *State* rather than *veder* inside the *se* clause.
+- *Purg.* 14:89–90 *ove nullo fatto s'è reda*: attach *ove* to *fatto* rather
+  than *reda*.
+- *Par.* 2:91–92 *ch'el si dimostra tetro ivi lo raggio*: treat anticipatory
+  *el* as `expl` and postverbal *lo raggio* as `nsubj` of *dimostra*.
+- *Par.* 23:16–18 *tra uno e altro quando ... del vedere lo ciel venir più e
+  più rischiarando*: treat substantivized *quando* as the head of the *tra*
+  oblique and attach *rischiarando* to *vedere* (`acl`).
+
+The remaining 70 flagged lines reflect legitimate hyperbaton and quoted
+speech.

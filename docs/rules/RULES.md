@@ -122,7 +122,7 @@ Apply D3, D5 and D4 before committing to a clause head. D6 runs on both sides of
 
 #### Rule `D1`: `clause_head_predicate`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **14,499** occurrences | **Change in Violations When Disabled**: 2,282 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **14,500** occurrences | **Change in Violations When Disabled**: 2,283 violations
 - **Formal Condition**: `deprel in {root, ccomp, xcomp, csubj, csubj:pass, advcl, acl, acl:relcl, parataxis}`
 - **Specification**: Admit a clause head after D5 and D4. Use its promoted copulas when D3 supplies them.
 - **Recorded examples**:
@@ -192,7 +192,7 @@ Resolve the target coordinate before assigning a role. Check both free and fused
 
 #### Rule `D7`: `core_and_clausal_arguments`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **19,799** occurrences | **Change in Violations When Disabled**: 11,806 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **19,798** occurrences | **Change in Violations When Disabled**: 11,805 violations
 - **Formal Condition**: `xcomp -> xcomp if predicate else attr, ccomp -> ccomp if predicate else obj`
 - **Specification**: Map nominal and clausal subjects to subj, including passive variants. Preserve obj and iobj subject to D12. Read legacy attr directly. Redirect clausal targets via D3 before testing membership in the predicate set.
 - **Recorded examples**:
@@ -414,7 +414,7 @@ Check structural integrity before interpreting a difference from the derived row
 
 #### Rule `V1`: `token_and_clausal_integrity`
 
-- **Category**: `integrity` | **Corpus Firing Count**: **17,627** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `integrity` | **Corpus Firing Count**: **17,628** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `in-unit bounds & word match; (0,0) only for subj/empty; arg==pred only for verb+pronoun; ccomp/xcomp in preds`
 - **Specification**: Check sentinel placement, predicate spelling, duplicate rows, self-reference and argument bounds. Require xcomp and ccomp targets to be predicates. Role vocabulary is checked separately.
 - **Recorded examples**:
@@ -425,7 +425,7 @@ Check structural integrity before interpreting a difference from the derived row
 
 #### Rule `V2`: `nominal_and_adverbial_admissibility`
 
-- **Category**: `membership` | **Corpus Firing Count**: **28,205** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `membership` | **Corpus Firing Count**: **28,204** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `arg in NP_heads | pronouns | predicates | adverbial_obl | ARG_DEPRELS`
 - **Specification**: Check non-null subject, object and oblique citations against nominal heads, pronouns, predicates and dependency arguments. Allow supported adverbs, fused forms, auxiliary and coordination links and eligible marker slots. Skip attr and clausal complements.
 - **Recorded examples**:
@@ -436,7 +436,7 @@ Check structural integrity before interpreting a difference from the derived row
 
 #### Rule `V3`: `single_role_per_argument_gate`
 
-- **Category**: `dual_role` | **Corpus Firing Count**: **32,958** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `dual_role` | **Corpus Firing Count**: **32,957** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `|roles(pred, arg)| <= 1 unless licensed by V4 multi-slot fused clitic`
 - **Specification**: Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`.
 - **Recorded examples**:
@@ -473,13 +473,13 @@ Check structural integrity before interpreting a difference from the derived row
 
 | ID | Name | Category | Section | Firing Count | Change in Violations When Disabled | Verified Sample | Summary |
 | :--- | :--- | :--- | :---: | ---: | ---: | :--- | :--- |
-| `D1` | `clause_head_predicate` | `derivation` | 1.1 | 14,499 | 2,282 | `inferno 1:2.2` | Admit a clause head after D5 and D4. Use its promoted copulas when D3 supplies them. |
+| `D1` | `clause_head_predicate` | `derivation` | 1.1 | 14,500 | 2,283 | `inferno 1:2.2` | Admit a clause head after D5 and D4. Use its promoted copulas when D3 supplies them. |
 | `D2` | `verb_with_argument_predicate` | `derivation` | 1.1 | 12 | 12 | `inferno 5:137.8` | After the first coordination pass, add any remaining verb with an argument child unless its relation is auxiliary or copular. |
 | `D3` | `copular_verb_promotion` | `derivation` | 1.1 | 1,473 | 3,485 | `inferno 1:4.6` | Promote each verbal copula of a nonverbal host and cite the host as attr. Redirect clausal links to the last copula. Its own subject takes precedence over the host’s subject. |
 | `D4` | `secondary_xcomp_filter` | `derivation` | 1.1 | 509 | 511 | `inferno 1:51.7` | Skip clause-head promotion for a nonverbal or untagged xcomp without argument or auxiliary children. D7 assigns the final role after copula redirection. |
 | `D5` | `connective_and_orphan_filter` | `derivation` | 1.1 | 11 | 1 | `inferno 19:114.4` | Skip conjunctions without argument children and nonverbal or untagged heads of orphan dependents in the clause-head pass. |
 | `D6` | `coordinate_predicate_promotion` | `derivation` | 1.1 | 2,995 | 415 | `inferno 1:9.1` | Follow the coordination chain to a predicate, copular host or clause head. Exclude conjunctions and gapped conjuncts. Nonverbs need an argument or auxiliary child. The second pass admits only person-marked verbs. |
-| `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,799 | 11,806 | `inferno 1:3.4` | Map nominal and clausal subjects to subj, including passive variants. Preserve obj and iobj subject to D12. Read legacy attr directly. Redirect clausal targets via D3 before testing membership in the predicate set. |
+| `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,798 | 11,805 | `inferno 1:3.4` | Map nominal and clausal subjects to subj, including passive variants. Preserve obj and iobj subject to D12. Read legacy attr directly. Redirect clausal targets via D3 before testing membership in the predicate set. |
 | `D8` | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,225 | 9,226 | `inferno 1:1.2` | Use the first case child by token index. Take the first lemma component before + and normalize it. Use plain obl when no lemma is available. |
 | `D9` | `auxiliary_stranded_arguments` | `derivation` | 1.2 | 2 | 2 | `inferno 16:105.4` | For a predicate outside the promoted copula path, recover non-subject argument relations absent from its direct children. An inverted nonverbal cop child supplies attr. |
 | `D10` | `fused_enclitic_arguments` | `derivation` | 1.2 | 402 | 403 | `inferno 1:59.2` | Read participant slots on a verb fused with pronouns. Cite the verb itself or the attached auxiliary carrying the pronouns. Skip auxiliaries promoted by D3. |
@@ -497,8 +497,8 @@ Check structural integrity before interpreting a difference from the derived row
 | `N2` | `np_head_equivalence` | `normalization` | 2.2 | 3 | 3 | `purgatorio 30:25.5` | Compare two distinct token citations inside a single nominal span on the same line. One citation must be the head of that span. |
 | `N3` | `multiword_preposition_stack` | `normalization` | 2.2 | 158 | 0 | `inferno 4:7.4` | Record a fixed child of the selected case marker. D8 still uses the marker lemma when this counter is disabled. |
 | `N4` | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,411 | 0 | `inferno 1:1.1` | Normalize preposition variants using the lemma table. Count changed spellings and compound lemmas. D8 splits off the first component independently. |
-| `V1` | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,627 | 0 | `inferno 1:2.2` | Check sentinel placement, predicate spelling, duplicate rows, self-reference and argument bounds. Require xcomp and ccomp targets to be predicates. Role vocabulary is checked separately. |
-| `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,205 | 0 | `inferno 1:1.2` | Check non-null subject, object and oblique citations against nominal heads, pronouns, predicates and dependency arguments. Allow supported adverbs, fused forms, auxiliary and coordination links and eligible marker slots. Skip attr and clausal complements. |
-| `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 32,958 | 0 | `inferno 1:1.2` | Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`. |
+| `V1` | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,628 | 0 | `inferno 1:2.2` | Check sentinel placement, predicate spelling, duplicate rows, self-reference and argument bounds. Require xcomp and ccomp targets to be predicates. Role vocabulary is checked separately. |
+| `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,204 | 0 | `inferno 1:1.2` | Check non-null subject, object and oblique citations against nominal heads, pronouns, predicates and dependency arguments. Allow supported adverbs, fused forms, auxiliary and coordination links and eligible marker slots. Skip attr and clausal complements. |
+| `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 32,957 | 0 | `inferno 1:1.2` | Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`. |
 | `V4` | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 3 | 3 | `inferno 16:111.1` | Require at least two pronoun components. Check distinct supporting slots when case data exists. Without a case entry, allow obj paired with iobj or obl:a. |
 | `V5` | `reflexive_clitic_subject_gate` | `membership` | 3.1 | 11,766 | 0 | `inferno 1:3.4` | Reject a subject on an expl-prefixed dependency with a reflexive case prefix. Without a case table, reject all expl-prefixed subject citations. |

@@ -663,7 +663,7 @@
 {"line":94,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[94,8]}}
 {"line":94,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[94,8]}}
 {"line":94,"token":8,"word":"crucciare","lemma":"crucciare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[94,4]},"predicate":[{"role":"subj","target":[0,0]}]}
-{"line":95,"token":1,"word":"vuolsi","lemma":"volere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"contraction","case":["reflexive"],"dep":{"rel":"ccomp","head":[94,4]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[95,3]}]}
+{"line":95,"token":1,"word":"vuolsi","lemma":"volere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"contraction, impersonal","case":["reflexive"],"dep":{"rel":"ccomp","head":[94,4]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[95,3]}]}
 {"line":95,"token":2,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[95,1]}}
 {"line":95,"token":3,"word":"colà","lemma":"colà","pos":"adverb","dep":{"rel":"obl","head":[95,1]}}
 {"line":95,"token":4,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"obl","head":[95,6]}}

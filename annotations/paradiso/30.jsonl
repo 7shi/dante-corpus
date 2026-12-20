@@ -740,12 +740,12 @@
 {"line":105,"token":4,"word":"troppo","lemma":"troppo","pos":"adverb","dep":{"rel":"advmod","head":[105,5]}}
 {"line":105,"token":5,"word":"larga","lemma":"largo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[105,6]}}
 {"line":105,"token":6,"word":"cintura","lemma":"cintura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"advcl","head":[103,3]},"np":[{"start":4,"end":6,"order":1}]}
-{"line":106,"token":1,"word":"Fassi","lemma":"fare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic/reflexive","case":["reflexive"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[106,6]},{"role":"obl:di","target":[106,3]}]}
+{"line":106,"token":1,"word":"Fassi","lemma":"fare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic, passive","case":["reflexive"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[106,6]},{"role":"obl:di","target":[106,3]}]}
 {"line":106,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[106,3]}}
 {"line":106,"token":3,"word":"raggio","lemma":"raggio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[106,1]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":106,"token":4,"word":"tutta","lemma":"tutto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[106,6]}}
 {"line":106,"token":5,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[106,6]}}
-{"line":106,"token":6,"word":"parvenza","lemma":"parvenza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[106,1]},"np":[{"start":4,"end":6,"order":2}]}
+{"line":106,"token":6,"word":"parvenza","lemma":"parvenza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj:pass","head":[106,1]},"np":[{"start":4,"end":6,"order":2}]}
 {"line":107,"token":1,"word":"reflesso","lemma":"riflesso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[106,3]},"checkpoint":true}
 {"line":107,"token":2,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[107,3]}}
 {"line":107,"token":3,"word":"sommo","lemma":"sommo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[107,1]},"np":[{"start":3,"end":6,"order":0}]}

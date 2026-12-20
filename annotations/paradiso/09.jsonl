@@ -761,9 +761,9 @@
 {"line":107,"token":1,"word":"cotanto","lemma":"cotanto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[107,2]}}
 {"line":107,"token":2,"word":"affetto","lemma":"affetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[106,8]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":107,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[107,4]}}
-{"line":107,"token":4,"word":"discernesi","lemma":"discernere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"enclitic","case":["reflexive"],"dep":{"rel":"conj","head":[106,3]},"np":[{"start":4,"end":4,"order":1,"text":"+si"}],"predicate":[{"role":"subj","target":[107,6]}]}
+{"line":107,"token":4,"word":"discernesi","lemma":"discernere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"enclitic, passive","case":["reflexive"],"dep":{"rel":"conj","head":[106,3]},"np":[{"start":4,"end":4,"order":1,"text":"+si"}],"predicate":[{"role":"subj","target":[107,6]}]}
 {"line":107,"token":5,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[107,6]}}
-{"line":107,"token":6,"word":"bene","lemma":"bene","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[107,4]},"np":[{"start":5,"end":6,"order":2}]}
+{"line":107,"token":6,"word":"bene","lemma":"bene","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj:pass","head":[107,4]},"np":[{"start":5,"end":6,"order":2}]}
 {"line":108,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[108,2]}}
 {"line":108,"token":2,"word":"che","lemma":"che","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[108,10]}}
 {"line":108,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[108,4]}}

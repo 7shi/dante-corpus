@@ -182,10 +182,27 @@ Checking the verb and its participants revealed four clear problems.
   the oblique.
 
 In these passages the reflexive slot stays a verbal marker. D11 reads the
-ablative slot as an oblique on the fused token. The published D11 example
-at Inf. 3:118 shows a serve-time issue: the tuple points to the correct
-token, but its displayed `+si` span shares that coordinate with `+ne`.
-The remaining voice notes and fused verb forms still need contextual
-review. Open questions include how to display the selected component
-and how to represent passive *si* alongside an oblique in mixed forms
-such as Par. 15:18 *nulla sen perde*.
+ablative slot as an oblique on the fused token. Three follow-up changes
+resolved the remaining open items:
+
+- **Read-time component span selection**: `np_head_spans` and `arg_np`
+  select the unique `+component` span supported by the argument role and
+  ordered morphology and case slots (so Inf. 3:118 displays `[+ne]`
+  instead of `[+si]`, and distinct roles on one fused verb such as
+  Par. 5:41 *fermalvi* resolve to `[+lo]` and `[+vi]`), falling back to
+  token-level references when the evidence is ambiguous or inapplicable.
+- **Passive and impersonal expletives with independent obliques**: D11
+  now reads non-reflexive participant slots on `expl`, `expl:pass` and
+  `expl:impers`. Par. 15:18 *nulla sen perde* uses `nsubj:pass` and
+  `expl:pass` with an independent oblique `ne`, matching the separate
+  passive *se ne schianta* at Purg. 20:45. Inf. 13:104 *sen rivesta* and
+  Par. 31:105 *sen sazia* were corrected from `obj` to `expl` with `obl`.
+- **Remaining passive and impersonal voice notes**: 17 single `si`
+  markers with `passive` notes moved from `expl` to `expl:pass` with
+  `nsubj:pass` on overt patients; Purg. 31:63 *o si saetta* moved to
+  `impersonal`, preventing false inheritance of *rete*. Par. 1:28 *se ne
+  coglie* was aligned as impersonal with parenthetical *colpa e vergogna*
+  detached from `obj`. `props.py` now reads `passive` and `impersonal`
+  notes on fused `verb+si` forms across the verbal chain, aligning
+  *Védeisi* (Purg. 22:112), *fassi* (Purg. 25:127), *Lascisi*, *vedeasi*,
+  *discernesi*, *Fassi*, *potrebbesi*, *potiersi*, *vuolsi* and *vivesi*.

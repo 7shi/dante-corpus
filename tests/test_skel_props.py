@@ -147,6 +147,23 @@ def test_fused_verb_passive_note_sets_passive_voice():
     p = _prop((1, 1), m, d, {(1, 1): "locative+reflexive"})
     assert p.voice == "passive"
 
+    # Auxiliary carrying fused passive/impersonal `si` (`potrebbesi veder`, `errar potrebbesi`).
+    m2 = [
+        V("potrebbesi", "potere+si", "verb+pronoun", "", "sg.", "3",
+          "present", "conditional", "contraction, passive"),
+        V("veder", "vedere", "verb", "", "", "", "", "infinitive"),
+    ]
+    d2 = [DepRow(1, 1, "potrebbesi", "aux", 1, 2), DepRow(1, 2, "veder", "root", 0, 0)]
+    assert _prop((1, 2), m2, d2, {(1, 1): "reflexive"}).voice == "passive"
+
+    m3 = [
+        V("errar", "errare", "verb", "", "", "", "", "infinitive"),
+        V("potrebbesi", "potere+si", "verb+pronoun", "", "sg.", "3",
+          "present", "conditional", "enclitic, impersonal"),
+    ]
+    d3 = [DepRow(1, 1, "errar", "root", 0, 0), DepRow(1, 2, "potrebbesi", "aux", 1, 1)]
+    assert _prop((1, 1), m3, d3, {(1, 2): "reflexive"}).voice == "impersonal"
+
 
 def test_cli_text_skel_shows_propositional_attributes():
     proc = subprocess.run(

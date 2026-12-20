@@ -148,7 +148,7 @@
 {"line":22,"token":4,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[22,6]}}
 {"line":22,"token":5,"word":"fatale","lemma":"fatale","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[22,6]}}
 {"line":22,"token":6,"word":"andare","lemma":"andare","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[22,2]},"np":[{"start":3,"end":6,"order":0}]}
-{"line":23,"token":1,"word":"vuolsi","lemma":"volere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"enclitic","case":["reflexive"],"dep":{"rel":"advcl","head":[22,2]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[23,3]}],"checkpoint":true}
+{"line":23,"token":1,"word":"vuolsi","lemma":"volere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"enclitic, impersonal","case":["reflexive"],"dep":{"rel":"advcl","head":[22,2]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[23,3]}],"checkpoint":true}
 {"line":23,"token":2,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[23,1]}}
 {"line":23,"token":3,"word":"colà","lemma":"colà","pos":"adverb","dep":{"rel":"obl","head":[23,1]},"entities":[{"end":[24,4],"type":"periphrasis","category":"PLACE","canonical":"Paradiso","order":0}]}
 {"line":23,"token":4,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"advmod","head":[23,6]}}

@@ -64,7 +64,7 @@
 {"line":10,"token":6,"word":"andare","lemma":"andare","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[10,2]},"np":[{"start":5,"end":8,"order":1}]}
 {"line":10,"token":7,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[10,8]}}
 {"line":10,"token":8,"word":"cupo","lemma":"cupo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[10,6]},"np":[{"start":7,"end":8,"order":2},{"start":8,"end":8,"order":3}]}
-{"line":11,"token":1,"word":"vuolsi","lemma":"volere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"reflexive","case":["reflexive"],"dep":{"rel":"conj","head":[10,2]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[10,6]},{"role":"obl:in","target":[11,4]}],"checkpoint":true}
+{"line":11,"token":1,"word":"vuolsi","lemma":"volere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"passive","case":["reflexive"],"dep":{"rel":"conj","head":[10,2]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[10,6]},{"role":"obl:in","target":[11,4]}],"checkpoint":true}
 {"line":11,"token":2,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[11,4]}}
 {"line":11,"token":3,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[11,4]}}
 {"line":11,"token":4,"word":"alto","lemma":"alto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[11,1]},"np":[{"start":3,"end":4,"order":1},{"start":4,"end":4,"order":2}]}

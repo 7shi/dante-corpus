@@ -1012,7 +1012,7 @@
 {"line":140,"token":4,"word":"veder","lemma":"vedere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"acl:relcl","head":[140,2]},"predicate":[{"role":"subj","target":[140,3]}]}
 {"line":140,"token":5,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[140,4]}}
 {"line":140,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[140,4]}}
-{"line":140,"token":7,"word":"potiersi","lemma":"potere+si","pos":"verb+pronoun","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"reflexive","case":["reflexive"],"dep":{"rel":"aux","head":[140,4]},"np":[{"start":7,"end":7,"order":2,"text":"+si"}]}
+{"line":140,"token":7,"word":"potiersi","lemma":"potere+si","pos":"verb+pronoun","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"passive","case":["reflexive"],"dep":{"rel":"aux","head":[140,4]},"np":[{"start":7,"end":7,"order":2,"text":"+si"}]}
 {"line":141,"token":1,"word":"novo","lemma":"nuovo","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[141,2]}}
 {"line":141,"token":2,"word":"pensiero","lemma":"pensiero","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[141,7]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":141,"token":3,"word":"dentro","lemma":"dentro","pos":"adverb","dep":{"rel":"obl","head":[141,7]}}

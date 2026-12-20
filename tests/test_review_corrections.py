@@ -386,3 +386,33 @@ def test_overlapping_gap_attachment_fixes():
     assert (par23.dep()[18][6].deprel, par23.dep()[18][6].head_line, par23.dep()[18][6].head_token) == ("acl", 17, 7)
     assert any((r.role, r.arg_line, r.arg_token) == ("obl:tra", 16, 8)
                for r in par23.skel_rows()[16] if r.token == 3)
+
+
+def test_remaining_passive_and_impersonal_fused_verbs_and_par1():
+    # Paradiso 1:28-30: impersonal `se ne coglie`; `colpa e vergogna` is parenthetical, not `obj`.
+    par1 = api.canto("paradiso", 1)
+    assert par1.morph()[28][4].note == "impersonal"
+    assert (par1.dep()[30][0].deprel, par1.dep()[30][0].head_line, par1.dep()[30][0].head_token) == ("parataxis", 28, 7)
+    assert all(r.role != "obj" for r in par1.skel_rows()[28] if r.token == 7)
+
+    # Fused passive verbs (`Lascisi`, `vedeasi`, `discernesi`, `Fassi`, `potrebbesi`, `potiersi`, `vuolsi` Inf. 7:11).
+    for part, number, line, tok, subj_pos in (
+        ("inferno", 22, 116, 1, (116, 3)),
+        ("paradiso", 5, 107, 1, (107, 3)),
+        ("paradiso", 9, 107, 4, (107, 6)),
+        ("paradiso", 30, 106, 1, (106, 6)),
+        ("inferno", 10, 8, 1, (7, 2)),
+    ):
+        canto = api.canto(part, number)
+        assert "passive" in canto.morph()[line][tok - 1].note
+        assert canto.dep()[subj_pos[0]][subj_pos[1] - 1].deprel == "nsubj:pass"
+
+    # Fused impersonal verbs (`vuolsi` Inf. 3:95/5:23, `vivesi` Par. 2:12, `potrebbesi` Purg. 25:120).
+    for part, number, line, tok in (
+        ("inferno", 3, 95, 1),
+        ("inferno", 5, 23, 1),
+        ("paradiso", 2, 12, 1),
+        ("purgatorio", 25, 120, 4),
+    ):
+        canto = api.canto(part, number)
+        assert "impersonal" in canto.morph()[line][tok - 1].note
