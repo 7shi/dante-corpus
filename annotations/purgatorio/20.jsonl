@@ -373,8 +373,8 @@
 {"line":54,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[54,7]}}
 {"line":54,"token":7,"word":"panni","lemma":"panno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[54,5]},"np":[{"start":7,"end":8,"order":3},{"start":7,"end":7,"order":4}]}
 {"line":54,"token":8,"word":"bigi","lemma":"bigio","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[54,7]}}
-{"line":55,"token":1,"word":"trova'","lemma":"trovare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[52,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[55,8]},{"role":"iobj","target":[55,2]},{"role":"xcomp","target":[55,3]}]}
-{"line":55,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"clitic","case":["dative"],"dep":{"rel":"expl","head":[55,1]}}
+{"line":55,"token":1,"word":"trova'","lemma":"trovare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[52,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[55,8]},{"role":"iobj","target":[55,2]},{"role":"xcomp","target":[55,3]}]}
+{"line":55,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"clitic","case":["reflexive"],"dep":{"rel":"iobj","head":[55,1]}}
 {"line":55,"token":3,"word":"stretto","lemma":"stretto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[55,1]},"predicate":[{"role":"obl:in","target":[55,6]}]}
 {"line":55,"token":4,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[55,6]}}
 {"line":55,"token":5,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[55,6]}}
@@ -1047,8 +1047,8 @@
 {"line":150,"token":6,"word":"cosa","lemma":"cosa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[150,7]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":150,"token":7,"word":"vedere","lemma":"vedere","pos":"verb","mood":"infinitive","dep":{"rel":"conj","head":[146,2]},"predicate":[{"role":"subj","target":[149,6]},{"role":"obj","target":[150,6]},{"role":"obl:per","target":[150,3]}]}
 {"line":151,"token":1,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[151,3]}}
-{"line":151,"token":2,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["dative"],"dep":{"rel":"expl","head":[151,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":151,"token":3,"word":"andava","lemma":"andare","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[146,2]},"predicate":[{"role":"subj","target":[149,6]},{"role":"iobj","target":[151,2]},{"role":"attr","target":[151,4]}]}
+{"line":151,"token":2,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[151,3]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":151,"token":3,"word":"andava","lemma":"andare","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[146,2]},"predicate":[{"role":"subj","target":[149,6]},{"role":"attr","target":[151,4]}]}
 {"line":151,"token":4,"word":"timido","lemma":"timido","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[151,3]}}
 {"line":151,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[151,6]}}
 {"line":151,"token":6,"word":"pensoso","lemma":"pensoso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[151,4]}}

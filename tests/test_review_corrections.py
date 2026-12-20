@@ -171,3 +171,32 @@ def test_carrier_and_passenger():
     assert (relative.deprel, relative.head_line, relative.head_token) == ("acl:relcl", 38, 7)
     assert api.canto("purgatorio", 7).dep()[106][6].deprel == "obj"
     assert api.canto("purgatorio", 17).morph()[73][6].person == "2"
+
+
+def test_reassessed_datives_and_parallel_cities():
+    for part, number, line, token, relation in (
+        ("inferno", 26, 110, 5, "iobj"),
+        ("inferno", 26, 111, 5, "iobj"),
+        ("paradiso", 11, 11, 3, "expl"),
+        ("purgatorio", 12, 2, 1, "expl"),
+        ("purgatorio", 20, 55, 2, "iobj"),
+        ("purgatorio", 20, 151, 2, "expl"),
+    ):
+        canto = api.canto(part, number)
+        edge = canto.dep()[line][token - 1]
+        assert edge.deprel == relation, edge
+        assert next(r.case for r in canto.case()[line] if r.token == token) == "reflexive"
+        roles = [(r.line, r.token, r.role) for rows in canto.skel_rows().values()
+                 for r in rows if (r.arg_line, r.arg_token) == (line, token)]
+        assert roles == ([(edge.head_line, edge.head_token, "iobj")] if relation == "iobj" else [])
+
+    voyage = api.canto("inferno", 26)
+    assert voyage.morph()[111][5].person == "1"
+    for line, token in [(110, 7), (111, 8)]:
+        assert voyage.dep()[line][token - 1].deprel == "obj"
+        assert any(r.role == "obj" and (r.arg_line, r.arg_token) == (line, token)
+                   for r in voyage.skel_rows()[line])
+    sciolto = api.canto("paradiso", 11).dep()[10][5]
+    assert (sciolto.deprel, sciolto.head_line, sciolto.head_token) == ("advcl", 12, 3)
+    found = api.canto("purgatorio", 20).morph()[55][0]
+    assert (found.person, found.tense) == ("1", "remote past")

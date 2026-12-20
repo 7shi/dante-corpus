@@ -192,7 +192,7 @@ Resolve the target coordinate before assigning a role. Check both free and fused
 
 #### Rule `D7`: `core_and_clausal_arguments`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **19,797** occurrences | **Change in Violations When Disabled**: 11,807 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **19,799** occurrences | **Change in Violations When Disabled**: 11,810 violations
 - **Formal Condition**: `xcomp -> xcomp if predicate else attr, ccomp -> ccomp if predicate else obj`
 - **Specification**: Map nominal and clausal subjects to subj, including passive variants. Preserve obj and iobj subject to D12. Read legacy attr directly. Redirect clausal targets via D3 before testing membership in the predicate set.
 - **Recorded examples**:
@@ -236,7 +236,7 @@ Resolve the target coordinate before assigning a role. Check both free and fused
 
 #### Rule `D11`: `expletive_clitic_participants`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **44** occurrences | **Change in Violations When Disabled**: 44 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **39** occurrences | **Change in Violations When Disabled**: 39 violations
 - **Formal Condition**: `deprel == 'expl' with non-reflexive case in {dative->iobj, accusative->obj, ablative/locative->obl}`
 - **Specification**: For an expl child, add one argument per recognized participant slot. Reflexive and vocative slots contribute none.
 - **Recorded examples**:
@@ -269,7 +269,7 @@ Look for a shared subject before inserting a null one. Pair gapped remnants afte
 
 #### Rule `D14`: `finite_pro_drop_subject`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **4,104** occurrences | **Change in Violations When Disabled**: 93 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **4,105** occurrences | **Change in Violations When Disabled**: 93 violations
 - **Formal Condition**: `finite verb (own person or finite aux/cop) without overt/inherited subj -> subj=(0, 0)`
 - **Specification**: If no subject was found, a person feature on the predicate or an auxiliary or copula child of the predicate or host licenses subj at (0, 0).
 - **Recorded examples**:
@@ -323,7 +323,7 @@ Check the derived subject first. A null coordinate, a missing role and an inheri
 
 #### Rule `S2`: `non_finite_control_resolution`
 
-- **Category**: `subject_authority` | **Corpus Firing Count**: **581** occurrences | **Change in Violations When Disabled**: 1,557 violations
+- **Category**: `subject_authority` | **Corpus Firing Count**: **581** occurrences | **Change in Violations When Disabled**: 1,558 violations
 - **Formal Condition**: `non-finite xcomp/advcl/ccomp inherits controller from matrix {subj, obj, iobj, obl, +pronoun}`
 - **Specification**: When derivation supplies no subject, test a proposed subject against reachable controllers or the null coordinate. An unresolved search leaves the candidate set open. N1 and N2 can license equivalent citations.
 - **Recorded examples**:
@@ -334,7 +334,7 @@ Check the derived subject first. A null coordinate, a missing role and an inheri
 
 #### Rule `S3`: `adnominal_participle_subject`
 
-- **Category**: `subject_authority` | **Corpus Firing Count**: **150** occurrences | **Change in Violations When Disabled**: 208 violations
+- **Category**: `subject_authority` | **Corpus Firing Count**: **149** occurrences | **Change in Violations When Disabled**: 207 violations
 - **Formal Condition**: `deprel in {acl, acl:relcl} -> modified head nominal or co-indexed relative pronoun`
 - **Specification**: Use the adnominal control search for acl and acl:relcl, looking through a promoted copula to its host. Check a proposed subject against the resulting candidates.
 - **Recorded examples**:
@@ -425,7 +425,7 @@ Check structural integrity before interpreting a difference from the derived row
 
 #### Rule `V2`: `nominal_and_adverbial_admissibility`
 
-- **Category**: `membership` | **Corpus Firing Count**: **28,205** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `membership` | **Corpus Firing Count**: **28,201** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `arg in NP_heads | pronouns | predicates | adverbial_obl | ARG_DEPRELS`
 - **Specification**: Check non-null subject, object and oblique citations against nominal heads, pronouns, predicates and dependency arguments. Allow supported adverbs, fused forms, auxiliary and coordination links and eligible marker slots. Skip attr and clausal complements.
 - **Recorded examples**:
@@ -436,7 +436,7 @@ Check structural integrity before interpreting a difference from the derived row
 
 #### Rule `V3`: `single_role_per_argument_gate`
 
-- **Category**: `dual_role` | **Corpus Firing Count**: **32,955** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `dual_role` | **Corpus Firing Count**: **32,951** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `|roles(pred, arg)| <= 1 unless licensed by V4 multi-slot fused clitic`
 - **Specification**: Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`.
 - **Recorded examples**:
@@ -458,7 +458,7 @@ Check structural integrity before interpreting a difference from the derived row
 
 #### Rule `V5`: `reflexive_clitic_subject_gate`
 
-- **Category**: `membership` | **Corpus Firing Count**: **11,766** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `membership` | **Corpus Firing Count**: **11,764** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `overt subject + expl prefix + (missing case table or reflexive prefix) -> violation`
 - **Specification**: Reject a subject on an expl-prefixed dependency with a reflexive case prefix. Without a case table, reject all expl-prefixed subject citations.
 - **Recorded examples**:
@@ -479,26 +479,26 @@ Check structural integrity before interpreting a difference from the derived row
 | `D4` | `secondary_xcomp_filter` | `derivation` | 1.1 | 507 | 509 | `inferno 1:51.7` | Skip clause-head promotion for a nonverbal or untagged xcomp without argument or auxiliary children. D7 assigns the final role after copula redirection. |
 | `D5` | `connective_and_orphan_filter` | `derivation` | 1.1 | 11 | 1 | `inferno 19:114.4` | Skip conjunctions without argument children and nonverbal or untagged heads of orphan dependents in the clause-head pass. |
 | `D6` | `coordinate_predicate_promotion` | `derivation` | 1.1 | 2,995 | 416 | `inferno 1:9.1` | Follow the coordination chain to a predicate, copular host or clause head. Exclude conjunctions and gapped conjuncts. Nonverbs need an argument or auxiliary child. The second pass admits only person-marked verbs. |
-| `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,797 | 11,807 | `inferno 1:3.4` | Map nominal and clausal subjects to subj, including passive variants. Preserve obj and iobj subject to D12. Read legacy attr directly. Redirect clausal targets via D3 before testing membership in the predicate set. |
+| `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,799 | 11,810 | `inferno 1:3.4` | Map nominal and clausal subjects to subj, including passive variants. Preserve obj and iobj subject to D12. Read legacy attr directly. Redirect clausal targets via D3 before testing membership in the predicate set. |
 | `D8` | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,224 | 9,225 | `inferno 1:1.2` | Use the first case child by token index. Take the first lemma component before + and normalize it. Use plain obl when no lemma is available. |
 | `D9` | `auxiliary_stranded_arguments` | `derivation` | 1.2 | 2 | 2 | `inferno 16:105.4` | For a predicate outside the promoted copula path, recover non-subject argument relations absent from its direct children. An inverted nonverbal cop child supplies attr. |
 | `D10` | `fused_enclitic_arguments` | `derivation` | 1.2 | 402 | 403 | `inferno 1:59.2` | Read participant slots on a verb fused with pronouns. Cite the verb itself or the attached auxiliary carrying the pronouns. Skip auxiliaries promoted by D3. |
-| `D11` | `expletive_clitic_participants` | `derivation` | 1.2 | 44 | 44 | `inferno 3:118.2` | For an expl child, add one argument per recognized participant slot. Reflexive and vocative slots contribute none. |
+| `D11` | `expletive_clitic_participants` | `derivation` | 1.2 | 39 | 39 | `inferno 3:118.2` | For an expl child, add one argument per recognized participant slot. Reflexive and vocative slots contribute none. |
 | `D12` | `case_corroborated_clitic_role` | `derivation` | 1.2 | 0 | 0 | `-` | Switch obj to iobj for a single dative slot or iobj to obj for a single accusative slot. Multi-slot tokens bypass this correction. |
 | `D13` | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,109 | 0 | `inferno 1:24.8` | A subjectless verbal conjunct searches earlier siblings before the coordination head. A marked donor stops the search. Exclude marked and impersonal recipients and restrict asyndetic inheritance from nominal donors. |
-| `D14` | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,104 | 93 | `inferno 1:2.2` | If no subject was found, a person feature on the predicate or an auxiliary or copula child of the predicate or host licenses subj at (0, 0). |
+| `D14` | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,105 | 93 | `inferno 1:2.2` | If no subject was found, a person feature on the predicate or an auxiliary or copula child of the predicate or host licenses subj at (0, 0). |
 | `D15` | `gapped_conjunct_remnants` | `derivation` | 1.3 | 26 | 34 | `inferno 11:36.1` | Coordinate gapped clauses (`conj` governing `orphan` remnants) fill the matrix predicate's argument slots a second time, matching prepositional slots first and placing `∅` behind overt slots. When the gapped clause comes first it heads the coordination, and its remnants fill the slots of the nearest full predicate among its `conj` children, not of later conjuncts or of the predicate it hangs on. When the gapped conjunct hangs on the argument it parallels, it takes that argument's role and only its orphans are paired, never onto the subject. A prepositional remnant with no parallel slot is an oblique of its own; a verbal remnant pairs only with a clausal slot of its own mood (an article makes it nominal); an adverbial remnant fills no slot. |
 | `D16` | `gapped_remnant_case_claim` | `derivation` | 1.3 | 8 | 4 | `inferno 19:114.4` | Before positional pairing, ignore multi-slot case values. Assign ablative and locative remnants to bare obl. For other values, claim a core slot only if exactly one remaining slot matches. |
 | `S1` | `pro_drop_referent_resolution` | `subject_authority` | 2.1 | 360 | 720 | `inferno 1:121.8` | Compare a derived null subject with an omitted, null or concrete subject. A concrete citation must pass the nominal and agreement checks. Unknown agreement alone does not exclude it. |
-| `S2` | `non_finite_control_resolution` | `subject_authority` | 2.1 | 581 | 1,557 | `inferno 1:23.1` | When derivation supplies no subject, test a proposed subject against reachable controllers or the null coordinate. An unresolved search leaves the candidate set open. N1 and N2 can license equivalent citations. |
-| `S3` | `adnominal_participle_subject` | `subject_authority` | 2.1 | 150 | 208 | `inferno 1:17.1` | Use the adnominal control search for acl and acl:relcl, looking through a promoted copula to its host. Check a proposed subject against the resulting candidates. |
+| `S2` | `non_finite_control_resolution` | `subject_authority` | 2.1 | 581 | 1,558 | `inferno 1:23.1` | When derivation supplies no subject, test a proposed subject against reachable controllers or the null coordinate. An unresolved search leaves the candidate set open. N1 and N2 can license equivalent citations. |
+| `S3` | `adnominal_participle_subject` | `subject_authority` | 2.1 | 149 | 207 | `inferno 1:17.1` | Use the adnominal control search for acl and acl:relcl, looking through a promoted copula to its host. Check a proposed subject against the resulting candidates. |
 | `S4` | `coordinate_agreement_override` | `subject_authority` | 2.1 | 234 | 398 | `inferno 2:56.2` | On an agreement clash, allow a null or absent subject. Retain the inherited citation if only the donor clashes and the target does not disagree. |
 | `N1` | `coordination_head_collapse` | `normalization` | 2.2 | 504 | 8 | `inferno 1:68.6` | Citations of coordinate conjuncts, appositions, or multi-token proper names (`flat`) normalize onto the primary coordination head without crossing into clausal verb chains. |
 | `N2` | `np_head_equivalence` | `normalization` | 2.2 | 3 | 3 | `purgatorio 30:25.5` | Compare two distinct token citations inside a single nominal span on the same line. One citation must be the head of that span. |
 | `N3` | `multiword_preposition_stack` | `normalization` | 2.2 | 158 | 0 | `inferno 4:7.4` | Record a fixed child of the selected case marker. D8 still uses the marker lemma when this counter is disabled. |
 | `N4` | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,410 | 0 | `inferno 1:1.1` | Normalize preposition variants using the lemma table. Count changed spellings and compound lemmas. D8 splits off the first component independently. |
 | `V1` | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,626 | 0 | `inferno 1:2.2` | Check sentinel placement, predicate spelling, duplicate rows, self-reference and argument bounds. Require xcomp and ccomp targets to be predicates. Role vocabulary is checked separately. |
-| `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,205 | 0 | `inferno 1:1.2` | Check non-null subject, object and oblique citations against nominal heads, pronouns, predicates and dependency arguments. Allow supported adverbs, fused forms, auxiliary and coordination links and eligible marker slots. Skip attr and clausal complements. |
-| `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 32,955 | 0 | `inferno 1:1.2` | Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`. |
+| `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,201 | 0 | `inferno 1:1.2` | Check non-null subject, object and oblique citations against nominal heads, pronouns, predicates and dependency arguments. Allow supported adverbs, fused forms, auxiliary and coordination links and eligible marker slots. Skip attr and clausal complements. |
+| `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 32,951 | 0 | `inferno 1:1.2` | Artifact self-consistency gate forbidding a single argument token from filling two distinct roles of the same predicate unless licensed by `V4`. |
 | `V4` | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 3 | 3 | `inferno 16:111.1` | Require at least two pronoun components. Check distinct supporting slots when case data exists. Without a case entry, allow obj paired with iobj or obl:a. |
-| `V5` | `reflexive_clitic_subject_gate` | `membership` | 3.1 | 11,766 | 0 | `inferno 1:3.4` | Reject a subject on an expl-prefixed dependency with a reflexive case prefix. Without a case table, reject all expl-prefixed subject citations. |
+| `V5` | `reflexive_clitic_subject_gate` | `membership` | 3.1 | 11,764 | 0 | `inferno 1:3.4` | Reject a subject on an expl-prefixed dependency with a reflexive case prefix. Without a case table, reject all expl-prefixed subject citations. |

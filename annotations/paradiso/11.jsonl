@@ -66,17 +66,17 @@
 {"line":10,"token":3,"word":"tutte","lemma":"tutto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[10,5]}}
 {"line":10,"token":4,"word":"queste","lemma":"questo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[10,5]}}
 {"line":10,"token":5,"word":"cose","lemma":"cosa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[10,6]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
-{"line":10,"token":6,"word":"sciolto","lemma":"sciolgere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[11,3]},"predicate":[{"role":"subj","target":[11,3]},{"role":"obl:da","target":[10,5]}]}
+{"line":10,"token":6,"word":"sciolto","lemma":"sciolgere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[12,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:da","target":[10,5]}]}
 {"line":11,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[11,2]},"checkpoint":true}
 {"line":11,"token":2,"word":"Bëatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[12,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[11,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
-{"line":11,"token":3,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["dative"],"dep":{"rel":"expl","head":[12,3]},"np":[{"start":3,"end":3,"order":1}]}
+{"line":11,"token":3,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[12,3]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":11,"token":4,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"aux:pass","head":[12,3]}}
 {"line":11,"token":5,"word":"suso","lemma":"su","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[12,3]}}
 {"line":11,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[11,7]}}
 {"line":11,"token":7,"word":"cielo","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[12,3]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":12,"token":1,"word":"cotanto","lemma":"cotanto","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[12,2]}}
 {"line":12,"token":2,"word":"glorïosamente","lemma":"gloriosamente","pos":"adverb","dep":{"rel":"advmod","head":[12,3]}}
-{"line":12,"token":3,"word":"accolto","lemma":"accogliere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[11,3]},{"role":"obl:con","target":[11,2]},{"role":"obl:in","target":[11,7]}]}
+{"line":12,"token":3,"word":"accolto","lemma":"accogliere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[11,2]},{"role":"obl:in","target":[11,7]}]}
 {"line":13,"token":1,"word":"Poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[13,5]},"checkpoint":true}
 {"line":13,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[13,5]}}
 {"line":13,"token":3,"word":"ciascuno","lemma":"ciascuno","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[13,5]},"np":[{"start":3,"end":3,"order":0}]}

@@ -102,15 +102,29 @@ no independent role.
   souls. The second-person plural recipient already had an indirect
   role in the skeleton. Align the dependency and morphology.
 
-### Remaining datives
+### Reassessment of the five remaining datives
 
-Five more plain expletives had an indirect role through the case
-fallback before this review. Their roles were already present, so
-the search for missing arguments treats them separately.
+At `757e3ac` five plain expletives still had a single dative slot.
+D11 read that slot as evidence for an indirect object. All five
+pronouns refer back to the speaker, so use `reflexive` and record
+any independent indirect role directly on the dependency edge.
+D11 stays unchanged, including its handling of fused pronouns.
 
-| Passage | Evidence to check before changing the indirect role |
-| --- | --- |
-| Inf. 26:110 | Compare *mi lasciai Sibilia* with *m'avea lasciata Setta* in the next line. The two cities mark opposite sides of the same journey. |
-| Par. 11:11 | *m'era … accolto* has a first-person auxiliary. Distinguish the speaker's involvement from a separate recipient. |
-| Purg. 12:2 and 20:151 | Both instances of *m'andava* describe the speaker walking. The older policy explicitly kept an ethical dative here. |
-| Purg. 20:55 | *trova'mi … il freno* continues Hugh's first-person narrative. Check the person and tense of *trova'* together with the holder of the reins. |
+| Passage | Dependency | Interpretation |
+| --- | --- | --- |
+| Inf. 26:110 | `iobj` | The speaker leaves Seville on his right. The clitic identifies the person relative to whom the city is located. Compare Inf. 33:33. |
+| Par. 11:11 | `expl` | The speaker himself is received into heaven. The clitic adds no recipient. |
+| Purg. 12:2 and 20:151 | `expl` | Both instances of *m'andava* describe the speaker walking. The overt *io* at 12:2 makes the shared reference clear. |
+| Purg. 20:55 | `iobj` | Hugh finds the reins of government in his own hands. Keep the reins as object and the affected possessor as indirect object. Read *trova'* as first-person singular remote past, continuing *Figliuol fu' io*. |
+
+Two related dependencies matter for this analysis.
+
+- In Inf. 26:111 *da l'altra* supplies the other side of the same
+  journey. Read *m'avea lasciata Setta* with a first-person auxiliary
+  and *Setta* as the object matching the feminine participle. The
+  clitic has the same indirect role as in line 110. This sixth token
+  was previously accusative.
+- In Par. 11:10–12 *sciolto* describes the speaker's state when he
+  was received. Attach it as an `advcl` of *accolto*. Both predicates
+  have the same implicit subject. The clitic supplies neither the
+  subject of *sciolto* nor an indirect object of *accolto*.
