@@ -1,4 +1,4 @@
-"""Compare entity annotation sets (directories laid out like `entity/{canticle}/NN.tsv`).
+"""Compare entity annotation sets (external directories laid out like `{canticle}/NN.tsv`).
 
 Used by `entity.py --compare DIR [DIR ...]`. The first directory is the baseline (normally the
 `--bootstrap` output, which is also the seed given to the LLM runs); the others are compared

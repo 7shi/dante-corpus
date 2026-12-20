@@ -98,7 +98,7 @@ entries in the registry. From the repository root, run
 
 ```mermaid
 flowchart TD
-    ROOT["Layer 5 Canonical Rule Engine"]
+    ROOT["Predicate and Argument Rules"]
     ROOT --> P1["Part 1: Canonical Derivation (D1-D16)"]
     ROOT --> P2["Part 2: Subject Resolution & Normalization (S1-S4, N1-N4)"]
     ROOT --> P3["Part 3: Structural Integrity Gates (V1-V5)"]

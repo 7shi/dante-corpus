@@ -141,7 +141,7 @@ class _PropsView:
 
     def __init__(self, canto: api.Canto, dep_idx, children_idx, morph_idx) -> None:
         self.dep_idx, self.children_idx, self.morph_idx = dep_idx, children_idx, morph_idx
-        self.case_idx = _case.case_index(canto.case()) if canto.has_layer("case") else {}
+        self.case_idx = _case.case_index(canto.case())
         self.ids = {(t.line, t.token): t for t in canto.skel()}
 
     def of(self, t: api.SkelTuple):
@@ -460,7 +460,7 @@ def _handle_text(args: argparse.Namespace) -> int:
     if args.action == "np":
         nos = {line.no for line in lines}
         spans = tuple(s for s in canto.np() if s.line in nos)
-        dep_idx = _dep.index(canto.dep()) if canto.has_layer("dep") else None
+        dep_idx = _dep.index(canto.dep())
         if args.format == "json":
             _dump_json([_np_to_dict(span, dep_idx) for span in spans])
         else:
@@ -498,24 +498,13 @@ def _handle_text(args: argparse.Namespace) -> int:
     if args.action == "skel":
         nos = {line.no for line in lines}
         tuples = tuple(t for t in canto.skel() if t.line in nos)
-        np_idx = _skel.np_head_index(canto.np()) if canto.has_layer("np") else None
-        dep_idx = _dep.index(canto.dep()) if canto.has_layer("dep") else None
-        morph_idx = (
-            _skel.morph_index(canto.morph()) if canto.has_layer("morph") else None
-        )
-        children_idx = (
-            _skel.children_index(canto.dep()) if canto.has_layer("dep") else None
-        )
-        entity_idx = (
-            _skel.entity_head_index(canto.entities(), canto.dep())
-            if canto.has_layer("dep") and canto.has_layer("entity")
-            else None
-        )
-        props = (
-            _PropsView(canto, dep_idx, children_idx, morph_idx)
-            if dep_idx is not None and morph_idx is not None and children_idx is not None
-            else None
-        )
+        edges = canto.dep()
+        np_idx = _skel.np_head_index(canto.np())
+        dep_idx = _dep.index(edges)
+        morph_idx = _skel.morph_index(canto.morph())
+        children_idx = _skel.children_index(edges)
+        entity_idx = _skel.entity_head_index(canto.entities(), edges)
+        props = _PropsView(canto, dep_idx, children_idx, morph_idx)
         if args.format == "json":
             _dump_json([
                 _skel_tuple_to_dict(t, np_idx, dep_idx, morph_idx, children_idx, entity_idx, props)

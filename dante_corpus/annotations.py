@@ -58,7 +58,7 @@ class AnnotationStore:
         name, number = model.source.canticle, model.source.number
         path = self.path(name, number)
         data = token_storage.encode(model)
-        source = replace(model.source, _analysis=None, _legacy=False, _annotation_root=self.root)
+        source = replace(model.source, _analysis=None, _annotation_root=self.root)
         restored = token_storage.decode(source, data)
         if restored.export() != model.export():
             raise ValueError(f"Lossy annotation conversion for {path}")

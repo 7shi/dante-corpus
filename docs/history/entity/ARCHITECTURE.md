@@ -180,4 +180,4 @@ Both modes write the same 8-column `EntityMention` TSV schema and pass the same 
 | [`tools/entity/merge.py`](../../../tools/entity/merge.py) | Builds the adopted data from the seed, the model sets, and `review.tsv` (§3.2). |
 | [`resources/entity/review.tsv`](../../../resources/entity/review.tsv) | Review decisions applied by the merge (one row per decided candidate, with a note). |
 | [`docs/history/entity/PROMPT.md`](PROMPT.md) | System prompt for the optional LLM refinement pass (loaded via `dante_corpus.harness.load_prompts`). |
-| [`entity/Makefile`](../../../entity/Makefile) | Build targets (`all`, `bootstrap`, `check`, `stats`, `index`), including `../model.mk`. |
+| `git show 541aca1:entity/Makefile` | Build targets (`all`, `bootstrap`, `check`, `stats`, `index`), including `../model.mk`. |

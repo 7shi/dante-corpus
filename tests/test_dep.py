@@ -278,15 +278,14 @@ def test_index_and_np_role():
 # --- artifact I/O --------------------------------------------------------------------------
 
 
-def test_write_load_round_trip(tmp_path, monkeypatch):
-    monkeypatch.setattr(dep, "DEP_DIR", tmp_path)
+def test_write_load_round_trip(tmp_path):
     rows = [
         dep.DepRow(1, 1, "Nel", "case", 1, 2),
         dep.DepRow(1, 2, "mezzo", "root", 0, 0),
     ]
-    dep.write_dep("inferno", 1, [(1, rows)])
-    assert dep.has_dep("inferno", 1)
-    loaded = dep.load_dep("inferno", 1)
+    dep.write_dep("inferno", 1, [(1, rows)], base_dir=tmp_path)
+    assert dep.has_dep("inferno", 1, base_dir=tmp_path)
+    loaded = dep.load_dep("inferno", 1, base_dir=tmp_path)
     assert loaded[1] == tuple(rows)
 
 

@@ -1,4 +1,4 @@
-"""Layer 5: Skeleton (Predicate-Argument / PropBank-style event structure).
+"""Predicate arguments (Predicate-Argument / PropBank-style event structure).
 
 Re-exports the full public API and internal rule functions for backward compatibility.
 """
@@ -36,7 +36,6 @@ from .derive import (
 from .io import (
     _TSV_HEADER,
     _alpha_tokens,
-    _artifact_path,
     _iter_np,
     _parse_int,
     _words_match,
@@ -69,7 +68,6 @@ from .models import (
     _ROLE_RANK,
     OBL_RE,
     ROLES,
-    SKEL_DIR,
     GrammarContext,
     ItalianLanguagePack,
     LanguagePack,
@@ -128,7 +126,6 @@ __all__ = [
     "ItalianLanguagePack",
     "GrammarContext",
     "canon_header",
-    "SKEL_DIR",
     "ROLES",
     "OBL_RE",
     "Rule",

@@ -5,7 +5,7 @@ are model runs, the last one preferred where they disagree. Rows are grouped by 
 span (`compare.build_clusters`) and each group gets a default decision:
 
 - seed row: kept (the seed is the baseline; its errors are corrected in the review file);
-  dropped if `morph/` tags a one-word group name as an adverb or verb; sent to review if it
+  dropped if morphology tags a one-word group name as an adverb or verb; sent to review if it
   has another form/scope issue (`entity.mention_issues`);
 - not in the seed, all models agree (class A): kept unless a scope rule rejects it;
 - models disagree (C), or only some models have it: sent to review unless a scope rule

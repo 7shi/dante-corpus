@@ -176,8 +176,8 @@ The slot column uses the in-memory order. A dash means no case row.
 
 Use [EditSession](../../dante_corpus/editing.py) for a proposed change.
 `preview()` works on a copy. Inspect `diff`, `violations` and `reviews`.
-A TSV path in the diff identifies a logical view. The saved artifact is
-one canto of JSONL.
+The diff shows the token records in the proposed JSONL file.
+`changed` lists the views affected by those edits.
 
 1. Repair morphology, case and dependency problems first. An issue there
    skips the remaining unit checks until the next preview.

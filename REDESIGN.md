@@ -1,6 +1,13 @@
 # Corpus Redesign: Pre-annotation, Derivation, and Reusable Workflows
 
-**Status** — Stage 7.7 workflow and checkout verification complete, 2026-12-20. The original baseline is
+The redesign is implemented. Each canto has one accepted token JSONL
+file. Ordinary reads, edits and checks use this snapshot. The six
+annotation names identify views. The former directories and forwarding
+Makefiles have been removed. See the [maintenance plan](PLAN.md) for
+current work and [retirement record](redesign/RETIREMENT.md) for
+interchange and migration.
+
+This document records the design rationale and experiments. The original baseline is
 `5d243c4`. [ARCHITECTURE.md](ARCHITECTURE.md) describes the current system,
 [PLAN.md](PLAN.md) defines the corpus scope, and [HARNESS.md](HARNESS.md)
 documents the existing LLM execution infrastructure.
@@ -12,14 +19,13 @@ analyses, derive reproducible outputs, and explain which decisions need review
 when an input changes. Use the same process for the first analysis of a new
 work and the thousandth correction to an existing one.
 
-Start by measuring what can be reconstructed. Those measurements should
-determine the editable data model. Decisions about file layout can wait until
-the model has survived a complete round trip through the Dante corpus.
+Reconstruction measurements informed the editable model. Round-trip
+tests on all 100 cantos preceded the storage decision.
 
 ## Why change the workflow?
 
 Independent annotation helped expose disagreements during construction.
-Maintenance now requires an editor to reconcile several representations of
+The original workflow required an editor to reconcile several representations of
 one reading. Commit `5d243c4` touched 82 annotation TSVs across five layers.
 A single verse illustrates the coordination problem.
 
@@ -45,7 +51,7 @@ the general rules learned here without inheriting a special case for verse 105.
 | Adjudication | Accept, revise, or reject a reading and record its basis | Confirm the two coordinated subjects |
 | Derivation | Compute consequences of accepted inputs under a specified rule | Expand a fused pronoun into an NP mention |
 | Validation | Check constraints, compare evidence, and identify conflicts | Detect an argument pointing to an obsolete head |
-| Export | Render the accepted analysis for consumers | Produce the current TSVs and API views |
+| Export | Render the accepted analysis for consumers | Expose API views and optional exchange files |
 
 **Pre-annotation** is the project term for proposing annotations before a
 decision. A deterministic dictionary lookup can still produce a tentative
@@ -130,7 +136,7 @@ and implicit subjects before deciding what must be stored. A successful
 validation run permits some equivalent analyses. Exact reconstruction is a
 separate test.
 
-## Proposed architecture
+## Design decisions
 
 ### One editing context per analysis unit
 
@@ -237,7 +243,7 @@ decisions, corrections per thousand tokens, review time, and model cost.
 For spans and predicates, count both missing and extra results. Report
 cross-work performance separately from within-work reconstruction.
 
-## Migration plan
+## Migration history
 
 Stage 1 is documented in the [field inventory](redesign/INVENTORY.md), with a
 [reproducible baseline](redesign/baseline-5d243c4.json) for the reference corpus.
@@ -245,7 +251,7 @@ Stage 2 records [reconstruction experiments and review decisions](redesign/RECON
 Stage 3 introduces [integrated editing in memory](redesign/INTEGRATED_EDITING.md) and lossless TSV adapters.
 Stage 4 adds [incremental updates and recoverable saves](redesign/INCREMENTAL_UPDATES.md).
 Stage 5 covers [pre-annotation and reviewed reconstruction on Dante](redesign/TRANSFER.md). See also the [Petrarch pilot](redesign/petrarch/README.md).
-Stage 6 compares [verse JSONL](redesign/STORAGE.md) and [token JSONL](redesign/TOKEN_STORAGE.md) with TSVs. Token JSONL is the migration target.
+Stage 6 compares [verse JSONL](redesign/STORAGE.md) and [token JSONL](redesign/TOKEN_STORAGE.md) with TSVs. Token JSONL was selected.
 Stage 7.1 starts with the [Inferno 1 cold-start pilot](redesign/BOOTSTRAP.md) before changing any authoritative files.
 Stage 7.2 [reviews generated structures and entities](redesign/REFINE.md) with the token analyses held fixed.
 Stage 7.3 defines the [construction and correction workflow](redesign/WORKFLOW.md) and migration gates.
@@ -261,17 +267,14 @@ Stage 7.5.5 makes [one JSONL file per canto](redesign/MIGRATION.md#stage-755--cu
 | --- | --- | --- |
 | 1. Inventory | Field-by-field map of inputs, independent choices, and consumers | Reproducible baselines for the measurements above |
 | 2. Reconstruction | Read-only experiments for skeleton subjects, NP spans, case values, and morphology | Every difference classified as a rule gap, independent decision, source issue, or unresolved case |
-| 3. Integrated editing | An in-memory unit with adapters for today's TSVs | Unedited round trips preserve file bytes, public API results, and [per-layer hashes](dante_corpus/hashes.py) |
+| 3. Integrated editing | An in-memory unit with adapters for the original TSVs | Unedited round trips preserve file bytes, public API results, and [per-layer hashes](dante_corpus/hashes.py) |
 | 4. Incremental updates | Recompute dependencies, preview changes, and save related edits together | Replay representative corrections, verify idempotence and recovery, and compare incremental results with a full rebuild |
 | 5. Transfer | A pilot on another work using the same engine | Held-out quality, review effort, and costs measured against a baseline |
 | 6. Storage decision | Select a representation for accepted decisions | Reversible exports and a measured editing benefit |
 | 7. Migration | Adopt one token JSONL file per canto and retire legacy annotation storage | Equivalent public views, checks, recovery, hashes and reviewed edits before cutover |
 
-Keep all six layer checks at zero violations and run the full test suite for
-each implementation stage. Preserve the distinction between dependency
-`xcomp` and the skeleton's `attr` role. Retain the existing exports until
-their replacements reproduce the accepted analyses or each intentional
-difference has been reviewed and recorded.
+Run the integrated check and the full test suite for each change. Preserve the distinction between dependency
+`xcomp` and the skeleton's `attr` role. Review intentional differences against the accepted analysis.
 
 The integrated JSONL files are authoritative. Stage 7.6 [retires per-layer generation and data](redesign/RETIREMENT.md).
 Stage 7.7 documents the [current architecture](ARCHITECTURE.md) and [fresh checkout checks](redesign/VERIFICATION.md).

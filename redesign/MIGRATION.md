@@ -116,7 +116,9 @@ tests/test_migrate.py` for focused tests.
 
 Use the [staged query option](../dante_corpus/README.md#reading-staged-jsonl)
 to read an isolated annotation tree. [The comparison](read_parity.py)
-exercises both paths against the same source and quotes.
+imports the explicit baseline into an in-memory model and compares its
+views with the selected JSONL snapshot against the same source and quotes.
+The public reader always uses the integrated model.
 
 ```sh
 uv run python -m redesign.read_parity tmp/migration-first/annotations --baseline tmp/baseline
@@ -144,8 +146,8 @@ and 1,600 CLI output comparisons.
 ## Stage 7.5.3 — Editing and recovery
 
 The [same session interface](INCREMENTAL_UPDATES.md#editing-a-jsonl-copy)
-now accepts an explicit JSONL root. Its preview compares logical layer
-exports. The only annotation file replaced is the selected canto's JSONL.
+now accepts an explicit JSONL root. Its preview compares the accepted and proposed
+JSONL records and lists the affected views. The only annotation file replaced is the selected canto's JSONL.
 The TSV checkout was still authoritative at this stage. Use a separate copy when testing
 edits because a changed snapshot will no longer match its migration manifest.
 

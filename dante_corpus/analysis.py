@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field, replace
 
-from . import api, case, dep, entity, hashes, morph, np, skel
+from . import api, case, dep, entity, morph, np, skel
 
 
 @dataclass
@@ -130,43 +130,3 @@ class CantoAnalysis:
 def load(canticle: str, number: int) -> CantoAnalysis:
     from .annotations import AnnotationStore
     return AnnotationStore().read(canticle, number).model
-
-
-def load_tsv(canticle: str, number: int) -> CantoAnalysis:
-    """Read a complete canto through the existing readers, preserving TSV layout."""
-    source = replace(api.source_canto(canticle, number), _legacy=True)
-    forms = source.morph()
-    edges = source.dep()
-    cases = source.case()
-    spans = np.load_np(canticle, number)
-    predicates = skel.load_skel(canticle, number)
-    mentions, checkpoints = entity._read_rows(entity.artifact_path(canticle, number))
-    lines = {}
-    for line in source.lines():
-        no = line.no
-        pronouns = {row.token: row for row in cases.get(no, ())}
-        tokens = tuple(TokenAnalysis(form, edge, pronouns.get(i))
-                       for i, (form, edge) in enumerate(zip(forms[no], edges[no], strict=True), 1))
-        if len(tokens) != len(line.tokens):
-            raise ValueError(f"Token count mismatch at line {no}")
-        lines[no] = AnalysisLine(line, tokens, list(spans[no]), list(predicates[no]),
-                                 entity_checkpoint=no in checkpoints)
-    for mention in mentions:
-        lines[mention.start_line].mentions.append(mention)
-
-    groups = dep.sentence_groups(list(lines), [item.source.text for item in lines.values()])
-    units = tuple(AnalysisUnit(canticle, number, tuple(lines[i] for i in group)) for group in groups)
-    widths = {}
-    path = morph.artifact_path(canticle, number)
-    coords = ((no, i) for no, line in lines.items() for i in range(1, len(line.tokens) + 1))
-    for pos, raw in zip(coords, path.read_bytes().splitlines()[1:], strict=True):
-        width = raw.count(b"\t") + 1
-        if width < len(_HEADERS["morph"]):
-            widths[pos] = width
-    analysis = CantoAnalysis(source, units, widths)
-    # The legacy readers intentionally accept some noncanonical encodings.
-    # Reject anything we cannot reproduce before allowing edits to that canto.
-    for name, data in analysis.export().items():
-        if data != hashes.tsv_bytes(name, canticle, number):
-            raise ValueError(f"Lossy {name} import for {canticle} {number}")
-    return analysis

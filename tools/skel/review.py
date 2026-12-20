@@ -216,7 +216,7 @@ def _fix_hint(
 
 
 class _UnitContext:
-    """The frozen Layer 1-3 view of one parse unit, shared by every class prompt."""
+    """The source, token and nominal span views of one parse unit, shared by every class prompt."""
 
     def __init__(self, nos, texts, morph_rows, np_rows):
         self.nos = nos

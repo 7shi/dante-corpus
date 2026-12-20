@@ -15,13 +15,12 @@ def store(tmp_path):
 
 
 def test_cli_and_api_parity(store):
-    from redesign.migrate import baseline, write_new
+    from redesign.migrate import write_new
 
     root = store.root / "export"
     for layer, data in store.read("paradiso", 20).model.export().items():
         write_new(root / layer / "paradiso/20.tsv", data)
-    with baseline(root):
-        compare(store.root, "paradiso", 20)
+    compare(store.root, "paradiso", 20, root)
 
 
 def test_jsonl_has_no_tsv_dependency(store, monkeypatch):
@@ -30,14 +29,8 @@ def test_jsonl_has_no_tsv_dependency(store, monkeypatch):
     before = api.canto("paradiso", 20)
     views = {name: getattr(before, name)() for name in VIEWS}
 
-    def unexpected(*args):
-        pytest.fail("Annotation TSV accessed during JSONL read")
-
     for module in (morph, case, np, dep, skel, entity):
-        monkeypatch.setattr(module, module.__name__.split(".")[-1].upper() + "_DIR",
-                            store.root / "missing")
-    for layer in hashes._ARTIFACT_PATH:
-        monkeypatch.setitem(hashes._ARTIFACT_PATH, layer, unexpected)
+        monkeypatch.setattr(module, "artifact_path", lambda *a, **kw: pytest.fail("TSV read"))
     canto = api.canto("paradiso", 20, annotation_root=store.root)
     assert {name: getattr(canto, name)() for name in VIEWS} == views
     assert render(["--annotation-root", str(store.root), *options]) == expected
@@ -85,3 +78,13 @@ def test_default_tree_is_authoritative(store, monkeypatch, capsys):
     assert cli.main(["check", "inferno", "-c", "1"]) == 1
     assert "01.jsonl" in capsys.readouterr().err
     assert api.ref("inferno 1:1")[0].text.startswith("Nel mezzo")
+
+
+def test_exchange_helpers_have_no_default_tree():
+    from inspect import Parameter, signature
+
+    for module, name in ((morph, "morph"), (case, "case"), (np, "np"),
+                         (dep, "dep"), (skel, "skel"), (entity, "entities")):
+        for prefix in ("load", "write", "has"):
+            helper = getattr(module, f"{prefix}_{name}")
+            assert signature(helper).parameters["base_dir"].default is Parameter.empty

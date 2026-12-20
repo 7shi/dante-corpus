@@ -1,7 +1,7 @@
-"""Serve-time phrase bracketing: nested constituents derived from Layer 4 (`dep/`).
+"""Serve-time phrase bracketing: nested constituents derived from dependencies.
 
 No artifact is stored and no model is called. Every constituent is read off the dependency tree
-of a sentence unit, with Layer 2 (`morph/`) consulted only to tell a verbal head from a nominal
+of a sentence unit, with morphology consulted only to tell a verbal head from a nominal
 one. The bracketing stays syntactic: it groups what the tree groups and interprets nothing.
 
 Rules (by the dependent's `deprel` and whether its head is a clause head):

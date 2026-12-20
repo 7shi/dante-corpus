@@ -1,16 +1,16 @@
-"""Serve-time propositional attributes of a Layer-5 predicate (never stored).
+"""Serve-time propositional attributes of a predicate (never stored).
 
-Each `SkelTuple` names a predicate token; this module reads the clause around it in Layer 2
-(`morph/`), Layer 4 (`dep/`) and the `case/` annex and returns what the bare tuple omits:
+Each `SkelTuple` names a predicate token; this module reads the clause around it in the morphology,
+dependency and case views and returns what the bare tuple omits:
 
 - **composite tense / mood** — the finite carrier of the verbal chain (`aux`, `aux:pass`, `cop`
   children plus the lexical head) and whether an `avere`/`essere` perfect auxiliary is present
   (*era venuto* → pluperfect indicative, *fu detto* → remote past indicative passive);
-- **voice** — `passive` (`aux:pass`, `expl:pass`), `impersonal` (`expl:impers` or a `si` Layer 2
-  notes `impersonal`), `reflexive` (a clitic `case/` reads `reflexive`) or `active`;
+- **voice** — `passive` (`aux:pass`, `expl:pass`), `impersonal` (`expl:impers` or a `si` morphology
+  notes `impersonal`), `reflexive` (a clitic case reads `reflexive`) or `active`;
 - **polarity** — `negative` when the clause carries `non` (also fused, *nol*), `né`, or a negative
   quantifier argument (*nessun*, *nulla*);
-- **link** — the clause's own Layer-4 relation to its governor (`advcl`, `parataxis`, `ccomp`,
+- **link** — the clause's own dependency relation to its governor (`advcl`, `parataxis`, `ccomp`,
   `conj`, ...) with its `mark` (or, for `conj`, `cc`) tokens.
 
 Everything is read off committed annotations; nothing is guessed. A predicate with no verb in

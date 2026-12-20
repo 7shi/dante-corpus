@@ -1,4 +1,4 @@
-# Stage 4 — Incremental updates and recoverable saves
+# Editing a canto and recovering a save
 
 [Migration plan](../REDESIGN.md) · [Editing model](INTEGRATED_EDITING.md) ·
 [Session](../dante_corpus/editing.py) · [Transaction](../dante_corpus/_transaction.py) ·
@@ -6,7 +6,7 @@
 
 ## Workflow
 
-Open one canto through `EditSession`. Its `model` is the Stage 3 editing model.
+Open one canto through `EditSession`. Its `model` holds the integrated token analysis.
 Make related changes together and inspect a preview. This example reverses
 the two subjects from the Stage 3 demonstration for inspection only.
 
@@ -63,7 +63,7 @@ and order differences. It is a conservative proxy for provenance. An
 independent judgment that happened to match the old output cannot be
 identified from the accepted snapshot. Inspect automatic changes in the diff.
 
-A review records the layer, line, token and proposed replacement rows.
+A review records the affected view (`layer`), line, token and proposed replacement rows.
 To accept a proposal, edit that group in the model and preview again.
 To preserve pending choices after inspecting every outstanding item,
 pass `keep=plan.reviews` to `session.save(plan, keep=plan.reviews)`.
@@ -78,7 +78,7 @@ predicate decisions and mentions. Derived API views are rebuilt on read.
 
 ## Validation and recovery
 
-The session checks TSV ownership and cell boundaries, then runs morphology,
+The session checks token ownership and export cell boundaries, then runs morphology,
 case, dependency, NP, NP-head, skeleton and entity checks. An invalid input
 unit skips downstream derivation. Explicit skeleton sentinels and duplicate
 copula and nominal predicate pairs are rejected. Resolve all reported
@@ -102,8 +102,7 @@ a third version, and repeatable recovery.
 
 ## Editing a JSONL copy
 
-Stage 7.5.3 adds an optional `annotation_root` to `EditSession` and
-`recover`. Both default to `annotations/`. To try the
+`EditSession` and `recover` accept an optional `annotation_root`. Both default to `annotations/`. To try the
 cross-line example without touching a verified snapshot, copy one canto
 to a fresh temporary directory. Run this example once per directory.
 
@@ -126,8 +125,9 @@ print(plan.diff)
 ```
 
 After inspecting the hypothetical change, `session.save(plan)` would
-replace only `tmp/edit-example/annotations/paradiso/20.jsonl`. The paths
-in the diff label the logical TSV exports. The session revalidates the
+replace only `tmp/edit-example/annotations/paradiso/20.jsonl`. The diff uses the canonical
+`annotations/paradiso/20.jsonl` label even for an isolated copy.
+`plan.changed` identifies the affected views. The session revalidates the
 preview, checks explicit decisions to keep protected groups, serializes
 the refreshed candidate and verifies all six exports before writing.
 Queries on `session.model.source` show the accepted snapshot while the
@@ -159,5 +159,5 @@ cooperating processes on a local POSIX filesystem. External writers must
 coordinate separately.
 
 [JSONL integration tests](../tests/test_jsonl_editing.py) cover cross-line
-propagation, layer hashes, protected choices, invalid and stale changes,
+propagation, view hashes, protected choices, invalid and stale changes,
 a concurrent session, rollback after replacement and interrupted rollback.

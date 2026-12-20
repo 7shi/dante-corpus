@@ -9,26 +9,13 @@ from __future__ import annotations
 import hashlib
 from pathlib import Path
 
-from . import case as _case
-from . import dep as _dep
-from . import entity as _entity
-from . import morph as _morph
-from . import np as _np
-from . import skel as _skel
 from ._paths import QUOTES_DIR, SRC_DIR
 
 # `case`, `entity` and `quotes` are appended, not inserted: adding keys moves no existing
 # artifact's hash.
 LAYERS = ("text", "morph", "np", "dep", "skel", "case", "entity", "quotes")
 
-_ARTIFACT_PATH = {
-    "morph": _morph.artifact_path,
-    "case": _case.artifact_path,
-    "np": _np.artifact_path,
-    "dep": _dep.artifact_path,
-    "skel": _skel.artifact_path,
-    "entity": _entity.artifact_path,
-}
+ANNOTATION_VIEWS = frozenset(LAYERS) - {"text", "quotes"}
 
 
 def artifact_path(layer: str, canticle: str, number: int) -> Path:
@@ -38,7 +25,7 @@ def artifact_path(layer: str, canticle: str, number: int) -> Path:
         return SRC_DIR / canticle / f"{number:02d}.txt"
     if layer == "quotes":
         return QUOTES_DIR / f"{canticle}.xml"
-    if layer in _ARTIFACT_PATH:
+    if layer in ANNOTATION_VIEWS:
         from .annotations import AnnotationStore
         return AnnotationStore().path(canticle, number)
     raise ValueError(f"unknown layer: {layer}")
@@ -65,7 +52,7 @@ def _exports(root, canticle, number):
 def artifact_bytes(layer: str, canticle: str, number: int, *,
                    annotation_root: Path | None = None) -> bytes | None:
     """The bytes one canto x layer artifact is hashed over, or None when it does not exist."""
-    if layer in _ARTIFACT_PATH:
+    if layer in ANNOTATION_VIEWS:
         return _exports(annotation_root, canticle, number)[layer]
     path = artifact_path(layer, canticle, number)
     if not path.exists():
@@ -89,21 +76,11 @@ def canto_hashes(canticle: str, number: int, *, annotation_root: Path | None = N
     return from_exports(canticle, number, exports)
 
 
-def tsv_bytes(layer, canticle, number):
-    return _ARTIFACT_PATH[layer](canticle, number).read_bytes()
-
-
-def legacy_hashes(canticle, number):
-    return from_exports(canticle, number, {
-        layer: tsv_bytes(layer, canticle, number) for layer in _ARTIFACT_PATH
-    })
-
-
 def from_exports(canticle: str, number: int, exports: dict[str, bytes] | None) -> dict[str, str]:
     """Hash all annotation streams from one snapshot, keeping text and quotes external."""
     result: dict[str, str] = {}
     for layer in LAYERS:
-        if exports is not None and layer in _ARTIFACT_PATH:
+        if exports is not None and layer in ANNOTATION_VIEWS:
             data = exports[layer]
         else:
             data = artifact_bytes(layer, canticle, number)

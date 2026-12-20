@@ -1,30 +1,10 @@
-"""Layer 4 of the grammatical stack: dependency / grammatical role.
+"""Dependency edges in a complete analysis unit.
 
-An LLM proposes, per *parse unit* (a sentence, or a sentence fragment for long sentences — see
-`sentence_groups`), a Markdown table naming a Universal-Dependencies relation (`deprel`) and a
-head token for every alpha token in the unit. Unlike Layers 2-3, which align free-text model
-output to source substrings, this layer gives the model an authoritative *numbered* token list
-(`line.token`) up front and has it cite indices back — a dependency row names two positions, and
-free-text matching two words per row (against a source full of repeated `che`/`e`) would be far
-more ambiguous than Layer 2/3's single-word alignment. `Word`/`Head Word` table cells are kept
-only as build-time verification anchors; they are not stored in the frozen artifact.
-
-Attachment may cross line boundaries (PLAN.md) — a subject on one line, its predicate on the
-next — which is what rejoins Layer-3's single-line noun phrases across enjambment: an NP's
-clause function is *derived* at serve time as the deprel of the Layer-4 row at
-`(span.line, span.head)` (see `np_role`), not stored.
-
-Relative-pronoun antecedents are likewise not stored: UD encodes them structurally (a relative
-clause's verb attaches to its antecedent noun via `acl:relcl`; the pronoun gets its own role
-inside the clause), so PLAN.md's "antecedent resolves to an in-scope NP" check becomes the soft
-check that every `acl:relcl` head is a nominal Layer-2 POS — or carries the `RELCL_HEAD` flag in
-its Layer-2 `note` (mirroring `np.py`'s `NO_NP`/`CONT_NEXT` convention), a hand-verified exemption
-for archaic substantivized adjectives/numerals/participles/adverbs (`quel`, `altri`, `due`,
-`eletti`, `là dove`, …) that function as the antecedent despite a non-nominal part of speech (see
-docs/history/dep/CORRECTIONS.md).
-
-Like `dante_corpus/np.py`, this stays free of `api` (which imports it) and depends only on
-`tokenizer`/`_paths`/`morph` (the generic Markdown-table parser is reused from `morph`).
+Each token owns its relation and head position. A dependency can cross
+verse boundaries. The edge on a nominal head gives the span its role.
+A relative clause points to its antecedent via `acl:relcl`. The pronoun
+has its own role within that clause. See docs/history/dep/CORRECTIONS.md
+for the reviewed exceptions marked RELCL_HEAD.
 """
 
 from __future__ import annotations
@@ -34,7 +14,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from ._paths import DEP_DIR
+from ._paths import tsv_path as artifact_path
 from .morph import NON_FINITE_MOODS, MorphRow, Violation, read_table, strip_word_punct
 from .tokenizer import has_alpha, tokenize
 
@@ -77,7 +57,7 @@ DEPRELS = frozenset({
 
 
 def _note_flags(note: str) -> set[str]:
-    """The machine-readable flags in a Layer-2 `note` cell (comma-separated, alongside free-text
+    """The machine-readable flags in a token’s `note` field (comma-separated, alongside free-text
     notes like `apocope`) — the convention `np.py`'s `NO_NP`/`CONT_NEXT` established."""
     return {f.strip() for f in note.split(",")}
 
@@ -94,7 +74,7 @@ def _is_nominal(pos: str, note: str = "") -> bool:
 _NSUBJ_DEPRELS = frozenset({"nsubj", "nsubj:pass"})
 
 # Relative and interrogative pronouns take their person from the antecedent, not from their own
-# Layer-2 row (which tags them 3rd by default), so their agreement with a finite head is not
+# morphology row (which tags them 3rd by default), so their agreement with a finite head is not
 # decidable from the two rows alone — see the agreement check in `validate_unit`. `qui` is the
 # Latin relative of "Benedictus qui venis" (purgatorio 30:19), 2nd person from its addressee.
 _ANTECEDENT_PERSON_LEMMAS = frozenset({"che", "chi", "cui", "quale", "qui"})
@@ -126,12 +106,12 @@ _QUANTITY_LEMMAS = frozenset({"molto"})
 # Rule CV: the walk limit for collecting a coordination's members (see `subject_agreement`).
 _CONJ_MEMBER_LIMIT = 16
 
-# Layer-2 `note` flags this layer reads, hand-verified per row (see docs/history/dep/CORRECTIONS.md and
+# Token `note` flags read during validation, hand-verified per row (see docs/history/dep/CORRECTIONS.md and
 # docs/history/morph/CORRECTIONS.md), following `np.py`'s `NO_NP`/`CONT_NEXT` convention:
 #   AD_SENSUM — agreement is notional rather than grammatical at this token, in either direction
 #               (a collective singular under a plural verb, a plural aggregate under a singular
-#               one). Stating it as a rule would need a collective-noun lexicon, which PLAN.md's
-#               *Neutrality audit* rules out, so each row is read and flagged individually.
+#               one). Stating it as a rule would need a collective-noun lexicon, so each exception
+#               is reviewed and flagged individually.
 #   FOREIGN   — the token is not Italian (Arnaut's Occitan, a Latin quotation, Nimrod's
 #               gibberish), so no Italian agreement rule applies to it.
 _AGREEMENT_EXEMPT_FLAGS = frozenset({"AD_SENSUM", "FOREIGN"})
@@ -321,7 +301,7 @@ def resolve_chunk(
     """Parse a dependency table and resolve it into `DepRow`s keyed by line number.
 
     Returns (rows-by-line, head-word mismatch descriptions). Raises `ValueError` if no table can
-    be parsed at all (mirrors `np.align_chunk`). Unlike Layer 2/3, resolution is index lookup,
+    be parsed at all (mirrors `np.align_chunk`). Unlike morphology and nominal span alignment, resolution is index lookup,
     not substring search: `line`/`token` are taken as authoritative, and the `Head Word` cell is
     only cross-checked against the token actually found at `(head_line, head_token)` — a
     disagreement means the model mis-cited an index, reported here as a build-time warning that
@@ -377,56 +357,56 @@ def validate_unit(
 
     Hard checks (structural bar; kinds `count`/`word`/`head`/`cycle`/`root`/`vocab`): each line has
     exactly one row per token, in order; each row's word matches its token (elision spelling
-    tolerated via `morph.strip_word_punct`, as Layer 3 does); every head cites an in-unit
+    tolerated via `morph.strip_word_punct`, as the span validator does); every head cites an in-unit
     `(line, token)` or is the `(0, 0)` root sentinel, consistently with `deprel == "root"`; no
     token is its own head; the head chain from every token reaches a root with no cycle; the
     unit has at least one root; every `deprel` is in the frozen `DEPRELS` vocabulary. Soft
     checks (kind `tag`): more than one root in a unit (expected
     for `;`/`:`-sub-split long sentences, see `sentence_groups`), unless each root is its own
     sentence on its own side of a quote edge the unit starts inside (see
-    `_extra_roots_tolerated`); an `acl:relcl` relation whose head token is not a nominal Layer-2 POS
-    (only checked when `morph_rows` is supplied, the Layer 2-aware policy PLAN.md calls for
-    resolving relative-pronoun antecedents structurally rather than storing them); a predicate
+    `_extra_roots_tolerated`); an `acl:relcl` relation whose head token is not a nominal part of speech
+    (only checked when `morph_rows` is supplied, using the dependency tree
+    to identify the relative pronoun's antecedent); a predicate
     carrying more than one `obj` child, which UD does not allow — coordinated objects attach the
     later conjuncts to the first with `conj`, and an object complement is `xcomp`, so a flattened
     pair is a mis-parse rather than a convention difference (the corpus already uses the UD shape
-    everywhere else: 304 `conj` children of an `obj`); and an `nsubj`/`nsubj:pass` whose Layer-2
-    person or number contradicts its finite head's (also Layer 2-aware — see
+    everywhere else: 304 `conj` children of an `obj`); and an `nsubj`/`nsubj:pass` whose morphology
+    person or number contradicts its finite head's (also requires morphology — see
     `_subject_agreement_violations`); and a coordinator off its own conjunct (see
     `_coordinator_violations`); and a `case` after its head (Italian has prepositions only,
     CORRECTIONS.md pattern 18); and a `cc` or `case` cut off from its head (see
-    `_cut_function_word_violations`); and a Layer-2 verb as `advmod` (a gerund or participle is a
-    clause, `advcl`, CORRECTIONS.md pattern 24; Layer 2-aware); and a Layer-2 verb as `nsubj` or
+    `_cut_function_word_violations`); and a verb attached as `advmod` (a gerund or participle is a
+    clause, `advcl`, CORRECTIONS.md pattern 24; requires morphology); and a verb attached as `nsubj` or
     `nsubj:pass` (a verb heading a subject is a clausal subject, `csubj`, CORRECTIONS.md
-    pattern 25; Layer 2-aware); and a Layer-2 verb as `obj`, `obl` or `nmod` (a verb heading a
+    pattern 25; requires morphology); and a verb attached as `obj`, `obl` or `nmod` (a verb heading a
     complement or modifier is a clause: `ccomp`/`xcomp`, `advcl`, `acl`, CORRECTIONS.md
-    pattern 26; Layer 2-aware); and a Layer-2 verb as `appos` or `attr`, or as `amod` with a
+    pattern 26; requires morphology); and a verb attached as `appos` or `attr`, or as `amod` with a
     person or an argument of its own (an appositive or predicative clause is `acl`/`ccomp`, an
-    adnominal verb with arguments `acl`, CORRECTIONS.md pattern 27; Layer 2-aware); and a
+    adnominal verb with arguments `acl`, CORRECTIONS.md pattern 27; requires morphology); and a
     preposition on an infinitive labelled against its article (`mark` on a bare infinitive,
     `case` on a substantivized one, `_infinitive_marker_violations`, CORRECTIONS.md pattern 31;
-    Layer 2-aware); and a comparative *che*/*come* as `mark` on a compared phrase with no verb
-    (`_comparative_marker_violations`, CORRECTIONS.md pattern 38; Layer 2-aware); and a
+    requires morphology); and a comparative *che*/*come* as `mark` on a compared phrase with no verb
+    (`_comparative_marker_violations`, CORRECTIONS.md pattern 38; requires morphology); and a
     nominal relation on a token carrying a `cop` (`_copular_clause_violations`, pattern 38); and
     an `nsubj` on an infinitive complement of a causative or perception verb (the causee is
-    the matrix verb's `obj`/`iobj`, `_causee_subject_violations`, pattern 39; Layer 2-aware); and
+    the matrix verb's `obj`/`iobj`, `_causee_subject_violations`, pattern 39; requires morphology); and
     an `nsubj` on an infinitive `xcomp` of a modal or raising verb heading it (the subject is the
-    finite verb's, `_raised_subject_violations`, pattern 40; Layer 2-aware); and a personal
+    finite verb's, `_raised_subject_violations`, pattern 40; requires morphology); and a personal
     clitic as `expl` on a verb of seeming, pleasing or befitting (a dative experiencer is `iobj`,
-    `_experiencer_dative_violations`, pattern 42; Layer 2-aware); and a modal (*potere*,
+    `_experiencer_dative_violations`, pattern 42; requires morphology); and a modal (*potere*,
     *dovere*, *volere*, *solere*) heading a bare infinitive as `xcomp` (a modal is the
-    infinitive's `aux`, `_modal_head_violations`, pattern 45; Layer 2-aware); and an adverb in a
+    infinitive's `aux`, `_modal_head_violations`, pattern 45; requires morphology); and an adverb in a
     core argument slot other than a quantity, a pro-sentence or an elliptical *come*
-    (`_adverb_argument_violations`, pattern 46; Layer 2-aware); and an `nsubj` on an infinitive
+    (`_adverb_argument_violations`, pattern 46; requires morphology); and an `nsubj` on an infinitive
     outside `root`/`conj`/`csubj`/`advcl`/`parataxis` with no finite `aux`
-    (`_infinitive_subject_violations`, pattern 46; Layer 2-aware); and an infinitive `xcomp` of
+    (`_infinitive_subject_violations`, pattern 46; requires morphology); and an infinitive `xcomp` of
     an impersonal *convenire*/*bisognare* (`_impersonal_infinitive_violations`, pattern 46;
-    Layer 2-aware); and an *essere* heading a nominal or adjectival predicate as `attr`/`xcomp`
+    requires morphology); and an *essere* heading a nominal or adjectival predicate as `attr`/`xcomp`
     (the predicate heads and *essere* is its `cop`, `_copula_head_violations`, pattern 47;
-    Layer 2-aware); and an `nmod` on an adjective that is not used as a nominal (a dependent of
-    an adjective is `obl`, `_adjective_nmod_violations`, pattern 47; Layer 2-aware); and an
+    requires morphology); and an `nmod` on an adjective that is not used as a nominal (a dependent of
+    an adjective is `obl`, `_adjective_nmod_violations`, pattern 47; requires morphology); and an
     `obl:agent` without a *da*/*per* `case` or off a passive participle (`_agent_violations`,
-    pattern 47; Layer 2-aware). Pattern 48 checks quantity adverbs, simple participles
+    pattern 47; requires morphology). Pattern 48 checks quantity adverbs, simple participles
     and personal titles on nominal heads. Pattern 49 flags legacy attr labels and
     recognizes a determined participle heading a prepositional phrase under ellipsis.
     """
@@ -610,7 +590,7 @@ def _coordinator_violations(
 ) -> list[Violation]:
     """Soft checks (kind `tag`) for the UD coordinator conventions (CORRECTIONS.md pattern 16).
 
-    - A Layer-2 `conjunction` in `conj` with no dependents of its own is a coordinator, so `cc`
+    - A morphology `conjunction` in `conj` with no dependents of its own is a coordinator, so `cc`
       (only checked when `morph_rows` is supplied).
     - A `cc` attaches to the conjunct that follows it: one whose head precedes it while that
       coordination (the head's first conjunct and the `conj` dependents of both) still has a
@@ -701,7 +681,7 @@ def _infinitive_marker_violations(
 ) -> list[Violation]:
     """A preposition on an infinitive is `mark` when the infinitive is bare and `case` when it is
     substantivized: an article fused into the preposition (*al*, *del*) or a `det`, `det:poss`,
-    `amod` or `nummod` dependent (CORRECTIONS.md pattern 31; Layer 2-aware)."""
+    `amod` or `nummod` dependent (CORRECTIONS.md pattern 31; requires morphology)."""
     if morph_rows is None:
         return []
     substantive = {(r.head_line, r.head_token) for r in all_rows if r.deprel in _SUBSTANTIVE_DEPRELS}
@@ -735,10 +715,10 @@ def _comparative_marker_violations(
     all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
 ) -> list[Violation]:
     """A comparative *che*/*come* on a compared phrase that is no clause (*più ch'altro*, *come
-    colui che brama*, *come a sito decreto*) is `case`, as Layer 4 has it on 139 *come* phrases:
+    colui che brama*, *come a sito decreto*) is `case`, as the dependency analysis has it on 139 *come* phrases:
     `mark` on a non-verb in `obl`, `nmod` or `attr` is a violation. A gapped comparative clause
     heads its remnant as `advcl` and keeps `mark` (*Inf.* 23:18 *che 'l cane a quella lievre*)
-    (CORRECTIONS.md pattern 38; Layer 2-aware)."""
+    (CORRECTIONS.md pattern 38; requires morphology)."""
     if morph_rows is None:
         return []
     index_map = {(r.line, r.token): r for r in all_rows}
@@ -789,7 +769,7 @@ def _causee_subject_violations(
     4:53 *vidi venire un possente*), never the infinitive's `nsubj`. A conjunct infinitive
     (*ode le bestie, e le frasche stormire*) and one introduced by a `mark` keep their own
     subject, and so does one whose modal is its finite `aux` (*vedi … quant' esser dee quel
-    tutto*, pattern 45) (CORRECTIONS.md pattern 39; Layer 2-aware)."""
+    tutto*, pattern 45) (CORRECTIONS.md pattern 39; requires morphology)."""
     if morph_rows is None:
         return []
     index = {(r.line, r.token): r for r in all_rows}
@@ -831,7 +811,7 @@ def _raised_subject_violations(
     head's `nsubj`, as in the majority (*Inf.* 13:38 *ben dovrebb' esser la tua man più pia*,
     *Purg.* 1:25 *Goder pareva 'l ciel*), not the infinitive's; an impersonal *parere* takes the
     infinitive clause as `csubj` instead (*parvemi … sussistenze cominciare*) (CORRECTIONS.md
-    pattern 40; Layer 2-aware)."""
+    pattern 40; requires morphology)."""
     if morph_rows is None:
         return []
     index = {(r.line, r.token): r for r in all_rows}
@@ -870,7 +850,7 @@ def _modal_head_violations(
     usare*, *quel può surgere*), attached, like a copula, to the predicate an infinitive `cop` or
     `aux`/`aux:pass` serves (*può esser vero*); they do not head it as `xcomp`. An infinitive
     introduced by a `mark` stays an `xcomp` (*vorrebbe di vedere*, *vorresti a 'nvitar*)
-    (CORRECTIONS.md pattern 45; Layer 2-aware)."""
+    (CORRECTIONS.md pattern 45; requires morphology)."""
     if morph_rows is None:
         return []
     marked = {(r.head_line, r.head_token) for r in all_rows if r.deprel == "mark"}
@@ -904,7 +884,7 @@ def _impersonal_infinitive_violations(
     """The infinitive of an impersonal *convenire*/*bisognare* is its subject, `csubj` (*A te
     convien tenere altro vïaggio*, *esser conviene un termine*), not an `xcomp`; with a subject of
     its own the verb is personal (*che convene esser alcun de' raggi*) (CORRECTIONS.md pattern 46;
-    Layer 2-aware)."""
+    requires morphology)."""
     if morph_rows is None:
         return []
     with_subject = {(r.head_line, r.head_token) for r in all_rows
@@ -926,7 +906,7 @@ def _impersonal_infinitive_violations(
     return out
 
 
-# Layer-2 POS heads of a predicate that *essere* serves as `cop` (docs/history/dep/CORRECTIONS.md pattern 47).
+# morphology POS heads of a predicate that *essere* serves as `cop` (docs/history/dep/CORRECTIONS.md pattern 47).
 _COPULA_PREDICATE_POS = frozenset({"adjective", "noun", "pronoun", "proper", "numeral", "relative", "adverb"})
 
 
@@ -936,7 +916,7 @@ def _copula_head_violations(
     """A nominal or adjectival predicate of *essere* heads its clause with *essere* as its `cop`
     (*è cosa dura*, *qual era*, *furon ribelli*); *essere* does not head it as `attr` or `xcomp`.
     An articled infinitive (*l'esser più bella*) is a substantivized verb and keeps heading its
-    predicate (CORRECTIONS.md pattern 47; Layer 2-aware)."""
+    predicate (CORRECTIONS.md pattern 47; requires morphology)."""
     if morph_rows is None:
         return []
     articled = {(r.head_line, r.head_token) for r in all_rows if r.deprel in ("det", "case")}
@@ -1011,7 +991,7 @@ def _adjective_nmod_violations(
     """A nominal dependent of an adjective is `obl` (UD: *pien di sonno*, *tinte di sangue*,
     *armati di saette*); `nmod` only where the adjective stands as a nominal, with a determiner
     or in a nominal slot, directly or as a conjunct (*un altro di quelli splendori*, *quel di
-    Brescia*, *O eletti di Dio*) (CORRECTIONS.md pattern 47; Layer 2-aware)."""
+    Brescia*, *O eletti di Dio*) (CORRECTIONS.md pattern 47; requires morphology)."""
     if morph_rows is None:
         return []
     by_pos = {(r.line, r.token): r for r in all_rows}
@@ -1054,7 +1034,7 @@ def _agent_violations(
     detta briga*, *vinto dal sonno*, *per me udita*), on a participle or a verb with
     `aux:pass`, whether or not an auxiliary is present; a source or place with *da* stays `obl`
     (*da ciel messo*, *partito da costoro*). Agent and source are told apart by reading; this
-    check holds the form (CORRECTIONS.md pattern 47; Layer 2-aware)."""
+    check holds the form (CORRECTIONS.md pattern 47; requires morphology)."""
     if morph_rows is None:
         return []
     passive = {(r.head_line, r.head_token) for r in all_rows if r.deprel == "aux:pass"}
@@ -1091,7 +1071,7 @@ def _infinitive_subject_violations(
     esser … le genti crude*, `advcl`), or one whose modal is its finite `aux`. A controlled
     `xcomp`/`ccomp` takes its subject from the matrix (the causee as the matrix `obj`, the subject
     of a passive matrix, pattern 39), and an `acl` is not an infinitive (CORRECTIONS.md pattern
-    46; Layer 2-aware)."""
+    46; requires morphology)."""
     if morph_rows is None:
         return []
     index = {(r.line, r.token): r for r in all_rows}
@@ -1131,7 +1111,7 @@ def _adverb_argument_violations(
     """An adverb fills a core argument slot (`nsubj`, `obj`, `iobj`) only as a quantity, a
     pro-sentence or an elliptical *come* (`_NOMINAL_ADVERB_LEMMAS`); an adverb of degree or
     manner is `advmod`, a word mentioned as a word is a noun (*‘mo’ e ‘issa’*, *ogne ubi*), and a
-    quoted utterance is `ccomp` (CORRECTIONS.md patterns 43, 46; Layer 2-aware)."""
+    quoted utterance is `ccomp` (CORRECTIONS.md patterns 43, 46; requires morphology)."""
     if morph_rows is None:
         return []
     out = []
@@ -1184,7 +1164,7 @@ def subject_agreement(
     morph_rows: dict[int, list[MorphRow]] | None,
     children: dict[tuple[int, int], list[DepRow]],
 ) -> tuple[str, str]:
-    """Whether Layer 2 says a subject token agrees with a (finite) predicate token.
+    """Whether morphology says a subject token agrees with a (finite) predicate token.
 
     Returns `("agree", "")`, `("disagree", <feature>)`, or `("undecidable", <reason>)`. The
     exclusions that yield "undecidable" are the twelve enumerated in
@@ -1218,7 +1198,7 @@ def subject_agreement(
         return ("undecidable", "remnant of a gapped conjunct")
     if subj_morph.lemma in _ANTECEDENT_PERSON_LEMMAS:
         return ("undecidable", "person comes from the antecedent")
-    # Rule CV: a coordination is a **chain**, not a fan. Layer 4 writes "La bella donna … e
+    # Rule CV: a coordination is a **chain**, not a fan. The dependency tree represents "La bella donna … e
     # Stazio e io" (purgatorio 32:28) as `donna` <- `Stazio` <- `io`, so the members are reached
     # by walking `conj` transitively; taking only the direct children would lose the `io` that
     # carries the coordination's person.
@@ -1234,7 +1214,7 @@ def subject_agreement(
         # tree — "io e tu" reduced to "io" — so *number* is undecidable here. **Person** is not,
         # and only for a subject that could be such a member: a 1st or 2nd person word, or a
         # coordination (whose own person the conjunct branch below tests member by member). A
-        # lone third-person subject cannot be a member of a "we"/"you" at all, and Layer 4
+        # lone third-person subject cannot be a member of a "we"/"you" at all, and the dependency analysis
         # attaching one to a 1/2 plural verb is the same real question the rest of this check
         # asks — "Ciò ch'io dicea … tanto è risposto … ma … contrario suon **prendemo**"
         # (purgatorio 20:102), where `Ciò` is the subject of the *first* conjunct and the second
@@ -1347,12 +1327,12 @@ def subject_agreement(
 def _subject_agreement_violations(
     all_rows: list[DepRow], morph_rows: dict[int, list[MorphRow]] | None
 ) -> list[Violation]:
-    """Soft check: an `nsubj`/`nsubj:pass` whose Layer-2 person or number contradicts the person
+    """Soft check: an `nsubj`/`nsubj:pass` whose morphology person or number contradicts the person
     or number of its **finite** head.
 
-    Italian agreement is obligatory, so the two frozen layers cannot both be right here: either
+    Italian agreement is obligatory, so the two accepted readings cannot both be right here: either
     the attachment is a mis-parse (the token is a predicate nominal, a vocative, a dislocated
-    topic or the subject of a *different* clause) or one of the two Layer-2 rows carries the wrong
+    topic or the subject of a *different* clause) or one of the two morphology rows carries the wrong
     feature (Dante's `quei`/`altri` are singular despite the plural-looking ending). Which side
     is wrong is not mechanically decidable, so this reports the position rather than repairing it.
 
@@ -1361,7 +1341,7 @@ def _subject_agreement_violations(
     (2026-08-14), each measured corpus-wide before it was written — none of them touches a pair
     the rule currently calls "agree", so `skel`'s Tier-B repairs keep every position they had.
 
-    - the head is not a finite verb — no Layer-2 `person`, or not a verb at all (the corpus makes
+    - the head is not a finite verb — no morphology `person`, or not a verb at all (the corpus makes
       the *predicate* the head of a copular clause, so a subject can hang off a noun, an adjective
       or a fused `vosco` = "con voi", none of which conjugates);
     - either side is a **fused** token whose verb part is non-finite (`pos` containing `+`, with no
@@ -1369,7 +1349,7 @@ def _subject_agreement_violations(
       `aprirmi` = *aprire* + *mi* is tagged 1sg for the clitic. A finite fused token
       (`parvemi`, `Presemi`) carries the verb's own person and stays in scope;
     - the subject is a relative/interrogative pronoun (`_ANTECEDENT_PERSON_LEMMAS`), whose person
-      comes from its antecedent — "tu che *onori* scïenza e arte" is 2nd person on a `che` Layer 2
+      comes from its antecedent — "tu che *onori* scïenza e arte" is 2nd person on a `che` that morphology
       tags 3rd;
     - the subject is coordinated (it carries a `conj` child, or its head carries more than one
       subject child), where agreement is with the whole coordination:
@@ -1378,7 +1358,7 @@ def _subject_agreement_violations(
       names one member of the group the verb agrees with — comitative "e io con lui / **volgemmo**
       i passi", inclusive "e amendue / **mostravam**", "uno innanzi altro **andavamo**". Only the
       plural allows this, so a singular head stays in scope;
-    - either row carries a hand-verified `_AGREEMENT_EXEMPT_FLAGS` flag in its Layer-2 `note`
+    - either row carries a hand-verified `_AGREEMENT_EXEMPT_FLAGS` flag in its morphology `note`
       (`AD_SENSUM`, `FOREIGN`) — the two classes no structural rule can state without importing a
       lexicon or a language identifier;
     - the subject is a **distributive** pronoun (`_DISTRIBUTIVE_LEMMAS`) under a plural head, which
@@ -1392,7 +1372,7 @@ def _subject_agreement_violations(
       "mille dugento con sessanta sei / anni **compié**", "non **è** molt' anni";
     - the head carries an `attr` **predicate nominal** agreeing with it while the subject does not,
       the attraction of a copula to its complement: "La prova … **son** l'opere seguite";
-    - the head carries an **impersonal `si`** (`expl:impers`, or an `expl` Layer 2 notes as
+    - the head carries an **impersonal `si`** (`expl:impers`, or an `expl` morphology notes as
       `impersonal`) with a plural subject postposed after it: "non si **convenia** più dolci salmi".
     """
     if morph_rows is None:
@@ -1420,7 +1400,7 @@ def _subject_agreement_violations(
     return violations
 
 
-# --- Noun-phrase role join (serve-time; Layer 3 <-> Layer 4) ------------------------
+# --- Noun-phrase role join (serve-time; spans and dependencies) ------------------------
 
 
 def index(data: dict[int, tuple[DepRow, ...]]) -> dict[tuple[int, int], DepRow]:
@@ -1429,17 +1409,17 @@ def index(data: dict[int, tuple[DepRow, ...]]) -> dict[tuple[int, int], DepRow]:
 
 
 def np_role(span: Any, idx: dict[tuple[int, int], DepRow]) -> str:
-    """A Layer-3 NP's clause function: the deprel of the Layer-4 row at its head token.
+    """An NP's clause function: the deprel of the dependency row at its head token.
 
     Derived, not stored — `span` need only expose `.line`/`.head` (an `np.NPSpan`). Returns ""
-    when no Layer-4 artifact covers that token."""
+    when no dependency edge covers that token."""
     row = idx.get((span.line, span.head))
     return row.deprel if row else ""
 
 
 # An infinitive heads a noun phrase only when substantivized, with an article, a possessive, an
 # adjective or a numeral of its own (`lo sperar`, `suo campare`, `falso veder`). A bare one heads
-# a clause, labeled as one since patterns 25-26, so a Layer-3 span on it reads a clause as a
+# a clause, labeled as one since patterns 25-26, so a nominal span on it reads a clause as a
 # noun phrase (docs/history/np/CORRECTIONS.md pattern 19).
 _SUBSTANTIVE_DEPRELS = frozenset({"det", "det:poss", "amod", "nummod"})
 
@@ -1449,10 +1429,10 @@ def np_head_violations(
     rows_by_line: dict[int, "list[DepRow] | tuple[DepRow, ...]"],
     morph_rows: dict[int, list[MorphRow]],
 ) -> list[Violation]:
-    """Soft (`tag`) violations for Layer-3 spans headed by a bare infinitive.
+    """Soft (`tag`) violations for nominal spans headed by a bare infinitive.
 
     `spans_by_line` holds `np.NPSpan`s (anything with `.head`/`.text`); clitic mentions
-    (`+lemma`) are skipped. A head is bare when no Layer-4 row hangs on it with a deprel in
+    (`+lemma`) are skipped. A head is bare when no dependency row hangs on it with a deprel in
     `_SUBSTANTIVE_DEPRELS`."""
     substantive = {
         (row.head_line, row.head_token)
@@ -1478,21 +1458,14 @@ def np_head_violations(
 # --- Artifact I/O --------------------------------------------------------------------
 
 # Tab-separated: one row per alpha token. Rectangular and free of tabs/newlines, so plain TSV
-# round-trips without quoting and keeps git diffs token-granular, exactly like Layer 2. No
-# sentinel is needed (contrast Layer 3): every source line has >= 1 alpha token, so "rows
+# round-trips without quoting and keeps git diffs token-granular, exactly like morphology. No
+# sentinel is needed (contrast the nominal span view): every source line has >= 1 alpha token, so "rows
 # present for this line" already means "processed".
 _TSV_HEADER = ("line", "token", "word", "deprel", "head_line", "head_token")
 
 
-def _artifact_path(canticle: str, number: int) -> Path:
-    return DEP_DIR / canticle / f"{number:02d}.tsv"
-
-
-artifact_path = _artifact_path
-
-
-def write_dep(canticle: str, number: int, lines: list[tuple[int, list[DepRow]]]) -> Path:
-    path = _artifact_path(canticle, number)
+def write_dep(canticle: str, number: int, lines: list[tuple[int, list[DepRow]]], *, base_dir: Path) -> Path:
+    path = artifact_path(canticle, number, base_dir)
     path.parent.mkdir(parents=True, exist_ok=True)
     out = ["\t".join(_TSV_HEADER)]
     for no, rows in lines:
@@ -1505,13 +1478,13 @@ def write_dep(canticle: str, number: int, lines: list[tuple[int, list[DepRow]]])
     return path
 
 
-def has_dep(canticle: str, number: int) -> bool:
-    return _artifact_path(canticle, number).exists()
+def has_dep(canticle: str, number: int, *, base_dir: Path) -> bool:
+    return artifact_path(canticle, number, base_dir).exists()
 
 
-def load_dep(canticle: str, number: int) -> dict[int, tuple[DepRow, ...]]:
+def load_dep(canticle: str, number: int, *, base_dir: Path) -> dict[int, tuple[DepRow, ...]]:
     """Load a frozen dependency artifact: line-number -> DepRows (no model call)."""
-    path = _artifact_path(canticle, number)
+    path = artifact_path(canticle, number, base_dir)
     if not path.exists():
         raise FileNotFoundError(path)
     grouped: dict[int, list[DepRow]] = {}
@@ -1542,7 +1515,7 @@ def _experiencer_dative_violations(
     """A personal clitic on a verb of seeming, pleasing or befitting is its dative experiencer,
     `iobj` (*Inf.* 34:7 *veder mi parve*, *Par.* 24:38 *come ti piace*), as it is 75 times
     against 11 `expl` before pattern 42; `expl` is for reflexives, ethical datives and
-    pronominal verbs (CORRECTIONS.md pattern 42; Layer 2-aware)."""
+    pronominal verbs (CORRECTIONS.md pattern 42; requires morphology)."""
     if morph_rows is None:
         return []
     out = []

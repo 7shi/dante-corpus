@@ -76,7 +76,7 @@ V1 は、節補部として残る項が同じ解析単位内の述語を指す�
 
 ```mermaid
 flowchart TD
-    ROOT["第5層 正規ルールエンジン"]
+    ROOT["述語と項の規則"]
     ROOT --> P1["第1部：正規骨格導出規則 (D1-D16)"]
     ROOT --> P2["第2部：主語解決・レイヤー間正規化 (S1-S4, N1-N4)"]
     ROOT --> P3["第3部：構造整合性・認容性ゲート (V1-V5)"]
@@ -347,7 +347,7 @@ N1・N2 は参照先を比較し、N3 は fixed の子を計測し、N4 は見�
   - *地獄篇 (Inferno)* 1:86 `tu se' solo colui da cu' io tolsi`  
   Token `86.4` **`colui`** (lemma=`colui`, pos=`pronoun`, deprel=`conj`, case=`nominative`) — 正規出力タプル: `86.2 se'(subj=[tu] (86.1), attr=[colui] (86.4))`
 
-#### 規則 `N2`: Layer 3 名詞句主要部と Layer 4 依存付着点の等価正規化 (`np_head_equivalence`)
+#### 規則 `N2`: 名詞句主要部と依存付着点の等価正規化 (`np_head_equivalence`)
 
 - **種別**: `normalization` | **コーパス実発火数**: **3 件** | **無効化による違反数の変化**: 3 件
 - **形式条件**: `both citations in [start, end] and one equals NPSpan.head`
@@ -472,7 +472,7 @@ N1・N2 は参照先を比較し、N3 は fixed の子を計測し、N4 は見�
 | `S3` | 連体分詞・縮約関係節の被修飾名詞主語解決 | `adnominal_participle_subject` | `subject_authority` | 2.1 | 149 | 207 | `inferno 1:17.1` | acl・acl:relcl では連体修飾の主語候補を探索する。昇格した繋辞からは主要部に戻り、提案された主語を候補と照合する。 |
 | `S4` | 人称・数不一致による等位継承主語の棄却と再解決 | `coordinate_agreement_override` | `subject_authority` | 2.1 | 234 | 398 | `inferno 2:56.2` | 一致に矛盾があればゼロ主語または主語の記載なしを認める。供給元だけに矛盾があり、対象述語とは矛盾しなければ、継承した参照先を維持できる。 |
 | `N1` | 等位項・同格・複合固有名詞の主要部正規化 | `coordination_head_collapse` | `normalization` | 2.2 | 504 | 8 | `inferno 1:68.6` | 名詞の等位関係・同格・flat・compound を主要部までたどり、節の動詞連鎖に踏み込まない範囲で参照先を正規化する。 |
-| `N2` | Layer 3 名詞句主要部と Layer 4 依存付着点の等価正規化 | `np_head_equivalence` | `normalization` | 2.2 | 3 | 3 | `purgatorio 30:25.5` | 同じ行の1つの名詞句に含まれる異なる2位置を比較する。どちらかがその名詞句の主要部である場合に限り等価とする。 |
+| `N2` | 名詞句主要部と依存付着点の等価正規化 | `np_head_equivalence` | `normalization` | 2.2 | 3 | 3 | `purgatorio 30:25.5` | 同じ行の1つの名詞句に含まれる異なる2位置を比較する。どちらかがその名詞句の主要部である場合に限り等価とする。 |
 | `N3` | 前置詞標識に付く fixed の計測 | `multiword_preposition_stack` | `normalization` | 2.2 | 158 | 0 | `inferno 4:7.4` | 選択した case 標識に fixed の子があることを記録する。この計測を無効にしても D8 は標識の見出し語を使う。 |
 | `N4` | 冠詞融合・古語前置詞レンマの標準形正規化 | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,410 | 0 | `inferno 1:1.1` | 対応表で前置詞の異形を正規化する。表記が変わった場合と複合見出し語を数える。先頭成分の切り出しは D8 が独立して行う。 |
 | `V1` | トークン座標・語形一致・節補部参照先のハード整合性検証 | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,626 | 0 | `inferno 1:2.2` | 番兵行の配置、述語の語形、重複行、自己参照、項の座標範囲を検査する。xcomp と ccomp は述語を指す必要がある。役割の語彙は別に検査する。 |

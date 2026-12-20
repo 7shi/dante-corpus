@@ -152,14 +152,13 @@ def test_fix_aligned_words_count_mismatch_passthrough():
     assert result[1] == rows  # unchanged
 
 
-def test_write_load_round_trip(tmp_path, monkeypatch):
-    monkeypatch.setattr(morph, "MORPH_DIR", tmp_path)
+def test_write_load_round_trip(tmp_path):
     rows = [morph.MorphRow(word="Nel", lemma="in+il", pos="preposition+article",
                            gender="m.", number="sg.", note="contraction"),
             morph.MorphRow(word="mezzo", lemma="mezzo", pos="noun", gender="m.", number="sg.")]
-    morph.write_morph("inferno", 1, [(1, rows)])
-    assert morph.has_morph("inferno", 1)
-    loaded = morph.load_morph("inferno", 1)
+    morph.write_morph("inferno", 1, [(1, rows)], base_dir=tmp_path)
+    assert morph.has_morph("inferno", 1, base_dir=tmp_path)
+    loaded = morph.load_morph("inferno", 1, base_dir=tmp_path)
     assert loaded[1] == tuple(rows)
 
 

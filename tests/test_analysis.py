@@ -4,10 +4,8 @@ from dataclasses import replace
 
 import pytest
 
-from dante_corpus import analysis, api, case, dep, entity, hashes, morph, np, skel
-
-
-LAYERS = {"morph": morph, "case": case, "dep": dep, "np": np, "skel": skel, "entity": entity}
+from dante_corpus import analysis, api, entity, hashes
+from redesign.tsv import load_tsv
 
 
 def _views(canto):
@@ -15,7 +13,7 @@ def _views(canto):
             canto.entities(), canto.phrases(), canto.bracketed(), canto.hashes())
 
 
-def test_all_cantos_round_trip(tmp_path, monkeypatch):
+def test_all_cantos_round_trip(tmp_path):
     count = units = 0
     for name in api.canticles():
         for number in api.cantos(name):
@@ -24,18 +22,15 @@ def test_all_cantos_round_trip(tmp_path, monkeypatch):
             units += len(model.units)
             assert [line.source for unit in model.units for line in unit.lines] == list(model.source.lines())
             output = model.export()
-            assert output.keys() == LAYERS.keys()
+            assert output.keys() == hashes.ANNOTATION_VIEWS
             for layer, data in output.items():
                 path = tmp_path / layer / name / f"{number:02d}.tsv"
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_bytes(data)
             before = _views(model.source)
-            with monkeypatch.context() as mp:
-                for layer, module in LAYERS.items():
-                    mp.setattr(module, layer.upper() + "_DIR", tmp_path / layer)
-                restored = analysis.load_tsv(name, number)
-                assert restored.export() == output
-                assert _views(restored.source) == before, (name, number)
+            restored = load_tsv(name, number, tmp_path)
+            assert restored.export() == output
+            assert _views(replace(restored.source, _analysis=restored)) == before, (name, number)
     assert count == 100
     assert units >= count
 
@@ -93,11 +88,10 @@ def test_mentions_owned_by_start_line_and_visible_across_units():
     assert model.export()["entity"].count(b"\texample\t") == 1
 
 
-def test_lossy_import_rejected(tmp_path, monkeypatch):
+def test_lossy_import_rejected(tmp_path):
     for layer, data in analysis.load("inferno", 1).export().items():
         path = tmp_path / layer / "inferno/01.tsv"
         path.parent.mkdir(parents=True)
         path.write_bytes(data + (b"\n" if layer == "np" else b""))
-        monkeypatch.setattr(LAYERS[layer], layer.upper() + "_DIR", tmp_path / layer)
     with pytest.raises(ValueError, match="Lossy np"):
-        analysis.load_tsv("inferno", 1)
+        load_tsv("inferno", 1, tmp_path)

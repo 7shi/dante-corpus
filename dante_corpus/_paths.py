@@ -5,9 +5,8 @@ ROOT_DIR = PACKAGE_DIR.parent
 SRC_DIR = ROOT_DIR / "src"
 QUOTES_DIR = ROOT_DIR / "quotes"
 ANNOTATIONS_DIR = ROOT_DIR / "annotations"
-MORPH_DIR = ROOT_DIR / "morph"
-CASE_DIR = ROOT_DIR / "case"
-NP_DIR = ROOT_DIR / "np"
-DEP_DIR = ROOT_DIR / "dep"
-SKEL_DIR = ROOT_DIR / "skel"
-ENTITY_DIR = ROOT_DIR / "entity"
+
+
+def tsv_path(canticle: str, number: int, base_dir: Path) -> Path:
+    """Locate one view in an explicitly selected exchange directory."""
+    return base_dir / canticle / f"{number:02d}.tsv"

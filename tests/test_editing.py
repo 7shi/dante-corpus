@@ -32,7 +32,9 @@ def test_save_cross_line_subject_and_repeat(checkout):
     assert plan == session.preview(full=True)
     assert not plan.reviews and not plan.violations
     assert plan.changed == ("dep", "skel")
-    assert "+103\t6\tuscir\tsubj\t105\t6" in plan.diff
+    assert plan.diff.startswith("--- a/annotations/paradiso/20.jsonl\n+++ b/annotations/paradiso/20.jsonl\n")
+    assert '"role":"subj","target":[105,6]' in plan.diff
+    assert ".tsv" not in plan.diff
     assert session.model.source.hashes() == original
     session.save(plan)
     new = session.model.source.hashes()
@@ -50,7 +52,7 @@ def test_clitic_refresh_and_invalid_case(checkout):
     token.form = replace(token.form, lemma="rispondere+ti")
     plan = session.preview()
     assert plan == session.preview(full=True)
-    assert "+67\t1\t1\t1\t+ti" in plan.diff
+    assert '"text":"+ti"' in plan.diff
     assert not plan.violations
     token.set_case(None)
     with pytest.raises(editing.Conflict):

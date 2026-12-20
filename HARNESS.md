@@ -1,4 +1,4 @@
-# Harness Guide: Writing LLM-in-the-Loop Layer Drivers
+# Harness Guide: Writing Model-Assisted Corpus Tools
 
 Use this guide for **every new script that calls a model**, including
 annotation review and knowledge-assisted correction. The current
@@ -25,12 +25,12 @@ those loops as templates for new drivers.
 ### Why a dedicated batch harness exists
 
 Running an LLM over the entire *Divina Commedia* takes minutes to hours per
-layer. Ad-hoc scripts routinely fail in the same five ways:
+task. Ad-hoc scripts routinely fail in the same five ways:
 
 1. **Inconsistent or silent operator UI** — each script invents its own
    progress bar format, labels, or raw `print()` calls that clobber the bar or
    stay silent until a canto finishes, making multi-hour runs hard to monitor
-   consistently across layers.
+   consistently across tasks.
 2. **Expensive interruptions** — buffering results until a canto completes turns
    a Ctrl+C or transient crash into a full re-run (and full API re-cost) of
    already-finished units.
@@ -43,7 +43,7 @@ layer. Ad-hoc scripts routinely fail in the same five ways:
 5. **Untestable drivers** — hardcoding `llm7shi.Client` inside build loops
    prevents deterministic CI tests over real frozen corpus data.
 
-`dante_corpus.harness` eliminates all five structurally and gives every layer
+`dante_corpus.harness` eliminates all five structurally and gives every
 driver one uniform terminal UI.
 
 ### Package boundary invariant
@@ -53,167 +53,60 @@ strict two-way import boundary via AST inspection:
 
 - **Nothing under `dante_corpus/harness/` may import anything else from
   `dante_corpus`.** The harness knows nothing about `MorphRow`, `DepRow`,
-  `SkelRow`, or `EntityMention` — it operates generically on any layer's value
+  `SkelRow`, or `EntityMention` — it operates generically on any adapter's value
   type `T`.
 - **Nothing in `dante_corpus/` outside `harness/` may import
   `dante_corpus.harness`.** This keeps `llm7shi`, Rich, and network libraries
   completely off the runtime corpus API's import path (`dante_corpus.api` stays
   fast, deterministic, and zero-model at query time).
 
-Layer drivers (`<layer>/<layer>.py`) sit *outside* `dante_corpus/` and bridge
-the two: they import the layer's data/validation module from `dante_corpus` and
-the execution engine from `dante_corpus.harness`.
+Task drivers live in `tools/<task>/` and import both the corpus API and
+the execution engine. `LayerAdapter` is the protocol name. One adapter
+can inspect all decisions in a dependency unit.
 
----
+## 2. Start from the review driver
 
-## 2. Quickstart: Anatomy of a Compliant Driver
+The [review task](tools/review/driver.py) shows how to build a driver
+around a single snapshot. Run its plan and tests offline from the root.
 
-A layer directory needs three files:
-
-```text
-<layer>/
-├── PROMPT.md        # Prompt(s) declared under L1 headings (# System Prompt, ...)
-├── <layer>.py       # LayerAdapter + CLI (add_harness_args / CorpusRunner)
-└── Makefile         # .PRECIOUS: %.log and STARTED_AT wiring
+```sh
+make -C tools/review plan PASSAGE="paradiso 20 105"
+uv run pytest -q tests/test_review_driver.py
 ```
 
-### Minimal driver skeleton
+| File | Responsibility |
+| --- | --- |
+| [driver.py](tools/review/driver.py) | Implement the adapter and connect the CLI to the harness |
+| [PROMPT.md](tools/review/PROMPT.md) | Keep the system instructions and user template under named headings |
+| [Makefile](tools/review/Makefile) | Provide a dry run and a separate explicit execution target |
+| [test_review_driver.py](tests/test_review_driver.py) | Check retries, citations, checkpoint identity and empty results offline |
+
+### Read a complete unit
 
 ```python
-from __future__ import annotations
+import json
+from dante_corpus.annotations import AnnotationStore
 
-import argparse
-import sys
-from pathlib import Path
-from typing import Sequence
-
-from dante_corpus import api, dep
-from dante_corpus.harness import (
-    CantoContext,
-    CorpusRunner,
-    UnitRunResult,
-    UnitSpec,
-    add_harness_args,
-    config_from_args,
-    load_prompts,
-)
-
-PROMPTS = load_prompts(Path(__file__).resolve().parent)
-SYSTEM_PROMPT = PROMPTS["System Prompt"]
-
-
-class MyLayerAdapter:
-    name = "my_layer"
-
-    def system_prompt(self) -> str:
-        return SYSTEM_PROMPT
-
-    def prompt_digest(self) -> str:
-        return PROMPTS.digest()
-
-    def load_canto(
-        self, canticle: str, canto: int, *, force: bool = False
-    ) -> CantoContext:
-        lines = api.canto(canticle, canto).lines()
-        nos = [line.no for line in lines]
-        texts = [line.text for line in lines]
-        text_by_no = dict(zip(nos, texts))
-        committed = {} if force else load_existing(canticle, canto)
-
-        units: list[UnitSpec] = []
-        settled: set[str] = set()
-        for group in dep.sentence_groups(nos, texts, dep.MAX_UNIT_LINES):
-            spec = UnitSpec(
-                canticle=canticle,
-                canto=canto,
-                line_start=group[0],
-                line_end=group[-1],
-                payload={"nos": group, "text_by_no": text_by_no},
-            )
-            units.append(spec)
-            if all(no in committed for no in group):
-                settled.add(spec.unit_id)
-
-        return CantoContext(
-            canticle=canticle,
-            canto=canto,
-            nos=nos,
-            units=units,
-            settled_units=settled,
-            state={"committed": committed},
-        )
-
-    def build_user_prompt(self, unit: UnitSpec, current, feedback: str | None) -> str:
-        body = format_unit_lines(unit.payload["nos"], unit.payload["text_by_no"])
-        return f"{body}\n\n{feedback}" if feedback else body
-
-    def parse(self, text: str, unit: UnitSpec) -> tuple[dict | None, str]:
-        # Return (parsed_value, "") on success, or (None, "reason") on failure.
-        return parse_reply(text, unit.payload["nos"])
-
-    def validate(self, value: dict, unit: UnitSpec) -> tuple[Sequence, Sequence]:
-        # Return (hard_violations, soft_violations). Each violation has .line/.kind/.detail.
-        return classify_violations(value, unit.payload["nos"])
-
-    def summarize_value(self, value: dict) -> str:
-        return f"{sum(len(v) for v in value.values())} row(s)"
-
-    def save_unit(self, ctx: CantoContext, unit: UnitSpec, result: UnitRunResult) -> None:
-        # Structural durability: persist to disk immediately when a unit settles.
-        if not result.passed or result.value is None:
-            return
-        ctx.state["committed"].update(result.value)
-        write_artifact(ctx.canticle, ctx.canto, ctx.state["committed"])
-
-
-def main() -> int:
-    parser = argparse.ArgumentParser(prog="my_layer.py")
-    parser.add_argument("canticles", nargs="+", choices=["inferno", "purgatorio", "paradiso"])
-    parser.add_argument("-c", "--canto", help=api.CANTO_SPEC_HELP)
-    add_harness_args(parser, default_model=None, default_max_turns=3)
-    args = parser.parse_args()
-
-    if err := api.check_canto_spec(args.canticles, args.canto):
-        parser.error(err)
-    if not args.model and not args.dry_run:
-        parser.error("--model is required (or pass --dry-run)")
-
-    targets = [
-        (canticle, number)
-        for canticle in args.canticles
-        for number in api.select_cantos(canticle, args.canto)
-    ]
-    report = CorpusRunner().run(
-        targets,
-        adapter=MyLayerAdapter(),
-        config=config_from_args(args),
-    )
-    return 0 if report.gate_passed else 1
-
-
-if __name__ == "__main__":
-    sys.exit(main())
+snapshot = AnnotationStore().read("paradiso", 20)
+unit = snapshot.model.unit(105)
+verses = {line.source.no: line.source.text for line in unit.lines}
+records = [row for row in map(json.loads, snapshot.data.splitlines())
+           if row["line"] in verses]
 ```
 
-### Current drivers
+The request for verse 105 includes 103–105. Pass the verses and detached
+records to a `UnitSpec`. A review may question a reading in another verse
+of that unit. Validate each citation against the same snapshot. Save the
+findings separately from accepted annotations. Use an
+[editing session](redesign/INCREMENTAL_UPDATES.md) for accepted corrections.
 
-- [Annotation review](tools/review/driver.py) processes a complete dependency
-  unit and saves findings independently of the accepted corpus.
-- [Proper nouns](proper_noun/proper_noun.py) builds the separate historical seed.
+### Connect the CLI
 
-### Historical driver examples at `541aca1`
-
-| Layer | Driver | Prompt File | Notes |
-|---|---|---|---|
-| Morphology | `morph/morph.py` | [`docs/history/morph/PROMPT.md`](docs/history/morph/PROMPT.md) | Fixed-size line chunks, Markdown table alignment |
-| Pronoun case | `case/case.py` | [`docs/history/case/PROMPT.md`](docs/history/case/PROMPT.md) | Sentence-merged chunks, skips chunks with no pronouns |
-| Noun phrases | `np/np.py` | [`docs/history/np/PROMPT.md`](docs/history/np/PROMPT.md) | Single `NpAdapter` serving both build and `--fix` |
-| Dependencies | `dep/dep.py` | [`docs/history/dep/PROMPT.md`](docs/history/dep/PROMPT.md) | Single `DepAdapter` serving both build and `--fix` |
-| Skeleton | `skel/driver_build.py` | [`tools/skel/PROMPT.md`](tools/skel/PROMPT.md) | `SkelAdapter` for build; `skel/driver_fix.py` for 3-stage `--fix` |
-| Entities | `entity/entity.py` | [`docs/history/entity/PROMPT.md`](docs/history/entity/PROMPT.md) | Multi-line spans, gazetteer seed as `UnitSpec.initial` fallback |
-| Proper nouns | [`proper_noun/proper_noun.py`](proper_noun/proper_noun.py) | [`proper_noun/PROMPT.md`](proper_noun/PROMPT.md) | Multi-section `PROMPT.md` (`# System Prompt` + `# User Prompt Template`) |
-
----
+Use `add_harness_args` and `config_from_args` in the driver entry point.
+Pass the targets, adapter and configuration to `CorpusRunner().run`.
+Return success only when the report's gate passes. For an independent
+seed task see [proper nouns](proper_noun/proper_noun.py). Earlier
+experiments and prompts are indexed in the [history](docs/history/README.md).
 
 ## 3. Managing Prompts with `PROMPT.md` (`prompts.py`)
 
@@ -352,7 +245,7 @@ the following without writing a line of boilerplate:
 
 ### Unified operator UI & live-run observability (`statusline.py`)
 
-Unifying the terminal UI across every layer driver is a primary goal of the
+Unifying the terminal UI across every task driver is a primary goal of the
 harness: whether an operator runs `morph`, `case`, `np`, `dep`, `skel`,
 `entity`, or `proper_noun`, the display layout, progress bar, clocks, and
 turn-by-turn feedback look and behave identically. Drivers must **never**
@@ -380,14 +273,12 @@ instantiate `llm7shi.statusline.StatusLine` directly or write ad-hoc progress
 
 ### Resume from the artifact, never from the log
 
-Whether a unit still needs work is decided **only from the layer's own output**:
-`LayerAdapter.load_canto()` reads the artifact (e.g. `<layer>/<canticle>/NN.tsv`)
-and reports the units it already holds in `CantoContext.settled_units`;
-`CorpusRunner` skips exactly those (unless `--force`). The artifact must
-therefore record every processed unit, including one whose result is empty —
-use a sentinel row where the layer's format would otherwise leave no trace
-(`np/`: `start == 0`; `entity/`: `start_token == 0`). A unit that failed its
-gate is not written, so the next run retries it.
+`LayerAdapter.load_canto()` reports matching checkpoints in
+`CantoContext.settled_units`. The runner skips these units unless
+`--force` is set. The review driver checks the unit, model, prompt
+digest and rendered input digest. A successful empty list of findings
+is a complete result. A failed gate leaves the unit eligible for retry.
+Keep checkpoints outside `annotations/`. A log is only an execution record.
 
 ### Streaming JSONL logs (`log.py`)
 
@@ -427,17 +318,14 @@ When `--log FILE` is passed:
 Any `Makefile` wrapping a harness CLI must include two directives:
 
 ```makefile
-include ../model.mk
-
-CANTICLES = inferno purgatorio paradiso
+include ../../model.mk
 STARTED_AT ?= $(shell date +%s)
 export STARTED_AT
-
 .PRECIOUS: %.log
-
-all:
-	uv run python3 my_layer.py $(CANTICLES) -m $(MODEL) --log my_layer.log --started-at $(STARTED_AT)
 ```
+
+See the [review Makefile](tools/review/Makefile) for the command that
+passes `--started-at` and `--log` to the module from the repository root.
 
 1. **`.PRECIOUS: %.log` (critical for durability)**: GNU Make deletes the target
    file a recipe was updating when Make itself receives SIGINT/SIGTERM (Ctrl+C).
@@ -457,13 +345,14 @@ feed scripted raw string replies through your real `LayerAdapter`, real
 
 ```python
 import io
+from tools.review.driver import ReviewAdapter
 from dante_corpus.harness import CorpusRunner, RunConfig, StubGenerate, is_log_complete
 
-def test_my_layer_adapter_with_self_correction_and_resume(tmp_path):
-    log_path = tmp_path / "my_layer.log"
-    adapter = MyLayerAdapter(base_dir=tmp_path, max_units=1)
+def test_review_adapter_with_self_correction_and_resume(tmp_path):
+    log_path = tmp_path / "review.log"
+    adapter = ReviewAdapter(105, "Check ellipsis.", tmp_path, "stub:test")
     # Turn 1 fails parsing -> <verdict> feedback -> Turn 2 succeeds.
-    stub = StubGenerate(["malformed output", VALID_REPLY_FOR_UNIT_1])
+    stub = StubGenerate(["malformed output", "[]"])
     cfg = RunConfig(
         model="stub:test",
         max_turns=2,
@@ -471,7 +360,7 @@ def test_my_layer_adapter_with_self_correction_and_resume(tmp_path):
         use_statusline=False,
     )
     report = CorpusRunner().run(
-        [("inferno", 1)], adapter=adapter, config=cfg, generate=stub, stream=io.StringIO()
+        [("paradiso", 20)], adapter=adapter, config=cfg, generate=stub, stream=io.StringIO()
     )
     assert report.gate_passed is True
     assert len(stub.calls) == 2
@@ -480,7 +369,7 @@ def test_my_layer_adapter_with_self_correction_and_resume(tmp_path):
     # Second run resumes from the artifact and makes zero model calls.
     stub2 = StubGenerate([])
     CorpusRunner().run(
-        [("inferno", 1)], adapter=adapter, config=cfg, generate=stub2, stream=io.StringIO()
+        [("paradiso", 20)], adapter=adapter, config=cfg, generate=stub2, stream=io.StringIO()
     )
     assert stub2.calls == []
 ```
@@ -507,7 +396,7 @@ examples of the independent seed driver and shared execution machinery.
 - [x] Standard CLI flags, run header, `try/finally` sink close, and final summary.
 
 ### Driver author's checklist
-- [ ] Prompts live in `<layer>/PROMPT.md` under L1 headings (`# System Prompt`, ...)
+- [ ] Prompts live in `tools/<task>/PROMPT.md` under L1 headings (`# System Prompt`, ...)
       and are loaded via `load_prompts()`.
 - [ ] `LayerAdapter.prompt_digest()` returns `PROMPTS.digest()`.
 - [ ] `LayerAdapter.parse()` and `validate()` return structured errors/violations
@@ -516,7 +405,7 @@ examples of the independent seed driver and shared execution machinery.
       buffered until canto end), skips failed units, and leaves a trace for every
       processed unit — even an empty one — so `load_canto()` can resume from the
       artifact alone.
-- [ ] `<layer>/Makefile` defines `STARTED_AT`, exports it, passes `--log` and
+- [ ] `tools/<task>/Makefile` defines `STARTED_AT`, exports it, passes `--log` and
       `--started-at`, and marks `.PRECIOUS: %.log`.
 - [ ] Deterministic `StubGenerate` tests cover the adapter over frozen corpus
       data in `tests/` (zero model/network calls, `uv run pytest` passes).

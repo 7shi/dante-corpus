@@ -9,7 +9,7 @@ from difflib import unified_diff
 from pathlib import Path
 
 from . import _transaction, analysis, case, dep, entity, hashes, morph, np, skel, token_storage
-from .annotations import AnnotationStore
+from .annotations import AnnotationStore, relative_path
 from ._transaction import Conflict, recover
 from .skel.models import _row_sort_key
 
@@ -169,21 +169,19 @@ class EditSession:
         output = candidate.export()
         changed = tuple(layer for layer in output if output[layer] != self._before[layer])
         source = candidate.source
-        chunks = []
-        for layer in changed:
-            filename = f"{layer}/{source.canticle}/{source.number:02d}.tsv"
-            chunks.extend(unified_diff(self._before[layer].decode().splitlines(True),
-                                       output[layer].decode().splitlines(True),
-                                       "a/" + filename, "b/" + filename))
-        return Preview("".join(chunks), changed, reviews, issues), output, candidate
+        data = token_storage.encode(candidate) if changed else self._raw
+        filename = "annotations/" + relative_path(source.canticle, source.number).as_posix()
+        diff = unified_diff(self._raw.decode().splitlines(True), data.decode().splitlines(True),
+                            "a/" + filename, "b/" + filename)
+        return Preview("".join(diff), changed, reviews, issues), output, data
 
     def preview(self, *, full=False) -> Preview:
-        """Compare the proposed export with the loaded files. Full mode refreshes every unit."""
+        """Compare the proposed JSONL with the accepted snapshot. Full mode refreshes every unit."""
         return self._plan(full)[0]
 
     def save(self, reviewed: Preview, *, keep: tuple[Review, ...] = ()) -> None:
         """Revalidate and commit the reviewed changes. Explicitly keep any protected choices."""
-        plan, output, candidate = self._plan(False)
+        plan, output, data = self._plan(False)
         if plan != reviewed:
             raise Conflict("Pending edits changed after preview")
         if plan.violations:
@@ -191,9 +189,8 @@ class EditSession:
         if plan.reviews != keep:
             raise Conflict("Resolve protected choices or specify the reviewed items to keep")
         source = self._original.source
-        data = token_storage.encode(candidate) if plan.changed else self._raw
         if token_storage.decode(source, data).export() != output:
-            raise ValueError("JSONL does not reproduce the reviewed layer changes")
+            raise ValueError("JSONL does not reproduce the reviewed view changes")
         _transaction.commit(source.canticle, source.number, {"jsonl": self._raw},
                             {"jsonl": data}, self._source, annotation_root=self._root)
         if plan.changed:

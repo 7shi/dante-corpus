@@ -99,11 +99,10 @@ class Canto:
     _analysis: "CantoAnalysis | None" = field(default=None, repr=False, compare=False)
 
     _annotation_root: Path | None = field(default=None, repr=False, compare=False)
-    _legacy: bool = field(default=False, repr=False, compare=False)
 
     @cached_property
     def _snapshot(self):
-        if self._legacy or self._analysis is not None:
+        if self._analysis is not None:
             return self._analysis
         from .annotations import AnnotationStore
         return AnnotationStore(self._annotation_root).read(self.canticle, self.number).model
@@ -114,12 +113,10 @@ class Canto:
                 yield line.source.no, line
 
     def has_layer(self, layer: str) -> bool:
-        """JSONL stores all annotation layers together. TSVs can be sparse."""
-        checks = {"morph": _morph.has_morph, "dep": _dep.has_dep, "case": _case.has_case,
-                  "np": _np.has_np, "entity": _entity.has_entities, "skel": _skel.has_skel}
-        if layer not in checks:
+        """All annotation views belong to the same snapshot."""
+        if layer not in _hashes.ANNOTATION_VIEWS:
             raise ValueError(f"Unknown annotation layer: {layer}")
-        return self._snapshot is not None or checks[layer](self.canticle, self.number)
+        return self._snapshot is not None
 
     def line(self, number: int) -> Line:
         if not 1 <= number <= len(self._lines):
@@ -141,56 +138,45 @@ class Canto:
         return self._quotes
 
     def morph(self) -> dict[int, tuple[MorphRow, ...]]:
-        """Frozen Layer-2 morphology: line-number -> per-token MorphRows (no model call)."""
-        if self._snapshot is not None:
-            return {n: tuple(t.form for t in line.tokens) for n, line in self._rows()}
-        return _morph.load_morph(self.canticle, self.number)
+        """Accepted morphology: line-number -> per-token MorphRows (no model call)."""
+        return {n: tuple(t.form for t in line.tokens) for n, line in self._rows()}
 
     def case(self) -> dict[int, tuple[CaseRow, ...]]:
-        """Frozen pronoun case (the Layer-2 annex): line-number -> CaseRows (no model call).
+        """Accepted pronoun case: line-number -> CaseRows (no model call).
 
         Sparse — only pronoun-POS tokens carry a row, so a line without one has no key."""
-        if self._snapshot is not None:
-            return {n: rows for n, line in self._rows()
-                    if (rows := tuple(t.pronoun for t in line.tokens if t.pronoun))}
-        return _case.load_case(self.canticle, self.number)
+        return {n: rows for n, line in self._rows()
+                if (rows := tuple(t.pronoun for t in line.tokens if t.pronoun))}
 
     def np_rows(self) -> dict[int, tuple[NPSpan, ...]]:
         """Accepted spans before nesting, grouped by verse."""
-        if self._snapshot is None:
-            return _np.load_np(self.canticle, self.number)
         return {n: tuple(line.spans) for n, line in self._rows()}
 
     def skel_rows(self) -> dict[int, tuple[_skel.SkelRow, ...]]:
         """Accepted predicate rows before grouping into tuples."""
-        if self._snapshot is None:
-            return _skel.load_skel(self.canticle, self.number)
         return {n: tuple(line.predicates) for n, line in self._rows()}
 
     def np(self) -> tuple[NPSpan, ...]:
-        """Frozen Layer-3 noun phrases as a nested forest, ordered by (line, start, -end).
+        """Accepted noun phrases as a nested forest, ordered by (line, start, -end).
 
         Each span carries its line, token range, head index, verbatim text, a derived id, and
         its nested children (no model call)."""
         return _np.nest_rows(self.np_rows())
 
     def dep(self) -> dict[int, tuple[DepRow, ...]]:
-        """Frozen Layer-4 dependencies: line-number -> per-token DepRows (no model call)."""
-        if self._snapshot is not None:
-            return {n: tuple(t.edge for t in line.tokens) for n, line in self._rows()}
-        return _dep.load_dep(self.canticle, self.number)
+        """Accepted dependencies: line-number -> per-token DepRows (no model call)."""
+        return {n: tuple(t.edge for t in line.tokens) for n, line in self._rows()}
 
     def skel(self) -> tuple[SkelTuple, ...]:
-        """Frozen Layer-5 predicate-argument skeleton: grouped, identified tuples, ordered by
+        """Accepted predicate arguments: grouped, identified tuples, ordered by
         (line, token) (no model call)."""
         return _skel.tuples_rows(self.skel_rows())
 
     def phrases(self) -> tuple[Phrase, ...]:
-        """Serve-time nested constituents derived from Layer 4 (+ Layer 2 for verbal heads),
+        """Serve-time nested constituents derived from dependencies and morphology,
         ordered by (first position, size descending); discontinuous ones carry several pieces
         (see `phrase.py`; no artifact, no model call)."""
-        morph = self.morph() if self.has_layer("morph") else None
-        return _phrase.phrases(self.dep(), morph)
+        return _phrase.phrases(self.dep(), self.morph())
 
     def bracketed(self) -> dict[int, str]:
         """Each line's text with `phrases()` as parentheses; `{n}` local labels join the pieces
@@ -198,18 +184,13 @@ class Canto:
         return _phrase.bracket({line.no: line.text for line in self._lines}, self.phrases())
 
     def entities(self) -> tuple[EntityMention, ...]:
-        """Frozen Entity Mention Layer: single- and multi-line proper nouns, periphrases, and
+        """Accepted mentions: single- and multi-line proper nouns, periphrases, and
         demonyms ordered by (start_line, start_token, end_line, end_token) (no model call)."""
-        if self._snapshot is not None:
-            return _entity.assign_ids([m for _, line in self._rows() for m in line.mentions])
-        return _entity.load_entities(self.canticle, self.number)
+        return _entity.assign_ids([m for _, line in self._rows() for m in line.mentions])
 
     def hashes(self) -> dict[str, str]:
-        """Content hash (sha256) of every layer artifact that exists for this canto, keyed by
-        layer name (`text`/`morph`/`np`/`dep`/`skel`/`case`/`entity`/`quotes`; see `hashes.py`)."""
-        if self._snapshot is not None:
-            return _hashes.from_exports(self.canticle, self.number, self._snapshot.export())
-        return _hashes.legacy_hashes(self.canticle, self.number)
+        """Content hashes (SHA-256) for this canto, keyed by view name (`text`/`morph`/`np`/`dep`/`skel`/`case`/`entity`/`quotes`; see `hashes.py`)."""
+        return _hashes.from_exports(self.canticle, self.number, self._snapshot.export())
 
     def to_dict(self) -> dict[str, object]:
         return {

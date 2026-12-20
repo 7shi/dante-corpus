@@ -11,7 +11,7 @@ existing locations and build commands.
 | Former use | Current path |
 | --- | --- |
 | Six build targets and their per-layer checkpoints | [Integrated generation](MIGRATION.md#stage-754--validation-and-generation) in a separate draft directory |
-| Layer checks | `make check` or `uv run dante-corpus check`. The six local check targets forward to the integrated check. |
+| Layer checks | `make check` or `uv run dante-corpus check`. Run from the repository root. The forwarding Makefiles have been removed. |
 | Inventory, reconstruction, pre-annotation training, pilot dictionary and storage measurements | JSONL snapshots. The pilot dictionary still excludes Inferno 1. |
 | Rule census, case pilot, skeleton review and corpus tests | `Canto.np_rows()` and `Canto.skel_rows()` expose the accepted rows before nesting or grouping. The other views use the same canto. |
 | Skeleton generation and repair | The [review module](../tools/skel/review.py) retains prompt construction, reply parsing and candidate evaluation in memory. Persist reviewed decisions through [EditSession](INCREMENTAL_UPDATES.md). |
@@ -33,11 +33,28 @@ workflow. Driver-specific harness tests were retired with those adapters.
 The independent seed driver test, generic harness tests, linguistic tests,
 proposal tests and integrated generation tests remain.
 
+## Current boundary
+
+The root directories named after the six annotation views have been
+removed. Their validators and row types remain available through the
+package. The CLI and Python API use a single snapshot. No view has an
+implicit TSV directory.
+
+Use `uv run python -m redesign.migrate export tmp/current-tsv` for
+exchange. The low-level TSV helpers require an explicit `base_dir` for
+one view. The [importer](tsv.py) takes a complete baseline tree with
+six view directories. Only migration and comparison tools import that
+tree. They pass the selected paths directly, without modifying package
+globals. The [reader comparison](read_parity.py) now compares views
+of the imported model against those of a JSONL snapshot.
+
 ## Independent comparison
 
 From the repository root, choose unused paths under `tmp/`. The archive
-contains only the original 600 files. Keep this baseline separate from
-files exported by the current reader.
+contains only the original 600 files. The comparison below measures
+changes since cutover. Reviewed edits now produce differences. For a
+current round trip use the [migration commands](MIGRATION.md#reproduce-the-staged-conversion)
+with a fresh export of the same revision.
 
 ```bash
 mkdir tmp/legacy-baseline

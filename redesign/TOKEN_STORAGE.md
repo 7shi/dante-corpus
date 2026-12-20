@@ -1,6 +1,6 @@
-# Stage 6 — Token JSONL for Dante
+# Token JSONL for Dante
 
-**Decision for Stage 7.** Adopt one UTF-8 JSON Lines file per canto under
+The accepted corpus uses one UTF-8 JSON Lines file per canto under
 `annotations/<canticle>/NN.jsonl`, with one accepted analysis per token.
 The [cutover](MIGRATION.md#stage-755--cutover) made these files authoritative.
 Do not maintain two editable copies. Leave `src/`, `quotes/` and the

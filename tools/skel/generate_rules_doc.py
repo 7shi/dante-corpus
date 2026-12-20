@@ -217,7 +217,7 @@ def render_doc(census: Census, cache: CantoLookupCache, lang: str) -> str:
     lines.append("```mermaid")
     lines.append("flowchart TD")
     if en:
-        lines.append('    ROOT["Layer 5 Canonical Rule Engine"]')
+        lines.append('    ROOT["Predicate and Argument Rules"]')
         lines.append('    ROOT --> P1["Part 1: Canonical Derivation (D1-D16)"]')
         lines.append('    ROOT --> P2["Part 2: Subject Resolution & Normalization (S1-S4, N1-N4)"]')
         lines.append('    ROOT --> P3["Part 3: Structural Integrity Gates (V1-V5)"]')
@@ -228,7 +228,7 @@ def render_doc(census: Census, cache: CantoLookupCache, lang: str) -> str:
         lines.append('    P2 --> B22["2.2 Span & Preposition Normalization: N1, N2, N3, N4"]')
         lines.append('    P3 --> B31["3.1 Coordinate, Admissibility & Dual-Role Gates: V1, V2, V3, V4, V5"]')
     else:
-        lines.append('    ROOT["第5層 正規ルールエンジン"]')
+        lines.append('    ROOT["述語と項の規則"]')
         lines.append('    ROOT --> P1["第1部：正規骨格導出規則 (D1-D16)"]')
         lines.append('    ROOT --> P2["第2部：主語解決・レイヤー間正規化 (S1-S4, N1-N4)"]')
         lines.append('    ROOT --> P3["第3部：構造整合性・認容性ゲート (V1-V5)"]')

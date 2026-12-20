@@ -1,19 +1,9 @@
-"""Pronoun case — a Layer-2 annex held in its own directory (`case/`).
+"""Ordered case slots on pronoun-bearing tokens.
 
-Case is the one morphological feature Layer 2 omits, and the one Layer 5's parked clitic
-verdicts named: `mi pesa` (dative) and `m'avea 'mmonito` (accusative) are identical in form,
-and neither the token stream, the existing morphology, nor the dependency tree distinguishes
-them — the tree shape is the same and the deprel *is* the disputed judgment. See
-`case/PLAN.md` for why this lives in a sibling directory rather than as a `morph/*.tsv`
-column (hash blast radius, visible provenance, revertibility).
-
-The artifact is **sparse**: one row per pronoun-POS token, not per token. Which tokens those
-are is decided mechanically by Layer 2's own `pos` column (`scope_slots`), so the scope needs
-no hand-frozen list of word forms and no external authority — the same terms `pos` and
-`deprel` are already authored on.
-
-Like `morph.py` this module stays free of `api` and depends only on `morph`/`tokenizer`/
-`_paths`; the build driver that calls a model is `case/case.py`.
+The morphology view determines the number of slots via `scope_slots`.
+The reading determines the case of each slot. A fused token can carry
+multiple values. The sparse API view omits lines without pronouns.
+See docs/rules/ANNOTATION.md for decisions about clitic arguments.
 """
 
 from __future__ import annotations
@@ -21,7 +11,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-from ._paths import CASE_DIR
+from ._paths import tsv_path as artifact_path
 from .morph import MorphRow, Violation, read_table
 from .tokenizer import has_alpha, tokenize
 
@@ -31,7 +21,7 @@ from .tokenizer import has_alpha, tokenize
 # 2026-07-30) rather than from a grammar book — the same measure-then-freeze order every
 # other layer used. See `docs/history/case/CORRECTIONS.md`: accusative 276, dative 252, ablative 28,
 # nominative 7, genitive 5, locative 2, with no unmapped values. `ablative` is the model's
-# own word for the partitive/locative oblique class (`ne`, `ci`/`vi`); `case/PLAN.md`
+# own word for the partitive/locative oblique class (`ne`, `ci`/`vi`); `docs/history/case/README.md`
 # anticipated `oblique`, and the census overruled it.
 #
 # Two values are **not** in that census and were added deliberately, both for the same
@@ -42,15 +32,15 @@ from .tokenizer import has_alpha, tokenize
 #   every pronoun rather than the clitic subset.
 # - `reflexive`: the clitic that refers back to the subject or belongs to the verb itself
 #   (`mi volsi`, `si mosse`, impersonal/passive `si`). 1411 of the 13113 in-scope tokens
-#   (10.8%) are tagged `expl` by Layer 4, and the inferno-1 smoke test split them
+#   (10.8%) are tagged `expl` by the dependency analysis, and the inferno-1 smoke test split them
 #   accusative 6 / nominative 2 — an unstable answer to a question the vocabulary gave no
-#   home. The name is the corpus's own: Layer 2's `note` column already reads `reflexive`
+#   home. The name is the corpus's own: the morphology view's `note` column already reads `reflexive`
 #   on 1271 pronoun tokens (plus `impersonal` on 174).
 CASES = ("nominative", "accusative", "dative", "genitive", "ablative", "locative",
          "vocative", "reflexive")
 
 # A token that is *entirely* one pronoun carries one case; a fused token carries one per
-# pronoun component (`gliel'` = `pronoun+pronoun`), joined the way Layer 2 already joins the
+# pronoun component (`gliel'` = `pronoun+pronoun`), joined the way morphology already joins the
 # lemmas of a contraction (`Nel` -> `in+il`).
 SLOT_SEP = "+"
 
@@ -104,9 +94,9 @@ def canon_cell(value: str) -> str:
 
 
 def scope_slots(pos: str) -> int:
-    """How many case values a token with this Layer-2 `pos` carries — 0 if out of scope.
+    """How many case values a token with this morphology `pos` carries — 0 if out of scope.
 
-    Scope is every pronoun-POS token, read off Layer 2's own column: `pronoun`,
+    Scope is every pronoun-POS token, read off the morphology view's own column: `pronoun`,
     `relative pronoun`, and the fused tokens whose `pos` names a pronoun among its parts
     (`verb+pronoun` for an enclitic, `pronoun+pronoun` for a clitic cluster). Counting the
     parts is what makes the fused cases checkable instead of ambiguous.
@@ -120,7 +110,7 @@ class Target:
     """One in-scope position: where it is, what the word is, how many cases it needs."""
 
     line: int
-    token: int  # 1-based over the alpha-only tokens of the line (Layer-1 numbering)
+    token: int  # 1-based over the alpha-only tokens of the line (source numbering)
     word: str
     slots: int
 
@@ -128,7 +118,7 @@ class Target:
 def targets(line_no: int, rows: list[MorphRow] | tuple[MorphRow, ...]) -> list[Target]:
     """The in-scope positions of one line, in token order, from its frozen morphology.
 
-    Rows are 1:1 with the line's alpha tokens (Layer 2's own hard check), so the row index
+    Rows are 1:1 with the line's alpha tokens (the morphology view's own hard check), so the row index
     is the token index.
     """
     out: list[Target] = []
@@ -207,7 +197,7 @@ def _match(word: str, token: str) -> bool:
 def align_unit(expected: list[Target], table_text: str) -> list[CaseRow]:
     """Align a `| Line | Word | Case |` table to the unit's in-scope positions.
 
-    Unlike Layer 2's aligner, the expected sequence is already known exactly, so alignment
+    Unlike the morphology view's aligner, the expected sequence is already known exactly, so alignment
     is a forward walk: each expected position consumes the next table row whose Word names
     it, and rows that name nothing expected are dropped. A position no row reaches gets an
     empty case, which `validate_line` reports as a hard violation — so a truncated table
@@ -256,14 +246,14 @@ def validate_line(
     morph_rows: list[MorphRow] | tuple[MorphRow, ...],
     rows: list[CaseRow] | tuple[CaseRow, ...],
 ) -> list[Violation]:
-    """Check one line's case rows against Layer 1's tokens and Layer 2's `pos`.
+    """Check one line's case rows against the tokenizer's tokens and the morphology view's `pos`.
 
-    There is no deterministic ground truth for case (`case/PLAN.md`, *There is no
+    There is no deterministic ground truth for case (`docs/history/case/README.md`, *There is no
     deterministic checker for case*), so every check here is formal:
 
     - `count` — exactly one row per in-scope token, in token order, and none anywhere else;
-    - `word`  — the row's word is the verbatim Layer-1 token at its index;
-    - `slot`  — one case value per pronoun component of the Layer-2 `pos`;
+    - `word`  — the row's word is the verbatim source token at its index;
+    - `slot`  — one case value per pronoun component of the morphology `pos`;
     - `vocab` — every value is in the closed vocabulary, and non-empty.
     """
     tokens = [t for t in tokenize(source_text) if has_alpha(t)]
@@ -317,15 +307,8 @@ def validate_line(
 _TSV_HEADER = COLUMNS
 
 
-def _artifact_path(canticle: str, number: int) -> Path:
-    return CASE_DIR / canticle / f"{number:02d}.tsv"
-
-
-artifact_path = _artifact_path
-
-
-def write_case(canticle: str, number: int, lines: list[tuple[int, list[CaseRow]]]) -> Path:
-    path = _artifact_path(canticle, number)
+def write_case(canticle: str, number: int, lines: list[tuple[int, list[CaseRow]]], *, base_dir: Path) -> Path:
+    path = artifact_path(canticle, number, base_dir)
     path.parent.mkdir(parents=True, exist_ok=True)
     out = ["\t".join(_TSV_HEADER)]
     for no, rows in lines:
@@ -335,16 +318,16 @@ def write_case(canticle: str, number: int, lines: list[tuple[int, list[CaseRow]]
     return path
 
 
-def has_case(canticle: str, number: int) -> bool:
-    return _artifact_path(canticle, number).exists()
+def has_case(canticle: str, number: int, *, base_dir: Path) -> bool:
+    return artifact_path(canticle, number, base_dir).exists()
 
 
-def load_case(canticle: str, number: int) -> dict[int, tuple[CaseRow, ...]]:
+def load_case(canticle: str, number: int, *, base_dir: Path) -> dict[int, tuple[CaseRow, ...]]:
     """Load a frozen case artifact: line-number -> CaseRows (no model call).
 
     The artifact is sparse — a line with no pronoun has no rows and so no key.
     """
-    path = _artifact_path(canticle, number)
+    path = artifact_path(canticle, number, base_dir)
     if not path.exists():
         raise FileNotFoundError(path)
     grouped: dict[int, list[CaseRow]] = {}
@@ -361,10 +344,5 @@ def load_case(canticle: str, number: int) -> dict[int, tuple[CaseRow, ...]]:
 
 
 def case_index(data: dict[int, tuple[CaseRow, ...]]) -> dict[tuple[int, int], str]:
-    """(line, token) -> case, the serve-time shape Layer 5's checker consumes as a third
-    read (`skel._classify_divergence` already takes a `morph_pos_by_position` of this shape).
-
-    Layer 5 is a **consumer** of this column, never its owner: the adjudication report
-    itself belongs to `case/case.py --stats`.
-    """
+    """Index ordered case values by token address for predicate checks."""
     return {(row.line, row.token): row.case for rows in data.values() for row in rows}

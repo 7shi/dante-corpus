@@ -2,28 +2,17 @@
 
 import argparse
 from collections import Counter
-from contextlib import ExitStack, contextmanager
-from unittest.mock import patch
 from hashlib import sha256
 import json
 from pathlib import Path
 
-from dante_corpus import analysis, hashes, inventory
+from dante_corpus import hashes, inventory
+from dante_corpus._paths import tsv_path
 from dante_corpus.annotations import AnnotationStore, relative_path
 
+from .tsv import load_tsv
+
 LAYERS = ("morph", "case", "dep", "np", "skel", "entity")
-
-
-@contextmanager
-def baseline(root):
-    """Bind legacy readers to an explicit export in this single-process tool."""
-    from dante_corpus import case, dep, entity, morph, np, skel
-
-    with ExitStack() as stack:
-        for module in (morph, case, dep, np, skel, entity):
-            layer = module.__name__.split(".")[-1]
-            stack.enter_context(patch.object(module, layer.upper() + "_DIR", root / layer))
-        yield
 
 
 def addresses():
@@ -37,18 +26,18 @@ def write_new(path, data):
         stream.write(data)
 
 
-def convert(folder):
+def convert(folder, baseline):
     """Generate into a fresh staging tree. Never update an existing snapshot."""
     corpus = addresses()
     folder.mkdir(parents=True, exist_ok=False)
     store = AnnotationStore(folder / "annotations")
     for name, number in corpus:
-        model = analysis.load_tsv(name, number)
+        model = load_tsv(name, number, baseline)
         store.write(model, expected=None)
-    return verify(folder, record=True)
+    return verify(folder, baseline, record=True)
 
 
-def verify(folder, *, record=False, export=None):
+def verify(folder, baseline, *, record=False, export=None):
     """Read from disk, compare each layer and optionally restore a separate tree."""
     corpus = addresses()
     root = folder / "annotations"
@@ -81,7 +70,7 @@ def verify(folder, *, record=False, export=None):
                 write_new(target, data)
                 data = target.read_bytes()
             digest = sha256(data).hexdigest()
-            if data != hashes.tsv_bytes(layer, name, number):
+            if data != tsv_path(name, number, baseline / layer).read_bytes():
                 raise ValueError(f"TSV or hash mismatch: {path} {layer}")
             entry[layer] = digest
             counts.update(tsvs=1, tsv_bytes=len(data))
@@ -122,12 +111,10 @@ def main():
         parser.error("--export requires verify")
     if args.action == "export":
         result = export_tsv(args.folder)
+    elif args.action == "build":
+        result = convert(args.folder, args.baseline)
     else:
-        with baseline(args.baseline):
-            if args.action == "build":
-                result = convert(args.folder)
-            else:
-                result = verify(args.folder, export=args.export)
+        result = verify(args.folder, args.baseline, export=args.export)
     print(json.dumps(result, indent=2, sort_keys=True))
 
 

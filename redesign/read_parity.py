@@ -1,4 +1,4 @@
-"""Compare public TSV and JSONL readers across all 100 cantos."""
+"""Compare views of imported TSVs and accepted JSONL across all 100 cantos."""
 
 import argparse
 from dataclasses import replace
@@ -8,7 +8,9 @@ from io import StringIO
 from pathlib import Path
 
 from dante_corpus import api, cli, hashes
-from .migrate import addresses, baseline
+
+from .migrate import addresses
+from .tsv import load_tsv
 
 VIEWS = ("morph", "case", "np", "dep", "skel", "entities", "phrases", "bracketed", "hashes")
 COMMANDS = ("morph", "case", "np", "dep", "skel", "entity", "phrase", "hash")
@@ -21,8 +23,9 @@ def render(argv):
         return stream.getvalue()
 
 
-def compare(root, name, number):
-    original = replace(api.source_canto(name, number), _legacy=True)
+def compare(root, name, number, baseline):
+    model = load_tsv(name, number, baseline)
+    original = replace(model.source, _analysis=model)
     staged = api.canto(name, number, annotation_root=root)
     for view in VIEWS:
         if getattr(original, view)() != getattr(staged, view)():
@@ -45,8 +48,7 @@ if __name__ == "__main__":
     parser.add_argument("--baseline", required=True, type=Path)
     corpus = addresses()
     args = parser.parse_args()
-    with baseline(args.baseline):
-        for name, number in corpus:
-            compare(args.root, name, number)
+    for name, number in corpus:
+        compare(args.root, name, number, args.baseline)
     print(f"{len(corpus)} cantos, {len(corpus)*len(VIEWS)} views, "
           f"{len(corpus)*len(COMMANDS)*2} CLI outputs matched")

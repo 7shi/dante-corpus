@@ -1267,22 +1267,20 @@ def test_validate_unit_clean_matches_derivation():
 # --- artifact I/O ----------------------------------------------------------------------
 
 
-def test_write_load_round_trip(tmp_path, monkeypatch):
-    monkeypatch.setattr(skel, "SKEL_DIR", tmp_path)
+def test_write_load_round_trip(tmp_path):
     rows = [
         skel.SkelRow(2, 2, "ritrovai", "subj", 0, 0),
         skel.SkelRow(2, 2, "ritrovai", "obl:per", 2, 5),
     ]
-    skel.write_skel("inferno", 1, [(1, []), (2, rows)])
-    assert skel.has_skel("inferno", 1)
-    loaded = skel.load_skel("inferno", 1)
+    skel.write_skel("inferno", 1, [(1, []), (2, rows)], base_dir=tmp_path)
+    assert skel.has_skel("inferno", 1, base_dir=tmp_path)
+    loaded = skel.load_skel("inferno", 1, base_dir=tmp_path)
     assert loaded.get(1, ()) == ()  # sentinel line: no predicates
     assert loaded[2] == tuple(sorted(rows, key=skel._row_sort_key))
 
 
-def test_load_skel_base_dir_overrides_default_root(tmp_path, monkeypatch):
-    monkeypatch.setattr(skel, "SKEL_DIR", tmp_path / "empty")
-    assert not skel.has_skel("inferno", 1)  # nothing under the (empty) default root
+def test_load_skel_isolated_directories(tmp_path):
+    assert not skel.has_skel("inferno", 1, base_dir=tmp_path)  # nothing under the (empty) test root
 
     other_root = tmp_path / "other"
     path = other_root / "inferno" / "01.tsv"
@@ -1293,7 +1291,7 @@ def test_load_skel_base_dir_overrides_default_root(tmp_path, monkeypatch):
     )
 
     assert skel.has_skel("inferno", 1, base_dir=other_root)
-    assert not skel.has_skel("inferno", 1)  # default root is unaffected
+    assert not skel.has_skel("inferno", 1, base_dir=tmp_path)  # test root is unaffected
     loaded = skel.load_skel("inferno", 1, base_dir=other_root)
     assert loaded[2] == (skel.SkelRow(2, 2, "ritrovai", "subj", 0, 0),)
 
@@ -1314,15 +1312,14 @@ def test_stray_sentinels_finds_a_sentinel_beside_predicate_rows(tmp_path):
     assert 76 in skel.load_skel("paradiso", 1, base_dir=tmp_path)
 
 
-def test_tuples_canto_ids(tmp_path, monkeypatch):
-    monkeypatch.setattr(skel, "SKEL_DIR", tmp_path)
+def test_tuples_canto_ids(tmp_path):
     rows = [
         skel.SkelRow(2, 2, "ritrovai", "subj", 0, 0),
         skel.SkelRow(2, 2, "ritrovai", "obl:per", 2, 5),
         skel.SkelRow(2, 6, "oscura", "", 0, 0),
     ]
-    skel.write_skel("inferno", 1, [(2, rows)])
-    tuples = skel.tuples_canto("inferno", 1)
+    skel.write_skel("inferno", 1, [(2, rows)], base_dir=tmp_path)
+    tuples = skel.tuples_canto("inferno", 1, base_dir=tmp_path)
     assert [t.skel_id for t in tuples] == ["2.1", "2.2"]
     first = tuples[0]
     assert first.word == "ritrovai" and len(first.args) == 2

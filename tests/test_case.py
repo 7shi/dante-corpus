@@ -117,16 +117,13 @@ def test_validate_line_flags_out_of_order_rows():
     assert "count" in kinds
 
 
-def test_write_load_round_trip(tmp_path, monkeypatch):
-    monkeypatch.setattr(case, "CASE_DIR", tmp_path)
-    monkeypatch.setattr(case, "_artifact_path",
-                        lambda canticle, number: tmp_path / canticle / f"{number:02d}.tsv")
+def test_write_load_round_trip(tmp_path):
     rows = [case.CaseRow(2, 1, "mi", "accusative"),
             case.CaseRow(6, 1, "che", "nominative"),
             case.CaseRow(6, 4, "gliel", "dative+accusative")]
-    case.write_case("inferno", 1, [(2, rows[:1]), (6, rows[1:])])
-    assert case.has_case("inferno", 1)
-    loaded = case.load_case("inferno", 1)
+    case.write_case("inferno", 1, [(2, rows[:1]), (6, rows[1:])], base_dir=tmp_path)
+    assert case.has_case("inferno", 1, base_dir=tmp_path)
+    loaded = case.load_case("inferno", 1, base_dir=tmp_path)
     assert loaded[2] == (rows[0],)
     assert loaded[6] == (rows[1], rows[2])
     assert loaded[6][1].cases() == ("dative", "accusative")

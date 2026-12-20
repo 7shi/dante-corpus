@@ -1,4 +1,4 @@
-"""Entity Mention Layer for Dante's Divina Commedia.
+"""Entity mentions for Dante's Divina Commedia.
 
 Serves token-addressed, multi-line capable entity mentions across all 100 cantos,
 covering literal proper nouns (`proper`), epithets and periphrases (`periphrasis`,
@@ -16,7 +16,7 @@ from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Iterable
 
-from ._paths import ENTITY_DIR
+from ._paths import tsv_path as artifact_path
 from .dep import DepRow
 from .morph import MorphRow, Violation
 from .tokenizer import has_alpha, tokenize
@@ -187,7 +187,7 @@ def assign_ids(mentions: list[EntityMention] | tuple[EntityMention, ...]) -> tup
 # --- Form and scope rules (ARCHITECTURE.md §1 "Scope Rules") -------------------------
 #
 # Shared by `validate_entities` (soft checks), the LLM driver, and the merge that built the
-# committed data. They need the `morph/` rows of the span's lines (`MorphRow`).
+# committed data. They need the morphology rows of the span's lines (`MorphRow`).
 
 _PREPOSITION_POS = frozenset({"preposition", "preposition+article"})
 _ARTICLE_POS = frozenset({"article"})
@@ -263,7 +263,7 @@ def trim_span(
     """Drop leading prepositions (and, for `proper`/`demonym`, articles) from the start line.
 
     At least one token of the start line is kept. Returns `m` unchanged if nothing is dropped
-    or the span cannot be aligned with `morph/`.
+    or the span cannot be aligned with morphology.
     """
     rows = morph_by_line.get(m.start_line, ())
     last = m.end_token if m.start_line == m.end_line else len(rows)
@@ -282,7 +282,7 @@ def trim_span(
 def is_non_name_group(
     m: EntityMention, morph_by_line: dict[int, tuple[MorphRow, ...]]
 ) -> bool:
-    """A one-word `GROUP` name that `morph/` tags as an adverb or verb (`indi`, `perse`).
+    """A one-word `GROUP` name that morphology tags as an adverb or verb (`indi`, `perse`).
 
     Only `GROUP`: the gazetteer's demonym lookup matches such surfaces; names tagged as verbs
     elsewhere (`Forese`, `Delectasti`) are real.
@@ -337,7 +337,7 @@ def mention_issues(
     """Form and scope problems of one mention (empty if none); each item is a short reason.
 
     - span opens with a preposition (or, for a name, an article);
-    - a one-word `GROUP` name that `morph/` tags as an adverb or verb (`indi`, `perse`);
+    - a one-word `GROUP` name that morphology tags as an adverb or verb (`indi`, `perse`);
     - a role noun or deictic description: a `periphrasis` whose only content word is a
       lowercase noun (`'l duca`, `la donna`), or a `PERSON` periphrasis of a possessive other
       than `nostro` + one noun and adjectives (`Maestro mio`, `'l mio buon duca`), or a
@@ -399,7 +399,7 @@ def mention_tokens(
 def mention_exits(
     m: EntityMention, dep_by_line: dict[int, tuple[DepRow, ...]]
 ) -> list[DepRow]:
-    """The Layer-4 rows of a mention's tokens whose head lies outside the span. A mention
+    """The dependency rows of a mention's tokens whose head lies outside the span. A mention
     parsed as one phrase has exactly one: its head."""
     rows = {(r.line, r.token): r for no in range(m.start_line, m.end_line + 1)
             for r in dep_by_line.get(no, ())}
@@ -420,7 +420,7 @@ def validate_entities(
     """Validate all `EntityMention` rows of a canto or line range (hard and soft checks).
 
     With `morph_by_line`, `mention_issues` are reported as soft (`tag`) violations. With
-    `dep_by_line`, a mention whose tokens leave the span through more than one Layer-4 head is
+    `dep_by_line`, a mention whose tokens leave the span through more than one dependency head is
     a soft violation too: either the span or the parse is wrong (the serve-time join
     `skel.arg_entity()` relies on one head per mention).
     """
@@ -488,23 +488,15 @@ def validate_entities(
     return violations
 
 
-def _artifact_path(canticle: str, number: int, base_dir: Path | None = None) -> Path:
-    root = base_dir if base_dir is not None else ENTITY_DIR
-    return root / canticle / f"{number:02d}.tsv"
-
-
-artifact_path = _artifact_path
-
-
-def has_entities(canticle: str, number: int, base_dir: Path | None = None) -> bool:
-    return _artifact_path(canticle, number, base_dir).exists()
+def has_entities(canticle: str, number: int, base_dir: Path) -> bool:
+    return artifact_path(canticle, number, base_dir).exists()
 
 
 def write_entities(
     canticle: str,
     number: int,
     mentions: list[EntityMention] | tuple[EntityMention, ...],
-    base_dir: Path | None = None,
+    base_dir: Path,
     *,
     empty_units: Iterable[int] = (),
 ) -> Path:
@@ -513,7 +505,7 @@ def write_entities(
     Each such unit is stored as a sentinel row (`L 0 L 0` with empty text/tags), so resumption
     can tell "processed, no mentions here" from "not yet processed" by reading the TSV alone.
     """
-    path = _artifact_path(canticle, number, base_dir)
+    path = artifact_path(canticle, number, base_dir)
     path.parent.mkdir(parents=True, exist_ok=True)
     rows: list[tuple[tuple[int, int, int, int], list[str]]] = [
         ((no, 0, no, 0), [str(no), "0", str(no), "0", "", "", "", ""])
@@ -574,10 +566,10 @@ def _read_rows(path: Path) -> tuple[list[EntityMention], set[int]]:
 def load_entities(
     canticle: str,
     number: int,
-    base_dir: Path | None = None,
+    base_dir: Path,
 ) -> tuple[EntityMention, ...]:
     """Load a canto's mentions (zero-mention sentinel rows are skipped)."""
-    path = _artifact_path(canticle, number, base_dir)
+    path = artifact_path(canticle, number, base_dir)
     if not path.exists():
         raise FileNotFoundError(path)
     mentions, _ = _read_rows(path)
@@ -587,14 +579,14 @@ def load_entities(
 def load_row_lines(
     canticle: str,
     number: int,
-    base_dir: Path | None = None,
+    base_dir: Path,
 ) -> frozenset[int]:
     """Start lines of every TSV row, sentinels included: the resume checkpoint.
 
     A unit is processed iff one of its lines appears here (it holds a mention or a sentinel).
     Returns an empty set when the artifact does not exist.
     """
-    path = _artifact_path(canticle, number, base_dir)
+    path = artifact_path(canticle, number, base_dir)
     if not path.exists():
         return frozenset()
     _, row_lines = _read_rows(path)

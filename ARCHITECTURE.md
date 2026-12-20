@@ -62,7 +62,9 @@ also extend beyond a unit. Its start determines where it is stored.
 [api.canto](dante_corpus/api.py) pins the six views to one decoded
 snapshot. Opening a new object reflects subsequent saves. An explicit
 `annotation_root` selects an isolated tree for that call. Missing or
-invalid snapshots fail without consulting old exports. Text-only
+invalid snapshots fail without consulting old exports. All six views
+share the same lifetime. The [TSV importer](redesign/tsv.py) accepts
+an explicit comparison tree for offline migration only. Text-only
 operations use `source_canto` or `ref` and can run before annotations exist.
 
 [analysis.py](dante_corpus/analysis.py) groups aligned tokens into lines
@@ -86,7 +88,7 @@ view hashes unchanged.
 2. Preview the combined edit. The session compares old and new mechanical
    proposals for predicate groups and clitic mentions. It refreshes groups
    that previously matched the rules and flags conflicting reviewed choices.
-3. Inspect the logical diff, protected groups and violations. Validation
+3. Inspect the JSONL diff and the list of affected views, protected groups and violations. Validation
    checks token features, pronoun slots, dependency graphs, spans and heads,
    predicate arguments and entity mentions. A clean check still requires
    linguistic review.

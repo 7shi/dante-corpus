@@ -1,4 +1,4 @@
-"""Layer-5 Canonical Rule Registry and live firing metrics."""
+"""Canonical Rule Registry and live firing metrics."""
 
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ from dataclasses import dataclass
 
 @dataclass(frozen=True)
 class Rule:
-    """A registered Layer-5 canonical derivation, normalization, or integrity rule."""
+    """A registered canonical derivation, normalization, or integrity rule."""
 
     id: str
     name: str
@@ -22,7 +22,7 @@ class Rule:
 
 
 class RuleRegistry:
-    """Registry managing Layer-5 rules, active status, firing counts, and corpus samples."""
+    """Registry managing predicate rules, active status, firing counts, and corpus samples."""
 
     def __init__(self, max_samples: int = 12) -> None:
         self._rules: dict[str, Rule] = {}
@@ -128,7 +128,7 @@ def rule_active(id: str, pos: tuple[int, int] | None = None) -> bool:
     return True
 
 
-# Canonical Layer-5 Rule Catalog (28 rules across 3 Parts / 7 Sub-branches)
+# Canonical predicate rules
 _RULES_CATALOG: list[dict[str, str]] = [
     # --- Part 1: Canonical Skeleton Schema & Derivation (1.1 - 1.3) ---
     {
@@ -349,7 +349,7 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "branch": "2.2",
         "ud_formulation": "both citations in [start, end] and one equals NPSpan.head",
         "description": "Compare two distinct token citations inside a single nominal span on the same line. One citation must be the head of that span.",
-        "ja_name": "Layer 3 名詞句主要部と Layer 4 依存付着点の等価正規化",
+        "ja_name": "名詞句主要部と依存付着点の等価正規化",
         "ja_description": "同じ行の1つの名詞句に含まれる異なる2位置を比較する。どちらかがその名詞句の主要部である場合に限り等価とする。",
     },
     {

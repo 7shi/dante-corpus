@@ -1,4 +1,4 @@
-# Stage 3 — Integrated editing in memory
+# Integrated editing in memory
 
 [Migration plan](../REDESIGN.md) · [Stage 2 findings](RECONSTRUCTION.md) ·
 [Adapter](../dante_corpus/analysis.py) · [Compatibility tests](../tests/test_analysis.py)
@@ -63,7 +63,7 @@ are a serialization preview and have not passed the grammatical checks.
 
 ## Lossless adapters
 
-The existing readers supply typed values. Import retains the original row
+The [offline TSV importer](tsv.py) supplies typed values for comparison. Import retains the original row
 order, entity checkpoint lines and widths of short morphology rows. Of the
 101,601 morphology rows at the reference revision, 38 omit trailing empty
 columns. A short row keeps its width until an edit supplies a value in an
@@ -83,11 +83,10 @@ The adapter cannot create a new corpus from partial files.
 ## Compatibility gate
 
 Run `uv run pytest -q tests/test_analysis.py`. The all-canto test serializes
-all six layers for 100 cantos (600 files), compares the bytes directly and
-writes the results under pytest's temporary directory. It then redirects the
-six existing readers to that directory and compares the public morphology,
+all six views for 100 cantos (600 files), compares the bytes directly and
+writes the results under pytest's temporary directory. It then imports that explicit directory and compares the public morphology,
 case, dependency, nested NP, skeleton, entity, phrase and bracket views and
-the per-layer hashes with the original checkout. Source and quotes remain
+the view hashes with the original checkout. Source and quotes remain
 at their original paths.
 
 Focused tests cover shared cross-line edits, case removal and restoration,
@@ -104,4 +103,4 @@ edits. Serialization checks structural alignment and TSV cell boundaries.
 It does not resolve conflicts, validate every linguistic constraint, update
 dependent annotations automatically or write into the working tree.
 Stage 4 compares the effects of edits, validates affected units and
-provides recoverable multi-file saves.
+provides recoverable saves of one canto JSONL file.

@@ -169,7 +169,7 @@ def _measure(corpus: CachedCorpus) -> Census:
 
 
 def print_markdown_table(results: list[dict[str, object]]) -> None:
-    print("\n# Layer 5 Canonical Rule Census Report\n")
+    print("\n# Predicate Rule Census Report\n")
     print(f"Total Registered Rules: {len(results)}\n")
     print("| Rule ID | Name | Kind | Branch | Firing Count | Removal Violations | Sample | Description |")
     print("| :--- | :--- | :--- | :--- | ---: | ---: | :--- | :--- |")
@@ -182,7 +182,7 @@ def print_markdown_table(results: list[dict[str, object]]) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Layer 5 Canonical Rule Census Tool")
+    parser = argparse.ArgumentParser(description="Predicate Rule Census Tool")
     parser.add_argument("--markdown", action="store_true", help="Print output as Markdown table")
     parser.parse_args()
 

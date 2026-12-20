@@ -70,7 +70,7 @@ c.bracketed() -> dict[int, str]           # line -> text with nested brackets
 c.skel()     -> tuple[SkelTuple, ...]
 c.skel_rows() -> dict[int, tuple[SkelRow, ...]]  # before grouping
 c.entities() -> tuple[EntityMention, ...]
-c.hashes()   -> dict[str, str]            # layer -> sha256
+c.hashes()   -> dict[str, str]            # view -> sha256
 ```
 
 ### Core Data Types
@@ -79,7 +79,7 @@ All of them, and `SkelArg`, are importable from the package root (`from dante_co
 
 | Type | Module | Fields / Notes |
 | :--- | :--- | :--- |
-| `Line` | `api.py` | `no`, `text`, cached `tokens` (alpha-only Layer-1 tokens) |
+| `Line` | `api.py` | `no`, `text`, cached `tokens` (alphabetic tokens) |
 | `QuoteSpan` | `quotes.py` | `quote_id`, `start_line`, `end_line`, `start_col`, `end_col`, `marker`, `head`, nested `children` |
 | `MorphRow` | `morph.py` | `word`, `lemma`, `pos`, `gender`, `number`, `person`, `tense`, `mood`, `note` (closed vocabularies: `CLOSED_ATOMIC_POS`, `MOOD_TENSES`; helpers: `feature_violations`, `pronoun_lemma_violations`, `is_verbal`, `clitic_features` — an enclitic's person/number/gender from its lemma component) |
 | `CaseRow` | `case.py` | `line`, `token`, `word`, `case` (helpers: `scope_slots`, `case_index`) |
@@ -123,8 +123,14 @@ save writes the selected JSONL file. Open a new canto object after a save
 to see the accepted changes.
 
 The [generation runner](../redesign/generate.py) produces separate drafts.
-The [harness](../HARNESS.md) supports the independent proper-noun seed
-driver and retains the history of the earlier per-layer experiments.
+The [review driver](../tools/review/driver.py) uses the
+[harness](../HARNESS.md) to inspect a complete unit and save findings
+separately. The independent proper-noun seed also uses the harness.
+
+Use `Canto` for all six accepted views. Low-level TSV helpers such as
+`load_morph` require an explicit `base_dir` pointing to a single exported
+view. Use the [migration CLI](../redesign/MIGRATION.md) to exchange a
+complete tree. No package constant points to a per-view directory.
 
 ## Reading staged JSONL
 

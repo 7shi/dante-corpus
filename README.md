@@ -70,10 +70,13 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 | `docs/pitfalls/`, `docs/history/` | [Worked examples](docs/pitfalls/README.md) and [original decisions](docs/history/README.md) |
 | `resources/entity/` | Gazetteer, reviewed decisions and derived catalog |
 | `tools/` | [Review driver](tools/review/driver.py), skeleton review, rule census, dependency and entity utilities |
-| `morph/`, `case/`, `np/`, `dep/`, `skel/`, `entity/` | Compatibility Makefiles forwarding `check` to the root |
 | `proper_noun/` | Independent historical seed for entity annotation |
 
+[PLAN.md](PLAN.md) defines scope and maintenance priorities.
 [Architecture](ARCHITECTURE.md) describes the current data flow.
+[Knowledge and review](KNOWLEDGE.md) connects the conventions, worked
+examples and historical material. Use the [verification guide](docs/VERIFICATION.md)
+to check documentation against the accepted annotations.
 [REDESIGN.md](REDESIGN.md) records the decisions and experiments behind it.
 The [retirement record](redesign/RETIREMENT.md) maps historical commands
 to their replacements.

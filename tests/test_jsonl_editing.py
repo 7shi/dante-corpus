@@ -4,7 +4,7 @@ from dataclasses import replace
 
 import pytest
 
-from dante_corpus import _transaction, analysis, api, editing, hashes
+from dante_corpus import _transaction, analysis, api, case, dep, editing, entity, morph, np, skel
 from dante_corpus.annotations import AnnotationStore
 
 
@@ -27,11 +27,8 @@ def test_cross_line_preview_and_save(tmp_path, monkeypatch):
     swap(baseline)
     expected = baseline.preview()
 
-    def no_tsv(*args):
-        pytest.fail("Accessed annotation TSV")
-
-    for layer in hashes._ARTIFACT_PATH:
-        monkeypatch.setitem(hashes._ARTIFACT_PATH, layer, no_tsv)
+    for module in (morph, case, np, dep, skel, entity):
+        monkeypatch.setattr(module, "artifact_path", lambda *a, **kw: pytest.fail("TSV read"))
     session = editing.EditSession("paradiso", 20, annotation_root=tmp_path)
     swap(session)
     assert session.preview() == session.preview(full=True) == expected
@@ -68,7 +65,7 @@ def test_jsonl_clitics_stale_preview_and_concurrency(tmp_path):
     token = session.model.unit(67).token(67, 1)
     token.form = replace(token.form, lemma="rispondere+ti")
     plan = session.preview()
-    assert "+67\t1\t1\t1\t+ti" in plan.diff
+    assert '"text":"+ti"' in plan.diff
     original = token.pronoun
     token.set_case(None)
     with pytest.raises(editing.Conflict):

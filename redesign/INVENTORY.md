@@ -3,8 +3,9 @@
 [Design and migration plan](../REDESIGN.md) · [Reference counts](baseline-5d243c4.json) · [Report implementation](../dante_corpus/inventory.py)
 
 The reference corpus is commit `5d243c4`. The inventory identifies which
-decisions a future editor must be able to preserve. It leaves the current
-TSVs, layer independence, public API and validation rules intact.
+decisions preserved in the integrated model. Stage 1 measured separate
+TSVs. Current commands read the accepted JSONL snapshots and report
+the corresponding views. Results can differ after reviewed edits.
 
 ## Reproduce the measurements
 

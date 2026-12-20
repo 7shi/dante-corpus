@@ -1,4 +1,4 @@
-# Stage 7.3 — Building and correcting Dante annotations
+# Building and correcting Dante annotations
 
 **Decision.** Use the same integrated token model for initial analysis,
 correction and review. Save accepted linguistic decisions, including
@@ -6,7 +6,7 @@ reviewed spans and predicate arguments. Recompute proposals when their
 inputs change. An ordinary read must never regenerate a judgment or
 contact a model.
 
-This document specifies the target workflow. The [bootstrap](BOOTSTRAP.md)
+Use [the generation runner](MIGRATION.md#stage-754--validation-and-generation) for new drafts. The [bootstrap](BOOTSTRAP.md)
 and [refinement](REFINE.md) runners implement experiments on Inferno 1.
 [EditSession](INCREMENTAL_UPDATES.md) handles current corrections against
 the [token JSONL files](TOKEN_STORAGE.md) in `annotations/`. See the
@@ -18,7 +18,7 @@ the [token JSONL files](TOKEN_STORAGE.md) in `annotations/`. See the
 | --- | --- | --- |
 | New analysis | Frozen source, no accepted rows | Tokenize and create a draft with one record per coordinate |
 | Correction | Accepted canto and its source revision | Open the affected dependency unit and inspect related mentions |
-| Migration | Existing accepted six-layer snapshot | Convert and compare offline, preserving all decisions |
+| Migration | Explicit external TSV baseline | Convert and compare offline, preserving all decisions |
 
 Migration runs **no inference**. It never substitutes a pilot draft for
 an existing canto. Keep `src/` and `quotes/` unchanged. The scope is the
