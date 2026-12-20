@@ -123,7 +123,7 @@ class CantoLookupCache:
             d = c.dep()
             ca = c.case()
             s = c.skel()
-            np_idx = skel.np_head_index(c.np())
+            np_idx = skel.np_head_spans(c.np())
             self._cache[key] = {
                 "canto": c,
                 "morph": {(lno, i + 1): r for lno, rows in m.items() for i, r in enumerate(rows)},
@@ -176,12 +176,14 @@ class CantoLookupCache:
             for a in tup.args:
                 if (a.line, a.token) == (0, 0):
                     arg_disp = "∅"
-                elif (a.line, a.token) in np_idx:
-                    arg_disp = f"[{np_idx[(a.line, a.token)].text}] ({a.line}.{a.token})"
                 else:
-                    am = info["morph"].get((a.line, a.token))  # type: ignore[union-attr]
-                    aw = am.word if am else f"{a.line}.{a.token}"
-                    arg_disp = f"{aw} ({a.line}.{a.token})"
+                    span = skel.arg_np(a, np_idx, info["morph"], info["case"])  # type: ignore[arg-type]
+                    if span is not None:
+                        arg_disp = f"[{span.text}] ({a.line}.{a.token})"
+                    else:
+                        am = info["morph"].get((a.line, a.token))  # type: ignore[union-attr]
+                        aw = am.word if am else f"{a.line}.{a.token}"
+                        arg_disp = f"{aw} ({a.line}.{a.token})"
                 formatted_args.append(f"{a.role}={arg_disp}")
             args_joined = ", ".join(formatted_args) if formatted_args else "∅"
             arrow = "Served tuple" if lang == "en" else "正規出力タプル"

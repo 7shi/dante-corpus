@@ -6,12 +6,13 @@ from pathlib import Path
 
 from .._paths import tsv_path as artifact_path
 
+from ..case import SLOT_SEP
 from ..dep import DepRow
 from ..entity import EntityMention, mention_exits, mention_tokens
 from ..morph import MorphRow, read_table, strip_word_punct
 from ..np import NPSpan
 from ..tokenizer import has_alpha, tokenize
-from .derive import _AUX_DEPRELS
+from .derive import _AUX_DEPRELS, _case_supports_role, is_verb_pos
 from .models import (
     SkelArg,
     SkelRow,
@@ -105,13 +106,88 @@ def np_head_index(spans: tuple[NPSpan, ...]) -> dict[tuple[int, int], NPSpan]:
     return idx
 
 
+def np_head_spans(spans: tuple[NPSpan, ...]) -> dict[tuple[int, int], tuple[NPSpan, ...]]:
+    """(line, head) -> all NPs headed there, in traversal order."""
+    grouped: dict[tuple[int, int], list[NPSpan]] = {}
+    for span in _iter_np(spans):
+        grouped.setdefault((span.line, span.head), []).append(span)
+    return {key: tuple(items) for key, items in grouped.items()}
+
+
 def morph_index(data: dict[int, tuple[MorphRow, ...]]) -> dict[tuple[int, int], MorphRow]:
     return {(no, i + 1): row for no, rows in data.items() for i, row in enumerate(rows)}
 
 
-def arg_np(arg: SkelArg, idx: dict[tuple[int, int], NPSpan]) -> NPSpan | None:
-    """The maximal NP headed at `arg`'s position, or None. Derived, never stored."""
-    return idx.get((arg.line, arg.token))
+def _matching_component_span(
+    role: str,
+    morph: MorphRow,
+    case_value: str,
+    plus_spans: list[NPSpan],
+) -> NPSpan | None:
+    """Select the unique `+component` span whose ordered morphology and case slot supports `role`."""
+    pos_parts = [p.strip() for p in morph.pos.split("+")]
+    lemma_parts = [l.strip() for l in morph.lemma.split("+")]
+    case_slots = [c.strip() for c in case_value.split(SLOT_SEP) if c.strip()]
+    if len(pos_parts) != len(lemma_parts):
+        return None
+    pronoun_lemmas = [l for p, l in zip(pos_parts, lemma_parts) if "pronoun" in p.lower()]
+    if len(pronoun_lemmas) != len(case_slots):
+        return None
+    matched_lemmas = [
+        lemma for lemma, slot in zip(pronoun_lemmas, case_slots)
+        if _case_supports_role(slot, role)
+    ]
+    if len(matched_lemmas) != 1:
+        return None
+    target = matched_lemmas[0].lower()
+    candidates = [span for span in plus_spans if span.text[1:].lower() == target]
+    return candidates[0] if len(candidates) == 1 else None
+
+
+def arg_np(
+    arg: SkelArg,
+    idx: dict[tuple[int, int], NPSpan] | dict[tuple[int, int], tuple[NPSpan, ...]],
+    morph_idx: dict[tuple[int, int], MorphRow] | None = None,
+    case_idx: dict[tuple[int, int], str] | None = None,
+) -> NPSpan | None:
+    """The NP headed at `arg`'s position, or None. Derived, never stored.
+
+    When `idx` holds all spans per head (`np_head_spans`) and a fused token carries `+component`
+    spans, choose the unique component span supported by `arg.role` and the ordered morphology
+    and case slots, falling back to None (a token-level reference) when the evidence is
+    ambiguous or inapplicable.
+    """
+    entry = idx.get((arg.line, arg.token))
+    if entry is None:
+        return None
+    spans: tuple[NPSpan, ...] = (entry,) if isinstance(entry, NPSpan) else entry
+    if not spans:
+        return None
+
+    max_width = max(s.end - s.start for s in spans)
+    widest = [s for s in spans if (s.end - s.start) == max_width]
+    plus_spans = [
+        s for s in spans
+        if s.start == arg.token and s.end == arg.token and s.text.startswith("+")
+    ]
+    if not plus_spans:
+        return widest[0]
+
+    morph = morph_idx.get((arg.line, arg.token)) if morph_idx is not None else None
+    if morph is None:
+        return widest[0] if len(widest) == 1 else None
+    if "+" not in morph.pos:
+        return widest[0]
+
+    case_value = case_idx.get((arg.line, arg.token), "") if case_idx is not None else ""
+    if max_width > 0:
+        if is_verb_pos(morph.pos):
+            matched = _matching_component_span(arg.role, morph, case_value, plus_spans)
+            if matched is not None:
+                return matched
+        return widest[0]
+
+    return _matching_component_span(arg.role, morph, case_value, plus_spans)
 
 
 def antecedent(pred: SkelTuple, idx: dict[tuple[int, int], DepRow]) -> tuple[int, int] | None:

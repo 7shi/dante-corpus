@@ -1342,6 +1342,57 @@ def test_np_head_index_and_arg_np():
     assert skel.arg_np(arg, idx) is parent
 
 
+def test_arg_np_fused_component_selection():
+    from dante_corpus.np import NPSpan
+
+    # Fused pronoun+pronoun (`sen`): reflexive+ablative -> obl selects `+ne`.
+    si_span = NPSpan(line=118, start=2, end=2, head=2, text="+si", np_id="118.1")
+    ne_span = NPSpan(line=118, start=2, end=2, head=2, text="+ne", np_id="118.2")
+    sen_idx = skel.np_head_spans((si_span, ne_span))
+    sen_morph = {(118, 2): morph.MorphRow("sen", "si+ne", "pronoun+pronoun")}
+    sen_case = {(118, 2): "reflexive+ablative"}
+    assert skel.arg_np(skel.SkelArg("obl", 118, 2), sen_idx, sen_morph, sen_case) is ne_span
+    # Ambiguous or unsupported role falls back to a token-level reference (None).
+    assert skel.arg_np(skel.SkelArg("obj", 118, 2), sen_idx, sen_morph, sen_case) is None
+    assert skel.arg_np(skel.SkelArg("obl", 118, 2), sen_idx) is None
+
+    # Two distinct roles on one fused verb+pronoun+pronoun token (`porsila`).
+    p_si = NPSpan(line=111, start=1, end=1, head=1, text="+si", np_id="111.1")
+    p_la = NPSpan(line=111, start=1, end=1, head=1, text="+la", np_id="111.2")
+    p_idx = skel.np_head_spans((p_si, p_la))
+    p_morph = {(111, 1): morph.MorphRow("porsila", "porre+si+la", "verb+pronoun+pronoun")}
+    p_case = {(111, 1): "dative+accusative"}
+    assert skel.arg_np(skel.SkelArg("obj", 111, 1), p_idx, p_morph, p_case) is p_la
+    assert skel.arg_np(skel.SkelArg("iobj", 111, 1), p_idx, p_morph, p_case) is p_si
+    # Clausal complement targeting the verb token stays token-level.
+    assert skel.arg_np(skel.SkelArg("ccomp", 111, 1), p_idx, p_morph, p_case) is None
+
+    # Nominalized infinitive with enclitic (`lo 'nvïarci`): subj gets phrase, obj gets `+ci`.
+    ci_span = NPSpan(line=83, start=6, end=6, head=6, text="+ci", np_id="83.3")
+    inf_phrase = NPSpan(line=83, start=5, end=6, head=6, text="lo 'nvïarci", np_id="83.2", children=(ci_span,))
+    inf_idx = skel.np_head_spans((inf_phrase,))
+    inf_morph = {(83, 6): morph.MorphRow("'nvïarci", "inviare+ci", "verb+pronoun")}
+    inf_case = {(83, 6): "accusative"}
+    assert skel.arg_np(skel.SkelArg("subj", 83, 6), inf_idx, inf_morph, inf_case) is inf_phrase
+    assert skel.arg_np(skel.SkelArg("obj", 83, 6), inf_idx, inf_morph, inf_case) is ci_span
+
+    # Ordinary multi-token phrase headed by a fused pronoun+preposition (`seco medesmo`).
+    se_span = NPSpan(line=84, start=1, end=1, head=1, text="+sé", np_id="84.2")
+    seco_phrase = NPSpan(line=84, start=1, end=2, head=1, text="seco medesmo", np_id="84.1", children=(se_span,))
+    seco_idx = skel.np_head_spans((seco_phrase,))
+    seco_morph = {(84, 1): morph.MorphRow("seco", "sé+con", "pronoun+preposition")}
+    seco_case = {(84, 1): "ablative"}
+    assert skel.arg_np(skel.SkelArg("obl", 84, 1), seco_idx, seco_morph, seco_case) is seco_phrase
+
+    # Ambiguous duplicate case slots stay token-level.
+    dup_a = NPSpan(line=1, start=1, end=1, head=1, text="+mi", np_id="1.1")
+    dup_b = NPSpan(line=1, start=1, end=1, head=1, text="+lo", np_id="1.2")
+    dup_idx = skel.np_head_spans((dup_a, dup_b))
+    dup_morph = {(1, 1): morph.MorphRow("melo", "mi+lo", "pronoun+pronoun")}
+    dup_case = {(1, 1): "accusative+accusative"}
+    assert skel.arg_np(skel.SkelArg("obj", 1, 1), dup_idx, dup_morph, dup_case) is None
+
+
 def test_entity_head_index_and_arg_entity():
     from dante_corpus.entity import EntityMention
 
@@ -1398,6 +1449,56 @@ def test_cli_text_skel_shows_entity_canonicals():
     andar = next(t for t in json.loads(proc.stdout) if t["word"] == "andar")
     subj = next(a for a in andar["args"] if a["role"] == "subj")
     assert subj["canonical"] == "Bellincion Berti" and subj["entity_id"] == "112.1"
+
+
+def test_cli_text_skel_fused_component_spans(capsys):
+    import json
+    from dante_corpus import cli
+
+    # Inferno 3:118 (`sen vanno`): ablative `ne` supplies `obl`, not reflexive `si`.
+    assert cli.main(["text", "skel", "inferno", "3:117-119"]) == 0
+    text_out = capsys.readouterr().out
+    assert "obl      [+ne] (118.2)" in text_out
+    assert "[+si]" not in text_out
+    assert "obl:per  [l'onda bruna] (118.3)" in text_out
+
+    assert cli.main(["text", "skel", "inferno", "3:117-119", "--format", "json"]) == 0
+    vanno = next(t for t in json.loads(capsys.readouterr().out) if t["word"] == "vanno")
+    obl = next(a for a in vanno["args"] if a["role"] == "obl")
+    assert (obl["line"], obl["token"], obl.get("np_id")) == (118, 2, "118.2")
+
+    # Paradiso 5:41 (`fermalvi`): two distinct roles (`obj` and `obl`) on one fused verb token.
+    assert cli.main(["text", "skel", "paradiso", "5:41"]) == 0
+    text_out = capsys.readouterr().out
+    assert "obj      [+lo] (41.1)" in text_out
+    assert "obl      [+vi] (41.2)" in text_out
+
+    assert cli.main(["text", "skel", "paradiso", "5:41", "--format", "json"]) == 0
+    fermalvi = next(t for t in json.loads(capsys.readouterr().out) if t["word"] == "fermalvi")
+    by_role = {a["role"]: a for a in fermalvi["args"]}
+    assert (by_role["obj"]["line"], by_role["obj"]["token"], by_role["obj"].get("np_id")) == (41, 2, "41.1")
+    assert (by_role["obl"]["line"], by_role["obl"]["token"], by_role["obl"].get("np_id")) == (41, 2, "41.2")
+
+    # Inferno 3:45 (`Rispuose: «Dicerolti`): ccomp stays token-level while enclitic iobj picks `+ti`.
+    assert cli.main(["text", "skel", "inferno", "3:45"]) == 0
+    text_out = capsys.readouterr().out
+    assert "ccomp    45.2" in text_out
+    assert "iobj     [+ti] (45.1)" in text_out
+
+    assert cli.main(["text", "skel", "inferno", "3:45", "--format", "json"]) == 0
+    rows = json.loads(capsys.readouterr().out)
+    rispuose = next(t for t in rows if t["word"] == "Rispuose")
+    ccomp = next(a for a in rispuose["args"] if a["role"] == "ccomp")
+    assert (ccomp["line"], ccomp["token"]) == (45, 2) and "np_id" not in ccomp
+    dicerolti = next(t for t in rows if t["word"] == "Dicerolti")
+    iobj = next(a for a in dicerolti["args"] if a["role"] == "iobj")
+    assert (iobj["line"], iobj["token"], iobj.get("np_id")) == (45, 2, "45.1")
+
+    # Paradiso 15:18 (`nulla sen perde`): unsupported role on reflexive+ablative stays token-level.
+    assert cli.main(["text", "skel", "paradiso", "15:18", "--format", "json"]) == 0
+    perde = next(t for t in json.loads(capsys.readouterr().out) if t["word"] == "perde")
+    obj = next(a for a in perde["args"] if a["role"] == "obj")
+    assert (obj["line"], obj["token"]) == (18, 2) and "np_id" not in obj
 
 
 def test_antecedent_via_acl_relcl():

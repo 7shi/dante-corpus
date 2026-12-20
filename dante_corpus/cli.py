@@ -124,14 +124,28 @@ def _entity_suffix(
     return f" -> {mention.canonical}" if mention is not None else ""
 
 
+def _widest_np(
+    pos: tuple[int, int],
+    np_idx: dict[tuple[int, int], api.NPSpan] | dict[tuple[int, int], tuple[api.NPSpan, ...]] | None,
+) -> api.NPSpan | None:
+    if np_idx is None:
+        return None
+    entry = np_idx.get(pos)
+    if entry is None or isinstance(entry, api.NPSpan):
+        return entry
+    return max(entry, key=lambda s: s.end - s.start) if entry else None
+
+
 def _arg_repr(
     arg: api.SkelArg,
-    np_idx: dict[tuple[int, int], api.NPSpan] | None,
+    np_idx: dict[tuple[int, int], api.NPSpan] | dict[tuple[int, int], tuple[api.NPSpan, ...]] | None,
     entity_idx: dict[tuple[int, int], api.EntityMention] | None = None,
+    morph_idx: dict[tuple[int, int], api.MorphRow] | None = None,
+    case_idx: dict[tuple[int, int], str] | None = None,
 ) -> str:
     if arg.line == 0 and arg.token == 0:
         return "∅"
-    span = np_idx.get((arg.line, arg.token)) if np_idx is not None else None
+    span = _skel.arg_np(arg, np_idx, morph_idx, case_idx) if np_idx is not None else None
     shown = f"[{span.text}] ({span.np_id})" if span is not None else f"{arg.line}.{arg.token}"
     return shown + _entity_suffix((arg.line, arg.token), entity_idx)
 
@@ -139,9 +153,16 @@ def _arg_repr(
 class _PropsView:
     """Serve-time propositional attributes of a canto's predicates (`skel.proposition`)."""
 
-    def __init__(self, canto: api.Canto, dep_idx, children_idx, morph_idx) -> None:
+    def __init__(
+        self,
+        canto: api.Canto,
+        dep_idx,
+        children_idx,
+        morph_idx,
+        case_idx: dict[tuple[int, int], str] | None = None,
+    ) -> None:
         self.dep_idx, self.children_idx, self.morph_idx = dep_idx, children_idx, morph_idx
-        self.case_idx = _case.case_index(canto.case())
+        self.case_idx = case_idx if case_idx is not None else _case.case_index(canto.case())
         self.ids = {(t.line, t.token): t for t in canto.skel()}
 
     def of(self, t: api.SkelTuple):
@@ -172,13 +193,15 @@ class _PropsView:
 def _skel_rows(
     lines: tuple[api.Line, ...],
     tuples: tuple[api.SkelTuple, ...],
-    np_idx: dict[tuple[int, int], api.NPSpan] | None,
+    np_idx: dict[tuple[int, int], api.NPSpan] | dict[tuple[int, int], tuple[api.NPSpan, ...]] | None,
     dep_idx: dict[tuple[int, int], api.DepRow] | None,
     morph_idx: dict[tuple[int, int], api.MorphRow] | None,
     children_idx: dict[tuple[int, int], list] | None,
     entity_idx: dict[tuple[int, int], api.EntityMention] | None = None,
     props: "_PropsView | None" = None,
+    case_idx: dict[tuple[int, int], str] | None = None,
 ) -> str:
+    resolved_case_idx = case_idx if case_idx is not None else (props.case_idx if props is not None else None)
     by_line: dict[int, list[api.SkelTuple]] = {}
     for t in tuples:
         by_line.setdefault(t.line, []).append(t)
@@ -191,7 +214,7 @@ def _skel_rows(
             if dep_idx is not None:
                 ante = _skel.antecedent(t, dep_idx)
                 if ante is not None:
-                    ante_span = np_idx.get(ante) if np_idx is not None else None
+                    ante_span = _widest_np(ante, np_idx)
                     shown = f"[{ante_span.text}] ({ante_span.np_id})" if ante_span else f"{ante[0]}.{ante[1]}"
                     suffix = f" (antecedent {shown}{_entity_suffix(ante, entity_idx)})"
             out.append(f"    ({t.skel_id}) {t.word}{suffix}")
@@ -203,10 +226,12 @@ def _skel_rows(
                 if link:
                     out.append(f"        {'link':<8} {link}")
             for arg in t.args:
-                shown = _arg_repr(arg, np_idx, entity_idx)
+                shown = _arg_repr(arg, np_idx, entity_idx, morph_idx, resolved_case_idx)
                 if children_idx is not None:
                     for c in _skel.arg_conjuncts(arg, children_idx, morph_idx, (t.line, t.token)):
-                        shown += " + " + _arg_repr(api.SkelArg(arg.role, *c), np_idx, entity_idx)
+                        shown += " + " + _arg_repr(
+                            api.SkelArg(arg.role, *c), np_idx, entity_idx, morph_idx, resolved_case_idx
+                        )
                 if (arg.line, arg.token) == (0, 0) and morph_idx is not None and children_idx is not None:
                     feats = _skel.pro_drop_features(t, morph_idx, children_idx)
                     if feats:
@@ -217,11 +242,14 @@ def _skel_rows(
 
 def _conjunct_dict(
     pos: tuple[int, int],
-    np_idx: dict[tuple[int, int], api.NPSpan] | None,
+    role: str,
+    np_idx: dict[tuple[int, int], api.NPSpan] | dict[tuple[int, int], tuple[api.NPSpan, ...]] | None,
     entity_idx: dict[tuple[int, int], api.EntityMention] | None,
+    morph_idx: dict[tuple[int, int], api.MorphRow] | None = None,
+    case_idx: dict[tuple[int, int], str] | None = None,
 ) -> dict[str, object]:
     out: dict[str, object] = {"line": pos[0], "token": pos[1]}
-    span = np_idx.get(pos) if np_idx is not None else None
+    span = _skel.arg_np(api.SkelArg(role, *pos), np_idx, morph_idx, case_idx) if np_idx is not None else None
     if span is not None:
         out["np_id"] = span.np_id
     mention = entity_idx.get(pos) if entity_idx is not None else None
@@ -233,13 +261,15 @@ def _conjunct_dict(
 
 def _skel_tuple_to_dict(
     t: api.SkelTuple,
-    np_idx: dict[tuple[int, int], api.NPSpan] | None,
+    np_idx: dict[tuple[int, int], api.NPSpan] | dict[tuple[int, int], tuple[api.NPSpan, ...]] | None,
     dep_idx: dict[tuple[int, int], api.DepRow] | None,
     morph_idx: dict[tuple[int, int], api.MorphRow] | None,
     children_idx: dict[tuple[int, int], list] | None,
     entity_idx: dict[tuple[int, int], api.EntityMention] | None = None,
     props: "_PropsView | None" = None,
+    case_idx: dict[tuple[int, int], str] | None = None,
 ) -> dict[str, object]:
+    resolved_case_idx = case_idx if case_idx is not None else (props.case_idx if props is not None else None)
     data = t.to_dict()
     if props is not None:
         p = props.of(t)
@@ -259,9 +289,12 @@ def _skel_tuple_to_dict(
         if children_idx is not None:
             conjuncts = _skel.arg_conjuncts(arg, children_idx, morph_idx, (t.line, t.token))
             if conjuncts:
-                arg_data["conjuncts"] = [_conjunct_dict(c, np_idx, entity_idx) for c in conjuncts]
+                arg_data["conjuncts"] = [
+                    _conjunct_dict(c, arg.role, np_idx, entity_idx, morph_idx, resolved_case_idx)
+                    for c in conjuncts
+                ]
         if np_idx is not None:
-            span = _skel.arg_np(arg, np_idx)
+            span = _skel.arg_np(arg, np_idx, morph_idx, resolved_case_idx)
             if span is not None:
                 arg_data["np_id"] = span.np_id
         if entity_idx is not None:
@@ -499,19 +532,24 @@ def _handle_text(args: argparse.Namespace) -> int:
         nos = {line.no for line in lines}
         tuples = tuple(t for t in canto.skel() if t.line in nos)
         edges = canto.dep()
-        np_idx = _skel.np_head_index(canto.np())
+        np_idx = _skel.np_head_spans(canto.np())
         dep_idx = _dep.index(edges)
         morph_idx = _skel.morph_index(canto.morph())
+        case_idx = _case.case_index(canto.case())
         children_idx = _skel.children_index(edges)
         entity_idx = _skel.entity_head_index(canto.entities(), edges)
-        props = _PropsView(canto, dep_idx, children_idx, morph_idx)
+        props = _PropsView(canto, dep_idx, children_idx, morph_idx, case_idx)
         if args.format == "json":
             _dump_json([
-                _skel_tuple_to_dict(t, np_idx, dep_idx, morph_idx, children_idx, entity_idx, props)
+                _skel_tuple_to_dict(
+                    t, np_idx, dep_idx, morph_idx, children_idx, entity_idx, props, case_idx
+                )
                 for t in tuples
             ])
         else:
-            print(_skel_rows(lines, tuples, np_idx, dep_idx, morph_idx, children_idx, entity_idx, props))
+            print(_skel_rows(
+                lines, tuples, np_idx, dep_idx, morph_idx, children_idx, entity_idx, props, case_idx
+            ))
         return 0
 
     if args.action == "entity":
