@@ -72,3 +72,36 @@ def test_secondary_predicate_contrast():
                     (r.arg_line, r.arg_token) == (line, token)] == [role]
             own = [(r.role, r.arg_line, r.arg_token) for r in records if r.token == token]
             assert own == ([] if word == "grame" else [("obl:a", 33, 4)])
+
+
+def test_reported_review_and_inventory_totals():
+    import csv
+    from collections import Counter
+
+    with (ROOT / "entity/review.tsv").open(encoding="utf-8", newline="") as stream:
+        counts = Counter(row["action"] for row in csv.DictReader(stream, delimiter="\t"))
+    assert set(counts) == {"keep", "drop"}
+    assert f"{counts['keep']} keep and {counts['drop']} drop" in INDEX
+    topics = list(rows())
+    records = {(group[0], key) for _, refs, *_ in topics
+               for group in refs.split() for key in group.split(":")[1].split(",")}
+    assert f"{len(topics)} topics cover {len(records)} source entries" in INDEX
+
+
+def test_audit_counts_match_published_census():
+    audit = (ROOT / "docs/SKELETON_AUDIT.md").read_text(encoding="utf-8")
+    catalog = (ROOT / "skel/RULES.md").read_text(encoding="utf-8")
+    lines = catalog.split("## Master Rule Index")[1].splitlines()
+    hits = {}
+    for line in lines:
+        if line.startswith("| `"):
+            cells = line.split(" | ")
+            hits[cells[0].strip("| `")] = int(cells[4].replace(",", ""))
+    assert hits.keys() == {rule.id for rule in RULES.all_rules()}
+    for family in "DSNV":
+        counts = [n for rid, n in hits.items() if rid.startswith(family)]
+        row = next(line for line in audit.splitlines() if line.startswith(f"| {family}1–"))
+        assert row.endswith(f"| {len(counts)} | {sum(n > 0 for n in counts)} |")
+    assert [rid for rid, n in hits.items() if not n] == ["D12"]
+    for rid in ("D13", "N3", "N4"):
+        assert f"{rid} ({hits[rid]:,}" in audit

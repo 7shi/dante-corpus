@@ -106,3 +106,17 @@ def test_checker_strips_anchors_and_skips_external_targets(tmp_path):
     )
 
     assert broken_links(tmp_path) == ["doc.md -> gone.md#h"]
+
+
+def test_knowledge_section_links():
+    """The knowledge guides use unique, plain-text ATX headings for local links."""
+    guides = [REPO_ROOT / "KNOWLEDGE.md", *(REPO_ROOT / "docs").rglob("*.md")]
+    for guide in guides:
+        for target in LINK_RE.findall(guide.read_text(encoding="utf-8")):
+            path, _, anchor = target.partition("#")
+            if not anchor or target.startswith(("http://", "https://", "mailto:")):
+                continue
+            document = guide.parent / path if path else guide
+            headings = re.findall(r"^#+ (.+)$", document.read_text(encoding="utf-8"), re.M)
+            slugs = [re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-") for title in headings]
+            assert slugs.count(anchor) == 1, f"{guide.name} -> {target}"

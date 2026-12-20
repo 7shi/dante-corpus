@@ -320,6 +320,7 @@ def render_doc(census: Census, cache: CantoLookupCache, lang: str) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--english-only", action="store_true", help="Leave the Japanese snapshot unchanged")
+    parser.add_argument("--check", action="store_true", help="Compare with the published files without writing")
     args = parser.parse_args()
     t0 = time.perf_counter()
     print("Loading 100-canto corpus for live census...", file=sys.stderr)
@@ -333,11 +334,23 @@ def main() -> None:
     print(f"Census completed in {time.perf_counter() - t1:.2f}s.", file=sys.stderr)
 
     cache = CantoLookupCache()
+    stale = []
     for lang in (("en",) if args.english_only else ("en", "ja")):
         path = _SKEL_DIR / ("RULES.md" if lang == "en" else "RULES-ja.md")
         content = render_doc(census, cache, lang)
+        if args.check:
+            if not path.is_file() or path.read_bytes() != content.encode("utf-8"):
+                stale.append(path.name)
+            continue
         path.write_text(content, encoding="utf-8")
         print(f"Wrote {path} ({len(content.splitlines())} lines).", file=sys.stderr)
+
+    if args.check:
+        print(census.summary())
+        if stale:
+            raise SystemExit("Missing or stale specifications: " + ", ".join(stale))
+        if census.violations:
+            raise SystemExit("Skeleton validation failed")
 
 
 if __name__ == "__main__":

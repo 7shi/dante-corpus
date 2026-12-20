@@ -37,7 +37,7 @@ relocation of existing files until references and provenance are mapped.
    misleading reading, diagnosis, accepted analysis, review checklist and
    links to its evidence. Distinguish general, historical Italian,
    Dante-specific and passage-specific observations.
-6. **8.6 Verification.** Check references, token addresses, quotations,
+6. **8.6 [Verification](docs/VERIFICATION.md).** Check references, token addresses, quotations,
    examples, rule counts and regression tests against the current corpus.
 7. **8.7 Reorganization.** Move materials after checking links, prompt
    discovery, scripts and tests. Preserve the original decision records.

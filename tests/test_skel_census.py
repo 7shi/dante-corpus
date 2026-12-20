@@ -113,3 +113,24 @@ def test_japanese_spec_matches_registry_and_english_evidence():
         line.replace("Served tuple", "正規出力タプル")
         for line in en.splitlines() if line.startswith("  Token ")
     ]
+
+
+def test_check_mode_detects_drift_without_writing(tmp_path, monkeypatch):
+    import sys
+
+    monkeypatch.setattr(docs, "_SKEL_DIR", tmp_path)
+    monkeypatch.setattr(docs.CachedCorpus, "load", lambda self: None)
+    monkeypatch.setattr(docs, "render_doc", lambda census, cache, lang: lang)
+    monkeypatch.setattr(sys, "argv", ["generate_rules_doc.py", "--check"])
+    en = tmp_path / "RULES.md"
+    ja = tmp_path / "RULES-ja.md"
+    en.write_bytes(b"en")
+    with pytest.raises(SystemExit, match="RULES-ja.md"):
+        docs.main()
+    assert not ja.exists()
+    ja.write_bytes(b"stale")
+    with pytest.raises(SystemExit, match="RULES-ja.md"):
+        docs.main()
+    assert ja.read_bytes() == b"stale"
+    ja.write_bytes(b"ja")
+    docs.main()
