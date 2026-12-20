@@ -82,3 +82,5 @@ see each passage once. Record active seconds, corrections, unresolved
 items, model usage and applicable rates per passage. Have a separate
 reviewer adjudicate without seeing policy labels. Compare cost per
 thousand tokens alongside agreement before making a workflow decision.
+The harness-backed [timing study driver](TIMING_STUDY.md) implements this
+protocol offline and for live operator runs on arbitrary held-out passages.

@@ -19,8 +19,9 @@ See the [architecture](ARCHITECTURE.md) for scope and the [review workflow](docs
 - Expand the [paired review pilot](tools/review/EXPERIMENT.md) with independent
   passages and measure reviewer time alongside missed errors and false positives.
 - Keep experiments on transfer separate from Dante's accepted text.
-  The [Petrarch benchmark](experiments/petrarch/BENCHMARK.md) describes the
-  remaining independent timing study.
+  The [Petrarch benchmark](experiments/petrarch/BENCHMARK.md) and its
+  harness-backed [timing study driver](experiments/petrarch/TIMING_STUDY.md)
+  support offline and live operator timing comparisons on fresh passages.
 
 ## Consumer responsibilities
 
