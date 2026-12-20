@@ -765,8 +765,8 @@
 {"line":108,"token":3,"word":"vuol","lemma":"volere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[107,5]},"predicate":[{"role":"subj","target":[108,2]},{"role":"ccomp","target":[108,8]}]}
 {"line":108,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[108,8]}}
 {"line":108,"token":5,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[108,6]}}
-{"line":108,"token":6,"word":"debito","lemma":"debito","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[108,8]},"np":[{"start":5,"end":6,"order":1},{"start":6,"end":6,"order":2}]}
-{"line":108,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl","head":[108,8]}}
+{"line":108,"token":6,"word":"debito","lemma":"debito","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj:pass","head":[108,8]},"np":[{"start":5,"end":6,"order":1},{"start":6,"end":6,"order":2}]}
+{"line":108,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[108,8]}}
 {"line":108,"token":8,"word":"paghi","lemma":"pagare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[108,3]},"predicate":[{"role":"subj","target":[108,6]}]}
 {"line":109,"token":1,"word":"Non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[109,2]},"checkpoint":true}
 {"line":109,"token":2,"word":"attender","lemma":"attendere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[109,4]}]}

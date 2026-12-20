@@ -900,8 +900,8 @@
 {"line":133,"token":3,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[133,4]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":133,"token":4,"word":"guardi","lemma":"guardare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[134,3]},"predicate":[{"role":"subj","target":[133,3]},{"role":"obj","target":[133,5]}]}
 {"line":133,"token":5,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[133,4]},"np":[{"start":5,"end":8,"order":1},{"start":5,"end":5,"order":2}]}
-{"line":133,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[133,8]}}
-{"line":133,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl","head":[133,8]}}
+{"line":133,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj:pass","head":[133,8]}}
+{"line":133,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[133,8]}}
 {"line":133,"token":8,"word":"revela","lemma":"rivelare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[133,5]},"predicate":[{"role":"subj","target":[133,6]},{"role":"obl:per","target":[134,2]}]}
 {"line":134,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[134,2]},"checkpoint":true}
 {"line":134,"token":2,"word":"Danïel","lemma":"Daniele","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[133,8]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[134,2],"type":"proper","category":"PERSON","canonical":"Daniele","order":0}]}
@@ -911,8 +911,8 @@
 {"line":134,"token":6,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[134,7]}}
 {"line":134,"token":7,"word":"migliaia","lemma":"migliaia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[135,4]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":135,"token":1,"word":"determinato","lemma":"determinato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[135,2]}}
-{"line":135,"token":2,"word":"numero","lemma":"numero","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[135,4]},"np":[{"start":1,"end":2,"order":0}]}
-{"line":135,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl","head":[135,4]}}
+{"line":135,"token":2,"word":"numero","lemma":"numero","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj:pass","head":[135,4]},"np":[{"start":1,"end":2,"order":0}]}
+{"line":135,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[135,4]}}
 {"line":135,"token":4,"word":"cela","lemma":"celare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[134,3]},"predicate":[{"role":"subj","target":[135,2]},{"role":"obl:in","target":[134,7]}]}
 {"line":136,"token":1,"word":"La","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[136,3]},"entities":[{"end":[136,3],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}],"checkpoint":true}
 {"line":136,"token":2,"word":"prima","lemma":"primo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[136,3]}}

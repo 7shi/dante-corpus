@@ -333,7 +333,7 @@ def derive_unit(
                 if rule_active("D8", target):
                     role = _oblique_role_of(child)
                     pred_args.append(SkelRow(line, token, pred_row.word, role, target[0], target[1]))
-            elif child.deprel == "expl" and cp in case_by_pos:
+            elif child.deprel in ("expl", "expl:pass", "expl:impers") and cp in case_by_pos:
                 croles = _clitic_case_roles(case_by_pos[cp])
                 if croles and rule_active("D11", cp):
                     for cr in croles:

@@ -236,10 +236,10 @@ _RULES_CATALOG: list[dict[str, str]] = [
         "name": "expletive_clitic_participants",
         "kind": "derivation",
         "branch": "1.2",
-        "ud_formulation": "deprel == 'expl' with non-reflexive case in {dative->iobj, accusative->obj, ablative/locative->obl}",
-        "description": "For an expl child, add one argument per recognized participant slot. Reflexive and vocative slots contribute none.",
+        "ud_formulation": "deprel in {expl, expl:pass, expl:impers} with non-reflexive case in {dative->iobj, accusative->obj, ablative/locative->obl}",
+        "description": "For an expl, expl:pass or expl:impers child, add one argument per recognized participant slot. Reflexive and vocative slots contribute none.",
         "ja_name": "分離接語（expl）における独立参与者の抽出と再帰接語の統一除外",
-        "ja_description": "expl の子について、参与者を示す格スロットごとに項を加える。再帰と呼格のスロットからは項を作らない。",
+        "ja_description": "expl・expl:pass・expl:impers の子について、参与者を示す格スロットごとに項を加える。再帰と呼格のスロットからは項を作らない。",
     },
     {
         "id": "D12",

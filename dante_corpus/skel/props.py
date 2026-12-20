@@ -215,6 +215,9 @@ def _voice(
     if any(dr == "aux:pass" for (_, dr, _) in chain) or any(c.deprel == "expl:pass" for c in kids):
         return "passive"
     heads = [morph_idx.get(host)] + ([morph_idx.get(pos)] if pos != host else [])
+    for m in heads:
+        if m is not None and "si" in _lemma_parts(m)[1:] and "passive" in _notes(m):
+            return "passive"
     if any(c.deprel == "expl:impers" for c in kids):
         return "impersonal"
     for c in kids:

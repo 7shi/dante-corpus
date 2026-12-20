@@ -140,6 +140,14 @@ def test_verbless_predicate_has_no_verbal_attributes():
     assert (p.mood, p.tense, p.voice, p.summary()) == ("", "", "", "")
 
 
+def test_fused_verb_passive_note_sets_passive_voice():
+    m = [V("Védeisi", "vedere+vi+si", "verb+pronoun+pronoun", "", "sg.", "3",
+           "present", "indicative", "passive")]
+    d = [DepRow(1, 1, "Védeisi", "root", 0, 0)]
+    p = _prop((1, 1), m, d, {(1, 1): "locative+reflexive"})
+    assert p.voice == "passive"
+
+
 def test_cli_text_skel_shows_propositional_attributes():
     proc = subprocess.run(
         [sys.executable, "-m", "dante_corpus", "text", "skel", "inferno", "1:2-3"],

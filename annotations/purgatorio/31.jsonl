@@ -431,13 +431,13 @@
 {"line":62,"token":6,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[62,8]}}
 {"line":62,"token":7,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[62,8]}}
 {"line":62,"token":8,"word":"pennuti","lemma":"pennuto","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[62,5]},"np":[{"start":7,"end":8,"order":2}]}
-{"line":63,"token":1,"word":"rete","lemma":"rete","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[63,3]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":63,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl","head":[63,3]}}
+{"line":63,"token":1,"word":"rete","lemma":"rete","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj:pass","head":[63,3]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":63,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[63,3]}}
 {"line":63,"token":3,"word":"spiega","lemma":"spiegare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[61,6]},"predicate":[{"role":"subj","target":[63,1]},{"role":"obl:da","target":[62,5]}]}
 {"line":63,"token":4,"word":"indarno","lemma":"indarno","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[63,3]}}
 {"line":63,"token":5,"word":"o","lemma":"o","pos":"conjunction","dep":{"rel":"cc","head":[63,7]}}
-{"line":63,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl","head":[63,7]}}
-{"line":63,"token":7,"word":"saetta","lemma":"saettare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[61,6]},"predicate":[{"role":"subj","target":[63,1]}]}
+{"line":63,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[63,7]}}
+{"line":63,"token":7,"word":"saetta","lemma":"saettare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[61,6]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":64,"token":1,"word":"Quali","lemma":"quale","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[64,2]},"checkpoint":true}
 {"line":64,"token":2,"word":"fanciulli","lemma":"fanciullo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[65,6]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":64,"token":3,"word":"vergognando","lemma":"vergognarsi","pos":"verb","mood":"gerund","note":"reflexive","dep":{"rel":"advcl","head":[65,6]},"predicate":[{"role":"","target":[0,0]}]}

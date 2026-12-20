@@ -821,11 +821,11 @@
 {"line":117,"token":8,"word":"gitta","lemma":"gittare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[116,9]},"predicate":[{"role":"subj","target":[117,2]}]}
 {"line":118,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[118,4]}}
 {"line":118,"token":2,"word":"tosto","lemma":"tosto","pos":"adverb","dep":{"rel":"advmod","head":[118,4]}}
-{"line":118,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl","head":[118,4]}}
+{"line":118,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[118,4]}}
 {"line":118,"token":4,"word":"vedrà","lemma":"vedere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"conj","head":[116,9]},"predicate":[{"role":"subj","target":[118,7]}]}
 {"line":118,"token":5,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[118,7]}}
 {"line":118,"token":6,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[118,7]}}
-{"line":118,"token":7,"word":"ricolta","lemma":"ricolta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[118,4]},"np":[{"start":6,"end":7,"order":0}]}
+{"line":118,"token":7,"word":"ricolta","lemma":"ricolta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj:pass","head":[118,4]},"np":[{"start":6,"end":7,"order":0}]}
 {"line":119,"token":1,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[119,4]}}
 {"line":119,"token":2,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[119,4]}}
 {"line":119,"token":3,"word":"mala","lemma":"male","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[119,4]}}

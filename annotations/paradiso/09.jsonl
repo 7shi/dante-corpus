@@ -362,10 +362,10 @@
 {"line":51,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[51,4]}}
 {"line":51,"token":4,"word":"lui","lemma":"lui","pos":"pronoun","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[51,7]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":51,"token":5,"word":"carpir","lemma":"carpire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[51,7]},"predicate":[{"role":"","target":[0,0]}]}
-{"line":51,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl","head":[51,7]}}
+{"line":51,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[51,7]}}
 {"line":51,"token":7,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[50,2]},"predicate":[{"role":"subj","target":[51,9]},{"role":"xcomp","target":[51,5]},{"role":"obl:per","target":[51,4]}]}
 {"line":51,"token":8,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[51,9]}}
-{"line":51,"token":9,"word":"ragna","lemma":"ragna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[51,7]},"np":[{"start":8,"end":9,"order":1},{"start":9,"end":9,"order":2}]}
+{"line":51,"token":9,"word":"ragna","lemma":"ragna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj:pass","head":[51,7]},"np":[{"start":8,"end":9,"order":1},{"start":9,"end":9,"order":2}]}
 {"line":52,"token":1,"word":"Piangerà","lemma":"piangere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[52,2]},{"role":"obj","target":[52,5]}],"checkpoint":true}
 {"line":52,"token":2,"word":"Feltro","lemma":"Feltro","pos":"noun","gender":"m.","number":"sg.","note":"proper name","dep":{"rel":"nsubj","head":[52,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[52,2],"type":"proper","category":"PLACE","canonical":"Feltre","order":0}]}
 {"line":52,"token":3,"word":"ancora","lemma":"ancora","pos":"adverb","dep":{"rel":"advmod","head":[52,1]}}

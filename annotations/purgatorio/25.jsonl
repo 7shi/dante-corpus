@@ -903,7 +903,7 @@
 {"line":127,"token":1,"word":"Appresso","lemma":"appresso","pos":"preposition","dep":{"rel":"case","head":[127,3]},"checkpoint":true}
 {"line":127,"token":2,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[127,3]}}
 {"line":127,"token":3,"word":"fine","lemma":"fine","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[128,1]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":3,"order":1}]}
-{"line":127,"token":4,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[127,8]}}
+{"line":127,"token":4,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["nominative"],"dep":{"rel":"nsubj:pass","head":[127,8]}}
 {"line":127,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[127,7]}}
 {"line":127,"token":6,"word":"quell'","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[127,7]}}
 {"line":127,"token":7,"word":"inno","lemma":"inno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[127,8]},"np":[{"start":6,"end":7,"order":2}]}

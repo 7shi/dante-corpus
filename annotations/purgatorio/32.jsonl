@@ -321,10 +321,10 @@
 {"line":47,"token":6,"word":"animal","lemma":"animale","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"conj","head":[47,3]},"np":[{"start":5,"end":7,"order":2},{"start":5,"end":6,"order":3},{"start":6,"end":7,"order":4},{"start":6,"end":6,"order":5}]}
 {"line":47,"token":7,"word":"binato","lemma":"binato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[47,6]}}
 {"line":48,"token":1,"word":"Sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[48,3]}}
-{"line":48,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl","head":[48,3]}}
+{"line":48,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[48,3]}}
 {"line":48,"token":3,"word":"conserva","lemma":"conservare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[47,1]},"predicate":[{"role":"subj","target":[48,5]}]}
 {"line":48,"token":4,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[48,5]}}
-{"line":48,"token":5,"word":"seme","lemma":"seme","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[48,3]},"np":[{"start":4,"end":8,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":8,"order":2},{"start":5,"end":5,"order":3}]}
+{"line":48,"token":5,"word":"seme","lemma":"seme","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj:pass","head":[48,3]},"np":[{"start":4,"end":8,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":8,"order":2},{"start":5,"end":5,"order":3}]}
 {"line":48,"token":6,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[48,8]}}
 {"line":48,"token":7,"word":"ogne","lemma":"ogni","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"det","head":[48,8]}}
 {"line":48,"token":8,"word":"giusto","lemma":"giusto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[48,5]},"np":[{"start":7,"end":8,"order":4},{"start":8,"end":8,"order":5}]}

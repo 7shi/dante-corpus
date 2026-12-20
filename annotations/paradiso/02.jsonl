@@ -437,7 +437,7 @@
 {"line":64,"token":6,"word":"molti","lemma":"molto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[65,1]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":65,"token":1,"word":"lumi","lemma":"lume","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[64,5]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":65,"token":2,"word":"li","lemma":"lo","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[65,3]}}
-{"line":65,"token":3,"word":"quali","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[66,1]},"np":[{"start":2,"end":3,"order":1},{"start":3,"end":3,"order":2}]}
+{"line":65,"token":3,"word":"quali","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj:pass","head":[66,1]},"np":[{"start":2,"end":3,"order":1},{"start":3,"end":3,"order":2}]}
 {"line":65,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[65,6]}}
 {"line":65,"token":5,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[65,6]}}
 {"line":65,"token":6,"word":"quale","lemma":"quale","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[66,1]},"np":[{"start":6,"end":6,"order":3}]}
@@ -445,7 +445,7 @@
 {"line":65,"token":8,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[65,9]}}
 {"line":65,"token":9,"word":"quanto","lemma":"quanto","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"conj","head":[65,6]},"np":[{"start":9,"end":9,"order":4}]}
 {"line":66,"token":1,"word":"notar","lemma":"notare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"acl:relcl","head":[65,1]},"predicate":[{"role":"subj","target":[65,3]},{"role":"obl:in","target":[65,6]},{"role":"obl:di","target":[66,6]}]}
-{"line":66,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl","head":[66,1]}}
+{"line":66,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[66,1]}}
 {"line":66,"token":3,"word":"posson","lemma":"potere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[66,1]}}
 {"line":66,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[66,6]}}
 {"line":66,"token":5,"word":"diversi","lemma":"diverso","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[66,6]}}

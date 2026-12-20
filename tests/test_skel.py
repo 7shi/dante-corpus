@@ -1494,11 +1494,48 @@ def test_cli_text_skel_fused_component_spans(capsys):
     iobj = next(a for a in dicerolti["args"] if a["role"] == "iobj")
     assert (iobj["line"], iobj["token"], iobj.get("np_id")) == (45, 2, "45.1")
 
-    # Paradiso 15:18 (`nulla sen perde`): unsupported role on reflexive+ablative stays token-level.
+    # Paradiso 15:18 (`nulla sen perde`): passive `expl:pass` with independent ablative `ne`.
     assert cli.main(["text", "skel", "paradiso", "15:18", "--format", "json"]) == 0
     perde = next(t for t in json.loads(capsys.readouterr().out) if t["word"] == "perde")
-    obj = next(a for a in perde["args"] if a["role"] == "obj")
-    assert (obj["line"], obj["token"]) == (18, 2) and "np_id" not in obj
+    assert perde["props"]["voice"] == "passive"
+    obl = next(a for a in perde["args"] if a["role"] == "obl")
+    assert (obl["line"], obl["token"], obl.get("np_id")) == (18, 2, "18.3")
+
+    # Purgatorio 16:38 (`men vo`): unsupported role on reflexive+ablative stays token-level.
+    assert cli.main(["text", "skel", "purgatorio", "16:38", "--format", "json"]) == 0
+    vo = next(t for t in json.loads(capsys.readouterr().out) if t["word"] == "vo")
+    obj = next(a for a in vo["args"] if a["role"] == "obj")
+    assert (obj["line"], obj["token"]) == (38, 5) and "np_id" not in obj
+
+
+def test_d11_expl_pass_and_impers_oblique():
+    morph_rows = {
+        1: [
+            morph.MorphRow("nulla", "nulla", "pronoun", number="sg."),
+            morph.MorphRow("sen", "si+ne", "pronoun+pronoun", number="sg."),
+            morph.MorphRow("perde", "perdere", "verb", number="sg.", person="3",
+                           tense="present", mood="indicative"),
+        ],
+    }
+    case_rows = {
+        1: [
+            case.CaseRow(1, 1, "nulla", "nominative"),
+            case.CaseRow(1, 2, "sen", "reflexive+ablative"),
+        ],
+    }
+    for rel in ("expl:pass", "expl:impers"):
+        dep_rows = {
+            1: [
+                dep.DepRow(1, 1, "nulla", "nsubj:pass", 1, 3),
+                dep.DepRow(1, 2, "sen", rel, 1, 3),
+                dep.DepRow(1, 3, "perde", "root", 0, 0),
+            ],
+        }
+        derived = skel.derive_unit([1], dep_rows, morph_rows, case_rows)
+        assert [(r.role, r.arg_line, r.arg_token) for r in derived[1]] == [
+            ("subj", 1, 1),
+            ("obl", 1, 2),
+        ]
 
 
 def test_antecedent_via_acl_relcl():

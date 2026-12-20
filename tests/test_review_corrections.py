@@ -302,3 +302,39 @@ def test_the_two_sides_each_head_a_prepositional_phrase():
     assert (edges[7].deprel, edges[7].head_token) == ("conj", 3)
     assert any((r.role, r.arg_line, r.arg_token) == ("obl:da", 26, 3)
                for r in canto.skel_rows()[27] if r.token == 4)
+
+
+def test_passive_and_oblique_on_fused_and_noted_si():
+    # Paradiso 15:18 (`nulla sen perde`): passive voice + independent oblique `ne`.
+    par15 = api.canto("paradiso", 15)
+    assert par15.dep()[18][0].deprel == "nsubj:pass"
+    assert par15.dep()[18][1].deprel == "expl:pass"
+    perde_args = [(r.role, r.arg_line, r.arg_token) for r in par15.skel_rows()[18] if r.token == 3]
+    assert ("subj", 18, 1) in perde_args and ("obl", 18, 2) in perde_args
+
+    # Pronominal `sen` misclassified as `obj` -> `expl` + `obl`.
+    for part, number, line, tok, verb in (
+        ("inferno", 13, 104, 6, 7),
+        ("paradiso", 31, 105, 7, 8),
+    ):
+        canto = api.canto(part, number)
+        assert canto.dep()[line][tok - 1].deprel == "expl"
+        args = [r for r in canto.skel_rows()[line] if r.token == verb]
+        assert [r.role for r in args if (r.arg_line, r.arg_token) == (line, tok)] == ["obl"]
+
+    # Fused passive verbs (`Védeisi`, `fassi`).
+    purg22 = api.canto("purgatorio", 22)
+    assert "passive" in purg22.morph()[112][0].note
+    assert purg22.dep()[112][1].deprel == "nsubj:pass"
+    purg25 = api.canto("purgatorio", 25)
+    assert "passive" in purg25.morph()[127][7].note
+    assert purg25.dep()[127][3].deprel == "nsubj:pass"
+
+    # Purgatorio 31:63: `rete si spiega` (passive) vs `o si saetta` (impersonal, no inherited subj).
+    purg31 = api.canto("purgatorio", 31)
+    assert purg31.dep()[63][0].deprel == "nsubj:pass"
+    assert purg31.dep()[63][1].deprel == "expl:pass"
+    assert purg31.morph()[63][5].note == "impersonal"
+    assert [(r.role, r.arg_line, r.arg_token) for r in purg31.skel_rows()[63] if r.token == 7] == [
+        ("subj", 0, 0)
+    ]

@@ -670,8 +670,8 @@
 {"line":95,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[95,6]}}
 {"line":95,"token":6,"word":"puote","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[95,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[96,1]},{"role":"obl","target":[95,4]}]}
 {"line":96,"token":1,"word":"ciò","lemma":"ciò","pos":"pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[95,6]},"np":[{"start":1,"end":4,"order":0},{"start":1,"end":1,"order":1}]}
-{"line":96,"token":2,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[96,4]}}
-{"line":96,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl","head":[96,4]}}
+{"line":96,"token":2,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj:pass","head":[96,4]}}
+{"line":96,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"passive","case":["reflexive"],"dep":{"rel":"expl:pass","head":[96,4]}}
 {"line":96,"token":4,"word":"vuole","lemma":"volere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[96,1]},"predicate":[{"role":"subj","target":[96,2]}]}
 {"line":96,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[96,8]}}
 {"line":96,"token":6,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[96,8]}}

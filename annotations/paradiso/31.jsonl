@@ -707,8 +707,8 @@
 {"line":105,"token":4,"word":"antica","lemma":"antico","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[105,5]}}
 {"line":105,"token":5,"word":"fame","lemma":"fame","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[105,8]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":105,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[105,8]}}
-{"line":105,"token":7,"word":"sen","lemma":"si+ne","pos":"pronoun+pronoun","number":"sg.","person":"3","note":"contraction","case":["reflexive","ablative"],"dep":{"rel":"obj","head":[105,8]},"np":[{"start":7,"end":7,"order":1,"text":"+si"},{"start":7,"end":7,"order":2,"text":"+ne"}]}
-{"line":105,"token":8,"word":"sazia","lemma":"saziare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[103,3]},"predicate":[{"role":"subj","target":[105,1]},{"role":"obj","target":[105,7]},{"role":"obl:per","target":[105,5]}]}
+{"line":105,"token":7,"word":"sen","lemma":"si+ne","pos":"pronoun+pronoun","number":"sg.","person":"3","note":"contraction","case":["reflexive","ablative"],"dep":{"rel":"expl","head":[105,8]},"np":[{"start":7,"end":7,"order":1,"text":"+si"},{"start":7,"end":7,"order":2,"text":"+ne"}]}
+{"line":105,"token":8,"word":"sazia","lemma":"saziare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[103,3]},"predicate":[{"role":"subj","target":[105,1]},{"role":"obl:per","target":[105,5]},{"role":"obl","target":[105,7]}]}
 {"line":106,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[106,2]}}
 {"line":106,"token":2,"word":"dice","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[105,8]},"predicate":[{"role":"subj","target":[105,1]},{"role":"ccomp","target":[108,4]},{"role":"obl:in","target":[106,4]}]}
 {"line":106,"token":3,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[106,4]}}
