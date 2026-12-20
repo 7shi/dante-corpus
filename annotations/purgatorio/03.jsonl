@@ -270,7 +270,7 @@
 {"line":39,"token":5,"word":"Maria","lemma":"Maria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[39,4]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[39,5],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
 {"line":40,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[40,3]}}
 {"line":40,"token":2,"word":"disïar","lemma":"desiderare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[40,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":40,"token":3,"word":"vedeste","lemma":"vedere","pos":"verb","number":"pl.","person":"2","tense":"imperfect","mood":"subjunctive","dep":{"rel":"conj","head":[38,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[40,2]},{"role":"obl:senza","target":[40,5]}]}
+{"line":40,"token":3,"word":"vedeste","lemma":"vedere","pos":"verb","number":"pl.","person":"2","tense":"imperfect","mood":"subjunctive","dep":{"rel":"conj","head":[37,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[40,2]},{"role":"obl:senza","target":[40,5]}]}
 {"line":40,"token":4,"word":"sanza","lemma":"senza","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[40,5]}}
 {"line":40,"token":5,"word":"frutto","lemma":"frutto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[40,3]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":41,"token":1,"word":"tai","lemma":"tale","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"advmod","head":[41,6]},"np":[{"start":1,"end":1,"order":0}]}

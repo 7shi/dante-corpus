@@ -655,7 +655,7 @@
 {"line":89,"token":3,"word":"casa","lemma":"casa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[88,7]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":89,"token":4,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[89,5]}}
 {"line":89,"token":5,"word":"Calboli","lemma":"Calboli","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[89,3]},"np":[{"start":5,"end":5,"order":2}],"entities":[{"end":[89,5],"type":"proper","category":"PLACE","canonical":"Calboli","order":0}]}
-{"line":89,"token":6,"word":"ove","lemma":"ove","pos":"adverb","dep":{"rel":"advmod","head":[90,4]}}
+{"line":89,"token":6,"word":"ove","lemma":"ove","pos":"adverb","dep":{"rel":"advmod","head":[90,1]}}
 {"line":89,"token":7,"word":"nullo","lemma":"nullo","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[90,1]},"np":[{"start":7,"end":7,"order":3}]}
 {"line":90,"token":1,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[89,3]},"predicate":[{"role":"subj","target":[89,7]},{"role":"attr","target":[90,4]}]}
 {"line":90,"token":2,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[90,1]}}

@@ -338,3 +338,51 @@ def test_passive_and_oblique_on_fused_and_noted_si():
     assert [(r.role, r.arg_line, r.arg_token) for r in purg31.skel_rows()[63] if r.token == 7] == [
         ("subj", 0, 0)
     ]
+
+
+def test_overlapping_gap_attachment_fixes():
+    # Paradiso 14:100-101 (`facean nel profondo Marte quei raggi il venerabil segno`).
+    par14 = api.canto("paradiso", 14)
+    assert par14.morph()[100][4].pos == "adjective"
+    assert (par14.dep()[100][3].deprel, par14.dep()[100][3].head_line, par14.dep()[100][3].head_token) == ("case", 101, 1)
+    assert (par14.dep()[100][4].deprel, par14.dep()[100][4].head_line, par14.dep()[100][4].head_token) == ("amod", 101, 1)
+    assert (par14.dep()[101][0].deprel, par14.dep()[101][0].head_line, par14.dep()[101][0].head_token) == ("obl", 100, 3)
+    assert (par14.dep()[101][5].deprel, par14.dep()[101][5].head_line, par14.dep()[101][5].head_token) == ("obj", 100, 3)
+    facean_args = {(r.role, r.arg_line, r.arg_token) for r in par14.skel_rows()[100] if r.token == 3}
+    assert ("obj", 101, 6) in facean_args and ("obl:in", 101, 1) in facean_args
+
+    # Paradiso 27:43-45 (`ma per acquisto d'esto viver lieto ... sparser`).
+    par27 = api.canto("paradiso", 27)
+    assert (par27.dep()[43][0].deprel, par27.dep()[43][0].head_line, par27.dep()[43][0].head_token) == ("cc", 45, 1)
+    assert (par27.dep()[43][2].deprel, par27.dep()[43][2].head_line, par27.dep()[43][2].head_token) == ("obl", 45, 1)
+    assert any((r.role, r.arg_line, r.arg_token) == ("obl:per", 43, 3)
+               for r in par27.skel_rows()[45] if r.token == 1)
+
+    # Inferno 28:58-59 (`che stretta di neve non rechi`).
+    inf28 = api.canto("inferno", 28)
+    assert (inf28.morph()[58][4].lemma, inf28.morph()[58][4].pos) == ("stretta", "noun")
+    assert (inf28.dep()[58][4].deprel, inf28.dep()[58][4].head_line, inf28.dep()[58][4].head_token) == ("nsubj", 59, 2)
+    assert (inf28.dep()[58][6].deprel, inf28.dep()[58][6].head_line, inf28.dep()[58][6].head_token) == ("nmod", 58, 5)
+
+    # Purgatorio 3:40 (`e disïar vedeste` coordinates with `State`, not `se ... veder`).
+    purg3 = api.canto("purgatorio", 3)
+    assert (purg3.dep()[40][2].deprel, purg3.dep()[40][2].head_line, purg3.dep()[40][2].head_token) == ("conj", 37, 1)
+
+    # Purgatorio 14:89 (`ove` attaches to `fatto`, not `reda`).
+    purg14 = api.canto("purgatorio", 14)
+    assert (purg14.dep()[89][5].deprel, purg14.dep()[89][5].head_line, purg14.dep()[89][5].head_token) == ("advmod", 90, 1)
+
+    # Paradiso 2:91-92 (anticipatory `el` + postverbal subject `lo raggio`).
+    par2 = api.canto("paradiso", 2)
+    assert (par2.dep()[91][4].deprel, par2.dep()[91][4].head_line, par2.dep()[91][4].head_token) == ("expl", 91, 7)
+    assert (par2.dep()[92][2].deprel, par2.dep()[92][2].head_line, par2.dep()[92][2].head_token) == ("nsubj", 91, 7)
+    assert any((r.role, r.arg_line, r.arg_token) == ("subj", 92, 3)
+               for r in par2.skel_rows()[91] if r.token == 7)
+
+    # Paradiso 23:16-18 (substantivized `quando` + `rischiarando` complementing `vedere`).
+    par23 = api.canto("paradiso", 23)
+    assert par23.morph()[16][7].pos == "noun"
+    assert (par23.dep()[16][7].deprel, par23.dep()[16][7].head_line, par23.dep()[16][7].head_token) == ("obl", 16, 3)
+    assert (par23.dep()[18][6].deprel, par23.dep()[18][6].head_line, par23.dep()[18][6].head_token) == ("acl", 17, 7)
+    assert any((r.role, r.arg_line, r.arg_token) == ("obl:tra", 16, 8)
+               for r in par23.skel_rows()[16] if r.token == 3)

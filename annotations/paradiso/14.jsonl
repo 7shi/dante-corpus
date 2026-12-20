@@ -685,15 +685,15 @@
 {"line":99,"token":7,"word":"saggi","lemma":"saggio","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[99,4]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":100,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[100,2]}}
 {"line":100,"token":2,"word":"costellati","lemma":"costellato","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[101,3]}}
-{"line":100,"token":3,"word":"facean","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"parataxis","head":[98,2]},"predicate":[{"role":"subj","target":[101,3]},{"role":"obj","target":[101,1]},{"role":"obl:in","target":[100,5]}]}
-{"line":100,"token":4,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[100,5]}}
-{"line":100,"token":5,"word":"profondo","lemma":"profondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[100,3]},"np":[{"start":4,"end":5,"order":0}]}
-{"line":101,"token":1,"word":"Marte","lemma":"Marte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[100,3]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[101,1],"type":"proper","category":"ASTRONOMY","canonical":"Marte","order":0}],"checkpoint":true}
+{"line":100,"token":3,"word":"facean","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"parataxis","head":[98,2]},"predicate":[{"role":"subj","target":[101,3]},{"role":"obj","target":[101,6]},{"role":"obl:in","target":[101,1]}]}
+{"line":100,"token":4,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[101,1]}}
+{"line":100,"token":5,"word":"profondo","lemma":"profondo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[101,1]}}
+{"line":101,"token":1,"word":"Marte","lemma":"Marte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[100,3]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[101,1],"type":"proper","category":"ASTRONOMY","canonical":"Marte","order":0}],"checkpoint":true}
 {"line":101,"token":2,"word":"quei","lemma":"quello","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[101,3]}}
 {"line":101,"token":3,"word":"raggi","lemma":"raggio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[100,3]},"np":[{"start":2,"end":3,"order":1}]}
 {"line":101,"token":4,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[101,6]}}
 {"line":101,"token":5,"word":"venerabil","lemma":"venerabile","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[101,6]}}
-{"line":101,"token":6,"word":"segno","lemma":"segno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[101,1]},"np":[{"start":4,"end":6,"order":2}]}
+{"line":101,"token":6,"word":"segno","lemma":"segno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[100,3]},"np":[{"start":4,"end":6,"order":2}]}
 {"line":102,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[102,2]}}
 {"line":102,"token":2,"word":"fan","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[101,6]},"predicate":[{"role":"subj","target":[102,1]},{"role":"obj","target":[102,3]},{"role":"obl:in","target":[102,7]}]}
 {"line":102,"token":3,"word":"giunture","lemma":"giuntura","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[102,2]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":5,"order":1}]}
