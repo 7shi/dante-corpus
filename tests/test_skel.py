@@ -326,17 +326,23 @@ def test_validate_unit_divergence_role_mismatch():
     assert any("role_mismatch" in v.detail for v in violations)
 
 
-def test_validate_unit_divergence_normalizes_attr_xcomp_and_prep_variants():
+def test_attr_and_xcomp_are_distinct_for_the_same_target():
+    derived = {33: [skel.SkelRow(33, 10, "crede", "xcomp", 33, 2)]}
+    given = {33: [skel.SkelRow(33, 10, "crede", "attr", 33, 2)]}
+    violations = skel._classify_divergence(given, derived)
+    assert any(v.given_role == "attr" and v.role == "xcomp" and v.arg == (33, 2)
+               for v in violations)
+
+
+def test_validate_unit_divergence_keeps_distinct_prepositions():
     nos, texts, dep_data, morph_data = _unit_1_3()
     rows = _unit([
         skel.SkelRow(2, 2, "ritrovai", "subj", 0, 0),
-        skel.SkelRow(2, 2, "ritrovai", "attr", 1, 2),  # derived: xcomp — should canonicalize equal
-        skel.SkelRow(2, 2, "ritrovai", "obl:sanza", 2, 5),  # derived: obl:per — genuine mismatch survives
+        skel.SkelRow(2, 2, "ritrovai", "obl:sanza", 2, 5),
     ])
     violations = skel.validate_unit(nos, texts, rows, morph_rows=morph_data, dep_rows=dep_data)
-    details = [v.detail for v in violations]
-    assert not any("attr" in d and "xcomp" in d and "role_mismatch" in d for d in details)
-    assert any("role_mismatch" in d for d in details)  # obl:sanza vs obl:per still a real mismatch
+    assert any(v.given_role == "obl:senza" and v.role == "obl:per" and v.arg == (2, 5)
+               for v in violations)
 
 
 def test_validate_unit_divergence_ccomp_double_listing_suppressed():

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Generate skel/RULES.md and skel/RULES-ja.md from live corpus rule census.
 
-Every rule metric and textual example is extracted directly from actual firing
-positions in the 100 cantos of Dante's Divina Commedia — zero hardcoded quotes.
+The English introduction is maintained in predicate_spec.md.
 """
 
 from __future__ import annotations
 
+import argparse
 import sys
 import time
 from pathlib import Path
@@ -34,55 +34,31 @@ TAXONOMY = [
         "part_id": "1",
         "title_en": "Part 1: Canonical Skeleton Schema & Derivation",
         "title_ja": "第1部：正規スケルトンスキーマと骨格導出規則",
-        "desc_en": (
-            "Deterministic rules constructing the canonical Layer-5 predicate-argument "
-            "skeleton from Layer 2 (`morph`), the pronoun `case/` annex, and Layer 4 (`dep`)."
-        ),
-        "desc_ja": (
-            "第2層（`morph`）・代名詞格アネックス（`case/`）・第4層（`dep`）から、"
-            "翻訳・解釈コンシューマ向けの正規化された第5層述語・項構造を決定論的に構築する導出規則群。"
-        ),
+        "desc_en": "Compute predicates and arguments from the dependency tree, morphology and pronoun slots.",
+        "desc_ja": "依存木、形態情報、代名詞の格スロットから述語と項を導出する。",
         "subbranches": [
             {
                 "sub_id": "1.1",
                 "title_en": "Predicate Identification & Copular Unification",
                 "title_ja": "述語同定とコピュラ（繋辞）構文の統一",
-                "desc_en": (
-                    "Designating clause predicates, promoting overt copula verbs (`essere`) to unify "
-                    "copular clauses under `verb + attr`, and suppressing empty secondary/connective tuples."
-                ),
-                "desc_ja": (
-                    "節述語の認定、顕在する繋辞動詞（`essere`）の正規述語昇格（`動詞 + attr` 形式への一本化）、"
-                    "および空の二次述語や無項接続詞の重複生成抑止。"
-                ),
+                "desc_en": "Apply D3, D5 and D4 before committing to a clause head. D6 runs on both sides of D2.",
+                "desc_ja": "節主要部の確定前に D3・D5・D4 を適用し、D2 の前後で D6 を実行する。",
                 "rules": ["D1", "D2", "D3", "D4", "D5", "D6"],
             },
             {
                 "sub_id": "1.2",
                 "title_en": "Core, Oblique & Clitic Argument Derivation",
                 "title_ja": "中核項・前置詞斜格・接語代名詞項の導出",
-                "desc_en": (
-                    "Mapping UD core/clausal/oblique dependents onto canonical roles and recovering "
-                    "distinct-participant enclitic (`verb+pronoun`) and `expl` clitic arguments via `case/`."
-                ),
-                "desc_ja": (
-                    "UD中核項・節補部・前置詞斜格のロール写像、および `case/` アネックスに基づく"
-                    "動詞接合代名詞（`verb+pronoun`）と分離接語（`expl`）の独立参加者項の完全復元。"
-                ),
+                "desc_en": "Resolve the target coordinate before assigning a role. Check both free and fused clitics.",
+                "desc_ja": "参照先を決めてから役割を割り当てる。独立した接語と融合した接語の両方を調べる。",
                 "rules": ["D7", "D8", "D9", "D10", "D11", "D12"],
             },
             {
                 "sub_id": "1.3",
                 "title_en": "Coordinate Subject Inheritance, Pro-Drop & Gapping",
                 "title_ja": "等位主語継承・ゼロ主語（Pro-Drop）・動詞省略（Gapping）",
-                "desc_en": (
-                    "Propagating shared subjects across finite coordinate verbs, assigning `∅` (`(0, 0)`) "
-                    "to subject-less finite predicates, and projecting gapped `orphan` remnants."
-                ),
-                "desc_ja": (
-                    "等位接続された動詞間の主語継承、定形動詞への明示的ゼロ主語 `∅` (`(0, 0)`) 付与、"
-                    "および動詞省略節（`orphan` 残余）の項スロット再割り当て。"
-                ),
+                "desc_en": "Look for a shared subject before inserting a null one. Pair gapped remnants after constructing the matrix slots.",
+                "desc_ja": "ゼロ主語を置く前に共有主語を探す。主節の項を組み立てた後で省略節の残余要素を対応させる。",
                 "rules": ["D13", "D14", "D15", "D16"],
             },
         ],
@@ -91,41 +67,23 @@ TAXONOMY = [
         "part_id": "2",
         "title_en": "Part 2: Subject Resolution & Cross-Layer Normalization",
         "title_ja": "第2部：主語解決とレイヤー間正規化規則",
-        "desc_en": (
-            "Rules governing concrete referent resolution for pro-drop and non-finite control "
-            "predicates, morphological agreement overrides, and cross-layer span/preposition normalization."
-        ),
-        "desc_ja": (
-            "ゼロ主語や非定形述語（不定詞・分詞・ジェルンディオ）における具体主語の解決、"
-            "人称・数不一致による誤継承の棄却、および名詞句・複合前置詞のレイヤー間正規化を司る規則群。"
-        ),
+        "desc_en": "These rules cover alternatives accepted during comparison and preposition handling during derivation.",
+        "desc_ja": "比較時に許容する別の読みと、導出時の前置詞の扱いを定める。",
         "subbranches": [
             {
                 "sub_id": "2.1",
                 "title_en": "Pro-Drop, Control & Participial Subject Resolution",
                 "title_ja": "ゼロ主語・コントロール・分詞主語の解決と一致検証",
-                "desc_en": (
-                    "Licensing concrete in-unit subjects over `∅`, resolving non-finite control and "
-                    "adnominal participle subjects, and overriding clashing coordinate subjects."
-                ),
-                "desc_ja": (
-                    "ゼロ主語 `∅` の文内具体主語への解決、非定形コントロール連鎖・連体分詞の主語特定、"
-                    "および形態素（人称・数）矛盾時の等位継承主語オーバーライド。"
-                ),
+                "desc_en": "Check the derived subject first. A null coordinate, a missing role and an inherited citation trigger different checks.",
+                "desc_ja": "まず導出された主語を調べる。ゼロ座標、主語の記載なし、継承した参照先では検査が異なる。",
                 "rules": ["S1", "S2", "S3", "S4"],
             },
             {
                 "sub_id": "2.2",
                 "title_en": "Cross-Layer Span & Preposition Normalization",
                 "title_ja": "名詞句スパン・等位構造・複合前置詞の正規化",
-                "desc_en": (
-                    "Harmonizing citations across coordinate nominals, Layer-3 NP heads, multi-word "
-                    "`fixed` prepositions, and articulated/archaic preposition lemmas."
-                ),
-                "desc_ja": (
-                    "等位項・同格・複数語固有名詞の主要部集約、Layer 3 名詞句主要部との等価対応、"
-                    "複合前置詞スタック（`fixed`）および冠詞融合・古語前置詞レンマの標準形正規化。"
-                ),
+                "desc_en": "N1 and N2 compare citations. N3 counts fixed dependents and N4 normalizes lemma forms.",
+                "desc_ja": "N1・N2 は参照先を比較し、N3 は fixed の子を計測し、N4 は見出し語を正規化する。",
                 "rules": ["N1", "N2", "N3", "N4"],
             },
         ],
@@ -134,27 +92,15 @@ TAXONOMY = [
         "part_id": "3",
         "title_en": "Part 3: Structural Integrity & Admissibility Gates",
         "title_ja": "第3部：構造整合性・スロット認容性ゲート",
-        "desc_en": (
-            "Hard and soft invariants guaranteeing every served tuple is coordinate-valid, "
-            "syntactically admissible across Layers 1–4, and free of dual-role contradictions."
-        ),
-        "desc_ja": (
-            "提供される全タプルがトークン座標・語形・節参照・品詞認容性・役割一意性のすべてにおいて"
-            "無矛盾であることを保証する検証ゲート群。"
-        ),
+        "desc_en": "Validate accepted rows and their references within the same parse unit.",
+        "desc_ja": "採用済みの行とその参照先を同一解析単位内で検査する。",
         "subbranches": [
             {
                 "sub_id": "3.1",
                 "title_en": "Coordinate, Slot & Dual-Role Invariants",
                 "title_ja": "座標整合性・項スロット認容性・二重ロール検証",
-                "desc_en": (
-                    "Enforcing token bounds, clausal predicate targets, nominal/adverbial slot "
-                    "admissibility, and single-role-per-token consistency (with multi-slot clitic licensing)."
-                ),
-                "desc_ja": (
-                    "トークン境界と語形一致、節補部参照先の実在性、名詞句・代名詞・副詞的斜格の認容性、"
-                    "および単一トークンの二重役割禁止（二重接語融合トークンの認可を含む）。"
-                ),
+                "desc_en": "Check structural integrity before interpreting a difference from the derived rows.",
+                "desc_ja": "導出結果との差を解釈する前に構造上の整合性を検査する。",
                 "rules": ["V1", "V2", "V3", "V4", "V5"],
             },
         ],
@@ -256,42 +202,13 @@ def render_doc(census: Census, cache: CantoLookupCache, lang: str) -> str:
         raise ValueError("Each registered rule must appear exactly once in the document taxonomy")
 
     if en:
-        lines.append("# Layer 5 Canonical Grammar & Skeleton Specification (`skel/RULES.md`)\n")
-        lines.append("**Dante Corpus — Canonical Predicate-Argument Skeleton Specification**\n")
+        lines.append("# Predicate and argument rules for the Divine Comedy\n")
     else:
-        lines.append("# 第5層 正規文法・述語項構造スケルトン仕様書 (`skel/RULES-ja.md`)\n")
-        lines.append("**ダンテ『神曲』コーパス — 翻訳・解釈向け正規化述語・項構造仕様**\n")
-    lines.append(f"> {census.summary()}\n")
-
+        lines.append("# 『神曲』の述語と項の規則\n")
+    lines.append(f"> {census.summary(lang)}\n")
     lines.append("---\n")
-
-    # Canonical Schema Overview
-    if en:
-        lines.append("## Canonical Output Contract (For Translation & Interpretation Consumers)\n")
-        lines.append(
-            "Layer 5 (`Canto.skel()` / `dante-corpus text skel`) provides a **single, normalized predicate-argument representation** "
-            "across all 14,233 lines of the poem:\n"
-        )
-        lines.append(
-            "1. **Closed Role Vocabulary**: `subj`, `obj`, `iobj`, `attr`, `xcomp`, `ccomp`, and `obl:<prep>` (or bare `obl` when preposition-less).\n"
-            "2. **Unified Copular Representation (`D3`, `D4`)**: Every clause with an overt copula verb (`essere`: *è*, *era*, *fui*, *furon*, *sii*, *fosse*) heads its tuple on the **copula verb** (preserving tense, mood, and person) with the predicate nominal/adjective in `attr` (e.g., *omo già fui* -> `fui(subj=∅, attr=[omo])`; *Poeta fui* -> `fui(subj=∅, attr=[Poeta])`). Non-verbal predicates appear **only** in genuinely verbless/elided clauses.\n"
-            "3. **Complete Participant Clitics (`D10`, `D11`)**: Bound enclitic pronouns fused onto verbs (*Rispuosemi* -> `iobj=[+mi]`, *dipartilla* -> `obj`, *faccel* -> `iobj` + `obj`) and non-reflexive `expl` clitics (*sen* -> `obl`) are deterministically present via the `case/` annex, while inherent `reflexive` voice markers (*mi ritrovai*, *si volse*) are uniformly excluded from argument slots.\n"
-            "4. **Complete Clausal Complements (`D7`)**: Every subordinate complement clause (`ccomp`, `xcomp`) points to an active predicate in the same sentence unit (e.g., *Rispuosemi: «... fui»* -> `ccomp=fui`).\n"
-            "5. **Resolved Pro-Drop & Control Subjects (`S1`–`S4`)**: Finite verbs without overt subjects carry `subj=(0, 0)` (`∅`, with person/number recoverable via `skel.pro_drop_features`) or a validated in-unit concrete subject; non-finite predicates inherit validated control or adnominal subjects.\n"
-        )
-    else:
-        lines.append("## 正規出力スキーマ規約（翻訳・解釈コンシューマ向け契約）\n")
-        lines.append(
-            "第5層（`Canto.skel()` / `dante-corpus text skel`）は、全100歌・14,233行にわたって表記揺れのない**単一の正規化された述語・項構造**を提供します。\n"
-        )
-        lines.append(
-            "1. **閉じたロール語彙**: `subj`（主語）, `obj`（直接目的語）, `iobj`（間接目的語）, `attr`（述語補語・属性）, `xcomp`（非定形節補部）, `ccomp`（定形節補部）, `obl:<prep>`（前置詞レンマ付き斜格、前置詞なしは `obl`）。\n"
-            "2. **コピュラ（繋辞）構文の一本化（`D3`, `D4`）**: 繋辞動詞（`essere`: *è*, *era*, *fui*, *furon* 等）が存在する文はすべて**繋辞動詞を述語**（時制・法・人称を保持）とし、名詞・形容詞補語を `attr` 項に取る形式へ統一しています（例：*omo già fui* → `fui(subj=∅, attr=[omo])`、*Poeta fui* → `fui(subj=∅, attr=[Poeta])`）。二重述語出力は存在せず、非動詞が述語になるのは動詞が完全に省略された無動詞節のみです。\n"
-            "3. **接合代名詞・分離接語の参加者項の完全保持（`D10`, `D11`）**: 動詞に融合した接合代名詞（*Rispuosemi* → `iobj=[+mi]`, *dipartilla* → `obj` 等）および `expl` 中の独立参加者接語（*sen* → `obl` 等）を `case/` アネックスに基づき漏れなく項として出力し、純粋な再帰態マーカー（`case=reflexive`: *mi ritrovai*, *si volse* 等）は一貫して項スロットから除外します。\n"
-            "4. **節補部リンクの完備（`D7`）**: 発話動詞や思考・知覚動詞が支配する節補部（`ccomp`, `xcomp`）はすべて同一ユニット内の述語へ欠落なく接続されます（例：*Rispuosemi: «... fui»* → `ccomp=fui`）。\n"
-            "5. **ゼロ主語と非定形主語の解決（`S1`–`S4`）**: 顕在主語のない定形動詞は `subj=(0, 0)`（`∅`、`skel.pro_drop_features` で人称・数を復元可能）または検証済みの文内具体主語を持ち、不定詞・分詞・ジェルンディオはコントロール連鎖または被修飾名詞から解決された主語を持ちます。\n"
-        )
-
+    guide = "predicate_spec.md" if en else "predicate_spec-ja.md"
+    lines.append((_SKEL_DIR / guide).read_text(encoding="utf-8"))
     lines.append("---\n")
 
     # Mermaid Architecture Diagram
@@ -352,15 +269,15 @@ def render_doc(census: Census, cache: CantoLookupCache, lang: str) -> str:
                     )
                     lines.append(f"- **Formal Condition**: `{ud_form}`")
                     lines.append(f"- **Specification**: {r['description']}")
-                    lines.append("- **Verified Corpus Examples**:")
+                    lines.append("- **Recorded examples**:" if samples else "- No example recorded in this census.")
                 else:
                     lines.append(f"#### 規則 `{rid}`: {ja_name} (`{rname}`)\n")
                     lines.append(
-                        f"- **種別**: `{rkind}` | **コーパス実発火数**: **{rhits:,} 件** | **無効化時の違反増加**: {rrem:,} 件"
+                        f"- **種別**: `{rkind}` | **コーパス実発火数**: **{rhits:,} 件** | **無効化による違反数の変化**: {rrem:,} 件"
                     )
                     lines.append(f"- **形式条件**: `{ud_form}`")
                     lines.append(f"- **仕様解説**: {r['ja_description']}")
-                    lines.append("- **実コーパス発火例（原文自動抽出）**:")
+                    lines.append("- **記録された用例**" if samples else "- 今回の集計では用例なし。")
 
                 for sample in samples[:2]:
                     formatted = cache.format_sample(sample, lang)
@@ -376,7 +293,7 @@ def render_doc(census: Census, cache: CantoLookupCache, lang: str) -> str:
         lines.append("| :--- | :--- | :--- | :---: | ---: | ---: | :--- | :--- |")
     else:
         lines.append("## 総合規則索引 (Master Rule Index)\n")
-        lines.append("| ID | 規則名 | コード名 | 種別 | 節 | 実発火数 | 無効化影響 | 代表発火箇所 | 概要 |")
+        lines.append("| ID | 規則名 | コード名 | 種別 | 節 | 実発火数 | 違反数の変化 | 代表発火箇所 | 概要 |")
         lines.append("| :--- | :--- | :--- | :--- | :---: | ---: | ---: | :--- | :--- |")
 
     for part in TAXONOMY:
@@ -401,6 +318,9 @@ def render_doc(census: Census, cache: CantoLookupCache, lang: str) -> str:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--english-only", action="store_true", help="Leave the Japanese snapshot unchanged")
+    args = parser.parse_args()
     t0 = time.perf_counter()
     print("Loading 100-canto corpus for live census...", file=sys.stderr)
     corpus = CachedCorpus()
@@ -413,14 +333,11 @@ def main() -> None:
     print(f"Census completed in {time.perf_counter() - t1:.2f}s.", file=sys.stderr)
 
     cache = CantoLookupCache()
-    en_md = render_doc(census, cache, "en")
-    ja_md = render_doc(census, cache, "ja")
-
-    en_path = Path("skel/RULES.md")
-    ja_path = Path("skel/RULES-ja.md")
-    en_path.write_text(en_md, encoding="utf-8")
-    ja_path.write_text(ja_md, encoding="utf-8")
-    print(f"Wrote {en_path} ({len(en_md.splitlines())} lines) and {ja_path} ({len(ja_md.splitlines())} lines).", file=sys.stderr)
+    for lang in (("en",) if args.english_only else ("en", "ja")):
+        path = _SKEL_DIR / ("RULES.md" if lang == "en" else "RULES-ja.md")
+        content = render_doc(census, cache, lang)
+        path.write_text(content, encoding="utf-8")
+        print(f"Wrote {path} ({len(content.splitlines())} lines).", file=sys.stderr)
 
 
 if __name__ == "__main__":

@@ -44,5 +44,6 @@ in violations does not establish that two derived outputs are identical.
   outside the predicate set from `xcomp` to `attr` or from `ccomp` to
   `obj`. See the [inventory](INVENTORY.md) for contrasting examples.
 
-This audit updates the English metrics. The historical Japanese snapshot
-and the narrative descriptions have not been revised in this stage.
+Stage 8.3 synchronized the [English](../skel/RULES.md) and
+[Japanese](../skel/RULES-ja.md) specifications. Run
+`uv run skel/generate_rules_doc.py` to generate both from a single census.

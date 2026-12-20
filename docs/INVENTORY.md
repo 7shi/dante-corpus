@@ -155,23 +155,13 @@ M40, C38, D49, P32 and S45 describe one correction. Use the
 | E2, E4 | Provenance and review pending | The [decision file](../entity/review.tsv) has 567 keep and 448 drop rows. The heading says 566 keep. The table sums to 567. Preserve the original record and flag the discrepancy. Human spot checks remain pending, including *Carlo* at Par. 8:72, *Giovanni* at Par. 4:29 and *Arrigo* at Inf. 6:80. |
 | D49 and S45 | Review method | A minority label in a head-lemma group is a lead. Do not convert a whole group without reading the clauses. |
 
-## Handoff to the rule audit
+## Rule audit follow-up
 
-1. Reconcile D4 and D7 in the [registry](../dante_corpus/skel/registry.py),
-   [generator](../skel/generate_rules_doc.py) and [published specification](../skel/RULES.md).
-   The D7 shorthand currently maps xcomp directly to xcomp.
-2. Check the old attr/xcomp comparison test in [test_skel.py](../tests/test_skel.py)
-   against [role normalization](../dante_corpus/skel/models.py) and
-   [divergence checks](../dante_corpus/skel/rules.py). Its name alone
-   cannot establish equivalence.
-3. Reconcile the 28-rule reference in the skeleton history with the 29
-   registered identifiers. Recompute hits, removal effects and validation
-   results with the [census](../skel/census_rules.py). The generator currently
-   prints zero violations and zero dormant rules as fixed text. Distinguish
-   code wiring, enablement, observed hits and measurable removal effects.
-4. Sample each rule against accepted records. Keep historical TSV storage
-   advice separate from linguistic conventions. The [current contract](../redesign/TOKEN_STORAGE.md)
-   owns storage and preserves the six logical views.
+The [audit](SKELETON_AUDIT.md) accounts for the difference between
+29 registered rules and 28 observed rules. The [predicate specification](../skel/RULES.md)
+traces D4 and D7 together. The [comparison tests](../tests/test_skel.py)
+check an explicit role conflict and a separate preposition mismatch.
+The [storage contract](../redesign/TOKEN_STORAGE.md) covers the six views.
 
 Run `uv run pytest -q tests/test_knowledge_inventory.py` to check source
 coverage, registry links, example coordinates and named tests. This is

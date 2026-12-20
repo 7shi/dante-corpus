@@ -29,6 +29,7 @@ def test_census_reports_actual_violations_and_removal_delta(monkeypatch):
     assert "validation violations=1 (word=1)" in output
     assert f"{len(rows)} enabled, 1 observed, {len(rows) - 1} enabled without recorded hits" in output
     assert "0 hard" not in output
+    assert "検証違反1件 (word=1)" in docs.render_doc(report, docs.CantoLookupCache(), "ja")
     report.results.pop()
     with pytest.raises(ValueError, match="taxonomy"):
         docs.render_doc(report, docs.CantoLookupCache(), "en")
@@ -71,3 +72,44 @@ def test_d12_corrects_a_single_conflicting_case_slot():
         assert roles() == ["obj"]
     finally:
         skel.RULES.enable("D12")
+
+
+def test_published_english_spec_matches_guide_and_registry():
+    from pathlib import Path
+
+    directory = Path(__file__).resolve().parents[1] / "skel"
+    published = (directory / "RULES.md").read_text(encoding="utf-8")
+    assert (directory / "predicate_spec.md").read_text(encoding="utf-8") in published
+    sections = published.split("#### Rule `")[1:]
+    assert len(sections) == len(skel.RULES.all_rules())
+    by_id = {section.split("`", 1)[0]: section for section in sections}
+    for rule in skel.RULES.all_rules():
+        assert f"**Formal Condition**: `{rule.ud_formulation}`" in by_id[rule.id]
+        assert f"**Specification**: {rule.description}\n" in by_id[rule.id]
+
+
+def test_japanese_spec_matches_registry_and_english_evidence():
+    from pathlib import Path
+
+    directory = Path(__file__).resolve().parents[1] / "skel"
+    ja = (directory / "RULES-ja.md").read_text(encoding="utf-8")
+    en = (directory / "RULES.md").read_text(encoding="utf-8")
+    assert (directory / "predicate_spec-ja.md").read_text(encoding="utf-8") in ja
+    sections = ja.split("#### 規則 `")[1:]
+    assert len(sections) == len(skel.RULES.all_rules())
+    by_id = {section.split("`", 1)[0]: section for section in sections}
+    for rule in skel.RULES.all_rules():
+        assert f"**形式条件**: `{rule.ud_formulation}`" in by_id[rule.id]
+        assert f"**仕様解説**: {rule.ja_description}\n" in by_id[rule.id]
+
+    def evidence(text):
+        # Both indices end with hits, removal delta, first sample and summary.
+        rows = [line.split(" | ") for line in text.rsplit("| ID |", 1)[1].splitlines() if line.startswith("| `")]
+        return [(row[0], *row[-4:-1]) for row in rows]
+
+    assert len(evidence(en)) == len(skel.RULES.all_rules())
+    assert evidence(ja) == evidence(en)
+    assert [line for line in ja.splitlines() if line.startswith("  Token ")] == [
+        line.replace("Served tuple", "正規出力タプル")
+        for line in en.splitlines() if line.startswith("  Token ")
+    ]

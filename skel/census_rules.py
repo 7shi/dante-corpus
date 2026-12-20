@@ -74,11 +74,17 @@ class Census:
     violations: Counter[str]
     results: list[dict[str, object]]
 
-    def summary(self) -> str:
+    def summary(self, lang: str = "en") -> str:
         enabled = sum(bool(r["enabled"]) for r in self.results)
         observed = sum(bool(r["hits"]) for r in self.results)
         kinds = ", ".join(f"{k}={n}" for k, n in sorted(self.violations.items()))
         detail = f" ({kinds})" if kinds else ""
+        if lang == "ja":
+            return (
+                f"{self.cantos}歌、{self.units:,}解析単位、検証違反{self.violations.total()}件{detail}。"
+                f"登録{len(self.results)}規則、有効{enabled}規則、発火を記録した規則は{observed}件、"
+                f"有効で発火の記録がない規則は{enabled - observed}件。"
+            )
         return (
             f"{self.cantos} cantos, {self.units} units, validation violations={self.violations.total()}{detail}. "
             f"{len(self.results)} registered, {enabled} enabled, {observed} observed, "
