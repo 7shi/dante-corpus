@@ -13,6 +13,9 @@ Even if you know Italian philology, Latin grammar, or theoretical syntax, **seve
 While UD's content-head trees are ideal for syntactic parsing, downstream literary and grammatical queries need uniform **propositions** centered on predicates and their participants. In this corpus:
 
 1. **Input annotation layers** record each token's **morphology** (`morph`: lemma, part of speech, and inflection, joining fused components with `+`), **pronoun case slots** (`case`: `nominative`, `accusative`, `dative`, `genitive`, `ablative`, `locative`, `vocative`, `reflexive`), **UD dependency edges** (`dep`), and **nominal spans** (`np`).
+
+   The pilot found no instrumental use of pronouns in 570 cases, so the pronoun case inventory omits `instrumental`; semantic roles determined by prepositions are to be annotated separately.
+
 2. **The predicate-argument skeleton (`Canto.skel()`)** reads the accepted propositions from the integrated [annotation records](../../annotations), while [derivation](../../dante_corpus/skel/derive.py) mechanically computes a baseline skeleton from `dep`, `morph`, and `case` within one parse unit and [validation](../../dante_corpus/skel/validate.py) checks structural invariants and cross-layer consistency (consulting `np` spans as well).
 
 ---
@@ -187,14 +190,6 @@ Distinguish three special cases in the flat stored row view:
 | Predicate token 0 | Line sentinel. No predicate begins on this line. |
 | Positive predicate token, empty role | A predicate with no listed arguments. |
 | Positive predicate token, `subj` at `(0, 0)` | An implicit (pro-drop) subject, rendered as `subj=∅` in tuples. No token is cited. |
-
-### Note: How does the skeleton record an instrument without an instrumental case?
-
-In *Inferno* 3:111, *batte col remo qualunque s'adagia* ("with his oar he strikes anyone who lingers"), *col remo* names the instrument used to strike. In [the annotation for this verse](../../annotations/inferno/03.jsonl#L776-L781), *remo* ("oar") depends on *batte* ("strikes") as `obl`, and *col* (`con+il`) depends on *remo* as UD `case`. Rules D8 and N4 thus preserve `obl:con=remo (111.3)` as an argument of *batte*.
-
-Unlike the UD dependency relation `case`, the corpus's `case` layer records the grammatical functions of pronouns only. The noun *remo* is outside its scope. Latin absorbed the functions of the instrumental into the ablative, and Italian pronouns have no distinct instrumental form. The [pronoun case inventory](../../dante_corpus/case.py) therefore omits `instrumental` and classifies archaic forms expressing accompaniment, such as *meco* ("with me"), as `ablative`.
-
-The label `obl:con` identifies the preposition, not the semantic role. In *Inferno* 1:22–23, *con lena affannata* ("with labored breath") modifies *uscito* ("emerged") and likewise receives `obl:con`, but expresses manner. To retrieve instruments alone, readers must examine the context or use a separate semantic role annotation.
 
 ## From dependencies to predicates
 

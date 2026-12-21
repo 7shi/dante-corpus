@@ -367,12 +367,12 @@ def render_doc(census: Census, cache: CantoLookupCache, lang: str) -> str:
     # Master Rule Index
     if en:
         lines.append("## Master Rule Index\n")
-        lines.append("| ID | Name | Category | Section | Firing Count | Change in Violations When Disabled | Verified Sample | Summary |")
-        lines.append("| :--- | :--- | :--- | :---: | ---: | ---: | :--- | :--- |")
+        lines.append("| ID | Name | Category | Section | Firing Count | Change in Violations When Disabled | Verified Sample |")
+        lines.append("| :--- | :--- | :--- | :---: | ---: | ---: | :--- |")
     else:
         lines.append("## 総合規則索引 (Master Rule Index)\n")
-        lines.append("| ID | 規則名 | コード名 | 種別 | 節 | 実発火数 | 違反数の変化 | 代表発火箇所 | 概要 |")
-        lines.append("| :--- | :--- | :--- | :--- | :---: | ---: | ---: | :--- | :--- |")
+        lines.append("| ID | 規則名 | コード名 | 種別 | 節 | 実発火数 | 違反数の変化 | 代表発火箇所 |")
+        lines.append("| :--- | :--- | :--- | :--- | :---: | ---: | ---: | :--- |")
 
     for part in TAXONOMY:
         for sub in part["subbranches"]:
@@ -383,12 +383,12 @@ def render_doc(census: Census, cache: CantoLookupCache, lang: str) -> str:
                 if en:
                     lines.append(
                         f"| `{rid}` | `{r['name']}` | `{r['kind']}` | {sub['sub_id']} | "
-                        f"{int(r['hits']):,} | {int(r['removal_delta']):,} | `{s0}` | {r['description']} |"  # type: ignore[arg-type]
+                        f"{int(r['hits']):,} | {int(r['removal_delta']):,} | `{s0}` |"  # type: ignore[arg-type]
                     )
                 else:
                     lines.append(
                         f"| `{rid}` | {r['ja_name']} | `{r['name']}` | `{r['kind']}` | {sub['sub_id']} | "
-                        f"{int(r['hits']):,} | {int(r['removal_delta']):,} | `{s0}` | {r['ja_description']} |"  # type: ignore[arg-type]
+                        f"{int(r['hits']):,} | {int(r['removal_delta']):,} | `{s0}` |"  # type: ignore[arg-type]
                     )
 
     lines.append("")
