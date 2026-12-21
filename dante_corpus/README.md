@@ -120,7 +120,7 @@ A constituent interrupted by another (hyperbaton) is split into pieces joined by
 19: (Allor) (fu {0}) (la paura {1}) (un poco) ({0} queta),
 ```
 
-Labels are allocated over the whole canto, so a line range may show brackets opened or closed outside it. The source's own parentheses (*Purg.* 14:108, 16:144, 32:14–15) are shown as `[` `]`. `--format json` gives `{"lines": [{"no", "bracketed"}], "phrases": [Phrase.to_dict()]}`.
+Labels are allocated over the whole canto, so a line range may show brackets opened or closed outside it. The source's own parentheses (*Purg.* 14:108, 16:144, 32:14–15) are shown as `[` `]`. `--format json` gives `{"lines": [{"no", "bracketed"}], "phrases": [Phrase.to_dict()]}`. See the [phrase bracketing guide](../docs/PHRASE_BRACKETING.md) for the full derivation rules, concentric gap behavior and dependency auditing workflow.
 
 ### Hashes & Tokenizer (`hashes.py`, `tokenizer.py`)
 

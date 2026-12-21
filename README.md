@@ -76,8 +76,9 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 | `tools/` | [Passage review](tools/review/README.md), skeleton review, rule census, dependency and entity utilities |
 
 [PLAN.md](PLAN.md) lists maintenance priorities.
-[Architecture](ARCHITECTURE.md) explains the data flow, design decisions
-and [experimental evidence](ARCHITECTURE.md#evidence-behind-the-design).
+[Architecture](ARCHITECTURE.md) explains the data flow, design decisions,
+[phrase bracketing](docs/PHRASE_BRACKETING.md) and
+[experimental evidence](ARCHITECTURE.md#evidence-behind-the-design).
 The [review workflow](docs/WORKFLOW.md#evaluate-a-proposed-reading) connects
 the conventions, worked examples and historical material. Use the [verification guide](docs/VERIFICATION.md)
 to check documentation against the accepted annotations.

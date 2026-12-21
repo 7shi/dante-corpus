@@ -179,9 +179,11 @@ Rebuild and compare it after changing mentions.
 ### Phrase bracketing
 
 The [phrase reader](dante_corpus/phrase.py) builds constituents on demand
-from dependency edges and morphology. A constituent interrupted by
-another phrase can have multiple pieces. Local labels such as `{0}` join
-the pieces in the [bracketed rendering](dante_corpus/README.md#phrase-bracketing-phrasepy).
+from dependency edges and morphology; see the
+[phrase bracketing guide](docs/PHRASE_BRACKETING.md) for constituent rules,
+local labels and tree auditing. A constituent interrupted by another
+phrase can have multiple pieces joined by `{0}`, `{1}`, and so on in the
+[CLI and API output](dante_corpus/README.md#phrase-bracketing-phrasepy).
 The [bracket census](tools/dep/bracket_census.py) reports unusual splits
 for review. An apparent gap can reflect poetic word order or a misplaced
 dependency. Check the passage before changing a head.
