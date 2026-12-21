@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate docs/rules/RULES.md and docs/rules/RULES-ja.md from live corpus rule census.
 
-The English introduction is maintained in predicate_spec.md.
+The introductions are maintained in predicate_spec.md and predicate_spec-ja.md.
 """
 
 from __future__ import annotations
@@ -35,31 +35,67 @@ TAXONOMY = [
         "part_id": "1",
         "title_en": "Part 1: Canonical Skeleton Schema & Derivation",
         "title_ja": "第1部：正規スケルトンスキーマと骨格導出規則",
-        "desc_en": "Compute predicates and arguments from the dependency tree, morphology and pronoun slots.",
-        "desc_ja": "依存木、形態情報、代名詞の格スロットから述語と項を導出する。",
+        "desc_en": (
+            "Mechanically derive a baseline set of predicates and their arguments from the UD dependency tree, "
+            "morphological tags, and pronoun case slots within one parse unit — without guessing discourse context."
+        ),
+        "desc_ja": (
+            "1つの解析単位（文）内の UD 依存木・形態素タグ・代名詞の格スロットのみから、文脈推測を交えずに"
+            "基準となる述語と項の組み合わせを機械的に導出する。"
+        ),
         "subbranches": [
             {
                 "sub_id": "1.1",
                 "title_en": "Predicate Identification & Copular Unification",
                 "title_ja": "述語同定とコピュラ（繋辞）構文の統一",
-                "desc_en": "Apply D3, D5 and D4 before committing to a clause head. D6 runs on both sides of D2.",
-                "desc_ja": "節主要部の確定前に D3・D5・D4 を適用し、D2 の前後で D6 を実行する。",
+                "desc_en": (
+                    "Decide which tokens in the sentence act as predicates. Because UD places predicate nouns and "
+                    "adjectives above copula verbs (`cop`), labels bare secondary-predicate adjectives `xcomp`, "
+                    "promotes verbless gapped remnants (`orphan` heads) to clause positions, and chains coordinated "
+                    "clauses under the first verb (`conj`), D3, D5, and D4 reshape UD clause heads before D1 admits "
+                    "them, and D6 runs on both sides of D2 to promote coordinated and argument-bearing verbs."
+                ),
+                "desc_ja": (
+                    "文中のどのトークンを述語とするかを決める。UD では繋辞動詞（`cop`）の上に名詞・形容詞が置かれ、"
+                    "裸の二次述語形容詞にも `xcomp` が付き、動詞省略節の残余要素（`orphan` の親）が節位置に立ち、"
+                    "並列された節が先頭動詞の下に `conj` で繋がれる。そこで節主要部（D1）の確定前に D3・D5・D4 を適用し、"
+                    "D2 の前後で D6 を実行して等位述語と項を持つ動詞を漏れなく拾い上げる。"
+                ),
                 "rules": ["D1", "D2", "D3", "D4", "D5", "D6"],
             },
             {
                 "sub_id": "1.2",
                 "title_en": "Core, Oblique & Clitic Argument Derivation",
                 "title_ja": "中核項・前置詞斜格・接語代名詞項の導出",
-                "desc_en": "Resolve the target coordinate before assigning a role. Check both free and fused clitics.",
-                "desc_ja": "参照先を決めてから役割を割り当てる。独立した接語と融合した接語の両方を調べる。",
+                "desc_en": (
+                    "Once the unit's predicate set is complete, collect each predicate's participants from three "
+                    "sources: direct and auxiliary-stranded dependency children (D7–D9, redirecting clausal targets "
+                    "to promoted copulas first), unstressed pronouns fused onto a verb or its auxiliary (D10), and "
+                    "standalone `expl` clitics whose pronoun case slot denotes a non-reflexive participant (D11–D12)."
+                ),
+                "desc_ja": (
+                    "文内の述語集合が確定した後、3つの経路から各述語の項を集める。(1) 直属の子および助動詞側に付着した"
+                    "依存関係上の項（D7–D9。節補部の参照先は先に昇格済み繋辞へ振り替える）、(2) 動詞や助動詞の語末に"
+                    "融合した接語代名詞（D10）、(3) UD で `expl` とラベル付けされた独立接語のうち再帰以外の参与者を"
+                    "表す格スロット（D11–D12）。"
+                ),
                 "rules": ["D7", "D8", "D9", "D10", "D11", "D12"],
             },
             {
                 "sub_id": "1.3",
                 "title_en": "Coordinate Subject Inheritance, Pro-Drop & Gapping",
                 "title_ja": "等位主語継承・ゼロ主語（Pro-Drop）・動詞省略（Gapping）",
-                "desc_en": "Look for a shared subject before inserting a null one. Pair gapped remnants after constructing the matrix slots.",
-                "desc_ja": "ゼロ主語を置く前に共有主語を探す。主節の項を組み立てた後で省略節の残余要素を対応させる。",
+                "desc_en": (
+                    "Supply missing subjects and elided verbal frames. Coordinated verbs look back to inherit an "
+                    "earlier conjunct's overt subject before falling back to an implicit pro-drop subject `subj=∅` at "
+                    "`(0, 0)` (D13–D14). Finally, verbless coordinated clauses represented in UD by `orphan` remnants "
+                    "reuse the matrix predicate's argument slots, guided by prepositions and pronoun case (D15–D16)."
+                ),
+                "desc_ja": (
+                    "省略された主語と動詞省略節の項構造を補う。主語を持たない並列動詞は、ゼロ主語 `subj=∅` `(0, 0)` を"
+                    "置く前に先行する等位動詞の明示的主語を探索して継承する（D13–D14）。最後に、動詞が省略されて UD で "
+                    "`orphan`（残余要素）として表された並列節を、前置詞と代名詞格を手がかりに主節述語の項スロットへ対応付ける（D15–D16）。"
+                ),
                 "rules": ["D13", "D14", "D15", "D16"],
             },
         ],
@@ -68,23 +104,48 @@ TAXONOMY = [
         "part_id": "2",
         "title_en": "Part 2: Subject Resolution & Cross-Layer Normalization",
         "title_ja": "第2部：主語解決とレイヤー間正規化規則",
-        "desc_en": "These rules cover alternatives accepted during comparison and preposition handling during derivation.",
-        "desc_ja": "比較時に許容する別の読みと、導出時の前置詞の扱いを定める。",
+        "desc_en": (
+            "Bridge purely mechanical derivation and curated human reading: license valid concrete subject "
+            "resolutions where syntax alone leaves an implicit or controlled slot, and normalize equivalent "
+            "nominal coordinates and Italian preposition variants."
+        ),
+        "desc_ja": (
+            "機械的導出と校訂済みの読解を橋渡しする。統語構造だけではゼロ主語や制御主語にとどまる箇所に対して"
+            "文法的に妥当な具体主語の解決を認可し、等価な名詞句座標やイタリア語の前置詞異形を正規化する。"
+        ),
         "subbranches": [
             {
                 "sub_id": "2.1",
                 "title_en": "Pro-Drop, Control & Participial Subject Resolution",
                 "title_ja": "ゼロ主語・コントロール・分詞主語の解決と一致検証",
-                "desc_en": "Check the derived subject first. A null coordinate, a missing role and an inherited citation trigger different checks.",
-                "desc_ja": "まず導出された主語を調べる。ゼロ座標、主語の記載なし、継承した参照先では検査が異なる。",
+                "desc_en": (
+                    "Curated annotations often name the concrete in-unit subject of a finite pro-drop verb (S1), "
+                    "a controlled non-finite complement or adverbial clause (S2), or an adnominal participle/relative "
+                    "clause (S3), and drop mechanically inherited coordinate subjects when person/number morphology "
+                    "shows a subject shift (S4)."
+                ),
+                "desc_ja": (
+                    "採用済み注釈では、定形動詞のゼロ主語（S1）、主節から意味上の主語を受け継ぐ非定形補部・副詞節（S2）、"
+                    "名詞を修飾する分詞・関係節（S3）に対して文内の具体的な主語トークンを指定でき、また等位動詞間で"
+                    "人称・数が不一致を起こして主語が切り替わる場合には機械的な主語継承を棄却する（S4）。"
+                ),
                 "rules": ["S1", "S2", "S3", "S4"],
             },
             {
                 "sub_id": "2.2",
                 "title_en": "Cross-Layer Span & Preposition Normalization",
                 "title_ja": "名詞句スパン・等位構造・複合前置詞の正規化",
-                "desc_en": "N1 and N2 compare citations. N3 counts fixed dependents and N4 normalizes lemma forms.",
-                "desc_ja": "N1・N2 は参照先を比較し、N3 は fixed の子を計測し、N4 は見出し語を正規化する。",
+                "desc_en": (
+                    "Two valid analyses may cite different tokens inside the same coordinated/appositive phrase (N1) "
+                    "or inside a noun phrase whose NP-layer head differs from its UD attachment point (N2). N3 tracks "
+                    "and normalizes stacked multi-word prepositions (`in su`), while N4 maps articulated and archaic "
+                    "Dantean prepositions (`nel`, `pel`, `sanza`, `inver'`) onto canonical lemmas."
+                ),
+                "desc_ja": (
+                    "等位構造・同格・複数語固有名詞（N1）や、名詞句層の主要部と UD 依存木の付着点が異なる名詞句（N2）では、"
+                    "同じ項を指す2通りの妥当な座標参照を等価として扱う。また N3 は複合前置詞（`in su` など）の `fixed` 構造を"
+                    "記録・正規化し、N4 は冠詞融合形やダンテ特有の古語前置詞（`nel`, `pel`, `sanza`, `inver'` など）を標準見出し語へ統一する。"
+                ),
                 "rules": ["N1", "N2", "N3", "N4"],
             },
         ],
@@ -93,15 +154,29 @@ TAXONOMY = [
         "part_id": "3",
         "title_en": "Part 3: Structural Integrity & Admissibility Gates",
         "title_ja": "第3部：構造整合性・スロット認容性ゲート",
-        "desc_en": "Validate accepted rows and their references within the same parse unit.",
-        "desc_ja": "採用済みの行とその参照先を同一解析単位内で検査する。",
+        "desc_en": (
+            "Enforce hard and structural invariants on every accepted skeleton row within its parse unit before "
+            "evaluating any difference against mechanical derivation."
+        ),
+        "desc_ja": (
+            "機械的導出との差異を比較する前に、採用済みのすべての骨格行が同一解析単位内で満たすべき構造上の不変条件を検証する。"
+        ),
         "subbranches": [
             {
                 "sub_id": "3.1",
                 "title_en": "Coordinate, Slot & Dual-Role Invariants",
                 "title_ja": "座標整合性・項スロット認容性・二重ロール検証",
-                "desc_en": "Check structural integrity before interpreting a difference from the derived rows.",
-                "desc_ja": "導出結果との差を解釈する前に構造上の整合性を検査する。",
+                "desc_en": (
+                    "Verify token coordinates, word forms, and predicate-only clausal targets (V1); check that core "
+                    "and oblique arguments cite valid nominal heads, pronouns, predicates, or supported adverbs (V2); "
+                    "forbid one argument token from filling two roles of the same predicate (V3) unless it is a "
+                    "multi-pronoun fusion like `porsila` (V4); and forbid reflexive voice clitics as subjects (V5)."
+                ),
+                "desc_ja": (
+                    "トークン座標・語形一致・節補部の述語参照制約（V1）、主語・目的語・斜格に指定できる品詞・主要部の認容性（V2）、"
+                    "同一述語に対する同一トークンの二重ロール禁止（V3）と二重接語融合形（`porsila` 等）の例外認可（V4）、"
+                    "および再帰標識接語の主語化禁止（V5）を検査する。"
+                ),
                 "rules": ["V1", "V2", "V3", "V4", "V5"],
             },
         ],
