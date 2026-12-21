@@ -220,7 +220,7 @@ _CLITIC_FEATURES: dict[str, tuple[str, str, str]] = {
 }
 
 # Cases under which a `ci`/`vi`/`ne` component is adverbial (there / thence), not a person.
-_NON_PERSONAL_CASES = frozenset({"locative", "ablative", "genitive"})
+NON_PERSONAL_CASES = frozenset({"locative", "ablative", "genitive"})
 
 
 def clitic_features(lemma_part: str, case: str = "") -> tuple[str, str, str]:
@@ -228,10 +228,13 @@ def clitic_features(lemma_part: str, case: str = "") -> tuple[str, str, str]:
 
     `lemma_part` is one `+`-separated component (`mi` of `rispondere+mi`). Unknown lemmas give
     `("", "", "")`. With the component's case value, a locative/ablative/genitive `ci`, `vi`,
-    or `ne` (adverbial *there*, *thence*) also gives empty features.
+    or `ne` (adverbial *there*, *thence*) also gives empty features, and a dative `le`
+    (*dille*, to her) is singular where the accusative is plural.
     """
     part = lemma_part.strip().lower()
-    if part in ("ci", "vi", "ne") and case in _NON_PERSONAL_CASES:
+    if part == "le" and case == "dative":
+        return ("3", "sg.", "f.")
+    if part in ("ci", "vi", "ne") and case in NON_PERSONAL_CASES:
         return ("", "", "")
     return _CLITIC_FEATURES.get(part, ("", "", ""))
 

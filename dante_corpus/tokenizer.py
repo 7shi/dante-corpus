@@ -57,6 +57,22 @@ def tokenize(text: str) -> list[str]:
     return tokens
 
 
+def token_spans(text: str) -> list[tuple[str, int, int]]:
+    """Attach 0-based character offsets to each alphabetic token: (token, start_col, end_col).
+
+    `tokenize` partitions the text, so the running length of every token, punctuation
+    included, gives the exact columns. The n-th entry is token n of the annotation views.
+    """
+    spans: list[tuple[str, int, int]] = []
+    cursor = 0
+    for token in tokenize(text):
+        end = cursor + len(token)
+        if has_alpha(token):
+            spans.append((token, cursor, end))
+        cursor = end
+    return spans
+
+
 def _load_conversion_dict() -> None:
     if convert_dict:
         return

@@ -8,12 +8,26 @@ See docs/rules/ANNOTATION.md for decisions about clitic arguments.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from pathlib import Path
+from typing import TYPE_CHECKING
 
 from ._paths import tsv_path as artifact_path
-from .morph import MorphRow, Violation, read_table
+from .morph import (
+    FINITE_MOODS,
+    NON_PERSONAL_CASES,
+    MorphRow,
+    Violation,
+    clitic_features,
+    is_verbal,
+    pos_parts,
+    read_table,
+)
 from .tokenizer import has_alpha, tokenize
+
+if TYPE_CHECKING:
+    from .dep import DepRow
+    from .skel import SkelTuple
 
 # --- Closed vocabulary -------------------------------------------------------------
 
@@ -156,6 +170,150 @@ class CaseRow:
 
     def to_dict(self) -> dict[str, object]:
         return {"line": self.line, "token": self.token, "word": self.word, "case": self.case}
+
+
+# --- Decomposed slots --------------------------------------------------------------
+
+_ADVERBIAL_LEMMAS = frozenset({"ci", "vi", "ne"})
+_AUXILIARY_RELS = frozenset({"aux", "aux:pass", "cop"})
+
+
+@dataclass(frozen=True)
+class CaseSlot:
+    """One pronoun component with one case value. Derived at serve time, never stored.
+
+    `slot_idx` counts from zero within the token, as in `CaseRow.cases()`. `lemma` is that of the
+    component and `pos` that of the whole token, so a `+` in `pos` marks a fused form. A standalone
+    pronoun has the features of its morphology row. A component of a fused form has the lexical
+    features of its clitic (`morph.clitic_features`), as the row describes the host.
+    """
+
+    line: int
+    token: int
+    slot_idx: int
+    word: str
+    lemma: str
+    pos: str
+    case: str
+    person: str = ""
+    number: str = ""
+    gender: str = ""
+    is_relative: bool = False
+    antecedent: tuple[int, int] | None = None
+    is_pleonastic: bool = False
+    is_adverbial: bool = False
+
+    def to_dict(self) -> dict[str, object]:
+        data = asdict(self)
+        if self.antecedent is not None:
+            data["antecedent"] = {"line": self.antecedent[0], "token": self.antecedent[1]}
+        return data
+
+
+def _relative_antecedent(pos, dep_idx, children_idx, morph_idx) -> tuple[int, int] | None:
+    """The head of the `acl:relcl` clause around a relative pronoun, or None.
+
+    The pronoun can sit in a complement or a non-finite adjunct of that clause (`ne' quai
+    mirando`, paradiso 14:132). A finite adverbial clause has a relative of its own (`quando e
+    cui li piace`, purgatorio 2:95), so the search stops there.
+    """
+    seen = set()
+    while pos in dep_idx and pos not in seen:
+        seen.add(pos)
+        row = dep_idx[pos]
+        if row.deprel == "acl:relcl":
+            return (row.head_line, row.head_token)
+        if row.deprel == "advcl":
+            clause = [pos, *((k.line, k.token) for k in children_idx.get(pos, ())
+                             if k.deprel in _AUXILIARY_RELS)]
+            if any(morph_idx[p].mood in FINITE_MOODS for p in clause):
+                return None
+        pos = (row.head_line, row.head_token)
+    return None
+
+
+def _cited_as_argument(pos, slot_idx, values, fused_host, dep_idx, citations) -> bool:
+    """Whether the skeleton cites this slot, rather than its token, as an object or oblique.
+
+    A clitic fused into a verb shares the verb's address. Only the verb itself, or the predicate
+    it serves as auxiliary, can cite the clitic there: any other predicate cites the clause. When
+    a token has several slots, a citation belongs to the slot whose case supports its role, and
+    what remains is the reflexive's.
+    """
+    from .skel.derive import _case_supports_role
+
+    row = dep_idx.get(pos)
+    hosts = {pos}
+    if row is not None and row.deprel in _AUXILIARY_RELS:
+        hosts.add((row.head_line, row.head_token))
+    roles = [role for pred, role in citations.get(pos, ())
+             if (role in ("obj", "iobj") or role.startswith("obl"))
+             and (not fused_host or pred in hosts)]
+    for i, value in enumerate(values):
+        if i != slot_idx:
+            match = next((r for r in roles if _case_supports_role(value, r)), None)
+            if match is not None:
+                roles.remove(match)
+    return bool(roles)
+
+
+def case_slots(
+    morph: dict[int, tuple[MorphRow, ...]],
+    case: dict[int, tuple[CaseRow, ...]],
+    dep: dict[int, tuple["DepRow", ...]],
+    skel: tuple["SkelTuple", ...],
+) -> tuple[CaseSlot, ...]:
+    """Split every `CaseRow` into its slots, in reading order.
+
+    `is_relative` marks a relative pronoun, with its syntactic `antecedent` when an `acl:relcl`
+    clause provides one. `is_pleonastic` marks a clitic that fills no argument slot: passive or
+    impersonal `si`, or a reflexive the skeleton does not cite as an object or oblique.
+    `is_adverbial` marks `ci`, `vi` or `ne` meaning *there*, *thence* or *of it*.
+    """
+    morph_idx = {(no, i): row for no, rows in morph.items() for i, row in enumerate(rows, 1)}
+    dep_idx = {(r.line, r.token): r for rows in dep.values() for r in rows}
+    children_idx: dict[tuple[int, int], list] = {}
+    for r in dep_idx.values():
+        children_idx.setdefault((r.head_line, r.head_token), []).append(r)
+    citations: dict[tuple[int, int], list] = {}
+    for t in skel:
+        for a in t.args:
+            citations.setdefault((a.line, a.token), []).append(((t.line, t.token), a.role))
+
+    out: list[CaseSlot] = []
+    for no in sorted(case):
+        for row in case[no]:
+            pos = (row.line, row.token)
+            form = morph_idx[pos]
+            parts, lemmas = pos_parts(form.pos), pos_parts(form.lemma)
+            fused = len(parts) > 1
+            components = ([lemma for part, lemma in zip(parts, lemmas) if part.endswith("pronoun")]
+                          if fused else [form.lemma])
+            values = row.cases()
+            if len(components) != len(values):
+                raise ValueError(f"{row.word!r} at {row.line}.{row.token} has {len(values)} "
+                                 f"case(s) for {len(components)} pronoun(s)")
+            edge = dep_idx.get(pos)
+            relation = edge.deprel if edge is not None else ""
+            notes = {f.strip() for f in form.note.split(",")}
+            relative = form.pos == "relative pronoun"
+            for i, (lemma, value) in enumerate(zip(components, values)):
+                person, number, gender = (clitic_features(lemma, value) if fused else
+                                          (form.person, form.number, form.gender))
+                non_argument_si = lemma == "si" and (
+                    relation in ("expl:pass", "expl:impers") or bool(notes & {"passive", "impersonal"}))
+                pleonastic = non_argument_si or (value == "reflexive" and not _cited_as_argument(
+                    pos, i, values, is_verbal(form.pos), dep_idx, citations))
+                out.append(CaseSlot(
+                    row.line, row.token, i, row.word, lemma, form.pos, value,
+                    person, number, gender,
+                    is_relative=relative,
+                    antecedent=(_relative_antecedent(pos, dep_idx, children_idx, morph_idx)
+                                if relative else None),
+                    is_pleonastic=pleonastic,
+                    is_adverbial=lemma in _ADVERBIAL_LEMMAS and value in NON_PERSONAL_CASES,
+                ))
+    return tuple(out)
 
 
 # --- Table parsing / alignment -----------------------------------------------------

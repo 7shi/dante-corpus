@@ -12,22 +12,34 @@ if TYPE_CHECKING:
 from . import case as _case
 from . import dep as _dep
 from . import entity as _entity
+from . import glossary as _glossary
 from . import hashes as _hashes
 from . import morph as _morph
 from . import np as _np
 from . import phrase as _phrase
+from . import quotes as _quote
 from . import skel as _skel
 from ._paths import SRC_DIR, QUOTES_DIR
-from .tokenizer import has_alpha, tokenize
+from .tokenizer import token_spans
 
 MorphRow = _morph.MorphRow
 CaseRow = _case.CaseRow
+CaseSlot = _case.CaseSlot
 NPSpan = _np.NPSpan
 DepRow = _dep.DepRow
 SkelArg = _skel.SkelArg
 SkelTuple = _skel.SkelTuple
 EntityMention = _entity.EntityMention
 Phrase = _phrase.Phrase
+QuoteSpan = _quote.QuoteSpan
+QuoteFrame = _quote.QuoteFrame
+CantoGlossary = _glossary.CantoGlossary
+EntityGloss = _glossary.EntityGloss
+ForeignGloss = _glossary.ForeignGloss
+LemmaSense = _glossary.LemmaSense
+entity_glossary = _glossary.entity_glossary
+lexicon = _glossary.lexicon
+foreign_glosses = _glossary.foreign_glosses
 
 CANTO_COUNTS = {"inferno": 34, "purgatorio": 33, "paradiso": 33}
 VALID_CANTICLES = tuple(CANTO_COUNTS)
@@ -58,37 +70,16 @@ class Line:
     text: str
 
     @cached_property
+    def token_spans(self) -> tuple[tuple[str, int, int], ...]:
+        """`(token, start_col, end_col)` in 0-based columns; entry n is token n of the views."""
+        return tuple(token_spans(self.text))
+
+    @cached_property
     def tokens(self) -> tuple[str, ...]:
-        return tuple(token for token in tokenize(self.text) if has_alpha(token))
+        return tuple(token for token, _, _ in self.token_spans)
 
     def to_dict(self) -> dict[str, object]:
         return {"no": self.no, "text": self.text, "tokens": list(self.tokens)}
-
-
-@dataclass(frozen=True)
-class QuoteSpan:
-    quote_id: str
-    start_line: int
-    end_line: int
-    start_col: int
-    end_col: int
-    marker: str
-    head: str | None
-    children: tuple["QuoteSpan", ...]
-
-    def to_dict(self) -> dict[str, object]:
-        data: dict[str, object] = {
-            "id": self.quote_id,
-            "start_line": self.start_line,
-            "end_line": self.end_line,
-            "start_col": self.start_col,
-            "end_col": self.end_col,
-            "marker": self.marker,
-            "children": [child.to_dict() for child in self.children],
-        }
-        if self.head is not None:
-            data["head"] = self.head
-        return data
 
 
 @dataclass(frozen=True)
@@ -99,6 +90,7 @@ class Canto:
     _analysis: "CantoAnalysis | None" = field(default=None, repr=False, compare=False)
 
     _annotation_root: Path | None = field(default=None, repr=False, compare=False)
+    _glossary_root: Path | None = field(default=None, repr=False, compare=False)
 
     @cached_property
     def _snapshot(self):
@@ -137,6 +129,28 @@ class Canto:
     def quotes(self) -> tuple[QuoteSpan, ...]:
         return self._quotes
 
+    def quote_tokens(self, span: QuoteSpan, *, own: bool = False) -> tuple[tuple[int, int], ...]:
+        """`(line, token)` positions inside `span`; `own` leaves out nested quotes."""
+        return _quote.quote_tokens(self, span, own=own)
+
+    def enclosing_quote(self, pos: tuple[int, int]) -> QuoteSpan | None:
+        """The innermost quote containing the token at `pos`."""
+        return _quote.enclosing_quote(self, pos)
+
+    def quote_frame(self, span: QuoteSpan) -> QuoteFrame:
+        """Reporting links, vocatives and 1st/2nd-person tokens of `span` (see `quotes.py`)."""
+        return _quote.quote_frame(self, span)
+
+    def unit_ranges(self) -> tuple[tuple[int, int], ...]:
+        """Inclusive `(first, last)` verses of each parse unit. They partition the canto."""
+        return tuple((u.lines[0].source.no, u.lines[-1].source.no) for u in self._snapshot.units)
+
+    def enclosing_unit_range(self, start_line: int, end_line: int) -> tuple[int, int]:
+        """The verses of the parse units that `start_line`-`end_line` touches."""
+        self.lines(start_line, end_line)  # reject an invalid range
+        touched = [r for r in self.unit_ranges() if r[0] <= end_line and r[1] >= start_line]
+        return touched[0][0], touched[-1][1]
+
     def morph(self) -> dict[int, tuple[MorphRow, ...]]:
         """Accepted morphology: line-number -> per-token MorphRows (no model call)."""
         return {n: tuple(t.form for t in line.tokens) for n, line in self._rows()}
@@ -147,6 +161,11 @@ class Canto:
         Sparse — only pronoun-POS tokens carry a row, so a line without one has no key."""
         return {n: rows for n, line in self._rows()
                 if (rows := tuple(t.pronoun for t in line.tokens if t.pronoun))}
+
+    def case_slots(self) -> tuple[CaseSlot, ...]:
+        """One entry per pronoun component, with its features and syntactic function, in
+        reading order (see `case.case_slots`; derived, no model call)."""
+        return _case.case_slots(self.morph(), self.case(), self.dep(), self.skel())
 
     def np_rows(self) -> dict[int, tuple[NPSpan, ...]]:
         """Accepted spans before nesting, grouped by verse."""
@@ -172,16 +191,28 @@ class Canto:
         (line, token) (no model call)."""
         return _skel.tuples_rows(self.skel_rows())
 
-    def phrases(self) -> tuple[Phrase, ...]:
+    def _scope(self, start: int, end: int | None) -> range:
+        first, last = self.enclosing_unit_range(start, len(self._lines) if end is None else end)
+        return range(first, last + 1)
+
+    def phrases(self, start: int = 1, end: int | None = None) -> tuple[Phrase, ...]:
         """Serve-time nested constituents derived from dependencies and morphology,
         ordered by (first position, size descending); discontinuous ones carry several pieces
-        (see `phrase.py`; no artifact, no model call)."""
-        return _phrase.phrases(self.dep(), self.morph())
+        (see `phrase.py`; no artifact, no model call).
 
-    def bracketed(self) -> dict[int, str]:
+        A line range is widened to its enclosing parse units, so no constituent is cut."""
+        scope = self._scope(start, end)
+        return _phrase.phrases({n: rows for n, rows in self.dep().items() if n in scope}, self.morph())
+
+    def bracketed(self, start: int = 1, end: int | None = None) -> dict[int, str]:
         """Each line's text with `phrases()` as parentheses; `{n}` local labels join the pieces
-        of a discontinuous constituent: `(foo {0}) (bar) ({0} baz)` reads `(foo baz) (bar)`."""
-        return _phrase.bracket({line.no: line.text for line in self._lines}, self.phrases())
+        of a discontinuous constituent: `(foo {0}) (bar) ({0} baz)` reads `(foo baz) (bar)`.
+
+        A line range is widened to its enclosing parse units: the result then has the lines of
+        those units, every bracket closes and the first label is `{0}`."""
+        scope = self._scope(start, end)
+        return _phrase.bracket({line.no: line.text for line in self._lines if line.no in scope},
+                               self.phrases(start, end))
 
     def entities(self) -> tuple[EntityMention, ...]:
         """Accepted mentions: single- and multi-line proper nouns, periphrases, and
@@ -192,9 +223,18 @@ class Canto:
         """Return proper names and demonyms in source order with their original entity IDs."""
         return tuple(m for m in self.entities() if m.mention_type in ("proper", "demonym"))
 
+    def glossary(self) -> CantoGlossary:
+        """The entity, lemma and foreign-span glosses attested in this canto (see `glossary.py`)."""
+        return _glossary.canto_glossary(self, root=self._glossary_root)
+
     def hashes(self) -> dict[str, str]:
-        """Content hashes (SHA-256) for this canto, keyed by view name (`text`/`morph`/`np`/`dep`/`skel`/`case`/`entity`/`quotes`; see `hashes.py`)."""
-        return _hashes.from_exports(self.canticle, self.number, self._snapshot.export())
+        """Content hashes (SHA-256) for this canto, keyed by view name (`text`/`morph`/`np`/`dep`/`skel`/`case`/`entity`/`quotes`; see `hashes.py`).
+
+        `glossary` is added when glossary tables exist. It covers only the rows attested here."""
+        result = _hashes.from_exports(self.canticle, self.number, self._snapshot.export())
+        if _glossary.available(self._glossary_root):
+            result["glossary"] = self.glossary().digest()
+        return result
 
     def to_dict(self) -> dict[str, object]:
         return {
@@ -311,12 +351,13 @@ def _load_lines(canticle: str, number: int) -> tuple[Line, ...]:
     return tuple(lines)
 
 
-def canto(canticle: str, number: int, *, annotation_root: Path | None = None) -> Canto:
-    """Pin one JSONL snapshot for all annotation views."""
+def canto(canticle: str, number: int, *, annotation_root: Path | None = None,
+          glossary_root: Path | None = None) -> Canto:
+    """Pin one JSONL snapshot for all annotation views. `glossary_root` selects staged tables."""
     from .annotations import AnnotationStore
 
     model = AnnotationStore(annotation_root).read(canticle, number).model
-    return Canto(canticle, number, model.source.lines(), model)
+    return Canto(canticle, number, model.source.lines(), model, _glossary_root=glossary_root)
 
 
 def source_canto(canticle: str, number: int) -> Canto:

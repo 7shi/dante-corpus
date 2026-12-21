@@ -145,7 +145,8 @@ uv run dante-corpus text phrase inferno 1:13-20 --format json
   requested verse. Because brackets and `{n}` labels are computed across
   the full canto, slicing a narrow verse range can show brackets or
   continuation labels that open on an earlier verse or close on a later
-  one; expand the range to the full dependency unit to see every
+  one; expand the range to the full dependency unit (in Python,
+  `c.bracketed(start, end)` does this) to see every
   matching delimiter.
 - `--format json` returns `{"lines": [{"no": ..., "bracketed": ...}], "phrases": [...]}`
   containing serialized `Phrase` records (`kind`, `deprel`, `head`,

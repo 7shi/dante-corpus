@@ -2,6 +2,7 @@
 
 Annotation hashes cover the logical TSV exports of one JSONL snapshot.
 Text hashes cover the source file and quote hashes cover one canto element.
+The `glossary` hash is not a layer: `Canto.hashes` adds it from the attested rows.
 """
 
 from __future__ import annotations
@@ -70,10 +71,14 @@ def artifact_hash(layer: str, canticle: str, number: int, *,
     return hashlib.sha256(data).hexdigest()
 
 
-def canto_hashes(canticle: str, number: int, *, annotation_root: Path | None = None) -> dict[str, str]:
-    """{layer: sha256} for every layer whose artifact currently exists for this canto."""
-    exports = _exports(annotation_root, canticle, number)
-    return from_exports(canticle, number, exports)
+def canto_hashes(canticle: str, number: int, *, annotation_root: Path | None = None,
+                 glossary_root: Path | None = None) -> dict[str, str]:
+    """{layer: sha256} for every layer whose artifact currently exists for this canto, with
+    `glossary` added when glossary tables exist."""
+    from .api import canto
+
+    return canto(canticle, number, annotation_root=annotation_root,
+                 glossary_root=glossary_root).hashes()
 
 
 def from_exports(canticle: str, number: int, exports: dict[str, bytes] | None) -> dict[str, str]:

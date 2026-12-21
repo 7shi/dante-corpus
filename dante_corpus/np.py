@@ -12,7 +12,7 @@ from pathlib import Path
 
 from ._paths import tsv_path as artifact_path
 from .morph import MorphRow, Violation, read_table, strip_word_punct
-from .tokenizer import has_alpha, tokenize
+from .tokenizer import has_alpha, token_spans, tokenize
 
 # --- Table columns -----------------------------------------------------------------
 
@@ -124,29 +124,6 @@ class NPSpan:
         if self.children:
             data["children"] = [child.to_dict() for child in self.children]
         return data
-
-
-# --- Token offsets -----------------------------------------------------------------
-
-
-def token_spans(text: str) -> list[tuple[str, int, int]]:
-    """Attach char offsets to each source (alpha) token: (token, start_char, end_char).
-
-    Re-scans `text` token by token with an advancing cursor (the same advance idiom as
-    morph's aligner), so repeated tokens map to distinct, in-order offsets. Non-alpha tokens
-    are skipped but still advance the cursor.
-    """
-    spans: list[tuple[str, int, int]] = []
-    cursor = 0
-    for tok in tokenize(text):
-        i = text.find(tok, cursor)
-        if i < 0:
-            i = text.find(tok, 0)
-        end = i + len(tok)
-        cursor = end
-        if has_alpha(tok):
-            spans.append((tok, i, end))
-    return spans
 
 
 # --- Alignment ---------------------------------------------------------------------

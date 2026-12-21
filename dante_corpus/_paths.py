@@ -5,6 +5,7 @@ ROOT_DIR = PACKAGE_DIR.parent
 SRC_DIR = ROOT_DIR / "src"
 QUOTES_DIR = ROOT_DIR / "quotes"
 ANNOTATIONS_DIR = ROOT_DIR / "annotations"
+GLOSSARY_DIR = ROOT_DIR / "resources" / "glossary"
 
 
 def tsv_path(canticle: str, number: int, base_dir: Path) -> Path:

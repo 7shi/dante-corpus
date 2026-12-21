@@ -19,7 +19,7 @@ from typing import Iterable
 from ._paths import tsv_path as artifact_path
 from .dep import DepRow
 from .morph import MorphRow, Violation
-from .tokenizer import has_alpha, tokenize
+from .tokenizer import token_spans as alpha_token_offsets
 
 MENTION_TYPES = frozenset({"proper", "periphrasis", "demonym"})
 ENTITY_CATEGORIES = frozenset({
@@ -74,18 +74,6 @@ class EntityMention:
             "category": self.category,
             "canonical": self.canonical,
         }
-
-
-def alpha_token_offsets(line_text: str) -> list[tuple[str, int, int]]:
-    """Return 0-based character `(token, start_char, end_char)` for every alpha token in `line_text`."""
-    spans: list[tuple[str, int, int]] = []
-    cursor = 0
-    for tok in tokenize(line_text):
-        end = cursor + len(tok)
-        if has_alpha(tok):
-            spans.append((tok, cursor, end))
-        cursor = end
-    return spans
 
 
 def expected_span_text(

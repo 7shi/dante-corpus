@@ -14,12 +14,14 @@ dante-corpus list cantos <canticle>
 
 dante-corpus text lines|tokens|morph|case|np|dep|phrase|skel|entity <canticle> <reference> [--format text|json]
 dante-corpus text proper-noun <canticle> <reference> [--format text|json|tsv]
+dante-corpus text glossary <canticle> <reference> [--format text|json]
 dante-corpus quote show <canticle> <canto> [--format xml|json]
 dante-corpus canto show <canticle> <canto> [--format text|json]
 dante-corpus hash <canticle> <canto> [--format text|json]
 ```
 
 `<reference>` accepts a canto number or line range (`1`, `1:1-12`).
+`text glossary` needs the [glossary tables](#glossary-glossarypy).
 
 ```bash
 dante-corpus text morph  inferno 1:1-2
@@ -38,6 +40,7 @@ dante-corpus hash        inferno 1
 src/       <canticle>/NN.txt    Italian source lines (one line per file line)
 quotes/    <canticle>.xml       Speech-quote tree (see quotes/README.md)
 annotations/ <canticle>/NN.jsonl  All six annotation views, one record per token
+resources/glossary/ {entities,lexicon,foreign}.tsv  Glosses (not yet populated)
 ```
 
 ---
@@ -49,8 +52,11 @@ annotations/ <canticle>/NN.jsonl  All six annotation views, one record per token
 ```python
 canticles() -> tuple[str, ...]
 cantos(canticle: str) -> tuple[int, ...]
-canto(canticle: str, number: int, *, annotation_root=None) -> Canto
+canto(canticle: str, number: int, *, annotation_root=None, glossary_root=None) -> Canto
 ref(spec: str) -> tuple[Line, ...]        # e.g. "inferno 1:1-12"
+entity_glossary(*, root=None) -> dict[tuple[str, str], EntityGloss]       # (canonical, category)
+lexicon(*, root=None) -> dict[tuple[str, str], tuple[LemmaSense, ...]]    # (lemma, pos)
+foreign_glosses(*, root=None) -> tuple[ForeignGloss, ...]
 ```
 
 The check command accepts `-c` or `--cantos` after a canticle name. Selection helpers include `CANTO_SPEC_HELP`, `parse_canto_spec(spec)`, `select_cantos(canticle, spec)`, and `check_canto_spec(canticles, spec)`.
@@ -61,18 +67,25 @@ The check command accepts `-c` or `--cantos` after a canticle name. Selection he
 c = canto("inferno", 1)
 c.line(number) -> Line
 c.lines(start=1, end=None) -> tuple[Line, ...]
+c.unit_ranges() -> tuple[tuple[int, int], ...]   # inclusive verses of each parse unit
+c.enclosing_unit_range(start_line, end_line) -> tuple[int, int]
 c.quotes()   -> tuple[QuoteSpan, ...]
+c.quote_tokens(span, *, own=False) -> tuple[tuple[int, int], ...]
+c.enclosing_quote(pos) -> QuoteSpan | None
+c.quote_frame(span) -> QuoteFrame
 c.morph()    -> dict[int, tuple[MorphRow, ...]]
 c.case()     -> dict[int, tuple[CaseRow, ...]]
+c.case_slots() -> tuple[CaseSlot, ...]    # one per pronoun component
 c.np()       -> tuple[NPSpan, ...]        # nested forest
 c.np_rows()  -> dict[int, tuple[NPSpan, ...]]  # flat spans
 c.dep()      -> dict[int, tuple[DepRow, ...]]
-c.phrases()  -> tuple[Phrase, ...]         # serve-time, from dependencies and morphology
-c.bracketed() -> dict[int, str]           # line -> text with nested brackets
+c.phrases(start=1, end=None)  -> tuple[Phrase, ...]  # serve-time, from dependencies and morphology
+c.bracketed(start=1, end=None) -> dict[int, str]     # line -> text with nested brackets
 c.skel()     -> tuple[SkelTuple, ...]
 c.skel_rows() -> dict[int, tuple[SkelRow, ...]]  # before grouping
 c.entities() -> tuple[EntityMention, ...]
 c.proper_nouns() -> tuple[EntityMention, ...]
+c.glossary() -> CantoGlossary             # glosses attested in this canto
 c.hashes()   -> dict[str, str]            # view -> sha256
 ```
 
@@ -93,15 +106,68 @@ All of them, and `SkelArg`, are importable from the package root (`from dante_co
 
 | Type | Module | Fields / Notes |
 | :--- | :--- | :--- |
-| `Line` | `api.py` | `no`, `text`, cached `tokens` (alphabetic tokens) |
-| `QuoteSpan` | `quotes.py` | `quote_id`, `start_line`, `end_line`, `start_col`, `end_col`, `marker`, `head`, nested `children` |
+| `Line` | `api.py` | `no`, `text`, cached `tokens` (alphabetic tokens) and `token_spans` (`(token, start_col, end_col)`, 0-based columns) |
+| `QuoteSpan` | `quotes.py` | `quote_id`, `start_line`, `end_line`, `start_col`, `end_col`, `marker`, `head`, nested `children` (columns are 0-based and `end_col` is excluded) |
+| `QuoteFrame` | `quotes.py` | `quote_id`, `verbal_inquits`, `elliptical_speakers`, `vocatives`, `first_person`, `second_person` (see Quotes in Token Coordinates below) |
 | `MorphRow` | `morph.py` | `word`, `lemma`, `pos`, `gender`, `number`, `person`, `tense`, `mood`, `note` (closed vocabularies: `CLOSED_ATOMIC_POS`, `MOOD_TENSES`; helpers: `feature_violations`, `pronoun_lemma_violations`, `is_verbal`, `clitic_features` — an enclitic's person/number/gender from its lemma component) |
 | `CaseRow` | `case.py` | `line`, `token`, `word`, `case` (helpers: `scope_slots`, `case_index`) |
+| `CaseSlot` | `case.py` | `line`, `token`, `slot_idx`, `word`, `lemma`, `pos`, `case`, `person`, `number`, `gender`, `is_relative`, `antecedent`, `is_pleonastic`, `is_adverbial` (see Pronoun Slots below) |
 | `NPSpan` | `np.py` | `line`, `start`, `end`, `head`, `text`, serve-time `np_id`, nested `children` |
 | `DepRow` | `dep.py` | `line`, `token`, `word`, `deprel`, `head_line`, `head_token` (helpers: `index`, `np_role`) |
 | `Phrase` | `phrase.py` | `kind` (`verbal`/`dependent`), `deprel`, `head`, `tokens`, `pieces` (contiguous runs; several when discontinuous); `bracket()` renders them (see Phrase Bracketing below) |
-| `SkelTuple` / `SkelArg` | `skel/` | `line`, `token`, `word`, `skel_id`, `args` (helpers: `antecedent`, `pro_drop_features`, `arg_conjuncts`, `proposition`, `arg_np`, `arg_entity`, `derive_unit`, `canonicalize_unit`) |
+| `SkelTuple` / `SkelArg` | `skel/` | `line`, `token`, `word`, `skel_id`, `args` (helpers: `antecedent`, `pro_drop_features`, `implicit_subject_kind`, `arg_conjuncts`, `proposition`, `arg_np`, `arg_entity`, `derive_unit`, `canonicalize_unit`) |
 | `EntityMention` | `entity.py` | `start_line`, `start_token`, `end_line`, `end_token`, `text`, `mention_type`, `category`, `canonical` |
+
+### Quotes in Token Coordinates (`quotes.py`)
+
+A `QuoteSpan` has character columns, while the annotation views address `(line, token)`. These
+functions connect the two. They are also `Canto` methods, except `walk_quotes`.
+
+```python
+walk_quotes(spans)                    # (span, depth) pairs, parents first
+quote_tokens(c, span, own=False)      # positions inside; own=True leaves out nested quotes
+enclosing_quote(c, (65, 1))           # innermost quote around a token, or None
+quote_frame(c, span)                  # syntactic cues for the span
+```
+
+| `QuoteFrame` field | Content |
+| :--- | :--- |
+| `verbal_inquits` | Reporting verbs outside the quote, as `predicate`, `subjects` and `addressees` (roles `iobj` and `obl:a` in `skel`). `(0, 0)` is an implicit subject. An addressee at the predicate's own address is a fused clitic (*Rispuosemi*). |
+| `elliptical_speakers` | A nominal that introduces speech without a verb (*E io a lui:*), as `speaker` and `addressees`. |
+| `vocatives` | Tokens with the `vocative` relation or case. |
+| `first_person`, `second_person` | Pronouns of that person and finite verbs with an implicit subject of that person. |
+
+The last three leave out nested quotes. A frame reads dependencies only between the quote and the
+text right around it. When a reporting clause interrupts a speech, the resumed part attaches to
+the first part and its own frame has no inquit. An `obl:a` argument is not always a person
+(*ad una voce*). Resolving who speaks is left to downstream projects.
+
+### Pronoun Slots (`case.py`)
+
+`c.case_slots()` splits fused forms, so *sen* gives a reflexive `si` and an ablative `ne`. `lemma`
+belongs to the component and `pos` to the whole token. Standalone pronouns keep the features of
+their morphology row. Fused components take the lexical features of the clitic.
+
+| Field | Meaning |
+| :--- | :--- |
+| `is_relative`, `antecedent` | A relative pronoun, and the head of its `acl:relcl` clause. The antecedent is `None` for a free relative or one inside a finite adverbial clause. |
+| `is_pleonastic` | Passive or impersonal `si`, or a reflexive that `skel` does not cite as an object or oblique. |
+| `is_adverbial` | `ci`, `vi` or `ne` in the locative, ablative or genitive. |
+
+### Implicit Subjects (`skel/io.py`)
+
+`skel.implicit_subject_kind(pred, dep_idx, kids_idx, morph_idx, case_idx)` tells apart the
+predicates whose `subj` is `(0, 0)`. It returns `""` for any other predicate.
+
+| Kind | Example |
+| :--- | :--- |
+| `finite_pro_drop` | *mi ritrovai* (*Inf.* 1:2) |
+| `impersonal` | *Per me si va* (3:1) |
+| `nonfinite` | *a trattar* (1:8) |
+| `verbless_head` | *E io a lui:* (1:130) |
+
+`skel.pro_drop_features` gives the person and number. A conjunct without a finite verb takes them
+from the clause it is coordinated with, as in *semo perduti, e sol di tanto offesi* (4:41).
 
 ### Phrase Bracketing (`phrase.py`)
 
@@ -120,12 +186,57 @@ A constituent interrupted by another (hyperbaton) is split into pieces joined by
 19: (Allor) (fu {0}) (la paura {1}) (un poco) ({0} queta),
 ```
 
-Labels are allocated over the whole canto, so a line range may show brackets opened or closed outside it. The source's own parentheses (*Purg.* 14:108, 16:144, 32:14–15) are shown as `[` `]`. `--format json` gives `{"lines": [{"no", "bracketed"}], "phrases": [Phrase.to_dict()]}`. See the [phrase bracketing guide](../docs/PHRASE_BRACKETING.md) for the full derivation rules, concentric gap behavior and dependency auditing workflow.
+`c.phrases(start, end)` and `c.bracketed(start, end)` widen the range to its enclosing parse units and return all their lines, so every bracket closes and labels start at `{0}`. `text phrase` prints exactly the requested lines, which may show brackets opened or closed outside them. The source's own parentheses (*Purg.* 14:108, 16:144, 32:14–15) are shown as `[` `]`. `--format json` gives `{"lines": [{"no", "bracketed"}], "phrases": [Phrase.to_dict()]}`. See the [phrase bracketing guide](../docs/PHRASE_BRACKETING.md) for the full derivation rules, concentric gap behavior and dependency auditing workflow.
+
+### Glossary (`glossary.py`)
+
+Three TSV tables under `resources/glossary/` say what names, content lemmas and non-Italian spans
+mean. **The tables are not in the repository yet** ([plan](../PLAN.md)). Until then the readers
+raise `FileNotFoundError`, `hashes()` has no `glossary` key and `check` says it skipped them.
+
+| File | Columns | Must cover |
+| :--- | :--- | :--- |
+| `entities.tsv` | `canonical`, `category`, `en`, `ja`, `gloss` | Every `(canonical, category)` pair |
+| `lexicon.tsv` | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` | Every noun, verb, adjective and adverb lemma |
+| `foreign.tsv` | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en` | Every token with the `FOREIGN` note, once |
+
+- Files are UTF-8 in NFC with a header, LF line ends and a final newline. Cells have no
+  surrounding space.
+- A fused token counts by component, so *Rispuosemi* needs the verb `rispondere`. Lemmas of
+  `FOREIGN` tokens are included.
+- Senses of a `(lemma, pos)` pair are numbered 1, 2, … in file order.
+- `flags` is a comma-separated list of `archaic`, `latinism`, `poetic`, `gallicism`, `realm_term`,
+  `false_friend:<modern sense>` and, on verbs, `verb:<class>` with a lowercase class name.
+- `text` quotes the source from the first to the last token, punctuation included. A row can also
+  cover tokens without the note, such as *Inf.* 7:1.
+
+```python
+g = canto("inferno", 1).glossary()
+g.entities(1, 12)                # each query takes an optional inclusive line range
+g.lexicon(1, 12)                 # {(lemma, pos): (LemmaSense, ...)}
+g.foreign()
+g.false_friends(); g.archaic(); g.realm_terms(); g.flagged("verb:speech")
+g.token_senses(67, 1)            # senses of each content component of one token
+```
+
+`c.hashes()["glossary"]` covers only the rows attested in that canto and ignores row order.
+Editing a gloss leaves the other eight hashes, and the glossary hash of every canto without that
+entry, unchanged.
+
+`dante-corpus check` validates installed tables and requires full coverage. To check a draft, put
+`--glossary-root` before the command. Missing files, rows and descriptions are then listed as
+pending, while malformed or unknown rows still fail. With a selection of cantos, coverage is
+limited to them and rows for other cantos are not reported as unknown.
+
+```bash
+uv run dante-corpus --glossary-root path/to/draft check
+uv run dante-corpus --glossary-root path/to/draft text glossary inferno 1:1-3
+```
 
 ### Hashes & Tokenizer (`hashes.py`, `tokenizer.py`)
 
-- `hashes.py`: `LAYERS = ("text", "morph", "np", "dep", "skel", "case", "entity", "quotes")`, `artifact_path()`, `artifact_bytes()`, `artifact_hash()`, `canto_hashes()`. A `quotes` hash covers only the canto's `<canto n="N">` element of the canticle XML.
-- `tokenizer.py`: `tokenize(text)` (keeps trailing apostrophes with preceding token, leading apostrophes with following token) and `has_alpha(text)`.
+- `hashes.py`: `LAYERS = ("text", "morph", "np", "dep", "skel", "case", "entity", "quotes")`, `artifact_path()`, `artifact_bytes()`, `artifact_hash()`, `canto_hashes()`. `canto_hashes()` and `c.hashes()` add a `glossary` key when the tables exist; it is not one of `LAYERS`. A `quotes` hash covers only the canto's `<canto n="N">` element of the canticle XML.
+- `tokenizer.py`: `tokenize(text)` (keeps trailing apostrophes with preceding token, leading apostrophes with following token), `token_spans(text)` (alphabetic tokens with their columns) and `has_alpha(text)`.
 
 ---
 

@@ -9,7 +9,7 @@ from .._paths import tsv_path as artifact_path
 from ..case import SLOT_SEP
 from ..dep import DepRow
 from ..entity import EntityMention, mention_exits, mention_tokens
-from ..morph import MorphRow, read_table, strip_word_punct
+from ..morph import FINITE_MOODS, MorphRow, is_verbal, read_table, strip_word_punct
 from ..np import NPSpan
 from ..tokenizer import has_alpha, tokenize
 from .derive import _AUX_DEPRELS, _case_supports_role, is_verb_pos
@@ -20,6 +20,7 @@ from .models import (
     _row_sort_key,
     canon_header,
 )
+from .props import proposition
 
 
 def _alpha_tokens(text: str) -> list[str]:
@@ -289,8 +290,9 @@ def pro_drop_features(
     morph_idx: dict[tuple[int, int], MorphRow],
     children_idx: dict[tuple[int, int], list[DepRow]],
 ) -> str:
-    """Person/number of a pro-drop ∅ subject, from the predicate's own morphology or its
-    finite aux/cop child. Not stored — recoverable from morphology and dependencies at serve time.
+    """Person/number of a pro-drop ∅ subject, from the predicate's own morphology, its
+    finite aux/cop child, or the finite clause it is coordinated with (`_conj_finite_donor`).
+    Not stored — recoverable from morphology and dependencies at serve time.
     """
     own = morph_idx.get((pred.line, pred.token))
     if own and own.person:
@@ -309,7 +311,80 @@ def pro_drop_features(
                     if cm and cm.person:
                         return " ".join(f for f in (cm.person, cm.number) if f)
             break
+    donor = _conj_finite_donor((pred.line, pred.token), morph_idx, children_idx)
+    if donor is not None:
+        dm = morph_idx[donor[1]]
+        return " ".join(f for f in (dm.person, dm.number) if f)
     return ""
+
+
+def _finite_carrier(
+    pos: tuple[int, int],
+    morph_idx: dict[tuple[int, int], MorphRow],
+    children_idx: dict[tuple[int, int], list[DepRow]],
+) -> tuple[int, int] | None:
+    """The finite verb of the clause headed at `pos`: the head itself or its aux/cop child."""
+    kids = [(k.line, k.token) for k in children_idx.get(pos, ()) if k.deprel in _AUX_DEPRELS]
+    for p in (pos, *kids):
+        row = morph_idx.get(p)
+        if row is not None and is_verbal(row.pos) and row.mood in FINITE_MOODS:
+            return p
+    return None
+
+
+def _conj_finite_donor(
+    pos: tuple[int, int],
+    morph_idx: dict[tuple[int, int], MorphRow],
+    children_idx: dict[tuple[int, int], list[DepRow]],
+) -> tuple[tuple[int, int], tuple[int, int]] | None:
+    """(first conjunct, finite verb) whose person and number the conjunct at `pos` shares.
+
+    Walks `conj` edges upward to the nearest finite clause: a shared auxiliary or copula
+    (`semo perduti, e ... offesi`, inferno 4:41), or a finite head carrying the clause on
+    (`china ... e non torcer`, 31:126, a negative imperative). A nominal conjunct is a separate
+    participant and a conjunct with its own auxiliary has its own clause, so neither inherits.
+    """
+    own = morph_idx.get(pos)
+    if own is None or any(p.endswith(("noun", "pronoun")) for p in own.pos.split("+")[:1]):
+        return None
+    if any(k.deprel in _AUX_DEPRELS for k in children_idx.get(pos, ())):
+        return None
+    parents = {(k.line, k.token): head for head, kids in children_idx.items()
+               for k in kids if k.deprel == "conj"}
+    seen = {pos}
+    while (pos := parents.get(pos)) is not None and pos not in seen:
+        seen.add(pos)
+        carrier = _finite_carrier(pos, morph_idx, children_idx)
+        if carrier is not None:
+            return pos, carrier
+    return None
+
+
+def implicit_subject_kind(
+    pred: SkelTuple,
+    dep_idx: dict[tuple[int, int], DepRow],
+    kids_idx: dict[tuple[int, int], list[DepRow]],
+    morph_idx: dict[tuple[int, int], MorphRow],
+    case_idx: dict[tuple[int, int], str] | None = None,
+) -> str:
+    """Why the stored subject of `pred` is `(0, 0)`. Derived, never stored.
+
+    - `""` — the predicate has an explicit subject, or no subject row at all;
+    - `"finite_pro_drop"` — a finite verb, its own or shared through `conj`, carries the person;
+    - `"impersonal"` — the finite clause has no subject to recover (`Per me si va`, inferno 3:1);
+    - `"nonfinite"` — an infinitive, gerund or participle clause;
+    - `"verbless_head"` — no verb in the clause (`E io a lui:`, 1:130), where the head may itself
+      be the participant.
+    """
+    if not any(a.role == "subj" and (a.line, a.token) == (0, 0) for a in pred.args):
+        return ""
+    prop = proposition(pred, dep_idx, kids_idx, morph_idx, case_idx)
+    if prop.mood not in FINITE_MOODS:
+        donor = _conj_finite_donor((pred.line, pred.token), morph_idx, kids_idx)
+        if donor is None:
+            return "nonfinite" if prop.mood else "verbless_head"
+        prop = proposition(donor[0], dep_idx, kids_idx, morph_idx, case_idx)
+    return "impersonal" if prop.voice == "impersonal" else "finite_pro_drop"
 
 
 # --- Artifact I/O --------------------------------------------------------------------

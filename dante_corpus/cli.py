@@ -7,6 +7,7 @@ from . import api
 from ._transaction import Conflict
 from . import case as _case
 from . import dep as _dep
+from . import glossary as _glossary
 from . import skel as _skel
 
 
@@ -350,6 +351,32 @@ def _entity_rows(
     return "\n".join(out)
 
 
+def _glossary_rows(lines: tuple[api.Line, ...], glossary: api.CantoGlossary) -> str:
+    """Each verse with the entries that first occur there within the selected range."""
+    seen: set[object] = set()
+    out: list[str] = []
+
+    def add(key: object, text: str) -> None:
+        if key not in seen:
+            seen.add(key)
+            out.append(f"    {text}")
+
+    for line in lines:
+        out.append(f"{line.no}: {line.text}")
+        for g in glossary.entities(line.no, line.no):
+            names = " / ".join(x for x in (g.en, g.ja) if x)
+            add(g, f"[{g.canonical}] {g.category}  {names}: {g.gloss}")
+        for g in glossary.foreign(line.no, line.no):
+            add(g, f"<{g.text}> {g.lang}  {g.gloss_en}")
+        for (lemma, pos), senses in glossary.lexicon(line.no, line.no).items():
+            shown = "; ".join(
+                f"{s.sense_id}. {s.gloss_en}" + (f" {{{', '.join(s.flags)}}}" if s.flags else "")
+                for s in senses
+            )
+            add((lemma, pos), f"{lemma} ({pos})  {shown}")
+    return "\n".join(out)
+
+
 def _dump_json(data: object) -> None:
     json.dump(data, sys.stdout, ensure_ascii=False, indent=2)
     sys.stdout.write("\n")
@@ -362,9 +389,11 @@ def _add_format_argument(parser: argparse.ArgumentParser, *choices: str, default
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="dante-corpus")
     parser.add_argument("--annotation-root", type=Path, help="Read annotations from a token JSONL tree")
+    parser.add_argument("--glossary-root", type=Path,
+                        help="Read glossary tables from a staged directory; check then accepts gaps")
     roots = parser.add_subparsers(dest="root", required=True)
 
-    check = roots.add_parser("check", help="Validate all six views of JSONL")
+    check = roots.add_parser("check", help="Validate all six views of JSONL and any glossary tables")
     check.add_argument("canticle", nargs="?", choices=api.VALID_CANTICLES)
     check.add_argument("-c", "--cantos")
 
@@ -416,6 +445,11 @@ def build_parser() -> argparse.ArgumentParser:
     names.add_argument("canticle")
     names.add_argument("reference", help="canto or canto:start-end")
     _add_format_argument(names, "text", "json", "tsv", default="text")
+
+    glossary = text_sub.add_parser("glossary", help="Show entity, lemma and foreign-span glosses")
+    glossary.add_argument("canticle")
+    glossary.add_argument("reference", help="canto or canto:start-end")
+    _add_format_argument(glossary, "text", "json", default="text")
 
     hash_parser = roots.add_parser("hash")
     hash_parser.add_argument("canticle")
@@ -470,7 +504,16 @@ def _handle_text(args: argparse.Namespace) -> int:
         return 0
 
     canto_no = int(str(args.reference).split(":")[0])
-    canto = api.canto(args.canticle, canto_no, annotation_root=args.annotation_root)
+    canto = api.canto(args.canticle, canto_no, annotation_root=args.annotation_root,
+                      glossary_root=args.glossary_root)
+    if args.action == "glossary":
+        glossary = canto.glossary()
+        if args.format == "json":
+            _dump_json(glossary.to_dict(lines[0].no, lines[-1].no))
+        else:
+            print(_glossary_rows(lines, glossary))
+        return 0
+
     if args.action == "morph":
         data = canto.morph()
         selected = [(line, data.get(line.no, ())) for line in lines]
@@ -581,7 +624,8 @@ def _handle_text(args: argparse.Namespace) -> int:
 
 
 def _handle_hash(args: argparse.Namespace) -> int:
-    data = api.canto(args.canticle, args.canto, annotation_root=args.annotation_root).hashes()
+    data = api.canto(args.canticle, args.canto, annotation_root=args.annotation_root,
+                     glossary_root=args.glossary_root).hashes()
     if args.format == "json":
         _dump_json(data)
     else:
@@ -613,6 +657,27 @@ def _handle_canto(args: argparse.Namespace) -> int:
     raise ValueError(f"unknown canto action: {args.action}")
 
 
+def _check_glossary(attested: _glossary.Attested, root: Path | None, complete: bool) -> bool:
+    """Report on the glossary tables. A staged root may be incomplete, the installed one may not."""
+    staged = root is not None
+    if not _glossary.available(root):
+        if staged:
+            raise FileNotFoundError(f"no glossary tables under {root}")
+        print("Glossary: no tables yet, not checked")
+        return True
+    issues = _glossary.check_tables(attested, root=root, complete=complete)
+    pending = [i for i in issues if i.pending and staged]
+    errors = [i for i in issues if not (i.pending and staged)]
+    for label, group in (("pending", pending), ("glossary", errors)):
+        for issue in group[:20]:
+            print(f"{label}: {issue}", file=sys.stderr)
+        if len(group) > 20:
+            print(f"{label}: {len(group) - 20} more", file=sys.stderr)
+    summary = f"Glossary: {len(errors)} errors"
+    print(f"{summary}, {len(pending)} pending" if staged else summary)
+    return not errors
+
+
 def _handle_check(args: argparse.Namespace) -> int:
     from .annotations import AnnotationStore
     from .editing import validate
@@ -621,6 +686,7 @@ def _handle_check(args: argparse.Namespace) -> int:
         raise ValueError("-c requires a canticle")
     store = AnnotationStore(args.annotation_root)
     checked = failed = 0
+    attested = _glossary.Attested()
     for name in (args.canticle,) if args.canticle else api.VALID_CANTICLES:
         numbers = api.select_cantos(name, args.cantos)
         count = api.CANTO_COUNTS[name]
@@ -629,7 +695,9 @@ def _handle_check(args: argparse.Namespace) -> int:
         for number in numbers:
             checked += 1
             try:
-                problems = validate(store.read(name, number).model)
+                model = store.read(name, number).model
+                problems = validate(model)
+                attested.add(api.Canto(name, number, model.source.lines(), model))
             except (OSError, ValueError, Conflict) as exc:
                 problems = (str(exc),)
             if problems:
@@ -637,7 +705,10 @@ def _handle_check(args: argparse.Namespace) -> int:
                 for problem in problems:
                     print(f"{name} {number}: {problem}", file=sys.stderr)
     print(f"Checked {checked} cantos, {failed} failed")
-    return int(bool(failed))
+    # A row matching nothing is an error only once every canto has been read.
+    complete = len(attested.texts) == sum(api.CANTO_COUNTS.values())
+    glossary_ok = _check_glossary(attested, args.glossary_root, complete)
+    return int(bool(failed) or not glossary_ok)
 
 
 def main(argv: list[str] | None = None) -> int:

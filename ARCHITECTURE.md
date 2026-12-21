@@ -169,6 +169,13 @@ Text uses the source file bytes. Speech uses the canto element of the
 canticle XML. A single file replacement can therefore leave several
 view hashes unchanged.
 
+Glosses of names, lemmas and foreign spans belong in static tables under
+`resources/glossary/`, outside the token records. The
+[glossary reader](dante_corpus/glossary.py) checks them against the
+annotations and hashes only the rows attested in a canto, so rewording a
+gloss does not affect the grammatical digests. The tables are
+[not populated yet](PLAN.md).
+
 The [proposition reader](dante_corpus/skel/props.py) derives grammatical
 attributes and clause links at query time. Dependency `xcomp` and predicate
 role `attr` answer different questions. The [predicate rules](docs/rules/RULES.md)

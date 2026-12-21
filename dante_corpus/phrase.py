@@ -170,8 +170,8 @@ def bracket(
 ) -> dict[int, str]:
     """Render each line (line-number -> text) with the constituents as parentheses and local
     labels `{n}` joining the pieces of a discontinuous constituent. Labels are allocated over the
-    whole canto, so a line range cut out of the result may leave brackets open at its edges. The
-    source's own parentheses are shown as `[` `]`."""
+    given lines. Pass complete parse units, as `Canto.bracketed(start, end)` does, to keep every
+    bracket closed. The source's own parentheses are shown as `[` `]`."""
     positions = sorted({p for ph in phrase_list for p in ph.tokens})
     order = {p: i for i, p in enumerate(positions)}
     size = {id(ph): len(ph.tokens) for ph in phrase_list}
