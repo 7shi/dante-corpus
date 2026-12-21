@@ -123,7 +123,7 @@ against the source and verifies canonical serialization.
 | Relation and head address | Dependent token | `dep()` |
 | Inclusive spans within a verse | Nominal head | `np_rows()` or nested `np()` |
 | Ordered roles and argument addresses | Predicate | `skel_rows()` or grouped `skel()` |
-| Mention end, category, type and canonical name | First token of the mention | `entities()` |
+| Mention end, category, type and canonical name | First token of the mention | `entities()` or `proper_nouns()` |
 
 The [in-memory model](docs/EDITING.md) groups aligned tokens
 into lines and analysis units. An address uses canticle, canto, verse and
@@ -131,6 +131,10 @@ token. Verse and token numbers start at one. Regrouping units preserves
 addresses. Changing tokenization requires realigning decisions. Nominal
 spans stay within a verse. Entity mentions can cross a unit boundary,
 so the editor also finds overlapping mentions owned by an earlier unit.
+Independently meaningful `proper` and `demonym` mentions (including
+adjectives of origin or planetary reference) can nest inside a longer
+periphrasis, and verbatim `WORK` titles or sung incipits retain
+intrinsic leading function words ([conventions](docs/rules/ANNOTATION.md#entity-mentions)).
 
 ## Reads and derived views
 
@@ -143,10 +147,16 @@ an explicit comparison tree for offline migration only. Text-only
 operations use `source_canto` or `ref` and can run before annotations exist.
 
 `Canto.proper_nouns()` selects `proper` and `demonym` mentions from
-`Canto.entities()` after entity IDs have been assigned. The CLI command
-`text proper-noun --format tsv` groups their surface forms by starting
-verse, retaining empty verses. Correct the entity mentions in an
-`EditSession`. The entity digest covers the inputs to this derived view.
+`Canto.entities()` after entity IDs have been assigned, replacing the
+retired standalone `proper_noun/` seed (preserved at `37936fc`) so surface
+name lists cannot drift from reviewed entity identity. Nested names and
+demonymic adjectives inside periphrases appear in source order alongside
+standalone names, and [span checks](dante_corpus/entity.py) keep leading
+prepositions or articles only when they belong to a verbatim `WORK` title
+or incipit. The CLI command `text proper-noun --format tsv` groups
+surface forms by starting verse, retaining empty verses. Correct the
+entity mentions in an `EditSession`. The entity digest covers the inputs
+to this derived view.
 
 Skeleton queries group stored roles. Running the [derivation rules](dante_corpus/skel/derive.py)
 is a separate step used for comparison and correction. A reviewed
@@ -272,24 +282,37 @@ omissions even where mechanical derivation offers a valid alternative.
 
 ## Transfer beyond Dante
 
-This repository remains specific to the *Commedia*. The [transfer
-experiment](experiments/TRANSFER.md) separates reusable proposal logic from
-[Italian conventions](dante_corpus/italian.py) and edition-specific
-coordinates, spelling and entity identities. The [Petrarch pilot](experiments/petrarch/README.md)
-tests that distinction on another author.
+This repository remains specific to the *Commedia*, serving both as a
+finished reference corpus and as an architectural prototype for
+integrated multi-layer annotation. The [transfer experiment](experiments/TRANSFER.md)
+separates reusable proposal logic from [Italian conventions](dante_corpus/italian.py)
+and edition-specific coordinates, spelling and entity identities. The
+[Petrarch pilot](experiments/petrarch/README.md),
+[RVF 2 benchmark](experiments/petrarch/BENCHMARK.md) and
+[RVF 3–4 timing study](experiments/petrarch/TIMING_STUDY.md) test that
+distinction on another author.
 
-For another work, document the edition and normalization first. Reserve
-whole passages before tuning rules. Where feasible, pilot 100–300
-sentences covering dialogue, variant spellings and difficult constructions.
-Expand the lexicon in reviewed batches. Check counterexamples before
-turning recurring corrections into rules. Audit missing and extra spans
-and predicates, freeze the source, rule, lexicon and decision versions,
-and verify offline reproduction.
+Across those *Canzoniere* sonnets, lexicon preferences, deterministic
+derivation and LLM drafts handle routine forms and local attachments,
+but one-shot generation does not pass unedited: context-dependent
+homographs, archaic spellings, implicit subjects and poetic word order
+consistently leave tokens requiring adjudication. Scaling this approach
+to other works therefore depends on making post-draft revision fast and
+reliable rather than expecting a single model pass to be final. The
+mechanisms prototyped here—token-owned edits whose
+[update policy](docs/EDITING.md#update-policy) refreshes mechanical
+consequences while protecting exceptions, sparse unit patches with
+immediate validation ([workflow](docs/WORKFLOW.md#shared-correction-cycle)),
+[guided review](tools/review/EXPERIMENT.md) and blind disagreement
+sheets—establish that foundation.
 
-Report coverage, agreement by field, unresolved decisions, corrections
-per thousand tokens, review time and model cost separately for within-work
-and cross-work evaluation. The [RVF 2 benchmark](experiments/petrarch/BENCHMARK.md)
-describes the outstanding independent timing study.
+For another work, document the edition and normalization first, reserve
+whole passages before tuning rules, expand the lexicon in reviewed
+batches, and report coverage, agreement, corrections per thousand tokens,
+review time and model cost separately for within-work and cross-work
+evaluation. In `dante-corpus`, Petrarch remains a bounded feasibility
+check; reusable generalization and workflow tooling belong to separate
+projects.
 
 ## Implementation history
 
@@ -297,12 +320,15 @@ describes the outstanding independent timing study.
 | --- | --- |
 | 1–2. Identify reproducible fields and independent judgments | [Inventory](experiments/INVENTORY.md) and [reconstruction](experiments/RECONSTRUCTION.md) |
 | 3–4. Edit related decisions together and recover interrupted saves | [Shared model](docs/EDITING.md#ownership-and-decisions), [incremental editing](docs/EDITING.md#update-policy) and [round-trip tests](tests/test_analysis.py) |
-| 5. Measure reuse on held-out passages | [Dante transfer](experiments/TRANSFER.md) and [Petrarch](experiments/petrarch/README.md) |
+| 5. Measure reuse on held-out passages | [Dante transfer](experiments/TRANSFER.md), [Petrarch](experiments/petrarch/README.md) and [timing study](experiments/petrarch/TIMING_STUDY.md) |
 | 6. Select one record per token for local edits | [Verse experiment](experiments/STORAGE.md) and [token storage comparison](experiments/TOKEN_BENCHMARK.md) |
 | 7.1–7.3. Exercise construction on Inferno 1 | [Cold start](experiments/BOOTSTRAP.md), [refinement](experiments/REFINE.md) and [workflow](docs/WORKFLOW.md) |
 | 7.4–7.5. Convert all cantos and switch readers and writers | [Migration record](docs/history/migration/MIGRATION.md), [store](dante_corpus/annotations.py), [reader comparison](tools/migration/read_parity.py) and [isolated editing](docs/EDITING.md#editing-a-jsonl-copy) |
 | 7.6–7.7. Retire the former layout and verify a fresh checkout | [Retirement](docs/history/migration/RETIREMENT.md) and [checkout verification](docs/history/migration/VERIFICATION.md) |
 | 8. Connect rules, correction history and review | [Review workflow](docs/WORKFLOW.md#evaluate-a-proposed-reading), [verification](docs/VERIFICATION.md) and [review experiment](tools/review/EXPERIMENT.md) |
+| 9. Derive proper nouns from reviewed entity mentions and retire the standalone seed | [Entity conventions](docs/rules/ANNOTATION.md#entity-mentions), [mention validator](dante_corpus/entity.py) and [API reference](dante_corpus/README.md) |
 
-Commit `541aca1` preserves the original directories and drivers. For the
-earlier architecture use `git show 541aca1:ARCHITECTURE.md`.
+Commit `541aca1` preserves the original per-layer directories and
+drivers (use `git show 541aca1:ARCHITECTURE.md` for the earlier
+architecture). Commit `37936fc` preserves the standalone `proper_noun/`
+seed before its retirement into `Canto.proper_nouns()`.

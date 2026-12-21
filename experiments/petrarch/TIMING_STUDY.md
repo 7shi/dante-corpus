@@ -98,6 +98,8 @@ unmeasured).
 
 On this two-sonnet sample, adding unanimous neighbor preferences (`combined`)
 did not improve agreement or reduce model turn time over `unique` alone,
-consistent with the offline RVF 2 benchmark. Larger samples with provider
-token counts and timed human adjudication remain needed before generalizing
-to a workflow decision.
+consistent with the offline RVF 2 benchmark, and one-shot model drafts still
+left context-dependent items requiring adjudication. Within `dante-corpus`,
+this pilot completes the bounded Petrarch transfer check; broader cross-work
+generalization and workflow optimizations for reviewing and correcting LLM
+drafts belong to separate projects.
