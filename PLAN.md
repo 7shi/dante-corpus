@@ -124,7 +124,7 @@ pinned `Canto` snapshot.
 
 ### 3. Decomposed `CaseSlot` view (`case.py`, `api.py`)
 
-- **Problem**: `c.case()` holds 13,536 pronoun slots across the corpus,
+- **Problem**: `c.case()` holds 13,532 pronoun slots across the corpus,
   including fused tokens (`Rispuosemi` = 3sg verb + 1sg dative `+mi`; `sen` =
   `reflexive+ablative`), 2,974 `relative pronoun` slots (22.0%, whose
   antecedent is syntactic via `acl:relcl`), ~1,700 non-argument/passive/
