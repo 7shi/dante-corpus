@@ -2,6 +2,8 @@
 
 from dataclasses import replace
 
+import pytest
+
 from dante_corpus import api, dep, morph
 
 
@@ -440,3 +442,25 @@ def test_remaining_passive_and_impersonal_fused_verbs_and_par1():
         "trarre+si", "verb+pronoun", "infinitive", "", "",
     )
     assert next(r.case for r in purg2.case()[76] if r.token == 6) == "reflexive"
+
+
+@pytest.mark.parametrize("canticle, number, line, token", [
+    ("inferno", 12, 99, 4),
+    ("purgatorio", 29, 28, 4),
+    ("paradiso", 7, 41, 1),
+    ("paradiso", 30, 69, 2),
+])
+def test_conditional_se_is_not_a_reflexive_pronoun(canticle, number, line, token):
+    c = api.canto(canticle, number)
+    form = c.morph()[line][token - 1]
+    assert (form.lemma, form.pos, form.person) == ("se", "conjunction", "")
+    assert c.dep()[line][token - 1].deprel == "mark"
+    assert token not in {row.token for row in c.case().get(line, ())}
+    assert token not in {span.head for span in c.np_rows()[line]}
+
+
+def test_repeated_imperative_tra_is_trarre():
+    rows = api.canto("inferno", 29).morph()
+    first, second = rows[125][4], rows[130][1]
+    assert (first.word, second.word) == ("Tra'", "tra'")
+    assert second.to_dict() == {**first.to_dict(), "word": "tra'"}

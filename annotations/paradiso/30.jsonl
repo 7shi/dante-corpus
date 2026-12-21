@@ -471,7 +471,7 @@
 {"line":68,"token":4,"word":"miro","lemma":"miro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[68,5]}}
 {"line":68,"token":5,"word":"gurge","lemma":"gorgo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[68,1]},"np":[{"start":4,"end":5,"order":1}]}
 {"line":69,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[69,8]}}
-{"line":69,"token":2,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"mark","head":[69,4]}}
+{"line":69,"token":2,"word":"s'","lemma":"se","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[69,4]}}
 {"line":69,"token":3,"word":"una","lemma":"uno","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[69,4]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":69,"token":4,"word":"intrava","lemma":"intrare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[69,8]},"predicate":[{"role":"subj","target":[69,3]}]}
 {"line":69,"token":5,"word":"un'","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[69,6]}}

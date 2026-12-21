@@ -183,7 +183,7 @@
 {"line":28,"token":1,"word":"sotto","lemma":"sotto","pos":"preposition","dep":{"rel":"case","head":[28,3]}}
 {"line":28,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[28,3]}}
 {"line":28,"token":3,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[28,5]},"np":[{"start":2,"end":3,"order":0}]}
-{"line":28,"token":4,"word":"se","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"mark","head":[28,5]},"np":[{"start":4,"end":4,"order":1}]}
+{"line":28,"token":4,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[28,5]}}
 {"line":28,"token":5,"word":"divota","lemma":"devoto","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"advcl","head":[30,1]}}
 {"line":28,"token":6,"word":"fosse","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"aux","head":[28,5]}}
 {"line":28,"token":7,"word":"stata","lemma":"essere","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"cop","head":[28,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[28,5]},{"role":"obl:sotto","target":[28,3]}]}
