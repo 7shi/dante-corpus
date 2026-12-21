@@ -1,48 +1,256 @@
-# Maintenance priorities
+# Plan: Serve-time query helpers and lexical glossary
 
-`dante-corpus` has achieved its primary goal as a complete, reviewed
-six-layer corpus of Dante's *Divina Commedia* and as a prototype for
-token-owned annotation, deterministic derivation and transactional
-editing. The repository is now in maintenance mode. See the
-[architecture](ARCHITECTURE.md) for scope and the [review workflow](docs/WORKFLOW.md#evaluate-a-proposed-reading)
-for evaluating proposed changes.
+`dante-corpus` has completed its primary six-layer morphosyntactic and entity
+annotations across all 100 cantos (`annotations/<canticle>/NN.jsonl`, schema
+`token-v1`). See [ARCHITECTURE.md](ARCHITECTURE.md) for the current storage and
+validation model, [dante_corpus/README.md](dante_corpus/README.md) for the API,
+and [docs/WORKFLOW.md](docs/WORKFLOW.md#evaluate-a-proposed-reading) for
+reviewing annotation fixes.
 
-## Annotation review
+The next milestone extends `dante-corpus` in two coordinated, non-breaking
+steps so downstream analysis and translation projects (`dante-analyze`,
+`dante-dravidian`, `dante-la-el`) can consume both syntactic structure and
+14th-century lexical/encyclopedic meaning without circular repository
+dependencies or churn to the frozen `token-v1` files:
 
-- Check disagreements reported by readers against the source. A report
-  should include an address, the observed reading and the proposed
-  interpretation. Compare similar constructions before changing a rule.
-- The [voice and fused-slot follow-up](docs/history/REFLEXIVES.md#voice-and-fused-slot-follow-up)
-  and the [bracket-census triage](docs/history/skel/CORRECTIONS.md#46-the-two-senses-and-the-bracket-census)
-  resolved read-time component span selection, passive/impersonal D11
-  obliques, remaining passive voice notes on separate and fused `si`
-  forms, and seven overlapping-gap attachment errors (70 hyperbaton and
-  quoted-speech flags remain).
-- Proper names and demonyms now derive directly from reviewed entity
-  mentions via `Canto.proper_nouns()`, retiring the standalone
-  `proper_noun/` seed (preserved at `37936fc`), adding nested names and
-  origin adjectives inside longer descriptions across 31 cantos, and
-  preserving intrinsic leading function words in verbatim work incipits.
+1. **Phase 1 — Syntactic & geometric serve-time API + glossary schema** (in
+   this repository).
+2. **Phase 2 & 3 — Lexical & entity glossary ingestion** (compiled offline from
+   public-domain scholarly editions in `../dante-la-el/glossary/`, then
+   committed here as static CC0 tables under `resources/glossary/` and checked
+   by `dante-corpus check`).
 
-## Evaluation
+---
 
-- The [paired review pilot](tools/review/EXPERIMENT.md) was expanded with
-  four fresh held-out passages (`--suite holdout`) under the revised
-  [guide](tools/review/GUIDE.md) (3/4 vs 1/4 diagnoses, 3 vs 7 unsupported
-  findings, and one independent corpus fix at *Purg.* 2:76.6 *trarresi*).
-- Keep experiments on transfer separate from Dante's accepted text.
-  The [Petrarch pilot](experiments/petrarch/README.md),
-  [RVF 2 benchmark](experiments/petrarch/BENCHMARK.md) and harness-backed
-  [RVF 3–4 timing study](experiments/petrarch/TIMING_STUDY.md) complete
-  the bounded transfer check in this repository: one-shot lexicon and
-  LLM drafts supply a useful starting baseline but still require
-  contextual revision. Generalizing the pipeline to other works and
-  streamlining the post-draft review and correction loop belong to
-  separate projects.
+## Architectural boundaries
 
-## Consumer responsibilities
+- **Zero upstream repository dependencies**: `dante-corpus` remains the root of
+  the workspace dependency DAG (`pyproject.toml` never depends on
+  `dante-la-el` or `dante-analyze`). Semantic tables compiled in
+  `../dante-la-el/glossary/` enter `dante-corpus` strictly as self-contained
+  static files validated offline by `dante-corpus check`.
+- **Preserve `token-v1` and existing view hashes**: Neither Phase 1 nor Phase 3
+  alters `annotations/<canticle>/NN.jsonl` or the eight existing `c.hashes()`
+  digests (`text`, `morph`, `np`, `dep`, `skel`, `case`, `entity`, `quotes`).
+  Glossary data lives under `resources/glossary/` with its own independent
+  `"glossary"` hash so wording refinements never invalidate grammatical caches.
+- **Lexical & encyclopedic semantics vs. discourse interpretation**:
+  - *In scope for `dante-corpus`*: what a content lemma, foreign quotation,
+    technical Dantean term, or `(canonical, category)` entity means (including
+    Old Tuscan false friends such as *piaggia*, *parenti*, *noia*, *onesto*,
+    *terra*, *villa*, *salute*), plus objective English/Japanese entity names
+    and one-line identifying glosses.
+  - *Out of scope (downstream responsibilities)*: political/theological
+    allegory, scene segmentation, discourse coreference of pronouns/pro-drops/
+    role NPs, speaker/addressee resolution on ambiguous quotes, narrative
+    frames (`literal`/`reported`/`prophecy`/`simile`), knowledge graphs, and
+    translation locks (`dante-analyze`).
 
-Translation choices, discourse-wide coreference, semantic graphs,
-thematic roles, allegorical interpretation and theological commentary
-belong to downstream projects. Consumers can use the stable token
-coordinates and view hashes to identify the readings they evaluated.
+---
+
+## Cold-start checklist (for a fresh branch/session)
+
+```bash
+uv sync
+make check
+uv run pytest -q
+```
+
+Read before coding:
+- [ARCHITECTURE.md](ARCHITECTURE.md) and [dante_corpus/README.md](dante_corpus/README.md)
+- [dante_corpus/api.py](dante_corpus/api.py), [dante_corpus/phrase.py](dante_corpus/phrase.py),
+  [dante_corpus/case.py](dante_corpus/case.py), [dante_corpus/morph.py](dante_corpus/morph.py),
+  [dante_corpus/entity.py](dante_corpus/entity.py), and [dante_corpus/skel/io.py](dante_corpus/skel/io.py)
+- Companion plans: `../dante-la-el/glossary/PLAN.md` and
+  `../dante-analyze/REARCHITECTURE.md`
+
+---
+
+## Phase 1A — Serve-time syntactic & geometric helpers
+
+All four additions below are deterministic, zero-LLM projections over the
+pinned `Canto` snapshot.
+
+### 1. Parse-unit ranges and unit-scoped phrase bracketing (`api.py`, `phrase.py`)
+
+- **Problem**: `Canto` already holds `self._snapshot` (`CantoAnalysis`), yet
+  callers must call `analysis.load(canticle, number)`—re-reading and decoding
+  the JSONL file from disk—to inspect parse-unit boundaries. Meanwhile,
+  `c.bracketed()` allocates `{0}`, `{1}` discontinuity labels across the entire
+  canto, so slicing a unit range `[u_start, u_end]` can start at `{1}` from an
+  earlier open gap.
+- **Additions**:
+  - Expose `c.unit_ranges() -> tuple[tuple[int, int], ...]` and
+    `c.enclosing_unit_range(start_line: int, end_line: int) -> tuple[int, int]`
+    on `Canto`.
+  - Add optional `start: int = 1, end: int | None = None` to
+    `c.phrases(start, end)` and `c.bracketed(start, end)`, scoping to the
+    enclosing parse units of `[start, end]` so every constituent bracket closes
+    cleanly and `{n}` labels always start at `{0}` within the slice.
+
+### 2. Token-coordinate `QuoteSpan` geometry and syntactic quote frames (`quotes.py`, `api.py`)
+
+- **Problem**: Annotation layers address 1-based `(line, token)` coordinates,
+  whereas `QuoteSpan` uses 0-based character columns `(start_col, end_col)`
+  (and character-offset tokenization is duplicated between
+  `entity.alpha_token_offsets` and `np.token_spans`). Line-only containment
+  cannot separate in-quote tokens from outside reporting tokens on single-line
+  speeches (e.g. *Inf.* 1:65 `«Miserere di me», gridai a lui`: `65.1 Miserere`
+  is inside `1:65`, `65.4 gridai` is outside). Across all 1,222 `QuoteSpan`s,
+  1,147 carry a syntactic `dep` edge crossing the quote boundary, including
+  ~140 elliptical nominal/pronoun speaker heads (*Inf.* 1:130 `E io a lui:`,
+  *Inf.* 3:34 `Ed elli a me:`) where the pronoun/noun itself is `root`
+  governing `ccomp` inside the quote and `obl:a` outside.
+- **Additions**:
+  - Unify character-span tokenization on `Line.token_spans -> tuple[tuple[str, int, int], ...]`
+    (`(token, start_col, end_col)`).
+  - Add `dante_corpus/quotes.py` (re-exported on `Canto` / package root):
+    - `walk_quotes(spans)` — depth-first `(span, depth)` iterator.
+    - `quote_tokens(canto, span, *, own: bool = False) -> tuple[tuple[int, int], ...]`
+      — 1-based `(line, token)` positions strictly inside `span` (excluding
+      nested child quotes when `own=True`).
+    - `enclosing_quote(canto, pos: tuple[int, int]) -> QuoteSpan | None` —
+      innermost `QuoteSpan` containing token `pos`.
+    - `quote_frame(canto, span) -> QuoteFrame` — purely syntactic cues for
+      `span` from `dep` + `skel` + `morph` + `case`:
+      - boundary-crossing reporting links (`verbal_inquits` with their `skel`
+        `subj` and `iobj`/`obl:a` argument coordinates, distinguished from
+        `elliptical_speakers` where the nominal/pronoun head token itself is
+        the speaker expression and its `iobj`/`obl:a` child is the addressee);
+      - `vocatives`: `dep` `vocative` / `case` `vocative` token coordinates in
+        `span`'s `own` region;
+      - `first_person` and `second_person`: 1st/2nd-person pronoun slots and
+        finite `pro_drop` predicates in `span`'s `own` region.
+
+### 3. Decomposed `CaseSlot` view (`case.py`, `api.py`)
+
+- **Problem**: `c.case()` holds 13,536 pronoun slots across the corpus,
+  including fused tokens (`Rispuosemi` = 3sg verb + 1sg dative `+mi`; `sen` =
+  `reflexive+ablative`), 2,974 `relative pronoun` slots (22.0%, whose
+  antecedent is syntactic via `acl:relcl`), ~1,700 non-argument/passive/
+  impersonal reflexives (where fused `verb+pronoun` rows carry the *verb's*
+  `deprel` rather than `expl`), and adverbial `ci`/`vi`/`ne` slots.
+- **Additions**:
+  - Define `CaseSlot(line, token, slot_idx, word, lemma, pos, case, person, number, gender, is_relative, antecedent, is_pleonastic, is_adverbial)`
+    and expose `c.case_slots() -> tuple[CaseSlot, ...]`:
+    - Routes standalone pronouns to `MorphRow` features and fused components to
+      `morph.clitic_features(lemma, case)`.
+    - Sets `is_relative` (`pos == "relative pronoun"`) with syntactic
+      `antecedent` coordinate when inside an `acl:relcl` clause.
+    - Sets `is_pleonastic` from `skel` + `skel.props`: passive/impersonal `si`,
+      or `case == "reflexive"` not cited as an argument (`obj`/`iobj`/`obl*`)
+      in `c.skel()` (handling both standalone `expl` like *Inf.* 1:2 `mi` and
+      fused `verb+pronoun` reflexives like `trarresi`).
+    - Sets `is_adverbial` when `lemma in ("ci", "vi", "ne")` and
+      `case in ("locative", "ablative", "genitive")`.
+
+### 4. `skel` implicit-subject (`subj == (0, 0)`) classification and `conj` features (`skel/io.py`)
+
+- **Problem**:
+  1. `pro_drop_features()` returns `""` on 14 coordinated predicates that share
+     a finite auxiliary/copula attached to the first conjunct (e.g. *Inf.* 4:41
+     `semo perduti, e sol di tanto offesi`).
+  2. Predicates with `subj == (0, 0)` mix ~3,700 finite verbal/copular
+     pro-drops with ~950 non-finite clauses (infinitives, gerunds,
+     participles), ~100 zero-subject impersonals (*Inf.* 3:1 `Per me si va`),
+     and ~232 verbless/elliptical nominal roots (*Inf.* 1:130 `E io a lui:`,
+     where `130.2 io` already has its own nominative `case` row).
+- **Additions**:
+  - Walk `conj` chains in `pro_drop_features()` to inherit shared finite
+    `aux`/`aux:pass`/`cop` features when the conjunct has none of its own.
+  - Add `skel.implicit_subject_kind(pred, dep_idx, kids_idx, morph_idx, case_idx) -> str`
+    returning `""` (explicit subject or no `subj=(0,0)`), `"finite_pro_drop"`,
+    `"nonfinite"`, `"impersonal"`, or `"verbless_head"`.
+
+---
+
+## Phase 1B — Glossary & lexicon schema, API, and validator (`glossary.py`)
+
+Define the schema, readers, independent hashing, and `dante-corpus check`
+validation hooks **before** Phase 2 extraction in `dante-la-el`, so the
+exporter targets a frozen contract.
+
+### Static files under `resources/glossary/`
+
+1. **`resources/glossary/entities.tsv`** — one row per distinct
+   `(canonical, category)` in `annotations/` (**1,254 rows**):
+   - Columns: `canonical`, `category`, `en`, `ja`, `gloss`
+   - Primary key: `(canonical, category)` (disambiguates homographs such as
+     `Sesto` `PERSON` vs. `Sesto` `PLACE`, and `Argo` `CREATURE` vs.
+     `Argo (nave)` `OTHER`).
+   - `en` / `ja`: standard English and Japanese names (`""` only while in
+     staged draft; non-empty required on final check).
+   - `gloss`: concise, neutral one-line identifying description (who/where/what
+     in historical, geographical, mythological, or cosmological terms; **no**
+     political/moral allegory).
+
+2. **`resources/glossary/lexicon.tsv`** — numbered lexical senses covering all
+   content `(lemma, pos)` pairs (`noun` 3,514, `verb` 1,890, `adjective` 1,520,
+   `adverb` 282 = **7,206 `(lemma, pos)` pairs**, one or more rows per lemma):
+   - Columns: `lemma`, `pos`, `sense_id`, `gloss_en`, `flags`
+   - Primary key: `(lemma, pos, sense_id)` where `sense_id` is `1`, `2`, … in
+     order for that `(lemma, pos)`.
+   - `gloss_en`: concise lexical gloss grounded in 14th-century Tuscan usage.
+   - `flags`: comma-separated structured tags from a closed prefix vocabulary
+     (`""` when none):
+     - `archaic`, `latinism`, `poetic`, `gallicism`
+     - `false_friend:<modern_sense>` (e.g. `noia`: `false_friend:boredom`;
+       `parenti`: `false_friend:relatives`; `piaggia`: `false_friend:beach`;
+       `onesto`: `false_friend:honest`)
+     - `realm_term` (structural terms of Hell, Purgatory, and Paradise:
+       `bolgia`, `girone`, `cornice`, `emisperio`, `contrappasso`, `veltro`, …)
+     - `verb:<class>` on verbs where applicable (`speech`, `perception`,
+       `motion`, `guidance`, `conflict`, `cognition`, …).
+
+3. **`resources/glossary/foreign.tsv`** — verse-anchored glosses for spans
+   carrying the `FOREIGN` morphology note (**68 tokens** across liturgical
+   Latin, Arnaut Daniel's Occitan in *Purg.* 26:140–147, *Inf.* 7:1, and
+   *Inf.* 31:67):
+   - Columns: `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`,
+     `lang`, `gloss_en`
+   - Primary key: `(canticle, canto, line, start_token, end_token)`, checked to
+     cover every `FOREIGN`-noted token in `morph()` with verbatim `text`.
+
+### API, CLI, and independent hashing
+
+- `dc.entity_glossary() -> dict[tuple[str, str], EntityGloss]`
+- `dc.lexicon() -> dict[tuple[str, str], tuple[LemmaSense, ...]]`
+- `c.glossary()` — canto-scoped view returning the `EntityGloss`,
+  `LemmaSense`, and `ForeignGloss` entries attested in `c`, with convenience
+  filters (e.g. `false_friends` / `archaic` / `realm_term` / `entities` for
+  lines `[start, end]`).
+- `c.hashes()["glossary"]` — deterministic SHA-256 over **only the glossary
+  rows attested in `c`**, computed alongside (without changing) the existing
+  eight layer hashes. Editing an entity or lemma that occurs only in *Paradiso*
+  20 therefore leaves *Inferno* 1's `"glossary"` hash unchanged.
+- `dante-corpus check` — validates TSV formatting, uniqueness, closed flag
+  syntax, 100% coverage of all 1,254 `(canonical, category)` entity pairs,
+  100% coverage of all 7,206 content `(lemma, pos)` pairs, and 100% alignment
+  of `FOREIGN` tokens once `resources/glossary/` is populated (tolerant `--glossary`
+  / staged-root mode during Phase 2 drafting).
+- CLI: `dante-corpus text glossary <canticle> <reference> [--format text|json]`.
+
+---
+
+## Phase 3 — Glossary ingestion and cleanup (after `dante-la-el` Phase 2)
+
+1. Import validated `entities.tsv`, `lexicon.tsv`, and `foreign.tsv` from
+   `../dante-la-el/glossary/build/` into `resources/glossary/`.
+2. Enable mandatory glossary coverage in `dante-corpus check` and add unit
+   tests (`tests/test_glossary.py`, `tests/test_quotes_tokens.py`,
+   `tests/test_case_slots.py`, `tests/test_phrase_scoped.py`).
+3. Archive or remove superseded working drafts under `tmp/italian_review/` and
+   `tmp/proper_names_check/` once their verified entries are absorbed.
+
+---
+
+## Optional future extension (Phase G3 — out of current mainline scope)
+
+- **Contextual word-sense disambiguation (WSD) for polysemous lemmas**:
+  3,717 of the 7,206 content `(lemma, pos)` pairs are hapax legomena (and many
+  more have a single `sense_id` in `lexicon.tsv`), so their token meaning is
+  already uniquely fixed by `(lemma, pos)`. For high-frequency polysemous
+  lemmas (`len(senses) >= 2`, e.g. *terra*, *salute*, *virtù*, *ombra*, *lume*,
+  *mondo*, *parere*), a future sparse `sense` view can bind `(line, token)` →
+  `sense_id`, validated strictly by membership in `lexicon()[(lemma, pos)]`
+  with its own `"sense"` hash.
