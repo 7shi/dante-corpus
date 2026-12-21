@@ -372,8 +372,8 @@
 {"line":55,"token":3,"word":"su","lemma":"su","pos":"adverb","dep":{"rel":"advmod","head":[55,2]}}
 {"line":55,"token":4,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[55,5]}}
 {"line":55,"token":5,"word":"vermigli","lemma":"vermiglio","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[56,1]},"np":[{"start":4,"end":5,"order":0},{"start":5,"end":5,"order":1}]}
-{"line":55,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[56,1]}}
-{"line":55,"token":7,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[56,1]}}
+{"line":55,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[55,10]}}
+{"line":55,"token":7,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[55,10]}}
 {"line":55,"token":8,"word":"su","lemma":"su","pos":"adverb","dep":{"rel":"advmod","head":[55,7]}}
 {"line":55,"token":9,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[55,10]}}
 {"line":55,"token":10,"word":"gialli","lemma":"giallo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[55,5]},"np":[{"start":9,"end":10,"order":2},{"start":10,"end":10,"order":3}]}

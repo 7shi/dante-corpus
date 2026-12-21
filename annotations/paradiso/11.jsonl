@@ -144,8 +144,8 @@
 {"line":23,"token":1,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[23,8]}}
 {"line":23,"token":2,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[23,3]}}
 {"line":23,"token":3,"word":"aperta","lemma":"aperto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[23,8]}}
-{"line":23,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[23,8]}}
-{"line":23,"token":5,"word":"'n","lemma":"in","pos":"preposition","note":"elision","dep":{"rel":"case","head":[23,8]}}
+{"line":23,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[23,7]}}
+{"line":23,"token":5,"word":"'n","lemma":"in","pos":"preposition","note":"elision","dep":{"rel":"case","head":[23,7]}}
 {"line":23,"token":6,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[23,7]}}
 {"line":23,"token":7,"word":"distesa","lemma":"disteso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[23,3]}}
 {"line":23,"token":8,"word":"lingua","lemma":"lingua","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[22,8]},"np":[{"start":2,"end":8,"order":0},{"start":6,"end":8,"order":1}]}

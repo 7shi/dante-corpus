@@ -812,7 +812,7 @@
 {"line":113,"token":5,"word":"com'","lemma":"come","pos":"conjunction","note":"elision","dep":{"rel":"case","head":[113,6]}}
 {"line":113,"token":6,"word":"uom","lemma":"uomo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[113,3]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":113,"token":7,"word":"lasso","lemma":"lasso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[113,6]}}
-{"line":114,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[113,2]}}
+{"line":114,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[114,3]}}
 {"line":114,"token":2,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[114,3]}}
 {"line":114,"token":3,"word":"sì","lemma":"sì","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[113,6]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":114,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[114,6]}}

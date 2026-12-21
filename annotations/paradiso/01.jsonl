@@ -823,7 +823,7 @@
 {"line":119,"token":3,"word":"quest'","lemma":"questo","pos":"adjective","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[119,4]}}
 {"line":119,"token":4,"word":"arco","lemma":"arco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[119,5]},"np":[{"start":3,"end":4,"order":1}]}
 {"line":119,"token":5,"word":"saetta","lemma":"saettare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[115,3]},"predicate":[{"role":"subj","target":[119,4]},{"role":"obj","target":[118,4]}]}
-{"line":120,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[119,5]}}
+{"line":120,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[120,2]}}
 {"line":120,"token":2,"word":"quelle","lemma":"quello","pos":"pronoun","gender":"f.","number":"pl.","case":["accusative"],"dep":{"rel":"conj","head":[118,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":120,"token":3,"word":"c'","lemma":"che","pos":"relative pronoun","number":"pl.","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[120,4]}}
 {"line":120,"token":4,"word":"hanno","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[120,2]},"predicate":[{"role":"subj","target":[120,3]},{"role":"obj","target":[120,5]}]}

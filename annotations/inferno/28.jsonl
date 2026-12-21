@@ -723,10 +723,10 @@
 {"line":103,"token":2,"word":"un","lemma":"uno","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[106,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":103,"token":3,"word":"ch'","lemma":"che","pos":"relative pronoun","number":"sg.","person":"3","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[103,4]}}
 {"line":103,"token":4,"word":"avea","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[103,2]},"predicate":[{"role":"subj","target":[103,3]},{"role":"obj","target":[103,10]}]}
-{"line":103,"token":5,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[103,10]}}
+{"line":103,"token":5,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[103,6]}}
 {"line":103,"token":6,"word":"una","lemma":"uno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[103,10]},"np":[{"start":5,"end":6,"order":2}]}
-{"line":103,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[103,10]}}
-{"line":103,"token":8,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[103,10]}}
+{"line":103,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[103,9]}}
+{"line":103,"token":8,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[103,9]}}
 {"line":103,"token":9,"word":"altra","lemma":"altro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[103,6]}}
 {"line":103,"token":10,"word":"man","lemma":"mano","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[103,4]},"np":[{"start":5,"end":11,"order":1},{"start":8,"end":11,"order":3},{"start":8,"end":10,"order":4},{"start":10,"end":11,"order":5}]}
 {"line":103,"token":11,"word":"mozza","lemma":"mozzo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[103,10]}}

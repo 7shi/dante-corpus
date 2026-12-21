@@ -420,7 +420,7 @@
 {"line":59,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[59,5]}}
 {"line":59,"token":5,"word":"Cesare","lemma":"Cesare","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[59,6]},"np":[{"start":5,"end":5,"order":0}],"entities":[{"end":[59,5],"type":"proper","category":"PERSON","canonical":"Giulio Cesare","order":0}]}
 {"line":59,"token":6,"word":"noverca","lemma":"noverca","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"advcl","head":[61,4]},"np":[{"start":6,"end":6,"order":1}]}
-{"line":60,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[61,4]}}
+{"line":60,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[60,7]}}
 {"line":60,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[60,3]}}
 {"line":60,"token":3,"word":"madre","lemma":"madre","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[60,7]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":60,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[60,6]}}

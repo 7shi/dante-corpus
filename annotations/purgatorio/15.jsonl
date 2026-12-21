@@ -551,7 +551,7 @@
 {"line":78,"token":1,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["dative"],"dep":{"rel":"iobj","head":[78,2]}}
 {"line":78,"token":2,"word":"torrà","lemma":"togliere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"conj","head":[77,1]},"predicate":[{"role":"subj","target":[77,4]},{"role":"obj","target":[78,7]},{"role":"iobj","target":[78,1]}]}
 {"line":78,"token":3,"word":"questa","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[78,7]},"np":[{"start":3,"end":3,"order":1}]}
-{"line":78,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[78,7]}}
+{"line":78,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[78,5]}}
 {"line":78,"token":5,"word":"ciascun'","lemma":"ciascuno","pos":"adjective","number":"sg.","note":"elision","dep":{"rel":"conj","head":[78,3]}}
 {"line":78,"token":6,"word":"altra","lemma":"altro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[78,7]}}
 {"line":78,"token":7,"word":"brama","lemma":"brama","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[78,2]},"np":[{"start":3,"end":7,"order":0},{"start":5,"end":7,"order":2},{"start":6,"end":7,"order":3}]}

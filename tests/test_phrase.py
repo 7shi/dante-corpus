@@ -80,3 +80,58 @@ def test_cli_text_phrase(capsys, monkeypatch):
     assert main() == 0
     out = capsys.readouterr().out
     assert out.splitlines()[0] == "1: (Nel mezzo (del cammin (di nostra vita)))"
+
+
+def test_coordinators_stay_inside_coordinated_phrases():
+    assert canto("purgatorio", 30).bracketed()[2] == (
+        "((che) (né occaso {0}) (mai) (seppe) ({0} (né orto)"
+    )
+    assert canto("paradiso", 1).bracketed()[120] == (
+        "({0} (ma quelle ((c')(hanno) (intelletto (e amore))))))."
+    )
+    assert canto("paradiso", 13).bracketed()[114] == (
+        "(e al sì (e al no) ((che) (tu) (non) (vedi)))))):"
+    )
+    assert canto("purgatorio", 2).bracketed()[7] == (
+        "((sì) che ((le bianche (e le vermiglie)) guance {0}),"
+    )
+    assert canto("paradiso", 24).bracketed()[93] == (
+        "(in su (le vecchie (e 'n su le nuove)) cuoia))),"
+    )
+
+
+def test_no_coordinator_between_conjuncts_attaches_outside_conjunct():
+    for canticle in canticles():
+        for number in cantos(canticle):
+            rows = {(r.line, r.token): r for rs in canto(canticle, number).dep().values() for r in rs}
+            kids: dict[tuple[int, int], list[tuple[int, int]]] = {}
+            for pos, row in rows.items():
+                if row.head_line:
+                    kids.setdefault((row.head_line, row.head_token), []).append(pos)
+            seq = sorted(rows)
+            order = {pos: idx for idx, pos in enumerate(seq)}
+
+            def subtree(head: tuple[int, int]) -> set[tuple[int, int]]:
+                out, stack = set(), [head]
+                while stack:
+                    cur = stack.pop()
+                    out.add(cur)
+                    stack.extend(kids.get(cur, ()))
+                return out
+
+            for pos, row in rows.items():
+                if row.deprel != "conj" or not row.head_line:
+                    continue
+                first = (row.head_line, row.head_token)
+                sub_conj = subtree(pos)
+                hi = min(order[y] for y in sub_conj)
+                earlier = [order[x] for x in subtree(first) if order[x] < hi]
+                lo = max(earlier) if earlier else order[first]
+                between = {seq[j] for j in range(lo + 1, hi)}
+                for idx in range(lo + 1, hi):
+                    q = seq[idx]
+                    qr = rows[q]
+                    if qr.deprel == "cc" and (qr.head_line, qr.head_token) != pos:
+                        assert (qr.head_line, qr.head_token) in between, (
+                            canticle, number, q, qr.word, (qr.head_line, qr.head_token), pos
+                        )
