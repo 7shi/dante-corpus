@@ -188,6 +188,14 @@ Distinguish three special cases in the flat stored row view:
 | Positive predicate token, empty role | A predicate with no listed arguments. |
 | Positive predicate token, `subj` at `(0, 0)` | An implicit (pro-drop) subject, rendered as `subj=∅` in tuples. No token is cited. |
 
+### Note: How does the skeleton record an instrument without an instrumental case?
+
+In *Inferno* 3:111, *batte col remo qualunque s'adagia* ("with his oar he strikes anyone who lingers"), *col remo* names the instrument used to strike. In [the annotation for this verse](../../annotations/inferno/03.jsonl#L776-L781), *remo* ("oar") depends on *batte* ("strikes") as `obl`, and *col* (`con+il`) depends on *remo* as UD `case`. Rules D8 and N4 thus preserve `obl:con=remo (111.3)` as an argument of *batte*.
+
+Unlike the UD dependency relation `case`, the corpus's `case` layer records the grammatical functions of pronouns only. The noun *remo* is outside its scope. Latin absorbed the functions of the instrumental into the ablative, and Italian pronouns have no distinct instrumental form. The [pronoun case inventory](../../dante_corpus/case.py) therefore omits `instrumental` and classifies archaic forms expressing accompaniment, such as *meco* ("with me"), as `ablative`.
+
+The label `obl:con` identifies the preposition, not the semantic role. In *Inferno* 1:22–23, *con lena affannata* ("with labored breath") modifies *uscito* ("emerged") and likewise receives `obl:con`, but expresses manner. To retrieve instruments alone, readers must examine the context or use a separate semantic role annotation.
+
 ## From dependencies to predicates
 
 Mechanical derivation (`derive_unit`) runs in four ordered stages over one parse unit:
