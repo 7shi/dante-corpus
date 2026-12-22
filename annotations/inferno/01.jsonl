@@ -379,7 +379,7 @@
 {"line":51,"token":7,"word":"grame","lemma":"grame","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"xcomp","head":[51,6]}}
 {"line":52,"token":1,"word":"questa","lemma":"questo","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[52,3]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":52,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["dative"],"dep":{"rel":"iobj","head":[52,3]}}
-{"line":52,"token":3,"word":"porse","lemma":"porre","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[52,1]},{"role":"obj","target":[52,6]},{"role":"iobj","target":[52,2]},{"role":"obl:con","target":[53,3]}]}
+{"line":52,"token":3,"word":"porse","lemma":"porgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[52,1]},{"role":"obj","target":[52,6]},{"role":"iobj","target":[52,2]},{"role":"obl:con","target":[53,3]}]}
 {"line":52,"token":4,"word":"tanto","lemma":"tanto","pos":"adjective","number":"sg.","dep":{"rel":"det","head":[52,6]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":52,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[52,6]}}
 {"line":52,"token":6,"word":"gravezza","lemma":"gravezza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[52,3]},"np":[{"start":6,"end":6,"order":2}]}
@@ -737,7 +737,7 @@
 {"line":101,"token":2,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"conj","head":[100,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":101,"token":3,"word":"saranno","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"cop","head":[101,2]},"predicate":[{"role":"subj","target":[100,4]},{"role":"attr","target":[101,2]}]}
 {"line":101,"token":4,"word":"ancora","lemma":"ancora","pos":"adverb","dep":{"rel":"advmod","head":[101,3]}}
-{"line":101,"token":5,"word":"infin","lemma":"infine","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[102,1]}}
+{"line":101,"token":5,"word":"infin","lemma":"infino","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[102,1]}}
 {"line":101,"token":6,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[102,1]}}
 {"line":101,"token":7,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[101,8]}}
 {"line":101,"token":8,"word":"veltro","lemma":"veltro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[102,1]},"np":[{"start":7,"end":8,"order":1}]}
@@ -792,7 +792,7 @@
 {"line":109,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[109,6]}}
 {"line":109,"token":5,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","note":"archaic","dep":{"rel":"det","head":[109,6]}}
 {"line":109,"token":6,"word":"villa","lemma":"villa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[109,3]},"np":[{"start":5,"end":6,"order":1},{"start":6,"end":6,"order":2}]}
-{"line":110,"token":1,"word":"fin","lemma":"fine","pos":"noun","gender":"m.","number":"sg.","note":"apocope, NO_NP","dep":{"rel":"advmod","head":[110,2]},"checkpoint":true}
+{"line":110,"token":1,"word":"fin","lemma":"fino","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[110,2]},"checkpoint":true}
 {"line":110,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[110,5]}}
 {"line":110,"token":3,"word":"l'","lemma":"la","pos":"pronoun","gender":"f.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[110,5]}}
 {"line":110,"token":4,"word":"avrà","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"aux","head":[110,5]}}
@@ -943,7 +943,7 @@
 {"line":130,"token":5,"word":"Poeta","lemma":"poeta","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[130,8]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":130,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[130,8]},"np":[{"start":6,"end":6,"order":3}]}
 {"line":130,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["accusative"],"dep":{"rel":"obj","head":[130,8]},"np":[{"start":7,"end":7,"order":4}]}
-{"line":130,"token":8,"word":"richeggio","lemma":"richeggiare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[130,2]},"predicate":[{"role":"subj","target":[130,6]},{"role":"obj","target":[130,7]},{"role":"obl:per","target":[131,3]}]}
+{"line":130,"token":8,"word":"richeggio","lemma":"richiedere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[130,2]},"predicate":[{"role":"subj","target":[130,6]},{"role":"obj","target":[130,7]},{"role":"obl:per","target":[131,3]}]}
 {"line":131,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[131,3]},"checkpoint":true}
 {"line":131,"token":2,"word":"quello","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[131,3]}}
 {"line":131,"token":3,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[130,8]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":3,"order":1}],"entities":[{"end":[131,3],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}

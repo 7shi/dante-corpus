@@ -165,7 +165,7 @@
 {"line":24,"token":1,"word":"rotto","lemma":"rompere","pos":"adjective","gender":"m.","number":"sg.","note":"past participle","dep":{"rel":"acl","head":[23,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:da","target":[24,3]}]}
 {"line":24,"token":2,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[24,3]}}
 {"line":24,"token":3,"word":"mento","lemma":"mento","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[24,1]},"np":[{"start":3,"end":3,"order":0}]}
-{"line":24,"token":4,"word":"infin","lemma":"infine","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[24,5]}}
+{"line":24,"token":4,"word":"infin","lemma":"infino","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[24,5]}}
 {"line":24,"token":5,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"mark","head":[24,7]}}
 {"line":24,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[24,7]}}
 {"line":24,"token":7,"word":"trulla","lemma":"trullare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[24,1]},"predicate":[{"role":"subj","target":[0,0]}]}
@@ -261,7 +261,7 @@
 {"line":37,"token":5,"word":"dietro","lemma":"dietro","pos":"adverb","dep":{"rel":"obl","head":[37,3]}}
 {"line":37,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[37,8]}}
 {"line":37,"token":7,"word":"n'","lemma":"ne","pos":"pronoun","number":"sg.","note":"elision","case":["ablative"],"dep":{"rel":"obj","head":[37,8]}}
-{"line":37,"token":8,"word":"accisma","lemma":"accisare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[37,2]},"predicate":[{"role":"subj","target":[37,6]},{"role":"obj","target":[37,7]}]}
+{"line":37,"token":8,"word":"accisma","lemma":"accismare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[37,2]},"predicate":[{"role":"subj","target":[37,6]},{"role":"obj","target":[37,7]}]}
 {"line":38,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[38,2]}}
 {"line":38,"token":2,"word":"crudelmente","lemma":"crudelmente","pos":"adverb","dep":{"rel":"advmod","head":[37,8]}}
 {"line":38,"token":3,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[38,4]}}
@@ -432,7 +432,7 @@
 {"line":61,"token":4,"word":"un","lemma":"uno","pos":"numeral","gender":"m.","number":"sg.","dep":{"rel":"det","head":[61,5]}}
 {"line":61,"token":5,"word":"piè","lemma":"piede","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[61,8]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":61,"token":6,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[61,7]}}
-{"line":61,"token":7,"word":"girsene","lemma":"andarsene","pos":"verb","mood":"infinitive","note":"contraction","dep":{"rel":"xcomp","head":[61,8]},"predicate":[{"role":"subj","target":[61,5]}]}
+{"line":61,"token":7,"word":"girsene","lemma":"gire+si+ne","pos":"verb+pronoun+pronoun","mood":"infinitive","note":"contraction","case":["reflexive","ablative"],"dep":{"rel":"xcomp","head":[61,8]},"np":[{"start":7,"end":7,"order":1,"text":"+si"},{"start":7,"end":7,"order":2,"text":"+ne"}],"predicate":[{"role":"subj","target":[61,5]},{"role":"obl","target":[61,7]}]}
 {"line":61,"token":8,"word":"sospese","lemma":"sospendere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[62,3]},"predicate":[{"role":"subj","target":[61,5]},{"role":"xcomp","target":[61,7]}]}
 {"line":62,"token":1,"word":"Mäometto","lemma":"Maometto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[62,3]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[62,1],"type":"proper","category":"PERSON","canonical":"Maometto","order":0}],"checkpoint":true}
 {"line":62,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[62,3]}}
@@ -457,7 +457,7 @@
 {"line":65,"token":2,"word":"tronco","lemma":"tronco","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[64,4]},"predicate":[{"role":"subj","target":[65,4]},{"role":"obl:sotto","target":[65,8]}]}
 {"line":65,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[65,4]}}
 {"line":65,"token":4,"word":"naso","lemma":"naso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[65,2]},"np":[{"start":3,"end":4,"order":0}]}
-{"line":65,"token":5,"word":"infin","lemma":"infine","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[65,6]}}
+{"line":65,"token":5,"word":"infin","lemma":"infino","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[65,6]}}
 {"line":65,"token":6,"word":"sotto","lemma":"sotto","pos":"preposition","dep":{"rel":"case","head":[65,8]}}
 {"line":65,"token":7,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[65,8]}}
 {"line":65,"token":8,"word":"ciglia","lemma":"ciglia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[65,2]},"np":[{"start":7,"end":8,"order":1}]}
@@ -961,7 +961,7 @@
 {"line":135,"token":4,"word":"re","lemma":"re","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[135,2]},"np":[{"start":4,"end":5,"order":1}],"entities":[{"end":[135,5],"type":"periphrasis","category":"PERSON","canonical":"Enrico il Giovane","order":0}]}
 {"line":135,"token":5,"word":"giovane","lemma":"giovane","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[135,4]}}
 {"line":135,"token":6,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[135,8]}}
-{"line":135,"token":7,"word":"ma'","lemma":"mio","pos":"adjective","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"det:poss","head":[135,8]}}
+{"line":135,"token":7,"word":"ma'","lemma":"malo","pos":"adjective","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"det:poss","head":[135,8]}}
 {"line":135,"token":8,"word":"conforti","lemma":"conforto","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[135,2]},"np":[{"start":6,"end":8,"order":2}]}
 {"line":136,"token":1,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[136,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":136,"token":2,"word":"feci","lemma":"fare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[136,1]},{"role":"obj","target":[136,4]},{"role":"xcomp","target":[136,10]}]}

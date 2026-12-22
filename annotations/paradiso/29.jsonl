@@ -368,7 +368,7 @@
 {"line":55,"token":4,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[55,1]},"predicate":[{"role":"subj","target":[56,1]},{"role":"attr","target":[55,1]}]}
 {"line":55,"token":5,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[56,1]}}
 {"line":55,"token":6,"word":"maladetto","lemma":"maledetto","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[56,1]},"np":[{"start":5,"end":6,"order":2}]}
-{"line":56,"token":1,"word":"superbir","lemma":"superbia","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[55,1]},"np":[{"start":1,"end":6,"order":0}],"checkpoint":true}
+{"line":56,"token":1,"word":"superbir","lemma":"superbire","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[55,1]},"np":[{"start":1,"end":6,"order":0}],"checkpoint":true}
 {"line":56,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[56,3]}}
 {"line":56,"token":3,"word":"colui","lemma":"colui","pos":"pronoun","gender":"m.","number":"sg.","case":["genitive"],"dep":{"rel":"nmod","head":[56,1]},"np":[{"start":3,"end":6,"order":1}],"entities":[{"end":[57,7],"type":"periphrasis","category":"CREATURE","canonical":"Lucifero","order":0}]}
 {"line":56,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[56,6]}}
@@ -666,7 +666,7 @@
 {"line":99,"token":7,"word":"giù","lemma":"giù","pos":"adverb","dep":{"rel":"advmod","head":[99,10]}}
 {"line":99,"token":8,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[99,10]}}
 {"line":99,"token":9,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[99,10]}}
-{"line":99,"token":10,"word":"porse","lemma":"porre","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[98,8]},"predicate":[{"role":"subj","target":[99,4]}]}
+{"line":99,"token":10,"word":"porse","lemma":"porgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[98,8]},"predicate":[{"role":"subj","target":[99,4]}]}
 {"line":100,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[100,2]}}
 {"line":100,"token":2,"word":"mente","lemma":"mente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[97,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":100,"token":3,"word":"ché","lemma":"perché","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[100,7]}}
@@ -894,7 +894,7 @@
 {"line":132,"token":3,"word":"mortal","lemma":"mortale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[132,2]}}
 {"line":132,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[132,6]}}
 {"line":132,"token":5,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[132,6]}}
-{"line":132,"token":6,"word":"vada","lemma":"vadere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[132,2]},"predicate":[{"role":"subj","target":[132,4]}]}
+{"line":132,"token":6,"word":"vada","lemma":"andare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[132,2]},"predicate":[{"role":"subj","target":[132,4]}]}
 {"line":133,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[134,3]}}
 {"line":133,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[133,4]}}
 {"line":133,"token":3,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[133,4]},"np":[{"start":3,"end":3,"order":0}]}

@@ -434,7 +434,7 @@
 {"line":58,"token":5,"word":"gente","lemma":"gente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[58,3]},"np":[{"start":4,"end":6,"order":0}]}
 {"line":58,"token":6,"word":"dipinta","lemma":"dipinto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[58,5]}}
 {"line":59,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[59,2]},"np":[{"start":1,"end":1,"order":0,"text":"+che"}]}
-{"line":59,"token":2,"word":"giva","lemma":"giovare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[58,5]},"predicate":[{"role":"subj","target":[59,1]},{"role":"obl:con","target":[59,7]}]}
+{"line":59,"token":2,"word":"giva","lemma":"gire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[58,5]},"predicate":[{"role":"subj","target":[59,1]},{"role":"obl:con","target":[59,7]}]}
 {"line":59,"token":3,"word":"intorno","lemma":"intorno","pos":"adverb","dep":{"rel":"advmod","head":[59,2]}}
 {"line":59,"token":4,"word":"assai","lemma":"assai","pos":"adverb","dep":{"rel":"advmod","head":[59,2]}}
 {"line":59,"token":5,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[59,7]}}

@@ -446,7 +446,7 @@
 {"line":63,"token":4,"word":"occidente","lemma":"occidente","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[63,7]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":63,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[63,7]}}
 {"line":63,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[63,7]}}
-{"line":63,"token":7,"word":"annera","lemma":"annerire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[62,5]},"predicate":[{"role":"subj","target":[63,4]}]}
+{"line":63,"token":7,"word":"annera","lemma":"annerare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[62,5]},"predicate":[{"role":"subj","target":[63,4]}]}
 {"line":64,"token":1,"word":"Dritta","lemma":"diritto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[64,4]},"checkpoint":true}
 {"line":64,"token":2,"word":"salia","lemma":"salire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[64,4]},{"role":"obl:per","target":[64,8]},{"role":"obl:verso","target":[65,3]}]}
 {"line":64,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[64,4]}}
@@ -558,7 +558,7 @@
 {"line":78,"token":4,"word":"avante","lemma":"avante","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"advmod","head":[78,7]}}
 {"line":78,"token":5,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[78,7]}}
 {"line":78,"token":6,"word":"sien","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"subjunctive","note":"apocope","dep":{"rel":"aux","head":[78,7]}}
-{"line":78,"token":7,"word":"pranse","lemma":"pranzare","pos":"verb","gender":"f.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[77,4]},"predicate":[{"role":"subj","target":[77,2]}]}
+{"line":78,"token":7,"word":"pranse","lemma":"prandere","pos":"verb","gender":"f.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[77,4]},"predicate":[{"role":"subj","target":[77,2]}]}
 {"line":79,"token":1,"word":"tacite","lemma":"tacito","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[77,2]}}
 {"line":79,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[79,4]}}
 {"line":79,"token":3,"word":"l'","lemma":"lo","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[79,4]}}
@@ -678,7 +678,7 @@
 {"line":94,"token":7,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[94,8]}}
 {"line":94,"token":8,"word":"orïente","lemma":"oriente","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[95,2]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":95,"token":1,"word":"prima","lemma":"prima","pos":"adverb","dep":{"rel":"advmod","head":[95,2]},"checkpoint":true}
-{"line":95,"token":2,"word":"raggiò","lemma":"raggiar","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[94,3]},"predicate":[{"role":"subj","target":[95,5]},{"role":"obl:di","target":[94,8]},{"role":"obl:in","target":[95,4]}]}
+{"line":95,"token":2,"word":"raggiò","lemma":"raggiare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[94,3]},"predicate":[{"role":"subj","target":[95,5]},{"role":"obl:di","target":[94,8]},{"role":"obl:in","target":[95,4]}]}
 {"line":95,"token":3,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[95,4]}}
 {"line":95,"token":4,"word":"monte","lemma":"monte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[95,2]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":95,"token":5,"word":"Citerea","lemma":"Citerea","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[95,2]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[95,5],"type":"proper","category":"ASTRONOMY","canonical":"Venere","order":0}]}

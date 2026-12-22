@@ -5,7 +5,7 @@
 {"line":1,"token":5,"word":"rime","lemma":"rima","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[1,3]},"np":[{"start":4,"end":8,"order":1}]}
 {"line":1,"token":6,"word":"aspre","lemma":"aspro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[1,5]}}
 {"line":1,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[1,8]}}
-{"line":1,"token":8,"word":"chiocce","lemma":"chiocco","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[1,6]}}
+{"line":1,"token":8,"word":"chiocce","lemma":"chioccio","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[1,6]}}
 {"line":2,"token":1,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"mark","head":[2,3]},"checkpoint":true}
 {"line":2,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[2,3]}}
 {"line":2,"token":3,"word":"converrebbe","lemma":"converre","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","dep":{"rel":"advcl","head":[1,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[2,6]}]}
@@ -532,7 +532,7 @@
 {"line":73,"token":2,"word":"mentre","lemma":"mentre","pos":"conjunction","dep":{"rel":"mark","head":[73,4]}}
 {"line":73,"token":3,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[73,4]}}
 {"line":73,"token":4,"word":"andavamo","lemma":"andare","pos":"verb","number":"pl.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[77,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[73,7]}]}
-{"line":73,"token":5,"word":"inver'","lemma":"in+verso","pos":"preposition+adverb","note":"contraction","dep":{"rel":"case","head":[73,7]}}
+{"line":73,"token":5,"word":"inver'","lemma":"inverso","pos":"preposition","note":"contraction","dep":{"rel":"case","head":[73,7]}}
 {"line":73,"token":6,"word":"lo","lemma":"lo","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[73,7]}}
 {"line":73,"token":7,"word":"mezzo","lemma":"mezzo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[73,4]},"np":[{"start":6,"end":7,"order":0}]}
 {"line":74,"token":1,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[74,2]}}
@@ -721,7 +721,7 @@
 {"line":99,"token":5,"word":"sù","lemma":"su","pos":"adverb","dep":{"rel":"advmod","head":[99,8]}}
 {"line":99,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[99,8]}}
 {"line":99,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["dative"],"dep":{"rel":"iobj","head":[99,8]},"np":[{"start":7,"end":7,"order":1}]}
-{"line":99,"token":8,"word":"rimagna","lemma":"rimagnare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[98,8]},"predicate":[{"role":"subj","target":[99,3]},{"role":"iobj","target":[99,7]}]}
+{"line":99,"token":8,"word":"rimagna","lemma":"rimanere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[98,8]},"predicate":[{"role":"subj","target":[99,3]},{"role":"iobj","target":[99,7]}]}
 {"line":100,"token":1,"word":"Ond'","lemma":"onde","pos":"conjunction","note":"elision","dep":{"rel":"advmod","head":[100,2]},"checkpoint":true}
 {"line":100,"token":2,"word":"elli","lemma":"elli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":2,"order":0}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[100,8]},{"role":"obl:a","target":[100,4]}]}
 {"line":100,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[100,4]}}
@@ -745,7 +745,7 @@
 {"line":102,"token":5,"word":"sul","lemma":"su+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"fixed","head":[102,4]}}
 {"line":102,"token":6,"word":"capo","lemma":"capo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[102,8]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":102,"token":7,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[102,8]},"np":[{"start":7,"end":7,"order":3}]}
-{"line":102,"token":8,"word":"tomi","lemma":"tombere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[101,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[102,7]},{"role":"obl","target":[102,3]},{"role":"obl:in","target":[102,6]}]}
+{"line":102,"token":8,"word":"tomi","lemma":"tomare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[101,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[102,7]},{"role":"obl","target":[102,3]},{"role":"obl:in","target":[102,6]}]}
 {"line":103,"token":1,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[103,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":103,"token":2,"word":"avea","lemma":"avere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[103,1]},{"role":"obj","target":[103,5]}]}
 {"line":103,"token":3,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[103,2]}}
@@ -863,15 +863,15 @@
 {"line":117,"token":6,"word":"freschi","lemma":"fresco","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"xcomp","head":[117,5]}}
 {"line":118,"token":1,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[118,3]}}
 {"line":118,"token":2,"word":"fossi","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","dep":{"rel":"aux:pass","head":[118,3]}}
-{"line":118,"token":3,"word":"domandato","lemma":"domandare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[119,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[118,7]}]}
+{"line":118,"token":3,"word":"domandato","lemma":"domandare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[119,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[118,7]}]}
 {"line":118,"token":4,"word":"Altri","lemma":"altro","pos":"pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"amod","head":[118,5]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":118,"token":5,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[118,7]}}
 {"line":118,"token":6,"word":"v'","lemma":"vi","pos":"pronoun","note":"elision","case":["locative"],"dep":{"rel":"advmod","head":[118,7]}}
 {"line":118,"token":7,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"ccomp","head":[118,3]},"predicate":[{"role":"subj","target":[118,5]}]}
-{"line":119,"token":1,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[119,3]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
-{"line":119,"token":2,"word":"hai","lemma":"avere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[119,3]}}
-{"line":119,"token":3,"word":"dallato","lemma":"dare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[119,1]},{"role":"obj","target":[119,4]}]}
-{"line":119,"token":4,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[119,3]},"np":[{"start":4,"end":6,"order":1}]}
+{"line":119,"token":1,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[119,2]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
+{"line":119,"token":2,"word":"hai","lemma":"avere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[119,1]},{"role":"obj","target":[119,4]}]}
+{"line":119,"token":3,"word":"dallato","lemma":"dallato","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[119,2]}}
+{"line":119,"token":4,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[119,2]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":119,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[119,6]}}
 {"line":119,"token":6,"word":"Beccheria","lemma":"Beccheria","pos":"proper noun","number":"sg.","dep":{"rel":"nmod","head":[119,4]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[119,6],"type":"proper","category":"GROUP","canonical":"Beccheria","order":0}]}
 {"line":120,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[120,2]},"checkpoint":true}

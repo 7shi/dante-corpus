@@ -402,12 +402,12 @@
 {"line":54,"token":8,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[54,9]}}
 {"line":54,"token":9,"word":"altra","lemma":"altro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[54,10]}}
 {"line":54,"token":10,"word":"guancia","lemma":"guancia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[54,6]},"np":[{"start":5,"end":10,"order":0},{"start":8,"end":10,"order":2}]}
-{"line":55,"token":1,"word":"li","lemma":"li","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[55,2]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":55,"token":2,"word":"diretani","lemma":"direttare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[52,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[55,1]},{"role":"obl:a","target":[55,5]}]}
+{"line":55,"token":1,"word":"li","lemma":"lo","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[55,2]}}
+{"line":55,"token":2,"word":"diretani","lemma":"diretano","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"obj","head":[55,6]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":55,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[55,5]}}
 {"line":55,"token":4,"word":"le","lemma":"le","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[55,5]}}
-{"line":55,"token":5,"word":"cosce","lemma":"coscia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[55,2]},"np":[{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2}]}
-{"line":55,"token":6,"word":"distese","lemma":"disteso","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[55,5]}}
+{"line":55,"token":5,"word":"cosce","lemma":"coscia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[55,6]},"np":[{"start":4,"end":5,"order":1}]}
+{"line":55,"token":6,"word":"distese","lemma":"distendere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[52,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[55,2]},{"role":"obl:a","target":[55,5]}]}
 {"line":56,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[56,2]}}
 {"line":56,"token":2,"word":"miseli","lemma":"mettere+li","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"contraction","case":["accusative"],"dep":{"rel":"conj","head":[52,6]},"np":[{"start":2,"end":2,"order":0,"text":"+li"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[56,2]},{"role":"obj","target":[56,4]},{"role":"obl:tra","target":[56,6]}]}
 {"line":56,"token":3,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[56,4]}}
@@ -677,7 +677,7 @@
 {"line":93,"token":5,"word":"fummo","lemma":"fummo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[93,7]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":93,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[93,7]}}
 {"line":93,"token":7,"word":"scontrava","lemma":"scontrare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[91,1]},"predicate":[{"role":"subj","target":[93,5]}]}
-{"line":94,"token":1,"word":"Taccia","lemma":"tacciare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[94,2]},{"role":"obl","target":[94,4]}],"checkpoint":true}
+{"line":94,"token":1,"word":"Taccia","lemma":"tacere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[94,2]},{"role":"obl","target":[94,4]}],"checkpoint":true}
 {"line":94,"token":2,"word":"Lucano","lemma":"Lucano","pos":"noun","gender":"m.","number":"sg.","note":"proper name","dep":{"rel":"nsubj","head":[94,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[94,2],"type":"proper","category":"PERSON","canonical":"Lucano","order":0}]}
 {"line":94,"token":3,"word":"ormai","lemma":"ormai","pos":"adverb","dep":{"rel":"advmod","head":[94,1]}}
 {"line":94,"token":4,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"obl","head":[94,1]}}
@@ -699,7 +699,7 @@
 {"line":96,"token":7,"word":"or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[96,9]}}
 {"line":96,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[96,9]}}
 {"line":96,"token":9,"word":"scocca","lemma":"scoccare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[96,5]},"predicate":[{"role":"subj","target":[96,6]}]}
-{"line":97,"token":1,"word":"Taccia","lemma":"tacciare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[97,7]},{"role":"obl:di","target":[97,3]}],"checkpoint":true}
+{"line":97,"token":1,"word":"Taccia","lemma":"tacere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[97,7]},{"role":"obl:di","target":[97,3]}],"checkpoint":true}
 {"line":97,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[97,3]}}
 {"line":97,"token":3,"word":"Cadmo","lemma":"Cadmo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[97,1]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":3,"order":1}],"entities":[{"end":[97,3],"type":"proper","category":"PERSON","canonical":"Cadmo","order":0}]}
 {"line":97,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[97,6]}}
@@ -1057,7 +1057,7 @@
 {"line":144,"token":4,"word":"fior","lemma":"fiore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[144,7]},"np":[{"start":4,"end":4,"order":2}]}
 {"line":144,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[144,6]}}
 {"line":144,"token":6,"word":"penna","lemma":"penna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[144,7]},"np":[{"start":5,"end":6,"order":3},{"start":6,"end":6,"order":4}]}
-{"line":144,"token":7,"word":"abborra","lemma":"abborrire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[143,7]},"predicate":[{"role":"subj","target":[144,6]},{"role":"obj","target":[144,4]}]}
+{"line":144,"token":7,"word":"abborra","lemma":"abborrare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[143,7]},"predicate":[{"role":"subj","target":[144,6]},{"role":"obj","target":[144,4]}]}
 {"line":145,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[145,2]}}
 {"line":145,"token":2,"word":"avvegna","lemma":"avvenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[146,1]}]}
 {"line":145,"token":3,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[145,7]}}

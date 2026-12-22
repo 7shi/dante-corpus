@@ -138,7 +138,7 @@
 {"line":18,"token":4,"word":"se'","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[18,5]}}
 {"line":18,"token":5,"word":"giunta","lemma":"giungere","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"ccomp","head":[18,2]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":18,"token":6,"word":"anima","lemma":"anima","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[18,5]},"np":[{"start":6,"end":7,"order":1}]}
-{"line":18,"token":7,"word":"fella","lemma":"fellone","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[18,6]}}
+{"line":18,"token":7,"word":"fella","lemma":"fello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[18,6]}}
 {"line":19,"token":1,"word":"Flegïàs","lemma":"Flegias","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"vocative","head":[20,1]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[19,1],"type":"proper","category":"CREATURE","canonical":"Flegias","order":0}],"checkpoint":true}
 {"line":19,"token":2,"word":"Flegïàs","lemma":"Flegias","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"vocative","head":[20,1]},"np":[{"start":2,"end":2,"order":1}],"entities":[{"end":[19,2],"type":"proper","category":"CREATURE","canonical":"Flegias","order":1}]}
 {"line":19,"token":3,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[19,4]},"np":[{"start":3,"end":3,"order":2}]}
@@ -880,7 +880,7 @@
 {"line":121,"token":6,"word":"perch'","lemma":"perché","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[121,9]}}
 {"line":121,"token":7,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[121,9]}}
 {"line":121,"token":8,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[121,9]}}
-{"line":121,"token":9,"word":"adiri","lemma":"adire","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[122,2]},"predicate":[{"role":"subj","target":[121,7]}]}
+{"line":121,"token":9,"word":"adiri","lemma":"adirarsi","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[122,2]},"predicate":[{"role":"subj","target":[121,7]}]}
 {"line":122,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[122,2]}}
 {"line":122,"token":2,"word":"sbigottir","lemma":"sbigottire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"apocope","dep":{"rel":"ccomp","head":[121,4]},"predicate":[{"role":"subj","target":[121,5]}]}
 {"line":122,"token":3,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[122,5]}}
@@ -921,7 +921,7 @@
 {"line":127,"token":2,"word":"essa","lemma":"esso","pos":"pronoun","gender":"f.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[127,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":127,"token":3,"word":"vedestù","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[127,5]},{"role":"obl:sopra","target":[127,2]}]}
 {"line":127,"token":4,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[127,5]}}
-{"line":127,"token":5,"word":"scritta","lemma":"scritto","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[127,3]},"np":[{"start":4,"end":6,"order":1}]}
+{"line":127,"token":5,"word":"scritta","lemma":"scritta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[127,3]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":127,"token":6,"word":"morta","lemma":"morto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[127,5]}}
 {"line":128,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[128,7]}}
 {"line":128,"token":2,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[128,7]}}

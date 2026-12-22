@@ -18,7 +18,7 @@
 {"line":4,"token":3,"word":"ninfe","lemma":"ninfa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[7,3]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":4,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[4,6]}}
 {"line":4,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[4,6]}}
-{"line":4,"token":6,"word":"givan","lemma":"dare","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[4,3]},"predicate":[{"role":"subj","target":[4,4]},{"role":"obl:per","target":[5,4]}]}
+{"line":4,"token":6,"word":"givan","lemma":"gire","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[4,3]},"predicate":[{"role":"subj","target":[4,4]},{"role":"obl:per","target":[5,4]}]}
 {"line":4,"token":7,"word":"sole","lemma":"solo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[4,3]}}
 {"line":5,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[5,4]}}
 {"line":5,"token":2,"word":"le","lemma":"lo","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[5,4]}}
@@ -622,13 +622,13 @@
 {"line":90,"token":4,"word":"quelle","lemma":"quello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[90,5]}}
 {"line":90,"token":5,"word":"genti","lemma":"gente","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[90,2]},"np":[{"start":4,"end":6,"order":0}]}
 {"line":90,"token":6,"word":"elette","lemma":"eletto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[90,5]}}
-{"line":91,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[91,2]}}
+{"line":91,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[92,1]}}
 {"line":91,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[91,7]}}
 {"line":91,"token":3,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[91,7]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":91,"token":4,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[91,7]},"np":[{"start":4,"end":7,"order":1},{"start":4,"end":4,"order":2}]}
 {"line":91,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[91,6]}}
 {"line":91,"token":6,"word":"ciel","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[91,7]},"np":[{"start":6,"end":7,"order":3},{"start":6,"end":6,"order":4}]}
-{"line":91,"token":7,"word":"seconda","lemma":"secondo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advcl","head":[90,1]},"predicate":[{"role":"subj","target":[91,3]},{"role":"obj","target":[91,4]},{"role":"obl:in","target":[91,6]}]}
+{"line":91,"token":7,"word":"seconda","lemma":"secondare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[92,1]},"predicate":[{"role":"subj","target":[91,3]},{"role":"obj","target":[91,4]},{"role":"obl:in","target":[91,6]}]}
 {"line":92,"token":1,"word":"vennero","lemma":"venire","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[92,5]},{"role":"obl:appresso","target":[92,3]}]}
 {"line":92,"token":2,"word":"appresso","lemma":"appresso","pos":"preposition","dep":{"rel":"case","head":[92,3]}}
 {"line":92,"token":3,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[92,1]},"np":[{"start":3,"end":3,"order":0}]}

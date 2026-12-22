@@ -124,9 +124,9 @@ pinned `Canto` snapshot.
 
 ### 3. Decomposed `CaseSlot` view (`case.py`, `api.py`)
 
-- **Problem**: `c.case()` holds 13,532 pronoun slots across the corpus,
+- **Problem**: `c.case()` holds 13,561 pronoun slots across the corpus,
   including fused tokens (`Rispuosemi` = 3sg verb + 1sg dative `+mi`; `sen` =
-  `reflexive+ablative`), 2,974 `relative pronoun` slots (22.0%, whose
+  `reflexive+ablative`), 2,974 `relative pronoun` slots (21.9%, whose
   antecedent is syntactic via `acl:relcl`), ~1,700 non-argument/passive/
   impersonal reflexives (where fused `verb+pronoun` rows carry the *verb's*
   `deprel` rather than `expl`), and adverbial `ci`/`vi`/`ne` slots.
@@ -185,8 +185,8 @@ exporter targets a frozen contract.
      political/moral allegory).
 
 2. **`resources/glossary/lexicon.tsv`** — numbered lexical senses covering all
-   content `(lemma, pos)` pairs (`noun` 3,499, `verb` 1,881, `adjective` 1,506,
-   `adverb` 284 = **7,170 `(lemma, pos)` pairs**, one or more rows per lemma):
+   content `(lemma, pos)` pairs (`noun` 3,492, `verb` 1,834, `adjective` 1,477,
+   `adverb` 283 = **7,086 `(lemma, pos)` pairs**, one or more rows per lemma):
    - Columns: `lemma`, `pos`, `sense_id`, `gloss_en`, `flags`
    - Primary key: `(lemma, pos, sense_id)` where `sense_id` is `1`, `2`, … in
      order for that `(lemma, pos)`.
@@ -226,7 +226,7 @@ exporter targets a frozen contract.
   20 therefore leaves *Inferno* 1's `"glossary"` hash unchanged.
 - `dante-corpus check` — validates TSV formatting, uniqueness, closed flag
   syntax, 100% coverage of all 1,253 `(canonical, category)` entity pairs,
-  100% coverage of all 7,170 content `(lemma, pos)` pairs, and 100% alignment
+  100% coverage of all 7,086 content `(lemma, pos)` pairs, and 100% alignment
   of `FOREIGN` tokens once `resources/glossary/` is populated (tolerant `--glossary`
   / staged-root mode during Phase 2 drafting).
 - CLI: `dante-corpus text glossary <canticle> <reference> [--format text|json]`.
@@ -248,7 +248,7 @@ exporter targets a frozen contract.
 ## Optional future extension (Phase G3 — out of current mainline scope)
 
 - **Contextual word-sense disambiguation (WSD) for polysemous lemmas**:
-  3,678 of the 7,170 content `(lemma, pos)` pairs are hapax legomena (and many
+  3,579 of the 7,086 content `(lemma, pos)` pairs are hapax legomena (and many
   more have a single `sense_id` in `lexicon.tsv`), so their token meaning is
   already uniquely fixed by `(lemma, pos)`. For high-frequency polysemous
   lemmas (`len(senses) >= 2`, e.g. *terra*, *salute*, *virtù*, *ombra*, *lume*,

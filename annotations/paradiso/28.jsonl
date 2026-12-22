@@ -151,12 +151,12 @@
 {"line":22,"token":1,"word":"Forse","lemma":"forse","pos":"adverb","dep":{"rel":"advmod","head":[26,2]},"checkpoint":true}
 {"line":22,"token":2,"word":"cotanto","lemma":"tanto","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[26,2]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":22,"token":3,"word":"quanto","lemma":"quanto","pos":"adverb","dep":{"rel":"mark","head":[22,4]}}
-{"line":22,"token":4,"word":"pare","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[26,2]},"predicate":[{"role":"subj","target":[23,4]},{"role":"obl:a","target":[23,2]}]}
+{"line":22,"token":4,"word":"pare","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[26,2]},"predicate":[{"role":"subj","target":[23,1]},{"role":"xcomp","target":[23,2]}]}
 {"line":22,"token":5,"word":"appresso","lemma":"appresso","pos":"adverb","dep":{"rel":"advmod","head":[22,4]}}
-{"line":23,"token":1,"word":"alo","lemma":"a+lo","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[23,2]}}
-{"line":23,"token":2,"word":"cigner","lemma":"cigno","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[22,4]},"np":[{"start":1,"end":2,"order":0}]}
+{"line":23,"token":1,"word":"alo","lemma":"alo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[22,4]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":23,"token":2,"word":"cigner","lemma":"cingere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[22,4]},"predicate":[{"role":"obj","target":[23,4]}]}
 {"line":23,"token":3,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[23,4]}}
-{"line":23,"token":4,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[22,4]},"np":[{"start":3,"end":7,"order":1},{"start":3,"end":4,"order":2}]}
+{"line":23,"token":4,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[23,2]},"np":[{"start":3,"end":7,"order":1},{"start":3,"end":4,"order":2}]}
 {"line":23,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[23,7]}}
 {"line":23,"token":6,"word":"'l","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[23,7]},"np":[{"start":6,"end":6,"order":3}]}
 {"line":23,"token":7,"word":"dipigne","lemma":"dipingere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[23,4]},"predicate":[{"role":"subj","target":[23,5]},{"role":"obj","target":[23,6]}]}
@@ -734,7 +734,7 @@
 {"line":103,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[103,7]}}
 {"line":103,"token":5,"word":"'ntorno","lemma":"intorno","pos":"adverb","note":"elision","dep":{"rel":"advmod","head":[103,7]}}
 {"line":103,"token":6,"word":"li","lemma":"li","pos":"pronoun","gender":"m.","number":"pl.","case":["accusative"],"dep":{"rel":"obj","head":[103,7]},"np":[{"start":6,"end":6,"order":2}]}
-{"line":103,"token":7,"word":"vonno","lemma":"volere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[103,3]},"predicate":[{"role":"subj","target":[103,4]},{"role":"obj","target":[103,6]}]}
+{"line":103,"token":7,"word":"vonno","lemma":"andare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[103,3]},"predicate":[{"role":"subj","target":[103,4]},{"role":"obj","target":[103,6]}]}
 {"line":104,"token":1,"word":"si","lemma":"si","pos":"pronoun","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[104,2]},"checkpoint":true}
 {"line":104,"token":2,"word":"chiaman","lemma":"chiamare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[103,3]},{"role":"obj","target":[104,3]}]}
 {"line":104,"token":3,"word":"Troni","lemma":"trono","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[104,2]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":3,"order":1}],"entities":[{"end":[104,3],"type":"proper","category":"DEITY","canonical":"Troni","order":0}]}

@@ -90,7 +90,7 @@
 {"line":12,"token":10,"word":"mesca","lemma":"mescolare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[12,2]},"predicate":[{"role":"subj","target":[12,8]},{"role":"obj","target":[12,9]}]}
 {"line":13,"token":1,"word":"O","lemma":"o","pos":"interjection","dep":{"rel":"discourse","head":[13,3]}}
 {"line":13,"token":2,"word":"cara","lemma":"caro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[13,3]}}
-{"line":13,"token":3,"word":"piota","lemma":"pietà","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"vocative","head":[22,1]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":4,"order":1},{"start":3,"end":4,"order":2}]}
+{"line":13,"token":3,"word":"piota","lemma":"piota","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"vocative","head":[22,1]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":4,"order":1},{"start":3,"end":4,"order":2}]}
 {"line":13,"token":4,"word":"mia","lemma":"mio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[13,3]}}
 {"line":13,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[13,8]}}
 {"line":13,"token":6,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[13,8]}}
@@ -148,14 +148,14 @@
 {"line":21,"token":3,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[21,4]}}
 {"line":21,"token":4,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[21,2]},"np":[{"start":4,"end":5,"order":0}],"entities":[{"end":[21,5],"type":"periphrasis","category":"PLACE","canonical":"Inferno","order":0}]}
 {"line":21,"token":5,"word":"defunto","lemma":"defunto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[21,4]}}
-{"line":22,"token":1,"word":"dette","lemma":"dare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[23,1]},{"role":"iobj","target":[22,2]},{"role":"obl","target":[22,3]}]}
+{"line":22,"token":1,"word":"dette","lemma":"dire","pos":"verb","gender":"f.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[23,1]},{"role":"iobj","target":[22,2]}]}
 {"line":22,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[22,1]}}
-{"line":22,"token":3,"word":"fuor","lemma":"fuori","pos":"adverb","note":"apocope","dep":{"rel":"obl","head":[22,1]}}
+{"line":22,"token":3,"word":"fuor","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"aux:pass","head":[22,1]}}
 {"line":22,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[22,6]}}
 {"line":22,"token":5,"word":"mia","lemma":"mio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[22,6]}}
-{"line":22,"token":6,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[22,3]},"np":[{"start":5,"end":7,"order":0},{"start":6,"end":7,"order":1}]}
+{"line":22,"token":6,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[23,1]},"np":[{"start":5,"end":7,"order":0},{"start":6,"end":7,"order":1}]}
 {"line":22,"token":7,"word":"futura","lemma":"futuro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[22,6]}}
-{"line":23,"token":1,"word":"parole","lemma":"parola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[22,1]},"np":[{"start":1,"end":2,"order":0}]}
+{"line":23,"token":1,"word":"parole","lemma":"parola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj:pass","head":[22,1]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":23,"token":2,"word":"gravi","lemma":"grave","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[23,1]}}
 {"line":23,"token":3,"word":"avvegna","lemma":"avvenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"mark","head":[23,7]}}
 {"line":23,"token":4,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[23,7]}}
@@ -719,7 +719,7 @@
 {"line":102,"token":4,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[102,7]}}
 {"line":102,"token":5,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[102,7]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":102,"token":6,"word":"le","lemma":"le","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[102,7]}}
-{"line":102,"token":7,"word":"porsi","lemma":"porre","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[102,3]},"predicate":[{"role":"subj","target":[102,5]},{"role":"obj","target":[102,4]},{"role":"iobj","target":[102,6]},{"role":"attr","target":[102,8]}]}
+{"line":102,"token":7,"word":"porsi","lemma":"porgere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[102,3]},"predicate":[{"role":"subj","target":[102,5]},{"role":"obj","target":[102,4]},{"role":"iobj","target":[102,6]},{"role":"attr","target":[102,8]}]}
 {"line":102,"token":8,"word":"ordita","lemma":"ordito","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[102,7]}}
 {"line":103,"token":1,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[103,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":103,"token":2,"word":"cominciai","lemma":"cominciare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[103,1]},{"role":"obj","target":[104,2]},{"role":"ccomp","target":[106,2]},{"role":"obl:come","target":[103,4]}]}

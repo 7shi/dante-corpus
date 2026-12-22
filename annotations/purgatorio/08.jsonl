@@ -160,7 +160,7 @@
 {"line":23,"token":2,"word":"poscia","lemma":"poscia","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[23,3]}}
 {"line":23,"token":3,"word":"riguardare","lemma":"riguardare","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[22,2]},"predicate":[{"role":"subj","target":[22,4]},{"role":"obl:in","target":[23,5]}]}
 {"line":23,"token":4,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[23,5]}}
-{"line":23,"token":5,"word":"sùe","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"obl","head":[23,3]},"np":[{"start":5,"end":5,"order":0}]}
+{"line":23,"token":5,"word":"sùe","lemma":"su","pos":"adverb","note":"archaic","dep":{"rel":"obl","head":[23,3]}}
 {"line":24,"token":1,"word":"quasi","lemma":"quasi","pos":"adverb","dep":{"rel":"advmod","head":[24,2]}}
 {"line":24,"token":2,"word":"aspettando","lemma":"aspettare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[23,3]},"predicate":[{"role":"subj","target":[22,4]}]}
 {"line":24,"token":3,"word":"palido","lemma":"palido","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[22,4]}}
@@ -342,7 +342,7 @@
 {"line":49,"token":5,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[49,6]}}
 {"line":49,"token":6,"word":"aere","lemma":"aere","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[49,8]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":49,"token":7,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[49,8]}}
-{"line":49,"token":8,"word":"annerava","lemma":"annerire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"ccomp","head":[49,2]},"predicate":[{"role":"subj","target":[49,6]}]}
+{"line":49,"token":8,"word":"annerava","lemma":"annerare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"ccomp","head":[49,2]},"predicate":[{"role":"subj","target":[49,6]}]}
 {"line":50,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[50,3]}}
 {"line":50,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[50,3]}}
 {"line":50,"token":3,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"conj","head":[49,2]}}
@@ -470,7 +470,7 @@
 {"line":66,"token":5,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[66,8]},"np":[{"start":5,"end":5,"order":0}],"entities":[{"end":[66,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":66,"token":6,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[66,7]}}
 {"line":66,"token":7,"word":"grazia","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[66,8]},"np":[{"start":7,"end":7,"order":1}]}
-{"line":66,"token":8,"word":"volse","lemma":"volgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[66,3]},"predicate":[{"role":"subj","target":[66,5]},{"role":"obl:per","target":[66,7]}]}
+{"line":66,"token":8,"word":"volse","lemma":"volere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[66,3]},"predicate":[{"role":"subj","target":[66,5]},{"role":"obl:per","target":[66,7]}]}
 {"line":67,"token":1,"word":"Poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[71,1]}}
 {"line":67,"token":2,"word":"vòlto","lemma":"volto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[71,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[67,4]}]}
 {"line":67,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[67,4]}}
@@ -974,7 +974,7 @@
 {"line":133,"token":7,"word":"sol","lemma":"sole","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[133,10]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":133,"token":8,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[133,10]}}
 {"line":133,"token":9,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[133,10]}}
-{"line":133,"token":10,"word":"ricorca","lemma":"ricordare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[133,4]},"predicate":[{"role":"subj","target":[133,7]},{"role":"obl","target":[134,2]},{"role":"obl:in","target":[134,4]}]}
+{"line":133,"token":10,"word":"ricorca","lemma":"ricorcarsi","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[133,4]},"predicate":[{"role":"subj","target":[133,7]},{"role":"obl","target":[134,2]},{"role":"obl:in","target":[134,4]}]}
 {"line":134,"token":1,"word":"sette","lemma":"sette","pos":"numeral","dep":{"rel":"nummod","head":[134,2]},"checkpoint":true}
 {"line":134,"token":2,"word":"volte","lemma":"volta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[133,10]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":134,"token":3,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[134,4]}}

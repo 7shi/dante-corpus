@@ -41,21 +41,21 @@
 {"line":7,"token":4,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["dative"],"dep":{"rel":"iobj","head":[7,5]},"np":[{"start":4,"end":4,"order":2}]}
 {"line":7,"token":5,"word":"convien","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[7,2]},"predicate":[{"role":"subj","target":[7,6]},{"role":"iobj","target":[7,4]}]}
 {"line":7,"token":6,"word":"ritrar","lemma":"ritrarre","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"csubj","head":[7,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[7,3]}]}
-{"line":7,"token":7,"word":"testeso","lemma":"teso","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[7,2]}}
+{"line":7,"token":7,"word":"testeso","lemma":"testeso","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[7,6]}}
 {"line":8,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[8,2]}}
 {"line":8,"token":2,"word":"portò","lemma":"portare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[7,2]},{"role":"obj","target":[8,3]}]}
 {"line":8,"token":3,"word":"voce","lemma":"voce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[8,2]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":8,"token":4,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[8,2]}}
 {"line":8,"token":5,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[8,6]}}
-{"line":8,"token":6,"word":"scrisse","lemma":"scrivere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[8,2]},"predicate":[{"role":"subj","target":[7,2]},{"role":"obl","target":[8,7]}]}
-{"line":8,"token":7,"word":"incostro","lemma":"in+inchiostro","pos":"preposition+noun","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"obl","head":[8,6]},"np":[{"start":7,"end":7,"order":1}]}
+{"line":8,"token":6,"word":"scrisse","lemma":"scrivere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[8,2]},"predicate":[{"role":"subj","target":[8,7]}]}
+{"line":8,"token":7,"word":"incostro","lemma":"inchiostro","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[8,6]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":9,"token":1,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[9,7]}}
 {"line":9,"token":2,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"aux:pass","head":[9,7]}}
 {"line":9,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[9,4]}}
 {"line":9,"token":4,"word":"fantasia","lemma":"fantasia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[9,7]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":9,"token":5,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[9,7]}}
 {"line":9,"token":6,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[9,7]}}
-{"line":9,"token":7,"word":"compreso","lemma":"comprendere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"conj","head":[8,2]},"predicate":[{"role":"subj","target":[7,2]},{"role":"obl:per","target":[9,4]}]}
+{"line":9,"token":7,"word":"compreso","lemma":"comprendere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"conj","head":[8,2]},"predicate":[{"role":"subj","target":[8,7]},{"role":"obl:per","target":[9,4]}]}
 {"line":10,"token":1,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[10,3]}}
 {"line":10,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[10,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":10,"token":3,"word":"vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[8,2]},"predicate":[{"role":"subj","target":[10,2]},{"role":"obj","target":[10,9]},{"role":"xcomp","target":[10,7]}]}

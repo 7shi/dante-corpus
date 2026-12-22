@@ -82,7 +82,7 @@
 {"line":12,"token":2,"word":"conosciuto","lemma":"conosciuto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[11,8]}}
 {"line":12,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[12,5]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":12,"token":4,"word":"quivi","lemma":"quivi","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[12,5]}}
-{"line":12,"token":5,"word":"traluce","lemma":"traluccare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[11,8]},"predicate":[{"role":"subj","target":[12,3]}]}
+{"line":12,"token":5,"word":"traluce","lemma":"tralucere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[11,8]},"predicate":[{"role":"subj","target":[12,3]}]}
 {"line":13,"token":1,"word":"Tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[13,3]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":13,"token":2,"word":"vuo'","lemma":"volere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[13,3]}}
 {"line":13,"token":3,"word":"saper","lemma":"sapere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[13,1]},{"role":"ccomp","target":[14,6]}]}
@@ -554,7 +554,7 @@
 {"line":78,"token":5,"word":"vostro","lemma":"vostro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[78,6]}}
 {"line":78,"token":6,"word":"salvamento","lemma":"salvamento","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[78,3]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":79,"token":1,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[79,6]}}
-{"line":79,"token":2,"word":"mala","lemma":"male","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[79,3]}}
+{"line":79,"token":2,"word":"mala","lemma":"malo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[79,3]}}
 {"line":79,"token":3,"word":"cupidigia","lemma":"cupidigia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[79,6]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":79,"token":4,"word":"altro","lemma":"altro","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[79,6]}}
 {"line":79,"token":5,"word":"vi","lemma":"vi","pos":"pronoun","number":"pl.","person":"2","case":["dative"],"dep":{"rel":"iobj","head":[79,6]}}
