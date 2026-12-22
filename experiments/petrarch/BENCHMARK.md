@@ -27,11 +27,11 @@ including empty fields. Each token falls into one action category.
 
 | Policy | Confirm preferred | Correct preferred | Select alternative without preference | Supply missing reading |
 | --- | ---: | ---: | ---: | ---: |
-| Unique | 36 | 3 | 26 | 29 |
-| Combined | 38 | 3 | 24 | 29 |
+| Unique | 37 | 3 | 25 | 29 |
+| Combined | 39 | 3 | 23 | 29 |
 
-Coverage rose from 39/94 (41.5%) to 41/94 (43.6%). Agreement among
-preferences rose from 36/39 (92.3%) to 38/41 (92.7%). Both policies
+Coverage rose from 40/94 (42.6%) to 42/94 (44.7%). Agreement among
+preferences rose from 37/40 (92.5%) to 39/42 (92.9%). Both policies
 require 31.9 corrections of preferred readings per thousand tokens on
 this sample. The two extra confirmations replace two selections. They
 provide little evidence about future workloads. The reference reading

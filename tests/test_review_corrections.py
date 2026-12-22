@@ -501,6 +501,14 @@ def test_repeated_imperative_tra_is_trarre():
     ("purgatorio", 2, 67, 5, "fuor", "essere", "verb", "aux"),
     ("purgatorio", 18, 139, 3, "fuor", "essere", "verb", "aux:pass"),
     ("paradiso", 17, 22, 3, "fuor", "essere", "verb", "aux:pass"),
+    ("inferno", 13, 52, 2, "dilli", "dire+gli", "verb+pronoun", "root"),
+    ("inferno", 16, 131, 2, "notando", "nuotare", "verb", "advcl"),
+    ("inferno", 28, 20, 5, "nulla", "nulla", "pronoun", "root"),
+    ("inferno", 29, 88, 1, "dinne", "dire+ne", "verb+pronoun", "ccomp"),
+    ("inferno", 31, 61, 7, "perizoma", "perizoma", "noun", "acl:relcl"),
+    ("purgatorio", 13, 152, 6, "perderagli", "perdere+gli", "verb+pronoun", "conj"),
+    ("purgatorio", 17, 102, 4, "adovra", "adoperare", "verb", "conj"),
+    ("purgatorio", 24, 23, 1, "dal", "da+il", "preposition+article", "case"),
 ])
 def test_forms_are_not_filed_under_lookalike_lemmas(canticle, number, line, token, word, lemma, pos, deprel):
     c = api.canto(canticle, number)
@@ -523,3 +531,19 @@ def test_names_shared_or_split_between_referents(canticle, number, line, token, 
     found = [m.canonical for m in api.canto(canticle, number).entities()
              if (m.start_line, m.start_token) == (line, token)]
     assert found == ([canonical] if canonical else [])
+
+
+def test_spelling_variants_share_one_lemma():
+    """See "One lemma per word" in docs/history/morph/README.md."""
+    retired = {
+        "loco", "core", "foco", "surgere", "intrare", "gittare", "sonare", "traere", "maravigliare",
+        "maraviglia", "omai", "oramai", "suso", "volontieri", "davante", "contra", "sovra", "sanza",
+        "levarsi", "volgersi", "rivolgersi", "Fiorenza", "Giudeo",
+    }
+    by_word = {"però": "però", "sì": "sì", "poscia": "poscia", "dal": "da+il"}
+    for number in (1, 17, 33):
+        for canticle in ("inferno", "purgatorio", "paradiso"):
+            for rows in api.canto(canticle, number).morph().values():
+                for row in rows:
+                    assert not retired & set(row.lemma.split("+")), row
+                    assert row.lemma == by_word.get(row.word.lower(), row.lemma), row

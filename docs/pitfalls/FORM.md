@@ -18,7 +18,7 @@ Historical Italian · [Purg. 33:36.7](../../annotations/purgatorio/33.jsonl) · 
 
 **Review** — Find the finite governor. Check noun coverage and remove any spurious predicate.
 
-[M:1,4,9,16,17,18,20,22,23,24,25,31,33,34,36,39,j](../history/morph/CORRECTIONS.md) · [C:5,8,15,17,18,19,21,29,33,37](../history/case/CORRECTIONS.md) · [D:9,28](../history/dep/CORRECTIONS.md) · [P:2,8,12,13,14,15,18,24,25,26,27,28,31](../history/np/CORRECTIONS.md) · [S:4,22](../history/skel/CORRECTIONS.md)
+[M:1,4,9,16,17,18,20,22,23,24,25,31,33,34,36,39,41,j](../history/morph/CORRECTIONS.md) · [C:5,8,15,17,18,19,21,29,33,37](../history/case/CORRECTIONS.md) · [D:9,28](../history/dep/CORRECTIONS.md) · [P:2,8,12,13,14,15,18,24,25,26,27,28,31](../history/np/CORRECTIONS.md) · [S:4,22](../history/skel/CORRECTIONS.md)
 
 ## PIT-002
 

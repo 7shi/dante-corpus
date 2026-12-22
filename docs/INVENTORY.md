@@ -18,7 +18,7 @@ entries can describe one edit. Counts from different passes overlap.
 | S | [Skeleton](history/skel/CORRECTIONS.md) | Sections 1–46, including the tables within sections 1–4 |
 | E | [Entities](history/entity/CORRECTIONS.md) | Sections 1–4, expanded below |
 
-The 32 topics cover 219 source entries at the granularity above. A section
+The 32 topics cover 220 source entries at the granularity above. A section
 can contain multiple tables and individual decisions.
 
 Each row groups related corrections. The passage is a starting point
@@ -38,7 +38,7 @@ The links to code below distinguish the two namespaces.
 
 | Topic | Records | Current review decision | Passage | Rules | Related test |
 | --- | --- | --- | --- | --- | --- |
-| Lexical ambiguity | M:1,4,9,16,17,18,20,22,23,24,25,31,33,34,36,39,j C:5,8,15,17,18,19,21,29,33,37 D:9,28 P:2,8,12,13,14,15,18,24,25,26,27,28,31 S:4,22 | Check apocope, tense and the surrounding clause before changing POS. Recheck pronoun slots, spans and predicate ownership together. | Purg. 33:36 | D1 D2 | np.validate_line_flags_a_finite_verb_head_but_not_an_infinitive |
+| Lexical ambiguity | M:1,4,9,16,17,18,20,22,23,24,25,31,33,34,36,39,41,j C:5,8,15,17,18,19,21,29,33,37 D:9,28 P:2,8,12,13,14,15,18,24,25,26,27,28,31 S:4,22 | Check apocope, tense and the surrounding clause before changing POS. Recheck pronoun slots, spans and predicate ownership together. | Purg. 33:36 | D1 D2 | np.validate_line_flags_a_finite_verb_head_but_not_an_infinitive |
 | Feature ownership | M:3,5,7,10,a,b,c,d,e,f,g,i C:7 P:6 | Match the features to the host. Preserve justified exception notes. A nonfinite host cannot inherit its clitic’s person. | Inf. 1:59 | — | morph.committed_fused_verbs_follow_the_host_head_rule |
 | Pronoun decomposition | M:2,8 C:4,9,14 D:20 P:4,7,9,20 | Use clitic-form lemmas and ordered case slots. Derive synthetic mentions only for the pronoun components of a fusion. | Inf. 10:23 | D10 V4 | np.clitic_mentions_names_only_the_pronoun_components |
 | Relative or connective | M:12,13,14,32 C:11,12,13,30,32 D:5,11,12,13,41 P:11 S:6,7,8,36 | Check whether the word fills a role inside its clause. Restore case scope for relative pronouns. Test the relative head separately. | Inf. 1:20 | D5 V2 | dep.validate_unit_flags_non_nominal_relcl_head |

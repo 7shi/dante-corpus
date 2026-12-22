@@ -1,15 +1,139 @@
 {
   "basis": {
-    "ambiguous": 25,
+    "ambiguous": 24,
     "neighbor": 2,
-    "unique": 39,
+    "unique": 40,
     "unseen": 28
   },
   "combined": {
     "actions": {
-      "confirm": 38,
+      "confirm": 39,
       "correct": 3,
-      "select": 24,
+      "select": 23,
+      "supply": 29
+    },
+    "conflicts": [
+      {
+        "basis": "unique",
+        "differences": {
+          "lemma": [
+            "amore",
+            "Amore"
+          ],
+          "pos": [
+            "noun",
+            "proper noun"
+          ]
+        },
+        "key": "3.2",
+        "word": "Amor"
+      },
+      {
+        "basis": "unique",
+        "differences": {
+          "gender": [
+            "",
+            "f."
+          ],
+          "lemma": [
+            "difendere",
+            "difesa"
+          ],
+          "mood": [
+            "indicative",
+            ""
+          ],
+          "number": [
+            "sg.",
+            "pl."
+          ],
+          "person": [
+            "3",
+            ""
+          ],
+          "pos": [
+            "verb",
+            "noun"
+          ],
+          "tense": [
+            "remote past",
+            ""
+          ]
+        },
+        "key": "6.9",
+        "word": "difese"
+      },
+      {
+        "basis": "unique",
+        "differences": {
+          "mood": [
+            "",
+            "participle"
+          ],
+          "pos": [
+            "adjective",
+            "verb"
+          ],
+          "tense": [
+            "",
+            "past"
+          ]
+        },
+        "key": "9.2",
+        "word": "turbata"
+      }
+    ],
+    "fields": {
+      "gender": {
+        "covered": 24,
+        "eligible": 46,
+        "matched": 24,
+        "proposed": 24
+      },
+      "lemma": {
+        "covered": 42,
+        "eligible": 94,
+        "matched": 40,
+        "proposed": 42
+      },
+      "mood": {
+        "covered": 5,
+        "eligible": 19,
+        "matched": 5,
+        "proposed": 6
+      },
+      "number": {
+        "covered": 29,
+        "eligible": 55,
+        "matched": 28,
+        "proposed": 29
+      },
+      "person": {
+        "covered": 4,
+        "eligible": 9,
+        "matched": 4,
+        "proposed": 5
+      },
+      "pos": {
+        "covered": 42,
+        "eligible": 94,
+        "matched": 39,
+        "proposed": 42
+      },
+      "tense": {
+        "covered": 4,
+        "eligible": 11,
+        "matched": 4,
+        "proposed": 5
+      }
+    }
+  },
+  "tokens": 94,
+  "unique": {
+    "actions": {
+      "confirm": 37,
+      "correct": 3,
+      "select": 25,
       "supply": 29
     },
     "conflicts": [
@@ -91,10 +215,10 @@
         "proposed": 23
       },
       "lemma": {
-        "covered": 41,
+        "covered": 40,
         "eligible": 94,
-        "matched": 39,
-        "proposed": 41
+        "matched": 38,
+        "proposed": 40
       },
       "mood": {
         "covered": 5,
@@ -115,134 +239,10 @@
         "proposed": 5
       },
       "pos": {
-        "covered": 41,
-        "eligible": 94,
-        "matched": 38,
-        "proposed": 41
-      },
-      "tense": {
-        "covered": 4,
-        "eligible": 11,
-        "matched": 4,
-        "proposed": 5
-      }
-    }
-  },
-  "tokens": 94,
-  "unique": {
-    "actions": {
-      "confirm": 36,
-      "correct": 3,
-      "select": 26,
-      "supply": 29
-    },
-    "conflicts": [
-      {
-        "basis": "unique",
-        "differences": {
-          "lemma": [
-            "amore",
-            "Amore"
-          ],
-          "pos": [
-            "noun",
-            "proper noun"
-          ]
-        },
-        "key": "3.2",
-        "word": "Amor"
-      },
-      {
-        "basis": "unique",
-        "differences": {
-          "gender": [
-            "",
-            "f."
-          ],
-          "lemma": [
-            "difendere",
-            "difesa"
-          ],
-          "mood": [
-            "indicative",
-            ""
-          ],
-          "number": [
-            "sg.",
-            "pl."
-          ],
-          "person": [
-            "3",
-            ""
-          ],
-          "pos": [
-            "verb",
-            "noun"
-          ],
-          "tense": [
-            "remote past",
-            ""
-          ]
-        },
-        "key": "6.9",
-        "word": "difese"
-      },
-      {
-        "basis": "unique",
-        "differences": {
-          "mood": [
-            "",
-            "participle"
-          ],
-          "pos": [
-            "adjective",
-            "verb"
-          ],
-          "tense": [
-            "",
-            "past"
-          ]
-        },
-        "key": "9.2",
-        "word": "turbata"
-      }
-    ],
-    "fields": {
-      "gender": {
-        "covered": 22,
-        "eligible": 46,
-        "matched": 22,
-        "proposed": 22
-      },
-      "lemma": {
-        "covered": 39,
+        "covered": 40,
         "eligible": 94,
         "matched": 37,
-        "proposed": 39
-      },
-      "mood": {
-        "covered": 5,
-        "eligible": 19,
-        "matched": 5,
-        "proposed": 6
-      },
-      "number": {
-        "covered": 27,
-        "eligible": 55,
-        "matched": 26,
-        "proposed": 27
-      },
-      "person": {
-        "covered": 4,
-        "eligible": 9,
-        "matched": 4,
-        "proposed": 5
-      },
-      "pos": {
-        "covered": 39,
-        "eligible": 94,
-        "matched": 36,
-        "proposed": 39
+        "proposed": 40
       },
       "tense": {
         "covered": 4,
