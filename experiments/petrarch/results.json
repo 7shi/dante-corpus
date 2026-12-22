@@ -319,10 +319,10 @@
     ]
   ],
   "normalized": {
-    "ambiguous": 28,
-    "available_without_preference": 27,
-    "matched": 60,
-    "neighbor": 4,
+    "ambiguous": 24,
+    "available_without_preference": 23,
+    "matched": 64,
+    "neighbor": 8,
     "unique": 57,
     "unseen": 17
   },

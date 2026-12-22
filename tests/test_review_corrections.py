@@ -580,10 +580,26 @@ def test_ne_keeps_its_lemma_and_its_case_tells_us_from_the_partitive():
         assert row.person == ("" if case == "ablative" else "1")
 
 
-def test_reflexive_lemmas_are_the_pronominal_verbs_of_the_rule():
+@pytest.fixture(scope="module")
+def corpus_rows():
+    return [row for name in api.canticles() for number in api.cantos(name)
+            for rows in api.canto(name, number).morph().values() for row in rows]
+
+
+def test_reflexive_lemmas_are_the_pronominal_verbs_of_the_rule(corpus_rows):
     allowed = {"accorgersi", "addarsi", "avvedersi", "ingegnarsi", "inginocchiarsi", "lagnarsi",
                "pentirsi", "raccorgersi", "vergognarsi"}
-    found = {part for name in api.canticles() for number in api.cantos(name)
-             for rows in api.canto(name, number).morph().values()
-             for row in rows for part in row.lemma.split("+") if part.endswith("rsi")}
-    assert found <= allowed
+    assert {part for row in corpus_rows for part in row.lemma.split("+") if part.endswith("rsi")} <= allowed
+
+
+def test_articles_che_and_third_person_pronouns_have_one_lemma(corpus_rows):
+    pronouns = {"elli": "egli", "ei": "egli", "ello": "egli", "elle": "ella", "essi": "esso",
+                "essa": "esso", "coloro": "colui", "colei": "colui", "costoro": "costui"}
+    for row in corpus_rows:
+        lemmas, parts = row.lemma.split("+"), row.pos.split("+")
+        if len(lemmas) == len(parts):
+            assert {a for a, p in zip(lemmas, parts) if p == "article"} <= {"il", "uno"}, row
+        if row.word.lower() == "ché" and row.pos == "conjunction":
+            assert row.lemma == "ché", row
+        if row.pos == "pronoun":
+            assert row.lemma == pronouns.get(row.word.lower(), row.lemma), row

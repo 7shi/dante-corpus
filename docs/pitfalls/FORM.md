@@ -54,7 +54,7 @@ Historical Italian · [Inf. 10:23.2](../../annotations/inferno/10.jsonl) · *ten
 
 **Review** — Count pronoun components. Match each span to its lemma and each participant to its role.
 
-[M:2,8,43](../history/morph/CORRECTIONS.md) · [C:4,9,14](../history/case/CORRECTIONS.md) · [D:20](../history/dep/CORRECTIONS.md) · [P:4,7,9,20](../history/np/CORRECTIONS.md)
+[M:2,8,43,44](../history/morph/CORRECTIONS.md) · [C:4,9,14](../history/case/CORRECTIONS.md) · [D:20](../history/dep/CORRECTIONS.md) · [P:4,7,9,20](../history/np/CORRECTIONS.md)
 
 ## PIT-004
 

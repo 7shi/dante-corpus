@@ -357,7 +357,7 @@ flowchart TD
 
 #### 規則 `D8`: 前置詞斜格のレンマ修飾と裸斜格の導出 (`prepositional_oblique_qualification`)
 
-- **種別**: `derivation` | **コーパス実発火数**: **9,183 件** | **無効化による違反数の変化**: 9,184 件
+- **種別**: `derivation` | **コーパス実発火数**: **9,181 件** | **無効化による違反数の変化**: 9,182 件
 - **形式条件**: `deprel in {obl, obl:agent} -> obl:<prep_lemma> (via case child) or bare obl`
 - **仕様解説**: UD の斜格従属語（obl および受動動作主 obl:agent）から前置詞付きの斜格ロールを作る。対象トークンに付く最初の前置詞の子（deprel=case）を見つけ、'+' より前の基本見出し語を取り出して N4 で正規化し（例: 冠詞融合形 Nel = in+il → obl:in）、前置詞の子が付いていなければ裸の obl とする。
 - **記録された用例**
@@ -452,7 +452,7 @@ flowchart TD
   - *地獄篇 (Inferno)* 19:114 `se non ch'elli uno, e voi ne orate cento?`  
   Token `114.4` **`elli`** (lemma=`egli`, pos=`pronoun`, deprel=`advcl`, case=`nominative`) — 正規出力タプル: `114.9 orate(subj=[elli] (114.4), subj=[voi] (114.7), obj=[uno] (114.5), obj=[cento] (114.10), obl=ne (114.8))`
   - *地獄篇 (Inferno)* 25:91 `Elli 'l serpente e quei lui riguardava;`  
-  Token `91.1` **`Elli`** (lemma=`elli`, pos=`pronoun`, deprel=`root`, case=`nominative`) — 正規出力タプル: `91.7 riguardava(subj=[Elli] (91.1), subj=[quei] (91.5), obj=['l serpente e quei] (91.3), obj=[lui] (91.6))`
+  Token `91.1` **`Elli`** (lemma=`egli`, pos=`pronoun`, deprel=`root`, case=`nominative`) — 正規出力タプル: `91.7 riguardava(subj=[Elli] (91.1), subj=[quei] (91.5), obj=['l serpente e quei] (91.3), obj=[lui] (91.6))`
 
 ---
 
@@ -579,7 +579,7 @@ flowchart TD
 
 #### 規則 `V2`: 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート (`nominal_and_adverbial_admissibility`)
 
-- **種別**: `membership` | **コーパス実発火数**: **28,221 件** | **無効化による違反数の変化**: 0 件
+- **種別**: `membership` | **コーパス実発火数**: **28,219 件** | **無効化による違反数の変化**: 0 件
 - **形式条件**: `arg in NP_heads | pronouns | predicates | adverbial_obl | ARG_DEPRELS`
 - **仕様解説**: ゼロ座標以外のすべての主語・目的語・斜格項（attr・xcomp・ccomp は対象外）が、項として妥当なトークンを指しているかを検査する。名詞句（NP）主要部、代名詞、述語、UD で項ラベルを持つ語のほか、斜格（obl/obl:<lemma>）における副詞、verb+pronoun 融合語の自己参照、助動詞や等位主要部経由で解決できる語、および接続詞以外で述語の mark 位置に置かれた代名詞・形容詞・副詞を認める。
 - **記録された用例**
@@ -590,7 +590,7 @@ flowchart TD
 
 #### 規則 `V3`: 同一述語における同一トークンの二重ロール禁止ゲート (`single_role_per_argument_gate`)
 
-- **種別**: `dual_role` | **コーパス実発火数**: **32,979 件** | **無効化による違反数の変化**: 0 件
+- **種別**: `dual_role` | **コーパス実発火数**: **32,977 件** | **無効化による違反数の変化**: 0 件
 - **形式条件**: `|roles(pred, arg)| <= 1 unless licensed by V4 multi-slot fused clitic`
 - **仕様解説**: V4 によって複数代名詞の融合語として明示的に認可される場合を除き、1つの項トークン座標が同一の述語に対して2つ以上の異なる役割（subj と obj の兼任など）を同時に担う自己矛盾を禁止する。
 - **記録された用例**
@@ -634,7 +634,7 @@ flowchart TD
 | `D5` | 無項接続詞・空所化残余主要部の述語除外 | `connective_and_orphan_filter` | `derivation` | 1.1 | 11 | 1 | `inferno 19:114.4` |
 | `D6` | 等位接続された述語の昇格 | `coordinate_predicate_promotion` | `derivation` | 1.1 | 2,994 | 414 | `inferno 1:9.1` |
 | `D7` | 中核項および節補部のロール導出 | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,850 | 11,852 | `inferno 1:3.4` |
-| `D8` | 前置詞斜格のレンマ修飾と裸斜格の導出 | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,183 | 9,184 | `inferno 1:1.2` |
+| `D8` | 前置詞斜格のレンマ修飾と裸斜格の導出 | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,181 | 9,182 | `inferno 1:1.2` |
 | `D9` | 助動詞・繋辞側に付着した項の回収 | `auxiliary_stranded_arguments` | `derivation` | 1.2 | 2 | 2 | `inferno 16:105.4` |
 | `D10` | 動詞接合代名詞（エンクリティック）項の導出 | `fused_enclitic_arguments` | `derivation` | 1.2 | 415 | 416 | `inferno 1:59.2` |
 | `D11` | 分離接語（expl）における独立参与者の抽出と再帰接語の統一除外 | `expletive_clitic_participants` | `derivation` | 1.2 | 50 | 50 | `inferno 3:118.2` |
@@ -652,7 +652,7 @@ flowchart TD
 | `N3` | 前置詞標識に付く fixed の計測 | `multiword_preposition_stack` | `normalization` | 2.2 | 158 | 0 | `inferno 4:7.4` |
 | `N4` | 冠詞融合・古語前置詞レンマの標準形正規化 | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,393 | 0 | `inferno 1:1.1` |
 | `V1` | トークン座標・語形一致・節補部参照先のハード整合性検証 | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,637 | 0 | `inferno 1:2.2` |
-| `V2` | 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,221 | 0 | `inferno 1:1.2` |
-| `V3` | 同一述語における同一トークンの二重ロール禁止ゲート | `single_role_per_argument_gate` | `dual_role` | 3.1 | 32,979 | 0 | `inferno 1:1.2` |
+| `V2` | 項スロットの名詞句・代名詞・述語・副詞的斜格認容性ゲート | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,219 | 0 | `inferno 1:1.2` |
+| `V3` | 同一述語における同一トークンの二重ロール禁止ゲート | `single_role_per_argument_gate` | `dual_role` | 3.1 | 32,977 | 0 | `inferno 1:1.2` |
 | `V4` | 複数代名詞融合トークン（二重接語）の複数ロール認可 | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 3 | 3 | `inferno 16:111.1` |
 | `V5` | 再帰接語の主語化禁止ゲート | `reflexive_clitic_subject_gate` | `membership` | 3.1 | 11,762 | 0 | `inferno 1:3.4` |

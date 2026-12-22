@@ -36,7 +36,10 @@ Rules:
   li, le, gli, ne. This holds for elided and variant forms too: m' -> mi, me in "me ne" -> mi,
   te lo -> ti, se ne -> si, ce/ve -> ci/vi, a dative li or i (to him) -> gli, an object il -> lo;
   ne stays ne even when it means "us". A stressed pronoun keeps its own form (a me -> me, per te -> te, sé,
-  noi, voi; meco -> me+con), and a subject pronoun its nominative (io, tu, egli).
+  noi, voi; meco -> me+con), and a subject pronoun its nominative masculine singular (elli, ei, e' -> egli; essa, essi -> esso; coloro -> colui),
+  except io, tu, noi, voi, and ella for ella, elle.
+* Lemma an article by il or uno in every form (la -> il, nella -> in+il, un' -> uno), and the
+  conjunction ché by ché.
 * Output only the table, with no commentary before or after it.
 
 Example input:

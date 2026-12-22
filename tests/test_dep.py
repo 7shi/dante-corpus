@@ -765,7 +765,7 @@ def test_validate_unit_skips_flagged_ad_sensum_subject():
     def morph(note: str) -> dict:
         return {
             1: [
-                MorphRow(word="la", lemma="lo", pos="article", number="sg."),
+                MorphRow(word="la", lemma="il", pos="article", number="sg."),
                 MorphRow(word="gente", lemma="gente", pos="noun", number="sg.", note=note),
                 MorphRow(word="si", lemma="si", pos="pronoun", number="pl."),
                 MorphRow(word="parton", lemma="partire", pos="verb", number="pl.", person="3",
@@ -899,11 +899,11 @@ def test_validate_unit_skips_copula_agreeing_with_predicate_nominal():
     ]
     morph_rows = {
         1: [
-            MorphRow(word="la", lemma="lo", pos="article", number="sg."),
+            MorphRow(word="la", lemma="il", pos="article", number="sg."),
             MorphRow(word="prova", lemma="prova", pos="noun", number="sg."),
             MorphRow(word="son", lemma="essere", pos="verb", number="pl.", person="3",
                      tense="present", mood="indicative"),
-            MorphRow(word="le", lemma="lo", pos="article", number="pl."),
+            MorphRow(word="le", lemma="il", pos="article", number="pl."),
             MorphRow(word="opere", lemma="opera", pos="noun", number="pl."),
         ]
     }

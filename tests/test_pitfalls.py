@@ -37,7 +37,7 @@ READINGS = {
     "022": ("amare", "xcomp", (19, 7), None),
     "023": ("ne", "obl", (102, 8), "ablative"),
     "024": ("porre", "conj", (59, 2), None),
-    "025": ("elli", "root", (0, 0), "nominative"),
+    "025": ("egli", "root", (0, 0), "nominative"),
     "026": ("vedere", "root", (0, 0), None),
     "027": ("patire", "nmod", (105, 1), None),
     "028": ("cagione", "obj", (21, 6), None),

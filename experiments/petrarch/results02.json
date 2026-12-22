@@ -1,15 +1,15 @@
 {
   "basis": {
-    "ambiguous": 24,
-    "neighbor": 2,
+    "ambiguous": 21,
+    "neighbor": 5,
     "unique": 40,
     "unseen": 28
   },
   "combined": {
     "actions": {
-      "confirm": 39,
+      "confirm": 42,
       "correct": 3,
-      "select": 23,
+      "select": 20,
       "supply": 29
     },
     "conflicts": [
@@ -89,16 +89,16 @@
     ],
     "fields": {
       "gender": {
-        "covered": 24,
+        "covered": 27,
         "eligible": 46,
-        "matched": 24,
-        "proposed": 24
+        "matched": 27,
+        "proposed": 27
       },
       "lemma": {
-        "covered": 42,
+        "covered": 45,
         "eligible": 94,
-        "matched": 39,
-        "proposed": 42
+        "matched": 42,
+        "proposed": 45
       },
       "mood": {
         "covered": 5,
@@ -107,10 +107,10 @@
         "proposed": 6
       },
       "number": {
-        "covered": 29,
+        "covered": 32,
         "eligible": 55,
-        "matched": 28,
-        "proposed": 29
+        "matched": 31,
+        "proposed": 32
       },
       "person": {
         "covered": 4,
@@ -119,10 +119,10 @@
         "proposed": 5
       },
       "pos": {
-        "covered": 42,
+        "covered": 45,
         "eligible": 94,
-        "matched": 39,
-        "proposed": 42
+        "matched": 42,
+        "proposed": 45
       },
       "tense": {
         "covered": 4,
