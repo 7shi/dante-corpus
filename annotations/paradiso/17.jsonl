@@ -60,7 +60,7 @@
 {"line":8,"token":7,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[8,9]}}
 {"line":8,"token":8,"word":"ella","lemma":"ella","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[8,9]},"np":[{"start":8,"end":8,"order":2}]}
 {"line":8,"token":9,"word":"esca","lemma":"uscire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[7,5]},"predicate":[{"role":"subj","target":[8,8]}]}
-{"line":9,"token":1,"word":"segnata","lemma":"segnare","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl","head":[8,8]},"predicate":[{"role":"subj","target":[8,8]},{"role":"obl:di","target":[9,6]}]}
+{"line":9,"token":1,"word":"segnata","lemma":"segnato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl","head":[8,8]},"predicate":[{"role":"subj","target":[8,8]},{"role":"obl:di","target":[9,6]}]}
 {"line":9,"token":2,"word":"bene","lemma":"bene","pos":"adverb","dep":{"rel":"advmod","head":[9,1]}}
 {"line":9,"token":3,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[9,6]}}
 {"line":9,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[9,6]}}
@@ -208,7 +208,7 @@
 {"line":30,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[30,5]}}
 {"line":30,"token":4,"word":"mia","lemma":"mio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[30,5]}}
 {"line":30,"token":5,"word":"voglia","lemma":"voglia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[30,6]},"np":[{"start":3,"end":6,"order":1},{"start":3,"end":5,"order":2},{"start":4,"end":6,"order":3},{"start":4,"end":5,"order":4},{"start":5,"end":6,"order":5},{"start":5,"end":5,"order":6}]}
-{"line":30,"token":6,"word":"confessa","lemma":"confessare","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[28,2]}}
+{"line":30,"token":6,"word":"confessa","lemma":"confesso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[28,2]}}
 {"line":31,"token":1,"word":"Né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[31,3]}}
 {"line":31,"token":2,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[31,3]}}
 {"line":31,"token":3,"word":"ambage","lemma":"ambage","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[35,2]},"np":[{"start":3,"end":3,"order":0}]}

@@ -474,7 +474,7 @@
 {"line":66,"token":6,"word":"piena","lemma":"pieno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[65,6]}}
 {"line":67,"token":1,"word":"Di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[67,2]},"checkpoint":true}
 {"line":67,"token":2,"word":"sùbito","lemma":"subito","pos":"adverb","dep":{"rel":"advmod","head":[67,4]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":67,"token":3,"word":"drizzato","lemma":"drizzare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[67,4]}}
+{"line":67,"token":3,"word":"drizzato","lemma":"drizzato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[67,4]}}
 {"line":67,"token":4,"word":"gridò","lemma":"gridare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[67,5]}]}
 {"line":67,"token":5,"word":"Come","lemma":"come","pos":"adverb","dep":{"rel":"ccomp","head":[67,4]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":68,"token":1,"word":"dicesti","lemma":"dire","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[68,3]}],"checkpoint":true}
@@ -771,14 +771,14 @@
 {"line":109,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[109,5]}}
 {"line":109,"token":4,"word":"mia","lemma":"mio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[109,5]}}
 {"line":109,"token":5,"word":"colpa","lemma":"colpa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[109,6]},"np":[{"start":4,"end":5,"order":0}]}
-{"line":109,"token":6,"word":"compunto","lemma":"compungere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[110,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[109,5]}]}
+{"line":109,"token":6,"word":"compunto","lemma":"compunto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[110,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[109,5]}]}
 {"line":110,"token":1,"word":"dissi","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[110,3]}]}
 {"line":110,"token":2,"word":"Or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[110,3]}}
 {"line":110,"token":3,"word":"direte","lemma":"dire","pos":"verb","number":"pl.","person":"2","tense":"future","mood":"indicative","dep":{"rel":"ccomp","head":[110,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[111,9]},{"role":"obl:a","target":[110,7]}]}
 {"line":110,"token":4,"word":"dunque","lemma":"dunque","pos":"conjunction","dep":{"rel":"advmod","head":[110,3]}}
 {"line":110,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[110,7]}}
 {"line":110,"token":6,"word":"quel","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[110,7]}}
-{"line":110,"token":7,"word":"caduto","lemma":"cadere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[110,3]},"np":[{"start":6,"end":7,"order":0}]}
+{"line":110,"token":7,"word":"caduto","lemma":"caduto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[110,3]},"np":[{"start":6,"end":7,"order":0}]}
 {"line":111,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[111,9]}}
 {"line":111,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[111,4]}}
 {"line":111,"token":3,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[111,4]}}
@@ -890,7 +890,7 @@
 {"line":125,"token":4,"word":"se'","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"cop","head":[125,7]},"predicate":[{"role":"subj","target":[125,5]},{"role":"attr","target":[125,7]}]}
 {"line":125,"token":5,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[125,7]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":125,"token":6,"word":"sì","lemma":"sì","pos":"adverb","note":"intensive","dep":{"rel":"advmod","head":[125,7]}}
-{"line":125,"token":7,"word":"smarrito","lemma":"smarrire","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"ccomp","head":[125,2]}}
+{"line":125,"token":7,"word":"smarrito","lemma":"smarrito","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"ccomp","head":[125,2]}}
 {"line":126,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[126,4]},"checkpoint":true}
 {"line":126,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[126,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":126,"token":3,"word":"li","lemma":"li","pos":"pronoun","gender":"m.","number":"sg.","note":"archaic","case":["accusative"],"dep":{"rel":"obj","head":[126,4]},"np":[{"start":3,"end":3,"order":1}]}

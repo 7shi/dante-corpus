@@ -547,7 +547,7 @@
 {"line":76,"token":5,"word":"etterni","lemma":"eterno","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[76,4]}}
 {"line":76,"token":6,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[76,7]}}
 {"line":76,"token":7,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[76,8]},"np":[{"start":7,"end":7,"order":1}]}
-{"line":76,"token":8,"word":"guasti","lemma":"guastare","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"root","head":[0,0]}}
+{"line":76,"token":8,"word":"guasti","lemma":"guasto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"root","head":[0,0]}}
 {"line":77,"token":1,"word":"ché","lemma":"che","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[77,3]},"checkpoint":true}
 {"line":77,"token":2,"word":"questi","lemma":"questo","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[77,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":77,"token":3,"word":"vive","lemma":"vivere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[76,8]},"predicate":[{"role":"subj","target":[77,2]}]}
@@ -712,7 +712,7 @@
 {"line":97,"token":4,"word":"converria","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","dep":{"rel":"advcl","head":[94,4]},"predicate":[{"role":"subj","target":[98,4]},{"role":"obl","target":[97,6]}]}
 {"line":97,"token":5,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[97,6]}}
 {"line":97,"token":6,"word":"occhio","lemma":"occhio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[97,4]},"np":[{"start":5,"end":7,"order":0},{"start":5,"end":6,"order":1},{"start":6,"end":6,"order":2}]}
-{"line":97,"token":7,"word":"sorpriso","lemma":"sorprendere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[97,6]}}
+{"line":97,"token":7,"word":"sorpriso","lemma":"sorpreso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[97,6]}}
 {"line":98,"token":1,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[98,3]}}
 {"line":98,"token":2,"word":"alcuna","lemma":"alcuno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[98,3]}}
 {"line":98,"token":3,"word":"nebbia","lemma":"nebbia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[97,7]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
@@ -862,7 +862,7 @@
 {"line":119,"token":4,"word":"torna","lemma":"tornare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[119,2]},"predicate":[{"role":"subj","target":[119,3]},{"role":"obl:a","target":[119,8]}]}
 {"line":119,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[119,8]}}
 {"line":119,"token":6,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[119,8]}}
-{"line":119,"token":7,"word":"perduta","lemma":"perdere","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[119,8]}}
+{"line":119,"token":7,"word":"perduta","lemma":"perduto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[119,8]}}
 {"line":119,"token":8,"word":"strada","lemma":"strada","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[119,4]},"np":[{"start":6,"end":8,"order":2}]}
 {"line":120,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[120,6]}}
 {"line":120,"token":2,"word":"'nfino","lemma":"infino","pos":"adverb","note":"elision","dep":{"rel":"advmod","head":[120,7]}}
@@ -900,7 +900,7 @@
 {"line":124,"token":5,"word":"su","lemma":"su","pos":"preposition","dep":{"rel":"fixed","head":[124,4]}}
 {"line":124,"token":6,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[124,7]}}
 {"line":124,"token":7,"word":"erbetta","lemma":"erbetta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[125,5]},"np":[{"start":6,"end":7,"order":3}]}
-{"line":124,"token":8,"word":"sparte","lemma":"spargere","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[124,3]}}
+{"line":124,"token":8,"word":"sparte","lemma":"sparto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[124,3]}}
 {"line":125,"token":1,"word":"soavemente","lemma":"soavemente","pos":"adverb","dep":{"rel":"advmod","head":[125,5]}}
 {"line":125,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[125,4]}}
 {"line":125,"token":3,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[125,4]}}

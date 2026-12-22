@@ -42,7 +42,7 @@
 {"line":7,"token":3,"word":"rivolse","lemma":"rivolgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[7,7]}]}
 {"line":7,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[7,7]}}
 {"line":7,"token":5,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[7,7]},"entities":[{"end":[7,7],"type":"periphrasis","category":"DEITY","canonical":"Pluto","order":0}]}
-{"line":7,"token":6,"word":"'nfiata","lemma":"infiata","pos":"adjective","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"amod","head":[7,7]}}
+{"line":7,"token":6,"word":"'nfiata","lemma":"enfiato","pos":"adjective","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"amod","head":[7,7]}}
 {"line":7,"token":7,"word":"labbia","lemma":"labbia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[7,3]},"np":[{"start":5,"end":7,"order":0}]}
 {"line":8,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[8,2]},"checkpoint":true}
 {"line":8,"token":2,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[7,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[8,3]}]}
@@ -81,10 +81,10 @@
 {"line":13,"token":2,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[13,3]}}
 {"line":13,"token":3,"word":"vento","lemma":"vento","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[14,1]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":13,"token":4,"word":"le","lemma":"lo","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[13,6]}}
-{"line":13,"token":5,"word":"gonfiate","lemma":"gonfiare","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[13,6]}}
+{"line":13,"token":5,"word":"gonfiate","lemma":"gonfiato","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[13,6]}}
 {"line":13,"token":6,"word":"vele","lemma":"vela","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[14,1]},"np":[{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2},{"start":6,"end":6,"order":3}]}
 {"line":14,"token":1,"word":"caggiono","lemma":"cadere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[15,2]},"predicate":[{"role":"subj","target":[13,6]},{"role":"obl:da","target":[13,3]}]}
-{"line":14,"token":2,"word":"avvolte","lemma":"avvolgere","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"advmod","head":[14,1]}}
+{"line":14,"token":2,"word":"avvolte","lemma":"avvolto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"advmod","head":[14,1]}}
 {"line":14,"token":3,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[14,7]}}
 {"line":14,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[14,7]}}
 {"line":14,"token":5,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[14,6]}}
@@ -759,7 +759,7 @@
 {"line":109,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[109,5]}}
 {"line":109,"token":5,"word":"mirare","lemma":"mirare","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[109,7]},"predicate":[{"role":"","target":[0,0]}]}
 {"line":109,"token":6,"word":"stava","lemma":"stare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"acl:relcl","head":[109,2]},"predicate":[{"role":"subj","target":[109,3]},{"role":"xcomp","target":[109,7]}]}
-{"line":109,"token":7,"word":"inteso","lemma":"intendere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[109,6]},"predicate":[{"role":"xcomp","target":[109,5]}]}
+{"line":109,"token":7,"word":"inteso","lemma":"inteso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[109,6]},"predicate":[{"role":"xcomp","target":[109,5]}]}
 {"line":110,"token":1,"word":"vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[109,2]},{"role":"obj","target":[110,2]},{"role":"obl:in","target":[110,6]},{"role":"obl:con","target":[111,4]}]}
 {"line":110,"token":2,"word":"genti","lemma":"gente","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[110,1]},"np":[{"start":2,"end":3,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":110,"token":3,"word":"fangose","lemma":"fangoso","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[110,2]}}
@@ -842,7 +842,7 @@
 {"line":120,"token":7,"word":"che","lemma":"che","pos":"conjunction","number":"sg.","dep":{"rel":"mark","head":[120,9]}}
 {"line":120,"token":8,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[120,9]}}
 {"line":120,"token":9,"word":"aggira","lemma":"aggirare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[120,5]},"predicate":[{"role":"subj","target":[120,3]},{"role":"obl","target":[120,6]}]}
-{"line":121,"token":1,"word":"Fitti","lemma":"fissare","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"advcl","head":[121,4]},"predicate":[{"role":"obl:in","target":[121,3]}],"checkpoint":true}
+{"line":121,"token":1,"word":"Fitti","lemma":"fitto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"advcl","head":[121,4]},"predicate":[{"role":"obl:in","target":[121,3]}],"checkpoint":true}
 {"line":121,"token":2,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[121,3]}}
 {"line":121,"token":3,"word":"limo","lemma":"limo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[121,1]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":121,"token":4,"word":"dicon","lemma":"dire","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[121,6]}]}
@@ -900,7 +900,7 @@
 {"line":129,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[129,3]}}
 {"line":129,"token":2,"word":"li","lemma":"i","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[129,3]}}
 {"line":129,"token":3,"word":"occhi","lemma":"occhio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[127,2]},"np":[{"start":2,"end":9,"order":0},{"start":2,"end":4,"order":1},{"start":2,"end":3,"order":2}]}
-{"line":129,"token":4,"word":"vòlti","lemma":"volgere","pos":"adjective","gender":"m.","number":"pl.","note":"past participle","dep":{"rel":"amod","head":[129,3]}}
+{"line":129,"token":4,"word":"vòlti","lemma":"volto","pos":"adjective","gender":"m.","number":"pl.","note":"past participle","dep":{"rel":"amod","head":[129,3]}}
 {"line":129,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[129,6]}}
 {"line":129,"token":6,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[129,4]},"np":[{"start":6,"end":9,"order":3}]}
 {"line":129,"token":7,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[129,8]}}

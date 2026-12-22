@@ -66,7 +66,7 @@
 {"line":10,"token":3,"word":"tutte","lemma":"tutto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[10,5]}}
 {"line":10,"token":4,"word":"queste","lemma":"questo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[10,5]}}
 {"line":10,"token":5,"word":"cose","lemma":"cosa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[10,6]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
-{"line":10,"token":6,"word":"sciolto","lemma":"sciogliere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[12,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:da","target":[10,5]}]}
+{"line":10,"token":6,"word":"sciolto","lemma":"sciolto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[12,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:da","target":[10,5]}]}
 {"line":11,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[11,2]},"checkpoint":true}
 {"line":11,"token":2,"word":"Bëatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[12,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[11,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":11,"token":3,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[12,3]},"np":[{"start":3,"end":3,"order":1}]}
@@ -194,7 +194,7 @@
 {"line":29,"token":5,"word":"quale","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[30,3]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":29,"token":6,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","note":"archaic","dep":{"rel":"det","head":[29,7]}}
 {"line":29,"token":7,"word":"aspetto","lemma":"aspetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj:pass","head":[30,3]},"np":[{"start":6,"end":7,"order":2}]}
-{"line":30,"token":1,"word":"creato","lemma":"creare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[29,7]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":30,"token":1,"word":"creato","lemma":"creato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[29,7]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":30,"token":2,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux:pass","head":[30,3]}}
 {"line":30,"token":3,"word":"vinto","lemma":"vincere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[29,3]},"predicate":[{"role":"subj","target":[29,7]},{"role":"obl:in","target":[29,5]}]}
 {"line":30,"token":4,"word":"pria","lemma":"prima","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[30,6]}}
@@ -298,7 +298,7 @@
 {"line":43,"token":7,"word":"discende","lemma":"discendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[43,5]},"predicate":[{"role":"subj","target":[43,6]},{"role":"obl:di","target":[44,2]}]}
 {"line":44,"token":1,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[44,2]},"checkpoint":true}
 {"line":44,"token":2,"word":"colle","lemma":"colle","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[43,7]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":3,"order":1},{"start":2,"end":2,"order":2}],"entities":[{"end":[44,6],"type":"periphrasis","category":"PLACE","canonical":"Monte Ingino","order":0}]}
-{"line":44,"token":3,"word":"eletto","lemma":"eleggere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[44,2]},"predicate":[{"role":"subj","target":[44,2]},{"role":"obl:da","target":[44,6]}]}
+{"line":44,"token":3,"word":"eletto","lemma":"eletto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[44,2]},"predicate":[{"role":"subj","target":[44,2]},{"role":"obl:da","target":[44,6]}]}
 {"line":44,"token":4,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[44,6]}}
 {"line":44,"token":5,"word":"beato","lemma":"beato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[44,6]}}
 {"line":44,"token":6,"word":"Ubaldo","lemma":"Ubaldo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[44,3]},"np":[{"start":5,"end":6,"order":3},{"start":6,"end":6,"order":4}],"entities":[{"end":[44,6],"type":"proper","category":"PERSON","canonical":"Ubaldo","order":1}]}

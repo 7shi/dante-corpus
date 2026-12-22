@@ -858,7 +858,7 @@
 {"line":118,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[118,6]}}
 {"line":118,"token":8,"word":"deggio","lemma":"dovere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"aux","head":[118,6]}}
 {"line":119,"token":1,"word":"Sieti","lemma":"essere+ti","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"contraction","case":["dative"],"dep":{"rel":"aux","head":[119,2]},"np":[{"start":1,"end":1,"order":0,"text":"+ti"}],"checkpoint":true}
-{"line":119,"token":2,"word":"raccomandato","lemma":"raccomandare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[119,5]},{"role":"iobj","target":[119,1]}]}
+{"line":119,"token":2,"word":"raccomandato","lemma":"raccomandato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[119,5]},{"role":"iobj","target":[119,1]}]}
 {"line":119,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[119,5]}}
 {"line":119,"token":4,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[119,5]}}
 {"line":119,"token":5,"word":"Tesoro","lemma":"tesoro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[119,2]},"np":[{"start":3,"end":5,"order":1}],"entities":[{"end":[119,5],"type":"proper","category":"WORK","canonical":"Tresor (Brunetto Latini)","order":0}]}

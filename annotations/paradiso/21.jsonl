@@ -689,7 +689,7 @@
 {"line":96,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[96,7]}}
 {"line":96,"token":2,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[96,5]}}
 {"line":96,"token":3,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","note":"archaic","dep":{"rel":"det","head":[96,5]}}
-{"line":96,"token":4,"word":"creata","lemma":"creare","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[96,5]}}
+{"line":96,"token":4,"word":"creata","lemma":"creato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[96,5]}}
 {"line":96,"token":5,"word":"vista","lemma":"vista","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[96,7]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":96,"token":6,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux:pass","head":[96,7]}}
 {"line":96,"token":7,"word":"scisso","lemma":"scindere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[94,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:da","target":[96,5]}]}
@@ -796,7 +796,7 @@
 {"line":111,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[111,4]}}
 {"line":111,"token":2,"word":"suole","lemma":"solere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[111,4]}}
 {"line":111,"token":3,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"cop","head":[111,4]},"predicate":[{"role":"subj","target":[111,1]},{"role":"attr","target":[111,4]},{"role":"obl:a","target":[111,7]}]}
-{"line":111,"token":4,"word":"disposto","lemma":"disporre","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl:relcl","head":[110,8]}}
+{"line":111,"token":4,"word":"disposto","lemma":"disposto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl:relcl","head":[110,8]}}
 {"line":111,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[111,7]}}
 {"line":111,"token":6,"word":"sola","lemma":"solo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[111,7]}}
 {"line":111,"token":7,"word":"latria","lemma":"latria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[111,4]},"np":[{"start":6,"end":7,"order":0}]}

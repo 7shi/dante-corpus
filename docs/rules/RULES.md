@@ -254,7 +254,7 @@ empirical metrics for every rule:
 - **Corpus Firing Count**: How many times the rule fired while deriving and validating the 100 cantos (including structural checks on valid rows).
 - **Change in Violations When Disabled**: The change in total validation violations across the corpus when *only* that rule is switched off (baseline violations = `0`). Notice that a `0` change does **not** mean a rule is unused:
   - Validation gates (`V1`–`V3`, `V5`) verify that accepted rows obey structural constraints; because the published corpus has `0` errors, turning a check off still leaves `0` errors (whereas disabling `V4`, which *licenses* valid dual-role clitics like *porsila*, creates `3` violations).
-  - Derivation or normalization rules like `D13` (1,106 firings) or `N4` (1,393 firings) can change derived outputs that remain compatible with accepted rows under `S1` or canonical role comparison.
+  - Derivation or normalization rules like `D13` (1,107 firings) or `N4` (1,393 firings) can change derived outputs that remain compatible with accepted rows under `S1` or canonical role comparison.
 
 Each rule entry displays up to two recorded positions from the live corpus and,
 when available, an accepted skeleton tuple involving that position (a single
@@ -298,7 +298,7 @@ Decide which tokens in the sentence act as predicates. Because UD places predica
 
 #### Rule `D1`: `clause_head_predicate`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **14,506** occurrences | **Change in Violations When Disabled**: 2,265 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **14,506** occurrences | **Change in Violations When Disabled**: 2,262 violations
 - **Formal Condition**: `deprel in {root, ccomp, xcomp, csubj, csubj:pass, advcl, acl, acl:relcl, parataxis}`
 - **Specification**: Admit any token bearing a UD clause-head relation (main root, clausal complement ccomp/xcomp, clausal subject csubj/csubj:pass, adverbial clause advcl, adnominal/relative clause acl/acl:relcl, or side-by-side parataxis) as a predicate once it passes filters D5 and D4; if the token is a nonverbal host with promoted copula verbs from D3, admit those copula verbs instead.
 - **Recorded examples**:
@@ -320,7 +320,7 @@ Decide which tokens in the sentence act as predicates. Because UD places predica
 
 #### Rule `D3`: `copular_verb_promotion`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **1,483** occurrences | **Change in Violations When Disabled**: 3,504 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **1,481** occurrences | **Change in Violations When Disabled**: 3,502 violations
 - **Formal Condition**: `not is_verb_pos(head) and child.deprel == 'cop' and is_verb_pos(child) -> pred=child, attr=head`
 - **Specification**: In UD, a copular clause like 'è cosa dura' makes the noun or adjective ('cosa') the head and hangs the verb 'essere' ('è') under it as cop. D3 reverses this for the skeleton: promote each verbal cop of a nonverbal host to predicate status, record the nonverbal host as its attr argument, redirect incoming clausal links and shared dependents to the last copula in text order, and let a copula's own subject override the host's subject.
 - **Recorded examples**:
@@ -353,7 +353,7 @@ Decide which tokens in the sentence act as predicates. Because UD places predica
 
 #### Rule `D6`: `coordinate_predicate_promotion`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **2,992** occurrences | **Change in Violations When Disabled**: 412 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **2,994** occurrences | **Change in Violations When Disabled**: 414 violations
 - **Formal Condition**: `deprel == 'conj' resolving to predicate and (is_verb_pos or has arg/aux child)`
 - **Specification**: In UD, coordinated clauses ('guardai ... e vidi') attach the second and later predicates to the first via conj. D6 walks conj chains back to an admitted predicate, copular host, or clause head and promotes eligible conjuncts (excluding pure conjunctions, verbless gapped conjuncts with orphan children, and bare nonverbs lacking argument/auxiliary children; the post-D2 pass restricts promotion to person-marked finite verbs).
 - **Recorded examples**:
@@ -368,7 +368,7 @@ Once the unit's predicate set is complete, collect each predicate's participants
 
 #### Rule `D7`: `core_and_clausal_arguments`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **19,809** occurrences | **Change in Violations When Disabled**: 11,811 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **19,808** occurrences | **Change in Violations When Disabled**: 11,810 violations
 - **Formal Condition**: `xcomp -> xcomp if predicate else attr, ccomp -> ccomp if predicate else obj`
 - **Specification**: Map core and clausal UD dependents onto skeleton roles: merge active, passive, and clausal subjects (nsubj, nsubj:pass, csubj, csubj:pass) into subj; keep obj and iobj (subject to D12 case check) and legacy attr; and after redirecting clausal targets to promoted copulas via D3, keep xcomp/ccomp when the target is in the unit's predicate set or demote non-predicate targets from xcomp to attr and from ccomp to obj.
 - **Recorded examples**:
@@ -379,7 +379,7 @@ Once the unit's predicate set is complete, collect each predicate's participants
 
 #### Rule `D8`: `prepositional_oblique_qualification`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **9,223** occurrences | **Change in Violations When Disabled**: 9,224 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **9,222** occurrences | **Change in Violations When Disabled**: 9,223 violations
 - **Formal Condition**: `deprel in {obl, obl:agent} -> obl:<prep_lemma> (via case child) or bare obl`
 - **Specification**: Turn UD oblique dependents (obl and passive agent obl:agent) into preposition-qualified skeleton roles: inspect the oblique token's earliest preposition child (deprel=case), take its base lemma before '+' (e.g., articulated 'Nel' = 'in+il' -> 'in') normalized via N4 to produce obl:<lemma> (such as obl:in or obl:per), or emit bare obl when no case preposition is attached.
 - **Recorded examples**:
@@ -434,7 +434,7 @@ Supply missing subjects and elided verbal frames. Coordinated verbs look back to
 
 #### Rule `D13`: `coordinate_subject_inheritance`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **1,106** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **1,107** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `unsubordinated verbal conj takes the overt subj of the nearest earlier conjunct (earlier sibling conj nearest first, then the first conjunct, then outward through nested coordination; cut at a mark-bearing conjunct or, for an asyndetic conj, at a non-verbal donor; none for an impersonal-si conj or an impersonal predicate with a clausal complement)`
 - **Specification**: In coordinated verb sequences ('si volge ... e guata'), UD attaches the overt subject only to an earlier verb while chaining later verbs via conj. When a coordinated verb lacks its own subject, is not introduced by a subordinating mark, and is not impersonal, D13 inherits the overt subject from the nearest earlier sibling conjunct or coordination head (stopping at any mark boundary, or at a nonverbal donor when there is no coordinating conjunction cc).
 - **Recorded examples**:
@@ -515,9 +515,9 @@ Curated annotations often name the concrete in-unit subject of a finite pro-drop
 - **Specification**: For an adnominal clause or participial modifier attached to a noun via acl or acl:relcl (looking through a D3-promoted copula back to its nonverbal host), S3 licenses resolving an unexpressed subject to the modified head noun itself ('le sue spalle vestite...' -> subj=spalle) or to a co-indexed relative pronoun serving that antecedent.
 - **Recorded examples**:
   - *Inferno* 1:17 `vestite già de' raggi del pianeta`  
-  Token `17.1` **`vestite`** (lemma=`vestire`, pos=`adjective`, deprel=`acl`) — Served tuple: `17.1 vestite(subj=[le sue spalle] (16.8), obl:di=[raggi del pianeta] (17.4))`
+  Token `17.1` **`vestite`** (lemma=`vestito`, pos=`adjective`, deprel=`acl`) — Served tuple: `17.1 vestite(subj=[le sue spalle] (16.8), obl:di=[raggi del pianeta] (17.4))`
   - *Inferno* 2:128 `chinati e chiusi, poi che 'l sol li 'mbianca,`  
-  Token `128.1` **`chinati`** (lemma=`chinare`, pos=`adjective`, deprel=`acl`) — Served tuple: `128.1 chinati(subj=[Quali fioretti dal notturno gelo] (127.2), obl=[notturno gelo] (127.5))`
+  Token `128.1` **`chinati`** (lemma=`chinato`, pos=`adjective`, deprel=`acl`) — Served tuple: `128.1 chinati(subj=[Quali fioretti dal notturno gelo] (127.2), obl=[notturno gelo] (127.5))`
 
 #### Rule `S4`: `coordinate_agreement_override`
 
@@ -590,7 +590,7 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 
 #### Rule `V1`: `token_and_clausal_integrity`
 
-- **Category**: `integrity` | **Corpus Firing Count**: **17,636** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `integrity` | **Corpus Firing Count**: **17,637** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `in-unit bounds & word match; (0,0) only for subj/empty; arg==pred only for verb+pronoun; ccomp/xcomp in preds`
 - **Specification**: Hard structural gate on every accepted row: empty-line token-0 sentinels cannot coexist with predicates on the same line; predicate coordinates must lie in range and match the verse's surface word; duplicate rows are forbidden; an argument may cite its own predicate token only when morphology marks a fused verb+pronoun; (0, 0) is reserved for subj or empty roles; every non-null argument must lie inside the parse unit; and every xcomp or ccomp target must itself be a predicate in the unit.
 - **Recorded examples**:
@@ -612,7 +612,7 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 
 #### Rule `V3`: `single_role_per_argument_gate`
 
-- **Category**: `dual_role` | **Corpus Firing Count**: **32,982** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `dual_role` | **Corpus Firing Count**: **32,979** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `|roles(pred, arg)| <= 1 unless licensed by V4 multi-slot fused clitic`
 - **Specification**: Self-consistency gate forbidding a single argument token coordinate from simultaneously filling two different roles (such as both subj and obj) of the same predicate, unless explicitly licensed as a multi-pronoun fusion by V4.
 - **Recorded examples**:
@@ -634,7 +634,7 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 
 #### Rule `V5`: `reflexive_clitic_subject_gate`
 
-- **Category**: `membership` | **Corpus Firing Count**: **11,764** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `membership` | **Corpus Firing Count**: **11,765** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `overt subject + expl prefix + (missing case table or reflexive prefix) -> violation`
 - **Specification**: Forbid citing a reflexive clitic token (attached in UD as expl, expl:pass, or expl:impers with a reflexive case slot, such as 'mi', 'ti', or passive/impersonal 'si') as an overt grammatical subject; if no case table is provided, reject all expl-prefixed tokens as subjects.
 - **Recorded examples**:
@@ -649,19 +649,19 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 
 | ID | Name | Category | Section | Firing Count | Change in Violations When Disabled | Verified Sample |
 | :--- | :--- | :--- | :---: | ---: | ---: | :--- |
-| `D1` | `clause_head_predicate` | `derivation` | 1.1 | 14,506 | 2,265 | `inferno 1:2.2` |
+| `D1` | `clause_head_predicate` | `derivation` | 1.1 | 14,506 | 2,262 | `inferno 1:2.2` |
 | `D2` | `verb_with_argument_predicate` | `derivation` | 1.1 | 12 | 12 | `inferno 5:137.8` |
-| `D3` | `copular_verb_promotion` | `derivation` | 1.1 | 1,483 | 3,504 | `inferno 1:4.6` |
+| `D3` | `copular_verb_promotion` | `derivation` | 1.1 | 1,481 | 3,502 | `inferno 1:4.6` |
 | `D4` | `secondary_xcomp_filter` | `derivation` | 1.1 | 507 | 509 | `inferno 1:51.7` |
 | `D5` | `connective_and_orphan_filter` | `derivation` | 1.1 | 11 | 1 | `inferno 19:114.4` |
-| `D6` | `coordinate_predicate_promotion` | `derivation` | 1.1 | 2,992 | 412 | `inferno 1:9.1` |
-| `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,809 | 11,811 | `inferno 1:3.4` |
-| `D8` | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,223 | 9,224 | `inferno 1:1.2` |
+| `D6` | `coordinate_predicate_promotion` | `derivation` | 1.1 | 2,994 | 414 | `inferno 1:9.1` |
+| `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,808 | 11,810 | `inferno 1:3.4` |
+| `D8` | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,222 | 9,223 | `inferno 1:1.2` |
 | `D9` | `auxiliary_stranded_arguments` | `derivation` | 1.2 | 2 | 2 | `inferno 16:105.4` |
 | `D10` | `fused_enclitic_arguments` | `derivation` | 1.2 | 415 | 416 | `inferno 1:59.2` |
 | `D11` | `expletive_clitic_participants` | `derivation` | 1.2 | 50 | 50 | `inferno 3:118.2` |
 | `D12` | `case_corroborated_clitic_role` | `derivation` | 1.2 | 0 | 0 | `-` |
-| `D13` | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,106 | 0 | `inferno 1:24.8` |
+| `D13` | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,107 | 0 | `inferno 1:24.8` |
 | `D14` | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,108 | 88 | `inferno 1:2.2` |
 | `D15` | `gapped_conjunct_remnants` | `derivation` | 1.3 | 25 | 34 | `inferno 11:36.1` |
 | `D16` | `gapped_remnant_case_claim` | `derivation` | 1.3 | 8 | 4 | `inferno 19:114.4` |
@@ -673,8 +673,8 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 | `N2` | `np_head_equivalence` | `normalization` | 2.2 | 3 | 3 | `purgatorio 30:25.5` |
 | `N3` | `multiword_preposition_stack` | `normalization` | 2.2 | 158 | 0 | `inferno 4:7.4` |
 | `N4` | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,393 | 0 | `inferno 1:1.1` |
-| `V1` | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,636 | 0 | `inferno 1:2.2` |
+| `V1` | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,637 | 0 | `inferno 1:2.2` |
 | `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,221 | 0 | `inferno 1:1.2` |
-| `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 32,982 | 0 | `inferno 1:1.2` |
+| `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 32,979 | 0 | `inferno 1:1.2` |
 | `V4` | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 3 | 3 | `inferno 16:111.1` |
-| `V5` | `reflexive_clitic_subject_gate` | `membership` | 3.1 | 11,764 | 0 | `inferno 1:3.4` |
+| `V5` | `reflexive_clitic_subject_gate` | `membership` | 3.1 | 11,765 | 0 | `inferno 1:3.4` |

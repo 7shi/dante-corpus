@@ -241,10 +241,10 @@
 {"line":37,"token":2,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[38,2]}}
 {"line":37,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[37,6]}}
 {"line":37,"token":4,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[37,5]}}
-{"line":37,"token":5,"word":"fatto","lemma":"fare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[37,6]}}
+{"line":37,"token":5,"word":"fatto","lemma":"fatto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[37,6]}}
 {"line":37,"token":6,"word":"tormento","lemma":"tormento","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[38,2]},"np":[{"start":4,"end":6,"order":0},{"start":6,"end":6,"order":1}]}
 {"line":38,"token":1,"word":"enno","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"cop","head":[38,2]},"predicate":[{"role":"subj","target":[38,4]},{"role":"attr","target":[38,2]},{"role":"obl:a","target":[37,6]}]}
-{"line":38,"token":2,"word":"dannati","lemma":"dannare","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"ccomp","head":[37,1]}}
+{"line":38,"token":2,"word":"dannati","lemma":"dannato","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"ccomp","head":[37,1]}}
 {"line":38,"token":3,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[38,4]}}
 {"line":38,"token":4,"word":"peccator","lemma":"peccatore","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"nsubj","head":[38,2]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1},{"start":4,"end":4,"order":2}]}
 {"line":38,"token":5,"word":"carnali","lemma":"carnale","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[38,4]}}
@@ -482,7 +482,7 @@
 {"line":72,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[72,7]}}
 {"line":72,"token":5,"word":"fui","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[72,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[72,7]}]}
 {"line":72,"token":6,"word":"quasi","lemma":"quasi","pos":"adverb","dep":{"rel":"advmod","head":[72,7]}}
-{"line":72,"token":7,"word":"smarrito","lemma":"smarrire","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[72,3]}}
+{"line":72,"token":7,"word":"smarrito","lemma":"smarrito","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[72,3]}}
 {"line":73,"token":1,"word":"I'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[73,2]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":73,"token":2,"word":"cominciai","lemma":"cominciare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[73,1]},{"role":"ccomp","target":[74,1]}]}
 {"line":73,"token":3,"word":"Poeta","lemma":"poeta","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[73,2]},"np":[{"start":3,"end":3,"order":1}]}
@@ -921,7 +921,7 @@
 {"line":136,"token":3,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[136,4]}}
 {"line":136,"token":4,"word":"basciò","lemma":"baciare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[135,1]},{"role":"obj","target":[136,2]},{"role":"iobj","target":[136,3]}]}
 {"line":136,"token":5,"word":"tutto","lemma":"tutto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[136,6]}}
-{"line":136,"token":6,"word":"tremante","lemma":"tremare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[135,1]},"predicate":[{"role":"subj","target":[135,1]}]}
+{"line":136,"token":6,"word":"tremante","lemma":"tremante","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[135,1]},"predicate":[{"role":"subj","target":[135,1]}]}
 {"line":137,"token":1,"word":"Galeotto","lemma":"Galeotto","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[137,1],"type":"proper","category":"PERSON","canonical":"Galeotto","order":0}],"checkpoint":true}
 {"line":137,"token":2,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[137,1]},"predicate":[{"role":"subj","target":[137,4]},{"role":"attr","target":[137,1]}]}
 {"line":137,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[137,4]}}

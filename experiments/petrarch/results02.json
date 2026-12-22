@@ -66,6 +66,10 @@
       {
         "basis": "unique",
         "differences": {
+          "lemma": [
+            "turbato",
+            "turbare"
+          ],
           "mood": [
             "",
             "participle"
@@ -93,7 +97,7 @@
       "lemma": {
         "covered": 42,
         "eligible": 94,
-        "matched": 40,
+        "matched": 39,
         "proposed": 42
       },
       "mood": {
@@ -190,6 +194,10 @@
       {
         "basis": "unique",
         "differences": {
+          "lemma": [
+            "turbato",
+            "turbare"
+          ],
           "mood": [
             "",
             "participle"
@@ -217,7 +225,7 @@
       "lemma": {
         "covered": 40,
         "eligible": 94,
-        "matched": 38,
+        "matched": 37,
         "proposed": 40
       },
       "mood": {

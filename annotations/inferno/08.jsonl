@@ -573,7 +573,7 @@
 {"line":79,"token":3,"word":"prima","lemma":"prima","pos":"adverb","dep":{"rel":"advmod","head":[79,4]}}
 {"line":79,"token":4,"word":"far","lemma":"fare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[80,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[79,6]}]}
 {"line":79,"token":5,"word":"grande","lemma":"grande","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[79,6]}}
-{"line":79,"token":6,"word":"aggirata","lemma":"aggirare","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[79,4]},"np":[{"start":5,"end":6,"order":0}]}
+{"line":79,"token":6,"word":"aggirata","lemma":"aggirata","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[79,4]},"np":[{"start":5,"end":6,"order":0}]}
 {"line":80,"token":1,"word":"venimmo","lemma":"venire","pos":"verb","number":"pl.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[80,3]}],"checkpoint":true}
 {"line":80,"token":2,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[80,3]}}
 {"line":80,"token":3,"word":"parte","lemma":"parte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[80,1]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":3,"order":1}]}
@@ -598,7 +598,7 @@
 {"line":82,"token":9,"word":"porte","lemma":"porta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[82,2]},"np":[{"start":8,"end":9,"order":3}]}
 {"line":83,"token":1,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[83,2]}}
 {"line":83,"token":2,"word":"ciel","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[83,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":83,"token":3,"word":"piovuti","lemma":"piovere","pos":"adjective","gender":"m.","number":"pl.","note":"participle","dep":{"rel":"acl","head":[82,5]},"predicate":[{"role":"subj","target":[82,5]},{"role":"obl:da","target":[83,2]}]}
+{"line":83,"token":3,"word":"piovuti","lemma":"piovuto","pos":"adjective","gender":"m.","number":"pl.","note":"participle","dep":{"rel":"acl","head":[82,5]},"predicate":[{"role":"subj","target":[82,5]},{"role":"obl:da","target":[83,2]}]}
 {"line":83,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[84,1]}}
 {"line":83,"token":5,"word":"stizzosamente","lemma":"stizzosamente","pos":"adverb","dep":{"rel":"advmod","head":[84,1]}}
 {"line":84,"token":1,"word":"dicean","lemma":"dire","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[82,5]},"predicate":[{"role":"subj","target":[83,4]},{"role":"ccomp","target":[84,3]}]}

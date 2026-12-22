@@ -54,7 +54,7 @@ General · [Purg. 24:21.9](../../annotations/purgatorio/24.jsonl) · *trapunta*
 
 **Review** — Read across the verse boundary. Compare the antecedent with the S3 subject candidate.
 
-[M:20,22,23,40](../history/morph/CORRECTIONS.md) · [C:17,19,20](../history/case/CORRECTIONS.md) · [D:24,26,27,48](../history/dep/CORRECTIONS.md) · [P:15,17](../history/np/CORRECTIONS.md) · [S:18,20,21,44](../history/skel/CORRECTIONS.md)
+[M:20,22,23,40,42](../history/morph/CORRECTIONS.md) · [C:17,19,20](../history/case/CORRECTIONS.md) · [D:24,26,27,48](../history/dep/CORRECTIONS.md) · [P:15,17](../history/np/CORRECTIONS.md) · [S:18,20,21,44](../history/skel/CORRECTIONS.md)
 
 ## PIT-022
 

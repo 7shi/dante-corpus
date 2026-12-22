@@ -90,7 +90,7 @@
 {"line":13,"token":2,"word":"sovra","lemma":"sopra","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[13,3]}}
 {"line":13,"token":3,"word":"tutte","lemma":"tutto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[13,6]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":13,"token":4,"word":"mal","lemma":"male","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[13,5]}}
-{"line":13,"token":5,"word":"creata","lemma":"creare","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[13,6]}}
+{"line":13,"token":5,"word":"creata","lemma":"creato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[13,6]}}
 {"line":13,"token":6,"word":"plebe","lemma":"plebe","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[15,5]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":14,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[14,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":14,"token":2,"word":"stai","lemma":"stare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[13,6]},"predicate":[{"role":"subj","target":[14,1]},{"role":"obl:in","target":[14,4]}]}
@@ -262,7 +262,7 @@
 {"line":37,"token":2,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[37,3]}}
 {"line":37,"token":3,"word":"giù","lemma":"giù","pos":"adverb","dep":{"rel":"obl","head":[37,4]}}
 {"line":37,"token":4,"word":"tenea","lemma":"tenere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[37,1]},{"role":"obj","target":[37,7]},{"role":"obl:in","target":[37,3]}]}
-{"line":37,"token":5,"word":"volta","lemma":"volgere","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl","head":[37,7]},"predicate":[{"role":"subj","target":[37,7]}]}
+{"line":37,"token":5,"word":"volta","lemma":"volto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl","head":[37,7]},"predicate":[{"role":"subj","target":[37,7]}]}
 {"line":37,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[37,7]}}
 {"line":37,"token":7,"word":"faccia","lemma":"faccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[37,4]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":38,"token":1,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[38,2]}}
@@ -753,7 +753,7 @@
 {"line":103,"token":5,"word":"capelli","lemma":"capello","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[103,2]},"np":[{"start":4,"end":8,"order":1},{"start":4,"end":5,"order":2},{"start":5,"end":8,"order":3}]}
 {"line":103,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[103,7]}}
 {"line":103,"token":7,"word":"mano","lemma":"mano","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[103,8]},"np":[{"start":7,"end":7,"order":4}]}
-{"line":103,"token":8,"word":"avvolti","lemma":"avvolgere","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[103,5]}}
+{"line":103,"token":8,"word":"avvolti","lemma":"avvolto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[103,5]}}
 {"line":104,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[104,2]}}
 {"line":104,"token":2,"word":"tratti","lemma":"trarre","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"conj","head":[103,2]},"predicate":[{"role":"subj","target":[103,1]},{"role":"obj","target":[104,8]},{"role":"iobj","target":[104,3]}]}
 {"line":104,"token":3,"word":"glien'","lemma":"gli+ne","pos":"pronoun+pronoun","note":"contraction, elision","case":["dative","ablative"],"dep":{"rel":"iobj","head":[104,2]},"np":[{"start":3,"end":3,"order":0,"text":"+gli"},{"start":3,"end":3,"order":1,"text":"+ne"}]}
@@ -769,7 +769,7 @@
 {"line":105,"token":5,"word":"occhi","lemma":"occhio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[105,1]},"np":[{"start":4,"end":8,"order":1},{"start":4,"end":5,"order":2},{"start":5,"end":8,"order":3}]}
 {"line":105,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[105,7]}}
 {"line":105,"token":7,"word":"giù","lemma":"giù","pos":"adverb","dep":{"rel":"obl","head":[105,8]}}
-{"line":105,"token":8,"word":"raccolti","lemma":"raccogliere","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[105,5]}}
+{"line":105,"token":8,"word":"raccolti","lemma":"raccolto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[105,5]}}
 {"line":106,"token":1,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[106,4]},"checkpoint":true}
 {"line":106,"token":2,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[106,3]}}
 {"line":106,"token":3,"word":"altro","lemma":"altro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[106,4]},"np":[{"start":2,"end":3,"order":0}]}

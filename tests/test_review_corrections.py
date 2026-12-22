@@ -509,6 +509,16 @@ def test_repeated_imperative_tra_is_trarre():
     ("purgatorio", 13, 152, 6, "perderagli", "perdere+gli", "verb+pronoun", "conj"),
     ("purgatorio", 17, 102, 4, "adovra", "adoperare", "verb", "conj"),
     ("purgatorio", 24, 23, 1, "dal", "da+il", "preposition+article", "case"),
+    ("inferno", 4, 16, 8, "accorto", "accorgersi", "verb", "acl:relcl"),
+    ("inferno", 6, 75, 8, "accesi", "acceso", "adjective", "amod"),
+    ("inferno", 8, 79, 6, "aggirata", "aggirata", "noun", "obj"),
+    ("inferno", 18, 30, 7, "colto", "cogliere", "verb", "advcl"),
+    ("inferno", 19, 68, 7, "corsa", "correre", "verb", "advcl"),
+    ("inferno", 34, 112, 7, "giunto", "giungere", "verb", "root"),
+    ("purgatorio", 7, 64, 2, "allungati", "allungare", "verb", "root"),
+    ("purgatorio", 13, 27, 7, "inviti", "invito", "noun", "appos"),
+    ("paradiso", 2, 16, 1, "Que'", "quello", "adjective", "det"),
+    ("paradiso", 14, 93, 3, "stato", "essere", "verb", "cop"),
 ])
 def test_forms_are_not_filed_under_lookalike_lemmas(canticle, number, line, token, word, lemma, pos, deprel):
     c = api.canto(canticle, number)
@@ -547,3 +557,11 @@ def test_spelling_variants_share_one_lemma():
                 for row in rows:
                     assert not retired & set(row.lemma.split("+")), row
                     assert row.lemma == by_word.get(row.word.lower(), row.lemma), row
+
+
+def test_participial_adjectives_take_the_participial_lemma():
+    """No adjective is filed under an infinitive that the same canto uses for a verb."""
+    for canticle, number in (("inferno", 19), ("purgatorio", 32), ("paradiso", 2)):
+        rows = [row for line in api.canto(canticle, number).morph().values() for row in line]
+        infinitives = {row.lemma for row in rows if row.pos == "verb"}
+        assert [row for row in rows if row.pos == "adjective" and row.lemma in infinitives] == []

@@ -155,7 +155,7 @@
 {"line":21,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[21,6]}}
 {"line":21,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[21,6]}}
 {"line":21,"token":6,"word":"colpa","lemma":"colpa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[19,7]},"np":[{"start":6,"end":7,"order":0},{"start":6,"end":6,"order":1}]}
-{"line":21,"token":7,"word":"commisa","lemma":"commettere","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[21,6]}}
+{"line":21,"token":7,"word":"commisa","lemma":"commesso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[21,6]}}
 {"line":22,"token":1,"word":"Pier","lemma":"Pietro","pos":"proper noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[22,5]},"np":[{"start":1,"end":4,"order":0}],"entities":[{"end":[22,4],"type":"proper","category":"PERSON","canonical":"Pier da la Broccia","order":0}],"checkpoint":true}
 {"line":22,"token":2,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[22,4]}}
 {"line":22,"token":3,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[22,4]}}
@@ -212,7 +212,7 @@
 {"line":29,"token":1,"word":"o","lemma":"o","pos":"interjection","dep":{"rel":"mark","head":[29,2]}}
 {"line":29,"token":2,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[28,2]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":29,"token":3,"word":"mia","lemma":"mio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[29,2]}}
-{"line":29,"token":4,"word":"espresso","lemma":"esprimere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[28,8]},"predicate":[{"role":"obl:in","target":[29,7]}]}
+{"line":29,"token":4,"word":"espresso","lemma":"espresso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[28,8]},"predicate":[{"role":"obl:in","target":[29,7]}]}
 {"line":29,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[29,7]}}
 {"line":29,"token":6,"word":"alcun","lemma":"alcuno","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"det","head":[29,7]}}
 {"line":29,"token":7,"word":"testo","lemma":"testo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[29,4]},"np":[{"start":6,"end":7,"order":1}]}

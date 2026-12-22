@@ -120,7 +120,7 @@
 {"line":16,"token":6,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[16,8]}}
 {"line":16,"token":7,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[16,8]}}
 {"line":16,"token":8,"word":"spalle","lemma":"spalla","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[16,5]},"np":[{"start":6,"end":8,"order":1}]}
-{"line":17,"token":1,"word":"vestite","lemma":"vestire","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"acl","head":[16,8]},"predicate":[{"role":"subj","target":[16,8]},{"role":"obl:di","target":[17,4]}],"checkpoint":true}
+{"line":17,"token":1,"word":"vestite","lemma":"vestito","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"acl","head":[16,8]},"predicate":[{"role":"subj","target":[16,8]},{"role":"obl:di","target":[17,4]}],"checkpoint":true}
 {"line":17,"token":2,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[17,1]}}
 {"line":17,"token":3,"word":"de'","lemma":"di+i","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[17,4]}}
 {"line":17,"token":4,"word":"raggi","lemma":"raggio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[17,1]},"np":[{"start":4,"end":6,"order":0}]}

@@ -96,9 +96,9 @@
 {"line":13,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[13,1]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":13,"token":4,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[13,5]}}
 {"line":13,"token":5,"word":"voglia","lemma":"voglia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[13,1]},"np":[{"start":5,"end":8,"order":1}]}
-{"line":13,"token":6,"word":"accesa","lemma":"accendere","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[13,5]}}
+{"line":13,"token":6,"word":"accesa","lemma":"acceso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[13,5]}}
 {"line":13,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[13,8]}}
-{"line":13,"token":8,"word":"spenta","lemma":"spegnere","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[13,6]}}
+{"line":13,"token":8,"word":"spenta","lemma":"spento","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[13,6]}}
 {"line":14,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[14,2]}}
 {"line":14,"token":2,"word":"dimandar","lemma":"dimandare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"acl","head":[13,5]}}
 {"line":14,"token":3,"word":"venendo","lemma":"venire","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[13,1]},"predicate":[{"role":"subj","target":[13,3]},{"role":"obl:a","target":[14,7]}]}
@@ -475,7 +475,7 @@
 {"line":66,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[66,5]}}
 {"line":66,"token":5,"word":"vide","lemma":"vedere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[64,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[66,6]},{"role":"obl:da","target":[66,3]}]}
 {"line":66,"token":6,"word":"organo","lemma":"organo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[66,5]},"np":[{"start":6,"end":7,"order":1}]}
-{"line":66,"token":7,"word":"assunto","lemma":"assumere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[66,6]}}
+{"line":66,"token":7,"word":"assunto","lemma":"assunto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[66,6]}}
 {"line":67,"token":1,"word":"Apri","lemma":"aprire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[67,8]},{"role":"obl:a","target":[67,4]}]}
 {"line":67,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[67,4]}}
 {"line":67,"token":3,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[67,4]}}
@@ -557,7 +557,7 @@
 {"line":77,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[77,8]}}
 {"line":77,"token":8,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[77,5]},"predicate":[{"role":"subj","target":[77,6]},{"role":"attr","target":[77,9]}]}
 {"line":77,"token":9,"word":"vino","lemma":"vino","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[77,8]},"np":[{"start":9,"end":9,"order":5}]}
-{"line":78,"token":1,"word":"giunto","lemma":"giungere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[77,3]},"predicate":[{"role":"subj","target":[77,3]},{"role":"obl:a","target":[78,4]}]}
+{"line":78,"token":1,"word":"giunto","lemma":"giunto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[77,3]},"predicate":[{"role":"subj","target":[77,3]},{"role":"obl:a","target":[78,4]}]}
 {"line":78,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[78,4]}}
 {"line":78,"token":3,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[78,4]}}
 {"line":78,"token":4,"word":"omor","lemma":"umore","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[78,1]},"np":[{"start":3,"end":9,"order":0},{"start":3,"end":4,"order":1}]}

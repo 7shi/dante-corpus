@@ -139,7 +139,7 @@
 {"line":19,"token":7,"word":"poca","lemma":"poco","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[19,4]}}
 {"line":20,"token":1,"word":"parrebbe","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","dep":{"rel":"conj","head":[16,3]},"predicate":[{"role":"subj","target":[19,3]},{"role":"attr","target":[20,2]}]}
 {"line":20,"token":2,"word":"luna","lemma":"luna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[20,1]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":2,"order":1}]}
-{"line":20,"token":3,"word":"locata","lemma":"locare","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"advcl","head":[20,1]},"predicate":[{"role":"obl:con","target":[20,5]}]}
+{"line":20,"token":3,"word":"locata","lemma":"locato","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"advcl","head":[20,1]},"predicate":[{"role":"obl:con","target":[20,5]}]}
 {"line":20,"token":4,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[20,5]}}
 {"line":20,"token":5,"word":"esso","lemma":"esso","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[20,3]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":21,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[21,6]}}
@@ -290,7 +290,7 @@
 {"line":40,"token":7,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[40,8]}}
 {"line":40,"token":8,"word":"cura","lemma":"cura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[41,2]},"np":[{"start":8,"end":8,"order":1}]}
 {"line":41,"token":1,"word":"forte","lemma":"forte","pos":"adverb","dep":{"rel":"advmod","head":[41,2]}}
-{"line":41,"token":2,"word":"sospeso","lemma":"sospendere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[40,6]},"predicate":[{"role":"subj","target":[40,5]},{"role":"obl:in","target":[40,8]}]}
+{"line":41,"token":2,"word":"sospeso","lemma":"sospeso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[40,6]},"predicate":[{"role":"subj","target":[40,5]},{"role":"obl:in","target":[40,8]}]}
 {"line":41,"token":3,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[40,2]},{"role":"ccomp","target":[42,1]}]}
 {"line":41,"token":4,"word":"Da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[41,6]}}
 {"line":41,"token":5,"word":"quel","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[41,6]}}
@@ -321,7 +321,7 @@
 {"line":44,"token":9,"word":"tosto","lemma":"tosto","pos":"adverb","dep":{"rel":"ccomp","head":[44,2]}}
 {"line":45,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[45,4]}}
 {"line":45,"token":2,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[45,4]}}
-{"line":45,"token":3,"word":"affocato","lemma":"affocare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[45,4]}}
+{"line":45,"token":3,"word":"affocato","lemma":"affocato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[45,4]}}
 {"line":45,"token":4,"word":"amore","lemma":"amore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[44,9]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":4,"order":1},{"start":3,"end":8,"order":2},{"start":3,"end":4,"order":3},{"start":4,"end":4,"order":4}]}
 {"line":45,"token":5,"word":"ond'","lemma":"onde","pos":"relative pronoun","number":"sg.","note":"elision","case":["ablative"],"dep":{"rel":"obl","head":[45,8]}}
 {"line":45,"token":6,"word":"elli","lemma":"egli","pos":"pronoun","gender":"m.","number":"sg.","note":"archaic","case":["nominative"],"dep":{"rel":"nsubj:pass","head":[45,8]},"np":[{"start":6,"end":6,"order":5}]}

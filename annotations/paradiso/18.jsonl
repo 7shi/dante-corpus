@@ -722,7 +722,7 @@
 {"line":105,"token":7,"word":"accende","lemma":"accendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[105,4]},"predicate":[{"role":"subj","target":[105,5]},{"role":"obj","target":[105,6]}]}
 {"line":105,"token":8,"word":"sortille","lemma":"sortire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[104,3]},"predicate":[{"role":"subj","target":[105,4]}]}
 {"line":106,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[107,9]}}
-{"line":106,"token":2,"word":"quïetata","lemma":"quietare","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"advcl","head":[107,9]},"predicate":[{"role":"subj","target":[106,3]},{"role":"obl:in","target":[106,6]}]}
+{"line":106,"token":2,"word":"quïetata","lemma":"quietato","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"advcl","head":[107,9]},"predicate":[{"role":"subj","target":[106,3]},{"role":"obl:in","target":[106,6]}]}
 {"line":106,"token":3,"word":"ciascuna","lemma":"ciascuno","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[106,2]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":106,"token":4,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[106,6]}}
 {"line":106,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[106,6]}}
@@ -867,7 +867,7 @@
 {"line":125,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[125,7]}}
 {"line":125,"token":7,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[125,5]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":126,"token":1,"word":"tutti","lemma":"tutto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[126,2]}}
-{"line":126,"token":2,"word":"svïati","lemma":"sviare","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[125,3]},"np":[{"start":1,"end":6,"order":0},{"start":1,"end":2,"order":1}]}
+{"line":126,"token":2,"word":"svïati","lemma":"sviato","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[125,3]},"np":[{"start":1,"end":6,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":126,"token":3,"word":"dietro","lemma":"dietro","pos":"preposition","dep":{"rel":"case","head":[126,6]}}
 {"line":126,"token":4,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"fixed","head":[126,3]}}
 {"line":126,"token":5,"word":"malo","lemma":"malo","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[126,6]}}

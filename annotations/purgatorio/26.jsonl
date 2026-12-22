@@ -607,7 +607,7 @@
 {"line":87,"token":3,"word":"imbestiò","lemma":"imbestiare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[86,6]},"predicate":[{"role":"subj","target":[87,1]},{"role":"obl:in","target":[87,7]}]}
 {"line":87,"token":4,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[87,7]}}
 {"line":87,"token":5,"word":"le","lemma":"le","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[87,7]}}
-{"line":87,"token":6,"word":"'mbestiate","lemma":"imbestiare","pos":"adjective","gender":"f.","number":"pl.","note":"apocope","dep":{"rel":"amod","head":[87,7]}}
+{"line":87,"token":6,"word":"'mbestiate","lemma":"imbestiato","pos":"adjective","gender":"f.","number":"pl.","note":"apocope","dep":{"rel":"amod","head":[87,7]}}
 {"line":87,"token":7,"word":"schegge","lemma":"scheggia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[87,3]},"np":[{"start":5,"end":7,"order":0}]}
 {"line":88,"token":1,"word":"Or","lemma":"ora","pos":"adverb","dep":{"rel":"advmod","head":[88,2]},"checkpoint":true}
 {"line":88,"token":2,"word":"sai","lemma":"sapere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[88,4]},{"role":"ccomp","target":[88,8]}]}

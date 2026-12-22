@@ -627,7 +627,7 @@
 {"line":87,"token":3,"word":"ribatte","lemma":"ribattere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[86,6]},"predicate":[{"role":"subj","target":[87,7]}]}
 {"line":87,"token":4,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[87,7]}}
 {"line":87,"token":5,"word":"mal","lemma":"malo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[87,7]}}
-{"line":87,"token":6,"word":"tardato","lemma":"tardare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[87,7]}}
+{"line":87,"token":6,"word":"tardato","lemma":"tardato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[87,7]}}
 {"line":87,"token":7,"word":"remo","lemma":"remo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[87,3]},"np":[{"start":4,"end":7,"order":0},{"start":5,"end":7,"order":1},{"start":7,"end":7,"order":2}]}
 {"line":88,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[89,1]},"checkpoint":true}
 {"line":88,"token":2,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[88,5]}}

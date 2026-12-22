@@ -41,7 +41,7 @@
 {"line":6,"token":3,"word":"fin","lemma":"fine","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[6,1]},"np":[{"start":3,"end":7,"order":0}]}
 {"line":6,"token":4,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[6,7]}}
 {"line":6,"token":5,"word":"i","lemma":"i","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[6,7]}}
-{"line":6,"token":6,"word":"passeggiati","lemma":"passeggiare","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[6,7]}}
+{"line":6,"token":6,"word":"passeggiati","lemma":"passeggiato","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[6,7]}}
 {"line":6,"token":7,"word":"marmi","lemma":"marmo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[6,3]},"np":[{"start":5,"end":7,"order":1}]}
 {"line":7,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[8,2]},"checkpoint":true}
 {"line":7,"token":2,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[7,4]},"entities":[{"end":[7,6],"type":"periphrasis","category":"CREATURE","canonical":"Gerione","order":0}]}
@@ -116,7 +116,7 @@
 {"line":16,"token":1,"word":"Con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[16,3]}}
 {"line":16,"token":2,"word":"più","lemma":"più","pos":"adjective","dep":{"rel":"amod","head":[16,3]}}
 {"line":16,"token":3,"word":"color","lemma":"colore","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"obl","head":[17,2]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":3,"order":2}]}
-{"line":16,"token":4,"word":"sommesse","lemma":"sommettere","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[18,4]}}
+{"line":16,"token":4,"word":"sommesse","lemma":"sommesso","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[18,4]}}
 {"line":16,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[16,6]}}
 {"line":16,"token":6,"word":"sovraposte","lemma":"sovrapporre","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[16,4]}}
 {"line":17,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[17,2]},"checkpoint":true}
@@ -595,7 +595,7 @@
 {"line":82,"token":3,"word":"scende","lemma":"scendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:per","target":[82,7]}]}
 {"line":82,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[82,7]}}
 {"line":82,"token":5,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[82,6]}}
-{"line":82,"token":6,"word":"fatte","lemma":"fare","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[82,7]}}
+{"line":82,"token":6,"word":"fatte","lemma":"fatto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[82,7]}}
 {"line":82,"token":7,"word":"scale","lemma":"scala","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[82,3]},"np":[{"start":5,"end":7,"order":0}]}
 {"line":83,"token":1,"word":"monta","lemma":"montare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[82,3]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":83,"token":2,"word":"dinanzi","lemma":"dinanzi","pos":"adverb","dep":{"rel":"advmod","head":[83,1]}}
@@ -800,7 +800,7 @@
 {"line":110,"token":2,"word":"spennar","lemma":"spennare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[110,1]},"predicate":[{"role":"subj","target":[109,6]},{"role":"obl:per","target":[110,6]}]}
 {"line":110,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[110,6]}}
 {"line":110,"token":4,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[110,6]}}
-{"line":110,"token":5,"word":"scaldata","lemma":"scaldare","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[110,6]}}
+{"line":110,"token":5,"word":"scaldata","lemma":"scaldato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[110,6]}}
 {"line":110,"token":6,"word":"cera","lemma":"cera","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[110,2]},"np":[{"start":4,"end":6,"order":0}]}
 {"line":111,"token":1,"word":"gridando","lemma":"gridare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[110,1]},"predicate":[{"role":"subj","target":[111,3]},{"role":"ccomp","target":[111,8]},{"role":"obl:a","target":[111,5]}]}
 {"line":111,"token":2,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[111,3]}}

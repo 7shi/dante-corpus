@@ -180,7 +180,7 @@
 {"line":27,"token":2,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[27,6]}}
 {"line":27,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[27,4]}}
 {"line":27,"token":4,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[27,5]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[27,4],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
-{"line":27,"token":5,"word":"venuto","lemma":"venire","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[27,2]},"predicate":[{"role":"subj","target":[27,2]},{"role":"obl:a","target":[27,4]}]}
+{"line":27,"token":5,"word":"venuto","lemma":"venuto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[27,2]},"predicate":[{"role":"subj","target":[27,2]},{"role":"obl:a","target":[27,4]}]}
 {"line":27,"token":6,"word":"ebber","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[27,1]},"predicate":[{"role":"subj","target":[27,2]},{"role":"obj","target":[27,8]}]}
 {"line":27,"token":7,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[27,8]}}
 {"line":27,"token":8,"word":"visi","lemma":"viso","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[27,6]},"np":[{"start":7,"end":8,"order":3},{"start":8,"end":8,"order":4}]}
@@ -471,7 +471,7 @@
 {"line":69,"token":5,"word":"ebber","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[68,7]},"predicate":[{"role":"subj","target":[69,1]},{"role":"obj","target":[69,7]},{"role":"obl:in","target":[69,4]}]}
 {"line":69,"token":6,"word":"l'","lemma":"lo","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[69,7]}}
 {"line":69,"token":7,"word":"ira","lemma":"ira","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[69,5]},"np":[{"start":6,"end":8,"order":1}]}
-{"line":69,"token":8,"word":"commota","lemma":"commuovere","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[69,7]}}
+{"line":69,"token":8,"word":"commota","lemma":"commosso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[69,7]}}
 {"line":70,"token":1,"word":"Però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[72,2]}}
 {"line":70,"token":2,"word":"secondo","lemma":"secondo","pos":"preposition","dep":{"rel":"case","head":[70,4]}}
 {"line":70,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[70,4]}}

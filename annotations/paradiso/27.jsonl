@@ -247,7 +247,7 @@
 {"line":38,"token":3,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[38,6]}}
 {"line":38,"token":4,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[38,5]}}
 {"line":38,"token":5,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[38,6]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":38,"token":6,"word":"trasmutata","lemma":"trasmutare","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[38,2]}}
+{"line":38,"token":6,"word":"trasmutata","lemma":"trasmutato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[38,2]}}
 {"line":39,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[39,6]}}
 {"line":39,"token":2,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[39,3]}}
 {"line":39,"token":3,"word":"sembianza","lemma":"sembianza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[39,6]},"np":[{"start":2,"end":3,"order":0}]}
@@ -646,7 +646,7 @@
 {"line":93,"token":7,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[93,8]}}
 {"line":93,"token":8,"word":"pitture","lemma":"pittura","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[93,2]},"np":[{"start":6,"end":8,"order":2},{"start":7,"end":8,"order":3},{"start":8,"end":8,"order":4}]}
 {"line":94,"token":1,"word":"tutte","lemma":"tutto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[94,2]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":94,"token":2,"word":"adunate","lemma":"adunare","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"acl","head":[91,7]},"predicate":[{"role":"","target":[0,0]}]}
+{"line":94,"token":2,"word":"adunate","lemma":"adunato","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"acl","head":[91,7]},"predicate":[{"role":"","target":[0,0]}]}
 {"line":94,"token":3,"word":"parrebber","lemma":"parere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"conditional","note":"apocope","dep":{"rel":"conj","head":[90,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[94,4]},{"role":"obl:verso","target":[95,3]}]}
 {"line":94,"token":4,"word":"nïente","lemma":"niente","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"xcomp","head":[94,3]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":95,"token":1,"word":"ver'","lemma":"verso","pos":"preposition","number":"sg.","note":"apocope","dep":{"rel":"case","head":[95,3]}}
@@ -890,7 +890,7 @@
 {"line":129,"token":4,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[129,5]}}
 {"line":129,"token":5,"word":"guance","lemma":"guancia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[129,7]},"np":[{"start":4,"end":5,"order":0},{"start":5,"end":5,"order":1}]}
 {"line":129,"token":6,"word":"sian","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"subjunctive","note":"apocope","dep":{"rel":"cop","head":[129,7]},"predicate":[{"role":"subj","target":[129,5]},{"role":"attr","target":[129,7]}]}
-{"line":129,"token":7,"word":"coperte","lemma":"coprire","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"advcl","head":[129,2]}}
+{"line":129,"token":7,"word":"coperte","lemma":"coperto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"advcl","head":[129,2]}}
 {"line":130,"token":1,"word":"Tale","lemma":"tale","pos":"adjective","number":"sg.","note":"RELCL_HEAD","dep":{"rel":"nsubj","head":[130,4]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":130,"token":2,"word":"balbuzïendo","lemma":"balbuzire","pos":"verb","mood":"gerund","note":"archaic","dep":{"rel":"advcl","head":[130,4]},"predicate":[{"role":"","target":[0,0]}]}
 {"line":130,"token":3,"word":"ancor","lemma":"ancora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[130,2]}}

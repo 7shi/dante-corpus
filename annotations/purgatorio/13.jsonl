@@ -173,7 +173,7 @@
 {"line":25,"token":6,"word":"sentiti","lemma":"sentire","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","note":"past participle","dep":{"rel":"conj","head":[23,7]},"predicate":[{"role":"subj","target":[26,4]},{"role":"attr","target":[25,4]},{"role":"obl:verso","target":[25,3]}]}
 {"line":26,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[26,3]}}
 {"line":26,"token":2,"word":"però","lemma":"però","pos":"adverb","dep":{"rel":"advmod","head":[26,3]}}
-{"line":26,"token":3,"word":"visti","lemma":"vedere","pos":"adjective","gender":"m.","number":"pl.","note":"past participle","dep":{"rel":"conj","head":[25,6]}}
+{"line":26,"token":3,"word":"visti","lemma":"visto","pos":"adjective","gender":"m.","number":"pl.","note":"past participle","dep":{"rel":"conj","head":[25,6]}}
 {"line":26,"token":4,"word":"spiriti","lemma":"spirito","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj:pass","head":[25,6]},"np":[{"start":4,"end":5,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":26,"token":5,"word":"parlando","lemma":"parlare","pos":"verb","mood":"gerund","dep":{"rel":"acl","head":[26,4]},"predicate":[{"role":"obl:a","target":[27,3]}]}
 {"line":27,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[27,3]}}
@@ -182,7 +182,7 @@
 {"line":27,"token":4,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[27,5]}}
 {"line":27,"token":5,"word":"amor","lemma":"amore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[27,3]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":27,"token":6,"word":"cortesi","lemma":"cortese","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[27,7]}}
-{"line":27,"token":7,"word":"inviti","lemma":"invitare","pos":"adjective","gender":"m.","number":"pl.","note":"past participle","dep":{"rel":"appos","head":[26,4]},"np":[{"start":6,"end":7,"order":3}]}
+{"line":27,"token":7,"word":"inviti","lemma":"invito","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"appos","head":[26,4]},"np":[{"start":6,"end":7,"order":3}]}
 {"line":28,"token":1,"word":"La","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[28,3]},"checkpoint":true}
 {"line":28,"token":2,"word":"prima","lemma":"primo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[28,3]}}
 {"line":28,"token":3,"word":"voce","lemma":"voce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[29,5]},"np":[{"start":1,"end":6,"order":0},{"start":1,"end":3,"order":1}]}
@@ -310,7 +310,7 @@
 {"line":45,"token":4,"word":"lungo","lemma":"lungo","pos":"preposition","dep":{"rel":"case","head":[45,6]}}
 {"line":45,"token":5,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[45,6]}}
 {"line":45,"token":6,"word":"grotta","lemma":"grotta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[45,7]},"np":[{"start":5,"end":6,"order":1}]}
-{"line":45,"token":7,"word":"assiso","lemma":"assidere","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[43,2]}}
+{"line":45,"token":7,"word":"assiso","lemma":"assiso","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[43,2]}}
 {"line":46,"token":1,"word":"Allora","lemma":"allora","pos":"adverb","dep":{"rel":"advmod","head":[46,7]},"checkpoint":true}
 {"line":46,"token":2,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[46,7]}}
 {"line":46,"token":3,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[46,4]}}
@@ -849,7 +849,7 @@
 {"line":118,"token":2,"word":"fuor","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[118,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[118,1]}]}
 {"line":118,"token":3,"word":"quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"advmod","head":[118,1]}}
 {"line":118,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[118,5]}}
-{"line":118,"token":5,"word":"vòlti","lemma":"volgere","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[118,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[119,1]}]}
+{"line":118,"token":5,"word":"vòlti","lemma":"volto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[118,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[119,1]}]}
 {"line":118,"token":6,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[119,1]}}
 {"line":118,"token":7,"word":"li","lemma":"lo","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[119,1]}}
 {"line":118,"token":8,"word":"amari","lemma":"amaro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[119,1]},"np":[{"start":7,"end":8,"order":0}]}

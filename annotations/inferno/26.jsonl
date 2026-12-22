@@ -347,7 +347,7 @@
 {"line":46,"token":5,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[46,6]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":46,"token":6,"word":"vide","lemma":"vedere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[46,3]},"predicate":[{"role":"subj","target":[46,4]},{"role":"obj","target":[46,5]},{"role":"attr","target":[46,8]}]}
 {"line":46,"token":7,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[46,8]}}
-{"line":46,"token":8,"word":"atteso","lemma":"attendere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[46,6]}}
+{"line":46,"token":8,"word":"atteso","lemma":"atteso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[46,6]}}
 {"line":47,"token":1,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[46,3]},{"role":"ccomp","target":[47,5]}]}
 {"line":47,"token":2,"word":"Dentro","lemma":"dentro","pos":"adverb","dep":{"rel":"advmod","head":[47,5]}}
 {"line":47,"token":3,"word":"dai","lemma":"da+i","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[47,4]}}
@@ -394,7 +394,7 @@
 {"line":52,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[52,7]}}
 {"line":52,"token":7,"word":"vien","lemma":"venire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[52,5]},"predicate":[{"role":"subj","target":[52,6]},{"role":"attr","target":[52,9]},{"role":"obl:di","target":[53,2]}]}
 {"line":52,"token":8,"word":"sì","lemma":"sì","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[52,9]}}
-{"line":52,"token":9,"word":"diviso","lemma":"dividere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[52,7]}}
+{"line":52,"token":9,"word":"diviso","lemma":"diviso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[52,7]}}
 {"line":53,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[53,2]}}
 {"line":53,"token":2,"word":"sopra","lemma":"sopra","pos":"adverb","dep":{"rel":"obl","head":[52,7]}}
 {"line":53,"token":3,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[53,4]}}
@@ -632,7 +632,7 @@
 {"line":84,"token":1,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"advmod","head":[84,7]}}
 {"line":84,"token":2,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[84,3]}}
 {"line":84,"token":3,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[84,7]},"np":[{"start":3,"end":3,"order":0}]}
-{"line":84,"token":4,"word":"perduto","lemma":"perdere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[84,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[84,6]}]}
+{"line":84,"token":4,"word":"perduto","lemma":"perduto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[84,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[84,6]}]}
 {"line":84,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[84,6]}}
 {"line":84,"token":6,"word":"morir","lemma":"morire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[84,4]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":84,"token":7,"word":"gissi","lemma":"gire+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","case":["reflexive"],"dep":{"rel":"ccomp","head":[83,9]},"np":[{"start":7,"end":7,"order":1,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:per","target":[84,3]}]}
@@ -949,7 +949,7 @@
 {"line":129,"token":7,"word":"suolo","lemma":"suolo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[129,3]},"np":[{"start":6,"end":7,"order":0},{"start":7,"end":7,"order":1}]}
 {"line":130,"token":1,"word":"Cinque","lemma":"cinque","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[130,2]}}
 {"line":130,"token":2,"word":"volte","lemma":"volta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[130,3]},"np":[{"start":1,"end":2,"order":0}]}
-{"line":130,"token":3,"word":"racceso","lemma":"raccendere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[131,3]},"predicate":[{"role":"obl","target":[130,2]}]}
+{"line":130,"token":3,"word":"racceso","lemma":"racceso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[131,3]},"predicate":[{"role":"obl","target":[130,2]}]}
 {"line":130,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[130,6]}}
 {"line":130,"token":5,"word":"tante","lemma":"tanto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"nummod","head":[130,6]}}
 {"line":130,"token":6,"word":"casso","lemma":"cassare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[130,3]},"predicate":[{"role":"subj","target":[0,0]}]}

@@ -766,7 +766,7 @@
 {"line":106,"token":2,"word":"vid'","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[106,3]},{"role":"obj","target":[106,6]},{"role":"xcomp","target":[107,1]}]}
 {"line":106,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[106,2]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":106,"token":4,"word":"lo","lemma":"lo","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[106,6]}}
-{"line":106,"token":5,"word":"schiarato","lemma":"schiarare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[106,6]}}
+{"line":106,"token":5,"word":"schiarato","lemma":"schiarato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[106,6]}}
 {"line":106,"token":6,"word":"splendore","lemma":"splendore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[106,2]},"np":[{"start":4,"end":6,"order":1},{"start":6,"end":6,"order":2}]}
 {"line":107,"token":1,"word":"venire","lemma":"venire","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[106,2]},"predicate":[{"role":"subj","target":[106,6]},{"role":"obl:a","target":[107,3]}]}
 {"line":107,"token":2,"word":"a'","lemma":"a","pos":"preposition","note":"elision","dep":{"rel":"case","head":[107,3]}}

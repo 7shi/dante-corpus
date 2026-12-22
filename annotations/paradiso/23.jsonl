@@ -136,7 +136,7 @@
 {"line":20,"token":6,"word":"tutto","lemma":"tutto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[20,8]}}
 {"line":20,"token":7,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[20,8]}}
 {"line":20,"token":8,"word":"frutto","lemma":"frutto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[19,6]},"np":[{"start":6,"end":8,"order":2}]}
-{"line":21,"token":1,"word":"ricolto","lemma":"ricogliere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[20,8]}}
+{"line":21,"token":1,"word":"ricolto","lemma":"ricolto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[20,8]}}
 {"line":21,"token":2,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[21,3]}}
 {"line":21,"token":3,"word":"girar","lemma":"girare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[21,1]},"np":[{"start":3,"end":6,"order":0}]}
 {"line":21,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[21,6]}}
@@ -556,7 +556,7 @@
 {"line":82,"token":5,"word":"turbe","lemma":"turba","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[82,1]},"np":[{"start":4,"end":7,"order":1},{"start":5,"end":7,"order":2}]}
 {"line":82,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[82,7]}}
 {"line":82,"token":7,"word":"splendori","lemma":"splendore","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[82,5]},"np":[{"start":7,"end":7,"order":3}]}
-{"line":83,"token":1,"word":"folgorate","lemma":"folgorare","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"acl","head":[82,5]},"predicate":[{"role":"subj","target":[82,5]},{"role":"obl:di","target":[83,3]},{"role":"obl:da","target":[83,5]}]}
+{"line":83,"token":1,"word":"folgorate","lemma":"folgorato","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"acl","head":[82,5]},"predicate":[{"role":"subj","target":[82,5]},{"role":"obl:di","target":[83,3]},{"role":"obl:da","target":[83,5]}]}
 {"line":83,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[83,3]}}
 {"line":83,"token":3,"word":"sù","lemma":"su","pos":"adverb","dep":{"rel":"obl","head":[83,1]}}
 {"line":83,"token":4,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[83,5]}}
@@ -643,7 +643,7 @@
 {"line":94,"token":5,"word":"scese","lemma":"scendere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[89,7]},"predicate":[{"role":"subj","target":[94,7]},{"role":"obl:per","target":[94,4]}]}
 {"line":94,"token":6,"word":"una","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[94,7]}}
 {"line":94,"token":7,"word":"facella","lemma":"facella","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[94,5]},"np":[{"start":6,"end":7,"order":1}]}
-{"line":95,"token":1,"word":"formata","lemma":"formare","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl","head":[94,7]},"predicate":[{"role":"subj","target":[94,7]},{"role":"obl:in","target":[95,3]},{"role":"obl:a","target":[95,5]}]}
+{"line":95,"token":1,"word":"formata","lemma":"formato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl","head":[94,7]},"predicate":[{"role":"subj","target":[94,7]},{"role":"obl:in","target":[95,3]},{"role":"obl:a","target":[95,5]}]}
 {"line":95,"token":2,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[95,3]}}
 {"line":95,"token":3,"word":"cerchio","lemma":"cerchio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[95,1]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":95,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[95,5]}}
@@ -674,7 +674,7 @@
 {"line":99,"token":1,"word":"parrebbe","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[97,2]},{"role":"obj","target":[99,2]}]}
 {"line":99,"token":2,"word":"nube","lemma":"nube","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[99,1]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":99,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[99,5]},"np":[{"start":3,"end":3,"order":2}]}
-{"line":99,"token":4,"word":"squarciata","lemma":"squarciare","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advmod","head":[99,5]}}
+{"line":99,"token":4,"word":"squarciata","lemma":"squarciato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advmod","head":[99,5]}}
 {"line":99,"token":5,"word":"tona","lemma":"tuonare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[99,2]},"predicate":[{"role":"subj","target":[99,3]}]}
 {"line":100,"token":1,"word":"comparata","lemma":"comparare","pos":"adjective","gender":"f.","number":"sg.","note":"participle","dep":{"rel":"acl","head":[97,2]},"predicate":[{"role":"subj","target":[97,2]},{"role":"obl:a","target":[100,3]}]}
 {"line":100,"token":2,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[100,3]}}

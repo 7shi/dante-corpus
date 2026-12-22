@@ -512,7 +512,7 @@
 {"line":69,"token":7,"word":"mosso","lemma":"mosso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[69,6]},"predicate":[{"role":"subj","target":[69,2]},{"role":"xcomp","target":[69,5]}]}
 {"line":70,"token":1,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[70,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":70,"token":2,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"cop","head":[70,3]},"predicate":[{"role":"subj","target":[70,1]},{"role":"attr","target":[70,3]},{"role":"obl:in","target":[70,5]}]}
-{"line":70,"token":3,"word":"vòlto","lemma":"volgere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"root","head":[0,0]}}
+{"line":70,"token":3,"word":"vòlto","lemma":"volto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"root","head":[0,0]}}
 {"line":70,"token":4,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[70,5]}}
 {"line":70,"token":5,"word":"giù","lemma":"giù","pos":"adverb","dep":{"rel":"obl","head":[70,3]}}
 {"line":70,"token":6,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[71,3]}}
@@ -671,7 +671,7 @@
 {"line":92,"token":2,"word":"genti","lemma":"gente","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[92,1]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":92,"token":3,"word":"nude","lemma":"nudo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[92,2]}}
 {"line":92,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[92,5]}}
-{"line":92,"token":5,"word":"spaventate","lemma":"spaventare","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[92,3]}}
+{"line":92,"token":5,"word":"spaventate","lemma":"spaventato","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[92,3]}}
 {"line":93,"token":1,"word":"sanza","lemma":"senza","pos":"preposition","note":"archaic","dep":{"rel":"mark","head":[93,2]}}
 {"line":93,"token":2,"word":"sperar","lemma":"sperare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[92,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[93,3]}]}
 {"line":93,"token":3,"word":"pertugio","lemma":"pertugio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[93,2]},"np":[{"start":3,"end":5,"order":0},{"start":3,"end":3,"order":1}]}
@@ -861,7 +861,7 @@
 {"line":118,"token":2,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"cop","head":[118,1]},"predicate":[{"role":"subj","target":[118,4]},{"role":"attr","target":[118,1]}]}
 {"line":118,"token":3,"word":"'l","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[118,4]}}
 {"line":118,"token":4,"word":"peccator","lemma":"peccatore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[118,1]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":4,"order":1},{"start":4,"end":4,"order":2}]}
-{"line":118,"token":5,"word":"levato","lemma":"levare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[118,4]}}
+{"line":118,"token":5,"word":"levato","lemma":"levato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[118,4]}}
 {"line":118,"token":6,"word":"poscia","lemma":"poscia","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[118,5]}}
 {"line":119,"token":1,"word":"Oh","lemma":"oh","pos":"interjection","dep":{"rel":"discourse","head":[119,7]},"checkpoint":true}
 {"line":119,"token":2,"word":"potenza","lemma":"potenza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[119,7]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}]}

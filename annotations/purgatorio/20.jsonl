@@ -547,7 +547,7 @@
 {"line":79,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[79,5]}}
 {"line":79,"token":4,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[79,5]}}
 {"line":79,"token":5,"word":"uscì","lemma":"uscire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[79,2]},"predicate":[{"role":"subj","target":[79,3]}]}
-{"line":79,"token":6,"word":"preso","lemma":"prendere","pos":"adjective","gender":"m.","number":"sg.","note":"past participle","dep":{"rel":"advmod","head":[79,5]}}
+{"line":79,"token":6,"word":"preso","lemma":"preso","pos":"adjective","gender":"m.","number":"sg.","note":"past participle","dep":{"rel":"advmod","head":[79,5]}}
 {"line":79,"token":7,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[79,8]}}
 {"line":79,"token":8,"word":"nave","lemma":"nave","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[79,6]},"np":[{"start":7,"end":8,"order":1},{"start":8,"end":8,"order":2}]}
 {"line":80,"token":1,"word":"veggio","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[79,2]},{"role":"xcomp","target":[80,2]}]}
@@ -661,7 +661,7 @@
 {"line":95,"token":3,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[95,4]}}
 {"line":95,"token":4,"word":"vendetta","lemma":"vendetta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[95,2]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":4,"order":1},{"start":4,"end":6,"order":2},{"start":4,"end":4,"order":3}]}
 {"line":95,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[96,1]}}
-{"line":95,"token":6,"word":"nascosa","lemma":"nascondere","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advcl","head":[96,1]},"predicate":[{"role":"","target":[0,0]}]}
+{"line":95,"token":6,"word":"nascosa","lemma":"nascosto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advcl","head":[96,1]},"predicate":[{"role":"","target":[0,0]}]}
 {"line":96,"token":1,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[95,4]},"predicate":[{"role":"subj","target":[95,5]},{"role":"obj","target":[96,4]},{"role":"attr","target":[96,2]},{"role":"obl:in","target":[96,8]}]}
 {"line":96,"token":2,"word":"dolce","lemma":"dolce","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[96,1]}}
 {"line":96,"token":3,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[96,4]}}

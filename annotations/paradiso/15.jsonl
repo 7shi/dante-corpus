@@ -790,7 +790,7 @@
 {"line":112,"token":3,"word":"vid'","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"elision","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[112,4]},{"role":"obj","target":[112,1]},{"role":"xcomp","target":[112,5]}]}
 {"line":112,"token":4,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[112,3]},"np":[{"start":4,"end":4,"order":3}]}
 {"line":112,"token":5,"word":"andar","lemma":"andare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[112,3]},"predicate":[{"role":"subj","target":[112,1]},{"role":"xcomp","target":[112,6]}]}
-{"line":112,"token":6,"word":"cinto","lemma":"cingere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[112,5]},"predicate":[{"role":"subj","target":[112,1]},{"role":"obl:di","target":[113,2]}]}
+{"line":112,"token":6,"word":"cinto","lemma":"cinto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[112,5]},"predicate":[{"role":"subj","target":[112,1]},{"role":"obl:di","target":[113,2]}]}
 {"line":113,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[113,2]}}
 {"line":113,"token":2,"word":"cuoio","lemma":"cuoio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[112,6]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":113,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[113,5]}}
@@ -807,7 +807,7 @@
 {"line":114,"token":4,"word":"sanza","lemma":"senza","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[114,6]}}
 {"line":114,"token":5,"word":"'l","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[114,6]}}
 {"line":114,"token":6,"word":"viso","lemma":"viso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[114,2]},"np":[{"start":5,"end":7,"order":2},{"start":6,"end":7,"order":3}]}
-{"line":114,"token":7,"word":"dipinto","lemma":"dipingere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[114,6]}}
+{"line":114,"token":7,"word":"dipinto","lemma":"dipinto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[114,6]}}
 {"line":115,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[115,2]},"checkpoint":true}
 {"line":115,"token":2,"word":"vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[112,3]},"predicate":[{"role":"subj","target":[112,4]},{"role":"obj","target":[115,3]},{"role":"xcomp","target":[116,1]},{"role":"obl:a","target":[117,6]}]}
 {"line":115,"token":3,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[115,2]},"np":[{"start":3,"end":10,"order":0},{"start":3,"end":6,"order":1}]}

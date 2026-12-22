@@ -320,7 +320,7 @@
 {"line":44,"token":9,"word":"dire","lemma":"dire","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[45,5]},"np":[{"start":8,"end":9,"order":2}]}
 {"line":45,"token":1,"word":"lo","lemma":"lo","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[45,2]}}
 {"line":45,"token":2,"word":"popol","lemma":"popolo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[45,5]},"np":[{"start":1,"end":3,"order":0}]}
-{"line":45,"token":3,"word":"disvïato","lemma":"disviare","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[45,2]}}
+{"line":45,"token":3,"word":"disvïato","lemma":"disviato","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[45,2]}}
 {"line":45,"token":4,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[45,5]}}
 {"line":45,"token":5,"word":"raccorse","lemma":"raccorgersi","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[44,3]},"predicate":[{"role":"subj","target":[45,2]},{"role":"obl:a","target":[44,6]},{"role":"obl:a","target":[44,9]}]}
 {"line":46,"token":1,"word":"In","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[46,3]}}

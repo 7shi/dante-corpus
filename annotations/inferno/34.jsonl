@@ -234,7 +234,7 @@
 {"line":33,"token":1,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[33,7]}}
 {"line":33,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[33,5]}}
 {"line":33,"token":3,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[33,4]}}
-{"line":33,"token":4,"word":"fatta","lemma":"fare","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[33,5]}}
+{"line":33,"token":4,"word":"fatta","lemma":"fatto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[33,5]}}
 {"line":33,"token":5,"word":"parte","lemma":"parte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[33,7]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":33,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[33,7]}}
 {"line":33,"token":7,"word":"confaccia","lemma":"confacciarsi","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[32,7]},"predicate":[{"role":"subj","target":[33,1]},{"role":"obl:a","target":[33,5]}]}
@@ -529,7 +529,7 @@
 {"line":73,"token":2,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[73,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":73,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[73,6]}}
 {"line":73,"token":4,"word":"le","lemma":"lo","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[73,6]}}
-{"line":73,"token":5,"word":"vellute","lemma":"vellutato","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[73,6]}}
+{"line":73,"token":5,"word":"vellute","lemma":"velluto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[73,6]}}
 {"line":73,"token":6,"word":"coste","lemma":"costa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[73,1]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":74,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[74,2]}}
 {"line":74,"token":2,"word":"vello","lemma":"vello","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[74,6]},"np":[{"start":2,"end":2,"order":0}]}
@@ -827,7 +827,7 @@
 {"line":112,"token":4,"word":"sotto","lemma":"sotto","pos":"preposition","dep":{"rel":"case","head":[112,6]}}
 {"line":112,"token":5,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[112,6]}}
 {"line":112,"token":6,"word":"emisperio","lemma":"emisfero","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[112,7]},"np":[{"start":5,"end":6,"order":0}]}
-{"line":112,"token":7,"word":"giunto","lemma":"giungere","pos":"adjective","gender":"m.","number":"sg.","note":"past participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[116,1]},{"role":"obl:sotto","target":[112,6]}]}
+{"line":112,"token":7,"word":"giunto","lemma":"giungere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[116,1]},{"role":"obl:sotto","target":[112,6]}]}
 {"line":113,"token":1,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["nominative"],"dep":{"rel":"nsubj:pass","head":[113,3]}}
 {"line":113,"token":2,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux:pass","head":[113,3]}}
 {"line":113,"token":3,"word":"contraposto","lemma":"contrapporre","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","note":"archaic, past participle","dep":{"rel":"acl:relcl","head":[112,6]},"predicate":[{"role":"subj","target":[113,1]},{"role":"obl:a","target":[113,5]}]}

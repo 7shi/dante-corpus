@@ -10,7 +10,7 @@
 {"line":2,"token":3,"word":"luci","lemma":"luce","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[2,1]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":4,"order":2},{"start":3,"end":3,"order":3}]}
 {"line":2,"token":4,"word":"mie","lemma":"mio","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[2,3]}}
 {"line":2,"token":5,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[2,6]}}
-{"line":2,"token":6,"word":"inebrïate","lemma":"inebriare","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"xcomp","head":[2,1]}}
+{"line":2,"token":6,"word":"inebrïate","lemma":"inebriato","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"xcomp","head":[2,1]}}
 {"line":3,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[3,8]}}
 {"line":3,"token":2,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[3,4]}}
 {"line":3,"token":3,"word":"lo","lemma":"lo","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[3,4]}}
@@ -203,7 +203,7 @@
 {"line":28,"token":4,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[28,7]}}
 {"line":28,"token":5,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[28,6]}}
 {"line":28,"token":6,"word":"tutto","lemma":"tutto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[28,7]},"np":[{"start":6,"end":6,"order":1}]}
-{"line":28,"token":7,"word":"impedito","lemma":"impedire","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"root","head":[0,0]}}
+{"line":28,"token":7,"word":"impedito","lemma":"impedito","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"root","head":[0,0]}}
 {"line":29,"token":1,"word":"sovra","lemma":"sopra","pos":"preposition","dep":{"rel":"case","head":[29,2]},"checkpoint":true}
 {"line":29,"token":2,"word":"colui","lemma":"colui","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[28,7]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":2,"order":1}],"entities":[{"end":[29,6],"type":"periphrasis","category":"PERSON","canonical":"Bertran de Born","order":0}]}
 {"line":29,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[29,5]},"np":[{"start":3,"end":3,"order":2}]}
@@ -546,7 +546,7 @@
 {"line":76,"token":7,"word":"stregghia","lemma":"striglia","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[76,6]},"np":[{"start":7,"end":7,"order":0}]}
 {"line":77,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[77,2]}}
 {"line":77,"token":2,"word":"ragazzo","lemma":"ragazzo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[76,6]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1},{"start":2,"end":2,"order":2}]}
-{"line":77,"token":3,"word":"aspettato","lemma":"aspettare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[77,2]}}
+{"line":77,"token":3,"word":"aspettato","lemma":"aspettato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[77,2]}}
 {"line":77,"token":4,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[77,5]}}
 {"line":77,"token":5,"word":"segnorso","lemma":"signore","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[77,3]},"np":[{"start":5,"end":5,"order":3}]}
 {"line":78,"token":1,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[78,3]}}
@@ -916,7 +916,7 @@
 {"line":126,"token":2,"word":"seppe","lemma":"sapere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[125,7]},"predicate":[{"role":"subj","target":[126,1]},{"role":"xcomp","target":[126,3]}]}
 {"line":126,"token":3,"word":"far","lemma":"fare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[126,2]},"predicate":[{"role":"obj","target":[126,6]}]}
 {"line":126,"token":4,"word":"le","lemma":"le","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[126,6]}}
-{"line":126,"token":5,"word":"temperate","lemma":"temperare","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[126,6]}}
+{"line":126,"token":5,"word":"temperate","lemma":"temperato","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[126,6]}}
 {"line":126,"token":6,"word":"spese","lemma":"spesa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[126,3]},"np":[{"start":4,"end":6,"order":0},{"start":5,"end":6,"order":1},{"start":6,"end":6,"order":2}]}
 {"line":127,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[127,2]},"checkpoint":true}
 {"line":127,"token":2,"word":"Niccolò","lemma":"Niccolò","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[125,7]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[127,2],"type":"proper","category":"PERSON","canonical":"Niccolò de' Salimbeni","order":0}]}

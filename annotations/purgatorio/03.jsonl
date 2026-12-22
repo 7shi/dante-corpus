@@ -8,7 +8,7 @@
 {"line":2,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[2,5]}}
 {"line":2,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[2,5]}}
 {"line":2,"token":5,"word":"campagna","lemma":"campagna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[2,1]},"np":[{"start":4,"end":5,"order":1}]}
-{"line":3,"token":1,"word":"rivolti","lemma":"rivolgere","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"acl","head":[2,2]},"predicate":[{"role":"subj","target":[2,2]},{"role":"obl:a","target":[3,3]}]}
+{"line":3,"token":1,"word":"rivolti","lemma":"rivolto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"acl","head":[2,2]},"predicate":[{"role":"subj","target":[2,2]},{"role":"obl:a","target":[3,3]}]}
 {"line":3,"token":2,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[3,3]}}
 {"line":3,"token":3,"word":"monte","lemma":"monte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[3,1]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":3,"token":4,"word":"ove","lemma":"ove","pos":"adverb","note":"archaic","dep":{"rel":"obl","head":[3,7]}}

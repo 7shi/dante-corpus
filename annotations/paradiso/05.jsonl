@@ -38,7 +38,7 @@
 {"line":6,"token":1,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[6,5]}}
 {"line":6,"token":2,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[6,3]}}
 {"line":6,"token":3,"word":"bene","lemma":"bene","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[6,5]},"np":[{"start":3,"end":4,"order":0}]}
-{"line":6,"token":4,"word":"appreso","lemma":"apprendere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[6,3]}}
+{"line":6,"token":4,"word":"appreso","lemma":"appreso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[6,3]}}
 {"line":6,"token":5,"word":"move","lemma":"muovere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[5,6]},"predicate":[{"role":"subj","target":[5,4]},{"role":"obj","target":[6,7]},{"role":"obl:in","target":[6,3]}]}
 {"line":6,"token":6,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[6,7]}}
 {"line":6,"token":7,"word":"piede","lemma":"piede","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[6,5]},"np":[{"start":6,"end":7,"order":1}]}
@@ -138,7 +138,7 @@
 {"line":20,"token":6,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[20,7]}}
 {"line":20,"token":7,"word":"bontate","lemma":"bontà","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[21,2]},"np":[{"start":5,"end":7,"order":0}]}
 {"line":21,"token":1,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[21,2]}}
-{"line":21,"token":2,"word":"conformato","lemma":"conformare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl:relcl","head":[19,3]},"predicate":[{"role":"subj","target":[19,4]},{"role":"obl:a","target":[20,7]}]}
+{"line":21,"token":2,"word":"conformato","lemma":"conformato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl:relcl","head":[19,3]},"predicate":[{"role":"subj","target":[19,4]},{"role":"obl:a","target":[20,7]}]}
 {"line":21,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[21,4]}}
 {"line":21,"token":4,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"conj","head":[19,3]},"np":[{"start":4,"end":8,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":21,"token":5,"word":"ch'","lemma":"che","pos":"relative pronoun","number":"sg.","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[21,8]}}

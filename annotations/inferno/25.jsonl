@@ -354,7 +354,7 @@
 {"line":49,"token":1,"word":"Com'","lemma":"come","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[49,3]},"checkpoint":true}
 {"line":49,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[49,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":49,"token":3,"word":"tenea","lemma":"tenere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[50,8]},"predicate":[{"role":"subj","target":[49,2]},{"role":"obj","target":[49,8]},{"role":"attr","target":[49,4]},{"role":"obl:in","target":[49,6]}]}
-{"line":49,"token":4,"word":"levate","lemma":"levare","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"xcomp","head":[49,3]}}
+{"line":49,"token":4,"word":"levate","lemma":"levato","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"xcomp","head":[49,3]}}
 {"line":49,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[49,6]}}
 {"line":49,"token":6,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[49,3]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":49,"token":7,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[49,8]}}
@@ -643,7 +643,7 @@
 {"line":89,"token":1,"word":"anzi","lemma":"anzi","pos":"adverb","dep":{"rel":"advmod","head":[89,5]}}
 {"line":89,"token":2,"word":"co'","lemma":"con+i","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[89,3]}}
 {"line":89,"token":3,"word":"piè","lemma":"piede","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"obl","head":[89,5]},"np":[{"start":3,"end":4,"order":0}]}
-{"line":89,"token":4,"word":"fermati","lemma":"fermare","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[89,3]}}
+{"line":89,"token":4,"word":"fermati","lemma":"fermato","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[89,3]}}
 {"line":89,"token":5,"word":"sbadigliava","lemma":"sbadigliare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[88,4]},"predicate":[{"role":"subj","target":[88,2]},{"role":"obl:con","target":[89,3]}]}
 {"line":90,"token":1,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[90,2]}}
 {"line":90,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[90,7]}}
@@ -984,7 +984,7 @@
 {"line":134,"token":5,"word":"fende","lemma":"fendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[130,7]},"predicate":[{"role":"subj","target":[133,3]}]}
 {"line":134,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[135,5]}}
 {"line":134,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[134,8]}}
-{"line":134,"token":8,"word":"forcuta","lemma":"forcuta","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[135,5]},"np":[{"start":7,"end":8,"order":0}]}
+{"line":134,"token":8,"word":"forcuta","lemma":"forcuto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[135,5]},"np":[{"start":7,"end":8,"order":0}]}
 {"line":135,"token":1,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[135,3]}}
 {"line":135,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[135,3]}}
 {"line":135,"token":3,"word":"altro","lemma":"altro","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[135,5]},"np":[{"start":2,"end":3,"order":0}]}
