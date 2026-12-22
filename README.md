@@ -79,6 +79,7 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 [Architecture](ARCHITECTURE.md) explains the data flow, design decisions,
 [phrase bracketing](docs/PHRASE_BRACKETING.md) and
 [experimental evidence](ARCHITECTURE.md#evidence-behind-the-design).
+[Rules first, model for the rest](docs/RULES_BEFORE_MODELS.md) records the main lesson for similar projects.
 The [review workflow](docs/WORKFLOW.md#evaluate-a-proposed-reading) connects
 the conventions, worked examples and historical material. Use the [verification guide](docs/VERIFICATION.md)
 to check documentation against the accepted annotations.

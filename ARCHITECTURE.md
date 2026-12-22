@@ -68,7 +68,7 @@ A fresh checkout already contains all accepted annotations.
 | Disambiguation | Distinguish competing readings in context | Determine whether *quel* stands alone or modifies a noun |
 | Adjudication | Accept, revise, or reject a reading and record its basis | Confirm the two coordinated subjects |
 | Derivation | Compute consequences of accepted inputs under a specified rule | Expand a fused pronoun into an NP mention |
-| Validation | Check constraints, compare evidence, and identify conflicts | Detect an argument pointing to an obsolete head |
+| Validation | Check constraints, compare evidence, and identify conflicts | Detect an argument pointing to an obsolete head, or a verb form its lemma cannot have |
 | Export | Render the accepted analysis for consumers | Expose API views and optional exchange files |
 
 **Pre-annotation** is the project term for proposing annotations before a
@@ -76,6 +76,16 @@ decision. A deterministic dictionary lookup can still produce a tentative
 answer. **Derivation** requires both sufficient accepted inputs and a rule
 that determines the output. The same rule can support both operations when
 its inputs have different levels of certainty.
+
+The main lesson of this project concerns how to divide this work. We first
+relied on a language model's knowledge and built nothing specific to Italian,
+hoping to support any language that way. Mechanical verification
+turned out to need explicit morphology, and we built it only after all
+layers were finished. It should have come first: collect the verbs of the
+work itself, build the rules inductively from them, let the rules go as far
+as they can, and have the model settle what stays ambiguous before other
+layers depend on it. See [Rules first, model for the
+rest](docs/RULES_BEFORE_MODELS.md) for the evidence and its limits.
 
 The [construction workflow](docs/WORKFLOW.md) applies these operations
 to new drafts and corrections. A missing reply means work is pending.
@@ -194,6 +204,16 @@ phrase can have multiple pieces joined by `{0}`, `{1}`, and so on in the
 The [bracket census](tools/dep/bracket_census.py) reports unusual splits
 for review. An apparent gap can reflect poetic word order or a misplaced
 dependency. Check the passage before changing a head.
+
+### Verb inflection
+
+The [conjugation module](dante_corpus/conjugation.py) generates verb forms
+from an infinitive and features, and analyzes a form by finding it among the
+generated ones. It covers old and shortened forms and calls no model. The
+[guide](docs/CONJUGATION.md) describes the API, the CLI and the
+[check](tools/morph/check_verbs.py) that compares every annotated verb with
+the paradigm of its lemma. The analyzer lists possible readings. The
+accepted one is still the annotation.
 
 ## Corrections and validation
 
@@ -315,6 +335,8 @@ immediate validation ([workflow](docs/WORKFLOW.md#shared-correction-cycle)),
 [guided review](tools/review/EXPERIMENT.md) and blind disagreement
 sheets—establish that foundation.
 
+For another language, build the morphological rules early and
+[from the work itself](docs/RULES_BEFORE_MODELS.md#building-the-rules-from-the-work).
 For another work, document the edition and normalization first, reserve
 whole passages before tuning rules, expand the lexicon in reviewed
 batches, and report coverage, agreement, corrections per thousand tokens,
@@ -336,6 +358,7 @@ projects.
 | 7.6–7.7. Retire the former layout and verify a fresh checkout | [Retirement](docs/history/migration/RETIREMENT.md) and [checkout verification](docs/history/migration/VERIFICATION.md) |
 | 8. Connect rules, correction history and review | [Review workflow](docs/WORKFLOW.md#evaluate-a-proposed-reading), [verification](docs/VERIFICATION.md) and [review experiment](tools/review/EXPERIMENT.md) |
 | 9. Derive proper nouns from reviewed entity mentions and retire the standalone seed | [Entity conventions](docs/rules/ANNOTATION.md#entity-mentions), [mention validator](dante_corpus/entity.py) and [API reference](dante_corpus/README.md) |
+| 10. Generate and analyze verb forms by rule, and check the annotations with them | [Verb inflection](docs/CONJUGATION.md), [verb check](tools/morph/check_verbs.py) and [lesson](docs/RULES_BEFORE_MODELS.md) |
 
 Commit `541aca1` preserves the original per-layer directories and
 drivers (use `git show 541aca1:ARCHITECTURE.md` for the earlier

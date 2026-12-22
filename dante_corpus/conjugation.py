@@ -9,19 +9,22 @@ Nothing here is learned from the annotations; they serve as a test.
 
 from __future__ import annotations
 
+import json
 import re
 import unicodedata
 from collections import defaultdict
 from functools import lru_cache
 from itertools import product
+from pathlib import Path
 from typing import NamedTuple
 
+from ._paths import ANNOTATIONS_DIR
 from .conjugation_data import IRREGULAR, NOT_COMPOUND, SIMPLE_ONLY, VARIANTS
 
 VOWELS = "aeiouàèìòù"
 ACCENT = dict(zip("aeiou", "àèìòù"))
-MOODS = {"i": "indicative", "s": "subjunctive", "c": "conditional", "m": "imperative",
-         "n": "infinitive", "g": "gerund", "p": "participle"}
+MOODS = {"n": "infinitive", "i": "indicative", "s": "subjunctive", "c": "conditional",
+         "m": "imperative", "g": "gerund", "p": "participle"}
 TENSES = {"P": "present", "I": "imperfect", "R": "remote past", "F": "future", "T": "past", "": ""}
 PERSONS = ("1s", "2s", "3s", "1p", "2p", "3p")
 CLITICS = ("mi", "ti", "si", "ci", "vi", "ne", "lo", "la", "li", "le", "gli",
@@ -368,11 +371,22 @@ def paradigm(infinitive):
 
 
 def generate(infinitive, mood, tense="", person="", number="", gender=""):
-    """Forms for the given features, modern first: [(form, marks)]."""
+    """Forms for exactly these features, modern first: [(form, marks)]."""
     want = mood, tense, person, number, gender
-    found = [(form, r.marks) for form, readings in paradigm(infinitive).items()
-             for r in readings if r.features == want]
-    return sorted(found, key=lambda x: (len(x[1]), x[0]))
+    return [(form, r.marks) for r, form in select(infinitive) if r.features == want]
+
+
+def select(infinitive, **features):
+    """(reading, form) pairs whose named features match; unnamed ones are free."""
+    found = [(r, form) for form, readings in paradigm(infinitive).items() for r in readings
+             if all(getattr(r, name) == value for name, value in features.items() if value)]
+    return sorted(found, key=lambda x: (_table_order(x[0]), len(x[0].marks), x[1]))
+
+
+def _table_order(reading):
+    """The usual order of a conjugation table."""
+    return (list(MOODS.values()).index(reading.mood), list(TENSES.values()).index(reading.tense),
+            reading.number == "pl.", reading.person, reading.gender != "m.")
 
 
 def hosts(word):
@@ -430,7 +444,7 @@ class Analyzer:
                         if r not in seen:
                             seen.add(r)
                             found.append(r)
-        return sorted(found, key=lambda r: (len(r.clitics), len(r.marks), r.lemma, r.features))
+        return sorted(found, key=_order)
 
 
 @lru_cache(maxsize=None)
@@ -454,28 +468,90 @@ def _irregular_forms():
     return index
 
 
-def guess(word):
-    """Readings under infinitives that need not be known, checked by generation."""
-    form = normalize(word)
-    candidates = set()
-    for full in {"i" + form[1:], "a" + form[1:]} if form.startswith("'") else {form}:
+def _front_variants(form):
+    """Undo what `_prefix_variants` does to the front of a word."""
+    yield form
+    if form.startswith("'"):
+        yield "i" + form[1:]
+        yield "a" + form[1:]
+    if re.match("is[^aeiou]", form):
+        yield form[1:]
+    for a, b in (("ri", "re"), ("re", "ri"), ("di", "de"), ("de", "di")):
+        if form.startswith(a):
+            yield b + form[2:]
+
+
+_FILED = defaultdict(set)                         # gittare -> gettare
+for _lemma, _others in VARIANTS.items():
+    for _other in _others.split():
+        _FILED[_other].add(_lemma)
+
+
+def candidates(word):
+    """Infinitives that might have this form (a host without clitics), unchecked."""
+    found = set()
+    for full in _front_variants(normalize(word)):
+        found |= _irregular_forms().get(full, set())
         for cut in range(1, len(full)):
             root, rest = full[:cut], full[cut:]
-            known = _irregular_forms().get(full[cut:], ())
-            candidates |= {root + base for base in known if root in PREFIXES}
+            found |= {root + base for f in {rest, plain(rest)}
+                      for base in _irregular_forms().get(f, ()) if root in PREFIXES}
             if not any(c in VOWELS for c in root) and cut < 2:
                 continue
             for cls, tails in _tails().items():
                 for last in ("b", "c", "g", "i", "ci", "gi", "ng"):
                     if last == "b":                # any other consonant behaves like b
-                        if "b" + rest in tails and root[-1] not in "cg" + VOWELS:
-                            candidates.add(root + cls)
+                        if "b" + rest in tails and root[-1] not in "cg'":
+                            found.add(root + cls)
                     elif root.endswith("gn") and last == "ng" and "gn" + rest in tails:
-                        candidates.add(root[:-2] + "ng" + cls)
+                        found.add(root[:-2] + "ng" + cls)
                     elif root.endswith(last) and last + rest in tails and not (last[-1] == "i" and cls != "are"):
-                        candidates.add(root + cls)
-                if cls == "are" and root[-1] not in VOWELS and rest[:1] in tuple("ieì"):
-                    candidates.add(root + "iare")
-        candidates |= _irregular_forms().get(full, set())
-    return sorted((r for c in candidates for r in paradigm(c).get(form, ())),
-                  key=lambda r: (_family(r.lemma) is None, len(r.marks), r.lemma, r.features))
+                        found.add(root + cls)
+                if cls == "are" and rest[:1] in tuple("ieì'"):
+                    found.add(root + "iare")
+                if cls == "are" and root.endswith("h"):
+                    found.add(root[:-1] + "are")
+    return found | {lemma for f in found for lemma in _FILED.get(f, ())}
+
+
+@lru_cache(maxsize=None)
+def attested_infinitives(root=ANNOTATIONS_DIR):
+    """Infinitives of the verbs annotated in the corpus, for `analyze`."""
+    found = set()
+    for path in sorted(Path(root).glob("*/*.jsonl")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if '"mood"' in line:
+                row = json.loads(line)
+                parts = row["pos"].split("+")
+                if "verb" in parts:
+                    lemma = row["lemma"].split("+")[parts.index("verb")]
+                    found.add(lemma[:-2] + "e" if lemma.endswith("rsi") else lemma)
+    return frozenset(lemma for lemma in found if lemma[-3:] in ("are", "ere", "ire", "rre"))
+
+
+def _order(reading):
+    return len(reading.clitics), _family(reading.lemma) is None, len(reading.marks), reading.lemma, reading.features
+
+
+def analyze(word, infinitives=None, clitics=True):
+    """Readings of a form, simplest first.
+
+    With `infinitives`, only those verbs are considered. Without it any stem is
+    accepted, so the result also names verbs that do not exist. Use `Analyzer`
+    for many words: it is slower to set up and faster to ask.
+    """
+    parts = {(normalize(word), ())}
+    if clitics:
+        parts |= {(form, tail) for host, tail in hosts(word) for form in host_forms(host)}
+    allowed = None if infinitives is None else set(infinitives)
+    found = set()
+    for form, tail in parts:
+        names = candidates(form)
+        for lemma in names if allowed is None else names & allowed:
+            found |= {r._replace(clitics=tail) for r in paradigm(lemma).get(form, ())}
+    return sorted(found, key=_order)
+
+
+def guess(word):
+    """Readings of a form without clitics under any conceivable infinitive."""
+    return analyze(word, clitics=False)

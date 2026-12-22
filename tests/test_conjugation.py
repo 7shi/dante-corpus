@@ -1,9 +1,12 @@
 import importlib.util
+import json
 from pathlib import Path
 
 import pytest
 
-from dante_corpus.conjugation import Analyzer, generate, guess, normalize, paradigm
+from dante_corpus.cli import main
+from dante_corpus.conjugation import (
+    Analyzer, analyze, attested_infinitives, generate, guess, normalize, paradigm, select)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -68,6 +71,38 @@ def test_clitics_are_split_from_the_verb(word, infinitive, clitics, tense):
 ])
 def test_an_unlisted_infinitive_is_guessed(word, infinitive):
     assert infinitive in {r.lemma for r in guess(word)}
+
+
+def test_known_infinitives_exclude_invented_verbs():
+    known = attested_infinitives()
+    assert "fuggirare" in {r.lemma for r in analyze("fuggiro")}
+    assert [r.lemma for r in analyze("fuggiro", known)] == ["fuggire"]
+    assert {(r.lemma, r.clitics) for r in analyze("dirotti", known)} >= {("dire", ("ti",))}
+    assert {r.lemma for r in analyze("gittò", known)} == {"gettare"}
+
+
+def test_search_and_index_give_the_same_readings():
+    verbs = ["dire", "volgere", "gettare", "udire", "intendere"]
+    index = Analyzer(verbs)
+    for word in ("dirotti", "volgendom'", "gittò", "udì", "'ntese", "volsesi"):
+        assert set(analyze(word, verbs)) == set(index.analyze(word)), word
+
+
+def test_unnamed_features_are_free():
+    found = select("tenere", mood="indicative", tense="present", number="sg.")
+    assert [form for r, form in found if not r.marks] == ["tengo", "tieni", "tiene"]
+
+
+def test_commands(capsys):
+    assert main(["verb", "forms", "tenere", "--mood", "indicative", "--tense", "remote past",
+                 "--person", "3", "--number", "sg"]) == 0
+    assert capsys.readouterr().out.split("\t")[:3] == ["tenne", "tenere", "indicative remote past 3 sg."]
+    assert main(["verb", "analyze", "cheggio", "--format", "json"]) == 0
+    assert json.loads(capsys.readouterr().out) == [
+        {"form": "cheggio", "lemma": "chiedere", "mood": "indicative", "tense": "present",
+         "person": "1", "number": "sg.", "marks": ["archaic"]}]
+    assert main(["verb", "analyze", "fuggiro", "--infinitive", "casa"]) == 1
+    assert "Not an infinitive" in capsys.readouterr().err
 
 
 def test_a_word_that_is_no_infinitive_is_refused():

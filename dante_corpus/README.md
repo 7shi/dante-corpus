@@ -18,6 +18,9 @@ dante-corpus text glossary <canticle> <reference> [--format text|json]
 dante-corpus quote show <canticle> <canto> [--format xml|json]
 dante-corpus canto show <canticle> <canto> [--format text|json]
 dante-corpus hash <canticle> <canto> [--format text|json]
+
+dante-corpus verb forms <infinitive> [--mood M] [--tense T] [--person 1|2|3] [--number sg|pl] [--gender m|f] [--all] [--format text|json]
+dante-corpus verb analyze <word>... [--infinitive <infinitive> | --any] [--format text|json]
 ```
 
 `<reference>` accepts a canto number or line range (`1`, `1:1-12`).
@@ -232,6 +235,13 @@ limited to them and rows for other cantos are not reported as unknown.
 uv run dante-corpus --glossary-root path/to/draft check
 uv run dante-corpus --glossary-root path/to/draft text glossary inferno 1:1-3
 ```
+
+### Verb Inflection (`conjugation.py`)
+
+- `conjugation.generate(infinitive, mood, tense, person, number, gender)`: forms for these features, modern first. `select()` leaves features free and `paradigm()` returns every form.
+- `conjugation.analyze(word, infinitives=None)`: possible readings of a form, with clitics split off. Pass `attested_infinitives()` to consider only the verbs of the corpus.
+
+Old and shortened forms are included and marked. See the [guide](../docs/CONJUGATION.md).
 
 ### Hashes & Tokenizer (`hashes.py`, `tokenizer.py`)
 

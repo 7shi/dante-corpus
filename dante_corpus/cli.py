@@ -453,12 +453,21 @@ def build_parser() -> argparse.ArgumentParser:
 
     verb = roots.add_parser("verb", help="Inflect a verb, or analyze a verb form")
     verb_sub = verb.add_subparsers(dest="command", required=True)
-    verb_forms = verb_sub.add_parser("forms", help="List the forms of an infinitive")
+    verb_forms = verb_sub.add_parser("forms", help="Generate forms from an infinitive and features")
     verb_forms.add_argument("infinitive")
+    verb_forms.add_argument("--mood", choices=tuple(conjugation.MOODS.values()))
+    verb_forms.add_argument("--tense", choices=tuple(filter(None, conjugation.TENSES.values())))
+    verb_forms.add_argument("--person", choices=("1", "2", "3"))
+    verb_forms.add_argument("--number", choices=("sg", "pl"))
+    verb_forms.add_argument("--gender", choices=("m", "f"))
     verb_forms.add_argument("--all", action="store_true", help="include old and shortened forms")
-    verb_analyze = verb_sub.add_parser("analyze", help="List the readings of a form")
-    verb_analyze.add_argument("word")
-    verb_analyze.add_argument("--infinitive", action="append", help="look only under this infinitive")
+    _add_format_argument(verb_forms, "text", "json", default="text")
+    verb_analyze = verb_sub.add_parser("analyze", help="List the possible readings of verb forms")
+    verb_analyze.add_argument("words", nargs="+", metavar="word")
+    scope = verb_analyze.add_mutually_exclusive_group()
+    scope.add_argument("--infinitive", action="append", help="consider only this verb (repeatable)")
+    scope.add_argument("--any", action="store_true", help="accept verbs the corpus does not contain")
+    _add_format_argument(verb_analyze, "text", "json", default="text")
 
     hash_parser = roots.add_parser("hash")
     hash_parser.add_argument("canticle")
@@ -720,25 +729,37 @@ def _handle_check(args: argparse.Namespace) -> int:
     return int(bool(failed) or not glossary_ok)
 
 
+def _verb_record(reading, **extra) -> dict:
+    return {**extra, "lemma": "+".join((reading.lemma, *reading.clitics)),
+            **{name: getattr(reading, name) for name in ("mood", "tense", "person", "number", "gender")
+               if getattr(reading, name)},
+            "marks": sorted(reading.marks)}
+
+
 def _handle_verb(args) -> int:
     if args.command == "forms":
-        table = {}
-        for form, readings in conjugation.paradigm(args.infinitive).items():
-            for r in readings:
-                if args.all or not r.marks:
-                    table.setdefault(r.features, []).append((len(r.marks), form, r.marks))
-        for features, forms in table.items():
-            shown = (form + (f" ({', '.join(sorted(marks))})" if marks else "") for _, form, marks in sorted(
-                forms, key=lambda x: x[:2]))
-            print(" ".join(filter(None, features)), ", ".join(shown), sep="\t")
-        return 0
-    if args.infinitive:
-        readings = conjugation.Analyzer(args.infinitive).analyze(args.word)
+        dot = lambda value: value and value + "."
+        found = conjugation.select(args.infinitive, mood=args.mood, tense=args.tense, person=args.person,
+                                   number=dot(args.number), gender=dot(args.gender))
+        records = [_verb_record(r, form=form) for r, form in found if args.all or not r.marks]
     else:
-        readings = conjugation.guess(args.word)
-    for r in readings:
-        print("+".join((r.lemma, *r.clitics)), " ".join(filter(None, r.features)), ", ".join(sorted(r.marks)), sep="\t")
-    return int(not readings)
+        if args.any:
+            allowed = None
+        elif args.infinitive:
+            allowed = args.infinitive
+            for name in allowed:
+                conjugation.paradigm(name)        # refuse a word that is no infinitive
+        else:
+            allowed = conjugation.attested_infinitives()
+        records = [_verb_record(r, form=word) for word in args.words
+                   for r in conjugation.analyze(word, allowed)]
+    if args.format == "json":
+        _dump_json(records)
+    else:
+        for x in records:
+            features = " ".join(x[k] for k in ("mood", "tense", "person", "number", "gender") if k in x)
+            print(x["form"], x["lemma"], features, ", ".join(x["marks"]), sep="\t")
+    return int(not records)
 
 
 def main(argv: list[str] | None = None) -> int:
