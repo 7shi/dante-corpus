@@ -3,7 +3,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import api
+from . import conjugation, api
 from ._transaction import Conflict
 from . import case as _case
 from . import dep as _dep
@@ -451,6 +451,15 @@ def build_parser() -> argparse.ArgumentParser:
     glossary.add_argument("reference", help="canto or canto:start-end")
     _add_format_argument(glossary, "text", "json", default="text")
 
+    verb = roots.add_parser("verb", help="Inflect a verb, or analyze a verb form")
+    verb_sub = verb.add_subparsers(dest="command", required=True)
+    verb_forms = verb_sub.add_parser("forms", help="List the forms of an infinitive")
+    verb_forms.add_argument("infinitive")
+    verb_forms.add_argument("--all", action="store_true", help="include old and shortened forms")
+    verb_analyze = verb_sub.add_parser("analyze", help="List the readings of a form")
+    verb_analyze.add_argument("word")
+    verb_analyze.add_argument("--infinitive", action="append", help="look only under this infinitive")
+
     hash_parser = roots.add_parser("hash")
     hash_parser.add_argument("canticle")
     hash_parser.add_argument("canto", type=int)
@@ -711,6 +720,27 @@ def _handle_check(args: argparse.Namespace) -> int:
     return int(bool(failed) or not glossary_ok)
 
 
+def _handle_verb(args) -> int:
+    if args.command == "forms":
+        table = {}
+        for form, readings in conjugation.paradigm(args.infinitive).items():
+            for r in readings:
+                if args.all or not r.marks:
+                    table.setdefault(r.features, []).append((len(r.marks), form, r.marks))
+        for features, forms in table.items():
+            shown = (form + (f" ({', '.join(sorted(marks))})" if marks else "") for _, form, marks in sorted(
+                forms, key=lambda x: x[:2]))
+            print(" ".join(filter(None, features)), ", ".join(shown), sep="\t")
+        return 0
+    if args.infinitive:
+        readings = conjugation.Analyzer(args.infinitive).analyze(args.word)
+    else:
+        readings = conjugation.guess(args.word)
+    for r in readings:
+        print("+".join((r.lemma, *r.clitics)), " ".join(filter(None, r.features)), ", ".join(sorted(r.marks)), sep="\t")
+    return int(not readings)
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
@@ -722,6 +752,8 @@ def main(argv: list[str] | None = None) -> int:
             return _handle_list(args)
         if args.root == "text":
             return _handle_text(args)
+        if args.root == "verb":
+            return _handle_verb(args)
         if args.root == "hash":
             return _handle_hash(args)
         if args.root == "quote":

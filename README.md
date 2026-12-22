@@ -73,7 +73,7 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 | `docs/rules/` | [Annotation conventions](docs/rules/ANNOTATION.md) and predicate rules in [English](docs/rules/RULES.md) and [Japanese](docs/rules/RULES-ja.md) |
 | `docs/pitfalls/`, `docs/history/` | [Worked examples](docs/pitfalls/README.md) and [original decisions](docs/history/README.md) |
 | `resources/entity/` | Gazetteer, reviewed decisions and derived catalog |
-| `tools/` | [Passage review](tools/review/README.md), skeleton review, rule census, dependency and entity utilities |
+| `tools/` | [Passage review](tools/review/README.md), [verb form check](docs/CONJUGATION.md), skeleton review, rule census, dependency and entity utilities |
 
 [PLAN.md](PLAN.md) lists maintenance priorities.
 [Architecture](ARCHITECTURE.md) explains the data flow, design decisions,
