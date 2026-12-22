@@ -292,11 +292,11 @@
 {"line":41,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[41,2]}}
 {"line":41,"token":2,"word":"colui","lemma":"colui","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"obl","head":[40,3]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":41,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[41,8]}}
-{"line":41,"token":4,"word":"l'","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[41,8]},"np":[{"start":4,"end":4,"order":2}]}
+{"line":41,"token":4,"word":"l'","lemma":"la","pos":"pronoun","gender":"f.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[41,8]},"np":[{"start":4,"end":4,"order":2}]}
 {"line":41,"token":5,"word":"ha","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[41,8]}}
 {"line":41,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[41,7]}}
 {"line":41,"token":7,"word":"pensier","lemma":"pensiero","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[41,8]},"np":[{"start":7,"end":7,"order":3}]}
-{"line":41,"token":8,"word":"carca","lemma":"caricare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","note":"archaic","dep":{"rel":"acl:relcl","head":[41,2]},"predicate":[{"role":"subj","target":[41,3]},{"role":"obj","target":[41,4]},{"role":"obl:di","target":[41,7]}]}
+{"line":41,"token":8,"word":"carca","lemma":"caricare","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","note":"archaic","dep":{"rel":"acl:relcl","head":[41,2]},"predicate":[{"role":"subj","target":[41,3]},{"role":"obj","target":[41,4]},{"role":"obl:di","target":[41,7]}]}
 {"line":42,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[42,2]}}
 {"line":42,"token":2,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[41,2]},"predicate":[{"role":"subj","target":[42,1]},{"role":"obj","target":[42,7]},{"role":"obl:di","target":[42,4]}]}
 {"line":42,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[42,4]}}
@@ -514,7 +514,7 @@
 {"line":71,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[71,4]}}
 {"line":71,"token":4,"word":"esso","lemma":"esso","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"nmod","head":[71,2]},"np":[{"start":4,"end":4,"order":3}]}
 {"line":71,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[71,6]}}
-{"line":71,"token":6,"word":"piangea","lemma":"piangere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[71,2]},"predicate":[{"role":"subj","target":[71,5]}]}
+{"line":71,"token":6,"word":"piangea","lemma":"piangere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[71,2]},"predicate":[{"role":"subj","target":[71,5]}]}
 {"line":72,"token":1,"word":"giacendo","lemma":"giacere","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[71,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[72,3]}]}
 {"line":72,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[72,3]}}
 {"line":72,"token":3,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[72,1]},"np":[{"start":3,"end":3,"order":0}]}
@@ -744,7 +744,7 @@
 {"line":103,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[103,5]}}
 {"line":103,"token":4,"word":"poco","lemma":"poco","pos":"adverb","dep":{"rel":"advmod","head":[103,5]},"np":[{"start":4,"end":5,"order":2}]}
 {"line":103,"token":5,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"conj","head":[103,2]}}
-{"line":103,"token":6,"word":"prova'","lemma":"provare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[103,7]},{"role":"ccomp","target":[104,1]},{"role":"obl","target":[103,2]}]}
+{"line":103,"token":6,"word":"prova'","lemma":"provare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[103,7]},{"role":"ccomp","target":[104,1]},{"role":"obl","target":[103,2]}]}
 {"line":103,"token":7,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[103,6]},"np":[{"start":7,"end":7,"order":3}]}
 {"line":103,"token":8,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"mark","head":[104,1]}}
 {"line":104,"token":1,"word":"pesa","lemma":"pesare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[103,6]},"predicate":[{"role":"subj","target":[104,4]},{"role":"obl:a","target":[104,6]}]}

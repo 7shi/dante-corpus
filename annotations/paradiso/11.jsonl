@@ -531,7 +531,7 @@
 {"line":77,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[77,6]}}
 {"line":77,"token":5,"word":"dolce","lemma":"dolce","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[77,6]}}
 {"line":77,"token":6,"word":"sguardo","lemma":"sguardo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[77,1]},"np":[{"start":5,"end":6,"order":3},{"start":6,"end":6,"order":4}]}
-{"line":78,"token":1,"word":"facieno","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[76,3]},{"role":"subj","target":[77,1]},{"role":"xcomp","target":[78,2]}]}
+{"line":78,"token":1,"word":"facieno","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[76,3]},{"role":"subj","target":[77,1]},{"role":"xcomp","target":[78,2]}]}
 {"line":78,"token":2,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"cop","head":[78,3]},"predicate":[{"role":"attr","target":[78,3]}]}
 {"line":78,"token":3,"word":"cagion","lemma":"cagione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"xcomp","head":[78,1]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":78,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[78,5]}}
@@ -741,7 +741,7 @@
 {"line":109,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[109,7]}}
 {"line":109,"token":6,"word":"tanto","lemma":"tanto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[109,7]}}
 {"line":109,"token":7,"word":"ben","lemma":"bene","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[109,8]},"np":[{"start":6,"end":7,"order":2},{"start":7,"end":7,"order":3}]}
-{"line":109,"token":8,"word":"sortillo","lemma":"sortire+lo","pos":"verb+pronoun","gender":"m.","number":"sg.","tense":"past","mood":"participle","note":"contraction","case":["accusative"],"dep":{"rel":"acl:relcl","head":[109,3]},"np":[{"start":8,"end":8,"order":4,"text":"+lo"}],"predicate":[{"role":"subj","target":[109,4]},{"role":"obj","target":[109,8]},{"role":"obl:a","target":[109,7]}]}
+{"line":109,"token":8,"word":"sortillo","lemma":"sortire+lo","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"contraction","case":["accusative"],"dep":{"rel":"acl:relcl","head":[109,3]},"np":[{"start":8,"end":8,"order":4,"text":"+lo"}],"predicate":[{"role":"subj","target":[109,4]},{"role":"obj","target":[109,8]},{"role":"obl:a","target":[109,7]}]}
 {"line":110,"token":1,"word":"piacque","lemma":"piacere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[113,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[109,3]},{"role":"xcomp","target":[110,3]}]}
 {"line":110,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[110,3]}}
 {"line":110,"token":3,"word":"trarlo","lemma":"trarre+lo","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["accusative"],"dep":{"rel":"xcomp","head":[110,1]},"np":[{"start":3,"end":3,"order":0,"text":"+lo"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[110,3]},{"role":"obl:a","target":[110,7]}]}

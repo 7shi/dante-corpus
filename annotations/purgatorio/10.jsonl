@@ -23,7 +23,7 @@
 {"line":3,"token":7,"word":"torta","lemma":"torto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[3,6]}}
 {"line":4,"token":1,"word":"sonando","lemma":"suonare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[4,3]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":4,"token":2,"word":"la","lemma":"la","pos":"pronoun","gender":"f.","number":"sg.","note":"clitic","case":["accusative"],"dep":{"rel":"obj","head":[4,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":4,"token":3,"word":"senti'","lemma":"sentire","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[1,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[4,2]},{"role":"xcomp","target":[4,4]}]}
+{"line":4,"token":3,"word":"senti'","lemma":"sentire","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[1,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[4,2]},{"role":"xcomp","target":[4,4]}]}
 {"line":4,"token":4,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"cop","head":[4,5]},"predicate":[{"role":"subj","target":[4,2]},{"role":"attr","target":[4,5]}]}
 {"line":4,"token":5,"word":"richiusa","lemma":"richiuso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[4,3]}}
 {"line":5,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[6,3]}}
@@ -964,7 +964,7 @@
 {"line":136,"token":8,"word":"contratti","lemma":"contratto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"ccomp","head":[136,1]}}
 {"line":137,"token":1,"word":"secondo","lemma":"secondo","pos":"conjunction","dep":{"rel":"mark","head":[137,3]}}
 {"line":137,"token":2,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[137,3]}}
-{"line":137,"token":3,"word":"avien","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[136,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[137,4]},{"role":"obl:a","target":[137,8]}]}
+{"line":137,"token":3,"word":"avien","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[136,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[137,4]},{"role":"obl:a","target":[137,8]}]}
 {"line":137,"token":4,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"obj","head":[137,3]},"np":[{"start":4,"end":6,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":137,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[137,6]}}
 {"line":137,"token":6,"word":"meno","lemma":"meno","pos":"adverb","dep":{"rel":"conj","head":[137,4]},"np":[{"start":6,"end":6,"order":2}]}

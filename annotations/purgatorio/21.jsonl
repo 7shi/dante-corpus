@@ -737,7 +737,7 @@
 {"line":102,"token":7,"word":"uscir","lemma":"uscire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[102,4]},"np":[{"start":6,"end":9,"order":0},{"start":7,"end":9,"order":1}]}
 {"line":102,"token":8,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[102,9]}}
 {"line":102,"token":9,"word":"bando","lemma":"bando","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[102,7]},"np":[{"start":9,"end":9,"order":2}]}
-{"line":103,"token":1,"word":"Volser","lemma":"volgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[103,2]},{"role":"obj","target":[103,6]},{"role":"obl:a","target":[103,4]},{"role":"obl:con","target":[104,2]}],"checkpoint":true}
+{"line":103,"token":1,"word":"Volser","lemma":"volgere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[103,2]},{"role":"obj","target":[103,6]},{"role":"obl:a","target":[103,4]},{"role":"obl:con","target":[104,2]}],"checkpoint":true}
 {"line":103,"token":2,"word":"Virgilio","lemma":"Virgilio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[103,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[103,2],"type":"proper","category":"PERSON","canonical":"Virgilio","order":0}]}
 {"line":103,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[103,4]}}
 {"line":103,"token":4,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[103,1]},"np":[{"start":4,"end":4,"order":1}]}

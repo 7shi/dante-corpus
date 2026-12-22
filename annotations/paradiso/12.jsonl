@@ -127,7 +127,7 @@
 {"line":19,"token":3,"word":"quelle","lemma":"quello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[19,5]}}
 {"line":19,"token":4,"word":"sempiterne","lemma":"sempiterno","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[19,5]}}
 {"line":19,"token":5,"word":"rose","lemma":"rosa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[20,6]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
-{"line":20,"token":1,"word":"volgiensi","lemma":"volgere+si","pos":"verb+pronoun","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"enclitic pronoun","case":["reflexive"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[20,6]},{"role":"obl:circa","target":[20,3]}]}
+{"line":20,"token":1,"word":"volgiensi","lemma":"volgere+si","pos":"verb+pronoun","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"enclitic pronoun","case":["reflexive"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[20,6]},{"role":"obl:circa","target":[20,3]}]}
 {"line":20,"token":2,"word":"circa","lemma":"circa","pos":"preposition","dep":{"rel":"case","head":[20,3]}}
 {"line":20,"token":3,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[20,1]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":20,"token":4,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[20,6]}}

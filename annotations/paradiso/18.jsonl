@@ -39,7 +39,7 @@
 {"line":6,"token":4,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[6,7]}}
 {"line":6,"token":5,"word":"ogne","lemma":"ogni","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"det","head":[6,6]}}
 {"line":6,"token":6,"word":"torto","lemma":"torto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[6,7]},"np":[{"start":5,"end":6,"order":2},{"start":6,"end":6,"order":3}]}
-{"line":6,"token":7,"word":"disgrava","lemma":"disgravare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"acl:relcl","head":[6,3]},"predicate":[{"role":"subj","target":[6,4]},{"role":"obj","target":[6,6]}]}
+{"line":6,"token":7,"word":"disgrava","lemma":"disgravare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[6,3]},"predicate":[{"role":"subj","target":[6,4]},{"role":"obj","target":[6,6]}]}
 {"line":7,"token":1,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[7,3]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":7,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[7,3]}}
 {"line":7,"token":3,"word":"rivolsi","lemma":"rivolgere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[7,1]},{"role":"obl:a","target":[7,7]}]}
@@ -628,7 +628,7 @@
 {"line":91,"token":1,"word":"DILIGITE","lemma":"diligere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","note":"Latin","dep":{"rel":"csubj","head":[92,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[91,2]}],"checkpoint":true}
 {"line":91,"token":2,"word":"IUSTITIAM","lemma":"iustitia","pos":"noun","gender":"f.","number":"sg.","note":"Latin","dep":{"rel":"obj","head":[91,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":91,"token":3,"word":"primai","lemma":"primaio","pos":"adjective","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"amod","head":[92,2]}}
-{"line":92,"token":1,"word":"fur","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"cop","head":[92,2]},"predicate":[{"role":"subj","target":[91,1]},{"role":"attr","target":[92,2]}]}
+{"line":92,"token":1,"word":"fur","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"cop","head":[92,2]},"predicate":[{"role":"subj","target":[91,1]},{"role":"attr","target":[92,2]}]}
 {"line":92,"token":2,"word":"verbo","lemma":"verbo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":92,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[92,4]}}
 {"line":92,"token":4,"word":"nome","lemma":"nome","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[92,2]},"np":[{"start":4,"end":8,"order":2},{"start":4,"end":4,"order":3}]}
@@ -639,7 +639,7 @@
 {"line":93,"token":1,"word":"QUI","lemma":"qui","pos":"adverb","note":"Latin","dep":{"rel":"advmod","head":[93,2]}}
 {"line":93,"token":2,"word":"IUDICATIS","lemma":"iudicare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","note":"Latin","dep":{"rel":"csubj","head":[93,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[93,3]}]}
 {"line":93,"token":3,"word":"TERRAM","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","note":"Latin","dep":{"rel":"obj","head":[93,2]},"np":[{"start":3,"end":3,"order":0}]}
-{"line":93,"token":4,"word":"fur","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"cop","head":[93,5]},"predicate":[{"role":"subj","target":[93,2]},{"role":"attr","target":[93,5]}]}
+{"line":93,"token":4,"word":"fur","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"cop","head":[93,5]},"predicate":[{"role":"subj","target":[93,2]},{"role":"attr","target":[93,5]}]}
 {"line":93,"token":5,"word":"sezzai","lemma":"sezzaio","pos":"adjective","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"conj","head":[92,2]}}
 {"line":94,"token":1,"word":"Poscia","lemma":"poscia","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[95,1]}}
 {"line":94,"token":2,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[94,4]}}
@@ -916,7 +916,7 @@
 {"line":132,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[132,3]}}
 {"line":132,"token":3,"word":"vigna","lemma":"vigna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[131,7]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":132,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[132,5]},"np":[{"start":4,"end":4,"order":2}]}
-{"line":132,"token":5,"word":"guasti","lemma":"guastare","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[132,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[132,4]}]}
+{"line":132,"token":5,"word":"guasti","lemma":"guastare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[132,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[132,4]}]}
 {"line":132,"token":6,"word":"ancor","lemma":"ancora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[132,8]}}
 {"line":132,"token":7,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[132,8]},"predicate":[{"role":"subj","target":[131,3]},{"role":"attr","target":[132,8]}]}
 {"line":132,"token":8,"word":"vivi","lemma":"vivo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"ccomp","head":[131,1]}}

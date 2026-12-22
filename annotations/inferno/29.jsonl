@@ -25,7 +25,7 @@
 {"line":4,"token":4,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[4,2]},{"role":"iobj","target":[4,3]},{"role":"ccomp","target":[4,7]}]}
 {"line":4,"token":5,"word":"Che","lemma":"che","pos":"pronoun","number":"sg.","note":"interrogative","case":["accusative"],"dep":{"rel":"obj","head":[4,7]}}
 {"line":4,"token":6,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[4,7]}}
-{"line":4,"token":7,"word":"guate","lemma":"guatare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[4,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[4,5]}]}
+{"line":4,"token":7,"word":"guate","lemma":"guatare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[4,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[4,5]}]}
 {"line":5,"token":1,"word":"perché","lemma":"perché","pos":"adverb","dep":{"rel":"advmod","head":[5,7]},"checkpoint":true}
 {"line":5,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[5,3]}}
 {"line":5,"token":3,"word":"vista","lemma":"vista","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[5,7]},"np":[{"start":2,"end":4,"order":0},{"start":3,"end":4,"order":1}]}

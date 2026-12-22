@@ -389,7 +389,7 @@
 {"line":56,"token":5,"word":"primo","lemma":"primo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl:relcl","head":[56,2]}}
 {"line":56,"token":6,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[56,7]}}
 {"line":56,"token":7,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[56,8]}}
-{"line":56,"token":8,"word":"raia","lemma":"raiare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[55,8]},"predicate":[{"role":"subj","target":[55,7]},{"role":"obl:da","target":[57,3]}]}
+{"line":56,"token":8,"word":"raia","lemma":"raiare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[55,8]},"predicate":[{"role":"subj","target":[55,7]},{"role":"obl:da","target":[57,3]}]}
 {"line":57,"token":1,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[57,3]}}
 {"line":57,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[57,3]}}
 {"line":57,"token":3,"word":"un","lemma":"uno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[56,8]},"np":[{"start":2,"end":3,"order":0}]}
@@ -740,7 +740,7 @@
 {"line":104,"token":9,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[104,10]}}
 {"line":104,"token":10,"word":"dote","lemma":"dote","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[104,7]},"np":[{"start":9,"end":10,"order":5}]}
 {"line":105,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[105,2]}}
-{"line":105,"token":2,"word":"fuggien","lemma":"fuggire","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[103,2]},"predicate":[{"role":"subj","target":[104,7]},{"role":"obj","target":[105,7]}]}
+{"line":105,"token":2,"word":"fuggien","lemma":"fuggire","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[103,2]},"predicate":[{"role":"subj","target":[104,7]},{"role":"obj","target":[105,7]}]}
 {"line":105,"token":3,"word":"quinci","lemma":"quinci","pos":"adverb","dep":{"rel":"advmod","head":[105,2]}}
 {"line":105,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[105,5]}}
 {"line":105,"token":5,"word":"quindi","lemma":"quindi","pos":"adverb","dep":{"rel":"conj","head":[105,3]}}

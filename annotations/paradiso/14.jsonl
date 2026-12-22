@@ -755,7 +755,7 @@
 {"line":109,"token":10,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[109,11]}}
 {"line":109,"token":11,"word":"basso","lemma":"basso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[109,8]},"np":[{"start":10,"end":11,"order":4}]}
 {"line":110,"token":1,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[110,2]}}
-{"line":110,"token":2,"word":"movien","lemma":"muovere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[110,3]},{"role":"obl:di","target":[109,2]}]}
+{"line":110,"token":2,"word":"movien","lemma":"muovere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[110,3]},{"role":"obl:di","target":[109,2]}]}
 {"line":110,"token":3,"word":"lumi","lemma":"lume","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[110,2]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":110,"token":4,"word":"scintillando","lemma":"scintillare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[110,2]},"predicate":[{"role":"subj","target":[110,3]}]}
 {"line":110,"token":5,"word":"forte","lemma":"forte","pos":"adverb","dep":{"rel":"advmod","head":[110,4]}}

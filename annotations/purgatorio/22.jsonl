@@ -821,7 +821,7 @@
 {"line":122,"token":3,"word":"spalle","lemma":"spalla","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[122,4]},"np":[{"start":1,"end":3,"order":0}]}
 {"line":122,"token":4,"word":"volger","lemma":"volgere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"csubj","head":[122,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[122,3]}]}
 {"line":122,"token":5,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","note":"archaic","case":["dative"],"dep":{"rel":"iobj","head":[122,6]}}
-{"line":122,"token":6,"word":"convegna","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[121,6]},"predicate":[{"role":"subj","target":[122,4]},{"role":"iobj","target":[122,5]},{"role":"obl:a","target":[121,10]}]}
+{"line":122,"token":6,"word":"convegna","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[121,6]},"predicate":[{"role":"subj","target":[122,4]},{"role":"iobj","target":[122,5]},{"role":"obl:a","target":[121,10]}]}
 {"line":123,"token":1,"word":"girando","lemma":"girare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[122,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[123,3]}]}
 {"line":123,"token":2,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[123,3]}}
 {"line":123,"token":3,"word":"monte","lemma":"monte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[123,1]},"np":[{"start":2,"end":3,"order":0}]}

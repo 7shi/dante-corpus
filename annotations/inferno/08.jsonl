@@ -667,7 +667,7 @@
 {"line":92,"token":7,"word":"rimarrai","lemma":"rimanere","pos":"verb","number":"sg.","person":"2","tense":"future","mood":"indicative","dep":{"rel":"advcl","head":[92,1]},"predicate":[{"role":"subj","target":[92,5]}]}
 {"line":93,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[93,4]}}
 {"line":93,"token":2,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","note":"archaic","case":["dative"],"dep":{"rel":"iobj","head":[93,4]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":93,"token":3,"word":"ha'","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[93,4]}}
+{"line":93,"token":3,"word":"ha'","lemma":"avere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[93,4]}}
 {"line":93,"token":4,"word":"iscorta","lemma":"scorgere","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","note":"archaic","dep":{"rel":"acl:relcl","head":[91,7]},"predicate":[{"role":"subj","target":[93,1]},{"role":"obj","target":[93,7]},{"role":"iobj","target":[93,2]}]}
 {"line":93,"token":5,"word":"sì","lemma":"sì","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[93,6]}}
 {"line":93,"token":6,"word":"buia","lemma":"buio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[93,7]}}

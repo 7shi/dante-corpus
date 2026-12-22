@@ -222,7 +222,7 @@
 {"line":30,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[30,6]}}
 {"line":30,"token":4,"word":"colà","lemma":"colà","pos":"adverb","dep":{"rel":"advmod","head":[30,6]}}
 {"line":30,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[30,6]}}
-{"line":30,"token":6,"word":"corca","lemma":"corcare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[30,1]},"predicate":[{"role":"subj","target":[30,3]}]}
+{"line":30,"token":6,"word":"corca","lemma":"corcare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[30,1]},"predicate":[{"role":"subj","target":[30,3]}]}
 {"line":31,"token":1,"word":"Però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[31,2]},"checkpoint":true}
 {"line":31,"token":2,"word":"scendemmo","lemma":"scendere","pos":"verb","number":"pl.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[31,6]}]}
 {"line":31,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[31,6]}}
@@ -335,7 +335,7 @@
 {"line":47,"token":2,"word":"qua","lemma":"qua","pos":"adverb","dep":{"rel":"obl","head":[47,5]}}
 {"line":47,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[47,4]}}
 {"line":47,"token":4,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"obl","head":[47,5]}}
-{"line":47,"token":5,"word":"soccorrien","lemma":"soccorrere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[46,5]},"predicate":[{"role":"subj","target":[46,7]},{"role":"obl:di","target":[47,2]},{"role":"obl:di","target":[47,4]},{"role":"obl:con","target":[47,8]},{"role":"obl:a","target":[48,3]}]}
+{"line":47,"token":5,"word":"soccorrien","lemma":"soccorrere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[46,5]},"predicate":[{"role":"subj","target":[46,7]},{"role":"obl:di","target":[47,2]},{"role":"obl:di","target":[47,4]},{"role":"obl:con","target":[47,8]},{"role":"obl:a","target":[48,3]}]}
 {"line":47,"token":6,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[47,8]}}
 {"line":47,"token":7,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[47,8]}}
 {"line":47,"token":8,"word":"mani","lemma":"mano","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[47,5]},"np":[{"start":7,"end":8,"order":0}]}
@@ -789,7 +789,7 @@
 {"line":108,"token":6,"word":"pare","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[108,9]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":108,"token":7,"word":"ancor","lemma":"ancora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[108,6]}}
 {"line":108,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[108,9]}}
-{"line":108,"token":9,"word":"cosse","lemma":"cuocere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","note":"archaic","dep":{"rel":"advcl","head":[107,3]},"predicate":[{"role":"subj","target":[108,4]}]}
+{"line":108,"token":9,"word":"cosse","lemma":"cuocere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[107,3]},"predicate":[{"role":"subj","target":[108,4]}]}
 {"line":109,"token":1,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[110,1]},"checkpoint":true}
 {"line":109,"token":2,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[110,1]}}
 {"line":109,"token":3,"word":"Icaro","lemma":"Icaro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[110,1]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[109,3],"type":"proper","category":"PERSON","canonical":"Icaro","order":0}]}

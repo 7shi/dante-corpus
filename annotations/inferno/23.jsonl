@@ -205,7 +205,7 @@
 {"line":27,"token":8,"word":"'mpetro","lemma":"impetrare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"elision","dep":{"rel":"advcl","head":[26,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[27,6]}]}
 {"line":28,"token":1,"word":"Pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[28,3]},"checkpoint":true}
 {"line":28,"token":2,"word":"mo","lemma":"mo","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[28,3]}}
-{"line":28,"token":3,"word":"venieno","lemma":"venire","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[28,6]},{"role":"obl:tra","target":[28,8]},{"role":"obl:con","target":[29,3]}]}
+{"line":28,"token":3,"word":"venieno","lemma":"venire","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[28,6]},{"role":"obl:tra","target":[28,8]},{"role":"obl:con","target":[29,3]}]}
 {"line":28,"token":4,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[28,6]}}
 {"line":28,"token":5,"word":"tuo'","lemma":"tuo","pos":"adjective","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"det:poss","head":[28,6]}}
 {"line":28,"token":6,"word":"pensier","lemma":"pensiero","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"nsubj","head":[28,3]},"np":[{"start":4,"end":8,"order":0},{"start":4,"end":6,"order":1}]}

@@ -124,7 +124,7 @@ pinned `Canto` snapshot.
 
 ### 3. Decomposed `CaseSlot` view (`case.py`, `api.py`)
 
-- **Problem**: `c.case()` holds 13,714 pronoun slots across the corpus,
+- **Problem**: `c.case()` holds 13,717 pronoun slots across the corpus,
   including fused tokens (`Rispuosemi` = 3sg verb + 1sg dative `+mi`; `sen` =
   `reflexive+ablative`), 2,974 `relative pronoun` slots (21.9%, whose
   antecedent is syntactic via `acl:relcl`), ~1,700 non-argument/passive/
@@ -185,8 +185,8 @@ exporter targets a frozen contract.
      political/moral allegory).
 
 2. **`resources/glossary/lexicon.tsv`** — numbered lexical senses covering all
-   content `(lemma, pos)` pairs (`noun` 3,343, `verb` 1,665, `adjective` 1,294,
-   `adverb` 245 = **6,547 `(lemma, pos)` pairs**, one or more rows per lemma):
+   content `(lemma, pos)` pairs (`noun` 3,343, `verb` 1,664, `adjective` 1,294,
+   `adverb` 245 = **6,546 `(lemma, pos)` pairs**, one or more rows per lemma):
    - Columns: `lemma`, `pos`, `sense_id`, `gloss_en`, `flags`
    - Primary key: `(lemma, pos, sense_id)` where `sense_id` is `1`, `2`, … in
      order for that `(lemma, pos)`.
@@ -226,7 +226,7 @@ exporter targets a frozen contract.
   20 therefore leaves *Inferno* 1's `"glossary"` hash unchanged.
 - `dante-corpus check` — validates TSV formatting, uniqueness, closed flag
   syntax, 100% coverage of all 1,253 `(canonical, category)` entity pairs,
-  100% coverage of all 6,547 content `(lemma, pos)` pairs, and 100% alignment
+  100% coverage of all 6,546 content `(lemma, pos)` pairs, and 100% alignment
   of `FOREIGN` tokens once `resources/glossary/` is populated (tolerant `--glossary`
   / staged-root mode during Phase 2 drafting).
 - CLI: `dante-corpus text glossary <canticle> <reference> [--format text|json]`.
@@ -248,7 +248,7 @@ exporter targets a frozen contract.
 ## Optional future extension (Phase G3 — out of current mainline scope)
 
 - **Contextual word-sense disambiguation (WSD) for polysemous lemmas**:
-  3,116 of the 6,547 content `(lemma, pos)` pairs are hapax legomena (and many
+  3,114 of the 6,546 content `(lemma, pos)` pairs are hapax legomena (and many
   more have a single `sense_id` in `lexicon.tsv`), so their token meaning is
   already uniquely fixed by `(lemma, pos)`. For high-frequency polysemous
   lemmas (`len(senses) >= 2`, e.g. *terra*, *salute*, *virtù*, *ombra*, *lume*,

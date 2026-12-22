@@ -301,7 +301,7 @@
 {"line":42,"token":3,"word":"pel","lemma":"pelo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[42,6]},"np":[{"start":2,"end":5,"order":0}]}
 {"line":42,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[42,5]}}
 {"line":42,"token":5,"word":"capo","lemma":"capo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[42,3]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":42,"token":6,"word":"avieno","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[41,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[42,3]},{"role":"attr","target":[42,8]}]}
+{"line":42,"token":6,"word":"avieno","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[41,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[42,3]},{"role":"attr","target":[42,8]}]}
 {"line":42,"token":7,"word":"insieme","lemma":"insieme","pos":"adverb","dep":{"rel":"advmod","head":[42,8]}}
 {"line":42,"token":8,"word":"misto","lemma":"misto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[42,6]}}
 {"line":43,"token":1,"word":"Ditemi","lemma":"dire+mi","pos":"verb+pronoun","number":"pl.","person":"2","tense":"present","mood":"imperative","case":["dative"],"dep":{"rel":"ccomp","head":[44,1]},"np":[{"start":1,"end":1,"order":0,"text":"+mi"}],"predicate":[{"role":"subj","target":[43,2]},{"role":"iobj","target":[43,1]},{"role":"ccomp","target":[44,4]}],"checkpoint":true}
@@ -651,7 +651,7 @@
 {"line":90,"token":4,"word":"fossi","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"imperfect","mood":"subjunctive","dep":{"rel":"cop","head":[90,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[90,5]}]}
 {"line":90,"token":5,"word":"vivo","lemma":"vivo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[90,7]}}
 {"line":90,"token":6,"word":"troppo","lemma":"troppo","pos":"adverb","dep":{"rel":"advmod","head":[90,7]}}
-{"line":90,"token":7,"word":"fora","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"conditional","note":"archaic","dep":{"rel":"advcl","head":[89,1]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":90,"token":7,"word":"fora","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","note":"archaic","dep":{"rel":"advcl","head":[89,1]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":91,"token":1,"word":"Vivo","lemma":"vivo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"ccomp","head":[92,1]},"checkpoint":true}
 {"line":91,"token":2,"word":"son","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"cop","head":[91,1]},"predicate":[{"role":"subj","target":[91,3]},{"role":"attr","target":[91,1]}]}
 {"line":91,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[91,1]},"np":[{"start":3,"end":3,"order":0}]}

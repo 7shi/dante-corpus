@@ -1047,7 +1047,7 @@
 {"line":148,"token":6,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[148,8]}}
 {"line":148,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[148,8]}}
 {"line":148,"token":8,"word":"posta","lemma":"posta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[148,5]},"np":[{"start":7,"end":8,"order":0}]}
-{"line":149,"token":1,"word":"porser","lemma":"porre","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[146,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[149,3]},{"role":"obl:verso","target":[149,6]}]}
+{"line":149,"token":1,"word":"porser","lemma":"porgere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[146,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[149,3]},{"role":"obl:verso","target":[149,6]}]}
 {"line":149,"token":2,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[149,3]}}
 {"line":149,"token":3,"word":"uncini","lemma":"uncino","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[149,1]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":149,"token":4,"word":"verso","lemma":"verso","pos":"preposition","dep":{"rel":"case","head":[149,6]}}

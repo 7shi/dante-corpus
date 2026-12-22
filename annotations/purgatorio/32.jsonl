@@ -24,7 +24,7 @@
 {"line":4,"token":3,"word":"quinci","lemma":"quinci","pos":"adverb","dep":{"rel":"advmod","head":[4,6]}}
 {"line":4,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[4,5]}}
 {"line":4,"token":5,"word":"quindi","lemma":"quindi","pos":"adverb","dep":{"rel":"advmod","head":[4,6]}}
-{"line":4,"token":6,"word":"avien","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[4,2]},{"role":"obj","target":[4,7]}]}
+{"line":4,"token":6,"word":"avien","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[4,2]},{"role":"obj","target":[4,7]}]}
 {"line":4,"token":7,"word":"parete","lemma":"parete","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[4,6]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":5,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[5,3]}}
 {"line":5,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[5,3]}}

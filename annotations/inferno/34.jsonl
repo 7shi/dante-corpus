@@ -292,7 +292,7 @@
 {"line":40,"token":4,"word":"due","lemma":"due","pos":"numeral","number":"pl.","note":"RELCL_HEAD","dep":{"rel":"conj","head":[39,7]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":40,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[40,7]}}
 {"line":40,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[40,7]}}
-{"line":40,"token":7,"word":"aggiugnieno","lemma":"aggiungere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[40,4]},"predicate":[{"role":"subj","target":[40,5]},{"role":"obl:a","target":[40,9]},{"role":"obl:sopra","target":[41,3]}]}
+{"line":40,"token":7,"word":"aggiugnieno","lemma":"aggiungere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[40,4]},"predicate":[{"role":"subj","target":[40,5]},{"role":"obl:a","target":[40,9]},{"role":"obl:sopra","target":[41,3]}]}
 {"line":40,"token":8,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[40,9]}}
 {"line":40,"token":9,"word":"questa","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[40,7]},"np":[{"start":9,"end":9,"order":2}]}
 {"line":41,"token":1,"word":"sovresso","lemma":"sovresso","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[41,3]}}
@@ -303,7 +303,7 @@
 {"line":41,"token":6,"word":"spalla","lemma":"spalla","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[41,3]},"np":[{"start":5,"end":6,"order":3}]}
 {"line":42,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[42,3]}}
 {"line":42,"token":2,"word":"sé","lemma":"sé","pos":"pronoun","number":"pl.","person":"3","note":"archaic","case":["reflexive"],"dep":{"rel":"obj","head":[42,3]}}
-{"line":42,"token":3,"word":"giugnieno","lemma":"giungere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[40,7]},"predicate":[{"role":"subj","target":[40,5]},{"role":"obj","target":[42,2]},{"role":"obl:a","target":[42,5]}]}
+{"line":42,"token":3,"word":"giugnieno","lemma":"giungere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[40,7]},"predicate":[{"role":"subj","target":[40,5]},{"role":"obj","target":[42,2]},{"role":"obl:a","target":[42,5]}]}
 {"line":42,"token":4,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[42,5]}}
 {"line":42,"token":5,"word":"loco","lemma":"luogo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[42,3]},"np":[{"start":5,"end":8,"order":0}]}
 {"line":42,"token":6,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[42,8]}}
@@ -744,7 +744,7 @@
 {"line":102,"token":5,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[102,6]}}
 {"line":102,"token":6,"word":"poco","lemma":"poco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[102,8]},"np":[{"start":5,"end":6,"order":2}]}
 {"line":102,"token":7,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[102,8]}}
-{"line":102,"token":8,"word":"favella","lemma":"favellare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[101,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[102,7]},{"role":"xcomp","target":[102,2]}]}
+{"line":102,"token":8,"word":"favella","lemma":"favellare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[101,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[102,7]},{"role":"xcomp","target":[102,2]}]}
 {"line":103,"token":1,"word":"ov'","lemma":"ove","pos":"adverb","note":"elision","dep":{"rel":"advmod","head":[103,2]}}
 {"line":103,"token":2,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[102,8]},"predicate":[{"role":"subj","target":[103,4]}]}
 {"line":103,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[103,4]}}

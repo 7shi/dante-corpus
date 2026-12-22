@@ -141,7 +141,7 @@
 {"line":21,"token":6,"word":"lui","lemma":"lui","pos":"pronoun","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[21,3]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":21,"token":7,"word":"Perché","lemma":"perché","pos":"adverb","dep":{"rel":"advmod","head":[21,9]}}
 {"line":21,"token":8,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[21,9]}}
-{"line":21,"token":9,"word":"gride","lemma":"gridare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[21,3]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":21,"token":9,"word":"gride","lemma":"gridare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[21,3]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":22,"token":1,"word":"Non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[22,2]}}
 {"line":22,"token":2,"word":"impedir","lemma":"impedire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[22,6]}]}
 {"line":22,"token":3,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[22,6]}}

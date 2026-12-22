@@ -351,7 +351,7 @@
 {"line":48,"token":2,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[48,3]}}
 {"line":48,"token":3,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[48,4]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":48,"token":4,"word":"disdegnosa","lemma":"disdegnoso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advmod","head":[48,5]}}
-{"line":48,"token":5,"word":"torce","lemma":"torcere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[46,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[48,7]}]}
+{"line":48,"token":5,"word":"torce","lemma":"torcere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[46,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[48,7]}]}
 {"line":48,"token":6,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[48,7]}}
 {"line":48,"token":7,"word":"muso","lemma":"muso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[48,5]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":49,"token":1,"word":"Vassi","lemma":"andare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"reflexive","case":["reflexive"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]}]}
@@ -865,7 +865,7 @@
 {"line":118,"token":8,"word":"demonio","lemma":"demonio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[119,3]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":119,"token":1,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","note":"apocope","case":["dative"],"dep":{"rel":"iobj","head":[119,3]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":119,"token":2,"word":"sen","lemma":"si+ne","pos":"pronoun+pronoun","number":"sg.","person":"3","note":"contraction","case":["reflexive","ablative"],"dep":{"rel":"expl","head":[119,3]},"np":[{"start":2,"end":2,"order":1},{"start":2,"end":2,"order":2,"text":"+si"},{"start":2,"end":2,"order":3,"text":"+ne"}]}
-{"line":119,"token":3,"word":"girà","lemma":"girare","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[118,2]},"predicate":[{"role":"subj","target":[118,8]},{"role":"iobj","target":[119,1]},{"role":"obl","target":[119,2]}]}
+{"line":119,"token":3,"word":"girà","lemma":"gire","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[118,2]},"predicate":[{"role":"subj","target":[118,8]},{"role":"iobj","target":[119,1]},{"role":"obl","target":[119,2]}]}
 {"line":119,"token":4,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[120,3]}}
 {"line":119,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[120,3]}}
 {"line":119,"token":6,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[120,3]}}
@@ -873,7 +873,7 @@
 {"line":119,"token":8,"word":"puro","lemma":"puro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[120,6]}}
 {"line":120,"token":1,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[120,3]}}
 {"line":120,"token":2,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[120,3]}}
-{"line":120,"token":3,"word":"rimagna","lemma":"rimanere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[118,2]},"predicate":[{"role":"subj","target":[120,6]}]}
+{"line":120,"token":3,"word":"rimagna","lemma":"rimanere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"conj","head":[118,2]},"predicate":[{"role":"subj","target":[120,6]}]}
 {"line":120,"token":4,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[120,5]}}
 {"line":120,"token":5,"word":"essi","lemma":"esso","pos":"pronoun","gender":"m.","number":"pl.","case":["ablative"],"dep":{"rel":"nmod","head":[120,6]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":120,"token":6,"word":"testimonio","lemma":"testimonio","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[120,3]},"np":[{"start":4,"end":6,"order":0}]}

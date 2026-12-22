@@ -414,7 +414,7 @@
 {"line":56,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[56,7]}}
 {"line":56,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[56,7]}}
 {"line":56,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[56,7]}}
-{"line":56,"token":7,"word":"disuna","lemma":"disunare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[56,3]},"predicate":[{"role":"subj","target":[56,4]},{"role":"obl:da","target":[57,2]},{"role":"obl:da","target":[57,6]}]}
+{"line":56,"token":7,"word":"disuna","lemma":"disunare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[56,3]},"predicate":[{"role":"subj","target":[56,4]},{"role":"obl:da","target":[57,2]},{"role":"obl:da","target":[57,6]}]}
 {"line":57,"token":1,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[57,2]}}
 {"line":57,"token":2,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[56,7]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":57,"token":3,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[56,7]}}
@@ -425,7 +425,7 @@
 {"line":57,"token":8,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[57,9]}}
 {"line":57,"token":9,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","person":"3","note":"apocope","case":["dative"],"dep":{"rel":"obl","head":[57,11]},"np":[{"start":9,"end":9,"order":4}]}
 {"line":57,"token":10,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[57,11]}}
-{"line":57,"token":11,"word":"intrea","lemma":"entrare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[57,6]},"predicate":[{"role":"subj","target":[57,7]},{"role":"obl:a","target":[57,9]}]}
+{"line":57,"token":11,"word":"intrea","lemma":"intreare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[57,6]},"predicate":[{"role":"subj","target":[57,7]},{"role":"obl:a","target":[57,9]}]}
 {"line":58,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[58,3]}}
 {"line":58,"token":2,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[58,3]}}
 {"line":58,"token":3,"word":"bontate","lemma":"bontà","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[58,7]},"np":[{"start":2,"end":3,"order":0}]}

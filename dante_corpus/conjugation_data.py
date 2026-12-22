@@ -19,8 +19,8 @@ stare B=|st T=|st 1=sto S=sti|ste I=ste R=stett|stied P=stato F=star X=iP2s:stai
 andare T=vad 1=vado|vo S=vad F=andr|ander X=iP2s:vai|va' iP3s:va|vae,vane iP3p:vanno|vonno sP2s:vada|andi mP2s:va'|va,vai
 dire B=dic 1=dico I=dice R=diss P=detto|ditto F=dir|dicer X=n:dire|dicere iP2s:dici|di',die iP2p:dite|dicete mP2s:di'|dì,dici mP2p:dite|dicete
 sapere 1=so|saccio S=sappi R=sepp F=sapr|savr P=saputo I=sape|save X=iP2s:sai|sa' iP3s:sa|sape iP1p:sappiamo|sapemo iP3p:sanno mP2s:sappi|sappie sP2s:sappia|sappi,sappie mP2p:sappiate g:sapendo|sappiendo
-potere 1=posso S=poss R=|pott F=potr|por,porr P=potuto|possuto T=puo,puot|pot,pot X=iP2s:puoi|puo',puoti iP3s:può|puote,pote,pò,puo' iP1p:possiamo|potemo iP3p:possono|ponno iR3s:potè|pote,poteo sP2s:possa|possi,posse g:potendo|possendo
-volere 1=voglio|vo',vo S=vogli R=voll|vols F=vorr P=voluto|vogliuto T=vuol|vol X=iP2s:vuoi|vuo',vuogli,vuoli,vuo iP3s:vuole|vole,vuo' iP3p:vogliono sP2s:voglia|vogli,vuoli mP2s:vogli mP2p:vogliate
+potere 1=posso S=poss R=|pott F=potr|por,porr P=potuto|possuto T=puo,puot|pot,pot X=iP2s:puoi|puo',puoti iP3s:può|puote,pote,pò,puo' iP1p:possiamo|potemo iP3p:possono|ponno iR3s:potè|poteo sP2s:possa|possi,posse g:potendo|possendo
+volere 1=voglio|vo',vo S=vogli R=voll|vols F=vorr P=voluto|vogliuto T=vuol|vol X=iP2s:vuoi|vuo',vuogli,vuoli,vuo iP3s:vuole|vole iP3p:vogliono sP2s:voglia|vogli,vuoli mP2s:vogli mP2p:vogliate
 dovere 1=devo,debbo|deggio S=debb,dev|debbi,deggi F=dovr P=dovuto T=dev|deb X=iP2s:devi|dei,de',debbi iP3s:deve|dee,de',debbe iP1p:dobbiamo|dovemo,dobbiam iP3p:devono,debbono|deono,denno,dienno,deggiono sP1p:dobbiamo sP2p:dobbiate
 vedere 1=vedo|veggio,veggo R=vid|vidd P=visto,veduto|viso F=vedr X=iP2s:vedi|vei,ve',veggi iP1p:vediamo|veggiamo,vedemo sP2p:vediate|veggiate sP1p:vediamo|veggiamo sP2s:veda|veggi mP2s:vedi|ve' g:vedendo|veggendo iR2s:vedesti|vedestu,vedestù
 provvedere 1=provvedo|provveggio R=provvid P=provvisto,provveduto
@@ -34,7 +34,7 @@ porre B=pon 1=pongo|pogno R=pos|puos P=posto F=porr|ponerr,por X=n:porre|ponere
 trarre B=tra|tragg,tra T=tra|tragg 1=traggo|traio I=trae R=trass|tra P=tratto F=trarr X=iI3p:traevano|traeno n:trarre|traere,traggere iP2s:trai|traggi iP3s:trae|tragge,tragg iP1p:traiamo|traemo iP3p:traggono sP3s:tragga|traggia mP2s:trai|tra' iR3s:trasse|traeo
 durre B=duc 1=duco R=duss P=dotto|dutto,dutto F=durr X=n:durre|ducere,dure iP2s:duci|dui iR3s:dusse|duce
 bere B=bev|be 1=bevo|beo T=bev|be R=bevv,bev|bebb P=bevuto F=berr|bever,ber X=n:bere|bevere
-udire B=ud T=od|aud 1=odo|audo S=od F=udr,udir|udir X=iR1s:udii|audivi,udi' iR3s:udì|udie iP2s:odi|udi'
+udire B=ud T=od|aud 1=odo|audo S=od F=udr,udir|udir X=iR1s:udii|audivi,udi' iR3s:udì|udie
 uscire T=esc|usc 1=esco S=esc|usc X=sP1p:usciamo
 riuscire T=riesc 1=riesco S=riesc
 salire 1=salgo|saglio,salo S=salg|sagli,sal I=sali|sala X=iP3s:sale|sal,saglie
@@ -46,7 +46,7 @@ sparire 1=sparisco R=|sparv P=sparito
 valere 1=valgo|vaglio R=vals P=valso|valuto F=varr
 calere R=cals P=caluto F=carr
 dolere T=duol|dol 1=dolgo|doglio R=dols P=doluto F=dorr X=iR3s:dolse|dolve sP1p:doliamo|dogliamo
-solere T=suol|sol 1=soglio|suolo R=|sols P=solito|soluto X=iP1s:soglio|suolo iP2s:suoli|suogli iP3p:sogliono iP1p:sogliamo|solemo sP2s:soglia|suoli
+solere T=suol|sol 1=soglio|suolo R=|sols P=solito|soluto X=iP1s:soglio|suolo iP2s:suoli|suogli iP3p:sogliono iP1p:sogliamo|solemo
 silere B=sil
 cogliere 1=colgo|coglio R=cols P=colto F=coglier|corr X=mP2s:cogli|co' n:cogliere|corre
 sciogliere 1=sciolgo|scioglio R=sciols P=sciolto X=n:sciogliere|sciorre
@@ -61,7 +61,7 @@ licere T=|lec P=lecito|licito
 soffolcere X=iP3s:soffolce|soffolge P=soffolto
 lucere R=luss P=|luciuto S=luc
 vincere R=vins P=vinto
-torcere R=tors P=torto|torso S=torc|torz X=iR3s:torse|torce
+torcere R=tors P=torto|torso S=torc|torz
 mescere P=mesciuto|misto
 nascere R=nacqu P=nato
 pascere P=pasciuto|pasto
@@ -75,8 +75,8 @@ cedere R=|cess P=ceduto|cesso
 succedere R=success P=successo
 concedere R=concess P=concesso|conceduto
 fiedere 1=fiedo|feggio B=fied|fed,fied
-chiedere 1=chiedo|chieggio,cheggio,chero,chieggo R=chies P=chiesto X=iP3s:chiede|chere g:chiedendo|cheggendo sP3s:chieda|cheggia,chegge
-richiedere 1=richiedo|richieggio,richeggio R=richies P=richiesto|richesto X=sP3s:richieda|richeggia,richegge
+chiedere 1=chiedo|chieggio,cheggio,chero,chieggo R=chies P=chiesto X=iP3s:chiede|chere g:chiedendo|cheggendo
+richiedere 1=richiedo|richieggio,richeggio R=richies P=richiesto|richesto
 riedere 1=riedo|reggio X=iP2s:riedi|regge,reggi iR3s:riedè|redì
 credere R=|cres P=creduto|creso
 cidere R=cis P=ciso
@@ -118,7 +118,7 @@ ludere R=lus P=luso
 trudere R=trus P=truso
 plaudere R=plaus P=plauso
 leggere R=less P=letto
-reggere R=ress P=retto
+reggere R=ress P=retto S=regg|reggi
 figgere R=fiss P=fitto|fisso
 figere R=fiss P=fisso|fitto
 affiggere R=affiss P=affisso|affitto B=affigg|affig
@@ -143,7 +143,7 @@ vingere R=vins P=vinto
 ungere R=uns P=unto
 giungere R=giuns P=giunto
 mungere R=muns P=munto
-pungere R=puns|pins P=punto
+pungere R=puns P=punto
 spargere R=spars P=sparso|sparto,sperso
 ergere R=ers P=erto
 mergere R=mers P=merso
@@ -356,6 +356,7 @@ VARIANTS = {
     "sapere": "savere",
     "scoprire": "scovrire",
     "scuotere": "escotere",
+    "sdrucire": "sdruscire",
     "sembrare": "sembiare",
     "sillogizzare": "silogizzare",
     "soddisfare": "sodisfare satisfare",

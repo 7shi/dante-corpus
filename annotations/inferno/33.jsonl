@@ -861,7 +861,7 @@
 {"line":117,"token":5,"word":"ghiaccia","lemma":"ghiaccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[117,2]},"np":[{"start":4,"end":5,"order":1}]}
 {"line":117,"token":6,"word":"ir","lemma":"ire","pos":"verb","mood":"infinitive","note":"archaic","dep":{"rel":"csubj","head":[117,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[117,2]}]}
 {"line":117,"token":7,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[117,8]},"np":[{"start":7,"end":7,"order":2},{"start":7,"end":7,"order":3}]}
-{"line":117,"token":8,"word":"convegna","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[116,1]},"predicate":[{"role":"subj","target":[117,6]},{"role":"iobj","target":[117,7]}]}
+{"line":117,"token":8,"word":"convegna","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[116,1]},"predicate":[{"role":"subj","target":[117,6]},{"role":"iobj","target":[117,7]}]}
 {"line":118,"token":1,"word":"Rispuose","lemma":"rispondere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[118,4]}],"checkpoint":true}
 {"line":118,"token":2,"word":"adunque","lemma":"adunque","pos":"conjunction","note":"archaic","dep":{"rel":"advmod","head":[118,1]}}
 {"line":118,"token":3,"word":"I'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[118,6]},"np":[{"start":3,"end":3,"order":0}]}

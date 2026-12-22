@@ -110,7 +110,7 @@
 {"line":17,"token":6,"word":"farete","lemma":"fare","pos":"verb","number":"pl.","person":"2","tense":"future","mood":"indicative","dep":{"rel":"advcl","head":[17,3]},"predicate":[{"role":"subj","target":[17,5]}]}
 {"line":18,"token":1,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[18,3]},"checkpoint":true}
 {"line":18,"token":2,"word":"Iasón","lemma":"Iasone","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[18,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[18,2],"type":"proper","category":"PERSON","canonical":"Giasone","order":0}]}
-{"line":18,"token":3,"word":"vider","lemma":"vedere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[17,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[18,2]},{"role":"xcomp","target":[18,4]}]}
+{"line":18,"token":3,"word":"vider","lemma":"vedere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[17,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[18,2]},{"role":"xcomp","target":[18,4]}]}
 {"line":18,"token":4,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"xcomp","head":[18,3]},"predicate":[{"role":"subj","target":[18,2]},{"role":"obj","target":[18,5]}]}
 {"line":18,"token":5,"word":"bifolco","lemma":"bifolco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[18,4]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":19,"token":1,"word":"La","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[19,5]}}
@@ -244,9 +244,9 @@
 {"line":37,"token":9,"word":"concepe","lemma":"concepire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[40,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[38,5]},{"role":"ccomp","target":[39,3]},{"role":"obl","target":[37,6]}]}
 {"line":38,"token":1,"word":"com'","lemma":"come","pos":"adverb","note":"elision","dep":{"rel":"mark","head":[38,5]}}
 {"line":38,"token":2,"word":"una","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[38,3]}}
-{"line":38,"token":3,"word":"dimensione","lemma":"dimensione","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[38,5]},"np":[{"start":2,"end":4,"order":0},{"start":3,"end":4,"order":1},{"start":3,"end":3,"order":2}]}
-{"line":38,"token":4,"word":"altra","lemma":"altro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[38,3]}}
-{"line":38,"token":5,"word":"patio","lemma":"pati","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[37,9]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[38,3]}]}
+{"line":38,"token":3,"word":"dimensione","lemma":"dimensione","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[38,5]},"np":[{"start":3,"end":4,"order":0},{"start":3,"end":3,"order":1}]}
+{"line":38,"token":4,"word":"altra","lemma":"altro","pos":"pronoun","gender":"f.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[38,5]},"np":[{"start":4,"end":4,"order":2}]}
+{"line":38,"token":5,"word":"patio","lemma":"patire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[37,9]},"predicate":[{"role":"subj","target":[38,3]},{"role":"obj","target":[38,4]}]}
 {"line":39,"token":1,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[39,3]}}
 {"line":39,"token":2,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"csubj","head":[39,3]}}
 {"line":39,"token":3,"word":"convien","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[37,9]},"predicate":[{"role":"subj","target":[39,2]}]}
@@ -913,7 +913,7 @@
 {"line":132,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[132,3]}}
 {"line":132,"token":3,"word":"image","lemma":"immagine","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[132,1]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":132,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[132,5]}}
-{"line":132,"token":5,"word":"fassene","lemma":"fare+ne","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"enclitic","case":["ablative"],"dep":{"rel":"conj","head":[129,4]},"np":[{"start":5,"end":5,"order":1,"text":"+ne"}],"predicate":[{"role":"subj","target":[130,3]},{"role":"obj","target":[132,6]},{"role":"obl","target":[132,5]}]}
+{"line":132,"token":5,"word":"fassene","lemma":"fare+ne","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"enclitic","case":["ablative"],"dep":{"rel":"conj","head":[129,4]},"np":[{"start":5,"end":5,"order":1,"text":"+ne"}],"predicate":[{"role":"subj","target":[130,3]},{"role":"obj","target":[132,6]},{"role":"obl","target":[132,5]}]}
 {"line":132,"token":6,"word":"suggello","lemma":"suggello","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[132,5]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":133,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[137,5]},"checkpoint":true}
 {"line":133,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[135,5]}}

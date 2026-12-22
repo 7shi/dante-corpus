@@ -185,7 +185,7 @@
 {"line":25,"token":6,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[25,7]}}
 {"line":25,"token":7,"word":"te","lemma":"te","pos":"pronoun","number":"sg.","person":"2","case":["ablative"],"dep":{"rel":"obl","head":[25,9]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":25,"token":8,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["accusative"],"dep":{"rel":"obj","head":[25,9]},"np":[{"start":8,"end":8,"order":2}]}
-{"line":25,"token":9,"word":"ciba","lemma":"cibare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[25,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[25,8]},{"role":"obl:per","target":[25,7]}]}
+{"line":25,"token":9,"word":"ciba","lemma":"cibare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[25,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[25,8]},{"role":"obl:per","target":[25,7]}]}
 {"line":26,"token":1,"word":"ché","lemma":"ché","pos":"conjunction","note":"archaic","dep":{"rel":"mark","head":[26,4]}}
 {"line":26,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[26,3]}}
 {"line":26,"token":3,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"obl","head":[26,4]},"np":[{"start":3,"end":3,"order":0}]}
@@ -741,7 +741,7 @@
 {"line":100,"token":5,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[100,6]}}
 {"line":100,"token":6,"word":"altri","lemma":"altro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[100,9]},"np":[{"start":4,"end":6,"order":0},{"start":5,"end":6,"order":1}]}
 {"line":100,"token":7,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"cop","head":[100,9]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[100,9]},{"role":"obl:di","target":[100,6]}]}
-{"line":100,"token":8,"word":"vuo'","lemma":"volere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[100,9]}}
+{"line":100,"token":8,"word":"vuo'","lemma":"volere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[100,9]}}
 {"line":100,"token":9,"word":"certo","lemma":"certo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[101,7]}}
 {"line":101,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[101,2]}}
 {"line":101,"token":2,"word":"retro","lemma":"retro","pos":"adverb","dep":{"rel":"obl","head":[101,7]},"np":[{"start":2,"end":2,"order":0}]}
@@ -886,7 +886,7 @@
 {"line":120,"token":3,"word":"latino","lemma":"latino","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[120,6]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":120,"token":4,"word":"Augustin","lemma":"Agostino","pos":"proper noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[120,6]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[120,4],"type":"proper","category":"PERSON","canonical":"Sant'Agostino","order":0}]}
 {"line":120,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[120,6]}}
-{"line":120,"token":6,"word":"provide","lemma":"provvedere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[119,2]},"predicate":[{"role":"subj","target":[120,4]},{"role":"obl:di","target":[120,3]}]}
+{"line":120,"token":6,"word":"provide","lemma":"provvedere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[119,2]},"predicate":[{"role":"subj","target":[120,4]},{"role":"obl:di","target":[120,3]}]}
 {"line":121,"token":1,"word":"Or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[123,7]},"checkpoint":true}
 {"line":121,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[121,9]}}
 {"line":121,"token":3,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[121,9]},"np":[{"start":3,"end":3,"order":0}]}

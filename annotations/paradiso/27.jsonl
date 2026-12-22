@@ -478,7 +478,7 @@
 {"line":71,"token":6,"word":"trïunfanti","lemma":"trionfante","pos":"adjective","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"amod","head":[71,5]}}
 {"line":72,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[72,2]}}
 {"line":72,"token":2,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[71,5]},"predicate":[{"role":"subj","target":[72,1]},{"role":"obj","target":[72,7]},{"role":"obl:con","target":[72,5]}]}
-{"line":72,"token":3,"word":"avien","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"aux","head":[72,2]}}
+{"line":72,"token":3,"word":"avien","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"aux","head":[72,2]}}
 {"line":72,"token":4,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[72,5]}}
 {"line":72,"token":5,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[72,2]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":72,"token":6,"word":"quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"advmod","head":[72,2]}}
@@ -840,7 +840,7 @@
 {"line":121,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[121,6]}}
 {"line":121,"token":4,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[121,5]}}
 {"line":121,"token":5,"word":"mortali","lemma":"mortale","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[121,6]},"np":[{"start":4,"end":5,"order":2}]}
-{"line":121,"token":6,"word":"affonde","lemma":"affondare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[121,2]},"predicate":[{"role":"subj","target":[121,3]},{"role":"obj","target":[121,5]},{"role":"obl:sotto","target":[122,3]}]}
+{"line":121,"token":6,"word":"affonde","lemma":"affondare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[121,2]},"predicate":[{"role":"subj","target":[121,3]},{"role":"obj","target":[121,5]},{"role":"obl:sotto","target":[122,3]}]}
 {"line":122,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[121,6]}}
 {"line":122,"token":2,"word":"sotto","lemma":"sotto","pos":"preposition","dep":{"rel":"case","head":[122,3]}}
 {"line":122,"token":3,"word":"te","lemma":"te","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[121,6]},"np":[{"start":3,"end":3,"order":0}]}
@@ -920,7 +920,7 @@
 {"line":134,"token":5,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[134,6]}}
 {"line":134,"token":6,"word":"loquela","lemma":"loquela","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[135,1]},"np":[{"start":6,"end":7,"order":5},{"start":6,"end":6,"order":6}]}
 {"line":134,"token":7,"word":"intera","lemma":"intero","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[134,6]}}
-{"line":135,"token":1,"word":"disïa","lemma":"desiderare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[134,2]},"predicate":[{"role":"subj","target":[134,4]},{"role":"xcomp","target":[135,4]},{"role":"obl:con","target":[134,6]}]}
+{"line":135,"token":1,"word":"disïa","lemma":"desiderare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[134,2]},"predicate":[{"role":"subj","target":[134,4]},{"role":"xcomp","target":[135,4]},{"role":"obl:con","target":[134,6]}]}
 {"line":135,"token":2,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[135,1]}}
 {"line":135,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[135,4]}}
 {"line":135,"token":4,"word":"vederla","lemma":"vedere+la","pos":"verb+pronoun","mood":"infinitive","note":"enclitic","case":["accusative"],"dep":{"rel":"xcomp","head":[135,1]},"np":[{"start":4,"end":4,"order":0,"text":"+la"}],"predicate":[{"role":"obj","target":[135,4]},{"role":"attr","target":[135,5]}]}

@@ -370,7 +370,7 @@
 {"line":51,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[51,6]}}
 {"line":51,"token":6,"word":"te","lemma":"te","pos":"pronoun","number":"sg.","person":"2","case":["ablative"],"dep":{"rel":"obl","head":[51,8]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":51,"token":7,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[51,8]}}
-{"line":51,"token":8,"word":"dolve","lemma":"dolere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[51,3]},"predicate":[{"role":"subj","target":[51,4]},{"role":"iobj","target":[51,7]},{"role":"obl:di","target":[51,6]}]}
+{"line":51,"token":8,"word":"dolve","lemma":"dolere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[51,3]},"predicate":[{"role":"subj","target":[51,4]},{"role":"iobj","target":[51,7]},{"role":"obl:di","target":[51,6]}]}
 {"line":52,"token":1,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[52,2]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":52,"token":2,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[52,1]},{"role":"obl:tra","target":[52,4]}]}
 {"line":52,"token":3,"word":"tra","lemma":"tra","pos":"preposition","dep":{"rel":"case","head":[52,4]}}
@@ -541,7 +541,7 @@
 {"line":75,"token":2,"word":"allora","lemma":"allora","pos":"adverb","dep":{"rel":"advmod","head":[75,1]}}
 {"line":75,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[75,5]}}
 {"line":75,"token":4,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[75,5]}}
-{"line":75,"token":5,"word":"comincia'","lemma":"cominciare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[75,1]},"predicate":[{"role":"subj","target":[75,6]},{"role":"ccomp","target":[79,3]}]}
+{"line":75,"token":5,"word":"comincia'","lemma":"cominciare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[75,1]},"predicate":[{"role":"subj","target":[75,6]},{"role":"ccomp","target":[79,3]}]}
 {"line":75,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[75,5]},"np":[{"start":6,"end":6,"order":0}]}
 {"line":76,"token":1,"word":"O","lemma":"o","pos":"interjection","dep":{"rel":"advmod","head":[76,2]},"checkpoint":true}
 {"line":76,"token":2,"word":"donna","lemma":"donna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[75,5]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":2,"order":1}],"entities":[{"end":[76,4],"type":"periphrasis","category":"PERSON","canonical":"Beatrice","order":0}]}
@@ -885,10 +885,10 @@
 {"line":121,"token":6,"word":"restai","lemma":"restare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[121,3]},"predicate":[{"role":"subj","target":[121,2]}]}
 {"line":122,"token":1,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[122,6]}}
 {"line":122,"token":2,"word":"tanta","lemma":"tanto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[122,3]}}
-{"line":122,"token":3,"word":"viltà","lemma":"viltà","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[122,6]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1}]}
+{"line":122,"token":3,"word":"viltà","lemma":"viltà","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[122,6]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":122,"token":4,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[122,5]}}
 {"line":122,"token":5,"word":"core","lemma":"cuore","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[122,6]},"np":[{"start":4,"end":5,"order":2},{"start":5,"end":5,"order":3}]}
-{"line":122,"token":6,"word":"allette","lemma":"allettare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[121,6]},"predicate":[{"role":"subj","target":[122,3]},{"role":"obl:in","target":[122,5]}]}
+{"line":122,"token":6,"word":"allette","lemma":"allettare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[121,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[122,3]},{"role":"obl:in","target":[122,5]}]}
 {"line":123,"token":1,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[123,6]}}
 {"line":123,"token":2,"word":"ardire","lemma":"ardire","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[123,6]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":123,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[123,4]}}

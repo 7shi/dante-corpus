@@ -893,7 +893,7 @@
 {"line":125,"token":10,"word":"traggi","lemma":"trarre","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[124,8]},"predicate":[{"role":"subj","target":[124,6]},{"role":"obj","target":[125,9]},{"role":"obl:di","target":[125,8]}]}
 {"line":126,"token":1,"word":"perch'","lemma":"perché","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[126,3]}}
 {"line":126,"token":2,"word":"e'","lemma":"egli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[126,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":126,"token":3,"word":"corusca","lemma":"coruscare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[125,10]},"predicate":[{"role":"subj","target":[126,2]}]}
+{"line":126,"token":3,"word":"corusca","lemma":"coruscare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[125,10]},"predicate":[{"role":"subj","target":[126,2]}]}
 {"line":126,"token":4,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[126,5]}}
 {"line":126,"token":5,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[126,7]}}
 {"line":126,"token":6,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[126,7]},"np":[{"start":6,"end":6,"order":1}]}

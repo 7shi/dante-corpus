@@ -42,5 +42,7 @@ The tool lists each verb token whose features its lemma cannot produce.
 Such a token is a wrong annotation or a gap in the rules. Do not add a form
 to the rules only because the annotations have it. That would hide the error.
 
+Four tokens remain: two Latin words, *nonpossa* and *raccogli* (*raccoglie* + *li*).
+
 The check cannot see a wrong choice between readings that share a form, such
 as *canti* (indicative or subjunctive). The sentence decides those.

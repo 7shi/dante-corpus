@@ -194,7 +194,7 @@
 {"line":28,"token":7,"word":"qua","lemma":"qua","pos":"adverb","dep":{"rel":"obl","head":[28,9]}}
 {"line":28,"token":8,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[28,9]}}
 {"line":28,"token":9,"word":"monde","lemma":"mondo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"acl:relcl","head":[28,3]}}
-{"line":29,"token":1,"word":"parrieno","lemma":"parere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[28,3]},{"role":"xcomp","target":[29,2]}]}
+{"line":29,"token":1,"word":"parrieno","lemma":"parere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"conditional","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[28,3]},{"role":"xcomp","target":[29,2]}]}
 {"line":29,"token":2,"word":"avere","lemma":"avere","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[29,1]},"predicate":[{"role":"obj","target":[29,5]},{"role":"obl:in","target":[29,4]},{"role":"obl:verso","target":[30,3]}]}
 {"line":29,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[29,4]}}
 {"line":29,"token":4,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[29,2]},"np":[{"start":4,"end":4,"order":0}]}
@@ -560,7 +560,7 @@
 {"line":83,"token":1,"word":"dì","lemma":"dire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[82,2]},{"role":"ccomp","target":[83,5]}]}
 {"line":83,"token":2,"word":"s'","lemma":"se","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[83,5]}}
 {"line":83,"token":3,"word":"altro","lemma":"altro","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[83,5]},"np":[{"start":3,"end":3,"order":0}]}
-{"line":83,"token":4,"word":"vuoli","lemma":"volere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"aux","head":[83,5]}}
+{"line":83,"token":4,"word":"vuoli","lemma":"volere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[83,5]}}
 {"line":83,"token":5,"word":"udir","lemma":"udire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"ccomp","head":[83,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[83,3]}]}
 {"line":83,"token":6,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[83,8]}}
 {"line":83,"token":7,"word":"i'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[83,8]},"np":[{"start":7,"end":7,"order":1}]}
@@ -1036,6 +1036,6 @@
 {"line":148,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[148,5]}}
 {"line":148,"token":4,"word":"bella","lemma":"bello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[148,5]}}
 {"line":148,"token":5,"word":"donna","lemma":"donna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[148,6]},"np":[{"start":3,"end":5,"order":0}]}
-{"line":148,"token":6,"word":"torna'","lemma":"tornare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[145,3]},"predicate":[{"role":"subj","target":[148,8]},{"role":"obl:a","target":[148,5]}]}
+{"line":148,"token":6,"word":"torna'","lemma":"tornare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[145,3]},"predicate":[{"role":"subj","target":[145,1]},{"role":"obj","target":[148,8]},{"role":"obl:a","target":[148,5]}]}
 {"line":148,"token":7,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[148,8]}}
-{"line":148,"token":8,"word":"viso","lemma":"viso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[148,6]},"np":[{"start":7,"end":8,"order":1}]}
+{"line":148,"token":8,"word":"viso","lemma":"viso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[148,6]},"np":[{"start":7,"end":8,"order":1}]}

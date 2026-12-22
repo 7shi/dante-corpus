@@ -19,7 +19,7 @@
 {"line":3,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[3,4]}}
 {"line":3,"token":4,"word":"medicina","lemma":"medicina","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[3,6]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":3,"token":5,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[3,6]}}
-{"line":3,"token":6,"word":"riporse","lemma":"riporre","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[1,6]},"predicate":[{"role":"subj","target":[3,4]},{"role":"obj","target":[3,5]}]}
+{"line":3,"token":6,"word":"riporse","lemma":"riporgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[1,6]},"predicate":[{"role":"subj","target":[3,4]},{"role":"obj","target":[3,5]}]}
 {"line":4,"token":1,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[4,2]}}
 {"line":4,"token":2,"word":"od'","lemma":"udire","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"elision","dep":{"rel":"conj","head":[1,6]},"predicate":[{"role":"subj","target":[4,3]},{"role":"ccomp","target":[4,6]}]}
 {"line":4,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[4,2]},"np":[{"start":3,"end":3,"order":0}]}
@@ -533,7 +533,7 @@
 {"line":75,"token":6,"word":"gran","lemma":"grande","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[75,7]}}
 {"line":75,"token":7,"word":"petto","lemma":"petto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[75,9]},"np":[{"start":5,"end":7,"order":1},{"start":6,"end":7,"order":2},{"start":7,"end":7,"order":3}]}
 {"line":75,"token":8,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["dative"],"dep":{"rel":"iobj","head":[75,9]}}
-{"line":75,"token":9,"word":"doga","lemma":"dogare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"acl:relcl","head":[75,3]},"predicate":[{"role":"subj","target":[75,4]},{"role":"obj","target":[75,7]},{"role":"iobj","target":[75,8]}]}
+{"line":75,"token":9,"word":"doga","lemma":"dogare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[75,3]},"predicate":[{"role":"subj","target":[75,4]},{"role":"obj","target":[75,7]},{"role":"iobj","target":[75,8]}]}
 {"line":76,"token":1,"word":"Poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[76,2]}}
 {"line":76,"token":2,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[76,8]},{"role":"obl:a","target":[76,4]}]}
 {"line":76,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[76,4]}}

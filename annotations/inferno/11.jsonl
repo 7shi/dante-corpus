@@ -49,9 +49,9 @@
 {"line":7,"token":9,"word":"scritta","lemma":"scritta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[7,7]},"np":[{"start":8,"end":9,"order":2}]}
 {"line":8,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[8,2]},"checkpoint":true}
 {"line":8,"token":2,"word":"dicea","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[7,9]},"predicate":[{"role":"subj","target":[8,1]},{"role":"ccomp","target":[8,5]}]}
-{"line":8,"token":3,"word":"Anastasio","lemma":"Anastasio","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"nsubj","head":[8,5]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[8,3],"type":"proper","category":"PERSON","canonical":"Anastasio II","order":0}]}
+{"line":8,"token":3,"word":"Anastasio","lemma":"Anastasio","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"obj","head":[8,5]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[8,3],"type":"proper","category":"PERSON","canonical":"Anastasio II","order":0}]}
 {"line":8,"token":4,"word":"papa","lemma":"papa","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[8,3]},"np":[{"start":3,"end":4,"order":0},{"start":4,"end":4,"order":2}]}
-{"line":8,"token":5,"word":"guardo","lemma":"guardare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[8,2]},"predicate":[{"role":"subj","target":[8,3]}]}
+{"line":8,"token":5,"word":"guardo","lemma":"guardare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[8,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[8,3]}]}
 {"line":9,"token":1,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[9,2]},"checkpoint":true}
 {"line":9,"token":2,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[9,3]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":9,"token":3,"word":"trasse","lemma":"trarre","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[8,3]},"predicate":[{"role":"subj","target":[9,2]},{"role":"obj","target":[9,4]},{"role":"obl:di","target":[9,7]}]}
@@ -722,7 +722,7 @@
 {"line":103,"token":4,"word":"vostra","lemma":"vostro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[103,3]}}
 {"line":103,"token":5,"word":"quella","lemma":"quello","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"appos","head":[103,3]}}
 {"line":103,"token":6,"word":"quanto","lemma":"quanto","pos":"adverb","dep":{"rel":"mark","head":[103,7]}}
-{"line":103,"token":7,"word":"pote","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[104,1]},"predicate":[{"role":"subj","target":[103,3]}]}
+{"line":103,"token":7,"word":"pote","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[104,1]},"predicate":[{"role":"subj","target":[103,3]}]}
 {"line":104,"token":1,"word":"segue","lemma":"seguire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[102,2]},"predicate":[{"role":"subj","target":[103,3]}]}
 {"line":104,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[104,5]}}
 {"line":104,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[104,4]}}

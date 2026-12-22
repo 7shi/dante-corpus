@@ -960,7 +960,7 @@
 {"line":133,"token":3,"word":"diss'","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"elision","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[133,4]},{"role":"ccomp","target":[133,9]}]}
 {"line":133,"token":4,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[133,3]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":133,"token":5,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["dative"],"dep":{"rel":"obl","head":[133,9]}}
-{"line":133,"token":6,"word":"fieno","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"aux:pass","head":[133,9]}}
+{"line":133,"token":6,"word":"fieno","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"future","mood":"indicative","note":"archaic","dep":{"rel":"aux:pass","head":[133,9]}}
 {"line":133,"token":7,"word":"ancor","lemma":"ancora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[133,9]}}
 {"line":133,"token":8,"word":"qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[133,9]}}
 {"line":133,"token":9,"word":"tolti","lemma":"togliere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"ccomp","head":[133,3]},"predicate":[{"role":"subj","target":[133,2]},{"role":"obl","target":[133,5]},{"role":"obl","target":[134,3]}]}

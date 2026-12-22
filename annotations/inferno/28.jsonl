@@ -645,7 +645,7 @@
 {"line":91,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[91,7]}}
 {"line":91,"token":7,"word":"dichiara","lemma":"dichiarare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[91,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[93,2]}]}
 {"line":92,"token":1,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[92,2]}}
-{"line":92,"token":2,"word":"vuo'","lemma":"volere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[91,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[92,5]}]}
+{"line":92,"token":2,"word":"vuo'","lemma":"volere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[91,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[92,5]}]}
 {"line":92,"token":3,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[92,5]}}
 {"line":92,"token":4,"word":"i'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[92,5]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":92,"token":5,"word":"porti","lemma":"portare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[92,2]},"predicate":[{"role":"subj","target":[92,4]},{"role":"obj","target":[92,9]}]}

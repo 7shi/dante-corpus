@@ -751,7 +751,7 @@
 {"line":104,"token":2,"word":"cupidigia","lemma":"cupidigia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[104,5]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":104,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[104,4]}}
 {"line":104,"token":4,"word":"costà","lemma":"costà","pos":"adverb","note":"archaic","dep":{"rel":"nmod","head":[104,2]}}
-{"line":104,"token":5,"word":"distretti","lemma":"distrarre","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"acl","head":[103,3]},"predicate":[{"role":"obl:per","target":[104,2]}]}
+{"line":104,"token":5,"word":"distretti","lemma":"distringere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"acl","head":[103,3]},"predicate":[{"role":"obl:per","target":[104,2]}]}
 {"line":105,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[105,8]},"checkpoint":true}
 {"line":105,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[105,3]},"entities":[{"end":[105,6],"type":"periphrasis","category":"PLACE","canonical":"Italia","order":0}]}
 {"line":105,"token":3,"word":"giardin","lemma":"giardino","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[105,8]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":6,"order":2},{"start":3,"end":3,"order":3}]}

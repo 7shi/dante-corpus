@@ -79,8 +79,8 @@ def join(stem, ending, cls):
                 return stem[:-1] + ending
             if soft and re.search("[cg]i$", stem):
                 return stem[:-1] + ending
-    elif stem.endswith("i") and ending[:1] in "iì":
-        return stem[:-1] + ending
+    elif stem.endswith("i") and (ending[:1] in "iì" or soft and re.search("[cg]i$", stem)):
+        return stem[:-1] + ending                 # richeggi- + e: richegge
     return stem + ending
 
 

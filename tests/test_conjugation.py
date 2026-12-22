@@ -81,5 +81,6 @@ def test_annotations_agree_with_the_paradigms():
     spec.loader.exec_module(tool)
     items = list(tool.tokens())
     assert len(items) > 18000
-    # Known disagreements, mostly wrong annotations. Lower the bound as they are corrected.
-    assert len(list(tool.disagreements(items))) <= 169
+    # Two Latin words, a fused negation, and raccogli for raccoglie + li.
+    assert {token.word for token, _ in tool.disagreements(items)} == {
+        "superillustrans", "esse", "nonpossa", "raccogli"}

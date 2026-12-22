@@ -746,7 +746,7 @@
 {"line":105,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[105,5]}}
 {"line":105,"token":4,"word":"primo","lemma":"primo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[105,5]}}
 {"line":105,"token":5,"word":"ternaro","lemma":"ternario","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[105,6]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
-{"line":105,"token":6,"word":"terminonno","lemma":"terminare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[104,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[105,5]}]}
+{"line":105,"token":6,"word":"terminonno","lemma":"terminare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[104,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[105,5]}]}
 {"line":106,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[106,3]}}
 {"line":106,"token":2,"word":"dei","lemma":"dovere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"contraction","dep":{"rel":"aux","head":[106,3]}}
 {"line":106,"token":3,"word":"saper","lemma":"sapere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"conj","head":[104,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[106,6]}]}

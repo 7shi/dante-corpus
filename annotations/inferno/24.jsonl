@@ -1065,7 +1065,7 @@
 {"line":144,"token":4,"word":"gente","lemma":"gente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[144,3]},"np":[{"start":4,"end":6,"order":1},{"start":4,"end":4,"order":2}]}
 {"line":144,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[144,6]}}
 {"line":144,"token":6,"word":"modi","lemma":"modo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[144,4]},"np":[{"start":6,"end":6,"order":3}]}
-{"line":145,"token":1,"word":"Tragge","lemma":"trarre","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[145,2]},{"role":"obj","target":[145,3]}],"checkpoint":true}
+{"line":145,"token":1,"word":"Tragge","lemma":"trarre","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[145,2]},{"role":"obj","target":[145,3]}],"checkpoint":true}
 {"line":145,"token":2,"word":"Marte","lemma":"Marte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[145,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[145,2],"type":"proper","category":"DEITY","canonical":"Marte","order":0}]}
 {"line":145,"token":3,"word":"vapor","lemma":"vapore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[145,1]},"np":[{"start":3,"end":7,"order":1}]}
 {"line":145,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[145,5]}}
