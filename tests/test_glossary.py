@@ -42,7 +42,7 @@ def foreign_rows(attested):
 
 
 def write_complete(root, attested):
-    write(root, "entities.tsv", [(c, k, f"{c} EN", f"{c} JA", "who it is")
+    write(root, "entities.tsv", [(c, k, f"{c} EN", "who it is")
                                  for c, k in sorted(attested.entities)])
     write(root, "lexicon.tsv", [(lemma, pos, 1, f"gloss of {lemma}", "")
                                 for lemma, pos in sorted(attested.lemmas)])
@@ -118,8 +118,8 @@ def test_a_partial_selection_does_not_condemn_other_rows(root):
 
 def test_the_category_disambiguates_homographs(tmp_path, corpus):
     assert {("Sesto", "PERSON"), ("Sesto", "PLACE")} <= corpus.entities
-    write(tmp_path, "entities.tsv", [("Sesto", "PERSON", "Sextus", "セクストゥス", "a"),
-                                     ("Sesto", "PLACE", "Sestos", "セストス", "b")])
+    write(tmp_path, "entities.tsv", [("Sesto", "PERSON", "Sextus", "a"),
+                                     ("Sesto", "PLACE", "Sestos", "b")])
     found = entity_glossary(root=tmp_path)
     assert [found["Sesto", k].en for k in ("PERSON", "PLACE")] == ["Sextus", "Sestos"]
 
@@ -166,10 +166,10 @@ def test_a_foreign_row_may_gloss_tokens_without_the_note(root, pair):
 
 
 @pytest.mark.parametrize("name, row, message", [
-    ("entities.tsv", ("A", "PERSON", "a", "b"), "4 cells for 5 columns"),
-    ("entities.tsv", ("", "PERSON", "a", "b", "c"), "empty canonical"),
-    ("entities.tsv", ("A ", "PERSON", "a", "b", "c"), "canonical has surrounding space"),
-    ("entities.tsv", ("Be\u0308atrice", "PERSON", "a", "b", "c"), "canonical is not NFC"),
+    ("entities.tsv", ("A", "PERSON", "a"), "3 cells for 4 columns"),
+    ("entities.tsv", ("", "PERSON", "a", "b"), "empty canonical"),
+    ("entities.tsv", ("A ", "PERSON", "a", "b"), "canonical has surrounding space"),
+    ("entities.tsv", ("Be\u0308atrice", "PERSON", "a", "b"), "canonical is not NFC"),
     ("lexicon.tsv", ("a", "pronoun", 1, "g", ""), "not a content part of speech"),
     ("lexicon.tsv", ("a", "noun", 2, "g", ""), "sense_id 2 for ('a', 'noun'), expected 1"),
     ("lexicon.tsv", ("a", "noun", "one", "g", ""), "not a positive integer: 'one'"),
@@ -212,10 +212,10 @@ def test_duplicate_keys_and_ordered_senses(tmp_path):
 
 
 def test_blank_descriptions_are_pending(tmp_path):
-    write(tmp_path, "entities.tsv", [("A", "PERSON", "", "", "")])
+    write(tmp_path, "entities.tsv", [("A", "PERSON", "", "")])
     found = [i for i in glossary.check_tables(glossary.Attested(), root=tmp_path, complete=False)
              if i.file == "entities.tsv"]
-    assert [i.detail for i in found] == [f"line 2: empty {c} for 'A'" for c in ("en", "ja", "gloss")]
+    assert [i.detail for i in found] == [f"line 2: empty {c} for 'A'" for c in ("en", "gloss")]
     assert all(i.pending for i in found)
     assert entity_glossary(root=tmp_path)["A", "PERSON"].en == ""  # a draft stays readable
 

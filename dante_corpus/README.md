@@ -199,7 +199,7 @@ raise `FileNotFoundError`, `hashes()` has no `glossary` key and `check` says it 
 
 | File | Columns | Must cover |
 | :--- | :--- | :--- |
-| `entities.tsv` | `canonical`, `category`, `en`, `ja`, `gloss` | Every `(canonical, category)` pair |
+| `entities.tsv` | `canonical`, `category`, `en`, `gloss` | Every `(canonical, category)` pair |
 | `lexicon.tsv` | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` | Every noun, verb, adjective and adverb lemma |
 | `foreign.tsv` | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en` | Every token with the `FOREIGN` note, once |
 

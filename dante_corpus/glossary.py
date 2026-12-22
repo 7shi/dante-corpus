@@ -2,7 +2,8 @@
 
 Three static TSV tables describe what a name, a content lemma or a non-Italian span means.
 They sit outside the token annotations and have their own hash, so rewording a gloss never
-changes a grammatical digest.
+changes a grammatical digest. English is the language of description. Names and glosses in
+other languages belong to translation projects.
 
 | File | Primary key | Coverage |
 | --- | --- | --- |
@@ -34,7 +35,7 @@ from .morph import MorphRow, pos_parts
 if TYPE_CHECKING:
     from .api import Canto
 
-ENTITY_COLUMNS = ("canonical", "category", "en", "ja", "gloss")
+ENTITY_COLUMNS = ("canonical", "category", "en", "gloss")
 LEXICON_COLUMNS = ("lemma", "pos", "sense_id", "gloss_en", "flags")
 FOREIGN_COLUMNS = ("canticle", "canto", "line", "start_token", "end_token", "text", "lang", "gloss_en")
 TABLES = {
@@ -58,7 +59,6 @@ class EntityGloss:
     canonical: str
     category: str
     en: str
-    ja: str
     gloss: str
 
     @property
@@ -184,7 +184,7 @@ def _build(name: str, cells: list[str]) -> EntityGloss | LemmaSense | ForeignGlo
 
 
 _REQUIRED = {  # A blank key is an error. A blank description is work still to do.
-    "entities.tsv": (("canonical", "category"), ("en", "ja", "gloss")),
+    "entities.tsv": (("canonical", "category"), ("en", "gloss")),
     "lexicon.tsv": (("lemma", "pos"), ("gloss_en",)),
     "foreign.tsv": (("canticle", "text"), ("lang", "gloss_en")),
 }
@@ -380,7 +380,7 @@ class CantoGlossary:
         """The attested rows in a canonical order that ignores the order of the files."""
         out: list[str] = []
         for name, rows in (
-            ("entities.tsv", sorted((g.key, (g.canonical, g.category, g.en, g.ja, g.gloss))
+            ("entities.tsv", sorted((g.key, (g.canonical, g.category, g.en, g.gloss))
                                     for g in self.entities())),
             ("lexicon.tsv", sorted(((*s.key, s.sense_id),
                                     (s.lemma, s.pos, s.sense_id, s.gloss_en, ",".join(s.flags)))

@@ -38,7 +38,7 @@ dependencies or churn to the frozen `token-v1` files:
   - *In scope for `dante-corpus`*: what a content lemma, foreign quotation,
     technical Dantean term, or `(canonical, category)` entity means (including
     Old Tuscan false friends such as *piaggia*, *parenti*, *noia*, *onesto*,
-    *terra*, *villa*, *salute*), plus objective English/Japanese entity names
+    *terra*, *villa*, *salute*), plus objective English entity names
     and one-line identifying glosses.
   - *Out of scope (downstream responsibilities)*: political/theological
     allegory, scene segmentation, discourse coreference of pronouns/pro-drops/
@@ -174,12 +174,14 @@ exporter targets a frozen contract.
 
 1. **`resources/glossary/entities.tsv`** — one row per distinct
    `(canonical, category)` in `annotations/` (**1,253 rows**):
-   - Columns: `canonical`, `category`, `en`, `ja`, `gloss`
+   - Columns: `canonical`, `category`, `en`, `gloss`
    - Primary key: `(canonical, category)` (disambiguates homographs such as
      `Sesto` `PERSON` vs. `Sesto` `PLACE`, and `Argo` `CREATURE` vs.
      `Argo (nave)` `OTHER`).
-   - `en` / `ja`: standard English and Japanese names (`""` only while in
-     staged draft; non-empty required on final check).
+   - `en`: standard English name (`""` only while in staged draft; non-empty
+     required on final check). English is the language of description here.
+     Names in other languages belong to the translation projects, so that no
+     target language is singled out.
    - `gloss`: concise, neutral one-line identifying description (who/where/what
      in historical, geographical, mythological, or cosmological terms; **no**
      political/moral allegory).

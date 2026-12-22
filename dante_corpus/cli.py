@@ -364,8 +364,7 @@ def _glossary_rows(lines: tuple[api.Line, ...], glossary: api.CantoGlossary) -> 
     for line in lines:
         out.append(f"{line.no}: {line.text}")
         for g in glossary.entities(line.no, line.no):
-            names = " / ".join(x for x in (g.en, g.ja) if x)
-            add(g, f"[{g.canonical}] {g.category}  {names}: {g.gloss}")
+            add(g, f"[{g.canonical}] {g.category}  {g.en}: {g.gloss}")
         for g in glossary.foreign(line.no, line.no):
             add(g, f"<{g.text}> {g.lang}  {g.gloss_en}")
         for (lemma, pos), senses in glossary.lexicon(line.no, line.no).items():
