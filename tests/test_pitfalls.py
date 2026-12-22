@@ -17,7 +17,7 @@ READINGS = {
     "002": ("venire+mi", "advcl", (60, 2), "dative"),
     "003": ("ti+ne", "expl", (23, 3), "reflexive+ablative"),
     "004": ("che", "nsubj", (20, 8), "nominative"),
-    "005": ("regione", "amod", (11, 1), None),
+    "005": ("divo", "amod", (11, 1), None),
     "006": ("smarrire", "advcl", (2, 2), None),
     "007": ("ser", "nmod", (30, 6), None),
     "008": ("degno", "xcomp", (42, 3), None),
@@ -96,7 +96,7 @@ def check_reading(number, source, line, token):
         assert [((m.end_line, m.end_token), m.category, m.canonical) for m in source.entities()
                 if (m.start_line, m.start_token) == (line, token)] == [MENTIONS[number]], number
     if number == "005":
-        assert "CONT_NEXT" in form.note
+        assert form.pos == "adjective" and not form.note
     if number == "026":
         assert source.dep()[68][1].deprel == "root"
     if number == "027":

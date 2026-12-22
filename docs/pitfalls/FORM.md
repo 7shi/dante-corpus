@@ -76,19 +76,19 @@ General · [Inf. 1:20.1](../../annotations/inferno/01.jsonl) · *che*
 
 ## PIT-005
 
-### A word divided by the verse boundary
+### An adjective divided from its noun by the verse boundary
 
 Dante-specific · [Par. 26:10.7](../../annotations/paradiso/26.jsonl) · *dia*
 
 > perché la donna che per questa dia
 
-**Possible misreading** — Add a noun phrase for *dia* to close a coverage gap.
+**Possible misreading** — Take *dia* and *regïon* as two halves of one word, or add a noun phrase for *dia*.
 
-**Diagnosis** — The source continues with *regïon* at 11.1. An ordinary nominal span cannot cross verses.
+**Diagnosis** — *Dia* is the adjective "divine", as in 14:34 and 23:107, and modifies *regïon* at 11.1. An ordinary nominal span cannot cross verses.
 
-**Accepted analysis** — Retain the split-word note and `CONT_NEXT` on *dia*. Its `amod` edge reaches 11.1, which heads its own span.
+**Accepted analysis** — Read *dia* as the adjective *divo*. Its `amod` edge reaches 11.1, which heads its own span.
 
-**Review** — Read the next verse. Verify the continuation before preserving a coverage exception.
+**Review** — Read the next verse. Look for the noun there before assuming a divided word or a coverage exception.
 
 [M:5](../history/morph/CORRECTIONS.md) · [P:1,2,3,5,18](../history/np/CORRECTIONS.md) · [S:22](../history/skel/CORRECTIONS.md)
 

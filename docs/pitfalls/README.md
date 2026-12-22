@@ -24,7 +24,7 @@ worked answers must be excluded from prompts evaluating the same passages.
 - [PIT-002 · Person on a gerund](FORM.md#pit-002) — Inf. 1:59
 - [PIT-003 · Two pronouns in one syllable](FORM.md#pit-003) — Inf. 10:23
 - [PIT-004 · Relative subject or connective](FORM.md#pit-004) — Inf. 1:20
-- [PIT-005 · A word divided by the verse boundary](FORM.md#pit-005) — Par. 26:10
+- [PIT-005 · An adjective divided from its noun by the verse boundary](FORM.md#pit-005) — Par. 26:10
 - [PIT-006 · Passive or active perfect](FORM.md#pit-006) — Inf. 1:3
 - [PIT-007 · A title inside a personal name](FORM.md#pit-007) — Inf. 15:30
 - [PIT-008 · An adjective with its own complement](FORM.md#pit-008) — Par. 4:42

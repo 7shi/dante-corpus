@@ -43,7 +43,7 @@ def canon_header(header: str) -> str | None:
 #   `'nver'`, `allotta`, …) and never heads a genuine noun phrase — see docs/history/morph/CORRECTIONS.md.
 # - A noun token whose morphology `note` carries the `CONT_NEXT` flag is exempt from coverage for a
 #   different structural reason: it is one half of a single word split by an enjambed line break
-#   (e.g. `dia` / `regïon`), so it can never head a same-line NP — ordinary spans stay on one line
+#   (no noun at present), so it can never head a same-line NP — ordinary spans stay on one line
 #   by design (see docs/rules/ANNOTATION.md) — see docs/history/morph/CORRECTIONS.md.
 # - A head may be any content POS: nominal, or adjective/verb/adverb/numeral — Dante
 #   substantivizes all of these (`'l più basso`, `lo sperar`, `un poco`, `l'un de' canti`).
