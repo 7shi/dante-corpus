@@ -459,7 +459,7 @@
 {"line":64,"token":3,"word":"c'","lemma":"ci","pos":"pronoun","number":"pl.","person":"1","note":"elision","case":["locative"],"dep":{"rel":"obl","head":[64,2]}}
 {"line":64,"token":4,"word":"eravam","lemma":"essere","pos":"verb","number":"pl.","person":"1","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[64,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[64,2]},{"role":"obl","target":[64,3]},{"role":"obl:di","target":[64,6]}]}
 {"line":64,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[64,6]}}
-{"line":64,"token":6,"word":"lici","lemma":"licio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[64,2]},"np":[{"start":6,"end":6,"order":0}]}
+{"line":64,"token":6,"word":"lici","lemma":"lici","pos":"adverb","note":"archaic","dep":{"rel":"obl","head":[64,2]}}
 {"line":65,"token":1,"word":"quand'","lemma":"quando","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[65,4]}}
 {"line":65,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[65,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":65,"token":3,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[65,4]}}

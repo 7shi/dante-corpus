@@ -703,7 +703,7 @@
 {"line":97,"token":5,"word":"Perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[98,1]}}
 {"line":97,"token":6,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[97,8]}}
 {"line":97,"token":7,"word":"nostri","lemma":"nostro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[97,8]}}
-{"line":97,"token":8,"word":"diretri","lemma":"direttore","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"obj","head":[98,1]},"np":[{"start":6,"end":8,"order":2}]}
+{"line":97,"token":8,"word":"diretri","lemma":"diretro","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"obj","head":[98,1]},"np":[{"start":6,"end":8,"order":2}]}
 {"line":98,"token":1,"word":"rivolga","lemma":"rivolgere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[98,6]},"predicate":[{"role":"subj","target":[98,3]},{"role":"obj","target":[97,8]},{"role":"obl:a","target":[98,5]}]}
 {"line":98,"token":2,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[98,3]}}
 {"line":98,"token":3,"word":"cielo","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[98,1]},"np":[{"start":2,"end":3,"order":0}]}

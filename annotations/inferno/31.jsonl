@@ -349,7 +349,7 @@
 {"line":50,"token":6,"word":"fé","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[49,1]}]}
 {"line":50,"token":7,"word":"bene","lemma":"bene","pos":"adverb","dep":{"rel":"advmod","head":[50,6]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":51,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[51,2]},"checkpoint":true}
-{"line":51,"token":2,"word":"tòrre","lemma":"torrere","pos":"verb","mood":"infinitive","note":"archaic","dep":{"rel":"advcl","head":[50,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[51,4]},{"role":"obl:a","target":[51,6]}]}
+{"line":51,"token":2,"word":"tòrre","lemma":"togliere","pos":"verb","mood":"infinitive","note":"archaic","dep":{"rel":"advcl","head":[50,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[51,4]},{"role":"obl:a","target":[51,6]}]}
 {"line":51,"token":3,"word":"tali","lemma":"tale","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[51,4]}}
 {"line":51,"token":4,"word":"essecutori","lemma":"esecutore","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"obj","head":[51,2]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":4,"order":1}]}
 {"line":51,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[51,6]}}

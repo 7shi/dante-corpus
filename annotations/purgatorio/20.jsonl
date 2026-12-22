@@ -341,7 +341,7 @@
 {"line":50,"token":3,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[50,4]}}
 {"line":50,"token":4,"word":"nati","lemma":"nascere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"conj","head":[49,1]},"predicate":[{"role":"subj","target":[50,6]},{"role":"obl:di","target":[50,2]}]}
 {"line":50,"token":5,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[50,6]}}
-{"line":50,"token":6,"word":"Filippi","lemma":"Filippo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[50,4]},"np":[{"start":5,"end":9,"order":1},{"start":5,"end":6,"order":2}],"entities":[{"end":[50,6],"type":"proper","category":"GROUP","canonical":"Filippi","order":0}]}
+{"line":50,"token":6,"word":"Filippi","lemma":"Filippo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[50,4]},"np":[{"start":5,"end":9,"order":1},{"start":5,"end":6,"order":2}],"entities":[{"end":[50,6],"type":"proper","category":"GROUP","canonical":"Filippi (re di Francia)","order":0}]}
 {"line":50,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[50,9]}}
 {"line":50,"token":8,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[50,9]}}
 {"line":50,"token":9,"word":"Luigi","lemma":"Luigi","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[50,6]},"np":[{"start":8,"end":9,"order":3}],"entities":[{"end":[50,9],"type":"proper","category":"PERSON","canonical":"Luigi","order":1}]}
@@ -717,7 +717,7 @@
 {"line":103,"token":1,"word":"Noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[103,2]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":103,"token":2,"word":"repetiam","lemma":"ripetere","pos":"verb","number":"pl.","person":"1","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[103,1]},{"role":"obj","target":[103,3]}]}
 {"line":103,"token":3,"word":"Pigmalïon","lemma":"Pigmalione","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[103,2]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[103,3],"type":"proper","category":"PERSON","canonical":"Pigmalione","order":0}]}
-{"line":103,"token":4,"word":"allotta","lemma":"allottare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[103,3]},"predicate":[{"role":"subj","target":[103,3]}]}
+{"line":103,"token":4,"word":"allotta","lemma":"allora","pos":"adverb","note":"variant","dep":{"rel":"advmod","head":[103,2]}}
 {"line":104,"token":1,"word":"cui","lemma":"cui","pos":"relative pronoun","gender":"m.","number":"sg.","case":["dative"],"dep":{"rel":"iobj","head":[105,1]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":104,"token":2,"word":"traditore","lemma":"traditore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[105,1]},"np":[{"start":2,"end":6,"order":1},{"start":2,"end":2,"order":2}]}
 {"line":104,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[104,4]}}

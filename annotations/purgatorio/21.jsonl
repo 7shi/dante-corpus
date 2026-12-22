@@ -337,7 +337,7 @@
 {"line":46,"token":3,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[47,7]}}
 {"line":46,"token":4,"word":"pioggia","lemma":"pioggia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[47,7]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":46,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[47,7]}}
-{"line":46,"token":6,"word":"grando","lemma":"grando","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[46,4]},"np":[{"start":6,"end":6,"order":1}]}
+{"line":46,"token":6,"word":"grando","lemma":"grandine","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[46,4]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":46,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[47,7]}}
 {"line":46,"token":8,"word":"neve","lemma":"neve","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[46,4]},"np":[{"start":8,"end":8,"order":2}]}
 {"line":47,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[47,7]}}
@@ -810,7 +810,7 @@
 {"line":112,"token":4,"word":"labore","lemma":"lavoro","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[112,7]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":4,"order":1}]}
 {"line":112,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[112,6]}}
 {"line":112,"token":6,"word":"bene","lemma":"bene","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[112,7]},"np":[{"start":6,"end":6,"order":2}]}
-{"line":112,"token":7,"word":"assommi","lemma":"assumere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[114,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[112,4]},{"role":"obl:in","target":[112,6]}]}
+{"line":112,"token":7,"word":"assommi","lemma":"assommare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[114,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[112,4]},{"role":"obl:in","target":[112,6]}]}
 {"line":113,"token":1,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[109,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[114,5]}]}
 {"line":113,"token":2,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[114,5]}}
 {"line":113,"token":3,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[113,5]}}

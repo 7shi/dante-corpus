@@ -464,3 +464,40 @@ def test_repeated_imperative_tra_is_trarre():
     first, second = rows[125][4], rows[130][1]
     assert (first.word, second.word) == ("Tra'", "tra'")
     assert second.to_dict() == {**first.to_dict(), "word": "tra'"}
+
+
+@pytest.mark.parametrize("canticle, number, line, token, word, lemma, pos, deprel", [
+    ("inferno", 10, 92, 5, "tòrre", "togliere", "verb", "csubj:pass"),
+    ("inferno", 20, 60, 7, "gio", "gire", "verb", "root"),
+    ("inferno", 25, 78, 5, "gio", "gire", "verb", "conj"),
+    ("inferno", 34, 7, 7, "allotta", "allora", "adverb", "advmod"),
+    ("purgatorio", 12, 97, 1, "Menocci", "menare+ci", "verb+pronoun", "root"),
+    ("purgatorio", 22, 151, 1, "Mele", "miele", "noun", "nsubj"),
+    ("purgatorio", 23, 2, 5, "far", "fare", "verb", "advcl"),
+    ("purgatorio", 32, 41, 6, "fora", "essere", "verb", "aux:pass"),
+    ("paradiso", 8, 103, 6, "saetta", "saettare", "verb", "csubj"),
+    ("paradiso", 22, 29, 5, "fessi", "fare+si", "verb+pronoun", "conj"),
+    ("paradiso", 25, 59, 6, "rapporti", "rapportare", "verb", "conj"),
+    ("paradiso", 30, 125, 7, "redole", "redolere", "verb", "conj"),
+])
+def test_forms_are_not_filed_under_lookalike_lemmas(canticle, number, line, token, word, lemma, pos, deprel):
+    c = api.canto(canticle, number)
+    form = c.morph()[line][token - 1]
+    assert (form.word, form.lemma, form.pos) == (word, lemma, pos)
+    assert c.dep()[line][token - 1].deprel == deprel
+
+
+@pytest.mark.parametrize("canticle, number, line, token, canonical", [
+    ("inferno", 18, 50, 1, "Venedico Caccianemico"),
+    ("inferno", 18, 50, 4, "Venedico Caccianemico"),
+    ("inferno", 26, 34, 3, "Eliseo"),
+    ("paradiso", 15, 136, 6, "Eliseo (fratello di Cacciaguida)"),
+    ("purgatorio", 20, 50, 6, "Filippi (re di Francia)"),
+    ("paradiso", 16, 89, 1, "Filippi (famiglia fiorentina)"),
+    ("purgatorio", 24, 29, 6, "Bonifazio dei Fieschi"),
+    ("purgatorio", 6, 110, 4, None),
+])
+def test_names_shared_or_split_between_referents(canticle, number, line, token, canonical):
+    found = [m.canonical for m in api.canto(canticle, number).entities()
+             if (m.start_line, m.start_token) == (line, token)]
+    assert found == ([canonical] if canonical else [])

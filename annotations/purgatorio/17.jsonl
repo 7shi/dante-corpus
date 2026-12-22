@@ -418,7 +418,7 @@
 {"line":58,"token":7,"word":"uom","lemma":"uomo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[58,9]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":58,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[58,9]}}
 {"line":58,"token":9,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[58,2]},"predicate":[{"role":"subj","target":[58,7]},{"role":"obl","target":[58,10]}]}
-{"line":58,"token":10,"word":"sego","lemma":"sego","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[58,9]},"np":[{"start":10,"end":10,"order":2}]}
+{"line":58,"token":10,"word":"sego","lemma":"sé+con","pos":"pronoun+preposition","number":"sg.","person":"3","note":"archaic","case":["ablative"],"dep":{"rel":"obl","head":[58,9]},"np":[{"start":10,"end":10,"order":2},{"start":10,"end":10,"order":3,"text":"+sé"}]}
 {"line":59,"token":1,"word":"ché","lemma":"perché","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[60,4]}}
 {"line":59,"token":2,"word":"quale","lemma":"quale","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[59,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":59,"token":3,"word":"aspetta","lemma":"aspettare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[60,4]},"predicate":[{"role":"subj","target":[59,2]},{"role":"obj","target":[59,4]}]}

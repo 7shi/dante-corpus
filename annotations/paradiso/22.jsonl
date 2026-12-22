@@ -194,16 +194,16 @@
 {"line":27,"token":7,"word":"teme","lemma":"temere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[26,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[27,5]}]}
 {"line":28,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[29,5]}}
 {"line":28,"token":2,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[28,3]}}
-{"line":28,"token":3,"word":"maggiore","lemma":"maggiore","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[29,5]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":28,"token":3,"word":"maggiore","lemma":"maggiore","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[29,5]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":28,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[28,7]}}
 {"line":28,"token":5,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[28,7]}}
 {"line":28,"token":6,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[28,7]}}
 {"line":28,"token":7,"word":"luculenta","lemma":"luculento","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[28,3]},"np":[{"start":5,"end":7,"order":1}]}
 {"line":29,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[29,3]}}
 {"line":29,"token":2,"word":"quelle","lemma":"quello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[29,3]}}
-{"line":29,"token":3,"word":"margherite","lemma":"margherita","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[28,3]},"np":[{"start":2,"end":5,"order":0}]}
+{"line":29,"token":3,"word":"margherite","lemma":"margherita","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[28,3]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":29,"token":4,"word":"innanzi","lemma":"innanzi","pos":"adverb","dep":{"rel":"advmod","head":[29,5]}}
-{"line":29,"token":5,"word":"fessi","lemma":"fessere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","note":"past participle","dep":{"rel":"conj","head":[25,2]},"predicate":[{"role":"subj","target":[25,1]},{"role":"obj","target":[28,3]}]}
+{"line":29,"token":5,"word":"fessi","lemma":"fare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"contraction","case":["reflexive"],"dep":{"rel":"conj","head":[25,2]},"np":[{"start":5,"end":5,"order":1,"text":"+si"}],"predicate":[{"role":"subj","target":[28,3]}]}
 {"line":30,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[30,2]}}
 {"line":30,"token":2,"word":"far","lemma":"fare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[29,5]},"predicate":[{"role":"obj","target":[30,7]},{"role":"attr","target":[30,8]},{"role":"obl:di","target":[30,4]}]}
 {"line":30,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[30,4]}}

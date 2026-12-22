@@ -8,11 +8,11 @@
 {"line":1,"token":8,"word":"verde","lemma":"verde","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[1,7]}}
 {"line":2,"token":1,"word":"ficcava","lemma":"ficcare","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[4,6]},"predicate":[{"role":"subj","target":[2,2]},{"role":"obj","target":[1,4]},{"role":"obl:per","target":[1,7]}]}
 {"line":2,"token":2,"word":"ïo","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"archaic spelling","case":["nominative"],"dep":{"rel":"nsubj","head":[2,1]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":2,"token":3,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[2,6]}}
-{"line":2,"token":4,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[2,6]}}
-{"line":2,"token":5,"word":"far","lemma":"falco","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"xcomp","head":[2,6]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":2,"token":6,"word":"suole","lemma":"solere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[2,1]},"predicate":[{"role":"subj","target":[3,1]},{"role":"attr","target":[2,5]}]}
-{"line":3,"token":1,"word":"chi","lemma":"chi","pos":"pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[2,6]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":2,"token":3,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[2,5]}}
+{"line":2,"token":4,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[2,5]}}
+{"line":2,"token":5,"word":"far","lemma":"fare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[2,1]},"predicate":[{"role":"subj","target":[3,1]}]}
+{"line":2,"token":6,"word":"suole","lemma":"solere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[2,5]}}
+{"line":3,"token":1,"word":"chi","lemma":"chi","pos":"pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[2,5]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":3,"token":2,"word":"dietro","lemma":"dietro","pos":"preposition","dep":{"rel":"case","head":[3,5]}}
 {"line":3,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"fixed","head":[3,2]}}
 {"line":3,"token":4,"word":"li","lemma":"lo","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[3,5]}}
@@ -617,7 +617,7 @@
 {"line":86,"token":2,"word":"ber","lemma":"bere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[85,9]},"predicate":[{"role":"subj","target":[85,7]},{"role":"obj","target":[86,5]}]}
 {"line":86,"token":3,"word":"lo","lemma":"lo","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[86,5]}}
 {"line":86,"token":4,"word":"dolce","lemma":"dolce","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[86,5]}}
-{"line":86,"token":5,"word":"assenzo","lemma":"assenso","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[86,2]},"np":[{"start":3,"end":8,"order":0},{"start":3,"end":5,"order":1},{"start":4,"end":8,"order":2},{"start":4,"end":5,"order":3},{"start":5,"end":8,"order":4}]}
+{"line":86,"token":5,"word":"assenzo","lemma":"assenzio","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[86,2]},"np":[{"start":3,"end":8,"order":0},{"start":3,"end":5,"order":1},{"start":4,"end":8,"order":2},{"start":4,"end":5,"order":3},{"start":5,"end":8,"order":4}]}
 {"line":86,"token":6,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[86,8]}}
 {"line":86,"token":7,"word":"i","lemma":"i","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[86,8]}}
 {"line":86,"token":8,"word":"martìri","lemma":"martirio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[86,5]},"np":[{"start":7,"end":8,"order":5}]}

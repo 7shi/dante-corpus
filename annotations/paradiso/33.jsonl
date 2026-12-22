@@ -347,7 +347,7 @@
 {"line":53,"token":2,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[53,5]}}
 {"line":53,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[53,4]}}
 {"line":53,"token":4,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"conj","head":[53,2]}}
-{"line":53,"token":5,"word":"intrava","lemma":"intravedere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[51,5]},"predicate":[{"role":"subj","target":[52,4]},{"role":"obl:per","target":[53,8]}]}
+{"line":53,"token":5,"word":"intrava","lemma":"intrare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[51,5]},"predicate":[{"role":"subj","target":[52,4]},{"role":"obl:per","target":[53,8]}]}
 {"line":53,"token":6,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[53,8]}}
 {"line":53,"token":7,"word":"lo","lemma":"lo","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[53,8]}}
 {"line":53,"token":8,"word":"raggio","lemma":"raggio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[53,5]},"np":[{"start":7,"end":8,"order":0}]}

@@ -281,7 +281,7 @@
 {"line":43,"token":3,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[43,4]}}
 {"line":43,"token":4,"word":"sinistra","lemma":"sinistra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[43,1]},"np":[{"start":3,"end":4,"order":1}]}
 {"line":43,"token":5,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[43,6]}}
-{"line":43,"token":6,"word":"respitto","lemma":"respiro","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[43,1]},"np":[{"start":5,"end":6,"order":2}]}
+{"line":43,"token":6,"word":"respitto","lemma":"respitto","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[43,1]},"np":[{"start":5,"end":6,"order":2}]}
 {"line":44,"token":1,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[44,2]}}
 {"line":44,"token":2,"word":"quale","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[44,5]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":44,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[44,4]}}
@@ -662,13 +662,13 @@
 {"line":97,"token":7,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[97,8]}}
 {"line":97,"token":8,"word":"cor","lemma":"cuore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[97,9]},"np":[{"start":7,"end":9,"order":2},{"start":8,"end":9,"order":3},{"start":8,"end":8,"order":4}]}
 {"line":97,"token":9,"word":"ristretto","lemma":"restringere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[97,2]},"predicate":[{"role":"subj","target":[97,3]},{"role":"obl","target":[97,4]},{"role":"obl:a","target":[97,8]}]}
-{"line":98,"token":1,"word":"spirito","lemma":"spirito","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[98,4]},"np":[{"start":1,"end":4,"order":0},{"start":1,"end":1,"order":1}]}
+{"line":98,"token":1,"word":"spirito","lemma":"spirito","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[98,4]},"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}]}
 {"line":98,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[98,3]}}
-{"line":98,"token":3,"word":"acqua","lemma":"acqua","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[98,1]},"np":[{"start":3,"end":4,"order":2},{"start":3,"end":3,"order":3}]}
-{"line":98,"token":4,"word":"fessi","lemma":"fendere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","note":"archaic","dep":{"rel":"ccomp","head":[95,5]},"predicate":[{"role":"subj","target":[97,2]},{"role":"obj","target":[98,1]}]}
+{"line":98,"token":3,"word":"acqua","lemma":"acqua","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[98,1]},"np":[{"start":3,"end":3,"order":2}]}
+{"line":98,"token":4,"word":"fessi","lemma":"fare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"contraction","case":["reflexive"],"dep":{"rel":"ccomp","head":[95,5]},"np":[{"start":4,"end":4,"order":4,"text":"+si"}],"predicate":[{"role":"subj","target":[97,2]},{"role":"obj","target":[98,1]}]}
 {"line":98,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[99,8]}}
 {"line":98,"token":6,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[98,7]}}
-{"line":98,"token":7,"word":"angoscia","lemma":"angoscia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[99,8]},"np":[{"start":7,"end":7,"order":4}]}
+{"line":98,"token":7,"word":"angoscia","lemma":"angoscia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[99,8]},"np":[{"start":7,"end":7,"order":3}]}
 {"line":99,"token":1,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[99,3]}}
 {"line":99,"token":2,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[99,3]}}
 {"line":99,"token":3,"word":"bocca","lemma":"bocca","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[99,8]},"np":[{"start":2,"end":3,"order":0}]}

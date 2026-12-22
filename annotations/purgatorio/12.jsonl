@@ -655,15 +655,15 @@
 {"line":96,"token":4,"word":"vento","lemma":"vento","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[96,6]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":96,"token":5,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[96,6]}}
 {"line":96,"token":6,"word":"cadi","lemma":"cadere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"parataxis","head":[94,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[96,4]}]}
-{"line":97,"token":1,"word":"Menocci","lemma":"menocco","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[98,3]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
+{"line":97,"token":1,"word":"Menocci","lemma":"menare+ci","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"enclitic","case":["accusative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":1,"text":"+ci"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[97,1]}],"checkpoint":true}
 {"line":97,"token":2,"word":"ove","lemma":"ove","pos":"adverb","dep":{"rel":"advmod","head":[97,6]}}
 {"line":97,"token":3,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[97,4]}}
-{"line":97,"token":4,"word":"roccia","lemma":"roccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj:pass","head":[97,6]},"np":[{"start":3,"end":4,"order":1}]}
+{"line":97,"token":4,"word":"roccia","lemma":"roccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj:pass","head":[97,6]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":97,"token":5,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"aux:pass","head":[97,6]}}
-{"line":97,"token":6,"word":"tagliata","lemma":"tagliare","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[97,1]},"predicate":[{"role":"subj","target":[97,4]}]}
+{"line":97,"token":6,"word":"tagliata","lemma":"tagliare","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[97,1]},"predicate":[{"role":"subj","target":[97,4]}]}
 {"line":98,"token":1,"word":"quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"obl","head":[98,3]}}
 {"line":98,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[98,3]}}
-{"line":98,"token":3,"word":"batté","lemma":"battere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[98,5]},{"role":"iobj","target":[98,2]},{"role":"obl","target":[97,1]},{"role":"obl","target":[98,1]},{"role":"obl:per","target":[98,8]}]}
+{"line":98,"token":3,"word":"batté","lemma":"battere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[97,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[98,5]},{"role":"iobj","target":[98,2]},{"role":"obl","target":[98,1]},{"role":"obl:per","target":[98,8]}]}
 {"line":98,"token":4,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[98,5]}}
 {"line":98,"token":5,"word":"ali","lemma":"ala","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[98,3]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":98,"token":6,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[98,8]}}

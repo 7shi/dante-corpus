@@ -82,7 +82,7 @@
 {"line":13,"token":3,"word":"rallargò","lemma":"rallargare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[12,2]},{"role":"obj","target":[13,2]}]}
 {"line":13,"token":4,"word":"sì","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[13,5]}}
 {"line":13,"token":5,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[13,6]}}
-{"line":13,"token":6,"word":"vaga","lemma":"vagare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[13,3]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":13,"token":6,"word":"vaga","lemma":"vago","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advcl","head":[13,3]},"predicate":[{"role":"","target":[0,0]}]}
 {"line":14,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[14,2]}}
 {"line":14,"token":2,"word":"diedi","lemma":"dare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[13,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[14,4]},{"role":"obl","target":[14,6]}]}
 {"line":14,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[14,4]}}
@@ -601,9 +601,9 @@
 {"line":85,"token":8,"word":"testa","lemma":"testa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[85,2]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":86,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[86,3]}}
 {"line":86,"token":2,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[86,3]}}
-{"line":86,"token":3,"word":"mandra","lemma":"mandra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[85,8]},"np":[{"start":2,"end":4,"order":1},{"start":2,"end":3,"order":2},{"start":3,"end":4,"order":3}]}
+{"line":86,"token":3,"word":"mandra","lemma":"mandra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[85,8]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":4,"order":2}]}
 {"line":86,"token":4,"word":"fortunata","lemma":"fortunato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[86,3]}}
-{"line":86,"token":5,"word":"allotta","lemma":"allotta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"appos","head":[86,3]},"np":[{"start":2,"end":5,"order":0}]}
+{"line":86,"token":5,"word":"allotta","lemma":"allora","pos":"adverb","note":"variant","dep":{"rel":"advmod","head":[86,4]}}
 {"line":87,"token":1,"word":"pudica","lemma":"pudico","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[85,4]},"predicate":[{"role":"obl:in","target":[87,3]}]}
 {"line":87,"token":2,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[87,3]}}
 {"line":87,"token":3,"word":"faccia","lemma":"faccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[87,1]},"np":[{"start":3,"end":3,"order":0}]}

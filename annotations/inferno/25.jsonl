@@ -566,14 +566,14 @@
 {"line":77,"token":4,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[77,5]}}
 {"line":77,"token":5,"word":"imagine","lemma":"immagine","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[78,1]},"np":[{"start":1,"end":6,"order":0},{"start":4,"end":6,"order":3}]}
 {"line":77,"token":6,"word":"perversa","lemma":"perverso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[77,5]}}
-{"line":78,"token":1,"word":"parea","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[76,6]},"predicate":[{"role":"subj","target":[77,5]},{"role":"subj","target":[78,5]},{"role":"obl:con","target":[78,8]}]}
-{"line":78,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[78,1]}}
-{"line":78,"token":3,"word":"tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"det","head":[78,5]}}
-{"line":78,"token":4,"word":"sen","lemma":"senno","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[78,5]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1}]}
-{"line":78,"token":5,"word":"gio","lemma":"gio","pos":"noun","gender":"m.","number":"sg.","note":"typo","dep":{"rel":"nsubj","head":[78,1]},"np":[{"start":5,"end":5,"order":2}]}
+{"line":78,"token":1,"word":"parea","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[76,6]},"predicate":[{"role":"subj","target":[77,5]}]}
+{"line":78,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[78,5]}}
+{"line":78,"token":3,"word":"tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[78,5]}}
+{"line":78,"token":4,"word":"sen","lemma":"si+ne","pos":"pronoun+pronoun","note":"contraction","case":["reflexive","ablative"],"dep":{"rel":"expl","head":[78,5]},"np":[{"start":4,"end":4,"order":2,"text":"+si"},{"start":4,"end":4,"order":3,"text":"+ne"}]}
+{"line":78,"token":5,"word":"gio","lemma":"gire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[78,1]},"predicate":[{"role":"subj","target":[78,3]},{"role":"obl","target":[78,4]},{"role":"obl:con","target":[78,8]}]}
 {"line":78,"token":6,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[78,8]}}
 {"line":78,"token":7,"word":"lento","lemma":"lento","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[78,8]}}
-{"line":78,"token":8,"word":"passo","lemma":"passo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[78,1]},"np":[{"start":7,"end":8,"order":3},{"start":8,"end":8,"order":4}]}
+{"line":78,"token":8,"word":"passo","lemma":"passo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[78,5]},"np":[{"start":7,"end":8,"order":0},{"start":8,"end":8,"order":1}]}
 {"line":79,"token":1,"word":"Come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[81,2]},"checkpoint":true}
 {"line":79,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[79,3]}}
 {"line":79,"token":3,"word":"ramarro","lemma":"ramarro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[81,2]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":3,"order":1}]}

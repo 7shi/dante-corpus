@@ -509,7 +509,7 @@
 {"line":70,"token":7,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[70,8]}}
 {"line":70,"token":8,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[70,4]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":71,"token":1,"word":"ci","lemma":"ci","pos":"pronoun","number":"pl.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[71,2]},"checkpoint":true}
-{"line":71,"token":2,"word":"'nchiese","lemma":"inchiudere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"elision","dep":{"rel":"conj","head":[67,4]},"predicate":[{"role":"subj","target":[69,2]},{"role":"obj","target":[71,1]},{"role":"obl:di","target":[70,4]}]}
+{"line":71,"token":2,"word":"'nchiese","lemma":"inchiedere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"elision","dep":{"rel":"conj","head":[67,4]},"predicate":[{"role":"subj","target":[69,2]},{"role":"obj","target":[71,1]},{"role":"obl:di","target":[70,4]}]}
 {"line":71,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[71,7]}}
 {"line":71,"token":4,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[71,6]}}
 {"line":71,"token":5,"word":"dolce","lemma":"dolce","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[71,6]}}
@@ -750,7 +750,7 @@
 {"line":104,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[104,2]}}
 {"line":104,"token":2,"word":"cupidigia","lemma":"cupidigia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[104,5]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":104,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[104,4]}}
-{"line":104,"token":4,"word":"costà","lemma":"costanza","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[104,2]},"np":[{"start":4,"end":4,"order":2}]}
+{"line":104,"token":4,"word":"costà","lemma":"costà","pos":"adverb","note":"archaic","dep":{"rel":"nmod","head":[104,2]}}
 {"line":104,"token":5,"word":"distretti","lemma":"distrarre","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"acl","head":[103,3]},"predicate":[{"role":"obl:per","target":[104,2]}]}
 {"line":105,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[105,8]},"checkpoint":true}
 {"line":105,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[105,3]},"entities":[{"end":[105,6],"type":"periphrasis","category":"PLACE","canonical":"Italia","order":0}]}
@@ -789,7 +789,7 @@
 {"line":110,"token":1,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[110,4]},"checkpoint":true}
 {"line":110,"token":2,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[110,4]}}
 {"line":110,"token":3,"word":"tuoi","lemma":"tuo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[110,4]}}
-{"line":110,"token":4,"word":"gentili","lemma":"gentile","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[109,7]},"np":[{"start":2,"end":4,"order":0}],"entities":[{"end":[110,4],"type":"demonym","category":"GROUP","canonical":"Gentili (Pagani)","order":0}]}
+{"line":110,"token":4,"word":"gentili","lemma":"gentile","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[109,7]},"np":[{"start":2,"end":4,"order":0}]}
 {"line":110,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[110,6]}}
 {"line":110,"token":6,"word":"cura","lemma":"curare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[109,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[110,8]}]}
 {"line":110,"token":7,"word":"lor","lemma":"loro","pos":"adjective","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"det:poss","head":[110,8]}}
@@ -979,9 +979,9 @@
 {"line":136,"token":4,"word":"lieta","lemma":"lieto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[136,3]}}
 {"line":136,"token":5,"word":"ché","lemma":"che","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[136,7]}}
 {"line":136,"token":6,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[136,7]},"np":[{"start":6,"end":6,"order":0}]}
-{"line":136,"token":7,"word":"hai","lemma":"avere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[136,3]},"predicate":[{"role":"subj","target":[136,6]},{"role":"obj","target":[136,9]}]}
+{"line":136,"token":7,"word":"hai","lemma":"avere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[136,3]},"predicate":[{"role":"subj","target":[136,6]},{"role":"obl","target":[136,9]}]}
 {"line":136,"token":8,"word":"ben","lemma":"bene","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[136,7]}}
-{"line":136,"token":9,"word":"onde","lemma":"ondo","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[136,7]},"np":[{"start":8,"end":9,"order":1}]}
+{"line":136,"token":9,"word":"onde","lemma":"onde","pos":"adverb","dep":{"rel":"obl","head":[136,7]}}
 {"line":137,"token":1,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[137,2]},"np":[{"start":1,"end":2,"order":0},{"start":1,"end":1,"order":1}]}
 {"line":137,"token":2,"word":"ricca","lemma":"ricco","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[136,7]},"predicate":[{"role":"subj","target":[137,1]}]}
 {"line":137,"token":3,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[137,5]},"np":[{"start":3,"end":5,"order":2},{"start":3,"end":3,"order":3}]}

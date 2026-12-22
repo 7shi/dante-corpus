@@ -318,7 +318,7 @@
 {"line":45,"token":4,"word":"alquanto","lemma":"alquanto","pos":"adverb","dep":{"rel":"advmod","head":[45,7]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":45,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[45,6]}}
 {"line":45,"token":6,"word":"dietro","lemma":"dietro","pos":"adverb","dep":{"rel":"obl","head":[45,7]},"np":[{"start":6,"end":6,"order":1}]}
-{"line":45,"token":7,"word":"gissi","lemma":"giacere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","dep":{"rel":"ccomp","head":[45,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[45,6]}]}
+{"line":45,"token":7,"word":"gissi","lemma":"gire","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","dep":{"rel":"ccomp","head":[45,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[45,6]}]}
 {"line":46,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[46,6]}}
 {"line":46,"token":2,"word":"quel","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[46,3]}}
 {"line":46,"token":3,"word":"frustato","lemma":"frustato","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[46,6]},"np":[{"start":2,"end":3,"order":0}]}
@@ -351,10 +351,10 @@
 {"line":49,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[49,7]}}
 {"line":49,"token":7,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[49,8]},"predicate":[{"role":"subj","target":[49,3]},{"role":"attr","target":[49,8]}]}
 {"line":49,"token":8,"word":"false","lemma":"falso","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"advcl","head":[50,4]}}
-{"line":50,"token":1,"word":"Venedico","lemma":"Venedico","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"amod","head":[50,4]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[50,1],"type":"proper","category":"PERSON","canonical":"Venedico","order":0}],"checkpoint":true}
+{"line":50,"token":1,"word":"Venedico","lemma":"Venedico","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"amod","head":[50,4]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[50,1],"type":"proper","category":"PERSON","canonical":"Venedico Caccianemico","order":0}],"checkpoint":true}
 {"line":50,"token":2,"word":"se'","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[50,4]},"predicate":[{"role":"subj","target":[50,3]},{"role":"attr","target":[50,4]}]}
 {"line":50,"token":3,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[50,4]},"np":[{"start":3,"end":3,"order":1}]}
-{"line":50,"token":4,"word":"Caccianemico","lemma":"Caccianemico","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"ccomp","head":[48,3]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[50,4],"type":"proper","category":"PERSON","canonical":"Caccianemico","order":1}]}
+{"line":50,"token":4,"word":"Caccianemico","lemma":"Caccianemico","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"ccomp","head":[48,3]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[50,4],"type":"proper","category":"PERSON","canonical":"Venedico Caccianemico","order":1}]}
 {"line":51,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"discourse","head":[51,4]},"checkpoint":true}
 {"line":51,"token":2,"word":"che","lemma":"che","pos":"pronoun","note":"interrogative","case":["nominative"],"dep":{"rel":"nsubj","head":[51,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":51,"token":3,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["accusative"],"dep":{"rel":"obj","head":[51,4]},"np":[{"start":3,"end":3,"order":1}]}

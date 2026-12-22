@@ -929,7 +929,7 @@
 {"line":124,"token":8,"word":"foce","lemma":"foce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[125,1]},"np":[{"start":7,"end":8,"order":3}]}
 {"line":125,"token":1,"word":"trovò","lemma":"trovare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[125,3]},{"role":"obj","target":[124,2]},{"role":"obl:in","target":[124,8]}],"checkpoint":true}
 {"line":125,"token":2,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[125,3]}}
-{"line":125,"token":3,"word":"Archian","lemma":"Arcangelo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[125,1]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":4,"order":2}],"entities":[{"end":[125,3],"type":"proper","category":"PLACE","canonical":"Archiano","order":0}]}
+{"line":125,"token":3,"word":"Archian","lemma":"Archiano","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[125,1]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":4,"order":2}],"entities":[{"end":[125,3],"type":"proper","category":"PLACE","canonical":"Archiano","order":0}]}
 {"line":125,"token":4,"word":"rubesto","lemma":"rubesto","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[125,3]}}
 {"line":125,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[125,7]}}
 {"line":125,"token":6,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[125,7]},"np":[{"start":6,"end":6,"order":3}]}

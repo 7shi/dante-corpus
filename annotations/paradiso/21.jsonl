@@ -599,7 +599,7 @@
 {"line":84,"token":5,"word":"ch'","lemma":"che","pos":"relative pronoun","number":"sg.","note":"elision","case":["ablative"],"dep":{"rel":"obl","head":[84,8]}}
 {"line":84,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[84,8]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":84,"token":7,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive, elision","case":["reflexive"],"dep":{"rel":"expl","head":[84,8]}}
-{"line":84,"token":8,"word":"inventro","lemma":"invenire","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[84,3]},"predicate":[{"role":"subj","target":[84,6]},{"role":"obl:in","target":[84,5]}]}
+{"line":84,"token":8,"word":"inventro","lemma":"inventrare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[84,3]},"predicate":[{"role":"subj","target":[84,6]},{"role":"obl:in","target":[84,5]}]}
 {"line":85,"token":1,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[85,3]}}
 {"line":85,"token":2,"word":"cui","lemma":"cui","pos":"relative pronoun","number":"sg.","case":["genitive"],"dep":{"rel":"nmod","head":[85,3]}}
 {"line":85,"token":3,"word":"virtù","lemma":"virtù","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[86,2]},"np":[{"start":1,"end":3,"order":0}]}
@@ -719,8 +719,8 @@
 {"line":100,"token":4,"word":"qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[100,5]}}
 {"line":100,"token":5,"word":"luce","lemma":"lucere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[100,2]},"predicate":[{"role":"subj","target":[100,3]}]}
 {"line":100,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[100,7]}}
-{"line":100,"token":7,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[100,8]},"np":[{"start":7,"end":8,"order":1}]}
-{"line":100,"token":8,"word":"fumma","lemma":"fummo","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[100,2]},{"role":"obl:in","target":[100,7]}]}
+{"line":100,"token":7,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[100,8]},"np":[{"start":7,"end":7,"order":1}]}
+{"line":100,"token":8,"word":"fumma","lemma":"fummare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[100,2]},{"role":"obl:in","target":[100,7]}]}
 {"line":101,"token":1,"word":"onde","lemma":"onde","pos":"conjunction","dep":{"rel":"mark","head":[101,2]}}
 {"line":101,"token":2,"word":"riguarda","lemma":"riguardare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[100,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[101,4]}]}
 {"line":101,"token":3,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"mark","head":[101,4]}}

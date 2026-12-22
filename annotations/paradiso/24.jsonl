@@ -300,7 +300,7 @@
 {"line":43,"token":4,"word":"regno","lemma":"regno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[43,6]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":43,"token":5,"word":"ha","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[43,6]}}
 {"line":43,"token":6,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[41,4]},"predicate":[{"role":"subj","target":[43,4]},{"role":"obj","target":[43,7]},{"role":"obl:per","target":[44,4]}]}
-{"line":43,"token":7,"word":"civi","lemma":"civile","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"obj","head":[43,6]},"np":[{"start":7,"end":7,"order":1}]}
+{"line":43,"token":7,"word":"civi","lemma":"cive","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"obj","head":[43,6]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":44,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[44,4]}}
 {"line":44,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[44,4]}}
 {"line":44,"token":3,"word":"verace","lemma":"verace","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[44,4]}}
@@ -450,7 +450,7 @@
 {"line":65,"token":3,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[65,6]}}
 {"line":65,"token":4,"word":"le","lemma":"le","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[65,6]}}
 {"line":65,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[65,6]}}
-{"line":65,"token":6,"word":"parventi","lemma":"parvenire","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[65,2]},"np":[{"start":4,"end":6,"order":1}]}
+{"line":65,"token":6,"word":"parventi","lemma":"parvente","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[65,2]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":66,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[66,3]}}
 {"line":66,"token":2,"word":"questa","lemma":"questo","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[66,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":66,"token":3,"word":"pare","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[64,3]},"predicate":[{"role":"subj","target":[66,2]},{"role":"attr","target":[66,7]},{"role":"obl:a","target":[66,5]}]}
@@ -818,7 +818,7 @@
 {"line":118,"token":2,"word":"La","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[118,3]}}
 {"line":118,"token":3,"word":"Grazia","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[119,8]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":118,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[118,5]}}
-{"line":118,"token":5,"word":"donnea","lemma":"donnare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[118,3]},"predicate":[{"role":"subj","target":[118,4]},{"role":"obl:con","target":[119,4]}]}
+{"line":118,"token":5,"word":"donnea","lemma":"donneare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[118,3]},"predicate":[{"role":"subj","target":[118,4]},{"role":"obl:con","target":[119,4]}]}
 {"line":119,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[119,4]}}
 {"line":119,"token":2,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[119,4]}}
 {"line":119,"token":3,"word":"tua","lemma":"tuo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[119,4]}}

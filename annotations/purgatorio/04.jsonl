@@ -367,7 +367,7 @@
 {"line":51,"token":1,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[50,4]}}
 {"line":51,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[51,9]}}
 {"line":51,"token":3,"word":"'l","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[51,4]}}
-{"line":51,"token":4,"word":"cinghio","lemma":"cinghiale","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[51,9]},"np":[{"start":3,"end":4,"order":0}]}
+{"line":51,"token":4,"word":"cinghio","lemma":"cinghio","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[51,9]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":51,"token":5,"word":"sotto","lemma":"sotto","pos":"preposition","dep":{"rel":"case","head":[51,7]}}
 {"line":51,"token":6,"word":"i","lemma":"lo","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[51,7]}}
 {"line":51,"token":7,"word":"piè","lemma":"piede","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"obl","head":[51,9]},"np":[{"start":6,"end":7,"order":1}]}

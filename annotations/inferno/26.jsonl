@@ -635,7 +635,7 @@
 {"line":84,"token":4,"word":"perduto","lemma":"perdere","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[84,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[84,6]}]}
 {"line":84,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[84,6]}}
 {"line":84,"token":6,"word":"morir","lemma":"morire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[84,4]},"predicate":[{"role":"subj","target":[0,0]}]}
-{"line":84,"token":7,"word":"gissi","lemma":"giacere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","note":"archaic","dep":{"rel":"ccomp","head":[83,9]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:per","target":[84,3]}]}
+{"line":84,"token":7,"word":"gissi","lemma":"gire+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","case":["reflexive"],"dep":{"rel":"ccomp","head":[83,9]},"np":[{"start":7,"end":7,"order":1,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:per","target":[84,3]}]}
 {"line":85,"token":1,"word":"Lo","lemma":"lo","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[85,3]},"entities":[{"end":[85,7],"type":"periphrasis","category":"PERSON","canonical":"Ulisse","order":0}],"checkpoint":true}
 {"line":85,"token":2,"word":"maggior","lemma":"maggiore","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[85,3]}}
 {"line":85,"token":3,"word":"corno","lemma":"corno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[86,1]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":3,"order":1}]}

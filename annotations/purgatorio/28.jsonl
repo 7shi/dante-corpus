@@ -38,7 +38,7 @@
 {"line":6,"token":6,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[6,8]}}
 {"line":6,"token":7,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","note":"archaic","dep":{"rel":"det","head":[6,8]}}
 {"line":6,"token":8,"word":"parte","lemma":"parte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[6,9]},"np":[{"start":7,"end":8,"order":2}]}
-{"line":6,"token":9,"word":"auliva","lemma":"aulivo","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"acl:relcl","head":[6,4]},"predicate":[{"role":"subj","target":[6,5]},{"role":"obl:di","target":[6,8]}]}
+{"line":6,"token":9,"word":"auliva","lemma":"aulire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[6,4]},"predicate":[{"role":"subj","target":[6,5]},{"role":"obl:di","target":[6,8]}]}
 {"line":7,"token":1,"word":"Un'","lemma":"una","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[7,2]}}
 {"line":7,"token":2,"word":"aura","lemma":"aura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[8,5]},"np":[{"start":1,"end":5,"order":0},{"start":1,"end":3,"order":1}]}
 {"line":7,"token":3,"word":"dolce","lemma":"dolce","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[7,2]}}

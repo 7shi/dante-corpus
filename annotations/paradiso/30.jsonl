@@ -615,7 +615,7 @@
 {"line":87,"token":4,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[87,7]}}
 {"line":87,"token":5,"word":"vi","lemma":"vi","pos":"adverb","dep":{"rel":"advmod","head":[87,7]}}
 {"line":87,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl:pass","head":[87,7]}}
-{"line":87,"token":7,"word":"immegli","lemma":"immergere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"advcl","head":[87,3]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":87,"token":7,"word":"immegli","lemma":"immegliare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"advcl","head":[87,3]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":88,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[89,7]}}
 {"line":88,"token":2,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[89,7]}}
 {"line":88,"token":3,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[88,6]}}
@@ -876,14 +876,14 @@
 {"line":125,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[125,3]}}
 {"line":125,"token":3,"word":"digrada","lemma":"digradare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[124,5]},"predicate":[{"role":"subj","target":[125,1]}]}
 {"line":125,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[125,5]}}
-{"line":125,"token":5,"word":"dilata","lemma":"dilatare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[125,3]},"predicate":[{"role":"subj","target":[125,1]},{"role":"obj","target":[126,1]},{"role":"obl:a","target":[126,5]}]}
-{"line":125,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[126,1]}}
-{"line":125,"token":7,"word":"redole","lemma":"redolente","pos":"adjective","number":"pl.","note":"apocope","dep":{"rel":"amod","head":[126,1]}}
-{"line":126,"token":1,"word":"odor","lemma":"odore","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"obj","head":[125,5]},"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}],"checkpoint":true}
+{"line":125,"token":5,"word":"dilata","lemma":"dilatare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[125,3]},"predicate":[{"role":"subj","target":[125,1]}]}
+{"line":125,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[125,7]}}
+{"line":125,"token":7,"word":"redole","lemma":"redolere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[125,3]},"predicate":[{"role":"subj","target":[125,1]},{"role":"obj","target":[126,1]},{"role":"obl:a","target":[126,5]}]}
+{"line":126,"token":1,"word":"odor","lemma":"odore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[125,7]},"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}],"checkpoint":true}
 {"line":126,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[126,3]}}
 {"line":126,"token":3,"word":"lode","lemma":"lode","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[126,1]},"np":[{"start":3,"end":3,"order":2}]}
 {"line":126,"token":4,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[126,5]}}
-{"line":126,"token":5,"word":"sol","lemma":"sole","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[125,5]},"np":[{"start":5,"end":8,"order":3},{"start":5,"end":5,"order":4}],"entities":[{"end":[126,8],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":126,"token":5,"word":"sol","lemma":"sole","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[125,7]},"np":[{"start":5,"end":8,"order":3},{"start":5,"end":5,"order":4}],"entities":[{"end":[126,8],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":126,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[126,8]}}
 {"line":126,"token":7,"word":"sempre","lemma":"sempre","pos":"adverb","dep":{"rel":"advmod","head":[126,8]}}
 {"line":126,"token":8,"word":"verna","lemma":"vernare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[126,5]},"predicate":[{"role":"subj","target":[126,6]}]}

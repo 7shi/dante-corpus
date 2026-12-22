@@ -414,7 +414,7 @@
 {"line":60,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[60,6]}}
 {"line":60,"token":5,"word":"lo","lemma":"lo","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[60,6]}}
 {"line":60,"token":6,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[60,7]},"np":[{"start":5,"end":6,"order":2}]}
-{"line":60,"token":7,"word":"gio","lemma":"godere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[60,1]},{"role":"obl","target":[60,3]},{"role":"obl:per","target":[60,6]}]}
+{"line":60,"token":7,"word":"gio","lemma":"gire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[60,1]},{"role":"obl","target":[60,3]},{"role":"obl:per","target":[60,6]}]}
 {"line":61,"token":1,"word":"Suso","lemma":"suso","pos":"adverb","dep":{"rel":"advmod","head":[61,5]},"checkpoint":true}
 {"line":61,"token":2,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[61,3]}}
 {"line":61,"token":3,"word":"Italia","lemma":"Italia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[61,5]},"np":[{"start":3,"end":4,"order":0}],"entities":[{"end":[61,3],"type":"proper","category":"PLACE","canonical":"Italia","order":0}]}

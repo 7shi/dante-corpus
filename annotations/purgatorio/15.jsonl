@@ -270,7 +270,7 @@
 {"line":37,"token":3,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[37,4]}}
 {"line":37,"token":4,"word":"partiti","lemma":"partire","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"acl","head":[37,1]},"predicate":[{"role":"subj","target":[37,1]},{"role":"obl:di","target":[37,6]}]}
 {"line":37,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[37,6]}}
-{"line":37,"token":6,"word":"linci","lemma":"lince","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[37,4]},"np":[{"start":6,"end":6,"order":1}]}
+{"line":37,"token":6,"word":"linci","lemma":"linci","pos":"adverb","note":"archaic","dep":{"rel":"obl","head":[37,4]}}
 {"line":38,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[39,1]}}
 {"line":38,"token":2,"word":"Beati","lemma":"beatus","pos":"adjective","gender":"m.","number":"pl.","note":"Latin","dep":{"rel":"obj","head":[39,1]}}
 {"line":38,"token":3,"word":"misericordes","lemma":"misericors","pos":"adjective","gender":"m.","number":"pl.","note":"Latin","dep":{"rel":"nsubj","head":[38,2]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}

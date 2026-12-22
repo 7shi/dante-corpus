@@ -543,7 +543,7 @@
 {"line":76,"token":4,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[76,3]}}
 {"line":76,"token":5,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[76,3]}}
 {"line":76,"token":6,"word":"menare","lemma":"menare","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[76,3]},"predicate":[{"role":"obj","target":[76,7]},{"role":"obl:a","target":[77,2]}]}
-{"line":76,"token":7,"word":"stregghia","lemma":"strega","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[76,6]},"np":[{"start":7,"end":7,"order":0}]}
+{"line":76,"token":7,"word":"stregghia","lemma":"striglia","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[76,6]},"np":[{"start":7,"end":7,"order":0}]}
 {"line":77,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[77,2]}}
 {"line":77,"token":2,"word":"ragazzo","lemma":"ragazzo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[76,6]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1},{"start":2,"end":2,"order":2}]}
 {"line":77,"token":3,"word":"aspettato","lemma":"aspettare","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[77,2]}}

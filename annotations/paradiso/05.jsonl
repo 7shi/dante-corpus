@@ -509,7 +509,7 @@
 {"line":72,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[72,7]}}
 {"line":72,"token":5,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[72,6]}}
 {"line":72,"token":6,"word":"fatto","lemma":"fatto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[72,7]}}
-{"line":72,"token":7,"word":"cólto","lemma":"colto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[72,3]},"np":[{"start":5,"end":7,"order":0},{"start":7,"end":7,"order":1}]}
+{"line":72,"token":7,"word":"cólto","lemma":"culto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[72,3]},"np":[{"start":5,"end":7,"order":0},{"start":7,"end":7,"order":1}]}
 {"line":73,"token":1,"word":"Siate","lemma":"essere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"subjunctive","note":"hortatory","dep":{"rel":"cop","head":[73,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[73,6]},{"role":"xcomp","target":[73,4]}],"checkpoint":true}
 {"line":73,"token":2,"word":"Cristiani","lemma":"cristiano","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"vocative","head":[73,6]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[73,2],"type":"demonym","category":"GROUP","canonical":"Cristiani","order":0}]}
 {"line":73,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[73,4]}}

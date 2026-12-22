@@ -1029,7 +1029,7 @@
 {"line":143,"token":6,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[143,9]},"predicate":[{"role":"subj","target":[143,5]},{"role":"attr","target":[143,9]}]}
 {"line":143,"token":7,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[143,9]}}
 {"line":143,"token":8,"word":"duro","lemma":"duro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[143,9]}}
-{"line":143,"token":9,"word":"camo","lemma":"camino","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"ccomp","head":[143,4]},"np":[{"start":7,"end":9,"order":1}]}
+{"line":143,"token":9,"word":"camo","lemma":"camo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"ccomp","head":[143,4]},"np":[{"start":7,"end":9,"order":1}]}
 {"line":144,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[144,5]}}
 {"line":144,"token":2,"word":"dovria","lemma":"dovere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","note":"archaic","dep":{"rel":"aux","head":[144,5]}}
 {"line":144,"token":3,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[144,4]}}

@@ -301,7 +301,7 @@
 {"line":44,"token":3,"word":"questi","lemma":"questo","pos":"pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[44,5]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":44,"token":4,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[44,5]},"predicate":[{"role":"subj","target":[44,3]},{"role":"attr","target":[44,5]}]}
 {"line":44,"token":5,"word":"spiriti","lemma":"spirito","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"advcl","head":[42,6]},"np":[{"start":5,"end":6,"order":1}]}
-{"line":44,"token":6,"word":"ascolti","lemma":"ascoltare","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[44,5]}}
+{"line":44,"token":6,"word":"ascolti","lemma":"asciogliere","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[44,5]}}
 {"line":45,"token":1,"word":"prima","lemma":"prima","pos":"adverb","dep":{"rel":"advmod","head":[45,3]}}
 {"line":45,"token":2,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[45,3]}}
 {"line":45,"token":3,"word":"avesser","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"subjunctive","note":"apocope","dep":{"rel":"advcl","head":[44,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[45,5]}]}
@@ -442,7 +442,7 @@
 {"line":65,"token":4,"word":"piacer","lemma":"piacere","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[65,7]},"np":[{"start":3,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":65,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[65,6]}}
 {"line":65,"token":6,"word":"grazia","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[65,7]},"np":[{"start":6,"end":6,"order":2}]}
-{"line":65,"token":7,"word":"dota","lemma":"dotare","pos":"adjective","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[61,2]},{"role":"obl:a","target":[65,4]},{"role":"obl:di","target":[65,6]}]}
+{"line":65,"token":7,"word":"dota","lemma":"dotare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[61,2]},{"role":"obl:a","target":[65,4]},{"role":"obl:di","target":[65,6]}]}
 {"line":66,"token":1,"word":"diversamente","lemma":"diversamente","pos":"adverb","dep":{"rel":"advmod","head":[65,7]}}
 {"line":66,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[66,4]}}
 {"line":66,"token":3,"word":"qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[66,4]}}
@@ -492,7 +492,7 @@
 {"line":72,"token":5,"word":"incappelli","lemma":"incappellare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[72,2]},"predicate":[{"role":"subj","target":[71,6]},{"role":"obl:secondo","target":[70,4]},{"role":"obl:di","target":[71,3]}]}
 {"line":73,"token":1,"word":"Dunque","lemma":"dunque","pos":"conjunction","dep":{"rel":"advmod","head":[74,1]},"checkpoint":true}
 {"line":73,"token":2,"word":"sanza","lemma":"senza","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[73,3]}}
-{"line":73,"token":3,"word":"mercé","lemma":"merce","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[74,1]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":3,"order":1}]}
+{"line":73,"token":3,"word":"mercé","lemma":"mercede","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[74,1]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":73,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[73,6]}}
 {"line":73,"token":5,"word":"lor","lemma":"loro","pos":"adjective","number":"pl.","note":"apocope","dep":{"rel":"det:poss","head":[73,6]}}
 {"line":73,"token":6,"word":"costume","lemma":"costume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[73,3]},"np":[{"start":5,"end":6,"order":2},{"start":6,"end":6,"order":3}]}

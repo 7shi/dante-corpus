@@ -470,9 +470,9 @@
 {"line":65,"token":2,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[65,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":65,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[65,4]}}
 {"line":65,"token":4,"word":"Chirón","lemma":"Chirón","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[65,1]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[65,4],"type":"proper","category":"CREATURE","canonical":"Chirone","order":0}]}
-{"line":65,"token":5,"word":"costà","lemma":"costa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[65,1]},"np":[{"start":5,"end":7,"order":2}]}
+{"line":65,"token":5,"word":"costà","lemma":"costà","pos":"adverb","dep":{"rel":"obl","head":[65,1]}}
 {"line":65,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[65,7]}}
-{"line":65,"token":7,"word":"presso","lemma":"presso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[65,5]},"np":[{"start":7,"end":7,"order":3}]}
+{"line":65,"token":7,"word":"presso","lemma":"presso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[65,5]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":66,"token":1,"word":"mal","lemma":"male","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[66,8]}}
 {"line":66,"token":2,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[66,8]},"predicate":[{"role":"subj","target":[66,4]},{"role":"attr","target":[66,8]}]}
 {"line":66,"token":3,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[66,4]}}

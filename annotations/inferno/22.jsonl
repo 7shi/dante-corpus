@@ -675,9 +675,9 @@
 {"line":96,"token":1,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[94,4]},{"role":"ccomp","target":[96,2]}],"checkpoint":true}
 {"line":96,"token":2,"word":"Fatti","lemma":"fare+ti","pos":"verb+pronoun","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"reflexive","case":["reflexive"],"dep":{"rel":"ccomp","head":[96,1]},"np":[{"start":2,"end":2,"order":0,"text":"+ti"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[96,4]}]}
 {"line":96,"token":3,"word":"'n","lemma":"in","pos":"preposition","note":"elision","dep":{"rel":"case","head":[96,4]}}
-{"line":96,"token":4,"word":"costà","lemma":"costa","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[96,2]},"np":[{"start":4,"end":4,"order":1}]}
+{"line":96,"token":4,"word":"costà","lemma":"costà","pos":"adverb","note":"archaic","dep":{"rel":"obl","head":[96,2]}}
 {"line":96,"token":5,"word":"malvagio","lemma":"malvagio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[96,6]},"entities":[{"end":[96,6],"type":"periphrasis","category":"CREATURE","canonical":"Farfarello","order":0}]}
-{"line":96,"token":6,"word":"uccello","lemma":"uccello","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[96,2]},"np":[{"start":5,"end":6,"order":2}]}
+{"line":96,"token":6,"word":"uccello","lemma":"uccello","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[96,2]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":97,"token":1,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[97,4]}}
 {"line":97,"token":2,"word":"voi","lemma":"voi","pos":"pronoun","number":"pl.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[97,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":97,"token":3,"word":"volete","lemma":"volere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[97,4]}}
