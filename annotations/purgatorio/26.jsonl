@@ -994,17 +994,17 @@
 {"line":139,"token":5,"word":"dire","lemma":"dire","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[139,2]},"predicate":[{"role":"subj","target":[139,1]},{"role":"ccomp","target":[140,3]}]}
 {"line":140,"token":1,"word":"Tan","lemma":"tan","pos":"adverb","note":"Provençal, FOREIGN","dep":{"rel":"advmod","head":[140,3]}}
 {"line":140,"token":2,"word":"m'","lemma":"me","pos":"pronoun","number":"sg.","person":"1","note":"elision, FOREIGN","case":["dative"],"dep":{"rel":"iobj","head":[140,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":140,"token":3,"word":"abellis","lemma":"abellir","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"Provençal, FOREIGN","dep":{"rel":"ccomp","head":[139,5]},"predicate":[{"role":"subj","target":[140,6]},{"role":"iobj","target":[140,2]}]}
-{"line":140,"token":4,"word":"vostre","lemma":"vostro","pos":"adjective","gender":"f.","number":"pl.","note":"Provençal, FOREIGN","dep":{"rel":"det:poss","head":[140,6]}}
-{"line":140,"token":5,"word":"cortes","lemma":"cortès","pos":"adjective","gender":"f.","number":"pl.","note":"Provençal, FOREIGN","dep":{"rel":"amod","head":[140,6]}}
-{"line":140,"token":6,"word":"deman","lemma":"deman","pos":"noun","gender":"f.","number":"pl.","note":"Provençal, FOREIGN","dep":{"rel":"nsubj","head":[140,3]},"np":[{"start":4,"end":6,"order":1}]}
+{"line":140,"token":3,"word":"abellis","lemma":"abellir","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"Provençal, FOREIGN","dep":{"rel":"ccomp","head":[139,5]},"predicate":[{"role":"subj","target":[140,6]},{"role":"iobj","target":[140,2]}]}
+{"line":140,"token":4,"word":"vostre","lemma":"vostro","pos":"adjective","gender":"m.","number":"sg.","note":"Provençal, FOREIGN","dep":{"rel":"det:poss","head":[140,6]}}
+{"line":140,"token":5,"word":"cortes","lemma":"cortès","pos":"adjective","gender":"m.","number":"sg.","note":"Provençal, FOREIGN","dep":{"rel":"amod","head":[140,6]}}
+{"line":140,"token":6,"word":"deman","lemma":"deman","pos":"noun","gender":"m.","number":"sg.","note":"Provençal, FOREIGN","dep":{"rel":"nsubj","head":[140,3]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":141,"token":1,"word":"qu'","lemma":"que","pos":"conjunction","note":"elision, FOREIGN","dep":{"rel":"mark","head":[141,5]}}
 {"line":141,"token":2,"word":"ieu","lemma":"ieu","pos":"pronoun","number":"sg.","person":"1","note":"Provençal, FOREIGN","case":["nominative"],"dep":{"rel":"nsubj","head":[141,5]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":141,"token":3,"word":"no","lemma":"no","pos":"adverb","note":"Provençal, FOREIGN","dep":{"rel":"advmod","head":[141,5]}}
 {"line":141,"token":4,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","note":"reflexive, FOREIGN","case":["reflexive"],"dep":{"rel":"obj","head":[141,10]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":141,"token":5,"word":"puesc","lemma":"poder","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"Provençal, FOREIGN","dep":{"rel":"advcl","head":[140,3]},"predicate":[{"role":"subj","target":[141,2]},{"role":"xcomp","target":[141,10]}]}
 {"line":141,"token":6,"word":"ni","lemma":"ni","pos":"conjunction","note":"Provençal, FOREIGN","dep":{"rel":"cc","head":[141,7]}}
-{"line":141,"token":7,"word":"voill","lemma":"voller","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"Provençal, FOREIGN","dep":{"rel":"conj","head":[141,5]},"predicate":[{"role":"subj","target":[141,2]}]}
+{"line":141,"token":7,"word":"voill","lemma":"voler","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"Provençal, FOREIGN","dep":{"rel":"conj","head":[141,5]},"predicate":[{"role":"subj","target":[141,2]}]}
 {"line":141,"token":8,"word":"a","lemma":"a","pos":"preposition","note":"Provençal, FOREIGN","dep":{"rel":"case","head":[141,9]}}
 {"line":141,"token":9,"word":"vos","lemma":"vos","pos":"pronoun","number":"pl.","person":"2","note":"Provençal, FOREIGN","case":["ablative"],"dep":{"rel":"obl","head":[141,10]},"np":[{"start":9,"end":9,"order":2}]}
 {"line":141,"token":10,"word":"cobrire","lemma":"cobrire","pos":"verb","mood":"infinitive","note":"Provençal, FOREIGN","dep":{"rel":"xcomp","head":[141,5]},"predicate":[{"role":"subj","target":[141,2]},{"role":"obj","target":[141,4]},{"role":"obl:a","target":[141,9]}]}

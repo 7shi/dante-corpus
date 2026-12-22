@@ -82,7 +82,7 @@
 {"line":12,"token":1,"word":"sarebbe","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","dep":{"rel":"cop","head":[12,2]},"predicate":[{"role":"subj","target":[11,5]},{"role":"attr","target":[12,2]},{"role":"obl:a","target":[11,8]}]}
 {"line":12,"token":2,"word":"fronda","lemma":"fronda","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"advcl","head":[10,6]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":12,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","gender":"f.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[12,5]}}
-{"line":12,"token":4,"word":"trono","lemma":"trono","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[12,5]},"np":[{"start":4,"end":4,"order":2}]}
+{"line":12,"token":4,"word":"trono","lemma":"tuono","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[12,5]},"np":[{"start":4,"end":4,"order":2}]}
 {"line":12,"token":5,"word":"scoscende","lemma":"scoscendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[12,2]},"predicate":[{"role":"subj","target":[12,4]},{"role":"obj","target":[12,3]}]}
 {"line":13,"token":1,"word":"Noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[13,3]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":13,"token":2,"word":"sem","lemma":"essere","pos":"verb","number":"pl.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[13,3]}}
@@ -772,7 +772,7 @@
 {"line":107,"token":8,"word":"patria","lemma":"patria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[107,4]},"np":[{"start":6,"end":8,"order":0},{"start":7,"end":8,"order":1},{"start":8,"end":8,"order":2}]}
 {"line":108,"token":1,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[108,5]}}
 {"line":108,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[108,5]}}
-{"line":108,"token":3,"word":"troni","lemma":"trono","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[108,5]},"np":[{"start":3,"end":3,"order":0}]}
+{"line":108,"token":3,"word":"troni","lemma":"tuono","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[108,5]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":108,"token":4,"word":"assai","lemma":"assai","pos":"adverb","dep":{"rel":"advmod","head":[108,5]}}
 {"line":108,"token":5,"word":"suonan","lemma":"suonare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[106,6]},"predicate":[{"role":"subj","target":[108,3]},{"role":"attr","target":[108,7]}]}
 {"line":108,"token":6,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[108,7]}}

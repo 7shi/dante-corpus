@@ -904,7 +904,7 @@
 {"line":128,"token":1,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[128,4]}}
 {"line":128,"token":2,"word":"siete","lemma":"essere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"cop","head":[128,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[128,4]},{"role":"obl:in","target":[128,6]}]}
 {"line":128,"token":3,"word":"quasi","lemma":"quasi","pos":"adverb","dep":{"rel":"advmod","head":[128,4]}}
-{"line":128,"token":4,"word":"antomata","lemma":"antomata","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":4,"end":4,"order":0}]}
+{"line":128,"token":4,"word":"antomata","lemma":"antomata","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"root","head":[0,0]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":128,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[128,6]}}
 {"line":128,"token":6,"word":"difetto","lemma":"difetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[128,4]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":129,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[129,2]}}
