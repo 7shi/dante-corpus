@@ -100,9 +100,9 @@
 {"line":13,"token":7,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[13,8]}}
 {"line":13,"token":8,"word":"scalee","lemma":"scala","pos":"noun","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"obl","head":[15,1]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":14,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","case":["accusative"],"dep":{"rel":"obj","head":[14,4]}}
-{"line":14,"token":2,"word":"n'","lemma":"ne","pos":"pronoun","note":"elision","case":["ablative"],"dep":{"rel":"obl","head":[14,4]}}
+{"line":14,"token":2,"word":"n'","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","note":"elision","case":["dative"],"dep":{"rel":"iobj","head":[14,4]}}
 {"line":14,"token":3,"word":"avea","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[14,4]}}
-{"line":14,"token":4,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[13,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[14,1]},{"role":"attr","target":[14,5]},{"role":"xcomp","target":[14,7]},{"role":"obl","target":[14,2]}]}
+{"line":14,"token":4,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[13,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[14,1]},{"role":"iobj","target":[14,2]},{"role":"attr","target":[14,5]},{"role":"xcomp","target":[14,7]}]}
 {"line":14,"token":5,"word":"iborni","lemma":"ibornio","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"xcomp","head":[14,4]}}
 {"line":14,"token":6,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[14,7]}}
 {"line":14,"token":7,"word":"scender","lemma":"scendere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[14,4]},"predicate":[{"role":"subj","target":[0,0]}]}
@@ -142,7 +142,7 @@
 {"line":19,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[19,7]}}
 {"line":19,"token":5,"word":"ora","lemma":"ora","pos":"adverb","dep":{"rel":"advmod","head":[19,7]}}
 {"line":19,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[19,7]},"np":[{"start":6,"end":6,"order":1}]}
-{"line":19,"token":7,"word":"ridoglio","lemma":"ridolersi","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[19,3]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":19,"token":7,"word":"ridoglio","lemma":"ridolere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[19,3]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":20,"token":1,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[20,2]}}
 {"line":20,"token":2,"word":"drizzo","lemma":"drizzare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[19,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[20,4]},{"role":"obl:a","target":[20,6]}]}
 {"line":20,"token":3,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[20,4]}}
@@ -970,7 +970,7 @@
 {"line":132,"token":7,"word":"alto","lemma":"alto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[132,8]}}
 {"line":132,"token":8,"word":"passo","lemma":"passo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[132,3]},"np":[{"start":6,"end":8,"order":0}]}
 {"line":133,"token":1,"word":"quando","lemma":"quando","pos":"adverb","dep":{"rel":"mark","head":[133,3]}}
-{"line":133,"token":2,"word":"n'","lemma":"ci","pos":"pronoun","number":"pl.","person":"1","note":"elision","case":["dative"],"dep":{"rel":"iobj","head":[133,3]}}
+{"line":133,"token":2,"word":"n'","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","note":"elision","case":["dative"],"dep":{"rel":"iobj","head":[133,3]}}
 {"line":133,"token":3,"word":"apparve","lemma":"apparire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[131,3]},"predicate":[{"role":"subj","target":[133,5]},{"role":"iobj","target":[133,2]}]}
 {"line":133,"token":4,"word":"una","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[133,5]}}
 {"line":133,"token":5,"word":"montagna","lemma":"montagna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[133,3]},"np":[{"start":4,"end":6,"order":0},{"start":4,"end":5,"order":1}]}

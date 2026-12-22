@@ -767,7 +767,7 @@
 {"line":109,"token":7,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[109,8]}}
 {"line":109,"token":8,"word":"imo","lemma":"imo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[109,5]},"np":[{"start":7,"end":8,"order":3}]}
 {"line":110,"token":1,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[110,2]}}
-{"line":110,"token":2,"word":"specchia","lemma":"specchiarsi","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[113,1]},"predicate":[{"role":"subj","target":[109,3]},{"role":"obl:in","target":[109,5]}]}
+{"line":110,"token":2,"word":"specchia","lemma":"specchiare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[113,1]},"predicate":[{"role":"subj","target":[109,3]},{"role":"obl:in","target":[109,5]}]}
 {"line":110,"token":3,"word":"quasi","lemma":"quasi","pos":"adverb","dep":{"rel":"advmod","head":[110,5]}}
 {"line":110,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[110,5]}}
 {"line":110,"token":5,"word":"vedersi","lemma":"vedere+si","pos":"verb+pronoun","mood":"infinitive","note":"reflexive","case":["reflexive"],"dep":{"rel":"advcl","head":[110,2]},"np":[{"start":5,"end":5,"order":0,"text":"+si"}],"predicate":[{"role":"attr","target":[110,6]}]}
@@ -787,7 +787,7 @@
 {"line":112,"token":5,"word":"intorno","lemma":"intorno","pos":"adverb","dep":{"rel":"advmod","head":[112,2]}}
 {"line":112,"token":6,"word":"intorno","lemma":"intorno","pos":"adverb","dep":{"rel":"advmod","head":[112,2]}}
 {"line":113,"token":1,"word":"vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[114,1]},{"role":"xcomp","target":[113,2]}]}
-{"line":113,"token":2,"word":"specchiarsi","lemma":"specchiarsi","pos":"verb","mood":"infinitive","note":"reflexive","dep":{"rel":"xcomp","head":[113,1]},"predicate":[{"role":"subj","target":[114,1]},{"role":"obl:in","target":[113,7]}]}
+{"line":113,"token":2,"word":"specchiarsi","lemma":"specchiare","pos":"verb","mood":"infinitive","note":"reflexive","dep":{"rel":"xcomp","head":[113,1]},"predicate":[{"role":"subj","target":[114,1]},{"role":"obl:in","target":[113,7]}]}
 {"line":113,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[113,7]}}
 {"line":113,"token":4,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[113,6]}}
 {"line":113,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[113,6]}}

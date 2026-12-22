@@ -565,3 +565,25 @@ def test_participial_adjectives_take_the_participial_lemma():
         rows = [row for line in api.canto(canticle, number).morph().values() for row in line]
         infinitives = {row.lemma for row in rows if row.pos == "verb"}
         assert [row for row in rows if row.pos == "adjective" and row.lemma in infinitives] == []
+
+
+def test_ne_keeps_its_lemma_and_its_case_tells_us_from_the_partitive():
+    for canticle, number, line, token, case in (
+        ("inferno", 4, 22, 6, "accusative"), ("inferno", 7, 21, 6, "accusative"),
+        ("inferno", 17, 42, 2, "dative"), ("purgatorio", 13, 17, 6, "accusative"),
+        ("inferno", 3, 57, 4, "ablative"),
+    ):
+        c = api.canto(canticle, number)
+        row = c.morph()[line][token - 1]
+        assert row.lemma == "ne"
+        assert [r.case for r in c.case()[line] if r.token == token] == [case]
+        assert row.person == ("" if case == "ablative" else "1")
+
+
+def test_reflexive_lemmas_are_the_pronominal_verbs_of_the_rule():
+    allowed = {"accorgersi", "addarsi", "avvedersi", "ingegnarsi", "inginocchiarsi", "lagnarsi",
+               "pentirsi", "raccorgersi", "vergognarsi"}
+    found = {part for name in api.canticles() for number in api.cantos(name)
+             for rows in api.canto(name, number).morph().values()
+             for row in rows for part in row.lemma.split("+") if part.endswith("rsi")}
+    assert found <= allowed

@@ -942,8 +942,8 @@
 {"line":132,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[132,4]}}
 {"line":132,"token":3,"word":"le","lemma":"lo","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[132,4]}}
 {"line":132,"token":4,"word":"ciglia","lemma":"ciglio","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[132,6]},"np":[{"start":3,"end":4,"order":0}]}
-{"line":132,"token":5,"word":"ne","lemma":"ne","pos":"pronoun","case":["ablative"],"dep":{"rel":"obl","head":[132,6]}}
-{"line":132,"token":6,"word":"minaccian","lemma":"minacciare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[131,6]},"predicate":[{"role":"subj","target":[131,5]},{"role":"obj","target":[132,7]},{"role":"obl:con","target":[132,4]},{"role":"obl","target":[132,5]}]}
+{"line":132,"token":5,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[132,6]}}
+{"line":132,"token":6,"word":"minaccian","lemma":"minacciare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[131,6]},"predicate":[{"role":"subj","target":[131,5]},{"role":"obj","target":[132,7]},{"role":"iobj","target":[132,5]},{"role":"obl:con","target":[132,4]}]}
 {"line":132,"token":7,"word":"duoli","lemma":"duolo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[132,6]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":133,"token":1,"word":"Ed","lemma":"e","pos":"conjunction","note":"euphonic","dep":{"rel":"cc","head":[133,2]},"checkpoint":true}
 {"line":133,"token":2,"word":"elli","lemma":"egli","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["nominative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":2,"order":0}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[133,6]},{"role":"obl:a","target":[133,4]}]}

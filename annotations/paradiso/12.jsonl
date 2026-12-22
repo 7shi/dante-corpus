@@ -156,7 +156,7 @@
 {"line":23,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[23,7]}}
 {"line":23,"token":5,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[23,7]}}
 {"line":23,"token":6,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[23,7]}}
-{"line":23,"token":7,"word":"fiammeggiarsi","lemma":"fiammeggiarsi","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[23,3]},"np":[{"start":7,"end":7,"order":1}]}
+{"line":23,"token":7,"word":"fiammeggiarsi","lemma":"fiammeggiare","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[23,3]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":24,"token":1,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[23,7]},"np":[{"start":1,"end":6,"order":0},{"start":1,"end":1,"order":1}]}
 {"line":24,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[24,3]}}
 {"line":24,"token":3,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[24,1]},"np":[{"start":3,"end":6,"order":2}]}

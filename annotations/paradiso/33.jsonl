@@ -265,8 +265,8 @@
 {"line":41,"token":2,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[41,4]}}
 {"line":41,"token":3,"word":"l'","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[41,4]}}
 {"line":41,"token":4,"word":"orator","lemma":"oratore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[41,1]},"np":[{"start":3,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
-{"line":41,"token":5,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[41,6]}}
-{"line":41,"token":6,"word":"dimostraro","lemma":"dimostrare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[40,2]},{"role":"ccomp","target":[42,6]},{"role":"obl","target":[41,5]}]}
+{"line":41,"token":5,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[41,6]}}
+{"line":41,"token":6,"word":"dimostraro","lemma":"dimostrare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[40,2]},{"role":"iobj","target":[41,5]},{"role":"ccomp","target":[42,6]}]}
 {"line":42,"token":1,"word":"quanto","lemma":"quanto","pos":"adverb","dep":{"rel":"mark","head":[42,7]}}
 {"line":42,"token":2,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[42,4]}}
 {"line":42,"token":3,"word":"devoti","lemma":"devoto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[42,4]}}
@@ -601,7 +601,7 @@
 {"line":88,"token":5,"word":"lor","lemma":"loro","pos":"adjective","number":"pl.","note":"apocope","dep":{"rel":"det:poss","head":[88,6]}}
 {"line":88,"token":6,"word":"costume","lemma":"costume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[88,1]},"np":[{"start":5,"end":6,"order":3},{"start":6,"end":6,"order":4}]}
 {"line":89,"token":1,"word":"quasi","lemma":"quasi","pos":"adverb","dep":{"rel":"advmod","head":[89,2]}}
-{"line":89,"token":2,"word":"conflati","lemma":"conflarsi","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"acl","head":[87,1]},"predicate":[{"role":"subj","target":[88,1]}]}
+{"line":89,"token":2,"word":"conflati","lemma":"conflare","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"acl","head":[87,1]},"predicate":[{"role":"subj","target":[88,1]}]}
 {"line":89,"token":3,"word":"insieme","lemma":"insieme","pos":"adverb","dep":{"rel":"advmod","head":[89,2]}}
 {"line":89,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[89,6]}}
 {"line":89,"token":5,"word":"tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"det","head":[89,6]}}

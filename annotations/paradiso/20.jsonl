@@ -938,7 +938,7 @@
 {"line":135,"token":5,"word":"li","lemma":"lo","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[135,6]}}
 {"line":135,"token":6,"word":"eletti","lemma":"eletto","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[135,2]},"np":[{"start":4,"end":6,"order":0},{"start":5,"end":6,"order":1}]}
 {"line":136,"token":1,"word":"ed","lemma":"e","pos":"conjunction","note":"euphonic","dep":{"rel":"cc","head":[136,3]}}
-{"line":136,"token":2,"word":"ènne","lemma":"essere+ne","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"contraction","case":["ablative"],"dep":{"rel":"cop","head":[136,3]},"np":[{"start":2,"end":2,"order":0,"text":"+ne"}],"predicate":[{"role":"subj","target":[136,6]},{"role":"attr","target":[136,3]},{"role":"obl","target":[136,2]}]}
+{"line":136,"token":2,"word":"ènne","lemma":"essere+ne","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"contraction","case":["dative"],"dep":{"rel":"cop","head":[136,3]},"np":[{"start":2,"end":2,"order":0,"text":"+ne"}],"predicate":[{"role":"subj","target":[136,6]},{"role":"iobj","target":[136,2]},{"role":"attr","target":[136,3]}]}
 {"line":136,"token":3,"word":"dolce","lemma":"dolce","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[133,4]}}
 {"line":136,"token":4,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[136,5]}}
 {"line":136,"token":5,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"amod","head":[136,6]}}

@@ -368,7 +368,7 @@ Once the unit's predicate set is complete, collect each predicate's participants
 
 #### Rule `D7`: `core_and_clausal_arguments`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **19,808** occurrences | **Change in Violations When Disabled**: 11,810 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **19,850** occurrences | **Change in Violations When Disabled**: 11,852 violations
 - **Formal Condition**: `xcomp -> xcomp if predicate else attr, ccomp -> ccomp if predicate else obj`
 - **Specification**: Map core and clausal UD dependents onto skeleton roles: merge active, passive, and clausal subjects (nsubj, nsubj:pass, csubj, csubj:pass) into subj; keep obj and iobj (subject to D12 case check) and legacy attr; and after redirecting clausal targets to promoted copulas via D3, keep xcomp/ccomp when the target is in the unit's predicate set or demote non-predicate targets from xcomp to attr and from ccomp to obj.
 - **Recorded examples**:
@@ -379,7 +379,7 @@ Once the unit's predicate set is complete, collect each predicate's participants
 
 #### Rule `D8`: `prepositional_oblique_qualification`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **9,222** occurrences | **Change in Violations When Disabled**: 9,223 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **9,183** occurrences | **Change in Violations When Disabled**: 9,184 violations
 - **Formal Condition**: `deprel in {obl, obl:agent} -> obl:<prep_lemma> (via case child) or bare obl`
 - **Specification**: Turn UD oblique dependents (obl and passive agent obl:agent) into preposition-qualified skeleton roles: inspect the oblique token's earliest preposition child (deprel=case), take its base lemma before '+' (e.g., articulated 'Nel' = 'in+il' -> 'in') normalized via N4 to produce obl:<lemma> (such as obl:in or obl:per), or emit bare obl when no case preposition is attached.
 - **Recorded examples**:
@@ -488,7 +488,7 @@ Curated annotations often name the concrete in-unit subject of a finite pro-drop
 
 #### Rule `S1`: `pro_drop_referent_resolution`
 
-- **Category**: `subject_authority` | **Corpus Firing Count**: **353** occurrences | **Change in Violations When Disabled**: 706 violations
+- **Category**: `subject_authority` | **Corpus Firing Count**: **351** occurrences | **Change in Violations When Disabled**: 702 violations
 - **Formal Condition**: `derived subj == (0, 0) licensed to resolve to concrete in-unit nominal/pronoun unless subject_agreement == 'disagree'`
 - **Specification**: When mechanical derivation yields a finite pro-drop null subject subj=(0, 0) (via D14), S1 licenses the accepted annotation to leave it omitted/null or to resolve it to a concrete nominal or pronoun token in the same parse unit, provided that token is not a function word (such as mark, det, or advmod) and does not clash in person or number agreement with the finite verb.
 - **Recorded examples**:
@@ -499,7 +499,7 @@ Curated annotations often name the concrete in-unit subject of a finite pro-drop
 
 #### Rule `S2`: `non_finite_control_resolution`
 
-- **Category**: `subject_authority` | **Corpus Firing Count**: **576** occurrences | **Change in Violations When Disabled**: 1,545 violations
+- **Category**: `subject_authority` | **Corpus Firing Count**: **574** occurrences | **Change in Violations When Disabled**: 1,542 violations
 - **Formal Condition**: `non-finite xcomp/advcl/ccomp inherits controller from matrix {subj, obj, iobj, obl, +pronoun}`
 - **Specification**: Non-finite predicates (infinitives, gerunds, adverbial participles in xcomp, advcl, or ccomp) normally carry no overt subject child and receive no D14 pro-drop slot. S2 walks upward through governing matrix predicates to collect potential controllers (matrix subj, obj, iobj, obliques, and fused verb+pronoun hosts) and licenses a curated subject matching any reachable controller (or equivalent under N1/N2, or left open when the matrix controller itself is an unresolved null subject).
 - **Recorded examples**:
@@ -521,7 +521,7 @@ Curated annotations often name the concrete in-unit subject of a finite pro-drop
 
 #### Rule `S4`: `coordinate_agreement_override`
 
-- **Category**: `subject_authority` | **Corpus Firing Count**: **234** occurrences | **Change in Violations When Disabled**: 394 violations
+- **Category**: `subject_authority` | **Corpus Firing Count**: **233** occurrences | **Change in Violations When Disabled**: 392 violations
 - **Formal Condition**: `subject_agreement == 'disagree' or donor_predicate_disagrees -> drop D13 inherited subj`
 - **Specification**: Coordinated clauses in Dante frequently switch grammatical person or number mid-sentence without repeating a pronoun ('e cominciommi a dir [3sg] ... e temo [1sg]' at Inferno 2:56–64). When D13 mechanically propagates an earlier subject onto a conj verb whose person/number clashes with that subject or with the donor verb, S4 cancels the inherited subject and licenses a null/omitted subject (or keeps the citation if only the donor verb clashed while the target verb agrees).
 - **Recorded examples**:
@@ -634,7 +634,7 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 
 #### Rule `V5`: `reflexive_clitic_subject_gate`
 
-- **Category**: `membership` | **Corpus Firing Count**: **11,765** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `membership` | **Corpus Firing Count**: **11,762** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `overt subject + expl prefix + (missing case table or reflexive prefix) -> violation`
 - **Specification**: Forbid citing a reflexive clitic token (attached in UD as expl, expl:pass, or expl:impers with a reflexive case slot, such as 'mi', 'ti', or passive/impersonal 'si') as an overt grammatical subject; if no case table is provided, reject all expl-prefixed tokens as subjects.
 - **Recorded examples**:
@@ -655,8 +655,8 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 | `D4` | `secondary_xcomp_filter` | `derivation` | 1.1 | 507 | 509 | `inferno 1:51.7` |
 | `D5` | `connective_and_orphan_filter` | `derivation` | 1.1 | 11 | 1 | `inferno 19:114.4` |
 | `D6` | `coordinate_predicate_promotion` | `derivation` | 1.1 | 2,994 | 414 | `inferno 1:9.1` |
-| `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,808 | 11,810 | `inferno 1:3.4` |
-| `D8` | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,222 | 9,223 | `inferno 1:1.2` |
+| `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,850 | 11,852 | `inferno 1:3.4` |
+| `D8` | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,183 | 9,184 | `inferno 1:1.2` |
 | `D9` | `auxiliary_stranded_arguments` | `derivation` | 1.2 | 2 | 2 | `inferno 16:105.4` |
 | `D10` | `fused_enclitic_arguments` | `derivation` | 1.2 | 415 | 416 | `inferno 1:59.2` |
 | `D11` | `expletive_clitic_participants` | `derivation` | 1.2 | 50 | 50 | `inferno 3:118.2` |
@@ -665,10 +665,10 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 | `D14` | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,108 | 88 | `inferno 1:2.2` |
 | `D15` | `gapped_conjunct_remnants` | `derivation` | 1.3 | 25 | 34 | `inferno 11:36.1` |
 | `D16` | `gapped_remnant_case_claim` | `derivation` | 1.3 | 8 | 4 | `inferno 19:114.4` |
-| `S1` | `pro_drop_referent_resolution` | `subject_authority` | 2.1 | 353 | 706 | `inferno 1:121.8` |
-| `S2` | `non_finite_control_resolution` | `subject_authority` | 2.1 | 576 | 1,545 | `inferno 1:23.1` |
+| `S1` | `pro_drop_referent_resolution` | `subject_authority` | 2.1 | 351 | 702 | `inferno 1:121.8` |
+| `S2` | `non_finite_control_resolution` | `subject_authority` | 2.1 | 574 | 1,542 | `inferno 1:23.1` |
 | `S3` | `adnominal_participle_subject` | `subject_authority` | 2.1 | 151 | 208 | `inferno 1:17.1` |
-| `S4` | `coordinate_agreement_override` | `subject_authority` | 2.1 | 234 | 394 | `inferno 2:56.2` |
+| `S4` | `coordinate_agreement_override` | `subject_authority` | 2.1 | 233 | 392 | `inferno 2:56.2` |
 | `N1` | `coordination_head_collapse` | `normalization` | 2.2 | 519 | 7 | `inferno 1:68.6` |
 | `N2` | `np_head_equivalence` | `normalization` | 2.2 | 3 | 3 | `purgatorio 30:25.5` |
 | `N3` | `multiword_preposition_stack` | `normalization` | 2.2 | 158 | 0 | `inferno 4:7.4` |
@@ -677,4 +677,4 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 | `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,221 | 0 | `inferno 1:1.2` |
 | `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 32,979 | 0 | `inferno 1:1.2` |
 | `V4` | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 3 | 3 | `inferno 16:111.1` |
-| `V5` | `reflexive_clitic_subject_gate` | `membership` | 3.1 | 11,765 | 0 | `inferno 1:3.4` |
+| `V5` | `reflexive_clitic_subject_gate` | `membership` | 3.1 | 11,762 | 0 | `inferno 1:3.4` |

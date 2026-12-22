@@ -56,9 +56,9 @@
 {"line":8,"token":3,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[8,8]}}
 {"line":8,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[8,8]}}
 {"line":8,"token":5,"word":"Tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[8,8]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":8,"token":6,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[8,8]}}
+{"line":8,"token":6,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[8,8]}}
 {"line":8,"token":7,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[8,8]}}
-{"line":8,"token":8,"word":"offerse","lemma":"offrire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[8,1]},"predicate":[{"role":"subj","target":[8,5]},{"role":"obj","target":[8,7]},{"role":"obl","target":[8,6]}]}
+{"line":8,"token":8,"word":"offerse","lemma":"offrire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[8,1]},"predicate":[{"role":"subj","target":[8,5]},{"role":"obj","target":[8,7]},{"role":"iobj","target":[8,6]}]}
 {"line":9,"token":1,"word":"Oh","lemma":"oh","pos":"interjection","dep":{"rel":"discourse","head":[9,3]},"checkpoint":true}
 {"line":9,"token":2,"word":"quanto","lemma":"quanto","pos":"adverb","dep":{"rel":"advmod","head":[9,3]}}
 {"line":9,"token":3,"word":"tarda","lemma":"tardare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[9,9]},{"role":"obl:a","target":[9,5]}]}

@@ -271,7 +271,7 @@
 {"line":40,"token":7,"word":"il","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","note":"clitic","case":["accusative"],"dep":{"rel":"obj","head":[40,8]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":40,"token":8,"word":"narro","lemma":"narrare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[40,3]},"predicate":[{"role":"subj","target":[40,2]},{"role":"obj","target":[40,7]}]}
 {"line":41,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[41,2]}}
-{"line":41,"token":2,"word":"darne","lemma":"dare+ne","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["ablative"],"dep":{"rel":"xcomp","head":[41,6]},"np":[{"start":2,"end":2,"order":0,"text":"+ne"}],"predicate":[{"role":"subj","target":[41,5]},{"role":"obj","target":[41,3]},{"role":"obl","target":[41,2]}]}
+{"line":41,"token":2,"word":"darne","lemma":"dare+ne","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["dative"],"dep":{"rel":"xcomp","head":[41,6]},"np":[{"start":2,"end":2,"order":0,"text":"+ne"}],"predicate":[{"role":"obj","target":[41,3]},{"role":"iobj","target":[41,2]}]}
 {"line":41,"token":3,"word":"tempo","lemma":"tempo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[41,2]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":41,"token":4,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[41,6]}}
 {"line":41,"token":5,"word":"stelle","lemma":"stella","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[40,3]},"np":[{"start":5,"end":6,"order":2}]}

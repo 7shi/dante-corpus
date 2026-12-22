@@ -676,8 +676,8 @@
 {"line":101,"token":1,"word":"tutto","lemma":"tutto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[100,8]}}
 {"line":101,"token":2,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[101,3]}}
 {"line":101,"token":3,"word":"amor","lemma":"amore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[100,8]},"np":[{"start":3,"end":3,"order":0}]}
-{"line":101,"token":4,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[101,5]}}
-{"line":101,"token":5,"word":"farà","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[100,3]},{"role":"obj","target":[101,7]},{"role":"obl","target":[101,4]}]}
+{"line":101,"token":4,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[101,5]}}
+{"line":101,"token":5,"word":"farà","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[100,3]},{"role":"obj","target":[101,7]},{"role":"iobj","target":[101,4]}]}
 {"line":101,"token":6,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","note":"archaic","dep":{"rel":"det","head":[101,7]}}
 {"line":101,"token":7,"word":"grazia","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[101,5]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":102,"token":1,"word":"però","lemma":"però","pos":"conjunction","note":"archaic","dep":{"rel":"advmod","head":[102,8]},"checkpoint":true}

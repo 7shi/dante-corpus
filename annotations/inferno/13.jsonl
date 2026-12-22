@@ -412,7 +412,7 @@
 {"line":57,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[57,6]}}
 {"line":57,"token":6,"word":"ragionar","lemma":"ragionare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[57,8]},"predicate":[{"role":"","target":[0,0]}]}
 {"line":57,"token":7,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[57,8]}}
-{"line":57,"token":8,"word":"inveschi","lemma":"inveschiarsi","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[56,9]},"predicate":[{"role":"subj","target":[57,2]},{"role":"xcomp","target":[57,6]}]}
+{"line":57,"token":8,"word":"inveschi","lemma":"inveschiare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[56,9]},"predicate":[{"role":"subj","target":[57,2]},{"role":"xcomp","target":[57,6]}]}
 {"line":58,"token":1,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[58,3]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":58,"token":2,"word":"son","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[58,3]},"predicate":[{"role":"subj","target":[58,1]},{"role":"attr","target":[58,3]}]}
 {"line":58,"token":3,"word":"colui","lemma":"colui","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":3,"end":8,"order":1}],"entities":[{"end":[59,4],"type":"periphrasis","category":"PERSON","canonical":"Pier della Vigna","order":0}]}
@@ -630,7 +630,7 @@
 {"line":87,"token":4,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["dative"],"dep":{"rel":"iobj","head":[87,5]}}
 {"line":87,"token":5,"word":"piaccia","lemma":"piacere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[85,7]},"predicate":[{"role":"subj","target":[88,2]},{"role":"iobj","target":[87,4]}]}
 {"line":88,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[88,2]}}
-{"line":88,"token":2,"word":"dirne","lemma":"dire+ne","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["ablative"],"dep":{"rel":"csubj","head":[87,5]},"np":[{"start":2,"end":2,"order":0,"text":"+ne"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[88,7]},{"role":"obl","target":[88,2]}]}
+{"line":88,"token":2,"word":"dirne","lemma":"dire+ne","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["dative"],"dep":{"rel":"csubj","head":[87,5]},"np":[{"start":2,"end":2,"order":0,"text":"+ne"}],"predicate":[{"role":"iobj","target":[88,2]},{"role":"ccomp","target":[88,7]}]}
 {"line":88,"token":3,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"mark","head":[88,7]}}
 {"line":88,"token":4,"word":"l'","lemma":"la","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[88,5]}}
 {"line":88,"token":5,"word":"anima","lemma":"anima","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[88,7]},"np":[{"start":4,"end":5,"order":1}]}

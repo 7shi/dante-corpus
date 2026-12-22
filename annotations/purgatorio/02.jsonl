@@ -411,7 +411,7 @@
 {"line":59,"token":6,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[59,8]}}
 {"line":59,"token":7,"word":"voi","lemma":"voi","pos":"pronoun","number":"pl.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[59,8]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":59,"token":8,"word":"sapete","lemma":"sapere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[60,1]},"predicate":[{"role":"subj","target":[59,7]}]}
-{"line":60,"token":1,"word":"mostratene","lemma":"mostrare+ne","pos":"verb+pronoun","number":"pl.","person":"2","tense":"present","mood":"imperative","note":"enclitic","case":["ablative"],"dep":{"rel":"ccomp","head":[59,3]},"np":[{"start":1,"end":1,"order":0,"text":"+ne"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[60,3]},{"role":"obl","target":[60,1]}]}
+{"line":60,"token":1,"word":"mostratene","lemma":"mostrare+ne","pos":"verb+pronoun","number":"pl.","person":"2","tense":"present","mood":"imperative","note":"enclitic","case":["dative"],"dep":{"rel":"ccomp","head":[59,3]},"np":[{"start":1,"end":1,"order":0,"text":"+ne"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[60,3]},{"role":"iobj","target":[60,1]}]}
 {"line":60,"token":2,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[60,3]}}
 {"line":60,"token":3,"word":"via","lemma":"via","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[60,1]},"np":[{"start":2,"end":7,"order":1},{"start":2,"end":3,"order":2}]}
 {"line":60,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[60,5]}}
@@ -457,8 +457,8 @@
 {"line":66,"token":2,"word":"lo","lemma":"lo","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[66,3]}}
 {"line":66,"token":3,"word":"salire","lemma":"salire","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[66,6]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":66,"token":4,"word":"omai","lemma":"ormai","pos":"adverb","dep":{"rel":"advmod","head":[66,6]}}
-{"line":66,"token":5,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[66,6]}}
-{"line":66,"token":6,"word":"parrà","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"advcl","head":[65,7]},"predicate":[{"role":"subj","target":[66,3]},{"role":"attr","target":[66,7]},{"role":"obl","target":[66,5]}]}
+{"line":66,"token":5,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[66,6]}}
+{"line":66,"token":6,"word":"parrà","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"advcl","head":[65,7]},"predicate":[{"role":"subj","target":[66,3]},{"role":"iobj","target":[66,5]},{"role":"attr","target":[66,7]}]}
 {"line":66,"token":7,"word":"gioco","lemma":"gioco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[66,6]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":67,"token":1,"word":"L'","lemma":"le","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[67,2]},"checkpoint":true}
 {"line":67,"token":2,"word":"anime","lemma":"anima","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[69,2]},"np":[{"start":1,"end":8,"order":0},{"start":1,"end":2,"order":1}]}

@@ -279,6 +279,9 @@ def test_clitic_features_adverbial_readings_by_case():
     assert morph.clitic_features("vi", "locative") == ("", "", "")
     assert morph.clitic_features("ci", "locative") == ("", "", "")
     assert morph.clitic_features("ci", "accusative") == ("1", "pl.", "")
+    assert morph.clitic_features("ne", "ablative") == ("", "", "")
+    assert morph.clitic_features("ne", "accusative") == ("1", "pl.", "")
+    assert morph.clitic_features("ne", "dative") == ("1", "pl.", "")
     # a case never empties a personal-only clitic
     assert morph.clitic_features("mi", "locative") == ("1", "sg.", "")
 

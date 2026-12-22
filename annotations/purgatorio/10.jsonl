@@ -720,7 +720,7 @@
 {"line":101,"token":4,"word":"molte","lemma":"molto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[101,5]}}
 {"line":101,"token":5,"word":"genti","lemma":"gente","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[100,5]},"np":[{"start":4,"end":5,"order":2},{"start":5,"end":5,"order":3}]}
 {"line":102,"token":1,"word":"questi","lemma":"questo","pos":"pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[102,3]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":102,"token":2,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obj","head":[102,3]}}
+{"line":102,"token":2,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[102,3]}}
 {"line":102,"token":3,"word":"'nvïeranno","lemma":"inviare","pos":"verb","number":"pl.","person":"3","tense":"future","mood":"indicative","note":"elision","dep":{"rel":"conj","head":[100,5]},"predicate":[{"role":"subj","target":[102,1]},{"role":"obj","target":[102,2]},{"role":"obl:a","target":[102,7]}]}
 {"line":102,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[102,7]}}
 {"line":102,"token":5,"word":"li","lemma":"lo","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[102,7]}}

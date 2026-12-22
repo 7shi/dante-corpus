@@ -296,7 +296,7 @@
 {"line":41,"token":5,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","note":"possessive","dep":{"rel":"det:poss","head":[41,6]}}
 {"line":41,"token":6,"word":"cor","lemma":"cuore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[41,8]},"np":[{"start":4,"end":6,"order":2},{"start":5,"end":6,"order":3}]}
 {"line":41,"token":7,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive elision","case":["reflexive"],"dep":{"rel":"expl","head":[41,8]}}
-{"line":41,"token":8,"word":"annunziava","lemma":"annunziarsi","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"acl:relcl","head":[41,2]},"predicate":[{"role":"subj","target":[41,6]},{"role":"obj","target":[41,3]}]}
+{"line":41,"token":8,"word":"annunziava","lemma":"annunziare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"acl:relcl","head":[41,2]},"predicate":[{"role":"subj","target":[41,6]},{"role":"obj","target":[41,3]}]}
 {"line":42,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[42,7]}}
 {"line":42,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[42,4]}}
 {"line":42,"token":3,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[42,4]}}
@@ -316,10 +316,10 @@
 {"line":44,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[44,7]}}
 {"line":44,"token":2,"word":"'l","lemma":"lo","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[44,3]}}
 {"line":44,"token":3,"word":"cibo","lemma":"cibo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj:pass","head":[44,7]},"np":[{"start":2,"end":3,"order":0}]}
-{"line":44,"token":4,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[44,7]}}
+{"line":44,"token":4,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[44,7]}}
 {"line":44,"token":5,"word":"solëa","lemma":"solere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"aux","head":[44,6]}}
 {"line":44,"token":6,"word":"essere","lemma":"essere","pos":"verb","mood":"infinitive","dep":{"rel":"aux:pass","head":[44,7]}}
-{"line":44,"token":7,"word":"addotto","lemma":"addurre","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[43,6]},"predicate":[{"role":"subj","target":[44,3]},{"role":"obl","target":[44,1]},{"role":"obl","target":[44,4]}]}
+{"line":44,"token":7,"word":"addotto","lemma":"addurre","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[43,6]},"predicate":[{"role":"subj","target":[44,3]},{"role":"iobj","target":[44,4]},{"role":"obl","target":[44,1]}]}
 {"line":45,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[45,6]}}
 {"line":45,"token":2,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[45,4]}}
 {"line":45,"token":3,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[45,4]}}
@@ -445,8 +445,8 @@
 {"line":62,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[62,5]}}
 {"line":62,"token":5,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[62,3]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":62,"token":6,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[62,8]},"np":[{"start":6,"end":6,"order":2}]}
-{"line":62,"token":7,"word":"ne","lemma":"ne","pos":"pronoun","case":["ablative"],"dep":{"rel":"obl","head":[62,8]},"np":[{"start":7,"end":7,"order":3}]}
-{"line":62,"token":8,"word":"vestisti","lemma":"vestire","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[61,6]},"predicate":[{"role":"subj","target":[62,6]},{"role":"obj","target":[63,3]},{"role":"obl","target":[62,7]}]}
+{"line":62,"token":7,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[62,8]},"np":[{"start":7,"end":7,"order":3}]}
+{"line":62,"token":8,"word":"vestisti","lemma":"vestire","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[61,6]},"predicate":[{"role":"subj","target":[62,6]},{"role":"obj","target":[63,3]},{"role":"iobj","target":[62,7]}]}
 {"line":63,"token":1,"word":"queste","lemma":"questo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[63,3]}}
 {"line":63,"token":2,"word":"misere","lemma":"misero","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[63,3]}}
 {"line":63,"token":3,"word":"carni","lemma":"carne","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[62,8]},"np":[{"start":1,"end":3,"order":0}]}

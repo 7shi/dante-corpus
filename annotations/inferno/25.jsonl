@@ -423,7 +423,7 @@
 {"line":57,"token":7,"word":"la","lemma":"la","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[57,8]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":57,"token":8,"word":"ritese","lemma":"ritendere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[52,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[57,7]},{"role":"obl:per","target":[57,5]}]}
 {"line":58,"token":1,"word":"Ellera","lemma":"ella","pos":"pronoun","gender":"f.","number":"sg.","person":"3","note":"archaic","case":["nominative"],"dep":{"rel":"nsubj","head":[58,2]},"np":[{"start":1,"end":2,"order":0},{"start":1,"end":1,"order":1}],"checkpoint":true}
-{"line":58,"token":2,"word":"abbarbicata","lemma":"abbarbicarsi","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]}}
+{"line":58,"token":2,"word":"abbarbicata","lemma":"abbarbicato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]}}
 {"line":58,"token":3,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[58,2]}}
 {"line":58,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[58,2]}}
 {"line":58,"token":5,"word":"fue","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[58,2]},"predicate":[{"role":"subj","target":[58,1]},{"role":"attr","target":[58,2]},{"role":"obl:a","target":[59,2]}]}
@@ -517,8 +517,8 @@
 {"line":70,"token":6,"word":"un","lemma":"uno","pos":"numeral","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[70,7]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":70,"token":7,"word":"divenuti","lemma":"divenire","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[70,5]},{"role":"obj","target":[70,6]}]}
 {"line":71,"token":1,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[71,3]}}
-{"line":71,"token":2,"word":"n'","lemma":"ne","pos":"pronoun","number":"sg.","note":"elision","case":["ablative"],"dep":{"rel":"obl","head":[71,3]}}
-{"line":71,"token":3,"word":"apparver","lemma":"apparire","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[70,7]},"predicate":[{"role":"subj","target":[71,5]},{"role":"obl","target":[71,2]},{"role":"obl:in","target":[72,3]}]}
+{"line":71,"token":2,"word":"n'","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","note":"elision","case":["dative"],"dep":{"rel":"iobj","head":[71,3]}}
+{"line":71,"token":3,"word":"apparver","lemma":"apparire","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[70,7]},"predicate":[{"role":"subj","target":[71,5]},{"role":"iobj","target":[71,2]},{"role":"obl:in","target":[72,3]}]}
 {"line":71,"token":4,"word":"due","lemma":"due","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[71,5]}}
 {"line":71,"token":5,"word":"figure","lemma":"figura","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[71,3]},"np":[{"start":4,"end":6,"order":0}]}
 {"line":71,"token":6,"word":"miste","lemma":"misto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[71,5]}}

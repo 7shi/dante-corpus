@@ -439,7 +439,7 @@
 {"line":61,"token":5,"word":"Ausonia","lemma":"Ausonia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[61,3]},"np":[{"start":5,"end":5,"order":3}],"entities":[{"end":[61,5],"type":"proper","category":"PLACE","canonical":"Italia","order":1}]}
 {"line":61,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[61,8]}}
 {"line":61,"token":7,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[61,8]}}
-{"line":61,"token":8,"word":"imborga","lemma":"imborgarsi","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[61,3]},"predicate":[{"role":"subj","target":[61,6]},{"role":"obl:di","target":[62,2]}]}
+{"line":61,"token":8,"word":"imborga","lemma":"imborgare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[61,3]},"predicate":[{"role":"subj","target":[61,6]},{"role":"obl:di","target":[62,2]}]}
 {"line":62,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[62,2]},"checkpoint":true}
 {"line":62,"token":2,"word":"Bari","lemma":"Bari","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[61,8]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[62,2],"type":"proper","category":"PLACE","canonical":"Bari","order":0}]}
 {"line":62,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[62,5]}}

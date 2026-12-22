@@ -154,7 +154,7 @@ def formal_feature_violations(row: "MorphRow") -> list[str]:
 # Pronoun lemma convention (clitic form). An atonic clitic is lemmatized to its canonical clitic
 # form, whatever its surface allomorph: `m'`/`me` (in `me ne`) -> `mi`, `te lo` -> `ti`,
 # `se ne` -> `si`, `ce`/`ve` -> `ci`/`vi`, Dante's dative `li`/`i` -> `gli`, accusative `il` -> `lo`,
-# `ne` meaning *us* -> `ci`. A tonic oblique keeps its own form (`me`, `te`, `sé`, `noi`, `voi`,
+# `ne` keeps `ne` whether partitive or *us* (not a variant of `ci`; its case tells). A tonic oblique keeps its own form (`me`, `te`, `sé`, `noi`, `voi`,
 # also in `meco` = `me+con`), and a subject pronoun its nominative (`io`, `tu`, `egli`). Person and
 # case are therefore not in the lemma: `clitic_features` and the case view supply them.
 ATONIC_CLITIC_LEMMAS = frozenset({"mi", "ti", "ci", "vi", "si", "lo", "la", "li", "le", "gli",
@@ -202,8 +202,8 @@ def pronoun_lemma_violations(row: "MorphRow") -> list[str]:
 # `pronoun_lemma_violations`) -> lexical (person, number, gender). A fused
 # token's stored features are its verbal host's (`feature_violations`); its enclitics' features
 # are recovered from the decomposed lemma here instead of from extra columns. Readings the form
-# leaves open stay empty: reflexive `si`/`sé` takes its antecedent's number, `ne` is partitive or
-# first plural, `ci`/`vi` locative or personal (the case view tells them apart: see `clitic_features`).
+# leaves open stay empty: reflexive `si`/`sé` takes its antecedent's number. `ne` is partitive or
+# first plural and `ci`/`vi` locative or personal: the case view tells them apart (`clitic_features`).
 _CLITIC_FEATURES: dict[str, tuple[str, str, str]] = {
     "mi": ("1", "sg.", ""), "me": ("1", "sg.", ""),
     "ti": ("2", "sg.", ""), "te": ("2", "sg.", ""),
@@ -228,12 +228,14 @@ def clitic_features(lemma_part: str, case: str = "") -> tuple[str, str, str]:
 
     `lemma_part` is one `+`-separated component (`mi` of `rispondere+mi`). Unknown lemmas give
     `("", "", "")`. With the component's case value, a locative/ablative/genitive `ci`, `vi`,
-    or `ne` (adverbial *there*, *thence*) also gives empty features, and a dative `le`
-    (*dille*, to her) is singular where the accusative is plural.
+    or `ne` (adverbial *there*, *thence*) also gives empty features, an accusative or dative
+    `ne` is *us*, and a dative `le` (*dille*, to her) is singular where the accusative is plural.
     """
     part = lemma_part.strip().lower()
     if part == "le" and case == "dative":
         return ("3", "sg.", "f.")
+    if part == "ne" and case in ("accusative", "dative"):
+        return ("1", "pl.", "")
     if part in ("ci", "vi", "ne") and case in NON_PERSONAL_CASES:
         return ("", "", "")
     return _CLITIC_FEATURES.get(part, ("", "", ""))

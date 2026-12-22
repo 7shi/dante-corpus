@@ -645,8 +645,8 @@
 {"line":89,"token":6,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","case":["dative"],"dep":{"rel":"obl","head":[89,1]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":89,"token":7,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[90,2]}}
 {"line":89,"token":8,"word":"dianzi","lemma":"dianzi","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[90,2]}}
-{"line":90,"token":1,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obj","head":[90,2]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":90,"token":2,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[89,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[90,1]},{"role":"ccomp","target":[90,3]}]}
+{"line":90,"token":1,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[90,2]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":90,"token":2,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[89,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[90,1]},{"role":"ccomp","target":[90,3]}]}
 {"line":90,"token":3,"word":"Andate","lemma":"andare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[90,2]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":90,"token":4,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[90,3]}}
 {"line":90,"token":5,"word":"quivi","lemma":"quivi","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[90,6]}}
@@ -688,7 +688,7 @@
 {"line":96,"token":1,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[96,4]}}
 {"line":96,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[96,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":96,"token":3,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[96,4]}}
-{"line":96,"token":4,"word":"specchiai","lemma":"specchiarsi","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[95,5]},"predicate":[{"role":"subj","target":[96,2]},{"role":"obl:in","target":[96,6]}]}
+{"line":96,"token":4,"word":"specchiai","lemma":"specchiare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[95,5]},"predicate":[{"role":"subj","target":[96,2]},{"role":"obl:in","target":[96,6]}]}
 {"line":96,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[96,6]}}
 {"line":96,"token":6,"word":"esso","lemma":"esso","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[96,4]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":96,"token":7,"word":"qual","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"xcomp","head":[96,9]}}

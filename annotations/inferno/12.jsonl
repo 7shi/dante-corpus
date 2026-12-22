@@ -676,7 +676,7 @@
 {"line":92,"token":5,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[92,6]}}
 {"line":92,"token":6,"word":"selvaggia","lemma":"selvaggio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[92,7]}}
 {"line":92,"token":7,"word":"strada","lemma":"strada","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[91,8]},"np":[{"start":5,"end":7,"order":3},{"start":7,"end":7,"order":4}]}
-{"line":93,"token":1,"word":"danne","lemma":"dare+ne","pos":"verb+pronoun","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"contraction","case":["ablative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+ne"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[93,2]},{"role":"obl:per","target":[91,4]},{"role":"obl","target":[93,1]}]}
+{"line":93,"token":1,"word":"danne","lemma":"dare+ne","pos":"verb+pronoun","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"contraction","case":["dative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+ne"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[93,2]},{"role":"iobj","target":[93,1]},{"role":"obl:per","target":[91,4]}]}
 {"line":93,"token":2,"word":"un","lemma":"uno","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[93,1]},"np":[{"start":2,"end":4,"order":1}]}
 {"line":93,"token":3,"word":"de'","lemma":"di+i","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[93,4]}}
 {"line":93,"token":4,"word":"tuoi","lemma":"tuo","pos":"pronoun","gender":"m.","number":"pl.","case":["genitive"],"dep":{"rel":"nmod","head":[93,2]},"np":[{"start":4,"end":4,"order":2}]}
@@ -688,8 +688,8 @@
 {"line":93,"token":10,"word":"provo","lemma":"prova","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[93,8]},"np":[{"start":10,"end":10,"order":5}]}
 {"line":94,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[94,4]}}
 {"line":94,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[94,4]}}
-{"line":94,"token":3,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obj","head":[94,4]},"np":[{"start":3,"end":3,"order":0}]}
-{"line":94,"token":4,"word":"mostri","lemma":"mostrare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[93,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[94,3]}]}
+{"line":94,"token":3,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[94,4]},"np":[{"start":3,"end":3,"order":0}]}
+{"line":94,"token":4,"word":"mostri","lemma":"mostrare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[93,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[94,3]}]}
 {"line":94,"token":5,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[94,4]}}
 {"line":94,"token":6,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"mark","head":[94,8]}}
 {"line":94,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[94,8]}}

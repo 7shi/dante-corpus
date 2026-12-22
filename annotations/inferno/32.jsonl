@@ -395,7 +395,7 @@
 {"line":54,"token":4,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[54,5]}}
 {"line":54,"token":5,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[54,7]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":54,"token":6,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[54,7]}}
-{"line":54,"token":7,"word":"specchi","lemma":"specchiarsi","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[54,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[54,5]}]}
+{"line":54,"token":7,"word":"specchi","lemma":"specchiare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[54,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[54,5]}]}
 {"line":55,"token":1,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[55,3]}}
 {"line":55,"token":2,"word":"vuoi","lemma":"volere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[55,3]}}
 {"line":55,"token":3,"word":"saper","lemma":"sapere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[57,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[55,5]}]}

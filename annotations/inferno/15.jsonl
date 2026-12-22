@@ -37,7 +37,7 @@
 {"line":5,"token":5,"word":"'nver'","lemma":"inverso","pos":"preposition","note":"contraction","dep":{"rel":"case","head":[5,6]}}
 {"line":5,"token":6,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[5,8]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":5,"token":7,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[5,8]}}
-{"line":5,"token":8,"word":"avventa","lemma":"avventarsi","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[5,3]},"predicate":[{"role":"subj","target":[5,4]},{"role":"obl:in","target":[5,6]}]}
+{"line":5,"token":8,"word":"avventa","lemma":"avventare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[5,3]},"predicate":[{"role":"subj","target":[5,4]},{"role":"obl:in","target":[5,6]}]}
 {"line":6,"token":1,"word":"fanno","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[10,3]},"predicate":[{"role":"subj","target":[4,2]},{"role":"obj","target":[6,3]},{"role":"obl:tra","target":[4,4]}]}
 {"line":6,"token":2,"word":"lo","lemma":"lo","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[6,3]}}
 {"line":6,"token":3,"word":"schermo","lemma":"schermo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[6,1]},"np":[{"start":2,"end":3,"order":0}]}
@@ -269,7 +269,7 @@
 {"line":38,"token":6,"word":"cent'","lemma":"cento","pos":"numeral","gender":"m.","number":"pl.","note":"elision","dep":{"rel":"nummod","head":[38,7]}}
 {"line":38,"token":7,"word":"anni","lemma":"anno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[38,4]},"np":[{"start":6,"end":7,"order":0}]}
 {"line":39,"token":1,"word":"sanz'","lemma":"senza","pos":"preposition","note":"elision","dep":{"rel":"mark","head":[39,2]}}
-{"line":39,"token":2,"word":"arrostarsi","lemma":"arrostarsi","pos":"verb","mood":"infinitive","note":"reflexive","dep":{"rel":"advcl","head":[38,4]}}
+{"line":39,"token":2,"word":"arrostarsi","lemma":"arrostare","pos":"verb","mood":"infinitive","note":"reflexive","dep":{"rel":"advcl","head":[38,4]}}
 {"line":39,"token":3,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[39,7]}}
 {"line":39,"token":4,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[39,5]}}
 {"line":39,"token":5,"word":"foco","lemma":"fuoco","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[39,7]},"np":[{"start":4,"end":5,"order":0}]}
@@ -491,7 +491,7 @@
 {"line":69,"token":5,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[69,8]}}
 {"line":69,"token":6,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[69,8]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":69,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[69,8]}}
-{"line":69,"token":8,"word":"forbi","lemma":"forbirsi","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"reflexive","dep":{"rel":"ccomp","head":[69,4]},"predicate":[{"role":"subj","target":[69,6]},{"role":"obj","target":[69,7]},{"role":"obl:da","target":[69,3]}]}
+{"line":69,"token":8,"word":"forbi","lemma":"forbire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"reflexive","dep":{"rel":"ccomp","head":[69,4]},"predicate":[{"role":"subj","target":[69,6]},{"role":"obj","target":[69,7]},{"role":"obl:da","target":[69,3]}]}
 {"line":70,"token":1,"word":"La","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[70,3]},"checkpoint":true}
 {"line":70,"token":2,"word":"tua","lemma":"tuo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[70,3]}}
 {"line":70,"token":3,"word":"fortuna","lemma":"fortuna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[70,7]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1}]}

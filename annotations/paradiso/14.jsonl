@@ -311,7 +311,7 @@
 {"line":46,"token":4,"word":"accrescerà","lemma":"accrescere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"conj","head":[45,2]},"predicate":[{"role":"subj","target":[46,5]}]}
 {"line":46,"token":5,"word":"ciò","lemma":"ciò","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[46,4]},"np":[{"start":5,"end":8,"order":0},{"start":5,"end":5,"order":1}]}
 {"line":46,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[46,8]}}
-{"line":46,"token":7,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["dative"],"dep":{"rel":"iobj","head":[46,8]}}
+{"line":46,"token":7,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[46,8]}}
 {"line":46,"token":8,"word":"dona","lemma":"donare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[46,5]},"predicate":[{"role":"subj","target":[47,6]},{"role":"obj","target":[46,6]},{"role":"iobj","target":[46,7]},{"role":"obl:di","target":[47,3]}]}
 {"line":47,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[47,3]},"checkpoint":true}
 {"line":47,"token":2,"word":"gratüito","lemma":"gratuito","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[47,3]}}
@@ -324,7 +324,7 @@
 {"line":48,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[48,5]}}
 {"line":48,"token":4,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[48,5]},"np":[{"start":4,"end":4,"order":2}]}
 {"line":48,"token":5,"word":"veder","lemma":"vedere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[48,7]},"predicate":[{"role":"obj","target":[48,4]}]}
-{"line":48,"token":6,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obj","head":[48,7]}}
+{"line":48,"token":6,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[48,7]}}
 {"line":48,"token":7,"word":"condiziona","lemma":"condizionare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[48,1]},"predicate":[{"role":"subj","target":[48,2]},{"role":"obj","target":[48,6]},{"role":"xcomp","target":[48,5]}]}
 {"line":49,"token":1,"word":"onde","lemma":"onde","pos":"conjunction","dep":{"rel":"mark","head":[49,5]}}
 {"line":49,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[49,3]}}
@@ -371,8 +371,8 @@
 {"line":55,"token":3,"word":"folgór","lemma":"fulgore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[56,2]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":55,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[55,7]}}
 {"line":55,"token":5,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[55,7]}}
-{"line":55,"token":6,"word":"ne","lemma":"ci","pos":"pronoun","number":"pl.","person":"1","note":"archaic","case":["ablative"],"dep":{"rel":"obl","head":[55,7]},"np":[{"start":6,"end":6,"order":2}]}
-{"line":55,"token":7,"word":"cerchia","lemma":"cerchiare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[55,3]},"predicate":[{"role":"subj","target":[55,4]},{"role":"obl","target":[55,6]}]}
+{"line":55,"token":6,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","note":"archaic","case":["accusative"],"dep":{"rel":"obj","head":[55,7]},"np":[{"start":6,"end":6,"order":2}]}
+{"line":55,"token":7,"word":"cerchia","lemma":"cerchiare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[55,3]},"predicate":[{"role":"subj","target":[55,4]},{"role":"obj","target":[55,6]}]}
 {"line":56,"token":1,"word":"fia","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"archaic","dep":{"rel":"aux","head":[56,2]}}
 {"line":56,"token":2,"word":"vinto","lemma":"vinto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[55,3]},{"role":"obl","target":[52,4]},{"role":"obl:in","target":[56,4]},{"role":"obl:da","target":[56,7]}]}
 {"line":56,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[56,4]}}
@@ -390,7 +390,7 @@
 {"line":58,"token":2,"word":"potrà","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"aux","head":[58,5]}}
 {"line":58,"token":3,"word":"tanta","lemma":"tanto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[58,4]}}
 {"line":58,"token":4,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[58,5]},"np":[{"start":3,"end":4,"order":0}]}
-{"line":58,"token":5,"word":"affaticarne","lemma":"affaticare+ne","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["ablative"],"dep":{"rel":"conj","head":[56,2]},"np":[{"start":5,"end":5,"order":1,"text":"+ne"}],"predicate":[{"role":"subj","target":[58,4]},{"role":"obl","target":[58,5]}]}
+{"line":58,"token":5,"word":"affaticarne","lemma":"affaticare+ne","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["accusative"],"dep":{"rel":"conj","head":[56,2]},"np":[{"start":5,"end":5,"order":1,"text":"+ne"}],"predicate":[{"role":"subj","target":[58,4]},{"role":"obj","target":[58,5]}]}
 {"line":59,"token":1,"word":"ché","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[59,7]}}
 {"line":59,"token":2,"word":"li","lemma":"lo","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[59,3]}}
 {"line":59,"token":3,"word":"organi","lemma":"organo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[59,7]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":5,"order":2}]}
@@ -403,7 +403,7 @@
 {"line":60,"token":3,"word":"ciò","lemma":"ciò","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[59,7]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":6,"order":2}]}
 {"line":60,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[60,6]}}
 {"line":60,"token":5,"word":"potrà","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"aux","head":[60,6]}}
-{"line":60,"token":6,"word":"dilettarne","lemma":"dilettare+ne","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["ablative"],"dep":{"rel":"acl:relcl","head":[60,3]},"np":[{"start":6,"end":6,"order":3,"text":"+ne"}],"predicate":[{"role":"subj","target":[60,4]},{"role":"obl","target":[60,6]}]}
+{"line":60,"token":6,"word":"dilettarne","lemma":"dilettare+ne","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["accusative"],"dep":{"rel":"acl:relcl","head":[60,3]},"np":[{"start":6,"end":6,"order":3,"text":"+ne"}],"predicate":[{"role":"subj","target":[60,4]},{"role":"obj","target":[60,6]}]}
 {"line":61,"token":1,"word":"Tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[61,3]},"checkpoint":true}
 {"line":61,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[61,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":61,"token":3,"word":"parver","lemma":"parere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[62,7]},{"role":"iobj","target":[61,2]},{"role":"attr","target":[61,4]},{"role":"xcomp","target":[62,9]}]}

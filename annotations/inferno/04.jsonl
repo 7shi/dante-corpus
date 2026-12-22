@@ -148,7 +148,7 @@
 {"line":22,"token":3,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[22,4]}}
 {"line":22,"token":4,"word":"via","lemma":"via","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[22,7]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":22,"token":5,"word":"lunga","lemma":"lungo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[22,4]}}
-{"line":22,"token":6,"word":"ne","lemma":"ci","pos":"pronoun","number":"pl.","person":"1","note":"archaic","case":["ablative"],"dep":{"rel":"obj","head":[22,7]}}
+{"line":22,"token":6,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","note":"archaic","case":["accusative"],"dep":{"rel":"obj","head":[22,7]}}
 {"line":22,"token":7,"word":"sospigne","lemma":"sospingere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[22,1]},"predicate":[{"role":"subj","target":[22,4]},{"role":"obj","target":[22,6]}]}
 {"line":23,"token":1,"word":"Così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[23,3]}}
 {"line":23,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[23,3]}}

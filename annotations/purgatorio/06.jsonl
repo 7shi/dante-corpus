@@ -435,7 +435,7 @@
 {"line":59,"token":4,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[59,5]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":59,"token":5,"word":"riguarda","lemma":"riguardare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[58,5]},"predicate":[{"role":"subj","target":[58,6]},{"role":"obl:in","target":[59,4]}]}
 {"line":60,"token":1,"word":"quella","lemma":"quello","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[60,3]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":60,"token":2,"word":"ne","lemma":"ne","pos":"pronoun","case":["dative"],"dep":{"rel":"iobj","head":[60,3]}}
+{"line":60,"token":2,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[60,3]}}
 {"line":60,"token":3,"word":"'nsegnerà","lemma":"insegnare","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"elision","dep":{"rel":"conj","head":[58,2]},"predicate":[{"role":"subj","target":[60,1]},{"role":"obj","target":[60,5]},{"role":"iobj","target":[60,2]}]}
 {"line":60,"token":4,"word":"la","lemma":"la","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[60,5]}}
 {"line":60,"token":5,"word":"via","lemma":"via","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[60,3]},"np":[{"start":4,"end":7,"order":1}]}
@@ -469,7 +469,7 @@
 {"line":64,"token":5,"word":"alcuna","lemma":"alcuno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[64,6]}}
 {"line":64,"token":6,"word":"cosa","lemma":"cosa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[64,4]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":65,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[65,2]}}
-{"line":65,"token":2,"word":"lasciavane","lemma":"lasciare+ne","pos":"verb+pronoun","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"contraction","case":["ablative"],"dep":{"rel":"conj","head":[64,4]},"np":[{"start":2,"end":2,"order":0,"text":"+ne"}],"predicate":[{"role":"subj","target":[64,1]},{"role":"xcomp","target":[65,3]},{"role":"obl","target":[65,2]}]}
+{"line":65,"token":2,"word":"lasciavane","lemma":"lasciare+ne","pos":"verb+pronoun","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"contraction","case":["accusative"],"dep":{"rel":"conj","head":[64,4]},"np":[{"start":2,"end":2,"order":0,"text":"+ne"}],"predicate":[{"role":"subj","target":[64,1]},{"role":"obj","target":[65,2]},{"role":"xcomp","target":[65,3]}]}
 {"line":65,"token":3,"word":"gir","lemma":"gire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[65,2]},"predicate":[{"role":"","target":[0,0]}]}
 {"line":65,"token":4,"word":"solo","lemma":"solo","pos":"adverb","dep":{"rel":"advmod","head":[65,5]}}
 {"line":65,"token":5,"word":"sguardando","lemma":"sguardare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[65,2]},"predicate":[{"role":"obl:a","target":[66,2]}]}
@@ -488,8 +488,8 @@
 {"line":67,"token":6,"word":"lei","lemma":"lei","pos":"pronoun","gender":"f.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[67,4]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":67,"token":7,"word":"pregando","lemma":"pregare","pos":"verb","mood":"gerund","note":"gerund","dep":{"rel":"advcl","head":[67,4]},"predicate":[{"role":"subj","target":[67,2]},{"role":"ccomp","target":[68,3]}]}
 {"line":68,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[68,3]}}
-{"line":68,"token":2,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[68,3]}}
-{"line":68,"token":3,"word":"mostrasse","lemma":"mostrare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"ccomp","head":[67,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[68,6]},{"role":"obl","target":[68,2]}]}
+{"line":68,"token":2,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[68,3]}}
+{"line":68,"token":3,"word":"mostrasse","lemma":"mostrare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"ccomp","head":[67,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[68,6]},{"role":"iobj","target":[68,2]}]}
 {"line":68,"token":4,"word":"la","lemma":"lo","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[68,6]}}
 {"line":68,"token":5,"word":"miglior","lemma":"migliore","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[68,6]}}
 {"line":68,"token":6,"word":"salita","lemma":"salita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[68,3]},"np":[{"start":4,"end":6,"order":0}]}

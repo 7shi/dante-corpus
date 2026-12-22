@@ -815,8 +815,8 @@
 {"line":114,"token":8,"word":"sequestra","lemma":"sequestrare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[114,3]},"predicate":[{"role":"subj","target":[114,1]},{"role":"obl:da","target":[114,7]}]}
 {"line":115,"token":1,"word":"ond'","lemma":"onde","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[115,4]}}
 {"line":115,"token":2,"word":"ir","lemma":"ire","pos":"verb","mood":"infinitive","note":"archaic","dep":{"rel":"csubj","head":[115,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:da","target":[115,6]},{"role":"obl:a","target":[116,2]}]}
-{"line":115,"token":3,"word":"ne","lemma":"ne","pos":"pronoun","case":["ablative"],"dep":{"rel":"advmod","head":[115,2]}}
-{"line":115,"token":4,"word":"convenia","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[112,7]},"predicate":[{"role":"subj","target":[115,2]}]}
+{"line":115,"token":3,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[115,4]}}
+{"line":115,"token":4,"word":"convenia","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[112,7]},"predicate":[{"role":"subj","target":[115,2]},{"role":"iobj","target":[115,3]}]}
 {"line":115,"token":5,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[115,6]}}
 {"line":115,"token":6,"word":"lato","lemma":"lato","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[115,2]},"np":[{"start":6,"end":7,"order":0}]}
 {"line":115,"token":7,"word":"schiuso","lemma":"schiuso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[115,6]}}

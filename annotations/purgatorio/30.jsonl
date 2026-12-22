@@ -322,7 +322,7 @@
 {"line":48,"token":7,"word":"fiamma","lemma":"fiamma","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[48,3]},"np":[{"start":5,"end":7,"order":2},{"start":7,"end":7,"order":3}]}
 {"line":49,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[49,5]},"checkpoint":true}
 {"line":49,"token":2,"word":"Virgilio","lemma":"Virgilio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[49,5]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[49,2],"type":"proper","category":"PERSON","canonical":"Virgilio","order":0}]}
-{"line":49,"token":3,"word":"n'","lemma":"ne","pos":"pronoun","number":"sg.","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[49,5]},"np":[{"start":3,"end":3,"order":1}]}
+{"line":49,"token":3,"word":"n'","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[49,5]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":49,"token":4,"word":"avea","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"aux","head":[49,5]}}
 {"line":49,"token":5,"word":"lasciati","lemma":"lasciare","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","note":"past participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[49,2]},{"role":"obj","target":[49,3]},{"role":"xcomp","target":[49,6]}]}
 {"line":49,"token":6,"word":"scemi","lemma":"scemo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"xcomp","head":[49,5]},"predicate":[{"role":"subj","target":[49,3]},{"role":"obl:di","target":[50,2]}]}

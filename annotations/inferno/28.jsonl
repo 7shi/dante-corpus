@@ -260,7 +260,7 @@
 {"line":37,"token":4,"word":"qua","lemma":"qua","pos":"adverb","dep":{"rel":"advmod","head":[37,5]}}
 {"line":37,"token":5,"word":"dietro","lemma":"dietro","pos":"adverb","dep":{"rel":"obl","head":[37,3]}}
 {"line":37,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[37,8]}}
-{"line":37,"token":7,"word":"n'","lemma":"ne","pos":"pronoun","number":"sg.","note":"elision","case":["ablative"],"dep":{"rel":"obj","head":[37,8]}}
+{"line":37,"token":7,"word":"n'","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[37,8]}}
 {"line":37,"token":8,"word":"accisma","lemma":"accismare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[37,2]},"predicate":[{"role":"subj","target":[37,6]},{"role":"obj","target":[37,7]}]}
 {"line":38,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[38,2]}}
 {"line":38,"token":2,"word":"crudelmente","lemma":"crudelmente","pos":"adverb","dep":{"rel":"advmod","head":[37,8]}}
@@ -915,7 +915,7 @@
 {"line":128,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[128,8]}}
 {"line":128,"token":8,"word":"testa","lemma":"testa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[128,1]},"np":[{"start":6,"end":8,"order":2},{"start":7,"end":8,"order":3}]}
 {"line":129,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[129,2]}}
-{"line":129,"token":2,"word":"appressarne","lemma":"appressare+ne","pos":"verb+pronoun","mood":"infinitive","note":"enclitic","case":["ablative"],"dep":{"rel":"xcomp","head":[128,1]},"np":[{"start":2,"end":2,"order":0,"text":"+ne"}],"predicate":[{"role":"obj","target":[129,4]},{"role":"obl","target":[129,2]}]}
+{"line":129,"token":2,"word":"appressarne","lemma":"appressare+ne","pos":"verb+pronoun","mood":"infinitive","note":"enclitic","case":["dative"],"dep":{"rel":"xcomp","head":[128,1]},"np":[{"start":2,"end":2,"order":0,"text":"+ne"}],"predicate":[{"role":"obj","target":[129,4]},{"role":"iobj","target":[129,2]}]}
 {"line":129,"token":3,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[129,4]}}
 {"line":129,"token":4,"word":"parole","lemma":"parola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[129,2]},"np":[{"start":3,"end":5,"order":1},{"start":4,"end":5,"order":2}]}
 {"line":129,"token":5,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[129,4]}}

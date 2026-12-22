@@ -425,8 +425,8 @@
 {"line":61,"token":4,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[61,6]},"entities":[{"end":[61,6],"type":"periphrasis","category":"PERSON","canonical":"San Paolo","order":0}]}
 {"line":61,"token":5,"word":"verace","lemma":"verace","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[61,6]}}
 {"line":61,"token":6,"word":"stilo","lemma":"stile","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[62,2]},"np":[{"start":4,"end":6,"order":0}]}
-{"line":62,"token":1,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obj","head":[62,2]}}
-{"line":62,"token":2,"word":"scrisse","lemma":"scrivere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[64,3]},"predicate":[{"role":"subj","target":[61,6]},{"role":"obj","target":[62,1]},{"role":"obl:di","target":[62,7]}]}
+{"line":62,"token":1,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[62,2]}}
+{"line":62,"token":2,"word":"scrisse","lemma":"scrivere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[64,3]},"predicate":[{"role":"subj","target":[61,6]},{"role":"iobj","target":[62,1]},{"role":"obl:di","target":[62,7]}]}
 {"line":62,"token":3,"word":"padre","lemma":"padre","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[62,2]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":62,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[62,7]}}
 {"line":62,"token":5,"word":"tuo","lemma":"tuo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[62,7]}}

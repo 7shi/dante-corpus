@@ -720,8 +720,8 @@
 {"line":101,"token":7,"word":"lontano","lemma":"lontano","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl:relcl","head":[101,2]}}
 {"line":102,"token":1,"word":"cotanto","lemma":"cotanto","pos":"adverb","dep":{"rel":"advmod","head":[102,4]},"checkpoint":true}
 {"line":102,"token":2,"word":"ancor","lemma":"ancora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[102,4]}}
-{"line":102,"token":3,"word":"ne","lemma":"ne","pos":"pronoun","case":["ablative"],"dep":{"rel":"obl","head":[102,4]},"np":[{"start":3,"end":3,"order":0}]}
-{"line":102,"token":4,"word":"splende","lemma":"splendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[100,2]},"predicate":[{"role":"subj","target":[102,7]},{"role":"obl","target":[102,3]}]}
+{"line":102,"token":3,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[102,4]},"np":[{"start":3,"end":3,"order":0}]}
+{"line":102,"token":4,"word":"splende","lemma":"splendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[100,2]},"predicate":[{"role":"subj","target":[102,7]},{"role":"iobj","target":[102,3]}]}
 {"line":102,"token":5,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[102,7]},"entities":[{"end":[102,7],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":102,"token":6,"word":"sommo","lemma":"sommo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[102,7]}}
 {"line":102,"token":7,"word":"duce","lemma":"duce","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[102,4]},"np":[{"start":5,"end":7,"order":1}]}

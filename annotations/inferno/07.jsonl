@@ -136,7 +136,7 @@
 {"line":21,"token":3,"word":"nostra","lemma":"nostro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[21,4]}}
 {"line":21,"token":4,"word":"colpa","lemma":"colpa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[21,7]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":21,"token":5,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[21,7]}}
-{"line":21,"token":6,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obj","head":[21,7]},"np":[{"start":6,"end":6,"order":1}]}
+{"line":21,"token":6,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[21,7]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":21,"token":7,"word":"scipa","lemma":"scipare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[21,4]},{"role":"obj","target":[21,6]}]}
 {"line":22,"token":1,"word":"Come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[22,2]},"checkpoint":true}
 {"line":22,"token":2,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[24,2]},"predicate":[{"role":"subj","target":[22,4]},{"role":"obl:sopra","target":[22,7]}]}

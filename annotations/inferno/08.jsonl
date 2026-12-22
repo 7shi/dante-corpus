@@ -756,7 +756,7 @@
 {"line":105,"token":5,"word":"alcun","lemma":"alcuno","pos":"pronoun","gender":"m.","number":"sg.","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[105,4]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":105,"token":6,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[105,7]}}
 {"line":105,"token":7,"word":"tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl:agent","head":[105,10]},"np":[{"start":7,"end":7,"order":1}]}
-{"line":105,"token":8,"word":"n'","lemma":"ne","pos":"pronoun","number":"sg.","note":"elision","case":["dative"],"dep":{"rel":"iobj","head":[105,10]}}
+{"line":105,"token":8,"word":"n'","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","note":"elision","case":["dative"],"dep":{"rel":"iobj","head":[105,10]}}
 {"line":105,"token":9,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux:pass","head":[105,10]}}
 {"line":105,"token":10,"word":"dato","lemma":"dare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[105,4]},"predicate":[{"role":"subj","target":[104,8]},{"role":"iobj","target":[105,8]},{"role":"obl:da","target":[105,7]}]}
 {"line":106,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[106,4]},"checkpoint":true}
@@ -880,7 +880,7 @@
 {"line":121,"token":6,"word":"perch'","lemma":"perché","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[121,9]}}
 {"line":121,"token":7,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[121,9]}}
 {"line":121,"token":8,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[121,9]}}
-{"line":121,"token":9,"word":"adiri","lemma":"adirarsi","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[122,2]},"predicate":[{"role":"subj","target":[121,7]}]}
+{"line":121,"token":9,"word":"adiri","lemma":"adirare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[122,2]},"predicate":[{"role":"subj","target":[121,7]}]}
 {"line":122,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[122,2]}}
 {"line":122,"token":2,"word":"sbigottir","lemma":"sbigottire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"apocope","dep":{"rel":"ccomp","head":[121,4]},"predicate":[{"role":"subj","target":[121,5]}]}
 {"line":122,"token":3,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[122,5]}}

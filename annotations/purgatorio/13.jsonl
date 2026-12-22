@@ -112,7 +112,7 @@
 {"line":17,"token":3,"word":"novo","lemma":"nuovo","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[17,4]}}
 {"line":17,"token":4,"word":"cammin","lemma":"cammino","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[16,8]},"np":[{"start":2,"end":4,"order":0}]}
 {"line":17,"token":5,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[17,7]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":17,"token":6,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obj","head":[17,7]}}
+{"line":17,"token":6,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[17,7]}}
 {"line":17,"token":7,"word":"conduci","lemma":"condurre","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[18,1]},"predicate":[{"role":"subj","target":[17,5]},{"role":"obj","target":[17,6]}]}
 {"line":18,"token":1,"word":"dicea","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[17,7]},{"role":"ccomp","target":[18,3]}]}
 {"line":18,"token":2,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"advmod","head":[18,3]}}
@@ -774,8 +774,8 @@
 {"line":108,"token":3,"word":"colui","lemma":"colui","pos":"pronoun","gender":"m.","number":"sg.","case":["dative"],"dep":{"rel":"obl","head":[108,1]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":108,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[108,7]}}
 {"line":108,"token":5,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"obj","head":[108,7]},"np":[{"start":5,"end":5,"order":2}]}
-{"line":108,"token":6,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[108,7]}}
-{"line":108,"token":7,"word":"presti","lemma":"prestare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[108,3]},"predicate":[{"role":"subj","target":[108,4]},{"role":"obj","target":[108,5]},{"role":"obl","target":[108,6]}]}
+{"line":108,"token":6,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[108,7]}}
+{"line":108,"token":7,"word":"presti","lemma":"prestare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[108,3]},"predicate":[{"role":"subj","target":[108,4]},{"role":"obj","target":[108,5]},{"role":"iobj","target":[108,6]}]}
 {"line":109,"token":1,"word":"Savia","lemma":"savio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":109,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[109,1]}}
 {"line":109,"token":3,"word":"fui","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[109,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[109,1]}]}

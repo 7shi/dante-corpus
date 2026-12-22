@@ -341,7 +341,7 @@
 {"line":46,"token":4,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[46,7]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":46,"token":5,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[46,7]}}
 {"line":46,"token":6,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[46,7]}}
-{"line":46,"token":7,"word":"spoltre","lemma":"spoltrarsi","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"ccomp","head":[46,2]},"predicate":[{"role":"subj","target":[46,4]}]}
+{"line":46,"token":7,"word":"spoltre","lemma":"spoltrare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"ccomp","head":[46,2]},"predicate":[{"role":"subj","target":[46,4]}]}
 {"line":47,"token":1,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[47,3]},{"role":"ccomp","target":[46,2]},{"role":"ccomp","target":[48,5]}]}
 {"line":47,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[47,3]}}
 {"line":47,"token":3,"word":"maestro","lemma":"maestro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[47,1]},"np":[{"start":2,"end":3,"order":0}]}
@@ -622,7 +622,7 @@
 {"line":85,"token":1,"word":"Più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[85,4]},"checkpoint":true}
 {"line":85,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[85,4]}}
 {"line":85,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[85,4]}}
-{"line":85,"token":4,"word":"vanti","lemma":"vantarsi","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[85,5]},{"role":"obl:con","target":[85,8]}]}
+{"line":85,"token":4,"word":"vanti","lemma":"vantare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[85,5]},{"role":"obl:con","target":[85,8]}]}
 {"line":85,"token":5,"word":"Libia","lemma":"Libia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[85,4]},"np":[{"start":5,"end":5,"order":0}],"entities":[{"end":[85,5],"type":"proper","category":"PLACE","canonical":"Libia","order":0}]}
 {"line":85,"token":6,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[85,8]}}
 {"line":85,"token":7,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[85,8]}}
@@ -708,7 +708,7 @@
 {"line":97,"token":8,"word":"nostra","lemma":"nostro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[97,9]}}
 {"line":97,"token":9,"word":"proda","lemma":"proda","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[97,6]},"np":[{"start":8,"end":9,"order":2}]}
 {"line":98,"token":1,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[98,2]}}
-{"line":98,"token":2,"word":"avventò","lemma":"avventarsi","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[98,4]},{"role":"obl:a","target":[97,4]}]}
+{"line":98,"token":2,"word":"avventò","lemma":"avventare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[98,4]},{"role":"obl:a","target":[97,4]}]}
 {"line":98,"token":3,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[98,4]}}
 {"line":98,"token":4,"word":"serpente","lemma":"serpente","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[98,2]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":4,"order":1}]}
 {"line":98,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[98,7]},"np":[{"start":5,"end":5,"order":2}]}
@@ -956,7 +956,7 @@
 {"line":130,"token":5,"word":"'ntese","lemma":"intendere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"elision","dep":{"rel":"acl:relcl","head":[130,3]},"predicate":[{"role":"subj","target":[130,4]}]}
 {"line":130,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[130,8]}}
 {"line":130,"token":7,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[130,8]}}
-{"line":130,"token":8,"word":"infinse","lemma":"infingersi","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[130,3]}]}
+{"line":130,"token":8,"word":"infinse","lemma":"infingere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[130,3]}]}
 {"line":131,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[131,2]}}
 {"line":131,"token":2,"word":"drizzò","lemma":"drizzare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[130,8]},"predicate":[{"role":"subj","target":[130,3]},{"role":"obj","target":[131,6]},{"role":"obl:verso","target":[131,4]}]}
 {"line":131,"token":3,"word":"verso","lemma":"verso","pos":"preposition","dep":{"rel":"case","head":[131,4]}}

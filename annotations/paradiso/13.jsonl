@@ -207,7 +207,7 @@
 {"line":28,"token":7,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[28,8]}}
 {"line":28,"token":8,"word":"misura","lemma":"misura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[28,6]},"np":[{"start":7,"end":8,"order":2}]}
 {"line":29,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[29,2]}}
-{"line":29,"token":2,"word":"attesersi","lemma":"attenersi","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"contraction","dep":{"rel":"conj","head":[28,1]},"predicate":[{"role":"subj","target":[29,7]},{"role":"obl:a","target":[29,4]}]}
+{"line":29,"token":2,"word":"attesersi","lemma":"attendere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"contraction","dep":{"rel":"conj","head":[28,1]},"predicate":[{"role":"subj","target":[29,7]},{"role":"obl:a","target":[29,4]}]}
 {"line":29,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[29,4]}}
 {"line":29,"token":4,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[29,2]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":29,"token":5,"word":"quei","lemma":"quello","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[29,7]}}
