@@ -21,7 +21,7 @@ READINGS = {
     "006": ("smarrire", "advcl", (2, 2), None),
     "007": ("ser", "nmod", (30, 6), None),
     "008": ("degno", "xcomp", (42, 3), None),
-    "009": ("lo", "iobj", (9, 7), "dative"),
+    "009": ("le", "iobj", (9, 7), "dative"),
     "010": ("essere", "cop", (66, 2), None),
     "011": ("volere+ne", "aux", (36, 6), "accusative"),
     "012": ("Dio", "obj", (103, 1), None),

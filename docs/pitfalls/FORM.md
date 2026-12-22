@@ -18,7 +18,7 @@ Historical Italian · [Purg. 33:36.7](../../annotations/purgatorio/33.jsonl) · 
 
 **Review** — Find the finite governor. Check noun coverage and remove any spurious predicate.
 
-[M:1,4,9,16,17,18,20,22,23,24,25,31,33,34,36,39,41,j](../history/morph/CORRECTIONS.md) · [C:5,8,15,17,18,19,21,29,33,37](../history/case/CORRECTIONS.md) · [D:9,28](../history/dep/CORRECTIONS.md) · [P:2,8,12,13,14,15,18,24,25,26,27,28,31](../history/np/CORRECTIONS.md) · [S:4,22](../history/skel/CORRECTIONS.md)
+[M:1,4,9,16,17,18,20,22,23,24,25,31,33,34,36,39,41,47,48,49,j](../history/morph/CORRECTIONS.md) · [C:5,8,15,17,18,19,21,29,33,37](../history/case/CORRECTIONS.md) · [D:9,28](../history/dep/CORRECTIONS.md) · [P:2,8,12,13,14,15,18,24,25,26,27,28,31](../history/np/CORRECTIONS.md) · [S:4,22](../history/skel/CORRECTIONS.md)
 
 ## PIT-002
 
@@ -36,7 +36,7 @@ General · [Inf. 1:59.2](../../annotations/inferno/01.jsonl) · *venendomi*
 
 **Review** — Split the lemma and POS in parallel. Check the bound span and the self-reference.
 
-[M:3,5,7,10,a,b,c,d,e,f,g,i](../history/morph/CORRECTIONS.md) · [C:7](../history/case/CORRECTIONS.md) · [P:6](../history/np/CORRECTIONS.md)
+[M:3,5,7,10,46,a,b,c,d,e,f,g,i](../history/morph/CORRECTIONS.md) · [C:7](../history/case/CORRECTIONS.md) · [P:6](../history/np/CORRECTIONS.md)
 
 ## PIT-003
 
@@ -54,7 +54,7 @@ Historical Italian · [Inf. 10:23.2](../../annotations/inferno/10.jsonl) · *ten
 
 **Review** — Count pronoun components. Match each span to its lemma and each participant to its role.
 
-[M:2,8,43,44](../history/morph/CORRECTIONS.md) · [C:4,9,14](../history/case/CORRECTIONS.md) · [D:20](../history/dep/CORRECTIONS.md) · [P:4,7,9,20](../history/np/CORRECTIONS.md)
+[M:2,8,43,44,45](../history/morph/CORRECTIONS.md) · [C:4,9,14](../history/case/CORRECTIONS.md) · [D:20](../history/dep/CORRECTIONS.md) · [P:4,7,9,20](../history/np/CORRECTIONS.md)
 
 ## PIT-004
 

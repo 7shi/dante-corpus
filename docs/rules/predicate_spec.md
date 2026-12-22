@@ -248,7 +248,7 @@ empirical metrics for every rule:
 - **Corpus Firing Count**: How many times the rule fired while deriving and validating the 100 cantos (including structural checks on valid rows).
 - **Change in Violations When Disabled**: The change in total validation violations across the corpus when *only* that rule is switched off (baseline violations = `0`). Notice that a `0` change does **not** mean a rule is unused:
   - Validation gates (`V1`–`V3`, `V5`) verify that accepted rows obey structural constraints; because the published corpus has `0` errors, turning a check off still leaves `0` errors (whereas disabling `V4`, which *licenses* valid dual-role clitics like *porsila*, creates `3` violations).
-  - Derivation or normalization rules like `D13` (1,107 firings) or `N4` (1,393 firings) can change derived outputs that remain compatible with accepted rows under `S1` or canonical role comparison.
+  - Derivation or normalization rules like `D13` (1,109 firings) or `N4` (1,397 firings) can change derived outputs that remain compatible with accepted rows under `S1` or canonical role comparison.
 
 Each rule entry displays up to two recorded positions from the live corpus and,
 when available, an accepted skeleton tuple involving that position (a single

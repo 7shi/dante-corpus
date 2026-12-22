@@ -86,7 +86,7 @@
 {"line":13,"token":2,"word":"elli","lemma":"egli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"archaic","case":["nominative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":2,"order":0}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[14,3]},{"role":"obl:a","target":[13,4]},{"role":"obl:come","target":[13,6]}]}
 {"line":13,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[13,4]}}
 {"line":13,"token":4,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"obl","head":[13,2]},"np":[{"start":4,"end":4,"order":1}]}
-{"line":13,"token":5,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"case","head":[13,6]}}
+{"line":13,"token":5,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[13,6]}}
 {"line":13,"token":6,"word":"persona","lemma":"persona","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[13,2]},"np":[{"start":6,"end":7,"order":2}]}
 {"line":13,"token":7,"word":"accorta","lemma":"accorto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[13,6]}}
 {"line":14,"token":1,"word":"Qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[14,3]}}
@@ -382,7 +382,7 @@
 {"line":54,"token":7,"word":"indegna","lemma":"indegno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[54,6]}}
 {"line":55,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[55,4]}}
 {"line":55,"token":2,"word":"dietro","lemma":"dietro","pos":"adverb","dep":{"rel":"case","head":[55,3]}}
-{"line":55,"token":3,"word":"le","lemma":"le","pos":"pronoun","gender":"f.","number":"pl.","case":["ablative"],"dep":{"rel":"obl","head":[55,4]},"np":[{"start":3,"end":3,"order":0}]}
+{"line":55,"token":3,"word":"le","lemma":"le","pos":"pronoun","gender":"f.","number":"sg.","case":["dative"],"dep":{"rel":"obl","head":[55,4]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":55,"token":4,"word":"venìa","lemma":"venire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[52,5]},"predicate":[{"role":"subj","target":[55,7]},{"role":"obl:dietro","target":[55,3]}]}
 {"line":55,"token":5,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[55,6]}}
 {"line":55,"token":6,"word":"lunga","lemma":"lungo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[55,7]}}
@@ -442,7 +442,7 @@
 {"line":63,"token":6,"word":"nemici","lemma":"nemico","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[63,2]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":63,"token":7,"word":"sui","lemma":"suo","pos":"adjective","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det:poss","head":[63,6]}}
 {"line":64,"token":1,"word":"Questi","lemma":"questo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[64,2]},"checkpoint":true}
-{"line":64,"token":2,"word":"sciaurati","lemma":"sciaurato","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[65,2]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
+{"line":64,"token":2,"word":"sciaurati","lemma":"sciagurato","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[65,2]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":64,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[64,7]}}
 {"line":64,"token":4,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[64,6]}}
 {"line":64,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[64,6]}}
@@ -451,7 +451,7 @@
 {"line":65,"token":1,"word":"erano","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"cop","head":[65,2]},"predicate":[{"role":"subj","target":[64,2]},{"role":"attr","target":[65,2]}]}
 {"line":65,"token":2,"word":"ignudi","lemma":"ignudo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"root","head":[0,0]}}
 {"line":65,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[65,4]}}
-{"line":65,"token":4,"word":"stimolati","lemma":"stimolare","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[65,2]},"predicate":[{"role":"obl:da","target":[66,2]}]}
+{"line":65,"token":4,"word":"stimolati","lemma":"stimolato","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[65,2]},"predicate":[{"role":"obl:da","target":[66,2]}]}
 {"line":65,"token":5,"word":"molto","lemma":"molto","pos":"adverb","dep":{"rel":"advmod","head":[65,4]}}
 {"line":66,"token":1,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[66,2]}}
 {"line":66,"token":2,"word":"mosconi","lemma":"moscone","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[65,4]},"np":[{"start":2,"end":2,"order":0}]}
@@ -619,9 +619,9 @@
 {"line":88,"token":5,"word":"costì","lemma":"costì","pos":"adverb","dep":{"rel":"advmod","head":[88,4]}}
 {"line":88,"token":6,"word":"anima","lemma":"anima","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"appos","head":[88,2]},"np":[{"start":6,"end":7,"order":2}]}
 {"line":88,"token":7,"word":"viva","lemma":"vivo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[88,6]}}
-{"line":89,"token":1,"word":"pàrtiti","lemma":"partire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"reflexive","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[88,2]},{"role":"obl:da","target":[89,3]}]}
+{"line":89,"token":1,"word":"pàrtiti","lemma":"partire+ti","pos":"verb+pronoun","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"reflexive","case":["reflexive"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":3,"text":"+ti"}],"predicate":[{"role":"subj","target":[88,2]},{"role":"obl:da","target":[89,3]}]}
 {"line":89,"token":2,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[89,3]}}
-{"line":89,"token":3,"word":"cotesti","lemma":"costui","pos":"pronoun","gender":"m.","number":"pl.","case":["ablative"],"dep":{"rel":"obl","head":[89,1]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":3,"order":1}]}
+{"line":89,"token":3,"word":"cotesti","lemma":"cotesto","pos":"pronoun","gender":"m.","number":"pl.","case":["ablative"],"dep":{"rel":"obl","head":[89,1]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":89,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[89,6]},"np":[{"start":4,"end":4,"order":2}]}
 {"line":89,"token":5,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[89,6]},"predicate":[{"role":"subj","target":[89,4]},{"role":"attr","target":[89,6]}]}
 {"line":89,"token":6,"word":"morti","lemma":"morto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"acl:relcl","head":[89,3]}}
@@ -895,7 +895,7 @@
 {"line":127,"token":5,"word":"anima","lemma":"anima","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[127,3]},"np":[{"start":5,"end":6,"order":0}]}
 {"line":127,"token":6,"word":"buona","lemma":"buono","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[127,5]}}
 {"line":128,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[129,3]},"checkpoint":true}
-{"line":128,"token":2,"word":"però","lemma":"però","pos":"adverb","dep":{"rel":"advmod","head":[129,3]}}
+{"line":128,"token":2,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[129,3]}}
 {"line":128,"token":3,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[128,8]}}
 {"line":128,"token":4,"word":"Caron","lemma":"Caronte","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[128,8]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[128,4],"type":"proper","category":"CREATURE","canonical":"Caronte","order":0}]}
 {"line":128,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[128,6]}}

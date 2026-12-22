@@ -470,7 +470,7 @@ def test_repeated_imperative_tra_is_trarre():
     ("inferno", 10, 92, 5, "tòrre", "togliere", "verb", "csubj:pass"),
     ("inferno", 20, 60, 7, "gio", "gire", "verb", "root"),
     ("inferno", 25, 78, 5, "gio", "gire", "verb", "conj"),
-    ("inferno", 34, 7, 7, "allotta", "allora", "adverb", "advmod"),
+    ("inferno", 34, 7, 7, "allotta", "allotta", "adverb", "advmod"),
     ("purgatorio", 12, 97, 1, "Menocci", "menare+ci", "verb+pronoun", "root"),
     ("purgatorio", 22, 151, 1, "Mele", "miele", "noun", "nsubj"),
     ("purgatorio", 23, 2, 5, "far", "fare", "verb", "advcl"),
@@ -519,6 +519,23 @@ def test_repeated_imperative_tra_is_trarre():
     ("purgatorio", 13, 27, 7, "inviti", "invito", "noun", "appos"),
     ("paradiso", 2, 16, 1, "Que'", "quello", "adjective", "det"),
     ("paradiso", 14, 93, 3, "stato", "essere", "verb", "cop"),
+    ("inferno", 12, 51, 9, "immolle", "immollare", "verb", "conj"),
+    ("inferno", 16, 53, 6, "fisse", "figgere", "verb", "ccomp"),
+    ("inferno", 19, 47, 4, "pal", "palo", "noun", "obl"),
+    ("inferno", 25, 58, 1, "Ellera", "edera", "noun", "nsubj"),
+    ("inferno", 32, 15, 1, "mei", "meglio", "adverb", "advmod"),
+    ("inferno", 32, 48, 6, "riserrolli", "riserrare+li", "verb+pronoun", "conj"),
+    ("inferno", 6, 64, 7, "tencione", "tenzone", "noun", "obl"),
+    ("inferno", 33, 2, 3, "forbendola", "forbire+la", "verb+pronoun", "advcl"),
+    ("purgatorio", 10, 106, 8, "smaghi", "smagare", "verb", "ccomp"),
+    ("purgatorio", 17, 139, 1, "tacciolo", "tacere+lo", "verb+pronoun", "conj"),
+    ("paradiso", 17, 12, 10, "mesca", "mescere", "verb", "advcl"),
+    ("purgatorio", 13, 93, 9, "apparo", "apparare", "verb", "advcl"),
+    ("purgatorio", 28, 40, 6, "gia", "gire", "verb", "acl:relcl"),
+    ("purgatorio", 33, 128, 8, "usa", "uso", "adjective", "advcl"),
+    ("paradiso", 13, 1, 1, "Imagini", "immaginare", "verb", "root"),
+    ("paradiso", 14, 62, 10, "Amme", "amen", "interjection", "obj"),
+    ("paradiso", 19, 22, 3, "appresso", "appresso", "adverb", "advmod"),
 ])
 def test_forms_are_not_filed_under_lookalike_lemmas(canticle, number, line, token, word, lemma, pos, deprel):
     c = api.canto(canticle, number)
@@ -603,3 +620,31 @@ def test_articles_che_and_third_person_pronouns_have_one_lemma(corpus_rows):
             assert row.lemma == "ché", row
         if row.pos == "pronoun":
             assert row.lemma == pronouns.get(row.word.lower(), row.lemma), row
+
+
+def test_fused_verbs_are_split_and_finite_endings_keep_their_mood(corpus_rows):
+    for row in corpus_rows:
+        word = row.word.lower()
+        if row.pos == "verb" and row.mood == "infinitive":
+            assert not word.endswith(("rsi", "rmi", "rti", "rci", "rvi", "rne")), row
+        if row.pos == "verb" and row.mood == "gerund":
+            assert not word.endswith(("dosi", "domi", "doti", "done", "dolo")), row
+        if word in ("avea", "avëa", "convenia", "movea", "udia"):
+            assert (row.tense, row.mood) == ("imperfect", "indicative"), row
+        if row.pos == "verb" and row.mood == "conditional":
+            assert not word.endswith("ssi"), row
+
+
+@pytest.mark.parametrize("canticle, number, line, token, features", [
+    ("inferno", 2, 142, 1, ("1", "sg.", "remote past", "indicative")),
+    ("inferno", 23, 34, 3, ("3", "sg.", "remote past", "indicative")),
+    ("purgatorio", 1, 81, 9, ("2", "sg.", "present", "imperative")),
+    ("purgatorio", 14, 148, 1, ("3", "sg.", "present", "indicative")),
+    ("paradiso", 11, 102, 8, ("3", "pl.", "remote past", "indicative")),
+    ("paradiso", 11, 105, 1, ("3", "sg.", "remote past", "indicative")),
+    ("paradiso", 17, 91, 2, ("2", "sg.", "future", "indicative")),
+    ("paradiso", 19, 124, 1, ("3", "sg.", "future", "indicative")),
+])
+def test_finite_verbs_have_the_features_of_their_ending(canticle, number, line, token, features):
+    row = api.canto(canticle, number).morph()[line][token - 1]
+    assert (row.person, row.number, row.tense, row.mood) == features

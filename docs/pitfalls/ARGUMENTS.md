@@ -10,7 +10,7 @@ Historical Italian · [Inf. 6:9.6](../../annotations/inferno/06.jsonl) · *l'*
 
 > regola e qualità mai non l'è nova.
 
-**Possible misreading** — Infer accusative from the lemma *lo* of *l'*.
+**Possible misreading** — Read the elided *l'* as the accusative `lo` or `la`; it stands for the dative `le`.
 
 **Diagnosis** — The clitic expresses the participant to whom the rule and quality are new.
 

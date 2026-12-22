@@ -146,7 +146,7 @@
 {"line":21,"token":1,"word":"intendi","lemma":"intendere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[19,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[21,5]}]}
 {"line":21,"token":2,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"advmod","head":[21,6]}}
 {"line":21,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[21,4]}}
-{"line":21,"token":4,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"advmod","head":[21,6]}}
+{"line":21,"token":4,"word":"perché","lemma":"perché","pos":"adverb","dep":{"rel":"advmod","head":[21,6]}}
 {"line":21,"token":5,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[21,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[21,6]}]}
 {"line":21,"token":6,"word":"costretti","lemma":"costretto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"ccomp","head":[21,1]}}
 {"line":22,"token":1,"word":"D'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[22,3]},"checkpoint":true}
@@ -256,7 +256,7 @@
 {"line":35,"token":6,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[35,8]}}
 {"line":35,"token":7,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[35,8]}}
 {"line":35,"token":8,"word":"avere","lemma":"avere","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"orphan","head":[36,1]},"np":[{"start":7,"end":8,"order":1}]}
-{"line":36,"token":1,"word":"ruine","lemma":"ruina","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[34,1]},"np":[{"start":1,"end":5,"order":0},{"start":1,"end":1,"order":1}]}
+{"line":36,"token":1,"word":"ruine","lemma":"rovina","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[34,1]},"np":[{"start":1,"end":5,"order":0},{"start":1,"end":1,"order":1}]}
 {"line":36,"token":2,"word":"incendi","lemma":"incendio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[34,1]},"np":[{"start":2,"end":2,"order":2}]}
 {"line":36,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[36,4]}}
 {"line":36,"token":4,"word":"tollette","lemma":"tolletta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[34,1]},"np":[{"start":4,"end":5,"order":3}]}
@@ -291,7 +291,7 @@
 {"line":41,"token":3,"word":"suoi","lemma":"suo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[41,4]}}
 {"line":41,"token":4,"word":"beni","lemma":"bene","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[40,5]},"np":[{"start":3,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":41,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[42,2]}}
-{"line":41,"token":6,"word":"però","lemma":"però","pos":"adverb","dep":{"rel":"advmod","head":[42,2]}}
+{"line":41,"token":6,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[42,2]}}
 {"line":41,"token":7,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[42,1]}}
 {"line":41,"token":8,"word":"secondo","lemma":"secondo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[42,1]},"np":[{"start":8,"end":8,"order":2}],"entities":[{"end":[42,1],"type":"periphrasis","category":"PLACE","canonical":"Secondo girone","order":0}]}
 {"line":42,"token":1,"word":"giron","lemma":"girone","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[42,2]},"np":[{"start":1,"end":1,"order":0}]}
@@ -320,12 +320,12 @@
 {"line":45,"token":5,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[45,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[45,7]}]}
 {"line":45,"token":6,"word":"de'","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[45,7]}}
 {"line":45,"token":7,"word":"giocondo","lemma":"giocondo","pos":"adjective","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"obl","head":[45,5]},"np":[{"start":6,"end":7,"order":0},{"start":7,"end":7,"order":1}]}
-{"line":46,"token":1,"word":"Puossi","lemma":"potere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","note":"archaic","dep":{"rel":"aux","head":[46,2]}}
+{"line":46,"token":1,"word":"Puossi","lemma":"potere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","case":["reflexive"],"dep":{"rel":"aux","head":[46,2]},"np":[{"start":1,"end":1,"order":2,"text":"+si"}]}
 {"line":46,"token":2,"word":"far","lemma":"fare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[49,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[46,3]},{"role":"obl:in","target":[46,6]}]}
 {"line":46,"token":3,"word":"forza","lemma":"forza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[46,2]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":46,"token":4,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[46,6]}}
 {"line":46,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[46,6]}}
-{"line":46,"token":6,"word":"deïtade","lemma":"divinità","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[46,2]},"np":[{"start":5,"end":6,"order":1}]}
+{"line":46,"token":6,"word":"deïtade","lemma":"deità","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[46,2]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":47,"token":1,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[47,2]}}
 {"line":47,"token":2,"word":"cor","lemma":"cuore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[47,3]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":47,"token":3,"word":"negando","lemma":"negare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[46,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[47,2]}]}
@@ -339,7 +339,7 @@
 {"line":48,"token":5,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[48,6]}}
 {"line":48,"token":6,"word":"bontade","lemma":"bontà","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[48,3]},"np":[{"start":5,"end":6,"order":2}]}
 {"line":49,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[49,6]}}
-{"line":49,"token":2,"word":"però","lemma":"però","pos":"adverb","dep":{"rel":"advmod","head":[49,6]}}
+{"line":49,"token":2,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[49,6]}}
 {"line":49,"token":3,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[49,5]}}
 {"line":49,"token":4,"word":"minor","lemma":"minore","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[49,5]}}
 {"line":49,"token":5,"word":"giron","lemma":"girone","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[49,6]},"np":[{"start":3,"end":5,"order":0}]}
@@ -529,7 +529,7 @@
 {"line":75,"token":3,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[75,5]}}
 {"line":75,"token":4,"word":"li","lemma":"li","pos":"pronoun","gender":"m.","number":"pl.","case":["accusative"],"dep":{"rel":"obj","head":[75,5]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":75,"token":5,"word":"ha","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[75,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[75,4]}]}
-{"line":75,"token":6,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"advmod","head":[75,7]}}
+{"line":75,"token":6,"word":"perché","lemma":"perché","pos":"adverb","dep":{"rel":"advmod","head":[75,7]}}
 {"line":75,"token":7,"word":"sono","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[75,10]}]}
 {"line":75,"token":8,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[75,10]}}
 {"line":75,"token":9,"word":"tal","lemma":"tale","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"det","head":[75,10]}}
@@ -738,7 +738,7 @@
 {"line":105,"token":6,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[105,9]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[105,6],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":105,"token":7,"word":"quasi","lemma":"quasi","pos":"adverb","dep":{"rel":"advmod","head":[105,9]}}
 {"line":105,"token":8,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"cop","head":[105,9]},"predicate":[{"role":"subj","target":[105,4]},{"role":"attr","target":[105,9]},{"role":"obl:a","target":[105,6]}]}
-{"line":105,"token":9,"word":"nepote","lemma":"nepote","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[104,1]},"np":[{"start":9,"end":9,"order":2}]}
+{"line":105,"token":9,"word":"nepote","lemma":"nipote","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[104,1]},"np":[{"start":9,"end":9,"order":2}]}
 {"line":106,"token":1,"word":"Da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[106,3]}}
 {"line":106,"token":2,"word":"queste","lemma":"questo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[106,3]}}
 {"line":106,"token":3,"word":"due","lemma":"due","pos":"numeral","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[106,7]},"np":[{"start":2,"end":3,"order":0}]}

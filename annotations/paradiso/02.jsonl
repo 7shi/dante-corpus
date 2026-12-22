@@ -167,7 +167,7 @@
 {"line":26,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[26,6]}}
 {"line":26,"token":6,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[26,2]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":26,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[29,8]}}
-{"line":26,"token":8,"word":"però","lemma":"però","pos":"adverb","dep":{"rel":"advmod","head":[29,8]}}
+{"line":26,"token":8,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[29,8]}}
 {"line":26,"token":9,"word":"quella","lemma":"quello","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[29,8]},"np":[{"start":9,"end":9,"order":2}],"entities":[{"end":[27,7],"type":"periphrasis","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":27,"token":1,"word":"cui","lemma":"cui","pos":"relative pronoun","number":"sg.","case":["dative"],"dep":{"rel":"obl","head":[27,7]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":27,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[27,7]}}
@@ -305,7 +305,7 @@
 {"line":46,"token":3,"word":"Madonna","lemma":"Madonna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[47,5]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":46,"token":4,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[46,5]}}
 {"line":46,"token":5,"word":"devoto","lemma":"devoto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[47,5]},"predicate":[{"role":"subj","target":[46,1]}]}
-{"line":47,"token":1,"word":"com'","lemma":"come","pos":"adverb","note":"elision","dep":{"rel":"mark","head":[47,2]}}
+{"line":47,"token":1,"word":"com'","lemma":"come","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[47,2]}}
 {"line":47,"token":2,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[46,5]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":47,"token":3,"word":"posso","lemma":"potere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[47,2]}}
 {"line":47,"token":4,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[46,5]}}
@@ -503,7 +503,7 @@
 {"line":74,"token":7,"word":"oltre","lemma":"oltre","pos":"adverb","dep":{"rel":"obl","head":[75,1]}}
 {"line":74,"token":8,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[74,9]}}
 {"line":74,"token":9,"word":"parte","lemma":"parte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[75,1]},"np":[{"start":9,"end":9,"order":3}]}
-{"line":75,"token":1,"word":"fora","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","note":"archaic","dep":{"rel":"cop","head":[75,6]},"predicate":[{"role":"subj","target":[76,2]},{"role":"attr","target":[75,6]},{"role":"obl:di","target":[74,7]},{"role":"obl:in","target":[74,9]}]}
+{"line":75,"token":1,"word":"fora","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","note":"archaic","dep":{"rel":"cop","head":[75,6]},"predicate":[{"role":"subj","target":[76,2]},{"role":"attr","target":[75,6]},{"role":"obl:di","target":[74,7]},{"role":"obl:in","target":[74,9]}]}
 {"line":75,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[75,4]}}
 {"line":75,"token":3,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[75,4]}}
 {"line":75,"token":4,"word":"materia","lemma":"materia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[75,6]},"np":[{"start":3,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
@@ -938,7 +938,7 @@
 {"line":136,"token":3,"word":"intelligenza","lemma":"intelligenza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[137,5]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":136,"token":4,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[136,5]}}
 {"line":136,"token":5,"word":"bontate","lemma":"bontà","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[137,5]},"np":[{"start":4,"end":5,"order":2}]}
-{"line":137,"token":1,"word":"multiplicata","lemma":"moltiplicare","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl","head":[136,5]},"predicate":[{"role":"subj","target":[136,5]},{"role":"obl:per","target":[137,4]}]}
+{"line":137,"token":1,"word":"multiplicata","lemma":"moltiplicato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl","head":[136,5]},"predicate":[{"role":"subj","target":[136,5]},{"role":"obl:per","target":[137,4]}]}
 {"line":137,"token":2,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[137,4]}}
 {"line":137,"token":3,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[137,4]}}
 {"line":137,"token":4,"word":"stelle","lemma":"stella","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[137,1]},"np":[{"start":3,"end":4,"order":0}]}

@@ -32,9 +32,9 @@ in violations does not establish that two derived outputs are identical.
 - D12 received no hits. It can switch an object between direct and
   indirect when a single case slot contradicts the dependency label.
   Keep this branch under [synthetic regression coverage](../tests/test_skel_census.py).
-- D13 (1,107 hits) and N4 (1,393) produced zero additional violations
+- D13 (1,109 hits) and N4 (1,397) produced zero additional violations
   when disabled. The measurement concerns acceptance by the validator.
-- N3 (158 hits) records a fixed child of a case marker. The caller ignores
+- N3 (159 hits) records a fixed child of a case marker. The caller ignores
   the return value of `rule_active`. Disabling N3 suppresses the event
   while the ordinary preposition path continues to select the head lemma.
   Treat this count as instrumentation.

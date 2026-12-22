@@ -19,6 +19,24 @@
         "pos": "adjective",
         "word": "van"
       }
+    ],
+    [
+      "7.1",
+      "ove",
+      {
+        "gender": "",
+        "lemma": "ove",
+        "mood": "",
+        "number": "",
+        "person": "",
+        "pos": "adverb",
+        "tense": ""
+      },
+      {
+        "lemma": "ove",
+        "pos": "conjunction",
+        "word": "ove"
+      }
     ]
   ],
   "hints": [
@@ -212,11 +230,11 @@
       [
         [
           "ablative",
-          60
+          58
         ],
         [
           "dative",
-          45
+          47
         ],
         [
           "accusative",
@@ -319,17 +337,17 @@
     ]
   ],
   "normalized": {
-    "ambiguous": 24,
-    "available_without_preference": 23,
-    "matched": 64,
-    "neighbor": 8,
-    "unique": 57,
+    "ambiguous": 22,
+    "available_without_preference": 21,
+    "matched": 65,
+    "neighbor": 7,
+    "unique": 60,
     "unseen": 17
   },
   "raw_basis": {
-    "ambiguous": 18,
-    "neighbor": 4,
-    "unique": 56,
+    "ambiguous": 17,
+    "neighbor": 3,
+    "unique": 58,
     "unseen": 28
   },
   "tokens": 106

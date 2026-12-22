@@ -27,16 +27,16 @@ including empty fields. Each token falls into one action category.
 
 | Policy | Confirm preferred | Correct preferred | Select alternative without preference | Supply missing reading |
 | --- | ---: | ---: | ---: | ---: |
-| Unique | 37 | 3 | 25 | 29 |
-| Combined | 39 | 3 | 23 | 29 |
+| Unique | 39 | 4 | 22 | 29 |
+| Combined | 43 | 4 | 18 | 29 |
 
-Coverage rose from 40/94 (42.6%) to 42/94 (44.7%). Agreement among
-preferences rose from 37/40 (92.5%) to 39/42 (92.9%). Both policies
-require 31.9 corrections of preferred readings per thousand tokens on
-this sample. The two extra confirmations replace two selections. They
+Coverage rose from 43/94 (45.7%) to 47/94 (50.0%). Agreement among
+preferences rose from 39/43 (90.7%) to 43/47 (91.5%). Both policies
+require 42.6 corrections of preferred readings per thousand tokens on
+this sample. The four extra confirmations replace four selections. They
 provide little evidence about future workloads. The reference reading
-appears among the options for 62 tokens. The remaining 32 include all
-three conflicts, one ambiguous form and 28 unseen forms.
+appears among the options for 61 tokens. The remaining 33 include all
+four conflicts, one ambiguous form and 28 unseen forms.
 
 The [report](results02.json) lists field counts under each policy.
 Divide `covered` by `eligible` for coverage of nonempty reference fields.
@@ -51,6 +51,9 @@ including any spurious values. Empty pairs contribute no matches.
 - **6.9 difese** follows feminine plural `sue` in a phrase governed by
   `far`. The reference uses a plural noun. The unique verb reading from
   Inferno misses this local evidence.
+- **9.1 Però** draws a conclusion ("therefore"). The reference tags an
+  adverb. The dictionary follows the convention of the *Comedy*, where
+  *però* is a conjunction.
 - **9.2 turbata** describes the state of `virtute` after the attack.
   The reference takes a past participle, while the dictionary prefers
   an adjective. Both analyses merit review under a common guideline.
