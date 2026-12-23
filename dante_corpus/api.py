@@ -37,6 +37,7 @@ CantoGlossary = _glossary.CantoGlossary
 EntityGloss = _glossary.EntityGloss
 ForeignGloss = _glossary.ForeignGloss
 LemmaSense = _glossary.LemmaSense
+Token = _glossary.Token
 entity_glossary = _glossary.entity_glossary
 lexicon = _glossary.lexicon
 foreign_glosses = _glossary.foreign_glosses
@@ -226,6 +227,12 @@ class Canto:
     def glossary(self) -> CantoGlossary:
         """The entity, lemma and foreign-span glosses attested in this canto (see `glossary.py`)."""
         return _glossary.canto_glossary(self, root=self._glossary_root)
+
+    def tokens(self, start: int | None = None, end: int | None = None) -> tuple[Token, ...]:
+        """Tokens with morphology and glosses: the whole canto, verse `start`, or `start` to `end`."""
+        if start is None:
+            start, end = 1, len(self._lines) if end is None else end
+        return _glossary.canto_tokens(self, start, start if end is None else end)
 
     def hashes(self) -> dict[str, str]:
         """Content hashes (SHA-256) for this canto, keyed by view name (`text`/`morph`/`np`/`dep`/`skel`/`case`/`entity`/`quotes`; see `hashes.py`).

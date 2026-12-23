@@ -420,6 +420,41 @@ class CantoGlossary:
         return hashlib.sha256(self.to_bytes()).hexdigest()
 
 
+@dataclass(frozen=True)
+class Token:
+    """One token with its morphology and what the glossary says of it."""
+
+    line: int
+    token: int
+    morph: MorphRow
+    senses: tuple[LemmaSense, ...] = ()       # of each content component; `lemma` tells them apart
+    names: tuple[EntityGloss, ...] = ()       # of a name or demonym that starts here
+    foreign: tuple[ForeignGloss, ...] = ()    # of a foreign passage that starts here
+
+    @property
+    def word(self) -> str:
+        return self.morph.word
+
+    def to_dict(self) -> dict[str, object]:
+        return {
+            "line": self.line, "token": self.token, **self.morph.to_dict(),
+            "senses": [s.to_dict() for s in self.senses],
+            "names": [g.to_dict() for g in self.names],
+            "foreign": [g.to_dict() for g in self.foreign],
+        }
+
+
+def canto_tokens(canto: "Canto", start: int, end: int) -> tuple[Token, ...]:
+    """The tokens of an inclusive verse range, in reading order."""
+    glossary, morph = canto.glossary(), canto.morph()
+    return tuple(
+        Token(line.no, i, row,
+              tuple(s for senses in glossary.token_senses(line.no, i) for s in senses),
+              glossary.token_names(line.no, i), glossary.token_foreign(line.no, i))
+        for line in canto.lines(start, end) for i, row in enumerate(morph.get(line.no, ()), 1)
+    )
+
+
 def canto_glossary(canto: "Canto", *, root: Path | None = None) -> CantoGlossary:
     """Select the rows attested in `canto`. A staged root can lack some of the tables."""
     if not available(root):

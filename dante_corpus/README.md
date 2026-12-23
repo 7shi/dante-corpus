@@ -99,6 +99,7 @@ c.skel_rows() -> dict[int, tuple[SkelRow, ...]]  # before grouping
 c.entities() -> tuple[EntityMention, ...]
 c.proper_nouns() -> tuple[EntityMention, ...]
 c.glossary() -> CantoGlossary             # glosses attested in this canto
+c.tokens(start=None, end=None) -> tuple[Token, ...]  # morphology and glosses of each token
 c.hashes()   -> dict[str, str]            # view -> sha256
 ```
 
@@ -129,6 +130,7 @@ All of them, and `SkelArg`, are importable from the package root (`from dante_co
 | `DepRow` | `dep.py` | `line`, `token`, `word`, `deprel`, `head_line`, `head_token` (helpers: `index`, `np_role`) |
 | `Phrase` | `phrase.py` | `kind` (`verbal`/`dependent`), `deprel`, `head`, `tokens`, `pieces` (contiguous runs; several when discontinuous); `bracket()` renders them (see Phrase Bracketing below) |
 | `SkelTuple` / `SkelArg` | `skel/` | `line`, `token`, `word`, `skel_id`, `args` (helpers: `antecedent`, `pro_drop_features`, `implicit_subject_kind`, `arg_conjuncts`, `proposition`, `arg_np`, `arg_entity`, `derive_unit`, `canonicalize_unit`) |
+| `Token` | `glossary.py` | `line`, `token`, `word`, `morph` (`MorphRow`), `senses` (`LemmaSense`), `names` (`EntityGloss`), `foreign` (`ForeignGloss`) |
 | `EntityMention` | `entity.py` | `start_line`, `start_token`, `end_line`, `end_token`, `text`, `mention_type`, `category`, `canonical` |
 
 ### Quotes in Token Coordinates (`quotes.py`)
@@ -237,8 +239,19 @@ g.token_names(79, 5)             # entities named by a name that starts at this 
 g.token_foreign(1, 1)            # foreign passages that start at this token
 ```
 
-`text morph --gloss` prints these three under each token, and in JSON adds them to its row as
-`senses`, `names` and `foreign`. Prepositions, pronouns, articles, conjunctions, numerals and
+`c.tokens()` joins these three with the morphology:
+
+```python
+for t in canto("inferno", 1).tokens(79):      # one verse; tokens(1, 12) a range; tokens() the canto
+    print(t.word, t.morph.lemma, t.morph.pos, [s.gloss_en for s in t.senses], t.names, t.foreign)
+```
+
+`tokens(79)` is that verse alone, while `lines(79)` runs to the end of the canto. The senses of a
+fused token are in one tuple, and their `lemma` tells the components apart. Without glossary tables
+it raises `FileNotFoundError`; `morph()` does not need them.
+
+`text morph --gloss` prints the same under each token, and in JSON adds it to its row as `senses`,
+`names` and `foreign`. Prepositions, pronouns, articles, conjunctions, numerals and
 interjections have no gloss. All senses of a word are listed, not the one meant in the verse.
 
 `Glossary` (`lookup.py`) covers the whole poem:

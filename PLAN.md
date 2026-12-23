@@ -217,6 +217,7 @@ exporter targets a frozen contract.
 
 - `dc.entity_glossary() -> dict[tuple[str, str], EntityGloss]`
 - `dc.lexicon() -> dict[tuple[str, str], tuple[LemmaSense, ...]]`
+- `c.tokens()` — one `Token` per word with its morphology and glosses.
 - `c.glossary()` — canto-scoped view returning the `EntityGloss`,
   `LemmaSense`, and `ForeignGloss` entries attested in `c`, with convenience
   filters (e.g. `false_friends` / `archaic` / `realm_term` / `entities` for

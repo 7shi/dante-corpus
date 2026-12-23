@@ -390,3 +390,26 @@ def test_cli_morph_gloss_names_the_part_of_a_fused_token(root, capsys):
     assert main(["--glossary-root", str(root), "text", "morph", "inferno", f"1:{line}", "--gloss"]) == 0
     lemma = row.lemma.split("+")[0]
     assert f"        {lemma} (verb)  1. gloss of {lemma}" in capsys.readouterr().out.splitlines()
+
+
+def test_tokens_join_morphology_and_glosses(root, absent):
+    c = canto("inferno", 1, glossary_root=root)
+    g = c.glossary()
+    tokens = c.tokens()
+    assert [(t.line, t.token, t.morph) for t in tokens] == [
+        (no, i, row) for no, rows in c.morph().items() for i, row in enumerate(rows, 1)]
+    assert all(t.senses == tuple(s for group in g.token_senses(t.line, t.token) for s in group)
+               for t in tokens)
+    verse = c.tokens(79)
+    assert verse == c.tokens(79, 79) == tuple(t for t in tokens if t.line == 79)
+    assert {t.line for t in c.tokens(1, 3)} == {1, 2, 3}
+    name = verse[4]
+    assert (name.word, name.names[0].canonical, name.senses) == ("Virgilio", "Virgilio", ())
+    assert name.to_dict()["token"] == 5 and name.to_dict()["names"][0]["category"] == "PERSON"
+    passage = canto("purgatorio", 26, glossary_root=root).tokens(140)
+    assert [bool(t.foreign) for t in passage[:2]] == [True, False]
+    for bad in ((0,), (3, 2), (1, 999)):
+        with pytest.raises(ValueError, match="invalid line range"):
+            c.tokens(*bad)
+    with pytest.raises(FileNotFoundError):
+        canto("inferno", 1).tokens(1)
