@@ -364,12 +364,12 @@
 {"line":53,"token":1,"word":"omo","lemma":"uomo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[52,6]},"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}]}
 {"line":53,"token":2,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[53,3]}}
 {"line":53,"token":3,"word":"duro","lemma":"duro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[53,1]}}
-{"line":53,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[53,6]}}
-{"line":53,"token":5,"word":"non","lemma":"non","pos":"adverb","note":"negation","dep":{"rel":"advmod","head":[53,6]}}
-{"line":53,"token":6,"word":"fosse","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[53,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:per","target":[54,2]}]}
-{"line":53,"token":7,"word":"punto","lemma":"punto","pos":"adverb","dep":{"rel":"advmod","head":[53,6]}}
+{"line":53,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[53,7]}}
+{"line":53,"token":5,"word":"non","lemma":"non","pos":"adverb","note":"negation","dep":{"rel":"advmod","head":[53,7]}}
+{"line":53,"token":6,"word":"fosse","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"aux:pass","head":[53,7]}}
+{"line":53,"token":7,"word":"punto","lemma":"pungere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[53,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:per","target":[54,2]}]}
 {"line":54,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[54,2]}}
-{"line":54,"token":2,"word":"compassion","lemma":"compassione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[53,6]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":2,"order":1}]}
+{"line":54,"token":2,"word":"compassion","lemma":"compassione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[53,7]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":54,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[54,4]}}
 {"line":54,"token":4,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["genitive"],"dep":{"rel":"nmod","head":[54,2]},"np":[{"start":4,"end":8,"order":2},{"start":4,"end":4,"order":3}]}
 {"line":54,"token":5,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[54,7]}}
@@ -1119,7 +1119,7 @@
 {"line":153,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[153,6]}}
 {"line":153,"token":6,"word":"trovar","lemma":"trovare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[152,6]},"predicate":[{"role":"obj","target":[153,8]}]}
 {"line":153,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[153,8]}}
-{"line":153,"token":8,"word":"Diana","lemma":"Diana","pos":"noun","gender":"f.","number":"sg.","note":"proper noun","dep":{"rel":"obj","head":[153,6]},"np":[{"start":7,"end":8,"order":2},{"start":8,"end":8,"order":3}],"entities":[{"end":[153,8],"type":"proper","category":"DEITY","canonical":"Diana","order":0}]}
+{"line":153,"token":8,"word":"Diana","lemma":"Diana","pos":"noun","gender":"f.","number":"sg.","note":"proper noun","dep":{"rel":"obj","head":[153,6]},"np":[{"start":7,"end":8,"order":2},{"start":8,"end":8,"order":3}],"entities":[{"end":[153,8],"type":"proper","category":"PLACE","canonical":"Diana (fiume sotterraneo)","order":0}]}
 {"line":154,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[154,4]}}
 {"line":154,"token":2,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[154,4]}}
 {"line":154,"token":3,"word":"vi","lemma":"vi","pos":"pronoun","case":["locative"],"dep":{"rel":"obl","head":[154,4]}}

@@ -212,7 +212,7 @@
 {"line":28,"token":7,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[28,8]}}
 {"line":28,"token":8,"word":"messaggi","lemma":"messaggio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[28,6]},"np":[{"start":8,"end":8,"order":3}]}
 {"line":29,"token":1,"word":"corsero","lemma":"correre","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[27,1]},"predicate":[{"role":"subj","target":[28,2]},{"role":"obl:in","target":[28,6]},{"role":"obl:a","target":[29,4]}]}
-{"line":29,"token":2,"word":"incontr'","lemma":"incontro","pos":"noun","gender":"m.","number":"sg.","note":"apocope, NO_NP","dep":{"rel":"advmod","head":[29,1]}}
+{"line":29,"token":2,"word":"incontr'","lemma":"incontro","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[29,1]}}
 {"line":29,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[29,4]}}
 {"line":29,"token":4,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"obl","head":[29,1]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":29,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[29,6]}}

@@ -989,11 +989,11 @@
 {"line":141,"token":8,"word":"grado","lemma":"grado","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[141,6]},"np":[{"start":8,"end":8,"order":1}]}
 {"line":142,"token":1,"word":"Dietro","lemma":"dietro","pos":"preposition","dep":{"rel":"case","head":[142,2]},"checkpoint":true}
 {"line":142,"token":2,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"pl.","note":"clitic","case":["ablative"],"dep":{"rel":"obl","head":[142,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":142,"token":3,"word":"andai","lemma":"andare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:dietro","target":[142,2]},{"role":"obl","target":[142,4]}]}
-{"line":142,"token":4,"word":"incontro","lemma":"incontro","pos":"noun","gender":"m.","number":"sg.","note":"NO_NP","dep":{"rel":"obl","head":[142,3]}}
+{"line":142,"token":3,"word":"andai","lemma":"andare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:dietro","target":[142,2]},{"role":"obl:a","target":[142,7]}]}
+{"line":142,"token":4,"word":"incontro","lemma":"incontro","pos":"adverb","dep":{"rel":"advmod","head":[142,3]}}
 {"line":142,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[142,7]}}
 {"line":142,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[142,7]}}
-{"line":142,"token":7,"word":"nequizia","lemma":"nequizia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[142,4]},"np":[{"start":6,"end":7,"order":1}]}
+{"line":142,"token":7,"word":"nequizia","lemma":"nequizia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[142,3]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":143,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[143,3]}}
 {"line":143,"token":2,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[143,3]}}
 {"line":143,"token":3,"word":"legge","lemma":"legge","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[142,7]},"np":[{"start":2,"end":3,"order":0}]}

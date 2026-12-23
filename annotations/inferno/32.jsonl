@@ -170,12 +170,12 @@
 {"line":23,"token":9,"word":"gelo","lemma":"gelo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[24,1]},"np":[{"start":9,"end":9,"order":3}]}
 {"line":24,"token":1,"word":"avea","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[23,6]},"predicate":[{"role":"subj","target":[23,7]},{"role":"obj","target":[24,8]},{"role":"obl:per","target":[23,9]}]}
 {"line":24,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[24,3]}}
-{"line":24,"token":3,"word":"vetro","lemma":"vetro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[24,8]},"np":[{"start":3,"end":3,"order":0}]}
+{"line":24,"token":3,"word":"vetro","lemma":"vetro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[24,8]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":24,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[24,7]}}
 {"line":24,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[24,8]}}
 {"line":24,"token":6,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[24,7]}}
-{"line":24,"token":7,"word":"acqua","lemma":"acqua","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[24,3]},"np":[{"start":7,"end":8,"order":1},{"start":7,"end":7,"order":2}]}
-{"line":24,"token":8,"word":"sembiante","lemma":"sembiante","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[24,1]}}
+{"line":24,"token":7,"word":"acqua","lemma":"acqua","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[24,3]},"np":[{"start":7,"end":7,"order":2}]}
+{"line":24,"token":8,"word":"sembiante","lemma":"sembiante","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[24,1]},"np":[{"start":2,"end":8,"order":0}]}
 {"line":25,"token":1,"word":"Non","lemma":"non","pos":"adverb","note":"negation","dep":{"rel":"advmod","head":[25,2]}}
 {"line":25,"token":2,"word":"fece","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[26,4]},{"role":"obj","target":[25,8]},{"role":"obl:a","target":[25,4]},{"role":"obl:in","target":[26,6]},{"role":"obl:sotto","target":[27,7]}]}
 {"line":25,"token":3,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[25,4]}}

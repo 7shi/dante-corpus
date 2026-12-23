@@ -479,7 +479,7 @@
 {"line":71,"token":3,"word":"formali","lemma":"formale","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[71,2]}}
 {"line":71,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[72,1]}}
 {"line":71,"token":5,"word":"quei","lemma":"quello","pos":"pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[72,1]},"np":[{"start":5,"end":5,"order":2}]}
-{"line":71,"token":6,"word":"for","lemma":"forse","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[72,1]}}
+{"line":71,"token":6,"word":"for","lemma":"fuori","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[72,1]}}
 {"line":71,"token":7,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"case","head":[71,8]}}
 {"line":71,"token":8,"word":"uno","lemma":"uno","pos":"numeral","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[72,1]},"np":[{"start":8,"end":8,"order":3}]}
 {"line":72,"token":1,"word":"seguiterieno","lemma":"seguitare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"conditional","note":"archaic","dep":{"rel":"conj","head":[70,4]},"predicate":[{"role":"subj","target":[71,5]},{"role":"obl:che","target":[71,8]},{"role":"obl:a","target":[72,4]}]}

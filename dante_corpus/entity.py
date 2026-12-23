@@ -214,7 +214,7 @@ _GENTILIC_LEMMAS = frozenset(
     }
 )
 # Adjectives that make such a noun identify its referent (`primo padre`, `l'anima primaia`).
-_IDENTIFYING_ADJ_LEMMAS = frozenset({"primo", "primario"})
+_IDENTIFYING_ADJ_LEMMAS = frozenset({"primo", "primaio"})
 COSMOLOGICAL_LEMMAS = frozenset({"sole", "luna", "terra", "cielo", "mondo"})
 _JOINED = re.compile(r"\s(?:e|ed)\s+[A-ZÀ-Ý]")
 

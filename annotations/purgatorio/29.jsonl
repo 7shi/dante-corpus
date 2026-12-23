@@ -399,10 +399,10 @@
 {"line":58,"token":8,"word":"cose","lemma":"cosa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[58,2]},"np":[{"start":6,"end":8,"order":1}]}
 {"line":59,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[59,3]}}
 {"line":59,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[59,3]}}
-{"line":59,"token":3,"word":"movieno","lemma":"muovere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[58,8]},"predicate":[{"role":"subj","target":[59,1]},{"role":"obl","target":[59,4]}]}
-{"line":59,"token":4,"word":"incontr'","lemma":"incontro","pos":"noun","gender":"m.","number":"sg.","note":"apocope, NO_NP","dep":{"rel":"obl","head":[59,3]}}
+{"line":59,"token":3,"word":"movieno","lemma":"muovere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[58,8]},"predicate":[{"role":"subj","target":[59,1]},{"role":"obl:a","target":[59,6]}]}
+{"line":59,"token":4,"word":"incontr'","lemma":"incontro","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[59,3]}}
 {"line":59,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[59,6]}}
-{"line":59,"token":6,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"nmod","head":[59,4]},"np":[{"start":6,"end":6,"order":0}]}
+{"line":59,"token":6,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[59,3]},"np":[{"start":6,"end":6,"order":0}]}
 {"line":59,"token":7,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[59,8]}}
 {"line":59,"token":8,"word":"tardi","lemma":"tardi","pos":"adverb","dep":{"rel":"advmod","head":[59,3]}}
 {"line":60,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[60,3]}}
@@ -571,7 +571,7 @@
 {"line":82,"token":4,"word":"ciel","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[84,2]},"np":[{"start":2,"end":4,"order":0}]}
 {"line":82,"token":5,"word":"com'","lemma":"come","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[82,7]}}
 {"line":82,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[82,7]},"np":[{"start":6,"end":6,"order":1}]}
-{"line":82,"token":7,"word":"diviso","lemma":"dividere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[84,2]},"predicate":[{"role":"subj","target":[82,6]}]}
+{"line":82,"token":7,"word":"diviso","lemma":"divisare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[84,2]},"predicate":[{"role":"subj","target":[82,6]}]}
 {"line":83,"token":1,"word":"ventiquattro","lemma":"ventiquattro","pos":"numeral","dep":{"rel":"nummod","head":[83,2]},"entities":[{"end":[83,2],"type":"periphrasis","category":"GROUP","canonical":"Ventiquattro seniori","order":0}],"checkpoint":true}
 {"line":83,"token":2,"word":"seniori","lemma":"seniore","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"nsubj","head":[84,2]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":83,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[83,4]}}
@@ -1012,7 +1012,7 @@
 {"line":145,"token":2,"word":"questi","lemma":"questo","pos":"pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[146,2]}}
 {"line":145,"token":3,"word":"sette","lemma":"sette","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[145,2]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":145,"token":4,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[145,6]}}
-{"line":145,"token":5,"word":"primaio","lemma":"primario","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[145,6]}}
+{"line":145,"token":5,"word":"primaio","lemma":"primaio","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[145,6]}}
 {"line":145,"token":6,"word":"stuolo","lemma":"stuolo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[146,2]},"np":[{"start":4,"end":6,"order":2},{"start":5,"end":6,"order":3}]}
 {"line":146,"token":1,"word":"erano","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"cop","head":[146,2]},"predicate":[{"role":"subj","target":[145,2]},{"role":"attr","target":[146,2]},{"role":"obl:con","target":[145,6]}]}
 {"line":146,"token":2,"word":"abitüati","lemma":"abituato","pos":"adjective","gender":"m.","number":"pl.","note":"archaic spelling","dep":{"rel":"root","head":[0,0]}}

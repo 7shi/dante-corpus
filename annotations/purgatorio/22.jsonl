@@ -239,7 +239,7 @@
 {"line":35,"token":6,"word":"dismisura","lemma":"dismisura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[36,5]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":36,"token":1,"word":"migliaia","lemma":"migliaio","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[36,5]},"np":[{"start":1,"end":3,"order":0}]}
 {"line":36,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[36,3]}}
-{"line":36,"token":3,"word":"lunari","lemma":"lunare","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[36,1]},"np":[{"start":3,"end":3,"order":1}]}
+{"line":36,"token":3,"word":"lunari","lemma":"lunare","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[36,1]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":36,"token":4,"word":"hanno","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[36,5]}}
 {"line":36,"token":5,"word":"punita","lemma":"punire","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"conj","head":[34,6]},"predicate":[{"role":"subj","target":[36,1]},{"role":"obj","target":[35,6]}]}
 {"line":37,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[42,2]}}
@@ -545,8 +545,8 @@
 {"line":81,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[81,5]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":81,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[81,4]}}
 {"line":81,"token":4,"word":"visitarli","lemma":"visitare+li","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["accusative"],"dep":{"rel":"xcomp","head":[81,5]},"np":[{"start":4,"end":4,"order":1,"text":"+li"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[81,4]}]}
-{"line":81,"token":5,"word":"presi","lemma":"prendere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[80,2]},"predicate":[{"role":"subj","target":[81,2]},{"role":"attr","target":[81,6]},{"role":"xcomp","target":[81,4]}]}
-{"line":81,"token":6,"word":"usata","lemma":"usato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[81,5]}}
+{"line":81,"token":5,"word":"presi","lemma":"prendere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[80,2]},"predicate":[{"role":"subj","target":[81,2]},{"role":"obj","target":[81,6]},{"role":"xcomp","target":[81,4]}]}
+{"line":81,"token":6,"word":"usata","lemma":"usata","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[81,5]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":82,"token":1,"word":"Vennermi","lemma":"venire+mi","pos":"verb+pronoun","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"contraction","case":["dative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[82,1]}]}
 {"line":82,"token":2,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[82,1]}}
 {"line":82,"token":3,"word":"parendo","lemma":"parere","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[82,1]},"predicate":[{"role":"attr","target":[82,5]}]}

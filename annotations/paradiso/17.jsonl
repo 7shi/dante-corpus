@@ -8,9 +8,9 @@
 {"line":2,"token":2,"word":"ciò","lemma":"ciò","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[1,6]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":2,"token":3,"word":"ch'","lemma":"che","pos":"relative pronoun","number":"sg.","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[2,8]}}
 {"line":2,"token":4,"word":"avëa","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"aux","head":[2,8]}}
-{"line":2,"token":5,"word":"incontro","lemma":"incontro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[2,8]},"np":[{"start":5,"end":7,"order":2},{"start":5,"end":5,"order":3}]}
+{"line":2,"token":5,"word":"incontro","lemma":"incontro","pos":"adverb","dep":{"rel":"advmod","head":[2,8]}}
 {"line":2,"token":6,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[2,7]}}
-{"line":2,"token":7,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"obl","head":[2,8]},"np":[{"start":7,"end":7,"order":4}]}
+{"line":2,"token":7,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"obl","head":[2,8]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":2,"token":8,"word":"udito","lemma":"udire","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[2,2]},"predicate":[{"role":"subj","target":[2,3]},{"role":"obl:a","target":[2,7]}]}
 {"line":3,"token":1,"word":"quei","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"appos","head":[1,1]},"np":[{"start":1,"end":9,"order":0},{"start":1,"end":1,"order":1}],"entities":[{"end":[3,9],"type":"periphrasis","category":"PERSON","canonical":"Fetonte","order":0}],"checkpoint":true}
 {"line":3,"token":2,"word":"ch'","lemma":"che","pos":"relative pronoun","number":"sg.","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[3,4]}}
@@ -77,7 +77,7 @@
 {"line":11,"token":4,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[11,7]}}
 {"line":11,"token":5,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[11,7]}}
 {"line":11,"token":6,"word":"t'","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[11,7]}}
-{"line":11,"token":7,"word":"ausi","lemma":"osare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"advcl","head":[8,9]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[12,2]}]}
+{"line":11,"token":7,"word":"ausi","lemma":"ausare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"advcl","head":[8,9]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[12,2]}]}
 {"line":12,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[12,2]}}
 {"line":12,"token":2,"word":"dir","lemma":"dire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[11,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[12,4]}]}
 {"line":12,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[12,4]}}

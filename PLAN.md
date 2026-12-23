@@ -37,7 +37,7 @@ dependencies or churn to the frozen `token-v1` files:
 - **Lexical & encyclopedic semantics vs. discourse interpretation**:
   - *In scope for `dante-corpus`*: what a content lemma, foreign quotation,
     technical Dantean term, or `(canonical, category)` entity means (including
-    Old Tuscan false friends such as *piaggia*, *parenti*, *noia*, *onesto*,
+    Old Tuscan false friends such as *parenti*, *noia*, *onesto*,
     *terra*, *villa*, *salute*), plus objective English entity names
     and one-line identifying glosses.
   - *Out of scope (downstream responsibilities)*: political/theological
@@ -173,7 +173,7 @@ exporter targets a frozen contract.
 ### Static files under `resources/glossary/`
 
 1. **`resources/glossary/entities.tsv`** — one row per distinct
-   `(canonical, category)` in `annotations/` (**1,253 rows**):
+   `(canonical, category)` in `annotations/` (**1,257 rows**):
    - Columns: `canonical`, `category`, `en`, `gloss`
    - Primary key: `(canonical, category)` (disambiguates homographs such as
      `Sesto` `PERSON` vs. `Sesto` `PLACE`, and `Argo` `CREATURE` vs.
@@ -187,8 +187,8 @@ exporter targets a frozen contract.
      political/moral allegory).
 
 2. **`resources/glossary/lexicon.tsv`** — numbered lexical senses covering all
-   content `(lemma, pos)` pairs (`noun` 3,345, `verb` 1,664, `adjective` 1,293,
-   `adverb` 245 = **6,547 `(lemma, pos)` pairs**, one or more rows per lemma):
+   content `(lemma, pos)` pairs (`noun` 3,347, `verb` 1,666, `adjective` 1,288,
+   `adverb` 246 = **6,547 `(lemma, pos)` pairs**, one or more rows per lemma):
    - Columns: `lemma`, `pos`, `sense_id`, `gloss_en`, `flags`
    - Primary key: `(lemma, pos, sense_id)` where `sense_id` is `1`, `2`, … in
      order for that `(lemma, pos)`.
@@ -197,8 +197,7 @@ exporter targets a frozen contract.
      (`""` when none):
      - `archaic`, `latinism`, `poetic`, `gallicism`
      - `false_friend:<modern_sense>` (e.g. `noia`: `false_friend:boredom`;
-       `parenti`: `false_friend:relatives`; `piaggia`: `false_friend:beach`;
-       `onesto`: `false_friend:honest`)
+       `parenti`: `false_friend:relatives`; `onesto`: `false_friend:honest`)
      - `realm_term` (structural terms of Hell, Purgatory, and Paradise:
        `bolgia`, `girone`, `cornice`, `emisperio`, `contrappasso`, `veltro`, …)
      - `verb:<class>` on verbs where applicable (`speech`, `perception`,
@@ -227,7 +226,7 @@ exporter targets a frozen contract.
   eight layer hashes. Editing an entity or lemma that occurs only in *Paradiso*
   20 therefore leaves *Inferno* 1's `"glossary"` hash unchanged.
 - `dante-corpus check` — validates TSV formatting, uniqueness, closed flag
-  syntax, 100% coverage of all 1,253 `(canonical, category)` entity pairs,
+  syntax, 100% coverage of all 1,257 `(canonical, category)` entity pairs,
   100% coverage of all 6,547 content `(lemma, pos)` pairs, and 100% alignment
   of `FOREIGN` tokens once `resources/glossary/` is populated (tolerant `--glossary`
   / staged-root mode during Phase 2 drafting).
@@ -250,7 +249,7 @@ exporter targets a frozen contract.
 ## Optional future extension (Phase G3 — out of current mainline scope)
 
 - **Contextual word-sense disambiguation (WSD) for polysemous lemmas**:
-  3,115 of the 6,547 content `(lemma, pos)` pairs are hapax legomena (and many
+  3,116 of the 6,547 content `(lemma, pos)` pairs are hapax legomena (and many
   more have a single `sense_id` in `lexicon.tsv`), so their token meaning is
   already uniquely fixed by `(lemma, pos)`. For high-frequency polysemous
   lemmas (`len(senses) >= 2`, e.g. *terra*, *salute*, *virtù*, *ombra*, *lume*,

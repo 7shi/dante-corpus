@@ -281,7 +281,7 @@
 {"line":41,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[41,7]}}
 {"line":41,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[41,7]}}
 {"line":41,"token":7,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[40,8]},"np":[{"start":6,"end":8,"order":1}]}
-{"line":41,"token":8,"word":"primaia","lemma":"primario","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[41,7]}}
+{"line":41,"token":8,"word":"primaia","lemma":"primaio","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[41,7]}}
 {"line":42,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[42,6]}}
 {"line":42,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[42,3]}}
 {"line":42,"token":3,"word":"misura","lemma":"misura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[42,6]},"np":[{"start":3,"end":3,"order":0}]}

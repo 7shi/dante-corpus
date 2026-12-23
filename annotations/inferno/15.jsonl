@@ -463,8 +463,8 @@
 {"line":65,"token":4,"word":"ché","lemma":"ché","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[66,2]}}
 {"line":65,"token":5,"word":"tra","lemma":"tra","pos":"preposition","dep":{"rel":"case","head":[65,8]}}
 {"line":65,"token":6,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[65,8]}}
-{"line":65,"token":7,"word":"lazzi","lemma":"lazzo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[65,8]},"np":[{"start":6,"end":7,"order":2}]}
-{"line":65,"token":8,"word":"sorbi","lemma":"sorbo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[66,2]},"np":[{"start":6,"end":8,"order":1},{"start":7,"end":8,"order":3}]}
+{"line":65,"token":7,"word":"lazzi","lemma":"lazzo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[65,8]}}
+{"line":65,"token":8,"word":"sorbi","lemma":"sorbo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[66,2]},"np":[{"start":6,"end":8,"order":1},{"start":7,"end":8,"order":2}]}
 {"line":66,"token":1,"word":"si","lemma":"si","pos":"pronoun","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[66,2]}}
 {"line":66,"token":2,"word":"disconvien","lemma":"disconvenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[65,2]},"predicate":[{"role":"subj","target":[66,3]},{"role":"obl:tra","target":[65,8]}]}
 {"line":66,"token":3,"word":"fruttare","lemma":"fruttare","pos":"verb","mood":"infinitive","dep":{"rel":"csubj","head":[66,2]},"predicate":[{"role":"obl:a","target":[66,6]}]}

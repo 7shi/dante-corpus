@@ -406,7 +406,7 @@
 {"line":54,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[54,6]}}
 {"line":54,"token":5,"word":"lì","lemma":"lì","pos":"adverb","dep":{"rel":"advmod","head":[54,6]}}
 {"line":54,"token":6,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[53,6]},"predicate":[{"role":"subj","target":[54,7]}]}
-{"line":54,"token":7,"word":"sospetto","lemma":"sospetto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[54,6]},"np":[{"start":7,"end":7,"order":2}]}
+{"line":54,"token":7,"word":"sospetto","lemma":"sospetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[54,6]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":55,"token":1,"word":"ché","lemma":"ché","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[57,7]},"checkpoint":true}
 {"line":55,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[55,4]},"entities":[{"end":[55,4],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":55,"token":3,"word":"alta","lemma":"alto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[55,4]}}

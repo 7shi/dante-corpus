@@ -318,24 +318,24 @@
 {"line":43,"token":3,"word":"ch'","lemma":"che","pos":"relative pronoun","number":"sg.","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[43,5]}}
 {"line":43,"token":4,"word":"el","lemma":"egli","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[43,5]}}
 {"line":43,"token":5,"word":"fé","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[43,2]},"predicate":[{"role":"subj","target":[43,4]},{"role":"obj","target":[43,3]}]}
-{"line":43,"token":6,"word":"portato","lemma":"portare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[43,5]},"predicate":[{"role":"obl:da","target":[44,1]},{"role":"obl","target":[44,2]}]}
+{"line":43,"token":6,"word":"portato","lemma":"portare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[43,5]},"predicate":[{"role":"obl:da","target":[44,1]},{"role":"obl:a","target":[44,4]}]}
 {"line":43,"token":7,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[44,1]}}
 {"line":43,"token":8,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[44,1]}}
 {"line":43,"token":9,"word":"egregi","lemma":"egregio","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[44,1]},"np":[{"start":8,"end":9,"order":2},{"start":9,"end":9,"order":3}]}
 {"line":44,"token":1,"word":"Romani","lemma":"romano","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl:agent","head":[43,6]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[44,1],"type":"demonym","category":"GROUP","canonical":"Romani","order":0}],"checkpoint":true}
-{"line":44,"token":2,"word":"incontro","lemma":"incontro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[43,6]},"np":[{"start":2,"end":4,"order":1},{"start":2,"end":2,"order":2}]}
+{"line":44,"token":2,"word":"incontro","lemma":"incontro","pos":"adverb","dep":{"rel":"advmod","head":[43,6]}}
 {"line":44,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[44,4]}}
-{"line":44,"token":4,"word":"Brenno","lemma":"Brenno","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"nmod","head":[44,2]},"np":[{"start":4,"end":4,"order":3}],"entities":[{"end":[44,4],"type":"proper","category":"PERSON","canonical":"Brenno","order":1}]}
-{"line":44,"token":5,"word":"incontro","lemma":"incontro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[44,2]},"np":[{"start":5,"end":7,"order":4},{"start":5,"end":5,"order":5}]}
+{"line":44,"token":4,"word":"Brenno","lemma":"Brenno","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"obl","head":[43,6]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[44,4],"type":"proper","category":"PERSON","canonical":"Brenno","order":1}]}
+{"line":44,"token":5,"word":"incontro","lemma":"incontro","pos":"adverb","dep":{"rel":"advmod","head":[44,7]}}
 {"line":44,"token":6,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[44,7]}}
-{"line":44,"token":7,"word":"Pirro","lemma":"Pirro","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"nmod","head":[44,5]},"np":[{"start":7,"end":7,"order":6}],"entities":[{"end":[44,7],"type":"proper","category":"PERSON","canonical":"Pirro","order":2}]}
-{"line":45,"token":1,"word":"incontro","lemma":"incontro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[44,2]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":1,"order":1}]}
+{"line":44,"token":7,"word":"Pirro","lemma":"Pirro","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"conj","head":[44,4]},"np":[{"start":7,"end":7,"order":2}],"entities":[{"end":[44,7],"type":"proper","category":"PERSON","canonical":"Pirro","order":2}]}
+{"line":45,"token":1,"word":"incontro","lemma":"incontro","pos":"adverb","dep":{"rel":"advmod","head":[45,5]}}
 {"line":45,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[45,5]}}
 {"line":45,"token":3,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[45,5]}}
 {"line":45,"token":4,"word":"altri","lemma":"altro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[45,5]}}
-{"line":45,"token":5,"word":"principi","lemma":"principe","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[45,1]},"np":[{"start":3,"end":7,"order":2},{"start":3,"end":5,"order":3},{"start":4,"end":5,"order":4},{"start":5,"end":5,"order":5}]}
+{"line":45,"token":5,"word":"principi","lemma":"principe","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[44,4]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":5,"order":1},{"start":4,"end":5,"order":2},{"start":5,"end":5,"order":3}]}
 {"line":45,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[45,7]}}
-{"line":45,"token":7,"word":"collegi","lemma":"collegio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[45,5]},"np":[{"start":7,"end":7,"order":6}]}
+{"line":45,"token":7,"word":"collegi","lemma":"collegio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[45,5]},"np":[{"start":7,"end":7,"order":4}]}
 {"line":46,"token":1,"word":"onde","lemma":"onde","pos":"conjunction","dep":{"rel":"mark","head":[48,1]},"checkpoint":true}
 {"line":46,"token":2,"word":"Torquato","lemma":"Torquato","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[48,1]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}],"entities":[{"end":[46,2],"type":"proper","category":"PERSON","canonical":"Torquato","order":0}]}
 {"line":46,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[46,4]}}
@@ -426,7 +426,7 @@
 {"line":58,"token":6,"word":"Varo","lemma":"Varo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[58,4]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[58,6],"type":"proper","category":"PLACE","canonical":"Varo","order":0}]}
 {"line":58,"token":7,"word":"infino","lemma":"infino","pos":"adverb","dep":{"rel":"advmod","head":[58,8]}}
 {"line":58,"token":8,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[58,9]}}
-{"line":58,"token":9,"word":"Reno","lemma":"Reno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[58,4]},"np":[{"start":9,"end":9,"order":2}],"entities":[{"end":[58,9],"type":"proper","category":"PLACE","canonical":"Reno","order":1}]}
+{"line":58,"token":9,"word":"Reno","lemma":"Reno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[58,4]},"np":[{"start":9,"end":9,"order":2}],"entities":[{"end":[58,9],"type":"proper","category":"PLACE","canonical":"Reno (Germania)","order":1}]}
 {"line":59,"token":1,"word":"Isara","lemma":"Isara","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[59,2]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[59,1],"type":"proper","category":"PLACE","canonical":"Isère","order":0}],"checkpoint":true}
 {"line":59,"token":2,"word":"vide","lemma":"vedere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[59,1]},{"role":"obj","target":[58,2]}]}
 {"line":59,"token":3,"word":"ed","lemma":"e","pos":"conjunction","note":"euphonic","dep":{"rel":"cc","head":[59,4]}}

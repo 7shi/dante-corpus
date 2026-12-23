@@ -685,7 +685,7 @@
 {"line":93,"token":7,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[93,8]},"np":[{"start":7,"end":7,"order":4}]}
 {"line":93,"token":8,"word":"siamo","lemma":"essere","pos":"verb","number":"pl.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[93,2]},"predicate":[{"role":"subj","target":[93,7]},{"role":"obl:a","target":[93,6]},{"role":"obl:a","target":[93,10]}]}
 {"line":93,"token":9,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[93,10]}}
-{"line":93,"token":10,"word":"provo","lemma":"prova","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[93,8]},"np":[{"start":10,"end":10,"order":5}]}
+{"line":93,"token":10,"word":"provo","lemma":"provo","pos":"adverb","dep":{"rel":"obl","head":[93,8]},"np":[{"start":10,"end":10,"order":5}]}
 {"line":94,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[94,4]}}
 {"line":94,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[94,4]}}
 {"line":94,"token":3,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[94,4]},"np":[{"start":3,"end":3,"order":0}]}

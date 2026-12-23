@@ -702,7 +702,7 @@
 {"line":100,"token":2,"word":"similmente","lemma":"similmente","pos":"adverb","dep":{"rel":"advmod","head":[101,2]}}
 {"line":100,"token":3,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[100,4]},"entities":[{"end":[100,5],"type":"periphrasis","category":"PERSON","canonical":"Adamo","order":0}]}
 {"line":100,"token":4,"word":"anima","lemma":"anima","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[101,2]},"np":[{"start":3,"end":5,"order":0}]}
-{"line":100,"token":5,"word":"primaia","lemma":"primario","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[100,4]}}
+{"line":100,"token":5,"word":"primaia","lemma":"primaio","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[100,4]}}
 {"line":101,"token":1,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[101,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":101,"token":2,"word":"facea","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[97,5]},"predicate":[{"role":"subj","target":[100,4]},{"role":"iobj","target":[101,1]},{"role":"xcomp","target":[101,3]}]}
 {"line":101,"token":3,"word":"trasparer","lemma":"trasparire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[101,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:per","target":[101,6]}]}

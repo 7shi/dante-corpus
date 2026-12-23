@@ -132,10 +132,10 @@
 {"line":19,"token":1,"word":"Nostra","lemma":"nostro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[19,2]}}
 {"line":19,"token":2,"word":"virtù","lemma":"virtù","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[20,2]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":19,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[19,7]}}
-{"line":19,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[19,5]}}
-{"line":19,"token":5,"word":"legger","lemma":"leggere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[19,7]},"predicate":[{"role":"","target":[0,0]}]}
+{"line":19,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[19,5]}}
+{"line":19,"token":5,"word":"legger","lemma":"leggero","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"advmod","head":[19,7]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":19,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[19,7]}}
-{"line":19,"token":7,"word":"adona","lemma":"adonare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[19,2]},"predicate":[{"role":"subj","target":[19,3]},{"role":"xcomp","target":[19,5]}]}
+{"line":19,"token":7,"word":"adona","lemma":"adonare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[19,2]},"predicate":[{"role":"subj","target":[19,3]}]}
 {"line":20,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[20,2]},"checkpoint":true}
 {"line":20,"token":2,"word":"spermentar","lemma":"sperimentare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"obj","target":[19,2]},{"role":"obl:con","target":[20,6]}]}
 {"line":20,"token":3,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[20,6]}}

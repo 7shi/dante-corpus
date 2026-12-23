@@ -794,7 +794,7 @@
 {"line":110,"token":6,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[110,5]}}
 {"line":110,"token":7,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"case","head":[110,9]}}
 {"line":110,"token":8,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[110,9]}}
-{"line":110,"token":9,"word":"dotta","lemma":"dotto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[110,6]},"np":[{"start":8,"end":9,"order":1}]}
+{"line":110,"token":9,"word":"dotta","lemma":"dotta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[110,6]},"np":[{"start":8,"end":9,"order":1}]}
 {"line":111,"token":1,"word":"s'","lemma":"se","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[111,5]}}
 {"line":111,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[111,5]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":111,"token":3,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[111,5]}}

@@ -48,7 +48,7 @@
 {"line":7,"token":5,"word":"nostre","lemma":"nostro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[7,6]},"entities":[{"end":[7,6],"type":"proper","category":"DEITY","canonical":"Muse","order":0}]}
 {"line":7,"token":6,"word":"muse","lemma":"musa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[7,4]},"np":[{"start":5,"end":6,"order":2},{"start":6,"end":6,"order":3}]}
 {"line":8,"token":1,"word":"nostre","lemma":"nostro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[8,2]}}
-{"line":8,"token":2,"word":"serene","lemma":"sereno","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"appos","head":[7,6]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
+{"line":8,"token":2,"word":"serene","lemma":"serena","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"appos","head":[7,6]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":8,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[8,6]}}
 {"line":8,"token":4,"word":"quelle","lemma":"quello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[8,6]}}
 {"line":8,"token":5,"word":"dolci","lemma":"dolce","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[8,6]}}

@@ -370,7 +370,7 @@
 {"line":54,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"fixed","head":[54,3]}}
 {"line":54,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[54,7]},"entities":[{"end":[54,7],"type":"periphrasis","category":"ASTRONOMY","canonical":"Pesci","order":0}]}
 {"line":54,"token":6,"word":"celeste","lemma":"celeste","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[54,7]}}
-{"line":54,"token":7,"word":"lasca","lemma":"lasco","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[54,2]},"np":[{"start":5,"end":7,"order":0}]}
+{"line":54,"token":7,"word":"lasca","lemma":"lasca","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[54,2]},"np":[{"start":5,"end":7,"order":0}]}
 {"line":55,"token":1,"word":"turgide","lemma":"turgido","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"xcomp","head":[55,2]}}
 {"line":55,"token":2,"word":"fansi","lemma":"fare+si","pos":"verb+pronoun","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"archaic","case":["reflexive"],"dep":{"rel":"advcl","head":[59,4]},"np":[{"start":2,"end":2,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[52,4]},{"role":"attr","target":[55,1]}]}
 {"line":55,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[55,6]}}

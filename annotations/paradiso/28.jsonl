@@ -545,7 +545,7 @@
 {"line":76,"token":3,"word":"mirabil","lemma":"mirabile","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[76,4]}}
 {"line":76,"token":4,"word":"consequenza","lemma":"conseguenza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[76,2]},"np":[{"start":3,"end":4,"order":1}]}
 {"line":77,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[77,2]}}
-{"line":77,"token":2,"word":"maggio","lemma":"maggio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[76,4]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":77,"token":2,"word":"maggio","lemma":"maggiore","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[76,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":77,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[77,4]}}
 {"line":77,"token":4,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"obl","head":[77,2]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":77,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[77,7]}}

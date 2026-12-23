@@ -577,7 +577,7 @@
 {"line":84,"token":2,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[84,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":84,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[84,4]}}
 {"line":84,"token":4,"word":"fece","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[83,9]},"predicate":[{"role":"subj","target":[84,5]},{"role":"obj","target":[84,7]},{"role":"obl:in","target":[84,2]}]}
-{"line":84,"token":5,"word":"Europa","lemma":"Europa","pos":"noun","gender":"f.","number":"sg.","note":"proper name","dep":{"rel":"nsubj","head":[84,4]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[84,5],"type":"proper","category":"PLACE","canonical":"Europa","order":0}]}
+{"line":84,"token":5,"word":"Europa","lemma":"Europa","pos":"noun","gender":"f.","number":"sg.","note":"proper name","dep":{"rel":"nsubj","head":[84,4]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[84,5],"type":"proper","category":"PERSON","canonical":"Europa (figlia di Agenore)","order":0}]}
 {"line":84,"token":6,"word":"dolce","lemma":"dolce","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[84,7]}}
 {"line":84,"token":7,"word":"carco","lemma":"carico","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[84,4]},"np":[{"start":6,"end":7,"order":2}]}
 {"line":85,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[85,5]}}
