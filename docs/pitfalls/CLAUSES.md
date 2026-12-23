@@ -18,7 +18,7 @@ General · [Inf. 1:67.6](../../annotations/inferno/01.jsonl) · *fui*
 
 **Review** — Check the token occurrence and D3 redirection. Exclude a duplicate nominal predicate.
 
-[M:38](../history/morph/CORRECTIONS.md) · [D:47,49](../history/dep/CORRECTIONS.md) · [S:1,43,45](../history/skel/CORRECTIONS.md)
+[M:38](../history/morph/CORRECTIONS.md) · [D:47,49,50](../history/dep/CORRECTIONS.md) · [S:1,43,45](../history/skel/CORRECTIONS.md)
 
 ## PIT-020
 

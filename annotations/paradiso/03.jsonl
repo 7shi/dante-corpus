@@ -620,13 +620,13 @@
 {"line":88,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"obl","head":[88,3]}}
 {"line":88,"token":3,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[88,1]},"predicate":[{"role":"subj","target":[89,3]},{"role":"attr","target":[88,1]},{"role":"obl","target":[88,2]}]}
 {"line":88,"token":4,"word":"allor","lemma":"allora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[88,3]}}
-{"line":88,"token":5,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[89,3]}}
+{"line":88,"token":5,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[89,4]}}
 {"line":88,"token":6,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","note":"archaic","dep":{"rel":"det","head":[88,7]}}
-{"line":88,"token":7,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"obl","head":[89,3]},"np":[{"start":6,"end":7,"order":0}]}
+{"line":88,"token":7,"word":"dove","lemma":"dove","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[89,4]},"np":[{"start":6,"end":7,"order":0}]}
 {"line":89,"token":1,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[89,2]},"checkpoint":true}
-{"line":89,"token":2,"word":"cielo","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[89,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":89,"token":3,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"csubj","head":[88,1]},"predicate":[{"role":"subj","target":[89,4]},{"role":"obl","target":[88,7]},{"role":"obl:in","target":[89,2]}]}
-{"line":89,"token":4,"word":"paradiso","lemma":"paradiso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[89,3]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[89,4],"type":"proper","category":"PLACE","canonical":"Paradiso","order":0}]}
+{"line":89,"token":2,"word":"cielo","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[89,4]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":89,"token":3,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"cop","head":[89,4]},"predicate":[{"role":"subj","target":[88,7]},{"role":"attr","target":[89,4]},{"role":"obl:in","target":[89,2]}]}
+{"line":89,"token":4,"word":"paradiso","lemma":"paradiso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"csubj","head":[88,1]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[89,4],"type":"proper","category":"PLACE","canonical":"Paradiso","order":0}]}
 {"line":89,"token":5,"word":"etsi","lemma":"etsi","pos":"conjunction","note":"Latin","dep":{"rel":"mark","head":[90,9]}}
 {"line":89,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[89,7]}}
 {"line":89,"token":7,"word":"grazia","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[90,9]},"np":[{"start":6,"end":7,"order":2}]}
@@ -638,7 +638,7 @@
 {"line":90,"token":6,"word":"modo","lemma":"modo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[90,9]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":90,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[90,9]}}
 {"line":90,"token":8,"word":"vi","lemma":"vi","pos":"pronoun","note":"locative","case":["locative"],"dep":{"rel":"obl","head":[90,9]}}
-{"line":90,"token":9,"word":"piove","lemma":"piovere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[89,3]},"predicate":[{"role":"subj","target":[89,7]},{"role":"obl:di","target":[90,6]},{"role":"obl","target":[90,8]}]}
+{"line":90,"token":9,"word":"piove","lemma":"piovere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[89,4]},"predicate":[{"role":"subj","target":[89,7]},{"role":"obl:di","target":[90,6]},{"role":"obl","target":[90,8]}]}
 {"line":91,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[94,2]},"checkpoint":true}
 {"line":91,"token":2,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[91,5]}}
 {"line":91,"token":3,"word":"com'","lemma":"come","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[91,5]}}

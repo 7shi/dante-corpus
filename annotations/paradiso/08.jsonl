@@ -831,10 +831,10 @@
 {"line":116,"token":3,"word":"omo","lemma":"uomo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[115,6]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":116,"token":4,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[116,5]}}
 {"line":116,"token":5,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[116,3]},"np":[{"start":5,"end":5,"order":2}]}
-{"line":116,"token":6,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[116,8]}}
-{"line":116,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[116,8]}}
-{"line":116,"token":8,"word":"fosse","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[115,6]},"predicate":[{"role":"subj","target":[116,9]}]}
-{"line":116,"token":9,"word":"cive","lemma":"cive","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[116,8]},"np":[{"start":9,"end":9,"order":3}]}
+{"line":116,"token":6,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[116,9]}}
+{"line":116,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[116,9]}}
+{"line":116,"token":8,"word":"fosse","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"cop","head":[116,9]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[116,9]}]}
+{"line":116,"token":9,"word":"cive","lemma":"cive","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"advcl","head":[115,6]},"np":[{"start":9,"end":9,"order":3}]}
 {"line":117,"token":1,"word":"Sì","lemma":"sì","pos":"adverb","dep":{"rel":"obj","head":[117,2]},"checkpoint":true}
 {"line":117,"token":2,"word":"rispuos'","lemma":"rispondere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[117,3]},{"role":"obj","target":[117,1]}]}
 {"line":117,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[117,2]},"np":[{"start":3,"end":3,"order":0}]}

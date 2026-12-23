@@ -596,10 +596,10 @@
 {"line":82,"token":6,"word":"onore","lemma":"onore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[83,1]},"np":[{"start":2,"end":8,"order":0},{"start":6,"end":8,"order":4},{"start":6,"end":6,"order":5}]}
 {"line":82,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[82,8]}}
 {"line":82,"token":8,"word":"lume","lemma":"lume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[82,6]},"np":[{"start":8,"end":8,"order":6}]}
-{"line":83,"token":1,"word":"vagliami","lemma":"valere+mi","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"enclitic","case":["dative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[83,4]},{"role":"iobj","target":[83,1]}]}
+{"line":83,"token":1,"word":"vagliami","lemma":"valere+mi","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"enclitic","case":["dative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+mi"}],"predicate":[{"role":"subj","target":[83,4]},{"role":"iobj","target":[83,1]}]}
 {"line":83,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[83,4]}}
 {"line":83,"token":3,"word":"lungo","lemma":"lungo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[83,4]}}
-{"line":83,"token":4,"word":"studio","lemma":"studio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[83,1]},"np":[{"start":2,"end":8,"order":1},{"start":2,"end":4,"order":2},{"start":3,"end":4,"order":3},{"start":4,"end":4,"order":4}]}
+{"line":83,"token":4,"word":"studio","lemma":"studio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[83,1]},"np":[{"start":2,"end":8,"order":1},{"start":2,"end":4,"order":2},{"start":3,"end":4,"order":3},{"start":4,"end":4,"order":4}]}
 {"line":83,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[83,8]}}
 {"line":83,"token":6,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[83,8]}}
 {"line":83,"token":7,"word":"grande","lemma":"grande","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[83,8]}}
@@ -770,9 +770,9 @@
 {"line":106,"token":1,"word":"Di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[106,4]},"checkpoint":true}
 {"line":106,"token":2,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","note":"demonstrative","dep":{"rel":"det","head":[106,4]}}
 {"line":106,"token":3,"word":"umile","lemma":"umile","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[106,4]}}
-{"line":106,"token":4,"word":"Italia","lemma":"Italia","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[106,5]},"np":[{"start":2,"end":4,"order":0},{"start":3,"end":4,"order":1},{"start":4,"end":4,"order":2}],"entities":[{"end":[106,4],"type":"proper","category":"PLACE","canonical":"Italia","order":0}]}
-{"line":106,"token":5,"word":"fia","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[106,6]},{"role":"obl:di","target":[106,4]}]}
-{"line":106,"token":6,"word":"salute","lemma":"salute","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[106,5]},"np":[{"start":6,"end":6,"order":3}]}
+{"line":106,"token":4,"word":"Italia","lemma":"Italia","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[106,6]},"np":[{"start":2,"end":4,"order":0},{"start":3,"end":4,"order":1},{"start":4,"end":4,"order":2}],"entities":[{"end":[106,4],"type":"proper","category":"PLACE","canonical":"Italia","order":0}]}
+{"line":106,"token":5,"word":"fia","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"archaic","dep":{"rel":"cop","head":[106,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[106,6]}]}
+{"line":106,"token":6,"word":"salute","lemma":"salute","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":6,"end":6,"order":3}]}
 {"line":107,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[107,2]},"checkpoint":true}
 {"line":107,"token":2,"word":"cui","lemma":"cui","pos":"relative pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[107,3]}}
 {"line":107,"token":3,"word":"morì","lemma":"morire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[106,4]},"predicate":[{"role":"subj","target":[107,6]},{"role":"obl:per","target":[107,2]},{"role":"obl:di","target":[108,7]}]}

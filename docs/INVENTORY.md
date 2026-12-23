@@ -13,12 +13,12 @@ entries can describe one edit. Counts from different passes overlap.
 | --- | --- | --- |
 | M | [Morphology](history/morph/CORRECTIONS.md) | Patterns 1–40 and canonicalization rows a–j |
 | C | [Case](history/case/CORRECTIONS.md) | Patterns 1–38 |
-| D | [Dependencies](history/dep/CORRECTIONS.md) | Patterns 1–49 |
+| D | [Dependencies](history/dep/CORRECTIONS.md) | Patterns 1–50 |
 | P | [Noun phrases](history/np/CORRECTIONS.md) | Patterns 1–32 |
 | S | [Skeleton](history/skel/CORRECTIONS.md) | Sections 1–46, including the tables within sections 1–4 |
 | E | [Entities](history/entity/CORRECTIONS.md) | Sections 1–4, expanded below |
 
-The 32 topics cover 229 source entries at the granularity above. A section
+The 32 topics cover 230 source entries at the granularity above. A section
 can contain multiple tables and individual decisions.
 
 Each row groups related corrections. The passage is a starting point
@@ -66,7 +66,7 @@ The links to code below distinguish the two namespaces.
 
 | Topic | Records | Current review decision | Passage | Rules | Related test |
 | --- | --- | --- | --- | --- | --- |
-| Copular promotion | M:38 D:47,49 S:1,43,45 | The dependency tree places cop on essere under the predicate. The skeleton promotes the copula and cites its complement as attr. Avoid duplicate tuples. | Inf. 1:67 | D3 D7 | dep.copula_head_violations_want_essere_as_the_cop_of_its_predicate |
+| Copular promotion | M:38 D:47,49,50 S:1,43,45 | The dependency tree places cop on essere under the predicate. The skeleton promotes the copula and cites its complement as attr. Avoid duplicate tuples. | Inf. 1:67 | D3 D7 | dep.copula_head_violations_want_essere_as_the_cop_of_its_predicate |
 | Secondary predicates | M:40 D:49 S:45 | Encode the complement as dependency xcomp. Determine whether the complement is itself a predicate before assigning its skeleton role. | Inf. 2:33 | D4 D7 V1 | knowledge_inventory.secondary_predicate_contrast |
 | Participles and clauses | M:20,22,23,40,42 C:17,19,20 D:24,26,27,48 P:15,17 S:18,20,21,44 | Inspect arguments and markers before choosing amod or acl. Use advcl for a verbal adjunct. Check the modified noun as a possible subject. | Purg. 24:21 | D1 D2 S3 | skel.classify_divergence_adnominal_participle_subject_is_modified_noun |
 | Infinitive boundaries | M:25 C:20 D:29,31,49 P:19 S:23,25 | Separate bare and substantivized infinitives before attaching mark or case. Decide complement type from control and context. | Purg. 1:19 | D1 D7 S2 | dep.infinitive_marker_violations_want_mark_on_a_bare_infinitive_and_case_on_an_articled_one |
