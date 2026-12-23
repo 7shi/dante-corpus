@@ -13,6 +13,7 @@ dante-corpus list canticles
 dante-corpus list cantos <canticle>
 
 dante-corpus text lines|tokens|morph|case|np|dep|phrase|skel|entity <canticle> <reference> [--format text|json]
+dante-corpus text morph <canticle> <reference> --gloss [--format text|json]
 dante-corpus text proper-noun <canticle> <reference> [--format text|json|tsv]
 dante-corpus text glossary <canticle> <reference> [--flag F] [--format text|json]
 dante-corpus glossary lookup <word>... [--places] [--format text|json]
@@ -26,10 +27,11 @@ dante-corpus verb analyze <word>... [--infinitive <infinitive> | --any] [--forma
 ```
 
 `<reference>` accepts a canto number or line range (`1`, `1:1-12`).
-`text glossary` and `glossary` need the [glossary tables](#glossary-glossarypy).
+`text glossary`, `text morph --gloss` and `glossary` need the [glossary tables](#glossary-glossarypy).
 
 ```bash
 dante-corpus text morph  inferno 1:1-2
+dante-corpus text morph  inferno 1:79 --gloss
 dante-corpus text phrase inferno 1:1-3
 dante-corpus text skel   inferno 1:67-78
 dante-corpus text entity inferno 1:70-78 --format json
@@ -231,7 +233,13 @@ g.lexicon(1, 12)                 # {(lemma, pos): (LemmaSense, ...)}
 g.foreign()
 g.false_friends(); g.archaic(); g.realm_terms(); g.flagged("verb:speech")
 g.token_senses(67, 1)            # senses of each content component of one token
+g.token_names(79, 5)             # entities named by a name that starts at this token
+g.token_foreign(1, 1)            # foreign passages that start at this token
 ```
+
+`text morph --gloss` prints these three under each token, and in JSON adds them to its row as
+`senses`, `names` and `foreign`. Prepositions, pronouns, articles, conjunctions, numerals and
+interjections have no gloss. All senses of a word are listed, not the one meant in the verse.
 
 `Glossary` (`lookup.py`) covers the whole poem:
 

@@ -21,14 +21,19 @@ def _token_rows(lines: tuple[api.Line, ...]) -> str:
     return "\n".join(f"{line.no}: {' | '.join(line.tokens)}" for line in lines)
 
 
-def _morph_rows(selected: list[tuple[api.Line, tuple[api.MorphRow, ...]]]) -> str:
+def _morph_rows(
+    selected: list[tuple[api.Line, tuple[api.MorphRow, ...]]],
+    glossary: api.CantoGlossary | None = None,
+) -> str:
     out: list[str] = []
     for line, rows in selected:
         out.append(f"{line.no}: {line.text}")
-        for row in rows:
+        for i, row in enumerate(rows, 1):
             feats = " ".join(f for f in (row.gender, row.number, row.person, row.tense, row.mood) if f)
             cells = [row.word, row.lemma, row.pos, feats, row.note]
             out.append("    " + "  ".join(cell for cell in cells if cell))
+            if glossary is not None:
+                out.extend(f"        {text}" for text in _token_gloss_texts(glossary, line.no, i, row))
     return "\n".join(out)
 
 
@@ -361,12 +366,35 @@ def _foreign_gloss_text(g: api.ForeignGloss) -> str:
     return f"<{g.text}> {g.lang}  {g.gloss_en}"
 
 
-def _senses_text(senses: tuple[api.LemmaSense, ...]) -> str:
-    shown = "; ".join(
+def _numbered_senses(senses: tuple[api.LemmaSense, ...]) -> str:
+    return "; ".join(
         f"{s.sense_id}. {s.gloss_en}" + (f" {{{', '.join(s.flags)}}}" if s.flags else "")
         for s in senses
     )
-    return f"{senses[0].lemma} ({senses[0].pos})  {shown}"
+
+
+def _senses_text(senses: tuple[api.LemmaSense, ...]) -> str:
+    return f"{senses[0].lemma} ({senses[0].pos})  {_numbered_senses(senses)}"
+
+
+def _token_gloss_texts(glossary: api.CantoGlossary, line: int, token: int, row: api.MorphRow) -> list[str]:
+    """What the glossary says of one token. A fused form names the component each gloss is for."""
+    show = _senses_text if "+" in row.pos else _numbered_senses
+    return [
+        *(show(senses) for senses in glossary.token_senses(line, token)),
+        *(_entity_gloss_text(g) for g in glossary.token_names(line, token)),
+        *(_foreign_gloss_text(g) for g in glossary.token_foreign(line, token)),
+    ]
+
+
+def _morph_dict(row: api.MorphRow, glossary: api.CantoGlossary | None, line: int, token: int
+                ) -> dict[str, object]:
+    data = row.to_dict()
+    if glossary is not None:
+        data["senses"] = [s.to_dict() for senses in glossary.token_senses(line, token) for s in senses]
+        data["names"] = [g.to_dict() for g in glossary.token_names(line, token)]
+        data["foreign"] = [g.to_dict() for g in glossary.token_foreign(line, token)]
+    return data
 
 
 def _glossary_rows(lines: tuple[api.Line, ...], glossary: api.CantoGlossary) -> str:
@@ -442,6 +470,7 @@ def build_parser() -> argparse.ArgumentParser:
     text_morph = text_sub.add_parser("morph")
     text_morph.add_argument("canticle")
     text_morph.add_argument("reference", help="canto or canto:start-end")
+    text_morph.add_argument("--gloss", action="store_true", help="add the meaning of each word and name")
     _add_format_argument(text_morph, "text", "json", default="text")
     text_case = text_sub.add_parser("case")
     text_case.add_argument("canticle")
@@ -586,13 +615,16 @@ def _handle_text(args: argparse.Namespace) -> int:
 
     if args.action == "morph":
         data = canto.morph()
+        glossary = canto.glossary() if args.gloss else None
         selected = [(line, data.get(line.no, ())) for line in lines]
         if args.format == "json":
             _dump_json(
-                [{"no": line.no, "rows": [row.to_dict() for row in rows]} for line, rows in selected]
+                [{"no": line.no, "rows": [_morph_dict(row, glossary, line.no, i)
+                                          for i, row in enumerate(rows, 1)]}
+                 for line, rows in selected]
             )
         else:
-            print(_morph_rows(selected))
+            print(_morph_rows(selected, glossary))
         return 0
 
     if args.action == "case":

@@ -338,6 +338,7 @@ class CantoGlossary:
     _entities: tuple[tuple[int, int, EntityGloss], ...] = field(repr=False)
     _senses: tuple[tuple[int, int, tuple[LemmaSense, ...]], ...] = field(repr=False)
     _foreign: tuple[ForeignGloss, ...] = field(repr=False)
+    _names: tuple[tuple[int, int, EntityGloss], ...] = field(default=(), repr=False)
 
     def _range(self, start: int, end: int | None) -> tuple[int, int]:
         end = self.last_line if end is None else end
@@ -357,6 +358,14 @@ class CantoGlossary:
     def token_senses(self, line: int, token: int) -> tuple[tuple[LemmaSense, ...], ...]:
         """The senses of each content component of one token."""
         return self._by_token.get((line, token), ())
+
+    def token_names(self, line: int, token: int) -> tuple[EntityGloss, ...]:
+        """Entities that a name or demonym starting at this token refers to."""
+        return tuple(g for a, i, g in self._names if (a, i) == (line, token))
+
+    def token_foreign(self, line: int, token: int) -> tuple[ForeignGloss, ...]:
+        """Foreign passages that start at this token."""
+        return tuple(g for g in self._foreign if (g.line, g.start_token) == (line, token))
 
     @cached_property
     def _by_token(self) -> dict[tuple[int, int], tuple[tuple[LemmaSense, ...], ...]]:
@@ -431,6 +440,8 @@ def canto_glossary(canto: "Canto", *, root: Path | None = None) -> CantoGlossary
         tuple(sorted((g for g in rows("foreign.tsv")
                       if (g.canticle, g.canto) == (canto.canticle, canto.number)),
                      key=lambda g: g.key)),
+        tuple((m.start_line, m.start_token, entities[(m.canonical, m.category)])
+              for m in canto.proper_nouns() if (m.canonical, m.category) in entities),
     )
 
 

@@ -357,3 +357,36 @@ def test_check_tolerates_gaps_only_in_a_staged_root(root, monkeypatch, capsys):
 def test_check_reports_a_wrong_staged_path(tmp_path, capsys):
     assert main(["--glossary-root", str(tmp_path / "typo"), "check", "inferno", "-c", "1"]) == 1
     assert "no glossary tables under" in capsys.readouterr().err
+
+
+def test_token_queries_and_cli_morph_gloss(root, capsys):
+    g = canto("inferno", 1, glossary_root=root).glossary()
+    assert [e.canonical for e in g.token_names(79, 5)] == ["Virgilio"]
+    assert g.token_names(79, 4) == ()
+    passage = canto("purgatorio", 26, glossary_root=root).glossary()
+    assert [f.text for f in passage.token_foreign(140, 1)] == ["Tan m'abellis vostre cortes deman"]
+    assert passage.token_foreign(140, 2) == ()
+
+    command = ["--glossary-root", str(root), "text", "morph", "inferno", "1:79"]
+    assert main(command) == 0
+    plain = capsys.readouterr().out
+    assert main([*command, "--gloss"]) == 0
+    glossed = capsys.readouterr().out.splitlines()
+    assert "        1. gloss of fonte" in glossed
+    assert "        [Virgilio] PERSON  Virgilio EN: who it is" in glossed
+    assert [r for r in glossed if not r.startswith(" " * 8)] == plain.splitlines()
+
+    assert main([*command, "--gloss", "--format", "json"]) == 0
+    rows = json.loads(capsys.readouterr().out)[0]["rows"]
+    assert rows[4]["names"][0]["canonical"] == "Virgilio" and rows[4]["senses"] == []
+    assert rows[7]["senses"][0]["gloss_en"] == "gloss of fonte"
+    assert main([*command, "--format", "json"]) == 0
+    assert "senses" not in json.loads(capsys.readouterr().out)[0]["rows"][0]
+
+
+def test_cli_morph_gloss_names_the_part_of_a_fused_token(root, capsys):
+    c = canto("inferno", 1)
+    line, row = next((no, r) for no, rows in c.morph().items() for r in rows if r.pos == "verb+pronoun")
+    assert main(["--glossary-root", str(root), "text", "morph", "inferno", f"1:{line}", "--gloss"]) == 0
+    lemma = row.lemma.split("+")[0]
+    assert f"        {lemma} (verb)  1. gloss of {lemma}" in capsys.readouterr().out.splitlines()
