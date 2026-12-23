@@ -80,7 +80,7 @@
 {"line":14,"token":3,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[13,6]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":14,"token":4,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[15,2]}}
 {"line":14,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[14,6]}}
-{"line":14,"token":6,"word":"Be","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","note":"fragment","dep":{"rel":"obl","head":[15,2]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[14,9],"type":"periphrasis","category":"PERSON","canonical":"Beatrice","order":0}]}
+{"line":14,"token":6,"word":"Be","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","note":"fragment","dep":{"rel":"obl","head":[15,2]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[14,9],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":14,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[14,9]}}
 {"line":14,"token":8,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[14,9]}}
 {"line":14,"token":9,"word":"ice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","note":"fragment","dep":{"rel":"conj","head":[14,6]},"np":[{"start":9,"end":9,"order":3}]}

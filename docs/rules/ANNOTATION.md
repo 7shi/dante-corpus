@@ -52,9 +52,10 @@ with a capitalized lemma (*Dio*, *Virgilio*, *Roma*, *Galli* the family).
 What names any member of a people, party or town is a `noun` with a
 lowercase lemma, whatever the capital in the verse (*Franceschi*: `francesco`,
 *Sanesi*: `sanese`), and so is a title or a common word used of one referent
-(*Madonna*, *sole*, *chiesa*). Latin words stay nouns under their Latin lemma
-(*Deus*, *Dominus*), as do letters (*P*). The glossary depends on this: its
-lexicon covers nouns, and names are glossed as entities.
+(*Madonna*, *sole*, *chiesa*, and *Cesare* for any emperor in Paradiso VI.10
+and 86). Latin words stay nouns under their Latin lemma (*Deus*, *Dominus*),
+as do letters (*P*). The glossary depends on this: its lexicon covers nouns,
+and names are glossed as entities.
 
 ## Pronoun slots
 

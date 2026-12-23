@@ -254,7 +254,7 @@ exporter targets a frozen contract.
 ## Optional future extension (Phase G3 — out of current mainline scope)
 
 - **Contextual word-sense disambiguation (WSD) for polysemous lemmas**:
-  2,676 of the 5,996 content `(lemma, pos)` pairs are hapax legomena (and many
+  2,675 of the 5,996 content `(lemma, pos)` pairs are hapax legomena (and many
   more have a single `sense_id` in `lexicon.tsv`), so their token meaning is
   already uniquely fixed by `(lemma, pos)`. For high-frequency polysemous
   lemmas (`len(senses) >= 2`, e.g. *terra*, *salute*, *virtù*, *ombra*, *lume*,
