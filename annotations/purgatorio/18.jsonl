@@ -887,7 +887,7 @@
 {"line":124,"token":1,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[126,2]}}
 {"line":124,"token":2,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[124,3]}}
 {"line":124,"token":3,"word":"figlio","lemma":"figlio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[126,2]},"np":[{"start":2,"end":3,"order":0}]}
-{"line":124,"token":4,"word":"mal","lemma":"male","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[124,3]},"np":[{"start":4,"end":7,"order":1}]}
+{"line":124,"token":4,"word":"mal","lemma":"malo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[124,3]},"np":[{"start":4,"end":7,"order":1}]}
 {"line":124,"token":5,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[124,6]}}
 {"line":124,"token":6,"word":"corpo","lemma":"corpo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[124,4]},"np":[{"start":6,"end":7,"order":2}]}
 {"line":124,"token":7,"word":"intero","lemma":"intero","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[124,6]}}

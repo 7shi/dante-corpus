@@ -3341,7 +3341,6 @@ mai	adverb	1	never, ever
 malacoth	noun	1	kingdom, realm	
 malagevole	adjective	1	difficult, arduous	
 malanno	noun	1	misfortune, ill fortune	
-male	adjective	1	deformed, misshapen	
 male	adverb	1	badly, ill, wrongly	
 male	noun	1	evil, harm, suffering	
 male	noun	2	illness, disease	
@@ -3355,6 +3354,7 @@ malizia	noun	1	malice, wickedness, evil
 malizioso	adjective	1	malicious, crafty	
 malmenare	verb	1	to maltreat, to abuse	verb:conflict
 malo	adjective	1	evil, bad, wicked	archaic
+malo	adjective	2	deformed, misshapen	
 malta	noun	1	papal prison	false_friend:mortar
 maltolletto	noun	1	ill-gotten gain	
 malvagio	adjective	1	wicked, evil	
