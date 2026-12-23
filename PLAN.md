@@ -244,7 +244,8 @@ exporter targets a frozen contract.
    tests (`tests/test_glossary.py`, `tests/test_quotes_tokens.py`,
    `tests/test_case_slots.py`, `tests/test_phrase_scoped.py`).
 3. Archive or remove superseded working drafts under `tmp/italian_review/` and
-   `tmp/proper_names_check/` once their verified entries are absorbed.
+   `tmp/proper_names_check/` once their verified entries are absorbed. Done: both
+   are in `tmp/archive/`.
 
 ---
 
