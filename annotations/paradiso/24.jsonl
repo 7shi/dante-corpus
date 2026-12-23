@@ -24,7 +24,7 @@
 {"line":4,"token":2,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[4,3]}}
 {"line":4,"token":3,"word":"grazia","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[4,7]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":4,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[4,5]}}
-{"line":4,"token":5,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[4,3]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[4,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":4,"token":5,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[4,3]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[4,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":4,"token":6,"word":"questi","lemma":"questo","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[4,7]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":4,"token":7,"word":"preliba","lemma":"prelibare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[7,1]},"predicate":[{"role":"subj","target":[4,6]},{"role":"obj","target":[5,2]},{"role":"obl:per","target":[4,3]}]}
 {"line":5,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[5,2]}}
@@ -435,7 +435,7 @@
 {"line":63,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[63,2]},"checkpoint":true}
 {"line":63,"token":2,"word":"mise","lemma":"mettere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[62,7]},"predicate":[{"role":"subj","target":[63,1]},{"role":"obj","target":[63,4]},{"role":"obl","target":[63,3]},{"role":"obl:in","target":[63,7]}]}
 {"line":63,"token":3,"word":"teco","lemma":"te+con","pos":"pronoun+preposition","number":"sg.","person":"2","note":"archaic","case":["ablative"],"dep":{"rel":"obl","head":[63,2]},"np":[{"start":3,"end":3,"order":0,"text":"+te"}]}
-{"line":63,"token":4,"word":"Roma","lemma":"Roma","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[63,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[63,4],"type":"proper","category":"PLACE","canonical":"Roma","order":0}]}
+{"line":63,"token":4,"word":"Roma","lemma":"Roma","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[63,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[63,4],"type":"proper","category":"PLACE","canonical":"Roma","order":0}]}
 {"line":63,"token":5,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[63,7]}}
 {"line":63,"token":6,"word":"buon","lemma":"buono","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[63,7]}}
 {"line":63,"token":7,"word":"filo","lemma":"filo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[63,2]},"np":[{"start":5,"end":7,"order":2},{"start":6,"end":7,"order":3}]}
@@ -784,7 +784,7 @@
 {"line":113,"token":3,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[113,4]}}
 {"line":113,"token":4,"word":"spere","lemma":"sfera","pos":"noun","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"obl","head":[113,1]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":113,"token":5,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[113,7]}}
-{"line":113,"token":6,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[113,7]},"np":[{"start":5,"end":7,"order":1},{"start":6,"end":7,"order":2},{"start":6,"end":6,"order":3}],"entities":[{"end":[113,6],"type":"proper","category":"DEITY","canonical":"Dio","order":0},{"end":[113,7],"type":"proper","category":"WORK","canonical":"Te Deum","order":1}]}
+{"line":113,"token":6,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[113,7]},"np":[{"start":5,"end":7,"order":1},{"start":6,"end":7,"order":2},{"start":6,"end":6,"order":3}],"entities":[{"end":[113,6],"type":"proper","category":"DEITY","canonical":"Dio","order":0},{"end":[113,7],"type":"proper","category":"WORK","canonical":"Te Deum","order":1}]}
 {"line":113,"token":7,"word":"laudamo","lemma":"lodare","pos":"verb","number":"pl.","person":"1","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[113,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[113,6]}]}
 {"line":114,"token":1,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[114,3]}}
 {"line":114,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[114,3]}}
@@ -905,7 +905,7 @@
 {"line":130,"token":5,"word":"credo","lemma":"credere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[130,3]},"predicate":[{"role":"subj","target":[130,4]},{"role":"obl:in","target":[130,8]}]}
 {"line":130,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[130,8]}}
 {"line":130,"token":7,"word":"uno","lemma":"uno","pos":"numeral","gender":"m.","number":"sg.","dep":{"rel":"det","head":[130,8]}}
-{"line":130,"token":8,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[130,5]},"np":[{"start":7,"end":8,"order":2}],"entities":[{"end":[130,8],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":130,"token":8,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[130,5]},"np":[{"start":7,"end":8,"order":2}],"entities":[{"end":[130,8],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":131,"token":1,"word":"solo","lemma":"solo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[130,8]},"np":[{"start":1,"end":3,"order":0}]}
 {"line":131,"token":2,"word":"ed","lemma":"e","pos":"conjunction","note":"euphony","dep":{"rel":"cc","head":[131,3]}}
 {"line":131,"token":3,"word":"etterno","lemma":"eterno","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[131,1]}}
@@ -950,7 +950,7 @@
 {"line":136,"token":7,"word":"salmi","lemma":"salmo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[136,4]},"np":[{"start":7,"end":7,"order":2}],"entities":[{"end":[136,7],"type":"proper","category":"WORK","canonical":"Salmi","order":1}]}
 {"line":137,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[137,3]},"checkpoint":true}
 {"line":137,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[137,3]}}
-{"line":137,"token":3,"word":"Evangelio","lemma":"Evangelio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[135,6]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[137,3],"type":"proper","category":"WORK","canonical":"Vangelo","order":0}]}
+{"line":137,"token":3,"word":"Evangelio","lemma":"Evangelio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[135,6]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[137,3],"type":"proper","category":"WORK","canonical":"Vangelo","order":0}]}
 {"line":137,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[137,6]}}
 {"line":137,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[137,6]}}
 {"line":137,"token":6,"word":"voi","lemma":"voi","pos":"pronoun","number":"pl.","person":"2","case":["ablative"],"dep":{"rel":"conj","head":[137,3]},"np":[{"start":6,"end":8,"order":1},{"start":6,"end":6,"order":2}]}

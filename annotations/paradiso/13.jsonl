@@ -167,7 +167,7 @@
 {"line":23,"token":5,"word":"mover","lemma":"muovere","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[23,3]},"np":[{"start":4,"end":8,"order":0},{"start":5,"end":8,"order":1}]}
 {"line":23,"token":6,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[23,8]}}
 {"line":23,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[23,8]}}
-{"line":23,"token":8,"word":"Chiana","lemma":"Chiana","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[23,5]},"np":[{"start":7,"end":8,"order":2}],"entities":[{"end":[23,8],"type":"proper","category":"PLACE","canonical":"Chiana","order":0}]}
+{"line":23,"token":8,"word":"Chiana","lemma":"Chiana","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[23,5]},"np":[{"start":7,"end":8,"order":2}],"entities":[{"end":[23,8],"type":"proper","category":"PLACE","canonical":"Chiana","order":0}]}
 {"line":24,"token":1,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[24,2]},"checkpoint":true}
 {"line":24,"token":2,"word":"move","lemma":"muovere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[24,4]}]}
 {"line":24,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[24,4]},"entities":[{"end":[24,9],"type":"periphrasis","category":"ASTRONOMY","canonical":"Primo Mobile","order":0}]}
@@ -181,9 +181,9 @@
 {"line":25,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[25,3]}}
 {"line":25,"token":3,"word":"cantò","lemma":"cantare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[25,5]}]}
 {"line":25,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[25,3]}}
-{"line":25,"token":5,"word":"Bacco","lemma":"Bacco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[25,3]},"np":[{"start":5,"end":5,"order":0}],"entities":[{"end":[25,5],"type":"proper","category":"DEITY","canonical":"Bacco","order":0}]}
+{"line":25,"token":5,"word":"Bacco","lemma":"Bacco","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[25,3]},"np":[{"start":5,"end":5,"order":0}],"entities":[{"end":[25,5],"type":"proper","category":"DEITY","canonical":"Bacco","order":0}]}
 {"line":25,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[25,3]}}
-{"line":25,"token":7,"word":"Peana","lemma":"Peana","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[25,5]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[25,7],"type":"proper","category":"DEITY","canonical":"Apollo","order":1}]}
+{"line":25,"token":7,"word":"Peana","lemma":"Peana","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[25,5]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[25,7],"type":"proper","category":"DEITY","canonical":"Apollo","order":1}]}
 {"line":26,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[26,3]},"checkpoint":true}
 {"line":26,"token":2,"word":"tre","lemma":"tre","pos":"numeral","dep":{"rel":"nummod","head":[26,3]},"entities":[{"end":[26,6],"type":"periphrasis","category":"DEITY","canonical":"Trinità","order":0}]}
 {"line":26,"token":3,"word":"persone","lemma":"persona","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[25,5]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":3,"order":1}]}
@@ -235,7 +235,7 @@
 {"line":33,"token":1,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[33,2]},"checkpoint":true}
 {"line":33,"token":2,"word":"poverel","lemma":"poverello","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[32,7]},"np":[{"start":2,"end":4,"order":0}],"entities":[{"end":[33,4],"type":"periphrasis","category":"PERSON","canonical":"San Francesco","order":0}]}
 {"line":33,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[33,4]}}
-{"line":33,"token":4,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[33,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[33,4],"type":"proper","category":"DEITY","canonical":"Dio","order":1}]}
+{"line":33,"token":4,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[33,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[33,4],"type":"proper","category":"DEITY","canonical":"Dio","order":1}]}
 {"line":33,"token":5,"word":"narrata","lemma":"narrare","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","note":"passive participle","dep":{"rel":"acl:relcl","head":[32,3]},"predicate":[{"role":"subj","target":[32,7]},{"role":"obl:in","target":[32,5]},{"role":"iobj","target":[33,6]}]}
 {"line":33,"token":6,"word":"fumi","lemma":"essere+mi","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"enclitic","case":["dative"],"dep":{"rel":"aux:pass","head":[33,5]},"np":[{"start":6,"end":6,"order":2,"text":"+mi"}]}
 {"line":34,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[34,2]}}
@@ -915,9 +915,9 @@
 {"line":126,"token":7,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"advmod","head":[126,6]}}
 {"line":127,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[127,2]},"checkpoint":true}
 {"line":127,"token":2,"word":"fé","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[124,4]},"predicate":[{"role":"subj","target":[127,3]}]}
-{"line":127,"token":3,"word":"Sabellio","lemma":"Sabellio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[127,2]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[127,3],"type":"proper","category":"PERSON","canonical":"Sabellio","order":0}]}
+{"line":127,"token":3,"word":"Sabellio","lemma":"Sabellio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[127,2]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[127,3],"type":"proper","category":"PERSON","canonical":"Sabellio","order":0}]}
 {"line":127,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[127,5]}}
-{"line":127,"token":5,"word":"Arrio","lemma":"Arrio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[127,3]},"np":[{"start":5,"end":5,"order":2}],"entities":[{"end":[127,5],"type":"proper","category":"PERSON","canonical":"Arrio","order":1}]}
+{"line":127,"token":5,"word":"Arrio","lemma":"Arrio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[127,3]},"np":[{"start":5,"end":5,"order":2}],"entities":[{"end":[127,5],"type":"proper","category":"PERSON","canonical":"Arrio","order":1}]}
 {"line":127,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[127,8]}}
 {"line":127,"token":7,"word":"quelli","lemma":"quello","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[127,8]}}
 {"line":127,"token":8,"word":"stolti","lemma":"stolto","pos":"adjective","gender":"m.","number":"pl.","note":"RELCL_HEAD","dep":{"rel":"conj","head":[127,3]},"np":[{"start":3,"end":8,"order":0},{"start":7,"end":8,"order":3}]}

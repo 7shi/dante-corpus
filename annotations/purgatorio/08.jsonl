@@ -80,7 +80,7 @@
 {"line":12,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[12,2]},"checkpoint":true}
 {"line":12,"token":2,"word":"dicesse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[11,1]},"predicate":[{"role":"subj","target":[10,1]},{"role":"ccomp","target":[12,8]},{"role":"obl:a","target":[12,4]}]}
 {"line":12,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[12,4]}}
-{"line":12,"token":4,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[12,2]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[12,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":12,"token":4,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[12,2]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[12,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":12,"token":5,"word":"D'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[12,6]}}
 {"line":12,"token":6,"word":"altro","lemma":"altro","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[12,8]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":12,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[12,8]}}
@@ -258,9 +258,9 @@
 {"line":37,"token":3,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[37,4]}}
 {"line":37,"token":4,"word":"grembo","lemma":"grembo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[37,2]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":37,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[37,6]}}
-{"line":37,"token":6,"word":"Maria","lemma":"Maria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[37,4]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[37,6],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
+{"line":37,"token":6,"word":"Maria","lemma":"Maria","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[37,4]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[37,6],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
 {"line":38,"token":1,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[38,2]},{"role":"ccomp","target":[37,2]}],"checkpoint":true}
-{"line":38,"token":2,"word":"Sordello","lemma":"Sordello","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[38,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[38,2],"type":"proper","category":"PERSON","canonical":"Sordello","order":0}]}
+{"line":38,"token":2,"word":"Sordello","lemma":"Sordello","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[38,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[38,2],"type":"proper","category":"PERSON","canonical":"Sordello","order":0}]}
 {"line":38,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[38,4]}}
 {"line":38,"token":4,"word":"guardia","lemma":"guardia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[37,2]},"np":[{"start":4,"end":7,"order":1}]}
 {"line":38,"token":5,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[38,7]}}
@@ -574,7 +574,7 @@
 {"line":80,"token":1,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[80,2]},"checkpoint":true}
 {"line":80,"token":2,"word":"vipera","lemma":"vipera","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[79,3]},"np":[{"start":1,"end":5,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":80,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[80,5]}}
-{"line":80,"token":4,"word":"Melanesi","lemma":"Melanese","pos":"proper noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[80,5]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[80,4],"type":"demonym","category":"GROUP","canonical":"Milanesi","order":0}]}
+{"line":80,"token":4,"word":"Melanesi","lemma":"milanese","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[80,5]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[80,4],"type":"demonym","category":"GROUP","canonical":"Milanesi","order":0}]}
 {"line":80,"token":5,"word":"accampa","lemma":"accampare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[80,2]},"predicate":[{"role":"subj","target":[80,3]},{"role":"obj","target":[80,4]}]}
 {"line":81,"token":1,"word":"com'","lemma":"come","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[81,3]},"checkpoint":true}
 {"line":81,"token":2,"word":"avria","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","note":"archaic","dep":{"rel":"aux","head":[81,3]}}
@@ -889,7 +889,7 @@
 {"line":122,"token":8,"word":"dimora","lemma":"dimorare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[122,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[122,6]},{"role":"obl:per","target":[123,3]}]}
 {"line":123,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[123,3]},"checkpoint":true}
 {"line":123,"token":2,"word":"tutta","lemma":"tutto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[123,3]}}
-{"line":123,"token":3,"word":"Europa","lemma":"Europa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[122,8]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[123,3],"type":"proper","category":"PLACE","canonical":"Europa","order":0}]}
+{"line":123,"token":3,"word":"Europa","lemma":"Europa","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[122,8]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[123,3],"type":"proper","category":"PLACE","canonical":"Europa","order":0}]}
 {"line":123,"token":4,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[123,8]}}
 {"line":123,"token":5,"word":"ei","lemma":"egli","pos":"pronoun","gender":"m.","number":"pl.","person":"3","note":"archaic","case":["nominative"],"dep":{"rel":"nsubj","head":[123,8]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":123,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[123,8]}}

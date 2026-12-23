@@ -504,7 +504,7 @@
 {"line":69,"token":4,"word":"ambedui","lemma":"ambedue","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[68,3]},"np":[{"start":1,"end":4,"order":0},{"start":4,"end":4,"order":4}]}
 {"line":70,"token":1,"word":"Nacqui","lemma":"nascere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:sub","target":[70,3]}],"checkpoint":true}
 {"line":70,"token":2,"word":"sub","lemma":"sub","pos":"preposition","note":"Latin","dep":{"rel":"case","head":[70,3]}}
-{"line":70,"token":3,"word":"Iulio","lemma":"Iulio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[70,1]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[70,3],"type":"proper","category":"PERSON","canonical":"Giulio Cesare","order":0}]}
+{"line":70,"token":3,"word":"Iulio","lemma":"Iulio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[70,1]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[70,3],"type":"proper","category":"PERSON","canonical":"Giulio Cesare","order":0}]}
 {"line":70,"token":4,"word":"ancor","lemma":"ancora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[70,5]}}
 {"line":70,"token":5,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[70,6]}}
 {"line":70,"token":6,"word":"fosse","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[70,1]},"predicate":[{"role":"subj","target":[0,0]}]}
@@ -512,11 +512,11 @@
 {"line":71,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[71,2]},"checkpoint":true}
 {"line":71,"token":2,"word":"vissi","lemma":"vivere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[70,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[71,4]},{"role":"obl:sotto","target":[71,8]},{"role":"obl:in","target":[72,2]}]}
 {"line":71,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[71,4]}}
-{"line":71,"token":4,"word":"Roma","lemma":"Roma","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[71,2]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[71,4],"type":"proper","category":"PLACE","canonical":"Roma","order":0}]}
+{"line":71,"token":4,"word":"Roma","lemma":"Roma","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[71,2]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[71,4],"type":"proper","category":"PLACE","canonical":"Roma","order":0}]}
 {"line":71,"token":5,"word":"sotto","lemma":"sotto","pos":"preposition","dep":{"rel":"case","head":[71,8]}}
 {"line":71,"token":6,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[71,8]}}
 {"line":71,"token":7,"word":"buono","lemma":"buono","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[71,8]}}
-{"line":71,"token":8,"word":"Augusto","lemma":"Augusto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[71,2]},"np":[{"start":6,"end":8,"order":1},{"start":7,"end":8,"order":2},{"start":8,"end":8,"order":3}],"entities":[{"end":[71,8],"type":"proper","category":"PERSON","canonical":"Augusto","order":1}]}
+{"line":71,"token":8,"word":"Augusto","lemma":"Augusto","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[71,2]},"np":[{"start":6,"end":8,"order":1},{"start":7,"end":8,"order":2},{"start":8,"end":8,"order":3}],"entities":[{"end":[71,8],"type":"proper","category":"PERSON","canonical":"Augusto","order":1}]}
 {"line":72,"token":1,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[72,2]},"checkpoint":true}
 {"line":72,"token":2,"word":"tempo","lemma":"tempo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[71,2]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":72,"token":3,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[72,5]}}
@@ -946,7 +946,7 @@
 {"line":130,"token":8,"word":"richeggio","lemma":"richiedere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[130,2]},"predicate":[{"role":"subj","target":[130,6]},{"role":"obj","target":[130,7]},{"role":"obl:per","target":[131,3]}]}
 {"line":131,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[131,3]},"checkpoint":true}
 {"line":131,"token":2,"word":"quello","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[131,3]}}
-{"line":131,"token":3,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[130,8]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":3,"order":1}],"entities":[{"end":[131,3],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":131,"token":3,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[130,8]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":3,"order":1}],"entities":[{"end":[131,3],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":131,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[131,7]}}
 {"line":131,"token":5,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[131,7]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":131,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[131,7]}}
@@ -975,7 +975,7 @@
 {"line":134,"token":6,"word":"porta","lemma":"porta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[134,4]},"np":[{"start":5,"end":9,"order":1},{"start":5,"end":6,"order":2}]}
 {"line":134,"token":7,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[134,9]}}
 {"line":134,"token":8,"word":"san","lemma":"santo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[134,9]},"entities":[{"end":[134,9],"type":"proper","category":"PERSON","canonical":"San Pietro","order":1}]}
-{"line":134,"token":9,"word":"Pietro","lemma":"Pietro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[134,6]},"np":[{"start":8,"end":9,"order":3}]}
+{"line":134,"token":9,"word":"Pietro","lemma":"Pietro","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[134,6]},"np":[{"start":8,"end":9,"order":3}]}
 {"line":135,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[135,2]}}
 {"line":135,"token":2,"word":"color","lemma":"colui","pos":"pronoun","gender":"m.","number":"pl.","note":"archaic","case":["accusative"],"dep":{"rel":"conj","head":[134,6]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":135,"token":3,"word":"cui","lemma":"cui","pos":"relative pronoun","gender":"m.","number":"pl.","case":["accusative"],"dep":{"rel":"obj","head":[135,5]},"np":[{"start":3,"end":3,"order":2}]}

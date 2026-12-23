@@ -71,7 +71,7 @@
 {"line":10,"token":7,"word":"serrati","lemma":"serrare","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"ccomp","head":[10,2]},"predicate":[{"role":"subj","target":[10,5]}]}
 {"line":11,"token":1,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[11,5]},"checkpoint":true}
 {"line":11,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[11,3]}}
-{"line":11,"token":3,"word":"Iosafàt","lemma":"Iosafàt","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[11,5]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[11,3],"type":"proper","category":"PLACE","canonical":"Valle di Giosafat","order":0}]}
+{"line":11,"token":3,"word":"Iosafàt","lemma":"Iosafàt","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[11,5]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[11,3],"type":"proper","category":"PLACE","canonical":"Valle di Giosafat","order":0}]}
 {"line":11,"token":4,"word":"qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[11,5]}}
 {"line":11,"token":5,"word":"torneranno","lemma":"tornare","pos":"verb","number":"pl.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"advcl","head":[10,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[11,3]},{"role":"obl:con","target":[12,2]}]}
 {"line":12,"token":1,"word":"coi","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[12,2]}}
@@ -444,7 +444,7 @@
 {"line":62,"token":8,"word":"mena","lemma":"menare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[61,9]},"predicate":[{"role":"subj","target":[62,1]},{"role":"obj","target":[62,7]},{"role":"obl:per","target":[62,6]}]}
 {"line":63,"token":1,"word":"forse","lemma":"forse","pos":"adverb","dep":{"rel":"advmod","head":[63,5]},"checkpoint":true}
 {"line":63,"token":2,"word":"cui","lemma":"cui","pos":"relative pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[63,5]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":63,"token":3,"word":"Guido","lemma":"Guido","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[63,5]},"np":[{"start":3,"end":4,"order":1},{"start":3,"end":3,"order":2}],"entities":[{"end":[63,3],"type":"proper","category":"PERSON","canonical":"Guido Cavalcanti","order":0}]}
+{"line":63,"token":3,"word":"Guido","lemma":"Guido","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[63,5]},"np":[{"start":3,"end":4,"order":1},{"start":3,"end":3,"order":2}],"entities":[{"end":[63,3],"type":"proper","category":"PERSON","canonical":"Guido Cavalcanti","order":0}]}
 {"line":63,"token":4,"word":"vostro","lemma":"vostro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[63,3]}}
 {"line":63,"token":5,"word":"ebbe","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[62,1]},"predicate":[{"role":"subj","target":[63,3]},{"role":"obj","target":[63,2]},{"role":"obl:a","target":[63,7]}]}
 {"line":63,"token":6,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[63,7]}}
@@ -656,7 +656,7 @@
 {"line":92,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[92,5]}}
 {"line":92,"token":5,"word":"tòrre","lemma":"togliere","pos":"verb","mood":"infinitive","note":"archaic","dep":{"rel":"csubj:pass","head":[91,7]},"predicate":[{"role":"obj","target":[92,7]}]}
 {"line":92,"token":6,"word":"via","lemma":"via","pos":"adverb","dep":{"rel":"advmod","head":[92,5]}}
-{"line":92,"token":7,"word":"Fiorenza","lemma":"Firenze","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[92,5]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[92,7],"type":"proper","category":"PLACE","canonical":"Firenze","order":0}]}
+{"line":92,"token":7,"word":"Fiorenza","lemma":"Firenze","pos":"proper noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[92,5]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[92,7],"type":"proper","category":"PLACE","canonical":"Firenze","order":0}]}
 {"line":93,"token":1,"word":"colui","lemma":"colui","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":1,"order":1}]}
 {"line":93,"token":2,"word":"che","lemma":"che","pos":"relative pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[93,4]}}
 {"line":93,"token":3,"word":"la","lemma":"la","pos":"pronoun","gender":"f.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[93,4]},"np":[{"start":3,"end":3,"order":2}]}

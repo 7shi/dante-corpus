@@ -125,7 +125,7 @@
 {"line":18,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[18,2]},"entities":[{"end":[18,4],"type":"periphrasis","category":"DEITY","canonical":"Gesù Cristo","order":0}],"checkpoint":true}
 {"line":18,"token":2,"word":"Agnel","lemma":"agnello","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[17,1]},"np":[{"start":1,"end":8,"order":0},{"start":1,"end":4,"order":1}]}
 {"line":18,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[18,4]}}
-{"line":18,"token":4,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[18,2]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[18,4],"type":"proper","category":"DEITY","canonical":"Dio","order":1}]}
+{"line":18,"token":4,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[18,2]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[18,4],"type":"proper","category":"DEITY","canonical":"Dio","order":1}]}
 {"line":18,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[18,8]}}
 {"line":18,"token":6,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[18,7]}}
 {"line":18,"token":7,"word":"peccata","lemma":"peccato","pos":"noun","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"obj","head":[18,8]},"np":[{"start":6,"end":7,"order":3}]}
@@ -279,7 +279,7 @@
 {"line":39,"token":7,"word":"ambascia","lemma":"ambascia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[39,2]},"np":[{"start":5,"end":7,"order":0}]}
 {"line":40,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[43,3]},"checkpoint":true}
 {"line":40,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[40,9]}}
-{"line":40,"token":3,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[40,9]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[40,3],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":40,"token":3,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[40,9]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[40,3],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":40,"token":4,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[40,9]}}
 {"line":40,"token":5,"word":"ha","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[40,9]}}
 {"line":40,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[40,8]}}
@@ -332,7 +332,7 @@
 {"line":46,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[46,5]}}
 {"line":46,"token":4,"word":"fu'","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"aux:pass","head":[46,5]}}
 {"line":46,"token":5,"word":"chiamato","lemma":"chiamare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","note":"past participle","dep":{"rel":"conj","head":[46,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[46,6]}]}
-{"line":46,"token":6,"word":"Marco","lemma":"Marco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[46,5]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[46,6],"type":"proper","category":"PERSON","canonical":"Marco","order":1}]}
+{"line":46,"token":6,"word":"Marco","lemma":"Marco","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[46,5]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[46,6],"type":"proper","category":"PERSON","canonical":"Marco","order":1}]}
 {"line":47,"token":1,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[47,2]}}
 {"line":47,"token":2,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[47,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":47,"token":3,"word":"seppi","lemma":"sapere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[46,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[47,2]}]}
@@ -776,7 +776,7 @@
 {"line":105,"token":7,"word":"sia","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"cop","head":[105,8]},"predicate":[{"role":"subj","target":[105,4]},{"role":"attr","target":[105,8]},{"role":"obl:in","target":[105,6]}]}
 {"line":105,"token":8,"word":"corrotta","lemma":"corrotto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl:relcl","head":[105,3]}}
 {"line":106,"token":1,"word":"Soleva","lemma":"solere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"aux","head":[107,3]},"checkpoint":true}
-{"line":106,"token":2,"word":"Roma","lemma":"Roma","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[107,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[106,2],"type":"proper","category":"PLACE","canonical":"Roma","order":0}]}
+{"line":106,"token":2,"word":"Roma","lemma":"Roma","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[107,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[106,2],"type":"proper","category":"PLACE","canonical":"Roma","order":0}]}
 {"line":106,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[106,7]}}
 {"line":106,"token":4,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[106,6]}}
 {"line":106,"token":5,"word":"buon","lemma":"buono","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[106,6]}}
@@ -799,7 +799,7 @@
 {"line":108,"token":5,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[107,10]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":108,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[108,8]}}
 {"line":108,"token":7,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[108,8]}}
-{"line":108,"token":8,"word":"Deo","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[108,5]},"np":[{"start":8,"end":8,"order":1}],"entities":[{"end":[108,8],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":108,"token":8,"word":"Deo","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[108,5]},"np":[{"start":8,"end":8,"order":1}],"entities":[{"end":[108,8],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":109,"token":1,"word":"L'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[109,2]},"checkpoint":true}
 {"line":109,"token":2,"word":"un","lemma":"uno","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[109,6]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":109,"token":3,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[109,4]}}
@@ -907,21 +907,21 @@
 {"line":122,"token":8,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","case":["dative"],"dep":{"rel":"iobj","head":[122,7]},"np":[{"start":8,"end":8,"order":4}]}
 {"line":122,"token":9,"word":"tardo","lemma":"tardo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[122,7]}}
 {"line":123,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[123,7]},"checkpoint":true}
-{"line":123,"token":2,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[123,7]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[123,2],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":123,"token":2,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[123,7]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[123,2],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":123,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[123,5]}}
 {"line":123,"token":4,"word":"miglior","lemma":"migliore","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[123,5]}}
 {"line":123,"token":5,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[123,7]},"np":[{"start":4,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
 {"line":123,"token":6,"word":"li","lemma":"li","pos":"pronoun","gender":"m.","number":"pl.","case":["accusative"],"dep":{"rel":"obj","head":[123,7]},"np":[{"start":6,"end":6,"order":3}]}
 {"line":123,"token":7,"word":"ripogna","lemma":"riporre","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"csubj","head":[122,7]},"predicate":[{"role":"subj","target":[123,2]},{"role":"obj","target":[123,6]},{"role":"obl:a","target":[123,5]}]}
-{"line":124,"token":1,"word":"Currado","lemma":"Currado","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[121,5]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":3,"order":1}],"entities":[{"end":[124,3],"type":"proper","category":"PERSON","canonical":"Currado da Palazzo","order":0}],"checkpoint":true}
+{"line":124,"token":1,"word":"Currado","lemma":"Currado","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[121,5]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":3,"order":1}],"entities":[{"end":[124,3],"type":"proper","category":"PERSON","canonical":"Currado da Palazzo","order":0}],"checkpoint":true}
 {"line":124,"token":2,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[124,3]}}
-{"line":124,"token":3,"word":"Palazzo","lemma":"Palazzo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[124,1]},"np":[{"start":3,"end":3,"order":2}]}
+{"line":124,"token":3,"word":"Palazzo","lemma":"Palazzo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[124,1]},"np":[{"start":3,"end":3,"order":2}]}
 {"line":124,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[124,7]}}
 {"line":124,"token":5,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[124,7]}}
 {"line":124,"token":6,"word":"buon","lemma":"buono","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[124,7]}}
-{"line":124,"token":7,"word":"Gherardo","lemma":"Gherardo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[124,1]},"np":[{"start":5,"end":7,"order":3}],"entities":[{"end":[124,7],"type":"proper","category":"PERSON","canonical":"Gherardo","order":1}]}
+{"line":124,"token":7,"word":"Gherardo","lemma":"Gherardo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[124,1]},"np":[{"start":5,"end":7,"order":3}],"entities":[{"end":[124,7],"type":"proper","category":"PERSON","canonical":"Gherardo","order":1}]}
 {"line":125,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[125,2]},"checkpoint":true}
-{"line":125,"token":2,"word":"Guido","lemma":"Guido","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[124,1]},"np":[{"start":2,"end":4,"order":0}],"entities":[{"end":[125,4],"type":"proper","category":"PERSON","canonical":"Guido da Castel","order":0}]}
+{"line":125,"token":2,"word":"Guido","lemma":"Guido","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[124,1]},"np":[{"start":2,"end":4,"order":0}],"entities":[{"end":[125,4],"type":"proper","category":"PERSON","canonical":"Guido da Castel","order":0}]}
 {"line":125,"token":3,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[125,4]}}
 {"line":125,"token":4,"word":"Castel","lemma":"castello","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[125,2]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":125,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[125,8]}}
@@ -938,7 +938,7 @@
 {"line":127,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[127,5]}}
 {"line":127,"token":5,"word":"Chiesa","lemma":"chiesa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[129,1]},"np":[{"start":4,"end":7,"order":0}],"entities":[{"end":[127,7],"type":"proper","category":"GROUP","canonical":"Chiesa di Roma","order":0}]}
 {"line":127,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[127,7]}}
-{"line":127,"token":7,"word":"Roma","lemma":"Roma","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[127,5]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[127,7],"type":"proper","category":"PLACE","canonical":"Roma","order":1}]}
+{"line":127,"token":7,"word":"Roma","lemma":"Roma","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[127,5]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[127,7],"type":"proper","category":"PLACE","canonical":"Roma","order":1}]}
 {"line":128,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[128,2]}}
 {"line":128,"token":2,"word":"confondere","lemma":"confondere","pos":"verb","mood":"infinitive","dep":{"rel":"advcl","head":[129,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[128,6]},{"role":"obl:in","target":[128,4]}]}
 {"line":128,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[128,4]}}

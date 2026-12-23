@@ -20,7 +20,7 @@
 {"line":3,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[3,7]}}
 {"line":3,"token":5,"word":"talor","lemma":"talora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[3,1]}}
 {"line":3,"token":6,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[3,7]}}
-{"line":3,"token":7,"word":"Saturno","lemma":"Saturno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[3,3]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[3,7],"type":"proper","category":"ASTRONOMY","canonical":"Saturno","order":0}]}
+{"line":3,"token":7,"word":"Saturno","lemma":"Saturno","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[3,3]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[3,7],"type":"proper","category":"ASTRONOMY","canonical":"Saturno","order":0}]}
 {"line":4,"token":1,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[5,1]},"checkpoint":true}
 {"line":4,"token":2,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[4,3]}}
 {"line":4,"token":3,"word":"geomanti","lemma":"geomante","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[5,1]},"np":[{"start":2,"end":3,"order":0}]}
@@ -152,7 +152,7 @@
 {"line":21,"token":7,"word":"piena","lemma":"pieno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[19,7]}}
 {"line":22,"token":1,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[22,2]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":22,"token":2,"word":"volsi","lemma":"volgere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[22,1]},{"role":"obj","target":[22,3]},{"role":"obl:di","target":[22,6]},{"role":"obl:a","target":[23,2]}]}
-{"line":22,"token":3,"word":"Ulisse","lemma":"Ulisse","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[22,2]},"np":[{"start":3,"end":7,"order":1},{"start":3,"end":3,"order":2}],"entities":[{"end":[22,3],"type":"proper","category":"PERSON","canonical":"Ulisse","order":0}]}
+{"line":22,"token":3,"word":"Ulisse","lemma":"Ulisse","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[22,2]},"np":[{"start":3,"end":7,"order":1},{"start":3,"end":3,"order":2}],"entities":[{"end":[22,3],"type":"proper","category":"PERSON","canonical":"Ulisse","order":0}]}
 {"line":22,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[22,6]}}
 {"line":22,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[22,6]}}
 {"line":22,"token":6,"word":"cammin","lemma":"cammino","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[22,2]},"np":[{"start":5,"end":7,"order":3}]}
@@ -543,7 +543,7 @@
 {"line":76,"token":1,"word":"O","lemma":"o","pos":"interjection","dep":{"rel":"mark","head":[76,2]},"checkpoint":true}
 {"line":76,"token":2,"word":"eletti","lemma":"eletto","pos":"adjective","gender":"m.","number":"pl.","note":"RELCL_HEAD","dep":{"rel":"vocative","head":[78,1]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":76,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[76,4]}}
-{"line":76,"token":4,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[76,2]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[76,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":76,"token":4,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[76,2]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[76,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":76,"token":5,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[76,7]}}
 {"line":76,"token":6,"word":"cui","lemma":"cui","pos":"relative pronoun","number":"pl.","case":["dative"],"dep":{"rel":"nmod","head":[76,7]}}
 {"line":76,"token":7,"word":"soffriri","lemma":"soffrire","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"obj","head":[77,5]},"np":[{"start":5,"end":7,"order":3},{"start":7,"end":7,"order":4}]}
@@ -658,7 +658,7 @@
 {"line":92,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[92,4]}}
 {"line":92,"token":4,"word":"quale","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"nmod","head":[92,1]},"np":[{"start":3,"end":4,"order":1}]}
 {"line":92,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[92,6]}}
-{"line":92,"token":6,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[92,7]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[92,6],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":92,"token":6,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[92,7]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[92,6],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":92,"token":7,"word":"tornar","lemma":"tornare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"acl:relcl","head":[92,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[92,6]}]}
 {"line":92,"token":8,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[92,7]}}
 {"line":92,"token":9,"word":"pòssi","lemma":"potere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","case":["reflexive"],"dep":{"rel":"aux","head":[92,7]},"np":[{"start":9,"end":9,"order":3,"text":"+si"}]}
@@ -717,11 +717,11 @@
 {"line":99,"token":3,"word":"ego","lemma":"ego","pos":"pronoun","number":"sg.","person":"1","note":"Latin","case":["nominative"],"dep":{"rel":"nsubj","head":[99,5]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":99,"token":4,"word":"fui","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"Latin","dep":{"rel":"cop","head":[99,5]},"predicate":[{"role":"subj","target":[99,3]},{"role":"attr","target":[99,5]}]}
 {"line":99,"token":5,"word":"successor","lemma":"successore","pos":"noun","gender":"m.","number":"sg.","note":"Latin","dep":{"rel":"ccomp","head":[99,1]},"np":[{"start":5,"end":6,"order":1}]}
-{"line":99,"token":6,"word":"Petri","lemma":"Pietro","pos":"noun","gender":"m.","number":"sg.","note":"Latin genitive","dep":{"rel":"nmod","head":[99,5]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[99,6],"type":"proper","category":"PERSON","canonical":"San Pietro","order":0}]}
+{"line":99,"token":6,"word":"Petri","lemma":"Pietro","pos":"proper noun","gender":"m.","number":"sg.","note":"Latin genitive","dep":{"rel":"nmod","head":[99,5]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[99,6],"type":"proper","category":"PERSON","canonical":"San Pietro","order":0}]}
 {"line":100,"token":1,"word":"Intra","lemma":"intra","pos":"preposition","dep":{"rel":"case","head":[100,2]},"checkpoint":true}
-{"line":100,"token":2,"word":"Sïestri","lemma":"Sïestri","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"obl","head":[100,6]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}],"entities":[{"end":[100,2],"type":"proper","category":"PLACE","canonical":"Sestri Levante","order":0}]}
+{"line":100,"token":2,"word":"Sïestri","lemma":"Sïestri","pos":"proper noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"obl","head":[100,6]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}],"entities":[{"end":[100,2],"type":"proper","category":"PLACE","canonical":"Sestri Levante","order":0}]}
 {"line":100,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[100,4]}}
-{"line":100,"token":4,"word":"Chiaveri","lemma":"Chiaveri","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"conj","head":[100,2]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[100,4],"type":"proper","category":"PLACE","canonical":"Chiavari","order":1}]}
+{"line":100,"token":4,"word":"Chiaveri","lemma":"Chiaveri","pos":"proper noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"conj","head":[100,2]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[100,4],"type":"proper","category":"PLACE","canonical":"Chiavari","order":1}]}
 {"line":100,"token":5,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive, elision","case":["reflexive"],"dep":{"rel":"expl","head":[100,6]}}
 {"line":100,"token":6,"word":"adima","lemma":"adimare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[101,2]},{"role":"obl:tra","target":[100,2]}]}
 {"line":101,"token":1,"word":"una","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[101,2]}}
@@ -813,7 +813,7 @@
 {"line":112,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[112,7]}}
 {"line":112,"token":7,"word":"partita","lemma":"partito","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[112,5]}}
 {"line":113,"token":1,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[113,2]},"checkpoint":true}
-{"line":113,"token":2,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[112,7]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[113,2],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":113,"token":2,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[112,7]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[113,2],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":113,"token":3,"word":"anima","lemma":"anima","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":113,"token":4,"word":"fui","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[113,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[113,3]},{"role":"obl:a","target":[112,4]}]}
 {"line":113,"token":5,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[113,6]}}

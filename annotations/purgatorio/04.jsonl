@@ -430,16 +430,16 @@
 {"line":60,"token":2,"word":"tra","lemma":"tra","pos":"preposition","dep":{"rel":"case","head":[60,3]}}
 {"line":60,"token":3,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[60,6]},"np":[{"start":3,"end":5,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":60,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[60,5]}}
-{"line":60,"token":5,"word":"Aquilone","lemma":"Aquilone","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[60,3]},"np":[{"start":5,"end":5,"order":2}],"entities":[{"end":[60,5],"type":"proper","category":"DEITY","canonical":"Aquilone","order":0}]}
+{"line":60,"token":5,"word":"Aquilone","lemma":"Aquilone","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[60,3]},"np":[{"start":5,"end":5,"order":2}],"entities":[{"end":[60,5],"type":"proper","category":"DEITY","canonical":"Aquilone","order":0}]}
 {"line":60,"token":6,"word":"intrava","lemma":"entrare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"acl:relcl","head":[59,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:tra","target":[60,3]}]}
 {"line":61,"token":1,"word":"Ond'","lemma":"onde","pos":"conjunction","note":"elision","dep":{"rel":"advmod","head":[61,2]},"checkpoint":true}
 {"line":61,"token":2,"word":"elli","lemma":"egli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":2,"order":0}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[64,2]},{"role":"obl:a","target":[61,4]}]}
 {"line":61,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[61,4]}}
 {"line":61,"token":4,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"obl","head":[61,2]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":61,"token":5,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[62,1]}}
-{"line":61,"token":6,"word":"Castore","lemma":"Castore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[62,1]},"np":[{"start":6,"end":8,"order":2},{"start":6,"end":6,"order":3}],"entities":[{"end":[61,6],"type":"proper","category":"PERSON","canonical":"Castore","order":0}]}
+{"line":61,"token":6,"word":"Castore","lemma":"Castore","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[62,1]},"np":[{"start":6,"end":8,"order":2},{"start":6,"end":6,"order":3}],"entities":[{"end":[61,6],"type":"proper","category":"PERSON","canonical":"Castore","order":0}]}
 {"line":61,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[61,8]}}
-{"line":61,"token":8,"word":"Poluce","lemma":"Poluce","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[61,6]},"np":[{"start":8,"end":8,"order":4}],"entities":[{"end":[61,8],"type":"proper","category":"PERSON","canonical":"Polluce","order":1}]}
+{"line":61,"token":8,"word":"Poluce","lemma":"Poluce","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[61,6]},"np":[{"start":8,"end":8,"order":4}],"entities":[{"end":[61,8],"type":"proper","category":"PERSON","canonical":"Polluce","order":1}]}
 {"line":62,"token":1,"word":"fossero","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[64,2]},"predicate":[{"role":"subj","target":[61,6]},{"role":"obl:in","target":[62,3]}]}
 {"line":62,"token":2,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[62,3]}}
 {"line":62,"token":3,"word":"compagnia","lemma":"compagnia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[62,1]},"np":[{"start":3,"end":6,"order":0}]}
@@ -566,7 +566,7 @@
 {"line":80,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[80,3]},"checkpoint":true}
 {"line":80,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[80,3]}}
 {"line":80,"token":3,"word":"chiama","lemma":"chiamare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[79,4]},"predicate":[{"role":"subj","target":[80,1]},{"role":"obj","target":[80,4]},{"role":"obl:in","target":[80,7]}]}
-{"line":80,"token":4,"word":"Equatore","lemma":"Equatore","pos":"noun","gender":"m.","number":"sg.","note":"proper name","dep":{"rel":"obj","head":[80,3]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[80,4],"type":"proper","category":"ASTRONOMY","canonical":"Equatore celeste","order":0}]}
+{"line":80,"token":4,"word":"Equatore","lemma":"Equatore","pos":"proper noun","gender":"m.","number":"sg.","note":"proper name","dep":{"rel":"obj","head":[80,3]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[80,4],"type":"proper","category":"ASTRONOMY","canonical":"Equatore celeste","order":0}]}
 {"line":80,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[80,7]}}
 {"line":80,"token":6,"word":"alcun'","lemma":"alcuno","pos":"adjective","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[80,7]}}
 {"line":80,"token":7,"word":"arte","lemma":"arte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[80,3]},"np":[{"start":6,"end":7,"order":1}]}
@@ -933,7 +933,7 @@
 {"line":129,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[129,2]},"checkpoint":true}
 {"line":129,"token":2,"word":"angel","lemma":"angelo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[128,4]},"np":[{"start":1,"end":10,"order":0},{"start":1,"end":4,"order":1}]}
 {"line":129,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[129,4]}}
-{"line":129,"token":4,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[129,2]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[129,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":129,"token":4,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[129,2]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[129,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":129,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[129,6]}}
 {"line":129,"token":6,"word":"siede","lemma":"sedere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[129,2]},"predicate":[{"role":"subj","target":[129,5]},{"role":"obl:su","target":[129,10]}]}
 {"line":129,"token":7,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"advmod","head":[129,8]}}

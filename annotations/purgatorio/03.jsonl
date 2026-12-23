@@ -267,7 +267,7 @@
 {"line":39,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[39,1]}}
 {"line":39,"token":3,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"cop","head":[39,1]},"predicate":[{"role":"subj","target":[39,4]},{"role":"attr","target":[39,1]}]}
 {"line":39,"token":4,"word":"parturir","lemma":"partorire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"csubj","head":[39,1]},"predicate":[{"role":"subj","target":[39,5]}]}
-{"line":39,"token":5,"word":"Maria","lemma":"Maria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[39,4]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[39,5],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
+{"line":39,"token":5,"word":"Maria","lemma":"Maria","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[39,4]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[39,5],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
 {"line":40,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[40,3]}}
 {"line":40,"token":2,"word":"disïar","lemma":"desiderare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[40,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":40,"token":3,"word":"vedeste","lemma":"vedere","pos":"verb","number":"pl.","person":"2","tense":"imperfect","mood":"subjunctive","dep":{"rel":"conj","head":[37,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[40,2]},{"role":"obl:senza","target":[40,5]}]}
@@ -289,10 +289,10 @@
 {"line":43,"token":1,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[43,2]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":43,"token":2,"word":"dico","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[37,1]},"predicate":[{"role":"subj","target":[43,1]},{"role":"obl:di","target":[43,4]}]}
 {"line":43,"token":3,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[43,4]}}
-{"line":43,"token":4,"word":"Aristotile","lemma":"Aristotele","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[43,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[43,4],"type":"proper","category":"PERSON","canonical":"Aristotele","order":0}]}
+{"line":43,"token":4,"word":"Aristotile","lemma":"Aristotele","pos":"proper noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[43,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[43,4],"type":"proper","category":"PERSON","canonical":"Aristotele","order":0}]}
 {"line":43,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[43,7]}}
 {"line":43,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[43,7]}}
-{"line":43,"token":7,"word":"Plato","lemma":"Platone","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[43,4]},"np":[{"start":7,"end":7,"order":2}],"entities":[{"end":[43,7],"type":"proper","category":"PERSON","canonical":"Platone","order":1}]}
+{"line":43,"token":7,"word":"Plato","lemma":"Platone","pos":"proper noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[43,4]},"np":[{"start":7,"end":7,"order":2}],"entities":[{"end":[43,7],"type":"proper","category":"PERSON","canonical":"Platone","order":1}]}
 {"line":44,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[44,4]}}
 {"line":44,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[44,4]}}
 {"line":44,"token":3,"word":"molt'","lemma":"molto","pos":"adjective","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"det","head":[44,4]}}
@@ -789,10 +789,10 @@
 {"line":112,"token":3,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[112,5]}]}
 {"line":112,"token":4,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[112,6]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":112,"token":5,"word":"son","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[112,6]},"predicate":[{"role":"subj","target":[112,4]},{"role":"attr","target":[112,6]}]}
-{"line":112,"token":6,"word":"Manfredi","lemma":"Manfredi","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"ccomp","head":[112,3]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[112,6],"type":"proper","category":"PERSON","canonical":"Manfredi","order":0}]}
+{"line":112,"token":6,"word":"Manfredi","lemma":"Manfredi","pos":"proper noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"ccomp","head":[112,3]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[112,6],"type":"proper","category":"PERSON","canonical":"Manfredi","order":0}]}
 {"line":113,"token":1,"word":"nepote","lemma":"nipote","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[112,6]},"np":[{"start":1,"end":4,"order":0}],"entities":[{"end":[113,3],"type":"periphrasis","category":"PERSON","canonical":"Manfredi","order":0}],"checkpoint":true}
 {"line":113,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[113,3]}}
-{"line":113,"token":3,"word":"Costanza","lemma":"Costanza","pos":"noun","gender":"f.","number":"sg.","note":"proper noun","dep":{"rel":"nmod","head":[113,1]},"np":[{"start":3,"end":4,"order":1},{"start":3,"end":3,"order":2}],"entities":[{"end":[113,3],"type":"proper","category":"PERSON","canonical":"Costanza d'Altavilla","order":1}]}
+{"line":113,"token":3,"word":"Costanza","lemma":"Costanza","pos":"proper noun","gender":"f.","number":"sg.","note":"proper noun","dep":{"rel":"nmod","head":[113,1]},"np":[{"start":3,"end":4,"order":1},{"start":3,"end":3,"order":2}],"entities":[{"end":[113,3],"type":"proper","category":"PERSON","canonical":"Costanza d'Altavilla","order":1}]}
 {"line":113,"token":4,"word":"imperadrice","lemma":"imperatrice","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"appos","head":[113,3]},"np":[{"start":4,"end":4,"order":3}]}
 {"line":114,"token":1,"word":"ond'","lemma":"onde","pos":"conjunction","note":"elision","dep":{"rel":"advmod","head":[114,4]}}
 {"line":114,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[114,4]},"np":[{"start":2,"end":2,"order":0}]}
@@ -1015,7 +1015,7 @@
 {"line":143,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[143,6]}}
 {"line":143,"token":4,"word":"mia","lemma":"mio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[143,6]}}
 {"line":143,"token":5,"word":"buona","lemma":"buono","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[143,6]}}
-{"line":143,"token":6,"word":"Costanza","lemma":"Costanza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[143,1]},"np":[{"start":3,"end":6,"order":0},{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2},{"start":6,"end":6,"order":3}],"entities":[{"end":[143,6],"type":"proper","category":"PERSON","canonical":"Costanza di Svevia","order":0}]}
+{"line":143,"token":6,"word":"Costanza","lemma":"Costanza","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[143,1]},"np":[{"start":3,"end":6,"order":0},{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2},{"start":6,"end":6,"order":3}],"entities":[{"end":[143,6],"type":"proper","category":"PERSON","canonical":"Costanza di Svevia","order":0}]}
 {"line":144,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[144,4]}}
 {"line":144,"token":2,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[144,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":144,"token":3,"word":"hai","lemma":"avere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[144,4]}}

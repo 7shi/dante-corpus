@@ -706,9 +706,9 @@
 {"line":99,"token":1,"word":"t'","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"elision","case":["dative"],"dep":{"rel":"iobj","head":[99,3]},"checkpoint":true}
 {"line":99,"token":2,"word":"hanno","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[99,3]}}
 {"line":99,"token":3,"word":"mostrato","lemma":"mostrare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"ccomp","head":[98,5]},"predicate":[{"role":"subj","target":[98,7]},{"role":"obj","target":[99,4]},{"role":"iobj","target":[99,1]}]}
-{"line":99,"token":4,"word":"Serafi","lemma":"Serafo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[99,3]},"np":[{"start":4,"end":6,"order":0},{"start":4,"end":4,"order":1}],"entities":[{"end":[99,4],"type":"proper","category":"DEITY","canonical":"Serafini","order":0}]}
+{"line":99,"token":4,"word":"Serafi","lemma":"Serafo","pos":"proper noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[99,3]},"np":[{"start":4,"end":6,"order":0},{"start":4,"end":4,"order":1}],"entities":[{"end":[99,4],"type":"proper","category":"DEITY","canonical":"Serafini","order":0}]}
 {"line":99,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[99,6]}}
-{"line":99,"token":6,"word":"Cherubi","lemma":"Cherubo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[99,4]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[99,6],"type":"proper","category":"DEITY","canonical":"Cherubini","order":1}]}
+{"line":99,"token":6,"word":"Cherubi","lemma":"Cherubo","pos":"proper noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[99,4]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[99,6],"type":"proper","category":"DEITY","canonical":"Cherubini","order":1}]}
 {"line":100,"token":1,"word":"Così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[100,2]},"checkpoint":true}
 {"line":100,"token":2,"word":"veloci","lemma":"veloce","pos":"adjective","number":"pl.","dep":{"rel":"advmod","head":[100,3]}}
 {"line":100,"token":3,"word":"seguono","lemma":"seguire","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[100,6]}]}
@@ -822,7 +822,7 @@
 {"line":116,"token":4,"word":"sempiterna","lemma":"sempiterno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[116,3]}}
 {"line":117,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[117,5]},"checkpoint":true}
 {"line":117,"token":2,"word":"notturno","lemma":"notturno","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[117,3]}}
-{"line":117,"token":3,"word":"Arïete","lemma":"Ariete","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[117,5]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[117,3],"type":"proper","category":"ASTRONOMY","canonical":"Ariete","order":0}]}
+{"line":117,"token":3,"word":"Arïete","lemma":"Ariete","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[117,5]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[117,3],"type":"proper","category":"ASTRONOMY","canonical":"Ariete","order":0}]}
 {"line":117,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[117,5]}}
 {"line":117,"token":5,"word":"dispoglia","lemma":"dispogliare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[116,3]},"predicate":[{"role":"subj","target":[117,3]},{"role":"obj","target":[117,1]}]}
 {"line":118,"token":1,"word":"perpetüalemente","lemma":"perpetualmente","pos":"adverb","note":"archaic spelling","dep":{"rel":"advmod","head":[118,3]}}
@@ -890,7 +890,7 @@
 {"line":128,"token":5,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[128,4]}}
 {"line":128,"token":6,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[129,2]}}
 {"line":128,"token":7,"word":"verso","lemma":"verso","pos":"preposition","dep":{"rel":"case","head":[128,8]}}
-{"line":128,"token":8,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[129,2]},"np":[{"start":8,"end":8,"order":1}],"entities":[{"end":[128,8],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":128,"token":8,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[129,2]},"np":[{"start":8,"end":8,"order":1}],"entities":[{"end":[128,8],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":129,"token":1,"word":"tutti","lemma":"tutto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"nsubj:pass","head":[129,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":129,"token":2,"word":"tirati","lemma":"tirare","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[128,4]},"predicate":[{"role":"subj","target":[129,1]},{"role":"obl:verso","target":[128,8]}]}
 {"line":129,"token":3,"word":"sono","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux:pass","head":[129,2]}}
@@ -898,7 +898,7 @@
 {"line":129,"token":5,"word":"tutti","lemma":"tutto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[129,6]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":129,"token":6,"word":"tirano","lemma":"tirare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[129,2]},"predicate":[{"role":"subj","target":[129,5]}]}
 {"line":130,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[131,6]},"checkpoint":true}
-{"line":130,"token":2,"word":"Dïonisio","lemma":"Dionisio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[131,6]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[130,2],"type":"proper","category":"PERSON","canonical":"Dionigi l'Areopagita","order":0}]}
+{"line":130,"token":2,"word":"Dïonisio","lemma":"Dionisio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[131,6]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[130,2],"type":"proper","category":"PERSON","canonical":"Dionigi l'Areopagita","order":0}]}
 {"line":130,"token":3,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[130,5]}}
 {"line":130,"token":4,"word":"tanto","lemma":"tanto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[130,5]}}
 {"line":130,"token":5,"word":"disio","lemma":"desiderio","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[131,6]},"np":[{"start":4,"end":5,"order":1}]}
@@ -916,7 +916,7 @@
 {"line":132,"token":6,"word":"com'","lemma":"come","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[132,5]}}
 {"line":132,"token":7,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[132,6]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":133,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[133,7]},"checkpoint":true}
-{"line":133,"token":2,"word":"Gregorio","lemma":"Gregorio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[133,7]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[133,2],"type":"proper","category":"PERSON","canonical":"Gregorio","order":0}]}
+{"line":133,"token":2,"word":"Gregorio","lemma":"Gregorio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[133,7]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[133,2],"type":"proper","category":"PERSON","canonical":"Gregorio","order":0}]}
 {"line":133,"token":3,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[133,4]}}
 {"line":133,"token":4,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[133,7]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":133,"token":5,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[133,7]}}

@@ -242,7 +242,7 @@
 {"line":37,"token":5,"word":"movimenti","lemma":"movimento","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[37,1]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":37,"token":6,"word":"umani","lemma":"umano","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[37,5]}}
 {"line":38,"token":1,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[37,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[38,2]},{"role":"obl:con","target":[38,5]}],"checkpoint":true}
-{"line":38,"token":2,"word":"Beatrice","lemma":"Beatrice","pos":"noun","gender":"f.","number":"sg.","note":"proper noun","dep":{"rel":"obj","head":[38,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[38,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
+{"line":38,"token":2,"word":"Beatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","note":"proper noun","dep":{"rel":"obj","head":[38,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[38,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":38,"token":3,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[38,5]}}
 {"line":38,"token":4,"word":"quanti","lemma":"quanto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[38,5]}}
 {"line":38,"token":5,"word":"beati","lemma":"beato","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[38,1]},"np":[{"start":4,"end":5,"order":1}]}
@@ -257,7 +257,7 @@
 {"line":40,"token":1,"word":"Li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[40,2]},"checkpoint":true}
 {"line":40,"token":2,"word":"occhi","lemma":"occhio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[41,6]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":40,"token":3,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[40,4]}}
-{"line":40,"token":4,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[40,5]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[40,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":40,"token":4,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[40,5]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[40,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":40,"token":5,"word":"diletti","lemma":"diletto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[40,2]}}
 {"line":40,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[40,7]}}
 {"line":40,"token":7,"word":"venerati","lemma":"venerato","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[40,5]}}
@@ -317,7 +317,7 @@
 {"line":48,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[48,6]}}
 {"line":48,"token":6,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[48,7]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":48,"token":7,"word":"finii","lemma":"finire","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[46,2]},{"role":"obj","target":[48,2]},{"role":"obl:in","target":[48,6]}]}
-{"line":49,"token":1,"word":"Bernardo","lemma":"Bernardo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[49,3]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[49,1],"type":"proper","category":"PERSON","canonical":"San Bernardo","order":0}],"checkpoint":true}
+{"line":49,"token":1,"word":"Bernardo","lemma":"Bernardo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[49,3]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[49,1],"type":"proper","category":"PERSON","canonical":"San Bernardo","order":0}],"checkpoint":true}
 {"line":49,"token":2,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["dative"],"dep":{"rel":"iobj","head":[49,3]},"np":[{"start":2,"end":2,"order":1}]}
 {"line":49,"token":3,"word":"accennava","lemma":"accennare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[49,1]},{"role":"iobj","target":[49,2]}]}
 {"line":49,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[49,5]}}
@@ -446,7 +446,7 @@
 {"line":66,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[66,4]}}
 {"line":66,"token":4,"word":"sentenza","lemma":"sentenza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[66,2]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":4,"order":1},{"start":4,"end":6,"order":2}]}
 {"line":66,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[66,6]}}
-{"line":66,"token":6,"word":"Sibilla","lemma":"Sibilla","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[66,4]},"np":[{"start":6,"end":6,"order":3}],"entities":[{"end":[66,6],"type":"proper","category":"PERSON","canonical":"Sibilla","order":0}]}
+{"line":66,"token":6,"word":"Sibilla","lemma":"Sibilla","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[66,4]},"np":[{"start":6,"end":6,"order":3}],"entities":[{"end":[66,6],"type":"proper","category":"PERSON","canonical":"Sibilla","order":0}]}
 {"line":67,"token":1,"word":"O","lemma":"o","pos":"interjection","dep":{"rel":"discourse","head":[67,3]},"checkpoint":true}
 {"line":67,"token":2,"word":"somma","lemma":"sommo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[67,3]},"entities":[{"end":[67,3],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":67,"token":3,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[69,1]},"np":[{"start":2,"end":3,"order":0}]}

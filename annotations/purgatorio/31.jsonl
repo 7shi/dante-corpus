@@ -545,7 +545,7 @@
 {"line":79,"token":6,"word":"poco","lemma":"poco","pos":"adverb","dep":{"rel":"advmod","head":[79,7]}}
 {"line":79,"token":7,"word":"sicure","lemma":"sicuro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[79,4]}}
 {"line":80,"token":1,"word":"vider","lemma":"vedere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[79,4]},{"role":"obj","target":[80,2]}],"checkpoint":true}
-{"line":80,"token":2,"word":"Beatrice","lemma":"Beatrice","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[80,1]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":2,"order":1}],"entities":[{"end":[80,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
+{"line":80,"token":2,"word":"Beatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[80,1]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":2,"order":1}],"entities":[{"end":[80,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":80,"token":3,"word":"volta","lemma":"volto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl","head":[80,2]},"predicate":[{"role":"obl:in","target":[80,7]}]}
 {"line":80,"token":4,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[80,7]}}
 {"line":80,"token":5,"word":"su","lemma":"su","pos":"adverb","dep":{"rel":"advmod","head":[80,3]}}
@@ -743,7 +743,7 @@
 {"line":106,"token":9,"word":"stelle","lemma":"stella","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[106,4]},"np":[{"start":9,"end":9,"order":3}]}
 {"line":107,"token":1,"word":"pria","lemma":"prima","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[108,2]},"checkpoint":true}
 {"line":107,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[107,4]}}
-{"line":107,"token":3,"word":"Beatrice","lemma":"Beatrice","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[107,4]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[107,3],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
+{"line":107,"token":3,"word":"Beatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[107,4]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[107,3],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":107,"token":4,"word":"discendesse","lemma":"discendere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[108,2]},"predicate":[{"role":"subj","target":[107,3]},{"role":"obl:a","target":[107,6]}]}
 {"line":107,"token":5,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[107,6]}}
 {"line":107,"token":6,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[107,4]},"np":[{"start":6,"end":6,"order":1}]}
@@ -789,7 +789,7 @@
 {"line":113,"token":5,"word":"seco","lemma":"sé+con","pos":"pronoun+preposition","number":"sg.","person":"3","note":"archaic","case":["ablative"],"dep":{"rel":"obl","head":[113,6]},"np":[{"start":5,"end":5,"order":2},{"start":5,"end":5,"order":3,"text":"+sé"}]}
 {"line":113,"token":6,"word":"menarmi","lemma":"menare+mi","pos":"verb+pronoun","mood":"infinitive","note":"enclitic, apocope","case":["accusative"],"dep":{"rel":"conj","head":[112,3]},"np":[{"start":6,"end":6,"order":4,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[113,6]},{"role":"obl:a","target":[113,2]},{"role":"obl","target":[113,5]}]}
 {"line":114,"token":1,"word":"ove","lemma":"ove","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[114,3]},"checkpoint":true}
-{"line":114,"token":2,"word":"Beatrice","lemma":"Beatrice","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[114,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[114,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
+{"line":114,"token":2,"word":"Beatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[114,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[114,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":114,"token":3,"word":"stava","lemma":"stare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[113,6]},"predicate":[{"role":"subj","target":[114,2]},{"role":"xcomp","target":[114,4]}]}
 {"line":114,"token":4,"word":"volta","lemma":"volto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[114,3]},"predicate":[{"role":"subj","target":[114,2]},{"role":"obl:a","target":[114,6]}]}
 {"line":114,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[114,6]}}
@@ -920,7 +920,7 @@
 {"line":132,"token":4,"word":"angelico","lemma":"angelico","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[132,5]}}
 {"line":132,"token":5,"word":"caribo","lemma":"caribo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[132,1]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":133,"token":1,"word":"Volgi","lemma":"volgere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[134,1]},"predicate":[{"role":"subj","target":[0,0]}],"checkpoint":true}
-{"line":133,"token":2,"word":"Beatrice","lemma":"Beatrice","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[133,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[133,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
+{"line":133,"token":2,"word":"Beatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[133,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[133,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":133,"token":3,"word":"volgi","lemma":"volgere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[133,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[133,5]},{"role":"obl:a","target":[134,7]}]}
 {"line":133,"token":4,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[133,5]}}
 {"line":133,"token":5,"word":"occhi","lemma":"occhio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[133,3]},"np":[{"start":4,"end":6,"order":1}]}

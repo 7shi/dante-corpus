@@ -47,6 +47,15 @@ For *rispuos'*, check the subject before assigning person. The truncated
 form can represent first or third person. Both take *rispondere* and the
 indicative remote past. See the [pilot follow-up](../history/REVIEW_PILOT.md).
 
+A name of a person, god, creature, place, work or family is a `proper noun`
+with a capitalized lemma (*Dio*, *Virgilio*, *Roma*, *Galli* the family).
+What names any member of a people, party or town is a `noun` with a
+lowercase lemma, whatever the capital in the verse (*Franceschi*: `francesco`,
+*Sanesi*: `sanese`), and so is a title or a common word used of one referent
+(*Madonna*, *sole*, *chiesa*). Latin words stay nouns under their Latin lemma
+(*Deus*, *Dominus*), as do letters (*P*). The glossary depends on this: its
+lexicon covers nouns, and names are glossed as entities.
+
 ## Pronoun slots
 
 [Case scope](../../dante_corpus/case.py) counts POS components ending in

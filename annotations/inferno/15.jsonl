@@ -51,7 +51,7 @@
 {"line":7,"token":3,"word":"Padoan","lemma":"padovano","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"nsubj","head":[8,2]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":6,"order":2},{"start":3,"end":3,"order":3}],"entities":[{"end":[7,3],"type":"demonym","category":"GROUP","canonical":"Padovani","order":0}]}
 {"line":7,"token":4,"word":"lungo","lemma":"lungo","pos":"preposition","dep":{"rel":"case","head":[7,6]}}
 {"line":7,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[7,6]}}
-{"line":7,"token":6,"word":"Brenta","lemma":"Brenta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[8,2]},"np":[{"start":5,"end":6,"order":4}],"entities":[{"end":[7,6],"type":"proper","category":"PLACE","canonical":"Brenta","order":1}]}
+{"line":7,"token":6,"word":"Brenta","lemma":"Brenta","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[8,2]},"np":[{"start":5,"end":6,"order":4}],"entities":[{"end":[7,6],"type":"proper","category":"PLACE","canonical":"Brenta","order":1}]}
 {"line":8,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[8,2]}}
 {"line":8,"token":2,"word":"difender","lemma":"difendere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"conj","head":[6,1]},"predicate":[{"role":"subj","target":[7,3]},{"role":"obj","target":[8,4]},{"role":"obl:lungo","target":[7,6]}]}
 {"line":8,"token":3,"word":"lor","lemma":"loro","pos":"adjective","number":"pl.","note":"archaic","dep":{"rel":"det:poss","head":[8,4]}}
@@ -61,7 +61,7 @@
 {"line":8,"token":7,"word":"castelli","lemma":"castello","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[8,4]},"np":[{"start":6,"end":7,"order":2}]}
 {"line":9,"token":1,"word":"anzi","lemma":"anzi","pos":"adverb","dep":{"rel":"advmod","head":[9,6]},"checkpoint":true}
 {"line":9,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[9,6]}}
-{"line":9,"token":3,"word":"Carentana","lemma":"Carentana","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[9,6]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[9,3],"type":"proper","category":"PLACE","canonical":"Carinzia","order":0}]}
+{"line":9,"token":3,"word":"Carentana","lemma":"Carentana","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[9,6]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[9,3],"type":"proper","category":"PLACE","canonical":"Carinzia","order":0}]}
 {"line":9,"token":4,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[9,5]}}
 {"line":9,"token":5,"word":"caldo","lemma":"caldo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[9,6]},"np":[{"start":4,"end":5,"order":1}]}
 {"line":9,"token":6,"word":"senta","lemma":"sentire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[8,2]},"predicate":[{"role":"subj","target":[9,3]},{"role":"obj","target":[9,5]}]}
@@ -785,7 +785,7 @@
 {"line":108,"token":5,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[108,6]}}
 {"line":108,"token":6,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[108,7]},"np":[{"start":6,"end":6,"order":3}]}
 {"line":108,"token":7,"word":"lerci","lemma":"lercio","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[106,7]},"np":[{"start":7,"end":7,"order":4}],"predicate":[{"role":"obl:di","target":[108,3]},{"role":"obl:a","target":[108,6]}]}
-{"line":109,"token":1,"word":"Priscian","lemma":"Prisciano","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"nsubj","head":[109,3]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[109,1],"type":"proper","category":"PERSON","canonical":"Prisciano","order":0}],"checkpoint":true}
+{"line":109,"token":1,"word":"Priscian","lemma":"Prisciano","pos":"proper noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"nsubj","head":[109,3]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[109,1],"type":"proper","category":"PERSON","canonical":"Prisciano","order":0}],"checkpoint":true}
 {"line":109,"token":2,"word":"sen","lemma":"si+ne","pos":"pronoun+pronoun","note":"archaic","case":["reflexive","ablative"],"dep":{"rel":"expl","head":[109,3]},"np":[{"start":2,"end":2,"order":1,"text":"+si"},{"start":2,"end":2,"order":2,"text":"+ne"}]}
 {"line":109,"token":3,"word":"va","lemma":"andare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[109,1]},{"role":"obl","target":[109,2]},{"role":"obl:con","target":[109,6]}]}
 {"line":109,"token":4,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[109,6]}}
@@ -793,9 +793,9 @@
 {"line":109,"token":6,"word":"turba","lemma":"turba","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[109,3]},"np":[{"start":5,"end":7,"order":3},{"start":6,"end":7,"order":4}]}
 {"line":109,"token":7,"word":"grama","lemma":"gramo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[109,6]}}
 {"line":110,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[110,2]},"checkpoint":true}
-{"line":110,"token":2,"word":"Francesco","lemma":"Francesco","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"conj","head":[109,1]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}],"entities":[{"end":[110,4],"type":"proper","category":"PERSON","canonical":"Francesco d'Accorso","order":0}]}
+{"line":110,"token":2,"word":"Francesco","lemma":"Francesco","pos":"proper noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"conj","head":[109,1]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}],"entities":[{"end":[110,4],"type":"proper","category":"PERSON","canonical":"Francesco d'Accorso","order":0}]}
 {"line":110,"token":3,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[110,4]}}
-{"line":110,"token":4,"word":"Accorso","lemma":"Accorso","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"nmod","head":[110,2]},"np":[{"start":4,"end":4,"order":2}]}
+{"line":110,"token":4,"word":"Accorso","lemma":"Accorso","pos":"proper noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"nmod","head":[110,2]},"np":[{"start":4,"end":4,"order":2}]}
 {"line":110,"token":5,"word":"anche","lemma":"anche","pos":"adverb","dep":{"rel":"advmod","head":[109,3]}}
 {"line":110,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[110,7]}}
 {"line":110,"token":7,"word":"vedervi","lemma":"vedere+vi","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["locative"],"dep":{"rel":"conj","head":[109,3]},"np":[{"start":7,"end":7,"order":3,"text":"+vi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[112,1]},{"role":"obl","target":[110,7]}]}
@@ -816,9 +816,9 @@
 {"line":113,"token":1,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"aux:pass","head":[113,2]},"checkpoint":true}
 {"line":113,"token":2,"word":"trasmutato","lemma":"trasmutare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[112,1]},"predicate":[{"role":"subj","target":[112,3]},{"role":"obl:da","target":[112,5]},{"role":"obl:di","target":[113,4]},{"role":"obl:in","target":[113,6]}]}
 {"line":113,"token":3,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[113,4]}}
-{"line":113,"token":4,"word":"Arno","lemma":"Arno","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"obl","head":[113,2]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[113,4],"type":"proper","category":"PLACE","canonical":"Arno","order":0}]}
+{"line":113,"token":4,"word":"Arno","lemma":"Arno","pos":"proper noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"obl","head":[113,2]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[113,4],"type":"proper","category":"PLACE","canonical":"Arno","order":0}]}
 {"line":113,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[113,6]}}
-{"line":113,"token":6,"word":"Bacchiglione","lemma":"Bacchiglione","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"obl","head":[113,2]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[113,6],"type":"proper","category":"PLACE","canonical":"Bacchiglione","order":1}]}
+{"line":113,"token":6,"word":"Bacchiglione","lemma":"Bacchiglione","pos":"proper noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"obl","head":[113,2]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[113,6],"type":"proper","category":"PLACE","canonical":"Bacchiglione","order":1}]}
 {"line":114,"token":1,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"advmod","head":[114,2]}}
 {"line":114,"token":2,"word":"lasciò","lemma":"lasciare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[113,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[114,6]}]}
 {"line":114,"token":3,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[114,6]}}

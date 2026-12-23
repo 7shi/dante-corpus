@@ -14,7 +14,7 @@
 {"line":3,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[3,5]}}
 {"line":3,"token":5,"word":"lagrimando","lemma":"lagrimare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[3,3]},"predicate":[{"role":"","target":[0,0]}]}
 {"line":4,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[5,2]},"checkpoint":true}
-{"line":4,"token":2,"word":"Bëatrice","lemma":"Beatrice","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[5,2]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":2,"order":1}],"entities":[{"end":[4,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
+{"line":4,"token":2,"word":"Bëatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[5,2]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":2,"order":1}],"entities":[{"end":[4,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":4,"token":3,"word":"sospirosa","lemma":"sospiroso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[4,2]}}
 {"line":4,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[4,5]}}
 {"line":4,"token":5,"word":"pia","lemma":"pio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[4,3]}}
@@ -30,7 +30,7 @@
 {"line":6,"token":4,"word":"croce","lemma":"croce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[6,6]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":6,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[6,6]}}
 {"line":6,"token":6,"word":"cambiò","lemma":"cambiare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[5,4]},"predicate":[{"role":"subj","target":[6,7]},{"role":"obl:a","target":[6,4]}]}
-{"line":6,"token":7,"word":"Maria","lemma":"Maria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[6,6]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[6,7],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
+{"line":6,"token":7,"word":"Maria","lemma":"Maria","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[6,6]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[6,7],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
 {"line":7,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"advmod","head":[9,1]},"checkpoint":true}
 {"line":7,"token":2,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[7,7]}}
 {"line":7,"token":3,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[7,7]}}
@@ -180,7 +180,7 @@
 {"line":28,"token":6,"word":"intero","lemma":"intero","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[28,7]}}
 {"line":28,"token":7,"word":"suono","lemma":"suono","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[29,1]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":29,"token":1,"word":"incominciai","lemma":"incominciare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[28,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[30,2]},{"role":"obl:senza","target":[28,7]}]}
-{"line":29,"token":2,"word":"Madonna","lemma":"Madonna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[30,2]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":29,"token":2,"word":"Madonna","lemma":"madonna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[30,2]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":29,"token":3,"word":"mia","lemma":"mio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[29,4]}}
 {"line":29,"token":4,"word":"bisogna","lemma":"bisogna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[30,2]},"np":[{"start":3,"end":4,"order":1}]}
 {"line":30,"token":1,"word":"voi","lemma":"voi","pos":"pronoun","number":"pl.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[30,2]},"np":[{"start":1,"end":1,"order":0}]}
@@ -237,7 +237,7 @@
 {"line":36,"token":1,"word":"che","lemma":"che","pos":"conjunction","number":"sg.","dep":{"rel":"mark","head":[36,6]},"checkpoint":true}
 {"line":36,"token":2,"word":"vendetta","lemma":"vendetta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[36,6]},"np":[{"start":2,"end":4,"order":0}]}
 {"line":36,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[36,4]}}
-{"line":36,"token":4,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[36,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[36,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":36,"token":4,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[36,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[36,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":36,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[36,6]}}
 {"line":36,"token":6,"word":"teme","lemma":"temere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[35,10]},"predicate":[{"role":"subj","target":[36,2]},{"role":"obj","target":[36,7]}]}
 {"line":36,"token":7,"word":"suppe","lemma":"suppa","pos":"noun","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"obj","head":[36,6]},"np":[{"start":7,"end":7,"order":2}]}
@@ -293,7 +293,7 @@
 {"line":43,"token":7,"word":"cinque","lemma":"cinque","pos":"numeral","number":"sg.","dep":{"rel":"conj","head":[43,4]}}
 {"line":44,"token":1,"word":"messo","lemma":"messo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[43,4]},"np":[{"start":1,"end":3,"order":0}],"entities":[{"end":[44,3],"type":"periphrasis","category":"PERSON","canonical":"DXV","order":0}],"checkpoint":true}
 {"line":44,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[44,3]}}
-{"line":44,"token":3,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[44,1]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[44,3],"type":"proper","category":"DEITY","canonical":"Dio","order":1}]}
+{"line":44,"token":3,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[44,1]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[44,3],"type":"proper","category":"DEITY","canonical":"Dio","order":1}]}
 {"line":44,"token":4,"word":"anciderà","lemma":"ancidere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[41,3]},"predicate":[{"role":"subj","target":[43,4]},{"role":"obj","target":[44,6]},{"role":"obl:in","target":[43,2]},{"role":"obl:con","target":[45,3]}]}
 {"line":44,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[44,6]}}
 {"line":44,"token":6,"word":"fuia","lemma":"fuia","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[44,4]},"np":[{"start":5,"end":6,"order":2}]}
@@ -403,7 +403,7 @@
 {"line":59,"token":4,"word":"fatto","lemma":"fatto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[59,2]},"np":[{"start":4,"end":4,"order":2}]}
 {"line":59,"token":5,"word":"offende","lemma":"offendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[59,2]},{"role":"obl:a","target":[59,7]}]}
 {"line":59,"token":6,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[59,7]}}
-{"line":59,"token":7,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[59,5]},"np":[{"start":7,"end":7,"order":3}],"entities":[{"end":[59,7],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":59,"token":7,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[59,5]},"np":[{"start":7,"end":7,"order":3}],"entities":[{"end":[59,7],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":60,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[60,8]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":60,"token":2,"word":"solo","lemma":"solo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[60,8]}}
 {"line":60,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[60,5]}}
@@ -488,7 +488,7 @@
 {"line":71,"token":1,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[71,2]},"checkpoint":true}
 {"line":71,"token":2,"word":"giustizia","lemma":"giustizia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[72,1]},"np":[{"start":1,"end":4,"order":0}]}
 {"line":71,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[71,4]}}
-{"line":71,"token":4,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[71,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[71,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":71,"token":4,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[71,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[71,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":71,"token":5,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[71,7]}}
 {"line":71,"token":6,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[71,7]}}
 {"line":71,"token":7,"word":"interdetto","lemma":"interdetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[72,1]},"np":[{"start":6,"end":7,"order":2}]}
@@ -659,7 +659,7 @@
 {"line":96,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[96,2]},"checkpoint":true}
 {"line":96,"token":2,"word":"bevesti","lemma":"bere","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[95,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[96,4]}]}
 {"line":96,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[96,4]}}
-{"line":96,"token":4,"word":"Letè","lemma":"Lete","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[96,2]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[96,4],"type":"proper","category":"PLACE","canonical":"Lete","order":0}]}
+{"line":96,"token":4,"word":"Letè","lemma":"Lete","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[96,2]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[96,4],"type":"proper","category":"PLACE","canonical":"Lete","order":0}]}
 {"line":96,"token":5,"word":"ancoi","lemma":"ancoi","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[96,2]}}
 {"line":97,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[98,4]}}
 {"line":97,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[97,7]}}
@@ -844,12 +844,12 @@
 {"line":123,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[123,3]}}
 {"line":123,"token":3,"word":"acqua","lemma":"acqua","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[123,8]},"np":[{"start":2,"end":5,"order":0}]}
 {"line":123,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[123,5]}}
-{"line":123,"token":5,"word":"Letè","lemma":"Lete","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[123,3]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[123,5],"type":"proper","category":"PLACE","canonical":"Lete","order":0}]}
+{"line":123,"token":5,"word":"Letè","lemma":"Lete","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[123,3]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[123,5],"type":"proper","category":"PLACE","canonical":"Lete","order":0}]}
 {"line":123,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[123,8]}}
 {"line":123,"token":7,"word":"gliel","lemma":"gli+lo","pos":"pronoun+pronoun","gender":"m.","number":"sg.","person":"3","note":"contraction","case":["dative","accusative"],"dep":{"rel":"obj","head":[123,8]},"np":[{"start":7,"end":7,"order":2},{"start":7,"end":7,"order":3,"text":"+gli"},{"start":7,"end":7,"order":4,"text":"+lo"}]}
 {"line":123,"token":8,"word":"nascose","lemma":"nascondere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[122,8]},"predicate":[{"role":"subj","target":[123,3]},{"role":"obj","target":[123,7]}]}
 {"line":124,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[124,2]},"checkpoint":true}
-{"line":124,"token":2,"word":"Bëatrice","lemma":"Beatrice","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":2,"order":0}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[126,1]}],"entities":[{"end":[124,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
+{"line":124,"token":2,"word":"Bëatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":2,"order":0}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[126,1]}],"entities":[{"end":[124,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":124,"token":3,"word":"Forse","lemma":"forse","pos":"adverb","dep":{"rel":"advmod","head":[126,1]}}
 {"line":124,"token":4,"word":"maggior","lemma":"maggiore","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[124,5]}}
 {"line":124,"token":5,"word":"cura","lemma":"cura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[126,1]},"np":[{"start":4,"end":5,"order":1}]}

@@ -109,7 +109,7 @@
 {"line":17,"token":2,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[17,3]}}
 {"line":17,"token":3,"word":"patto","lemma":"patto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[16,2]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":17,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","case":["accusative"],"dep":{"rel":"obj","head":[17,8]}}
-{"line":17,"token":5,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[17,8]},"np":[{"start":5,"end":5,"order":2}],"entities":[{"end":[17,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":17,"token":5,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[17,8]},"np":[{"start":5,"end":5,"order":2}],"entities":[{"end":[17,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":17,"token":6,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[17,7]}}
 {"line":17,"token":7,"word":"Noè","lemma":"Noè","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[17,8]},"np":[{"start":7,"end":7,"order":3}],"entities":[{"end":[17,7],"type":"proper","category":"PERSON","canonical":"Noè","order":1}]}
 {"line":17,"token":8,"word":"puose","lemma":"porre","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[17,3]},"predicate":[{"role":"subj","target":[17,5]},{"role":"obj","target":[17,4]},{"role":"obl:con","target":[17,7]}]}
@@ -263,7 +263,7 @@
 {"line":37,"token":1,"word":"L'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[37,2]},"entities":[{"end":[37,4],"type":"periphrasis","category":"GROUP","canonical":"Chiesa","order":0}],"checkpoint":true}
 {"line":37,"token":2,"word":"essercito","lemma":"esercito","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[39,2]},"np":[{"start":1,"end":4,"order":0}]}
 {"line":37,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[37,4]}}
-{"line":37,"token":4,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[37,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[37,4],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":1}]}
+{"line":37,"token":4,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[37,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[37,4],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":1}]}
 {"line":37,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[38,1]}}
 {"line":37,"token":6,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[37,7]}}
 {"line":37,"token":7,"word":"caro","lemma":"caro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[38,1]}}
@@ -330,7 +330,7 @@
 {"line":46,"token":5,"word":"surge","lemma":"sorgere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[46,3]},"predicate":[{"role":"subj","target":[47,1]},{"role":"xcomp","target":[46,7]}]}
 {"line":46,"token":6,"word":"ad","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[46,7]}}
 {"line":46,"token":7,"word":"aprire","lemma":"aprire","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[46,5]},"predicate":[{"role":"subj","target":[47,1]},{"role":"obj","target":[47,5]}]}
-{"line":47,"token":1,"word":"Zefiro","lemma":"Zefiro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[46,5]},"np":[{"start":1,"end":2,"order":0}],"entities":[{"end":[47,1],"type":"proper","category":"DEITY","canonical":"Zefiro","order":0}],"checkpoint":true}
+{"line":47,"token":1,"word":"Zefiro","lemma":"Zefiro","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[46,5]},"np":[{"start":1,"end":2,"order":0}],"entities":[{"end":[47,1],"type":"proper","category":"DEITY","canonical":"Zefiro","order":0}],"checkpoint":true}
 {"line":47,"token":2,"word":"dolce","lemma":"dolce","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[47,1]}}
 {"line":47,"token":3,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[47,5]}}
 {"line":47,"token":4,"word":"novelle","lemma":"novello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[47,5]}}
@@ -339,7 +339,7 @@
 {"line":48,"token":2,"word":"che","lemma":"che","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[48,6]}}
 {"line":48,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[48,4]}}
 {"line":48,"token":4,"word":"vede","lemma":"vedere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[47,5]},"predicate":[{"role":"subj","target":[48,5]},{"role":"xcomp","target":[48,6]}]}
-{"line":48,"token":5,"word":"Europa","lemma":"Europa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[48,4]},"np":[{"start":5,"end":5,"order":0}],"entities":[{"end":[48,5],"type":"proper","category":"PLACE","canonical":"Europa","order":0}]}
+{"line":48,"token":5,"word":"Europa","lemma":"Europa","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[48,4]},"np":[{"start":5,"end":5,"order":0}],"entities":[{"end":[48,5],"type":"proper","category":"PLACE","canonical":"Europa","order":0}]}
 {"line":48,"token":6,"word":"rivestire","lemma":"rivestire","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[48,4]},"predicate":[{"role":"subj","target":[48,5]},{"role":"obl:di","target":[48,2]}]}
 {"line":49,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[49,3]}}
 {"line":49,"token":2,"word":"molto","lemma":"molto","pos":"adverb","dep":{"rel":"advmod","head":[49,3]}}
@@ -368,7 +368,7 @@
 {"line":52,"token":1,"word":"siede","lemma":"sedere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[52,4]},{"role":"obl:in","target":[46,3]},{"role":"obl","target":[49,3]},{"role":"obl:sotto","target":[53,3]}],"checkpoint":true}
 {"line":52,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[52,4]}}
 {"line":52,"token":3,"word":"fortunata","lemma":"fortunato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[52,4]}}
-{"line":52,"token":4,"word":"Calaroga","lemma":"Calaroga","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[52,1]},"np":[{"start":2,"end":4,"order":0}],"entities":[{"end":[52,4],"type":"proper","category":"PLACE","canonical":"Caleruega","order":0}]}
+{"line":52,"token":4,"word":"Calaroga","lemma":"Calaroga","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[52,1]},"np":[{"start":2,"end":4,"order":0}],"entities":[{"end":[52,4],"type":"proper","category":"PLACE","canonical":"Caleruega","order":0}]}
 {"line":53,"token":1,"word":"sotto","lemma":"sotto","pos":"preposition","dep":{"rel":"case","head":[53,3]}}
 {"line":53,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[53,3]}}
 {"line":53,"token":3,"word":"protezion","lemma":"protezione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[52,1]},"np":[{"start":2,"end":6,"order":0}]}
@@ -511,7 +511,7 @@
 {"line":73,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[73,5]}}
 {"line":73,"token":5,"word":"famigliar","lemma":"familiare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"conj","head":[73,3]},"np":[{"start":5,"end":7,"order":2}]}
 {"line":73,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[73,7]}}
-{"line":73,"token":7,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[73,5]},"np":[{"start":7,"end":7,"order":3}],"entities":[{"end":[73,7],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
+{"line":73,"token":7,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[73,5]},"np":[{"start":7,"end":7,"order":3}],"entities":[{"end":[73,7],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":74,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[75,1]}}
 {"line":74,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[74,4]}}
 {"line":74,"token":3,"word":"primo","lemma":"primo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[74,4]}}
@@ -527,7 +527,7 @@
 {"line":75,"token":4,"word":"consiglio","lemma":"consiglio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[75,1]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":4,"order":1}]}
 {"line":75,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[75,6]}}
 {"line":75,"token":6,"word":"diè","lemma":"dare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[75,4]},"predicate":[{"role":"subj","target":[75,7]},{"role":"obj","target":[75,5]}]}
-{"line":75,"token":7,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[75,6]},"np":[{"start":7,"end":7,"order":2}],"entities":[{"end":[75,7],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
+{"line":75,"token":7,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[75,6]},"np":[{"start":7,"end":7,"order":2}],"entities":[{"end":[75,7],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":76,"token":1,"word":"Spesse","lemma":"spesso","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[76,2]},"checkpoint":true}
 {"line":76,"token":2,"word":"fïate","lemma":"fiata","pos":"noun","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"obl","head":[77,1]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":76,"token":3,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"aux:pass","head":[77,1]}}
@@ -867,10 +867,10 @@
 {"line":124,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[124,3]}}
 {"line":124,"token":3,"word":"fia","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[122,4]},"predicate":[{"role":"subj","target":[121,3]},{"role":"obl:da","target":[124,5]}]}
 {"line":124,"token":4,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[124,5]}}
-{"line":124,"token":5,"word":"Casal","lemma":"Casale","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[124,3]},"np":[{"start":5,"end":5,"order":0}],"entities":[{"end":[124,5],"type":"proper","category":"PLACE","canonical":"Casale Monferrato","order":0}]}
+{"line":124,"token":5,"word":"Casal","lemma":"Casale","pos":"proper noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[124,3]},"np":[{"start":5,"end":5,"order":0}],"entities":[{"end":[124,5],"type":"proper","category":"PLACE","canonical":"Casale Monferrato","order":0}]}
 {"line":124,"token":6,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[124,8]}}
 {"line":124,"token":7,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[124,8]}}
-{"line":124,"token":8,"word":"Acquasparta","lemma":"Acquasparta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[124,5]},"np":[{"start":8,"end":8,"order":1}],"entities":[{"end":[124,8],"type":"proper","category":"PLACE","canonical":"Acquasparta","order":1}]}
+{"line":124,"token":8,"word":"Acquasparta","lemma":"Acquasparta","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[124,5]},"np":[{"start":8,"end":8,"order":1}],"entities":[{"end":[124,8],"type":"proper","category":"PLACE","canonical":"Acquasparta","order":1}]}
 {"line":125,"token":1,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[125,3]}}
 {"line":125,"token":2,"word":"onde","lemma":"onde","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[125,3]}}
 {"line":125,"token":3,"word":"vegnon","lemma":"venire","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[124,5]},"predicate":[{"role":"subj","target":[125,4]},{"role":"obl","target":[125,2]},{"role":"obl:a","target":[125,7]}]}
@@ -903,9 +903,9 @@
 {"line":129,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[129,5]}}
 {"line":129,"token":4,"word":"sinistra","lemma":"sinistro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[129,5]}}
 {"line":129,"token":5,"word":"cura","lemma":"cura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[129,2]},"np":[{"start":3,"end":5,"order":0}]}
-{"line":130,"token":1,"word":"Illuminato","lemma":"Illuminato","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[130,4]},"np":[{"start":1,"end":1,"order":1}],"entities":[{"end":[130,1],"type":"proper","category":"PERSON","canonical":"Illuminato","order":0}],"checkpoint":true}
+{"line":130,"token":1,"word":"Illuminato","lemma":"Illuminato","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[130,4]},"np":[{"start":1,"end":1,"order":1}],"entities":[{"end":[130,1],"type":"proper","category":"PERSON","canonical":"Illuminato","order":0}],"checkpoint":true}
 {"line":130,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[130,3]}}
-{"line":130,"token":3,"word":"Augustin","lemma":"Agostino","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"conj","head":[130,1]},"np":[{"start":1,"end":3,"order":0},{"start":3,"end":3,"order":2}],"entities":[{"end":[130,3],"type":"proper","category":"PERSON","canonical":"Sant'Agostino","order":1}]}
+{"line":130,"token":3,"word":"Augustin","lemma":"Agostino","pos":"proper noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"conj","head":[130,1]},"np":[{"start":1,"end":3,"order":0},{"start":3,"end":3,"order":2}],"entities":[{"end":[130,3],"type":"proper","category":"PERSON","canonical":"Sant'Agostino","order":1}]}
 {"line":130,"token":4,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[130,1]}]}
 {"line":130,"token":5,"word":"quici","lemma":"quici","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[130,4]}}
 {"line":131,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[131,2]}}
@@ -918,7 +918,7 @@
 {"line":132,"token":2,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[132,3]}}
 {"line":132,"token":3,"word":"capestro","lemma":"capestro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[132,7]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":132,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[132,5]}}
-{"line":132,"token":5,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[132,7]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[132,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":132,"token":5,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[132,7]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[132,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":132,"token":6,"word":"si","lemma":"si","pos":"pronoun","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[132,7]}}
 {"line":132,"token":7,"word":"fero","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[131,6]},"predicate":[{"role":"subj","target":[132,1]},{"role":"obj","target":[132,8]},{"role":"obl:in","target":[132,3]},{"role":"obl:a","target":[132,5]}]}
 {"line":132,"token":8,"word":"amici","lemma":"amico","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[132,7]},"np":[{"start":8,"end":8,"order":2}]}
@@ -962,7 +962,7 @@
 {"line":138,"token":6,"word":"degnò","lemma":"degnare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[137,6]},"predicate":[{"role":"subj","target":[138,1]},{"role":"xcomp","target":[138,7]},{"role":"obl:a","target":[138,5]}]}
 {"line":138,"token":7,"word":"porre","lemma":"porre","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[138,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[138,8]}]}
 {"line":138,"token":8,"word":"mano","lemma":"mano","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[138,7]},"np":[{"start":8,"end":8,"order":3}]}
-{"line":139,"token":1,"word":"Rabano","lemma":"Rabano","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[139,2]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[139,1],"type":"proper","category":"PERSON","canonical":"Rabano","order":0}],"checkpoint":true}
+{"line":139,"token":1,"word":"Rabano","lemma":"Rabano","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[139,2]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[139,1],"type":"proper","category":"PERSON","canonical":"Rabano","order":0}],"checkpoint":true}
 {"line":139,"token":2,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[139,1]}]}
 {"line":139,"token":3,"word":"qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[139,2]}}
 {"line":139,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[139,5]}}
@@ -971,7 +971,7 @@
 {"line":140,"token":1,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[140,3]},"checkpoint":true}
 {"line":140,"token":2,"word":"calavrese","lemma":"calavrese","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[140,3]},"entities":[{"end":[140,2],"type":"demonym","category":"GROUP","canonical":"Calabresi","order":0}]}
 {"line":140,"token":3,"word":"abate","lemma":"abate","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[139,5]},"np":[{"start":1,"end":3,"order":1},{"start":2,"end":3,"order":3},{"start":3,"end":3,"order":5}]}
-{"line":140,"token":4,"word":"Giovacchino","lemma":"Giovacchino","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[140,3]},"np":[{"start":1,"end":4,"order":0},{"start":2,"end":4,"order":2},{"start":3,"end":4,"order":4},{"start":4,"end":4,"order":6}],"entities":[{"end":[140,4],"type":"proper","category":"PERSON","canonical":"Giovacchino","order":1}]}
+{"line":140,"token":4,"word":"Giovacchino","lemma":"Giovacchino","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[140,3]},"np":[{"start":1,"end":4,"order":0},{"start":2,"end":4,"order":2},{"start":3,"end":4,"order":4},{"start":4,"end":4,"order":6}],"entities":[{"end":[140,4],"type":"proper","category":"PERSON","canonical":"Giovacchino","order":1}]}
 {"line":141,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[141,2]}}
 {"line":141,"token":2,"word":"spirito","lemma":"spirito","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[141,4]},"np":[{"start":2,"end":3,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":141,"token":3,"word":"profetico","lemma":"profetico","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[141,2]}}

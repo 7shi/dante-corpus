@@ -131,7 +131,7 @@
 {"line":18,"token":3,"word":"tai","lemma":"tale","pos":"adjective","gender":"f.","number":"pl.","note":"apocope","dep":{"rel":"det","head":[18,4]}}
 {"line":18,"token":4,"word":"tele","lemma":"tela","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj:pass","head":[18,7]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":4,"order":1},{"start":4,"end":4,"order":2}]}
 {"line":18,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[18,6]}}
-{"line":18,"token":6,"word":"Aragne","lemma":"Aragne","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl:agent","head":[18,7]},"np":[{"start":6,"end":6,"order":3}],"entities":[{"end":[18,6],"type":"proper","category":"PERSON","canonical":"Aragne","order":0}]}
+{"line":18,"token":6,"word":"Aragne","lemma":"Aragne","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl:agent","head":[18,7]},"np":[{"start":6,"end":6,"order":3}],"entities":[{"end":[18,6],"type":"proper","category":"PERSON","canonical":"Aragne","order":0}]}
 {"line":18,"token":7,"word":"imposte","lemma":"imporre","pos":"verb","gender":"f.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"conj","head":[17,2]},"predicate":[{"role":"subj","target":[18,4]},{"role":"obl:per","target":[18,6]}]}
 {"line":19,"token":1,"word":"Come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[19,3]}}
 {"line":19,"token":2,"word":"talvolta","lemma":"talvolta","pos":"adverb","dep":{"rel":"advmod","head":[19,3]}}
@@ -706,7 +706,7 @@
 {"line":96,"token":8,"word":"sostenne","lemma":"sostenere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[96,5]},"predicate":[{"role":"subj","target":[94,2]},{"role":"obj","target":[96,7]}]}
 {"line":97,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[97,2]},"checkpoint":true}
 {"line":97,"token":2,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[96,5]},"predicate":[{"role":"subj","target":[94,2]},{"role":"ccomp","target":[97,4]}]}
-{"line":97,"token":3,"word":"Gerïon","lemma":"Gerione","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[97,4]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[97,3],"type":"proper","category":"CREATURE","canonical":"Gerione","order":0}]}
+{"line":97,"token":3,"word":"Gerïon","lemma":"Gerione","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[97,4]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[97,3],"type":"proper","category":"CREATURE","canonical":"Gerione","order":0}]}
 {"line":97,"token":4,"word":"moviti","lemma":"muovere+ti","pos":"verb+pronoun","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"reflexive","case":["reflexive"],"dep":{"rel":"ccomp","head":[97,2]},"np":[{"start":4,"end":4,"order":1,"text":"+ti"}],"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":97,"token":5,"word":"omai","lemma":"ormai","pos":"adverb","dep":{"rel":"advmod","head":[97,4]}}
 {"line":98,"token":1,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[98,2]}}
@@ -777,7 +777,7 @@
 {"line":106,"token":5,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[106,6]}}
 {"line":106,"token":6,"word":"fosse","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"ccomp","head":[106,4]},"predicate":[{"role":"subj","target":[106,2]}]}
 {"line":107,"token":1,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[107,3]},"checkpoint":true}
-{"line":107,"token":2,"word":"Fetonte","lemma":"Fetonte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[107,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[107,2],"type":"proper","category":"PERSON","canonical":"Fetonte","order":0}]}
+{"line":107,"token":2,"word":"Fetonte","lemma":"Fetonte","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[107,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[107,2],"type":"proper","category":"PERSON","canonical":"Fetonte","order":0}]}
 {"line":107,"token":3,"word":"abbandonò","lemma":"abbandonare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[106,6]},"predicate":[{"role":"subj","target":[107,2]},{"role":"obj","target":[107,5]}]}
 {"line":107,"token":4,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[107,5]}}
 {"line":107,"token":5,"word":"freni","lemma":"freno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[107,3]},"np":[{"start":4,"end":5,"order":1}]}
@@ -792,7 +792,7 @@
 {"line":108,"token":9,"word":"cosse","lemma":"cuocere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[107,3]},"predicate":[{"role":"subj","target":[108,4]}]}
 {"line":109,"token":1,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[110,1]},"checkpoint":true}
 {"line":109,"token":2,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[110,1]}}
-{"line":109,"token":3,"word":"Icaro","lemma":"Icaro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[110,1]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[109,3],"type":"proper","category":"PERSON","canonical":"Icaro","order":0}]}
+{"line":109,"token":3,"word":"Icaro","lemma":"Icaro","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[110,1]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[109,3],"type":"proper","category":"PERSON","canonical":"Icaro","order":0}]}
 {"line":109,"token":4,"word":"misero","lemma":"misero","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[109,3]}}
 {"line":109,"token":5,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[109,6]}}
 {"line":109,"token":6,"word":"reni","lemma":"rene","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[110,1]},"np":[{"start":5,"end":6,"order":1}]}

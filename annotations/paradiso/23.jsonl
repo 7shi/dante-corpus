@@ -480,7 +480,7 @@
 {"line":72,"token":3,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[72,4]}}
 {"line":72,"token":4,"word":"raggi","lemma":"raggio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[72,8]},"np":[{"start":3,"end":6,"order":0},{"start":4,"end":6,"order":1}]}
 {"line":72,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[72,6]}}
-{"line":72,"token":6,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[72,4]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[72,6],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
+{"line":72,"token":6,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[72,4]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[72,6],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":72,"token":7,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[72,8]}}
 {"line":72,"token":8,"word":"infiora","lemma":"infiorare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[71,8]},"predicate":[{"role":"subj","target":[72,1]},{"role":"obl:sotto","target":[72,4]}]}
 {"line":73,"token":1,"word":"Quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"advmod","head":[73,2]},"checkpoint":true}
@@ -751,7 +751,7 @@
 {"line":111,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[111,4]}}
 {"line":111,"token":4,"word":"nome","lemma":"nome","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[111,2]},"np":[{"start":3,"end":6,"order":0}]}
 {"line":111,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[111,6]}}
-{"line":111,"token":6,"word":"Maria","lemma":"Maria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[111,4]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[111,6],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
+{"line":111,"token":6,"word":"Maria","lemma":"Maria","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[111,4]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[111,6],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
 {"line":112,"token":1,"word":"Lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[112,3]},"entities":[{"end":[113,2],"type":"periphrasis","category":"ASTRONOMY","canonical":"Primo Mobile","order":0}],"checkpoint":true}
 {"line":112,"token":2,"word":"real","lemma":"reale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[112,3]}}
 {"line":112,"token":3,"word":"manto","lemma":"manto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[115,1]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":3,"order":1}]}
@@ -772,7 +772,7 @@
 {"line":114,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[114,3]}}
 {"line":114,"token":3,"word":"alito","lemma":"alito","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[113,5]},"np":[{"start":2,"end":5,"order":0}]}
 {"line":114,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[114,5]}}
-{"line":114,"token":5,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[114,3]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[114,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":114,"token":5,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[114,3]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[114,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":114,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[114,8]}}
 {"line":114,"token":7,"word":"nei","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[114,8]}}
 {"line":114,"token":8,"word":"costumi","lemma":"costume","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[114,3]},"np":[{"start":8,"end":8,"order":2}]}
@@ -859,7 +859,7 @@
 {"line":126,"token":2,"word":"elli","lemma":"egli","pos":"pronoun","gender":"m.","number":"pl.","person":"3","note":"archaic","case":["nominative"],"dep":{"rel":"nsubj","head":[126,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":126,"token":3,"word":"avieno","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[125,9]},"predicate":[{"role":"subj","target":[126,2]},{"role":"obj","target":[126,1]},{"role":"obl:a","target":[126,5]}]}
 {"line":126,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[126,5]}}
-{"line":126,"token":5,"word":"Maria","lemma":"Maria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[126,3]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[126,5],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
+{"line":126,"token":5,"word":"Maria","lemma":"Maria","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[126,3]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[126,5],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
 {"line":126,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[126,8]}}
 {"line":126,"token":7,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[126,8]},"predicate":[{"role":"subj","target":[125,9]},{"role":"iobj","target":[126,6]},{"role":"attr","target":[126,8]}]}
 {"line":126,"token":8,"word":"palese","lemma":"palese","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[124,8]}}
@@ -931,10 +931,10 @@
 {"line":136,"token":5,"word":"alto","lemma":"alto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[136,6]}}
 {"line":136,"token":6,"word":"Filio","lemma":"figlio","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[136,2]},"np":[{"start":4,"end":6,"order":0}]}
 {"line":137,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[137,2]},"checkpoint":true}
-{"line":137,"token":2,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[136,6]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[137,2],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":137,"token":2,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[136,6]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[137,2],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":137,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[137,5]}}
 {"line":137,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[137,5]}}
-{"line":137,"token":5,"word":"Maria","lemma":"Maria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[137,2]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[137,5],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":1}]}
+{"line":137,"token":5,"word":"Maria","lemma":"Maria","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[137,2]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[137,5],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":1}]}
 {"line":137,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[137,8]}}
 {"line":137,"token":7,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[137,8]}}
 {"line":137,"token":8,"word":"vittoria","lemma":"vittoria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[136,2]},"np":[{"start":7,"end":8,"order":2}]}

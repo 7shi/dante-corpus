@@ -317,7 +317,7 @@
 {"line":46,"token":5,"word":"costa","lemma":"costare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[46,2]},"predicate":[{"role":"subj","target":[47,2]}]}
 {"line":47,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[47,2]},"checkpoint":true}
 {"line":47,"token":2,"word":"seguir","lemma":"seguire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"csubj","head":[46,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[47,3]}]}
-{"line":47,"token":3,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[47,2]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[47,3],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
+{"line":47,"token":3,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[47,2]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[47,3],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":47,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[47,6]}}
 {"line":47,"token":5,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[47,6]}}
 {"line":47,"token":6,"word":"esperïenza","lemma":"esperienza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[46,2]},"np":[{"start":5,"end":6,"order":1}]}
@@ -762,7 +762,7 @@
 {"line":110,"token":2,"word":"prieghi","lemma":"prego","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"obl","head":[109,5]},"np":[{"start":2,"end":5,"order":0}]}
 {"line":110,"token":3,"word":"fatti","lemma":"fare","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"acl","head":[110,2]},"predicate":[{"role":"subj","target":[110,2]},{"role":"obl:a","target":[110,5]}]}
 {"line":110,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[110,5]}}
-{"line":110,"token":5,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[110,3]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[110,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":110,"token":5,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[110,3]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[110,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":110,"token":6,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[110,7]}}
 {"line":110,"token":7,"word":"suscitarla","lemma":"suscitare+la","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["accusative"],"dep":{"rel":"advcl","head":[110,3]},"np":[{"start":7,"end":7,"order":2,"text":"+la"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[110,7]}]}
 {"line":111,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[111,7]}}
@@ -850,7 +850,7 @@
 {"line":122,"token":4,"word":"grazia","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[122,9]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":122,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[122,6]}}
 {"line":122,"token":6,"word":"grazia","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[122,9]},"np":[{"start":6,"end":6,"order":1}]}
-{"line":122,"token":7,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[122,9]},"np":[{"start":7,"end":7,"order":2}],"entities":[{"end":[122,7],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":122,"token":7,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[122,9]},"np":[{"start":7,"end":7,"order":2}],"entities":[{"end":[122,7],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":122,"token":8,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","note":"archaic","case":["dative"],"dep":{"rel":"iobj","head":[122,9]}}
 {"line":122,"token":9,"word":"aperse","lemma":"aprire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[121,6]},"predicate":[{"role":"subj","target":[122,7]},{"role":"obj","target":[123,2]},{"role":"iobj","target":[122,8]},{"role":"obl:di","target":[122,4]},{"role":"obl:in","target":[122,6]},{"role":"obl:a","target":[123,6]}]}
 {"line":123,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[123,2]}}
@@ -929,7 +929,7 @@
 {"line":134,"token":3,"word":"ché","lemma":"ché","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[135,2]}}
 {"line":134,"token":4,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[135,2]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":134,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[134,7]}}
-{"line":134,"token":6,"word":"Dio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[134,7]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[134,6],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":134,"token":6,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[134,7]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[134,6],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":134,"token":7,"word":"vedemo","lemma":"vedere","pos":"verb","number":"pl.","person":"1","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[134,4]},"predicate":[{"role":"subj","target":[134,5]},{"role":"obj","target":[134,6]}]}
 {"line":135,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[135,2]}}
 {"line":135,"token":2,"word":"conosciamo","lemma":"conoscere","pos":"verb","number":"pl.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[133,4]},"predicate":[{"role":"subj","target":[134,4]},{"role":"obj","target":[135,6]}]}
@@ -956,7 +956,7 @@
 {"line":138,"token":2,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[138,8]},"np":[{"start":2,"end":5,"order":0}]}
 {"line":138,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[138,4]}}
 {"line":138,"token":4,"word":"vole","lemma":"volere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[138,2]},"predicate":[{"role":"subj","target":[138,5]},{"role":"obj","target":[138,3]}]}
-{"line":138,"token":5,"word":"Iddio","lemma":"Dio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[138,4]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[138,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":138,"token":5,"word":"Iddio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[138,4]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[138,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":138,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[138,8]}}
 {"line":138,"token":7,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[138,8]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":138,"token":8,"word":"volemo","lemma":"volere","pos":"verb","number":"pl.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[137,9]},"predicate":[{"role":"subj","target":[138,7]},{"role":"obj","target":[138,2]}]}

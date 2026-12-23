@@ -348,7 +348,7 @@
 {"line":51,"token":3,"word":"questo","lemma":"questo","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[51,2]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":51,"token":4,"word":"talvolta","lemma":"talvolta","pos":"adverb","dep":{"rel":"advmod","head":[51,2]}}
 {"line":51,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[51,6]}}
-{"line":51,"token":6,"word":"Gange","lemma":"Gange","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[51,2]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[51,6],"type":"proper","category":"PLACE","canonical":"Gange","order":0}]}
+{"line":51,"token":6,"word":"Gange","lemma":"Gange","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[51,2]},"np":[{"start":6,"end":6,"order":1}],"entities":[{"end":[51,6],"type":"proper","category":"PLACE","canonical":"Gange","order":0}]}
 {"line":52,"token":1,"word":"Però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[53,2]}}
 {"line":52,"token":2,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[52,6]},"np":[{"start":2,"end":7,"order":0}]}
 {"line":52,"token":3,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[52,5]}}
@@ -358,7 +358,7 @@
 {"line":52,"token":7,"word":"parole","lemma":"parola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[52,6]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":53,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[53,2]},"checkpoint":true}
 {"line":53,"token":2,"word":"dica","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[52,6]},{"role":"obj","target":[53,3]}]}
-{"line":53,"token":3,"word":"Ascesi","lemma":"Ascesi","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[53,2]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[53,3],"type":"proper","category":"PLACE","canonical":"Assisi","order":0}]}
+{"line":53,"token":3,"word":"Ascesi","lemma":"Ascesi","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[53,2]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[53,3],"type":"proper","category":"PLACE","canonical":"Assisi","order":0}]}
 {"line":53,"token":4,"word":"ché","lemma":"ché","pos":"conjunction","dep":{"rel":"mark","head":[53,5]}}
 {"line":53,"token":5,"word":"direbbe","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","dep":{"rel":"advcl","head":[53,2]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":53,"token":6,"word":"corto","lemma":"corto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[53,5]}}
@@ -487,12 +487,12 @@
 {"line":71,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[72,4]},"checkpoint":true}
 {"line":71,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[72,4]}}
 {"line":71,"token":3,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"mark","head":[71,5]}}
-{"line":71,"token":4,"word":"Maria","lemma":"Maria","pos":"noun","gender":"f.","number":"sg.","note":"proper name","dep":{"rel":"nsubj","head":[71,5]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[71,4],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
+{"line":71,"token":4,"word":"Maria","lemma":"Maria","pos":"proper noun","gender":"f.","number":"sg.","note":"proper name","dep":{"rel":"nsubj","head":[71,5]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[71,4],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":0}]}
 {"line":71,"token":5,"word":"rimase","lemma":"rimanere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[72,4]},"predicate":[{"role":"subj","target":[71,4]}]}
 {"line":71,"token":6,"word":"giuso","lemma":"giù","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[71,5]}}
 {"line":72,"token":1,"word":"ella","lemma":"ella","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[72,4]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":72,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[72,3]}}
-{"line":72,"token":3,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","note":"proper name","dep":{"rel":"obl","head":[72,4]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[72,3],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
+{"line":72,"token":3,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","note":"proper name","dep":{"rel":"obl","head":[72,4]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[72,3],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":72,"token":4,"word":"pianse","lemma":"piangere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[66,5]},"predicate":[{"role":"subj","target":[72,1]},{"role":"obl:con","target":[72,3]},{"role":"obl:in","target":[72,8]}]}
 {"line":72,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[72,8]}}
 {"line":72,"token":6,"word":"su","lemma":"su","pos":"preposition","dep":{"rel":"advmod","head":[72,5]}}
@@ -505,7 +505,7 @@
 {"line":73,"token":5,"word":"proceda","lemma":"procedere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[75,1]},"predicate":[{"role":"subj","target":[73,3]},{"role":"attr","target":[73,7]}]}
 {"line":73,"token":6,"word":"troppo","lemma":"troppo","pos":"adverb","dep":{"rel":"advmod","head":[73,7]}}
 {"line":73,"token":7,"word":"chiuso","lemma":"chiuso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[73,5]}}
-{"line":74,"token":1,"word":"Francesco","lemma":"Francesco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[75,1]},"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}],"entities":[{"end":[74,1],"type":"proper","category":"PERSON","canonical":"San Francesco","order":0}],"checkpoint":true}
+{"line":74,"token":1,"word":"Francesco","lemma":"Francesco","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[75,1]},"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}],"entities":[{"end":[74,1],"type":"proper","category":"PERSON","canonical":"San Francesco","order":0}],"checkpoint":true}
 {"line":74,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[74,3]}}
 {"line":74,"token":3,"word":"Povertà","lemma":"povertà","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[74,1]},"np":[{"start":3,"end":3,"order":2}],"entities":[{"end":[74,3],"type":"proper","category":"DEITY","canonical":"Madonna Povertà","order":1}]}
 {"line":74,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[74,6]}}
@@ -686,7 +686,7 @@
 {"line":101,"token":5,"word":"Soldan","lemma":"soldano","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[101,3]},"np":[{"start":5,"end":5,"order":3}],"entities":[{"end":[101,5],"type":"periphrasis","category":"PERSON","canonical":"Sultano d'Egitto","order":0}]}
 {"line":101,"token":6,"word":"superba","lemma":"superbo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[101,3]}}
 {"line":102,"token":1,"word":"predicò","lemma":"predicare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[107,3]},"predicate":[{"role":"subj","target":[102,2]},{"role":"obl:per","target":[100,6]},{"role":"obl:in","target":[101,3]}],"checkpoint":true}
-{"line":102,"token":2,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[102,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[102,2],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
+{"line":102,"token":2,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[102,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[102,2],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":102,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[102,5]}}
 {"line":102,"token":4,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[102,5]}}
 {"line":102,"token":5,"word":"altri","lemma":"altro","pos":"adjective","gender":"m.","number":"pl.","note":"RELCL_HEAD","dep":{"rel":"conj","head":[102,2]},"np":[{"start":4,"end":8,"order":1},{"start":4,"end":5,"order":2}]}

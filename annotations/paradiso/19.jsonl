@@ -495,7 +495,7 @@
 {"line":71,"token":8,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[71,7]},"np":[{"start":8,"end":9,"order":1}]}
 {"line":71,"token":9,"word":"ragioni","lemma":"ragionare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[71,8]},"predicate":[{"role":"subj","target":[71,8]},{"role":"obl:di","target":[72,2]}]}
 {"line":72,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[72,2]},"checkpoint":true}
-{"line":72,"token":2,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[71,9]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[72,2],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
+{"line":72,"token":2,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[71,9]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[72,2],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":72,"token":3,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[72,4]}}
 {"line":72,"token":4,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"conj","head":[71,8]},"np":[{"start":4,"end":5,"order":1}]}
 {"line":72,"token":5,"word":"legga","lemma":"leggere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[72,4]},"predicate":[{"role":"subj","target":[72,4]}]}
@@ -723,7 +723,7 @@
 {"line":104,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[104,6]}}
 {"line":104,"token":6,"word":"credette","lemma":"credere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[104,4]},"predicate":[{"role":"subj","target":[104,4]},{"role":"obl:in","target":[104,8]}]}
 {"line":104,"token":7,"word":"'n","lemma":"in","pos":"preposition","note":"elision","dep":{"rel":"case","head":[104,8]}}
-{"line":104,"token":8,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[104,6]},"np":[{"start":8,"end":8,"order":1}],"entities":[{"end":[104,8],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
+{"line":104,"token":8,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[104,6]},"np":[{"start":8,"end":8,"order":1}],"entities":[{"end":[104,8],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":105,"token":1,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[105,8]}}
 {"line":105,"token":2,"word":"pria","lemma":"prima","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[105,8]}}
 {"line":105,"token":3,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[105,8]}}
@@ -738,8 +738,8 @@
 {"line":106,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[106,4]}]}
 {"line":106,"token":3,"word":"molti","lemma":"molto","pos":"adjective","gender":"m.","number":"pl.","note":"RELCL_HEAD","dep":{"rel":"nsubj","head":[106,4]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":106,"token":4,"word":"gridan","lemma":"gridare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[106,2]},"predicate":[{"role":"subj","target":[106,3]},{"role":"obj","target":[106,5]}]}
-{"line":106,"token":5,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[106,4]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[106,5],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
-{"line":106,"token":6,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[106,5]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[106,6],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":1}]}
+{"line":106,"token":5,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[106,4]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[106,5],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
+{"line":106,"token":6,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[106,5]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[106,6],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":1}]}
 {"line":107,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[107,7]}}
 {"line":107,"token":2,"word":"saranno","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"cop","head":[107,7]},"predicate":[{"role":"subj","target":[107,1]},{"role":"attr","target":[107,7]},{"role":"obl:in","target":[107,4]},{"role":"obl:a","target":[108,2]},{"role":"obl:che","target":[108,4]}]}
 {"line":107,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[107,4]}}
@@ -754,7 +754,7 @@
 {"line":108,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[108,7]}}
 {"line":108,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[108,7]}}
 {"line":108,"token":7,"word":"conosce","lemma":"conoscere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[108,4]},"predicate":[{"role":"subj","target":[108,5]},{"role":"obj","target":[108,8]}]}
-{"line":108,"token":8,"word":"Cristo","lemma":"Cristo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[108,7]},"np":[{"start":8,"end":8,"order":2}],"entities":[{"end":[108,8],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
+{"line":108,"token":8,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[108,7]},"np":[{"start":8,"end":8,"order":2}],"entities":[{"end":[108,8],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":109,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[109,4]},"checkpoint":true}
 {"line":109,"token":2,"word":"tai","lemma":"tale","pos":"adjective","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[109,3]}}
 {"line":109,"token":3,"word":"Cristian","lemma":"cristiano","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"obj","head":[109,4]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[109,3],"type":"demonym","category":"GROUP","canonical":"Cristiani","order":0}]}
@@ -847,7 +847,7 @@
 {"line":122,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[122,2]},"checkpoint":true}
 {"line":122,"token":2,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[121,5]},"predicate":[{"role":"subj","target":[122,1]},{"role":"obj","target":[122,4]},{"role":"attr","target":[122,8]}]}
 {"line":122,"token":3,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[122,4]}}
-{"line":122,"token":4,"word":"Scotto","lemma":"Scotto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[122,2]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":4,"order":1}],"entities":[{"end":[122,4],"type":"proper","category":"PERSON","canonical":"Scotto","order":0}]}
+{"line":122,"token":4,"word":"Scotto","lemma":"Scotto","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[122,2]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":4,"order":1}],"entities":[{"end":[122,4],"type":"proper","category":"PERSON","canonical":"Scotto","order":0}]}
 {"line":122,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[122,7]}}
 {"line":122,"token":6,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[122,7]}}
 {"line":122,"token":7,"word":"Inghilese","lemma":"inglese","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[122,4]},"np":[{"start":6,"end":7,"order":2}],"entities":[{"end":[122,7],"type":"demonym","category":"GROUP","canonical":"Inglesi","order":1}]}
@@ -871,12 +871,12 @@
 {"line":125,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[125,2]},"checkpoint":true}
 {"line":125,"token":2,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["genitive"],"dep":{"rel":"nmod","head":[124,6]},"np":[{"start":2,"end":9,"order":0},{"start":2,"end":4,"order":1}]}
 {"line":125,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[125,4]}}
-{"line":125,"token":4,"word":"Spagna","lemma":"Spagna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[125,2]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[125,4],"type":"proper","category":"PLACE","canonical":"Spagna","order":0}]}
+{"line":125,"token":4,"word":"Spagna","lemma":"Spagna","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[125,2]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[125,4],"type":"proper","category":"PLACE","canonical":"Spagna","order":0}]}
 {"line":125,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[125,7]}}
 {"line":125,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[125,7]}}
 {"line":125,"token":7,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["genitive"],"dep":{"rel":"conj","head":[125,2]},"np":[{"start":7,"end":9,"order":3}]}
 {"line":125,"token":8,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[125,9]}}
-{"line":125,"token":9,"word":"Boemme","lemma":"Boemia","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[125,7]},"np":[{"start":9,"end":9,"order":4}],"entities":[{"end":[125,9],"type":"proper","category":"PLACE","canonical":"Boemia","order":1}]}
+{"line":125,"token":9,"word":"Boemme","lemma":"Boemia","pos":"proper noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[125,7]},"np":[{"start":9,"end":9,"order":4}],"entities":[{"end":[125,9],"type":"proper","category":"PLACE","canonical":"Boemia","order":1}]}
 {"line":126,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[126,5]}}
 {"line":126,"token":2,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[126,5]}}
 {"line":126,"token":3,"word":"valor","lemma":"valore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[126,5]},"np":[{"start":3,"end":3,"order":0}]}
@@ -888,7 +888,7 @@
 {"line":127,"token":2,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[127,3]}}
 {"line":127,"token":3,"word":"Ciotto","lemma":"ciotto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[127,1]},"np":[{"start":3,"end":5,"order":0}],"entities":[{"end":[127,3],"type":"proper","category":"PERSON","canonical":"Ciotto","order":0}]}
 {"line":127,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[127,5]}}
-{"line":127,"token":5,"word":"Ierusalemme","lemma":"Gerusalemme","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[127,3]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[127,5],"type":"proper","category":"PLACE","canonical":"Gerusalemme","order":1}]}
+{"line":127,"token":5,"word":"Ierusalemme","lemma":"Gerusalemme","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[127,3]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[127,5],"type":"proper","category":"PLACE","canonical":"Gerusalemme","order":1}]}
 {"line":128,"token":1,"word":"segnata","lemma":"segnato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl","head":[128,7]},"predicate":[{"role":"subj","target":[128,7]},{"role":"obl:con","target":[128,4]}]}
 {"line":128,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[128,4]}}
 {"line":128,"token":3,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[128,4]}}
@@ -917,7 +917,7 @@
 {"line":131,"token":7,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[131,8]}}
 {"line":131,"token":8,"word":"foco","lemma":"fuoco","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[131,6]},"np":[{"start":7,"end":8,"order":3}]}
 {"line":132,"token":1,"word":"ove","lemma":"ove","pos":"adverb","dep":{"rel":"case","head":[132,3]},"checkpoint":true}
-{"line":132,"token":2,"word":"Anchise","lemma":"Anchise","pos":"noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"nsubj","head":[132,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[132,2],"type":"proper","category":"PERSON","canonical":"Anchise","order":0}]}
+{"line":132,"token":2,"word":"Anchise","lemma":"Anchise","pos":"proper noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"nsubj","head":[132,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[132,2],"type":"proper","category":"PERSON","canonical":"Anchise","order":0}]}
 {"line":132,"token":3,"word":"finì","lemma":"finire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[131,6]},"predicate":[{"role":"subj","target":[132,2]},{"role":"obj","target":[132,6]}]}
 {"line":132,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[132,6]}}
 {"line":132,"token":5,"word":"lunga","lemma":"lungo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[132,6]}}
@@ -988,7 +988,7 @@
 {"line":141,"token":8,"word":"Vinegia","lemma":"Venezia","pos":"proper noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[141,6]},"np":[{"start":8,"end":8,"order":2}],"entities":[{"end":[141,8],"type":"proper","category":"PLACE","canonical":"Venezia","order":0}]}
 {"line":142,"token":1,"word":"Oh","lemma":"oh","pos":"interjection","dep":{"rel":"discourse","head":[142,2]},"checkpoint":true}
 {"line":142,"token":2,"word":"beata","lemma":"beato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[142,3]}]}
-{"line":142,"token":3,"word":"Ungheria","lemma":"Ungheria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[142,2]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}],"entities":[{"end":[142,3],"type":"proper","category":"PLACE","canonical":"Ungheria","order":0}]}
+{"line":142,"token":3,"word":"Ungheria","lemma":"Ungheria","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[142,2]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}],"entities":[{"end":[142,3],"type":"proper","category":"PLACE","canonical":"Ungheria","order":0}]}
 {"line":142,"token":4,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[142,7]}}
 {"line":142,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[142,7]}}
 {"line":142,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[142,7]}}
@@ -997,7 +997,7 @@
 {"line":143,"token":2,"word":"malmenare","lemma":"malmenare","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[142,7]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":143,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[143,4]}}
 {"line":143,"token":4,"word":"beata","lemma":"beato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[142,2]},"predicate":[{"role":"subj","target":[143,5]}]}
-{"line":143,"token":5,"word":"Navarra","lemma":"Navarra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[143,4]},"np":[{"start":4,"end":5,"order":0},{"start":5,"end":5,"order":1}],"entities":[{"end":[143,5],"type":"proper","category":"PLACE","canonical":"Navarra","order":0}]}
+{"line":143,"token":5,"word":"Navarra","lemma":"Navarra","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[143,4]},"np":[{"start":4,"end":5,"order":0},{"start":5,"end":5,"order":1}],"entities":[{"end":[143,5],"type":"proper","category":"PLACE","canonical":"Navarra","order":0}]}
 {"line":144,"token":1,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[144,3]},"checkpoint":true}
 {"line":144,"token":2,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"obj","head":[144,3]}}
 {"line":144,"token":3,"word":"armasse","lemma":"armare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[143,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[144,2]},{"role":"obl:di","target":[144,5]}]}

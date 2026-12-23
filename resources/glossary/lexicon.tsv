@@ -1,593 +1,16 @@
 lemma	pos	sense_id	gloss_en	flags
-Acan	noun	1	Achan	
-Accorso	noun	1	Accorso	
-Acheronte	noun	1	Acheron, river of the underworld	realm_term
-Achille	noun	1	Achilles	
-Acone	noun	1	village near Florence	
-Acquasparta	noun	1	town of Acquasparta	
-Acri	noun	1	Acre	
-Adamo	noun	1	Adam	
-Adice	noun	1	Adige	
-Affricano	noun	1	Scipio Africanus	
-Agapito	noun	1	Agapetus, pope	
-Agatone	noun	1	Greek tragic poet	
-Aglauro	noun	1	Aglauros	
-Agnello	noun	1	Agnello Brunelleschi	
-Agostino	noun	1	Augustine (companion of Francis)	
-Agostino	noun	2	Augustine of Hippo	
 Agusta	noun	1	empress	
-Alagna	noun	1	Anagni	
-Alba	noun	1	Alba, ancient Latin city	
-Albero	noun	1	Albero of Siena	
-Albia	noun	1	the Elbe	
-Alcide	noun	1	Hercules	
-Alessandro	noun	1	Alexander the Great	
-Aletto	noun	1	Alecto, a Fury	
-Alichino	noun	1	demon Alichino	
-Alpe	noun	1	mountain, mountain range	archaic
-Alì	noun	1	Ali	
-Anania	noun	1	Ananias	
-Anassagora	noun	1	Anaxagoras, Greek philosopher	
-Anastasio	noun	1	Pope Anastasius	
-Anchise	noun	1	Anchises	
-Andrea	noun	1	Saint Andrew	
-Anfiarao	noun	1	Amphiareus	
-Angiolello	noun	1	a man named Angiolello	
-Anna	noun	1	Anna, mother of Mary	
-Annibale	noun	1	Hannibal (Carthaginian general)	
-Antandro	noun	1	Antandros, city	
-Antenora	noun	1	a district of Hell	realm_term
-Anteo	noun	1	giant	
-Antifonte	noun	1	Antiphon	
-Antigone	noun	1	daughter of Oedipus	
-Antonio	noun	1	Saint Anthony	
-Apennino	noun	1	Apennine mountain range	
-Apollo	noun	1	Apollo, god of poetry	
-Aquario	noun	1	Aquarius	
-Aquilone	noun	1	north wind, north	poetic,false_friend:kite
-Aragne	noun	1	Arachne	
-Archiano	noun	1	the Archian, a river	
-Arezzo	noun	1	the city of Arezzo	
-Argenti	noun	1	Argenti	
-Argia	noun	1	daughter of Adrastus	
-Ariete	noun	1	Ram	
-Aristotele	noun	1	Aristotle	
-Arli	noun	1	Arles	
-Arno	noun	1	the Arno	
-Aronta	noun	1	Aruns	
-Arrigo	noun	1	Henry	
-Arrio	noun	1	Arius	
-Ascesi	noun	1	Assisi	
-Asopo	noun	1	a river in Greece	
-Assüero	noun	1	Ahasuerus	
-Atamante	noun	1	Athamas, king of the Thebans	
-Atene	noun	1	Athens	
-Atropo	noun	1	Atropos	
-Attila	noun	1	Attila, king of the Huns	
-Augusto	noun	1	Roman emperor Augustus	
-Augusto	noun	2	the Emperor	
-Aurora	noun	1	Aurora, dawn	
-Ausonia	noun	1	Ausonia, Italy	poetic
-Austro	noun	1	south wind, south	
-Aventino	noun	1	a hill in Rome	
-Averroes	noun	1	Averroes, Arab philosopher and commentator	
-Avicenna	noun	1	Avicenna	
-Bacchiglione	noun	1	the river Bacchiglione	
-Bacco	noun	1	Bacchus, god of wine	
-Barbagia	noun	1	a mountain region of Sardinia	
-Barbariccia	noun	1	demon Barbariccia	
-Barbarossa	noun	1	Emperor Frederick Barbarossa	
-Bari	noun	1	Bari, city in Apulia	
-Battista	noun	1	John the Baptist	
-Beatrice	noun	1	Beatrice, Dante's beloved and guide	
-Belisario	noun	1	Belisarius, general	
-Bellincione	noun	1	Bellincione (Florentine name)	
-Belo	noun	1	Belus	
-Belzebù	noun	1	Beelzebub, prince of demons	
-Benaco	noun	1	Lake Garda	
-Benedetto	noun	1	Benedict	
-Bernardino	noun	1	Bernardino	
-Bernardo	noun	1	Saint Bernard	
-Bindi	noun	1	Bindos, men of the name Bindo	
-Bocca	noun	1	Bocca degli Abati	
-Boemia	noun	1	Bohemia	
-Bologna	noun	1	the city of Bologna	
-Bolsena	noun	1	Bolsena	
-Bonconte	noun	1	Bonconte (a man)	
-Branca	noun	1	Branca Doria	
-Brenno	noun	1	Brennus, Gallic leader	
-Brenta	noun	1	river Brenta	
-Briareo	noun	1	Briareus, a giant	
-Brigata	noun	1	Brigata	
-Bruggia	noun	1	Bruges	
-Bruto	noun	1	Lucius Junius Brutus, expeller of the Tarquins	
-Bruto	noun	2	Marcus Junius Brutus, assassin of Caesar	
-Buondelmonti	noun	1	the Buondelmonti, a Florentine family	
-Buoso	noun	1	Buoso Donati	
-Caccianemico	noun	1	Caccianemico	
-Caco	noun	1	a giant	
-Cagnazzo	noun	1	demon Cagnazzo	
-Caina	noun	1	Caina (region of Hell)	realm_term
-Caino	noun	1	Cain, the murderer of Abel	
-Calaroga	noun	1	Calaroga, where St Dominic was born	
-Calcabrina	noun	1	demon Calcabrina	
-Calliope	noun	1	Calliope, muse of epic poetry	
-Camiscione	noun	1	Camiscion of the Pazzi	
-Cammilla	noun	1	Camilla, queen of the Volscians	
-Campagnatico	noun	1	a Tuscan town	
-Campaldino	noun	1	Campaldino (a battle)	
-Canavese	noun	1	a region in northern Italy	
-Cancro	noun	1	Cancer	
-Capocchio	noun	1	Capocchio, a Florentine man	
-Cappelletti	noun	1	the Cappelletti family	
-Capraia	noun	1	Capraia, island	
-Capricorno	noun	1	Capricorn	
-Carentana	noun	1	Carinthia	
-Carlino	noun	1	Carlino	
-Carlo	noun	1	Charles	
-Carnaro	noun	1	Quarnero gulf	
-Caronte	noun	1	Charon, ferryman of the dead	
-Carrarese	noun	1	inhabitant of Carrara	
-Casale	noun	1	town of Casale	
-Casalodi	noun	1	the Casalodi	
-Casentino	noun	1	Casentino, a region	
-Cassino	noun	1	Cassino	
-Cassio	noun	1	Cassius	
-Castore	noun	1	Castor	
-Catona	noun	1	Catona, town in Calabria	
-Catria	noun	1	Catria	
-Cattolica	noun	1	a place called the Cattolica	
-Cefas	noun	1	Cephas	
-Cerbero	noun	1	Cerberus	
-Cerchi	noun	1	the Cerchi, a Florentine family	
-Cesare	noun	1	Caesar, Roman emperor	
-Cherubo	noun	1	Cherub	
-Chiana	noun	1	Chiana	
-Chiaveri	noun	1	Chiavari, a Ligurian town	
-Chirone	noun	1	Chiron, the centaur	
-Chiusi	noun	1	town in Tuscany	
-Ciacco	noun	1	a Florentine glutton	
-Cianghella	noun	1	a woman named Cianghella	
-Ciappetta	noun	1	Capet	
-Cincinnato	noun	1	Cincinnatus	
-Circe	noun	1	Circe	
-Ciriatto	noun	1	demon Ciriatto	
-Citerea	noun	1	Venus	
-Cleopatra	noun	1	queen of Egypt	
-Cleto	noun	1	pope Cletus	
-Climenè	noun	1	Clymene (mythological figure)	
-Cocito	noun	1	Cocytus (river of Hell)	realm_term
-Colco	noun	1	Colchis	
-Colle	noun	1	Colle	
-Conte	noun	1	count	
-Corneto	noun	1	Tarquinia	
-Corniglia	noun	1	Cornelia, Roman matron	
-Costantino	noun	1	Constantine, Roman emperor	
-Costanza	noun	1	Empress Constance	
-Costanza	noun	2	Queen Constance of Aragon	
-Crasso	noun	1	Crassus	
-Creta	noun	1	Crete	
-Creusa	noun	1	Creusa	
-Cristo	noun	1	Christ	
-Croazia	noun	1	Croatia	
-Cupido	noun	1	Cupid, god of love	
-Curio	noun	1	Roman politician and general	
-Currado	noun	1	Corrado	
 D	noun	1	letter D	
-Damiano	noun	1	Damian	
-Danoia	noun	1	Danube	
-Danubio	noun	1	Danube, river	
-Decretali	noun	1	Decretals	
-Dedalo	noun	1	Daedalus, mythical inventor	
-Deifila	noun	1	Deiphyle	
-Delia	noun	1	Diana, moon goddess	
-Democrito	noun	1	Democritus, Greek philosopher	
-Demofoonte	noun	1	Demophoön	
 Deus	noun	1	god	latinism
-Diana	noun	1	the underground stream	
-Diana	noun	2	the Roman goddess of hunting	
-Dido	noun	1	Dido, queen of Carthage	
-Dio	noun	1	God	
-Diogene	noun	1	Diogenes, Greek philosopher	
-Diomede	noun	1	Diomedes	
-Dione	noun	1	Dione, mother of Venus	
-Dionisio	noun	1	Dionysius	
-Dite	noun	1	Dis, god of the underworld	
-Doagio	noun	1	Douai	
 Dominus	noun	1	lord	latinism
-Doria	noun	1	Doria	
-Draghignazzo	noun	1	demon Draghignazzo	
-Durazzo	noun	1	Durazzo, city	
-Ebro	noun	1	the Ebro river	
-Efigenia	noun	1	Iphigenia	
-Egitto	noun	1	Egypt	
-Elena	noun	1	Helen of Troy	
-Elettra	noun	1	Electra	
-Eli	noun	1	my God	
-Elia	noun	1	Elias	
-Elice	noun	1	Callisto, a nymph	
-Elice	noun	2	the Great Bear (constellation)	
-Elicona	noun	1	Helicon, mountain of the Muses	
-Elios	noun	1	God	
-Eliseo	noun	1	Eliseo, brother of Cacciaguida	
-Ema	noun	1	Ema (river)	
-Empedocle	noun	1	Empedocles, Greek philosopher	
-Enea	noun	1	Aeneas	
-Eneide	noun	1	Aeneid	
-Equatore	noun	1	equator	
-Era	noun	1	Arar, river	
-Eraclito	noun	1	Heraclitus, Greek philosopher	
-Ercole	noun	1	Hercules	
-Erinie	noun	1	Erinyes, Furies	
-Erisittone	noun	1	a mythical king	
-Eritone	noun	1	Erichtho, a sorceress	
-Estèr	noun	1	Esther	
-Etiopia	noun	1	Ethiopia	
-Ettore	noun	1	Hector	
-Euclide	noun	1	Euclid, Greek geometer	
-Euripide	noun	1	Greek tragedian	
-Euripilo	noun	1	Eurypylus	
-Europa	noun	1	Europe	
-Europa	noun	2	Europa	
-Eva	noun	1	Eve	
-Evangelio	noun	1	Gospel	
-Eünoè	noun	1	Eunoe, river of Purgatory	realm_term
-Fabrizio	noun	1	Fabricius	
-Faenza	noun	1	city in Romagna	
-Fano	noun	1	city of Fano	
-Fantolini	noun	1	the Fantolini family	
-Farfarello	noun	1	Farfarello, a demon	
-Farinata	noun	1	a Florentine nobleman	
-Fariseo	noun	1	pharisee	
-Farsalia	noun	1	Pharsalia, battle plain	
-Federico	noun	1	Federico (a man)	
-Feltro	noun	1	Feltre, a town in Italy	
-Fetonte	noun	1	Phaeton	
-Fiesole	noun	1	Fiesole	
-Filippeschi	noun	1	the Filippeschi family	
-Filippo	noun	1	Philip	
-Firenze	noun	1	Florence	
-Flegetonte	noun	1	river of fire	realm_term
-Flegias	noun	1	mythical ferryman of the Styx	
-Focara	noun	1	a place called Focara	
-Folco	noun	1	Folco	
-Fosco	noun	1	Fosco	
-Fotino	noun	1	Photinus	
-Francesca	noun	1	Francesca da Rimini	
-Francesco	noun	1	Francis (personal name)	
-Francesco	noun	2	French people	archaic
-Francia	noun	1	France	
-Fïalte	noun	1	giant	
-Gabriele	noun	1	Gabriel, archangel	
-Gade	noun	1	Cadiz	
-Gaeta	noun	1	Gaeta	
-Galassia	noun	1	the Milky Way	
-Galeotto	noun	1	go-between	
-Galieno	noun	1	Galen, Greek physician	
-Galigaio	noun	1	Galigaio (Florentine noble)	
-Galizia	noun	1	Galicia	
-Gallura	noun	1	Gallura	
-Galluzzo	noun	1	town near Florence	
-Gange	noun	1	Ganges	
-Ganimede	noun	1	Ganymede	
-Gardingo	noun	1	the Gardingo district of Florence	
-Gaville	noun	1	Gaville	
-Gedeone	noun	1	Gideon	
-Gelboe	noun	1	Gilboa	
-Gemelli	noun	1	Gemini	
-Genesi	noun	1	Genesis	
-Gerione	noun	1	Geryon, mythical monster	
-Gerusalemme	noun	1	Jerusalem	
-Gesù	noun	1	Jesus	
-Gherardo	noun	1	Gherardo	
-Ghin	noun	1	Ghin (a man)	
-Ghisolabella	noun	1	Ghisolabella	
-Giacobbe	noun	1	Jacob	
-Giocasta	noun	1	Jocasta	
-Giordano	noun	1	Jordan	
-Giosuè	noun	1	Joshua	
-Giovacchino	noun	1	Joachim of Fiore	
-Giovanna	noun	1	Giovanna (a woman)	
-Giovanni	noun	1	John	
-Giove	noun	1	Jupiter, Jove	
-Giove	noun	2	Christ	
-Giuda	noun	1	Judas	
-Giustiniano	noun	1	Justinian, Byzantine emperor	
-Gorgona	noun	1	Gorgona, island	
-Gorgone	noun	1	Gorgon	
-Gottifredo	noun	1	Godfrey	
-Governolo	noun	1	Governolo	
-Graffiacane	noun	1	Graffiacane, a demon	
-Grecia	noun	1	Greece	
-Gregorio	noun	1	Gregory	
-Gualterotto	noun	1	Gualterotti family	
-Guanto	noun	1	Ghent	
-Guido	noun	1	a man named Guido	
-Guiglielmo	noun	1	William	
-Guinizzelli	noun	1	surname of Guido	
-Guiscardo	noun	1	Guiscard	
-Guittone	noun	1	a poet	
 I	noun	1	letter I	
-Iacopo	noun	1	James	
-Iasone	noun	1	Jason	
-Icaro	noun	1	Icarus	
-Ida	noun	1	mountain in Crete	
-Ieronimo	noun	1	Saint Jerome	
-Ilerda	noun	1	a town in Spain	
-Ilion	noun	1	Ilion, ancient name of Troy	
-Illuminato	noun	1	Saint Illuminato	
-Importuno	noun	1	Importuni family	
-India	noun	1	India	
-Iole	noun	1	Iole	
-Iosafàt	noun	1	Jehosaphat	
-Ipolito	noun	1	Hippolytus	
-Ippocrate	noun	1	Hippocrates, Greek physician	
-Isara	noun	1	Isère, river	
-Ismene	noun	1	daughter of Oedipus	
-Ismeno	noun	1	a river in Boeotia	
-Isopo	noun	1	Aesop	
-Italia	noun	1	Italy	
-Iulia	noun	1	Julia, Roman woman	
-Iulio	noun	1	Julius Caesar	
 L	noun	1	letter L	
-Lacedemona	noun	1	Sparta	
-Lamagna	noun	1	Germany	archaic
-Lapi	noun	1	Lapos, men of the name Lapo	
-Lapo	noun	1	Lapo	
-Laterano	noun	1	the Lateran	
-Latino	noun	1	Latinus, king of Latium	
-Latona	noun	1	Latona, mother of Apollo and Artemis	
-Lavinia	noun	1	Lavinia, daughter of Latinus	
-Lete	noun	1	river Lethe	realm_term
-Lia	noun	1	Leah	
-Libano	noun	1	Lebanon	
-Libia	noun	1	Libya	
-Libicocco	noun	1	demon Libicocco	
-Libra	noun	1	Scales	
-Ligurgo	noun	1	Lycurgus	
-Lilla	noun	1	Lille	
-Lin	noun	1	pope Linus	
-Logodoro	noun	1	Logodoro	
-Lucano	noun	1	Lucan	
-Lucca	noun	1	Lucca, city in Tuscany	
-Lucia	noun	1	Lucia	
-Lucrezia	noun	1	Lucretia, Roman matron	
-Luigi	noun	1	Louis	
-Luni	noun	1	Luni	
-Làchesis	noun	1	Lachesis	
-Maccabeo	noun	1	Maccabee	
-Maccario	noun	1	Maccarius	
-Madian	noun	1	Midian	
-Madonna	noun	1	lady, my lady	false_friend:Virgin Mary
-Magra	noun	1	the Magra river	
-Magra	noun	2	the Magra valley	
-Malebolge	noun	1	Malebolge, the eighth circle of Hell	realm_term
-Malebranche	noun	1	the Malebranche devils	
-Manfredi	noun	1	Manfred, king of Sicily	
-Manto	noun	1	Manto	
-Mantova	noun	1	Mantua	
-Maometto	noun	1	Muhammad	
-Marcabò	noun	1	Marcabò	
-Marcel	noun	1	Marcellus	
-Marco	noun	1	Mark, a Lombard	
-Mardoceo	noun	1	Mordecai	
-Maremma	noun	1	a marshy coastal region	
-Maria	noun	1	Mary, mother of Jesus	
-Maria	noun	2	Mary, the mother who ate her child	
-Marocco	noun	1	Morocco	
-Marsia	noun	1	Marsyas, a satyr	
-Marsilia	noun	1	Marseilles	
-Marte	noun	1	Mars, god of war	
-Marte	noun	2	Mars, planet	
-Marzia	noun	1	Martia, Roman woman	
-Marzucco	noun	1	Marzucco (a man)	
-Medicina	noun	1	town of Medicina	
-Medusa	noun	1	Medusa, a Gorgon	
-Megera	noun	1	Megaera, a Fury	
-Meleagro	noun	1	Meleager	
-Menalippo	noun	1	Menalippus	
-Mencio	noun	1	the Mincio	
-Mercurio	noun	1	Mercury	
-Metello	noun	1	Metellus	
-Michele	noun	1	Michael	
-Milano	noun	1	city in northern Italy	
-Minerva	noun	1	Minerva, goddess of wisdom	
-Minosse	noun	1	Minos, judge of the dead	
-Minotauro	noun	1	Minotaur	
-Mira	noun	1	Mira (a place)	
 Miserere	noun	1	have mercy (psalm)	latinism
-Molta	noun	1	the Moldau	
-Monaldi	noun	1	the Monaldi family	
-Monferrato	noun	1	a marquisate in northern Italy	
-Mongibello	noun	1	Mount Etna	
-Montagna	noun	1	Montagna	
-Montecchi	noun	1	the Montecchi family	
-Montefeltro	noun	1	Montefeltro (a family)	
-Montemurlo	noun	1	town in Tuscany	
-Montereggio	noun	1	Montereggione, a Tuscan town	
-Moronto	noun	1	Moronto	
-Mosca	noun	1	a Florentine	
-Mosè	noun	1	Moses	
-Narcisso	noun	1	Narcissus	
-Nasidio	noun	1	Nasidius	
-Navarra	noun	1	Navarre	
-Nazarette	noun	1	Nazareth	
-Nembrotto	noun	1	Nimrod	
-Niccolò	noun	1	Nicholas	
-Nilo	noun	1	the Nile	
-Nino	noun	1	king of Assyria	
-Notaro	noun	1	the Notary	
-Novello	noun	1	Federigo Novello	
-Olimpo	noun	1	Mount Olympus	
-Oloferne	noun	1	Holofernes	
-Orbisaglia	noun	1	town in the Marche	
-Orïaco	noun	1	Oriaco (a place)	
-Osterlicchi	noun	1	Austria	
-Ottacchero	noun	1	Ottocar	
-Ottaviano	noun	1	Augustus	
 P	noun	1	letter p	
-Pado	noun	1	Po	archaic
-Palazzo	noun	1	Palazzo	
-Pallade	noun	1	Pallas, goddess of wisdom	
-Pantasilea	noun	1	Penthesilea, queen of the Amazons	
-Paolo	noun	1	Paul	
-Paride	noun	1	Paris of Troy	
-Parigi	noun	1	Paris	
-Parnaso	noun	1	Parnassus	
-Pazzi	noun	1	the Pazzi family	
-Peana	noun	1	Paean	
-Pegasea	noun	1	of Pegasus	poetic
-Peloro	noun	1	Cape Peloro	
-Penelope	noun	1	Penelope	
-Pergamo	noun	1	pulpit	
-Peschiera	noun	1	Peschiera	
-Pia	noun	1	Pia (a woman)	
-Piccarda	noun	1	Piccarda	
 Piceno	adjective	1	of Picenum	
-Pietola	noun	1	a town in Italy	
-Pietro	noun	1	Peter	
-Pigmalione	noun	1	king Pygmalion	
-Pilato	noun	1	Pontius Pilate	
-Pinamonte	noun	1	Pinamonte	
-Pirro	noun	1	Pyrrhus, king of Epirus	
-Pisa	noun	1	Pisa, city in Tuscany	
-Pisistrato	noun	1	king of Athens	
-Pistoia	noun	1	Pistoia	
-Platone	noun	1	Plato	
-Plutone	noun	1	Plutus	
-Po	noun	1	river Po	
-Pola	noun	1	Pola	
-Polidoro	noun	1	Polydorus	
-Polinestore	noun	1	Polymnestor	
-Poluce	noun	1	Pollux	
-Pressa	noun	1	Pressa family	
-Prisciano	noun	1	Priscian, Latin grammarian	
-Proserpina	noun	1	Proserpine, daughter of Ceres	
-Puglia	noun	1	Apulia	
-Raab	noun	1	Rahab	
-Rabano	noun	1	Rabanus Maurus	
-Rachele	noun	1	Rachel	
 Raphèl	noun	1	invented word of no known language	
-Ravenna	noun	1	Ravenna, city	
-Ravignani	noun	1	Ravignani family	
-Rea	noun	1	Rhea, mother of Jupiter	
-Reno	noun	1	Reno river	
-Reno	noun	2	Rhine	
 Rife	adjective	1	Rhipean	
-Riniero	noun	1	Rinier (highwayman)	
-Rinoardo	noun	1	Rainald	
-Roberto	noun	1	Robert	
-Rodano	noun	1	Rhone	
-Rodolfo	noun	1	Rudolph	
-Rodopea	noun	1	Phyllis, the Rhodopeian maid	
-Roma	noun	1	Rome	
-Romagna	noun	1	Romagna	
-Romoaldo	noun	1	Romuald	
-Rubaconte	noun	1	the Rubaconte bridge	
-Rubicante	noun	1	Rubicante, a demon	
-Rubicone	noun	1	Rubicon, river	
-Rusticucci	noun	1	the Rusticucci family	
-Sabellio	noun	1	Sabellius	
-Sabello	noun	1	Sabellus	
-Sabino	noun	1	Sabine	
-Saladino	noun	1	Saladin, sultan of Egypt and Syria	
-Salterello	noun	1	Salterello	
-Sapìa	noun	1	Sapia	
-Sardanapalo	noun	1	Sardanapalus	
-Sardegna	noun	1	Sardinia	
-Satana	noun	1	Satan	
-Saturno	noun	1	Saturn	
-Saul	noun	1	Saul	
-Savena	noun	1	Savena river	
-Scipione	noun	1	Scipio (Roman general)	
-Scorpio	noun	1	Scorpio	
-Scotto	noun	1	scot	
-Semele	noun	1	Semele	
-Semiramis	noun	1	Semiramis, legendary queen of Assyria	
-Senna	noun	1	Seine, river	
-Sennaar	noun	1	Shinar	
-Sennacherìb	noun	1	Sennacherib	
-Serafo	noun	1	Seraph	
-Serchio	noun	1	the Serchio river	
-Sesto	noun	1	Sextus Pompey	
-Sibilla	noun	1	Sybil, prophetess	
-Sicheo	noun	1	husband of Dido	
-Siena	noun	1	the city of Siena	
-Silvio	noun	1	a Trojan prince	
-Simeonta	noun	1	Simois, river	
-Simone	noun	1	Simon Magus	
-Simonide	noun	1	Greek lyric poet	
-Sinigaglia	noun	1	Senigallia (town)	
-Sinon	noun	1	Sinon	
 Sipa	noun	1	yes	
-Siringa	noun	1	Syrinx, a nymph	
-Siviglia	noun	1	Seville	
-Soave	noun	1	Swabia	
-Sordello	noun	1	Sordello, a Mantuan poet	
-Spagna	noun	1	Spain	
-Stazio	noun	1	Statius, the poet	
-Stige	noun	1	Styx	realm_term
-Strofade	noun	1	the Strophades, islands in the Mediterranean	
-Sïestri	noun	1	Sestri, a Ligurian town	
-Tacco	noun	1	Tacco (a surname)	
-Talamone	noun	1	Talamone	
-Tale	noun	1	Thales, Greek philosopher	
-Tamisi	noun	1	the Thames	
-Tanaï	noun	1	Don	
-Tarpëa	noun	1	Mons Tarpeius, with the Roman treasury	
-Tarquino	noun	1	Tarquin, king of Rome	
-Tauro	noun	1	Taurus	
-Taïde	noun	1	Thais	
-Tebe	noun	1	Thebes	
-Tegghiaio	noun	1	a Florentine	
-Teseo	noun	1	Theseus	
-Tesifone	noun	1	Tisiphone, a Fury	
-Tevere	noun	1	Tiber	
-Tideo	noun	1	a Greek hero	
-Tifeo	noun	1	Typhon	
-Timbreo	noun	1	Apollo	
-Tiralli	noun	1	the Tyrol	
-Tito	noun	1	Titus	
-Titone	noun	1	Tithonus	
-Tizio	noun	1	Tityus	
-Tobia	noun	1	Tobit	
-Tolomea	noun	1	Ptolemaea	realm_term
-Tolomeo	noun	1	Ptolemy, astronomer	
-Tolomeo	noun	2	Ptolemy, king of Egypt	
-Tommaso	noun	1	Saint Thomas	
-Toppo	noun	1	Toppo (place near Arezzo)	
-Toscana	noun	1	Tuscany	
-Traiano	noun	1	Trajan	
-Trento	noun	1	Trent	
-Trespiano	noun	1	village near Florence	
-Tristano	noun	1	Tristan	
-Troia	noun	1	Troy	
-Tronto	noun	1	Tronto, river	
-Ugo	noun	1	Hugh	
-Ugolino	noun	1	Ugolino	
-Uguiccione	noun	1	son of Ugolino	
-Ulisse	noun	1	Ulysses	
-Ungheria	noun	1	Hungary	
-Urania	noun	1	Urania, muse of astronomy	
-Valdichiana	noun	1	Valdichiana	
-Valdigrieve	noun	1	Val di Greve, a valley in Tuscany	
-Vangelista	noun	1	Evangelist	
-Varo	noun	1	Var, river	
-Venedico	noun	1	Venedico	
-Venere	noun	1	Venus	
-Vercelli	noun	1	city of Vercelli	
-Verde	noun	1	Verde, river	
-Verona	noun	1	city in northern Italy	
-Veronica	noun	1	the Veronica, a holy image	
-Verrucchio	noun	1	Verrucchio	
-Vincislao	noun	1	Wenceslas	
-Virgilio	noun	1	Virgil, the Roman poet	
-Viso	noun	1	Monviso mountain	
-Vulcano	noun	1	Vulcan	
-Zanche	noun	1	Zanche	
-Zefiro	noun	1	Zephyrus, the west wind	
-Zeno	noun	1	Saint Zeno	
-Zenone	noun	1	Zeno, Greek philosopher	
 abate	noun	1	abbot	
 abbagliare	verb	1	to dazzle, blind	verb:perception
 abbagliato	noun	1	the Abbagliato	
@@ -942,6 +365,7 @@ ansare	verb	1	to pant, to gasp	verb:body
 ante	adverb	1	before	latinism
 antecessore	noun	1	predecessor	
 antelucano	adjective	1	before dawn, early morning	poetic
+antenore	noun	1	inhabitants of Padua	
 anteriore	adjective	1	front, anterior	
 anticamente	adverb	1	in ancient times, formerly	
 antico	adjective	1	ancient, old	
@@ -1520,6 +944,7 @@ canto	noun	1	song, singing
 canto	noun	2	side, direction, quarter	
 cantore	noun	1	singer, poet	poetic
 canzone	noun	1	song	
+caorsino	noun	1	people of Cahors	
 caos	noun	1	chaos, primeval disorder	
 capello	noun	1	hair	
 capere	verb	1	to contain, to hold, to admit	verb:contact
@@ -1558,6 +983,7 @@ carola	noun	1	ring dance, circle of dancers
 carpare	verb	1	to creep, crawl	verb:motion
 carpire	verb	1	to seize, catch	verb:possession
 carpone	adverb	1	on all fours, crawling	
+carrarese	noun	1	inhabitant of Carrara	
 carreggiare	verb	1	to drive, haul	verb:motion
 carro	noun	1	cart, chariot, wagon	
 carro	noun	2	the Wain, the Great Bear	
@@ -1764,6 +1190,7 @@ cognazione	noun	1	kinship, relationship	archaic,latinism
 cognosco	verb	1	to know, recognize	latinism,verb:cognition
 colare	verb	1	to venerate, honour	archaic,false_friend:strain,verb:social
 colare	verb	2	to flow, trickle	verb:motion
+colco	noun	1	Colchians	
 colle	noun	1	hill	
 collega	noun	1	colleague, fellow worker	
 collegio	noun	1	assembly, college	
@@ -2723,6 +2150,7 @@ fare	verb	2	to become (farsi)	verb:change
 farea	noun	1	(mythical) serpent	latinism
 farfalla	noun	1	butterfly	
 farina	noun	1	flour, meal	
+fariseo	noun	1	Pharisee	
 fascia	noun	1	band, swaddling cloth	
 fasciare	verb	1	to wrap, bind, encircle	verb:contact
 fasciato	adjective	1	wrapped, swathed, bound	
@@ -2967,6 +2395,7 @@ fosso	noun	1	ditch, fosse, trench
 fracasso	noun	1	crash, loud noise	
 francescamente	adverb	1	in French fashion	
 francesco	adjective	1	French	
+francesco	noun	1	French people	archaic
 francheggiare	verb	1	to fortify, strengthen	verb:change
 franchezza	noun	1	freedom, boldness	archaic,false_friend:candour
 franco	adjective	1	free	false_friend:frank
@@ -3889,6 +3318,7 @@ macigno	noun	1	hard stone, rock
 maciulla	noun	1	brake, flail	
 maculare	verb	1	to spot, stain	verb:change
 maculato	adjective	1	spotted, speckled	
+madonna	noun	1	lady, my lady	false_friend:Virgin Mary
 madre	noun	1	mother	
 maestro	noun	1	master, teacher	
 magagna	noun	1	fault, crime, corruption	
@@ -4092,6 +3522,7 @@ migliaio	noun	1	thousand
 migliaio	noun	2	mile	archaic,false_friend:thousand
 miglio	noun	1	mile	
 migliore	adjective	1	better	
+milanese	noun	1	Milanese	
 militante	adjective	1	fighting, militant	
 militare	noun	1	military service, soldiering	
 militare	verb	1	to fight, wage war	verb:conflict
@@ -4300,6 +3731,7 @@ nemico	noun	1	enemy, foe
 nequizia	noun	1	wickedness, malice, iniquity	
 nerbo	noun	1	sinew, tendon	archaic
 nero	adjective	1	black, dark	
+nero	noun	1	Black Guelfs	
 nervo	noun	1	nerve, sinew	
 nescio	adjective	1	ignorant, undiscerning	archaic,latinism
 nessuno	adjective	1	no, none, not any	
@@ -5653,6 +5085,7 @@ roccia	noun	1	rock, cliff
 rocco	noun	1	pastoral staff with an ornament shaped like a rook at chess	
 roco	adjective	1	hoarse, rough	
 rodere	verb	1	to gnaw, eat away	verb:body
+rodopeo	noun	1	Phyllis, the Rhodopeian maid	
 roffia	noun	1	film, haze	archaic
 roggio	adjective	1	red, ruddy	archaic
 rogna	noun	1	scab, sore	
@@ -5715,6 +5148,7 @@ ruvidamente	adverb	1	roughly, ruggedly
 ruvido	adjective	1	rough	
 sabaoth	noun	1	hosts, armies	
 sabbione	noun	1	great sand, sandy plain	
+sabino	noun	1	Sabine	
 sacchetto	noun	1	small purse, pouch	
 sacco	noun	1	sack, bag	
 sacco	noun	2	(figurative) stomach	
@@ -5762,6 +5196,7 @@ sanare	verb	1	to heal, to cure	verb:body
 sanatore	noun	1	healer, physician	archaic
 sanctus	adjective	1	holy	latinism
 sanese	adjective	1	of Siena, Sienese	
+sanese	noun	1	Sienese	
 sangue	noun	1	blood	
 sangue	noun	2	(figurative) lineage, race	
 sanguigno	adjective	1	bloody, blood-red	

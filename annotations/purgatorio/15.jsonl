@@ -314,7 +314,7 @@
 {"line":44,"token":4,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[44,5]},"entities":[{"end":[44,7],"type":"periphrasis","category":"PERSON","canonical":"Guido del Duca","order":0}]}
 {"line":44,"token":5,"word":"spirto","lemma":"spirito","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[44,3]},"np":[{"start":4,"end":7,"order":1},{"start":4,"end":5,"order":2},{"start":5,"end":7,"order":3}]}
 {"line":44,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[44,7]}}
-{"line":44,"token":7,"word":"Romagna","lemma":"Romagna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[44,5]},"np":[{"start":7,"end":7,"order":4}],"entities":[{"end":[44,7],"type":"proper","category":"PLACE","canonical":"Romagna","order":1}]}
+{"line":44,"token":7,"word":"Romagna","lemma":"Romagna","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[44,5]},"np":[{"start":7,"end":7,"order":4}],"entities":[{"end":[44,7],"type":"proper","category":"PLACE","canonical":"Romagna","order":1}]}
 {"line":45,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[45,2]}}
 {"line":45,"token":2,"word":"divieto","lemma":"divieto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[45,5]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":45,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[45,4]}}
@@ -544,7 +544,7 @@
 {"line":76,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["accusative"],"dep":{"rel":"obj","head":[76,8]}}
 {"line":76,"token":8,"word":"disfama","lemma":"disfamare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[77,1]},"predicate":[{"role":"subj","target":[76,5]},{"role":"obj","target":[76,7]}]}
 {"line":77,"token":1,"word":"vedrai","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"future","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[77,2]}],"checkpoint":true}
-{"line":77,"token":2,"word":"Beatrice","lemma":"Beatrice","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[77,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[77,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
+{"line":77,"token":2,"word":"Beatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[77,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[77,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":77,"token":3,"word":"ed","lemma":"e","pos":"conjunction","note":"euphonic variant","dep":{"rel":"cc","head":[78,2]}}
 {"line":77,"token":4,"word":"ella","lemma":"ella","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[78,2]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":77,"token":5,"word":"pienamente","lemma":"pienamente","pos":"adverb","dep":{"rel":"advmod","head":[78,2]}}
@@ -712,7 +712,7 @@
 {"line":101,"token":3,"word":"nostra","lemma":"nostro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[101,4]}}
 {"line":101,"token":4,"word":"figlia","lemma":"figlia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[101,2]},"np":[{"start":3,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":101,"token":5,"word":"o","lemma":"o","pos":"interjection","dep":{"rel":"mark","head":[101,6]}}
-{"line":101,"token":6,"word":"Pisistràto","lemma":"Pisistrato","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[100,1]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[101,6],"type":"proper","category":"PERSON","canonical":"Pisistrato","order":0}]}
+{"line":101,"token":6,"word":"Pisistràto","lemma":"Pisistrato","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[100,1]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[101,6],"type":"proper","category":"PERSON","canonical":"Pisistrato","order":0}]}
 {"line":102,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[102,5]},"checkpoint":true}
 {"line":102,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[102,3]}}
 {"line":102,"token":3,"word":"segnor","lemma":"signore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[102,5]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
