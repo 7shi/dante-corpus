@@ -255,7 +255,7 @@
 {"line":38,"token":8,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[38,10]}}
 {"line":38,"token":9,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[38,10]}}
 {"line":38,"token":10,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[38,7]},"np":[{"start":9,"end":10,"order":4}]}
-{"line":39,"token":1,"word":"onde","lemma":"onde","pos":"adverb","dep":{"rel":"obl","head":[39,2]}}
+{"line":39,"token":1,"word":"onde","lemma":"onde","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[39,2]}}
 {"line":39,"token":2,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[38,2]},"predicate":[{"role":"subj","target":[39,6]},{"role":"obl","target":[39,1]}]}
 {"line":39,"token":3,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[39,2]}}
 {"line":39,"token":4,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[39,5]}}

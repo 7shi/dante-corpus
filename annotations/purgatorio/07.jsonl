@@ -124,7 +124,7 @@
 {"line":18,"token":3,"word":"etterno","lemma":"eterno","pos":"adjective","gender":"m.","number":"sg.","note":"archaic spelling","dep":{"rel":"amod","head":[18,2]}}
 {"line":18,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[18,5]}}
 {"line":18,"token":5,"word":"loco","lemma":"luogo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[18,2]},"np":[{"start":5,"end":8,"order":2},{"start":5,"end":5,"order":3}],"entities":[{"end":[18,8],"type":"periphrasis","category":"PLACE","canonical":"Mantova","order":1}]}
-{"line":18,"token":6,"word":"ond'","lemma":"onde","pos":"adverb","number":"sg.","note":"elision","dep":{"rel":"obl","head":[18,8]}}
+{"line":18,"token":6,"word":"ond'","lemma":"onde","pos":"relative pronoun","note":"elision","case":["ablative"],"dep":{"rel":"obl","head":[18,8]}}
 {"line":18,"token":7,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[18,8]},"np":[{"start":7,"end":7,"order":4}]}
 {"line":18,"token":8,"word":"fui","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[18,5]},"predicate":[{"role":"subj","target":[18,7]},{"role":"obl","target":[18,6]}]}
 {"line":19,"token":1,"word":"qual","lemma":"quale","pos":"adjective","number":"sg.","dep":{"rel":"det","head":[19,2]}}

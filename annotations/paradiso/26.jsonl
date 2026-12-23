@@ -935,7 +935,7 @@
 {"line":134,"token":6,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[134,8]},"entities":[{"end":[134,8],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":1}]}
 {"line":134,"token":7,"word":"sommo","lemma":"sommo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[134,8]}}
 {"line":134,"token":8,"word":"bene","lemma":"bene","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj:pass","head":[134,3]},"np":[{"start":6,"end":8,"order":2}]}
-{"line":135,"token":1,"word":"onde","lemma":"onde","pos":"adverb","dep":{"rel":"obl","head":[135,2]}}
+{"line":135,"token":1,"word":"onde","lemma":"onde","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[135,2]}}
 {"line":135,"token":2,"word":"vien","lemma":"venire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[134,8]},"predicate":[{"role":"subj","target":[135,4]},{"role":"obl","target":[135,1]}]}
 {"line":135,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[135,4]}}
 {"line":135,"token":4,"word":"letizia","lemma":"letizia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[135,2]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":4,"order":1}]}

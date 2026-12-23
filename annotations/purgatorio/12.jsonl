@@ -841,13 +841,13 @@
 {"line":123,"token":6,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[123,7]}}
 {"line":123,"token":7,"word":"tutto","lemma":"tutto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[123,8]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":123,"token":8,"word":"rasi","lemma":"radere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[124,9]},"predicate":[{"role":"subj","target":[121,4]}]}
-{"line":124,"token":1,"word":"fier","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"aux","head":[124,9]}}
+{"line":124,"token":1,"word":"fier","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"aux:pass","head":[124,9]}}
 {"line":124,"token":2,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[124,4]}}
 {"line":124,"token":3,"word":"tuoi","lemma":"tuo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[124,4]}}
-{"line":124,"token":4,"word":"piè","lemma":"piede","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"nsubj","head":[124,9]},"np":[{"start":1,"end":9,"order":0},{"start":1,"end":4,"order":1},{"start":2,"end":9,"order":2},{"start":2,"end":4,"order":3}]}
+{"line":124,"token":4,"word":"piè","lemma":"piede","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"nsubj:pass","head":[124,9]},"np":[{"start":1,"end":9,"order":0},{"start":1,"end":4,"order":1},{"start":2,"end":9,"order":2},{"start":2,"end":4,"order":3}]}
 {"line":124,"token":5,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[124,7]}}
 {"line":124,"token":6,"word":"buon","lemma":"buono","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[124,7]}}
-{"line":124,"token":7,"word":"voler","lemma":"volere","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[124,9]},"np":[{"start":6,"end":7,"order":4}]}
+{"line":124,"token":7,"word":"voler","lemma":"volere","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl:agent","head":[124,9]},"np":[{"start":6,"end":7,"order":4}]}
 {"line":124,"token":8,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[124,9]}}
 {"line":124,"token":9,"word":"vinti","lemma":"vincere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"ccomp","head":[121,1]},"predicate":[{"role":"subj","target":[124,4]},{"role":"obl:da","target":[124,7]}]}
 {"line":125,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[125,6]}}

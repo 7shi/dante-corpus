@@ -374,8 +374,8 @@
 {"line":54,"token":1,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[54,3]}}
 {"line":54,"token":2,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[54,3]}}
 {"line":54,"token":3,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[53,6]},"np":[{"start":2,"end":3,"order":0}]}
-{"line":54,"token":4,"word":"onde","lemma":"onde","pos":"adverb","dep":{"rel":"case","head":[54,5]}}
-{"line":54,"token":5,"word":"spirava","lemma":"spirare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"acl:relcl","head":[54,3]},"predicate":[{"role":"subj","target":[54,6]}]}
+{"line":54,"token":4,"word":"onde","lemma":"onde","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[54,5]}}
+{"line":54,"token":5,"word":"spirava","lemma":"spirare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"acl:relcl","head":[54,3]},"predicate":[{"role":"subj","target":[54,6]},{"role":"obl","target":[54,4]}]}
 {"line":54,"token":6,"word":"questo","lemma":"questo","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[54,5]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":55,"token":1,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[55,3]},"checkpoint":true}
 {"line":55,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[55,3]}}

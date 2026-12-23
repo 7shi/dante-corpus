@@ -85,7 +85,7 @@
 {"line":13,"token":4,"word":"loro","lemma":"loro","pos":"adjective","number":"pl.","note":"possessive","dep":{"rel":"det:poss","head":[13,5]}}
 {"line":13,"token":5,"word":"esser","lemma":"essere","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[13,7]},"np":[{"start":4,"end":7,"order":0},{"start":4,"end":6,"order":1},{"start":4,"end":5,"order":2},{"start":5,"end":7,"order":3},{"start":5,"end":6,"order":4}]}
 {"line":13,"token":6,"word":"dritto","lemma":"diritto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[13,5]}}
-{"line":13,"token":7,"word":"sparte","lemma":"sparto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[11,3]},"predicate":[{"role":"subj","target":[10,4]},{"role":"obl:da","target":[13,5]}]}
+{"line":13,"token":7,"word":"sparte","lemma":"sparto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[11,3]},"predicate":[{"role":"subj","target":[10,4]},{"role":"obl:da","target":[13,5]}]}
 {"line":14,"token":1,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[13,7]}}
 {"line":14,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[15,1]}}
 {"line":14,"token":3,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[14,4]}}

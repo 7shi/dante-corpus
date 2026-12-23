@@ -487,7 +487,7 @@
 {"line":67,"token":1,"word":"Antandro","lemma":"Antandro","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[68,1]},"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}],"entities":[{"end":[67,1],"type":"proper","category":"PLACE","canonical":"Antandro","order":0}],"checkpoint":true}
 {"line":67,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[67,3]}}
 {"line":67,"token":3,"word":"Simeonta","lemma":"Simeonta","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[67,1]},"np":[{"start":3,"end":3,"order":2}],"entities":[{"end":[67,3],"type":"proper","category":"PLACE","canonical":"Simoenta","order":1}]}
-{"line":67,"token":4,"word":"onde","lemma":"onde","pos":"adverb","dep":{"rel":"obl","head":[67,6]}}
+{"line":67,"token":4,"word":"onde","lemma":"onde","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[67,6]}}
 {"line":67,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[67,6]}}
 {"line":67,"token":6,"word":"mosse","lemma":"muovere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[67,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[67,4]}]}
 {"line":68,"token":1,"word":"rivide","lemma":"rivedere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[67,1]},{"role":"obl","target":[68,3]}],"checkpoint":true}

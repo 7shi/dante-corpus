@@ -79,7 +79,7 @@
 {"line":11,"token":5,"word":"ne'","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[11,7]}}
 {"line":11,"token":6,"word":"belli","lemma":"bello","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[11,7]}}
 {"line":11,"token":7,"word":"occhi","lemma":"occhio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[11,4]},"np":[{"start":6,"end":7,"order":1}]}
-{"line":12,"token":1,"word":"onde","lemma":"onde","pos":"adverb","dep":{"rel":"obl","head":[12,4]},"checkpoint":true}
+{"line":12,"token":1,"word":"onde","lemma":"onde","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[12,4]},"checkpoint":true}
 {"line":12,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[12,3]}}
 {"line":12,"token":3,"word":"pigliarmi","lemma":"pigliare+mi","pos":"verb+pronoun","mood":"infinitive","note":"reflexive","case":["accusative"],"dep":{"rel":"xcomp","head":[12,4]},"np":[{"start":3,"end":3,"order":0,"text":"+mi"}],"predicate":[{"role":"subj","target":[12,7]},{"role":"obj","target":[12,3]}]}
 {"line":12,"token":4,"word":"fece","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[11,7]},"predicate":[{"role":"subj","target":[12,5]},{"role":"obj","target":[12,7]},{"role":"xcomp","target":[12,3]},{"role":"obl","target":[12,1]}]}
