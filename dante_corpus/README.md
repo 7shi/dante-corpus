@@ -14,7 +14,9 @@ dante-corpus list cantos <canticle>
 
 dante-corpus text lines|tokens|morph|case|np|dep|phrase|skel|entity <canticle> <reference> [--format text|json]
 dante-corpus text proper-noun <canticle> <reference> [--format text|json|tsv]
-dante-corpus text glossary <canticle> <reference> [--format text|json]
+dante-corpus text glossary <canticle> <reference> [--flag F] [--format text|json]
+dante-corpus glossary lookup <word>... [--places] [--format text|json]
+dante-corpus glossary search [<text>] [--pos P] [--flag F] [--category C] [--lang L] [--places] [--format text|json]
 dante-corpus quote show <canticle> <canto> [--format xml|json]
 dante-corpus canto show <canticle> <canto> [--format text|json]
 dante-corpus hash <canticle> <canto> [--format text|json]
@@ -24,7 +26,7 @@ dante-corpus verb analyze <word>... [--infinitive <infinitive> | --any] [--forma
 ```
 
 `<reference>` accepts a canto number or line range (`1`, `1:1-12`).
-`text glossary` needs the [glossary tables](#glossary-glossarypy).
+`text glossary` and `glossary` need the [glossary tables](#glossary-glossarypy).
 
 ```bash
 dante-corpus text morph  inferno 1:1-2
@@ -33,6 +35,11 @@ dante-corpus text skel   inferno 1:67-78
 dante-corpus text entity inferno 1:70-78 --format json
 dante-corpus text proper-noun inferno 1:67-74 --format tsv
 dante-corpus hash        inferno 1
+
+dante-corpus text glossary inferno 1 --flag false_friend
+dante-corpus glossary lookup fu Virgil --places
+dante-corpus glossary search ship
+dante-corpus glossary search --pos verb --flag archaic
 ```
 
 ---
@@ -60,6 +67,7 @@ ref(spec: str) -> tuple[Line, ...]        # e.g. "inferno 1:1-12"
 entity_glossary(*, root=None) -> dict[tuple[str, str], EntityGloss]       # (canonical, category)
 lexicon(*, root=None) -> dict[tuple[str, str], tuple[LemmaSense, ...]]    # (lemma, pos)
 foreign_glosses(*, root=None) -> tuple[ForeignGloss, ...]
+Glossary(*, root=None, annotation_root=None)                              # lookup without a canto
 ```
 
 The check command accepts `-c` or `--cantos` after a canticle name. Selection helpers include `CANTO_SPEC_HELP`, `parse_canto_spec(spec)`, `select_cantos(canticle, spec)`, and `check_canto_spec(canticles, spec)`.
@@ -224,6 +232,26 @@ g.foreign()
 g.false_friends(); g.archaic(); g.realm_terms(); g.flagged("verb:speech")
 g.token_senses(67, 1)            # senses of each content component of one token
 ```
+
+`Glossary` (`lookup.py`) covers the whole poem:
+
+```python
+g = Glossary()
+g.words("fu")                    # by lemma or by form: {("essere", "verb"): (LemmaSense, ...)}
+g.names("Virgil")                # by Italian or English name, or as named in the poem
+g.passages("abellis")            # foreign passages with these words
+g.search("ship")                 # whole words of the English, in all three tables
+g.search(pos="verb", flag="archaic"); g.search(category="PLACE"); g.search(lang="pro")
+g.places(entry)                  # (Place(canticle, canto, line, token), ...) of a row above
+```
+
+- Case is ignored, and so are accents unless the query has one: *di* also finds *dì*.
+- `names` does not match small words such as *di* or *of*, nor a periphrasis (*duca mio*).
+- The places of a sense are those of its word. The corpus does not say which sense a token has.
+- `Glossary` keeps what it has read. Make a new one after an edit. It reads the annotations without
+  validating them; `check` does that.
+- On the command line `lookup` does all three of `words`, `names` and `passages`, and `x18` is the
+  number of occurrences. Both commands exit with 1 when nothing is found.
 
 `c.hashes()["glossary"]` covers only the rows attested in that canto and ignores row order.
 Editing a gloss leaves the other eight hashes, and the glossary hash of every canto without that

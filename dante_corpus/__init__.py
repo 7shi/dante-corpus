@@ -24,6 +24,7 @@ from .api import (
     lexicon,
     ref,
 )
+from .lookup import Glossary, Place
 from .quotes import enclosing_quote, quote_frame, quote_tokens, walk_quotes
 from .tokenizer import has_alpha, tokenize
 
@@ -36,11 +37,13 @@ __all__ = [
     "EntityGloss",
     "EntityMention",
     "ForeignGloss",
+    "Glossary",
     "LemmaSense",
     "Line",
     "MorphRow",
     "NPSpan",
     "Phrase",
+    "Place",
     "QuoteFrame",
     "QuoteSpan",
     "SkelArg",

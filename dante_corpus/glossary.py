@@ -48,6 +48,7 @@ CONTENT_POS = ("noun", "verb", "adjective", "adverb")
 
 # `false_friend:` and `verb:` take a value. The other flags stand alone.
 PLAIN_FLAGS = frozenset({"archaic", "latinism", "poetic", "gallicism", "realm_term"})
+VALUE_FLAGS = frozenset({"false_friend", "verb"})
 _VERB_CLASS = re.compile(r"[a-z]+(?:_[a-z]+)*")
 
 EntityKey = tuple[str, str]   # (canonical, category)
@@ -157,6 +158,14 @@ def flag_issues(pos: str, flags: Iterable[str]) -> list[str]:
             continue
         problems.append(f"unknown flag {flag!r}")
     return problems
+
+
+def check_flag_name(flag: str) -> None:
+    """Refuse a flag to select by that no sense can have. `verb` stands for every `verb:` flag."""
+    name, sep, _ = flag.partition(":")
+    if not (name in VALUE_FLAGS or not sep and flag in PLAIN_FLAGS):
+        known = ", ".join(sorted(PLAIN_FLAGS | VALUE_FLAGS))
+        raise ValueError(f"unknown flag {flag!r} (expected one of {known})")
 
 
 @dataclass(frozen=True)
@@ -298,12 +307,17 @@ def foreign_glosses(*, root: Path | None = None) -> tuple[ForeignGloss, ...]:
 # --- Occurrences in a canto --------------------------------------------------------------
 
 
+def content_components(pos: str, lemma: str) -> tuple[LemmaKey, ...]:
+    """The content `(lemma, pos)` components of a `pos` and a `lemma` cell, in reading order."""
+    parts, lemmas = pos_parts(pos), pos_parts(lemma)
+    if len(parts) != len(lemmas):  # only a fused form decomposes
+        parts, lemmas = [pos], [lemma]
+    return tuple((lemma, pos) for lemma, pos in zip(lemmas, parts) if pos in CONTENT_POS)
+
+
 def content_lemmas(row: MorphRow) -> tuple[LemmaKey, ...]:
     """The content `(lemma, pos)` components of one token, in reading order."""
-    parts, lemmas = pos_parts(row.pos), pos_parts(row.lemma)
-    if len(parts) != len(lemmas):  # only a fused form decomposes
-        parts, lemmas = [row.pos], [row.lemma]
-    return tuple((lemma, pos) for lemma, pos in zip(lemmas, parts) if pos in CONTENT_POS)
+    return content_components(row.pos, row.lemma)
 
 
 def is_foreign(row: MorphRow) -> bool:

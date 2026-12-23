@@ -230,7 +230,9 @@ exporter targets a frozen contract.
   100% coverage of all 5,996 content `(lemma, pos)` pairs, and 100% alignment
   of `FOREIGN` tokens once `resources/glossary/` is populated (tolerant `--glossary`
   / staged-root mode during Phase 2 drafting).
-- CLI: `dante-corpus text glossary <canticle> <reference> [--format text|json]`.
+- CLI: `dante-corpus text glossary <canticle> <reference> [--flag F] [--format text|json]`.
+- `dc.Glossary()` and `dante-corpus glossary lookup|search` — the same tables by
+  word, name or English description, with the places of each entry.
 
 ---
 

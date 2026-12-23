@@ -9,6 +9,8 @@ from . import case as _case
 from . import dep as _dep
 from . import glossary as _glossary
 from . import skel as _skel
+from .entity import ENTITY_CATEGORIES
+from .lookup import Glossary
 
 
 def _line_rows(lines: tuple[api.Line, ...]) -> str:
@@ -351,6 +353,22 @@ def _entity_rows(
     return "\n".join(out)
 
 
+def _entity_gloss_text(g: api.EntityGloss) -> str:
+    return f"[{g.canonical}] {g.category}  {g.en}: {g.gloss}"
+
+
+def _foreign_gloss_text(g: api.ForeignGloss) -> str:
+    return f"<{g.text}> {g.lang}  {g.gloss_en}"
+
+
+def _senses_text(senses: tuple[api.LemmaSense, ...]) -> str:
+    shown = "; ".join(
+        f"{s.sense_id}. {s.gloss_en}" + (f" {{{', '.join(s.flags)}}}" if s.flags else "")
+        for s in senses
+    )
+    return f"{senses[0].lemma} ({senses[0].pos})  {shown}"
+
+
 def _glossary_rows(lines: tuple[api.Line, ...], glossary: api.CantoGlossary) -> str:
     """Each verse with the entries that first occur there within the selected range."""
     seen: set[object] = set()
@@ -364,15 +382,24 @@ def _glossary_rows(lines: tuple[api.Line, ...], glossary: api.CantoGlossary) -> 
     for line in lines:
         out.append(f"{line.no}: {line.text}")
         for g in glossary.entities(line.no, line.no):
-            add(g, f"[{g.canonical}] {g.category}  {g.en}: {g.gloss}")
+            add(g, _entity_gloss_text(g))
         for g in glossary.foreign(line.no, line.no):
-            add(g, f"<{g.text}> {g.lang}  {g.gloss_en}")
-        for (lemma, pos), senses in glossary.lexicon(line.no, line.no).items():
-            shown = "; ".join(
-                f"{s.sense_id}. {s.gloss_en}" + (f" {{{', '.join(s.flags)}}}" if s.flags else "")
-                for s in senses
-            )
-            add((lemma, pos), f"{lemma} ({pos})  {shown}")
+            add(g, _foreign_gloss_text(g))
+        for key, senses in glossary.lexicon(line.no, line.no).items():
+            add(key, _senses_text(senses))
+    return "\n".join(out)
+
+
+def _flagged_rows(lines: tuple[api.Line, ...], glossary: api.CantoGlossary, flag: str) -> str:
+    """The verses where a sense with the flag first occurs within the selected range."""
+    seen: set[api.LemmaSense] = set()
+    out: list[str] = []
+    for line in lines:
+        new = [s for s in glossary.flagged(flag, line.no, line.no) if s not in seen]
+        seen.update(new)
+        if new:
+            out.append(f"{line.no}: {line.text}")
+            out.extend(f"    {_senses_text((s,))}" for s in new)
     return "\n".join(out)
 
 
@@ -448,7 +475,24 @@ def build_parser() -> argparse.ArgumentParser:
     glossary = text_sub.add_parser("glossary", help="Show entity, lemma and foreign-span glosses")
     glossary.add_argument("canticle")
     glossary.add_argument("reference", help="canto or canto:start-end")
+    glossary.add_argument("--flag", help="only senses with this flag, such as false_friend or verb:speech")
     _add_format_argument(glossary, "text", "json", default="text")
+
+    gloss = roots.add_parser("glossary", help="Look up words and names, or search their glosses")
+    gloss_sub = gloss.add_subparsers(dest="action", required=True)
+    gloss_lookup = gloss_sub.add_parser(
+        "lookup", help="Explain a lemma, a form in the poem, a name or foreign words")
+    gloss_lookup.add_argument("queries", nargs="+", metavar="word",
+                              help="case is ignored, and accents too unless the word has one")
+    gloss_search = gloss_sub.add_parser("search", help="Find entries by their English or by a filter")
+    gloss_search.add_argument("query", nargs="?", metavar="text", help="whole words of the English")
+    gloss_search.add_argument("--pos", choices=_glossary.CONTENT_POS)
+    gloss_search.add_argument("--flag", help="archaic, false_friend, verb:speech, ...")
+    gloss_search.add_argument("--category", choices=sorted(ENTITY_CATEGORIES))
+    gloss_search.add_argument("--lang", help="language of a foreign passage, such as la")
+    for sub in (gloss_lookup, gloss_search):
+        sub.add_argument("--places", action="store_true", help="list where each entry occurs")
+        _add_format_argument(sub, "text", "json", default="text")
 
     verb = roots.add_parser("verb", help="Inflect a verb, or analyze a verb form")
     verb_sub = verb.add_subparsers(dest="command", required=True)
@@ -525,8 +569,17 @@ def _handle_text(args: argparse.Namespace) -> int:
                       glossary_root=args.glossary_root)
     if args.action == "glossary":
         glossary = canto.glossary()
+        lo, hi = lines[0].no, lines[-1].no
+        if args.flag:
+            _glossary.check_flag_name(args.flag)
+            senses = glossary.flagged(args.flag, lo, hi)
+            if args.format == "json":
+                _dump_json({"entities": [], "lexicon": [s.to_dict() for s in senses], "foreign": []})
+            elif senses:
+                print(_flagged_rows(lines, glossary, args.flag))
+            return 0
         if args.format == "json":
-            _dump_json(glossary.to_dict(lines[0].no, lines[-1].no))
+            _dump_json(glossary.to_dict(lo, hi))
         else:
             print(_glossary_rows(lines, glossary))
         return 0
@@ -638,6 +691,68 @@ def _handle_text(args: argparse.Namespace) -> int:
         return 0
 
     raise ValueError(f"unknown text action: {args.action}")
+
+
+def _handle_glossary(args: argparse.Namespace) -> int:
+    table = Glossary(root=args.glossary_root, annotation_root=args.annotation_root)
+
+    def show(text: str, entry) -> None:
+        places = table.places(entry)
+        print(text if isinstance(entry, api.ForeignGloss) else f"{text}  x{len(places)}")
+        if args.places or isinstance(entry, api.ForeignGloss):
+            print("    " + ", ".join(dict.fromkeys(map(str, places))))
+
+    def record(entry, data: dict[str, object]) -> dict[str, object]:
+        if isinstance(entry, api.ForeignGloss):   # its columns are its place
+            return data
+        places = table.places(entry)
+        data["count"] = len(places)
+        if args.places:
+            data["places"] = [p._asdict() for p in places]
+        return data
+
+    if args.action == "lookup":
+        results = [(q, table.words(q), table.names(q), table.passages(q)) for q in args.queries]
+        missing = [q for q, *found in results if not any(found)]
+        if args.format == "json":
+            _dump_json([{
+                "query": q,
+                "words": [record(senses[0], {"lemma": lemma, "pos": pos,
+                                             "senses": [s.to_dict() for s in senses]})
+                          for (lemma, pos), senses in words.items()],
+                "names": [record(g, g.to_dict()) for g in names],
+                "foreign": [g.to_dict() for g in passages],
+            } for q, words, names, passages in results])
+        else:
+            for _, words, names, passages in results:
+                for senses in words.values():
+                    show(_senses_text(senses), senses[0])
+                for g in names:
+                    show(_entity_gloss_text(g), g)
+                for g in passages:
+                    show(_foreign_gloss_text(g), g)
+        for q in missing:
+            print(f"no entry: {q}", file=sys.stderr)
+        return int(len(missing) == len(results))
+
+    found = table.search(args.query, pos=args.pos, flag=args.flag, category=args.category, lang=args.lang)
+    groups = {
+        "entities": [g for g in found if isinstance(g, api.EntityGloss)],
+        "lexicon": [s for s in found if isinstance(s, api.LemmaSense)],
+        "foreign": [g for g in found if isinstance(g, api.ForeignGloss)],
+    }
+    if args.format == "json":
+        _dump_json({name: [record(e, e.to_dict()) for e in rows] for name, rows in groups.items()})
+    else:
+        for s in groups["lexicon"]:
+            show(_senses_text((s,)), s)
+        for g in groups["entities"]:
+            show(_entity_gloss_text(g), g)
+        for g in groups["foreign"]:
+            show(_foreign_gloss_text(g), g)
+        if not found:
+            print("no entry", file=sys.stderr)
+    return int(not found)
 
 
 def _handle_hash(args: argparse.Namespace) -> int:
@@ -774,6 +889,8 @@ def main(argv: list[str] | None = None) -> int:
             return _handle_text(args)
         if args.root == "verb":
             return _handle_verb(args)
+        if args.root == "glossary":
+            return _handle_glossary(args)
         if args.root == "hash":
             return _handle_hash(args)
         if args.root == "quote":
