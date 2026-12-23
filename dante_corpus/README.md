@@ -43,7 +43,7 @@ dante-corpus hash        inferno 1
 src/       <canticle>/NN.txt    Italian source lines (one line per file line)
 quotes/    <canticle>.xml       Speech-quote tree (see quotes/README.md)
 annotations/ <canticle>/NN.jsonl  All six annotation views, one record per token
-resources/glossary/ {entities,lexicon,foreign}.tsv  Glosses (not yet populated)
+resources/glossary/ {entities,lexicon,foreign}.tsv  Glosses of names, words and foreign passages
 ```
 
 ---
@@ -194,8 +194,11 @@ A constituent interrupted by another (hyperbaton) is split into pieces joined by
 ### Glossary (`glossary.py`)
 
 Three TSV tables under `resources/glossary/` say what names, content lemmas and non-Italian spans
-mean. **The tables are not in the repository yet** ([plan](../PLAN.md)). Until then the readers
-raise `FileNotFoundError`, `hashes()` has no `glossary` key and `check` says it skipped them.
+mean. They are made in [dante-la-el](https://github.com/7shi/dante-la-el) (`glossary/`) from drafts
+of open models and the printed public-domain English, and copied here; correct them there, not here.
+**No person has reviewed the glosses**: `check` covers the format and that every entry is present,
+not whether a gloss is right. With a `glossary_root` without tables the readers raise
+`FileNotFoundError`, `hashes()` has no `glossary` key and `check` says it skipped them.
 
 | File | Columns | Must cover |
 | :--- | :--- | :--- |

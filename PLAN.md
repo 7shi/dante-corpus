@@ -237,7 +237,9 @@ exporter targets a frozen contract.
 ## Phase 3 — Glossary ingestion and cleanup (after `dante-la-el` Phase 2)
 
 1. Import validated `entities.tsv`, `lexicon.tsv`, and `foreign.tsv` from
-   `../dante-la-el/glossary/build/` into `resources/glossary/`.
+   `../dante-la-el/glossary/build/` into `resources/glossary/`. Done: 1,257
+   entities, 7,253 senses of 6,547 lemmas and 69 foreign passages. When a table
+   changes there, copy it again.
 2. Enable mandatory glossary coverage in `dante-corpus check` and add unit
    tests (`tests/test_glossary.py`, `tests/test_quotes_tokens.py`,
    `tests/test_case_slots.py`, `tests/test_phrase_scoped.py`).

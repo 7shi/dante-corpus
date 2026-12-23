@@ -1,0 +1,70 @@
+canticle	canto	line	start_token	end_token	text	lang	gloss_en
+inferno	1	65	1	1	Miserere	la	Have mercy
+inferno	1	70	2	3	sub Iulio	la	under Julius Caesar
+inferno	7	1	1	5	Pape Satàn, pape Satàn aleppe	und	Words of no known language
+inferno	31	67	1	5	Raphèl maì amècche zabì almi	x-art	An invented phrase of no known language
+inferno	34	1	1	4	Vexilla regis prodeunt inferni	la	The banners of the King of Hell come forth (parodying Fortunatus's hymn Vexilla regis prodeunt)
+purgatorio	2	46	1	5	In exitu Isräel de Aegypto	la	When Israel went out of Egypt (Psalm 114)
+purgatorio	5	24	2	2	Miserere	la	Have mercy (Psalm 51)
+purgatorio	7	82	1	2	Salve, Regina	la	Hail, Queen (the Salve Regina antiphon)
+purgatorio	8	13	1	3	Te lucis ante	la	Before thee, O light (Te lucis ante terminum)
+purgatorio	9	140	2	4	Te Deum laudamus	la	We praise you, God (the Ambrosian hymn Te Deum)
+purgatorio	10	40	7	7	Ave	la	Hail (the angel Gabriel's greeting to Mary, Luke 1:28)
+purgatorio	10	44	1	3	Ecce ancilla Deï	la	Behold the handmaid of God (Mary's words at the Annunciation, Luke 1:38)
+purgatorio	12	110	1	3	Beati pauperes spiritu	la	Blessed are the poor in spirit (Matthew 5:3, the Beatitudes)
+purgatorio	13	29	1	3	Vinum non habent	la	They have no wine (John 2:3, at the marriage at Cana)
+purgatorio	15	38	2	3	Beati misericordes	la	Blessed are the merciful (Matthew 5:7, the Beatitudes)
+purgatorio	16	19	2	3	Agnus Dei	la	Lamb of God (the Agnus Dei of the Mass)
+purgatorio	17	68	7	7	Beati	la	Blessed are
+purgatorio	17	69	1	1	pacifici	la	the peacemakers (Matthew 5:9, the Beatitudes)
+purgatorio	19	50	1	2	Qui lugent	la	who mourn (Matthew 5:4, the Beatitudes)
+purgatorio	19	73	1	4	Adhaesit pavimento anima mea	la	My soul clings to the dust (Psalm 119:25)
+purgatorio	19	99	1	6	scias quod ego fui successor Petri	la	Know that I was a successor of Peter
+purgatorio	19	137	3	4	Neque nubent	la	nor do they marry (Matthew 22:30; Mark 12:25)
+purgatorio	20	136	1	3	Glorïa in excelsis	la	Glory in the highest
+purgatorio	20	136	5	5	Deo	la	to God (the Gloria in excelsis Deo, Luke 2:14)
+purgatorio	22	6	2	2	sitiunt	la	they thirst (Matthew 5:6, the Beatitudes)
+purgatorio	23	11	1	3	Labïa mëa, Domine	la	My lips, Lord (the Divine Office invocation, from Psalm 51:15)
+purgatorio	25	121	1	3	Summae Deus clementïae	la	God of supreme mercy (the hymn Summe Deus clementiae)
+purgatorio	25	128	3	5	Virum non cognosco	la	I know no man (Mary's words to the angel, Luke 1:34)
+purgatorio	26	140	1	6	Tan m'abellis vostre cortes deman	pro	So much does your courteous request please me
+purgatorio	26	141	1	10	qu'ieu no me puesc ni voill a vos cobrire	pro	that I cannot nor will I hide myself from you
+purgatorio	26	142	1	8	Ieu sui Arnaut, que plor e vau cantan	pro	I am Arnaut, who weep and go singing
+purgatorio	26	143	1	5	consiros vei la passada folor	pro	In thought I see my past madness
+purgatorio	26	144	1	8	e vei jausen lo joi qu'esper, denan	pro	and I see with joy the joy that I hope for before me
+purgatorio	26	145	1	6	Ara vos prec, per aquella valor	pro	Now I pray you, by that virtue
+purgatorio	26	146	1	8	que vos guida al som de l'escalina	pro	which guides you to the summit of the stairway
+purgatorio	26	147	1	7	sovenha vos a temps de ma dolor	pro	Be mindful of my pain in due time
+purgatorio	27	8	3	5	Beati mundo corde	la	Blessed are the pure in heart (Matthew 5:8)
+purgatorio	27	58	1	4	Venite, benedicti Patris mei	la	Come, you blessed of my Father (Matthew 25:34)
+purgatorio	28	80	6	6	Delectasti	la	You have gladdened (Psalm 92:4)
+purgatorio	29	3	1	5	Beati quorum tecta sunt peccata	la	Blessed are those whose sins are covered (Psalm 32:1)
+purgatorio	30	11	1	4	Veni, sponsa, de Libano	la	Come, spouse, from Lebanon (Song of Songs 4:8)
+purgatorio	30	19	3	5	Benedictus qui venis	la	Blessed is he who comes (Matthew 21:9)
+purgatorio	30	21	1	5	Manibus, oh, date lilïa plenis	la	oh, give lilies with full hands (Aeneid 6)
+purgatorio	30	83	3	6	In te, Domine, speravi	la	In you, O Lord, I have put my trust (Psalm 31:1)
+purgatorio	30	84	3	4	pedes meos	la	my feet
+purgatorio	31	98	1	2	Asperges me	la	Sprinkle me (Psalm 51:7)
+purgatorio	33	1	1	3	Deus, venerunt gentes	la	O God, the nations have come (Psalm 79:1)
+purgatorio	33	10	1	5	Modicum, et non videbitis me	la	A little while, and you will not see me (John 16:16)
+purgatorio	33	11	1	2	et iterum	la	and again
+purgatorio	33	12	1	5	modicum, et vos videbitis me	la	A little while, and you will see me (John 16:16)
+paradiso	3	121	6	6	Ave	la	Hail
+paradiso	7	1	1	4	Osanna, sanctus Deus sabaòth	la	Hosanna, holy God of Sabaoth
+paradiso	7	2	1	3	superillustrans claritate tua	la	illuminating from above with your brightness
+paradiso	7	3	1	4	felices ignes horum malacòth	la	blessed fires of these kingdoms
+paradiso	12	93	2	6	decimas, quae sunt pauperum Dei	la	tithes that belong to God's poor
+paradiso	14	125	6	6	Resurgi	la	Rise up
+paradiso	14	125	8	8	Vinci	la	Conquer
+paradiso	15	28	1	5	O sanguis meus, o superinfusa	la	O my blood, O poured out in abundance
+paradiso	15	29	1	5	gratïa Deï, sicut tibi cui	la	grace of God, as to you, to whom
+paradiso	15	30	1	5	bis unquam celi ianüa reclusa	la	heaven's gate was ever opened twice
+paradiso	18	91	1	2	DILIGITE IUSTITIAM	la	Love justice (Wisdom of Solomon 1:1)
+paradiso	18	93	1	3	QUI IUDICATIS TERRAM	la	who judge the earth (Wisdom of Solomon 1:1)
+paradiso	20	94	1	2	Regnum celorum	la	kingdom of heaven
+paradiso	23	128	1	2	Regina celi	la	Queen of heaven (Regina caeli antiphon)
+paradiso	25	98	1	3	Sperent in te	la	Let them hope in you
+paradiso	29	15	4	4	Subsisto	la	I subsist
+paradiso	32	12	4	5	Miserere mei	la	Have mercy on me (Psalm 51:1)
+paradiso	32	59	6	7	sine causa	la	without cause
+paradiso	32	95	2	5	Ave, Maria, gratïa plena	la	Hail, Mary, full of grace (Luke 1:28)
