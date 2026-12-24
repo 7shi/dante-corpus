@@ -113,7 +113,7 @@
 {"line":15,"token":4,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[15,3]}}
 {"line":15,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[15,6]}}
 {"line":15,"token":6,"word":"trasse","lemma":"trarre","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[13,3]},"predicate":[{"role":"subj","target":[15,3]},{"role":"obj","target":[15,7]}]}
-{"line":15,"token":7,"word":"mee","lemma":"mio","pos":"adjective","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"obj","head":[15,6]},"np":[{"start":7,"end":7,"order":1}]}
+{"line":15,"token":7,"word":"mee","lemma":"me","pos":"pronoun","number":"sg.","person":"1","note":"archaic","case":["accusative"],"dep":{"rel":"obj","head":[15,6]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":16,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[18,8]}}
 {"line":16,"token":2,"word":"proseguendo","lemma":"proseguire","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[18,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[16,5]}]}
 {"line":16,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[16,5]}}
@@ -1010,7 +1010,7 @@
 {"line":138,"token":5,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[138,7]}}
 {"line":138,"token":6,"word":"primo","lemma":"primo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[138,7]}}
 {"line":138,"token":7,"word":"canto","lemma":"canto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[138,2]},"np":[{"start":3,"end":7,"order":0},{"start":5,"end":7,"order":2},{"start":6,"end":7,"order":3}]}
-{"line":139,"token":1,"word":"Tre","lemma":"tre","pos":"numeral","number":"sg.","dep":{"rel":"nummod","head":[139,2]},"checkpoint":true}
+{"line":139,"token":1,"word":"Tre","lemma":"tre","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[139,2]},"checkpoint":true}
 {"line":139,"token":2,"word":"volte","lemma":"volta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[139,4]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":139,"token":3,"word":"il","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[139,4]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":139,"token":4,"word":"fé","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"accent","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[139,3]},{"role":"xcomp","target":[139,5]},{"role":"obl","target":[139,2]}]}

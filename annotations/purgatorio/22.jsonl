@@ -587,7 +587,7 @@
 {"line":87,"token":4,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"obl","head":[87,2]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":87,"token":5,"word":"tutte","lemma":"tutto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[87,7]}}
 {"line":87,"token":6,"word":"altre","lemma":"altro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[87,7]}}
-{"line":87,"token":7,"word":"sette","lemma":"sette","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[87,2]},"np":[{"start":5,"end":7,"order":1}]}
+{"line":87,"token":7,"word":"sette","lemma":"setta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[87,2]},"np":[{"start":5,"end":7,"order":1}]}
 {"line":88,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[89,4]},"checkpoint":true}
 {"line":88,"token":2,"word":"pria","lemma":"prima","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[88,5]}}
 {"line":88,"token":3,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[88,5]}}
@@ -752,7 +752,7 @@
 {"line":112,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[112,4]}}
 {"line":112,"token":4,"word":"mostrò","lemma":"mostrare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[112,2]},"predicate":[{"role":"subj","target":[112,3]},{"role":"obj","target":[112,5]}]}
 {"line":112,"token":5,"word":"Langia","lemma":"Langia","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[112,4]},"np":[{"start":5,"end":5,"order":3}],"entities":[{"end":[112,5],"type":"proper","category":"PLACE","canonical":"Langia","order":0}]}
-{"line":113,"token":1,"word":"èvvi","lemma":"essere+vi","pos":"verb+adverb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"contraction","dep":{"rel":"conj","head":[112,1]},"predicate":[{"role":"subj","target":[113,3]}],"checkpoint":true}
+{"line":113,"token":1,"word":"èvvi","lemma":"essere+vi","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"contraction","case":["locative"],"dep":{"rel":"conj","head":[112,1]},"np":[{"start":1,"end":1,"order":4,"text":"+vi"}],"predicate":[{"role":"subj","target":[113,3]},{"role":"obl","target":[113,1]}],"checkpoint":true}
 {"line":113,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[113,3]},"entities":[{"end":[113,5],"type":"periphrasis","category":"PERSON","canonical":"Manto","order":0}]}
 {"line":113,"token":3,"word":"figlia","lemma":"figlia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[113,1]},"np":[{"start":2,"end":5,"order":0},{"start":3,"end":5,"order":1}]}
 {"line":113,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[113,5]}}

@@ -125,7 +125,7 @@
 {"line":17,"token":6,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[17,7]},"entities":[{"end":[17,9],"type":"periphrasis","category":"PERSON","canonical":"Teseo","order":0}]}
 {"line":17,"token":7,"word":"duca","lemma":"duca","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[17,5]},"np":[{"start":6,"end":9,"order":1},{"start":7,"end":9,"order":2}]}
 {"line":17,"token":8,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[17,9]}}
-{"line":17,"token":9,"word":"Atene","lemma":"Atene","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[17,7]},"np":[{"start":9,"end":9,"order":3}],"entities":[{"end":[17,9],"type":"proper","category":"PLACE","canonical":"Atene","order":1}]}
+{"line":17,"token":9,"word":"Atene","lemma":"Atene","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[17,7]},"np":[{"start":9,"end":9,"order":3}],"entities":[{"end":[17,9],"type":"proper","category":"PLACE","canonical":"Atene","order":1}]}
 {"line":18,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[18,8]}}
 {"line":18,"token":2,"word":"sù","lemma":"su","pos":"adverb","dep":{"rel":"advmod","head":[18,8]}}
 {"line":18,"token":3,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[18,4]}}

@@ -937,9 +937,9 @@
 {"line":131,"token":10,"word":"pace","lemma":"pace","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[131,7]},"np":[{"start":9,"end":10,"order":3}]}
 {"line":132,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj:pass","head":[132,7]},"checkpoint":true}
 {"line":132,"token":2,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[132,5]}}
-{"line":132,"token":3,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[132,5]},"entities":[{"end":[132,5],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}]}
-{"line":132,"token":4,"word":"etterno","lemma":"eterno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[132,5]}}
-{"line":132,"token":5,"word":"fonte","lemma":"fonte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[132,7]},"np":[{"start":3,"end":5,"order":0}]}
+{"line":132,"token":3,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[132,5]},"entities":[{"end":[132,5],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":132,"token":4,"word":"etterno","lemma":"eterno","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[132,5]}}
+{"line":132,"token":5,"word":"fonte","lemma":"fonte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[132,7]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":132,"token":6,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux:pass","head":[132,7]}}
 {"line":132,"token":7,"word":"diffuse","lemma":"diffondere","pos":"verb","gender":"f.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[131,7]},"predicate":[{"role":"subj","target":[132,1]},{"role":"obl:da","target":[132,5]}]}
 {"line":133,"token":1,"word":"Non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[133,2]},"checkpoint":true}

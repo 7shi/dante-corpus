@@ -413,7 +413,7 @@
 {"line":61,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[61,7]}}
 {"line":61,"token":7,"word":"caverne","lemma":"caverna","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[61,4]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":62,"token":1,"word":"o","lemma":"o","pos":"interjection","dep":{"rel":"mark","head":[62,2]},"checkpoint":true}
-{"line":62,"token":2,"word":"Ilïón","lemma":"Ilion","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[61,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[62,2],"type":"proper","category":"PLACE","canonical":"Troia","order":0}]}
+{"line":62,"token":2,"word":"Ilïón","lemma":"Ilion","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[61,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[62,2],"type":"proper","category":"PLACE","canonical":"Troia","order":0}]}
 {"line":62,"token":3,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[62,4]}}
 {"line":62,"token":4,"word":"te","lemma":"te","pos":"pronoun","number":"sg.","person":"2","case":["ablative"],"dep":{"rel":"obl","head":[62,5]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":62,"token":5,"word":"basso","lemma":"basso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[63,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:come","target":[62,4]}]}

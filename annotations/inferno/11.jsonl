@@ -319,7 +319,7 @@
 {"line":45,"token":4,"word":"dov'","lemma":"dove","pos":"adverb","note":"elision","dep":{"rel":"mark","head":[45,5]}}
 {"line":45,"token":5,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[45,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[45,7]}]}
 {"line":45,"token":6,"word":"de'","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[45,7]}}
-{"line":45,"token":7,"word":"giocondo","lemma":"giocondo","pos":"adjective","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"obl","head":[45,5]},"np":[{"start":6,"end":7,"order":0},{"start":7,"end":7,"order":1}]}
+{"line":45,"token":7,"word":"giocondo","lemma":"giocondo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[45,5]},"np":[{"start":6,"end":7,"order":0},{"start":7,"end":7,"order":1}]}
 {"line":46,"token":1,"word":"Puossi","lemma":"potere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","case":["reflexive"],"dep":{"rel":"aux","head":[46,2]},"np":[{"start":1,"end":1,"order":2,"text":"+si"}]}
 {"line":46,"token":2,"word":"far","lemma":"fare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[49,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[46,3]},{"role":"obl:in","target":[46,6]}]}
 {"line":46,"token":3,"word":"forza","lemma":"forza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[46,2]},"np":[{"start":3,"end":3,"order":0}]}
@@ -441,7 +441,7 @@
 {"line":63,"token":5,"word":"spezïal","lemma":"speciale","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[63,4]}}
 {"line":63,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[63,7]}}
 {"line":63,"token":7,"word":"cria","lemma":"creare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[62,5]},"predicate":[{"role":"subj","target":[63,4]},{"role":"obl:di","target":[63,2]}]}
-{"line":64,"token":1,"word":"onde","lemma":"onde","pos":"conjunction","number":"sg.","dep":{"rel":"mark","head":[66,6]}}
+{"line":64,"token":1,"word":"onde","lemma":"onde","pos":"conjunction","dep":{"rel":"mark","head":[66,6]}}
 {"line":64,"token":2,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[64,3]}}
 {"line":64,"token":3,"word":"cerchio","lemma":"cerchio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[66,6]},"np":[{"start":3,"end":4,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":64,"token":4,"word":"minore","lemma":"minore","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[64,3]}}

@@ -820,7 +820,7 @@
 {"line":118,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[118,2]},"checkpoint":true}
 {"line":118,"token":2,"word":"saper","lemma":"sapere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"ccomp","target":[119,7]}]}
 {"line":118,"token":3,"word":"dei","lemma":"dovere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"aux","head":[118,2]}}
-{"line":118,"token":4,"word":"che","lemma":"che","pos":"conjunction","number":"pl.","dep":{"rel":"mark","head":[119,8]}}
+{"line":118,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[119,8]}}
 {"line":118,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[118,6]},"entities":[{"end":[118,7],"type":"periphrasis","category":"PLACE","canonical":"Paradiso terrestre","order":0}]}
 {"line":118,"token":6,"word":"campagna","lemma":"campagna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[119,8]},"np":[{"start":5,"end":7,"order":0},{"start":6,"end":7,"order":1},{"start":6,"end":6,"order":2}]}
 {"line":118,"token":7,"word":"santa","lemma":"santo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[118,6]}}
@@ -907,7 +907,7 @@
 {"line":129,"token":8,"word":"la","lemma":"la","pos":"pronoun","gender":"f.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[129,9]},"np":[{"start":8,"end":8,"order":4}]}
 {"line":129,"token":9,"word":"rende","lemma":"rendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[127,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[129,8]},{"role":"obl:da","target":[129,3]}]}
 {"line":130,"token":1,"word":"Quinci","lemma":"quinci","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[130,2]},"checkpoint":true}
-{"line":130,"token":2,"word":"Letè","lemma":"Lete","pos":"proper noun","gender":"f.","number":"sg.","note":"proper noun","dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":2,"order":0}],"predicate":[{"role":"subj","target":[0,0]}],"entities":[{"end":[130,2],"type":"proper","category":"PLACE","canonical":"Lete","order":0}]}
+{"line":130,"token":2,"word":"Letè","lemma":"Lete","pos":"proper noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":2,"order":0}],"predicate":[{"role":"subj","target":[0,0]}],"entities":[{"end":[130,2],"type":"proper","category":"PLACE","canonical":"Lete","order":0}]}
 {"line":130,"token":3,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[131,3]}}
 {"line":130,"token":4,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[130,7]}}
 {"line":130,"token":5,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[130,7]}}

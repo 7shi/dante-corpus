@@ -865,7 +865,7 @@
 {"line":120,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[120,5]}}
 {"line":120,"token":4,"word":"tutte","lemma":"tutto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[120,5]}}
 {"line":120,"token":5,"word":"altre","lemma":"altro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[120,6]},"np":[{"start":4,"end":6,"order":1}]}
-{"line":120,"token":6,"word":"dispari","lemma":"dispari","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[120,1]}}
+{"line":120,"token":6,"word":"dispari","lemma":"dispari","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[120,1]}}
 {"line":121,"token":1,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[120,2]}}
 {"line":121,"token":2,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[121,4]}}
 {"line":121,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[121,4]},"np":[{"start":3,"end":3,"order":0}]}

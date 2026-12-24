@@ -270,7 +270,7 @@
 {"line":39,"token":4,"word":"i'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[39,5]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":39,"token":5,"word":"torno","lemma":"tornare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[39,1]},"predicate":[{"role":"subj","target":[39,4]},{"role":"obl:per","target":[39,7]},{"role":"obl:a","target":[40,3]}]}
 {"line":39,"token":6,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[39,7]}}
-{"line":39,"token":7,"word":"anche","lemma":"anca","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[39,5]},"np":[{"start":7,"end":7,"order":2}]}
+{"line":39,"token":7,"word":"anche","lemma":"anche","pos":"adverb","dep":{"rel":"obl","head":[39,5]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":40,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[40,3]}}
 {"line":40,"token":2,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[40,3]}}
 {"line":40,"token":3,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[39,5]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
@@ -432,7 +432,7 @@
 {"line":60,"token":8,"word":"aia","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"advcl","head":[59,9]},"predicate":[{"role":"subj","target":[60,6]},{"role":"iobj","target":[60,7]}]}
 {"line":61,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[62,2]}}
 {"line":61,"token":2,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[61,4]}}
-{"line":61,"token":3,"word":"nulla","lemma":"nullus","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[61,4]}}
+{"line":61,"token":3,"word":"nulla","lemma":"nullo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[61,4]}}
 {"line":61,"token":4,"word":"offension","lemma":"offensione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[62,2]},"np":[{"start":3,"end":8,"order":0},{"start":3,"end":4,"order":1},{"start":4,"end":4,"order":2}]}
 {"line":61,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj:pass","head":[61,8]}}
 {"line":61,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[61,8]}}
@@ -806,16 +806,16 @@
 {"line":112,"token":1,"word":"Ier","lemma":"ieri","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[114,2]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":112,"token":2,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[112,3]}}
 {"line":112,"token":3,"word":"oltre","lemma":"oltre","pos":"preposition","dep":{"rel":"case","head":[112,5]}}
-{"line":112,"token":4,"word":"cinqu'","lemma":"cinque","pos":"numeral","number":"sg.","note":"elision","dep":{"rel":"nummod","head":[112,5]}}
+{"line":112,"token":4,"word":"cinqu'","lemma":"cinque","pos":"numeral","number":"pl.","note":"elision","dep":{"rel":"nummod","head":[112,5]}}
 {"line":112,"token":5,"word":"ore","lemma":"ora","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[114,2]},"np":[{"start":4,"end":5,"order":1}]}
 {"line":112,"token":6,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"case","head":[112,8]}}
 {"line":112,"token":7,"word":"quest'","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[112,8]}}
 {"line":112,"token":8,"word":"otta","lemma":"otta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[112,5]},"np":[{"start":7,"end":8,"order":2}]}
-{"line":113,"token":1,"word":"mille","lemma":"mille","pos":"numeral","number":"sg.","dep":{"rel":"nummod","head":[114,1]}}
-{"line":113,"token":2,"word":"dugento","lemma":"duecento","pos":"numeral","number":"sg.","dep":{"rel":"nummod","head":[114,1]}}
+{"line":113,"token":1,"word":"mille","lemma":"mille","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[114,1]}}
+{"line":113,"token":2,"word":"dugento","lemma":"duecento","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[114,1]}}
 {"line":113,"token":3,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[113,4]}}
-{"line":113,"token":4,"word":"sessanta","lemma":"sessanta","pos":"numeral","number":"sg.","dep":{"rel":"nummod","head":[114,1]}}
-{"line":113,"token":5,"word":"sei","lemma":"sei","pos":"numeral","number":"sg.","dep":{"rel":"conj","head":[113,4]},"np":[{"start":1,"end":5,"order":0}]}
+{"line":113,"token":4,"word":"sessanta","lemma":"sessanta","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[114,1]}}
+{"line":113,"token":5,"word":"sei","lemma":"sei","pos":"numeral","number":"pl.","dep":{"rel":"conj","head":[113,4]},"np":[{"start":1,"end":5,"order":0}]}
 {"line":114,"token":1,"word":"anni","lemma":"anno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[114,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":114,"token":2,"word":"compié","lemma":"compiere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[114,1]},{"role":"obl:oltre","target":[112,5]}]}
 {"line":114,"token":3,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[114,8]}}

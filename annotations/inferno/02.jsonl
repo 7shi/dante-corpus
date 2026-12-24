@@ -170,7 +170,7 @@
 {"line":23,"token":4,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[23,5]},"entities":[{"end":[23,6],"type":"periphrasis","category":"PLACE","canonical":"Roma","order":0}]}
 {"line":23,"token":5,"word":"loco","lemma":"luogo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[23,2]},"np":[{"start":4,"end":6,"order":0}]}
 {"line":23,"token":6,"word":"santo","lemma":"santo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[23,5]}}
-{"line":24,"token":1,"word":"u'","lemma":"ove","pos":"adverb","number":"sg.","note":"elision","dep":{"rel":"obl","head":[24,2]},"checkpoint":true}
+{"line":24,"token":1,"word":"u'","lemma":"ove","pos":"adverb","note":"elision","dep":{"rel":"obl","head":[24,2]},"checkpoint":true}
 {"line":24,"token":2,"word":"siede","lemma":"sedere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[23,5]},"predicate":[{"role":"subj","target":[24,4]},{"role":"obl","target":[24,1]}]}
 {"line":24,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[24,4]}}
 {"line":24,"token":4,"word":"successor","lemma":"successore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[24,2]},"np":[{"start":3,"end":7,"order":0}],"entities":[{"end":[24,7],"type":"periphrasis","category":"PERSON","canonical":"Papa","order":0}]}

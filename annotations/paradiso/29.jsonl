@@ -244,7 +244,7 @@
 {"line":36,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[36,8]}}
 {"line":36,"token":8,"word":"divima","lemma":"divimare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[36,2]},"predicate":[{"role":"subj","target":[36,3]}]}
 {"line":37,"token":1,"word":"Ieronimo","lemma":"Ieronimo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[37,3]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[37,1],"type":"proper","category":"PERSON","canonical":"San Girolamo","order":0}],"checkpoint":true}
-{"line":37,"token":2,"word":"vi","lemma":"vi","pos":"pronoun","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[37,3]}}
+{"line":37,"token":2,"word":"vi","lemma":"vi","pos":"pronoun","number":"pl.","person":"2","case":["dative"],"dep":{"rel":"iobj","head":[37,3]}}
 {"line":37,"token":3,"word":"scrisse","lemma":"scrivere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[37,1]},{"role":"obj","target":[37,5]},{"role":"iobj","target":[37,2]}]}
 {"line":37,"token":4,"word":"lungo","lemma":"lungo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[37,5]}}
 {"line":37,"token":5,"word":"tratto","lemma":"tratto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[37,3]},"np":[{"start":4,"end":5,"order":1}]}

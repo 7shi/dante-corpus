@@ -749,7 +749,7 @@
 {"line":107,"token":7,"word":"prope","lemma":"prope","pos":"adjective","number":"sg.","note":"Latinism","dep":{"rel":"acl:relcl","head":[106,3]}}
 {"line":108,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[108,2]},"checkpoint":true}
 {"line":108,"token":2,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[107,7]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":108,"token":3,"word":"che","lemma":"che","pos":"conjunction","number":"sg.","dep":{"rel":"case","head":[108,4]}}
+{"line":108,"token":3,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"case","head":[108,4]}}
 {"line":108,"token":4,"word":"tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope, RELCL_HEAD","dep":{"rel":"obl","head":[107,7]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":108,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[108,7]}}
 {"line":108,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[108,7]}}

@@ -976,7 +976,7 @@
 {"line":135,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","case":["accusative"],"dep":{"rel":"obj","head":[135,8]}}
 {"line":135,"token":7,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[135,8]}}
 {"line":135,"token":8,"word":"faci","lemma":"fare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[135,5]},"predicate":[{"role":"subj","target":[135,7]},{"role":"obj","target":[135,6]}]}
-{"line":136,"token":1,"word":"Letè","lemma":"Lete","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[136,2]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[136,1],"type":"proper","category":"PLACE","canonical":"Lete","order":0}],"checkpoint":true}
+{"line":136,"token":1,"word":"Letè","lemma":"Lete","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[136,2]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[136,1],"type":"proper","category":"PLACE","canonical":"Lete","order":0}],"checkpoint":true}
 {"line":136,"token":2,"word":"vedrai","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"future","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[136,1]},{"role":"obl","target":[136,4]}]}
 {"line":136,"token":3,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[136,4]}}
 {"line":136,"token":4,"word":"fuor","lemma":"fuori","pos":"adverb","note":"apocope","dep":{"rel":"obl","head":[136,2]}}

@@ -675,7 +675,7 @@
 {"line":93,"token":3,"word":"fare","lemma":"fare","pos":"verb","mood":"infinitive","dep":{"rel":"acl:relcl","head":[92,8]},"predicate":[{"role":"subj","target":[93,1]},{"role":"obj","target":[93,6]},{"role":"attr","target":[93,8]}]}
 {"line":93,"token":4,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[93,6]}}
 {"line":93,"token":5,"word":"suoi","lemma":"suo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[93,6]}}
-{"line":93,"token":6,"word":"cinti","lemma":"cinta","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[93,3]},"np":[{"start":4,"end":8,"order":0},{"start":5,"end":8,"order":1},{"start":6,"end":8,"order":2},{"start":6,"end":6,"order":3}]}
+{"line":93,"token":6,"word":"cinti","lemma":"cinto","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[93,3]},"np":[{"start":4,"end":8,"order":0},{"start":5,"end":8,"order":1},{"start":6,"end":8,"order":2},{"start":6,"end":6,"order":3}]}
 {"line":93,"token":7,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[93,8]}}
 {"line":93,"token":8,"word":"macri","lemma":"magro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"xcomp","head":[93,3]}}
 {"line":94,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"advmod","head":[96,3]},"checkpoint":true}

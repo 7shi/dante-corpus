@@ -291,7 +291,7 @@
 {"line":40,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[40,6]}}
 {"line":40,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[40,3]}}
 {"line":40,"token":3,"word":"idre","lemma":"idra","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[40,6]},"np":[{"start":3,"end":4,"order":0}]}
-{"line":40,"token":4,"word":"verdissime","lemma":"verdissimo","pos":"adjective","gender":"f.","number":"pl.","note":"superlative","dep":{"rel":"amod","head":[40,3]}}
+{"line":40,"token":4,"word":"verdissime","lemma":"verde","pos":"adjective","gender":"f.","number":"pl.","note":"superlative","dep":{"rel":"amod","head":[40,3]}}
 {"line":40,"token":5,"word":"eran","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"aux:pass","head":[40,6]}}
 {"line":40,"token":6,"word":"cinte","lemma":"cingere","pos":"verb","gender":"f.","number":"pl.","tense":"past","mood":"participle","note":"past participle","dep":{"rel":"acl:relcl","head":[38,2]},"predicate":[{"role":"subj","target":[39,1]},{"role":"obl:con","target":[40,3]}]}
 {"line":41,"token":1,"word":"serpentelli","lemma":"serpentello","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[41,4]},"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}]}
@@ -699,7 +699,7 @@
 {"line":97,"token":2,"word":"giova","lemma":"giovare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[97,6]},{"role":"obj","target":[97,1]},{"role":"obl:in","target":[97,5]}]}
 {"line":97,"token":3,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[97,5]}}
 {"line":97,"token":4,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[97,5]}}
-{"line":97,"token":5,"word":"fata","lemma":"fata","pos":"noun","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"obl","head":[97,2]},"np":[{"start":4,"end":5,"order":0}]}
+{"line":97,"token":5,"word":"fata","lemma":"fato","pos":"noun","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"obl","head":[97,2]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":97,"token":6,"word":"dar","lemma":"dare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"csubj","head":[97,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[97,8]}]}
 {"line":97,"token":7,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[97,8]}}
 {"line":97,"token":8,"word":"cozzo","lemma":"cozzo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[97,6]},"np":[{"start":8,"end":8,"order":1}]}
@@ -742,7 +742,7 @@
 {"line":102,"token":6,"word":"stringa","lemma":"stringere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[102,2]},"predicate":[{"role":"subj","target":[102,5]},{"role":"obj","target":[102,3]}]}
 {"line":102,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[102,8]}}
 {"line":102,"token":8,"word":"morda","lemma":"mordere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[102,6]},"predicate":[{"role":"subj","target":[102,5]}]}
-{"line":103,"token":1,"word":"che","lemma":"che","pos":"conjunction","number":"sg.","dep":{"rel":"case","head":[103,2]}}
+{"line":103,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"case","head":[103,2]}}
 {"line":103,"token":2,"word":"quella","lemma":"quello","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nmod","head":[102,5]},"np":[{"start":2,"end":8,"order":0}]}
 {"line":103,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[103,4]}}
 {"line":103,"token":4,"word":"colui","lemma":"colui","pos":"pronoun","gender":"m.","number":"sg.","case":["genitive"],"dep":{"rel":"nmod","head":[103,2]},"np":[{"start":4,"end":8,"order":1}]}

@@ -84,7 +84,7 @@
 {"line":11,"token":7,"word":"esso","lemma":"esso","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[11,5]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":12,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[12,8]}}
 {"line":12,"token":2,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[12,3]}}
-{"line":12,"token":3,"word":"cantar","lemma":"canto","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[12,8]},"np":[{"start":3,"end":5,"order":0}]}
+{"line":12,"token":3,"word":"cantar","lemma":"cantare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[12,8]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":12,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[12,5]}}
 {"line":12,"token":5,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"nmod","head":[12,3]}}
 {"line":12,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[12,8]}}

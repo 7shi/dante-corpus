@@ -162,7 +162,7 @@
 {"line":24,"token":3,"word":"convien","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[23,8]},"predicate":[{"role":"subj","target":[24,2]}]}
 {"line":24,"token":4,"word":"sanza","lemma":"senza","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[24,5]}}
 {"line":24,"token":5,"word":"costrutto","lemma":"costrutto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[24,2]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":25,"token":1,"word":"Quale","lemma":"quale","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"advmod","head":[26,2]}}
+{"line":25,"token":1,"word":"Quale","lemma":"quale","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advmod","head":[26,2]}}
 {"line":25,"token":2,"word":"ne'","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[25,3]}}
 {"line":25,"token":3,"word":"plenilunïi","lemma":"plenilunio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[26,2]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":25,"token":4,"word":"sereni","lemma":"sereno","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[25,3]}}

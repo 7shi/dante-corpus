@@ -393,7 +393,7 @@
 {"line":57,"token":6,"word":"altra","lemma":"altro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[57,7]}}
 {"line":57,"token":7,"word":"stella","lemma":"stella","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[57,1]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":58,"token":1,"word":"men","lemma":"meno","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[59,2]}}
-{"line":58,"token":2,"word":"che","lemma":"che","pos":"conjunction","number":"pl.","dep":{"rel":"case","head":[58,4]}}
+{"line":58,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"case","head":[58,4]}}
 {"line":58,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[58,4]}}
 {"line":58,"token":4,"word":"rose","lemma":"rosa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[58,1]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":58,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[58,6]}}

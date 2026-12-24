@@ -95,7 +95,7 @@
 {"line":14,"token":5,"word":"fortezze","lemma":"fortezza","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[15,6]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":14,"token":6,"word":"da'","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[14,8]}}
 {"line":14,"token":7,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","note":"apocope","case":["genitive"],"dep":{"rel":"det:poss","head":[14,8]}}
-{"line":14,"token":8,"word":"sogli","lemma":"soglia","pos":"noun","gender":"f.","number":"pl.","note":"apocope","dep":{"rel":"obl","head":[15,6]},"np":[{"start":7,"end":8,"order":1}]}
+{"line":14,"token":8,"word":"sogli","lemma":"soglio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[15,6]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":15,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[15,3]}}
 {"line":15,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[15,3]}}
 {"line":15,"token":3,"word":"ripa","lemma":"ripa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[15,6]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1}]}

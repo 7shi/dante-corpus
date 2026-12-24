@@ -260,10 +260,10 @@
 {"line":37,"token":1,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[37,3]},"checkpoint":true}
 {"line":37,"token":2,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[37,3]}}
 {"line":37,"token":3,"word":"Leon","lemma":"leone","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[38,4]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}],"entities":[{"end":[37,3],"type":"proper","category":"ASTRONOMY","canonical":"Leone (costellazione)","order":0}]}
-{"line":37,"token":4,"word":"cinquecento","lemma":"cinquecento","pos":"numeral","number":"sg.","dep":{"rel":"nummod","head":[38,3]},"np":[{"start":4,"end":4,"order":3}]}
-{"line":37,"token":5,"word":"cinquanta","lemma":"cinquanta","pos":"numeral","number":"sg.","dep":{"rel":"nummod","head":[38,3]},"np":[{"start":4,"end":5,"order":2},{"start":5,"end":5,"order":4}]}
+{"line":37,"token":4,"word":"cinquecento","lemma":"cinquecento","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[38,3]},"np":[{"start":4,"end":4,"order":3}]}
+{"line":37,"token":5,"word":"cinquanta","lemma":"cinquanta","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[38,3]},"np":[{"start":4,"end":5,"order":2},{"start":5,"end":5,"order":4}]}
 {"line":38,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[38,2]}}
-{"line":38,"token":2,"word":"trenta","lemma":"trenta","pos":"numeral","number":"sg.","dep":{"rel":"nummod","head":[38,3]},"np":[{"start":2,"end":2,"order":1}]}
+{"line":38,"token":2,"word":"trenta","lemma":"trenta","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[38,3]},"np":[{"start":2,"end":2,"order":1}]}
 {"line":38,"token":3,"word":"fiate","lemma":"fiata","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[38,4]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":2}]}
 {"line":38,"token":4,"word":"venne","lemma":"venire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[34,1]},"predicate":[{"role":"subj","target":[38,6]},{"role":"xcomp","target":[39,2]},{"role":"obl:da","target":[34,4]},{"role":"obl:a","target":[37,3]},{"role":"obl","target":[38,3]}]}
 {"line":38,"token":5,"word":"questo","lemma":"questo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[38,6]}}
@@ -555,7 +555,7 @@
 {"line":79,"token":4,"word":"tutte","lemma":"tutto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[79,3]}}
 {"line":79,"token":5,"word":"hanno","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[79,3]},{"role":"obj","target":[79,7]}]}
 {"line":79,"token":6,"word":"lor","lemma":"loro","pos":"adjective","number":"pl.","note":"apocope","dep":{"rel":"det:poss","head":[79,7]}}
-{"line":79,"token":7,"word":"morte","lemma":"morte","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[79,5]},"np":[{"start":6,"end":7,"order":1}]}
+{"line":79,"token":7,"word":"morte","lemma":"morte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[79,5]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":80,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[80,2]}}
 {"line":80,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"advcl","head":[79,5]},"predicate":[{"role":"subj","target":[80,3]}]}
 {"line":80,"token":3,"word":"voi","lemma":"voi","pos":"pronoun","number":"pl.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[80,2]},"np":[{"start":3,"end":3,"order":0}]}
@@ -858,7 +858,7 @@
 {"line":122,"token":1,"word":"disceso","lemma":"discendere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[121,4]},{"role":"obl:in","target":[121,6]},{"role":"obl:da","target":[122,4]}],"checkpoint":true}
 {"line":122,"token":2,"word":"giù","lemma":"giù","pos":"adverb","dep":{"rel":"advmod","head":[122,1]}}
 {"line":122,"token":3,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[122,4]}}
-{"line":122,"token":4,"word":"Fiesole","lemma":"Fiesole","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[122,1]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[122,4],"type":"proper","category":"PLACE","canonical":"Fiesole","order":0}]}
+{"line":122,"token":4,"word":"Fiesole","lemma":"Fiesole","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[122,1]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[122,4],"type":"proper","category":"PLACE","canonical":"Fiesole","order":0}]}
 {"line":122,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[123,2]}}
 {"line":122,"token":6,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[123,2]}}
 {"line":122,"token":7,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"cop","head":[123,2]},"predicate":[{"role":"subj","target":[123,3]},{"role":"attr","target":[123,2]}]}

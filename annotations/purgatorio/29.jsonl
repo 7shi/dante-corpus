@@ -120,7 +120,7 @@
 {"line":19,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"advmod","head":[21,4]},"checkpoint":true}
 {"line":19,"token":2,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[19,7]}}
 {"line":19,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[19,4]}}
-{"line":19,"token":4,"word":"balenar","lemma":"baleno","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[19,7]},"np":[{"start":3,"end":4,"order":0}]}
+{"line":19,"token":4,"word":"balenar","lemma":"balenare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[19,7]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":19,"token":5,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[19,6]}}
 {"line":19,"token":6,"word":"vien","lemma":"venire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[19,7]},"predicate":[{"role":"subj","target":[19,4]}]}
 {"line":19,"token":7,"word":"resta","lemma":"restare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[21,4]},"predicate":[{"role":"subj","target":[19,4]}]}
@@ -836,7 +836,7 @@
 {"line":120,"token":3,"word":"Giove","lemma":"Giove","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[120,5]},"np":[{"start":3,"end":5,"order":0},{"start":3,"end":3,"order":1}],"entities":[{"end":[120,3],"type":"proper","category":"DEITY","canonical":"Giove","order":0}]}
 {"line":120,"token":4,"word":"arcanamente","lemma":"arcanamente","pos":"adverb","dep":{"rel":"advmod","head":[120,5]}}
 {"line":120,"token":5,"word":"giusto","lemma":"giusto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[118,7]}}
-{"line":121,"token":1,"word":"Tre","lemma":"tre","pos":"numeral","number":"sg.","dep":{"rel":"nummod","head":[121,2]},"checkpoint":true}
+{"line":121,"token":1,"word":"Tre","lemma":"tre","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[121,2]},"checkpoint":true}
 {"line":121,"token":2,"word":"donne","lemma":"donna","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[122,1]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":121,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[121,4]}}
 {"line":121,"token":4,"word":"giro","lemma":"giro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[122,1]},"np":[{"start":4,"end":8,"order":1},{"start":4,"end":4,"order":2}]}

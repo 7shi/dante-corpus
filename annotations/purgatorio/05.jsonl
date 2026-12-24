@@ -945,8 +945,8 @@
 {"line":126,"token":9,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[126,10]}}
 {"line":126,"token":10,"word":"croce","lemma":"croce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[126,5]},"np":[{"start":9,"end":10,"order":3}]}
 {"line":127,"token":1,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[127,3]}}
-{"line":127,"token":2,"word":"i'","lemma":"io","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[127,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":127,"token":3,"word":"fe'","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[126,10]},"predicate":[{"role":"subj","target":[127,2]},{"role":"obj","target":[127,1]},{"role":"obl:di","target":[127,5]}]}
+{"line":127,"token":2,"word":"i'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[127,3]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":127,"token":3,"word":"fe'","lemma":"fare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[126,10]},"predicate":[{"role":"subj","target":[127,2]},{"role":"obj","target":[127,1]},{"role":"obl:di","target":[127,5]}]}
 {"line":127,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[127,5]}}
 {"line":127,"token":5,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[127,3]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":127,"token":6,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[127,10]}}

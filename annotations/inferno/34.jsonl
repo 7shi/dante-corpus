@@ -77,7 +77,7 @@
 {"line":11,"token":6,"word":"eran","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[11,7]},"predicate":[{"role":"subj","target":[11,4]},{"role":"attr","target":[11,7]},{"role":"obl","target":[11,2]}]}
 {"line":11,"token":7,"word":"coperte","lemma":"coperto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"advcl","head":[11,1]}}
 {"line":12,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[12,2]}}
-{"line":12,"token":2,"word":"trasparien","lemma":"trasparente","pos":"adjective","gender":"f.","number":"pl.","note":"apocope","dep":{"rel":"conj","head":[11,7]},"predicate":[{"role":"subj","target":[11,4]},{"role":"obl:come","target":[12,4]}]}
+{"line":12,"token":2,"word":"trasparien","lemma":"trasparire","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[11,7]},"predicate":[{"role":"subj","target":[11,4]},{"role":"obl:come","target":[12,4]}]}
 {"line":12,"token":3,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[12,4]}}
 {"line":12,"token":4,"word":"festuca","lemma":"festuca","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[12,2]},"np":[{"start":4,"end":6,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":12,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[12,6]}}
@@ -88,7 +88,7 @@
 {"line":13,"token":4,"word":"giacere","lemma":"giacere","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[13,2]},"predicate":[{"role":"","target":[0,0]}]}
 {"line":13,"token":5,"word":"altre","lemma":"altro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[13,6]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":13,"token":6,"word":"stanno","lemma":"stare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[13,2]},"predicate":[{"role":"subj","target":[13,5]},{"role":"attr","target":[13,7]}]}
-{"line":13,"token":7,"word":"erte","lemma":"eretto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"xcomp","head":[13,6]}}
+{"line":13,"token":7,"word":"erte","lemma":"erto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"xcomp","head":[13,6]}}
 {"line":14,"token":1,"word":"quella","lemma":"quello","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"appos","head":[13,5]},"np":[{"start":1,"end":3,"order":0}]}
 {"line":14,"token":2,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[14,3]}}
 {"line":14,"token":3,"word":"capo","lemma":"capo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[14,1]},"np":[{"start":3,"end":3,"order":1}]}
@@ -561,8 +561,8 @@
 {"line":77,"token":6,"word":"sul","lemma":"su+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"fixed","head":[77,5]}}
 {"line":77,"token":7,"word":"grosso","lemma":"grosso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[77,2]},"np":[{"start":7,"end":10,"order":1}]}
 {"line":77,"token":8,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[77,10]}}
-{"line":77,"token":9,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[77,10]}}
-{"line":77,"token":10,"word":"anche","lemma":"anca","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[77,7]},"np":[{"start":9,"end":10,"order":2}]}
+{"line":77,"token":9,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[77,10]}}
+{"line":77,"token":10,"word":"anche","lemma":"anca","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[77,7]},"np":[{"start":9,"end":10,"order":2}]}
 {"line":78,"token":1,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[78,2]}}
 {"line":78,"token":2,"word":"duca","lemma":"duca","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[79,1]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":78,"token":3,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[78,4]}}

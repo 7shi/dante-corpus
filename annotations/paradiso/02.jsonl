@@ -603,7 +603,7 @@
 {"line":88,"token":7,"word":"rifonde","lemma":"rifondere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[86,2]},"predicate":[{"role":"subj","target":[88,5]}]}
 {"line":89,"token":1,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[89,4]}}
 {"line":89,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[89,4]}}
-{"line":89,"token":3,"word":"color","lemma":"colui","pos":"pronoun","gender":"m.","number":"sg.","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[89,4]},"np":[{"start":3,"end":3,"order":0}]}
+{"line":89,"token":3,"word":"color","lemma":"colore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[89,4]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":89,"token":4,"word":"torna","lemma":"tornare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[88,7]},"predicate":[{"role":"subj","target":[89,3]},{"role":"obl:per","target":[89,6]}]}
 {"line":89,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[89,6]}}
 {"line":89,"token":6,"word":"vetro","lemma":"vetro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[89,4]},"np":[{"start":6,"end":6,"order":1}]}

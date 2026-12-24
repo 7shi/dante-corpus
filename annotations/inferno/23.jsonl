@@ -313,7 +313,7 @@
 {"line":41,"token":8,"word":"cura","lemma":"cura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[41,1]},"np":[{"start":2,"end":8,"order":0}]}
 {"line":42,"token":1,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[41,1]}}
 {"line":42,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[42,6]}}
-{"line":42,"token":3,"word":"solo","lemma":"solo","pos":"adjective","number":"sg.","dep":{"rel":"amod","head":[42,5]}}
+{"line":42,"token":3,"word":"solo","lemma":"solo","pos":"adverb","dep":{"rel":"advmod","head":[42,5]}}
 {"line":42,"token":4,"word":"una","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[42,5]}}
 {"line":42,"token":5,"word":"camiscia","lemma":"camicia","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[42,6]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":42,"token":6,"word":"vesta","lemma":"vestire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[42,1]},"predicate":[{"role":"subj","target":[40,1]},{"role":"obj","target":[42,5]}]}

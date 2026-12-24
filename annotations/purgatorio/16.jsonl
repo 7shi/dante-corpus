@@ -15,7 +15,7 @@
 {"line":3,"token":2,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[3,6]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":3,"token":3,"word":"può","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[3,2]}}
 {"line":3,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[3,5]}}
-{"line":3,"token":5,"word":"nuvol","lemma":"nuvola","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[3,6]},"np":[{"start":5,"end":5,"order":0}]}
+{"line":3,"token":5,"word":"nuvol","lemma":"nuvola","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[3,6]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":3,"token":6,"word":"tenebrata","lemma":"tenebrato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[1,6]}}
 {"line":4,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[4,2]}}
 {"line":4,"token":2,"word":"fece","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[1,1]},{"role":"obj","target":[4,8]},{"role":"obl:a","target":[4,4]}]}

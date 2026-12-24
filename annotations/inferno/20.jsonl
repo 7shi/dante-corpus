@@ -253,7 +253,7 @@
 {"line":36,"token":5,"word":"ciascheduno","lemma":"ciascheduno","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[36,6]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":36,"token":6,"word":"afferra","lemma":"afferrare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[36,3]},"predicate":[{"role":"subj","target":[36,5]},{"role":"obj","target":[36,4]}]}
 {"line":37,"token":1,"word":"Mira","lemma":"mirare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[37,4]}],"checkpoint":true}
-{"line":37,"token":2,"word":"c'","lemma":"che","pos":"conjunction","number":"sg.","note":"elision","dep":{"rel":"mark","head":[37,4]}}
+{"line":37,"token":2,"word":"c'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[37,4]}}
 {"line":37,"token":3,"word":"ha","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[37,4]}}
 {"line":37,"token":4,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"ccomp","head":[37,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[37,5]}]}
 {"line":37,"token":5,"word":"petto","lemma":"petto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[37,4]},"np":[{"start":5,"end":8,"order":0},{"start":5,"end":5,"order":1}]}

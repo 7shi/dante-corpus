@@ -769,7 +769,7 @@
 {"line":107,"token":1,"word":"L'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[107,2]},"checkpoint":true}
 {"line":107,"token":2,"word":"altro","lemma":"altro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[107,6]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":107,"token":3,"word":"vedete","lemma":"vedere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[107,6]}]}
-{"line":107,"token":4,"word":"c'","lemma":"che","pos":"conjunction","number":"sg.","person":"3","note":"elision","dep":{"rel":"mark","head":[107,6]}}
+{"line":107,"token":4,"word":"c'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[107,6]}}
 {"line":107,"token":5,"word":"ha","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[107,6]}}
 {"line":107,"token":6,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"ccomp","head":[107,3]},"predicate":[{"role":"subj","target":[107,2]},{"role":"obj","target":[108,6]},{"role":"obl:a","target":[107,9]},{"role":"obl:di","target":[108,4]}]}
 {"line":107,"token":7,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[107,9]}}

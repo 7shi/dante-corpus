@@ -203,7 +203,7 @@
 {"line":28,"token":4,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[28,6]}}
 {"line":28,"token":5,"word":"esto","lemma":"questo","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"det","head":[28,6]}}
 {"line":28,"token":6,"word":"loco","lemma":"luogo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[28,3]},"np":[{"start":5,"end":6,"order":3}]}
-{"line":28,"token":7,"word":"sollo","lemma":"solo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[28,6]}}
+{"line":28,"token":7,"word":"sollo","lemma":"sollo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[28,6]}}
 {"line":29,"token":1,"word":"rende","lemma":"rendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[30,1]},"predicate":[{"role":"subj","target":[28,3]},{"role":"obj","target":[29,4]},{"role":"obl:in","target":[29,3]}]}
 {"line":29,"token":2,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[29,3]}}
 {"line":29,"token":3,"word":"dispetto","lemma":"dispetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[29,1]},"np":[{"start":3,"end":3,"order":0}]}
@@ -505,7 +505,7 @@
 {"line":71,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[71,2]}}
 {"line":71,"token":2,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[70,7]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":71,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[71,4]}}
-{"line":71,"token":4,"word":"poco","lemma":"poco","pos":"adverb","number":"sg.","dep":{"rel":"obl","head":[70,7]},"np":[{"start":4,"end":4,"order":1}]}
+{"line":71,"token":4,"word":"poco","lemma":"poco","pos":"adverb","dep":{"rel":"obl","head":[70,7]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":71,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[71,6]}}
 {"line":71,"token":6,"word":"va","lemma":"andare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[70,7]},"predicate":[{"role":"subj","target":[70,5]},{"role":"obl:con","target":[71,9]}]}
 {"line":71,"token":7,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[71,6]}}

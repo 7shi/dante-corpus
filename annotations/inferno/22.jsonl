@@ -47,7 +47,7 @@
 {"line":8,"token":4,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[8,5]}}
 {"line":8,"token":5,"word":"cenni","lemma":"cenno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[8,2]},"np":[{"start":5,"end":7,"order":1}]}
 {"line":8,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[8,7]}}
-{"line":8,"token":7,"word":"castella","lemma":"castello","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"nmod","head":[8,5]},"np":[{"start":7,"end":7,"order":2}]}
+{"line":8,"token":7,"word":"castella","lemma":"castello","pos":"noun","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"nmod","head":[8,5]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":9,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[9,3]}}
 {"line":9,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[9,3]}}
 {"line":9,"token":3,"word":"cose","lemma":"cosa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[8,2]},"np":[{"start":3,"end":4,"order":0}]}
@@ -1023,7 +1023,7 @@
 {"line":145,"token":3,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[145,4]}}
 {"line":145,"token":4,"word":"altri","lemma":"altro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[146,3]},"np":[{"start":3,"end":5,"order":1},{"start":3,"end":4,"order":2},{"start":4,"end":5,"order":3}]}
 {"line":145,"token":5,"word":"suoi","lemma":"suo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[145,4]},"np":[{"start":5,"end":5,"order":4}]}
-{"line":145,"token":6,"word":"dolente","lemma":"dolente","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[145,4]}}
+{"line":145,"token":6,"word":"dolente","lemma":"dolente","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[145,1]}}
 {"line":146,"token":1,"word":"quattro","lemma":"quattro","pos":"numeral","number":"pl.","dep":{"rel":"obj","head":[146,3]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":146,"token":2,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"nmod","head":[146,1]},"np":[{"start":2,"end":2,"order":1}]}
 {"line":146,"token":3,"word":"fé","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[145,1]},{"role":"obj","target":[146,1]},{"role":"xcomp","target":[146,4]},{"role":"obl:con","target":[145,4]}]}

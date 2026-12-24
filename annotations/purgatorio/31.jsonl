@@ -485,7 +485,7 @@
 {"line":71,"token":3,"word":"o","lemma":"o","pos":"conjunction","dep":{"rel":"cc","head":[71,7]}}
 {"line":71,"token":4,"word":"vero","lemma":"vero","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[71,7]}}
 {"line":71,"token":5,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[71,7]}}
-{"line":71,"token":6,"word":"nostral","lemma":"nostro","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"det:poss","head":[71,7]}}
+{"line":71,"token":6,"word":"nostral","lemma":"nostrale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"det:poss","head":[71,7]}}
 {"line":71,"token":7,"word":"vento","lemma":"vento","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[70,6]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":72,"token":1,"word":"o","lemma":"o","pos":"conjunction","dep":{"rel":"cc","head":[72,4]},"checkpoint":true}
 {"line":72,"token":2,"word":"vero","lemma":"vero","pos":"adjective","dep":{"rel":"advmod","head":[72,4]}}

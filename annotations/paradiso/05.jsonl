@@ -201,10 +201,10 @@
 {"line":29,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[29,5]}}
 {"line":29,"token":4,"word":"questo","lemma":"questo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[29,5]}}
 {"line":29,"token":5,"word":"tesoro","lemma":"tesoro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[29,2]},"np":[{"start":4,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
-{"line":30,"token":1,"word":"tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[29,1]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":30,"token":1,"word":"tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[29,5]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":30,"token":2,"word":"quale","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[30,4]}}
 {"line":30,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[30,4]},"np":[{"start":3,"end":3,"order":1}]}
-{"line":30,"token":4,"word":"dico","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[29,1]},"predicate":[{"role":"subj","target":[30,3]},{"role":"obj","target":[30,2]}]}
+{"line":30,"token":4,"word":"dico","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[29,5]},"predicate":[{"role":"subj","target":[30,3]},{"role":"obj","target":[30,2]}]}
 {"line":30,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[30,6]}}
 {"line":30,"token":6,"word":"fassi","lemma":"fare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","case":["reflexive"],"dep":{"rel":"conj","head":[29,2]},"np":[{"start":6,"end":6,"order":3,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[30,9]}]}
 {"line":30,"token":7,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[30,9]}}
@@ -417,9 +417,9 @@
 {"line":59,"token":7,"word":"sorpresa","lemma":"sorpresa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[59,4]},"np":[{"start":6,"end":7,"order":3}]}
 {"line":60,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[60,3]}}
 {"line":60,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[60,3]}}
-{"line":60,"token":3,"word":"quattro","lemma":"quattro","pos":"numeral","number":"sg.","dep":{"rel":"obl","head":[60,8]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":60,"token":3,"word":"quattro","lemma":"quattro","pos":"numeral","number":"pl.","dep":{"rel":"obl","head":[60,8]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":60,"token":4,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[60,5]}}
-{"line":60,"token":5,"word":"sei","lemma":"sei","pos":"numeral","number":"sg.","dep":{"rel":"nmod","head":[60,3]},"np":[{"start":5,"end":5,"order":1}]}
+{"line":60,"token":5,"word":"sei","lemma":"sei","pos":"numeral","number":"pl.","dep":{"rel":"nmod","head":[60,3]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":60,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[60,8]}}
 {"line":60,"token":7,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux:pass","head":[60,8]}}
 {"line":60,"token":8,"word":"raccolta","lemma":"raccogliere","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[58,4]},"predicate":[{"role":"subj","target":[59,3]},{"role":"obl:come","target":[60,3]}]}

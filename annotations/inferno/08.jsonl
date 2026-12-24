@@ -512,7 +512,7 @@
 {"line":70,"token":4,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[71,7]}}
 {"line":70,"token":5,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[70,7]}}
 {"line":70,"token":6,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[70,7]}}
-{"line":70,"token":7,"word":"meschite","lemma":"meschite","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[71,7]},"np":[{"start":5,"end":7,"order":2}]}
+{"line":70,"token":7,"word":"meschite","lemma":"meschita","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[71,7]},"np":[{"start":5,"end":7,"order":2}]}
 {"line":71,"token":1,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[71,7]}}
 {"line":71,"token":2,"word":"entro","lemma":"entro","pos":"adverb","dep":{"rel":"advmod","head":[71,7]}}
 {"line":71,"token":3,"word":"certe","lemma":"certo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[70,7]},"np":[{"start":3,"end":3,"order":0}]}

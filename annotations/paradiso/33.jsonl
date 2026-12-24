@@ -478,7 +478,7 @@
 {"line":71,"token":1,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[72,2]}}
 {"line":71,"token":2,"word":"una","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[71,3]}}
 {"line":71,"token":3,"word":"favilla","lemma":"favilla","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[72,2]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":4,"order":1},{"start":2,"end":3,"order":2},{"start":3,"end":8,"order":3},{"start":3,"end":4,"order":4}]}
-{"line":71,"token":4,"word":"sol","lemma":"solo","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[71,3]}}
+{"line":71,"token":4,"word":"sol","lemma":"solo","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[71,3]}}
 {"line":71,"token":5,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[71,8]}}
 {"line":71,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[71,8]}}
 {"line":71,"token":7,"word":"tua","lemma":"tuo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[71,8]}}
@@ -949,7 +949,7 @@
 {"line":137,"token":3,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"mark","head":[137,5]}}
 {"line":137,"token":4,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[137,5]}}
 {"line":137,"token":5,"word":"convenne","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[137,1]},"predicate":[{"role":"subj","target":[138,2]},{"role":"obl:a","target":[138,4]}]}
-{"line":138,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[138,2]}}
+{"line":138,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[138,2]}}
 {"line":138,"token":2,"word":"imago","lemma":"immagine","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[137,5]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":138,"token":3,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[138,4]}}
 {"line":138,"token":4,"word":"cerchio","lemma":"cerchio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[137,5]},"np":[{"start":3,"end":4,"order":1}]}

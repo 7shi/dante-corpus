@@ -395,7 +395,7 @@
 {"line":54,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[54,8]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":54,"token":7,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[54,8]}}
 {"line":54,"token":8,"word":"accorsi","lemma":"accorgersi","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[54,3]},"predicate":[{"role":"subj","target":[54,6]},{"role":"ccomp","target":[55,6]}]}
-{"line":55,"token":1,"word":"che","lemma":"che","pos":"conjunction","number":"sg.","dep":{"rel":"mark","head":[55,6]}}
+{"line":55,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[55,6]}}
 {"line":55,"token":2,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[55,3]}}
 {"line":55,"token":3,"word":"collo","lemma":"collo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[55,6]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":55,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[55,5]}}
@@ -632,7 +632,7 @@
 {"line":86,"token":9,"word":"smorte","lemma":"smorto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[86,8]}}
 {"line":87,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[87,2]}}
 {"line":87,"token":2,"word":"triema","lemma":"tremare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[85,3]},"predicate":[{"role":"subj","target":[85,4]}]}
-{"line":87,"token":3,"word":"tutto","lemma":"tutto","pos":"adverb","number":"sg.","dep":{"rel":"advmod","head":[87,2]}}
+{"line":87,"token":3,"word":"tutto","lemma":"tutto","pos":"adverb","dep":{"rel":"advmod","head":[87,2]}}
 {"line":87,"token":4,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[87,2]}}
 {"line":87,"token":5,"word":"guardando","lemma":"guardare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[87,2]},"predicate":[{"role":"obj","target":[87,7]}]}
 {"line":87,"token":6,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[87,7]}}
@@ -958,7 +958,7 @@
 {"line":130,"token":5,"word":"move","lemma":"muovere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[130,1]},"predicate":[{"role":"subj","target":[127,3]}]}
 {"line":130,"token":6,"word":"isnello","lemma":"snello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[130,5]}}
 {"line":131,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[131,3]}}
-{"line":131,"token":2,"word":"cento","lemma":"cento","pos":"numeral","gender":"m.","number":"sg.","dep":{"rel":"nummod","head":[131,3]}}
+{"line":131,"token":2,"word":"cento","lemma":"cento","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[131,3]}}
 {"line":131,"token":3,"word":"rote","lemma":"ruota","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[131,8]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":131,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[131,8]}}
 {"line":131,"token":5,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[131,6]}}

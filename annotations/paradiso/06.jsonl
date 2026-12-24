@@ -19,9 +19,9 @@
 {"line":3,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","case":["accusative"],"dep":{"rel":"obj","head":[3,7]}}
 {"line":3,"token":6,"word":"Lavina","lemma":"Lavinia","pos":"proper noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[3,7]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[3,6],"type":"proper","category":"PERSON","canonical":"Lavinia","order":0}]}
 {"line":3,"token":7,"word":"tolse","lemma":"togliere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[3,4]},"predicate":[{"role":"subj","target":[3,6]},{"role":"obj","target":[3,5]}]}
-{"line":4,"token":1,"word":"cento","lemma":"cento","pos":"numeral","number":"sg.","dep":{"rel":"nummod","head":[4,4]},"np":[{"start":1,"end":1,"order":1}],"checkpoint":true}
+{"line":4,"token":1,"word":"cento","lemma":"cento","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[4,4]},"np":[{"start":1,"end":1,"order":1}],"checkpoint":true}
 {"line":4,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[4,3]}}
-{"line":4,"token":3,"word":"cent'","lemma":"cento","pos":"numeral","number":"sg.","note":"apocope","dep":{"rel":"nummod","head":[4,4]}}
+{"line":4,"token":3,"word":"cent'","lemma":"cento","pos":"numeral","number":"pl.","note":"apocope","dep":{"rel":"nummod","head":[4,4]}}
 {"line":4,"token":4,"word":"anni","lemma":"anno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[5,7]},"np":[{"start":1,"end":4,"order":0},{"start":3,"end":4,"order":2},{"start":4,"end":4,"order":3}]}
 {"line":4,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[4,6]}}
 {"line":4,"token":6,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"nummod","head":[4,4]}}

@@ -552,7 +552,7 @@
 {"line":78,"token":4,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[78,7]},"np":[{"start":4,"end":7,"order":0}]}
 {"line":78,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[78,6]}}
 {"line":78,"token":6,"word":"mille","lemma":"mille","pos":"numeral","dep":{"rel":"nummod","head":[78,7]}}
-{"line":78,"token":7,"word":"milia","lemma":"mille","pos":"noun","gender":"n.","number":"pl.","note":"archaic","dep":{"rel":"obl","head":[78,2]},"np":[{"start":6,"end":7,"order":1}]}
+{"line":78,"token":7,"word":"milia","lemma":"mille","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"obl","head":[78,2]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":79,"token":1,"word":"onde","lemma":"onde","pos":"conjunction","dep":{"rel":"advmod","head":[79,5]}}
 {"line":79,"token":2,"word":"mei","lemma":"meglio","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[79,5]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":79,"token":3,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[79,4]}}

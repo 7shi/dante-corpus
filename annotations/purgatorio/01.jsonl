@@ -49,7 +49,7 @@
 {"line":8,"token":3,"word":"Muse","lemma":"musa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"vocative","head":[7,6]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[8,3],"type":"proper","category":"DEITY","canonical":"Muse","order":0}]}
 {"line":8,"token":4,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[8,6]}}
 {"line":8,"token":5,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[8,6]}}
-{"line":8,"token":6,"word":"vostro","lemma":"vostro","pos":"adjective","gender":"m.","number":"pl.","note":"possessive","dep":{"rel":"advcl","head":[7,6]},"np":[{"start":6,"end":6,"order":1}]}
+{"line":8,"token":6,"word":"vostro","lemma":"vostro","pos":"adjective","gender":"m.","number":"sg.","note":"possessive","dep":{"rel":"advcl","head":[7,6]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":8,"token":7,"word":"sono","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"cop","head":[8,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[8,6]}]}
 {"line":9,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[9,5]},"checkpoint":true}
 {"line":9,"token":2,"word":"qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[9,5]}}
@@ -442,7 +442,7 @@
 {"line":62,"token":7,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[61,6]},"predicate":[{"role":"subj","target":[62,9]},{"role":"obl","target":[62,6]}]}
 {"line":62,"token":8,"word":"altra","lemma":"altro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[62,9]}}
 {"line":62,"token":9,"word":"via","lemma":"via","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[62,7]},"np":[{"start":8,"end":9,"order":1}]}
-{"line":63,"token":1,"word":"che","lemma":"che","pos":"conjunction","gender":"f.","number":"sg.","dep":{"rel":"case","head":[63,2]}}
+{"line":63,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"case","head":[63,2]}}
 {"line":63,"token":2,"word":"questa","lemma":"questo","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nmod","head":[62,9]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":63,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[63,5]}}
 {"line":63,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[63,5]}}

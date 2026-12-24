@@ -31,7 +31,7 @@
 {"line":5,"token":1,"word":"luoghi","lemma":"luogo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[4,7]},"np":[{"start":1,"end":6,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":5,"token":2,"word":"spediti","lemma":"spedito","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[5,1]}}
 {"line":5,"token":3,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[4,7]}}
-{"line":5,"token":4,"word":"lungo","lemma":"lungo","pos":"preposition","number":"sg.","dep":{"rel":"case","head":[5,6]}}
+{"line":5,"token":4,"word":"lungo","lemma":"lungo","pos":"preposition","dep":{"rel":"case","head":[5,6]}}
 {"line":5,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[5,6]}}
 {"line":5,"token":6,"word":"roccia","lemma":"roccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[4,7]},"np":[{"start":5,"end":6,"order":2}]}
 {"line":6,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[6,3]}}

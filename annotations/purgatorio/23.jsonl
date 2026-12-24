@@ -185,7 +185,7 @@
 {"line":27,"token":4,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[27,6]}}
 {"line":27,"token":5,"word":"n'","lemma":"ne","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["ablative"],"dep":{"rel":"obl","head":[27,6]}}
 {"line":27,"token":6,"word":"ebbe","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[27,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[27,7]},{"role":"obl","target":[27,5]}]}
-{"line":27,"token":7,"word":"tema","lemma":"tema","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[27,6]},"np":[{"start":7,"end":7,"order":0}]}
+{"line":27,"token":7,"word":"tema","lemma":"tema","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[27,6]},"np":[{"start":7,"end":7,"order":0}]}
 {"line":28,"token":1,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[28,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":28,"token":2,"word":"dicea","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[28,1]},{"role":"obl:tra","target":[28,4]}]}
 {"line":28,"token":3,"word":"fra","lemma":"fra","pos":"preposition","dep":{"rel":"case","head":[28,4]}}
@@ -208,7 +208,7 @@
 {"line":31,"token":1,"word":"Parean","lemma":"parere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[28,2]},"predicate":[{"role":"subj","target":[31,3]},{"role":"obj","target":[31,4]}]}
 {"line":31,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[31,3]}}
 {"line":31,"token":3,"word":"occhiaie","lemma":"occhiaia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[31,1]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":4,"order":1}]}
-{"line":31,"token":4,"word":"anella","lemma":"anello","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[31,1]},"np":[{"start":4,"end":4,"order":2}]}
+{"line":31,"token":4,"word":"anella","lemma":"anello","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[31,1]},"np":[{"start":4,"end":4,"order":2}]}
 {"line":31,"token":5,"word":"sanza","lemma":"senza","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[31,6]}}
 {"line":31,"token":6,"word":"gemme","lemma":"gemma","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[31,4]},"np":[{"start":6,"end":6,"order":3}]}
 {"line":32,"token":1,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[32,7]},"np":[{"start":1,"end":1,"order":0}]}
@@ -552,7 +552,7 @@
 {"line":77,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[77,7]}}
 {"line":77,"token":6,"word":"miglior","lemma":"migliore","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[77,7]}}
 {"line":77,"token":7,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[77,3]},"np":[{"start":6,"end":7,"order":2}]}
-{"line":78,"token":1,"word":"cinqu'","lemma":"cinque","pos":"numeral","number":"sg.","note":"elision","dep":{"rel":"nummod","head":[78,2]}}
+{"line":78,"token":1,"word":"cinqu'","lemma":"cinque","pos":"numeral","number":"pl.","note":"elision","dep":{"rel":"nummod","head":[78,2]}}
 {"line":78,"token":2,"word":"anni","lemma":"anno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[78,5]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":78,"token":3,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[78,5]}}
 {"line":78,"token":4,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[78,5]}}

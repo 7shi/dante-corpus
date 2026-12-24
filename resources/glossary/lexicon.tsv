@@ -258,7 +258,6 @@ alternare	verb	1	to alternate	verb:change
 altero	adjective	1	haughty, proud	
 altezza	noun	1	height, eminence	
 altezza	noun	2	pride, loftiness	
-altissimo	adjective	1	highest, supreme	
 alto	adjective	1	high, lofty	
 alto	adjective	2	deep, profound	
 alto	adverb	1	loudly, aloud	
@@ -671,6 +670,7 @@ baldanza	noun	1	boldness, audacity
 baldezza	noun	1	boldness, confidence, joy	
 baldo	adjective	1	bold, confident	
 balena	noun	1	whale	
+balenare	noun	1	lightning, flashing	
 balenare	verb	1	to flash, gleam	verb:light
 baleno	noun	1	lightning, flash	
 balestrare	verb	1	to shoot, fling	verb:motion
@@ -1042,6 +1042,7 @@ cerca	noun	1	begging	false_friend:search
 cercare	verb	1	to seek, search	verb:perception
 cerchia	noun	1	circle, ring	
 cerchia	noun	2	circular wall, rampart	
+cerchiare	noun	1	circling round	
 cerchiare	verb	1	to circle, go round, surround	verb:motion
 cerchiato	adjective	1	encircled, surrounded	
 cerchietto	noun	1	small circle	
@@ -1078,7 +1079,6 @@ chiappa	noun	1	rocky ledge	archaic,false_friend:buttock
 chiarezza	noun	1	brightness, clarity	
 chiarire	noun	1	brightness, shining	
 chiarire	verb	1	to enlighten, to make clear	verb:cognition
-chiarissimo	adjective	1	brightest, clearest	
 chiarità	noun	1	brightness, clarity	
 chiaro	adjective	1	bright, luminous	
 chiaro	adjective	2	clear, intelligible	
@@ -1129,7 +1129,6 @@ cinghiare	verb	1	to encircle, encompass	verb:position
 cinghio	noun	1	belt, band, ledge, ring	archaic,realm_term
 cinque	noun	1	five	
 cinquecentesimo	adjective	1	five-hundredth	
-cinta	noun	1	one girded with the cord	
 cinto	adjective	1	girt, encircled, wearing	
 cinto	noun	1	girdle, belt	
 cintola	noun	1	belt, girdle, waist	
@@ -2031,7 +2030,6 @@ entrare	verb	1	to enter, to go in	verb:motion
 entrata	noun	1	entrance, entry	
 entro	adverb	1	inside, within	
 epa	noun	1	belly, paunch	archaic
-epe	noun	1	bowels, entrails	archaic
 epiciclo	noun	1	epicycle	
 equalità	noun	1	equality	latinism
 equivocare	verb	1	to equivocate	verb:speech
@@ -2156,7 +2154,6 @@ fasciare	verb	1	to wrap, bind, encircle	verb:contact
 fasciato	adjective	1	wrapped, swathed, bound	
 fascio	noun	1	bundle, load	
 fastidioso	adjective	1	loathsome, disgusting	false_friend:annoying
-fata	noun	1	the Fates	archaic,false_friend:fairy
 fatale	adjective	1	fated, fatal, destined	
 fatica	noun	1	toil, labour, effort	
 faticoso	adjective	1	wearisome, laborious	
@@ -2185,7 +2182,6 @@ felice	adjective	1	happy, blessed
 felicitare	verb	1	to rejoice	false_friend:congratulate,verb:emotion
 felicità	noun	1	happiness, blessedness	
 felix	adjective	1	blessed, happy	latinism
-felle	noun	1	gall, bitterness	poetic
 fello	adjective	1	cruel, wicked	archaic
 fello	adjective	2	sullen	
 fello	adjective	3	outrageous	
@@ -3492,7 +3488,7 @@ mero	adjective	1	pure, clear, bright	false_friend:mere
 mescere	verb	1	to mix, to serve (a drink)	verb:change
 meschina	noun	1	handmaiden, attendant	archaic,false_friend:petty
 meschino	noun	1	menial, servant	archaic,false_friend:wretched
-meschite	noun	1	mosque	archaic
+meschita	noun	1	mosque	archaic
 mese	noun	1	month	
 messaggero	noun	1	messenger	
 messaggio	noun	1	messenger, envoy	archaic,false_friend:message
@@ -3662,8 +3658,8 @@ muffa	noun	1	mould, mildew
 mugghiare	verb	1	to bellow, roar	verb:sound
 mulino	noun	1	mill	
 mulo	noun	1	mule	
-muna	noun	1	gift, reward	archaic,latinism
 mungere	verb	1	to milk, to wring out, to draw out	verb:possession
+muno	noun	1	gift, reward	archaic,latinism
 muovere	noun	1	movement, motion	
 muovere	verb	1	to move, stir, set in motion	verb:motion
 murare	verb	1	to wall, to build walls	verb:creation
@@ -3802,7 +3798,6 @@ nubere	verb	1	to marry	latinism,verb:social
 nuca	noun	1	nape (of the neck)	
 nudo	adjective	1	naked, bare	
 nullo	adjective	1	no, none	
-nullus	adjective	1	none, no	
 nume	noun	1	divinity, god	latinism,poetic
 numerare	verb	1	to count	verb:cognition
 numero	noun	1	number, quantity	
@@ -4338,7 +4333,7 @@ polmone	noun	1	lung
 polo	noun	1	pole	
 polpa	noun	1	flesh	
 polso	noun	1	pulse	
-poltro	noun	1	untamed (beast), coward	archaic
+poltro	adjective	1	untamed (of a beast), cowardly	archaic
 polvere	noun	1	dust, powder	
 polveroso	adjective	1	dusty	
 pomo	noun	1	fruit	
@@ -5207,7 +5202,6 @@ sanguis	noun	1	blood	latinism
 sanna	noun	1	tusk, fang	
 sannuto	adjective	1	tusked, with tusks	
 sano	adjective	1	healthy, sound, whole	
-santissimo	adjective	1	most holy	
 santo	adjective	1	holy, sacred	
 santo	noun	1	saint	
 sapere	noun	1	knowledge, wisdom	
@@ -5513,7 +5507,6 @@ seta	noun	1	silk
 sete	noun	1	thirst	
 sete	noun	2	(figurative) longing, desire	
 setta	noun	1	sect, party, company	
-sette	noun	1	sect, group	false_friend:seven
 settembre	noun	1	September	
 settentrionale	adjective	1	northern	
 settentrione	noun	1	north	poetic
@@ -6293,7 +6286,6 @@ tripartito	adjective	1	threefold, divided into three
 tripudio	noun	1	dance, festival	archaic,latinism,false_friend:rejoicing
 triste	adjective	1	sad, sorrowful, wretched	
 triste	noun	1	wretched soul, damned soul	
-tristissimo	adjective	1	very sad, most dismal	
 tristizia	noun	1	sorrow, grief, sadness	archaic
 tristo	adjective	1	sad, wretched, gloomy	archaic
 trito	adjective	1	trodden, worn	
@@ -6480,7 +6472,6 @@ velluto	adjective	1	shaggy, hairy	false_friend:velvety
 velo	noun	1	veil, covering	
 velo	noun	2	sail	archaic,false_friend:veil
 veloce	adjective	1	swift, fast	
-velocissimo	adjective	1	very swift, very fast	
 veltro	noun	1	greyhound	
 vena	noun	1	vein	
 vena	noun	2	blood	poetic
@@ -6514,7 +6505,6 @@ verbo	noun	1	word, discourse	archaic,latinism,false_friend:verb
 verbo	noun	2	verb (grammar)	
 verde	adjective	1	green	
 verde	noun	1	greenery, green growth	
-verdissimo	adjective	1	very green	
 verdura	noun	1	greenery, green foliage	false_friend:vegetables
 verga	noun	1	rod, staff	
 verga	noun	2	shoot, scion	
@@ -6553,7 +6543,6 @@ vetro	noun	1	glass
 vetta	noun	1	summit, peak	
 vetusto	adjective	1	ancient, old	latinism
 vexillum	noun	1	banner, standard	latinism
-vi	adverb	1	there	
 via	adverb	1	away, off, onwards	
 via	adverb	2	much, far	archaic,false_friend:away
 via	adverb	3	immediately, at once	archaic,false_friend:away
@@ -6630,7 +6619,6 @@ vivamente	adverb	1	vividly, intensely
 vivanda	noun	1	food, provisions	
 vivere	noun	1	life, way of life	
 vivere	verb	1	to live	verb:being
-vivissimo	adjective	1	most living, most alive	
 vivo	adjective	1	alive, living	
 vivo	adjective	2	bright	
 vivo	noun	1	living person	
