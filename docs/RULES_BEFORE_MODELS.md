@@ -62,7 +62,7 @@ its mood, tense, person, number and gender.
 ### Nominals
 
 Two days later we did the same for [nouns, adjectives, pronouns, articles and
-numerals](NOMINALS.md), 49,270 tokens. `check_nominals.py --reverse` gives:
+numerals](NOMINALS.md), 49,269 tokens. `check_nominals.py --reverse` gives:
 
 | Known in advance | Annotated reading offered | One lemma left | One reading left |
 | --- | ---: | ---: | ---: |

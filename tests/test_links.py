@@ -76,3 +76,26 @@ def test_a_coordination_can_be_taken_up_by_a_plural():
 def test_open_mentions_can_be_limited_to_verses():
     c = canto("inferno", 1)
     assert [str(m) for m in c.open_mentions(51, 52)] == ["51.4:subj", "52.1", "52.2", "52.4"]
+
+
+@pytest.mark.parametrize("canticle, number, predicate, role, target", [
+    ("inferno", 5, (63, 2), "subj", (63, 3)),       # poi è Cleopatràs
+    ("inferno", 31, (64, 5), "subj", (64, 2)),      # tre Frison s'averien dato
+    ("purgatorio", 24, (55, 4), "obj", (55, 9)),    # issa vegg' io il nodo
+    ("paradiso", 29, (124, 3), "obj", (124, 5)),    # ingrassa il porco sant' Antonio
+])
+def test_arguments_once_read_as_appositions(canticle, number, predicate, role, target):
+    pred = next(t for t in canto(canticle, number).skel() if (t.line, t.token) == predicate)
+    assert [(a.line, a.token) for a in pred.args if a.role == role] == [target]
+
+
+@pytest.mark.parametrize("canticle", CANTICLES)
+def test_no_subject_is_lost_on_an_auxiliary(canticle):
+    for number in cantos(canticle):
+        c = canto(canticle, number)
+        edges = {(r.line, r.token): r for rows in c.dep().values() for r in rows}
+        subjects = {(a.line, a.token) for t in c.skel() for a in t.args if a.role == "subj"}
+        for pos, row in edges.items():
+            head = edges.get((row.head_line, row.head_token))
+            if row.deprel.startswith("nsubj") and head and head.deprel.startswith("aux"):
+                assert pos in subjects, (canticle, number, pos)

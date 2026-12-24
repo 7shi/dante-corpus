@@ -18,7 +18,7 @@ entries can describe one edit. Counts from different passes overlap.
 | S | [Skeleton](history/skel/CORRECTIONS.md) | Sections 1–46, including the tables within sections 1–4 |
 | E | [Entities](history/entity/CORRECTIONS.md) | Sections 1–4, expanded below |
 
-The 32 topics cover 234 source entries at the granularity above. A section
+The 32 topics cover 235 source entries at the granularity above. A section
 can contain multiple tables and individual decisions.
 
 Each row groups related corrections. The passage is a starting point
@@ -55,7 +55,7 @@ The links to code below distinguish the two namespaces.
 | Reflexive subjects | M:6,19 C:16 D:23 S:16 | Separate reflexive voice from participants and impersonal si. Reject a subject citation on a reflexive clitic. | Inf. 32:66 | D11 V5 | skel.validate_unit_flags_subject_on_reflexive_clitic |
 | Auxiliary hosts | C:34 D:45 S:40,41 | Follow the auxiliary chain to the lexical predicate. Account for a fused participant even when its host is an auxiliary. | Inf. 23:36 | D9 D10 D12 | skel.derive_unit_d10_reads_a_clitic_fused_onto_an_aux |
 | Argument multiplicity | C:1 D:1,6 S:1,2,24 | Distinguish coordinated objects from multiple independent objects. Check the explicit slot evidence before accepting two roles at one address. | Inf. 3:103 | D7 V3 V4 | skel.dual_role_needs_the_lemma_and_the_annex_to_align |
-| Inversion and agreement | M:15,27,29,30 C:2,3,23,25,26 D:2,14,32,34,36,37,51 P:22,23 S:9,29,31,32 | Check person and number against the whole coordination. Distinguish distributive modifiers, postposed subjects, pro-drop and clausal subjects. | Purg. 22:35 | D13 D14 S1 S4 | skel.s1_refuses_a_subject_that_disagrees_with_the_verb |
+| Inversion and agreement | M:15,27,29,30 C:2,3,23,25,26 D:2,14,32,34,36,37,51,52 P:22,23 S:9,29,31,32 | Check person and number against the whole coordination. Distinguish distributive modifiers, postposed subjects, pro-drop and clausal subjects. | Purg. 22:35 | D13 D14 S1 S4 | skel.s1_refuses_a_subject_that_disagrees_with_the_verb |
 | Comparative and relative scope | C:24,25,27 D:35,36,38 S:30,31,33 | A pronoun’s case can reflect its own clause while the dependency reflects the matrix. Distinguish a compared phrase from a clause. | Inf. 5:107 | D8 N4 | dep.comparative_marker_violations_want_case_on_a_compared_phrase_with_no_verb |
 | Causees and control | M:35 C:28 D:39,44 S:34,39 | In a causative or perception construction check the matrix object before assigning a subject to the infinitive. Test a proposed controller against the actual chain. | Inf. 13:114 | D7 S2 | dep.causee_subject_violations_want_the_causee_as_the_matrix_object |
 | Modals and raising | D:40,45 S:35,40 | Apply the later modal-as-aux convention before interpreting older examples of raising. Locate the shared subject on the surviving predicate. | Inf. 2:85 | D9 S2 | dep.modal_head_violations_want_the_modal_as_aux |

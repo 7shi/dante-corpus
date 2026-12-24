@@ -658,12 +658,12 @@
 {"line":90,"token":6,"word":"meno","lemma":"meno","pos":"adverb","dep":{"rel":"advmod","head":[90,3]}}
 {"line":91,"token":1,"word":"Ahi","lemma":"ahi","pos":"interjection","dep":{"rel":"discourse","head":[94,1]}}
 {"line":91,"token":2,"word":"gente","lemma":"gente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[94,1]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":2,"order":1}]}
-{"line":91,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[91,4]}}
+{"line":91,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[91,6]}}
 {"line":91,"token":4,"word":"dovresti","lemma":"dovere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"conditional","dep":{"rel":"aux","head":[91,6]}}
-{"line":91,"token":5,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"cop","head":[91,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[91,6]}]}
+{"line":91,"token":5,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"cop","head":[91,6]},"predicate":[{"role":"subj","target":[91,3]},{"role":"attr","target":[91,6]}]}
 {"line":91,"token":6,"word":"devota","lemma":"devoto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"acl:relcl","head":[91,2]}}
 {"line":92,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[92,2]},"checkpoint":true}
-{"line":92,"token":2,"word":"lasciar","lemma":"lasciare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"conj","head":[91,6]},"predicate":[{"role":"obj","target":[92,4]},{"role":"xcomp","target":[92,3]}]}
+{"line":92,"token":2,"word":"lasciar","lemma":"lasciare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"conj","head":[91,6]},"predicate":[{"role":"subj","target":[91,3]},{"role":"obj","target":[92,4]},{"role":"xcomp","target":[92,3]}]}
 {"line":92,"token":3,"word":"seder","lemma":"sedere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[92,2]},"predicate":[{"role":"subj","target":[92,4]},{"role":"obl:in","target":[92,7]}]}
 {"line":92,"token":4,"word":"Cesare","lemma":"Cesare","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[92,2]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[92,4],"type":"proper","category":"PERSON","canonical":"Giulio Cesare","order":0}]}
 {"line":92,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[92,7]}}

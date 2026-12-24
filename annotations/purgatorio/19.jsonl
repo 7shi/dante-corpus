@@ -402,12 +402,12 @@
 {"line":56,"token":7,"word":"piega","lemma":"piegare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[56,2]},"predicate":[{"role":"subj","target":[56,3]},{"role":"obj","target":[56,6]},{"role":"obl:a","target":[56,5]}]}
 {"line":57,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[55,6]}}
 {"line":57,"token":2,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[57,8]}}
-{"line":57,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[57,5]},"np":[{"start":3,"end":3,"order":0}]}
+{"line":57,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[57,8]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":57,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[57,5]}}
 {"line":57,"token":5,"word":"posso","lemma":"potere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[57,8]}}
 {"line":57,"token":6,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[57,7]}}
 {"line":57,"token":7,"word":"pensar","lemma":"pensare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[57,8]},"np":[{"start":7,"end":7,"order":1}]}
-{"line":57,"token":8,"word":"partirmi","lemma":"partire+mi","pos":"verb+pronoun","mood":"infinitive","note":"enclitic","case":["reflexive"],"dep":{"rel":"advcl","head":[55,6]},"np":[{"start":8,"end":8,"order":2,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:da","target":[57,7]}]}
+{"line":57,"token":8,"word":"partirmi","lemma":"partire+mi","pos":"verb+pronoun","mood":"infinitive","note":"enclitic","case":["reflexive"],"dep":{"rel":"advcl","head":[55,6]},"np":[{"start":8,"end":8,"order":2,"text":"+mi"}],"predicate":[{"role":"subj","target":[57,3]},{"role":"obl:da","target":[57,7]}]}
 {"line":58,"token":1,"word":"Vedesti","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[58,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[58,5]}],"checkpoint":true}
 {"line":58,"token":2,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[58,1]}]}
 {"line":58,"token":3,"word":"quell'","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[58,5]},"entities":[{"end":[58,5],"type":"periphrasis","category":"CREATURE","canonical":"Sirena","order":0}]}

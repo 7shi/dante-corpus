@@ -90,7 +90,7 @@ General · [Purg. 22:35.6](../../annotations/purgatorio/22.jsonl) · *dismisura*
 
 **Review** — Read through the finite auxiliary. Compare person and number with each candidate.
 
-[M:15,27,29,30](../history/morph/CORRECTIONS.md) · [C:2,3,23,25,26](../history/case/CORRECTIONS.md) · [D:2,14,32,34,36,37,51](../history/dep/CORRECTIONS.md) · [P:22,23](../history/np/CORRECTIONS.md) · [S:9,29,31,32](../history/skel/CORRECTIONS.md)
+[M:15,27,29,30](../history/morph/CORRECTIONS.md) · [C:2,3,23,25,26](../history/case/CORRECTIONS.md) · [D:2,14,32,34,36,37,51,52](../history/dep/CORRECTIONS.md) · [P:22,23](../history/np/CORRECTIONS.md) · [S:9,29,31,32](../history/skel/CORRECTIONS.md)
 
 ## PIT-014
 

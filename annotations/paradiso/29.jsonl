@@ -837,9 +837,9 @@
 {"line":123,"token":5,"word":"correrebbe","lemma":"correre","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","dep":{"rel":"advcl","head":[121,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:senza","target":[122,3]},{"role":"obl:a","target":[123,3]}]}
 {"line":124,"token":1,"word":"Di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[124,2]},"checkpoint":true}
 {"line":124,"token":2,"word":"questo","lemma":"questo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[124,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":124,"token":3,"word":"ingrassa","lemma":"ingrassare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[124,7]},{"role":"obl:di","target":[124,2]}]}
+{"line":124,"token":3,"word":"ingrassa","lemma":"ingrassare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[124,7]},{"role":"obj","target":[124,5]},{"role":"obl:di","target":[124,2]}]}
 {"line":124,"token":4,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[124,5]}}
-{"line":124,"token":5,"word":"porco","lemma":"porco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[124,7]},"np":[{"start":4,"end":7,"order":1}]}
+{"line":124,"token":5,"word":"porco","lemma":"porco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[124,3]},"np":[{"start":4,"end":5,"order":1}]}
 {"line":124,"token":6,"word":"sant'","lemma":"santo","pos":"adjective","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"amod","head":[124,7]},"entities":[{"end":[124,7],"type":"proper","category":"PERSON","canonical":"Sant'Antonio Abate","order":0}]}
 {"line":124,"token":7,"word":"Antonio","lemma":"Antonio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[124,3]},"np":[{"start":6,"end":7,"order":2}]}
 {"line":125,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[125,2]}}

@@ -668,13 +668,13 @@
 {"line":97,"token":1,"word":"Perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[100,5]},"checkpoint":true}
 {"line":97,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[97,3]}}
 {"line":97,"token":3,"word":"turbar","lemma":"turbare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[100,5]},"np":[{"start":2,"end":3,"order":0}]}
-{"line":97,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[97,8]}}
+{"line":97,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[97,8]}}
 {"line":97,"token":5,"word":"sotto","lemma":"sotto","pos":"adverb","dep":{"rel":"advmod","head":[97,8]}}
 {"line":97,"token":6,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[97,7]}}
-{"line":97,"token":7,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["ablative"],"dep":{"rel":"obl","head":[97,8]},"np":[{"start":7,"end":7,"order":1}]}
-{"line":97,"token":8,"word":"fanno","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[97,3]},"predicate":[{"role":"subj","target":[97,4]},{"role":"obl:da","target":[97,7]}]}
-{"line":98,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[98,2]}}
-{"line":98,"token":2,"word":"essalazion","lemma":"essalazione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"appos","head":[97,3]},"np":[{"start":1,"end":9,"order":0},{"start":1,"end":2,"order":1}]}
+{"line":97,"token":7,"word":"sé","lemma":"sé","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["ablative"],"dep":{"rel":"obl","head":[97,8]},"np":[{"start":7,"end":7,"order":1}]}
+{"line":97,"token":8,"word":"fanno","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[97,3]},"predicate":[{"role":"subj","target":[98,2]},{"role":"obj","target":[97,4]},{"role":"obl:da","target":[97,7]}]}
+{"line":98,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[98,2]}}
+{"line":98,"token":2,"word":"essalazion","lemma":"essalazione","pos":"noun","gender":"f.","number":"pl.","note":"apocope","dep":{"rel":"nsubj","head":[97,8]},"np":[{"start":1,"end":9,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":98,"token":3,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[98,5]}}
 {"line":98,"token":4,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[98,5]}}
 {"line":98,"token":5,"word":"acqua","lemma":"acqua","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[98,2]},"np":[{"start":3,"end":5,"order":2},{"start":4,"end":5,"order":3}]}

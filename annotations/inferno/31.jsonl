@@ -447,10 +447,10 @@
 {"line":63,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[63,8]}}
 {"line":63,"token":8,"word":"chioma","lemma":"chioma","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[63,5]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":64,"token":1,"word":"tre","lemma":"tre","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[64,2]},"checkpoint":true}
-{"line":64,"token":2,"word":"Frison","lemma":"frisone","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"nsubj","head":[64,4]},"np":[{"start":1,"end":2,"order":0}],"entities":[{"end":[64,2],"type":"demonym","category":"GROUP","canonical":"Frisoni","order":0}]}
-{"line":64,"token":3,"word":"s'","lemma":"si","pos":"pronoun","person":"3","note":"reflexive, elision","case":["reflexive"],"dep":{"rel":"expl","head":[64,4]}}
+{"line":64,"token":2,"word":"Frison","lemma":"frisone","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"nsubj","head":[64,5]},"np":[{"start":1,"end":2,"order":0}],"entities":[{"end":[64,2],"type":"demonym","category":"GROUP","canonical":"Frisoni","order":0}]}
+{"line":64,"token":3,"word":"s'","lemma":"si","pos":"pronoun","person":"3","note":"reflexive, elision","case":["reflexive"],"dep":{"rel":"expl","head":[64,5]}}
 {"line":64,"token":4,"word":"averien","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"conditional","note":"archaic","dep":{"rel":"aux","head":[64,5]}}
-{"line":64,"token":5,"word":"dato","lemma":"dare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[62,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[64,7]},{"role":"xcomp","target":[63,5]}]}
+{"line":64,"token":5,"word":"dato","lemma":"dare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[62,6]},"predicate":[{"role":"subj","target":[64,2]},{"role":"obj","target":[64,7]},{"role":"xcomp","target":[63,5]}]}
 {"line":64,"token":6,"word":"mal","lemma":"male","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[64,5]}}
 {"line":64,"token":7,"word":"vanto","lemma":"vanto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[64,5]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":65,"token":1,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"mark","head":[65,5]}}

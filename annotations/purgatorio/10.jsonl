@@ -178,10 +178,10 @@
 {"line":25,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[27,4]}}
 {"line":25,"token":2,"word":"quanto","lemma":"quanto","pos":"adverb","dep":{"rel":"mark","head":[25,7]}}
 {"line":25,"token":3,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[25,4]}}
-{"line":25,"token":4,"word":"occhio","lemma":"occhio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[25,6]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":4,"order":1}]}
+{"line":25,"token":4,"word":"occhio","lemma":"occhio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[25,7]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":25,"token":5,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[25,4]}}
 {"line":25,"token":6,"word":"potea","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"aux","head":[25,7]}}
-{"line":25,"token":7,"word":"trar","lemma":"trarre","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[27,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[25,9]}]}
+{"line":25,"token":7,"word":"trar","lemma":"trarre","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[27,5]},"predicate":[{"role":"subj","target":[25,4]},{"role":"obl:di","target":[25,9]}]}
 {"line":25,"token":8,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[25,9]}}
 {"line":25,"token":9,"word":"ale","lemma":"ala","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[25,7]},"np":[{"start":9,"end":9,"order":2}]}
 {"line":26,"token":1,"word":"or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[26,3]}}
