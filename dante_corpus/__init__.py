@@ -1,4 +1,5 @@
 from .api import (
+    Candidate,
     CantoGlossary,
     CaseRow,
     CaseSlot,
@@ -9,6 +10,8 @@ from .api import (
     ForeignGloss,
     LemmaSense,
     Line,
+    Link,
+    Mention,
     MorphRow,
     NPSpan,
     Phrase,

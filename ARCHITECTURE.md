@@ -193,6 +193,15 @@ and [Japanese edition](docs/rules/RULES-ja.md) describe the mapping.
 The [entity catalog](resources/entity/index.tsv) is a derived index.
 Rebuild and compare it after changing mentions.
 
+### Links and candidate phrases
+
+The [reference reader](dante_corpus/links.py) derives two views from the
+dependencies, skeleton, case and morphology. `Canto.links()` gives the
+positions that syntax makes co-refer, with the rule and whether it is fixed
+or a default. `Canto.candidates()` gives the phrases a pronoun or an
+unexpressed subject could refer to, with the grammar needed to choose. The
+choice itself is interpretation and is not made here.
+
 ### Phrase bracketing
 
 The [phrase reader](dante_corpus/phrase.py) builds constituents on demand

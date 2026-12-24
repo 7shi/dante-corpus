@@ -12,7 +12,7 @@ dante-corpus check [<canticle> [-c <selection>]]
 dante-corpus list canticles
 dante-corpus list cantos <canticle>
 
-dante-corpus text lines|tokens|morph|case|np|dep|phrase|skel|entity <canticle> <reference> [--format text|json]
+dante-corpus text lines|tokens|morph|case|np|dep|phrase|skel|links|candidates|entity <canticle> <reference> [--format text|json]
 dante-corpus text morph <canticle> <reference> --gloss [--format text|json]
 dante-corpus text proper-noun <canticle> <reference> [--format text|json|tsv]
 dante-corpus text glossary <canticle> <reference> [--flag F] [--format text|json]
@@ -34,6 +34,8 @@ dante-corpus text morph  inferno 1:1-2
 dante-corpus text morph  inferno 1:79 --gloss
 dante-corpus text phrase inferno 1:1-3
 dante-corpus text skel   inferno 1:67-78
+dante-corpus text links  inferno 1:100-106
+dante-corpus text candidates inferno 1:51
 dante-corpus text entity inferno 1:70-78 --format json
 dante-corpus text proper-noun inferno 1:67-74 --format tsv
 dante-corpus hash        inferno 1
@@ -96,6 +98,9 @@ c.phrases(start=1, end=None)  -> tuple[Phrase, ...]  # serve-time, from dependen
 c.bracketed(start=1, end=None) -> dict[int, str]     # line -> text with nested brackets
 c.skel()     -> tuple[SkelTuple, ...]
 c.skel_rows() -> dict[int, tuple[SkelRow, ...]]  # before grouping
+c.links()    -> tuple[Link, ...]          # positions that syntax makes co-refer
+c.open_mentions(start=1, end=None) -> tuple[Mention, ...]  # pronouns and unexpressed subjects
+c.candidates(mention, lines=9) -> tuple[Candidate, ...]    # phrases it could refer to
 c.entities() -> tuple[EntityMention, ...]
 c.proper_nouns() -> tuple[EntityMention, ...]
 c.glossary() -> CantoGlossary             # glosses attested in this canto
@@ -130,6 +135,8 @@ All of them, and `SkelArg`, are importable from the package root (`from dante_co
 | `DepRow` | `dep.py` | `line`, `token`, `word`, `deprel`, `head_line`, `head_token` (helpers: `index`, `np_role`) |
 | `Phrase` | `phrase.py` | `kind` (`verbal`/`dependent`), `deprel`, `head`, `tokens`, `pieces` (contiguous runs; several when discontinuous); `bracket()` renders them (see Phrase Bracketing below) |
 | `SkelTuple` / `SkelArg` | `skel/` | `line`, `token`, `word`, `skel_id`, `args` (helpers: `antecedent`, `pro_drop_features`, `implicit_subject_kind`, `arg_conjuncts`, `proposition`, `arg_np`, `arg_entity`, `derive_unit`, `canonicalize_unit`) |
+| `Mention` | `links.py` | `line`, `token`, `part` (`""` the word, `subj` the unexpressed subject, `0`, `1`... a fused pronoun) |
+| `Link` / `Candidate` | `links.py` | see Links and Candidates below |
 | `Token` | `glossary.py` | `line`, `token`, `word`, `morph` (`MorphRow`), `senses` (`LemmaSense`), `names` (`EntityGloss`), `foreign` (`ForeignGloss`) |
 | `EntityMention` | `entity.py` | `start_line`, `start_token`, `end_line`, `end_token`, `text`, `mention_type`, `category`, `canonical` |
 
@@ -183,6 +190,31 @@ predicates whose `subj` is `(0, 0)`. It returns `""` for any other predicate.
 
 `skel.pro_drop_features` gives the person and number. A conjunct without a finite verb takes them
 from the clause it is coordinated with, as in *semo perduti, e sol di tanto offesi* (4:41).
+
+### Links and Candidates (`links.py`)
+
+`c.links()` lists pairs of positions that refer to the same thing because of the syntax. `source`
+takes up `target`. A `fixed` link follows from the construction. A `default` link is the usual
+reading and may be overridden.
+
+| `rule` | Status | Example | Left out |
+| :--- | :--- | :--- | :--- |
+| `relative` | fixed | *veltro* ... *che* (*Inf.* 1:101) | |
+| `apposition` | fixed | *Cerbero, fiera crudele* (6:13) | *corpi ... ciascuno*, *quasi rubin* |
+| `predicate noun` | fixed | *io sarò tua guida* (1:113) | negation, condition, question, simile, other moods |
+| `reflexive` | fixed on the verb, default deeper in the clause | *ciascuna s'abbica* (9:78); *discorde a sé* (*Par.* 8:140) | nonfinite clauses |
+| `shared subject` | default | *ha ... graffia* (*Inf.* 6:16-18) | impersonal verbs, clauses other than `conj` and `advcl`, disagreement in person or number |
+
+A predicate noun may be a metaphor (*io son dolce serena*, *Purg.* 19:19) or a class (*omo già fui*). The link says
+that the words describe one referent, not that both are names of it.
+
+`c.open_mentions()` gives the pronouns (not relatives, nor clitics that fill no argument slot)
+and the unexpressed subjects of finite verbs. `c.candidates(mention)` gives the noun phrases and
+pronouns of the same sentence and the nine verses before, in verse order. Each has its `kind`,
+`text`, `distance` in verses (negative after the mention), `roles` as (role, predicate) and
+`agreement` in gender, number and person: `True`, `False`, or `None` where a form does not show it.
+Phrases that disagree are kept, and no phrase is judged to be a person or not.
+A plural agrees with the head of a coordination.
 
 ### Phrase Bracketing (`phrase.py`)
 

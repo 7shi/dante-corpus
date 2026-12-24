@@ -14,6 +14,7 @@ from . import dep as _dep
 from . import entity as _entity
 from . import glossary as _glossary
 from . import hashes as _hashes
+from . import links as _links
 from . import morph as _morph
 from . import np as _np
 from . import phrase as _phrase
@@ -31,6 +32,9 @@ SkelArg = _skel.SkelArg
 SkelTuple = _skel.SkelTuple
 EntityMention = _entity.EntityMention
 Phrase = _phrase.Phrase
+Link = _links.Link
+Mention = _links.Mention
+Candidate = _links.Candidate
 QuoteSpan = _quote.QuoteSpan
 QuoteFrame = _quote.QuoteFrame
 CantoGlossary = _glossary.CantoGlossary
@@ -214,6 +218,25 @@ class Canto:
         scope = self._scope(start, end)
         return _phrase.bracket({line.no: line.text for line in self._lines if line.no in scope},
                                self.phrases(start, end))
+
+    @cached_property
+    def _reference(self) -> "_links.Reference":
+        return _links.Reference(self)
+
+    def links(self) -> tuple[Link, ...]:
+        """Positions that syntax makes refer to the same thing (see `links.py`; derived, no
+        model call)."""
+        return self._reference.links()
+
+    def open_mentions(self, start: int = 1, end: int | None = None) -> tuple[Mention, ...]:
+        """The pronouns and unexpressed subjects of finite verbs whose referent may be asked."""
+        return self._reference.open_mentions(start, end)
+
+    def candidates(self, mention: Mention | tuple, lines: int = _links.CONTEXT_LINES
+                   ) -> tuple[Candidate, ...]:
+        """The phrases a mention could refer to: those of its sentence and of the `lines` before
+        it, with distance, role and agreement. None is dropped for disagreeing."""
+        return self._reference.candidates(mention, lines)
 
     def entities(self) -> tuple[EntityMention, ...]:
         """Accepted mentions: single- and multi-line proper nouns, periphrases, and

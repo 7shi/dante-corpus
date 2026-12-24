@@ -485,6 +485,15 @@ def build_parser() -> argparse.ArgumentParser:
     text_phrase.add_argument("canticle")
     text_phrase.add_argument("reference", help="canto or canto:start-end")
     _add_format_argument(text_phrase, "text", "json", default="text")
+    text_links = text_sub.add_parser("links", help="Show positions that syntax makes co-refer")
+    text_links.add_argument("canticle")
+    text_links.add_argument("reference", help="canto or canto:start-end")
+    text_candidates = text_sub.add_parser(
+        "candidates", help="Show the phrases each pronoun or unexpressed subject could refer to")
+    text_candidates.add_argument("canticle")
+    text_candidates.add_argument("reference", help="canto or canto:start-end")
+    for sub in (text_links, text_candidates):
+        _add_format_argument(sub, "text", "json", default="text")
     text_entity = text_sub.add_parser("entity")
     text_entity.add_argument("canticle")
     text_entity.add_argument("reference", help="canto or canto:start-end")
@@ -715,6 +724,36 @@ def _handle_text(args: argparse.Namespace) -> int:
             print(_skel_rows(
                 lines, tuples, np_idx, dep_idx, morph_idx, children_idx, entity_idx, props, case_idx
             ))
+        return 0
+
+    if args.action in ("links", "candidates"):
+        words = {(line.no, i): w for line in canto.lines() for i, w in enumerate(line.tokens, 1)}
+
+        def shown(m: api.Mention) -> str:
+            return f"{m} " + (f"∅ {words[m.pos]}" if m.part == "subj" else words[m.pos])
+
+        if args.action == "links":
+            nos = {line.no for line in lines}
+            links = [x for x in canto.links() if x.source.line in nos]
+            if args.format == "json":
+                _dump_json([x.to_dict() for x in links])
+            else:
+                for x in links:
+                    print(f"{shown(x.source)} -> {shown(x.target)}  [{x.rule}, {x.status}]")
+            return 0
+        found = [(m, canto.candidates(m)) for m in canto.open_mentions(lines[0].no, lines[-1].no)]
+        if args.format == "json":
+            _dump_json([{"mention": str(m), "candidates": [c.to_dict() for c in options]}
+                        for m, options in found])
+        else:
+            for m, options in found:
+                print(shown(m))
+                for c in options:
+                    roles = ", ".join(f"{role} of {words[p]}" for role, p in c.roles)
+                    clash = [k for k, v in c.agreement.items() if v is False]
+                    print(f"    {str(c.mention):<9} {c.text}  [{c.kind}, {c.distance} back"
+                          + (f"; {roles}" if roles else "")
+                          + (f"; other {', '.join(clash)}" if clash else "") + "]")
         return 0
 
     if args.action in ("entity", "proper-noun"):
