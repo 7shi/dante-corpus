@@ -12,12 +12,11 @@ A line is a wrong annotation or a gap in the rules; a person has to say which.
 import argparse
 from collections import Counter, defaultdict, namedtuple
 
-from dante_corpus import api
+from dante_corpus import api, declension
 from dante_corpus import dep as dep_view
 from dante_corpus import skel
 from dante_corpus.declension import (
-    CLOSED, OPEN, Analyzer, attested_lemmas, contraction, paradigm, word_class)
-from dante_corpus.inflection import normalize
+    Analyzer, attested_lemmas, contraction, lemma_readings, word_class)
 
 Token = namedtuple("Token", "ref pos word tag lemma gender number person note")
 FOREIGN = ("Latin", "FOREIGN", "Proven")
@@ -42,18 +41,12 @@ def cantos():
 
 def readings(token):
     """What the lemma of a token allows for its form; None for a class not covered."""
-    pos = word_class(token.tag)
-    if token.tag == "proper noun":
-        return None
-    if pos in OPEN or (pos, token.lemma) in CLOSED:
-        return paradigm(token.lemma, pos).get(normalize(token.word), ())
-    return () if pos in ("pronoun", "article", "numeral") else None
+    found = lemma_readings(token.word, token.lemma, token.tag)
+    return () if found is None and word_class(token.tag) in ("pronoun", "article", "numeral") else found
 
 
 def clash(token, reading):
-    """Features present on both sides that differ."""
-    return [k for k in ("gender", "number", "person")
-            if getattr(token, k) and getattr(reading, k) and getattr(token, k) != getattr(reading, k)]
+    return declension.clash(token._asdict(), reading)
 
 
 def check_form(token):
@@ -65,16 +58,8 @@ def check_form(token):
 
 
 def missing(token):
-    """Features every fitting reading agrees on but the row leaves empty."""
-    if token.lemma in ("ci", "vi"):               # the locative has neither person nor number
-        return {}
-    fitting = [r for r in readings(token) or () if not clash(token, r)]
-    out = {}
-    for k in ("gender", "number", "person"):
-        values = {getattr(r, k) for r in fitting}
-        if len(values) == 1 and "" not in values and not getattr(token, k):
-            out[k] = values.pop()
-    return out
+    """Features the form decides but the row leaves empty."""
+    return declension.decided(token.word, token.lemma, token.tag, token._asdict())
 
 
 def shown(token):

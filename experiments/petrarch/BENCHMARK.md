@@ -43,6 +43,11 @@ Divide `covered` by `eligible` for coverage of nonempty reference fields.
 Divide `matched` by `proposed` for agreement across nonempty predictions,
 including any spurious values. Empty pairs contribute no matches.
 
+The *Comedy* now records every feature that the form decides, such as the
+plural of *mille* (2.7). The frozen reference left some of these empty, so
+scoring fills them by the same [rule](../../docs/NOMINALS.md) without
+changing the file or any value given in it.
+
 ## Disagreements
 
 - **3.2 Amor** takes up a bow. The reference treats the personified

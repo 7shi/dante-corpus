@@ -255,6 +255,29 @@ def select(lemma, pos, gender=None, number=None, person=None, degree=None):
     return sorted(found, key=lambda x: (x[0].degree, x[0].number == "pl.", x[0].gender == "f.", len(x[0].marks), x[1]))
 
 
+def lemma_readings(word, lemma, pos):
+    """Readings of a form under a given lemma. None when no rule covers the lemma."""
+    name = word_class(pos)
+    if pos == "proper noun" or name not in OPEN and (name, lemma) not in CLOSED:
+        return None
+    return paradigm(lemma, name).get(normalize(word), ())
+
+
+def clash(features, reading):
+    """Names of the features given on both sides that differ."""
+    return [k for k in ("gender", "number", "person")
+            if features[k] and getattr(reading, k) and features[k] != getattr(reading, k)]
+
+
+def decided(word, lemma, pos, features):
+    """Empty features that the form settles: every reading compatible with the others shares them."""
+    if lemma in ("ci", "vi"):                     # the locative has neither person nor number
+        return {}
+    fitting = [r for r in lemma_readings(word, lemma, pos) or () if not clash(features, r)]
+    values = {k: {getattr(r, k) for r in fitting} for k in ("gender", "number", "person") if not features[k]}
+    return {k: v.pop() for k, v in values.items() if len(v) == 1 and "" not in v}
+
+
 def contraction(word):
     """Readings of a contraction from the closed list: (parts, tags, gender, number, person)."""
     return CONTRACTIONS.get(normalize(word), ())

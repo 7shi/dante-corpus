@@ -7,7 +7,7 @@ import pytest
 
 from dante_corpus.cli import main
 from dante_corpus.declension import (
-    CLOSED, Analyzer, analyze, attested_lemmas, noun_genders, paradigm, select, word_class)
+    CLOSED, Analyzer, analyze, attested_lemmas, decided, noun_genders, paradigm, select, word_class)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -88,6 +88,15 @@ def test_both_directions_agree(lemma, pos):
     analyzer = Analyzer([(lemma, pos)])
     for form, readings in paradigm(lemma, pos).items():
         assert set(readings) <= set(analyzer.analyze(form))
+
+
+def test_only_what_the_form_decides_is_filled():
+    empty = {"gender": "", "number": "", "person": ""}
+    assert decided("mille", "mille", "numeral", empty) == {"number": "pl."}
+    assert decided("lui", "lui", "pronoun", empty | {"number": "sg."}) == {"gender": "m.", "person": "3"}
+    assert decided("forte", "forte", "adjective", empty) == {}      # sg., or f. pl. in -e
+    assert decided("vi", "vi", "pronoun", empty) == {}
+    assert decided("cantare", "cantare", "verb", empty) == {}
 
 
 def test_commands(capsys):

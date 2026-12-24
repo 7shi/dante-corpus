@@ -86,7 +86,7 @@
 {"line":13,"token":1,"word":"aver","lemma":"avere","pos":"verb","mood":"infinitive","dep":{"rel":"aux","head":[13,2]}}
 {"line":13,"token":2,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"xcomp","head":[10,1]},"predicate":[{"role":"subj","target":[10,3]},{"role":"obj","target":[13,6]},{"role":"obl:di","target":[13,4]},{"role":"obl:in","target":[13,8]}]}
 {"line":13,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[13,4]}}
-{"line":13,"token":4,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","case":["genitive"],"dep":{"rel":"obl","head":[13,2]},"np":[{"start":4,"end":4,"order":0}]}
+{"line":13,"token":4,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","case":["genitive"],"dep":{"rel":"obl","head":[13,2]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":13,"token":5,"word":"due","lemma":"due","pos":"numeral","number":"pl.","dep":{"rel":"det","head":[13,6]}}
 {"line":13,"token":6,"word":"segni","lemma":"segno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[13,2]},"np":[{"start":5,"end":8,"order":1},{"start":5,"end":6,"order":2}]}
 {"line":13,"token":7,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[13,8]}}
@@ -185,7 +185,7 @@
 {"line":25,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[25,3]}}
 {"line":25,"token":7,"word":"Peana","lemma":"Peana","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[25,5]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[25,7],"type":"proper","category":"DEITY","canonical":"Apollo","order":1}]}
 {"line":26,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[26,3]},"checkpoint":true}
-{"line":26,"token":2,"word":"tre","lemma":"tre","pos":"numeral","dep":{"rel":"nummod","head":[26,3]},"entities":[{"end":[26,6],"type":"periphrasis","category":"DEITY","canonical":"Trinità","order":0}]}
+{"line":26,"token":2,"word":"tre","lemma":"tre","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[26,3]},"entities":[{"end":[26,6],"type":"periphrasis","category":"DEITY","canonical":"Trinità","order":0}]}
 {"line":26,"token":3,"word":"persone","lemma":"persona","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[25,5]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":26,"token":4,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[26,6]}}
 {"line":26,"token":5,"word":"divina","lemma":"divino","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[26,6]}}
@@ -194,7 +194,7 @@
 {"line":27,"token":2,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[27,4]}}
 {"line":27,"token":3,"word":"una","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[27,4]}}
 {"line":27,"token":4,"word":"persona","lemma":"persona","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[27,5]},"np":[{"start":3,"end":8,"order":0},{"start":3,"end":4,"order":1}]}
-{"line":27,"token":5,"word":"essa","lemma":"esso","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"conj","head":[25,5]},"np":[{"start":5,"end":5,"order":3}]}
+{"line":27,"token":5,"word":"essa","lemma":"esso","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"conj","head":[25,5]},"np":[{"start":5,"end":5,"order":3}]}
 {"line":27,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[27,8]}}
 {"line":27,"token":7,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[27,8]}}
 {"line":27,"token":8,"word":"umana","lemma":"umano","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[25,5]},"np":[{"start":5,"end":8,"order":2},{"start":7,"end":8,"order":4}]}
@@ -269,7 +269,7 @@
 {"line":37,"token":6,"word":"onde","lemma":"onde","pos":"relative pronoun","note":"archaic","case":["ablative"],"dep":{"rel":"obl","head":[38,2]}}
 {"line":37,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[37,8]}}
 {"line":37,"token":8,"word":"costa","lemma":"costa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[38,2]},"np":[{"start":7,"end":8,"order":3}]}
-{"line":38,"token":1,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[38,2]},"checkpoint":true}
+{"line":38,"token":1,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[38,2]},"checkpoint":true}
 {"line":38,"token":2,"word":"trasse","lemma":"trarre","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[37,5]},"predicate":[{"role":"subj","target":[37,8]},{"role":"obl","target":[37,6]}]}
 {"line":38,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[38,4]}}
 {"line":38,"token":4,"word":"formar","lemma":"formare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[38,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[38,7]}]}
@@ -546,7 +546,7 @@
 {"line":76,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[76,5]}}
 {"line":76,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[76,3]}}
 {"line":76,"token":3,"word":"natura","lemma":"natura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[76,5]},"np":[{"start":2,"end":3,"order":0}]}
-{"line":76,"token":4,"word":"la","lemma":"la","pos":"pronoun","gender":"f.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[76,5]}}
+{"line":76,"token":4,"word":"la","lemma":"la","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[76,5]}}
 {"line":76,"token":5,"word":"dà","lemma":"dare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[75,5]},"predicate":[{"role":"subj","target":[76,3]},{"role":"obj","target":[76,4]},{"role":"attr","target":[76,7]}]}
 {"line":76,"token":6,"word":"sempre","lemma":"sempre","pos":"adverb","dep":{"rel":"advmod","head":[76,5]}}
 {"line":76,"token":7,"word":"scema","lemma":"scemo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[76,5]}}

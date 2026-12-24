@@ -317,7 +317,7 @@ femminile: feminino | fiero: fero | fisso: fiso | fosco: fusco | frodolento: fro
 immaginato: imaginato | inanellato: innanellato | libero: ms:liber' | lieve: leve | maculato: macolato
 maggiore: ms:maggio fs:maggio mp:maggi | magro: macro | maledetto: maladetto | mantovano: mantoano | medesimo: medesmo
 meraviglioso: maraviglioso | millesimo: millesmo | moltiplicato: multiplicato | nascosto: nascoso
-necessario: ms:necesse | nemico: nimico | nero: negro nigro | nessuno: neuno | nudo: ignudo | nuovo: novo
+necessario: cs:necesse | nemico: nimico | nero: negro nigro | nessuno: neuno | nudo: ignudo | nuovo: novo
 obbediente: ubidente | obliquo: oblico | offeso: offenso | onorato: onrato | opposto: opposito | padovano: padoano
 pallido: palido | parallelo: paralello | pari: paro ms:pare | pellegrino: peregrino | piccolo: picciolo
 previsto: previso | provveduto: proveduto | quieto: queto | quotidiano: cotidiano | rimasto: rimaso

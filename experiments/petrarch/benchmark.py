@@ -8,7 +8,7 @@ from statistics import median
 from time import perf_counter
 
 from dante_corpus import italian, transfer
-from .evaluate import ROOT
+from .evaluate import ROOT, completed
 
 
 def reference():
@@ -64,7 +64,7 @@ def benchmark(repeats=0):
             key = f"{line['line']}.{token['token']}"
             if "accepted" not in row:
                 raise ValueError(f"Missing reference at {key}")
-            pairs.append((key, token, row["accepted"]))
+            pairs.append((key, token, completed(token["word"], row["accepted"])))
     report = dict(tokens=len(pairs), basis=Counter(t["basis"] for _, t, _ in pairs),
                   unique=score(pairs, False), combined=score(pairs, True))
     if repeats:

@@ -20,7 +20,7 @@
 {"line":3,"token":7,"word":"tutti","lemma":"tutto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"advmod","head":[3,8]}}
 {"line":3,"token":8,"word":"spenti","lemma":"spento","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"advcl","head":[1,6]}}
 {"line":4,"token":1,"word":"Ed","lemma":"e","pos":"conjunction","note":"euphonic","dep":{"rel":"cc","head":[4,6]},"checkpoint":true}
-{"line":4,"token":2,"word":"essi","lemma":"esso","pos":"pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[4,6]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":4,"token":2,"word":"essi","lemma":"esso","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[4,6]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":4,"token":3,"word":"quinci","lemma":"quinci","pos":"adverb","dep":{"rel":"advmod","head":[4,6]}}
 {"line":4,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[4,5]}}
 {"line":4,"token":5,"word":"quindi","lemma":"quindi","pos":"adverb","dep":{"rel":"advmod","head":[4,6]}}
@@ -34,7 +34,7 @@
 {"line":5,"token":6,"word":"santo","lemma":"santo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[5,7]}}
 {"line":5,"token":7,"word":"riso","lemma":"riso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[6,3]},"np":[{"start":5,"end":7,"order":0}]}
 {"line":6,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[6,2]}}
-{"line":6,"token":2,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","case":["reflexive"],"dep":{"rel":"obl","head":[6,3]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":6,"token":2,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","case":["reflexive"],"dep":{"rel":"obl","head":[6,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":6,"token":3,"word":"traéli","lemma":"trarre+li","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"contraction","case":["accusative"],"dep":{"rel":"parataxis","head":[4,6]},"np":[{"start":3,"end":3,"order":1,"text":"+li"}],"predicate":[{"role":"subj","target":[5,7]},{"role":"obj","target":[6,3]},{"role":"obl:a","target":[6,2]},{"role":"obl:con","target":[6,7]}]}
 {"line":6,"token":4,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[6,7]}}
 {"line":6,"token":5,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[6,7]}}
@@ -230,7 +230,7 @@
 {"line":33,"token":6,"word":"nota","lemma":"nota","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[33,1]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":34,"token":1,"word":"Forse","lemma":"forse","pos":"adverb","dep":{"rel":"advmod","head":[34,7]}}
 {"line":34,"token":2,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[34,4]}}
-{"line":34,"token":3,"word":"tre","lemma":"tre","pos":"numeral","dep":{"rel":"nummod","head":[34,4]}}
+{"line":34,"token":3,"word":"tre","lemma":"tre","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[34,4]}}
 {"line":34,"token":4,"word":"voli","lemma":"volo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[34,7]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":34,"token":5,"word":"tanto","lemma":"tanto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[34,6]}}
 {"line":34,"token":6,"word":"spazio","lemma":"spazio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[34,7]},"np":[{"start":5,"end":6,"order":1}]}
@@ -416,12 +416,12 @@
 {"line":60,"token":7,"word":"sole","lemma":"solo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[60,5]}}
 {"line":61,"token":1,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[61,4]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":61,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[61,4]}}
-{"line":61,"token":3,"word":"lo","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[61,4]},"np":[{"start":3,"end":3,"order":1}]}
+{"line":61,"token":3,"word":"lo","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[61,4]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":61,"token":4,"word":"'ntesi","lemma":"intendere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"elision","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[61,1]},{"role":"obj","target":[61,3]}]}
 {"line":61,"token":5,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[61,9]}}
 {"line":61,"token":6,"word":"qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[61,9]}}
 {"line":61,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[61,9]}}
-{"line":61,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[61,9]}}
+{"line":61,"token":8,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[61,9]}}
 {"line":61,"token":9,"word":"canta","lemma":"cantare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[61,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[62,2]}]}
 {"line":62,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[62,2]}}
 {"line":62,"token":2,"word":"inno","lemma":"inno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[61,9]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":2,"order":1}]}
@@ -586,9 +586,9 @@
 {"line":85,"token":7,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[85,5]},"predicate":[{"role":"subj","target":[85,8]}]}
 {"line":85,"token":8,"word":"Beatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","note":"proper noun","dep":{"rel":"nsubj","head":[85,7]},"np":[{"start":8,"end":8,"order":1}],"entities":[{"end":[85,8],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":86,"token":1,"word":"Ond'","lemma":"onde","pos":"conjunction","note":"elision","dep":{"rel":"advmod","head":[86,2]},"checkpoint":true}
-{"line":86,"token":2,"word":"ella","lemma":"ella","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":2,"order":0}],"predicate":[{"role":"ccomp","target":[86,3]}]}
+{"line":86,"token":2,"word":"ella","lemma":"ella","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":2,"order":0}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[86,3]}]}
 {"line":86,"token":3,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[86,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[86,4]},{"role":"xcomp","target":[87,2]}]}
-{"line":86,"token":4,"word":"lei","lemma":"lei","pos":"pronoun","gender":"f.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[86,3]},"np":[{"start":4,"end":4,"order":1}]}
+{"line":86,"token":4,"word":"lei","lemma":"lei","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[86,3]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":86,"token":5,"word":"sotto","lemma":"sotto","pos":"preposition","dep":{"rel":"case","head":[86,7]}}
 {"line":86,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[86,7]}}
 {"line":86,"token":7,"word":"fronda","lemma":"fronda","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[87,2]},"np":[{"start":6,"end":7,"order":2}]}
@@ -884,9 +884,9 @@
 {"line":126,"token":2,"word":"carro","lemma":"carro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[125,8]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":126,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[126,4]}}
 {"line":126,"token":4,"word":"lasciar","lemma":"lasciare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"conj","head":[125,4]},"predicate":[{"role":"subj","target":[125,2]},{"role":"obj","target":[126,5]}]}
-{"line":126,"token":5,"word":"lei","lemma":"lei","pos":"pronoun","gender":"f.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[126,4]},"np":[{"start":5,"end":8,"order":1},{"start":5,"end":5,"order":2}]}
+{"line":126,"token":5,"word":"lei","lemma":"lei","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[126,4]},"np":[{"start":5,"end":8,"order":1},{"start":5,"end":5,"order":2}]}
 {"line":126,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[126,7]}}
-{"line":126,"token":7,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","note":"reflexive","case":["genitive"],"dep":{"rel":"obl","head":[126,8]},"np":[{"start":7,"end":8,"order":3},{"start":7,"end":7,"order":4}]}
+{"line":126,"token":7,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["genitive"],"dep":{"rel":"obl","head":[126,8]},"np":[{"start":7,"end":8,"order":3},{"start":7,"end":7,"order":4}]}
 {"line":126,"token":8,"word":"pennuta","lemma":"pennuto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[126,5]}}
 {"line":127,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[128,3]}}
 {"line":127,"token":2,"word":"qual","lemma":"quale","pos":"adjective","number":"sg.","dep":{"rel":"nsubj","head":[127,3]},"np":[{"start":2,"end":2,"order":0}]}
@@ -1120,7 +1120,7 @@
 {"line":159,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[159,7]}}
 {"line":159,"token":3,"word":"sol","lemma":"solo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"advmod","head":[159,7]}}
 {"line":159,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[159,5]}}
-{"line":159,"token":5,"word":"lei","lemma":"lei","pos":"pronoun","gender":"f.","number":"sg.","case":["genitive"],"dep":{"rel":"nmod","head":[159,8]},"np":[{"start":5,"end":5,"order":0}]}
+{"line":159,"token":5,"word":"lei","lemma":"lei","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["genitive"],"dep":{"rel":"nmod","head":[159,8]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":159,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[159,7]}}
 {"line":159,"token":7,"word":"fece","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[158,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[159,8]},{"role":"iobj","target":[159,6]},{"role":"obl:a","target":[160,3]}]}
 {"line":159,"token":8,"word":"scudo","lemma":"scudo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[159,7]},"np":[{"start":8,"end":8,"order":1}]}

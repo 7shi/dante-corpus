@@ -119,7 +119,7 @@
       },
       "number": {
         "covered": 32,
-        "eligible": 55,
+        "eligible": 57,
         "matched": 31,
         "proposed": 32
       },
@@ -258,7 +258,7 @@
       },
       "number": {
         "covered": 28,
-        "eligible": 55,
+        "eligible": 57,
         "matched": 27,
         "proposed": 28
       },

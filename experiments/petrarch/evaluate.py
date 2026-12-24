@@ -6,8 +6,14 @@ from collections import Counter
 from pathlib import Path
 
 from dante_corpus import transfer
+from dante_corpus.declension import decided
 
 ROOT = Path(__file__).parent
+
+
+def completed(word, accepted):
+    """A reviewed reading with the features its form decides, as the corpus records them."""
+    return accepted | decided(word, accepted["lemma"], accepted["pos"], accepted)
 
 
 def evaluate():
@@ -31,7 +37,7 @@ def evaluate():
     for before, line in zip(initial, draft, strict=True):
         for proposal, token in zip(before["tokens"], line["tokens"], strict=True):
             key = f"{line['line']}.{token['token']}"
-            accepted = token["accepted"]
+            accepted = completed(token["word"], token["accepted"])
             counts[proposal["basis"]] += 1
             preferred = proposal["preferred"]
             if preferred:
