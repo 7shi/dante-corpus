@@ -751,7 +751,7 @@
 {"line":103,"token":9,"word":"ballo","lemma":"ballo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[103,7]},"np":[{"start":9,"end":9,"order":0}]}
 {"line":104,"token":1,"word":"vergine","lemma":"vergine","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[103,3]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":104,"token":2,"word":"lieta","lemma":"lieto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[104,1]}}
-{"line":104,"token":3,"word":"sol","lemma":"solo","pos":"adjective","number":"sg.","note":"apocope","dep":{"rel":"advmod","head":[104,5]}}
+{"line":104,"token":3,"word":"sol","lemma":"solo","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[104,5]}}
 {"line":104,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[104,5]}}
 {"line":104,"token":5,"word":"fare","lemma":"fare","pos":"verb","mood":"infinitive","dep":{"rel":"advcl","head":[103,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[104,6]},{"role":"obl:a","target":[105,3]},{"role":"obl:per","target":[105,7]}]}
 {"line":104,"token":6,"word":"onore","lemma":"onore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[104,5]},"np":[{"start":6,"end":6,"order":1}]}

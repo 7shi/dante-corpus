@@ -153,7 +153,7 @@
 {"line":23,"token":3,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[23,5]}}
 {"line":23,"token":4,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[23,5]}}
 {"line":23,"token":5,"word":"canto","lemma":"canto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[23,2]},"np":[{"start":4,"end":7,"order":0},{"start":5,"end":7,"order":1},{"start":5,"end":5,"order":2}]}
-{"line":23,"token":6,"word":"tanto","lemma":"tanto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[23,7]}}
+{"line":23,"token":6,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[23,7]}}
 {"line":23,"token":7,"word":"divo","lemma":"divo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[23,5]}}
 {"line":24,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[24,7]}}
 {"line":24,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[24,4]}}

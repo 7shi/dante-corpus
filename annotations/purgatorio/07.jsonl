@@ -211,7 +211,7 @@
 {"line":29,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[29,3]}}
 {"line":29,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[29,3]}}
 {"line":29,"token":3,"word":"tenebre","lemma":"tenebra","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[28,8]},"np":[{"start":3,"end":3,"order":0}]}
-{"line":29,"token":4,"word":"solo","lemma":"solo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[29,3]}}
+{"line":29,"token":4,"word":"solo","lemma":"solo","pos":"adverb","dep":{"rel":"advmod","head":[29,3]}}
 {"line":29,"token":5,"word":"ove","lemma":"ove","pos":"adverb","dep":{"rel":"obl","head":[30,2]}}
 {"line":29,"token":6,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[29,7]}}
 {"line":29,"token":7,"word":"lamenti","lemma":"lamento","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[30,2]},"np":[{"start":6,"end":7,"order":1},{"start":7,"end":7,"order":2}]}
@@ -302,7 +302,7 @@
 {"line":41,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[41,7]}}
 {"line":41,"token":7,"word":"intorno","lemma":"intorno","pos":"adverb","dep":{"rel":"conj","head":[41,5]}}
 {"line":42,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[42,3]}}
-{"line":42,"token":2,"word":"quanto","lemma":"quanto","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"advmod","head":[42,3]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":42,"token":2,"word":"quanto","lemma":"quanto","pos":"adverb","dep":{"rel":"advmod","head":[42,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":42,"token":3,"word":"ir","lemma":"ire","pos":"verb","mood":"infinitive","note":"archaic","dep":{"rel":"advcl","head":[42,9]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":42,"token":4,"word":"posso","lemma":"potere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[42,3]}}
 {"line":42,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[42,6]}}

@@ -834,7 +834,7 @@
 {"line":116,"token":1,"word":"spera","lemma":"sperare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[115,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[116,2]}]}
 {"line":116,"token":2,"word":"eccellenza","lemma":"eccellenza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[116,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":116,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[116,7]}}
-{"line":116,"token":4,"word":"sol","lemma":"solo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"advmod","head":[116,7]}}
+{"line":116,"token":4,"word":"sol","lemma":"solo","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[116,7]}}
 {"line":116,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[116,6]}}
 {"line":116,"token":6,"word":"questo","lemma":"questo","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[116,7]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":116,"token":7,"word":"brama","lemma":"bramare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[115,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[117,3]},{"role":"obl:per","target":[116,6]}]}

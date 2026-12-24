@@ -237,7 +237,7 @@
 {"line":32,"token":5,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[32,7]}}
 {"line":32,"token":6,"word":"fieti","lemma":"essere+ti","pos":"verb+pronoun","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"contraction","case":["dative"],"dep":{"rel":"cop","head":[32,7]},"np":[{"start":6,"end":6,"order":0,"text":"+ti"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[32,6]},{"role":"attr","target":[32,7]}]}
 {"line":32,"token":7,"word":"diletto","lemma":"diletto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[32,4]},"np":[{"start":7,"end":7,"order":1}]}
-{"line":33,"token":1,"word":"quanto","lemma":"quanto","pos":"pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"advmod","head":[33,6]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":33,"token":1,"word":"quanto","lemma":"quanto","pos":"adverb","dep":{"rel":"advmod","head":[33,6]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":33,"token":2,"word":"natura","lemma":"natura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[33,6]},"np":[{"start":2,"end":2,"order":1}]}
 {"line":33,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[33,4]}}
 {"line":33,"token":4,"word":"sentir","lemma":"sentire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[33,6]},"predicate":[{"role":"subj","target":[0,0]}]}

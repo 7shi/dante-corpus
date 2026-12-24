@@ -501,7 +501,7 @@
 {"line":68,"token":4,"word":"fare","lemma":"fare","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[68,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[68,5]}]}
 {"line":68,"token":5,"word":"ammenda","lemma":"ammenda","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[68,4]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":69,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[69,6]}}
-{"line":69,"token":2,"word":"certo","lemma":"certo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[69,6]}}
+{"line":69,"token":2,"word":"certo","lemma":"certo","pos":"adverb","dep":{"rel":"advmod","head":[69,6]}}
 {"line":69,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[69,4]}}
 {"line":69,"token":4,"word":"creder","lemma":"credere","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[69,6]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1}]}
 {"line":69,"token":5,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[69,4]}}

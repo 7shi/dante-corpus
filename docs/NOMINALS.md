@@ -97,14 +97,13 @@ adding a form that only one token supports.
 **The gender of a noun must not confirm itself.** The gender list was written
 from knowledge of Italian and checked against the annotation, so agreement
 between the two proves little. `--gender` therefore counts only genders
-that articles and adjectives show by their own form. 2,120 of 2,742 nouns
-have such a witness and 622 (911 tokens) have none.
+that articles and adjectives show by their own form. 2,120 of 2,747 nouns
+have such a witness and 627 (917 tokens) have none.
 
 What remains is known:
 
 - *presente* (Par. 17:93), a masculine plural in *-e* in rhyme.
-- Agreement with the sense or across a phrase: *tanto … gravezza* (Inf. 1:52),
-  *due e nessun* (Inf. 25:77), *la creatura bella, biancovestito*
+- Agreement with the sense or across a phrase: *due e nessun* (Inf. 25:77), *la creatura bella, biancovestito*
   (Purg. 12:88), *gaudïose* (Par. 12:24), *quante … carezza* (Par. 25:33),
   *al venti* (Par. 29:49) and the adverbial *fiso* (Purg. 13:43).
 

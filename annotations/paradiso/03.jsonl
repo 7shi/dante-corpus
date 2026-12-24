@@ -66,7 +66,7 @@
 {"line":10,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[10,6]}}
 {"line":10,"token":6,"word":"tersi","lemma":"terso","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[10,4]}}
 {"line":11,"token":1,"word":"o","lemma":"o","pos":"conjunction","dep":{"rel":"cc","head":[11,4]}}
-{"line":11,"token":2,"word":"ver","lemma":"vero","pos":"adjective","number":"sg.","note":"apocope","dep":{"rel":"advmod","head":[11,3]}}
+{"line":11,"token":2,"word":"ver","lemma":"vero","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[11,3]}}
 {"line":11,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[11,4]}}
 {"line":11,"token":4,"word":"acque","lemma":"acqua","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[10,3]},"np":[{"start":4,"end":7,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":11,"token":5,"word":"nitide","lemma":"nitido","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[11,4]}}

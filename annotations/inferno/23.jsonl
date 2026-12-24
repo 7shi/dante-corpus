@@ -995,7 +995,7 @@
 {"line":135,"token":6,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[135,7]}}
 {"line":135,"token":7,"word":"vallon","lemma":"vallone","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"obj","head":[135,4]},"np":[{"start":5,"end":8,"order":1},{"start":6,"end":8,"order":2}]}
 {"line":135,"token":8,"word":"feri","lemma":"fiero","pos":"adjective","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"amod","head":[135,7]}}
-{"line":136,"token":1,"word":"salvo","lemma":"salvo","pos":"adjective","number":"sg.","dep":{"rel":"advmod","head":[136,6]}}
+{"line":136,"token":1,"word":"salvo","lemma":"salvo","pos":"conjunction","dep":{"rel":"mark","head":[136,6]}}
 {"line":136,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[136,6]}}
 {"line":136,"token":3,"word":"'n","lemma":"in","pos":"preposition","note":"elision","dep":{"rel":"case","head":[136,4]}}
 {"line":136,"token":4,"word":"questo","lemma":"questo","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[136,6]},"np":[{"start":4,"end":4,"order":0},{"start":4,"end":4,"order":1,"text":"+questo"}]}

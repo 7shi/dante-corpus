@@ -149,7 +149,7 @@
 {"line":21,"token":6,"word":"altra","lemma":"altro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[21,7]}}
 {"line":21,"token":7,"word":"cura","lemma":"cura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[21,4]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":22,"token":1,"word":"conoscerebbe","lemma":"conoscere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[19,1]},{"role":"ccomp","target":[22,4]}]}
-{"line":22,"token":2,"word":"quanto","lemma":"quanto","pos":"pronoun","case":["nominative"],"dep":{"rel":"advmod","head":[22,6]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":22,"token":2,"word":"quanto","lemma":"quanto","pos":"adverb","dep":{"rel":"advmod","head":[22,6]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":22,"token":3,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["dative"],"dep":{"rel":"obl","head":[22,6]}}
 {"line":22,"token":4,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"cop","head":[22,6]},"predicate":[{"role":"subj","target":[23,1]},{"role":"attr","target":[22,6]},{"role":"obl","target":[22,3]}]}
 {"line":22,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[22,6]}}
@@ -202,7 +202,7 @@
 {"line":29,"token":5,"word":"eretto","lemma":"eretto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[29,4]}}
 {"line":29,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[29,7]}}
 {"line":29,"token":7,"word":"suso","lemma":"su","pos":"adverb","dep":{"rel":"obl","head":[29,5]},"np":[{"start":7,"end":7,"order":5}]}
-{"line":30,"token":1,"word":"tanto","lemma":"tanto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[29,5]}}
+{"line":30,"token":1,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[29,5]}}
 {"line":30,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[30,4]}}
 {"line":30,"token":3,"word":"nol","lemma":"non+lo","pos":"adverb+pronoun","number":"sg.","person":"3","note":"contraction","case":["accusative"],"dep":{"rel":"obj","head":[30,4]},"np":[{"start":3,"end":3,"order":0,"text":"+lo"}]}
 {"line":30,"token":4,"word":"seguiva","lemma":"seguire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[29,5]},"predicate":[{"role":"subj","target":[30,7]},{"role":"obj","target":[30,3]}]}
@@ -462,7 +462,7 @@
 {"line":64,"token":8,"word":"santa","lemma":"santo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[64,7]}}
 {"line":65,"token":1,"word":"discesi","lemma":"discendere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:per","target":[64,4]},{"role":"obl:con","target":[66,2]}]}
 {"line":65,"token":2,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[65,1]}}
-{"line":65,"token":3,"word":"sol","lemma":"solo","pos":"adjective","number":"sg.","note":"apocope","dep":{"rel":"advmod","head":[65,1]}}
+{"line":65,"token":3,"word":"sol","lemma":"solo","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[65,1]}}
 {"line":65,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[65,5]}}
 {"line":65,"token":5,"word":"farti","lemma":"fare+ti","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["dative"],"dep":{"rel":"advcl","head":[65,1]},"np":[{"start":5,"end":5,"order":0,"text":"+ti"}],"predicate":[{"role":"obj","target":[65,6]},{"role":"iobj","target":[65,5]}]}
 {"line":65,"token":6,"word":"festa","lemma":"festa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[65,5]},"np":[{"start":6,"end":6,"order":1}]}

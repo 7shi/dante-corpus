@@ -282,7 +282,7 @@
 {"line":41,"token":1,"word":"semo","lemma":"essere","pos":"verb","number":"pl.","person":"1","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"aux:pass","head":[41,2]}}
 {"line":41,"token":2,"word":"perduti","lemma":"perdere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:per","target":[40,3]}]}
 {"line":41,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[41,7]}}
-{"line":41,"token":4,"word":"sol","lemma":"solo","pos":"adjective","number":"sg.","note":"apocope","dep":{"rel":"advmod","head":[41,7]}}
+{"line":41,"token":4,"word":"sol","lemma":"solo","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[41,7]}}
 {"line":41,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[41,6]}}
 {"line":41,"token":6,"word":"tanto","lemma":"tanto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[41,7]},"np":[{"start":6,"end":6,"order":0}]}
 {"line":41,"token":7,"word":"offesi","lemma":"offendere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"conj","head":[41,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[41,6]}]}

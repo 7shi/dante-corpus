@@ -133,7 +133,7 @@
 {"line":20,"token":4,"word":"quand'","lemma":"quando","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[20,6]}}
 {"line":20,"token":5,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[20,6]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":20,"token":6,"word":"vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[19,3]},"predicate":[{"role":"subj","target":[20,5]},{"role":"obj","target":[21,6]},{"role":"obl","target":[21,2]}]}
-{"line":21,"token":1,"word":"solo","lemma":"solo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[20,6]}}
+{"line":21,"token":1,"word":"solo","lemma":"solo","pos":"adverb","dep":{"rel":"advmod","head":[20,6]}}
 {"line":21,"token":2,"word":"dinanzi","lemma":"dinanzi","pos":"adverb","dep":{"rel":"obl","head":[20,6]}}
 {"line":21,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[21,4]}}
 {"line":21,"token":4,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[21,2]},"np":[{"start":4,"end":4,"order":0}]}

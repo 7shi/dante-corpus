@@ -53,7 +53,7 @@
 {"line":8,"token":4,"word":"quelle","lemma":"quello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[8,6]}}
 {"line":8,"token":5,"word":"dolci","lemma":"dolce","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[8,6]}}
 {"line":8,"token":6,"word":"tube","lemma":"tuba","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[8,2]},"np":[{"start":4,"end":6,"order":2},{"start":6,"end":6,"order":3}]}
-{"line":9,"token":1,"word":"quanto","lemma":"quanto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[9,3]}}
+{"line":9,"token":1,"word":"quanto","lemma":"quanto","pos":"adverb","dep":{"rel":"advmod","head":[9,3]}}
 {"line":9,"token":2,"word":"primo","lemma":"primo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[9,3]}}
 {"line":9,"token":3,"word":"splendor","lemma":"splendore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"advcl","head":[7,4]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":3,"order":2}]}
 {"line":9,"token":4,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"orphan","head":[9,3]},"np":[{"start":4,"end":7,"order":3},{"start":4,"end":4,"order":4}]}

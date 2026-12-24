@@ -250,7 +250,7 @@
 {"line":34,"token":6,"word":"pestar","lemma":"pestare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[34,8]},"predicate":[{"role":"obj","target":[34,3]}]}
 {"line":34,"token":7,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[34,8]}}
 {"line":34,"token":8,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[34,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[34,7]},{"role":"xcomp","target":[34,6]}]}
-{"line":35,"token":1,"word":"tutto","lemma":"tutto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[35,6]}}
+{"line":35,"token":1,"word":"tutto","lemma":"tutto","pos":"conjunction","dep":{"rel":"mark","head":[35,6]}}
 {"line":35,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[35,6]}}
 {"line":35,"token":3,"word":"nudo","lemma":"nudo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[35,6]}}
 {"line":35,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[35,5]}}
@@ -319,7 +319,7 @@
 {"line":44,"token":2,"word":"Rusticucci","lemma":"Rusticucci","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"flat","head":[44,1]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":2}]}
 {"line":44,"token":3,"word":"fui","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[44,1]},"predicate":[{"role":"subj","target":[43,2]},{"role":"attr","target":[44,1]}]}
 {"line":44,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[45,8]}}
-{"line":44,"token":5,"word":"certo","lemma":"certo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[45,8]}}
+{"line":44,"token":5,"word":"certo","lemma":"certo","pos":"adverb","dep":{"rel":"advmod","head":[45,8]}}
 {"line":45,"token":1,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[45,3]}}
 {"line":45,"token":2,"word":"fiera","lemma":"fiero","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[45,3]}}
 {"line":45,"token":3,"word":"moglie","lemma":"moglie","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[45,8]},"np":[{"start":1,"end":3,"order":0}]}

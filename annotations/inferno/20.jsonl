@@ -724,7 +724,7 @@
 {"line":104,"token":7,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[104,8]}}
 {"line":104,"token":8,"word":"nota","lemma":"nota","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[104,6]},"np":[{"start":8,"end":8,"order":3}]}
 {"line":105,"token":1,"word":"ché","lemma":"ché","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[105,8]}}
-{"line":105,"token":2,"word":"solo","lemma":"solo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[105,8]}}
+{"line":105,"token":2,"word":"solo","lemma":"solo","pos":"adverb","dep":{"rel":"advmod","head":[105,8]}}
 {"line":105,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[105,4]}}
 {"line":105,"token":4,"word":"ciò","lemma":"ciò","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[105,8]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":105,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[105,7]}}

@@ -187,7 +187,7 @@
 {"line":24,"token":9,"word":"nol","lemma":"non+lo","pos":"adverb+pronoun","gender":"m.","number":"sg.","note":"contraction","case":["accusative"],"dep":{"rel":"obj","head":[24,11]},"np":[{"start":9,"end":9,"order":4,"text":"+lo"}]}
 {"line":24,"token":10,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["reflexive"],"dep":{"rel":"iobj","head":[24,11]}}
 {"line":24,"token":11,"word":"invidi","lemma":"invidiare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[21,5]},"predicate":[{"role":"subj","target":[24,7]},{"role":"obj","target":[24,9]},{"role":"iobj","target":[24,10]}]}
-{"line":25,"token":1,"word":"Quante","lemma":"quanto","pos":"adjective","number":"pl.","dep":{"rel":"mark","head":[29,1]}}
+{"line":25,"token":1,"word":"Quante","lemma":"quanto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[29,2]}}
 {"line":25,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[25,3]}}
 {"line":25,"token":3,"word":"villan","lemma":"villano","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[29,1]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":25,"token":4,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[25,8]}}

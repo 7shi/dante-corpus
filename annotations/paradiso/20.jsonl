@@ -22,7 +22,7 @@
 {"line":4,"token":1,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[4,2]}}
 {"line":4,"token":2,"word":"ciel","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[5,3]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":4,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[4,9]}}
-{"line":4,"token":4,"word":"sol","lemma":"solo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"advmod","head":[4,9]}}
+{"line":4,"token":4,"word":"sol","lemma":"solo","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[4,9]}}
 {"line":4,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[4,6]}}
 {"line":4,"token":6,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["genitive"],"dep":{"rel":"obl","head":[4,9]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":4,"token":7,"word":"prima","lemma":"prima","pos":"adverb","dep":{"rel":"advmod","head":[4,9]}}

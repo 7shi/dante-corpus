@@ -501,7 +501,7 @@
 {"line":74,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[74,4]}}
 {"line":74,"token":4,"word":"gradi","lemma":"grado","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[74,1]},"np":[{"start":4,"end":5,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":74,"token":5,"word":"differenti","lemma":"differente","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[74,4]}}
-{"line":75,"token":1,"word":"sol","lemma":"solo","pos":"adjective","number":"sg.","note":"apocope","dep":{"rel":"advmod","head":[75,2]}}
+{"line":75,"token":1,"word":"sol","lemma":"solo","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[75,2]}}
 {"line":75,"token":2,"word":"differendo","lemma":"differire","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[74,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[75,5]}]}
 {"line":75,"token":3,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[75,5]}}
 {"line":75,"token":4,"word":"primiero","lemma":"primiero","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[75,5]}}

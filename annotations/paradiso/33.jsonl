@@ -294,7 +294,7 @@
 {"line":45,"token":2,"word":"creatura","lemma":"creatura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[44,9]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":45,"token":3,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[45,4]}}
 {"line":45,"token":4,"word":"occhio","lemma":"occhio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[44,9]},"np":[{"start":3,"end":6,"order":1}]}
-{"line":45,"token":5,"word":"tanto","lemma":"tanto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[45,6]}}
+{"line":45,"token":5,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[45,6]}}
 {"line":45,"token":6,"word":"chiaro","lemma":"chiaro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[45,4]}}
 {"line":46,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[48,7]},"checkpoint":true}
 {"line":46,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[48,7]},"np":[{"start":2,"end":2,"order":0}]}

@@ -699,7 +699,7 @@
 {"line":103,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[103,5]}}
 {"line":103,"token":5,"word":"conversione","lemma":"conversione","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[103,3]},"np":[{"start":5,"end":6,"order":0}]}
 {"line":103,"token":6,"word":"acerba","lemma":"acerbo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[103,5]}}
-{"line":104,"token":1,"word":"troppo","lemma":"troppo","pos":"adjective","number":"sg.","dep":{"rel":"advmod","head":[103,6]}}
+{"line":104,"token":1,"word":"troppo","lemma":"troppo","pos":"adverb","dep":{"rel":"advmod","head":[103,6]}}
 {"line":104,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[104,3]}}
 {"line":104,"token":3,"word":"gente","lemma":"gente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[103,3]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":104,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[104,7]}}

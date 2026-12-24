@@ -78,7 +78,7 @@
 {"line":11,"token":9,"word":"mal","lemma":"malo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[11,10]},"entities":[{"end":[11,10],"type":"periphrasis","category":"PLACE","canonical":"Inferno","order":0}]}
 {"line":11,"token":10,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[11,6]},"np":[{"start":9,"end":10,"order":2}]}
 {"line":12,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[12,6]}}
-{"line":12,"token":2,"word":"quanto","lemma":"quanto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[12,3]}}
+{"line":12,"token":2,"word":"quanto","lemma":"quanto","pos":"adverb","dep":{"rel":"advmod","head":[12,3]}}
 {"line":12,"token":3,"word":"giusto","lemma":"giusto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[12,6]}}
 {"line":12,"token":4,"word":"tua","lemma":"tuo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[12,5]}}
 {"line":12,"token":5,"word":"virtù","lemma":"virtù","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[12,6]},"np":[{"start":4,"end":5,"order":0}]}
@@ -701,7 +701,7 @@
 {"line":92,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[92,8]}}
 {"line":92,"token":7,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[92,8]}}
 {"line":92,"token":8,"word":"balìa","lemma":"balìa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[92,3]},"np":[{"start":7,"end":8,"order":2}]}
-{"line":93,"token":1,"word":"Certo","lemma":"certo","pos":"adjective","number":"sg.","dep":{"rel":"advmod","head":[93,3]},"checkpoint":true}
+{"line":93,"token":1,"word":"Certo","lemma":"certo","pos":"adverb","dep":{"rel":"advmod","head":[93,3]},"checkpoint":true}
 {"line":93,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[93,3]}}
 {"line":93,"token":3,"word":"chiese","lemma":"chiedere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[93,6]}]}
 {"line":93,"token":4,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[93,6]}}

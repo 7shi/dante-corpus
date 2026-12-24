@@ -704,7 +704,7 @@
 {"line":105,"token":3,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[105,4]}}
 {"line":105,"token":4,"word":"una","lemma":"uno","pos":"numeral","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[105,1]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":105,"token":5,"word":"o","lemma":"o","pos":"conjunction","dep":{"rel":"cc","head":[105,8]}}
-{"line":105,"token":6,"word":"ver","lemma":"vero","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"advmod","head":[105,8]}}
+{"line":105,"token":6,"word":"ver","lemma":"vero","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[105,8]}}
 {"line":105,"token":7,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[105,8]}}
 {"line":105,"token":8,"word":"amendue","lemma":"ambedue","pos":"pronoun","gender":"f.","number":"pl.","note":"archaic","case":["ablative"],"dep":{"rel":"conj","head":[105,4]},"np":[{"start":8,"end":8,"order":1}]}
 {"line":106,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"advmod","head":[111,5]}}

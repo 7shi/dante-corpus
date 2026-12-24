@@ -204,7 +204,7 @@
 {"line":29,"token":7,"word":"pasto","lemma":"pasto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[29,8]},"np":[{"start":6,"end":7,"order":0}]}
 {"line":29,"token":8,"word":"morde","lemma":"mordere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[29,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[29,7]}]}
 {"line":30,"token":1,"word":"ché","lemma":"ché","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[30,5]}}
-{"line":30,"token":2,"word":"solo","lemma":"solo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[30,5]}}
+{"line":30,"token":2,"word":"solo","lemma":"solo","pos":"adverb","dep":{"rel":"advmod","head":[30,5]}}
 {"line":30,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[30,4]}}
 {"line":30,"token":4,"word":"divorarlo","lemma":"divorare+lo","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["accusative"],"dep":{"rel":"xcomp","head":[30,5]},"np":[{"start":4,"end":4,"order":0,"text":"+lo"}],"predicate":[{"role":"obj","target":[30,4]}]}
 {"line":30,"token":5,"word":"intende","lemma":"intendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[29,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[30,4]}]}
@@ -788,7 +788,7 @@
 {"line":108,"token":6,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[108,2]}}
 {"line":108,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[108,8]}}
 {"line":108,"token":8,"word":"doglienza","lemma":"doglienza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[108,4]},"np":[{"start":7,"end":8,"order":1}]}
-{"line":109,"token":1,"word":"Tutto","lemma":"tutto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[110,7]},"checkpoint":true}
+{"line":109,"token":1,"word":"Tutto","lemma":"tutto","pos":"conjunction","dep":{"rel":"mark","head":[110,7]},"checkpoint":true}
 {"line":109,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[110,7]}}
 {"line":109,"token":3,"word":"questa","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[109,4]}}
 {"line":109,"token":4,"word":"gente","lemma":"gente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[110,7]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1},{"start":4,"end":4,"order":2}]}

@@ -1118,7 +1118,7 @@
 {"line":158,"token":8,"word":"selva","lemma":"selva","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[158,5]},"np":[{"start":7,"end":8,"order":3},{"start":8,"end":8,"order":4}]}
 {"line":159,"token":1,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[158,5]}}
 {"line":159,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[159,7]}}
-{"line":159,"token":3,"word":"sol","lemma":"solo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"advmod","head":[159,7]}}
+{"line":159,"token":3,"word":"sol","lemma":"solo","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[159,7]}}
 {"line":159,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[159,5]}}
 {"line":159,"token":5,"word":"lei","lemma":"lei","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["genitive"],"dep":{"rel":"nmod","head":[159,8]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":159,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[159,7]}}

@@ -62,12 +62,12 @@ its mood, tense, person, number and gender.
 ### Nominals
 
 Two days later we did the same for [nouns, adjectives, pronouns, articles and
-numerals](NOMINALS.md), 49,319 tokens. `check_nominals.py --reverse` gives:
+numerals](NOMINALS.md), 49,270 tokens. `check_nominals.py --reverse` gives:
 
 | Known in advance | Annotated reading offered | One lemma left | One reading left |
 | --- | ---: | ---: | ---: |
-| Lemmas of the corpus and the word class | 100.0% | 94.4% | 70.3% |
-| Lemmas of the corpus | 100.0% | 49.4% | 38.1% |
+| Lemmas of the corpus and the word class | 100.0% | 95.6% | 71.1% |
+| Lemmas of the corpus | 100.0% | 50.9% | 38.9% |
 
 - **Endings say less, agreement says more.** Many nouns occur once, and
   the ending does not give the gender of *fonte* or *poeta*. The article or

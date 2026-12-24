@@ -584,7 +584,7 @@
 {"line":79,"token":7,"word":"vuol","lemma":"volere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[80,7]},"predicate":[{"role":"subj","target":[79,4]},{"role":"xcomp","target":[79,9]},{"role":"obl:in","target":[79,6]}]}
 {"line":79,"token":8,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[79,9]}}
 {"line":79,"token":9,"word":"traluca","lemma":"tralucere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"xcomp","head":[79,7]},"predicate":[{"role":"subj","target":[80,3]}]}
-{"line":80,"token":1,"word":"tanto","lemma":"tanto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[79,9]}}
+{"line":80,"token":1,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[79,9]}}
 {"line":80,"token":2,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[80,3]}}
 {"line":80,"token":3,"word":"grazia","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[79,9]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":3,"order":2}]}
 {"line":80,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[80,7]}}

@@ -379,10 +379,10 @@
 {"line":51,"token":7,"word":"grame","lemma":"gramo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"xcomp","head":[51,6]}}
 {"line":52,"token":1,"word":"questa","lemma":"questo","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[52,3]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":52,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["dative"],"dep":{"rel":"iobj","head":[52,3]}}
-{"line":52,"token":3,"word":"porse","lemma":"porgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[52,1]},{"role":"obj","target":[52,6]},{"role":"iobj","target":[52,2]},{"role":"obl:con","target":[53,3]}]}
-{"line":52,"token":4,"word":"tanto","lemma":"tanto","pos":"adjective","number":"sg.","dep":{"rel":"det","head":[52,6]},"np":[{"start":4,"end":6,"order":1}]}
+{"line":52,"token":3,"word":"porse","lemma":"porgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[52,1]},{"role":"obj","target":[52,4]},{"role":"iobj","target":[52,2]},{"role":"obl:con","target":[53,3]}]}
+{"line":52,"token":4,"word":"tanto","lemma":"tanto","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[52,3]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":52,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[52,6]}}
-{"line":52,"token":6,"word":"gravezza","lemma":"gravezza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[52,3]},"np":[{"start":6,"end":6,"order":2}]}
+{"line":52,"token":6,"word":"gravezza","lemma":"gravezza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[52,4]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":53,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[53,3]}}
 {"line":53,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[53,3]}}
 {"line":53,"token":3,"word":"paura","lemma":"paura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[52,3]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":3,"order":1}]}

@@ -272,7 +272,7 @@
 {"line":40,"token":4,"word":"dovea","lemma":"dovere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[40,5]}}
 {"line":40,"token":5,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"cop","head":[40,6]},"predicate":[{"role":"subj","target":[37,1]},{"role":"attr","target":[40,6]},{"role":"obl:di","target":[40,3]}]}
 {"line":40,"token":6,"word":"compiuto","lemma":"compiuto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"root","head":[0,0]}}
-{"line":41,"token":1,"word":"Certo","lemma":"certo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[41,8]},"checkpoint":true}
+{"line":41,"token":1,"word":"Certo","lemma":"certo","pos":"adverb","dep":{"rel":"advmod","head":[41,8]},"checkpoint":true}
 {"line":41,"token":2,"word":"tra","lemma":"tra","pos":"preposition","dep":{"rel":"case","head":[41,3]}}
 {"line":41,"token":3,"word":"esso","lemma":"esso","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[41,8]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":41,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[41,6]}}

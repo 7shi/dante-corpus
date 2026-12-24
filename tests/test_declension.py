@@ -129,7 +129,7 @@ def test_annotations_agree_with_the_paradigms(corpus):
 def test_modifiers_agree_with_their_nouns(corpus):
     tool, cantos = corpus
     found = {m.ref for rows, edges in cantos for m, _, _ in tool.check_agreement(rows, edges)}
-    assert found == {"Inf. 1:52.4", "Inf. 25:77.1", "Inf. 25:77.3", "Purg. 12:89.1", "Purg. 13:43.9",
+    assert found == {"Inf. 25:77.1", "Inf. 25:77.3", "Purg. 12:89.1", "Purg. 13:43.9",
                      "Par. 12:24.4", "Par. 25:33.1", "Par. 29:49.4"}
 
 

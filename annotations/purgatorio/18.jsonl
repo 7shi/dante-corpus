@@ -334,10 +334,10 @@
 {"line":46,"token":2,"word":"elli","lemma":"egli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"archaic","case":["nominative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":2,"order":0}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[47,1]},{"role":"obl:a","target":[46,4]}]}
 {"line":46,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[46,4]}}
 {"line":46,"token":4,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"obl","head":[46,2]},"np":[{"start":4,"end":4,"order":1}]}
-{"line":46,"token":5,"word":"Quanto","lemma":"quanto","pos":"pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"det","head":[46,6]}}
-{"line":46,"token":6,"word":"ragion","lemma":"ragione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[46,8]},"np":[{"start":5,"end":6,"order":2}]}
+{"line":46,"token":5,"word":"Quanto","lemma":"quanto","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[46,8]}}
+{"line":46,"token":6,"word":"ragion","lemma":"ragione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[46,8]},"np":[{"start":5,"end":6,"order":2}]}
 {"line":46,"token":7,"word":"qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[46,8]}}
-{"line":46,"token":8,"word":"vede","lemma":"vedere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[47,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[46,6]}]}
+{"line":46,"token":8,"word":"vede","lemma":"vedere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[47,1]},"predicate":[{"role":"subj","target":[46,6]},{"role":"obj","target":[46,5]}]}
 {"line":47,"token":1,"word":"dir","lemma":"dire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"ccomp","head":[46,2]},"predicate":[{"role":"subj","target":[47,4]},{"role":"iobj","target":[47,2]},{"role":"ccomp","target":[46,8]}]}
 {"line":47,"token":2,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["dative"],"dep":{"rel":"iobj","head":[47,1]}}
 {"line":47,"token":3,"word":"poss'","lemma":"potere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[47,1]}}
@@ -780,7 +780,7 @@
 {"line":109,"token":2,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[109,3]}}
 {"line":109,"token":3,"word":"vive","lemma":"vivere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[109,1]},"predicate":[{"role":"subj","target":[109,2]}]}
 {"line":109,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[109,9]}}
-{"line":109,"token":5,"word":"certo","lemma":"certo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[109,9]}}
+{"line":109,"token":5,"word":"certo","lemma":"certo","pos":"adverb","dep":{"rel":"advmod","head":[109,9]}}
 {"line":109,"token":6,"word":"i'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[109,9]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":109,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[109,9]}}
 {"line":109,"token":8,"word":"vi","lemma":"vi","pos":"pronoun","number":"pl.","person":"2","case":["dative"],"dep":{"rel":"iobj","head":[109,9]}}
