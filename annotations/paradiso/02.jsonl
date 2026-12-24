@@ -960,7 +960,7 @@
 {"line":140,"token":5,"word":"ella","lemma":"ella","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[140,6]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":140,"token":6,"word":"avviva","lemma":"avvivare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[140,3]},"predicate":[{"role":"subj","target":[140,5]},{"role":"obj","target":[140,4]}]}
 {"line":141,"token":1,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[141,2]}}
-{"line":141,"token":2,"word":"qual","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[141,9]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":141,"token":2,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[141,9]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":141,"token":3,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[141,4]}}
 {"line":141,"token":4,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"advcl","head":[141,9]},"predicate":[{"role":"subj","target":[141,5]},{"role":"obl:in","target":[141,7]}]}
 {"line":141,"token":5,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[141,4]},"np":[{"start":5,"end":7,"order":1}]}

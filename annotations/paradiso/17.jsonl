@@ -432,7 +432,7 @@
 {"line":62,"token":6,"word":"scempia","lemma":"scempio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[62,4]}}
 {"line":63,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[63,3]}}
 {"line":63,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[63,3]}}
-{"line":63,"token":3,"word":"qual","lemma":"quale","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[63,5]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":3,"order":1}]}
+{"line":63,"token":3,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"f.","number":"sg.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[63,5]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":63,"token":4,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[63,5]},"np":[{"start":4,"end":4,"order":2}]}
 {"line":63,"token":5,"word":"cadrai","lemma":"cadere","pos":"verb","number":"sg.","person":"2","tense":"future","mood":"indicative","dep":{"rel":"acl:relcl","head":[62,3]},"predicate":[{"role":"subj","target":[63,4]},{"role":"obl:con","target":[63,3]},{"role":"obl:in","target":[63,8]}]}
 {"line":63,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[63,8]}}

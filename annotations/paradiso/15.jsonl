@@ -357,11 +357,11 @@
 {"line":52,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"fixed","head":[52,4]}}
 {"line":52,"token":6,"word":"questo","lemma":"questo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[52,7]}}
 {"line":52,"token":7,"word":"lume","lemma":"lume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[52,1]},"np":[{"start":6,"end":7,"order":1}]}
-{"line":53,"token":1,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[53,5]},"checkpoint":true}
-{"line":53,"token":2,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[53,5]}}
+{"line":53,"token":1,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[53,2]},"checkpoint":true}
+{"line":53,"token":2,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["ablative"],"dep":{"rel":"obl","head":[53,5]}}
 {"line":53,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[53,5]}}
 {"line":53,"token":4,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["dative"],"dep":{"rel":"iobj","head":[53,5]}}
-{"line":53,"token":5,"word":"parlo","lemma":"parlare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[52,7]},"predicate":[{"role":"subj","target":[53,3]},{"role":"iobj","target":[53,4]}]}
+{"line":53,"token":5,"word":"parlo","lemma":"parlare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[52,7]},"predicate":[{"role":"subj","target":[53,3]},{"role":"iobj","target":[53,4]},{"role":"obl:in","target":[53,2]}]}
 {"line":53,"token":6,"word":"mercè","lemma":"mercede","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[52,1]},"np":[{"start":6,"end":8,"order":0}]}
 {"line":53,"token":7,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[53,8]}}
 {"line":53,"token":8,"word":"colei","lemma":"colui","pos":"pronoun","gender":"f.","number":"sg.","case":["genitive"],"dep":{"rel":"nmod","head":[53,6]},"np":[{"start":8,"end":8,"order":1}],"entities":[{"end":[54,9],"type":"periphrasis","category":"PERSON","canonical":"Beatrice","order":0}]}

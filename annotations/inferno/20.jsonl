@@ -554,7 +554,7 @@
 {"line":79,"token":9,"word":"lama","lemma":"lama","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[79,7]},"np":[{"start":8,"end":9,"order":1}]}
 {"line":80,"token":1,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[80,3]}}
 {"line":80,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[80,3]}}
-{"line":80,"token":3,"word":"qual","lemma":"quale","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[80,5]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":80,"token":3,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"f.","number":"sg.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[80,5]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":80,"token":4,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[80,5]}}
 {"line":80,"token":5,"word":"distende","lemma":"distendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[79,9]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[80,3]}]}
 {"line":80,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[80,8]}}

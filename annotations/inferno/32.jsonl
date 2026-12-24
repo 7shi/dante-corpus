@@ -14,7 +14,7 @@
 {"line":2,"token":6,"word":"buco","lemma":"buco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[2,3]},"np":[{"start":4,"end":6,"order":0},{"start":5,"end":6,"order":1}]}
 {"line":3,"token":1,"word":"sovra","lemma":"sopra","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[3,3]}}
 {"line":3,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[3,3]}}
-{"line":3,"token":3,"word":"qual","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[3,4]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":3,"token":3,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[3,4]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":3,"token":4,"word":"pontan","lemma":"puntare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[2,6]},"predicate":[{"role":"subj","target":[3,8]},{"role":"obl:sopra","target":[3,3]}]}
 {"line":3,"token":5,"word":"tutte","lemma":"tutto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[3,8]}}
 {"line":3,"token":6,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[3,8]}}

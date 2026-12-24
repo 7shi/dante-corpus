@@ -1001,7 +1001,7 @@
 {"line":140,"token":6,"word":"pianger","lemma":"piangere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"ccomp","head":[140,7]},"np":[{"start":5,"end":6,"order":1}],"predicate":[{"role":"","target":[0,0]}]}
 {"line":140,"token":7,"word":"disagia","lemma":"disagiare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[139,1]},"predicate":[{"role":"subj","target":[140,4]},{"role":"ccomp","target":[140,6]}]}
 {"line":141,"token":1,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[141,2]}}
-{"line":141,"token":2,"word":"qual","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[141,3]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
+{"line":141,"token":2,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[141,3]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":141,"token":3,"word":"maturo","lemma":"maturare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[140,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[141,4]},{"role":"obl:con","target":[141,2]}]}
 {"line":141,"token":4,"word":"ciò","lemma":"ciò","pos":"pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[141,3]},"np":[{"start":4,"end":7,"order":2},{"start":4,"end":4,"order":3}]}
 {"line":141,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[141,7]}}

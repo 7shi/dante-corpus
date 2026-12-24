@@ -72,7 +72,7 @@ General · [Inf. 1:20.1](../../annotations/inferno/01.jsonl) · *che*
 
 **Review** — Find the missing role inside the clause. Check the case slot and the predicate citation.
 
-[M:12,13,14,32,54](../history/morph/CORRECTIONS.md) · [C:11,12,13,30,32](../history/case/CORRECTIONS.md) · [D:5,11,12,13,41](../history/dep/CORRECTIONS.md) · [P:11](../history/np/CORRECTIONS.md) · [S:6,7,8,36](../history/skel/CORRECTIONS.md)
+[M:12,13,14,32,54,55](../history/morph/CORRECTIONS.md) · [C:11,12,13,30,32](../history/case/CORRECTIONS.md) · [D:5,11,12,13,41](../history/dep/CORRECTIONS.md) · [P:11](../history/np/CORRECTIONS.md) · [S:6,7,8,36](../history/skel/CORRECTIONS.md)
 
 ## PIT-005
 

@@ -673,12 +673,12 @@
 {"line":94,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[94,3]}}
 {"line":94,"token":3,"word":"ora","lemma":"ora","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[97,7]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":94,"token":4,"word":"credo","lemma":"credere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[97,7]},"predicate":[{"role":"subj","target":[0,0]}]}
-{"line":94,"token":5,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[95,2]}}
+{"line":94,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[95,2]}}
 {"line":94,"token":6,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[94,8]}}
 {"line":94,"token":7,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[94,8]}}
 {"line":94,"token":8,"word":"orïente","lemma":"oriente","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[95,2]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":95,"token":1,"word":"prima","lemma":"prima","pos":"adverb","dep":{"rel":"advmod","head":[95,2]},"checkpoint":true}
-{"line":95,"token":2,"word":"raggiò","lemma":"raggiare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[94,3]},"predicate":[{"role":"subj","target":[95,5]},{"role":"obl:di","target":[94,8]},{"role":"obl:in","target":[95,4]}]}
+{"line":95,"token":2,"word":"raggiò","lemma":"raggiare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[94,3]},"predicate":[{"role":"subj","target":[95,5]},{"role":"obl","target":[94,5]},{"role":"obl:di","target":[94,8]},{"role":"obl:in","target":[95,4]}]}
 {"line":95,"token":3,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[95,4]}}
 {"line":95,"token":4,"word":"monte","lemma":"monte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[95,2]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":95,"token":5,"word":"Citerea","lemma":"Citerea","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[95,2]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[95,5],"type":"proper","category":"ASTRONOMY","canonical":"Venere","order":0}]}

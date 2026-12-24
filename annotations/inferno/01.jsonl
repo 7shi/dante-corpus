@@ -684,7 +684,7 @@
 {"line":94,"token":3,"word":"bestia","lemma":"bestia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[95,2]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":94,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[94,6]}}
 {"line":94,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[94,6]}}
-{"line":94,"token":6,"word":"qual","lemma":"quale","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[94,8]},"np":[{"start":5,"end":6,"order":1}]}
+{"line":94,"token":6,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"f.","number":"sg.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[94,8]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":94,"token":7,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[94,8]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":94,"token":8,"word":"gride","lemma":"gridare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[94,3]},"predicate":[{"role":"subj","target":[94,7]},{"role":"obl:per","target":[94,6]}]}
 {"line":95,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[95,2]}}
@@ -868,7 +868,7 @@
 {"line":120,"token":7,"word":"genti","lemma":"gente","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[120,3]},"np":[{"start":5,"end":7,"order":0}]}
 {"line":121,"token":1,"word":"A","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[121,3]}}
 {"line":121,"token":2,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[121,3]}}
-{"line":121,"token":3,"word":"quai","lemma":"quale","pos":"adjective","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"obl","head":[121,8]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
+{"line":121,"token":3,"word":"quai","lemma":"quale","pos":"relative pronoun","gender":"f.","number":"pl.","note":"archaic","case":["ablative"],"dep":{"rel":"obl","head":[121,8]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":121,"token":4,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[121,8]}}
 {"line":121,"token":5,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[121,8]}}
 {"line":121,"token":6,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[121,7]},"np":[{"start":6,"end":6,"order":2}]}

@@ -24,7 +24,7 @@
 {"line":5,"token":7,"word":"sustanza","lemma":"sostanza","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nsubj:pass","head":[5,2]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":6,"token":1,"word":"sopra","lemma":"sopra","pos":"preposition","dep":{"rel":"case","head":[6,3]}}
 {"line":6,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[6,3]}}
-{"line":6,"token":3,"word":"qual","lemma":"quale","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[6,7]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":6,"token":3,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"f.","number":"sg.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[6,7]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":6,"token":4,"word":"doppio","lemma":"doppio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[6,5]}}
 {"line":6,"token":5,"word":"lume","lemma":"lume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[6,7]},"np":[{"start":4,"end":5,"order":1}]}
 {"line":6,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[6,7]}}

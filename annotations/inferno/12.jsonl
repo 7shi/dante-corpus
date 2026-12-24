@@ -305,7 +305,7 @@
 {"line":42,"token":2,"word":"amor","lemma":"amore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[42,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":42,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[42,5]}}
 {"line":42,"token":4,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[42,5]}}
-{"line":42,"token":5,"word":"qual","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[42,6]},"np":[{"start":4,"end":5,"order":1}]}
+{"line":42,"token":5,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[42,6]},"np":[{"start":4,"end":5,"order":1}]}
 {"line":42,"token":6,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[42,2]},"predicate":[{"role":"subj","target":[42,7]},{"role":"obl:per","target":[42,5]}]}
 {"line":42,"token":7,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[42,6]},"np":[{"start":7,"end":8,"order":2}]}
 {"line":42,"token":8,"word":"creda","lemma":"credere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[42,7]},"predicate":[{"role":"subj","target":[42,7]},{"role":"xcomp","target":[43,7]}]}

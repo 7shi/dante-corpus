@@ -546,7 +546,7 @@
 {"line":76,"token":7,"word":"quel","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[76,8]}}
 {"line":76,"token":8,"word":"dì","lemma":"dì","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[78,5]},"np":[{"start":7,"end":8,"order":3}]}
 {"line":77,"token":1,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[77,2]}}
-{"line":77,"token":2,"word":"qual","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[77,3]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":77,"token":2,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[77,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":77,"token":3,"word":"mutasti","lemma":"mutare","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[76,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[77,4]},{"role":"obl:in","target":[77,2]},{"role":"obl:a","target":[77,7]}]}
 {"line":77,"token":4,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[77,3]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":77,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[77,7]}}

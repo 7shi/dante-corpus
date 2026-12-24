@@ -283,7 +283,7 @@
 {"line":43,"token":5,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[43,6]}}
 {"line":43,"token":6,"word":"respitto","lemma":"respitto","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[43,1]},"np":[{"start":5,"end":6,"order":2}]}
 {"line":44,"token":1,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[44,2]}}
-{"line":44,"token":2,"word":"quale","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[44,5]},"np":[{"start":1,"end":2,"order":0}]}
+{"line":44,"token":2,"word":"quale","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[44,5]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":44,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[44,4]}}
 {"line":44,"token":4,"word":"fantolin","lemma":"fantolino","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[44,5]},"np":[{"start":3,"end":4,"order":1}]}
 {"line":44,"token":5,"word":"corre","lemma":"correre","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[43,6]},"predicate":[{"role":"subj","target":[44,4]},{"role":"obl:con","target":[44,2]},{"role":"obl:a","target":[44,8]}]}

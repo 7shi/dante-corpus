@@ -454,10 +454,10 @@
 {"line":63,"token":8,"word":"comporti","lemma":"comportare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[61,3]},"predicate":[{"role":"subj","target":[63,3]},{"role":"obj","target":[63,6]},{"role":"iobj","target":[63,7]}]}
 {"line":64,"token":1,"word":"Come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[64,2]},"checkpoint":true}
 {"line":64,"token":2,"word":"discente","lemma":"discente","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[67,2]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":64,"token":3,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[64,6]}}
+{"line":64,"token":3,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[64,6]}}
 {"line":64,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[64,5]}}
 {"line":64,"token":5,"word":"dottor","lemma":"dottore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[64,6]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":64,"token":6,"word":"seconda","lemma":"secondare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[64,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[64,5]},{"role":"obl:in","target":[65,5]}]}
+{"line":64,"token":6,"word":"seconda","lemma":"secondare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[64,2]},"predicate":[{"role":"subj","target":[64,3]},{"role":"obl:a","target":[64,5]},{"role":"obl:in","target":[65,5]}]}
 {"line":65,"token":1,"word":"pronto","lemma":"pronto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[64,2]}}
 {"line":65,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[65,3]}}
 {"line":65,"token":3,"word":"libente","lemma":"libente","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[65,1]}}

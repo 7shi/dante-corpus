@@ -855,7 +855,7 @@
 {"line":118,"token":7,"word":"sparte","lemma":"sparto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"advcl","head":[116,2]}}
 {"line":119,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[119,3]}}
 {"line":119,"token":2,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[119,3]}}
-{"line":119,"token":3,"word":"quali","lemma":"quale","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[119,8]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":119,"token":3,"word":"quali","lemma":"quale","pos":"relative pronoun","gender":"f.","number":"pl.","case":["ablative"],"dep":{"rel":"obl","head":[119,8]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":119,"token":4,"word":"eran","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[119,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[119,8]},{"role":"obl:per","target":[119,3]}]}
 {"line":119,"token":5,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[119,8]}}
 {"line":119,"token":6,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[119,7]}}
