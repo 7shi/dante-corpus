@@ -3,7 +3,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import conjugation, api
+from . import conjugation, declension, api
 from ._transaction import Conflict
 from . import case as _case
 from . import dep as _dep
@@ -516,6 +516,22 @@ def build_parser() -> argparse.ArgumentParser:
         sub.add_argument("--places", action="store_true", help="list where each entry occurs")
         _add_format_argument(sub, "text", "json", default="text")
 
+    nominal = roots.add_parser("nominal", help="Inflect a noun, adjective, pronoun..., or analyze a form")
+    nominal_sub = nominal.add_subparsers(dest="command", required=True)
+    nominal_forms = nominal_sub.add_parser("forms", help="Generate forms from a lemma and features")
+    nominal_forms.add_argument("lemma")
+    nominal_forms.add_argument("--pos", choices=("noun", "adjective", "pronoun", "article", "numeral"),
+                               help="word class (default: every class the lemma has in the corpus)")
+    nominal_forms.add_argument("--gender", choices=("m", "f"))
+    nominal_forms.add_argument("--number", choices=("sg", "pl"))
+    nominal_forms.add_argument("--person", choices=("1", "2", "3"))
+    nominal_forms.add_argument("--degree", choices=("comparative", "superlative"))
+    nominal_forms.add_argument("--all", action="store_true", help="include old and shortened forms")
+    _add_format_argument(nominal_forms, "text", "json", default="text")
+    nominal_analyze = nominal_sub.add_parser("analyze", help="List the possible readings of forms")
+    nominal_analyze.add_argument("words", nargs="+", metavar="word")
+    _add_format_argument(nominal_analyze, "text", "json", default="text")
+
     verb = roots.add_parser("verb", help="Inflect a verb, or analyze a verb form")
     verb_sub = verb.add_subparsers(dest="command", required=True)
     verb_forms = verb_sub.add_parser("forms", help="Generate forms from an infinitive and features")
@@ -882,6 +898,29 @@ def _verb_record(reading, **extra) -> dict:
             "marks": sorted(reading.marks)}
 
 
+def _handle_nominal(args) -> int:
+    names = ("gender", "number", "person", "degree")
+    if args.command == "forms":
+        dot = lambda value: value and value + "."
+        classes = [args.pos] if args.pos else sorted(
+            pos for lemma, pos in declension.attested_lemmas() if lemma == args.lemma)
+        found = [(form, r) for pos in classes for r, form in declension.select(
+            args.lemma, pos, gender=dot(args.gender), number=dot(args.number), person=args.person,
+            degree=args.degree) if args.all or not r.marks]
+    else:
+        found = [(word, r) for word in args.words for r in declension.analyze(word)]
+    records = [{"form": form, "lemma": r.lemma, "pos": r.pos,
+                **{name: getattr(r, name) for name in names if getattr(r, name)}, "marks": sorted(r.marks)}
+               for form, r in found]
+    if args.format == "json":
+        _dump_json(records)
+    else:
+        for x in records:
+            print(x["form"], x["lemma"], x["pos"], " ".join(x[k] for k in names if k in x),
+                  ", ".join(x["marks"]), sep="\t")
+    return int(not records)
+
+
 def _handle_verb(args) -> int:
     if args.command == "forms":
         dot = lambda value: value and value + "."
@@ -919,6 +958,8 @@ def main(argv: list[str] | None = None) -> int:
             return _handle_list(args)
         if args.root == "text":
             return _handle_text(args)
+        if args.root == "nominal":
+            return _handle_nominal(args)
         if args.root == "verb":
             return _handle_verb(args)
         if args.root == "glossary":

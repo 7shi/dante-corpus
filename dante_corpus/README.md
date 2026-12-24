@@ -295,6 +295,14 @@ uv run dante-corpus --glossary-root path/to/draft text glossary inferno 1:1-3
 
 Old and shortened forms are included and marked. See the [guide](../docs/CONJUGATION.md).
 
+### Nominal Inflection (`declension.py`)
+
+- `declension.select(lemma, pos, gender, number, person, degree)`: forms of a noun, adjective, pronoun, article or numeral, modern first. `paradigm()` returns every form.
+- `declension.analyze(word)`: possible readings of a form, contractions such as *nel* and *meco* included.
+- `declension.noun_genders(lemma)` and `word_class(tag)`: the genders a noun can have, and the class a stored tag belongs to.
+
+See the [guide](../docs/NOMINALS.md).
+
 ### Hashes & Tokenizer (`hashes.py`, `tokenizer.py`)
 
 - `hashes.py`: `LAYERS = ("text", "morph", "np", "dep", "skel", "case", "entity", "quotes")`, `artifact_path()`, `artifact_bytes()`, `artifact_hash()`, `canto_hashes()`. `canto_hashes()` and `c.hashes()` add a `glossary` key when the tables exist; it is not one of `LAYERS`. A `quotes` hash covers only the canto's `<canto n="N">` element of the canticle XML.

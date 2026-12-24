@@ -11,7 +11,6 @@ from __future__ import annotations
 
 import json
 import re
-import unicodedata
 from collections import defaultdict
 from functools import lru_cache
 from itertools import product
@@ -20,9 +19,9 @@ from typing import NamedTuple
 
 from ._paths import ANNOTATIONS_DIR
 from .conjugation_data import IRREGULAR, NOT_COMPOUND, SIMPLE_ONLY, VARIANTS
+from .inflection import (
+    ACCENT, ELISION, NEW, OLD, VOWELS, endings, front_variants, normalize, plain, shortened, undo_front_variants)
 
-VOWELS = "aeiouàèìòù"
-ACCENT = dict(zip("aeiou", "àèìòù"))
 MOODS = {"n": "infinitive", "i": "indicative", "s": "subjunctive", "c": "conditional",
          "m": "imperative", "g": "gerund", "p": "participle"}
 TENSES = {"P": "present", "I": "imperfect", "R": "remote past", "F": "future", "T": "past", "": ""}
@@ -52,23 +51,6 @@ class Reading(NamedTuple):
     @property
     def features(self):
         return self.mood, self.tense, self.person, self.number, self.gender
-
-
-def normalize(word):
-    """Lower-case; keep an accent only on the last letter, where it is distinctive."""
-    word = unicodedata.normalize("NFC", word.lower().replace("’", "'"))
-    out = []
-    for i, ch in enumerate(word):
-        base = unicodedata.normalize("NFD", ch)
-        if len(base) > 1:
-            final = i == len(word) - 1 and base[1] != "\u0308" and len(word) > 1
-            ch = ACCENT[base[0]] if final and base[0] in "aeiou" else base[0]
-        out.append(ch)
-    return "".join(out)
-
-
-def plain(form):
-    return "".join(unicodedata.normalize("NFD", c)[0] for c in form)
 
 
 def join(stem, ending, cls):
@@ -112,16 +94,6 @@ SUBJUNCTIVE = {
     "e": ("a", "a|i,e", "a|e,i", "iamo", "iate", "ano|ino"),
 }
 THEME = {"a": "a", "e": "e", "i": "i"}
-OLD = frozenset({"archaic"})
-NEW = frozenset()
-ELISION = frozenset({"elision"})
-
-
-def endings(spec):
-    modern, _, old = spec.partition("|")
-    return [(e, NEW) for e in modern.split(",")] + [(e, OLD) for e in old.split(",") if e]
-
-
 def _family(infinitive):
     """The irregular entry that an infinitive belongs to, and its prefix."""
     best = None
@@ -310,47 +282,6 @@ def _paradigm(infinitive, table, base_marks=NEW):
             add(prefix + form, mood, tense, pn, gender, marks=m)
 
 
-
-
-def _prefix_variants(form):
-    """Latinizing and phonetic variants at the front of the word."""
-    yield form, NEW
-    if re.match(r"[ie][nm]..", form):
-        yield "'" + form[1:], frozenset({"aphaeresis"})
-    if re.match(r"s[^aeiou]", form):
-        yield "i" + form, OLD
-    if re.match(r"am[mn]", form):
-        yield "'" + form[1:], frozenset({"aphaeresis"})
-    for a, b in (("ri", "re"), ("re", "ri"), ("di", "de"), ("de", "di")):
-        if form.startswith(a) and len(form) > 4:
-            yield b + form[2:], OLD
-
-
-def _shortened(form):
-    """Apocope and elision of a full form."""
-    yield form, NEW
-    if form == "ire":
-        yield "ir", frozenset({"apocope"})
-    cut = None
-    if form.endswith("nno") and len(form) > 4:    # faranno, faran
-        cut = form[:-3] + "n"
-    elif re.search("[aeiou][lnrm][oei]$", form) and len(form) > 3:
-        cut = form[:-1]
-    elif re.search("rr[ei]$", form):              # trarre, trar
-        cut = form[:-2]
-    if cut:
-        yield cut, frozenset({"apocope"})
-    if form[-1] in "aeiou" and len(form) > 2 and cut != form[:-1]:
-        yield form[:-1] + "'", ELISION
-        if re.search("([cg]|gl)i[oa]$", form):    # vogl', lasc'
-            yield form[:-2] + "'", ELISION
-        elif re.search("[cg][oa]$", form):        # rech'
-            yield form[:-1] + "h'", ELISION
-    if form[-1] in "àèìòù":                       # paragoge: fue, salìne, puone
-        yield plain(form) + "e", OLD
-        yield plain(form) + "ne", OLD
-
-
 @lru_cache(maxsize=8192)
 def paradigm(infinitive):
     """All forms of a verb: normalized form -> set of readings."""
@@ -360,8 +291,8 @@ def paradigm(infinitive):
         _paradigm(other, core, OLD)
     result = defaultdict(dict)
     for form, readings in core.rows.items():
-        for short, m1 in _shortened(form):
-            for variant, m2 in _prefix_variants(short):
+        for short, m1 in shortened(form):
+            for variant, m2 in front_variants(short):
                 for r in readings:
                     marks = r.marks | m1 | m2
                     old = result[variant].get(r.features)
@@ -468,19 +399,6 @@ def _irregular_forms():
     return index
 
 
-def _front_variants(form):
-    """Undo what `_prefix_variants` does to the front of a word."""
-    yield form
-    if form.startswith("'"):
-        yield "i" + form[1:]
-        yield "a" + form[1:]
-    if re.match("is[^aeiou]", form):
-        yield form[1:]
-    for a, b in (("ri", "re"), ("re", "ri"), ("di", "de"), ("de", "di")):
-        if form.startswith(a):
-            yield b + form[2:]
-
-
 _FILED = defaultdict(set)                         # gittare -> gettare
 for _lemma, _others in VARIANTS.items():
     for _other in _others.split():
@@ -490,7 +408,7 @@ for _lemma, _others in VARIANTS.items():
 def candidates(word):
     """Infinitives that might have this form (a host without clitics), unchecked."""
     found = set()
-    for full in _front_variants(normalize(word)):
+    for full in undo_front_variants(normalize(word)):
         found |= _irregular_forms().get(full, set())
         for cut in range(1, len(full)):
             root, rest = full[:cut], full[cut:]

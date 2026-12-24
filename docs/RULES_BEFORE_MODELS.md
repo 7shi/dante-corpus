@@ -59,6 +59,30 @@ its mood, tense, person, number and gender.
   token is a verb. More than a quarter of the other tokens are spelled like
   some form of a verb in the corpus.
 
+### Nominals
+
+Two days later we did the same for [nouns, adjectives, pronouns, articles and
+numerals](NOMINALS.md), 49,319 tokens. `check_nominals.py --reverse` gives:
+
+| Known in advance | Annotated reading offered | One lemma left | One reading left |
+| --- | ---: | ---: | ---: |
+| Lemmas of the corpus and the word class | 100.0% | 94.4% | 70.3% |
+| Lemmas of the corpus | 100.0% | 49.4% | 38.1% |
+
+- **Endings say less, agreement says more.** Many nouns occur once, and
+  the ending does not give the gender of *fonte* or *poeta*. The article or
+  adjective beside it often does.
+- **The first rules explained 92% of the nouns.** Nearly all of the
+  rest were old spellings, so most of the work was a table of variants.
+  Fewer than a hundred tokens were misread words or wrong features. The other
+  corrections were mechanical, such as a number on a conjunction.
+- **The errors that remained had survived everything else.** *Par.* 24:28
+  *che sì ne prieghe divota* had been read as "devout in prayers". The form
+  *prieghe* does not belong to `preghiera`, and the verb was found that way.
+- **A list can confirm its own mistakes.** Noun genders were tested against
+  words that agree with them, by the form of those words and not by
+  their annotation.
+
 ## Why the end was too late
 
 - **Other layers had been built on the errors.** Case, dependencies and

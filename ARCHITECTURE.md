@@ -215,6 +215,14 @@ generated ones. It covers old and shortened forms and calls no model. The
 the paradigm of its lemma. The analyzer lists possible readings. The
 accepted one is still the annotation.
 
+### Inflection of nominals
+
+The [declension module](dante_corpus/declension.py) does the same for nouns,
+adjectives, pronouns, articles, numerals and contractions, and shares its
+[spelling rules](dante_corpus/inflection.py) with the verbs. The
+[guide](docs/NOMINALS.md) describes the word classes, the degree of adjectives
+and the [check](tools/morph/check_nominals.py) of forms, agreement and tags.
+
 ## Corrections and validation
 
 Open an [EditSession](dante_corpus/editing.py) for one canto. Edit the
@@ -359,6 +367,7 @@ projects.
 | 8. Connect rules, correction history and review | [Review workflow](docs/WORKFLOW.md#evaluate-a-proposed-reading), [verification](docs/VERIFICATION.md) and [review experiment](tools/review/EXPERIMENT.md) |
 | 9. Derive proper nouns from reviewed entity mentions and retire the standalone seed | [Entity conventions](docs/rules/ANNOTATION.md#entity-mentions), [mention validator](dante_corpus/entity.py) and [API reference](dante_corpus/README.md) |
 | 10. Generate and analyze verb forms by rule, and check the annotations with them | [Verb inflection](docs/CONJUGATION.md), [verb check](tools/morph/check_verbs.py) and [lesson](docs/RULES_BEFORE_MODELS.md) |
+| 11. Extend the rules to nouns, adjectives, pronouns and contractions | [Nominal inflection](docs/NOMINALS.md) and [nominal check](tools/morph/check_nominals.py) |
 
 Commit `541aca1` preserves the original per-layer directories and
 drivers (use `git show 541aca1:ARCHITECTURE.md` for the earlier
