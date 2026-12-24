@@ -368,7 +368,7 @@ Once the unit's predicate set is complete, collect each predicate's participants
 
 #### Rule `D7`: `core_and_clausal_arguments`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **19,852** occurrences | **Change in Violations When Disabled**: 11,849 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **19,851** occurrences | **Change in Violations When Disabled**: 11,848 violations
 - **Formal Condition**: `xcomp -> xcomp if predicate else attr, ccomp -> ccomp if predicate else obj`
 - **Specification**: Map core and clausal UD dependents onto skeleton roles: merge active, passive, and clausal subjects (nsubj, nsubj:pass, csubj, csubj:pass) into subj; keep obj and iobj (subject to D12 case check) and legacy attr; and after redirecting clausal targets to promoted copulas via D3, keep xcomp/ccomp when the target is in the unit's predicate set or demote non-predicate targets from xcomp to attr and from ccomp to obj.
 - **Recorded examples**:
@@ -412,7 +412,7 @@ Once the unit's predicate set is complete, collect each predicate's participants
 
 #### Rule `D11`: `expletive_clitic_participants`
 
-- **Category**: `derivation` | **Corpus Firing Count**: **49** occurrences | **Change in Violations When Disabled**: 49 violations
+- **Category**: `derivation` | **Corpus Firing Count**: **48** occurrences | **Change in Violations When Disabled**: 48 violations
 - **Formal Condition**: `deprel in {expl, expl:pass, expl:impers} with non-reflexive case in {dative->iobj, accusative->obj, ablative/locative->obl}`
 - **Specification**: UD groups inherent reflexive markers ('mi ritrovai'), passive/impersonal 'si', and fused clitic clusters like 'sen' (si+ne in 'sen vanno') under expl, expl:pass, or expl:impers. D11 checks their pronoun case slots: reflexive and vocative slots add no argument, while each non-reflexive participant slot (such as ablative '+ne' = 'from there' -> obl) adds an explicit argument.
 - **Recorded examples**:
@@ -601,7 +601,7 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 
 #### Rule `V2`: `nominal_and_adverbial_admissibility`
 
-- **Category**: `membership` | **Corpus Firing Count**: **28,272** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `membership` | **Corpus Firing Count**: **28,270** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `arg in NP_heads | pronouns | predicates | adverbial_obl | ARG_DEPRELS`
 - **Specification**: Check that every non-null core or oblique argument (skipping attr, xcomp, and ccomp) cites an admissible participant token: an NP-layer head, a pronoun, a predicate, a UD argument dependent, an adverb when filling obl/obl:<lemma>, a self-cited verb+pronoun fusion, a link resolvable through an auxiliary or nominal coordination head, or a non-conjunction pronoun/adjective/adverb parked in the predicate's mark slot.
 - **Recorded examples**:
@@ -612,7 +612,7 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 
 #### Rule `V3`: `single_role_per_argument_gate`
 
-- **Category**: `dual_role` | **Corpus Firing Count**: **33,040** occurrences | **Change in Violations When Disabled**: 0 violations
+- **Category**: `dual_role` | **Corpus Firing Count**: **33,038** occurrences | **Change in Violations When Disabled**: 0 violations
 - **Formal Condition**: `|roles(pred, arg)| <= 1 unless licensed by V4 multi-slot fused clitic`
 - **Specification**: Self-consistency gate forbidding a single argument token coordinate from simultaneously filling two different roles (such as both subj and obj) of the same predicate, unless explicitly licensed as a multi-pronoun fusion by V4.
 - **Recorded examples**:
@@ -655,11 +655,11 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 | `D4` | `secondary_xcomp_filter` | `derivation` | 1.1 | 513 | 515 | `inferno 1:51.7` |
 | `D5` | `connective_and_orphan_filter` | `derivation` | 1.1 | 12 | 3 | `inferno 19:114.4` |
 | `D6` | `coordinate_predicate_promotion` | `derivation` | 1.1 | 2,988 | 413 | `inferno 1:9.1` |
-| `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,852 | 11,849 | `inferno 1:3.4` |
+| `D7` | `core_and_clausal_arguments` | `derivation` | 1.2 | 19,851 | 11,848 | `inferno 1:3.4` |
 | `D8` | `prepositional_oblique_qualification` | `derivation` | 1.2 | 9,192 | 9,193 | `inferno 1:1.2` |
 | `D9` | `auxiliary_stranded_arguments` | `derivation` | 1.2 | 2 | 2 | `inferno 16:105.4` |
 | `D10` | `fused_enclitic_arguments` | `derivation` | 1.2 | 453 | 454 | `inferno 1:59.2` |
-| `D11` | `expletive_clitic_participants` | `derivation` | 1.2 | 49 | 49 | `inferno 3:118.2` |
+| `D11` | `expletive_clitic_participants` | `derivation` | 1.2 | 48 | 48 | `inferno 3:118.2` |
 | `D12` | `case_corroborated_clitic_role` | `derivation` | 1.2 | 0 | 0 | `-` |
 | `D13` | `coordinate_subject_inheritance` | `derivation` | 1.3 | 1,113 | 0 | `inferno 1:24.8` |
 | `D14` | `finite_pro_drop_subject` | `derivation` | 1.3 | 4,120 | 90 | `inferno 1:2.2` |
@@ -674,7 +674,7 @@ Verify token coordinates, word forms, and predicate-only clausal targets (V1); c
 | `N3` | `multiword_preposition_stack` | `normalization` | 2.2 | 159 | 0 | `inferno 4:7.4` |
 | `N4` | `preposition_lemma_canonicalization` | `normalization` | 2.2 | 1,399 | 0 | `inferno 1:1.1` |
 | `V1` | `token_and_clausal_integrity` | `integrity` | 3.1 | 17,646 | 0 | `inferno 1:2.2` |
-| `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,272 | 0 | `inferno 1:1.2` |
-| `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 33,040 | 0 | `inferno 1:1.2` |
+| `V2` | `nominal_and_adverbial_admissibility` | `membership` | 3.1 | 28,270 | 0 | `inferno 1:1.2` |
+| `V3` | `single_role_per_argument_gate` | `dual_role` | 3.1 | 33,038 | 0 | `inferno 1:1.2` |
 | `V4` | `multi_slot_fused_clitic_license` | `dual_role` | 3.1 | 3 | 3 | `inferno 16:111.1` |
 | `V5` | `reflexive_clitic_subject_gate` | `membership` | 3.1 | 11,752 | 0 | `inferno 1:3.4` |
