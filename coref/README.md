@@ -6,7 +6,8 @@ were ([entity](../docs/history/entity/README.md), [skel](../docs/history/skel/RE
 until it is generated and checked for all 100 cantos. How it fits with the other layers is settled after that.
 
 **Status (2026-12-25)**: the generator, the format and the checks work. *Inferno* 1, 5 and 13 are filled and corrected.
-The next step is a canto not seen so far ([order of work](#order-of-work)).
+What comes
+next, and how to start, is in [`PLAN.md`](PLAN.md).
 
 ```bash
 make -C coref ask CANTO=10 MODEL=...     # asks the model; answers go to tmp/coref/answers/
@@ -97,19 +98,3 @@ Code in [`dante_corpus/coref/`](../dante_corpus/coref/), moved from `../dante-an
 A question is answered with a letter and the deciding line. Each is a call of its own, without a prose reading of
 the scene. Trials on *Inf.* 1 and 5 showed no gain from either a running conversation or a reading. Answers are the
 raw material of a draft and are not kept in the repository. Model runs are started by the maintainer.
-
-## Order of work
-
-1. ~~Move the generator and write the format and the checks.~~ Done. All 10,872 questions of a trial run over the 100
-   cantos read the same as before the move.
-2. ~~Fill *Inf.* 1, 5 and 13 from the answers at hand.~~ Done. In 5 and 13 the answers were corrected by hand.
-3. Run one canto not seen so far and check it. In *Inf.* 13, 80% of 205 positions were right (88% up to line 108,
-   63% after it). Options, questions and annotations have been corrected since, and the effect is not measured.
-4. Generate the remaining cantos. *Inf.* 13 took 93 minutes for 108 questions, so all 100 take roughly 100 to 150
-   hours, one after the other.
-5. Check: errors first, then the list to be read, then samples against the commentaries. Correct by pattern.
-6. Only then consider the whole: the storage in `annotations/`, the entity type `role`, the API and its hash, the
-   [scope](../PLAN.md#architectural-boundaries) in `PLAN.md`, and the redesign of `dante-analyze`
-   (`../dante-analyze/REARCHITECTURE.md`).
-
-Until step 6 the accepted layers change only where a mistake is found.
