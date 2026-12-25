@@ -1,14 +1,17 @@
 """The frame, the questions and their scoring, with scripted answers and no model."""
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import dante_corpus as dc
-from coref.ask import QuestionAdapter
+from coref import ask as ask_module
+from coref.ask import QuestionAdapter, log_paths
 from dante_corpus.harness import CorpusRunner, RunConfig, StubGenerate, load_prompts
 
 from dante_corpus.coref.answer_key import AnswerKey
@@ -352,6 +355,29 @@ class RunTest(unittest.TestCase):
             self.assertEqual(len(stored) - 1, len(load_answers(path)))
             changed = json.loads(rows[1])
             self.assertEqual({"id", "kind", "at", "options", "answer", "line", "digest"}, set(changed))
+
+    def test_each_canto_has_its_own_logs(self) -> None:
+        def reply(messages: list[dict]) -> str:
+            text = messages[-1]["content"]
+            line = re.search(r"^(\d+) ", text, re.M).group(1)      # the first verse of the passage
+            return f"Answer: {'A' if 'one letter' in text else 'unknown'}\nLine: {line}"
+
+        def generate(*, request_log, **_):
+            request_log.write('{"record": "llm_request"}\n')
+            return StubGenerate(reply)
+
+        with tempfile.TemporaryDirectory() as folder, open("/dev/null", "w") as sink:
+            args = argparse.Namespace(out=Path(folder), lines=(82, 90), model="stub", started_at=None, step=None)
+            with mock.patch.object(ask_module, "llm7shi_generate", generate), \
+                    mock.patch.object(ask_module, "HarnessStatusLine", None), \
+                    mock.patch.object(ask_module.sys, "stderr", sink):
+                self.assertTrue(ask_module.ask(args, [("inferno", 1), ("inferno", 5)]))
+            for canto in (1, 5):
+                run_log, request_log = log_paths(Path(folder), "inferno", canto)
+                self.assertEqual(1, len(request_log.read_text(encoding="utf-8").splitlines()))
+                rows = [json.loads(x) for x in run_log.read_text(encoding="utf-8").splitlines()]
+                self.assertEqual({canto}, {r["canto"] for r in rows if "canto" in r})
+                self.assertTrue(load_answers(answers_path(Path(folder), "inferno", canto)))
 
 
 if __name__ == "__main__":

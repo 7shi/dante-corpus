@@ -11,7 +11,7 @@ import argparse
 import json
 import sys
 from collections import Counter
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Any, Iterator, TextIO
 
@@ -134,22 +134,31 @@ def show(args, targets) -> None:
                 print(f"=== {canticle} {canto} {q.id}\n{q.prompt()}\n")
 
 
+def log_paths(root: Path, canticle: str, canto: int) -> tuple[Path, Path]:
+    """The run log and the request log of a canto. They are for debugging; nothing reads them back."""
+    folder = Path(root) / "logs" / canticle
+    return folder / f"{canto:02d}.run.jsonl", folder / f"{canto:02d}.requests.jsonl"
+
+
 def ask(args, targets) -> bool:
-    logs = args.out / "logs"
-    logs.mkdir(parents=True, exist_ok=True)
-    args.log_path = str(logs / "run.jsonl")
-    config = config_from_args(args, prompt_digest=PROMPTS.digest())
-    status = HarnessStatusLine(run_started_at=config.started_at) if HarnessStatusLine else None
+    """Each canto is a run of its own with its own files, so different cantos can be asked at the same time."""
+    status = HarnessStatusLine(run_started_at=args.started_at) if HarnessStatusLine else None
     screen = status.stream if status else sys.stderr
-    with JsonlLog(logs / "requests.jsonl", append=config.log_append) as requests:
-        generate = llm7shi_generate(
-            model=config.model, temperature=config.temperature, quiet=not config.verbose,
-            file=screen, request_log=requests.stream,
-            min_send_interval=config.min_send_interval, max_length=config.max_length)
-        report = CorpusRunner().run(
-            targets, adapter=QuestionAdapter(args.out, lines=args.lines, screen=screen),
-            config=config, generate=generate, status_line=status)
-    return report.gate_passed
+    adapter = QuestionAdapter(args.out, lines=args.lines, screen=screen)
+    passed = True
+    for index, (canticle, canto) in enumerate(targets, start=1):
+        run_log, request_log = log_paths(args.out, canticle, canto)
+        config = replace(config_from_args(args, prompt_digest=PROMPTS.digest()),
+                         log_path=run_log, step=args.step or (index, len(targets)))
+        with JsonlLog(request_log, append=config.log_append) as requests:
+            generate = llm7shi_generate(
+                model=config.model, temperature=config.temperature, quiet=not config.verbose,
+                file=screen, request_log=requests.stream,
+                min_send_interval=config.min_send_interval, max_length=config.max_length)
+            report = CorpusRunner().run(
+                [(canticle, canto)], adapter=adapter, config=config, generate=generate, status_line=status)
+        passed = report.gate_passed and passed
+    return passed
 
 
 def print_scores(folder: Path) -> None:

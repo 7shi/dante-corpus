@@ -72,9 +72,9 @@ b124e59  main, published
 
 Known so far:
 
-- *Inf.* 1 and 5 had about 95% of their positions right, but the rules were developed on them. *Inf.* 13, not seen before,
-  had 80% of 205 right (88% up to line 108, 63% after it). Options, questions and annotations were corrected since, and
-  the effect is not measured.
+- Scored against the key, *Inf.* 1 has 152 of 152 figures right and *Inf.* 5 164 of 166, but the rules were developed
+  on them. *Inf.* 13, not seen before, had 80% of 205 right (88% up to line 108, 63% after it). Options, questions and
+  annotations were corrected since, and the effect is not measured.
 - Mistakes cluster: one of two figures taken for the other, *we* and *you* that take in the other traveller, the
   nearest noun instead of the one meant, a name for what has none. One wrong link carries over to all that points to it.
 - A confident mistake shows no sign. The list to be read finds only part of them, so new cantos are read in full.
@@ -108,15 +108,17 @@ For each canto:
    model. All but the last are corrected in code or corpus, with a test. A question is not tuned to a single verse.
 7. Record the patterns in [`CORRECTIONS.md`](CORRECTIONS.md), report, and ask before the commit.
 
-No canto is run twice to raise its number. The next pilot shows whether a change helped.
+A clear fault of a question or a rule is corrected for the cantos to come. The canto at hand is corrected by hand and
+not run again.
 
-**Decision after the pilot**
+**Decision after the pilot**, for each canticle by its own canto and not by the average of the three. Drafts are
+corrected by hand in any case, so correcting is preferred to running again.
 
 | Right before correction | Then |
 |---|---|
-| 90% or more | generate the rest |
-| 80–90% | generate the rest if the checks point at most of the mistakes; otherwise improve them first |
-| under 80% | find the cause and run another unseen canto of that canticle |
+| 80% or more | generate the canticle and correct it |
+| under 80%, cause clear | correct the cause, then generate the canticle and correct it |
+| under 80%, cause not clear | run another unseen canto of that canticle |
 
 Also to be decided then, since it adds questions: whether *qui*, *quivi* and *là* get rows for the place they mean. It
 would help `dante-analyze` to follow the journey.
@@ -125,8 +127,9 @@ would help `dante-analyze` to follow the journey.
 
 - 94 cantos. A trial with made-up answers counted 10,900 questions for all 100; at 52 seconds each, as in *Inf.* 13,
   that is up to 160 hours one after the other.
-- Cantos do not depend on each other, so several can run at once as far as the model service allows. All runs now
-  write to the same files in `tmp/coref/answers/logs/`. Give each run its own first (`ask()` in [`ask.py`](ask.py)).
+- Cantos do not depend on each other, so different cantos can run at once as far as the model service allows, each with
+  its own `make ask` command. Never run the same canto twice at once: both would write the same answer file.
+- Each canto has its own logs, `tmp/coref/answers/logs/<canticle>/NN.*.jsonl`. They are only for debugging.
 - `tmp/` is not in Git. Answers should be backed up until the layer is merged.
 - The rules are frozen while a canticle is generated. A change of the rules changes questions, and those are asked again.
 - Order: *Inferno*, *Purgatorio*, *Paradiso*. Each canticle is drafted, checked and committed before the next, so that
@@ -136,11 +139,13 @@ would help `dante-analyze` to follow the journey.
 
 1. **Errors** of `check`: none may remain.
 2. **To be read**: every item, by pattern across cantos. What is right stays as it is.
-3. **Across cantos** (check to be written): one person under two names; a name that neither `entity` nor the verse
+3. **Reading in full**: every position of every canto against the verse and the commentaries, as in the pilot, since a
+   confident mistake shows in no check.
+4. **Across cantos** (check to be written): one person under two names; a name that neither `entity` nor the verse
    supports in that canto; a soul that speaks but has no name although the commentaries give one.
-4. **Sample**: 200 positions drawn at random over each canticle and read against the commentaries, counted apart for
+5. **Sample**, after the reading: 200 positions drawn at random over each canticle and read against the commentaries, counted apart for
    questions, rules and names. With 95% right in the sample, the true share is between about 91 and 97%.
-5. Corrections are recorded by pattern in [`CORRECTIONS.md`](CORRECTIONS.md).
+6. Corrections are recorded by pattern in [`CORRECTIONS.md`](CORRECTIONS.md).
 
 The aim is about 95% after correction, not every position. Passages that commentators dispute follow the majority,
 and are listed.
@@ -164,7 +169,7 @@ Once all 100 tables are in, the layer becomes part of the corpus like the others
 ## Finished when
 
 - [ ] pilot read, its numbers written down, decision taken
-- [ ] 100 tables, 0 errors, every item to be read has been read
+- [ ] 100 tables, 0 errors, every canto read in full
 - [ ] sample of each canticle at about 95%
 - [ ] integration done, `dante-corpus check` and all tests pass
 - [ ] tests here show that the figures, speakers and addressees of *Inf.* 1, 5 and 13 can be read through the API
