@@ -120,8 +120,22 @@ corrected by hand in any case, so correcting is preferred to running again.
 | under 80%, cause clear | correct the cause, then generate the canticle and correct it |
 | under 80%, cause not clear | run another unseen canto of that canticle |
 
-Also to be decided then, since it adds questions: whether *qui*, *quivi* and *là* get rows for the place they mean. It
-would help `dante-analyze` to follow the journey.
+### Places: *qui*, *quivi*, *là* and the like
+
+Decided on 2026-12-25: the adverbs of place get rows for the place they mean, which helps `dante-analyze` to follow the
+journey. There are 779: *là* 279, *qui* 192, *quivi* 94, *qua* 91, *lì* 72, *ivi* 28, *colà* 13, *costà* 4, *costì* 3,
+*quici* 3. Generation grows by about 7% at most. Not among them are the adverbs of the way from a place (*quinci*,
+*quindi*, *indi*) and *ci*, *vi* as adverbs. To be done once *Inf.* 10 has run and before *Purg.* 14, since questions are
+built from this code:
+
+1. `index.py` lists them as positions. They are adverbs and have no case, so they are not among the pronouns now. The
+   Latin pronoun *qui* (3) stays out.
+2. *Là*, *colà* or *quivi* before *dove*, *ove* or *onde* (about 110) introduces its own place, `(self)`, and is not asked about.
+3. The others get a question of their own kind, with places as options and not persons. The answer is a noun phrase, an
+   earlier adverb, or a name where the verse has no word for it (*là sù*, 10:12: the world above).
+4. A value for no place in particular (*di qua, di là*, 5:43), beside `(anyone)`.
+5. Tests, the format in [`README.md`](README.md), the prompt in [`QUESTIONS.md`](QUESTIONS.md).
+6. The rows of *Inf.* 1, 5, 10 and 13 (9, 6, 12 and 5) are filled by hand. No canto is run again for them.
 
 ## 2. Generation
 
