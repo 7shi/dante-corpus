@@ -167,7 +167,8 @@ Once all 100 tables are in, the layer becomes part of the corpus like the others
 - [ ] 100 tables, 0 errors, every item to be read has been read
 - [ ] sample of each canticle at about 95%
 - [ ] integration done, `dante-corpus check` and all tests pass
-- [ ] `dante-analyze` reads the layer through the API in a trial on *Inf.* 1, 5 and 13
+- [ ] tests here show that the figures, speakers and addressees of *Inf.* 1, 5 and 13 can be read through the API
 - [ ] branch pushed, pull request reviewed and merged
 
-After that the redesign of `dante-analyze` goes on (`../dante-analyze/REARCHITECTURE.md`).
+After that the redesign of `dante-analyze` is reviewed (`../dante-analyze/REARCHITECTURE.md`). Nothing there is needed to
+finish this layer.
