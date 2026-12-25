@@ -857,9 +857,9 @@
 {"line":120,"token":4,"word":"potrebbesi","lemma":"potere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"conditional","note":"enclitic, impersonal","case":["reflexive"],"dep":{"rel":"aux","head":[120,3]},"np":[{"start":4,"end":4,"order":0,"text":"+si"}]}
 {"line":120,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[120,6]}}
 {"line":120,"token":6,"word":"poco","lemma":"poco","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[120,3]},"np":[{"start":6,"end":6,"order":1}]}
-{"line":121,"token":1,"word":"Summae","lemma":"summae","pos":"adjective","gender":"f.","number":"sg.","note":"Latin","dep":{"rel":"amod","head":[121,2]},"entities":[{"end":[121,3],"type":"proper","category":"WORK","canonical":"Summae Deus clementiae","order":0}],"checkpoint":true}
-{"line":121,"token":2,"word":"Deus","lemma":"Deus","pos":"noun","gender":"m.","number":"sg.","note":"Latin","dep":{"rel":"obj","head":[122,6]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1},{"start":2,"end":2,"order":2}]}
-{"line":121,"token":3,"word":"clementïae","lemma":"clementia","pos":"noun","gender":"f.","number":"sg.","note":"Latin","dep":{"rel":"nmod","head":[121,2]},"np":[{"start":3,"end":3,"order":3}]}
+{"line":121,"token":1,"word":"Summae","lemma":"summae","pos":"adjective","gender":"f.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"amod","head":[121,2]},"entities":[{"end":[121,3],"type":"proper","category":"WORK","canonical":"Summae Deus clementiae","order":0}],"checkpoint":true}
+{"line":121,"token":2,"word":"Deus","lemma":"Deus","pos":"noun","gender":"m.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"obj","head":[122,6]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1},{"start":2,"end":2,"order":2}]}
+{"line":121,"token":3,"word":"clementïae","lemma":"clementia","pos":"noun","gender":"f.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"nmod","head":[121,2]},"np":[{"start":3,"end":3,"order":3}]}
 {"line":121,"token":4,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[121,5]}}
 {"line":121,"token":5,"word":"seno","lemma":"seno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[122,5]},"np":[{"start":5,"end":5,"order":4}]}
 {"line":122,"token":1,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[122,3]}}
@@ -910,9 +910,9 @@
 {"line":127,"token":8,"word":"fassi","lemma":"fare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"passive","case":["reflexive"],"dep":{"rel":"acl:relcl","head":[127,3]},"np":[{"start":8,"end":8,"order":3,"text":"+si"}],"predicate":[{"role":"subj","target":[127,4]},{"role":"obl:a","target":[127,7]}]}
 {"line":128,"token":1,"word":"gridavano","lemma":"gridare","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[128,5]},{"role":"obl:appresso","target":[127,3]}]}
 {"line":128,"token":2,"word":"alto","lemma":"alto","pos":"adverb","dep":{"rel":"advmod","head":[128,1]}}
-{"line":128,"token":3,"word":"Virum","lemma":"virum","pos":"noun","gender":"m.","number":"sg.","note":"Latin","dep":{"rel":"obj","head":[128,5]},"np":[{"start":3,"end":3,"order":0}]}
-{"line":128,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[128,5]}}
-{"line":128,"token":5,"word":"cognosco","lemma":"cognosco","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"Latin","dep":{"rel":"ccomp","head":[128,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[128,3]}]}
+{"line":128,"token":3,"word":"Virum","lemma":"virum","pos":"noun","gender":"m.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"obj","head":[128,5]},"np":[{"start":3,"end":3,"order":0}]}
+{"line":128,"token":4,"word":"non","lemma":"non","pos":"adverb","note":"FOREIGN","dep":{"rel":"advmod","head":[128,5]}}
+{"line":128,"token":5,"word":"cognosco","lemma":"cognosco","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"Latin, FOREIGN","dep":{"rel":"ccomp","head":[128,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[128,3]}]}
 {"line":129,"token":1,"word":"indi","lemma":"indi","pos":"adverb","dep":{"rel":"advmod","head":[129,2]}}
 {"line":129,"token":2,"word":"ricominciavan","lemma":"ricominciare","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[128,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[129,4]}]}
 {"line":129,"token":3,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[129,4]}}

@@ -710,12 +710,12 @@
 {"line":99,"token":4,"word":"necesse","lemma":"necessario","pos":"noun","gender":"n.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[99,5]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":99,"token":5,"word":"fenno","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[97,3]},"predicate":[{"role":"subj","target":[98,8]},{"role":"obj","target":[99,4]},{"role":"obl:con","target":[99,2]}]}
 {"line":100,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[100,3]}}
-{"line":100,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[100,3]}}
-{"line":100,"token":3,"word":"est","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[97,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[100,4]}]}
-{"line":100,"token":4,"word":"dare","lemma":"dare","pos":"verb","mood":"infinitive","note":"infinitive","dep":{"rel":"xcomp","head":[100,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[100,6]},{"role":"xcomp","target":[100,7]}]}
-{"line":100,"token":5,"word":"primum","lemma":"primo","pos":"adjective","gender":"m.","number":"sg.","note":"Latinism","dep":{"rel":"amod","head":[100,6]}}
-{"line":100,"token":6,"word":"motum","lemma":"moto","pos":"noun","gender":"m.","number":"sg.","note":"Latinism","dep":{"rel":"obj","head":[100,4]},"np":[{"start":5,"end":6,"order":0},{"start":6,"end":6,"order":1}]}
-{"line":100,"token":7,"word":"esse","lemma":"essere","pos":"verb","mood":"infinitive","note":"infinitive","dep":{"rel":"xcomp","head":[100,4]},"predicate":[{"role":"subj","target":[100,6]}]}
+{"line":100,"token":2,"word":"si","lemma":"si","pos":"conjunction","note":"FOREIGN","dep":{"rel":"mark","head":[100,3]}}
+{"line":100,"token":3,"word":"est","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic, FOREIGN","dep":{"rel":"conj","head":[97,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[100,4]}]}
+{"line":100,"token":4,"word":"dare","lemma":"dare","pos":"verb","mood":"infinitive","note":"infinitive, FOREIGN","dep":{"rel":"xcomp","head":[100,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[100,6]},{"role":"xcomp","target":[100,7]}]}
+{"line":100,"token":5,"word":"primum","lemma":"primo","pos":"adjective","gender":"m.","number":"sg.","note":"Latinism, FOREIGN","dep":{"rel":"amod","head":[100,6]}}
+{"line":100,"token":6,"word":"motum","lemma":"moto","pos":"noun","gender":"m.","number":"sg.","note":"Latinism, FOREIGN","dep":{"rel":"obj","head":[100,4]},"np":[{"start":5,"end":6,"order":0},{"start":6,"end":6,"order":1}]}
+{"line":100,"token":7,"word":"esse","lemma":"essere","pos":"verb","mood":"infinitive","note":"infinitive, FOREIGN","dep":{"rel":"xcomp","head":[100,4]},"predicate":[{"role":"subj","target":[100,6]}]}
 {"line":101,"token":1,"word":"o","lemma":"o","pos":"conjunction","dep":{"rel":"cc","head":[101,6]}}
 {"line":101,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[101,6]}}
 {"line":101,"token":3,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[101,5]}}

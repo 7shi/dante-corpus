@@ -1,6 +1,6 @@
-{"line":1,"token":1,"source":["token-v1","purgatorio",33,"cefb25c2ecc8534d7e44479cba9fe380fd31672b72bf748d05fdc193541a1e82"],"word":"Deus","lemma":"Deus","pos":"noun","gender":"m.","number":"sg.","note":"Latin","dep":{"rel":"obl","head":[1,2]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[1,1],"type":"proper","category":"DEITY","canonical":"Dio","order":0}],"checkpoint":true}
-{"line":1,"token":2,"word":"venerunt","lemma":"venire","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"Latin","dep":{"rel":"ccomp","head":[3,3]},"predicate":[{"role":"subj","target":[1,3]},{"role":"obl","target":[1,1]}]}
-{"line":1,"token":3,"word":"gentes","lemma":"gens","pos":"noun","gender":"f.","number":"pl.","note":"Latin","dep":{"rel":"nsubj","head":[1,2]},"np":[{"start":3,"end":3,"order":1}]}
+{"line":1,"token":1,"source":["token-v1","purgatorio",33,"cefb25c2ecc8534d7e44479cba9fe380fd31672b72bf748d05fdc193541a1e82"],"word":"Deus","lemma":"Deus","pos":"noun","gender":"m.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"obl","head":[1,2]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[1,1],"type":"proper","category":"DEITY","canonical":"Dio","order":0}],"checkpoint":true}
+{"line":1,"token":2,"word":"venerunt","lemma":"venire","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"Latin, FOREIGN","dep":{"rel":"ccomp","head":[3,3]},"predicate":[{"role":"subj","target":[1,3]},{"role":"obl","target":[1,1]}]}
+{"line":1,"token":3,"word":"gentes","lemma":"gens","pos":"noun","gender":"f.","number":"pl.","note":"Latin, FOREIGN","dep":{"rel":"nsubj","head":[1,2]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":1,"token":4,"word":"alternando","lemma":"alternare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[3,3]},"predicate":[{"role":"obj","target":[2,6]}]}
 {"line":2,"token":1,"word":"or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[2,2]}}
 {"line":2,"token":2,"word":"tre","lemma":"tre","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[2,6]},"np":[{"start":2,"end":2,"order":2}]}
@@ -51,21 +51,21 @@
 {"line":9,"token":2,"word":"colorata","lemma":"colorato","pos":"adjective","gender":"f.","number":"sg.","note":"past participle","dep":{"rel":"advcl","head":[9,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:come","target":[9,4]}]}
 {"line":9,"token":3,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[9,4]}}
 {"line":9,"token":4,"word":"foco","lemma":"fuoco","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[9,2]},"np":[{"start":4,"end":4,"order":0}]}
-{"line":10,"token":1,"word":"Modicum","lemma":"modicum","pos":"adverb","note":"Latin","dep":{"rel":"advmod","head":[10,4]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":10,"token":2,"word":"et","lemma":"et","pos":"conjunction","note":"Latin","dep":{"rel":"cc","head":[10,4]}}
-{"line":10,"token":3,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[10,4]}}
-{"line":10,"token":4,"word":"videbitis","lemma":"videre","pos":"verb","number":"pl.","person":"2","tense":"future","mood":"indicative","note":"Latin","dep":{"rel":"ccomp","head":[9,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[10,5]}]}
-{"line":10,"token":5,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[10,4]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":11,"token":1,"word":"et","lemma":"et","pos":"conjunction","note":"Latin","dep":{"rel":"cc","head":[12,4]}}
-{"line":11,"token":2,"word":"iterum","lemma":"iterum","pos":"adverb","note":"Latin","dep":{"rel":"advmod","head":[12,4]}}
+{"line":10,"token":1,"word":"Modicum","lemma":"modicum","pos":"adverb","note":"Latin, FOREIGN","dep":{"rel":"advmod","head":[10,4]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":10,"token":2,"word":"et","lemma":"et","pos":"conjunction","note":"Latin, FOREIGN","dep":{"rel":"cc","head":[10,4]}}
+{"line":10,"token":3,"word":"non","lemma":"non","pos":"adverb","note":"FOREIGN","dep":{"rel":"advmod","head":[10,4]}}
+{"line":10,"token":4,"word":"videbitis","lemma":"videre","pos":"verb","number":"pl.","person":"2","tense":"future","mood":"indicative","note":"Latin, FOREIGN","dep":{"rel":"ccomp","head":[9,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[10,5]}]}
+{"line":10,"token":5,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","note":"FOREIGN","case":["accusative"],"dep":{"rel":"obj","head":[10,4]},"np":[{"start":5,"end":5,"order":1}]}
+{"line":11,"token":1,"word":"et","lemma":"et","pos":"conjunction","note":"Latin, FOREIGN","dep":{"rel":"cc","head":[12,4]}}
+{"line":11,"token":2,"word":"iterum","lemma":"iterum","pos":"adverb","note":"Latin, FOREIGN","dep":{"rel":"advmod","head":[12,4]}}
 {"line":11,"token":3,"word":"sorelle","lemma":"sorella","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"vocative","head":[12,4]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":11,"token":4,"word":"mie","lemma":"mio","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[11,3]}}
 {"line":11,"token":5,"word":"dilette","lemma":"diletto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[11,3]}}
-{"line":12,"token":1,"word":"modicum","lemma":"modicum","pos":"adverb","note":"Latin","dep":{"rel":"advmod","head":[12,4]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":12,"token":2,"word":"et","lemma":"et","pos":"conjunction","note":"Latin","dep":{"rel":"cc","head":[12,4]}}
-{"line":12,"token":3,"word":"vos","lemma":"vos","pos":"pronoun","number":"pl.","person":"2","note":"Latin","case":["nominative"],"dep":{"rel":"nsubj","head":[12,4]},"np":[{"start":3,"end":3,"order":1}]}
-{"line":12,"token":4,"word":"videbitis","lemma":"videre","pos":"verb","number":"pl.","person":"2","tense":"future","mood":"indicative","note":"Latin","dep":{"rel":"conj","head":[10,4]},"predicate":[{"role":"subj","target":[12,3]},{"role":"obj","target":[12,5]}]}
-{"line":12,"token":5,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[12,4]},"np":[{"start":5,"end":5,"order":2}]}
+{"line":12,"token":1,"word":"modicum","lemma":"modicum","pos":"adverb","note":"Latin, FOREIGN","dep":{"rel":"advmod","head":[12,4]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":12,"token":2,"word":"et","lemma":"et","pos":"conjunction","note":"Latin, FOREIGN","dep":{"rel":"cc","head":[12,4]}}
+{"line":12,"token":3,"word":"vos","lemma":"vos","pos":"pronoun","number":"pl.","person":"2","note":"Latin, FOREIGN","case":["nominative"],"dep":{"rel":"nsubj","head":[12,4]},"np":[{"start":3,"end":3,"order":1}]}
+{"line":12,"token":4,"word":"videbitis","lemma":"videre","pos":"verb","number":"pl.","person":"2","tense":"future","mood":"indicative","note":"Latin, FOREIGN","dep":{"rel":"conj","head":[10,4]},"predicate":[{"role":"subj","target":[12,3]},{"role":"obj","target":[12,5]}]}
+{"line":12,"token":5,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","note":"FOREIGN","case":["accusative"],"dep":{"rel":"obj","head":[12,4]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":13,"token":1,"word":"Poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[13,4]},"checkpoint":true}
 {"line":13,"token":2,"word":"le","lemma":"le","pos":"pronoun","gender":"f.","number":"pl.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[13,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":13,"token":3,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"iobj","head":[13,4]}}

@@ -85,9 +85,9 @@
 {"line":12,"token":6,"word":"altro","lemma":"altro","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[12,8]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":12,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[12,8]}}
 {"line":12,"token":8,"word":"calme","lemma":"calere+mi","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"contraction","case":["dative"],"dep":{"rel":"ccomp","head":[12,2]},"np":[{"start":8,"end":8,"order":2,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[12,8]},{"role":"obl:di","target":[12,6]}]}
-{"line":13,"token":1,"word":"Te","lemma":"te","pos":"pronoun","number":"sg.","note":"Latin","case":["accusative"],"dep":{"rel":"nsubj","head":[14,2]},"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}],"entities":[{"end":[13,3],"type":"proper","category":"WORK","canonical":"Te lucis ante terminum","order":0}],"checkpoint":true}
-{"line":13,"token":2,"word":"lucis","lemma":"lux","pos":"noun","gender":"f.","number":"sg.","note":"Latin","dep":{"rel":"nmod","head":[13,1]},"np":[{"start":2,"end":2,"order":2}]}
-{"line":13,"token":3,"word":"ante","lemma":"ante","pos":"adverb","note":"Latin","dep":{"rel":"advmod","head":[13,1]}}
+{"line":13,"token":1,"word":"Te","lemma":"te","pos":"pronoun","number":"sg.","note":"Latin, FOREIGN","case":["accusative"],"dep":{"rel":"nsubj","head":[14,2]},"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}],"entities":[{"end":[13,3],"type":"proper","category":"WORK","canonical":"Te lucis ante terminum","order":0}],"checkpoint":true}
+{"line":13,"token":2,"word":"lucis","lemma":"lux","pos":"noun","gender":"f.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"nmod","head":[13,1]},"np":[{"start":2,"end":2,"order":2}]}
+{"line":13,"token":3,"word":"ante","lemma":"ante","pos":"adverb","note":"Latin, FOREIGN","dep":{"rel":"advmod","head":[13,1]}}
 {"line":13,"token":4,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[13,5]}}
 {"line":13,"token":5,"word":"devotamente","lemma":"devotamente","pos":"adverb","dep":{"rel":"advmod","head":[14,2]}}
 {"line":14,"token":1,"word":"le","lemma":"le","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[14,2]},"np":[{"start":1,"end":1,"order":0}]}

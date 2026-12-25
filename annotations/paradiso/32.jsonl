@@ -75,8 +75,8 @@
 {"line":12,"token":1,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[12,2]},"checkpoint":true}
 {"line":12,"token":2,"word":"fallo","lemma":"fallo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[11,8]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":12,"token":3,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[11,5]},"predicate":[{"role":"subj","target":[11,6]},{"role":"ccomp","target":[12,4]},{"role":"obl:per","target":[11,8]}]}
-{"line":12,"token":4,"word":"Miserere","lemma":"misereri","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"Latin","dep":{"rel":"ccomp","head":[12,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[12,5]}],"entities":[{"end":[12,5],"type":"proper","category":"WORK","canonical":"Miserere (Salmo 50)","order":0}]}
-{"line":12,"token":5,"word":"mei","lemma":"ego","pos":"pronoun","number":"sg.","person":"1","note":"Latin","case":["genitive"],"dep":{"rel":"obj","head":[12,4]},"np":[{"start":5,"end":5,"order":2}]}
+{"line":12,"token":4,"word":"Miserere","lemma":"misereri","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"Latin, FOREIGN","dep":{"rel":"ccomp","head":[12,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[12,5]}],"entities":[{"end":[12,5],"type":"proper","category":"WORK","canonical":"Miserere (Salmo 50)","order":0}]}
+{"line":12,"token":5,"word":"mei","lemma":"ego","pos":"pronoun","number":"sg.","person":"1","note":"Latin, FOREIGN","case":["genitive"],"dep":{"rel":"obj","head":[12,4]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":13,"token":1,"word":"puoi","lemma":"potere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[13,3]}}
 {"line":13,"token":2,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[13,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":13,"token":3,"word":"veder","lemma":"vedere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[13,2]},{"role":"obj","target":[10,1]},{"role":"xcomp","target":[14,2]},{"role":"obl:di","target":[13,6]}]}
@@ -399,8 +399,8 @@
 {"line":59,"token":3,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[60,7]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":59,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[60,7]}}
 {"line":59,"token":5,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"cop","head":[60,7]},"predicate":[{"role":"subj","target":[58,5]},{"role":"attr","target":[60,7]},{"role":"obl:a","target":[59,3]},{"role":"obl:sine","target":[59,7]},{"role":"obl:tra","target":[60,2]}]}
-{"line":59,"token":6,"word":"sine","lemma":"sine","pos":"preposition","note":"Latin","dep":{"rel":"case","head":[59,7]}}
-{"line":59,"token":7,"word":"causa","lemma":"causa","pos":"noun","gender":"f.","number":"sg.","note":"Latin","dep":{"rel":"obl","head":[60,7]},"np":[{"start":7,"end":7,"order":1}]}
+{"line":59,"token":6,"word":"sine","lemma":"sine","pos":"preposition","note":"Latin, FOREIGN","dep":{"rel":"case","head":[59,7]}}
+{"line":59,"token":7,"word":"causa","lemma":"causa","pos":"noun","gender":"f.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"obl","head":[60,7]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":60,"token":1,"word":"intra","lemma":"intra","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[60,2]}}
 {"line":60,"token":2,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["ablative"],"dep":{"rel":"obl","head":[60,7]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":60,"token":3,"word":"qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[60,7]}}
@@ -627,10 +627,10 @@
 {"line":94,"token":6,"word":"lì","lemma":"lì","pos":"adverb","dep":{"rel":"advmod","head":[94,7]}}
 {"line":94,"token":7,"word":"discese","lemma":"discendere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[94,3]},"predicate":[{"role":"subj","target":[94,4]}]}
 {"line":95,"token":1,"word":"cantando","lemma":"cantare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[96,7]},"predicate":[{"role":"subj","target":[94,3]},{"role":"obj","target":[95,2]}],"checkpoint":true}
-{"line":95,"token":2,"word":"Ave","lemma":"ave","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[95,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[95,3],"type":"proper","category":"WORK","canonical":"Ave Maria","order":0}]}
-{"line":95,"token":3,"word":"Maria","lemma":"Maria","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[95,2]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[95,3],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":1}]}
-{"line":95,"token":4,"word":"gratïa","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"appos","head":[95,3]},"np":[{"start":4,"end":5,"order":2},{"start":4,"end":4,"order":3}]}
-{"line":95,"token":5,"word":"plena","lemma":"pieno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[95,4]}}
+{"line":95,"token":2,"word":"Ave","lemma":"ave","pos":"noun","gender":"f.","number":"sg.","note":"FOREIGN","dep":{"rel":"obj","head":[95,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[95,3],"type":"proper","category":"WORK","canonical":"Ave Maria","order":0}]}
+{"line":95,"token":3,"word":"Maria","lemma":"Maria","pos":"proper noun","gender":"f.","number":"sg.","note":"FOREIGN","dep":{"rel":"vocative","head":[95,2]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[95,3],"type":"proper","category":"DEITY","canonical":"Maria Vergine","order":1}]}
+{"line":95,"token":4,"word":"gratïa","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","note":"archaic, FOREIGN","dep":{"rel":"appos","head":[95,3]},"np":[{"start":4,"end":5,"order":2},{"start":4,"end":4,"order":3}]}
+{"line":95,"token":5,"word":"plena","lemma":"pieno","pos":"adjective","gender":"f.","number":"sg.","note":"FOREIGN","dep":{"rel":"amod","head":[95,4]}}
 {"line":96,"token":1,"word":"dinanzi","lemma":"dinanzi","pos":"adverb","dep":{"rel":"advmod","head":[96,7]}}
 {"line":96,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[96,3]}}
 {"line":96,"token":3,"word":"lei","lemma":"lei","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[96,1]},"np":[{"start":3,"end":3,"order":0}]}

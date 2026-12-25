@@ -80,7 +80,7 @@ Such a token is a wrong annotation or a gap in the rules. Read the sentence
 before adding a form that only one token supports. Otherwise the rules
 would [hide the error](RULES_BEFORE_MODELS.md#cautions).
 
-Four tokens remain: two Latin words, *nonpossa* and *raccogli* (*raccoglie* + *li*).
+Two tokens remain: *nonpossa* and *raccogli* (*raccoglie* + *li*).
 
 The check cannot see a wrong choice between readings that share a form, such
 as *canti* (indicative or subjunctive). The sentence decides those.

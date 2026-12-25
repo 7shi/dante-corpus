@@ -131,8 +131,8 @@
 {"line":18,"token":7,"word":"peccata","lemma":"peccato","pos":"noun","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"obj","head":[18,8]},"np":[{"start":6,"end":7,"order":3}]}
 {"line":18,"token":8,"word":"leva","lemma":"levare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[18,2]},"predicate":[{"role":"subj","target":[18,5]},{"role":"obj","target":[18,7]}]}
 {"line":19,"token":1,"word":"Pur","lemma":"pure","pos":"adverb","dep":{"rel":"advmod","head":[19,2]},"checkpoint":true}
-{"line":19,"token":2,"word":"Agnus","lemma":"agnus","pos":"noun","gender":"m.","number":"sg.","note":"Latin","dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[19,3],"type":"proper","category":"WORK","canonical":"Agnus Dei","order":0}]}
-{"line":19,"token":3,"word":"Dei","lemma":"Deus","pos":"noun","gender":"m.","number":"sg.","note":"Latin","dep":{"rel":"nmod","head":[19,2]},"np":[{"start":3,"end":3,"order":1}]}
+{"line":19,"token":2,"word":"Agnus","lemma":"agnus","pos":"noun","gender":"m.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[19,3],"type":"proper","category":"WORK","canonical":"Agnus Dei","order":0}]}
+{"line":19,"token":3,"word":"Dei","lemma":"Deus","pos":"noun","gender":"m.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"nmod","head":[19,2]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":19,"token":4,"word":"eran","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[19,2]},"predicate":[{"role":"subj","target":[19,7]},{"role":"attr","target":[19,2]}]}
 {"line":19,"token":5,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[19,7]}}
 {"line":19,"token":6,"word":"loro","lemma":"loro","pos":"adjective","number":"pl.","dep":{"rel":"det:poss","head":[19,7]}}

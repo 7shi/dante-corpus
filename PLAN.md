@@ -204,14 +204,13 @@ exporter targets a frozen contract.
        `motion`, `guidance`, `conflict`, `cognition`, …).
 
 3. **`resources/glossary/foreign.tsv`** — verse-anchored glosses for spans
-   carrying the `FOREIGN` morphology note (**68 tokens**: *Inf.* 31:67,
-   Arnaut Daniel's Occitan in *Purg.* 26:140–147, *Par.* 14:125 `Resurgi` /
-   `Vinci`, and *Par.* 25:98 `Sperent in te`; non-overlapping non-Italian lines
-   without the `FOREIGN` note, such as *Inf.* 7:1, are also accepted):
+   carrying the `FOREIGN` morphology note (**257 tokens**: Latin, Arnaut
+   Daniel's Occitan in *Purg.* 26:140–147, *Elì*, and the words without
+   meaning of *Inf.* 7:1 and 31:67):
    - Columns: `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`,
-     `lang`, `gloss_en`
+     `lang`, `gloss_en`, `use` (`own`, `quote` or `nonsense`)
    - Primary key: `(canticle, canto, line, start_token, end_token)`, checked to
-     cover every `FOREIGN`-noted token in `morph()` with verbatim `text`.
+     cover exactly the `FOREIGN`-noted tokens in `morph()` with verbatim `text`.
 
 ### API, CLI, and independent hashing
 

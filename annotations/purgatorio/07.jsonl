@@ -584,8 +584,8 @@
 {"line":81,"token":4,"word":"incognito","lemma":"incognito","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[81,2]},"np":[{"start":3,"end":6,"order":0},{"start":4,"end":6,"order":1},{"start":4,"end":4,"order":2}]}
 {"line":81,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[81,6]}}
 {"line":81,"token":6,"word":"indistinto","lemma":"indistinto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[81,4]},"np":[{"start":6,"end":6,"order":3}]}
-{"line":82,"token":1,"word":"Salve","lemma":"salve","pos":"interjection","dep":{"rel":"flat","head":[82,2]},"entities":[{"end":[82,2],"type":"proper","category":"WORK","canonical":"Salve Regina","order":0}],"checkpoint":true}
-{"line":82,"token":2,"word":"Regina","lemma":"regina","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[83,3]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
+{"line":82,"token":1,"word":"Salve","lemma":"salve","pos":"interjection","note":"FOREIGN","dep":{"rel":"flat","head":[82,2]},"entities":[{"end":[82,2],"type":"proper","category":"WORK","canonical":"Salve Regina","order":0}],"checkpoint":true}
+{"line":82,"token":2,"word":"Regina","lemma":"regina","pos":"noun","gender":"f.","number":"sg.","note":"FOREIGN","dep":{"rel":"obj","head":[83,3]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":82,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[82,5]}}
 {"line":82,"token":4,"word":"sul","lemma":"su+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"fixed","head":[82,3]}}
 {"line":82,"token":5,"word":"verde","lemma":"verde","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[83,2]},"np":[{"start":5,"end":5,"order":2}]}

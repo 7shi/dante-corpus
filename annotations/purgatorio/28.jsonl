@@ -543,7 +543,7 @@
 {"line":80,"token":3,"word":"rende","lemma":"rendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[79,2]},"predicate":[{"role":"subj","target":[80,5]},{"role":"obj","target":[80,2]}]}
 {"line":80,"token":4,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[80,5]}}
 {"line":80,"token":5,"word":"salmo","lemma":"salmo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[80,3]},"np":[{"start":4,"end":6,"order":1}]}
-{"line":80,"token":6,"word":"Delectasti","lemma":"delectare","pos":"noun","note":"Latin, quoted (mention)","dep":{"rel":"appos","head":[80,5]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[80,6],"type":"proper","category":"WORK","canonical":"Delectasti (Salmo 91)","order":0}]}
+{"line":80,"token":6,"word":"Delectasti","lemma":"delectare","pos":"noun","note":"Latin, quoted (mention), FOREIGN","dep":{"rel":"appos","head":[80,5]},"np":[{"start":6,"end":6,"order":2}],"entities":[{"end":[80,6],"type":"proper","category":"WORK","canonical":"Delectasti (Salmo 91)","order":0}]}
 {"line":81,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[81,3]}}
 {"line":81,"token":2,"word":"puote","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"aux","head":[81,3]}}
 {"line":81,"token":3,"word":"disnebbiar","lemma":"disnebbiare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"acl:relcl","head":[80,5]},"predicate":[{"role":"subj","target":[81,1]},{"role":"obj","target":[81,5]}]}

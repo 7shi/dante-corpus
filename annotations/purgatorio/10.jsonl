@@ -283,7 +283,7 @@
 {"line":40,"token":4,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[40,6]}}
 {"line":40,"token":5,"word":"el","lemma":"egli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[40,6]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":40,"token":6,"word":"dicesse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"ccomp","head":[40,1]},"predicate":[{"role":"subj","target":[40,5]},{"role":"obj","target":[40,7]}]}
-{"line":40,"token":7,"word":"Ave","lemma":"ave","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[40,6]},"np":[{"start":7,"end":7,"order":1}]}
+{"line":40,"token":7,"word":"Ave","lemma":"ave","pos":"noun","gender":"f.","number":"sg.","note":"FOREIGN","dep":{"rel":"obj","head":[40,6]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":41,"token":1,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[41,4]},"checkpoint":true}
 {"line":41,"token":2,"word":"iv'","lemma":"ivi","pos":"adverb","note":"apocope","dep":{"rel":"obl","head":[41,4]}}
 {"line":41,"token":3,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"aux:pass","head":[41,4]}}
@@ -305,9 +305,9 @@
 {"line":43,"token":5,"word":"impressa","lemma":"impresso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[43,7]}}
 {"line":43,"token":6,"word":"esta","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"det","head":[43,7]}}
 {"line":43,"token":7,"word":"favella","lemma":"favella","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[43,2]},"np":[{"start":6,"end":7,"order":1}]}
-{"line":44,"token":1,"word":"Ecce","lemma":"ecce","pos":"adverb","note":"Latin","dep":{"rel":"appos","head":[43,7]},"checkpoint":true}
-{"line":44,"token":2,"word":"ancilla","lemma":"ancilla","pos":"noun","gender":"f.","number":"sg.","note":"Latin","dep":{"rel":"nsubj","head":[44,1]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[44,3],"type":"periphrasis","category":"DEITY","canonical":"Maria Vergine","order":0}]}
-{"line":44,"token":3,"word":"Deï","lemma":"Deus","pos":"noun","gender":"m.","number":"sg.","note":"Latin genitive","dep":{"rel":"nmod","head":[44,2]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[44,3],"type":"proper","category":"DEITY","canonical":"Dio","order":1}]}
+{"line":44,"token":1,"word":"Ecce","lemma":"ecce","pos":"adverb","note":"Latin, FOREIGN","dep":{"rel":"appos","head":[43,7]},"checkpoint":true}
+{"line":44,"token":2,"word":"ancilla","lemma":"ancilla","pos":"noun","gender":"f.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"nsubj","head":[44,1]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[44,3],"type":"periphrasis","category":"DEITY","canonical":"Maria Vergine","order":0}]}
+{"line":44,"token":3,"word":"Deï","lemma":"Deus","pos":"noun","gender":"m.","number":"sg.","note":"Latin genitive, FOREIGN","dep":{"rel":"nmod","head":[44,2]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[44,3],"type":"proper","category":"DEITY","canonical":"Dio","order":1}]}
 {"line":44,"token":4,"word":"propriamente","lemma":"propriamente","pos":"adverb","dep":{"rel":"advmod","head":[45,6]}}
 {"line":45,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[45,6]}}
 {"line":45,"token":2,"word":"figura","lemma":"figura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[45,6]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}]}

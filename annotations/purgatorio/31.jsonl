@@ -677,8 +677,8 @@
 {"line":97,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[97,7]}}
 {"line":97,"token":6,"word":"beata","lemma":"beato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[97,7]}}
 {"line":97,"token":7,"word":"riva","lemma":"riva","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[97,2]},"np":[{"start":5,"end":7,"order":0}]}
-{"line":98,"token":1,"word":"Asperges","lemma":"aspergere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"Latin","dep":{"rel":"ccomp","head":[98,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[98,2]}],"entities":[{"end":[98,2],"type":"proper","category":"WORK","canonical":"Asperges me","order":0}],"checkpoint":true}
-{"line":98,"token":2,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[98,1]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":98,"token":1,"word":"Asperges","lemma":"aspergere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"Latin, FOREIGN","dep":{"rel":"ccomp","head":[98,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[98,2]}],"entities":[{"end":[98,2],"type":"proper","category":"WORK","canonical":"Asperges me","order":0}],"checkpoint":true}
+{"line":98,"token":2,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","note":"FOREIGN","case":["accusative"],"dep":{"rel":"obj","head":[98,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":98,"token":3,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[98,4]}}
 {"line":98,"token":4,"word":"dolcemente","lemma":"dolcemente","pos":"adverb","dep":{"rel":"advmod","head":[98,5]}}
 {"line":98,"token":5,"word":"udissi","lemma":"udire+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","case":["reflexive"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":5,"end":5,"order":1,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[98,1]}]}

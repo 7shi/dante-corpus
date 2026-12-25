@@ -482,8 +482,8 @@
 {"line":69,"token":10,"word":"dèi","lemma":"dio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[69,6]},"np":[{"start":8,"end":10,"order":2}]}
 {"line":70,"token":1,"word":"Trasumanar","lemma":"trasumanare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[70,2]},"predicate":[{"role":"","target":[0,0]}],"checkpoint":true}
 {"line":70,"token":2,"word":"significar","lemma":"significare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"csubj","head":[71,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[70,1]}]}
-{"line":70,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[70,4]}}
-{"line":70,"token":4,"word":"verba","lemma":"verbo","pos":"noun","gender":"m.","number":"pl.","note":"Latinism","dep":{"rel":"obl","head":[71,3]},"np":[{"start":4,"end":4,"order":0}]}
+{"line":70,"token":3,"word":"per","lemma":"per","pos":"preposition","note":"FOREIGN","dep":{"rel":"case","head":[70,4]}}
+{"line":70,"token":4,"word":"verba","lemma":"verbo","pos":"noun","gender":"m.","number":"pl.","note":"Latinism, FOREIGN","dep":{"rel":"obl","head":[71,3]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":71,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[71,3]}}
 {"line":71,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[71,3]}}
 {"line":71,"token":3,"word":"poria","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[70,2]},{"role":"obl:per","target":[70,4]}]}

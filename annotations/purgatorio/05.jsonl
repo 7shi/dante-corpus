@@ -172,7 +172,7 @@
 {"line":23,"token":6,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[23,7]}}
 {"line":23,"token":7,"word":"poco","lemma":"poco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[23,1]},"np":[{"start":6,"end":7,"order":2}]}
 {"line":24,"token":1,"word":"cantando","lemma":"cantare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[23,1]},"predicate":[{"role":"obj","target":[24,2]},{"role":"obl:a","target":[24,4]}],"checkpoint":true}
-{"line":24,"token":2,"word":"Miserere","lemma":"Miserere","pos":"noun","gender":"m.","number":"sg.","note":"Latin","dep":{"rel":"obj","head":[24,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[24,2],"type":"proper","category":"WORK","canonical":"Miserere (Salmo 50)","order":0}]}
+{"line":24,"token":2,"word":"Miserere","lemma":"Miserere","pos":"noun","gender":"m.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"obj","head":[24,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[24,2],"type":"proper","category":"WORK","canonical":"Miserere (Salmo 50)","order":0}]}
 {"line":24,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[24,4]}}
 {"line":24,"token":4,"word":"verso","lemma":"verso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[24,1]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":24,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[24,6]}}

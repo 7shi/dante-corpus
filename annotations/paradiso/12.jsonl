@@ -647,11 +647,11 @@
 {"line":92,"token":5,"word":"prima","lemma":"primo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[92,3]},"np":[{"start":5,"end":6,"order":2}]}
 {"line":92,"token":6,"word":"vacante","lemma":"vacante","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[92,3]}}
 {"line":93,"token":1,"word":"non","lemma":"non","pos":"adverb","note":"negation","dep":{"rel":"advmod","head":[91,2]},"checkpoint":true}
-{"line":93,"token":2,"word":"decimas","lemma":"decima","pos":"noun","gender":"f.","number":"pl.","note":"Latin","dep":{"rel":"conj","head":[91,4]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":93,"token":3,"word":"quae","lemma":"qui","pos":"pronoun","gender":"f.","number":"pl.","note":"Latin","case":["nominative"],"dep":{"rel":"nsubj","head":[93,4]}}
-{"line":93,"token":4,"word":"sunt","lemma":"sum","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"Latin","dep":{"rel":"acl:relcl","head":[93,2]},"predicate":[{"role":"subj","target":[93,3]}]}
-{"line":93,"token":5,"word":"pauperum","lemma":"pauper","pos":"noun","gender":"m.","number":"pl.","note":"Latin","dep":{"rel":"nmod","head":[93,2]},"np":[{"start":5,"end":6,"order":1},{"start":5,"end":5,"order":2}]}
-{"line":93,"token":6,"word":"Dei","lemma":"Deus","pos":"noun","gender":"m.","number":"sg.","note":"Latin","dep":{"rel":"nmod","head":[93,5]},"np":[{"start":6,"end":6,"order":3}],"entities":[{"end":[93,6],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":93,"token":2,"word":"decimas","lemma":"decima","pos":"noun","gender":"f.","number":"pl.","note":"Latin, FOREIGN","dep":{"rel":"conj","head":[91,4]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":93,"token":3,"word":"quae","lemma":"qui","pos":"pronoun","gender":"f.","number":"pl.","note":"Latin, FOREIGN","case":["nominative"],"dep":{"rel":"nsubj","head":[93,4]}}
+{"line":93,"token":4,"word":"sunt","lemma":"sum","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"Latin, FOREIGN","dep":{"rel":"acl:relcl","head":[93,2]},"predicate":[{"role":"subj","target":[93,3]}]}
+{"line":93,"token":5,"word":"pauperum","lemma":"pauper","pos":"noun","gender":"m.","number":"pl.","note":"Latin, FOREIGN","dep":{"rel":"nmod","head":[93,2]},"np":[{"start":5,"end":6,"order":1},{"start":5,"end":5,"order":2}]}
+{"line":93,"token":6,"word":"Dei","lemma":"Deus","pos":"noun","gender":"m.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"nmod","head":[93,5]},"np":[{"start":6,"end":6,"order":3}],"entities":[{"end":[93,6],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":94,"token":1,"word":"addimandò","lemma":"addimandare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[91,2]},{"role":"obl:a","target":[88,4]}]}
 {"line":94,"token":2,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[95,1]}}
 {"line":94,"token":3,"word":"contro","lemma":"contro","pos":"preposition","dep":{"rel":"case","head":[94,5]}}

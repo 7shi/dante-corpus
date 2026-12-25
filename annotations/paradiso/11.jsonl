@@ -420,9 +420,9 @@
 {"line":61,"token":5,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[61,7]}}
 {"line":61,"token":6,"word":"spirital","lemma":"spirituale","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[61,7]}}
 {"line":61,"token":7,"word":"corte","lemma":"corte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[62,6]},"np":[{"start":4,"end":7,"order":0}]}
-{"line":62,"token":1,"word":"et","lemma":"e","pos":"conjunction","note":"archaic","dep":{"rel":"cc","head":[62,6]}}
-{"line":62,"token":2,"word":"coram","lemma":"coram","pos":"preposition","note":"Latinism","dep":{"rel":"case","head":[62,3]}}
-{"line":62,"token":3,"word":"patre","lemma":"pater","pos":"noun","gender":"m.","number":"sg.","note":"Latinism","dep":{"rel":"obl","head":[62,6]},"np":[{"start":3,"end":3,"order":0}]}
+{"line":62,"token":1,"word":"et","lemma":"e","pos":"conjunction","note":"archaic, FOREIGN","dep":{"rel":"cc","head":[62,6]}}
+{"line":62,"token":2,"word":"coram","lemma":"coram","pos":"preposition","note":"Latinism, FOREIGN","dep":{"rel":"case","head":[62,3]}}
+{"line":62,"token":3,"word":"patre","lemma":"pater","pos":"noun","gender":"m.","number":"sg.","note":"Latinism, FOREIGN","dep":{"rel":"obl","head":[62,6]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":62,"token":4,"word":"le","lemma":"le","pos":"pronoun","gender":"f.","number":"sg.","person":"3","note":"clitic","case":["dative"],"dep":{"rel":"iobj","head":[62,6]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":62,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[62,6]}}
 {"line":62,"token":6,"word":"fece","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[59,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[62,4]},{"role":"attr","target":[62,7]},{"role":"obl:dinanzi","target":[61,7]},{"role":"obl:coram","target":[62,3]}]}

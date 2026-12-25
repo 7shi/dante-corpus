@@ -9,7 +9,7 @@ other languages belong to translation projects.
 | --- | --- | --- |
 | `entities.tsv` | `(canonical, category)` | every entity mention |
 | `lexicon.tsv` | `(lemma, pos, sense_id)` | every noun, verb, adjective and adverb |
-| `foreign.tsv` | `(canticle, canto, line, start_token, end_token)` | every `FOREIGN` token |
+| `foreign.tsv` | `(canticle, canto, line, start_token, end_token)` | exactly the `FOREIGN` tokens |
 
 A fused token contributes each of its components, as `rispondere+mi` contributes the verb
 `rispondere`. `check_tables` validates the format of the tables and their coverage of the
@@ -37,7 +37,8 @@ if TYPE_CHECKING:
 
 ENTITY_COLUMNS = ("canonical", "category", "en", "gloss")
 LEXICON_COLUMNS = ("lemma", "pos", "sense_id", "gloss_en", "flags")
-FOREIGN_COLUMNS = ("canticle", "canto", "line", "start_token", "end_token", "text", "lang", "gloss_en")
+FOREIGN_COLUMNS = ("canticle", "canto", "line", "start_token", "end_token", "text", "lang", "gloss_en",
+                   "use")
 TABLES = {
     "entities.tsv": ENTITY_COLUMNS,
     "lexicon.tsv": LEXICON_COLUMNS,
@@ -49,6 +50,9 @@ CONTENT_POS = ("noun", "verb", "adjective", "adverb")
 # `false_friend:` and `verb:` take a value. The other flags stand alone.
 PLAIN_FLAGS = frozenset({"archaic", "latinism", "poetic", "gallicism", "realm_term"})
 VALUE_FLAGS = frozenset({"false_friend", "verb"})
+# Whose words a foreign passage is: the speaker's or narrator's own, words quoted from a text,
+# a rite or another occasion, or a sound without meaning. Only in the first is "I" the speaker.
+FOREIGN_USES = frozenset({"own", "quote", "nonsense"})
 _VERB_CLASS = re.compile(r"[a-z]+(?:_[a-z]+)*")
 
 EntityKey = tuple[str, str]   # (canonical, category)
@@ -109,6 +113,7 @@ class ForeignGloss:
     text: str
     lang: str
     gloss_en: str
+    use: str
 
     @property
     def key(self) -> tuple[str, int, int, int, int]:
@@ -195,7 +200,7 @@ def _build(name: str, cells: list[str]) -> EntityGloss | LemmaSense | ForeignGlo
 _REQUIRED = {  # A blank key is an error. A blank description is work still to do.
     "entities.tsv": (("canonical", "category"), ("en", "gloss")),
     "lexicon.tsv": (("lemma", "pos"), ("gloss_en",)),
-    "foreign.tsv": (("canticle", "text"), ("lang", "gloss_en")),
+    "foreign.tsv": (("canticle", "text"), ("lang", "gloss_en", "use")),
 }
 
 
@@ -261,6 +266,8 @@ def _parse(name: str, data: bytes) -> _Table:
             senses[row.key] = row.sense_id
             for problem in flag_issues(row.pos, row.flags):
                 issue(f"line {number}: {problem}")
+        if isinstance(row, ForeignGloss) and row.use and row.use not in FOREIGN_USES:
+            issue(f"line {number}: unknown use {row.use!r}")
         rows.append(row)
     return _Table(tuple(rows), tuple(issues))
 
@@ -559,4 +566,7 @@ def check_tables(attested: Attested, *, root: Path | None = None, complete: bool
         issues += _summarize("foreign.tsv", "FOREIGN tokens without a row",
                              (f"{c} {n}:{line}.{i}" for c, n, line, i in attested.foreign - covered),
                              True)
+        issues += _summarize("foreign.tsv", "tokens without the FOREIGN note",
+                             (f"{c} {n}:{line}.{i}" for c, n, line, i in covered - attested.foreign),
+                             False)
     return tuple(issues)

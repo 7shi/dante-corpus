@@ -363,7 +363,7 @@ def _entity_gloss_text(g: api.EntityGloss) -> str:
 
 
 def _foreign_gloss_text(g: api.ForeignGloss) -> str:
-    return f"<{g.text}> {g.lang}  {g.gloss_en}"
+    return f"<{g.text}> {g.lang}, {g.use}  {g.gloss_en}"
 
 
 def _numbered_senses(senses: tuple[api.LemmaSense, ...]) -> str:

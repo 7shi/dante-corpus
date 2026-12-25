@@ -182,21 +182,21 @@
 {"line":27,"token":5,"word":"figlio","lemma":"figlio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[27,7]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":27,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive, elision","case":["reflexive"],"dep":{"rel":"expl","head":[27,7]}}
 {"line":27,"token":7,"word":"accorse","lemma":"accorgersi","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[25,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[27,3]},{"role":"obl:di","target":[27,5]}]}
-{"line":28,"token":1,"word":"O","lemma":"o","pos":"interjection","dep":{"rel":"vocative","head":[28,2]}}
-{"line":28,"token":2,"word":"sanguis","lemma":"sanguis","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[30,5]},"np":[{"start":2,"end":3,"order":0},{"start":2,"end":2,"order":1}]}
-{"line":28,"token":3,"word":"meus","lemma":"meus","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[28,2]}}
-{"line":28,"token":4,"word":"o","lemma":"o","pos":"interjection","dep":{"rel":"vocative","head":[29,1]}}
-{"line":28,"token":5,"word":"superinfusa","lemma":"superinfuso","pos":"adjective","gender":"f.","number":"sg.","note":"participle","dep":{"rel":"amod","head":[29,1]}}
-{"line":29,"token":1,"word":"gratïa","lemma":"gratia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[30,5]},"np":[{"start":1,"end":2,"order":0},{"start":1,"end":1,"order":1}],"checkpoint":true}
-{"line":29,"token":2,"word":"Deï","lemma":"Deus","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[29,1]},"np":[{"start":2,"end":2,"order":2}],"entities":[{"end":[29,2],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
-{"line":29,"token":3,"word":"sicut","lemma":"sicut","pos":"conjunction","dep":{"rel":"mark","head":[30,5]}}
-{"line":29,"token":4,"word":"tibi","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["dative"],"dep":{"rel":"obl","head":[30,5]},"np":[{"start":4,"end":4,"order":3}]}
-{"line":29,"token":5,"word":"cui","lemma":"quis","pos":"pronoun","number":"sg.","case":["dative"],"dep":{"rel":"obl","head":[30,5]},"np":[{"start":5,"end":5,"order":4}]}
-{"line":30,"token":1,"word":"bis","lemma":"bis","pos":"adverb","dep":{"rel":"advmod","head":[30,5]}}
-{"line":30,"token":2,"word":"unquam","lemma":"unquam","pos":"adverb","dep":{"rel":"advmod","head":[30,5]}}
-{"line":30,"token":3,"word":"celi","lemma":"caelum","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[30,4]},"np":[{"start":3,"end":3,"order":1}]}
-{"line":30,"token":4,"word":"ianüa","lemma":"ianua","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[30,5]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":2},{"start":4,"end":4,"order":3}]}
-{"line":30,"token":5,"word":"reclusa","lemma":"recluso","pos":"adjective","gender":"f.","number":"sg.","note":"participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[30,4]},{"role":"obl","target":[29,4]},{"role":"obl","target":[29,5]}]}
+{"line":28,"token":1,"word":"O","lemma":"o","pos":"interjection","note":"FOREIGN","dep":{"rel":"vocative","head":[28,2]}}
+{"line":28,"token":2,"word":"sanguis","lemma":"sanguis","pos":"noun","gender":"m.","number":"sg.","note":"FOREIGN","dep":{"rel":"vocative","head":[30,5]},"np":[{"start":2,"end":3,"order":0},{"start":2,"end":2,"order":1}]}
+{"line":28,"token":3,"word":"meus","lemma":"meus","pos":"adjective","gender":"m.","number":"sg.","note":"FOREIGN","dep":{"rel":"amod","head":[28,2]}}
+{"line":28,"token":4,"word":"o","lemma":"o","pos":"interjection","note":"FOREIGN","dep":{"rel":"vocative","head":[29,1]}}
+{"line":28,"token":5,"word":"superinfusa","lemma":"superinfuso","pos":"adjective","gender":"f.","number":"sg.","note":"participle, FOREIGN","dep":{"rel":"amod","head":[29,1]}}
+{"line":29,"token":1,"word":"gratïa","lemma":"gratia","pos":"noun","gender":"f.","number":"sg.","note":"FOREIGN","dep":{"rel":"vocative","head":[30,5]},"np":[{"start":1,"end":2,"order":0},{"start":1,"end":1,"order":1}],"checkpoint":true}
+{"line":29,"token":2,"word":"Deï","lemma":"Deus","pos":"noun","gender":"m.","number":"sg.","note":"FOREIGN","dep":{"rel":"nmod","head":[29,1]},"np":[{"start":2,"end":2,"order":2}],"entities":[{"end":[29,2],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":29,"token":3,"word":"sicut","lemma":"sicut","pos":"conjunction","note":"FOREIGN","dep":{"rel":"mark","head":[30,5]}}
+{"line":29,"token":4,"word":"tibi","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","note":"FOREIGN","case":["dative"],"dep":{"rel":"obl","head":[30,5]},"np":[{"start":4,"end":4,"order":3}]}
+{"line":29,"token":5,"word":"cui","lemma":"quis","pos":"pronoun","number":"sg.","note":"FOREIGN","case":["dative"],"dep":{"rel":"obl","head":[30,5]},"np":[{"start":5,"end":5,"order":4}]}
+{"line":30,"token":1,"word":"bis","lemma":"bis","pos":"adverb","note":"FOREIGN","dep":{"rel":"advmod","head":[30,5]}}
+{"line":30,"token":2,"word":"unquam","lemma":"unquam","pos":"adverb","note":"FOREIGN","dep":{"rel":"advmod","head":[30,5]}}
+{"line":30,"token":3,"word":"celi","lemma":"caelum","pos":"noun","gender":"m.","number":"sg.","note":"FOREIGN","dep":{"rel":"nmod","head":[30,4]},"np":[{"start":3,"end":3,"order":1}]}
+{"line":30,"token":4,"word":"ianüa","lemma":"ianua","pos":"noun","gender":"f.","number":"sg.","note":"FOREIGN","dep":{"rel":"nsubj","head":[30,5]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":2},{"start":4,"end":4,"order":3}]}
+{"line":30,"token":5,"word":"reclusa","lemma":"recluso","pos":"adjective","gender":"f.","number":"sg.","note":"participle, FOREIGN","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[30,4]},{"role":"obl","target":[29,4]},{"role":"obl","target":[29,5]}]}
 {"line":31,"token":1,"word":"Così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[32,2]},"checkpoint":true}
 {"line":31,"token":2,"word":"quel","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[31,3]}}
 {"line":31,"token":3,"word":"lume","lemma":"lume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[32,2]},"np":[{"start":2,"end":3,"order":0}]}

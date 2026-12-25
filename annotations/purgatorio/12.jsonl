@@ -745,9 +745,9 @@
 {"line":109,"token":4,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[109,6]}}
 {"line":109,"token":5,"word":"nostre","lemma":"nostro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[109,6]}}
 {"line":109,"token":6,"word":"persone","lemma":"persona","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[109,2]},"np":[{"start":4,"end":6,"order":1}]}
-{"line":110,"token":1,"word":"Beati","lemma":"beato","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[110,2]}}
-{"line":110,"token":2,"word":"pauperes","lemma":"pauper","pos":"noun","gender":"m.","number":"pl.","note":"Latin","dep":{"rel":"obj","head":[111,1]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1}]}
-{"line":110,"token":3,"word":"spiritu","lemma":"spiritus","pos":"noun","gender":"m.","number":"sg.","note":"Latin","dep":{"rel":"nmod","head":[110,2]},"np":[{"start":3,"end":3,"order":2}]}
+{"line":110,"token":1,"word":"Beati","lemma":"beato","pos":"adjective","gender":"m.","number":"pl.","note":"FOREIGN","dep":{"rel":"amod","head":[110,2]}}
+{"line":110,"token":2,"word":"pauperes","lemma":"pauper","pos":"noun","gender":"m.","number":"pl.","note":"Latin, FOREIGN","dep":{"rel":"obj","head":[111,1]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1}]}
+{"line":110,"token":3,"word":"spiritu","lemma":"spiritus","pos":"noun","gender":"m.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"nmod","head":[110,2]},"np":[{"start":3,"end":3,"order":2}]}
 {"line":110,"token":4,"word":"voci","lemma":"voce","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[111,1]},"np":[{"start":4,"end":4,"order":3}]}
 {"line":111,"token":1,"word":"cantaron","lemma":"cantare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[110,4]},{"role":"obj","target":[110,2]}]}
 {"line":111,"token":2,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[111,1]}}

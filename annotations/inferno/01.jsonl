@@ -471,7 +471,7 @@
 {"line":64,"token":4,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[64,6]}}
 {"line":64,"token":5,"word":"gran","lemma":"grande","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[64,6]}}
 {"line":64,"token":6,"word":"diserto","lemma":"deserto","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[64,2]},"np":[{"start":5,"end":6,"order":1}]}
-{"line":65,"token":1,"word":"Miserere","lemma":"misereri","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"Latinism","dep":{"rel":"ccomp","head":[65,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[65,3]}]}
+{"line":65,"token":1,"word":"Miserere","lemma":"misereri","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"Latinism, FOREIGN","dep":{"rel":"ccomp","head":[65,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[65,3]}]}
 {"line":65,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[65,3]}}
 {"line":65,"token":3,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[65,1]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":65,"token":4,"word":"gridai","lemma":"gridare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[65,1]},{"role":"obl:a","target":[65,6]}]}
@@ -503,8 +503,8 @@
 {"line":69,"token":3,"word":"patrïa","lemma":"patria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[69,1]},"np":[{"start":3,"end":3,"order":3}]}
 {"line":69,"token":4,"word":"ambedui","lemma":"ambedue","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[68,3]},"np":[{"start":1,"end":4,"order":0},{"start":4,"end":4,"order":4}]}
 {"line":70,"token":1,"word":"Nacqui","lemma":"nascere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:sub","target":[70,3]}],"checkpoint":true}
-{"line":70,"token":2,"word":"sub","lemma":"sub","pos":"preposition","note":"Latin","dep":{"rel":"case","head":[70,3]}}
-{"line":70,"token":3,"word":"Iulio","lemma":"Iulio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[70,1]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[70,3],"type":"proper","category":"PERSON","canonical":"Giulio Cesare","order":0}]}
+{"line":70,"token":2,"word":"sub","lemma":"sub","pos":"preposition","note":"Latin, FOREIGN","dep":{"rel":"case","head":[70,3]}}
+{"line":70,"token":3,"word":"Iulio","lemma":"Iulio","pos":"proper noun","gender":"m.","number":"sg.","note":"FOREIGN","dep":{"rel":"obl","head":[70,1]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[70,3],"type":"proper","category":"PERSON","canonical":"Giulio Cesare","order":0}]}
 {"line":70,"token":4,"word":"ancor","lemma":"ancora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[70,5]}}
 {"line":70,"token":5,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[70,6]}}
 {"line":70,"token":6,"word":"fosse","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[70,1]},"predicate":[{"role":"subj","target":[0,0]}]}

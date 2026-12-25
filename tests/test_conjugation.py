@@ -116,9 +116,8 @@ def test_annotations_agree_with_the_paradigms():
     spec.loader.exec_module(tool)
     items = list(tool.tokens())
     assert len(items) > 18000
-    # Two Latin words, a fused negation, and raccogli for raccoglie + li.
-    assert {token.word for token, _ in tool.disagreements(items)} == {
-        "superillustrans", "esse", "nonpossa", "raccogli"}
+    # A fused negation, and raccogli for raccoglie + li.
+    assert {token.word for token, _ in tool.disagreements(items)} == {"nonpossa", "raccogli"}
 
 
 def test_a_listed_form_makes_the_regular_one_old():

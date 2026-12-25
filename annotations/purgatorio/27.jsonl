@@ -55,9 +55,9 @@
 {"line":7,"token":9,"word":"riva","lemma":"riva","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[7,5]},"np":[{"start":8,"end":9,"order":1}]}
 {"line":8,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[8,2]}}
 {"line":8,"token":2,"word":"cantava","lemma":"cantare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[7,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[8,3]},{"role":"obl:in","target":[9,2]}]}
-{"line":8,"token":3,"word":"Beati","lemma":"beato","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"ccomp","head":[8,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[8,5]}]}
-{"line":8,"token":4,"word":"mundo","lemma":"mondo","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[8,5]}}
-{"line":8,"token":5,"word":"corde","lemma":"cuore","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[8,3]},"np":[{"start":4,"end":5,"order":0}]}
+{"line":8,"token":3,"word":"Beati","lemma":"beato","pos":"adjective","gender":"m.","number":"pl.","note":"FOREIGN","dep":{"rel":"ccomp","head":[8,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[8,5]}]}
+{"line":8,"token":4,"word":"mundo","lemma":"mondo","pos":"adjective","gender":"m.","number":"sg.","note":"archaic, FOREIGN","dep":{"rel":"amod","head":[8,5]}}
+{"line":8,"token":5,"word":"corde","lemma":"cuore","pos":"noun","gender":"m.","number":"sg.","note":"archaic, FOREIGN","dep":{"rel":"obl","head":[8,3]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":9,"token":1,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[9,2]}}
 {"line":9,"token":2,"word":"voce","lemma":"voce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[8,2]},"np":[{"start":2,"end":8,"order":0}]}
 {"line":9,"token":3,"word":"assai","lemma":"assai","pos":"adverb","dep":{"rel":"advmod","head":[9,4]}}
@@ -404,10 +404,10 @@
 {"line":57,"token":4,"word":"ove","lemma":"ove","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[57,6]}}
 {"line":57,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[57,6]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":57,"token":6,"word":"montava","lemma":"montare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[57,3]},"predicate":[{"role":"subj","target":[0,0]}]}
-{"line":58,"token":1,"word":"Venite","lemma":"venire","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","note":"Latin","dep":{"rel":"ccomp","head":[59,1]},"predicate":[{"role":"subj","target":[0,0]}],"checkpoint":true}
-{"line":58,"token":2,"word":"benedicti","lemma":"benedictus","pos":"adjective","gender":"m.","number":"pl.","note":"Latin","dep":{"rel":"vocative","head":[58,1]},"np":[{"start":2,"end":4,"order":0}]}
-{"line":58,"token":3,"word":"Patris","lemma":"pater","pos":"noun","gender":"m.","number":"sg.","note":"Latin","dep":{"rel":"nmod","head":[58,2]},"np":[{"start":3,"end":4,"order":1}],"entities":[{"end":[58,4],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}]}
-{"line":58,"token":4,"word":"mei","lemma":"meus","pos":"adjective","gender":"m.","number":"sg.","note":"Latin","dep":{"rel":"det:poss","head":[58,3]}}
+{"line":58,"token":1,"word":"Venite","lemma":"venire","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","note":"Latin, FOREIGN","dep":{"rel":"ccomp","head":[59,1]},"predicate":[{"role":"subj","target":[0,0]}],"checkpoint":true}
+{"line":58,"token":2,"word":"benedicti","lemma":"benedictus","pos":"adjective","gender":"m.","number":"pl.","note":"Latin, FOREIGN","dep":{"rel":"vocative","head":[58,1]},"np":[{"start":2,"end":4,"order":0}]}
+{"line":58,"token":3,"word":"Patris","lemma":"pater","pos":"noun","gender":"m.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"nmod","head":[58,2]},"np":[{"start":3,"end":4,"order":1}],"entities":[{"end":[58,4],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":58,"token":4,"word":"mei","lemma":"meus","pos":"adjective","gender":"m.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"det:poss","head":[58,3]}}
 {"line":59,"token":1,"word":"sonò","lemma":"suonare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[58,1]},{"role":"obl:dentro","target":[59,5]}]}
 {"line":59,"token":2,"word":"dentro","lemma":"dentro","pos":"adverb","dep":{"rel":"case","head":[59,5]}}
 {"line":59,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[59,5]}}

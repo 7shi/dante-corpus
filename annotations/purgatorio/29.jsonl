@@ -8,11 +8,11 @@
 {"line":2,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[2,6]}}
 {"line":2,"token":5,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[2,6]}}
 {"line":2,"token":6,"word":"parole","lemma":"parola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[2,3]},"np":[{"start":5,"end":6,"order":1}]}
-{"line":3,"token":1,"word":"Beati","lemma":"beatus","pos":"adjective","gender":"m.","number":"pl.","note":"Latin","dep":{"rel":"ccomp","head":[2,1]},"np":[{"start":1,"end":1,"order":0}],"predicate":[{"role":"subj","target":[3,3]}]}
-{"line":3,"token":2,"word":"quorum","lemma":"qui","pos":"pronoun","gender":"m.","number":"pl.","note":"Latin","case":["genitive"],"dep":{"rel":"nmod","head":[3,5]}}
-{"line":3,"token":3,"word":"tecta","lemma":"tectus","pos":"adjective","gender":"n.","number":"pl.","note":"Latin","dep":{"rel":"nsubj","head":[3,1]}}
-{"line":3,"token":4,"word":"sunt","lemma":"sum","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"Latin","dep":{"rel":"aux","head":[3,3]}}
-{"line":3,"token":5,"word":"peccata","lemma":"peccatum","pos":"noun","gender":"n.","number":"pl.","note":"Latin","dep":{"rel":"nsubj","head":[3,3]},"np":[{"start":5,"end":5,"order":1}]}
+{"line":3,"token":1,"word":"Beati","lemma":"beatus","pos":"adjective","gender":"m.","number":"pl.","note":"Latin, FOREIGN","dep":{"rel":"ccomp","head":[2,1]},"np":[{"start":1,"end":1,"order":0}],"predicate":[{"role":"subj","target":[3,3]}]}
+{"line":3,"token":2,"word":"quorum","lemma":"qui","pos":"pronoun","gender":"m.","number":"pl.","note":"Latin, FOREIGN","case":["genitive"],"dep":{"rel":"nmod","head":[3,5]}}
+{"line":3,"token":3,"word":"tecta","lemma":"tectus","pos":"adjective","gender":"n.","number":"pl.","note":"Latin, FOREIGN","dep":{"rel":"nsubj","head":[3,1]}}
+{"line":3,"token":4,"word":"sunt","lemma":"sum","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"Latin, FOREIGN","dep":{"rel":"aux","head":[3,3]}}
+{"line":3,"token":5,"word":"peccata","lemma":"peccatum","pos":"noun","gender":"n.","number":"pl.","note":"Latin, FOREIGN","dep":{"rel":"nsubj","head":[3,3]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":4,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[7,3]},"checkpoint":true}
 {"line":4,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[4,3]}}
 {"line":4,"token":3,"word":"ninfe","lemma":"ninfa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[7,3]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":3,"order":1}]}
@@ -584,8 +584,8 @@
 {"line":84,"token":4,"word":"fiordaliso","lemma":"fiordaliso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[84,1]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":85,"token":1,"word":"Tutti","lemma":"tutto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[85,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":85,"token":2,"word":"cantavan","lemma":"cantare","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[85,1]},{"role":"ccomp","target":[85,3]}]}
-{"line":85,"token":3,"word":"Benedicta","lemma":"benedetto","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"ccomp","head":[85,2]},"predicate":[{"role":"subj","target":[85,4]},{"role":"obl:in","target":[86,3]}]}
-{"line":85,"token":4,"word":"tue","lemma":"tuo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[85,3]},"np":[{"start":4,"end":4,"order":1}]}
+{"line":85,"token":3,"word":"Benedicta","lemma":"benedetto","pos":"adjective","gender":"f.","number":"sg.","note":"archaic, FOREIGN","dep":{"rel":"ccomp","head":[85,2]},"predicate":[{"role":"subj","target":[85,4]},{"role":"obl:in","target":[86,3]}]}
+{"line":85,"token":4,"word":"tue","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","note":"FOREIGN","case":["nominative"],"dep":{"rel":"nsubj","head":[85,3]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":86,"token":1,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[86,3]},"checkpoint":true}
 {"line":86,"token":2,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[86,3]},"entities":[{"end":[86,5],"type":"periphrasis","category":"GROUP","canonical":"Umanità (figli d'Eva)","order":0}]}
 {"line":86,"token":3,"word":"figlie","lemma":"figlia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[85,3]},"np":[{"start":2,"end":5,"order":0},{"start":3,"end":5,"order":1}]}

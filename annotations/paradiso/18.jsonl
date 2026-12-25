@@ -625,8 +625,8 @@
 {"line":90,"token":5,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"obl","head":[90,6]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":90,"token":6,"word":"parver","lemma":"parere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[89,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[90,7]},{"role":"obl","target":[90,5]}]}
 {"line":90,"token":7,"word":"dette","lemma":"dire","pos":"verb","gender":"f.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"xcomp","head":[90,6]},"predicate":[{"role":"","target":[0,0]}]}
-{"line":91,"token":1,"word":"DILIGITE","lemma":"diligere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","note":"Latin","dep":{"rel":"csubj","head":[92,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[91,2]}],"checkpoint":true}
-{"line":91,"token":2,"word":"IUSTITIAM","lemma":"iustitia","pos":"noun","gender":"f.","number":"sg.","note":"Latin","dep":{"rel":"obj","head":[91,1]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":91,"token":1,"word":"DILIGITE","lemma":"diligere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","note":"Latin, FOREIGN","dep":{"rel":"csubj","head":[92,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[91,2]}],"checkpoint":true}
+{"line":91,"token":2,"word":"IUSTITIAM","lemma":"iustitia","pos":"noun","gender":"f.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"obj","head":[91,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":91,"token":3,"word":"primai","lemma":"primaio","pos":"adjective","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"amod","head":[92,2]}}
 {"line":92,"token":1,"word":"fur","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"cop","head":[92,2]},"predicate":[{"role":"subj","target":[91,1]},{"role":"attr","target":[92,2]}]}
 {"line":92,"token":2,"word":"verbo","lemma":"verbo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":2,"order":1}]}
@@ -636,9 +636,9 @@
 {"line":92,"token":6,"word":"tutto","lemma":"tutto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[92,8]}}
 {"line":92,"token":7,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[92,8]}}
 {"line":92,"token":8,"word":"dipinto","lemma":"dipinto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[92,4]},"np":[{"start":6,"end":8,"order":4},{"start":7,"end":8,"order":5}]}
-{"line":93,"token":1,"word":"QUI","lemma":"qui","pos":"adverb","note":"Latin","dep":{"rel":"advmod","head":[93,2]}}
-{"line":93,"token":2,"word":"IUDICATIS","lemma":"iudicare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","note":"Latin","dep":{"rel":"csubj","head":[93,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[93,3]}]}
-{"line":93,"token":3,"word":"TERRAM","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","note":"Latin","dep":{"rel":"obj","head":[93,2]},"np":[{"start":3,"end":3,"order":0}]}
+{"line":93,"token":1,"word":"QUI","lemma":"qui","pos":"adverb","note":"Latin, FOREIGN","dep":{"rel":"advmod","head":[93,2]}}
+{"line":93,"token":2,"word":"IUDICATIS","lemma":"iudicare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","note":"Latin, FOREIGN","dep":{"rel":"csubj","head":[93,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[93,3]}]}
+{"line":93,"token":3,"word":"TERRAM","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"obj","head":[93,2]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":93,"token":4,"word":"fur","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"cop","head":[93,5]},"predicate":[{"role":"subj","target":[93,2]},{"role":"attr","target":[93,5]}]}
 {"line":93,"token":5,"word":"sezzai","lemma":"sezzaio","pos":"adjective","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"conj","head":[92,2]}}
 {"line":94,"token":1,"word":"Poscia","lemma":"poscia","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[95,1]}}

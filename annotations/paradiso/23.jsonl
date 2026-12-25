@@ -869,8 +869,8 @@
 {"line":127,"token":4,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[127,6]}}
 {"line":127,"token":5,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","note":"possessive","dep":{"rel":"det:poss","head":[127,6]}}
 {"line":127,"token":6,"word":"cospetto","lemma":"cospetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[127,2]},"np":[{"start":5,"end":6,"order":0}]}
-{"line":128,"token":1,"word":"Regina","lemma":"regina","pos":"noun","gender":"f.","number":"sg.","note":"Latin","dep":{"rel":"obj","head":[128,3]},"np":[{"start":1,"end":2,"order":0}],"entities":[{"end":[128,2],"type":"proper","category":"WORK","canonical":"Regina Caeli","order":0}],"checkpoint":true}
-{"line":128,"token":2,"word":"celi","lemma":"caelum","pos":"noun","gender":"n.","number":"sg.","note":"Latin","dep":{"rel":"nmod","head":[128,1]},"np":[{"start":2,"end":2,"order":1}]}
+{"line":128,"token":1,"word":"Regina","lemma":"regina","pos":"noun","gender":"f.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"obj","head":[128,3]},"np":[{"start":1,"end":2,"order":0}],"entities":[{"end":[128,2],"type":"proper","category":"WORK","canonical":"Regina Caeli","order":0}],"checkpoint":true}
+{"line":128,"token":2,"word":"celi","lemma":"caelum","pos":"noun","gender":"n.","number":"sg.","note":"Latin, FOREIGN","dep":{"rel":"nmod","head":[128,1]},"np":[{"start":2,"end":2,"order":1}]}
 {"line":128,"token":3,"word":"cantando","lemma":"cantare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[127,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[128,1]}]}
 {"line":128,"token":4,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[128,5]}}
 {"line":128,"token":5,"word":"dolce","lemma":"dolce","pos":"adjective","number":"sg.","dep":{"rel":"advmod","head":[128,3]}}

@@ -38,7 +38,7 @@
 {"line":5,"token":7,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[5,8]}}
 {"line":5,"token":8,"word":"voci","lemma":"voce","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[6,6]},"np":[{"start":6,"end":8,"order":1}]}
 {"line":6,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[6,2]}}
-{"line":6,"token":2,"word":"sitiunt","lemma":"sitire","pos":"noun","note":"Latin, quoted (mention)","dep":{"rel":"obl","head":[6,6]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":6,"token":2,"word":"sitiunt","lemma":"sitire","pos":"noun","note":"Latin, quoted (mention), FOREIGN","dep":{"rel":"obl","head":[6,6]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":6,"token":3,"word":"sanz'","lemma":"senza","pos":"preposition","note":"apocope","dep":{"rel":"case","head":[6,4]}}
 {"line":6,"token":4,"word":"altro","lemma":"altro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[6,6]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":6,"token":5,"word":"ciò","lemma":"ciò","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[6,6]},"np":[{"start":5,"end":5,"order":2}]}

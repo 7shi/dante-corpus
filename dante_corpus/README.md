@@ -248,7 +248,7 @@ key and `check` says it skipped them.
 | :--- | :--- | :--- |
 | `entities.tsv` | `canonical`, `category`, `en`, `gloss` | Every `(canonical, category)` pair |
 | `lexicon.tsv` | `lemma`, `pos`, `sense_id`, `gloss_en`, `flags` | Every noun, verb, adjective and adverb lemma |
-| `foreign.tsv` | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en` | Every token with the `FOREIGN` note, once |
+| `foreign.tsv` | `canticle`, `canto`, `line`, `start_token`, `end_token`, `text`, `lang`, `gloss_en`, `use` | Exactly the tokens with the `FOREIGN` note, once each |
 
 - Files are UTF-8 in NFC with a header, LF line ends and a final newline. Cells have no
   surrounding space.
@@ -257,8 +257,12 @@ key and `check` says it skipped them.
 - Senses of a `(lemma, pos)` pair are numbered 1, 2, … in file order.
 - `flags` is a comma-separated list of `archaic`, `latinism`, `poetic`, `gallicism`, `realm_term`,
   `false_friend:<modern sense>` and, on verbs, `verb:<class>` with a lowercase class name.
-- `text` quotes the source from the first to the last token, punctuation included. A row can also
-  cover tokens without the note, such as *Inf.* 7:1.
+- `text` quotes the source from the first to the last token, punctuation included.
+- `use` says whose words a passage is: `own` (the speaker's or the narrator's, as Arnaut's at *Purg.*
+  26:140), `quote` (a text, a rite or words of another occasion) or `nonsense` (*Inf.* 7:1, 31:67).
+  Only in `own` is the first person the one who speaks.
+- A Latin phrase in an Italian sentence is listed (*per verba*). A single Latin word used as an
+  Italian noun or adverb (*al quia*, *ogne ubi*) is not: it is a `latinism` of `lexicon.tsv`.
 
 ```python
 g = canto("inferno", 1).glossary()

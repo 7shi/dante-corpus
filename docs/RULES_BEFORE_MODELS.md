@@ -41,7 +41,7 @@ A paradigm rejects them without understanding the sentence.
 ## How far each side reaches
 
 `uv run tools/morph/check_verbs.py --reverse` measures what the form alone
-decides for the 18,615 Italian verb tokens. A reading here is a lemma with
+decides for the 18,616 Italian verb tokens. A reading here is a lemma with
 its mood, tense, person, number and gender.
 
 | Known in advance | Annotated reading offered | One lemma left | One reading left |
@@ -62,7 +62,7 @@ its mood, tense, person, number and gender.
 ### Nominals
 
 Two days later we did the same for [nouns, adjectives, pronouns, articles and
-numerals](NOMINALS.md), 49,279 tokens. `check_nominals.py --reverse` gives:
+numerals](NOMINALS.md), 49,274 tokens. `check_nominals.py --reverse` gives:
 
 | Known in advance | Annotated reading offered | One lemma left | One reading left |
 | --- | ---: | ---: | ---: |

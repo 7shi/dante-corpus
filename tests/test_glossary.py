@@ -38,7 +38,7 @@ def foreign_rows(attested):
     for c, n, line, a, b in runs:
         spans = api.Line(line, attested.texts[(c, n)][line]).token_spans
         text = attested.texts[(c, n)][line][spans[a - 1][1]:spans[b - 1][2]]
-        yield c, n, line, a, b, text, "la", f"gloss of {text}"
+        yield c, n, line, a, b, text, "la", f"gloss of {text}", "own"
 
 
 def write_complete(root, attested):
@@ -90,7 +90,7 @@ def test_the_corpus_needs_the_documented_number_of_rows(corpus):
     assert len(corpus.texts) == 100
     counts = {pos: sum(p == pos for _, p in corpus.lemmas) for pos in glossary.CONTENT_POS}
     assert counts == {"noun": 2792, "verb": 1666, "adjective": 1280, "adverb": 246}
-    assert (len(corpus.entities), len(corpus.foreign)) == (1257, 68)
+    assert (len(corpus.entities), len(corpus.foreign)) == (1257, 257)
 
 
 def test_complete_tables_pass_for_the_whole_corpus(tmp_path, corpus):
@@ -133,33 +133,44 @@ def test_fused_tokens_contribute_their_components(pair):
 
 
 def test_foreign_rows_must_quote_the_source_and_cover_each_token_once(root, pair):
-    rows = [list(r) for r in foreign_rows(pair)]
+    rows = sorted((list(r) for r in foreign_rows(pair)), key=lambda r: r[0] == "inferno")
     assert rows[0][:6] == ["purgatorio", 26, 140, 1, 6, "Tan m'abellis vostre cortes deman"]
 
     def check(*changed):
         write(root, "foreign.tsv", changed)
         return [(d, p) for f, d, p in details(pair, root) if f == "foreign.tsv"]
 
-    wrong = [*rows[0][:5], "Tan m'abelis", "pro", "x"]
+    wrong = [*rows[0][:5], "Tan m'abelis", "pro", "x", "own"]
     assert any(d.startswith("purgatorio 26:140.1-6: text") and not p
                for d, p in check(wrong, *rows[1:]))
-    split = [["purgatorio", 26, 140, 1, 3, "Tan m'abellis", "pro", "x"],
-             ["purgatorio", 26, 140, 3, 6, "abellis vostre cortes deman", "pro", "x"]]
+    split = [["purgatorio", 26, 140, 1, 3, "Tan m'abellis", "pro", "x", "own"],
+             ["purgatorio", 26, 140, 3, 6, "abellis vostre cortes deman", "pro", "x", "own"]]
     assert check(*split, *rows[1:]) == [("purgatorio 26:140.3-6: overlaps another row", False)]
     assert check(*rows[1:]) == [("6 FOREIGN tokens without a row: purgatorio 26:140.1, "
                                  "purgatorio 26:140.2, purgatorio 26:140.3, purgatorio 26:140.4, "
                                  "purgatorio 26:140.5, ...", True)]
     assert ("purgatorio 26:140.1-60: no such tokens", False) in check(
-        ["purgatorio", 26, 140, 1, 60, "Tan", "pro", "x"], *rows[1:])
+        ["purgatorio", 26, 140, 1, 60, "Tan", "pro", "x", "own"], *rows[1:])
     assert ("inferno 99:1.1-1: no such canto", False) in check(
-        ["inferno", 99, 1, 1, 1, "Tan", "pro", "x"], *rows)
+        ["inferno", 99, 1, 1, 1, "Tan", "pro", "x", "own"], *rows)
 
 
-def test_a_foreign_row_may_gloss_tokens_without_the_note(root, pair):
-    """*Inferno* 7:1 is tagged as interjections, so its gloss is optional but accepted."""
+def test_a_foreign_row_needs_the_note_on_its_tokens(root, pair):
+    """The note and the table must agree in both directions."""
     attested = collect(("inferno", 7))
-    write(root, "foreign.tsv", [("inferno", 7, 1, 1, 5, "Pape Satàn, pape Satàn aleppe", "x", "y")])
+    pape = ("inferno", 7, 1, 1, 5, "Pape Satàn, pape Satàn aleppe", "x", "y", "nonsense")
+    write(root, "foreign.tsv", [pape])
     assert [d for f, d, _ in details(attested, root) if f == "foreign.tsv"] == []
+    write(root, "foreign.tsv", [pape, ("inferno", 7, 2, 1, 1, "cominciò", "x", "y", "own")])
+    assert [(d, p) for f, d, p in details(attested, root) if f == "foreign.tsv"] == [
+        ("1 tokens without the FOREIGN note: inferno 7:2.1", False)]
+
+
+def test_whose_words_a_foreign_passage_is():
+    uses = {(g.canticle, g.canto, g.line): g.use for g in foreign_glosses()}
+    assert {uses["purgatorio", 26, n] for n in range(140, 148)} == {"own"}
+    assert (uses["paradiso", 15, 28], uses["purgatorio", 9, 140], uses["inferno", 31, 67]) == (
+        "own", "quote", "nonsense")
 
 
 # --- format --------------------------------------------------------------------------------
@@ -174,7 +185,8 @@ def test_a_foreign_row_may_gloss_tokens_without_the_note(root, pair):
     ("lexicon.tsv", ("a", "noun", 2, "g", ""), "sense_id 2 for ('a', 'noun'), expected 1"),
     ("lexicon.tsv", ("a", "noun", "one", "g", ""), "not a positive integer: 'one'"),
     ("lexicon.tsv", ("a", "noun", 1, "g", "obsolete"), "unknown flag 'obsolete'"),
-    ("foreign.tsv", ("inferno", 0, 1, 1, 1, "a", "la", "g"), "not a positive integer: '0'"),
+    ("foreign.tsv", ("inferno", 0, 1, 1, 1, "a", "la", "g", "own"), "not a positive integer: '0'"),
+    ("foreign.tsv", ("inferno", 1, 1, 1, 1, "a", "la", "g", "mine"), "unknown use 'mine'"),
 ])
 def test_malformed_rows_are_errors(tmp_path, name, row, message):
     write(tmp_path, name, [row])
@@ -254,7 +266,8 @@ def test_canto_view_and_filters(root):
     assert [s.sense_id for s in g.archaic(1, 3)] == [2]
     assert [s.lemma for s in g.realm_terms()] == ["selva"]
     assert "Virgilio" in [e.canonical for e in g.entities(79, 79)]
-    assert g.foreign() == ()
+    assert [f.text for f in g.foreign()] == ["Miserere", "sub Iulio"]
+    assert g.foreign(1, 60) == ()
     assert [senses[0].lemma for senses in g.token_senses(67, 1)] == ["rispondere"]
     with pytest.raises(ValueError, match="invalid line range"):
         g.entities(0, 1)
