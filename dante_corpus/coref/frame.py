@@ -18,6 +18,7 @@ import dante_corpus as dc
 from dante_corpus import quotes as dc_quotes
 
 from .index import NON_PERSON_REF, CantoIndex, CaseSlotItem, ProDropItem
+from .tables import noun_kinds
 
 Node = Union[dc.Mention, str]
 Slot = Union[CaseSlotItem, ProDropItem]
@@ -95,16 +96,31 @@ class Frame:
             self.join(link.source, link.target, link.rule)
             if link.rule == "predicate noun":
                 self.descriptions.add(link.source)
+        self.calls = {m: c for m, x in self.slots.items()
+                      if x.quote_party == "addressee" and (c := self._call_of(m))}
         for m, x in self.slots.items():
             if x.pre_ref == "Dante" and x.enclosing_quote_id is None:
                 self.join(m, NARRATOR, "narrator")
-            elif x.quote_party:
+            elif x.quote_party and m not in self.calls:
                 self.join(m, f"{x.quote_party}:{x.enclosing_quote_id}", "party of the quote")
         self._join_quotes()
 
     def _is_passive_subject(self, mention: dc.Mention) -> bool:
         """*Tutti saran serrati quando torneranno*: not the lids return."""
         return not mention.part and self.adapter.dep_idx[mention.pos].deprel == "nsubj:pass"
+
+    def _call_of(self, mention: dc.Mention) -> dc.Mention | None:
+        """The call that goes with the verb of an unexpressed *tu*: *O Bretinoro, ché non fuggi via*.
+        It need not be the one the quote is spoken to. *Maestro* and the like are."""
+        if mention.part != "subj":
+            return None
+        row = self.adapter.dep_idx[mention.pos]
+        host = (row.head_line, row.head_token) if row.deprel == "cop" else mention.pos
+        found = [dc.Mention(k.line, k.token) for k in self.adapter.kids_idx.get(host, ()) if k.deprel == "vocative"]
+        morph = self.adapter.morph_idx
+        if any(noun_kinds().get(morph[c.pos].lemma) == "person" and morph[c.pos].lemma != "gente" for c in found):
+            return None
+        return next((c for c in found if self.is_noun(c) and morph[c.pos].pos in ("noun", "proper noun")), None)
 
     def in_simile(self, pos: tuple[int, int]) -> bool:
         """*come colui che*, *qual è quei che*: someone a figure is compared with."""

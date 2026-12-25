@@ -15,7 +15,7 @@ from coref.ask import QuestionAdapter, log_paths
 from dante_corpus.harness import CorpusRunner, RunConfig, StubGenerate, load_prompts
 
 from dante_corpus.coref.answer_key import AnswerKey
-from dante_corpus.coref.frame import NARRATOR, Frame
+from dante_corpus.coref.frame import NARRATOR, Frame, parse_mention
 from dante_corpus.coref.index import CantoIndex
 from dante_corpus.coref.layer import draft
 from dante_corpus.coref.names import same_name
@@ -41,6 +41,43 @@ class WhoTest(unittest.TestCase):
 
     def test_an_article_within_a_preposition_makes_a_person_definite(self) -> None:
         self.assertTrue(self.questions._is_someone(dc.Mention(37, 6)))          # del duca
+
+    def questions_of(self, canticle: str, number: int, answers: dict[str, str]) -> tuple[Questions, dict]:
+        live, asked = Questions(CantoIndex(canticle, number)), {}
+        for q in live.ask():
+            asked[q.id] = q
+            if q.id in answers:
+                live.answer(q, Reply(answers[q.id], q.at[0]))
+        return live, asked
+
+    def test_someone_who_says_their_name_is_not_asked_for(self) -> None:
+        for canticle, number, name in (("purgatorio", 14, "81.4"), ("inferno", 28, "134.3"), ("paradiso", 3, "49.4")):
+            frame = Frame(CantoIndex(canticle, number))
+            self.assertIn(frame.root(parse_mention(name)), frame.names, (canticle, number))
+
+    def test_a_call_need_not_be_to_the_one_spoken_to(self) -> None:
+        frame = Frame(CantoIndex("purgatorio", 14))
+        self.assertEqual({"86.5:subj": "86.2", "112.5:subj": "112.2", "124.2:subj": "124.4"},
+                         {str(m): str(c) for m, c in frame.calls.items()})
+        live, asked = self.questions_of("purgatorio", 14, {
+            "addressee:14:77": NARRATOR, "ref:112.5:subj": "112.2"})
+        self.assertIn("ref:86.5:subj", asked)
+        self.assertEqual(live.frame.root(parse_mention("112.2")), live.frame.root(parse_mention("112.5:subj")))
+        self.assertFalse(Frame(CantoIndex("inferno", 4)).calls)     # Dimmi, maestro mio
+
+    def test_a_name_that_cannot_be_right_is_sent_back(self) -> None:
+        _, asked = self.questions_of("purgatorio", 14, {
+            "ref:7.5": "one:7.3", "ref:61.1:subj": "58.4"})
+        one = next(q for q in asked.values() if q.values.get("single"))
+        self.assertIn("one person", parse_reply("Answer: Guido del Duca e Rinieri da Calboli\nLine: 81", one)[1])
+        self.assertEqual("Guido del Duca", parse_reply("Answer: Guido del Duca\nLine: 81", one)[0].choice)
+        self.assertIn("a place", parse_reply("Answer: Arno\nLine: 24", asked["who:58.4"])[1])
+        self.assertTrue(parse_reply("Answer: Fulcieri da Calboli\nLine: 58", asked["who:58.4"])[0])
+
+    def test_a_speaker_may_go_on_from_the_canto_before(self) -> None:
+        _, asked = self.questions_of("paradiso", 11, {"speaker:11:19": "16.7"})
+        self.assertIn("Tommaso d'Aquino", asked["who:16.7"].prompt())
+        self.assertNotIn("The canto before", asked["who:102.5"].prompt())
 
     def test_who_is_asked_in_verse_order(self) -> None:
         lines = [q.at[0] for q in Questions(adapter(10)).ask() if q.kind == "Identity"]
@@ -82,6 +119,11 @@ class PlaceTest(unittest.TestCase):
         self.assertEqual("118.2", at["119.1"][0])
         self.assertEqual("(anywhere)", at["129.4"][0])
         self.assertEqual("(unknown)", at["136.3"][0])
+
+    def test_here_and_there_is_not_asked_about(self) -> None:
+        live = Questions(adapter(5))
+        self.assertNotIn("place:43.2", [q.id for q in live.ask()])
+        self.assertEqual({(43, 2), (43, 4)}, {m.pos for m in live.anywhere})
 
     def test_a_letter_or_a_name(self) -> None:
         question = self.replies({})[1]["12.4"]
@@ -238,6 +280,8 @@ class QuestionTest(unittest.TestCase):
             self.assertEqual(name, same_name(name, known, ["Francesca da Rimini"]))
         two = ["Guido Cavalcanti", "Guido Guinizzelli"]
         self.assertEqual("Guido", same_name("Guido", two, two))
+        self.assertEqual("Taide", same_name("Taïde", ["Taide"]))
+        self.assertEqual("San Domenico", same_name("Santo Domenico", ["San Domenico"]))
 
     def test_a_description_does_not_join_groups(self) -> None:
         questions = Questions(adapter(1), lines=(121, 135))

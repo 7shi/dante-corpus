@@ -11,11 +11,13 @@ ARTICLE = re.compile(r"^(?:(?:il|lo|la|i|gli|le)\s+|l['’]\s*)", re.I)
 
 
 def fold_key(name: str) -> str:
-    """A key for comparison only: no case, no leading article, one kind of apostrophe and space."""
-    text = _APOSTROPHES.sub("'", unicodedata.normalize("NFC", name))
+    """A key for comparison only: no case, no leading article, no diaeresis (*Taïde*), *san* for
+    *santo*, one kind of apostrophe and space."""
+    text = unicodedata.normalize("NFD", name).replace("\u0308", "")
+    text = _APOSTROPHES.sub("'", unicodedata.normalize("NFC", text))
     text = re.sub(r"\s+", " ", text).strip().casefold()
     text = re.sub(r"^(?:l'|'l)\s*", "", text)
-    return _ARTICLE_KEY.sub("", text).strip()
+    return re.sub(r"^santo\s+", "san ", _ARTICLE_KEY.sub("", text).strip())
 
 
 def name_parts(name: str) -> list[str]:

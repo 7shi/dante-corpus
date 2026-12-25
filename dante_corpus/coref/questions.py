@@ -136,6 +136,21 @@ def _groups() -> frozenset[str]:
     return frozenset(map(fold_key, _named("GROUP")))
 
 
+@lru_cache(maxsize=1)
+def _places() -> frozenset[str]:
+    """Names of places that are the name of nothing else."""
+    others = {fold_key(n) for n, kind in dc_glossary.entity_glossary() if kind != "PLACE"}
+    return frozenset(map(fold_key, _named("PLACE"))) - others
+
+
+@lru_cache(maxsize=None)
+def _persons(canticle: str, number: int) -> tuple[str, ...]:
+    """The persons a canto names. A speaker may go on from the canto before."""
+    if number < 1:
+        return ()
+    return tuple(dict.fromkeys(e.canonical for e in dc.canto(canticle, number).entities() if e.category == "PERSON"))
+
+
 def _node(text: str) -> Node:
     return parse_mention(text) if text[0].isdigit() else text
 
@@ -340,6 +355,10 @@ class Questions:
         item = frame.slots[mention]
         person, number, gender = self._features(item)
         qid = item.enclosing_quote_id
+        call = frame.calls.get(mention)
+        if call and frame.root(call) == frame.root(f"addressee:{qid}"):
+            frame.join(mention, f"addressee:{qid}", "party of the quote")
+            return None
         kind, first = "Reference", []
         if number == "pl." and person in ("1", "2"):
             kind = "We" if person == "1" else "You"
@@ -454,10 +473,21 @@ class Questions:
 
     # --- Places ----------------------------------------------------------------------
 
-    def _place_question(self, mention: dc.Mention, wide: bool, shown={}) -> Question:
+    def _here_and_there(self, mention: dc.Mention) -> bool:
+        """*di qua, di là*: no place in particular."""
+        line, token = mention.pos
+        lemmas = [self.adapter.morph_idx[line, t].lemma if (line, t) in self.adapter.morph_idx else ""
+                  for t in range(token - 3, token + 3)]
+        return lemmas[2:] == ["di", "qua", "di", "là"] or lemmas[:4] == ["di", "qua", "di", "là"]
+
+    def _place_question(self, mention: dc.Mention, wide: bool, shown={}) -> Question | None:
         """Which place *qui*, *là* or *quivi* means: a phrase for a thing, a place named earlier in
         the canto, or an earlier adverb. What has no phrase is answered with a name."""
         frame, near = self.frame, mention.line
+        if self._here_and_there(mention):
+            self.anywhere.add(mention)
+            frame.decide(mention)
+            return None
         lines = self._passage_lines(near, near)
         found: dict[Node, str] = {}
         for c in self.canto.candidates(mention, lines=CONTEXT):
@@ -581,11 +611,22 @@ class Questions:
         names = sorted({m.canonical: m.start_line for m in reversed(self.adapter.entities)
                         if m.category in ("PERSON", "DEITY", "CREATURE", "GROUP")}.items(),
                        key=lambda x: (x[1], x[0]))
+        named = ", ".join(f"{n} ({line})" for n, line in names)
+        members = frame.members(node)
+        if any(isinstance(n, str) and n.startswith("speaker:") for n in members):
+            if before := [n for n in _persons(self.adapter.canticle, self.adapter.number - 1) if n not in dict(names)]:
+                named += f"\nThe canto before names: {', '.join(before)}"
+        limits = {}         # what `parse_reply` sends back
+        if any(isinstance(n, str) and n.startswith("one:") for n in members):
+            limits["single"] = "yes"
+        if any(frame.is_noun(m) and noun_kinds().get(self.adapter.morph_idx[m.pos].lemma) == "person"
+               for m in frame.mentions(node)):
+            limits["person"] = "yes"
         lines = (1, self.last)
         at = self._line(node)
         return self._question(f"who:{node}", "Identity", node, lines, (at, at), (),
                               target="\n".join(rows[:12]), line=at,
-                              names=", ".join(f"{n} ({line})" for n, line in names))
+                              names=named, **limits)
 
     def _line(self, node: Node) -> int:
         """The line of a mention, or where the quote of a role starts."""
@@ -661,7 +702,12 @@ def parse_reply(text: str, question: Question) -> tuple[Reply | None, str]:
     if not question.lines[0] <= line <= question.lines[1]:
         return None, f"Line {line} is not among the verses {question.lines[0]}–{question.lines[1]}."
     if question.kind == "Identity":
-        return Reply(answers[-1].strip(), line), ""
+        name = answers[-1].strip()
+        if question.values.get("single") and len(name_parts(name)) > 1:
+            return None, "These words refer to one person. Give the name of that one only."
+        if question.values.get("person") and fold_key(name) in _places():
+            return None, f"These words refer to a person, and {name} is a place."
+        return Reply(name, line), ""
     if question.kind == "Place" and not re.match(r"(?:[A-Z]{1,2}|[a-z])(?!\w|['’])", answers[-1]):
         return Reply(answers[-1].strip("«» "), line), ""        # the name of the place
     found = re.match(r"([A-Za-z]{1,2})(?![A-Za-zÀ-ÿ])", answers[-1])
