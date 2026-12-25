@@ -50,6 +50,10 @@ class WhoTest(unittest.TestCase):
                 live.answer(q, Reply(answers[q.id], q.at[0]))
         return live, asked
 
+    def test_a_part_of_a_name_is_nobody_else(self) -> None:
+        self.assertFalse(Questions(CantoIndex("purgatorio", 14))._is_someone(parse_mention("81.8")))    # Guido del Duca
+        self.assertTrue(Questions(CantoIndex("paradiso", 32))._is_someone(parse_mention("11.5")))       # of David
+
     def test_someone_who_says_their_name_is_not_asked_for(self) -> None:
         for canticle, number, name in (("purgatorio", 14, "81.4"), ("inferno", 28, "134.3"), ("paradiso", 3, "49.4")):
             frame = Frame(CantoIndex(canticle, number))

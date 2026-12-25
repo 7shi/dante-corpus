@@ -591,6 +591,11 @@ class Questions:
         frame, row = self.frame, self.adapter.morph_idx[m.pos]
         if m.part or not frame.is_noun(m) or m in frame.descriptions or frame.in_simile(m.pos):
             return False
+        dep = self.adapter.dep_idx[m.pos]
+        if any((e.start_line, e.start_token) <= (dep.head_line, dep.head_token) <= (e.end_line, e.end_token)
+               and (e.start_line, e.start_token) < m.pos <= (e.end_line, e.end_token)
+               for e in self.adapter.entities if e.mention_type == "proper" and e.category == "PERSON"):
+            return False            # a part of a name: Guido *del Duca*
         kids = {lemma for k in self.adapter.kids_idx.get(m.pos, ())      # *del duca*: di+il
                 for lemma in self.adapter.morph_idx[k.line, k.token].lemma.split("+")}
         return "RELCL_HEAD" in row.note or noun_kinds().get(row.lemma) == "person" and bool(kids & _DEFINITE)
