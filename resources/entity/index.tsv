@@ -454,7 +454,7 @@ Farisei	GROUP	2	demonym	Farisei	i:23:116.3 i:27:85.6
 Farsalia	PLACE	1	proper	Farsalia	pa:6:65.5
 Fede	DEITY	1	proper	Fede	pa:12:62.8
 Federico Barbarossa	PERSON	1	proper	Barbarossa	pu:18:119.6
-Federico II	PERSON	6	periphrasis,proper	Augusto | Federico | Federigo | l'ultima possanza	i:10:119.6 i:13:59.4 i:13:68.6 i:23:66.2 pu:16:117.3 pa:3:120.5-7
+Federico II	PERSON	7	periphrasis,proper	Augusto | Cesare | Federico | Federigo | l'ultima possanza	i:10:119.6 i:13:59.4 i:13:65.2 i:13:68.6 i:23:66.2 pu:16:117.3 pa:3:120.5-7
 Federico III d'Aragona	PERSON	3	periphrasis,proper	Federigo | quei che guarda l'isola del foco	pu:7:119.3 pa:19:131.2-8 pa:20:63.5
 Federigo Novello	PERSON	1	proper	Federigo Novello	pu:6:17.1-2
 Federigo Tignoso	PERSON	1	proper	Federigo Tignoso	pu:14:106.1-2
@@ -569,7 +569,7 @@ Giudi	GROUP	1	proper	Giuda	pa:16:123.3
 Giuditta	PERSON	1	proper	Iudìt	pa:32:10.4
 Giudizio universale	OTHER	2	periphrasis	gran dì | la gran sentenza	i:6:104.4-6 pu:1:75.5-6
 Giulia	PERSON	1	proper	Iulia	i:4:128.2
-Giulio Cesare	PERSON	11	periphrasis,proper	Cesar | Cesare | Iulio | colui ch'a tutto 'l mondo fé paura	i:1:70.3 i:4:123.1 i:13:65.2 i:28:98.2 pu:6:92.4 pu:6:114.1 pu:18:101.2 pu:26:77.6 pa:6:57.1 pa:11:69.1-8 pa:16:59.5
+Giulio Cesare	PERSON	10	periphrasis,proper	Cesar | Cesare | Iulio | colui ch'a tutto 'l mondo fé paura	i:1:70.3 i:4:123.1 i:28:98.2 pu:6:92.4 pu:6:114.1 pu:18:101.2 pu:26:77.6 pa:6:57.1 pa:11:69.1-8 pa:16:59.5
 Giunone	DEITY	3	proper	Iuno | Iunone	i:30:1.4 pa:12:12.2 pa:28:32.8
 Giuochi	GROUP	1	proper	Giuochi	pa:16:104.2
 Giuseppe	PERSON	1	proper	Gioseppo	i:30:97.8
@@ -1032,7 +1032,7 @@ San Tommaso apostolo	PERSON	1	proper	Tommaso	pa:16:129.4
 San Vittore	PLACE	1	proper	San Vittore	pa:12:133.3-4
 San Zeno (Verona)	PLACE	1	proper	San Zeno	pu:18:118.5-6
 Sant'Agostino	PERSON	3	proper	Augustin | Augustino	pa:10:120.4 pa:12:130.3 pa:32:35.4
-Sant'Andrea	PERSON	1	proper	Santo Andrea	i:13:133.5-6
+Sant'Andrea di Codiverno	PLACE	1	proper	Santo Andrea	i:13:133.5-6
 Sant'Antonio Abate	PERSON	1	proper	sant' Antonio	pa:29:124.6-7
 Santa Chiara	PERSON	1	periphrasis	donna più sù	pa:3:98.1-3
 Santa Fiora	PLACE	1	proper	Santafior	pu:6:111.3
