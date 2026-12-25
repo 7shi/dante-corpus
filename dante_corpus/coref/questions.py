@@ -14,10 +14,12 @@ import hashlib
 import json
 import re
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
 from typing import Any, Callable, Iterator
 
 import dante_corpus as dc
+from dante_corpus import glossary as dc_glossary
 from dante_corpus import quotes as dc_quotes
 
 from .._paths import ROOT_DIR
@@ -109,6 +111,12 @@ def letter(index: int) -> str:
     """A..Z, AA, AB..."""
     high, low = divmod(index, 26)
     return (chr(64 + high) if high else "") + chr(65 + low)
+
+
+@lru_cache(maxsize=1)
+def _groups() -> frozenset[str]:
+    """The names of peoples, parties and orders in the whole poem, not only in the canto at hand."""
+    return frozenset(fold_key(name) for name, category in dc_glossary.entity_glossary() if category == "GROUP")
 
 
 def _node(text: str) -> Node:
@@ -213,7 +221,7 @@ class Questions:
     def is_proper(self, name: str) -> bool:
         """Whether a name stands for one figure and not for a kind: every part is a figure of the
         corpus other than a group, or is written with capitals."""
-        groups = {fold_key(m.canonical) for m in self.adapter.entities if m.category == "GROUP"}
+        groups = _groups()
         single = {fold_key(m.canonical) for m in self.adapter.entities} - groups
         for part in name_parts(name):
             words = ARTICLE.sub("", part).split()
@@ -483,7 +491,8 @@ class Questions:
         frame, row = self.frame, self.adapter.morph_idx[m.pos]
         if m.part or not frame.is_noun(m) or m in frame.descriptions or frame.in_simile(m.pos):
             return False
-        kids = {self.adapter.morph_idx[k.line, k.token].lemma for k in self.adapter.kids_idx.get(m.pos, ())}
+        kids = {lemma for k in self.adapter.kids_idx.get(m.pos, ())      # *del duca*: di+il
+                for lemma in self.adapter.morph_idx[k.line, k.token].lemma.split("+")}
         return "RELCL_HEAD" in row.note or noun_kinds().get(row.lemma) == "person" and bool(kids & _DEFINITE)
 
     def _identity_question(self, node: Node) -> Question:

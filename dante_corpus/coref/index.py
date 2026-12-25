@@ -164,10 +164,10 @@ class CantoIndex:
         self.own_foreign = {(g.line, t) for g in self.glossary.foreign() if g.use == "own"
                             for t in range(g.start_token, g.end_token + 1)}
 
-        # Entity mentions by the syntactic head of their span.
-        self.entity_head_ref: dict[tuple[int, int], dc.EntityMention] = dc_skel.entity_head_index(
-            self.entities, self.dep
-        )
+        # Entity mentions by the syntactic head of their span, where they name what the head means.
+        self.entity_head_ref: dict[tuple[int, int], dc.EntityMention] = {
+            pos: e for pos, e in dc_skel.entity_head_index(self.entities, self.dep).items()
+            if not self._is_one_of_a_people(e, pos)}
 
         # Quotes, the quote around each, and the one it resumes.
         flat = list(dc_quotes.walk_quotes(self.canto.quotes()))
@@ -260,6 +260,12 @@ class CantoIndex:
                     continue
                 for term in (arg.head, *arg.conjuncts):
                     self.skel_uses.setdefault((term.line, term.token), []).append((arg.role, it))
+
+    def _is_one_of_a_people(self, entity: dc.EntityMention, head: tuple[int, int]) -> bool:
+        """*O Tosco* is a Tuscan. The entity names his people, and he is not that people."""
+        row = self.morph_idx[head]
+        return (entity.category == "GROUP" and entity.mention_type == "demonym"
+                and row.number == "sg." and row.lemma != "gente")
 
     def _is_referential_case_slot(self, slot: dc.CaseSlot) -> bool:
         if slot.is_relative or slot.is_pleonastic or slot.is_adverbial:

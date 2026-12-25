@@ -150,6 +150,7 @@ def _rows_of(part: list[Node], near: dict[Node, list[Node]], questions: Question
             fixed[n] = f"speaker:{n[5:]} addressee:{n[5:]}"
         elif isinstance(n, str) and n.startswith("with:"):
             fixed[n] = f"addressee:{n[5:]} {OTHERS}"
+    dante = NARRATOR not in part and frame.root(part[0]) == frame.root(NARRATOR)    # by his name only
     ones = sorted(n for n in part if isinstance(n, str) and n.startswith("one:"))
     nouns = sorted(n for n in part if frame.is_noun(n) and n not in frame.descriptions)
     openers = sorted(n for n in part if n in frame.openers)
@@ -191,6 +192,8 @@ def _rows_of(part: list[Node], near: dict[Node, list[Node]], questions: Question
             target, own = to, name
         elif to is not None:
             target = str(first_of.get(to, to))
+        elif dante:
+            target = NARRATOR
         else:
             own = "" if _entity(frame, n) else name
             target = SELF if name or n in nouns or n in openers else UNKNOWN
@@ -249,9 +252,11 @@ class Figures:
     def describe(self, coord: str, _seen: frozenset = frozenset()) -> str:
         """`Virgilio`, `«cespuglio» (131)`, `one of «due» (115)`, `(clause)`."""
         end = self.end(coord)
+        if end in (NARRATOR, TRAVELLERS):
+            return end
         if names := self.names.get(end):
             return " / ".join(sorted(names))
-        if end in (NARRATOR, TRAVELLERS) or end in _seen:
+        if end in _seen:
             return end
         row = self.rows.get(end)
         if row is not None and row.target in (UNKNOWN, ANYONE, CLAUSE):

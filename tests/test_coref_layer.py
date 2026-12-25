@@ -11,7 +11,7 @@ from dante_corpus.coref.index import CantoIndex
 from dante_corpus.coref.layer import (
     LAYER_DIR, Figures, Places, Row, check, draft, frame_of, load, save,
 )
-from dante_corpus.coref.questions import Questions
+from dante_corpus.coref.questions import Questions, Reply
 from dante_corpus.coref.scoring import Scorer, key_reply
 from dante_corpus.coref.tables import guide, noun_kinds
 
@@ -58,6 +58,17 @@ def test_nothing_answered():
     rows, frame = draft(questions), frame_of("inferno", 1)
     assert check(rows, frame)[0] == []
     assert any(r.target == "(unknown)" for r in rows)
+
+
+def test_a_word_known_to_be_dante_points_to_the_narrator():
+    """*O Tosco*: an answer names him, and the row says it as the others do."""
+    questions = Questions(CantoIndex("inferno", 10))
+    for q in questions.ask():
+        if q.id == "who:22.2":
+            questions.answer(q, Reply("Dante", 25))
+    at = {r.coord: r for r in draft(questions)}
+    assert (at["22.2"].target, at["22.2"].name) == ("narrator", "")
+    assert at["25.4"].target == "addressee:10:22"
 
 
 def test_errors(five):

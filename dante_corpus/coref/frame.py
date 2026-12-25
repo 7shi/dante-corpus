@@ -86,6 +86,8 @@ class Frame:
                 self.name(mention, entity.canonical)
         self.descriptions = set()               # predicate nouns: they describe, not point out
         for link in self.canto.links():
+            if link.rule == "shared subject" and self._is_passive_subject(link.target):
+                continue                        # wrong in about half of the 14 places, so it is asked
             self.join(link.source, link.target, link.rule)
             if link.rule == "predicate noun":
                 self.descriptions.add(link.source)
@@ -95,6 +97,10 @@ class Frame:
             elif x.quote_party:
                 self.join(m, f"{x.quote_party}:{x.enclosing_quote_id}", "party of the quote")
         self._join_quotes()
+
+    def _is_passive_subject(self, mention: dc.Mention) -> bool:
+        """*Tutti saran serrati quando torneranno*: not the lids return."""
+        return not mention.part and self.adapter.dep_idx[mention.pos].deprel == "nsubj:pass"
 
     def in_simile(self, pos: tuple[int, int]) -> bool:
         """*come colui che*, *qual è quei che*: someone a figure is compared with."""

@@ -28,6 +28,20 @@ def adapter(number: int) -> CantoIndex:
     return CantoIndex("inferno", number)
 
 
+class WhoTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.questions = Questions(adapter(10))
+
+    def test_a_party_or_people_is_not_one_figure(self) -> None:
+        for name in ("i Guelfi", "Ghibellini", "i Fiorentini", "il padre di Guido Cavalcanti"):
+            self.assertFalse(self.questions.is_proper(name), name)
+        self.assertTrue(self.questions.is_proper("Cavalcante Cavalcanti"))
+
+    def test_an_article_within_a_preposition_makes_a_person_definite(self) -> None:
+        self.assertTrue(self.questions._is_someone(dc.Mention(37, 6)))          # del duca
+
+
 class FrameTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
@@ -55,6 +69,18 @@ class FrameTest(unittest.TestCase):
         self.assertFalse(five.is_settled("speaker:5:88"))     # no inquit
         self.assertFalse(five.is_settled("addressee:5:112"))  # O lasso calls upon nobody
         self.assertIn(M(48, 3, "subj"), one.slots)
+
+    def test_one_of_a_people_is_not_named_after_it(self) -> None:
+        M = dc.Mention
+        frame = Frame(adapter(10))
+        self.assertNotIn(frame.root(M(22, 2)), frame.names)                     # O Tosco
+        self.assertEqual("Fiorentini", CantoIndex("inferno", 15).entity_head_ref[61, 4].canonical)
+
+    def test_the_subject_of_a_passive_is_not_carried_on(self) -> None:
+        M = dc.Mention                      # Tutti saran serrati quando ... torneranno
+        frame = Frame(adapter(10))
+        self.assertNotEqual(frame.root(M(10, 5)), frame.root(M(11, 5, "subj")))
+        self.assertEqual(frame.root(M(42, 2, "subj")), frame.root(M(41, 1, "subj")))
 
     def test_names_keep_groups_apart(self) -> None:
         frame = Frame(self.frames[1].adapter)

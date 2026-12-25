@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 from pathlib import Path
 
 from dante_corpus import api as dc_api
@@ -31,6 +32,7 @@ def make_draft(args, canticle: str, canto: int) -> bool:
         return False
     questions, stored = Questions(CantoIndex(canticle, canto)), load_answers(source)
     used = missing = stale = 0
+    unused = []
     for q in questions.ask():
         rec = stored.get(q.id)
         if rec is None or q.options and rec["answer"] not in {o.node for o in q.options}:
@@ -39,11 +41,15 @@ def make_draft(args, canticle: str, canto: int) -> bool:
         used += 1
         stale += rec["digest"] != q.digest
         questions.answer(q, Reply(rec["answer"], rec["line"]))
+        if q.kind == "Identity" and not questions.is_proper(rec["answer"]) and re.search(r"\b[A-ZÀ-Þ]", rec["answer"]):
+            unused.append(f"{q.node}: {rec['answer']}")
     rows = draft(questions)
     save(path, rows)
     print(f"{canticle} {canto}: {len(rows)} rows from {used} answers"
           + (f"; {missing} questions without an answer" if missing else "")
           + (f"; {stale} answers to a question that reads differently now" if stale else ""))
+    for x in unused:                    # *il padre di Guido Cavalcanti*: he may have a name of his own
+        print(f"  described, not named: {x}")
     for c in questions.frame.conflicts:
         print(f"  not joined, two names: {c.a} / {c.b} ({c.why})")
     return True
