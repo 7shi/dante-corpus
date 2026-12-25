@@ -130,6 +130,8 @@ class Scorer:
 def key_reply(q: Question, scorer: Scorer) -> Reply:
     """The answer the key gives, where the options hold it."""
     row = scorer.expected(q.id)
+    if q.kind == "Place":
+        return Reply(NONE, q.at[0])         # the key has no places
     if q.kind == "Identity":
         return Reply(row.answer if row else "unknown", q.at[0])
     if row.accepts("(clause)"):

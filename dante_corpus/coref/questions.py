@@ -41,12 +41,18 @@ PROMPTS = _sections(PROMPTS_PATH)
 SCHEMA = "answers-v1"
 CONTEXT, MARGIN = 9, 3
 NONE, CLAUSE, ANYONE = "(none)", "(clause)", "(anyone)"
+ANYWHERE, SELF = "(anywhere)", "(self)"
 UNKNOWN_NAMES = frozenset({"unknown", "sconosciuto", "sconosciuta", "ignoto", "ignota"})
 
 _FIXED_OPTIONS = {
     NONE: "the answer is not in this list",
     ANYONE: "anyone: no one in particular",
     CLAUSE: "no figure or thing: what a whole clause says, or nothing (impersonal)",
+}
+_PLACE_OPTIONS = {
+    SELF: "a place it points out itself, which has no phrase or name",
+    ANYWHERE: "no place in particular (here and there)",
+    CLAUSE: "no place: a point in time, or in what is said or thought",
 }
 _ROLES = {"subj": "subject", "obj": "object", "iobj": "indirect object", "attr": "predicate"}
 _NUMBER = {"sg.": "singular", "pl.": "plural"}
@@ -66,7 +72,7 @@ class Option:
 @dataclass(frozen=True)
 class Question:
     id: str
-    kind: str                       # Reference | We | You | Speaker | Addressee | Identity
+    kind: str                       # Reference | We | You | Speaker | Addressee | Place | Identity
     node: Node
     lines: tuple[int, int]          # verses shown
     at: tuple[int, int]             # verses the question is about
@@ -96,6 +102,11 @@ class Question:
                 return f"{letter(index)}. {option.text}"
         return choice
 
+    def allows(self, answer: str) -> bool:
+        """Whether a stored answer still is one: a name, or an option on the list."""
+        return (self.kind == "Identity" or any(o.node == answer for o in self.options)
+                or self.kind == "Place" and answer[:1].isalpha())
+
     @property
     def digest(self) -> str:
         return hashlib.sha256((PROMPTS["System"] + "\n" + self.prompt()).encode()).hexdigest()[:16]
@@ -113,10 +124,16 @@ def letter(index: int) -> str:
     return (chr(64 + high) if high else "") + chr(65 + low)
 
 
+@lru_cache(maxsize=None)
+def _named(category: str) -> tuple[str, ...]:
+    """The names of a category in the whole poem, not only in the canto at hand."""
+    return tuple(name for name, kind in dc_glossary.entity_glossary() if kind == category)
+
+
 @lru_cache(maxsize=1)
 def _groups() -> frozenset[str]:
-    """The names of peoples, parties and orders in the whole poem, not only in the canto at hand."""
-    return frozenset(fold_key(name) for name, category in dc_glossary.entity_glossary() if category == "GROUP")
+    """Peoples, parties and orders."""
+    return frozenset(map(fold_key, _named("GROUP")))
 
 
 def _node(text: str) -> Node:
@@ -133,6 +150,8 @@ class Questions:
         self.last = last
         self.clauses: set[dc.Mention] = set()
         self.anyone: set[dc.Mention] = set()
+        self.anywhere: set[dc.Mention] = set()
+        self.place_names: set[str] = set()      # also those that only describe (*mondo dei vivi*)
         self.contexts = {qc.span.quote_id: qc for qc in adapter.quote_contexts}
         self._first = {qid: self.canto.quote_tokens(qc.span)[0] for qid, qc in self.contexts.items()}
         self._replies: dict[str, Reply] = {}
@@ -148,6 +167,9 @@ class Questions:
         for m in self.frame.slots:
             if self._in_range(m.line, m.line) and m not in self.frame.impersonal:
                 items[(*m.pos, 3, m.part)] = "slot", m
+        for m in self.frame.places:
+            if self._in_range(m.line, m.line):
+                items[(*m.pos, 3, m.part)] = "place", m
         for qid, qc in self.contexts.items():
             if not self._in_range(qc.span.start_line, qc.span.end_line):
                 continue
@@ -164,13 +186,13 @@ class Questions:
                 continue
             asked.add(node)
             build = {"slot": self._slot_question, "speaker": self._speech_question,
-                     "addressee": self._speech_question}[kind]
+                     "place": self._place_question, "addressee": self._speech_question}[kind]
             question = build(node, False)
             if question is None:
                 continue
             yield question
             reply = self._replies.get(question.id)
-            if reply and reply.choice == NONE:
+            if reply and reply.choice == NONE and kind != "place":
                 self.frame.decide(node)
                 put_off.append((build, node, {o.node: o.members for o in question.options}))
         again: set[Node] = set()
@@ -184,7 +206,7 @@ class Questions:
         yield from self._identities()
 
     def _id(self, kind: str, node: Node) -> str:
-        return f"ref:{node}" if kind == "slot" else str(node)
+        return {"slot": f"ref:{node}", "place": f"place:{node}"}.get(kind, str(node))
 
     def _inquit_slots(self, qc) -> list[dc.Mention]:
         found = []
@@ -209,6 +231,18 @@ class Questions:
                 frame.name(question.node, same_name(reply.choice, frame.names.values(), persons))
             else:
                 frame.name(question.node, reply.choice, merge=False)
+        elif question.kind == "Place" and not any(o.node == reply.choice for o in question.options):
+            if reply.choice != NONE and fold_key(reply.choice) not in UNKNOWN_NAMES:
+                name = same_name(reply.choice, [*frame.names.values(), *_named("PLACE")])
+                name = name if name != reply.choice else ARTICLE.sub("", name)
+                self.place_names.add(name)
+                frame.name(question.node, name)
+        elif reply.choice == SELF:
+            frame.openers.add(question.node)
+            frame.add(question.node)
+        elif reply.choice == ANYWHERE:
+            self.anywhere.add(question.node)
+            frame.decide(question.node)
         elif reply.choice == CLAUSE:
             self.clauses.add(question.node)
             frame.decide(question.node)
@@ -287,7 +321,7 @@ class Questions:
 
     def _was_shown(self, node: Node, shown: dict[str, tuple[str, ...]]) -> bool:
         """Whether an earlier list had this group with all it holds now."""
-        now = {str(m) for m in self.frame.mentions(node)}
+        now = {str(m) for m in self.frame.mentions(node) if m not in self.frame.places}
         root = self.frame.root(node)
         return any(k not in _FIXED_OPTIONS and now <= set(members)
                    and root in (self.frame.root(_node(k)), self.frame.root(_node(k.removeprefix("one:"))))
@@ -417,6 +451,42 @@ class Questions:
         if others:
             out.append("By the syntax it is the same as " + ", ".join(others[:5]) + ".")
         return "\n".join(out)
+
+    # --- Places ----------------------------------------------------------------------
+
+    def _place_question(self, mention: dc.Mention, wide: bool, shown={}) -> Question:
+        """Which place *qui*, *là* or *quivi* means: a phrase for a thing, a place named earlier in
+        the canto, or an earlier adverb. What has no phrase is answered with a name."""
+        frame, near = self.frame, mention.line
+        lines = self._passage_lines(near, near)
+        found: dict[Node, str] = {}
+        for c in self.canto.candidates(mention, lines=CONTEXT):
+            if c.kind == "noun" and self._may_be_place(c.mention):
+                found.setdefault(frame.root(c.mention), "")
+        for pos, entity in self.adapter.entity_head_ref.items():
+            m = dc.Mention(*pos)
+            if entity.category == "PLACE" and m.line <= near and m in frame.phrases:
+                found.setdefault(frame.root(m), "")
+        for m in frame.places:
+            if lines[0] <= m.line and m < mention and frame.is_settled(m) and not {m} & (self.clauses | self.anywhere):
+                found.setdefault(frame.root(m), "")
+        found.pop(frame.root(mention), None)
+        options = [*self._options(found, near)[:-1], *(Option(k, v) for k, v in _PLACE_OPTIONS.items())]
+        return self._question(self._id("place", mention), "Place", mention, lines, (near, near), options,
+                              target=f"«{frame.text(mention)}»", line=near, mark=mention.pos)
+
+    def _may_be_place(self, mention: dc.Mention) -> bool:
+        """Any thing. Persons, creatures and those who act or speak are left out."""
+        frame, root = self.frame, self.frame.root(mention)
+        if self.adapter.morph_idx[mention.pos].pos not in ("noun", "proper noun"):
+            return False
+        name = frame.names.get(root)
+        if name and any(name == m.canonical and m.category in ("PERSON", "DEITY", "CREATURE", "GROUP")
+                        for m in self.adapter.entities):
+            return False
+        return mention not in frame.descriptions and not any(
+            isinstance(n, str) or noun_kinds().get(self.adapter.morph_idx[n.pos].lemma)
+            for n in frame.members(root) if isinstance(n, str) or frame.is_noun(n))
 
     # --- Speech ----------------------------------------------------------------------
 
@@ -592,6 +662,8 @@ def parse_reply(text: str, question: Question) -> tuple[Reply | None, str]:
         return None, f"Line {line} is not among the verses {question.lines[0]}–{question.lines[1]}."
     if question.kind == "Identity":
         return Reply(answers[-1].strip(), line), ""
+    if question.kind == "Place" and not re.match(r"(?:[A-Z]{1,2}|[a-z])(?!\w|['’])", answers[-1]):
+        return Reply(answers[-1].strip("«» "), line), ""        # the name of the place
     found = re.match(r"([A-Za-z]{1,2})(?![A-Za-zÀ-ÿ])", answers[-1])
     letters = {letter(i): o.node for i, o in enumerate(question.options)}
     if not found or found[1].upper() not in letters:

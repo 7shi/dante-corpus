@@ -1,5 +1,7 @@
 coord	word	target	name
+1.5	là	(self)	
 2.2	noi	travellers	
+10.1	Quivi	2.7	
 13.2:subj	hanno	10.4	
 15.1:subj	fanno	13.2:subj	
 16.4	maestro	(self)	Virgilio
@@ -136,13 +138,16 @@ addressee:13:93	Brievemente	travellers
 96.2	la	94.5	
 97.1:subj	Cade	94.5	
 97.7	l'	94.5	
+98.2	là	(self)	
 98.5	la	94.5	
+99.1	quivi	98.2	
 99.2:subj	germoglia	97.1:subj	
 100.1:subj	Surge	94.5	
 103.4:subj	verrem	94.5	
 104.5	alcuna	one:103.4:subj	
 105.8	om	(anyone)	
 105.9	si	105.8	
+106.1	Qui	107.1	
 106.2	le	103.7	
 106.3:subj	strascineremo	103.4:subj	
 108.1	ciascuno	107.5	

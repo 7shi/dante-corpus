@@ -19,12 +19,12 @@ from .._paths import ROOT_DIR
 from .frame import NARRATOR, SAME_NAME, TRAVELLERS, Frame, Node, parse_mention
 from .index import CantoIndex
 from .names import name_parts
-from .questions import ANYONE, CLAUSE, Questions
+from .questions import ANYONE, ANYWHERE, CLAUSE, SELF, Questions
 
 LAYER_DIR = ROOT_DIR / "coref"
 FIELDS = ("coord", "word", "target", "name")
-SELF, UNKNOWN, OTHERS = "(self)", "(unknown)", "(others)"
-_ALONE = frozenset({SELF, UNKNOWN, ANYONE, CLAUSE})
+UNKNOWN, OTHERS = "(unknown)", "(others)"
+_ALONE = frozenset({SELF, UNKNOWN, ANYONE, ANYWHERE, CLAUSE})
 _ROLES = ("speaker", "addressee")
 _SEPARATOR = "; "
 
@@ -86,7 +86,8 @@ class Places:
         self.frame, self.canto = frame, frame.canto
         self.first = {qc.span.quote_id: self.canto.quote_tokens(qc.span)[0]
                       for qc in frame.adapter.quote_contexts}
-        self.required: set[Node] = {*frame.slots, *(f"{r}:{q}" for q in self.first for r in _ROLES)}
+        self.required: set[Node] = {*frame.slots, *frame.places,
+                                    *(f"{r}:{q}" for q in self.first for r in _ROLES)}
 
     def order(self, node: Node) -> tuple:
         if isinstance(node, dc.Mention):
@@ -137,13 +138,16 @@ def _rows_of(part: list[Node], near: dict[Node, list[Node]], questions: Question
     shortest way to a word or role that says who is meant."""
     frame = questions.frame
     name = frame.names.get(frame.root(part[0]), "")
-    name = _SEPARATOR.join(name_parts(name)) if name and questions.is_proper(name) else ""
+    name = _SEPARATOR.join(name_parts(name)) if name and (
+        name in questions.place_names or questions.is_proper(name)) else ""
     fixed: dict[Node, str] = {}
     for n in part:
         if n in questions.clauses or n in frame.impersonal:
             fixed[n] = CLAUSE
         elif n in questions.anyone:
             fixed[n] = ANYONE
+        elif n in questions.anywhere:
+            fixed[n] = ANYWHERE
         elif n in (NARRATOR, TRAVELLERS):
             fixed[n] = n
         elif isinstance(n, str) and n.startswith("both:"):
@@ -259,7 +263,7 @@ class Figures:
         if end in _seen:
             return end
         row = self.rows.get(end)
-        if row is not None and row.target in (UNKNOWN, ANYONE, CLAUSE):
+        if row is not None and row.target in (UNKNOWN, ANYONE, ANYWHERE, CLAUSE):
             return row.target
         if row is not None and row.target.startswith("one:"):
             return "one of " + self.describe(_head(row.target), _seen | {end})

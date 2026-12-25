@@ -35,7 +35,7 @@ def make_draft(args, canticle: str, canto: int) -> bool:
     unused = []
     for q in questions.ask():
         rec = stored.get(q.id)
-        if rec is None or q.options and rec["answer"] not in {o.node for o in q.options}:
+        if rec is None or not q.allows(rec["answer"]):
             missing += 1
             continue
         used += 1
@@ -59,7 +59,7 @@ def make_check(args, canticle: str, canto: int) -> bool:
     path = layer_path(canticle, canto)
     if not path.exists():
         return True
-    names = {canonical for canonical, _ in dc_glossary.entity_glossary()} | {"Dante"}
+    names = {canonical for canonical, _ in dc_glossary.entity_glossary()} | {"Dante", "mondo dei vivi"}
     errors, notes = check(load(path), frame_of(canticle, canto), names)
     print(f"{canticle} {canto}: {len(errors)} errors, {len(notes)} to read")
     for x in errors:

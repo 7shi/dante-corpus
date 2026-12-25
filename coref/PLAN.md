@@ -4,7 +4,8 @@ Read this first in a new session. [`README.md`](README.md) says what the layer i
 how the work goes, what is still to be done, and when it is finished.
 
 **Now**: the generator, the checks and four tables are done. In [step 1](#1-pilot-one-canto-of-each-canticle) *Inferno* 10
-is corrected. Next are the rows for [places](#places-qui-quivi-là-and-the-like), then the maintainer runs *Purgatorio* 14.
+is corrected, and [places](#places-qui-quivi-là-and-the-like) have rows. Next the maintainer runs *Purgatorio* 14, and the
+session drafts, reads and corrects it.
 
 ## Starting
 
@@ -128,20 +129,16 @@ corrected by hand in any case, so correcting is preferred to running again.
 
 ### Places: *qui*, *quivi*, *là* and the like
 
-Decided on 2026-12-25: the adverbs of place get rows for the place they mean, which helps `dante-analyze` to follow the
-journey. There are 779: *là* 279, *qui* 192, *quivi* 94, *qua* 91, *lì* 72, *ivi* 28, *colà* 13, *costà* 4, *costì* 3,
-*quici* 3. Generation grows by about 7% at most. Not among them are the adverbs of the way from a place (*quinci*,
-*quindi*, *indi*) and *ci*, *vi* as adverbs. To be done once *Inf.* 10 has run and before *Purg.* 14, since questions are
-built from this code:
+Decided on 2026-12-25 and done on 2026-12-26: the adverbs of place have rows for the place they mean, which helps
+`dante-analyze` to follow the journey. There are 779: *là* 279, *qui* 192, *quivi* 94, *qua* 91, *lì* 72, *ivi* 28,
+*colà* 13, *costà* 4, *costì* 3, *quici* 3. Generation grows by about 7% at most. Not among them are the adverbs of the
+way from a place (*quinci*, *quindi*, *indi*) and *ci*, *vi* as adverbs.
 
-1. `index.py` lists them as positions. They are adverbs and have no case, so they are not among the pronouns now. The
-   Latin pronoun *qui* (3) stays out.
-2. *Là*, *colà* or *quivi* before *dove*, *ove* or *onde* (about 110) introduces its own place, `(self)`, and is not asked about.
-3. The others get a question of their own kind, with places as options and not persons. The answer is a noun phrase, an
-   earlier adverb, or a name where the verse has no word for it (*là sù*, 10:12: the world above).
-4. A value for no place in particular (*di qua, di là*, 5:43), beside `(anyone)`.
-5. Tests, the format in [`README.md`](README.md), the prompt in [`QUESTIONS.md`](QUESTIONS.md).
-6. The rows of *Inf.* 1, 5, 10 and 13 (9, 6, 12 and 5) are filled by hand. No canto is run again for them.
+- *Là*, *colà* or *quivi* before *dove*, *ove* or *onde* (about 110) introduces its own place, `(self)`, and is not asked about.
+- The others get one question each, of the kind `Place`. It offers things and places, not persons, and takes a name
+  where no phrase fits (*là sù*, 10:12: *mondo dei vivi*).
+- The 32 rows of *Inf.* 1, 5, 10 and 13 were filled by hand, so no model has answered such a question yet. *Purg.* 14 has
+  two to ask and *Par.* 11 one, too few for a share: places are read with special care, in the pilot and after generation.
 
 ## 2. Generation
 

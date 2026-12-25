@@ -17,6 +17,7 @@ from dante_corpus.harness import CorpusRunner, RunConfig, StubGenerate, load_pro
 from dante_corpus.coref.answer_key import AnswerKey
 from dante_corpus.coref.frame import NARRATOR, Frame
 from dante_corpus.coref.index import CantoIndex
+from dante_corpus.coref.layer import draft
 from dante_corpus.coref.names import same_name
 from dante_corpus.coref.questions import (
     NONE, PROMPTS, PROMPTS_PATH, Questions, Reply, answers_path, letter, load_answers, parse_reply,
@@ -44,6 +45,53 @@ class WhoTest(unittest.TestCase):
     def test_who_is_asked_in_verse_order(self) -> None:
         lines = [q.at[0] for q in Questions(adapter(10)).ask() if q.kind == "Identity"]
         self.assertEqual(sorted(lines), lines)
+
+
+class PlaceTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.adapter = adapter(10)
+
+    def test_which_adverbs_stand_for_a_place(self) -> None:
+        self.assertEqual({(14, 1), (60, 3), (111, 1), (114, 4), (124, 5), (127, 6), (128, 1), (129, 5), (133, 5)},
+                         set(adapter(1).place_adverbs))
+        self.assertEqual([(91, 5)], [p for p, opens in self.adapter.place_adverbs.items() if opens])  # là dove
+
+    def replies(self, answers: dict[str, str]) -> tuple[Questions, dict]:
+        questions, asked = Questions(self.adapter), {}
+        for q in questions.ask():
+            if q.kind == "Place":
+                asked[str(q.node)] = q
+                questions.answer(q, Reply(answers.get(str(q.node), NONE), q.at[0]))
+        return questions, asked
+
+    def test_questions_and_rows(self) -> None:
+        questions, asked = self.replies({"12.4": "il mondo dei vivi", "32.2": "(self)", "80.7": "l'inferno",
+                                         "96.2": "(clause)", "118.2": "(self)", "119.1": "118.2", "129.4": "(anywhere)"})
+        self.assertNotIn("91.5", asked)                                         # says itself which place
+        offered = {o.node for o in asked["12.4"].options}
+        self.assertIn("7.6", offered)                                           # li sepolcri
+        self.assertFalse({"3.3", "4.2", "narrator"} & offered)                  # persons
+        self.assertIn("118.2", {o.node for o in asked["119.1"].options})        # an earlier adverb
+        at = {r.coord: (r.target, r.name) for r in draft(questions)}
+        self.assertEqual(("(self)", "mondo dei vivi"), at["12.4"])
+        self.assertEqual(("(self)", "Inferno"), at["80.7"])
+        self.assertEqual("(self)", at["32.2"][0])
+        self.assertEqual("(self)", at["91.5"][0])
+        self.assertEqual("(clause)", at["96.2"][0])
+        self.assertEqual("118.2", at["119.1"][0])
+        self.assertEqual("(anywhere)", at["129.4"][0])
+        self.assertEqual("(unknown)", at["136.3"][0])
+
+    def test_a_letter_or_a_name(self) -> None:
+        question = self.replies({})[1]["12.4"]
+        for text, choice in (("A", question.options[0].node), ("B. «li sepolcri»", question.options[1].node),
+                             ("Il mondo dei vivi", "Il mondo dei vivi"), ("Inferno", "Inferno"),
+                             ("L'Empireo", "L'Empireo")):
+            self.assertEqual(choice, parse_reply(f"Answer: {text}\nLine: 12", question)[0].choice)
+        self.assertIsNone(parse_reply("Answer: ZZ\nLine: 12", question)[0])
+        self.assertTrue(question.allows("mondo dei vivi"))
+        self.assertFalse(question.allows("99.1"))
 
 
 class FrameTest(unittest.TestCase):
@@ -300,7 +348,7 @@ class QuestionTest(unittest.TestCase):
     def test_prompts_are_read_as_the_harness_reads_them(self) -> None:
         prompts = load_prompts(PROMPTS_PATH)
         self.assertEqual({k: prompts[k] for k in PROMPTS}, PROMPTS)
-        self.assertEqual(7, len(PROMPTS))
+        self.assertEqual(8, len(PROMPTS))
 
     def test_quote_ids_with_a_letter(self) -> None:
         """Two quotes may start in one line (`34:20A`)."""

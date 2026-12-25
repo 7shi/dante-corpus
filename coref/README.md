@@ -33,6 +33,7 @@ to one person, but not without the scene. With coreference in scope the reason i
 | Position | Answer | Later home |
 |---|---|---|
 | Pronoun, unexpressed subject | the word it takes up (coordinate) | new view `coref` |
+| Adverb of place (*qui*, *là*, *quivi*) | the place: a word (coordinate), or a name | new view `coref` |
 | Speaker, addressee of a quote | a word, or the party of another quote | new view `coref` |
 | Noun phrase for a figure that has a name (*maestro*, *mio segnor*) | the name | `entity`, new type `role` |
 
@@ -69,9 +70,10 @@ to one person, but not without the scene. With coreference in scope the reason i
 | `narrator`, `travellers` | who tells the story; he and his guide |
 | `(self)` | introduces its own figure (*color che*), or is named by `name` |
 | `(anyone)`, `(clause)` | no one in particular; what a clause says, or nothing |
+| `(anywhere)` | no place in particular (*di qua, di là*). An adverb for a point in time or in what is said has `(clause)`, one that points to a place without a word or name `(self)` |
 | `(unknown)` | not settled yet |
 
-Every pronoun, unexpressed subject and party has a row. A noun phrase has one only if it points to another word or
+Every pronoun, unexpressed subject, adverb of place and party has a row. A noun phrase has one only if it points to another word or
 gets a name. Relative pronouns and predicate nouns have none: `Canto.links()` gives them.
 
 ## Checks
@@ -95,6 +97,6 @@ Code in [`dante_corpus/coref/`](../dante_corpus/coref/), moved from `../dante-an
 | `names.py`, `tables.py` | comparing names; [`nouns.tsv`](../resources/coref/nouns.tsv) (person, creature, either) and who guides Dante |
 
 [`ask.py`](ask.py) runs the questions on the [harness](../docs/HARNESS.md), which the package itself does not import.
-A question is answered with a letter and the deciding line. Each is a call of its own, without a prose reading of
+A question is answered with a letter (or a name, for a place) and the deciding line. Each is a call of its own, without a prose reading of
 the scene. Trials on *Inf.* 1 and 5 showed no gain from either a running conversation or a reading. Answers are the
 raw material of a draft and are not kept in the repository. Model runs are started by the maintainer.

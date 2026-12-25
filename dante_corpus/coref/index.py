@@ -1,6 +1,6 @@
 """One canto of the corpus, indexed by position for the coreference layer.
 
-`CantoIndex` lists what refers to something (pronouns, unexpressed subjects, the parties of quotes)
+`CantoIndex` lists what refers to something (pronouns, unexpressed subjects, the parties of quotes, adverbs of place)
 and what syntax alone fixes about it: the narrator's *io*, a pronoun that heads a named entity,
 and impersonal verbs. It calls no model.
 """
@@ -24,6 +24,13 @@ NON_REF_PRONOUN_LEMMAS = frozenset({
     "qui", "quis",
 })
 
+
+# Adverbs that stand for a place. Not the way from one (*quinci*, *quindi*, *indi*), nor *ci* and *vi*.
+PLACE_LEMMAS = frozenset({
+    "là", "colà", "qui", "quici", "quivi", "qua", "lì", "ivi", "costà", "costì",
+})
+_CORRELATIVES = frozenset({"là", "colà", "quivi"})
+_WHERE = frozenset({"dove", "ove", "onde"})
 
 # Pre-resolved "referent" of a verb that has no referential subject.
 NON_PERSON_REF = "(non-person)"
@@ -214,6 +221,12 @@ class CantoIndex:
             self.case_item_by_coord[item.coord] = item
             self.case_items_at_pos.setdefault(pos, []).append(item)
 
+        # Adverbs of place, and whether the next words say which place (*là dove 'l sol tace*).
+        self.place_adverbs: dict[tuple[int, int], bool] = {
+            pos: row.lemma in _CORRELATIVES and self._where_follows(pos)
+            for pos, row in self.morph_idx.items()
+            if row.pos == "adverb" and row.lemma in PLACE_LEMMAS}
+
         self.pro_drop_by_coord: dict[tuple[int, int], ProDropItem] = {}
         for sk in self.skel_tuples:
             pos = (sk.line, sk.token)
@@ -260,6 +273,17 @@ class CantoIndex:
                     continue
                 for term in (arg.head, *arg.conjuncts):
                     self.skel_uses.setdefault((term.line, term.token), []).append((arg.role, it))
+
+    def _where_follows(self, pos: tuple[int, int]) -> bool:
+        line, token = pos
+        verse = self.canto.line(line)
+        after = line, token + 1
+        between = verse.text[verse.token_spans[token - 1][2]:]
+        if after in self.morph_idx:
+            between = verse.text[verse.token_spans[token - 1][2]:verse.token_spans[token][1]]
+        else:
+            after = line + 1, 1
+        return after in self.morph_idx and self.morph_idx[after].lemma in _WHERE and not set(between) & set(".;:!?")
 
     def _is_one_of_a_people(self, entity: dc.EntityMention, head: tuple[int, int]) -> bool:
         """*O Tosco* is a Tuscan. The entity names his people, and he is not that people."""

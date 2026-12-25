@@ -9,6 +9,7 @@ coord	word	target	name
 11.2:subj	era	narrator	
 12.5:subj	abbandonai	narrator	
 13.4	i'	narrator	
+14.1	là	(self)	
 15.2	m'	narrator	
 16.1:subj	guardai	narrator	
 16.5:subj	vidi	narrator	
@@ -40,6 +41,7 @@ coord	word	target	name
 59.2:0	venendomi	narrator	
 60.1	mi	narrator	
 60.2:subj	ripigneva	58.5	
+60.3	là	(self)	
 61.3	i'	narrator	
 62.5	mi	narrator	
 63.1	chi	(self)	Virgilio
@@ -114,12 +116,14 @@ addressee:1:93	se	addressee:1:91
 109.2	la	94.3	
 110.3	l'	94.3	
 110.5:subj	rimessa	109.1	
+111.1	là	(self)	
 111.5:0	dipartilla	94.3	
 112.2	io	speaker:1:93	
 113.2	tu	addressee:1:93	
 113.3	mi	speaker:1:93	
 113.6	io	speaker:1:93	
 114.2:0	trarrotti	addressee:1:93	
+114.4	qui	93.6	
 115.2:subj	udirai	addressee:1:93	
 116.1:subj	vedrai	addressee:1:93	
 117.6	ciascun	116.4	
@@ -133,11 +137,15 @@ addressee:1:93	se	addressee:1:91
 123.2	lei	122.1	
 123.3	ti	addressee:1:93	
 123.4:subj	lascerò	speaker:1:93	
+124.5	là	(self)	Empireo
 125.2	i'	speaker:1:93	
 126.8	me	speaker:1:93	
 127.4:subj	impera	124.3	
+127.6	quivi	124.5	
 127.7:subj	regge	127.4:subj	
+128.1	quivi	124.5	
 129.3	colui	(self)	
+129.5	ivi	124.5	
 129.6:subj	elegge	124.3	
 130.2	io	narrator	
 130.4	lui	89.5	
@@ -150,6 +158,7 @@ addressee:1:130	Poeta	130.5
 132.3	io	speaker:1:130	
 133.2	tu	addressee:1:130	
 133.3	mi	speaker:1:130	
+133.5	là	(self)	
 133.8:subj	dicesti	addressee:1:130	
 134.3	io	speaker:1:130	
 135.2	color	(self)	

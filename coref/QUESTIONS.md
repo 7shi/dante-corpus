@@ -72,6 +72,18 @@ Reply in this form, with one letter and the number of the line that decides it:
 Answer: <letter>
 Line: <number>
 
+# Place
+
+{passage}
+
+{facts}Question: in line {line}, which place does {target} stand for?
+
+{options}
+
+Reply in this form, with the number of the line that decides it. Give one letter if a choice of the list fits. If none does, give the usual Italian name of the place instead of the letter, for example "Inferno" or "mondo dei vivi":
+Answer: <letter or name>
+Line: <number>
+
 # Identity
 
 {passage}

@@ -29,6 +29,7 @@ SAME_NAME = "same name"
 _PERSONAL_LEMMAS = frozenset({"egli", "ello", "ella", "elli", "esso", "essa", "lui", "lei", "loro",
                               "lo", "la", "li", "le", "gli", "si", "sé"})
 _MAX_WORDS = 9
+_DIRECTIONS = frozenset({"su", "giù", "entro", "dentro", "dietro", "fuori", "oltre"})    # *là sù*
 _OPENING = 4                    # words within which a call opens a quote
 
 
@@ -77,7 +78,10 @@ class Frame:
             if isinstance(x, CaseSlotItem) and not m.part and x.person not in ("1", "2")
             and (x.lemma == "chi" or x.lemma not in _PERSONAL_LEMMAS and m.pos in heads)}
 
-        self.similes = {m for m in self.openers if self.in_simile(m.pos)}
+        self.places = {dc.Mention(*pos) for pos in adapter.place_adverbs}
+        self.openers |= {dc.Mention(*pos) for pos, opens in adapter.place_adverbs.items() if opens}
+
+        self.similes = {m for m in self.openers - self.places if self.in_simile(m.pos)}
 
         self.name(NARRATOR, "Dante")
         for pos, entity in adapter.entity_head_ref.items():
@@ -299,9 +303,22 @@ class Frame:
 
     def text(self, mention: dc.Mention) -> str:
         words = self.phrases.get(mention, ("", ""))[1].split()
+        if mention in self.places:
+            words = self._place_words(mention)
         if not words:
             words = [self.canto.line(mention.line).tokens[mention.token - 1]]
         return " ".join(words[:_MAX_WORDS]) + ("…" if len(words) > _MAX_WORDS else "")
+
+    def _place_words(self, mention: dc.Mention) -> list[str]:
+        """*là sù*; with the words that say which place, if they follow: *là dove 'l sol tace*."""
+        line, token = mention.pos
+        words = list(self.canto.line(line).tokens[token - 1:])
+        if self.adapter.place_adverbs[mention.pos]:
+            if len(words) < 3 and line < self.canto.lines()[-1].no:
+                words += self.canto.line(line + 1).tokens
+            return words
+        after = self.adapter.morph_idx.get((line, token + 1))
+        return words[:2 if after and after.lemma in _DIRECTIONS else 1]
 
     def shown(self, node: Node, near: int) -> dc.Mention | None:
         """The mention a group is shown by: its noun phrase nearest before line `near`, else a
