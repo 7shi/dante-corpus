@@ -265,6 +265,8 @@ instantiate `llm7shi.statusline.StatusLine` directly or write ad-hoc progress
 - **Corpus-grounded progress bar**: one bar per canto labeled
   `{canticle} {canto}` whose numerator walks that canto's Dante line numbers
   (`1..len(nos)`) as each unit starts, rather than an opaque run-level counter.
+  For a part of a canto it reads `90/99`: the line being worked on and the last
+  line of the part. The bar fills by the position within the part.
   Whole-run positions stay on the `[index/total]` major separators.
 - **Two elapsed clocks (`--started-at`)**: the label-side column shows the
   run's elapsed time — measured from `--started-at` when a Makefile passes it,

@@ -182,8 +182,13 @@ class CorpusRunner:
                 canto_passed = True
                 ran_any = False
 
+                part = (  # updates are line numbers, so a part of a canto needs its bounds
+                    {"lines": (ctx.nos[0], ctx.nos[-1])}
+                    if ctx.nos and ctx.nos[-1] != len(ctx.nos)
+                    else {}
+                )
                 bar = (
-                    status_line.progress(len(ctx.nos), label=f"{canticle} {canto}")
+                    status_line.progress(len(ctx.nos), label=f"{canticle} {canto}", **part)
                     if status_line is not None
                     else contextlib.nullcontext()
                 )

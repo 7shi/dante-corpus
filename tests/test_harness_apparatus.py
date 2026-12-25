@@ -431,3 +431,34 @@ def test_relocated_annotation_prompts(monkeypatch, tmp_path):
     for name in ("morph", "case", "dep", "np", "entity"):
         assert load_prompts(root / "docs/history" / name)["System Prompt"]
     assert review.SYSTEM_PROMPT == load_prompts(root / "tools/skel")["System Prompt"]
+
+
+@pytest.mark.parametrize("nos, lines, shown", [
+    (range(1, 137), (1, 90, 136), ["1/136   1%", "90/136  66%", "136/136 100%"]),
+    (range(82, 100), (82, 90, 99), ["82/99   6%", "90/99  50%", "99/99 100%"]),
+    (range(88, 100), (82, 99), ["82/99   0%", "99/99 100%"]),      # a quote that starts before the part
+])
+def test_progress_bar_shows_the_line_and_the_last_line(tmp_path, nos, lines, shown):
+    import re
+
+    from dante_corpus.harness import HarnessStatusLine
+
+    status = HarnessStatusLine()
+    seen = []
+
+    class Part(_DemoAdapter):
+        def load_canto(self, canticle, canto, *, force=False):
+            units = [UnitSpec(canticle=canticle, canto=canto, line_start=n, line_end=n) for n in lines]
+            return CantoContext(canticle, canto, list(nos), units, state={})
+
+        def build_user_prompt(self, unit, current, feedback):
+            progress = status.active_progress
+            with status.console.capture() as text:
+                status.console.print(progress.make_tasks_table(progress.tasks), width=200)
+            seen.append(re.sub(r"\x1b\[[0-9;]*m|[━╸╺]+", "", text.get()))
+            return "ask"
+
+    CorpusRunner().run([("inferno", 1)], adapter=Part(tmp_path), config=RunConfig(),
+                       generate=StubGenerate(lambda messages: "OK:x"), status_line=status)
+    found = [re.search(r"(\d+/\d+)\s+(\d+)%", x).groups() for x in seen]
+    assert found == [tuple(re.match(r"(\S+)\s+(\d+)%", x).groups()) for x in shown]

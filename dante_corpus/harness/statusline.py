@@ -13,6 +13,8 @@ adds two harness-wide conventions on top of it:
   (`run_started_at`, a unix timestamp) when an enclosing Makefile passes one,
   otherwise from this process's start. The far-right column shows the current
   canto's elapsed time, restarting with each canto's bar.
+- **Line numbers**: a bar over part of a canto (`progress(..., lines=(82, 99))`)
+  reads `90/99`, the current and the last line, and fills by the position in the part.
 
 Import of `llm7shi.statusline` is guarded so the harness works even when the
 optional `statusline` extra is absent (falling back to plain stderr lines).
@@ -23,8 +25,11 @@ from __future__ import annotations
 import sys
 
 try:
+    from rich.text import Text
+
     from llm7shi.statusline import (
         ElapsedColumn,
+        MofNColumn,
         ProcessElapsedColumn,
         ProgressContext,
         StatusLine,
@@ -50,11 +55,36 @@ else:
                 pass
             super().wait_retry(delay, message)
 
+    class _LineColumn(MofNColumn):
+        """`line/last line`; other rows, such as the retry countdown, as usual."""
+
+        def render(self, task):
+            if "line" not in task.fields:
+                return super().render(task)
+            return Text(f"{task.fields['line']}/{task.fields['last']}", style="progress.download")
+
     class _HarnessProgressContext(ProgressContext):
         """Dual-clock bar whose label-side clock honors `run_started_at`."""
 
+        lines: tuple[int, int] | None = None
+
+        def __enter__(self):
+            super().__enter__()
+            if self.lines:
+                self._progress.update(self._task, line=self.lines[0], last=self.lines[1])
+            return self
+
+        def update(self, completed):
+            if self.lines is None:
+                return super().update(completed)
+            # a question may belong to a quote that starts before the part
+            first, last = self.lines
+            done = min(max(completed - first + 1, 0), last - first + 1)
+            self._progress.update(self._task, completed=done, line=completed)
+
         def columns(self):
             columns = super().columns()
+            columns[self.index_of(columns, MofNColumn)] = _LineColumn()
             run_started_at = getattr(self._status_line, "run_started_at", None)
             if self._dual and run_started_at is not None:
                 # `--started-at` is a unix timestamp handed across processes, so
@@ -75,10 +105,13 @@ else:
             self.stream = _CountingConsoleStream(self.console, self)
             self.run_started_at: float | None = run_started_at
 
-        def progress(self, total, start=0, label=None, started_at=None, dual=True):
+        def progress(self, total, start=0, label=None, started_at=None, dual=True,
+                     lines=None):
             # dual: run clock beside the label; the trailing clock starts fresh
             # (monotonic) when this bar opens, i.e. per canto
-            return super().progress(total, start, label, started_at, dual)
+            bar = super().progress(total, start, label, started_at, dual)
+            bar.lines = lines
+            return bar
 
 
 def retry_snapshot(status_line) -> tuple[int, float] | None:
