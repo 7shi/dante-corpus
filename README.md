@@ -70,6 +70,7 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 | `dante_corpus/` | Readers, validators, linguistic rules, editing and CLI |
 | `tools/migration/` | [Offline TSV conversion and comparison](docs/history/migration/MIGRATION.md) |
 | `experiments/` | [Draft generation](docs/WORKFLOW.md), [evaluation scripts and historical results](experiments/README.md) |
+| `coref/` | [Coreference layer](coref/README.md), in preparation |
 | `docs/rules/` | [Annotation conventions](docs/rules/ANNOTATION.md) and predicate rules in [English](docs/rules/RULES.md) and [Japanese](docs/rules/RULES-ja.md) |
 | `docs/pitfalls/`, `docs/history/` | [Worked examples](docs/pitfalls/README.md) and [original decisions](docs/history/README.md) |
 | `resources/entity/` | Gazetteer, reviewed decisions and derived catalog |

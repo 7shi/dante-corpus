@@ -45,6 +45,9 @@ dependencies or churn to the frozen `token-v1` files:
     role NPs, speaker/addressee resolution on ambiguous quotes, narrative
     frames (`literal`/`reported`/`prophecy`/`simile`), knowledge graphs, and
     translation locks (`dante-analyze`).
+  - *Changing*: coreference and the speakers and addressees of quotes are to become a layer
+    of this repository. It is prepared in [coref/](coref/README.md), and this boundary is
+    redrawn once the layer is generated and checked.
 
 ---
 
