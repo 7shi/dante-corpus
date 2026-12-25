@@ -131,7 +131,7 @@
 {"line":19,"token":4,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[19,6]}}
 {"line":19,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[19,6]}}
 {"line":19,"token":6,"word":"schiena","lemma":"schiena","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[19,7]},"np":[{"start":5,"end":6,"order":1}]}
-{"line":19,"token":7,"word":"scossi","lemma":"scuotere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[20,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[19,6]}]}
+{"line":19,"token":7,"word":"scossi","lemma":"scuotere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[20,3]},"predicate":[{"role":"obl:di","target":[19,6]}]}
 {"line":20,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[20,2]},"checkpoint":true}
 {"line":20,"token":2,"word":"Gerïon","lemma":"Gerione","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[19,6]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[20,2],"type":"proper","category":"CREATURE","canonical":"Gerione","order":0}]}
 {"line":20,"token":3,"word":"trovammoci","lemma":"trovare+ci","pos":"verb+pronoun","number":"pl.","person":"1","tense":"remote past","mood":"indicative","note":"enclitic","case":["reflexive"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":3,"end":3,"order":1,"text":"+ci"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[19,3]}]}
@@ -955,7 +955,7 @@
 {"line":134,"token":2,"word":"drudo","lemma":"drudo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[133,6]},"np":[{"start":2,"end":3,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":134,"token":3,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[134,2]}}
 {"line":134,"token":4,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[134,5]}}
-{"line":134,"token":5,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[133,6]},"predicate":[{"role":"subj","target":[133,5]},{"role":"ccomp","target":[134,6]}]}
+{"line":134,"token":5,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[133,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[134,6]}]}
 {"line":134,"token":6,"word":"Ho","lemma":"avere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[134,5]},"predicate":[{"role":"subj","target":[134,7]},{"role":"obj","target":[134,8]},{"role":"obl:appresso","target":[135,3]}]}
 {"line":134,"token":7,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[134,6]},"np":[{"start":7,"end":7,"order":2},{"start":7,"end":7,"order":3,"text":"+io"}]}
 {"line":134,"token":8,"word":"grazie","lemma":"grazia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[134,6]},"np":[{"start":8,"end":8,"order":4}]}

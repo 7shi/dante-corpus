@@ -41,7 +41,7 @@
 {"line":6,"token":2,"word":"ai","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[6,3]}}
 {"line":6,"token":3,"word":"lupi","lemma":"lupo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[6,1]},"np":[{"start":3,"end":7,"order":0}]}
 {"line":6,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[6,6]}}
-{"line":6,"token":5,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[6,6]}}
+{"line":6,"token":5,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[6,6]}}
 {"line":6,"token":6,"word":"danno","lemma":"dare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[6,3]},"predicate":[{"role":"subj","target":[6,4]},{"role":"obj","target":[6,7]},{"role":"iobj","target":[6,5]}]}
 {"line":6,"token":7,"word":"guerra","lemma":"guerra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[6,6]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":7,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[7,3]}}
@@ -433,7 +433,7 @@
 {"line":61,"token":4,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[61,3]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":61,"token":5,"word":"ché","lemma":"ché","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[61,9]}}
 {"line":61,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[61,9]}}
-{"line":61,"token":7,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[61,9]}}
+{"line":61,"token":7,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[61,9]}}
 {"line":61,"token":8,"word":"saran","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"future","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[61,9]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[61,7]},{"role":"attr","target":[61,9]}]}
 {"line":61,"token":9,"word":"forti","lemma":"forte","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"advcl","head":[61,3]}}
 {"line":62,"token":1,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[62,3]}}
@@ -450,7 +450,7 @@
 {"line":63,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[63,5]}}
 {"line":63,"token":5,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[63,3]},"np":[{"start":5,"end":5,"order":2}],"entities":[{"end":[63,5],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":63,"token":6,"word":"ciò","lemma":"ciò","pos":"pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[63,8]},"np":[{"start":6,"end":6,"order":3}]}
-{"line":63,"token":7,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[63,8]},"np":[{"start":7,"end":7,"order":4}]}
+{"line":63,"token":7,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[63,8]},"np":[{"start":7,"end":7,"order":4}]}
 {"line":63,"token":8,"word":"comporti","lemma":"comportare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[61,3]},"predicate":[{"role":"subj","target":[63,3]},{"role":"obj","target":[63,6]},{"role":"iobj","target":[63,7]}]}
 {"line":64,"token":1,"word":"Come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[64,2]},"checkpoint":true}
 {"line":64,"token":2,"word":"discente","lemma":"discente","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[67,2]},"np":[{"start":2,"end":2,"order":0}]}

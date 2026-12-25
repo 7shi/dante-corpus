@@ -897,7 +897,7 @@
 {"line":133,"token":3,"word":"miran","lemma":"mirare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[133,1]},{"role":"obj","target":[133,2]}]}
 {"line":133,"token":4,"word":"tutti","lemma":"tutto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[133,7]},"np":[{"start":4,"end":4,"order":2}]}
 {"line":133,"token":5,"word":"onor","lemma":"onore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[133,7]},"np":[{"start":5,"end":5,"order":3}]}
-{"line":133,"token":6,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[133,7]},"np":[{"start":6,"end":6,"order":4}]}
+{"line":133,"token":6,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[133,7]},"np":[{"start":6,"end":6,"order":4}]}
 {"line":133,"token":7,"word":"fanno","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[133,3]},"predicate":[{"role":"subj","target":[133,4]},{"role":"obj","target":[133,5]},{"role":"iobj","target":[133,6]}]}
 {"line":134,"token":1,"word":"quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"obl","head":[134,2]},"checkpoint":true}
 {"line":134,"token":2,"word":"vid'","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[133,3]},"predicate":[{"role":"subj","target":[134,3]},{"role":"obj","target":[134,4]},{"role":"obl","target":[134,1]}]}

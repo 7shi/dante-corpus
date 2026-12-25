@@ -344,9 +344,9 @@
 {"line":47,"token":2,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[47,1]}}
 {"line":47,"token":3,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[47,5]}}
 {"line":47,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[47,5]}}
-{"line":47,"token":5,"word":"chiede","lemma":"chiedere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[47,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[47,7]}]}
+{"line":47,"token":5,"word":"chiede","lemma":"chiedere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[47,2]},"predicate":[{"role":"subj","target":[47,7]}]}
 {"line":47,"token":6,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","person":"3","note":"apocope","case":["genitive"],"dep":{"rel":"det:poss","head":[47,7]}}
-{"line":47,"token":7,"word":"possa","lemma":"possa","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[47,5]},"np":[{"start":6,"end":7,"order":0}]}
+{"line":47,"token":7,"word":"possa","lemma":"possa","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[47,5]},"np":[{"start":6,"end":7,"order":0}]}
 {"line":48,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[48,5]}}
 {"line":48,"token":2,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[48,3]}}
 {"line":48,"token":3,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","person":"3","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[48,4]},"np":[{"start":3,"end":3,"order":0}]}
@@ -891,8 +891,8 @@
 {"line":122,"token":7,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[122,10]}}
 {"line":122,"token":8,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[122,10]}}
 {"line":122,"token":9,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[122,10]}}
-{"line":122,"token":10,"word":"aspetta","lemma":"aspettare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[121,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[123,1]}]}
-{"line":123,"token":1,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"obj","head":[122,10]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":122,"token":10,"word":"aspetta","lemma":"aspettare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[121,5]},"predicate":[{"role":"subj","target":[123,1]}]}
+{"line":123,"token":1,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[122,10]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":123,"token":2,"word":"far","lemma":"fare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"acl:relcl","head":[123,1]},"predicate":[{"role":"subj","target":[123,1]},{"role":"obj","target":[123,3]}]}
 {"line":123,"token":3,"word":"lo","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[123,2]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":123,"token":4,"word":"possa","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"aux","head":[123,2]}}

@@ -85,7 +85,7 @@
 {"line":12,"token":2,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[12,3]}}
 {"line":12,"token":3,"word":"sguardo","lemma":"sguardo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[12,6]},"np":[{"start":2,"end":4,"order":0}]}
 {"line":12,"token":4,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[12,3]}}
-{"line":12,"token":5,"word":"le","lemma":"le","pos":"pronoun","gender":"f.","number":"pl.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[12,6]},"np":[{"start":5,"end":5,"order":1}]}
+{"line":12,"token":5,"word":"le","lemma":"le","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[12,6]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":12,"token":6,"word":"facea","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[10,3]},"predicate":[{"role":"subj","target":[12,3]},{"role":"obj","target":[13,2]},{"role":"iobj","target":[12,5]},{"role":"attr","target":[12,7]}]}
 {"line":12,"token":7,"word":"scorta","lemma":"scorto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[12,6]}}
 {"line":13,"token":1,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[13,2]}}
@@ -107,7 +107,7 @@
 {"line":15,"token":2,"word":"amor","lemma":"amore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[15,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":15,"token":3,"word":"vuol","lemma":"volere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[15,6]},"predicate":[{"role":"subj","target":[15,2]}]}
 {"line":15,"token":4,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[15,6]}}
-{"line":15,"token":5,"word":"le","lemma":"le","pos":"pronoun","gender":"f.","number":"pl.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[15,6]}}
+{"line":15,"token":5,"word":"le","lemma":"le","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[15,6]}}
 {"line":15,"token":6,"word":"colorava","lemma":"colorare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[10,3]},"predicate":[{"role":"subj","target":[12,3]},{"role":"obj","target":[14,8]},{"role":"iobj","target":[15,5]}]}
 {"line":16,"token":1,"word":"Poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[16,4]},"checkpoint":true}
 {"line":16,"token":2,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[16,4]}}

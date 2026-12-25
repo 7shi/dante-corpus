@@ -366,7 +366,7 @@
 {"line":52,"token":1,"word":"Pur","lemma":"pure","pos":"adverb","dep":{"rel":"advmod","head":[52,5]},"checkpoint":true}
 {"line":52,"token":2,"word":"ier","lemma":"ieri","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[52,3]}}
 {"line":52,"token":3,"word":"mattina","lemma":"mattina","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[52,5]},"np":[{"start":2,"end":3,"order":0}]}
-{"line":52,"token":4,"word":"le","lemma":"le","pos":"pronoun","gender":"f.","number":"pl.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[52,5]}}
+{"line":52,"token":4,"word":"le","lemma":"le","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[52,5]}}
 {"line":52,"token":5,"word":"volsi","lemma":"volgere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[52,7]},{"role":"iobj","target":[52,4]},{"role":"obl","target":[52,3]}]}
 {"line":52,"token":6,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[52,7]}}
 {"line":52,"token":7,"word":"spalle","lemma":"spalla","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[52,5]},"np":[{"start":6,"end":7,"order":1}]}

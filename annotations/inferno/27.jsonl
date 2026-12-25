@@ -817,7 +817,7 @@
 {"line":113,"token":6,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[113,8]}}
 {"line":113,"token":7,"word":"neri","lemma":"nero","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[113,8]}}
 {"line":113,"token":8,"word":"cherubini","lemma":"cherubino","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[113,4]},"np":[{"start":6,"end":8,"order":2},{"start":7,"end":8,"order":3}]}
-{"line":114,"token":1,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"pl.","person":"3","note":"archaic","case":["dative"],"dep":{"rel":"iobj","head":[114,2]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":114,"token":1,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"archaic","case":["dative"],"dep":{"rel":"iobj","head":[114,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":114,"token":2,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[112,2]},"predicate":[{"role":"subj","target":[113,4]},{"role":"iobj","target":[114,1]},{"role":"ccomp","target":[114,4]}]}
 {"line":114,"token":3,"word":"Non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[114,4]}}
 {"line":114,"token":4,"word":"portar","lemma":"portare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"ccomp","head":[114,2]},"predicate":[{"role":"subj","target":[0,0]}]}
@@ -843,7 +843,7 @@
 {"line":117,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[117,4]}}
 {"line":117,"token":4,"word":"qua","lemma":"qua","pos":"adverb","dep":{"rel":"obl","head":[117,5]}}
 {"line":117,"token":5,"word":"stato","lemma":"essere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[116,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[117,6]},{"role":"obl:da","target":[117,2]},{"role":"obl:in","target":[117,4]},{"role":"obl:a","target":[117,9]}]}
-{"line":117,"token":6,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[117,5]}}
+{"line":117,"token":6,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[117,5]}}
 {"line":117,"token":7,"word":"sono","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[117,5]}}
 {"line":117,"token":8,"word":"a'","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[117,9]}}
 {"line":117,"token":9,"word":"crini","lemma":"crine","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[117,5]},"np":[{"start":8,"end":9,"order":1},{"start":9,"end":9,"order":2}]}

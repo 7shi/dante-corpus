@@ -1042,7 +1042,7 @@
 {"line":141,"token":6,"word":"chiosarlo","lemma":"chiosare+lo","pos":"verb+pronoun","mood":"infinitive","note":"clitic","case":["accusative"],"dep":{"rel":"ccomp","head":[141,2]},"np":[{"start":6,"end":6,"order":1,"text":"+lo"}],"predicate":[{"role":"subj","target":[141,4]},{"role":"obj","target":[141,6]}]}
 {"line":142,"token":1,"word":"Quest'","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[142,2]},"checkpoint":true}
 {"line":142,"token":2,"word":"opera","lemma":"opera","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[142,4]},"np":[{"start":1,"end":2,"order":0}]}
-{"line":142,"token":3,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[142,4]},"np":[{"start":3,"end":3,"order":1}]}
+{"line":142,"token":3,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[142,4]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":142,"token":4,"word":"tolse","lemma":"togliere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[142,2]},{"role":"obj","target":[142,6]},{"role":"iobj","target":[142,3]}]}
 {"line":142,"token":5,"word":"quei","lemma":"quello","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[142,6]}}
 {"line":142,"token":6,"word":"confini","lemma":"confine","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[142,4]},"np":[{"start":5,"end":6,"order":2}]}
