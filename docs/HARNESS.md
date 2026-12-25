@@ -268,6 +268,10 @@ instantiate `llm7shi.statusline.StatusLine` directly or write ad-hoc progress
   For a part of a canto it reads `90/99`: the line being worked on and the last
   line of the part. The bar fills by the position within the part.
   Whole-run positions stay on the `[index/total]` major separators.
+- **Steps (`--step I/N`)**: when a Makefile or driver goes over the same cantos
+  several times (conditions, passages, repetitions), it passes the position of
+  each run, and the label reads `inferno 5 (2/6)`. A driver that repeats runs
+  itself sets `RunConfig.step`. With one step the label stays `inferno 5`.
 - **Two elapsed clocks (`--started-at`)**: the label-side column shows the
   run's elapsed time — measured from `--started-at` when a Makefile passes it,
   otherwise from the current process's start — and the far-right column shows

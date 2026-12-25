@@ -14,6 +14,18 @@ __all__ = [
 ]
 
 
+def step_position(text: str) -> tuple[int, int]:
+    """`2/6` as `(2, 6)`."""
+    index, _, total = text.partition("/")
+    try:
+        found = int(index), int(total)
+    except ValueError:
+        found = 0, 0
+    if not 1 <= found[0] <= found[1]:
+        raise argparse.ArgumentTypeError(f"not a step like 2/6: {text}")
+    return found
+
+
 def add_harness_args(
     parser: argparse.ArgumentParser,
     *,
@@ -66,6 +78,13 @@ def add_harness_args(
         help="Unix epoch start time of an enclosing Make run (origin of the status bar's run clock; default: process start)",
     )
     group.add_argument(
+        "--step",
+        type=step_position,
+        default=None,
+        metavar="I/N",
+        help="Position of this run among several of an enclosing Make run, shown beside the canto in the status bar",
+    )
+    group.add_argument(
         "--min-send-interval",
         type=float,
         default=0.0,
@@ -106,6 +125,7 @@ def config_from_args(
         log_append=not bool(getattr(args, "truncate", False)),
         verbose=bool(getattr(args, "verbose", False)),
         started_at=getattr(args, "started_at", None),
+        step=getattr(args, "step", None),
         min_send_interval=float(getattr(args, "min_send_interval", 0.0)),
         max_length=getattr(args, "max_length", None),
         dry_run=bool(getattr(args, "dry_run", False)),

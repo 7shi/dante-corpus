@@ -409,7 +409,8 @@ def test_cli_harness_args_round_trip():
     parser = argparse.ArgumentParser()
     add_harness_args(parser, default_max_turns=4)
     args = parser.parse_args(
-        ["-m", "ollama:test", "--max-turns", "5", "--log", "a.log", "--truncate", "--started-at", "1234.5"]
+        ["-m", "ollama:test", "--max-turns", "5", "--log", "a.log", "--truncate", "--started-at", "1234.5",
+         "--step", "2/6"]
     )
     cfg = config_from_args(args)
     assert cfg.model == "ollama:test"
@@ -417,6 +418,30 @@ def test_cli_harness_args_round_trip():
     assert cfg.log_path == "a.log"
     assert cfg.log_append is False
     assert cfg.started_at == 1234.5
+    assert cfg.step == (2, 6)
+    assert config_from_args(parser.parse_args([])).step is None
+    for bad in ("0/6", "7/6", "2", "a/b"):
+        with pytest.raises(SystemExit):
+            parser.parse_args(["--step", bad])
+
+
+@pytest.mark.parametrize("step, label", [
+    (None, "inferno 1"), ((1, 1), "inferno 1"), ((2, 6), "inferno 1 (2/6)"),
+])
+def test_progress_bar_shows_the_step(tmp_path, step, label):
+    from dante_corpus.harness import HarnessStatusLine
+
+    status = HarnessStatusLine()
+    seen = []
+
+    class Watching(_DemoAdapter):
+        def build_user_prompt(self, unit, current, feedback):
+            seen.extend(task.description for task in status.active_progress.tasks)
+            return super().build_user_prompt(unit, current, feedback)
+
+    CorpusRunner().run([("inferno", 1)], adapter=Watching(tmp_path), config=RunConfig(step=step),
+                       generate=StubGenerate(lambda messages: "OK:x"), status_line=status)
+    assert seen and set(seen) == {label}
 
 
 def test_relocated_annotation_prompts(monkeypatch, tmp_path):

@@ -94,6 +94,7 @@ class RunConfig:
     log_append: bool = True
     verbose: bool = False
     started_at: float | None = None
+    step: tuple[int, int] | None = None  # which of several runs this is, for the bar
     min_send_interval: float = 0.0
     max_length: int | None = None
     dry_run: bool = False
@@ -187,8 +188,11 @@ class CorpusRunner:
                     if ctx.nos and ctx.nos[-1] != len(ctx.nos)
                     else {}
                 )
+                label = f"{canticle} {canto}"
+                if config.step and config.step[1] > 1:
+                    label += " ({}/{})".format(*config.step)
                 bar = (
-                    status_line.progress(len(ctx.nos), label=f"{canticle} {canto}", **part)
+                    status_line.progress(len(ctx.nos), label=label, **part)
                     if status_line is not None
                     else contextlib.nullcontext()
                 )
