@@ -3,16 +3,15 @@
 Read this first in a new session. [`README.md`](README.md) says what the layer is and how its files look; this file says
 how the work goes, what is still to be done, and when it is finished.
 
-**Now**: the generator, the checks and four tables are done. In [step 1](#1-pilot-one-canto-of-each-canticle) *Inferno* 10
-is corrected, and [places](#places-qui-quivi-là-and-the-like) have rows. Next the maintainer runs *Purgatorio* 14, and the
-session drafts, reads and corrects it.
+**Now**: the generator, the checks and seven tables are done. The [pilot](#1-pilot-one-canto-of-each-canticle) is read and
+decided. Next is the [generation](#2-generation) of *Inferno*.
 
 ## Starting
 
 ```bash
 git switch coref                 # never work on this layer in main
 uv sync
-make -C coref check              # Inf. 1, 5, 10, 13: 0 errors; 1, 8, 7 and 3 rows to read
+make -C coref check              # 7 cantos, 0 errors; Inf. 1, 8, 7, 3, 5, Purg. 6, Par. 0 rows to read
 uv run pytest -q tests/test_coref_*.py
 ls tmp/coref/answers/*/          # what the maintainer has run so far (not in Git)
 ```
@@ -67,8 +66,8 @@ b124e59  main, published
 | Part | State |
 |---|---|
 | Rules, questions, format, checks | done |
-| *Inf.* 1, 5, 10, 13 | filled; 5, 10 and 13 corrected by hand |
-| The other 96 cantos | open |
+| *Inf.* 1, 5, 10, 13, 18, *Purg.* 14, *Par.* 11 | filled; all but *Inf.* 1 corrected by hand |
+| The other 93 cantos | open |
 | Answers of *Inf.* 1, 5, 10, 13 | in `tmp/coref/answers/inferno/`; only needed for `ask.py --score`, which compares 1 and 5 with the key |
 
 Known so far:
@@ -91,14 +90,32 @@ own way.
 | Canto | Questions, at most about | What it tries | Right before correction |
 |---|--:|---|---|
 | *Inf.* 10 | 145 | two souls that take turns, Farinata and Cavalcante; *cui Guido vostro* | 80% of 241 |
-| *Purg.* 14 | 144 | two souls who talk about the travellers before they talk to them; people told of in long speeches | |
-| *Par.* 11 | 118 | Thomas tells the life of Francis, mostly without his name; Poverty as a person | |
+| *Purg.* 14 | 144 | two souls who talk about the travellers before they talk to them; people told of in long speeches | 65% of 188 |
+| *Par.* 11 | 118 | Thomas tells the life of Francis, mostly without his name; Poverty as a person | 68% of 120 |
+| *Inf.* 18 | 99 | added for its 13 questions about places, and to see the corrections made after *Inf.* 10 | 86% of 160 |
 
 *Inf.* 10: 194 of 241 positions right, so *Inferno* is generated and corrected. Of the 47 wrong, 15 lead to the right
 word, *un'ombra* (53), which had no name; with them it is 87%. Seven causes make up most of the rest, see
 [`CORRECTIONS.md`](CORRECTIONS.md). Corrected in the code since: *O Tosco* took the name of his people, the subject of a
 passive was carried on without a question, a party counted as a name, *del duca* was not asked about, and the prompt
 allowed *il padre di Guido Cavalcanti* for a name. `draft` now lists such descriptions.
+
+*Inf.* 18: 138 of 160 right. A name in another form (*Taïde*) counts as right in all counts.
+
+*Purg.* 14 and *Par.* 11 are under 80%, 122 of 188 and 81 of 120, and the cause is clear. A few answers to the question who a
+figure is were wrong, and each spread over all positions of the figure:
+
+| Cause | Positions wrong | Corrected in |
+|---|--:|---|
+| Guido da Montefeltro for the speaker who says *ch'io fui Guido del Duca* (*Purg.* 14:81): after *che* the name was not linked to *io*, so the model was asked. Six cantos have the like | 14 | `links.py` |
+| San Pietro for Thomas, whom only canto 10 names: the question now lists the persons of the canto before | 10 | `questions.py` |
+| Both names for one of two: such an answer is sent back | 11 | `questions.py` |
+| The Arno for a grandson: a place for a person is sent back | 7 | `questions.py` |
+| A call to someone else than the listener: such verbs are asked about, 9 in the whole poem | 2 | `frame.py` |
+| Wrong grammar: [pattern 61](../docs/history/morph/CORRECTIONS.md) | 4 | `annotations/` |
+
+The other 57 are misread, or lack a name that only the commentaries give. If all of the above come out right, *Purg.* 14 would have
+been at about 82% and *Par.* 11 at about 81%. The effect is not measured.
 
 For each canto:
 
@@ -137,12 +154,12 @@ way from a place (*quinci*, *quindi*, *indi*) and *ci*, *vi* as adverbs.
 - *Là*, *colà* or *quivi* before *dove*, *ove* or *onde* (about 110) introduces its own place, `(self)`, and is not asked about.
 - The others get one question each, of the kind `Place`. It offers things and places, not persons, and takes a name
   where no phrase fits (*là sù*, 10:12: *mondo dei vivi*).
-- The 32 rows of *Inf.* 1, 5, 10 and 13 were filled by hand, so no model has answered such a question yet. *Purg.* 14 has
-  two to ask and *Par.* 11 one, too few for a share: places are read with special care, in the pilot and after generation.
+- The model had 9 of 16 right: 7 of 13 in *Inf.* 18, one of two in *Purg.* 14, one of one in *Par.* 11. Two of the seven
+  mistakes were *di qua, di là*, which is no longer asked about and is `(anywhere)`. Places are read with special care.
 
 ## 2. Generation
 
-- 94 cantos. A trial with made-up answers counted 10,900 questions for all 100; at 52 seconds each, as in *Inf.* 13,
+- 93 cantos. A trial with made-up answers counted 10,900 questions for all 100; at 52 seconds each, as in *Inf.* 13,
   that is up to 160 hours one after the other.
 - Cantos do not depend on each other, so different cantos can run at once as far as the model service allows, each with
   its own `make ask` command. Never run the same canto twice at once: both would write the same answer file.
@@ -185,7 +202,7 @@ Once all 100 tables are in, the layer becomes part of the corpus like the others
 
 ## Finished when
 
-- [ ] pilot read, its numbers written down, decision taken
+- [x] pilot read, its numbers written down, decision taken
 - [ ] 100 tables, 0 errors, every canto read in full
 - [ ] sample of each canticle at about 95%
 - [ ] integration done, `dante-corpus check` and all tests pass

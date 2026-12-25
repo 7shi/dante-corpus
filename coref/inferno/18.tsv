@@ -1,0 +1,161 @@
+coord	word	target	name
+1.1	Luogo	(self)	Malebolge
+3.6	il	1.1	
+6.5:subj	dicerò	narrator	
+12.4:subj	son	11.4	
+13.3	quivi	9.8	
+13.5	quelli	9.6	
+14.7	lor	14.5	
+18.5	i	16.7	
+18.8:0	raccogli	18.5	
+20.3:subj	trovammoci	travellers	
+20.6	poeta	(self)	Virgilio
+21.5	io	narrator	
+22.5:subj	vidi	narrator	
+26.4	qua	(self)	
+26.5	ci	travellers	
+27.2	là	(self)	
+27.4	noi	travellers	
+31.6	tutti	30.5	
+34.2	qua	(anywhere)	
+34.4	là	(anywhere)	
+35.1:subj	vidi	narrator	
+36.2	li	25.6	
+37.4	lor	36.2	
+40.2	io	narrator	
+40.8	uno	(self)	Venedico Caccianemico
+41.4	io	narrator	
+speaker:18:42	Già	41.4	
+addressee:18:42	Già	20.6	
+42.4	costui	40.8	
+42.6:subj	son	speaker:18:42	
+43.3	ïo	narrator	
+43.5:0	figurarlo	40.8	
+44.4	duca	(self)	Virgilio
+44.5:0	meco	narrator	
+45.7:subj	gissi	narrator	
+46.3	frustato	(self)	Venedico Caccianemico
+46.5	si	46.3	
+47.6	li	46.3	
+48.2	io	narrator	
+speaker:18:48	O	48.2	
+addressee:18:48	O	(self)	Venedico Caccianemico
+48.5	tu	addressee:18:48	
+49.5:subj	porti	addressee:18:48	
+50.3	tu	addressee:18:48	
+51.3	ti	addressee:18:48	
+52.2	elli	50.1	
+52.4	me	narrator	
+speaker:18:52	Mal	52.2	
+addressee:18:52	Mal	52.4	
+52.7	lo	(clause)	
+52.8:subj	dico	speaker:18:52	
+53.2:0	sforzami	speaker:18:52	
+54.2	mi	speaker:18:52	
+55.1	I'	speaker:18:52	
+55.3	colui	40.8	
+58.4	io	speaker:18:52	
+58.5	qui	24.5	
+speaker:18:61	sipa	60.3	
+addressee:18:61	sipa	(anyone)	
+62.5:subj	vuoi	addressee:18:52	
+63.1:subj	rècati	addressee:18:52	
+64.3	il	40.8	
+speaker:18:65	Via	64.6	
+addressee:18:65	Via	66.1	
+66.1	ruffian	(self)	Venedico Caccianemico
+66.2	qui	59.5	
+67.1	I'	narrator	
+69.1	là	(self)	
+70.4:subj	salimmo	travellers	
+72.6:subj	partimmo	70.4:subj	
+73.2	noi	travellers	
+73.4	là	(self)	
+73.6	el	69.4	
+75.2	duca	(self)	Virgilio
+speaker:18:75	Attienti	75.2	
+addressee:18:75	Attienti	narrator	
+75.4:subj	Attienti	addressee:18:75	
+75.6:subj	fa	addressee:18:75	
+76.4	te	addressee:18:75	
+77.5:subj	vedesti	addressee:18:75	
+78.5	noi	speaker:18:75 addressee:18:75	
+78.7:subj	andati	76.7	
+79.4:subj	guardavam	78.5	
+80.4	noi	78.5	
+82.4	maestro	(self)	Virgilio
+83.1	mi	narrator	
+speaker:18:83	Guarda	82.4	
+addressee:18:83	Guarda	83.1	
+83.3:subj	Guarda	addressee:18:83	
+86.1	Quelli	(self)	Giasone
+88.1	Ello	86.1	
+89.5	femmine	(self)	Lemnie
+90.4	loro	89.5	
+91.1	Ivi	88.5	
+92.4	giovinetta	(self)	Isifile
+94.1:0	Lasciolla	92.1	
+94.1:subj	Lasciolla	88.1	
+94.2	quivi	88.5	
+95.6	lui	88.1	
+97.2	lui	88.1	
+97.5	chi	(self)	
+98.2	questo	(clause)	
+99.4	color	(self)	
+99.7	sé	98.7	
+99.8:subj	assanna	98.7	
+100.2:subj	eravam	travellers	
+100.3	là	(self)	
+102.4	quello	101.3	
+103.2:subj	sentimmo	travellers	
+105.2	sé	103.3	
+109.8	ci	travellers	
+112.1	Quivi	110.7	
+112.2:subj	venimmo	travellers	
+113.1:subj	vidi	narrator	
+115.4	io	narrator	
+115.5	là	112.7	
+116.1:subj	vidi	narrator	
+116.2	un	one:113.2	Alessio Interminei
+118.1	Quei	116.2	
+118.2	mi	narrator	
+speaker:18:118	Perché	118.1	
+addressee:18:118	Perché	narrator	
+118.6	tu	addressee:18:118	
+119.4	me	speaker:18:118	
+120.2	io	narrator	
+120.4	lui	addressee:18:120	
+speaker:18:120	Perché	120.2	
+addressee:18:120	Perché	122.2:subj	
+120.8:subj	ricordo	speaker:18:120	
+121.2	t'	addressee:18:120	
+121.4:subj	veduto	speaker:18:120	
+122.2:subj	se'	122.4	
+122.4	Interminei	(self)	Alessio Interminei
+123.2	t'	addressee:18:120	
+123.3:subj	adocchio	speaker:18:120	
+124.2	elli	122.4	
+speaker:18:125	Qua	122.4	
+addressee:18:125	Qua	narrator	
+125.1	Qua	112.7	
+125.3	m'	speaker:18:125	
+126.2	io	speaker:18:125	
+127.4	duca	(self)	Virgilio
+speaker:18:127	Fa	127.4	
+addressee:18:127	Fa	128.1	
+127.5:subj	Fa	addressee:18:127	
+127.7:subj	pinghe	addressee:18:127	
+128.1	mi	narrator	
+speaker:18:128	il	speaker:18:127	
+addressee:18:128	il	addressee:18:127	
+130.6	fante	133.1	
+131.2	là	115.5	
+133.4	puttana	133.1	
+134.2	drudo	(self)	Trasone
+134.5:subj	disse	134.2	
+speaker:18:134	Ho	134.5:subj	
+addressee:18:134	Ho	133.1	
+134.7	io	speaker:18:134	
+135.3	te	addressee:18:134	
+speaker:18:135	Anzi	133.1	
+addressee:18:135	Anzi	134.2	

@@ -23,4 +23,38 @@ What was changed by hand after drafting, by pattern. Sources are in `../dante-la
 | **Nearest noun** instead of the one meant | 10:11 *torneranno*, 10:12 *hanno lasciati* the people in the tombs and not the lids | Carlyle 10:10–12 |
 | **Impersonal** | 10:17 *satisfatto sarà* has no subject | the verse |
 
-Mistakes of the grammar found on the way: [patterns 59 and 60](../docs/history/morph/CORRECTIONS.md).
+## *Purgatorio* 14
+
+| Pattern | Places | Basis |
+|---|---|---|
+| **A name the canto gives itself** | 14:73–126 the speaker is Guido del Duca (81) and not Guido da Montefeltro: 14 positions from one answer | the verse |
+| **One of two** with both names, or taken for the other | 14:1 Guido speaks, 14:4 Rinieri; 14:7 *uno*, *altro*, 14:10 *uno* Guido, 14:25 *altro* Rinieri, 14:29 to Rinieri | Oelsner 1 note; Serravalle 14:1–29 |
+| **A soul described, not named** | 14:58 *tuo nepote* Fulcieri da Calboli (the draft: the Arno), and what follows up to 14:65; 14:132 *voce* Caino, 14:137 *l'altra* Aglauro | Oelsner 58–66, 132–139 notes |
+| **A people as animals** | 14:50 *lupi*, 14:59 *lupi* Fiorentini; 14:53 *volpi* Pisani | Oelsner 37–54 note |
+| **A call to someone else** | 14:86 *poni* mankind, 14:112 *fuggi* Bertinoro, not Dante | the verse |
+| ***Voi* of mankind** | 14:145–151 | Serravalle 14:145–151 |
+| **Someone in a simile** | 14:68 *colui ch'ascolta* anyone who listens, not Rinieri | the verse |
+| **Nearest noun**, or none | 14:38 *tutti* those who live in the valley; 14:66 *rinselva* the wood; 14:96 *verrebber* the *sterpi*; 14:94 *è ripieno* has no subject | Serravalle 14:37–39; Oelsner 64–66, 94–96 |
+
+## *Paradiso* 11
+
+| Pattern | Places | Basis |
+|---|---|---|
+| **A speaker from the canto before** | 11:16–139 Tommaso d'Aquino and not San Pietro: 10 positions from one answer; the quote in 11:139 is his too | Serravalle 11:16; argument of Wicksteed and Oelsner |
+| **One of two** with both names, or taken for the other | 11:37 *un*, 11:40 *un* Francesco, 11:38 *altro* Domenico; 11:41 *un* either; 11:118 *colui* and what follows up to 11:128 Domenico and not Francesco | Serravalle 11:37–42, 118–123 |
+| **Not a call** | 11:58 *giovinetto*, 11:66 *costui* Francesco and not Dante | the verse |
+| **Nearest noun**, or none | 11:13 *ciascuno* each of the lights, 11:49 *costa* the slope and not Assisi, 11:47 *le* the slope, 11:51 *questo* the sun, 11:130–131 *son* those who fear the loss, 11:138 *corrègger* the reproof, not a person | Serravalle 11:13, 47–51, 130–138; Oelsner 47 |
+| **Names left out** | 11:32 *sposa* Chiesa; 11:102 *altri* stays without a name | Serravalle 11:31, 102 |
+
+*Corrègger* (11:138) is the reproof, as in Serravalle and Oelsner. Oelsner notes another reading, *coreggier*, the Dominican.
+
+## *Inferno* 18
+
+| Pattern | Places | Basis |
+|---|---|---|
+| **Places** | 18:26 *qua*, 18:27 *là* the two halves of the ditch, 18:34 *di qua, di là* here and there, 18:125 *Qua giù* and 18:131 *là* the ditch of the flatterers | Carlyle 18:26–27, 34, 125 |
+| **Speaker and answer** | 18:134 the *drudo* asks and Taide answers; he is Trasone and not Dionigi | Oelsner 129–135 note |
+| **Nearest noun** instead of the one meant | 18:13 *quelli* the ditches here, 18:18 *i* the *scogli*, 18:31 *tutti* the *gente*, 18:73 *el* the *scoglio*, 18:90 *loro* the women of Lemnos, 18:99 *sé* the *valle*, 18:102 *quello* the *argine* | Carlyle 18:13–18, 73, 88–90, 99–102; Serravalle 18:102 |
+| **Whom words are for** | 18:42 Virgilio, 18:61 *sipa* no one in particular | Carlyle 18:42–45 |
+
+Mistakes of the grammar found on the way: [patterns 59 to 61](../docs/history/morph/CORRECTIONS.md).

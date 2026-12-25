@@ -1,0 +1,121 @@
+coord	word	target	name
+3.1	quei	2.4	
+3.3	ti	1.3	
+4.1	Chi	(self)	
+4.6	chi	(self)	
+5.4	chi	(self)	
+6.2	chi	(self)	
+7.2	chi	(self)	
+7.5	chi	(self)	
+8.1	chi	(self)	
+9.4	chi	(self)	
+12.3:subj	accolto	narrator	
+13.3	ciascuno	(self)	
+14.8:subj	era	13.3	
+15.1:subj	fermossi	13.3	
+16.2	io	narrator	
+16.7	lumera	(self)	Tommaso d'Aquino
+17.3	m'	narrator	
+speaker:11:19	Così	16.7	
+addressee:11:19	Così	narrator	
+19.3	io	speaker:11:19	
+21.6:subj	apprendo	speaker:11:19	
+22.1	Tu	addressee:11:19	
+25.3:subj	dissi	speaker:11:19	
+speaker:11:25	U'	25.3:subj	
+addressee:11:25	U'	addressee:11:19	
+25.7:subj	impingua	(anyone)	
+26.2	là	(self)	
+26.4:subj	dissi	speaker:11:19	
+speaker:11:26	Non	26.4:subj	
+addressee:11:26	Non	addressee:11:19	
+27.2	qui	(clause)	
+27.8:subj	distingua	(anyone)	
+30.6:subj	vada	29.7	
+31.7	diletto	(self)	Gesù Cristo
+32.2	sposa	(self)	Chiesa
+32.4	colui	(self)	
+33.2	lei	32.2	
+34.2	sé	32.2	
+34.7	lui	31.7	
+35.2	principi	(self)	San Francesco; San Domenico
+36.5	le	32.2	
+37.2	un	one:35.2	San Francesco
+38.2	altro	one:35.2	San Domenico
+40.3	un	37.2	
+40.4:subj	dirò	speaker:11:19	
+40.8	amendue	35.2	
+41.4	un	one:35.2	
+47.7	le	45.2	
+49.3	costa	45.2	
+49.4	là	(self)	
+49.6	ella	49.3	
+50.8	sole	(self)	San Francesco
+51.3	questo	(self)	Sole
+52.2	chi	(self)	
+53.5:subj	direbbe	52.2	
+54.5:subj	dir	52.2	
+55.2:subj	era	50.8	
+56.2	el	50.8	
+58.4	donna	(self)	Madonna Povertà
+58.5	giovinetto	56.2	
+59.2	padre	(self)	Pietro Bernardone
+59.3:subj	corse	56.2	
+62.4	le	58.4	
+62.6:subj	fece	59.3:subj	
+63.6	l'	58.4	
+63.7:subj	amò	59.3:subj	
+64.1	Questa	58.4	
+66.3	costui	58.5	
+67.5	la	58.4	
+69.1	colui	(self)	
+72.1	ella	58.4	
+73.3	io	speaker:11:19	
+74.6	amanti	74.1 74.3	
+75.1:subj	prendi	addressee:11:19	
+80.1	si	79.5	
+81.4	li	79.5	
+84.4	sposo	(self)	San Francesco
+84.7	sposa	58.4	
+85.8	maestro	(self)	San Francesco
+86.4	donna	58.4	
+88.2	li	85.5	
+92.6	lui	92.2	
+95.3	costui	(self)	San Francesco
+99.6	archimandrita	(self)	San Francesco
+102.5	altri	(self)	
+102.7	'l	102.2	
+107.3:subj	prese	99.6	
+109.3	colui	(self)	
+109.8:0	sortillo	99.6	
+110.1:subj	piacque	(clause)	
+110.3:0	trarlo	99.6	
+111.2	el	99.6	
+113.1:subj	raccomandò	111.2	
+114.2:subj	comandò	113.1:subj	
+114.4	l'	113.3	
+114.5:subj	amassero	112.2	
+117.6:subj	volle	113.1:subj	
+118.1:subj	Pensa	addressee:11:19	
+118.3	qual	118.5	
+118.5	colui	(self)	San Domenico
+119.1	collega	118.5	
+121.2	questo	118.5	
+122.3	qual	(anyone)	
+122.5	lui	118.5	
+122.7	el	118.5	
+123.1:subj	discerner	addressee:11:19	
+126.7:subj	spanda	124.4	
+128.5	esso	118.5	
+128.6:subj	vanno	127.5	
+130.2:subj	son	130.4	
+130.4	quelle	(self)	
+131.4	pastor	118.5	
+131.6:subj	son	130.4	
+135.9:subj	revoche	addressee:11:19	
+137.2:subj	vedrai	addressee:11:19	
+137.7:subj	scheggia	(anyone)	
+138.2:subj	vedra'	addressee:11:19	
+speaker:11:139	U'	speaker:11:19	
+addressee:11:139	U'	addressee:11:19	
+139.4:subj	impingua	(anyone)	
