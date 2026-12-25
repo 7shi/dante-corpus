@@ -722,7 +722,7 @@
 {"line":100,"token":7,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[100,8]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":100,"token":8,"word":"fumma","lemma":"fumare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[100,2]},{"role":"obl:in","target":[100,7]}]}
 {"line":101,"token":1,"word":"onde","lemma":"onde","pos":"conjunction","dep":{"rel":"mark","head":[101,2]}}
-{"line":101,"token":2,"word":"riguarda","lemma":"riguardare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[100,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[101,4]}]}
+{"line":101,"token":2,"word":"riguarda","lemma":"riguardare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"advcl","head":[100,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[101,4]}]}
 {"line":101,"token":3,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"mark","head":[101,4]}}
 {"line":101,"token":4,"word":"può","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[101,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[102,1]}]}
 {"line":101,"token":5,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[101,4]}}

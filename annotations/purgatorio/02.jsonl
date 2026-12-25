@@ -209,7 +209,7 @@
 {"line":30,"token":4,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[30,5]}}
 {"line":30,"token":5,"word":"fatti","lemma":"fatto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[30,6]}}
 {"line":30,"token":6,"word":"officiali","lemma":"officiale","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[30,2]},"np":[{"start":4,"end":6,"order":0},{"start":6,"end":6,"order":1}]}
-{"line":31,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[31,3]}],"checkpoint":true}
+{"line":31,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[31,3]}],"checkpoint":true}
 {"line":31,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[31,3]}}
 {"line":31,"token":3,"word":"sdegna","lemma":"sdegnare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[31,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[31,5]}]}
 {"line":31,"token":4,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[31,5]}}
@@ -231,7 +231,7 @@
 {"line":33,"token":6,"word":"liti","lemma":"lito","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[32,5]},"np":[{"start":6,"end":8,"order":2},{"start":6,"end":6,"order":3}]}
 {"line":33,"token":7,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[33,8]}}
 {"line":33,"token":8,"word":"lontani","lemma":"lontano","pos":"adjective","gender":"m.","number":"pl.","note":"archaic agreement","dep":{"rel":"amod","head":[33,6]}}
-{"line":34,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[34,4]}],"checkpoint":true}
+{"line":34,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[34,4]}],"checkpoint":true}
 {"line":34,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[34,4]}}
 {"line":34,"token":3,"word":"l'","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[34,4]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":34,"token":4,"word":"ha","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[34,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[34,3]},{"role":"attr","target":[34,5]},{"role":"obl:verso","target":[34,8]}]}

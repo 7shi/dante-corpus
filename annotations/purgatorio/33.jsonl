@@ -869,7 +869,7 @@
 {"line":126,"token":8,"word":"occhi","lemma":"occhio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[126,1]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":126,"token":9,"word":"oscura","lemma":"oscuro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[124,5]}}
 {"line":127,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[127,2]},"checkpoint":true}
-{"line":127,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[127,3]}]}
+{"line":127,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[127,3]}]}
 {"line":127,"token":3,"word":"Eünoè","lemma":"Eünoè","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[127,2]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[127,3],"type":"proper","category":"PLACE","canonical":"Eunoè","order":0}]}
 {"line":127,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[127,6]}}
 {"line":127,"token":5,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[127,6]}}

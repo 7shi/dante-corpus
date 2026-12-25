@@ -1040,7 +1040,7 @@
 {"line":141,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[141,8]}}
 {"line":141,"token":8,"word":"vegno","lemma":"venire","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[141,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[141,9]}]}
 {"line":141,"token":9,"word":"vosco","lemma":"voi+con","pos":"pronoun+preposition","number":"pl.","person":"2","note":"archaic","case":["ablative"],"dep":{"rel":"obl","head":[141,8]},"np":[{"start":9,"end":9,"order":2,"text":"+voi"}]}
-{"line":142,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[142,3]},{"role":"xcomp","target":[143,2]}],"checkpoint":true}
+{"line":142,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[142,3]},{"role":"xcomp","target":[143,2]}],"checkpoint":true}
 {"line":142,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[142,3]}}
 {"line":142,"token":3,"word":"albor","lemma":"albore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[142,1]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":142,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[142,8]}}

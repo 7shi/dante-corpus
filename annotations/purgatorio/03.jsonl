@@ -775,7 +775,7 @@
 {"line":110,"token":5,"word":"el","lemma":"egli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"archaic","case":["nominative"],"dep":{"rel":"nsubj","head":[110,6]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":110,"token":6,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[110,5]},{"role":"ccomp","target":[110,8]}]}
 {"line":110,"token":7,"word":"Or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[110,8]}}
-{"line":110,"token":8,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[110,6]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":110,"token":8,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[110,6]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":111,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[111,2]}}
 {"line":111,"token":2,"word":"mostrommi","lemma":"mostrare+mi","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"enclitic","case":["dative"],"dep":{"rel":"conj","head":[110,6]},"np":[{"start":2,"end":2,"order":0,"text":"+mi"}],"predicate":[{"role":"subj","target":[110,5]},{"role":"obj","target":[111,4]},{"role":"iobj","target":[111,2]},{"role":"obl:a","target":[111,6]}]}
 {"line":111,"token":3,"word":"una","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[111,4]}}
@@ -1002,7 +1002,7 @@
 {"line":141,"token":5,"word":"prieghi","lemma":"prego","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"obl","head":[141,7]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":141,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[141,7]}}
 {"line":141,"token":7,"word":"diventa","lemma":"diventare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[138,1]},"predicate":[{"role":"subj","target":[140,6]},{"role":"attr","target":[141,2]},{"role":"obl:per","target":[141,5]}]}
-{"line":142,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[142,7]}]}
+{"line":142,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[142,7]}]}
 {"line":142,"token":2,"word":"oggimai","lemma":"oggimai","pos":"adverb","dep":{"rel":"advmod","head":[142,1]}}
 {"line":142,"token":3,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[142,7]}}
 {"line":142,"token":4,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[142,7]},"np":[{"start":4,"end":4,"order":0}]}

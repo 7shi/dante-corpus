@@ -909,13 +909,13 @@
 {"line":129,"token":6,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[129,8]}}
 {"line":129,"token":7,"word":"bianche","lemma":"bianco","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[129,8]}}
 {"line":129,"token":8,"word":"stole","lemma":"stola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[129,4]},"np":[{"start":6,"end":8,"order":2},{"start":7,"end":8,"order":3}]}
-{"line":130,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[130,3]},{"role":"ccomp","target":[130,6]}],"checkpoint":true}
+{"line":130,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[130,3]},{"role":"ccomp","target":[130,6]}],"checkpoint":true}
 {"line":130,"token":2,"word":"nostra","lemma":"nostro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[130,3]}}
 {"line":130,"token":3,"word":"città","lemma":"città","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[130,1]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":130,"token":4,"word":"quant'","lemma":"quanto","pos":"adverb","note":"elision","dep":{"rel":"advmod","head":[130,6]}}
 {"line":130,"token":5,"word":"ella","lemma":"ella","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[130,6]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":130,"token":6,"word":"gira","lemma":"girare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[130,1]},"predicate":[{"role":"subj","target":[130,5]}]}
-{"line":131,"token":1,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[130,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[131,4]}]}
+{"line":131,"token":1,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[130,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[131,4]}]}
 {"line":131,"token":2,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[131,4]}}
 {"line":131,"token":3,"word":"nostri","lemma":"nostro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[131,4]}}
 {"line":131,"token":4,"word":"scanni","lemma":"scanno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[131,1]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":4,"order":1},{"start":3,"end":6,"order":2},{"start":3,"end":4,"order":3},{"start":4,"end":6,"order":4}]}

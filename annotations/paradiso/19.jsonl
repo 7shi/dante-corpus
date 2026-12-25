@@ -735,7 +735,7 @@
 {"line":105,"token":9,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[105,10]}}
 {"line":105,"token":10,"word":"legno","lemma":"legno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[105,8]},"np":[{"start":10,"end":10,"order":1}]}
 {"line":106,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[106,2]},"checkpoint":true}
-{"line":106,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[106,4]}]}
+{"line":106,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[106,4]}]}
 {"line":106,"token":3,"word":"molti","lemma":"molto","pos":"adjective","gender":"m.","number":"pl.","note":"RELCL_HEAD","dep":{"rel":"nsubj","head":[106,4]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":106,"token":4,"word":"gridan","lemma":"gridare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[106,2]},"predicate":[{"role":"subj","target":[106,3]},{"role":"obj","target":[106,5]}]}
 {"line":106,"token":5,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[106,4]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[106,5],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}

@@ -801,7 +801,7 @@
 {"line":115,"token":4,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[115,3]},{"role":"ccomp","target":[115,7]}]}
 {"line":115,"token":5,"word":"Figlio","lemma":"figlio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[115,4]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":115,"token":6,"word":"or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[115,7]}}
-{"line":115,"token":7,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[115,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[116,2]}]}
+{"line":115,"token":7,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[115,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[116,2]}]}
 {"line":116,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[116,2]}}
 {"line":116,"token":2,"word":"anime","lemma":"anima","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[115,7]},"np":[{"start":1,"end":8,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":116,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[116,4]}}

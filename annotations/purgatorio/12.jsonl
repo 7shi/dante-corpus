@@ -535,7 +535,7 @@
 {"line":78,"token":6,"word":"gir","lemma":"gire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"acl","head":[78,4]}}
 {"line":78,"token":7,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[78,8]}}
 {"line":78,"token":8,"word":"sospeso","lemma":"sospeso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[78,6]}}
-{"line":79,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[79,4]}],"checkpoint":true}
+{"line":79,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[79,4]}],"checkpoint":true}
 {"line":79,"token":2,"word":"colà","lemma":"colà","pos":"adverb","dep":{"rel":"advmod","head":[79,1]}}
 {"line":79,"token":3,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[79,4]}}
 {"line":79,"token":4,"word":"angel","lemma":"angelo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[79,1]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":4,"order":1}]}
@@ -546,7 +546,7 @@
 {"line":80,"token":2,"word":"venir","lemma":"venire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[79,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:verso","target":[80,4]}]}
 {"line":80,"token":3,"word":"verso","lemma":"verso","pos":"preposition","dep":{"rel":"case","head":[80,4]}}
 {"line":80,"token":4,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[80,2]},"np":[{"start":4,"end":4,"order":0}]}
-{"line":80,"token":5,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[79,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[80,7]}]}
+{"line":80,"token":5,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[79,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[80,7]}]}
 {"line":80,"token":6,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[80,7]}}
 {"line":80,"token":7,"word":"torna","lemma":"tornare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[80,5]},"predicate":[{"role":"subj","target":[81,6]},{"role":"obl:da","target":[81,2]}]}
 {"line":81,"token":1,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[81,2]}}

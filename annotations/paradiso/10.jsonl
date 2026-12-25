@@ -90,7 +90,7 @@
 {"line":12,"token":7,"word":"occhio","lemma":"occhio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[12,9]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":12,"token":8,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[12,9]}}
 {"line":12,"token":9,"word":"parte","lemma":"partire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[11,9]},"predicate":[{"role":"subj","target":[12,7]},{"role":"obl:da","target":[12,5]}]}
-{"line":13,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[13,6]}]}
+{"line":13,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[13,6]}]}
 {"line":13,"token":2,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"mark","head":[13,6]}}
 {"line":13,"token":3,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[13,4]}}
 {"line":13,"token":4,"word":"indi","lemma":"indi","pos":"adverb","dep":{"rel":"obl","head":[13,6]}}
@@ -850,7 +850,7 @@
 {"line":114,"token":6,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[114,7]}}
 {"line":114,"token":7,"word":"secondo","lemma":"secondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[114,5]},"np":[{"start":6,"end":7,"order":0}]}
 {"line":115,"token":1,"word":"Appresso","lemma":"appresso","pos":"adverb","dep":{"rel":"advmod","head":[115,2]},"checkpoint":true}
-{"line":115,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[115,4]}]}
+{"line":115,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[115,4]}]}
 {"line":115,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[115,4]}}
 {"line":115,"token":4,"word":"lume","lemma":"lume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[115,2]},"np":[{"start":3,"end":7,"order":0}]}
 {"line":115,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[115,7]}}
@@ -955,7 +955,7 @@
 {"line":129,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[129,7]}}
 {"line":129,"token":6,"word":"questa","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[129,7]}}
 {"line":129,"token":7,"word":"pace","lemma":"pace","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[129,4]},"np":[{"start":6,"end":7,"order":1}]}
-{"line":130,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[130,6]},{"role":"xcomp","target":[130,3]}]}
+{"line":130,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[130,6]},{"role":"xcomp","target":[130,3]}]}
 {"line":130,"token":2,"word":"oltre","lemma":"oltre","pos":"adverb","dep":{"rel":"advmod","head":[130,1]}}
 {"line":130,"token":3,"word":"fiammeggiar","lemma":"fiammeggiare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[130,1]},"predicate":[{"role":"subj","target":[130,6]}]}
 {"line":130,"token":4,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[130,6]}}

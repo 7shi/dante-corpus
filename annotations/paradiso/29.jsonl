@@ -957,7 +957,7 @@
 {"line":141,"token":4,"word":"ferve","lemma":"fervere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[140,7]},{"role":"obl:in","target":[141,3]}]}
 {"line":141,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[141,6]}}
 {"line":141,"token":6,"word":"tepe","lemma":"tepire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[141,4]},"predicate":[{"role":"subj","target":[140,7]}]}
-{"line":142,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[142,3]}]}
+{"line":142,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[142,3]}]}
 {"line":142,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[142,3]}}
 {"line":142,"token":3,"word":"eccelso","lemma":"eccelso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[142,1]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":142,"token":4,"word":"omai","lemma":"ormai","pos":"adverb","dep":{"rel":"advmod","head":[142,1]}}

@@ -252,7 +252,7 @@
 {"line":35,"token":3,"word":"poco","lemma":"poco","pos":"adverb","dep":{"rel":"advmod","head":[35,1]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":35,"token":4,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[35,6]},{"role":"obl","target":[35,1]}]}
 {"line":35,"token":5,"word":"Or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[35,6]}}
-{"line":35,"token":6,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[35,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[36,5]}]}
+{"line":35,"token":6,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[35,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[36,5]}]}
 {"line":35,"token":7,"word":"figlio","lemma":"figlio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[35,6]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":36,"token":1,"word":"tra","lemma":"tra","pos":"preposition","dep":{"rel":"case","head":[36,2]},"checkpoint":true}
 {"line":36,"token":2,"word":"Bëatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[36,5]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":2,"order":1}],"entities":[{"end":[36,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
@@ -952,7 +952,7 @@
 {"line":132,"token":9,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[132,11]}}
 {"line":132,"token":10,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[132,11]}}
 {"line":132,"token":11,"word":"arte","lemma":"arte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[132,7]},"np":[{"start":10,"end":11,"order":3},{"start":11,"end":11,"order":4}]}
-{"line":133,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[133,3]}],"checkpoint":true}
+{"line":133,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[133,3]}],"checkpoint":true}
 {"line":133,"token":2,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[133,3]}}
 {"line":133,"token":3,"word":"sol","lemma":"sole","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[133,1]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":133,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[133,8]}}
@@ -960,7 +960,7 @@
 {"line":133,"token":6,"word":"fronte","lemma":"fronte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[133,8]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":133,"token":7,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["dative"],"dep":{"rel":"iobj","head":[133,8]}}
 {"line":133,"token":8,"word":"riluce","lemma":"rilucere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[133,3]},"predicate":[{"role":"subj","target":[133,4]},{"role":"iobj","target":[133,7]},{"role":"obl:in","target":[133,6]}]}
-{"line":134,"token":1,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[133,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[134,3]}]}
+{"line":134,"token":1,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[133,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[134,3]}]}
 {"line":134,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[134,3]}}
 {"line":134,"token":3,"word":"erbette","lemma":"erbetta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[134,1]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":134,"token":4,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[134,5]}}

@@ -217,7 +217,7 @@
 {"line":31,"token":3,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[31,4]}}
 {"line":31,"token":4,"word":"esse","lemma":"esso","pos":"pronoun","gender":"f.","number":"pl.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[31,2]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":31,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[31,6]}}
-{"line":31,"token":6,"word":"odi","lemma":"udire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[31,2]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":31,"token":6,"word":"odi","lemma":"udire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[31,2]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":31,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[31,8]}}
 {"line":31,"token":8,"word":"credi","lemma":"credere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[31,2]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":32,"token":1,"word":"ché","lemma":"ché","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[33,4]},"checkpoint":true}

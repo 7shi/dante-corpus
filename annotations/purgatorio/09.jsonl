@@ -344,7 +344,7 @@
 {"line":49,"token":4,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[49,5]}}
 {"line":49,"token":5,"word":"purgatorio","lemma":"purgatorio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[49,6]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[49,5],"type":"proper","category":"PLACE","canonical":"Purgatorio","order":0}]}
 {"line":49,"token":6,"word":"giunto","lemma":"giungere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[49,1]},{"role":"obl:a","target":[49,5]}]}
-{"line":50,"token":1,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[49,6]},"predicate":[{"role":"subj","target":[49,1]},{"role":"obj","target":[50,4]}]}
+{"line":50,"token":1,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[49,6]},"predicate":[{"role":"subj","target":[49,1]},{"role":"obj","target":[50,4]}]}
 {"line":50,"token":2,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[50,1]}}
 {"line":50,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[50,4]}}
 {"line":50,"token":4,"word":"balzo","lemma":"balzo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[50,1]},"np":[{"start":3,"end":8,"order":0},{"start":3,"end":4,"order":1}]}
@@ -352,7 +352,7 @@
 {"line":50,"token":6,"word":"'l","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[50,7]},"np":[{"start":6,"end":6,"order":2}]}
 {"line":50,"token":7,"word":"chiude","lemma":"chiudere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[50,4]},"predicate":[{"role":"subj","target":[50,5]},{"role":"obj","target":[50,6]}]}
 {"line":50,"token":8,"word":"dintorno","lemma":"dintorno","pos":"adverb","dep":{"rel":"advmod","head":[50,7]}}
-{"line":51,"token":1,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[49,6]},"predicate":[{"role":"subj","target":[49,1]},{"role":"obj","target":[51,3]}]}
+{"line":51,"token":1,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[49,6]},"predicate":[{"role":"subj","target":[49,1]},{"role":"obj","target":[51,3]}]}
 {"line":51,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[51,3]}}
 {"line":51,"token":3,"word":"entrata","lemma":"entrata","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[51,1]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":51,"token":4,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[51,7]}}
@@ -622,7 +622,7 @@
 {"line":86,"token":6,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[86,4]},"predicate":[{"role":"subj","target":[86,8]}]}
 {"line":86,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[86,8]}}
 {"line":86,"token":8,"word":"scorta","lemma":"scorta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[86,6]},"np":[{"start":7,"end":8,"order":1}]}
-{"line":87,"token":1,"word":"Guardate","lemma":"guardare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[87,8]}],"checkpoint":true}
+{"line":87,"token":1,"word":"Guardate","lemma":"guardare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[87,8]}],"checkpoint":true}
 {"line":87,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[87,8]}}
 {"line":87,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[87,4]}}
 {"line":87,"token":4,"word":"venir","lemma":"venire","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[87,8]},"np":[{"start":3,"end":5,"order":0}]}

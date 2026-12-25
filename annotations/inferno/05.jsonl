@@ -424,7 +424,7 @@
 {"line":63,"token":3,"word":"Cleopatràs","lemma":"Cleopatra","pos":"proper noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[63,2]},"np":[{"start":3,"end":4,"order":0},{"start":3,"end":3,"order":1}],"entities":[{"end":[63,3],"type":"proper","category":"PERSON","canonical":"Cleopatra","order":0}]}
 {"line":63,"token":4,"word":"lussurïosa","lemma":"lussurioso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[63,3]}}
 {"line":64,"token":1,"word":"Elena","lemma":"Elena","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[64,2]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[64,1],"type":"proper","category":"PERSON","canonical":"Elena","order":0}],"checkpoint":true}
-{"line":64,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[64,1]}]}
+{"line":64,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[64,1]}]}
 {"line":64,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[64,4]}}
 {"line":64,"token":4,"word":"cui","lemma":"cui","pos":"relative pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[65,3]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":64,"token":5,"word":"tanto","lemma":"tanto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[64,6]}}
@@ -433,7 +433,7 @@
 {"line":65,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[65,3]}}
 {"line":65,"token":3,"word":"volse","lemma":"volgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[64,1]},"predicate":[{"role":"subj","target":[65,1]},{"role":"obl:per","target":[64,4]}]}
 {"line":65,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[65,5]}}
-{"line":65,"token":5,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[64,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[65,8]}]}
+{"line":65,"token":5,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[64,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[65,8]}]}
 {"line":65,"token":6,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[65,8]}}
 {"line":65,"token":7,"word":"grande","lemma":"grande","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[65,8]}}
 {"line":65,"token":8,"word":"Achille","lemma":"Achille","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[65,5]},"np":[{"start":6,"end":8,"order":1},{"start":8,"end":8,"order":2}],"entities":[{"end":[65,8],"type":"proper","category":"PERSON","canonical":"Achille","order":0}]}
@@ -443,7 +443,7 @@
 {"line":66,"token":4,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[66,5]}}
 {"line":66,"token":5,"word":"fine","lemma":"fine","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[66,6]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":66,"token":6,"word":"combatteo","lemma":"combattere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[65,8]},"predicate":[{"role":"subj","target":[66,1]},{"role":"obl:con","target":[66,3]},{"role":"obl:a","target":[66,5]}]}
-{"line":67,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[67,2]}],"checkpoint":true}
+{"line":67,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[67,2]}],"checkpoint":true}
 {"line":67,"token":2,"word":"Parìs","lemma":"Paride","pos":"proper noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[67,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[67,2],"type":"proper","category":"PERSON","canonical":"Paride","order":0}]}
 {"line":67,"token":3,"word":"Tristano","lemma":"Tristano","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[67,2]},"np":[{"start":3,"end":3,"order":1}],"entities":[{"end":[67,3],"type":"proper","category":"PERSON","canonical":"Tristano","order":1}]}
 {"line":67,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[68,2]}}

@@ -829,7 +829,7 @@
 {"line":123,"token":6,"word":"gusta","lemma":"gustare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[122,3]},"predicate":[{"role":"subj","target":[123,3]},{"role":"obj","target":[123,5]},{"role":"obl:per","target":[122,8]}]}
 {"line":124,"token":1,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[124,2]},"checkpoint":true}
 {"line":124,"token":2,"word":"destro","lemma":"destro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[124,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":124,"token":3,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[120,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[124,5]},{"role":"obl:da","target":[124,2]}]}
+{"line":124,"token":3,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[120,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[124,5]},{"role":"obl:da","target":[124,2]}]}
 {"line":124,"token":4,"word":"quel","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[124,5]}}
 {"line":124,"token":5,"word":"padre","lemma":"padre","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[124,3]},"np":[{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2}]}
 {"line":124,"token":6,"word":"vetusto","lemma":"vetusto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[124,5]}}
@@ -895,7 +895,7 @@
 {"line":133,"token":2,"word":"contr'","lemma":"contro","pos":"preposition","note":"elision","dep":{"rel":"fixed","head":[133,1]}}
 {"line":133,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"fixed","head":[133,1]}}
 {"line":133,"token":4,"word":"Pietro","lemma":"Pietro","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[133,6]},"np":[{"start":4,"end":4,"order":0}],"entities":[{"end":[133,4],"type":"proper","category":"PERSON","canonical":"San Pietro","order":0}]}
-{"line":133,"token":5,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[133,7]},{"role":"xcomp","target":[133,6]}]}
+{"line":133,"token":5,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[133,7]},{"role":"xcomp","target":[133,6]}]}
 {"line":133,"token":6,"word":"sedere","lemma":"sedere","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[133,5]},"predicate":[{"role":"subj","target":[133,7]},{"role":"obl:di","target":[133,4]}]}
 {"line":133,"token":7,"word":"Anna","lemma":"Anna","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[133,5]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[133,7],"type":"proper","category":"PERSON","canonical":"Anna","order":1}]}
 {"line":134,"token":1,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[134,2]}}

@@ -370,7 +370,7 @@
 {"line":50,"token":6,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"advmod","head":[50,5]}}
 {"line":50,"token":7,"word":"dianzi","lemma":"dianzi","pos":"adverb","dep":{"rel":"advmod","head":[50,6]}}
 {"line":51,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[51,2]}}
-{"line":51,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[49,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[51,9]}]}
+{"line":51,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[49,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[51,9]}]}
 {"line":51,"token":3,"word":"omai","lemma":"ormai","pos":"adverb","dep":{"rel":"advmod","head":[51,2]}}
 {"line":51,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[51,9]}}
 {"line":51,"token":5,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[51,6]}}
@@ -423,7 +423,7 @@
 {"line":57,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[57,8]}}
 {"line":57,"token":8,"word":"fai","lemma":"fare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[55,7]},"predicate":[{"role":"subj","target":[57,5]},{"role":"xcomp","target":[57,6]}]}
 {"line":58,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[58,2]},"checkpoint":true}
-{"line":58,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[58,5]}]}
+{"line":58,"token":2,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[58,5]}]}
 {"line":58,"token":3,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[58,2]}}
 {"line":58,"token":4,"word":"un'","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[58,5]}}
 {"line":58,"token":5,"word":"anima","lemma":"anima","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[58,2]},"np":[{"start":4,"end":5,"order":0}]}
