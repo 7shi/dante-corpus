@@ -481,7 +481,7 @@ class Questions:
                 continue
             own = [m for m in mentions if m in frame.slots or m in frame.phrases]
             wanted[root] = own[0] if own else node
-        for node in wanted.values():
+        for node in sorted(wanted.values(), key=self._line):       # stable: as listed within a line
             if frame.root(node) in frame.names:
                 continue
             yield self._identity_question(node)

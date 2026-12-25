@@ -41,6 +41,10 @@ class WhoTest(unittest.TestCase):
     def test_an_article_within_a_preposition_makes_a_person_definite(self) -> None:
         self.assertTrue(self.questions._is_someone(dc.Mention(37, 6)))          # del duca
 
+    def test_who_is_asked_in_verse_order(self) -> None:
+        lines = [q.at[0] for q in Questions(adapter(10)).ask() if q.kind == "Identity"]
+        self.assertEqual(sorted(lines), lines)
+
 
 class FrameTest(unittest.TestCase):
     @classmethod
