@@ -90,8 +90,8 @@ own way.
 | Canto | Questions, at most about | What it tries | Right before correction |
 |---|--:|---|---|
 | *Inf.* 10 | 145 | two souls that take turns, Farinata and Cavalcante; *cui Guido vostro* | 80% of 241 |
-| *Purg.* 14 | 144 | two souls who talk about the travellers before they talk to them; people told of in long speeches | 65% of 188 |
-| *Par.* 11 | 118 | Thomas tells the life of Francis, mostly without his name; Poverty as a person | 68% of 120 |
+| *Purg.* 14 | 144 | two souls who talk about the travellers before they talk to them; people told of in long speeches | 65% of 188, then 74% |
+| *Par.* 11 | 118 | Thomas tells the life of Francis, mostly without his name; Poverty as a person | 68% of 120, then 69% |
 | *Inf.* 18 | 99 | added for its 13 questions about places, and to see the corrections made after *Inf.* 10 | 86% of 160 |
 
 *Inf.* 10: 194 of 241 positions right, so *Inferno* is generated and corrected. Of the 47 wrong, 15 lead to the right
@@ -114,8 +114,20 @@ figure is were wrong, and each spread over all positions of the figure:
 | A call to someone else than the listener: such verbs are asked about, 9 in the whole poem | 2 | `frame.py` |
 | Wrong grammar: [pattern 61](../docs/history/morph/CORRECTIONS.md) | 4 | `annotations/` |
 
-The other 57 are misread, or lack a name that only the commentaries give. If all of the above come out right, *Purg.* 14 would have
-been at about 82% and *Par.* 11 at about 81%. The effect is not measured.
+The other 57 are misread, or lack a name that only the commentaries give. Both cantos were then asked
+again where a question or a check had changed:
+
+| | Before | After | What changed |
+|---|--:|--:|---|
+| *Purg.* 14 | 65% (122 of 188) | 74% (136 of 185) | the speaker of 14:77 is Guido del Duca. The speaker of 14:29 is now taken for Rinieri, and the grandson for a descendant of Dante |
+| *Par.* 11 | 68% (81 of 120) | 69% (83 of 120) | the speaker is now taken for Beatrice: the persons of the canto before did not help. *L'un* (37) is taken for Domenico |
+
+So both stay under 80%, and what is left is mostly misread by the model. The questions are not fitted further to these two
+cantos. After *Inferno* one unseen canto of each of the two canticles is run, before they are generated. A speaker who goes
+on from the canto before is corrected by hand.
+
+Asking again showed two faults of `ask.py`, both corrected: an answer that a newer check refuses was used again, and stored
+answers after the last question asked were lost from the file. Also *del Duca* in *Guido del Duca* was asked about as somebody else.
 
 For each canto:
 
