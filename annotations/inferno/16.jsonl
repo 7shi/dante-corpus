@@ -604,7 +604,7 @@
 {"line":84,"token":4,"word":"dicere","lemma":"dire","pos":"verb","mood":"infinitive","note":"archaic","dep":{"rel":"csubj","head":[84,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[84,6]}]}
 {"line":84,"token":5,"word":"I'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[84,6]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":84,"token":6,"word":"fui","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[84,4]},"predicate":[{"role":"subj","target":[84,5]}]}
-{"line":85,"token":1,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[85,8]}]}
+{"line":85,"token":1,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[85,8]}]}
 {"line":85,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[85,8]}}
 {"line":85,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[85,4]}}
 {"line":85,"token":4,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[85,8]},"np":[{"start":4,"end":4,"order":0}]}

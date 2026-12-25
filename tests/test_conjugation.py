@@ -119,3 +119,14 @@ def test_annotations_agree_with_the_paradigms():
     # Two Latin words, a fused negation, and raccogli for raccoglie + li.
     assert {token.word for token, _ in tool.disagreements(items)} == {
         "superillustrans", "esse", "nonpossa", "raccogli"}
+
+
+def test_a_listed_form_makes_the_regular_one_old():
+    """*dite* replaces *dicete*, and the imperative follows the listed subjunctive."""
+    def modern(verb, mood, person, number):
+        return [f for f, marks in generate(verb, mood, "present", person, number) if not marks]
+    assert modern("dire", "subjunctive", "3", "pl.") == modern("dire", "imperative", "3", "pl.") == ["dicano"]
+    assert modern("dire", "imperative", "2", "pl.") == ["dite"]
+    assert modern("avere", "imperative", "2", "pl.") == ["abbiate"]
+    assert modern("avere", "indicative", "2", "pl.") == ["avete"]
+    assert modern("essere", "imperative", "3", "sg.") == ["sia"]

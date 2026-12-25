@@ -297,7 +297,7 @@
 {"line":42,"token":4,"word":"vedere","lemma":"vedere","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[42,3]},"predicate":[{"role":"subj","target":[42,2]},{"role":"obj","target":[42,6]}]}
 {"line":42,"token":5,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","note":"archaic","dep":{"rel":"det","head":[42,6]}}
 {"line":42,"token":6,"word":"valore","lemma":"valore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[42,4]},"np":[{"start":5,"end":6,"order":1}]}
-{"line":43,"token":1,"word":"Sternilmi","lemma":"sternere+mi","pos":"verb+pronoun","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"enclitic","case":["accusative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+mi"}],"predicate":[{"role":"subj","target":[43,2]},{"role":"obj","target":[43,1]}],"checkpoint":true}
+{"line":43,"token":1,"word":"Sternilmi","lemma":"sternere+mi","pos":"verb+pronoun","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"enclitic","case":["accusative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+mi"}],"predicate":[{"role":"subj","target":[43,2]},{"role":"obj","target":[43,1]}],"checkpoint":true}
 {"line":43,"token":2,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[43,1]},"np":[{"start":2,"end":2,"order":1}]}
 {"line":43,"token":3,"word":"ancora","lemma":"ancora","pos":"adverb","dep":{"rel":"advmod","head":[43,1]}}
 {"line":43,"token":4,"word":"incominciando","lemma":"incominciare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[43,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[44,3]}]}

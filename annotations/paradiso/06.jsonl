@@ -652,7 +652,7 @@
 {"line":91,"token":1,"word":"Or","lemma":"ora","pos":"adverb","dep":{"rel":"advmod","head":[91,4]}}
 {"line":91,"token":2,"word":"qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[91,4]}}
 {"line":91,"token":3,"word":"t'","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[91,4]},"np":[{"start":3,"end":3,"order":0}]}
-{"line":91,"token":4,"word":"ammira","lemma":"ammirare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[91,3]},{"role":"obl:in","target":[91,6]}]}
+{"line":91,"token":4,"word":"ammira","lemma":"ammirare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[91,3]},{"role":"obl:in","target":[91,6]}]}
 {"line":91,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[91,6]}}
 {"line":91,"token":6,"word":"ciò","lemma":"ciò","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[91,4]},"np":[{"start":6,"end":10,"order":1},{"start":6,"end":6,"order":2}]}
 {"line":91,"token":7,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[91,10]}}

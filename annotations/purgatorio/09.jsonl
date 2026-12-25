@@ -609,7 +609,7 @@
 {"line":84,"token":6,"word":"viso","lemma":"viso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[84,3]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":84,"token":7,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[84,8]}}
 {"line":84,"token":8,"word":"vano","lemma":"vano","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[84,3]},"np":[{"start":8,"end":8,"order":2}]}
-{"line":85,"token":1,"word":"Dite","lemma":"dire","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[86,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[85,4]}],"checkpoint":true}
+{"line":85,"token":1,"word":"Dite","lemma":"dire","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[86,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[85,4]}],"checkpoint":true}
 {"line":85,"token":2,"word":"costinci","lemma":"costinci","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[85,1]}}
 {"line":85,"token":3,"word":"che","lemma":"che","pos":"pronoun","note":"interrogative","case":["accusative"],"dep":{"rel":"obj","head":[85,4]}}
 {"line":85,"token":4,"word":"volete","lemma":"volere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[85,1]},"predicate":[{"role":"subj","target":[85,5]},{"role":"obj","target":[85,3]}]}

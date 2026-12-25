@@ -329,7 +329,7 @@
 {"line":45,"token":10,"word":"fece","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[45,3]},"predicate":[{"role":"subj","target":[45,4]},{"role":"obj","target":[45,6]}]}
 {"line":46,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[46,3]}}
 {"line":46,"token":2,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[46,3]}}
-{"line":46,"token":3,"word":"miri","lemma":"mirare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[37,2]},"predicate":[{"role":"subj","target":[37,1]},{"role":"obl:a","target":[46,5]}]}
+{"line":46,"token":3,"word":"miri","lemma":"mirare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[37,2]},"predicate":[{"role":"subj","target":[37,1]},{"role":"obl:a","target":[46,5]}]}
 {"line":46,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[46,5]}}
 {"line":46,"token":5,"word":"ciò","lemma":"ciò","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[46,3]},"np":[{"start":5,"end":9,"order":0},{"start":5,"end":5,"order":1}]}
 {"line":46,"token":6,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[46,8]}}

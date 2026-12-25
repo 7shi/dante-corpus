@@ -406,7 +406,7 @@
 {"line":58,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[58,4]}}
 {"line":58,"token":2,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","note":"archaic","dep":{"rel":"det","head":[58,3]}}
 {"line":58,"token":3,"word":"permutanza","lemma":"permutanza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[58,4]},"np":[{"start":2,"end":3,"order":0}]}
-{"line":58,"token":4,"word":"credi","lemma":"credere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[55,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[58,3]},{"role":"attr","target":[58,5]}]}
+{"line":58,"token":4,"word":"credi","lemma":"credere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[55,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[58,3]},{"role":"attr","target":[58,5]}]}
 {"line":58,"token":5,"word":"stolta","lemma":"stolto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[58,4]}}
 {"line":59,"token":1,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[60,8]}}
 {"line":59,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[59,3]}}
@@ -510,14 +510,14 @@
 {"line":72,"token":5,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[72,6]}}
 {"line":72,"token":6,"word":"fatto","lemma":"fatto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[72,7]}}
 {"line":72,"token":7,"word":"cólto","lemma":"culto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[72,3]},"np":[{"start":5,"end":7,"order":0},{"start":7,"end":7,"order":1}]}
-{"line":73,"token":1,"word":"Siate","lemma":"essere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"subjunctive","note":"hortatory","dep":{"rel":"cop","head":[73,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[73,6]},{"role":"xcomp","target":[73,4]}],"checkpoint":true}
+{"line":73,"token":1,"word":"Siate","lemma":"essere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","note":"hortatory","dep":{"rel":"cop","head":[73,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[73,6]},{"role":"xcomp","target":[73,4]}],"checkpoint":true}
 {"line":73,"token":2,"word":"Cristiani","lemma":"cristiano","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"vocative","head":[73,6]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[73,2],"type":"demonym","category":"GROUP","canonical":"Cristiani","order":0}]}
 {"line":73,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[73,4]}}
 {"line":73,"token":4,"word":"muovervi","lemma":"muovere+vi","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["reflexive"],"dep":{"rel":"xcomp","head":[73,6]},"np":[{"start":4,"end":4,"order":1,"text":"+vi"}],"predicate":[{"role":"","target":[0,0]}]}
 {"line":73,"token":5,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[73,6]}}
 {"line":73,"token":6,"word":"gravi","lemma":"grave","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"root","head":[0,0]}}
 {"line":74,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[74,2]}}
-{"line":74,"token":2,"word":"siate","lemma":"essere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"subjunctive","note":"hortatory","dep":{"rel":"conj","head":[73,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:come","target":[74,4]}]}
+{"line":74,"token":2,"word":"siate","lemma":"essere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","note":"hortatory","dep":{"rel":"conj","head":[73,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:come","target":[74,4]}]}
 {"line":74,"token":3,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[74,4]}}
 {"line":74,"token":4,"word":"penna","lemma":"penna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[74,2]},"np":[{"start":4,"end":7,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":74,"token":5,"word":"ad","lemma":"a","pos":"preposition","note":"euphonic","dep":{"rel":"case","head":[74,7]}}
@@ -560,7 +560,7 @@
 {"line":79,"token":5,"word":"vi","lemma":"vi","pos":"pronoun","number":"pl.","person":"2","case":["dative"],"dep":{"rel":"iobj","head":[79,6]}}
 {"line":79,"token":6,"word":"grida","lemma":"gridare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[80,1]},"predicate":[{"role":"subj","target":[79,3]},{"role":"obj","target":[79,4]},{"role":"iobj","target":[79,5]}]}
 {"line":80,"token":1,"word":"uomini","lemma":"uomo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":80,"token":2,"word":"siate","lemma":"essere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"cop","head":[80,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[80,1]}]}
+{"line":80,"token":2,"word":"siate","lemma":"essere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"cop","head":[80,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[80,1]}]}
 {"line":80,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[80,5]}}
 {"line":80,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[80,1]}}
 {"line":80,"token":5,"word":"pecore","lemma":"pecora","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[80,1]},"np":[{"start":5,"end":6,"order":1},{"start":5,"end":5,"order":2}]}

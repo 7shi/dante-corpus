@@ -480,7 +480,7 @@
 {"line":66,"token":9,"word":"cielo","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[66,10]},"np":[{"start":9,"end":9,"order":4}]}
 {"line":66,"token":10,"word":"udito","lemma":"udire","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[66,2]},"predicate":[{"role":"subj","target":[66,4]},{"role":"obj","target":[66,3]},{"role":"obl:di","target":[66,7]},{"role":"obl:in","target":[66,9]}]}
 {"line":67,"token":1,"word":"Or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[67,2]},"checkpoint":true}
-{"line":67,"token":2,"word":"movi","lemma":"muovere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":67,"token":2,"word":"movi","lemma":"muovere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":67,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[69,2]}}
 {"line":67,"token":4,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[67,7]}}
 {"line":67,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[67,7]}}
@@ -497,7 +497,7 @@
 {"line":68,"token":8,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[68,9]}}
 {"line":68,"token":9,"word":"campare","lemma":"campare","pos":"verb","mood":"infinitive","note":"substantivized","dep":{"rel":"advcl","head":[68,5]},"np":[{"start":8,"end":9,"order":3},{"start":9,"end":9,"order":4}]}
 {"line":69,"token":1,"word":"l'","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[69,2]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":69,"token":2,"word":"aiuta","lemma":"aiutare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[67,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[69,1]},{"role":"obl:con","target":[67,7]}]}
+{"line":69,"token":2,"word":"aiuta","lemma":"aiutare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[67,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[69,1]},{"role":"obl:con","target":[67,7]}]}
 {"line":69,"token":3,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[69,8]}}
 {"line":69,"token":4,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[69,8]}}
 {"line":69,"token":5,"word":"i'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["nominative"],"dep":{"rel":"nsubj:pass","head":[69,8]},"np":[{"start":5,"end":5,"order":1}]}

@@ -664,7 +664,7 @@
 {"line":97,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[97,7]}}
 {"line":97,"token":5,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[97,6]}}
 {"line":97,"token":6,"word":"due","lemma":"due","pos":"numeral","number":"pl.","dep":{"rel":"obj","head":[97,7]},"np":[{"start":5,"end":6,"order":1}]}
-{"line":97,"token":7,"word":"rimovi","lemma":"rimuovere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[97,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[97,6]},{"role":"obl:da","target":[98,2]},{"role":"obl:di","target":[98,5]}]}
+{"line":97,"token":7,"word":"rimovi","lemma":"rimuovere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[97,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[97,6]},{"role":"obl:da","target":[98,2]},{"role":"obl:di","target":[98,5]}]}
 {"line":98,"token":1,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[98,2]}}
 {"line":98,"token":2,"word":"te","lemma":"te","pos":"pronoun","number":"sg.","person":"2","case":["ablative"],"dep":{"rel":"obl","head":[97,7]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":98,"token":3,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[98,5]}}
@@ -672,7 +672,7 @@
 {"line":98,"token":5,"word":"modo","lemma":"modo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[97,7]},"np":[{"start":4,"end":5,"order":1}]}
 {"line":98,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[99,8]}}
 {"line":98,"token":7,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[98,8]}}
-{"line":98,"token":8,"word":"altro","lemma":"altro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[99,8]},"np":[{"start":7,"end":8,"order":2}]}
+{"line":98,"token":8,"word":"altro","lemma":"altro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[99,8]},"np":[{"start":7,"end":8,"order":2}]}
 {"line":98,"token":9,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[98,10]}}
 {"line":98,"token":10,"word":"rimosso","lemma":"rimosso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[98,8]},"np":[{"start":9,"end":10,"order":3}]}
 {"line":99,"token":1,"word":"tr'","lemma":"tra","pos":"preposition","note":"elision","dep":{"rel":"case","head":[99,4]}}
@@ -682,7 +682,7 @@
 {"line":99,"token":5,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[99,6]}}
 {"line":99,"token":6,"word":"occhi","lemma":"occhio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[99,8]},"np":[{"start":5,"end":7,"order":2}]}
 {"line":99,"token":7,"word":"tuoi","lemma":"tuo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[99,6]}}
-{"line":99,"token":8,"word":"ritrovi","lemma":"ritrovare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[97,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[99,6]},{"role":"obl","target":[98,8]},{"role":"obl:tra","target":[99,4]}]}
+{"line":99,"token":8,"word":"ritrovi","lemma":"ritrovare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[97,3]},"predicate":[{"role":"subj","target":[98,8]},{"role":"obj","target":[99,6]},{"role":"obl:tra","target":[99,4]}]}
 {"line":100,"token":1,"word":"Rivolto","lemma":"rivolto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[100,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[100,3]}],"checkpoint":true}
 {"line":100,"token":2,"word":"ad","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[100,3]}}
 {"line":100,"token":3,"word":"essi","lemma":"esso","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[100,1]},"np":[{"start":3,"end":3,"order":0}]}

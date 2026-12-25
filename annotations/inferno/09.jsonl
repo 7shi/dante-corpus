@@ -223,7 +223,7 @@
 {"line":30,"token":4,"word":"cammin","lemma":"cammino","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[30,2]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":30,"token":5,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"cc","head":[30,7]}}
 {"line":30,"token":6,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["accusative"],"dep":{"rel":"obj","head":[30,7]}}
-{"line":30,"token":7,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[28,6]},"predicate":[{"role":"subj","target":[28,1]},{"role":"obj","target":[30,6]},{"role":"attr","target":[30,8]}]}
+{"line":30,"token":7,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[28,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[30,6]},{"role":"attr","target":[30,8]}]}
 {"line":30,"token":8,"word":"sicuro","lemma":"sicuro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[30,7]}}
 {"line":31,"token":1,"word":"Questa","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[31,2]}}
 {"line":31,"token":2,"word":"palude","lemma":"palude","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[32,1]},"np":[{"start":1,"end":2,"order":0}]}

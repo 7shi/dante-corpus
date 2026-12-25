@@ -239,7 +239,7 @@
 {"line":35,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[35,7]}}
 {"line":35,"token":7,"word":"terza","lemma":"terzo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[35,5]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":36,"token":1,"word":"dicendo","lemma":"dire","pos":"verb","mood":"gerund","dep":{"rel":"acl","head":[35,7]},"predicate":[{"role":"subj","target":[35,7]},{"role":"ccomp","target":[36,2]}]}
-{"line":36,"token":2,"word":"Amate","lemma":"amare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[36,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:da","target":[36,4]}]}
+{"line":36,"token":2,"word":"Amate","lemma":"amare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[36,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:da","target":[36,4]}]}
 {"line":36,"token":3,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[36,4]}}
 {"line":36,"token":4,"word":"cui","lemma":"cui","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[36,2]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":36,"token":5,"word":"male","lemma":"male","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[36,6]},"np":[{"start":5,"end":5,"order":1}]}
@@ -1035,7 +1035,7 @@
 {"line":142,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[142,7]}}
 {"line":142,"token":5,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[142,7]}}
 {"line":142,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[142,7]},"np":[{"start":6,"end":6,"order":0}]}
-{"line":142,"token":7,"word":"richiedi","lemma":"richiedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[142,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[142,6]},{"role":"ccomp","target":[143,5]}]}
+{"line":142,"token":7,"word":"richiedi","lemma":"richiedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[142,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[142,6]},{"role":"ccomp","target":[143,5]}]}
 {"line":143,"token":1,"word":"spirito","lemma":"spirito","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[142,7]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":143,"token":2,"word":"eletto","lemma":"eletto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[143,1]}}
 {"line":143,"token":3,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[143,5]}}

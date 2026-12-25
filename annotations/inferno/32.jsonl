@@ -596,7 +596,7 @@
 {"line":82,"token":5,"word":"or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[82,8]}}
 {"line":82,"token":6,"word":"qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[82,8]}}
 {"line":82,"token":7,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[82,8]},"np":[{"start":7,"end":7,"order":2}]}
-{"line":82,"token":8,"word":"aspetta","lemma":"aspettare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[82,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[82,7]}]}
+{"line":82,"token":8,"word":"aspetta","lemma":"aspettare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[82,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[82,7]}]}
 {"line":83,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[83,4]}}
 {"line":83,"token":2,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[83,4]}}
 {"line":83,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[83,4]},"np":[{"start":3,"end":3,"order":0}]}

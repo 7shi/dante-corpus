@@ -468,7 +468,7 @@
 {"line":66,"token":2,"word":"vera","lemma":"vero","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[66,3]}}
 {"line":66,"token":3,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[66,5]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":66,"token":4,"word":"tenebre","lemma":"tenebra","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[66,5]},"np":[{"start":4,"end":4,"order":1}]}
-{"line":66,"token":5,"word":"dispicchi","lemma":"dispiccare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[64,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[66,4]},{"role":"obl:di","target":[66,3]}]}
+{"line":66,"token":5,"word":"dispicchi","lemma":"dispiccare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[64,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[66,4]},{"role":"obl:di","target":[66,3]}]}
 {"line":67,"token":1,"word":"Quello","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[67,5]},"entities":[{"end":[67,5],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}],"checkpoint":true}
 {"line":67,"token":2,"word":"infinito","lemma":"infinito","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[67,5]}}
 {"line":67,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[67,4]}}

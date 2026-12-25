@@ -624,7 +624,7 @@
 {"line":87,"token":1,"word":"tra","lemma":"tra","pos":"preposition","dep":{"rel":"case","head":[87,2]}}
 {"line":87,"token":2,"word":"color","lemma":"colui","pos":"pronoun","gender":"m.","number":"pl.","note":"apocope","case":["ablative"],"dep":{"rel":"obl","head":[87,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":87,"token":3,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[87,4]}}
-{"line":87,"token":4,"word":"vogliate","lemma":"volere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[86,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[87,8]},{"role":"obl:tra","target":[87,2]}]}
+{"line":87,"token":4,"word":"vogliate","lemma":"volere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[86,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[87,8]},{"role":"obl:tra","target":[87,2]}]}
 {"line":87,"token":5,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[87,8]}}
 {"line":87,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[87,8]}}
 {"line":87,"token":7,"word":"vi","lemma":"vi","pos":"pronoun","number":"pl.","person":"2","case":["accusative"],"dep":{"rel":"obj","head":[87,8]}}

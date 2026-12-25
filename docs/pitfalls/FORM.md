@@ -36,7 +36,7 @@ General · [Inf. 1:59.2](../../annotations/inferno/01.jsonl) · *venendomi*
 
 **Review** — Split the lemma and POS in parallel. Check the bound span and the self-reference.
 
-[M:3,5,7,10,46,50,51,52,53,56,a,b,c,d,e,f,g,i](../history/morph/CORRECTIONS.md) · [C:7](../history/case/CORRECTIONS.md) · [P:6](../history/np/CORRECTIONS.md)
+[M:3,5,7,10,46,50,51,52,53,56,57,a,b,c,d,e,f,g,i](../history/morph/CORRECTIONS.md) · [C:7](../history/case/CORRECTIONS.md) · [P:6](../history/np/CORRECTIONS.md)
 
 ## PIT-003
 

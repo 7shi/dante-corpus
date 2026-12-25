@@ -116,7 +116,7 @@
 {"line":19,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[19,4]}}
 {"line":19,"token":3,"word":"tranquillo","lemma":"tranquillo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[19,4]}}
 {"line":19,"token":4,"word":"aspetto","lemma":"aspetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[20,2]},"np":[{"start":3,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
-{"line":19,"token":5,"word":"Vien","lemma":"venire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[20,2]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":19,"token":5,"word":"Vien","lemma":"venire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"apocope","dep":{"rel":"ccomp","head":[20,2]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":19,"token":6,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[19,7]}}
 {"line":19,"token":7,"word":"tosto","lemma":"tosto","pos":"adverb","dep":{"rel":"advmod","head":[19,5]}}
 {"line":20,"token":1,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[20,2]},"np":[{"start":1,"end":1,"order":0}]}

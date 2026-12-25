@@ -600,7 +600,7 @@
 {"line":85,"token":5,"word":"questa","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[85,6]}}
 {"line":85,"token":6,"word":"sentenza","lemma":"sentenza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[85,3]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":86,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[86,2]}}
-{"line":86,"token":2,"word":"rechiti","lemma":"recare+ti","pos":"verb+pronoun","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"contraction","case":["reflexive"],"dep":{"rel":"conj","head":[85,3]},"np":[{"start":2,"end":2,"order":3,"text":"+ti"}],"predicate":[{"role":"subj","target":[85,2]},{"role":"ccomp","target":[86,7]},{"role":"obl:a","target":[86,5]}]}
+{"line":86,"token":2,"word":"rechiti","lemma":"recare+ti","pos":"verb+pronoun","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"contraction","case":["reflexive"],"dep":{"rel":"conj","head":[85,3]},"np":[{"start":2,"end":2,"order":3,"text":"+ti"}],"predicate":[{"role":"subj","target":[85,2]},{"role":"ccomp","target":[86,7]},{"role":"obl:a","target":[86,5]}]}
 {"line":86,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[86,5]}}
 {"line":86,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[86,5]}}
 {"line":86,"token":5,"word":"mente","lemma":"mente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[86,2]},"np":[{"start":4,"end":5,"order":0}]}
@@ -659,7 +659,7 @@
 {"line":94,"token":4,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[94,5]}}
 {"line":94,"token":5,"word":"poco","lemma":"poco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[94,7]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":94,"token":6,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[94,7]}}
-{"line":94,"token":7,"word":"rivolvi","lemma":"rivolgere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[95,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[94,3]},{"role":"obl","target":[94,5]}]}
+{"line":94,"token":7,"word":"rivolvi","lemma":"rivolgere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[95,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[94,3]},{"role":"obl","target":[94,5]}]}
 {"line":95,"token":1,"word":"diss'","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[95,2]},{"role":"ccomp","target":[94,7]}]}
 {"line":95,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[95,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":95,"token":3,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"obl","head":[95,5]}}
@@ -674,7 +674,7 @@
 {"line":96,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[96,7]}}
 {"line":96,"token":5,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[96,6]}}
 {"line":96,"token":6,"word":"groppo","lemma":"groppo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[96,7]},"np":[{"start":5,"end":6,"order":1}]}
-{"line":96,"token":7,"word":"solvi","lemma":"solvere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[95,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[96,6]}]}
+{"line":96,"token":7,"word":"solvi","lemma":"solvere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[95,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[96,6]}]}
 {"line":97,"token":1,"word":"Filosofia","lemma":"filosofia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[98,1]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":97,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[97,3]}}
 {"line":97,"token":3,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[97,2]},{"role":"ccomp","target":[98,1]},{"role":"ccomp","target":[102,2]}]}

@@ -130,8 +130,12 @@ def _paradigm(infinitive, table, base_marks=NEW):
         """(value, marks): values after "|" are old."""
         return [(prefix + v, m) for v, m in endings(entry[key]) if v] if key in entry else []
 
-    def add(form, *args, marks=NEW, **kw):
-        table.add(form, *args, marks=base_marks | marks, **kw)
+    # A slot the table fills by hand: the regular form is old there (dicete, avete as an imperative)
+    listed = {k for k, _, forms in (x.partition(":") for x in entry.get("X", "").split()) if forms[:1] != "|"}
+
+    def add(form, mood, tense="", pn="", gender="", marks=NEW):
+        old = OLD if mood + tense + pn in listed else NEW
+        table.add(form, mood, tense, pn, gender, marks=base_marks | marks | old)
 
     stem = infinitive[:-3]
     stems = values("B") or [(stem, NEW)]          # stems of the unstressed endings
@@ -188,12 +192,11 @@ def _paradigm(infinitive, table, base_marks=NEW):
     else:
         for (s, m) in subj:
             for pn, spec in zip(PERSONS, SUBJUNCTIVE["e"]):
-                if pn in ("1p", "2p") and not own and s != stem:
-                    m = m | OLD
+                leveled = OLD if pn in ("1p", "2p") and not own and s != stem else NEW
                 for e, o in endings(spec):
                     if e[:1] in "ie" and s[-1:] in "cg" and pn in ("1s", "2s", "3s", "3p"):
-                        add(s + "h" + e, "s", "P", pn, marks=m | o)
-                    add(join(s, e, "e"), "s", "P", pn, marks=m | o)
+                        add(s + "h" + e, "s", "P", pn, marks=m | o | leveled)
+                    add(join(s, e, "e"), "s", "P", pn, marks=m | o | leveled)
             if own:
                 add(join(s, "iamo", "e"), "i", "P", "1p", marks=m)
         for s, m in stems:
@@ -248,10 +251,6 @@ def _paradigm(infinitive, table, base_marks=NEW):
         add(join(s, "a" if cls == "a" else "i", cls), "m", "P", "2s", marks=m)
         if cls == "a":                            # ricorditi, rimembriti
             add(join(s, "i", cls), "m", "P", "2s", marks=m | OLD)
-    for form in list(table.rows):
-        for r in list(table.rows[form]):
-            if r.mood == "subjunctive" and r.tense == "present" and r.person + r.number[:1] in ("3s", "1p", "3p"):
-                table.rows[form].add(r._replace(mood="imperative"))
 
     # Participles
     parts = values("P")
@@ -279,7 +278,13 @@ def _paradigm(infinitive, table, base_marks=NEW):
         for form, m in endings(forms):
             if prefix and re.fullmatch("[^aeiou]*[aeiou]", form):
                 form = form[:-1] + ACCENT[form[-1]]    # fa, rifà
-            add(prefix + form, mood, tense, pn, gender, marks=m)
+            table.add(prefix + form, mood, tense, pn, gender, marks=base_marks | m)
+
+    # The other persons of the imperative are those of the subjunctive
+    for form in list(table.rows):
+        for r in list(table.rows[form]):
+            if r.mood == "subjunctive" and r.tense == "present" and r.person + r.number[:1] in ("3s", "1p", "3p"):
+                table.rows[form].add(r._replace(mood="imperative"))
 
 
 @lru_cache(maxsize=8192)

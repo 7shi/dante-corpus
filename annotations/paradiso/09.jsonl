@@ -129,7 +129,7 @@
 {"line":18,"token":4,"word":"certificato","lemma":"certificato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[18,5]}}
 {"line":18,"token":5,"word":"fermi","lemma":"fermo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[16,2]},{"role":"obl:di","target":[17,7]}]}
 {"line":19,"token":1,"word":"Deh","lemma":"deh","pos":"interjection","dep":{"rel":"discourse","head":[19,2]},"checkpoint":true}
-{"line":19,"token":2,"word":"metti","lemma":"mettere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[20,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[19,7]},{"role":"obl:a","target":[19,5]}]}
+{"line":19,"token":2,"word":"metti","lemma":"mettere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[20,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[19,7]},{"role":"obl:a","target":[19,5]}]}
 {"line":19,"token":3,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[19,5]}}
 {"line":19,"token":4,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[19,5]}}
 {"line":19,"token":5,"word":"voler","lemma":"volere","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[19,2]},"np":[{"start":4,"end":5,"order":0},{"start":5,"end":5,"order":1}]}

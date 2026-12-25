@@ -188,7 +188,7 @@
 {"line":27,"token":3,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[27,6]}}
 {"line":27,"token":4,"word":"te","lemma":"te","pos":"pronoun","number":"sg.","person":"2","case":["reflexive"],"dep":{"rel":"obj","head":[27,6]},"np":[{"start":4,"end":5,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":27,"token":5,"word":"stesso","lemma":"stesso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[27,4]}}
-{"line":27,"token":6,"word":"pungi","lemma":"pungere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[25,2]},"predicate":[{"role":"subj","target":[25,1]},{"role":"obj","target":[27,4]}]}
+{"line":27,"token":6,"word":"pungi","lemma":"pungere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[25,2]},"predicate":[{"role":"subj","target":[25,1]},{"role":"obj","target":[27,4]}]}
 {"line":28,"token":1,"word":"Poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[28,4]}}
 {"line":28,"token":2,"word":"caramente","lemma":"caramente","pos":"adverb","dep":{"rel":"advmod","head":[28,4]}}
 {"line":28,"token":3,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"clitic","case":["accusative"],"dep":{"rel":"obj","head":[28,4]},"np":[{"start":3,"end":3,"order":0}]}

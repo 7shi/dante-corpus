@@ -88,7 +88,7 @@
 {"line":12,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[12,5]}}
 {"line":12,"token":5,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"nmod","head":[12,3]}}
 {"line":12,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[12,8]}}
-{"line":12,"token":7,"word":"siate","lemma":"essere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"cop","head":[12,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[12,8]},{"role":"obl:a","target":[12,3]}]}
+{"line":12,"token":7,"word":"siate","lemma":"essere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"cop","head":[12,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[12,8]},{"role":"obl:a","target":[12,3]}]}
 {"line":12,"token":8,"word":"sorde","lemma":"sordo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[11,5]}}
 {"line":13,"token":1,"word":"ci","lemma":"ci","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[13,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":13,"token":2,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[13,1]},{"role":"ccomp","target":[10,5]}]}
@@ -168,7 +168,7 @@
 {"line":24,"token":5,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[24,4]}}
 {"line":24,"token":6,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[24,7]}}
 {"line":24,"token":7,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"obl","head":[24,2]},"np":[{"start":7,"end":7,"order":1}],"entities":[{"end":[24,7],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
-{"line":25,"token":1,"word":"Credi","lemma":"credere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[27,4]}],"checkpoint":true}
+{"line":25,"token":1,"word":"Credi","lemma":"credere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[27,4]}],"checkpoint":true}
 {"line":25,"token":2,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[25,3]}}
 {"line":25,"token":3,"word":"certo","lemma":"certo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[25,1]}}
 {"line":25,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[27,4]}}

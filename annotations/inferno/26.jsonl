@@ -622,7 +622,7 @@
 {"line":82,"token":7,"word":"scrissi","lemma":"scrivere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[81,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[82,6]},{"role":"obl:in","target":[82,3]}]}
 {"line":83,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[83,3]}}
 {"line":83,"token":2,"word":"vi","lemma":"vi","pos":"pronoun","number":"pl.","person":"2","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[83,3]}}
-{"line":83,"token":3,"word":"movete","lemma":"muovere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[78,6]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":83,"token":3,"word":"movete","lemma":"muovere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[78,6]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":83,"token":4,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[83,9]}}
 {"line":83,"token":5,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[83,6]}}
 {"line":83,"token":6,"word":"un","lemma":"uno","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[83,9]},"np":[{"start":5,"end":8,"order":0},{"start":5,"end":6,"order":1}]}
@@ -857,7 +857,7 @@
 {"line":115,"token":7,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[115,8]}}
 {"line":115,"token":8,"word":"rimanente","lemma":"rimanente","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[115,6]},"np":[{"start":8,"end":8,"order":4}]}
 {"line":116,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[116,3]}}
-{"line":116,"token":2,"word":"vogliate","lemma":"volere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"aux","head":[116,3]}}
+{"line":116,"token":2,"word":"vogliate","lemma":"volere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"aux","head":[116,3]}}
 {"line":116,"token":3,"word":"negar","lemma":"negare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"ccomp","head":[112,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[116,5]}]}
 {"line":116,"token":4,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[116,5]}}
 {"line":116,"token":5,"word":"esperïenza","lemma":"esperienza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[116,3]},"np":[{"start":4,"end":5,"order":0},{"start":5,"end":5,"order":1}]}

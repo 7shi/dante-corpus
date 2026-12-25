@@ -46,8 +46,8 @@ its mood, tense, person, number and gender.
 
 | Known in advance | Annotated reading offered | One lemma left | One reading left |
 | --- | ---: | ---: | ---: |
-| The infinitives of the corpus | 99.9% | 92.1% | 44.1% |
-| Nothing but the rules | 99.9% | 20.2% | 11.7% |
+| The infinitives of the corpus | 99.9% | 92.0% | 44.0% |
+| Nothing but the rules | 99.9% | 20.1% | 11.7% |
 
 - **Rules bound the answer.** With a word list they nearly always include
   the right reading, and they settle fewer than half of the tokens.

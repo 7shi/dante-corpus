@@ -347,7 +347,7 @@
 {"line":47,"token":7,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[47,8]}}
 {"line":47,"token":8,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"obl","head":[47,10]}}
 {"line":47,"token":9,"word":"t'","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[47,10]}}
-{"line":47,"token":10,"word":"aspetta","lemma":"aspettare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[47,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[47,9]},{"role":"obl:da","target":[47,6]},{"role":"obl:in","target":[47,8]},{"role":"obl:a","target":[48,3]}]}
+{"line":47,"token":10,"word":"aspetta","lemma":"aspettare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[47,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[47,9]},{"role":"obl:da","target":[47,6]},{"role":"obl:in","target":[47,8]},{"role":"obl:a","target":[48,3]}]}
 {"line":48,"token":1,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[47,10]},"checkpoint":true}
 {"line":48,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[48,3]}}
 {"line":48,"token":3,"word":"Beatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[47,10]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[48,3],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
@@ -796,7 +796,7 @@
 {"line":110,"token":9,"word":"riluca","lemma":"rilucere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[110,2]},"predicate":[{"role":"subj","target":[110,7]},{"role":"iobj","target":[110,8]}]}
 {"line":111,"token":1,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[111,3]}}
 {"line":111,"token":2,"word":"ne","lemma":"ne","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[111,3]}}
-{"line":111,"token":3,"word":"dite","lemma":"dire","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[111,2]},{"role":"ccomp","target":[111,5]}]}
+{"line":111,"token":3,"word":"dite","lemma":"dire","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[111,2]},{"role":"ccomp","target":[111,5]}]}
 {"line":111,"token":4,"word":"ond'","lemma":"onde","pos":"adverb","note":"elision","dep":{"rel":"obl","head":[111,5]}}
 {"line":111,"token":5,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[111,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[111,4]},{"role":"obl:presso","target":[111,8]}]}
 {"line":111,"token":6,"word":"presso","lemma":"presso","pos":"preposition","dep":{"rel":"case","head":[111,8]}}

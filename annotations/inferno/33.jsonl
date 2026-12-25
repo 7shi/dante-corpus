@@ -497,7 +497,7 @@
 {"line":69,"token":4,"word":"ché","lemma":"ché","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[69,7]}}
 {"line":69,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[69,7]}}
 {"line":69,"token":6,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[69,7]}}
-{"line":69,"token":7,"word":"aiuti","lemma":"aiutare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[69,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[69,6]}]}
+{"line":69,"token":7,"word":"aiuti","lemma":"aiutare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[69,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[69,6]}]}
 {"line":70,"token":1,"word":"Quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"advmod","head":[70,2]},"checkpoint":true}
 {"line":70,"token":2,"word":"morì","lemma":"morire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":70,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[71,1]}}

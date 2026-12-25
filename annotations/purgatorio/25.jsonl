@@ -237,7 +237,7 @@
 {"line":32,"token":4,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"obl","head":[32,6]}}
 {"line":32,"token":5,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[32,6]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":32,"token":6,"word":"sie","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"advcl","head":[32,3]},"predicate":[{"role":"subj","target":[32,5]},{"role":"obl","target":[32,4]}]}
-{"line":33,"token":1,"word":"discolpi","lemma":"discolpare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[32,1]},"predicate":[{"role":"subj","target":[33,6]},{"role":"obj","target":[33,2]}]}
+{"line":33,"token":1,"word":"discolpi","lemma":"discolpare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[32,1]},"predicate":[{"role":"subj","target":[33,6]},{"role":"obj","target":[33,2]}]}
 {"line":33,"token":2,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[33,1]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":33,"token":3,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[33,6]}}
 {"line":33,"token":4,"word":"potert'","lemma":"potere+ti","pos":"verb+pronoun","mood":"infinitive","note":"elision","case":["dative"],"dep":{"rel":"aux","head":[33,6]},"np":[{"start":4,"end":4,"order":1,"text":"+ti"}]}

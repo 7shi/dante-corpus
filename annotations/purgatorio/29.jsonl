@@ -683,7 +683,7 @@
 {"line":99,"token":7,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"cop","head":[99,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[99,8]},{"role":"obl:a","target":[99,4]}]}
 {"line":99,"token":8,"word":"largo","lemma":"largo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advcl","head":[98,7]}}
 {"line":100,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[100,2]},"checkpoint":true}
-{"line":100,"token":2,"word":"leggi","lemma":"leggere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[97,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[100,3]}]}
+{"line":100,"token":2,"word":"leggi","lemma":"leggere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[97,7]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[100,3]}]}
 {"line":100,"token":3,"word":"Ezechïel","lemma":"Ezechiele","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[100,2]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[100,3],"type":"proper","category":"PERSON","canonical":"Ezechiele","order":0}]}
 {"line":100,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[100,6]}}
 {"line":100,"token":5,"word":"li","lemma":"li","pos":"pronoun","gender":"m.","number":"pl.","person":"3","note":"archaic","case":["accusative"],"dep":{"rel":"obj","head":[100,6]}}

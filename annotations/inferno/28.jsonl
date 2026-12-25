@@ -534,7 +534,7 @@
 {"line":75,"token":5,"word":"Marcabò","lemma":"Marcabò","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[75,6]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[75,5],"type":"proper","category":"PLACE","canonical":"Marcabò","order":1}]}
 {"line":75,"token":6,"word":"dichina","lemma":"declinare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[74,8]},"predicate":[{"role":"subj","target":[75,1]},{"role":"obl:da","target":[75,3]},{"role":"obl:a","target":[75,5]}]}
 {"line":76,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[76,2]},"checkpoint":true}
-{"line":76,"token":2,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[76,3]}]}
+{"line":76,"token":2,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[76,3]}]}
 {"line":76,"token":3,"word":"saper","lemma":"sapere","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[76,2]},"predicate":[{"role":"iobj","target":[76,5]},{"role":"ccomp","target":[79,1]}]}
 {"line":76,"token":4,"word":"a'","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[76,5]}}
 {"line":76,"token":5,"word":"due","lemma":"due","pos":"numeral","number":"pl.","dep":{"rel":"iobj","head":[76,3]}}

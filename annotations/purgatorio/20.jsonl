@@ -71,7 +71,7 @@
 {"line":9,"token":8,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[9,9]}}
 {"line":9,"token":9,"word":"approccia","lemma":"approcciare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[4,7]},"predicate":[{"role":"subj","target":[7,3]},{"role":"obl:da","target":[9,4]},{"role":"obl:in","target":[9,6]}]}
 {"line":10,"token":1,"word":"Maladetta","lemma":"maledetto","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"root","head":[0,0]},"checkpoint":true}
-{"line":10,"token":2,"word":"sie","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"cop","head":[10,1]},"predicate":[{"role":"subj","target":[10,3]},{"role":"attr","target":[10,1]}]}
+{"line":10,"token":2,"word":"sie","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"cop","head":[10,1]},"predicate":[{"role":"subj","target":[10,3]},{"role":"attr","target":[10,1]}]}
 {"line":10,"token":3,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[10,1]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":10,"token":4,"word":"antica","lemma":"antico","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[10,5]},"entities":[{"end":[10,5],"type":"periphrasis","category":"CREATURE","canonical":"Lupa","order":0}]}
 {"line":10,"token":5,"word":"lupa","lemma":"lupa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[10,1]},"np":[{"start":4,"end":5,"order":1}]}
@@ -286,7 +286,7 @@
 {"line":42,"token":4,"word":"luce","lemma":"lucere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[40,5]},"predicate":[{"role":"subj","target":[42,1]},{"role":"obl:in","target":[42,3]}]}
 {"line":42,"token":5,"word":"prima","lemma":"prima","pos":"adverb","dep":{"rel":"advmod","head":[42,4]}}
 {"line":42,"token":6,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[42,8]}}
-{"line":42,"token":7,"word":"sie","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"aux","head":[42,8]}}
+{"line":42,"token":7,"word":"sie","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"aux","head":[42,8]}}
 {"line":42,"token":8,"word":"morto","lemma":"morire","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[42,5]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":43,"token":1,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[43,3]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":43,"token":2,"word":"fui","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[43,3]},"predicate":[{"role":"subj","target":[43,1]},{"role":"attr","target":[43,3]}]}

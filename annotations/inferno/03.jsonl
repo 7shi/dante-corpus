@@ -504,7 +504,7 @@
 {"line":72,"token":5,"word":"Maestro","lemma":"maestro","pos":"noun","gender":"m.","number":"sg.","note":"vocative","dep":{"rel":"vocative","head":[72,8]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":72,"token":6,"word":"or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[72,8]}}
 {"line":72,"token":7,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[72,8]},"np":[{"start":7,"end":7,"order":2}]}
-{"line":72,"token":8,"word":"concedi","lemma":"concedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[72,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[72,7]},{"role":"ccomp","target":[73,3]}]}
+{"line":72,"token":8,"word":"concedi","lemma":"concedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[72,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[72,7]},{"role":"ccomp","target":[73,3]}]}
 {"line":73,"token":1,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[73,3]}}
 {"line":73,"token":2,"word":"i'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[73,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":73,"token":3,"word":"sappia","lemma":"sapere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[72,8]},"predicate":[{"role":"subj","target":[73,2]},{"role":"ccomp","target":[73,5]}]}
@@ -590,7 +590,7 @@
 {"line":84,"token":5,"word":"anime","lemma":"anima","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"vocative","head":[84,1]},"np":[{"start":5,"end":6,"order":2}]}
 {"line":84,"token":6,"word":"prave","lemma":"pravo","pos":"adjective","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"amod","head":[84,5]}}
 {"line":85,"token":1,"word":"Non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[85,2]}}
-{"line":85,"token":2,"word":"isperate","lemma":"sperare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[85,4]}]}
+{"line":85,"token":2,"word":"isperate","lemma":"sperare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[85,4]}]}
 {"line":85,"token":3,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[85,2]}}
 {"line":85,"token":4,"word":"veder","lemma":"vedere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[85,2]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[85,6]}]}
 {"line":85,"token":5,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[85,6]}}

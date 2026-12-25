@@ -399,7 +399,7 @@
 {"line":58,"token":9,"word":"Flegra","lemma":"Flegra","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[58,7]},"np":[{"start":9,"end":9,"order":3}],"entities":[{"end":[58,9],"type":"proper","category":"PLACE","canonical":"Flegra","order":0}]}
 {"line":59,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[59,3]}}
 {"line":59,"token":2,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[59,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":59,"token":3,"word":"saetti","lemma":"saettare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[60,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[59,2]},{"role":"obl:con","target":[59,7]}]}
+{"line":59,"token":3,"word":"saetti","lemma":"saettare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[60,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[59,2]},{"role":"obl:con","target":[59,7]}]}
 {"line":59,"token":4,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[59,7]}}
 {"line":59,"token":5,"word":"tutta","lemma":"tutto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[59,7]}}
 {"line":59,"token":6,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[59,7]}}
@@ -507,7 +507,7 @@
 {"line":72,"token":7,"word":"fregi","lemma":"fregio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[68,5]},"np":[{"start":5,"end":7,"order":1}]}
 {"line":73,"token":1,"word":"Or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[73,3]},"checkpoint":true}
 {"line":73,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[73,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":73,"token":3,"word":"vien","lemma":"venire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[73,2]}]}
+{"line":73,"token":3,"word":"vien","lemma":"venire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[73,2]}]}
 {"line":73,"token":4,"word":"dietro","lemma":"dietro","pos":"adverb","dep":{"rel":"advmod","head":[73,3]}}
 {"line":73,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[73,6]}}
 {"line":73,"token":6,"word":"guarda","lemma":"guardare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[73,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[73,9]}]}
