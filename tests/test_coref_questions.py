@@ -472,11 +472,37 @@ class RunTest(unittest.TestCase):
             self.assertEqual([], found.wrong)
             self.assertEqual(0, found.figures["wrong"])
 
+            rows = path.read_text(encoding="utf-8").splitlines()     # an answer in the middle is lost
+            path.write_text("\n".join(rows[:2] + rows[3:]) + "\n", encoding="utf-8")
+            self.scripted_again(root, 1)
+            self.assertEqual(set(stored), set(load_answers(path)))      # those after it are kept
+
             rows = path.read_text(encoding="utf-8").splitlines()     # drop the last answer
             path.write_text("\n".join(rows[:-1]) + "\n", encoding="utf-8")
             self.assertEqual(len(stored) - 1, len(load_answers(path)))
             changed = json.loads(rows[1])
             self.assertEqual({"id", "kind", "at", "options", "answer", "line", "digest"}, set(changed))
+
+    def scripted_again(self, root: Path, calls: int) -> None:
+        """Ask what is missing. The questions are found by their text, as only some come up."""
+        scorer = Scorer(AnswerKey("inferno", 1))
+        by_prompt, live = {}, Questions(adapter(1), lines=self.LINES)
+        for q in live.ask():
+            r = key_reply(q, scorer)
+            letters = {o.node: letter(i) for i, o in enumerate(q.options)}
+            by_prompt[q.prompt()] = f"Answer: {letters.get(r.choice, r.choice)}\nLine: {r.line}"
+            live.answer(q, r)
+        stub = StubGenerate(lambda messages: by_prompt[messages[-1]["content"]])
+        with open("/dev/null", "w") as sink:
+            CorpusRunner().run([("inferno", 1)], adapter=QuestionAdapter(root, lines=self.LINES),
+                               config=RunConfig(), generate=stub, stream=sink)
+        self.assertEqual(calls, len(stub.calls))
+
+    def test_a_stored_answer_that_is_refused_now_is_asked_again(self) -> None:
+        _, asked = WhoTest().questions_of("purgatorio", 14, {"ref:61.1:subj": "58.4"})
+        q = asked["who:58.4"]
+        self.assertFalse(ask_module.accepted(q, {"answer": "Arno", "line": 24}))
+        self.assertTrue(ask_module.accepted(q, {"answer": "Fulcieri da Calboli", "line": 58}))
 
     def test_the_three_passes_over_a_canto(self) -> None:
         for step, kind, qid in ((1, "Reference", "ref:77.2"), (2, "Reference", "ref:77.2:wide"),

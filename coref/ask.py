@@ -39,12 +39,18 @@ def step_of(question: Question) -> tuple[int, int]:
     return 3 if question.kind == "Identity" else 2 if question.id.endswith(":wide") else 1, STEPS
 
 
+def accepted(question: Question, old: dict) -> bool:
+    """A stored answer is sent back like a new one if a check made since then refuses it."""
+    return question.kind != "Identity" or parse_reply(f"Answer: {old['answer']}\nLine: {old['line']}", question)[0] is not None
+
+
 @dataclass
 class _State:
     questions: Questions
     path: Path
     records: list[dict] = field(default_factory=list)
     hashes: dict = field(default_factory=dict)      # of the corpus as it was read at the start
+    ahead: dict[str, dict] = field(default_factory=dict)    # stored answers whose questions have not come up yet
 
 
 class QuestionAdapter:
@@ -67,7 +73,7 @@ class QuestionAdapter:
         questions = Questions(CantoIndex(canticle, canto), lines=self.lines)
         path = answers_path(self.root, canticle, canto)
         stored = {} if force else load_answers(path)
-        state = _State(questions, path, hashes=questions.canto.hashes())
+        state = _State(questions, path, hashes=questions.canto.hashes(), ahead=dict(stored))
         ctx = CantoContext(canticle, canto, list(range(questions.range[0], questions.range[1] + 1)),
                            [], state=state)
 
@@ -75,8 +81,8 @@ class QuestionAdapter:
             for q in questions.ask():
                 unit = UnitSpec(canticle, canto, *q.at, payload=q, unit_id=f"{canticle}:{canto}:{q.id}",
                                 step=step_of(q))
-                old = stored.get(q.id)
-                if old and old["digest"] == q.digest:
+                old = state.ahead.pop(q.id, None)
+                if old and old["digest"] == q.digest and accepted(q, old):
                     reply = Reply(old["answer"], old["line"])
                     questions.answer(q, reply)
                     state.records.append(old)
@@ -118,7 +124,7 @@ class QuestionAdapter:
         state.path.parent.mkdir(parents=True, exist_ok=True)
         rows = [{"schema": SCHEMA, "canticle": ctx.canticle, "canto": ctx.canto,
                  "lines": list(state.questions.range), "corpus_hashes": state.hashes},
-                *state.records]
+                *state.records, *state.ahead.values()]
         temp = state.path.with_suffix(".tmp")
         temp.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
         temp.replace(state.path)
