@@ -201,7 +201,7 @@ reading and may be overridden.
 | :--- | :--- | :--- | :--- |
 | `relative` | fixed | *veltro* ... *che* (*Inf.* 1:101) | |
 | `apposition` | fixed | *Cerbero, fiera crudele* (6:13) | *corpi ... ciascuno*, *quasi rubin* |
-| `predicate noun` | fixed | *io sarò tua guida* (1:113) | negation, condition, question, simile, other moods |
+| `predicate noun` | fixed | *io sarò tua guida* (1:113) | negation, condition, question, simile, other moods, a clause with *che* unless someone says their name (*sappi ch'io fui Guido del Duca*, *Purg.* 14:81) |
 | `reflexive` | fixed on the verb, default deeper in the clause | *ciascuna s'abbica* (9:78); *discorde a sé* (*Par.* 8:140) | nonfinite clauses |
 | `shared subject` | default | *ha ... graffia* (*Inf.* 6:16-18) | impersonal verbs, clauses other than `conj` and `advcl`, disagreement in person or number |
 
