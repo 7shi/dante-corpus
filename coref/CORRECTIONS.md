@@ -15,4 +15,12 @@ What was changed by hand after drafting, by pattern. Sources are in `../dante-la
 | **Persons no question asked about** | 13:91, 109 *tronco*, 13:127 *quel che s'appiattò*, 13:130 *la mia scorta* | the verse; Serravalle 13:127 |
 | **Impersonal, or anyone** | 13:105 *om* anyone; 13:119 *pareva* (*cui pareva tardar troppo*) has no person as subject | Carlyle 13:105, 119 |
 
+| **A soul described, not named** | 10:53 *ombra* Cavalcante Cavalcanti, and 10:110 *caduto*; 10:111 *nato* Guido | Serravalle 10:53, 110; Carlyle 10:53 note |
+| **One of two** speakers taken for the other | 10:116 *lo spirto* Farinata and not Cavalcante, who has fallen back (72), and what follows from it up to 10:121 | Serravalle 10:116; Carlyle 10:116–121 |
+| **Polite *voi*** taken for several | 10:110 *direte*, 113 *fate*, 114 *avete*: Farinata alone, as in 10:94–95 | Serravalle 10:110 |
+| **One of a people** taken for the people | 10:22 *Tosco*, 10:24–25 *ti*: Dante | the verse |
+| **A party for a family** | 10:42 *li maggior tui*, 10:46–49 are Dante's forebears and not the Guelfs; 10:47 *miei primi*, 10:51 *i vostri* Farinata's and not the Ghibellines; 10:77 *elli* are the latter and not Dante's | Carlyle 10:46–51, 77; Serravalle 10:42–51, 77 |
+| **Nearest noun** instead of the one meant | 10:11 *torneranno*, 10:12 *hanno lasciati* the people in the tombs and not the lids | Carlyle 10:10–12 |
+| **Impersonal** | 10:17 *satisfatto sarà* has no subject | the verse |
+
 Mistakes of the grammar found on the way: [patterns 59 and 60](../docs/history/morph/CORRECTIONS.md).

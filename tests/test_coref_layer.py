@@ -137,6 +137,13 @@ def test_stored_figures_agree_with_the_key():
     assert thirteen.describe("speaker:13:139") == "«cespuglio che piangea» (131)"
 
 
+def test_the_two_souls_of_inferno_ten():
+    ten = Figures(load(LAYER_DIR / "inferno" / "10.tsv"), frame_of("inferno", 10))
+    assert ten.describe("speaker:10:22") == ten.describe("speaker:10:118") == "Farinata degli Uberti"
+    assert ten.describe("speaker:10:58") == ten.describe("113.2") == "Cavalcante Cavalcanti"
+    assert ten.describe("25.4") == "narrator"
+
+
 def test_tables():
     assert set(noun_kinds().values()) == {"person", "creature", "either"}
     assert [guide(*x) for x in (("inferno", 1), ("purgatorio", 30), ("purgatorio", 31), ("paradiso", 1),

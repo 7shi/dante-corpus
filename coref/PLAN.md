@@ -3,15 +3,15 @@
 Read this first in a new session. [`README.md`](README.md) says what the layer is and how its files look; this file says
 how the work goes, what is still to be done, and when it is finished.
 
-**Now**: the generator, the checks and three tables are done. Next is [step 1](#1-pilot-one-canto-of-each-canticle):
-the maintainer runs *Inferno* 10, and the session drafts, reads and corrects it.
+**Now**: the generator, the checks and four tables are done. In [step 1](#1-pilot-one-canto-of-each-canticle) *Inferno* 10
+is corrected. Next are the rows for [places](#places-qui-quivi-là-and-the-like), then the maintainer runs *Purgatorio* 14.
 
 ## Starting
 
 ```bash
 git switch coref                 # never work on this layer in main
 uv sync
-make -C coref check              # Inf. 1, 5, 13: 0 errors; 1, 8 and 3 rows to read
+make -C coref check              # Inf. 1, 5, 10, 13: 0 errors; 1, 8, 7 and 3 rows to read
 uv run pytest -q tests/test_coref_*.py
 ls tmp/coref/answers/*/          # what the maintainer has run so far (not in Git)
 ```
@@ -61,14 +61,14 @@ b124e59  main, published
 - `../dante-analyze` (branch `rearchitecture`) imports `dante_corpus.coref`. Its assembly runs only while this
   repository is on `coref`. Its redesign waits for this layer.
 
-## State (2026-12-25)
+## State (2026-12-26)
 
 | Part | State |
 |---|---|
 | Rules, questions, format, checks | done |
-| *Inf.* 1, 5, 13 | filled; 5 and 13 corrected by hand |
-| The other 97 cantos | open |
-| Answers of *Inf.* 1, 5, 13 | in `tmp/coref/answers/inferno/`; only needed for `ask.py --score`, which compares 1 and 5 with the key |
+| *Inf.* 1, 5, 10, 13 | filled; 5, 10 and 13 corrected by hand |
+| The other 96 cantos | open |
+| Answers of *Inf.* 1, 5, 10, 13 | in `tmp/coref/answers/inferno/`; only needed for `ask.py --score`, which compares 1 and 5 with the key |
 
 Known so far:
 
@@ -89,9 +89,15 @@ own way.
 
 | Canto | Questions, at most about | What it tries | Right before correction |
 |---|--:|---|---|
-| *Inf.* 10 | 145 | two souls that take turns, Farinata and Cavalcante; *cui Guido vostro* | |
+| *Inf.* 10 | 145 | two souls that take turns, Farinata and Cavalcante; *cui Guido vostro* | 80% of 241 |
 | *Purg.* 14 | 144 | two souls who talk about the travellers before they talk to them; people told of in long speeches | |
 | *Par.* 11 | 118 | Thomas tells the life of Francis, mostly without his name; Poverty as a person | |
+
+*Inf.* 10: 194 of 241 positions right, so *Inferno* is generated and corrected. Of the 47 wrong, 15 lead to the right
+word, *un'ombra* (53), which had no name; with them it is 87%. Seven causes make up most of the rest, see
+[`CORRECTIONS.md`](CORRECTIONS.md). Corrected in the code since: *O Tosco* took the name of his people, the subject of a
+passive was carried on without a question, a party counted as a name, *del duca* was not asked about, and the prompt
+allowed *il padre di Guido Cavalcanti* for a name. `draft` now lists such descriptions.
 
 For each canto:
 
