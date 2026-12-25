@@ -31,6 +31,12 @@ from dante_corpus.harness.statusline import HarnessStatusLine
 
 PROMPTS = load_prompts(PROMPTS_PATH)
 ANSWERS = ROOT_DIR / "tmp" / "coref" / "answers"
+STEPS = 3
+
+
+def step_of(question: Question) -> tuple[int, int]:
+    """The questions go over a canto three times: in reading order, those asked again, and who the figures are."""
+    return 3 if question.kind == "Identity" else 2 if question.id.endswith(":wide") else 1, STEPS
 
 
 @dataclass
@@ -67,7 +73,8 @@ class QuestionAdapter:
 
         def units() -> Iterator[UnitSpec]:
             for q in questions.ask():
-                unit = UnitSpec(canticle, canto, *q.at, payload=q, unit_id=f"{canticle}:{canto}:{q.id}")
+                unit = UnitSpec(canticle, canto, *q.at, payload=q, unit_id=f"{canticle}:{canto}:{q.id}",
+                                step=step_of(q))
                 old = stored.get(q.id)
                 if old and old["digest"] == q.digest:
                     reply = Reply(old["answer"], old["line"])
@@ -146,10 +153,10 @@ def ask(args, targets) -> bool:
     screen = status.stream if status else sys.stderr
     adapter = QuestionAdapter(args.out, lines=args.lines, screen=screen)
     passed = True
-    for index, (canticle, canto) in enumerate(targets, start=1):
+    for canticle, canto in targets:
         run_log, request_log = log_paths(args.out, canticle, canto)
         config = replace(config_from_args(args, prompt_digest=PROMPTS.digest()),
-                         log_path=run_log, step=args.step or (index, len(targets)))
+                         log_path=run_log)
         with JsonlLog(request_log, append=config.log_append) as requests:
             generate = llm7shi_generate(
                 model=config.model, temperature=config.temperature, quiet=not config.verbose,

@@ -66,6 +66,7 @@ class UnitSpec:
     payload: Any = None
     initial: Any = None
     unit_id: str = ""
+    step: tuple[int, int] | None = None  # which pass over the canto it belongs to, for the bar
 
     def __post_init__(self) -> None:
         if not self.unit_id:

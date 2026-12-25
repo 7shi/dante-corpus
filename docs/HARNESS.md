@@ -272,6 +272,9 @@ instantiate `llm7shi.statusline.StatusLine` directly or write ad-hoc progress
   several times (conditions, passages, repetitions), it passes the position of
   each run, and the label reads `inferno 5 (2/6)`. A driver that repeats runs
   itself sets `RunConfig.step`. With one step the label stays `inferno 5`.
+  A driver that goes over a canto several times within one run sets
+  `UnitSpec.step` on each unit. The label then follows the unit, and the bar
+  starts over with each step.
 - **Two elapsed clocks (`--started-at`)**: the label-side column shows the
   run's elapsed time — measured from `--started-at` when a Makefile passes it,
   otherwise from the current process's start — and the far-right column shows

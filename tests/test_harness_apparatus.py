@@ -11,7 +11,7 @@ from __future__ import annotations
 import argparse
 import io
 import json
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 import pytest
@@ -442,6 +442,28 @@ def test_progress_bar_shows_the_step(tmp_path, step, label):
     CorpusRunner().run([("inferno", 1)], adapter=Watching(tmp_path), config=RunConfig(step=step),
                        generate=StubGenerate(lambda messages: "OK:x"), status_line=status)
     assert seen and set(seen) == {label}
+
+
+def test_progress_bar_follows_the_step_of_each_unit(tmp_path):
+    from dante_corpus.harness import HarnessStatusLine
+
+    status = HarnessStatusLine()
+    seen = []
+
+    class Passes(_DemoAdapter):
+        def load_canto(self, canticle, canto, *, force=False):
+            ctx = super().load_canto(canticle, canto, force=force)
+            unit = ctx.units[0]
+            ctx.units = [replace(unit, unit_id=str(i), step=(i, 3)) for i in (1, 2, 3)]
+            return ctx
+
+        def build_user_prompt(self, unit, current, feedback):
+            seen.extend(task.description for task in status.active_progress.tasks)
+            return super().build_user_prompt(unit, current, feedback)
+
+    CorpusRunner().run([("inferno", 1)], adapter=Passes(tmp_path), config=RunConfig(),
+                       generate=StubGenerate(lambda messages: "OK:x"), status_line=status)
+    assert seen == ["inferno 1 (1/3)", "inferno 1 (2/3)", "inferno 1 (3/3)"]
 
 
 def test_relocated_annotation_prompts(monkeypatch, tmp_path):

@@ -356,6 +356,11 @@ class RunTest(unittest.TestCase):
             changed = json.loads(rows[1])
             self.assertEqual({"id", "kind", "at", "options", "answer", "line", "digest"}, set(changed))
 
+    def test_the_three_passes_over_a_canto(self) -> None:
+        for step, kind, qid in ((1, "Reference", "ref:77.2"), (2, "Reference", "ref:77.2:wide"),
+                                (3, "Identity", "who:9.3")):
+            self.assertEqual((step, 3), ask_module.step_of(mock.Mock(kind=kind, id=qid)))
+
     def test_each_canto_has_its_own_logs(self) -> None:
         def reply(messages: list[dict]) -> str:
             text = messages[-1]["content"]
