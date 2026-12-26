@@ -1,0 +1,121 @@
+coord	word	target	name
+1.1	Qual	3.1	
+2.7	sé	3.1	
+3.1	quei	(self)	
+4.3	io	narrator	
+4.7:subj	sentito	narrator	
+5.8	lampa	(self)	Cacciaguida
+6.4	me	narrator	
+7.4	donna	(self)	Beatrice
+speaker:17:7	Manda	7.4	
+addressee:17:7	Manda	8.4	
+7.5:subj	Manda	addressee:17:7	
+8.4	mi	narrator	
+speaker:17:8	sì	speaker:17:7	
+addressee:17:8	sì	addressee:17:7	
+8.8	ella	7.8	
+11.7:subj	ausi	addressee:17:8	
+12.8	uom	(anyone)	
+12.9	ti	addressee:17:8	
+speaker:17:13	O	narrator	
+addressee:17:13	O	13.3	
+13.3	piota	(self)	Cacciaguida
+17.3:subj	sieno	16.4	
+17.5	sé	17.3:subj	
+19.3	io	speaker:17:13	
+22.2	mi	speaker:17:13	
+23.5	io	speaker:17:13	
+26.5	mi	speaker:17:13	
+28.3	io	narrator	
+28.6	luce	5.8	
+29.3	m'	narrator	
+speaker:17:37	La	35.4	
+addressee:17:37	La	narrator	
+44.5	mi	speaker:17:37	
+45.6	ti	addressee:17:37	
+48.5	ti	addressee:17:37	
+49.1	Questo	(clause)	
+49.5	questo	(clause)	
+50.6	chi	(self)	Bonifacio VIII
+51.1	là	(self)	
+52.5	parte	(self)	
+53.4:subj	suol	52.2	
+54.6	la	53.7	
+55.1	Tu	addressee:17:37	
+56.4	questo	(clause)	
+58.1	Tu	addressee:17:37	
+61.2	quel	(self)	
+61.5	ti	addressee:17:37	
+63.4	tu	addressee:17:37	
+65.5	te	addressee:17:37	
+66.1	ella	62.3	
+66.3	tu	addressee:17:37	
+68.7	te	addressee:17:37	
+69.1:0	averti	addressee:17:37	
+69.5	te	addressee:17:37	
+73.3	te	addressee:17:37	
+74.8	voi	(self)	Dante; Bartolomeo della Scala
+75.3	quel	(self)	
+76.2	lui	71.6	
+76.3:subj	vedrai	addressee:17:37	
+76.4	colui	(self)	Cangrande della Scala
+81.6	lui	76.4	
+88.2	lui	76.4	
+88.3	t'	addressee:17:37	
+88.4:subj	aspetta	addressee:17:37	
+89.2	lui	76.4	
+91.2:subj	portera'	addressee:17:37	
+92.2	lui	76.4	
+92.4:0	nol	(clause)	
+92.5:subj	dirai	addressee:17:37	
+92.7:subj	disse	35.4	
+93.3	quei	(self)	
+94.2:subj	giunse	35.4	
+speaker:17:94	Figlio	94.2:subj	
+addressee:17:94	Figlio	94.3	
+94.3	Figlio	narrator	
+94.4	queste	92.8	
+95.2	quel	(self)	
+95.4	ti	addressee:17:94	
+97.2:subj	vo'	speaker:17:94	
+97.8:subj	invidie	addressee:17:94	
+99.3	là	(clause)	
+100.4	si	101.2	
+101.2	anima	(self)	Cacciaguida
+102.5	io	narrator	
+102.6	le	101.2	
+103.1	io	narrator	
+103.4	colui	(self)	
+speaker:17:106	Ben	103.1	
+addressee:17:106	Ben	106.3	
+106.2:subj	veggio	speaker:17:106	
+106.3	padre	(self)	Cacciaguida
+107.4	me	speaker:17:106	
+107.7:0	darmi	speaker:17:106	
+108.7	chi	(anyone)	
+108.10:subj	abbandona	(anyone)	
+109.8	io	speaker:17:106	
+109.9	m'	speaker:17:106	
+110.5	m'	speaker:17:106	
+111.1	io	speaker:17:106	
+114.6	donna	(self)	Beatrice
+114.7	mi	speaker:17:106	
+116.2	io	speaker:17:106	
+116.4	quel	(self)	
+116.7	io	speaker:17:106	
+118.3	io	speaker:17:106	
+119.6	coloro	(self)	
+121.2	luce	(self)	Cacciaguida
+121.8	tesoro	121.2	
+122.2	io	narrator	
+122.4	lì	(self)	Marte
+123.1	quale	123.6	
+speaker:17:124	Coscïenza	121.2	
+addressee:17:124	Coscïenza	narrator	
+128.4:subj	fa	addressee:17:124	
+129.2:subj	lascia	addressee:17:124	
+130.4	voce	(self)	
+132.1:subj	lascerà	130.4	
+132.4:subj	sarà	132.1:subj	
+136.2	ti	addressee:17:124	
+139.5	quel	(self)	

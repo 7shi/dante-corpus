@@ -3,16 +3,16 @@
 Read this first in a new session. [`README.md`](README.md) says what the layer is and how its files look; this file says
 how the work goes, what is still to be done, and when it is finished.
 
-**Now**: *Inferno* is generated, read in full and corrected; with *Purg.* 14 and *Par.* 11, 36 tables are done. Its
-[sample](#inferno) is 98% right. Next is one unseen canto each of *Purgatorio* and *Paradiso*, 8 and 17, before these
-are [generated](#2-generation).
+**Now**: *Inferno* is generated, read in full and corrected; with *Purg.* 8 and 14 and *Par.* 11 and 17, 38 tables are
+done. Its [sample](#inferno) is 98% right. The [trial](#purgatorio-and-paradiso) of *Purgatorio* and *Paradiso* is over 80%, so
+the other 31 cantos of *Purgatorio* are generated next, then those of *Paradiso*.
 
 ## Starting
 
 ```bash
 git switch coref                 # never work on this layer in main
 uv sync
-make -C coref check              # 36 cantos, 0 errors, 211 rows to read, all looked at
+make -C coref check              # 38 cantos, 0 errors, 220 rows to read, all looked at
 uv run pytest -q tests/test_coref_*.py
 ls tmp/coref/answers/*/          # what the maintainer has run so far (not in Git)
 ```
@@ -69,8 +69,8 @@ b124e59  main, published
 |---|---|
 | Rules, questions, format, checks | done |
 | *Inferno* | filled, read in full and corrected by hand; 98% right in the sample |
-| *Purg.* 14, *Par.* 11 | filled and corrected by hand |
-| The other 64 cantos | open |
+| *Purg.* 8 and 14, *Par.* 11 and 17 | filled, read in full and corrected by hand |
+| The other 62 cantos | open |
 | Answers of *Inf.* 1, 5, 10, 13 | in `tmp/coref/answers/inferno/`; only needed for `ask.py --score`, which compares 1 and 5 with the key |
 
 Known so far:
@@ -217,6 +217,16 @@ The commentaries were opened again only for the doubtful ones. The four, now cor
 | 21:102 *gliel'* | the *raffi* | the *groppone* |
 | 23:26 *imagine* | Dante | no figure, no row |
 | 23:76 *un*, and *me* in 79 | Catalano | one of the two; no source says which |
+
+### Purgatorio and Paradiso
+
+One canto of each that had not been seen, after what the pilot corrected, read in full beside Oelsner; Serravalle where he
+leaves a doubt. Both are over 80%, so both canticles are generated and corrected.
+
+| Canto | Rows | Right before correction | What went wrong |
+|---|--:|--:|---|
+| *Purg.* 8 | 183 | 84% | one speaker, Nino, taken for Currado, whom he calls; what follows from it |
+| *Par.* 17 | 120 | 85% | Cacciaguida taken for Beatrice where he is a *piota* or a *luce* |
 
 ## 3. Check and correction
 

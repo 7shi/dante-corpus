@@ -48,6 +48,28 @@ What was changed by hand after drafting, by pattern. Sources are in `../dante-la
 
 *Corrègger* (11:138) is the reproof, as in Serravalle and Oelsner. Oelsner notes another reading, *coreggier*, the Dominican.
 
+## *Purgatorio* 8
+
+| Pattern | Places | Basis |
+|---|---|---|
+| **One of two** taken for the other | 8:67–81 the speaker is Nino, who calls Currado, and not Currado: with 8:82 *dicea* 5 positions from one answer; 8:94 *il*, 8:95 *Vedi*, 8:96 *guardasse* Virgilio and not Dante or Sordello; 8:79 *le* the widow, not Giovanna | Oelsner 47–84 note, 67–81, 94–96 |
+| **Two of one name** | 8:119 *l'antico* Currado I, the grandfather of the speaker | Oelsner 65, 109–139 note |
+| **Nearest noun** instead of the one meant | 8:5 *ode* the *peregrin*, 8:30 *traean* the angels, 8:132 *va*, *dispregia* the *gente* | Oelsner 5, 28–30, 130–132 |
+| **A name for what has none** | 8:72 *'nnocenti*, 8:89 *facelle* (not Orion, but the three theological virtues), 8:102 *bestia*, 8:55 *salutar* | Oelsner's argument, 72, 102 |
+| **Impersonal** | 8:12 *calme* | the verse |
+| **Left out** | 8:73 *madre* Beatrice d'Este; 8:100 *striscia*, 8:107 *serpente*, 8:104 *astor*, 8:107 *angeli* | Oelsner 47–84 note |
+
+Serravalle has Dante speaking in 8:94 (*Dum ego loquebar*).
+
+## *Paradiso* 17
+
+| Pattern | Places | Basis |
+|---|---|---|
+| **A soul described, not named** | 17:13 *piota*, 17:121 *luce* Cacciaguida and not Beatrice, so 17:13–27 is said to him and 17:124–142 by him; 17:5 *lampa*, 17:28 *luce*, 17:121 *tesoro* | Oelsner's argument; Serravalle 17:121 |
+| **Dante for someone else, or anyone** | 17:50 *chi* Bonifacio VIII; 17:52 *la parte offensa*, 17:93 *quei*, 17:108 *chi* no one in particular; 17:12 *l'uom* anyone, not Cacciaguida | Oelsner's argument, 12, 93, 108; Serravalle 17:51–52 |
+| **Nearest noun** instead of the one meant | 17:54 *la* the *vendetta*, 17:66 *ella* the *compagnia*, 17:122 *lì* the heaven of Mars and not Purgatory | Oelsner 52–54, 66; Serravalle 17:122 |
+| **A name for what has none** | 17:3 *figli*, 17:130 *voce* | the verse |
+
 ## *Inferno* 18
 
 | Pattern | Places | Basis |

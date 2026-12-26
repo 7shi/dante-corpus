@@ -6,7 +6,7 @@ were ([entity](../docs/history/entity/README.md), [skel](../docs/history/skel/RE
 until it is generated and checked for all 100 cantos. How it fits with the other layers is settled after that.
 
 **Status (2026-12-27)**: the generator, the format and the checks work. All of *Inferno*,
-*Purgatorio* 14 and *Paradiso* 11 are filled, read in full and corrected. What comes
+*Purgatorio* 8 and 14 and *Paradiso* 11 and 17 are filled, read in full and corrected. What comes
 next, and how to start, is in [`PLAN.md`](PLAN.md).
 
 ```bash
