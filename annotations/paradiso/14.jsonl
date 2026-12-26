@@ -614,7 +614,7 @@
 {"line":89,"token":7,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[89,8]},"np":[{"start":7,"end":7,"order":4}],"entities":[{"end":[89,7],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":89,"token":8,"word":"feci","lemma":"fare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[89,9]},{"role":"obl:con","target":[88,4]},{"role":"obl:a","target":[89,7]}]}
 {"line":89,"token":9,"word":"olocausto","lemma":"olocausto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[89,8]},"np":[{"start":9,"end":9,"order":5}]}
-{"line":90,"token":1,"word":"qual","lemma":"quale","pos":"adjective","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[90,2]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":90,"token":1,"word":"qual","lemma":"quale","pos":"pronoun","gender":"f.","number":"sg.","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[90,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":90,"token":2,"word":"conveniesi","lemma":"convenire+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","case":["reflexive"],"dep":{"rel":"acl:relcl","head":[89,9]},"np":[{"start":2,"end":2,"order":2,"text":"+si"}],"predicate":[{"role":"subj","target":[90,1]},{"role":"obl:a","target":[90,5]}]}
 {"line":90,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[90,5]}}
 {"line":90,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[90,5]}}
@@ -821,7 +821,7 @@
 {"line":119,"token":5,"word":"dolce","lemma":"dolce","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[119,6]}}
 {"line":119,"token":6,"word":"tintinno","lemma":"tintinno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[119,4]},"np":[{"start":5,"end":6,"order":2},{"start":6,"end":6,"order":3}]}
 {"line":120,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[120,2]}}
-{"line":120,"token":2,"word":"tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope, RELCL_HEAD","dep":{"rel":"obl","head":[119,4]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":120,"token":2,"word":"tal","lemma":"tale","pos":"pronoun","gender":"m.","number":"sg.","note":"apocope, RELCL_HEAD","case":["ablative"],"dep":{"rel":"obl","head":[119,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":120,"token":3,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[120,4]}}
 {"line":120,"token":4,"word":"cui","lemma":"cui","pos":"relative pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl:agent","head":[120,9]}}
 {"line":120,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[120,6]}}

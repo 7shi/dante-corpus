@@ -695,7 +695,7 @@
 {"line":97,"token":3,"word":"giudicar","lemma":"giudicare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[97,6]}]}
 {"line":97,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[97,6]}}
 {"line":97,"token":5,"word":"quei","lemma":"quello","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[97,6]}}
-{"line":97,"token":6,"word":"cotali","lemma":"cotale","pos":"adjective","gender":"m.","number":"pl.","note":"RELCL_HEAD","dep":{"rel":"obl","head":[97,3]},"np":[{"start":5,"end":6,"order":0}]}
+{"line":97,"token":6,"word":"cotali","lemma":"cotale","pos":"pronoun","gender":"m.","number":"pl.","note":"RELCL_HEAD","case":["ablative"],"dep":{"rel":"obl","head":[97,3]},"np":[{"start":5,"end":6,"order":0}]}
 {"line":98,"token":1,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[98,3]}}
 {"line":98,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[98,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":98,"token":3,"word":"accusai","lemma":"accusare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[97,6]},"predicate":[{"role":"subj","target":[98,2]},{"role":"obj","target":[98,1]},{"role":"obl:di","target":[98,5]}]}

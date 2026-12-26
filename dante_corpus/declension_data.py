@@ -51,6 +51,8 @@ CLOSED = {
     ("pronoun", "cui"): "cs cui|cu'; cp cui|cu'",
     ("pronoun", "onde"): "cs onde ond'; cp onde ond'",
     ("pronoun", "quale"): "cs quale qual; cp quali qua'|quai",
+    ("pronoun", "tale"): "cs tale tal; cp tali tai",
+    ("pronoun", "cotale"): "cs cotale cotal; cp cotali cotai",
     ("pronoun", "quanto"): _regular("quant"),
     ("pronoun", "chiunque"): "cs chiunque",
     ("pronoun", "qualunque"): "cs qualunque",

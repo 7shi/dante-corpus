@@ -333,7 +333,7 @@
 {"line":49,"token":3,"word":"Maestro","lemma":"maestro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[50,4]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":49,"token":4,"word":"tra","lemma":"tra","pos":"preposition","dep":{"rel":"case","head":[49,6]}}
 {"line":49,"token":5,"word":"questi","lemma":"questo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[49,6]}}
-{"line":49,"token":6,"word":"cotali","lemma":"cotale","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[50,4]},"np":[{"start":5,"end":6,"order":2}]}
+{"line":49,"token":6,"word":"cotali","lemma":"cotale","pos":"pronoun","gender":"m.","number":"pl.","case":["ablative"],"dep":{"rel":"obl","head":[50,4]},"np":[{"start":5,"end":6,"order":2}]}
 {"line":50,"token":1,"word":"dovre'","lemma":"dovere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"conditional","note":"apocope","dep":{"rel":"aux","head":[50,4]}}
 {"line":50,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[50,4]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":50,"token":3,"word":"ben","lemma":"bene","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[50,4]}}

@@ -843,7 +843,7 @@
 {"line":120,"token":2,"word":"quanto","lemma":"quanto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[119,6]},"np":[{"start":1,"end":8,"order":0},{"start":1,"end":5,"order":1},{"start":1,"end":2,"order":2}]}
 {"line":120,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[120,5]}}
 {"line":120,"token":4,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[120,5]}}
-{"line":120,"token":5,"word":"quale","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[120,2]},"np":[{"start":4,"end":8,"order":3},{"start":4,"end":5,"order":4}]}
+{"line":120,"token":5,"word":"quale","lemma":"quale","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"conj","head":[120,2]},"np":[{"start":4,"end":8,"order":3},{"start":4,"end":5,"order":4}]}
 {"line":120,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[120,8]}}
 {"line":120,"token":7,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[120,8]}}
 {"line":120,"token":8,"word":"allegrezza","lemma":"allegrezza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[120,2]},"np":[{"start":7,"end":8,"order":5}]}
@@ -1005,7 +1005,7 @@
 {"line":142,"token":5,"word":"foro","lemma":"foro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[142,3]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":142,"token":6,"word":"divino","lemma":"divino","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[142,5]}}
 {"line":143,"token":1,"word":"allora","lemma":"allora","pos":"adverb","dep":{"rel":"advmod","head":[142,3]}}
-{"line":143,"token":2,"word":"tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope, RELCL_HEAD","dep":{"rel":"nsubj","head":[142,3]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":143,"token":2,"word":"tal","lemma":"tale","pos":"pronoun","gender":"m.","number":"sg.","note":"apocope, RELCL_HEAD","case":["nominative"],"dep":{"rel":"nsubj","head":[142,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":143,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[144,2]}}
 {"line":143,"token":4,"word":"palese","lemma":"palese","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[144,2]},"np":[{"start":4,"end":6,"order":1},{"start":4,"end":4,"order":2}]}
 {"line":143,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[143,6]}}

@@ -22,7 +22,7 @@
 {"line":3,"token":5,"word":"ne","lemma":"ne","pos":"pronoun","case":["ablative"],"dep":{"rel":"obl","head":[3,7]}}
 {"line":3,"token":6,"word":"sarebbe","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"conditional","dep":{"rel":"cop","head":[3,7]},"predicate":[{"role":"subj","target":[3,4]},{"role":"attr","target":[3,7]},{"role":"obl","target":[3,5]}]}
 {"line":3,"token":7,"word":"schiva","lemma":"schivo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advcl","head":[3,1]}}
-{"line":4,"token":1,"word":"Qual","lemma":"quale","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":4,"token":1,"word":"Qual","lemma":"quale","pos":"pronoun","gender":"f.","number":"sg.","case":["nominative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":4,"token":2,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"cop","head":[4,1]},"predicate":[{"role":"subj","target":[4,4]},{"role":"attr","target":[4,1]}]}
 {"line":4,"token":3,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[4,4]}}
 {"line":4,"token":4,"word":"ruina","lemma":"rovina","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[4,1]},"np":[{"start":3,"end":4,"order":1}]}
@@ -642,7 +642,7 @@
 {"line":87,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[87,7]}}
 {"line":87,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[87,7]}}
 {"line":87,"token":7,"word":"diletto","lemma":"diletto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[87,1]},"np":[{"start":7,"end":7,"order":3}]}
-{"line":88,"token":1,"word":"Tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[88,3]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
+{"line":88,"token":1,"word":"Tal","lemma":"tale","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[88,3]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":88,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[88,3]}}
 {"line":88,"token":3,"word":"partì","lemma":"partire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[88,1]}]}
 {"line":88,"token":4,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"mark","head":[88,5]}}

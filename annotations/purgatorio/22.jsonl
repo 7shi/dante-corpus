@@ -108,7 +108,7 @@
 {"line":16,"token":3,"word":"inverso","lemma":"inverso","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[16,4]}}
 {"line":16,"token":4,"word":"te","lemma":"te","pos":"pronoun","number":"sg.","person":"2","case":["ablative"],"dep":{"rel":"obl","head":[16,6]},"np":[{"start":4,"end":4,"order":3}]}
 {"line":16,"token":5,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[16,6]},"predicate":[{"role":"subj","target":[16,2]},{"role":"attr","target":[16,6]},{"role":"obl:da","target":[13,4]},{"role":"obl:in","target":[16,4]}]}
-{"line":16,"token":6,"word":"quale","lemma":"quale","pos":"adjective","number":"sg.","note":"RELCL_HEAD","dep":{"rel":"advcl","head":[11,6]}}
+{"line":16,"token":6,"word":"quale","lemma":"quale","pos":"pronoun","number":"sg.","note":"RELCL_HEAD","case":["nominative"],"dep":{"rel":"advcl","head":[11,6]}}
 {"line":17,"token":1,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[17,2]}}
 {"line":17,"token":2,"word":"strinse","lemma":"stringere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[16,6]},"predicate":[{"role":"subj","target":[16,6]},{"role":"obl:di","target":[17,7]}]}
 {"line":17,"token":3,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[17,2]}}

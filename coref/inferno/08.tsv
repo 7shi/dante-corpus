@@ -201,6 +201,7 @@ addressee:8:104	Non	104.1
 104.4:subj	temer	addressee:8:104	
 105.2	ci	speaker:8:104 addressee:8:104	
 105.5	alcun	(anyone)	
+105.7	tal	(self)	Dio
 105.8	n'	speaker:8:104 addressee:8:104	
 106.2	qui	(self)	
 106.3	m'	speaker:8:104	
@@ -244,4 +245,5 @@ addressee:8:121	Tu	121.3
 127.3:subj	vedestù	addressee:8:121	
 128.4	qua	(self)	
 128.6	lei	125.8	
-130.4	lui	(self)	
+130.1	tal	(self)	
+130.4	lui	130.1	

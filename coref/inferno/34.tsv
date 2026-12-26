@@ -45,6 +45,7 @@ addressee:34:20B	ed	addressee:34:20A
 26.1:subj	pensa	23.3	
 26.4	te	23.3	
 26.6:subj	hai	26.1:subj	
+27.1	qual	27.2	
 27.2	io	narrator	
 27.5	uno	(clause)	
 27.8	altro	(clause)	
@@ -60,6 +61,7 @@ addressee:34:20B	ed	addressee:34:20A
 38.2	io	narrator	
 39.5	quella	one:38.5	
 42.2	sé	40.4	
+44.7	quali	(self)	
 45.3	là	(self)	
 47.3:subj	convenia	(clause)	
 47.6	uccello	(self)	Lucifero
@@ -114,6 +116,7 @@ addressee:34:84	conviensi	addressee:34:82
 90.2:0	vidili	89.1	
 91.3	io	narrator	
 92.4	il	(clause)	
+93.1	qual	93.4	
 93.6	io	narrator	
 speaker:34:94A	Lèvati	94.5	
 addressee:34:94A	Lèvati	narrator	

@@ -874,7 +874,7 @@
 {"line":125,"token":1,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[125,3]}}
 {"line":125,"token":2,"word":"onde","lemma":"onde","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[125,3]}}
 {"line":125,"token":3,"word":"vegnon","lemma":"venire","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[124,5]},"predicate":[{"role":"subj","target":[125,4]},{"role":"obl","target":[125,2]},{"role":"obl:a","target":[125,7]}]}
-{"line":125,"token":4,"word":"tali","lemma":"tale","pos":"adjective","number":"pl.","dep":{"rel":"nsubj","head":[125,3]},"np":[{"start":4,"end":4,"order":0}]}
+{"line":125,"token":4,"word":"tali","lemma":"tale","pos":"pronoun","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[125,3]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":125,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[125,7]}}
 {"line":125,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[125,7]}}
 {"line":125,"token":7,"word":"scrittura","lemma":"scrittura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[125,3]},"np":[{"start":6,"end":7,"order":1},{"start":7,"end":7,"order":2}]}

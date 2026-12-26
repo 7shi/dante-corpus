@@ -726,7 +726,7 @@
 {"line":104,"token":4,"word":"quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"advmod","head":[104,6]}}
 {"line":104,"token":5,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[104,6]}}
 {"line":104,"token":6,"word":"ricoglie","lemma":"ricogliere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[103,4]},"predicate":[{"role":"subj","target":[105,1]}]}
-{"line":105,"token":1,"word":"qual","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[105,6]},"checkpoint":true}
+{"line":105,"token":1,"word":"qual","lemma":"quale","pos":"pronoun","gender":"m.","number":"sg.","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[105,6]},"checkpoint":true}
 {"line":105,"token":2,"word":"verso","lemma":"verso","pos":"preposition","dep":{"rel":"case","head":[105,3]}}
 {"line":105,"token":3,"word":"Acheronte","lemma":"Acheronte","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[105,6]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[105,3],"type":"proper","category":"PLACE","canonical":"Acheronte","order":0}]}
 {"line":105,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[105,6]}}

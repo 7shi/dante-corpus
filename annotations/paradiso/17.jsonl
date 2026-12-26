@@ -871,7 +871,7 @@
 {"line":122,"token":6,"word":"fé","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[121,2]},{"role":"attr","target":[122,8]},{"role":"obl","target":[123,1]}]}
 {"line":122,"token":7,"word":"prima","lemma":"prima","pos":"adverb","dep":{"rel":"advmod","head":[122,6]}}
 {"line":122,"token":8,"word":"corusca","lemma":"corusco","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[122,6]}}
-{"line":123,"token":1,"word":"quale","lemma":"quale","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[122,6]}}
+{"line":123,"token":1,"word":"quale","lemma":"quale","pos":"pronoun","gender":"f.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[122,6]}}
 {"line":123,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[123,3]}}
 {"line":123,"token":3,"word":"raggio","lemma":"raggio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[123,6]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":123,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[123,5]}}

@@ -92,7 +92,8 @@ Read as the majority or the notes have it, though others read differently:
 | 25:140 Buoso | as `entity` has it, without a family | Buoso degli Abati, Buoso Donati |
 | 30:79 *una* | Guido da Romena | not said by Carlyle or Oelsner |
 
-*Tal* at 8:130, 9:8, 12:88, 28:86 and 29:117 stands for a person, but the grammar has it as an adjective, so it has no row.
-The same holds for *tale* and *quale* wherever they stand alone, in nearly 50 places of the poem.
+*Tale* and *cotale* that stand for a person, and *quale* that stands alone, are pronouns in the grammar since
+[pattern 63](../docs/history/morph/CORRECTIONS.md), so each has a row: 19 were added to the finished tables. In *qual è
+quella ruina* and *qual se' tu* the row of *qual* points to the subject.
 
-Mistakes of the grammar found on the way: [patterns 59 to 62](../docs/history/morph/CORRECTIONS.md).
+Mistakes of the grammar found on the way: [patterns 59 to 63](../docs/history/morph/CORRECTIONS.md).

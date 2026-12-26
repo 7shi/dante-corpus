@@ -268,7 +268,7 @@
 {"line":39,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[39,5]}}
 {"line":39,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[39,3]}}
 {"line":39,"token":3,"word":"questi","lemma":"questo","pos":"pronoun","gender":"m.","number":"pl.","case":["ablative"],"dep":{"rel":"nmod","head":[39,4]},"np":[{"start":3,"end":4,"order":0},{"start":3,"end":3,"order":1}]}
-{"line":39,"token":4,"word":"cotai","lemma":"cotale","pos":"adjective","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"obl","head":[39,5]},"np":[{"start":4,"end":4,"order":2}]}
+{"line":39,"token":4,"word":"cotai","lemma":"cotale","pos":"pronoun","gender":"m.","number":"pl.","note":"archaic","case":["genitive"],"dep":{"rel":"obl","head":[39,5]},"np":[{"start":4,"end":4,"order":2}]}
 {"line":39,"token":5,"word":"son","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[33,4]},"predicate":[{"role":"subj","target":[39,6]},{"role":"obl","target":[39,4]}]}
 {"line":39,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[39,5]},"np":[{"start":6,"end":7,"order":3},{"start":6,"end":6,"order":4}]}
 {"line":39,"token":7,"word":"medesmo","lemma":"medesimo","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[39,6]}}

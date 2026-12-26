@@ -202,8 +202,8 @@ All together 85.2%, 768 of 5,189 positions wrong. What went wrong is listed by p
 
 - About 60 positions, mostly nouns that point to a figure, were not asked about (*fiera*, *scorta*, *anima*). They have
   to be looked for while reading.
-- *Tal*, *tale* and *quale* that stand for a person are adjectives in the grammar, like all others that stand alone
-  (nearly 50), and can have no row. Whether they become pronouns is decided before the [integration](#4-integration).
+- *Tale* and *cotale* that stand for a person, and *quale* that stands alone, were adjectives in the grammar and had no
+  row. They are pronouns now ([pattern 63](../docs/history/morph/CORRECTIONS.md)), so the cantos to come are asked about them.
 
 Sample of all 34 cantos after correction: 196 of 200 positions right, 98%; the true share is between about 95 and 99%.
 Wrong were 3 of 66 answered by a question and 1 of 113 settled by a rule, none of 21 that introduce or name a figure. The

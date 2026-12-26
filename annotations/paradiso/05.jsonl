@@ -202,7 +202,7 @@
 {"line":29,"token":4,"word":"questo","lemma":"questo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[29,5]}}
 {"line":29,"token":5,"word":"tesoro","lemma":"tesoro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[29,2]},"np":[{"start":4,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
 {"line":30,"token":1,"word":"tal","lemma":"tale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[29,5]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":30,"token":2,"word":"quale","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[30,4]}}
+{"line":30,"token":2,"word":"quale","lemma":"quale","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[30,4]}}
 {"line":30,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[30,4]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":30,"token":4,"word":"dico","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[29,5]},"predicate":[{"role":"subj","target":[30,3]},{"role":"obj","target":[30,2]}]}
 {"line":30,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[30,6]}}

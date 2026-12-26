@@ -620,7 +620,7 @@
 {"line":86,"token":7,"word":"fue","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"acl:relcl","head":[85,6]},"predicate":[{"role":"subj","target":[86,4]}]}
 {"line":87,"token":1,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[87,2]}}
 {"line":87,"token":2,"word":"fia","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[86,7]},"predicate":[{"role":"subj","target":[86,4]}]}
-{"line":87,"token":3,"word":"qual","lemma":"quale","pos":"adjective","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[87,4]},"np":[{"start":3,"end":3,"order":0}]}
+{"line":87,"token":3,"word":"qual","lemma":"quale","pos":"pronoun","number":"sg.","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[87,4]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":87,"token":4,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[86,7]},"predicate":[{"role":"subj","target":[87,3]},{"role":"obl:in","target":[87,8]}]}
 {"line":87,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[87,8]}}
 {"line":87,"token":6,"word":"quelle","lemma":"quello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[87,8]}}

@@ -611,7 +611,7 @@
 {"line":89,"token":3,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[89,5]}}
 {"line":89,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[89,5]}}
 {"line":89,"token":5,"word":"faccia","lemma":"faccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[88,5]},"np":[{"start":4,"end":5,"order":0}]}
-{"line":89,"token":6,"word":"quale","lemma":"quale","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[90,1]}}
+{"line":89,"token":6,"word":"quale","lemma":"quale","pos":"pronoun","gender":"f.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[90,1]}}
 {"line":90,"token":1,"word":"par","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[89,5]},"predicate":[{"role":"subj","target":[90,4]},{"role":"obj","target":[89,6]}],"checkpoint":true}
 {"line":90,"token":2,"word":"tremolando","lemma":"tremolare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[90,1]}}
 {"line":90,"token":3,"word":"mattutina","lemma":"mattutino","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[90,4]},"entities":[{"end":[90,4],"type":"periphrasis","category":"ASTRONOMY","canonical":"Venere","order":0}]}

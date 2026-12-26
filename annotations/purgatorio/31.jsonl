@@ -618,7 +618,7 @@
 {"line":89,"token":3,"word":"caddi","lemma":"cadere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[88,6]},"predicate":[{"role":"subj","target":[89,2]}]}
 {"line":89,"token":4,"word":"vinto","lemma":"vinto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[89,3]}}
 {"line":89,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[90,1]}}
-{"line":89,"token":6,"word":"quale","lemma":"quale","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[89,8]},"np":[{"start":6,"end":6,"order":1}]}
+{"line":89,"token":6,"word":"quale","lemma":"quale","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[89,8]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":89,"token":7,"word":"allora","lemma":"allora","pos":"adverb","dep":{"rel":"advmod","head":[89,8]}}
 {"line":89,"token":8,"word":"femmi","lemma":"fare+mi","pos":"verb+pronoun","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"enclitic","case":["reflexive"],"dep":{"rel":"advcl","head":[90,1]},"np":[{"start":8,"end":8,"order":2,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[89,6]}]}
 {"line":90,"token":1,"word":"salsi","lemma":"sapere+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"enclitic","case":["reflexive"],"dep":{"rel":"conj","head":[88,6]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[90,2]}]}
@@ -992,7 +992,7 @@
 {"line":143,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[143,3]}}
 {"line":143,"token":3,"word":"render","lemma":"rendere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[143,1]},"predicate":[{"role":"obj","target":[143,4]},{"role":"ccomp","target":[143,7]}]}
 {"line":143,"token":4,"word":"te","lemma":"te","pos":"pronoun","number":"sg.","person":"2","case":["accusative"],"dep":{"rel":"obj","head":[143,3]},"np":[{"start":4,"end":4,"order":0}]}
-{"line":143,"token":5,"word":"qual","lemma":"quale","pos":"adjective","number":"sg.","note":"apocope","dep":{"rel":"xcomp","head":[143,7]}}
+{"line":143,"token":5,"word":"qual","lemma":"quale","pos":"pronoun","number":"sg.","note":"apocope","case":["nominative"],"dep":{"rel":"xcomp","head":[143,7]}}
 {"line":143,"token":6,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[143,7]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":143,"token":7,"word":"paresti","lemma":"parere","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[143,3]},"predicate":[{"role":"subj","target":[143,6]},{"role":"attr","target":[143,5]}]}
 {"line":144,"token":1,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[144,7]}}

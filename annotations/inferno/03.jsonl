@@ -508,7 +508,7 @@
 {"line":73,"token":1,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[73,3]}}
 {"line":73,"token":2,"word":"i'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[73,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":73,"token":3,"word":"sappia","lemma":"sapere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[72,8]},"predicate":[{"role":"subj","target":[73,2]},{"role":"ccomp","target":[73,5]}]}
-{"line":73,"token":4,"word":"quali","lemma":"quale","pos":"adjective","number":"pl.","dep":{"rel":"nsubj","head":[73,5]},"np":[{"start":4,"end":4,"order":1}]}
+{"line":73,"token":4,"word":"quali","lemma":"quale","pos":"pronoun","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[73,5]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":73,"token":5,"word":"sono","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[73,3]},"predicate":[{"role":"subj","target":[73,4]}]}
 {"line":73,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[74,2]}}
 {"line":73,"token":7,"word":"qual","lemma":"quale","pos":"adjective","number":"sg.","note":"apocope","dep":{"rel":"det","head":[73,8]}}
