@@ -469,7 +469,7 @@
 {"line":63,"token":7,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[63,8]}}
 {"line":63,"token":8,"word":"pria","lemma":"prima","pos":"adverb","note":"apocope","dep":{"rel":"nmod","head":[63,6]},"np":[{"start":8,"end":8,"order":1}]}
 {"line":64,"token":1,"word":"Parlando","lemma":"parlare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[64,2]},"predicate":[{"role":"","target":[0,0]}],"checkpoint":true}
-{"line":64,"token":2,"word":"andava","lemma":"andare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":64,"token":2,"word":"andava","lemma":"andare","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":64,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[64,5]}}
 {"line":64,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[64,5]}}
 {"line":64,"token":5,"word":"parer","lemma":"parere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[64,2]},"predicate":[{"role":"attr","target":[64,6]}]}

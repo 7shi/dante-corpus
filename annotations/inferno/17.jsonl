@@ -120,12 +120,12 @@
 {"line":16,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[16,6]}}
 {"line":16,"token":6,"word":"sovraposte","lemma":"sovrapposto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[16,4]}}
 {"line":17,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[17,2]},"checkpoint":true}
-{"line":17,"token":2,"word":"fer","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[17,4]},{"role":"obl:con","target":[16,3]}]}
+{"line":17,"token":2,"word":"fer","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[17,5]},{"role":"obj","target":[17,4]},{"role":"obl:con","target":[16,3]}]}
 {"line":17,"token":3,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[17,2]}}
-{"line":17,"token":4,"word":"drappi","lemma":"drappo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[17,2]},"np":[{"start":4,"end":7,"order":0},{"start":4,"end":5,"order":1},{"start":4,"end":4,"order":2}]}
-{"line":17,"token":5,"word":"Tartari","lemma":"tartaro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[17,4]},"entities":[{"end":[17,5],"type":"demonym","category":"GROUP","canonical":"Tartari","order":0}]}
+{"line":17,"token":4,"word":"drappi","lemma":"drappo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[17,2]},"np":[{"start":4,"end":4,"order":0}]}
+{"line":17,"token":5,"word":"Tartari","lemma":"tartaro","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[17,2]},"np":[{"start":5,"end":7,"order":1},{"start":5,"end":5,"order":2}],"entities":[{"end":[17,5],"type":"demonym","category":"GROUP","canonical":"Tartari","order":0}]}
 {"line":17,"token":6,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[17,7]}}
-{"line":17,"token":7,"word":"Turchi","lemma":"turco","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[17,5]},"np":[{"start":7,"end":7,"order":3}],"entities":[{"end":[17,7],"type":"demonym","category":"GROUP","canonical":"Turchi","order":1}]}
+{"line":17,"token":7,"word":"Turchi","lemma":"turco","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[17,5]},"np":[{"start":7,"end":7,"order":3}],"entities":[{"end":[17,7],"type":"demonym","category":"GROUP","canonical":"Turchi","order":1}]}
 {"line":18,"token":1,"word":"né","lemma":"né","pos":"conjunction","dep":{"rel":"cc","head":[18,7]},"checkpoint":true}
 {"line":18,"token":2,"word":"fuor","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"aux:pass","head":[18,7]}}
 {"line":18,"token":3,"word":"tai","lemma":"tale","pos":"adjective","gender":"f.","number":"pl.","note":"apocope","dep":{"rel":"det","head":[18,4]}}

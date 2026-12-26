@@ -782,10 +782,10 @@
 {"line":110,"token":5,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["dative"],"dep":{"rel":"iobj","head":[110,7]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":110,"token":6,"word":"avea","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[110,7]}}
 {"line":110,"token":7,"word":"comandato","lemma":"comandare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","note":"past participle","dep":{"rel":"advcl","head":[111,1]},"predicate":[{"role":"subj","target":[110,4]},{"role":"iobj","target":[110,5]}]}
-{"line":111,"token":1,"word":"porsila","lemma":"porre+si+la","pos":"verb+pronoun+pronoun","mood":"infinitive","note":"contraction","case":["dative","accusative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+si"},{"start":1,"end":1,"order":1,"text":"+la"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[111,1]},{"role":"obj","target":[111,4]},{"role":"iobj","target":[111,1]},{"role":"obl:a","target":[111,3]}]}
+{"line":111,"token":1,"word":"porsila","lemma":"porgere+la","pos":"verb+pronoun","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"contraction","case":["accusative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+la"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[111,1]},{"role":"attr","target":[111,4]},{"role":"obl:a","target":[111,3]}]}
 {"line":111,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[111,3]}}
-{"line":111,"token":3,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[111,1]},"np":[{"start":3,"end":3,"order":2}]}
-{"line":111,"token":4,"word":"aggroppata","lemma":"aggroppato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[111,1]}}
+{"line":111,"token":3,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[111,1]},"np":[{"start":3,"end":3,"order":1}]}
+{"line":111,"token":4,"word":"aggroppata","lemma":"aggroppato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[111,1]}}
 {"line":111,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[111,6]}}
 {"line":111,"token":6,"word":"ravvolta","lemma":"ravvolto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[111,4]}}
 {"line":112,"token":1,"word":"Ond'","lemma":"onde","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[112,4]},"checkpoint":true}

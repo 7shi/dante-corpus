@@ -882,7 +882,7 @@
 {"line":121,"token":3,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[121,2]}]}
 {"line":121,"token":4,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[121,6]}}
 {"line":121,"token":5,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[121,6]}}
-{"line":121,"token":6,"word":"restai","lemma":"restare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[121,3]},"predicate":[{"role":"subj","target":[121,2]}]}
+{"line":121,"token":6,"word":"restai","lemma":"ristare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[121,3]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":122,"token":1,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[122,6]}}
 {"line":122,"token":2,"word":"tanta","lemma":"tanto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[122,3]}}
 {"line":122,"token":3,"word":"viltà","lemma":"viltà","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[122,6]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1}]}

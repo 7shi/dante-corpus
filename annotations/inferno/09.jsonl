@@ -764,11 +764,11 @@
 {"line":105,"token":4,"word":"parole","lemma":"parola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[105,1]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":105,"token":5,"word":"sante","lemma":"santo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[105,4]}}
 {"line":106,"token":1,"word":"Dentro","lemma":"dentro","pos":"adverb","dep":{"rel":"advmod","head":[106,3]},"checkpoint":true}
-{"line":106,"token":2,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[106,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":106,"token":3,"word":"'ntrammo","lemma":"entrare","pos":"verb","number":"pl.","person":"1","tense":"remote past","mood":"indicative","note":"elision","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[106,2]},{"role":"obl:senza","target":[106,6]}]}
+{"line":106,"token":2,"word":"li","lemma":"lì","pos":"adverb","dep":{"rel":"advmod","head":[106,3]}}
+{"line":106,"token":3,"word":"'ntrammo","lemma":"entrare","pos":"verb","number":"pl.","person":"1","tense":"remote past","mood":"indicative","note":"elision","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:senza","target":[106,6]}]}
 {"line":106,"token":4,"word":"sanz'","lemma":"senza","pos":"preposition","note":"elision","dep":{"rel":"case","head":[106,6]}}
 {"line":106,"token":5,"word":"alcuna","lemma":"alcuno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[106,6]}}
-{"line":106,"token":6,"word":"guerra","lemma":"guerra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[106,3]},"np":[{"start":5,"end":6,"order":1}]}
+{"line":106,"token":6,"word":"guerra","lemma":"guerra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[106,3]},"np":[{"start":5,"end":6,"order":0}]}
 {"line":107,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[109,8]}}
 {"line":107,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[109,8]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":107,"token":3,"word":"ch'","lemma":"che","pos":"relative pronoun","number":"sg.","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[107,4]}}
