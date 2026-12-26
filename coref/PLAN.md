@@ -55,8 +55,9 @@ b124e59  main, published
 ```
 
 - One pull request, made when the [conditions](#finished-when) are met. The branch is pushed only then.
-- Mistakes of the grammar found on the way are corrected in the branch, in commits apart from the tables. If
-  `main` needs one earlier, that commit is taken over.
+- Commits are divided by purpose. A correction of the grammar found on the way goes into one commit with the rows of the
+  tables that change because of it, apart from other work on the tables. If `main` needs one earlier, only its part
+  outside `coref/` is taken over.
 - If `main` moves on, it is merged into `coref`. After a change of `annotations/`, `make -C coref check` shows the rows
   that no longer fit.
 - `../dante-analyze` (branch `rearchitecture`) imports `dante_corpus.coref`. Its assembly runs only while this
