@@ -57,4 +57,42 @@ What was changed by hand after drafting, by pattern. Sources are in `../dante-la
 | **Nearest noun** instead of the one meant | 18:13 *quelli* the ditches here, 18:18 *i* the *scogli*, 18:31 *tutti* the *gente*, 18:73 *el* the *scoglio*, 18:90 *loro* the women of Lemnos, 18:99 *sé* the *valle*, 18:102 *quello* the *argine* | Carlyle 18:13–18, 73, 88–90, 99–102; Serravalle 18:102 |
 | **Whom words are for** | 18:42 Virgilio, 18:61 *sipa* no one in particular | Carlyle 18:42–45 |
 
-Mistakes of the grammar found on the way: [patterns 59 to 61](../docs/history/morph/CORRECTIONS.md).
+## *Inferno* 2–34
+
+The 29 cantos drafted together (all but 1, 5, 10, 13 and 18): 768 of 5,189 positions were wrong. Each canto was read in full
+beside the translation and notes of Carlyle and Oelsner. Serravalle was read only where these leave a doubt.
+Unless something else is given, the basis is Carlyle's translation of the lines named.
+
+| Pattern | Places | Basis |
+|---|---|---|
+| **One of two or more** taken for another, or left open | 25:35–151 the five thieves: Agnel, Buoso and Puccio come (35); Cianfa is the *serpente con sei piè* (50) and Francesco de' Cavalcanti the *serpentello* (83), who change with Agnel and Buoso. 28:64–99 Pier da Medicina; 29:73–139 and 30:31–37 Griffolino and Capocchio; 30:28 Gianni Schicchi, not Mirra; 32:41–58 the brothers Alberti; 32:106–124 Buoso da Duera names Bocca, and Bocca betrays him (112) | Carlyle and Oelsner, notes to 25, 28–30, 32 |
+| **The speaker or listener of a quote** | 9:16–25 Virgilio, not *l'altro* (11), which is what he said next; 17:81–93 Virgilio, not Dante or Gerione; 21:78 Malacoda; 22:110–113 Ciampolo, not Barbariccia; 23:7 no one in particular; 26:79–90 Virgilio to Ulisse and Diomede; 27:19–25 Virgilio is spoken to, not Dante; 30:7 no one in particular; 33:4–75 Ugolino speaks to Dante, not to the *dura terra* he calls to in 66 | the verse |
+| **A quote within a quote** | 2:99–107 Beatrice and Lucia, not Virgilio; 27:21; 32:116–118 | the verse |
+| ***'l maestro*** and its like | 30:131, 143 Virgilio, not Maestro Adamo; 15:12 the *maestro* who built the dikes; 31:85 whoever bound Efialte | the verse |
+| **A figure described, not named** | 7:15 *fiera* Pluto; 9:44 *regina* Proserpina; 12:17 *duca d'Atene* Teseo; 12:112 Azzo VIII, 12:119 Guido di Monforte; 15:112 Andrea de' Mozzi; 17:1, 23 *fiera* Gerione; 19:57 *bella donna* Chiesa, 19:96 *anima ria* and 34:61 *anima* Giuda Iscariota, 19:117 *ricco patre* Silvestro I; 22:32–136 Ciampolo; 23:121 *socero* the high priest Anna; 26:94 *figlio* Telemaco; 27:46, 50, 70; 28:135 *re giovane* Enrico; 30:77 *frate* Aghinolfo da Romena; 32:61 Mordret; 33:135 *ombra* Branca Doria; 34:115 *uom* Gesù Cristo | Carlyle and Oelsner, notes to these lines; Serravalle 22:48 |
+| **Dante or Virgilio by another word** | 7:61 *figliuol*, 4:46 *segnore*, 12:54 *scorta* | the verse |
+| **We and you** | 4:103–115 the five poets with the travellers, 22:97–99 the travellers; 23:79 *avrai* Dante alone; 31:102 *ne* and 27:55 *ne* the travellers | the verse |
+| **A name for what has none** | 6:80, 16:22, 19:50, 19:89 common nouns; 11:103 *Fisica* is the book, and nature and art follow (103, 110); 16:127–129 the *note* of the poem | the verse |
+| **Anyone** | 1st or 2nd person that means no one in particular, and *chi*, *qual*, *altri*: 11:8, 11:43, 15:19, 20:29, 25:18, 28:1, 31:53, 32:116 | the verse |
+| **Nothing, or a clause** | 15:86, 16:48, 20:64, 27:117, 32:2, 32:98 *El converrà* point to no figure | the verse |
+| **Nearest noun** instead of the one meant | 3:46–51 the *triste* souls and not the angels; 7:118–125 the people under the water; 20:10–15 the *gente*; 23:61 the *gente dipinta*; 25:111; 27:52 Cesena and not Forlì; 30:86 the *gente sconcia*, which goes eleven miles round; 31:74–75 the horn; 32:5 the *rime*, 32:48 the eyes | Carlyle 30:85 note |
+| **Places** | 17:37, 40 *stremo*, *rena*; 21:43 the pitch; 26:55 the flame and not the ditch; 29:57 *qui* and 32:15 *qui* the world of the living; 32:115 Antenora and not Caina; 33:120 Tolomea; 34:107–109 beyond the centre | Carlyle 29:57 note, 32:15 |
+| **Names in another form** | 22 *il Navarrese* Ciampolo, 29–30 *l'Aretino* Griffolino d'Arezzo, 28 Bertran de Born, 30 Sinone, 19 Bonifacio VIII | as elsewhere in the tables; the notes |
+| **Persons no question asked about** | the nouns above that had no row: 7:15, 7:61, 12:54, 12:100, 17:1, 22:13, 25:18, 25:59, 25:91, 30:25, 34:18, 34:108 and others | the verse |
+
+Read as the majority or the notes have it, though others read differently:
+
+| Place | Read as | Otherwise |
+|---|---|---|
+| 3:59 *colui che fece ... il gran rifiuto* | Celestino V ("probably", Oelsner) | other persons have been proposed |
+| 7:19 *chi stipa* | Dio | "who can crowd together all" (Oelsner), justice (Serravalle) |
+| 8:130, 9:8 *Tal* | the angel; Beatrice (Carlyle 9:8 note) | "such help" (Oelsner 9:8) |
+| 16:102 | Acquacheta | the monastery of San Benedetto |
+| 24:149 *ei* | the *vapor*, Moroello Malaspina | the weather itself |
+| 25:140 Buoso | as `entity` has it, without a family | Buoso degli Abati, Buoso Donati |
+| 30:79 *una* | Guido da Romena | not said by Carlyle or Oelsner |
+
+*Tal* at 8:130, 9:8, 12:88, 28:86 and 29:117 stands for a person, but the grammar has it as an adjective, so it has no row.
+The same holds for *tale* and *quale* wherever they stand alone, in nearly 50 places of the poem.
+
+Mistakes of the grammar found on the way: [patterns 59 to 62](../docs/history/morph/CORRECTIONS.md).

@@ -1,0 +1,152 @@
+coord	word	target	name
+1.7	mi	narrator	
+2.3	duca	(self)	Virgilio
+4.3:subj	fermò	2.3	
+5.4:0	nol	2.3	
+speaker:9:7	Pur	8.2	
+addressee:9:7	Pur	narrator	
+7.3	noi	speaker:9:7 addressee:9:7	
+8.2	el	2.3	
+speaker:9:8	se	8.2	
+addressee:9:8	se	narrator	
+8.5	Tal	(self)	Beatrice
+8.6	ne	speaker:9:8 addressee:9:8	
+8.7	s'	8.5	
+9.5	me	speaker:9:8	
+9.7	altri	80.5	
+9.8	qui	(self)	
+10.1	I'	narrator	
+10.6	ei	2.3	
+11.5	altro	(self)	
+13.7:0	dienne	7.3	
+14.2	io	narrator	
+15.7:subj	tenne	2.3	
+speaker:9:16	In	narrator	
+addressee:9:16	In	2.3	
+17.3	alcun	(self)	
+19.4	io	narrator	
+19.6	quei	2.3	
+speaker:9:19	Di	19.6	
+addressee:9:19	Di	20.2	
+20.2	mi	narrator	
+speaker:9:20	che	speaker:9:19	
+addressee:9:20	che	addressee:9:19	
+20.6	noi	speaker:9:20 (others)	
+21.4	alcun	(self)	
+21.7	io	speaker:9:20	
+22.2:subj	è	(clause)	
+22.6	qua	16.3	
+23.1:subj	congiurato	speaker:9:20	
+25.5	me	speaker:9:20	
+26.2	ella	23.4	
+26.3	mi	speaker:9:20	
+28.1	Quell'	27.6	
+30.2:subj	so	speaker:9:20	
+30.6	ti	addressee:9:20	
+30.7:subj	fa	addressee:9:20	
+33.4:subj	intrare	speaker:9:20 addressee:9:20	
+34.2	altro	(clause)	
+34.3:subj	disse	2.3	
+34.6	l'	(clause)	
+34.7:subj	ho	narrator	
+35.5	m'	narrator	
+43.2	quei	(self)	Virgilio
+43.7	meschine	45.6	
+44.3	regina	(self)	Proserpina
+speaker:9:45A	Guarda	43.2	
+addressee:9:45A	Guarda	45.2	
+45.1:subj	Guarda	addressee:9:45A	
+45.2	mi	narrator	
+speaker:9:45B	le	speaker:9:45A	
+addressee:9:45B	le	addressee:9:45A	
+46.1	Quest'	(self)	Megera
+47.1	quella	(self)	
+48.6:subj	tacque	43.2	
+49.4	si	45.6	
+49.6	ciascuna	49.4	
+51.2	i'	narrator	
+51.6	poeta	(self)	Virgilio
+speaker:9:52	Vegna	53.2	
+addressee:9:52	Vegna	speaker:9:52	
+52.4	'l	narrator	
+52.5:subj	farem	speaker:9:52	
+53.2	tutte	45.6	
+speaker:9:54	mal	53.2	
+addressee:9:54	mal	speaker:9:54	
+54.3:subj	vengiammo	speaker:9:54	
+speaker:9:55	Volgiti	51.6	
+addressee:9:55	Volgiti	narrator	
+55.1:subj	Volgiti	addressee:9:55	
+55.5:subj	tien	addressee:9:55	
+56.8	tu	addressee:9:55	
+56.9	'l	56.4	
+58.4	maestro	(self)	Virgilio
+58.6	elli	58.4	
+59.1	mi	narrator	
+60.7	mi	narrator	
+60.8:subj	chiudessi	58.6	
+61.2	voi	(self)	
+62.1:subj	mirate	61.2	
+73.3	mi	narrator	
+73.4:subj	sciolse	58.4	
+73.6:subj	disse	73.4:subj	
+speaker:9:73	Or	73.6:subj	
+addressee:9:73	Or	narrator	
+73.8:subj	drizza	addressee:9:73	
+78.6	ciascuna	76.3	
+79.2	io	narrator	
+80.5	un	(self)	
+82.3:subj	rimovea	80.5	
+84.6:subj	parea	82.3:subj	
+85.3:subj	accorsi	narrator	
+85.5	elli	80.5	
+86.2:subj	volsimi	narrator	
+86.4	maestro	(self)	Virgilio
+86.6	quei	86.4	
+87.2	i'	narrator	
+87.8	esso	80.5	
+88.3	mi	narrator	
+88.4:subj	parea	80.5	
+89.1:subj	Venne	80.5	
+90.1	l'	89.4	
+90.2:subj	aperse	89.1:subj	
+speaker:9:91	O	92.2	
+addressee:9:91	O	91.5	
+92.2	elli	80.5	
+speaker:9:93	ond'	92.2	
+addressee:9:93	ond'	91.5	
+93.5	voi	addressee:9:93	
+94.2:subj	recalcitrate	addressee:9:93	
+96.5	v'	addressee:9:93	
+98.5	vi	addressee:9:93	
+100.3:subj	rivolse	80.5	
+101.3:subj	fé	100.3:subj	
+101.6	noi	travellers	
+101.8:subj	fé	100.3:subj	
+103.2	quella	102.5	
+103.4	colui	(self)	
+103.6	li	102.2	
+104.2	noi	travellers	
+106.2	li	104.8	
+106.3:subj	'ntrammo	travellers	
+107.2	io	narrator	
+109.2	io	narrator	
+116.2:subj	facevan	115.3	
+116.3	quivi	110.7	
+119.4:subj	eran	118.4	
+123.3:subj	parean	122.7	
+124.2	io	narrator	
+speaker:9:124	Maestro	124.2	
+addressee:9:124	Maestro	124.3	
+124.3	Maestro	(self)	Virgilio
+124.4	quai	124.7	
+127.2	quelli	addressee:9:124	
+127.4	me	narrator	
+speaker:9:127	Qui	127.2	
+addressee:9:127	Qui	127.4	
+127.5	Qui	125.6	
+128.2	lor	127.8	
+129.4:subj	credi	addressee:9:127	
+130.2	qui	129.7	
+132.10:subj	vòlto	124.3	
+133.1:subj	passammo	travellers	

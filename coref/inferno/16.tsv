@@ -1,0 +1,172 @@
+coord	word	target	name
+1.2:subj	era	narrator	
+4.3	ombre	(self)	Guido Guerra; Tegghiaio Aldobrandi; Iacopo Rusticucci
+7.1:subj	Venian	4.3	
+7.3	noi	travellers	
+7.5	ciascuna	4.3	
+speaker:16:8	Sòstati	7.5	
+addressee:16:8	Sòstati	narrator	
+8.2	tu	addressee:16:8	
+8.8:subj	sembri	addressee:16:8	
+9.2	alcun	narrator	
+10.4:subj	vidi	narrator	
+12.2:0	men	narrator	
+12.6	i'	narrator	
+13.7	dottor	(self)	Virgilio
+14.5	me	narrator	
+speaker:16:14	Or	13.7	
+addressee:16:14	Or	narrator	
+14.8:subj	aspetta	addressee:16:14	
+speaker:16:15	a	13.7	
+addressee:16:15	a	narrator	
+15.3	costor	4.3	
+17.5	i'	speaker:16:15	
+18.5	te	addressee:16:15	
+18.8	lor	4.3	
+19.3	noi	travellers	
+19.5	ei	4.3	
+20.7	noi	travellers	
+20.9:subj	giunti	19.5	
+21.5	sé	19.5	
+21.8	trei	(self)	Guido Guerra; Tegghiaio Aldobrandi; Iacopo Rusticucci
+24.5	lor	22.4	
+24.6:subj	battuti	22.4	
+25.3	ciascuno	4.3	
+26.3	me	narrator	
+speaker:16:28	Se	(self)	Iacopo Rusticucci
+addressee:16:28	Se	narrator	
+29.4	noi	21.8	
+30.3	uno	speaker:16:28	
+speaker:16:30	e	30.3	
+addressee:16:30	e	narrator	
+32.2:0	dirne	21.8	
+32.3	chi	addressee:16:30	
+32.4	tu	addressee:16:30	
+34.1	Questi	(self)	Guido Guerra
+34.7	mi	speaker:16:30	
+34.8:subj	vedi	addressee:16:30	
+35.6:subj	vada	34.1	
+36.6	tu	addressee:16:30	
+40.2	altro	41.3	
+40.5	me	speaker:16:30	
+41.3	Aldobrandi	(self)	Tegghiaio Aldobrandi
+43.2	io	speaker:16:30	
+43.7	loro	4.3	
+45.6	altro	(anyone)	
+45.7	mi	speaker:16:30	
+46.2	i'	narrator	
+47.1:subj	gittato	narrator	
+47.5	lor	43.7	
+48.2:subj	credo	narrator	
+48.5	dottor	(self)	Virgilio
+48.6	l'	(clause)	
+49.3	io	narrator	
+51.3	loro	47.5	
+51.5	mi	narrator	
+52.2:subj	cominciai	narrator	
+speaker:16:52	Non	52.2:subj	
+addressee:16:52	Non	51.3	
+53.5	mi	speaker:16:52	
+55.5	segnor	(self)	Virgilio
+55.6	mi	speaker:16:52	
+56.5	i'	speaker:16:52	
+57.3	voi	addressee:16:52	
+58.4:subj	sono	speaker:16:52	
+59.4	voi	addressee:16:52	
+60.3:subj	ritrassi	speaker:16:52	
+60.5:subj	ascoltai	speaker:16:52	
+61.1:subj	Lascio	speaker:16:52	
+61.5:subj	vo	speaker:16:52	
+62.3	me	speaker:16:52	
+62.7	duca	(self)	Virgilio
+63.8	i'	speaker:16:52	
+speaker:16:64	Se	30.3	
+addressee:16:64	Se	narrator	
+65.5	quelli	speaker:16:66	
+speaker:16:66	e	speaker:16:64	
+addressee:16:66	e	addressee:16:64	
+66.7	te	addressee:16:66	
+67.4:subj	dì	addressee:16:66	
+68.4	città	(self)	Firenze
+68.7:subj	suole	67.1	
+71.2	noi	59.4	
+71.7	là	(self)	
+72.2	ne	71.2	
+speaker:16:73	La	narrator	
+addressee:16:73	La	68.4	
+75.3	te	addressee:16:73	
+75.6	tu	addressee:16:73	
+76.2:subj	gridai	narrator	
+77.3	tre	(self)	Guido Guerra; Tegghiaio Aldobrandi; Iacopo Rusticucci
+78.5	altro	one:77.3	
+78.10:subj	guata	(anyone)	
+speaker:16:79	Se	77.3	
+addressee:16:79	Se	narrator	
+79.7	ti	addressee:16:79	
+80.2	tutti	speaker:16:80	
+speaker:16:80	il	speaker:16:79	
+addressee:16:80	il	addressee:16:79	
+80.5	altrui	(anyone)	
+81.2	te	addressee:16:80	
+81.5:subj	parli	addressee:16:80	
+82.3:subj	campi	addressee:16:80	
+83.2:subj	torni	addressee:16:80	
+84.2	ti	addressee:16:80	
+speaker:16:84	I'	narrator	
+addressee:16:84	I'	85.7	
+84.5	I'	speaker:16:84	
+85.1:subj	fa	addressee:16:80	
+85.4	noi	speaker:16:80	
+85.8:subj	favelle	narrator	
+86.2:subj	rupper	77.3	
+87.5	loro	77.3	
+89.4	e'	77.3	
+90.4	maestro	(self)	Virgilio
+91.1	Io	narrator	
+91.2	lo	90.4	
+92.7	n'	travellers	
+93.7:subj	uditi	travellers	
+94.3	fiume	(self)	Acquacheta
+100.2	là	(self)	
+102.5:subj	esser	94.3	
+104.1:subj	trovammo	travellers	
+105.9:subj	offesa	104.4	
+106.1	Io	narrator	
+107.3	essa	106.4	
+109.3	io	narrator	
+109.4	l'	106.4	
+109.8	me	narrator	
+110.4	duca	(self)	Virgilio
+110.5	m'	narrator	
+111.1:0	porsila	106.4	
+111.1:subj	porsila	narrator	
+111.3	lui	110.4	
+112.2	ei	110.4	
+114.1	la	106.4	
+speaker:16:115	E'	116.1:subj	
+addressee:16:115	E'	speaker:16:115	
+115.3:subj	convien	(clause)	
+116.1:subj	dicea	narrator	
+116.3	me	narrator	
+speaker:16:116	al	speaker:16:115	
+addressee:16:116	al	addressee:16:115	
+117.3	maestro	(self)	Virgilio
+119.3	color	(self)	
+121.1	El	117.3	
+121.4	me	narrator	
+speaker:16:121	Tosto	121.1	
+addressee:16:121	Tosto	121.4	
+122.3	io	speaker:16:121	
+123.2:subj	convien	(clause)	
+123.8:subj	scovra	122.1	
+125.9	el	125.3	
+126.5:subj	fa	125.3	
+127.2	qui	(clause)	
+127.3:subj	tacer	narrator	
+127.4:0	nol	(clause)	
+128.5	ti	128.4	
+128.6:subj	giuro	narrator	
+129.2	elle	127.9	
+130.2	i'	narrator	
+133.4	colui	(self)	
+135.4	altro	(self)	

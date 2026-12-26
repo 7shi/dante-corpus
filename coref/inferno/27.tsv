@@ -1,0 +1,157 @@
+coord	word	target	name
+1.7	fiamma	(self)	Ulisse; Diomede
+2.8	noi	travellers	
+3.6	poeta	(self)	Virgilio
+4.3	altra	(self)	Guido da Montefeltro
+4.7	lei	1.7	
+5.1	ne	travellers	
+8.4	colui	(self)	Perilo
+9.2	l'	7.3	
+12.2	el	7.3	
+16.5:subj	colto	15.4	
+17.5:0	dandole	17.4	
+19.1:subj	udimmo	travellers	
+speaker:27:19	O	4.3	
+addressee:27:19	O	3.6	
+19.4	tu	addressee:27:19	
+19.7	io	speaker:27:19	
+speaker:27:21	Istra	addressee:27:19	
+addressee:27:21	Istra	1.7	
+21.4:subj	va	addressee:27:21	
+21.7	t'	addressee:27:21	
+21.8:subj	adizzo	speaker:27:21	
+22.2	io	speaker:27:19	
+23.2	t'	addressee:27:19	
+23.7:0	meco	speaker:27:19	
+24.1:subj	vedi	addressee:27:19	
+24.4:subj	incresce	(clause)	
+24.6	me	speaker:27:19	
+24.8:subj	ardo	speaker:27:19	
+25.2	tu	addressee:27:19	
+27.3	io	speaker:27:19	
+28.1:0	dimmi	speaker:27:19	
+28.1:subj	dimmi	addressee:27:19	
+29.2	io	speaker:27:19	
+29.7	là	(self)	
+31.1	Io	narrator	
+32.4	duca	(self)	Virgilio
+32.5	mi	narrator	
+speaker:27:33	Parla	32.4	
+addressee:27:33	Parla	narrator	
+33.3	tu	addressee:27:33	
+33.4	questi	4.3	
+34.2	io	narrator	
+speaker:27:36	O	narrator	
+addressee:27:36	O	36.2	
+36.2	anima	(self)	Guido da Montefeltro
+36.5	là	(self)	
+39.7:subj	lasciai	speaker:27:36	
+40.4:subj	stata	40.1	
+41.5	la	40.1	
+46.3	mastin	(self)	Malatesta da Verucchio
+48.1	là	(self)	
+50.3	lïoncel	(self)	Maghinardo Pagani
+52.2	quella	(self)	Cesena
+53.3	ella	52.2	
+55.2	chi	(self)	Guido da Montefeltro
+55.3:subj	se'	addressee:27:36	
+55.4	ti	addressee:27:36	
+55.5:subj	priego	speaker:27:36	
+55.7	ne	travellers	
+56.6	altri	(anyone)	
+59.6	punta	(self)	Guido da Montefeltro
+60.2	qua	(anywhere)	
+60.4	là	(anywhere)	
+speaker:27:61	S'	59.6	
+addressee:27:61	S'	narrator	
+61.2	i'	speaker:27:61	
+64.8	fondo	(self)	Inferno
+65.4	alcun	(anyone)	
+65.6	i'	speaker:27:61	
+66.5	ti	addressee:27:61	
+66.6:subj	rispondo	speaker:27:61	
+67.1	Io	speaker:27:61	
+70.6	prete	(self)	Bonifacio VIII
+70.10:subj	prenda	(clause)	
+71.2	mi	speaker:27:61	
+72.7	m'	speaker:27:61	
+72.8:subj	intenda	narrator	
+73.3	io	speaker:27:61	
+74.4	mi	speaker:27:61	
+77.1	io	speaker:27:61	
+77.7	lor	76.2	
+79.2	mi	speaker:27:61	
+79.3:subj	vidi	speaker:27:61	
+80.5	ciascun	(anyone)	
+82.4	mi	speaker:27:61	
+82.7	m'	speaker:27:61	
+83.6:subj	rendei	speaker:27:61	
+92.3	sé	85.2	
+92.6	me	speaker:27:61	
+96.2	mi	speaker:27:61	
+96.4	questi	85.2	
+98.1:0	domandommi	speaker:27:61	
+98.1:subj	domandommi	96.4	
+98.4	io	speaker:27:61	
+100.3:subj	ridisse	85.2	
+speaker:27:100	Tuo	100.3:subj	
+addressee:27:100	Tuo	59.6	
+101.2	t'	addressee:27:100	
+101.3:subj	assolvo	speaker:27:100	
+101.5	tu	addressee:27:100	
+101.6	m'	speaker:27:100	
+102.6:subj	getti	addressee:27:100	
+103.4	io	speaker:27:100	
+104.2	tu	addressee:27:100	
+105.4	antecessor	(self)	Celestino V
+106.2	mi	speaker:27:61	
+107.1	là	(self)	
+107.5	mi	speaker:27:61	
+108.2:subj	dissi	speaker:27:61	
+speaker:27:108	Padre	108.2:subj	
+addressee:27:108	Padre	108.3	
+108.3	Padre	(self)	Bonifacio VIII
+108.6	tu	addressee:27:108	
+108.7	mi	speaker:27:108	
+109.5	io	speaker:27:108	
+111.1	ti	addressee:27:108	
+112.5	io	speaker:27:61	
+113.2	me	speaker:27:61	
+113.4	un	one:113.8	
+114.1	li	112.1	
+speaker:27:114	Non	113.4	
+addressee:27:114	Non	114.1	
+114.6	mi	speaker:27:114	
+115.1:subj	Venir	59.6	
+116.2:subj	diede	115.1:subj	
+117.4	qua	(clause)	
+117.5:subj	stato	115.8	
+117.6	li	59.6	
+118.6	chi	(self)	
+120.5:0	nol	(clause)	
+121.2	me	speaker:27:61	
+121.6:subj	riscossi	speaker:27:61	
+122.2	mi	speaker:27:61	
+122.3:subj	prese	114.6	
+122.4:0	dicendomi	speaker:27:61	
+speaker:27:122	Forse	114.6	
+addressee:27:122	Forse	59.6	
+123.1	tu	addressee:27:122	
+123.5	io	speaker:27:122	
+124.3	mi	speaker:27:61	
+124.4:subj	portò	123.5	
+124.6	quelli	124.2	
+126.7	la	125.4	
+126.8	si	126.9:subj	
+126.9:subj	morse	124.6	
+speaker:27:127	Questi	124.6	
+addressee:27:127	Questi	(anyone)	
+127.2	Questi	59.6	
+128.3	io	speaker:27:61	
+128.4	là	(self)	
+128.6:subj	vedi	addressee:27:61	
+130.2	elli	59.6	
+133.1	Noi	travellers	
+133.5	io	narrator	
+133.8	duca	(self)	Virgilio
+136.2	quei	(self)	

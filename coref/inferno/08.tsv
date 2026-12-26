@@ -1,0 +1,247 @@
+coord	word	target	name
+1.1	Io	narrator	
+2.2	noi	travellers	
+4.5	i	3.9	
+4.6:subj	vedemmo	travellers	
+6.5	il	5.7	
+7.2	io	narrator	
+speaker:8:8	Questo	7.2	
+addressee:8:8	Questo	7.6	
+8.2	Questo	4.3	
+9.5	chi	9.7	
+9.7	quei	(self)	
+9.9	'l	5.7	
+10.2	elli	7.6	
+10.4	me	narrator	
+speaker:8:10	Su	10.2	
+addressee:8:10	Su	10.4	
+11.2:subj	scorgere	addressee:8:10	
+11.4	quello	(self)	
+12.6:0	nol	11.4	
+12.7	ti	addressee:8:10	
+13.6	sé	13.7	
+15.2	io	narrator	
+16.6	noi	travellers	
+16.8	quella	(clause)	
+17.7	galeoto	(self)	Flegias
+speaker:8:18	Or	17.7	
+addressee:8:18	Or	18.6	
+18.5:subj	giunta	addressee:8:18	
+18.6	anima	narrator	
+speaker:8:19	Flegïàs	20.4	
+addressee:8:19	Flegïàs	19.1	
+19.3	tu	addressee:8:19	
+20.4	segnore	(self)	Virgilio
+speaker:8:20	a	20.4	
+addressee:8:20	a	19.1	
+21.3	ci	travellers	
+21.4:subj	avrai	addressee:8:20	
+22.1	Qual	22.3	
+22.3	colui	(self)	
+23.2	li	22.3	
+25.2	duca	(self)	Virgilio
+26.3	mi	narrator	
+26.7	lui	25.2	
+27.4	io	narrator	
+28.4	duca	(self)	Virgilio
+28.6	io	narrator	
+30.7:subj	suol	29.7	
+30.9	altrui	(anyone)	
+31.2	noi	travellers	
+32.2	mi	narrator	
+32.6	pien	(self)	Filippo Argenti
+speaker:8:33	Chi	32.6	
+addressee:8:33	Chi	narrator	
+33.3	Chi	addressee:8:33	
+33.5	tu	addressee:8:33	
+34.2	io	narrator	
+34.4	lui	32.6	
+speaker:8:34	S'	34.2	
+addressee:8:34	S'	34.4	
+34.6	i'	speaker:8:34	
+34.9:subj	rimango	speaker:8:34	
+35.2	tu	addressee:8:34	
+35.3	chi	addressee:8:34	
+35.8:subj	fatto	addressee:8:34	
+36.1:subj	Rispuose	32.6	
+speaker:8:36	Vedi	36.1:subj	
+addressee:8:36	Vedi	narrator	
+36.2:subj	Vedi	addressee:8:36	
+36.4:subj	son	speaker:8:36	
+36.5	un	(self)	Filippo Argenti
+37.2	io	narrator	
+37.4	lui	32.6	
+speaker:8:37	Con	37.2	
+addressee:8:37	Con	37.4	
+38.1	spirito	32.6	
+38.4:subj	rimani	32.6	
+39.2	i'	speaker:8:37	
+39.3	ti	addressee:8:37	
+39.6:subj	sie	addressee:8:37	
+40.2:subj	distese	32.6	
+41.4	maestro	(self)	Virgilio
+41.6	lo	32.6	
+speaker:8:42	Via	41.4	
+addressee:8:42	Via	32.6	
+42.3	costà	31.6	
+43.7	mi	narrator	
+43.8:subj	cinse	32.6	
+44.1:0	basciommi	narrator	
+44.1:subj	basciommi	43.8:subj	
+44.5:subj	disse	43.8:subj	
+speaker:8:44	Alma	44.5:subj	
+addressee:8:44	Alma	44.6	
+44.6	Alma	narrator	
+45.2	colei	(self)	Bella degli Abati
+45.5	te	addressee:8:44	
+46.1	Quei	32.6	
+48.5	ombra	46.1	
+48.7	qui	31.6	
+49.5	là	46.4	
+50.2	qui	31.6	
+51.2	sé	49.1	
+52.2	io	narrator	
+speaker:8:52	Maestro	52.2	
+addressee:8:52	Maestro	52.3	
+52.3	Maestro	(self)	Virgilio
+52.5:subj	sarei	speaker:8:52	
+53.2:0	vederlo	46.1	
+54.3	noi	speaker:8:52 addressee:8:52	
+55.2	elli	52.3	
+55.4	me	narrator	
+speaker:8:55	Avante	55.2	
+addressee:8:55	Avante	55.4	
+56.1	ti	addressee:8:55	
+56.5	tu	addressee:8:55	
+57.4:subj	convien	(clause)	
+57.6	tu	addressee:8:55	
+58.5	io	narrator	
+59.3	costui	53.2:0	
+60.5:subj	lodo	narrator	
+60.8:subj	ringrazio	narrator	
+61.1	Tutti	59.7	
+speaker:8:61	A	61.1	
+addressee:8:61	A	62.4	
+62.4	spirito	(self)	Filippo Argenti
+63.2	sé	62.4	
+64.1	Quivi	31.6	
+64.2	il	62.4	
+64.3:subj	lasciammo	travellers	
+64.8:subj	narro	narrator	
+65.5	mi	narrator	
+66.3	io	narrator	
+67.3	maestro	(self)	Virgilio
+speaker:8:67	Omai	67.3	
+addressee:8:67	Omai	67.6	
+67.6	figliuolo	narrator	
+68.7	nome	(self)	Dite
+70.2	io	narrator	
+speaker:8:70	Maestro	70.2	
+addressee:8:70	Maestro	70.3	
+70.3	Maestro	(self)	Virgilio
+71.1	là	68.4	
+71.7:subj	cerno	speaker:8:70	
+72.6:subj	uscite	70.7	
+73.3	ei	70.3	
+73.4	mi	narrator	
+speaker:8:73	Il	73.3	
+addressee:8:73	Il	73.4	
+74.3	l'	70.7	
+74.5	le	70.7	
+75.2	tu	addressee:8:73	
+76.1	Noi	travellers	
+78.3	mi	narrator	
+78.7:subj	fosse	78.2	
+80.1:subj	venimmo	travellers	
+speaker:8:81A	Usciteci	80.6	
+addressee:8:81A	Usciteci	travellers	
+81.1:subj	Usciteci	addressee:8:81A	
+speaker:8:81B	qui	80.6	
+addressee:8:81B	qui	travellers	
+81.3	qui	(self)	
+82.1	Io	narrator	
+speaker:8:84	Chi	82.5	
+addressee:8:84	Chi	82.5	
+84.2	Chi	narrator	
+84.4	costui	narrator	
+86.5	maestro	(self)	Virgilio
+87.3	lor	82.5	
+88.2:subj	chiusero	82.5	
+89.2:subj	disser	88.2:subj	
+speaker:8:89	Vien	89.2:subj	
+addressee:8:89	Vien	86.5	
+89.4	tu	addressee:8:89	
+89.7	quei	narrator	
+91.3:subj	ritorni	89.7	
+92.1:subj	pruovi	91.3:subj	
+92.3:subj	sa	89.7	
+92.5	tu	addressee:8:89	
+92.6	qui	90.7	
+93.2	li	89.7	
+94.1:subj	Pensa	94.2	
+94.4	io	narrator	
+96.3:subj	credetti	narrator	
+speaker:8:97	O	100.5	
+addressee:8:97	O	97.3	
+97.3	duca	(self)	Virgilio
+98.2	m'	speaker:8:97	
+99.6	mi	speaker:8:97	
+100.2	mi	speaker:8:97	
+100.5	io	narrator	
+speaker:8:100	così	speaker:8:97	
+addressee:8:100	così	addressee:8:97	
+101.7	ci	speaker:8:100 addressee:8:100	
+102.1:subj	ritroviam	speaker:8:100 addressee:8:100	
+103.3	segnor	(self)	Virgilio
+103.5	lì	77.4	
+103.6	m'	narrator	
+104.1	mi	narrator	
+speaker:8:104	Non	103.3	
+addressee:8:104	Non	104.1	
+104.4:subj	temer	addressee:8:104	
+105.2	ci	speaker:8:104 addressee:8:104	
+105.5	alcun	(anyone)	
+105.8	n'	speaker:8:104 addressee:8:104	
+106.2	qui	(self)	
+106.3	m'	speaker:8:104	
+106.4:subj	attendi	addressee:8:104	
+107.1:subj	conforta	addressee:8:104	
+107.3:subj	ciba	addressee:8:104	
+108.2	i'	speaker:8:104	
+108.4	ti	addressee:8:104	
+109.5	quivi	106.2	
+109.6	m'	narrator	
+110.3	padre	(self)	Virgilio
+110.5	io	narrator	
+111.7	mi	narrator	
+112.1:subj	Udir	narrator	
+112.4	quello	(self)	
+112.7	lor	82.5	
+112.8:subj	porse	110.3	
+113.2	ei	110.3	
+113.5	là	77.4	
+113.7	essi	112.7	
+114.2	ciascun	113.7	
+116.5	segnor	(self)	Virgilio
+117.4	me	narrator	
+118.10:subj	rase	116.5	
+119.5:subj	dicea	118.10:subj	
+speaker:8:120	Chi	119.5:subj	
+addressee:8:120	Chi	speaker:8:120	
+120.1	Chi	115.6	
+120.2	m'	speaker:8:120	
+121.3	me	narrator	
+121.4:subj	disse	116.5	
+speaker:8:121	Tu	121.4:subj	
+addressee:8:121	Tu	121.3	
+121.5	Tu	addressee:8:121	
+121.7	io	speaker:8:121	
+122.4	io	speaker:8:121	
+123.1	qual	(anyone)	
+125.3	l'	124.3	
+125.4:subj	usaro	115.6	
+127.2	essa	125.8	
+127.3:subj	vedestù	addressee:8:121	
+128.4	qua	(self)	
+128.6	lei	125.8	
+130.4	lui	(self)	

@@ -1,0 +1,204 @@
+coord	word	target	name
+1.1	Io	narrator	
+2.6	lor	1.4	
+3.5	loro	1.4	
+13.1	Noi	travellers	
+13.6	demoni	(self)	Malebranche
+23.2	alcun	one:23.4	
+24.7:subj	balena	(clause)	
+27.3:subj	celano	26.3	
+31.1	I'	narrator	
+31.7	me	narrator	
+32.1	uno	one:28.7	Ciampolo
+32.5	elli	32.1	
+34.4	li	32.1	
+35.1	li	34.4	
+36.2:0	trassel	35.1	
+36.5	mi	narrator	
+37.1	I'	narrator	
+38.2	li	13.6	
+38.6:subj	eletti	13.6	
+39.4	e'	13.6	
+39.5	si	39.4	
+speaker:22:40	O	42.5	
+addressee:22:40	O	40.2	
+40.3:subj	fa	addressee:22:40	
+40.5	tu	addressee:22:40	
+40.6	li	36.2:0	
+41.7	tu	addressee:22:40	
+41.8	lo	40.6	
+42.5	maladetti	13.6	
+43.2	io	narrator	
+speaker:22:43	Maestro	43.2	
+addressee:22:43	Maestro	43.3	
+43.3	Maestro	(self)	Virgilio
+43.5:subj	fa	addressee:22:43	
+43.7	tu	addressee:22:43	
+44.2	tu	addressee:22:43	
+44.4	chi	(self)	Ciampolo
+44.7	sciagurato	(self)	Ciampolo
+45.6	avversari	(self)	Malebranche
+46.2	duca	(self)	Virgilio
+46.4	li	44.7	
+47.1:0	domandollo	44.7	
+47.1:subj	domandollo	46.2	
+47.3	ei	44.7	
+47.6	quei	44.7	
+speaker:22:48	I'	47.6	
+addressee:22:48	I'	46.2	
+48.1	I'	speaker:22:48	
+49.8	mi	speaker:22:48	
+50.2	m'	speaker:22:48	
+51.1	distruggitor	50.7	
+51.3	sé	50.7	
+52.2:subj	fui	speaker:22:48	
+52.6	re	(self)	Tebaldo
+53.1	quivi	48.4	
+53.3:subj	misi	speaker:22:48	
+54.3	io	speaker:22:48	
+57.1	li	44.7	
+57.6	una	56.5	
+58.3	gatte	(self)	Malebranche
+58.7	sorco	(self)	Ciampolo
+59.3	il	58.7	
+speaker:22:60	State	59.2	
+addressee:22:60	State	58.3	
+60.3:subj	State	addressee:22:60	
+60.5	là	(self)	
+60.7	io	speaker:22:60	
+60.8	lo	58.7	
+61.3	maestro	(self)	Virgilio
+61.5:subj	volse	59.2	
+speaker:22:62A	Domanda	62.2:subj	
+addressee:22:62A	Domanda	61.3	
+62.1:subj	Domanda	addressee:22:62A	
+62.2:subj	disse	61.5:subj	
+speaker:22:62B	ancor	speaker:22:62A	
+addressee:22:62B	ancor	addressee:22:62A	
+62.6:subj	disii	addressee:22:62B	
+63.3	lui	58.7	
+63.6	altri	one:58.3	Malebranche
+63.7	'l	58.7	
+64.2	duca	(self)	Virgilio
+speaker:22:64	Or	64.2	
+addressee:22:64	Or	58.7	
+64.5:subj	dì	addressee:22:64	
+65.2	tu	addressee:22:64	
+65.3	alcun	(self)	
+66.5	quelli	58.7	
+speaker:22:66	I'	66.5	
+addressee:22:66	I'	64.2	
+66.6	I'	speaker:22:66	
+67.4	un	(self)	Gomita
+67.8	là	(self)	
+68.3	io	speaker:22:66	
+68.6	lui	67.4	
+69.2	i'	speaker:22:66	
+speaker:22:70	Troppo	70.2	
+addressee:22:70	Troppo	58.3	
+70.5:subj	sofferto	(self)	Malebranche
+71.3:0	preseli	58.7	
+73.3	i	58.7	
+74.7	decurio	(self)	Barbariccia
+74.8	loro	58.3	
+76.2	elli	58.3	
+77.2	lui	58.7	
+78.3	duca	(self)	Virgilio
+speaker:22:79	Chi	78.3	
+addressee:22:79	Chi	77.2	
+79.1	Chi	81.6	
+79.3	colui	81.6	
+80.1:subj	di'	addressee:22:79	
+80.3:subj	facesti	addressee:22:79	
+81.2	ei	58.7	
+speaker:22:81	Fu	81.2	
+addressee:22:81	Fu	78.3	
+82.1	quel	81.6	
+83.7	donno	(self)	Nino Visconti
+84.4	lor	83.4	
+84.6	ciascun	83.4	
+85.2	si	82.4	
+85.3:subj	tolse	85.2	
+85.5:0	lasciolli	83.4	
+85.5:subj	lasciolli	85.3:subj	
+86.3	e'	82.4	
+87.2:subj	fu	85.3:subj	
+88.1:subj	Usa	88.4	
+88.3	esso	82.4	
+88.4	donno	(self)	Michel Zanche
+88.6	Zanche	(self)	Michel Zanche
+91.2:subj	vedete	travellers	
+91.4	altro	(self)	Farfarello
+92.1	i'	speaker:22:81	
+92.5	i'	speaker:22:81	
+92.8	ello	91.4	
+93.5:0	grattarmi	speaker:22:81	
+speaker:22:96	Fatti	94.4	
+addressee:22:96	Fatti	96.6	
+96.2:subj	Fatti	addressee:22:96	
+96.4	costà	(self)	
+speaker:22:97	Se	speaker:22:99	
+addressee:22:97	Se	travellers	
+97.2	voi	addressee:22:97	
+98.3	spaürato	(self)	Ciampolo
+speaker:22:99	Toschi	98.3	
+addressee:22:99	Toschi	addressee:22:97	
+99.4	io	speaker:22:99	
+101.3	ei	99.1 99.3	
+102.2	io	speaker:22:99	
+103.2	un	(self)	Ciampolo
+103.4	io	speaker:22:99	
+104.2	io	speaker:22:99	
+105.6	alcun	(anyone)	
+speaker:22:107	Odi	106.1	
+addressee:22:107	Odi	94.4	
+107.6:subj	Odi	addressee:22:107	
+108.2	elli	103.2	
+109.2	ei	98.3	
+speaker:22:110	Malizioso	109.2	
+addressee:22:110	Malizioso	106.1	
+110.4	io	speaker:22:110	
+111.2	io	speaker:22:110	
+113.3	altri	(self)	Malebranche
+113.6	lui	111.2	
+speaker:22:113	Se	112.1	
+addressee:22:113	Se	113.6	
+113.8	tu	addressee:22:113	
+114.1	io	speaker:22:113	
+114.3	ti	addressee:22:113	
+117.4	tu	addressee:22:113	
+117.8	noi	113.3	
+118.2	tu	(self)	
+118.5:subj	udirai	118.2	
+119.1	ciascun	100.4	
+120.1	quel	106.1	
+121.2	Navarrese	(self)	Ciampolo
+123.5	lor	100.4	
+124.3	ciascun	123.5	
+125.2	quei	(self)	Alichino
+126.3:subj	mosse	125.2	
+126.5:subj	gridò	126.3:subj	
+speaker:22:126	Tu	126.5:subj	
+addressee:22:126	Tu	121.2	
+126.6	Tu	addressee:22:126	
+127.3	i	125.2	
+127.4:subj	valse	(clause)	
+128.4	quelli	121.2	
+129.2	quei	125.2	
+132.2	ei	131.3	
+134.3	li	121.2	
+135.2	quei	121.2	
+136.4	barattier	(self)	Ciampolo
+137.7	compagno	(self)	Alichino
+138.4	lui	137.7	
+139.3	altro	137.7	
+140.4	lui	133.2	
+140.6	amendue	(self)	Alichino; Calcabrina
+146.1	quattro	(self)	Malebranche
+148.2	qua	(anywhere)	
+148.4	là	(anywhere)	
+148.5:subj	discesero	146.1	
+149.1:subj	porser	146.1	
+149.6	'mpaniati	140.6	
+151.2	noi	travellers	
+151.4	lor	149.6	

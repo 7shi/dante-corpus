@@ -1,0 +1,175 @@
+coord	word	target	name
+speaker:34:1	Vexilla	3.3	
+addressee:34:1	Vexilla	narrator	
+1.2	regis	(self)	Lucifero
+2.3	noi	speaker:34:1 addressee:34:1	
+2.6:subj	mira	addressee:34:1	
+3.3	maestro	(self)	Virgilio
+speaker:34:3	se	speaker:34:1	
+addressee:34:3	se	addressee:34:1	
+3.6	tu	addressee:34:3	
+3.7	'l	1.2	
+7.2	mi	narrator	
+7.6	dificio	(self)	Lucifero
+8.6:subj	ristrinsi	narrator	
+9.2	duca	(self)	Virgilio
+9.6	lì	(self)	
+10.2:subj	era	narrator	
+10.6	il	(clause)	
+10.7:subj	metto	narrator	
+11.1	là	(self)	
+14.1	quella	one:13.5	
+14.5	quella	14.1	
+16.2	noi	travellers	
+17.4	maestro	(self)	Virgilio
+17.5:subj	piacque	(clause)	
+17.7:0	mostrarmi	narrator	
+18.2	creatura	(self)	Lucifero
+19.3	mi	narrator	
+19.5:subj	tolse	17.4	
+19.7:subj	fé	19.5:subj	
+19.8:0	restarmi	narrator	
+speaker:34:20A	Ecco	17.4	
+addressee:34:20A	Ecco	narrator	
+speaker:34:20B	ed	speaker:34:20A	
+addressee:34:20B	ed	addressee:34:20A	
+21.2:subj	convien	(clause)	
+21.6	t'	addressee:34:20B	
+21.7:subj	armi	addressee:34:20B	
+22.2	io	narrator	
+23.1:0	nol	(clause)	
+23.2:subj	dimandar	23.3	
+23.5	i'	narrator	
+23.7	lo	(clause)	
+25.1	Io	narrator	
+26.1:subj	pensa	23.3	
+26.4	te	23.3	
+26.6:subj	hai	26.1:subj	
+27.2	io	narrator	
+27.5	uno	(clause)	
+27.8	altro	(clause)	
+30.6	io	narrator	
+30.7	mi	narrator	
+32.1:subj	vedi	23.3	
+34.2	el	28.2	
+34.7	elli	28.2	
+35.5	fattore	(self)	Dio
+35.6:subj	alzò	34.2	
+36.4	lui	28.2	
+37.5	me	narrator	
+38.2	io	narrator	
+39.5	quella	one:38.5	
+42.2	sé	40.4	
+45.3	là	(self)	
+47.3:subj	convenia	(clause)	
+47.6	uccello	(self)	Lucifero
+48.6	io	narrator	
+49.2:subj	avean	46.6	
+50.5	quelle	46.6	
+51.8	ello	47.6	
+53.4:subj	piangëa	47.6	
+57.5:subj	facea	47.6	
+speaker:34:61	Quell'	speaker:34:62	
+addressee:34:61	Quell'	narrator	
+61.2	anima	(self)	Giuda Iscariota
+61.3	là	(self)	
+62.3	maestro	(self)	Virgilio
+speaker:34:62	è	62.3	
+addressee:34:62	è	addressee:34:61	
+64.4	due	(self)	Marco Giunio Bruto; Cassio
+65.1	quel	(self)	Marco Giunio Bruto
+66.1:subj	vedi	addressee:34:62	
+66.4:subj	storce	65.1	
+66.7:subj	fa	66.4:subj	
+67.3	altro	(self)	Cassio
+69.5	tutto	(clause)	
+69.7:subj	veduto	speaker:34:62 addressee:34:62	
+70.3	lui	62.3	
+70.4:subj	piacque	(clause)	
+70.7	li	62.3	
+70.8:subj	avvinghiai	narrator	
+71.2	el	62.3	
+73.1:subj	appigliò	62.3	
+73.2	sé	73.1:subj	
+74.6:subj	discese	62.3	
+76.2	noi	travellers	
+76.4	là	(self)	
+78.2	duca	(self)	Virgilio
+79.5	elli	78.2	
+81.5	i'	narrator	
+speaker:34:82	Attienti	83.3	
+addressee:34:82	Attienti	narrator	
+82.1:subj	Attienti	addressee:34:82	
+83.3	maestro	(self)	Virgilio
+speaker:34:84	conviensi	speaker:34:82	
+addressee:34:84	conviensi	addressee:34:82	
+85.2:subj	uscì	83.3	
+86.2:subj	puose	85.2:subj	
+86.3	me	narrator	
+87.2:subj	porse	85.2:subj	
+87.4	me	narrator	
+88.1	Io	narrator	
+89.3	io	narrator	
+89.4	l'	89.1	
+90.2:0	vidili	89.1	
+91.3	io	narrator	
+92.4	il	(clause)	
+93.6	io	narrator	
+speaker:34:94A	Lèvati	94.5	
+addressee:34:94A	Lèvati	narrator	
+94.1:subj	Lèvati	addressee:34:94A	
+94.5	maestro	(self)	Virgilio
+speaker:34:94B	in	speaker:34:94A	
+addressee:34:94B	in	addressee:34:94A	
+97.2:subj	era	98.6	
+98.1	là	(self)	
+98.3:subj	eravam	travellers	
+speaker:34:100	Prima	speaker:34:102	
+addressee:34:100	Prima	101.1	
+100.3	io	speaker:34:100	
+101.1	maestro	(self)	Virgilio
+101.4	io	narrator	
+101.6:subj	fui	narrator	
+speaker:34:102	a	101.4	
+addressee:34:102	a	addressee:34:100	
+102.7	mi	speaker:34:102	
+102.8:subj	favella	addressee:34:102	
+103.6	questi	89.1	
+106.2	elli	101.1	
+106.4	me	narrator	
+speaker:34:106	Tu	106.2	
+addressee:34:106	Tu	106.4	
+106.5	Tu	addressee:34:106	
+107.4	là	(self)	
+107.8	io	speaker:34:106	
+108.4	vermo	(self)	Lucifero
+109.2	là	107.4	
+109.3:subj	fosti	addressee:34:106	
+109.6	io	speaker:34:106	
+110.2	io	speaker:34:106	
+110.5	tu	addressee:34:106	
+115.3	uom	(self)	Gesù Cristo
+116.1	tu	addressee:34:106	
+118.1	Qui	112.6	
+118.2:subj	è	(clause)	
+118.7	là	113.9	
+119.2	questi	(self)	Lucifero
+119.4	ne	speaker:34:106 addressee:34:106	
+120.7:subj	era	119.2	
+121.4:subj	cadde	119.2	
+122.7	qua	112.6	
+123.4	lui	119.2	
+125.3	lui	119.2	
+125.5	qui	112.6	
+126.1	quella	(self)	
+126.5	qua	112.6	
+127.3	là	(self)	
+130.3	ruscelletto	(self)	Lete
+130.5	quivi	127.1	
+131.8	elli	130.3	
+132.4	elli	130.3	
+133.2	duca	(self)	Virgilio
+133.4	io	narrator	
+136.6	io	narrator	
+137.3	i'	narrator	
+139.3:subj	uscimmo	travellers	

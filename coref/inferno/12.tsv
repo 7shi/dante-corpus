@@ -1,0 +1,168 @@
+coord	word	target	name
+2.1:subj	venimmo	travellers	
+2.5	quel	(self)	Minotauro
+5.2	qua	(self)	
+9.6	chi	(self)	
+14.4	noi	travellers	
+14.5	sé	12.2	
+15.3	quei	(self)	
+16.2	savio	(self)	Virgilio
+16.5	lui	12.2	
+speaker:12:16	Forse	16.2	
+addressee:12:16	Forse	19.2	
+17.1	tu	addressee:12:16	
+17.4	qui	(self)	
+17.7	duca	(self)	Teseo
+18.7	ti	addressee:12:16	
+19.1:subj	Pàrtiti	addressee:12:16	
+19.2	bestia	(self)	Minotauro
+19.4	questi	narrator	
+20.5	sorella	(self)	Arianna
+22.1	Qual	22.4	
+24.6	qua	(anywhere)	
+24.8	là	(anywhere)	
+25.2	io	narrator	
+26.2	quello	speaker:12:26	
+speaker:12:26	Corri	(self)	Virgilio
+addressee:12:26	Corri	narrator	
+26.5:subj	Corri	addressee:12:26	
+27.3	e'	25.4	
+27.8	tu	addressee:12:26	
+28.2:subj	prendemmo	travellers	
+31.1	Io	narrator	
+31.5	quei	26.2	
+speaker:12:31	Tu	31.5	
+addressee:12:31	Tu	narrator	
+31.7	Tu	addressee:12:31	
+33.6	i'	speaker:12:31	
+34.2:subj	vo'	speaker:12:31	
+34.4:subj	sappi	addressee:12:31	
+35.2	i'	speaker:12:31	
+35.4	qua	35.8	
+37.7:subj	discerno	speaker:12:31	
+38.3	colui	(self)	
+41.4	i'	speaker:12:31	
+42.7	chi	(self)	
+45.1	qui	(self)	
+46.2:subj	ficca	addressee:12:31	
+48.1	qual	(self)	
+48.6	altrui	(anyone)	
+50.3	ci	(self)	
+51.8	c'	50.3	
+52.1	Io	narrator	
+53.2	quella	52.5	
+54.7	scorta	(self)	Virgilio
+55.9	essa	52.5	
+56.2	centauri	(self)	Centauri
+57.5:subj	andare	56.2	
+58.1:0	Veggendoci	travellers	
+58.3	ciascun	56.2	
+61.3	un	one:59.5	Nesso
+speaker:12:61	A	61.3	
+addressee:12:61	A	travellers	
+62.2	voi	addressee:12:61	
+63.1:0	Ditel	61.9	
+63.1:subj	Ditel	addressee:12:61	
+63.7:subj	tiro	speaker:12:61	
+64.3	maestro	(self)	Virgilio
+speaker:12:64	La	64.3	
+addressee:12:64	La	61.3	
+65.2	noi	travellers	
+65.5	costà	(self)	
+67.2	mi	narrator	
+67.3:subj	tentò	64.3	
+67.5:subj	disse	67.3:subj	
+speaker:12:67	Quelli	67.5:subj	
+addressee:12:67	Quelli	narrator	
+67.6	Quelli	(self)	Nesso
+69.4	sé	98.4	
+69.7	elli	69.4	
+70.2	quel	(self)	Chirone
+72.2	altro	(self)	Folo
+73.4:subj	vanno	56.2	
+75.7:0	sortille	74.3	
+76.1	Noi	travellers	
+79.2	s'	77.1	
+79.4:subj	scoperta	79.2	
+80.1:subj	disse	79.4:subj	
+80.3	compagni	(self)	Nesso; Folo
+speaker:12:80	Siete	80.1:subj	
+addressee:12:80	Siete	80.3	
+80.5	voi	addressee:12:80	
+81.2	quel	narrator	
+81.8	el	81.2	
+83.5	duca	(self)	Virgilio
+83.8	li	77.1	
+speaker:12:85	Ben	83.5	
+addressee:12:85	Ben	77.1	
+85.3:subj	è	81.2	
+86.2	li	81.2	
+86.3	mi	speaker:12:85	
+87.2	'l	narrator	
+88.1	Tal	(self)	Beatrice
+89.2	mi	speaker:12:85	
+89.3:subj	commise	88.1	
+90.5	io	speaker:12:85	
+91.7	io	speaker:12:85	
+93.1:0	danne	travellers	
+93.1:subj	danne	addressee:12:85	
+93.2	un	(self)	Nesso
+93.4	tuoi	56.2	
+93.7	noi	travellers	
+94.3	ne	travellers	
+94.4:subj	mostri	93.2	
+94.5	là	(self)	
+94.8:subj	guada	(anyone)	
+95.3:subj	porti	93.2	
+95.4	costui	86.2	
+speaker:12:98	Torna	97.1	
+addressee:12:98	Torna	98.4	
+98.5:subj	Torna	addressee:12:98	
+98.8	li	travellers	
+98.9:subj	guida	addressee:12:98	
+99.2:subj	fa	addressee:12:98	
+99.7	v'	addressee:12:98 travellers	
+100.3:subj	movemmo	travellers	
+100.6	scorta	98.4	
+103.1	Io	narrator	
+speaker:12:104	E'	104.4	
+addressee:12:104	E'	travellers	
+104.6	E'	103.3	
+106.1	Quivi	101.5	
+107.1	quivi	101.5	
+112.4	figliastro	(self)	Azzo VIII d'Este
+113.3:subj	volsi	narrator	
+113.5	poeta	(self)	Virgilio
+113.7	quei	113.5	
+speaker:12:114	Questi	113.7	
+addressee:12:114	Questi	narrator	
+114.1	Questi	104.4	
+114.2	ti	addressee:12:114	
+114.7	io	speaker:12:114	
+115.5	centauro	(self)	Nesso
+118.1:0	Mostrocci	travellers	
+118.1:subj	Mostrocci	115.5	
+118.3	ombra	(self)	Guido di Monforte
+speaker:12:119	Colui	115.5	
+addressee:12:119	Colui	travellers	
+119.2	Colui	118.3	
+121.2:subj	vidi	narrator	
+123.3	costoro	121.3	
+123.6	io	narrator	
+125.2	sangue	(self)	Flegetonte
+125.5:subj	cocea	125.2	
+speaker:12:127	Sì	129.3	
+addressee:12:127	Sì	narrator	
+127.3	tu	addressee:12:127	
+129.3	centauro	(self)	Nesso
+speaker:12:129	voglio	129.3	
+addressee:12:129	voglio	narrator	
+129.4:subj	voglio	speaker:12:129	
+129.6	tu	addressee:12:129	
+130.10:subj	prema	128.2	
+131.6	el	131.2	
+133.3	giustizia	(self)	Dio
+133.5	qua	(self)	
+136.6:subj	diserra	133.3	
+139.3:subj	rivolse	129.3	
+139.5:subj	ripassossi	139.3:subj	

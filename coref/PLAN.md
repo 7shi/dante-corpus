@@ -3,15 +3,16 @@
 Read this first in a new session. [`README.md`](README.md) says what the layer is and how its files look; this file says
 how the work goes, what is still to be done, and when it is finished.
 
-**Now**: the generator, the checks and seven tables are done. The [pilot](#1-pilot-one-canto-of-each-canticle) is read and
-decided. Next is the [generation](#2-generation) of *Inferno*.
+**Now**: *Inferno* is generated, read in full and corrected; with *Purg.* 14 and *Par.* 11, 36 tables are done. Next are the
+[sample](#3-check-and-correction) of *Inferno*, and one unseen canto each of *Purgatorio* and *Paradiso* before these are
+[generated](#2-generation).
 
 ## Starting
 
 ```bash
 git switch coref                 # never work on this layer in main
 uv sync
-make -C coref check              # 7 cantos, 0 errors; Inf. 1, 8, 7, 3, 5, Purg. 6, Par. 0 rows to read
+make -C coref check              # 36 cantos, 0 errors, 211 rows to read, all looked at
 uv run pytest -q tests/test_coref_*.py
 ls tmp/coref/answers/*/          # what the maintainer has run so far (not in Git)
 ```
@@ -61,13 +62,14 @@ b124e59  main, published
 - `../dante-analyze` (branch `rearchitecture`) imports `dante_corpus.coref`. Its assembly runs only while this
   repository is on `coref`. Its redesign waits for this layer.
 
-## State (2026-12-26)
+## State (2026-12-27)
 
 | Part | State |
 |---|---|
 | Rules, questions, format, checks | done |
-| *Inf.* 1, 5, 10, 13, 18, *Purg.* 14, *Par.* 11 | filled; all but *Inf.* 1 corrected by hand |
-| The other 93 cantos | open |
+| *Inferno* | filled, read in full and corrected by hand; the sample is open |
+| *Purg.* 14, *Par.* 11 | filled and corrected by hand |
+| The other 64 cantos | open |
 | Answers of *Inf.* 1, 5, 10, 13 | in `tmp/coref/answers/inferno/`; only needed for `ask.py --score`, which compares 1 and 5 with the key |
 
 Known so far:
@@ -75,6 +77,8 @@ Known so far:
 - Scored against the key, *Inf.* 1 has 152 of 152 figures right and *Inf.* 5 164 of 166, but the rules were developed
   on them. *Inf.* 13, not seen before, had 80% of 205 right (88% up to line 108, 63% after it). Options, questions and
   annotations were corrected since, and the effect is not measured.
+- The 29 cantos of *Inferno* generated together had 85.2% of 5,189 positions right before correction, see
+  [below](#inferno).
 - Mistakes cluster: one of two figures taken for the other, *we* and *you* that take in the other traveller, the
   nearest noun instead of the one meant, a name for what has none. One wrong link carries over to all that points to it.
 - A confident mistake shows no sign. The list to be read finds only part of them, so new cantos are read in full.
@@ -180,6 +184,26 @@ way from a place (*quinci*, *quindi*, *indi*) and *ci*, *vi* as adverbs.
 - The rules are frozen while a canticle is generated. A change of the rules changes questions, and those are asked again.
 - Order: *Inferno*, *Purgatorio*, *Paradiso*. Each canticle is drafted, checked and committed before the next, so that
   what is learned from it can still be used.
+
+### Inferno
+
+The 29 cantos besides 1, 5, 10, 13 and 18, read in full beside the translation and notes of Carlyle and Oelsner; Serravalle
+only where these leave a doubt. A name in another form counts as right. Share right before correction:
+
+| Right | Cantos |
+|---|---|
+| 90% or more | 2, 6, 8, 14, 15, 16, 24, 31, 33, 34 |
+| 80 to 89% | 3, 4, 7, 9, 11, 12, 17, 19, 20, 21, 22, 23, 26, 27 |
+| 75 to 79% | 28, 29, 30, 32 |
+| under 75% | 25 (57%): five thieves who change shape, taken for each other |
+
+All together 85.2%, 768 of 5,189 positions wrong. What went wrong is listed by pattern in
+[`CORRECTIONS.md`](CORRECTIONS.md#inferno-234). Two things concern the cantos to come:
+
+- About 60 positions, mostly nouns that point to a figure, were not asked about (*fiera*, *scorta*, *anima*). They have
+  to be looked for while reading.
+- *Tal*, *tale* and *quale* that stand for a person are adjectives in the grammar, like all others that stand alone
+  (nearly 50), and can have no row. Whether they become pronouns is decided before the [integration](#4-integration).
 
 ## 3. Check and correction
 

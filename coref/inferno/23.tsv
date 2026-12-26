@@ -1,0 +1,199 @@
+coord	word	target	name
+2.4	un	(self)	Virgilio
+2.8	altro	narrator	
+6.2	el	4.8	
+speaker:23:7A	mo	(anyone)	
+addressee:23:7A	mo	(anyone)	
+speaker:23:7B	issa	(anyone)	
+addressee:23:7B	issa	(anyone)	
+8.3	un	(self)	
+8.6	altro	(self)	
+11.4	quello	5.3	
+12.5	mi	narrator	
+13.1	Io	narrator	
+speaker:23:13	Questi	13.1	
+addressee:23:13	Questi	speaker:23:13	
+13.4	Questi	23.3	
+13.6	noi	travellers	
+15.5:subj	credo	speaker:23:13	
+15.7	lor	13.4	
+15.8:subj	nòi	14.7	
+17.1	ei	23.3	
+17.2	ne	travellers	
+18.8	elli	18.3	
+19.2	mi	narrator	
+19.3:subj	sentia	narrator	
+20.5:subj	stava	narrator	
+21.2	io	narrator	
+speaker:23:21	Maestro	21.2	
+addressee:23:21	Maestro	21.4	
+21.4	Maestro	(self)	Virgilio
+21.7:subj	celi	addressee:23:21	
+22.1	te	addressee:23:21	
+22.3	me	speaker:23:21	
+22.5	i'	speaker:23:21	
+23.4	Noi	speaker:23:21 addressee:23:21	
+23.5	li	23.3	
+24.1	io	speaker:23:21	
+24.2	li	23.3	
+24.7	li	23.3	
+24.8:subj	sento	speaker:23:21	
+25.2	quei	21.4	
+speaker:23:25	S'	25.2	
+addressee:23:25	S'	narrator	
+25.4	i'	speaker:23:25	
+26.2	imagine	narrator	
+26.7:subj	trarrei	speaker:23:25	
+27.4	me	speaker:23:25	
+27.6	quella	26.2	
+27.8:subj	'mpetro	speaker:23:25	
+30.8:subj	fei	speaker:23:25	
+31.2	elli	(clause)	
+32.2	noi	speaker:23:25 addressee:23:25	
+33.1	noi	speaker:23:25 addressee:23:25	
+35.2	io	narrator	
+35.3	li	23.3	
+36.5:0	volerne	33.1	
+37.2	duca	(self)	Virgilio
+37.6	mi	narrator	
+39.5	sé	38.3	
+41.4	lui	40.4	
+41.7	sé	38.3	
+48.2	ella	46.6	
+49.3	maestro	(self)	Virgilio
+50.2	me	narrator	
+53.5	e'	23.3	
+54.2	noi	travellers	
+54.5	lì	52.9	
+55.6	lor	56.2	
+56.2	ministri	(self)	Malebranche
+57.6	tutti	56.2	
+58.1	Là	53.2	
+58.3:subj	trovammo	travellers	
+61.1	Elli	58.5	
+63.6	monaci	(self)	Monaci di Cluny
+64.4:subj	son	61.3	
+64.7	elli	(clause)	
+66.3	le	61.3	
+68.1	Noi	travellers	
+69.2	loro	58.5	
+71.5	noi	travellers	
+73.3	io	narrator	
+73.5	duca	(self)	Virgilio
+speaker:23:73	Fa	73.3	
+addressee:23:73	Fa	73.5	
+73.7:subj	Fa	addressee:23:73	
+73.9	tu	addressee:23:73	
+74.1	alcun	(self)	
+75.7:subj	movi	addressee:23:73	
+76.2	un	(self)	Catalano dei Malavolti
+77.4	noi	travellers	
+speaker:23:77	Tenete	76.2	
+addressee:23:77	Tenete	travellers	
+77.6:subj	Tenete	addressee:23:77	
+78.1	voi	addressee:23:77	
+79.3:subj	avrai	narrator	
+79.5	me	speaker:23:77	
+79.6	quel	(self)	
+79.8	tu	narrator	
+80.3	duca	(self)	Virgilio
+speaker:23:80	Aspetta	80.3	
+addressee:23:80	Aspetta	narrator	
+80.8:subj	Aspetta	addressee:23:80	
+81.7:subj	procedi	addressee:23:80	
+82.1:subj	Ristetti	narrator	
+82.3:subj	vidi	narrator	
+82.4	due	(self)	Catalano dei Malavolti; Loderingo
+83.8:0	meco	narrator	
+84.2:0	tardavali	82.4	
+85.3:subj	giunti	82.4	
+86.1	mi	narrator	
+86.2:subj	rimiraron	85.3:subj	
+87.3:subj	volsero	86.2:subj	
+87.5	sé	87.3:subj	
+87.7:subj	dicean	86.2:subj	
+87.8:0	seco	87.7:subj	
+speaker:23:88	Costui	87.7:subj	
+addressee:23:88	Costui	speaker:23:88	
+88.1	Costui	narrator	
+89.3	e'	travellers	
+90.1:subj	vanno	89.3	
+91.2:subj	disser	82.4	
+91.3	me	narrator	
+speaker:23:91	O	91.2:subj	
+addressee:23:91	O	91.3	
+91.5	Tosco	addressee:23:91	
+93.2	chi	addressee:23:91	
+93.3	tu	addressee:23:91	
+94.2	io	narrator	
+94.4	loro	82.4	
+speaker:23:94	I'	94.2	
+addressee:23:94	I'	94.4	
+94.5	I'	speaker:23:94	
+96.6	i'	speaker:23:94	
+97.2	voi	addressee:23:94	
+97.3	chi	addressee:23:94	
+98.2	i'	speaker:23:94	
+99.6	voi	addressee:23:94	
+100.3	un	speaker:23:100	
+100.6	me	narrator	
+speaker:23:100	Le	104.1	
+addressee:23:100	Le	100.6	
+103.3:subj	fummo	82.4	
+104.1	io	104.2	
+104.4	questi	104.5	
+108.4:subj	pare	(clause)	
+109.1	Io	narrator	
+speaker:23:109	O	109.1	
+addressee:23:109	O	109.4	
+109.4	frati	82.4	
+110.9	mi	narrator	
+112.2	mi	narrator	
+112.3:subj	vide	115.4	
+114.3	frate	(self)	Catalano dei Malavolti
+115.1	mi	narrator	
+speaker:23:115	Quel	114.3	
+addressee:23:115	Quel	115.1	
+115.4	confitto	(self)	Caifa
+115.6	tu	addressee:23:115	
+118.2:subj	è	115.4	
+119.2	tu	addressee:23:115	
+119.8	el	115.4	
+120.1	qualunque	(anyone)	
+121.6	socero	(self)	Anna (sommo sacerdote)
+122.8	concilio	(self)	il Sinedrio
+124.3	io	narrator	
+125.2	colui	(self)	
+127.2:subj	drizzò	124.5	
+127.4	frate	(self)	Catalano dei Malavolti
+speaker:23:128	Non	127.2:subj	
+addressee:23:128	Non	127.4	
+128.2	vi	addressee:23:128	
+128.5	vi	addressee:23:128	
+128.7:0	dirci	travellers	
+130.2	noi	travellers	
+131.5	angeli	(self)	Malebranche
+132.7:0	dipartirci	travellers	
+133.1:subj	Rispuose	127.4	
+speaker:23:133	Più	133.1:subj	
+addressee:23:133	Più	124.5	
+133.5	tu	addressee:23:133	
+136.4	questo	one:135.7	
+136.5:subj	è	134.4	
+136.8:0	nol	136.4	
+136.9:subj	coperchia	136.5:subj	
+137.1:subj	montar	travellers	
+139.2	duca	(self)	Virgilio
+speaker:23:140	Mal	139.2	
+addressee:23:140	Mal	127.4	
+141.1	colui	(self)	
+141.6	qua	56.5	
+142.3	frate	(self)	Catalano dei Malavolti
+speaker:23:142	Io	142.3	
+addressee:23:142	Io	139.2	
+142.4	Io	speaker:23:142	
+143.2	diavol	(self)	Lucifero
+143.7:subj	udi'	speaker:23:142	
+144.2	elli	143.2	
+145.3	duca	(self)	Virgilio
+147.2	io	narrator	
