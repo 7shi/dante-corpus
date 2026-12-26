@@ -212,7 +212,7 @@ The commentaries were opened again only for the doubtful ones. The four, now cor
 
 | Place | Was | Is |
 |---|---|---|
-| 7:60 *ci* | the travellers | "on it", the *zuffa*; the grammar has a dative and is still to be corrected |
+| 7:60 *ci* | the travellers | "on it", the *zuffa*; a locative in the grammar now, so it has no row |
 | 21:102 *gliel'* | the *raffi* | the *groppone* |
 | 23:26 *imagine* | Dante | no figure, no row |
 | 23:76 *un*, and *me* in 79 | Catalano | one of the two; no source says which |
