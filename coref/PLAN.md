@@ -3,9 +3,9 @@
 Read this first in a new session. [`README.md`](README.md) says what the layer is and how its files look; this file says
 how the work goes, what is still to be done, and when it is finished.
 
-**Now**: *Inferno* is generated, read in full and corrected; with *Purg.* 14 and *Par.* 11, 36 tables are done. Next are the
-[sample](#3-check-and-correction) of *Inferno*, and one unseen canto each of *Purgatorio* and *Paradiso* before these are
-[generated](#2-generation).
+**Now**: *Inferno* is generated, read in full and corrected; with *Purg.* 14 and *Par.* 11, 36 tables are done. Its
+[sample](#inferno) is 98% right. Next is one unseen canto each of *Purgatorio* and *Paradiso*, 8 and 17, before these
+are [generated](#2-generation).
 
 ## Starting
 
@@ -67,7 +67,7 @@ b124e59  main, published
 | Part | State |
 |---|---|
 | Rules, questions, format, checks | done |
-| *Inferno* | filled, read in full and corrected by hand; the sample is open |
+| *Inferno* | filled, read in full and corrected by hand; 98% right in the sample |
 | *Purg.* 14, *Par.* 11 | filled and corrected by hand |
 | The other 64 cantos | open |
 | Answers of *Inf.* 1, 5, 10, 13 | in `tmp/coref/answers/inferno/`; only needed for `ask.py --score`, which compares 1 and 5 with the key |
@@ -205,6 +205,18 @@ All together 85.2%, 768 of 5,189 positions wrong. What went wrong is listed by p
 - *Tal*, *tale* and *quale* that stand for a person are adjectives in the grammar, like all others that stand alone
   (nearly 50), and can have no row. Whether they become pronouns is decided before the [integration](#4-integration).
 
+Sample of all 34 cantos after correction: 196 of 200 positions right, 98%; the true share is between about 95 and 99%.
+Wrong were 3 of 66 answered by a question and 1 of 113 settled by a rule, none of 21 that introduce or name a figure. The
+sample was read by the same reader as the tables, who saw the figure given, so it finds slips rather than shared misreadings.
+The commentaries were opened again only for the doubtful ones. The four, now corrected, with the like looked for in all cantos:
+
+| Place | Was | Is |
+|---|---|---|
+| 7:60 *ci* | the travellers | "on it", the *zuffa*; the grammar has a dative and is still to be corrected |
+| 21:102 *gliel'* | the *raffi* | the *groppone* |
+| 23:26 *imagine* | Dante | no figure, no row |
+| 23:76 *un*, and *me* in 79 | Catalano | one of the two; no source says which |
+
 ## 3. Check and correction
 
 1. **Errors** of `check`: none may remain.
@@ -240,7 +252,7 @@ Once all 100 tables are in, the layer becomes part of the corpus like the others
 
 - [x] pilot read, its numbers written down, decision taken
 - [ ] 100 tables, 0 errors, every canto read in full
-- [ ] sample of each canticle at about 95%
+- [ ] sample of each canticle at about 95% (*Inferno* done: 98%)
 - [ ] integration done, `dante-corpus check` and all tests pass
 - [ ] tests here show that the figures, speakers and addressees of *Inf.* 1, 5 and 13 can be read through the API
 - [ ] branch pushed, pull request reviewed and merged

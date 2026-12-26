@@ -42,7 +42,6 @@ addressee:23:21	Maestro	21.4
 speaker:23:25	S'	25.2	
 addressee:23:25	S'	narrator	
 25.4	i'	speaker:23:25	
-26.2	imagine	narrator	
 26.7:subj	trarrei	speaker:23:25	
 27.4	me	speaker:23:25	
 27.6	quella	26.2	
@@ -86,7 +85,7 @@ addressee:23:73	Fa	73.5
 73.9	tu	addressee:23:73	
 74.1	alcun	(self)	
 75.7:subj	movi	addressee:23:73	
-76.2	un	(self)	Catalano dei Malavolti
+76.2	un	one:82.4	
 77.4	noi	travellers	
 speaker:23:77	Tenete	76.2	
 addressee:23:77	Tenete	travellers	
