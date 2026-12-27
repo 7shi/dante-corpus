@@ -246,10 +246,10 @@
 {"line":35,"token":1,"word":"rispuose","lemma":"rispondere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[34,3]}]}
 {"line":35,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[36,4]}}
 {"line":35,"token":3,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[35,7]}}
-{"line":35,"token":4,"word":"veder","lemma":"vedere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[35,7]},"predicate":[{"role":"obj","target":[35,5]}]}
-{"line":35,"token":5,"word":"fummo","lemma":"fumo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[35,4]},"np":[{"start":5,"end":5,"order":0}]}
+{"line":35,"token":4,"word":"veder","lemma":"vedere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[35,7]},"predicate":[{"role":"","target":[0,0]}]}
+{"line":35,"token":5,"word":"fummo","lemma":"fumo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[35,7]},"np":[{"start":5,"end":5,"order":0}]}
 {"line":35,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[35,7]}}
-{"line":35,"token":7,"word":"lascia","lemma":"lasciare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[36,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[35,4]}]}
+{"line":35,"token":7,"word":"lascia","lemma":"lasciare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[36,4]},"predicate":[{"role":"subj","target":[35,5]},{"role":"xcomp","target":[35,4]}]}
 {"line":36,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[36,2]}}
 {"line":36,"token":2,"word":"udir","lemma":"udire","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"csubj","head":[36,4]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":36,"token":3,"word":"ci","lemma":"ci","pos":"pronoun","number":"pl.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[36,4]}}

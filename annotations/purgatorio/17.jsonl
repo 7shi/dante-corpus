@@ -535,7 +535,7 @@
 {"line":74,"token":4,"word":"dicea","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[73,7]},{"role":"obl:tra","target":[74,2]}]}
 {"line":74,"token":5,"word":"ché","lemma":"ché","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[74,7]}}
 {"line":74,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["dative"],"dep":{"rel":"iobj","head":[74,7]}}
-{"line":74,"token":7,"word":"sentiva","lemma":"sentire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[74,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[75,2]},{"role":"iobj","target":[74,6]},{"role":"xcomp","target":[75,6]}]}
+{"line":74,"token":7,"word":"sentiva","lemma":"sentire","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[74,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[75,2]},{"role":"iobj","target":[74,6]},{"role":"xcomp","target":[75,6]}]}
 {"line":75,"token":1,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[75,2]}}
 {"line":75,"token":2,"word":"possa","lemma":"possa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[74,7]},"np":[{"start":1,"end":8,"order":0},{"start":1,"end":5,"order":1},{"start":1,"end":2,"order":2}]}
 {"line":75,"token":3,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[75,5]}}

@@ -782,7 +782,7 @@
 {"line":110,"token":4,"word":"cagion","lemma":"cagione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[110,2]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":110,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[110,6]}}
 {"line":110,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[110,7]}}
-{"line":110,"token":7,"word":"dimostri","lemma":"dimostrare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[110,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[111,7]},{"role":"obl:per","target":[110,6]},{"role":"obl:in","target":[111,2]}]}
+{"line":110,"token":7,"word":"dimostri","lemma":"dimostrare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[110,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[111,7]},{"role":"obl:per","target":[110,6]},{"role":"obl:in","target":[111,2]}]}
 {"line":111,"token":1,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[111,2]}}
 {"line":111,"token":2,"word":"dire","lemma":"dire","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[110,7]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":111,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[111,5]}}

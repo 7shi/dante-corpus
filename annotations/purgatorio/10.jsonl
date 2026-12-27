@@ -541,8 +541,8 @@
 {"line":77,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[77,5]}}
 {"line":77,"token":2,"word":"una","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[77,3]}}
 {"line":77,"token":3,"word":"vedovella","lemma":"vedovella","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[77,5]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
-{"line":77,"token":4,"word":"li","lemma":"lì","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[77,5]},"np":[{"start":4,"end":4,"order":2}]}
-{"line":77,"token":5,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[73,3]},"predicate":[{"role":"subj","target":[77,3]},{"role":"obl:a","target":[77,7]}]}
+{"line":77,"token":4,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"archaic","case":["dative"],"dep":{"rel":"iobj","head":[77,5]},"np":[{"start":4,"end":4,"order":2}]}
+{"line":77,"token":5,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[73,3]},"predicate":[{"role":"subj","target":[77,3]},{"role":"iobj","target":[77,4]},{"role":"obl:a","target":[77,7]}]}
 {"line":77,"token":6,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[77,7]}}
 {"line":77,"token":7,"word":"freno","lemma":"freno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[77,5]},"np":[{"start":7,"end":7,"order":3}]}
 {"line":78,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[78,2]}}

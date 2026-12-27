@@ -94,8 +94,8 @@
 {"line":13,"token":2,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[13,1]},{"role":"ccomp","target":[10,5]}]}
 {"line":13,"token":3,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[13,7]}}
 {"line":13,"token":4,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[13,7]},"np":[{"start":4,"end":4,"order":1}]}
-{"line":13,"token":5,"word":"li","lemma":"li","pos":"pronoun","gender":"m.","number":"pl.","person":"3","note":"archaic","case":["accusative"],"dep":{"rel":"obj","head":[13,7]},"np":[{"start":5,"end":5,"order":2}]}
-{"line":13,"token":6,"word":"fummo","lemma":"essere","pos":"verb","number":"pl.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[13,7]},"predicate":[{"role":"subj","target":[13,4]},{"role":"obj","target":[13,5]},{"role":"attr","target":[13,7]}]}
+{"line":13,"token":5,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"archaic","case":["dative"],"dep":{"rel":"iobj","head":[13,7]},"np":[{"start":5,"end":5,"order":2}]}
+{"line":13,"token":6,"word":"fummo","lemma":"essere","pos":"verb","number":"pl.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[13,7]},"predicate":[{"role":"subj","target":[13,4]},{"role":"iobj","target":[13,5]},{"role":"attr","target":[13,7]}]}
 {"line":13,"token":7,"word":"presso","lemma":"presso","pos":"adverb","dep":{"rel":"advcl","head":[13,2]}}
 {"line":14,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[14,2]}}
 {"line":14,"token":2,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[14,4]}}
@@ -180,7 +180,7 @@
 {"line":26,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[26,3]}}
 {"line":26,"token":2,"word":"questa","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[26,3]}}
 {"line":26,"token":3,"word":"fiamma","lemma":"fiamma","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[25,9]},"np":[{"start":2,"end":3,"order":0}]}
-{"line":26,"token":4,"word":"stessi","lemma":"stare","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[27,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[25,9]},{"role":"obl","target":[26,7]}]}
+{"line":26,"token":4,"word":"stessi","lemma":"stare","pos":"verb","number":"sg.","person":"2","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[27,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[25,9]},{"role":"obl","target":[26,7]}]}
 {"line":26,"token":5,"word":"ben","lemma":"bene","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[26,6]}}
 {"line":26,"token":6,"word":"mille","lemma":"mille","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[26,7]}}
 {"line":26,"token":7,"word":"anni","lemma":"anno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[26,4]},"np":[{"start":6,"end":7,"order":1}]}

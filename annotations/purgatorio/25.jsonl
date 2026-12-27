@@ -161,7 +161,7 @@
 {"line":21,"token":8,"word":"tocca","lemma":"toccare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[20,6]},"predicate":[{"role":"subj","target":[21,4]}]}
 {"line":22,"token":1,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[22,3]},"checkpoint":true}
 {"line":22,"token":2,"word":"t'","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[22,3]}}
-{"line":22,"token":3,"word":"ammentassi","lemma":"ammentare","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","note":"archaic","dep":{"rel":"advcl","head":[24,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[22,2]}]}
+{"line":22,"token":3,"word":"ammentassi","lemma":"ammentare","pos":"verb","number":"sg.","person":"2","tense":"imperfect","mood":"subjunctive","note":"archaic","dep":{"rel":"advcl","head":[24,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[22,2]}]}
 {"line":22,"token":4,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[23,2]}}
 {"line":22,"token":5,"word":"Meleagro","lemma":"Meleagro","pos":"proper noun","gender":"m.","number":"sg.","note":"proper noun","dep":{"rel":"nsubj","head":[23,2]},"np":[{"start":5,"end":5,"order":0}],"entities":[{"end":[22,5],"type":"proper","category":"PERSON","canonical":"Meleagro","order":0}]}
 {"line":23,"token":1,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[23,2]}}
@@ -181,7 +181,7 @@
 {"line":24,"token":8,"word":"agro","lemma":"agro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"ccomp","head":[24,3]}}
 {"line":25,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[27,6]}}
 {"line":25,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[25,3]}}
-{"line":25,"token":3,"word":"pensassi","lemma":"pensare","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[27,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[26,1]}]}
+{"line":25,"token":3,"word":"pensassi","lemma":"pensare","pos":"verb","number":"sg.","person":"2","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[27,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[26,1]}]}
 {"line":25,"token":4,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"mark","head":[26,1]}}
 {"line":25,"token":5,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[25,7]}}
 {"line":25,"token":6,"word":"vostro","lemma":"vostro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[25,7]}}

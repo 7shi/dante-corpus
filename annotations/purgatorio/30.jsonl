@@ -541,9 +541,9 @@
 {"line":80,"token":6,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[81,1]}}
 {"line":80,"token":7,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[80,8]}}
 {"line":80,"token":8,"word":"amaro","lemma":"amaro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[81,3]},"np":[{"start":8,"end":8,"order":2}]}
-{"line":81,"token":1,"word":"sente","lemma":"sentire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[79,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[81,3]}]}
+{"line":81,"token":1,"word":"sente","lemma":"sentire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[79,6]},"predicate":[{"role":"subj","target":[81,3]}]}
 {"line":81,"token":2,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[81,3]}}
-{"line":81,"token":3,"word":"sapor","lemma":"sapore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[81,1]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":3,"order":1}]}
+{"line":81,"token":3,"word":"sapor","lemma":"sapore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[81,1]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":81,"token":4,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[81,6]}}
 {"line":81,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[81,6]}}
 {"line":81,"token":6,"word":"pietade","lemma":"pietà","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[81,3]},"np":[{"start":5,"end":7,"order":2},{"start":6,"end":7,"order":3}]}

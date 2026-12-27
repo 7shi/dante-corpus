@@ -532,12 +532,12 @@
 {"line":77,"token":2,"word":"'l","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[77,5]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":77,"token":3,"word":"te","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["dative"],"dep":{"rel":"iobj","head":[77,5]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":77,"token":4,"word":"ne","lemma":"ne","pos":"pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[77,5]}}
-{"line":77,"token":5,"word":"porti","lemma":"portare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[76,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[77,2]},{"role":"iobj","target":[77,3]},{"role":"obl","target":[77,4]},{"role":"obl","target":[77,6]},{"role":"obl:per","target":[77,10]}]}
+{"line":77,"token":5,"word":"porti","lemma":"portare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[76,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[77,2]},{"role":"iobj","target":[77,3]},{"role":"obl","target":[77,4]},{"role":"obl","target":[77,6]},{"role":"obl:per","target":[77,10]}]}
 {"line":77,"token":6,"word":"dentro","lemma":"dentro","pos":"adverb","dep":{"rel":"obl","head":[77,5]}}
 {"line":77,"token":7,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[77,8]}}
 {"line":77,"token":8,"word":"te","lemma":"te","pos":"pronoun","number":"sg.","person":"2","case":["ablative"],"dep":{"rel":"obl","head":[77,6]},"np":[{"start":8,"end":8,"order":2}]}
 {"line":77,"token":9,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[77,10]}}
-{"line":77,"token":10,"word":"quello","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[77,5]},"np":[{"start":10,"end":10,"order":3}],"entities":[{"end":[78,8],"type":"periphrasis","category":"PERSON","canonical":"Dante","order":0}]}
+{"line":77,"token":10,"word":"quello","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[77,5]},"np":[{"start":10,"end":10,"order":3}]}
 {"line":78,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[78,3]}}
 {"line":78,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[78,3]}}
 {"line":78,"token":3,"word":"reca","lemma":"recare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[77,10]},"predicate":[{"role":"subj","target":[78,1]},{"role":"obj","target":[78,5]}]}
@@ -663,11 +663,11 @@
 {"line":96,"token":5,"word":"ancoi","lemma":"ancoi","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[96,2]}}
 {"line":97,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[98,4]}}
 {"line":97,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[97,7]}}
-{"line":97,"token":3,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[97,5]}}
-{"line":97,"token":4,"word":"fummo","lemma":"fumo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[97,5]},"np":[{"start":4,"end":4,"order":1}]}
-{"line":97,"token":5,"word":"foco","lemma":"fuoco","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[97,7]},"np":[{"start":4,"end":5,"order":0},{"start":5,"end":5,"order":2}]}
-{"line":97,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[97,7]}}
-{"line":97,"token":7,"word":"argomenta","lemma":"argomentare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[98,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:da","target":[97,5]}]}
+{"line":97,"token":3,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[97,4]}}
+{"line":97,"token":4,"word":"fummo","lemma":"fumo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[97,7]},"np":[{"start":4,"end":4,"order":0}]}
+{"line":97,"token":5,"word":"foco","lemma":"fuoco","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj:pass","head":[97,7]},"np":[{"start":5,"end":5,"order":1}]}
+{"line":97,"token":6,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl:pass","head":[97,7]}}
+{"line":97,"token":7,"word":"argomenta","lemma":"argomentare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[98,4]},"predicate":[{"role":"subj","target":[97,5]},{"role":"obl:da","target":[97,4]}]}
 {"line":98,"token":1,"word":"cotesta","lemma":"cotesto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[98,2]}}
 {"line":98,"token":2,"word":"oblivïon","lemma":"oblivione","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[98,4]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":98,"token":3,"word":"chiaro","lemma":"chiaro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[98,4]}}
