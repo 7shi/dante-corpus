@@ -5,8 +5,8 @@ speaker and addressee of every quote. It is built here, apart from `annotations/
 were ([entity](../docs/history/entity/README.md), [skel](../docs/history/skel/README.md)). Nothing reads it
 until it is generated and checked for all 100 cantos. How it fits with the other layers is settled after that.
 
-**Status (2026-12-27)**: the generator, the format and the checks work. All of *Inferno*,
-*Purgatorio* 8 and 14 and *Paradiso* 11 and 17 are filled, read in full and corrected. What comes
+**Status (2026-12-28)**: the generator, the format and the checks work. All of *Inferno* and
+*Purgatorio* and *Paradiso* 11 and 17 are filled, read in full and corrected. What comes
 next, and how to start, is in [`PLAN.md`](PLAN.md).
 
 ```bash
@@ -67,7 +67,7 @@ to one person, but not without the scene. With coreference in scope the reason i
 | `speaker:13:35`, `addressee:13:35` | the party of a quote |
 | `one:115.3` | one of those meant by the word there. Two rows with this target are two of them: for the same one, point to its first row |
 | `addressee:13:55 (others)` | the one spoken to, and others not named |
-| `narrator`, `travellers` | who tells the story; he and his guide |
+| `narrator`, `travellers` | who tells the story; he and whoever travels with him: his guide, and Stazio from *Purg.* 21 on |
 | `(self)` | introduces its own figure (*color che*), or is named by `name` |
 | `(anyone)`, `(clause)` | no one in particular; what a clause says, or nothing |
 | `(anywhere)` | no place in particular (*di qua, di là*). An adverb for a point in time or in what is said has `(clause)`, one that points to a place without a word or name `(self)` |

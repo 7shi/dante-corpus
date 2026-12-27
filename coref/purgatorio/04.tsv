@@ -1,0 +1,201 @@
+coord	word	target	name
+3.5	essa	2.3	
+4.1:subj	par	(clause)	
+4.7:subj	intenda	3.2	
+5.2	questo	(clause)	
+6.7	noi	(anyone)	
+7.5:subj	ode	7.6	
+7.6	cosa	(self)	
+8.5	sé	7.6	
+10.5	quella	(self)	
+10.7	l'	7.6	
+11.4	quella	(self)	
+12.1	questa	10.5	
+12.6	quella	11.4	
+13.4	io	narrator	
+14.3	spirto	(self)	Manfredi
+16.4	io	narrator	
+17.1:subj	venimmo	travellers	
+17.6	una	(clause)	
+18.3	noi	travellers	
+speaker:4:18	Qui	17.4	
+addressee:4:18	Qui	travellers	
+18.4	Qui	(self)	
+23.2	duca	(self)	Virgilio
+23.5	io	narrator	
+24.3	noi	travellers	
+24.5	schiera	17.4	
+27.2	esso	27.4	
+27.6	qui	22.5	
+27.7:subj	convien	(clause)	
+28.1:subj	dico	narrator	
+29.8	condotto	(self)	Virgilio
+30.3	mi	narrator	
+31.1	Noi	travellers	
+32.5	ne	travellers	
+34.3	noi	travellers	
+speaker:4:36A	Maestro	36.4	
+addressee:4:36A	Maestro	36.1	
+36.1	Maestro	(self)	Virgilio
+36.4	io	narrator	
+speaker:4:36B	che	36.4	
+addressee:4:36B	che	36.1	
+36.7:subj	faremo	speaker:4:36B addressee:4:36B	
+37.2	elli	36.1	
+37.4	me	narrator	
+speaker:4:37	Nessun	37.2	
+addressee:4:37	Nessun	37.4	
+38.7	me	speaker:4:37	
+38.8:subj	acquista	addressee:4:37	
+39.3	n'	speaker:4:37 addressee:4:37	
+43.1	Io	narrator	
+43.5:subj	cominciai	narrator	
+speaker:4:44	O	43.5:subj	
+addressee:4:44	O	44.3	
+44.3	padre	(self)	Virgilio
+44.4:subj	volgiti	addressee:4:44	
+44.6:subj	rimira	addressee:4:44	
+45.2	io	speaker:4:44	
+45.7:subj	restai	speaker:4:44	
+speaker:4:46A	Figliuol	46.3:subj	
+addressee:4:46A	Figliuol	46.1	
+46.1	Figliuol	narrator	
+46.3:subj	disse	44.3	
+speaker:4:46B	infin	46.3:subj	
+addressee:4:46B	infin	narrator	
+46.5	quivi	47.3	
+46.6	ti	addressee:4:46B	
+46.7:subj	tira	addressee:4:46B	
+47.1:0	additandomi	narrator	
+49.2	mi	narrator	
+50.2	i'	narrator	
+50.7	lui	44.3	
+51.8	mi	narrator	
+52.5	ivi	51.4	
+52.6	ambedui	travellers	
+53.6:subj	saliti	52.6	
+54.6	altrui	(anyone)	
+55.4:subj	drizzai	narrator	
+56.2	li	55.2	
+56.3:subj	alzai	narrator	
+56.7:subj	ammirava	narrator	
+57.5:subj	eravam	52.6	
+58.5	poeta	(self)	Virgilio
+58.7	ïo	narrator	
+60.3	noi	52.6	
+60.6:subj	intrava	59.4	
+61.2	elli	58.5	
+61.4	me	narrator	
+speaker:4:61	Se	61.2	
+addressee:4:61	Se	61.4	
+64.1	tu	addressee:4:61	
+66.3:subj	uscisse	64.4	
+67.5	'l	(clause)	
+67.8:subj	pensare	addressee:4:61	
+68.3:subj	imagina	addressee:4:61	
+69.3	monte	(self)	Purgatorio
+70.3	amendue	68.4 69.3	
+73.1:subj	vedrai	addressee:4:61	
+73.4	costui	69.3	
+73.5:subj	convien	(clause)	
+74.6	colui	68.4	
+speaker:4:76A	Certo	76.5	
+addressee:4:76A	Certo	76.2	
+76.2	maestro	(self)	Virgilio
+76.5	io	narrator	
+speaker:4:76B	unquanco	76.5	
+addressee:4:76B	unquanco	76.2	
+77.3	io	speaker:4:76B	
+77.7	io	speaker:4:76B	
+78.1	là	(self)	
+82.5:subj	di'	addressee:4:76B	
+84.2	lui	80.4	
+85.4	te	addressee:4:76B	
+85.5:subj	piace	(clause)	
+85.7:subj	saprei	speaker:4:76B	
+86.2:subj	avemo	speaker:4:76B addressee:4:76B	
+88.2	elli	76.2	
+88.4	me	narrator	
+speaker:4:88	Questa	88.2	
+addressee:4:88	Questa	88.4	
+88.6	montagna	69.3	
+90.9:subj	fa	88.6	
+91.3	ella	88.6	
+91.4	ti	addressee:4:88	
+92.5	ti	addressee:4:88	
+94.2:subj	sarai	addressee:4:88	
+95.1	quivi	94.4	
+96.3:subj	rispondo	speaker:4:88	
+96.5	questo	(clause)	
+96.6:subj	so	speaker:4:88	
+97.3	elli	76.2	
+98.2	voce	(self)	Belacqua
+speaker:4:98	Forse	98.2	
+addressee:4:98	Forse	narrator	
+99.7:subj	distretta	addressee:4:98	
+100.4	lei	98.2	
+100.5	ciascun	travellers	
+100.7	noi	travellers	
+102.4	io	narrator	
+102.6	ei	76.2	
+103.1	Là	101.7	
+103.3:subj	traemmo	travellers	
+103.5	ivi	101.7	
+106.2	un	(self)	Belacqua
+106.4	lor	103.7	
+106.6	mi	narrator	
+108.6	esse	107.5	
+speaker:4:109A	O	109.6	
+addressee:4:109A	O	109.3	
+109.3	segnor	(self)	Virgilio
+109.6	io	narrator	
+speaker:4:109B	adocchia	109.6	
+addressee:4:109B	adocchia	109.3	
+109.7:subj	adocchia	addressee:4:109B	
+110.1	colui	(self)	Belacqua
+110.4	sé	110.1	
+112.3:subj	volse	110.1	
+112.5	noi	travellers	
+112.7:subj	puose	112.3:subj	
+114.2:subj	disse	112.3:subj	
+speaker:4:114	Or	114.2:subj	
+addressee:4:114	Or	narrator	
+114.5	tu	addressee:4:114	
+114.8:subj	se'	addressee:4:114	
+115.1:subj	Conobbi	narrator	
+115.3	chi	(self)	Belacqua
+116.2	m'	narrator	
+117.2	m'	narrator	
+117.7	lui	110.1	
+118.3	lui	110.1	
+118.5:subj	giunto	narrator	
+speaker:4:119	Hai	110.1	
+addressee:4:119	Hai	narrator	
+119.4:subj	veduto	addressee:4:119	
+123.2:subj	cominciai	narrator	
+speaker:4:123	Belacqua	123.2:subj	
+addressee:4:123	Belacqua	123.3	
+123.5	me	speaker:4:123	
+123.7:subj	dole	(clause)	
+124.2	te	addressee:4:123	
+124.5:0	dimmi	speaker:4:123	
+124.5:subj	dimmi	addressee:4:123	
+125.2:subj	se'	addressee:4:123	
+125.4	tu	addressee:4:123	
+126.6	t'	addressee:4:123	
+127.2	elli	123.3	
+speaker:4:127	O	127.2	
+addressee:4:127	O	127.4	
+127.4	frate	narrator	
+128.3	mi	speaker:4:127	
+130.2:subj	convien	(clause)	
+130.7	m'	speaker:4:127	
+131.4	essa	129.10	
+132.3	io	speaker:4:127	
+133.6	m'	speaker:4:127	
+136.4	poeta	(self)	Virgilio
+136.6	mi	narrator	
+speaker:4:137	Vienne	136.4	
+addressee:4:137	Vienne	narrator	
+137.3:subj	Vienne	addressee:4:137	
+137.5:subj	vedi	addressee:4:137	

@@ -3,16 +3,16 @@
 Read this first in a new session. [`README.md`](README.md) says what the layer is and how its files look; this file says
 how the work goes, what is still to be done, and when it is finished.
 
-**Now**: *Inferno* is generated, read in full and corrected; with *Purg.* 8 and 14 and *Par.* 11 and 17, 38 tables are
-done. Its [sample](#inferno) is 98% right. The [trial](#purgatorio-and-paradiso) of *Purgatorio* and *Paradiso* is over 80%, so
-the other 31 cantos of *Purgatorio* are generated next, then those of *Paradiso*.
+**Now**: *Inferno* and *Purgatorio* are generated, read in full and corrected; with *Par.* 11 and 17, 69 tables are
+done. The samples are 98% ([*Inferno*](#inferno)) and 99% ([*Purgatorio*](#purgatorio)) right. The other 31 cantos of *Paradiso* are
+generated next.
 
 ## Starting
 
 ```bash
 git switch coref                 # never work on this layer in main
 uv sync
-make -C coref check              # 38 cantos, 0 errors, 220 rows to read, all looked at
+make -C coref check              # 69 cantos, 0 errors, 394 rows to read, all looked at
 uv run pytest -q tests/test_coref_*.py
 ls tmp/coref/answers/*/          # what the maintainer has run so far (not in Git)
 ```
@@ -63,14 +63,15 @@ b124e59  main, published
 - `../dante-analyze` (branch `rearchitecture`) imports `dante_corpus.coref`. Its assembly runs only while this
   repository is on `coref`. Its redesign waits for this layer.
 
-## State (2026-12-27)
+## State (2026-12-28)
 
 | Part | State |
 |---|---|
 | Rules, questions, format, checks | done |
 | *Inferno* | filled, read in full and corrected by hand; 98% right in the sample |
-| *Purg.* 8 and 14, *Par.* 11 and 17 | filled, read in full and corrected by hand |
-| The other 62 cantos | open |
+| *Purgatorio* | filled, read in full and corrected by hand; 99% right in the sample |
+| *Par.* 11 and 17 | filled, read in full and corrected by hand |
+| The other 31 cantos of *Paradiso* | open |
 | Answers of *Inf.* 1, 5, 10, 13 | in `tmp/coref/answers/inferno/`; only needed for `ask.py --score`, which compares 1 and 5 with the key |
 
 Known so far:
@@ -79,7 +80,7 @@ Known so far:
   on them. *Inf.* 13, not seen before, had 80% of 205 right (88% up to line 108, 63% after it). Options, questions and
   annotations were corrected since, and the effect is not measured.
 - The 29 cantos of *Inferno* generated together had 85.2% of 5,189 positions right before correction, see
-  [below](#inferno).
+  [below](#inferno). The 31 of *Purgatorio* had 80.2% of 5,601, see [below](#purgatorio).
 - Mistakes cluster: one of two figures taken for the other, *we* and *you* that take in the other traveller, the
   nearest noun instead of the one meant, a name for what has none. One wrong link carries over to all that points to it.
 - A confident mistake shows no sign. The list to be read finds only part of them, so new cantos are read in full.
@@ -218,7 +219,7 @@ The commentaries were opened again only for the doubtful ones. The four, now cor
 | 23:26 *imagine* | Dante | no figure, no row |
 | 23:76 *un*, and *me* in 79 | Catalano | one of the two; no source says which |
 
-### Purgatorio and Paradiso
+### Trial of Purgatorio and Paradiso
 
 One canto of each that had not been seen, after what the pilot corrected, read in full beside Oelsner; Serravalle where he
 leaves a doubt. Both are over 80%, so both canticles are generated and corrected.
@@ -227,6 +228,33 @@ leaves a doubt. Both are over 80%, so both canticles are generated and corrected
 |---|--:|--:|---|
 | *Purg.* 8 | 183 | 84% | one speaker, Nino, taken for Currado, whom he calls; what follows from it |
 | *Par.* 17 | 120 | 85% | Cacciaguida taken for Beatrice where he is a *piota* or a *luce* |
+
+### Purgatorio
+
+The 31 cantos besides 8 and 14, read in full beside the translation and notes of Okey and Oelsner. Serravalle was
+read afterwards, for the sample and for about 200 lines with a name, a doubt or a corrected grammar. Counted as for *Inferno*. Share right before correction:
+
+| Right | Cantos |
+|---|---|
+| 90% or more | 11, 21 |
+| 80 to 89% | 1, 2, 4, 6, 9, 10, 12, 13, 16, 17, 19, 22, 23, 25, 27, 31, 33 |
+| 75 to 79% | 3, 15, 20, 26, 29, 32 |
+| under 75% | 5, 18, 24, 30 (71 to 72%), 28 (62%), 7 (55%) |
+
+All together 80.2%, 1,106 of 5,601 positions wrong, by pattern in [`CORRECTIONS.md`](CORRECTIONS.md#purgatorio-133). The
+lowest have one cause each, a wrong answer about a speaker or a figure that is described before it is named: Sordello and
+Virgilio exchanged in 7, *una donna soletta* without a name in 28. 30 places of the grammar and 6 rows of `entity` were wrong, see
+[pattern 64](../docs/history/morph/CORRECTIONS.md) and the [entity corrections](../docs/history/entity/CORRECTIONS.md#3-post-adoption-review-december-2026).
+
+Sample of all 33 cantos after correction: 198 of 200 positions right, 99%; the true share is between about 96 and 100%. The same reader
+drew and read it, first from the verse alone, which found the two below, then beside Oelsner and Serravalle, which found no more. The two, now corrected:
+
+| Place | Was | Is |
+|---|---|---|
+| 7:123 *si chiami* | Dio, who gives it | the *probitate*, which is to be called his |
+| 20:136 *tutti* | anyone | the souls of the mountain |
+
+For *Paradiso*: 16:59 *noverca a Cesare* means the emperor, as in *Purg.* 6:92, and not Giulio Cesare as `entity` has it.
 
 ## 3. Check and correction
 
@@ -263,7 +291,7 @@ Once all 100 tables are in, the layer becomes part of the corpus like the others
 
 - [x] pilot read, its numbers written down, decision taken
 - [ ] 100 tables, 0 errors, every canto read in full
-- [ ] sample of each canticle at about 95% (*Inferno* done: 98%)
+- [ ] sample of each canticle at about 95% (*Inferno* 98%, *Purgatorio* 99%)
 - [ ] integration done, `dante-corpus check` and all tests pass
 - [ ] tests here show that the figures, speakers and addressees of *Inf.* 1, 5 and 13 can be read through the API
 - [ ] branch pushed, pull request reviewed and merged

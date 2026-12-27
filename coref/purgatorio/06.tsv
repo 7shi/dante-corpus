@@ -1,0 +1,184 @@
+coord	word	target	name
+2.1	colui	(self)	
+5.1	qual	one:4.9	
+5.5	qual	one:4.9	
+5.8	il	4.3	
+6.2	qual	one:4.9	
+6.4	li	4.3	
+7.1	el	4.3	
+7.6	questo	one:4.9	
+7.8	quello	one:4.9	
+8.3:subj	porge	7.1	
+9.6	si	7.1	
+10.3	io	narrator	
+11.3	loro	10.6	
+11.5	qua	(anywhere)	
+11.7	là	(anywhere)	
+12.6	essa	10.6	
+13.1	Quiv'	10.6	
+13.4	Aretin	(self)	Benincasa da Laterina
+15.3	altro	(self)	Guccio dei Tarlati
+16.1	Quivi	10.6	
+17.4	quel	(self)	Gano degli Scornigiani
+19.1:subj	Vidi	narrator	
+19.6	anima	22.1	
+21.2	e'	22.1	
+22.5:subj	dico	narrator	
+22.7	qui	(clause)	
+23.4	qua	(self)	mondo dei vivi
+24.5:subj	sia	23.6	
+25.3:subj	fui	narrator	
+26.7	altri	(anyone)	
+27.5	lor	26.2	
+28.1	io	narrator	
+speaker:6:28	El	28.1	
+addressee:6:28	El	29.2	
+28.3	El	(clause)	
+28.6	tu	addressee:6:28	
+28.7	mi	speaker:6:28	
+29.2	luce	(self)	Virgilio
+31.3	gente	26.2	
+31.7	questo	(clause)	
+32.3	loro	26.2	
+33.3	m'	speaker:6:28	
+34.2	elli	29.2	
+34.4	me	narrator	
+speaker:6:34	La	34.2	
+addressee:6:34	La	34.4	
+35.5	costor	26.2	
+36.4:subj	guarda	(clause)	
+39.5	chi	(self)	
+39.6	qui	(self)	Purgatorio
+40.2	là	(self)	
+40.4	io	speaker:6:34	
+44.5	quella	(self)	Beatrice
+44.6:0	nol	(clause)	
+44.7	ti	addressee:6:34	
+46.2:subj	so	speaker:6:34	
+46.4:subj	'ntendi	addressee:6:34	
+46.5	io	speaker:6:34	
+47.1	tu	addressee:6:34	
+47.2	la	46.8	
+49.2	io	narrator	
+speaker:6:49	Segnore	49.2	
+addressee:6:49	Segnore	49.3	
+49.3	Segnore	(self)	Virgilio
+49.4:subj	andiamo	speaker:6:49 addressee:6:49	
+50.5:subj	affatico	speaker:6:49	
+51.2:subj	vedi	addressee:6:49	
+speaker:6:52	Noi	53.1:subj	
+addressee:6:52	Noi	narrator	
+52.1	Noi	speaker:6:52 addressee:6:52	
+53.1:subj	rispuose	49.3	
+speaker:6:53	quanto	speaker:6:52	
+addressee:6:53	quanto	addressee:6:52	
+53.4:subj	potremo	52.1	
+54.10:subj	stanzi	narrator	
+55.3:subj	sie	addressee:6:53	
+55.4	là	47.9	
+55.7:subj	vedrai	addressee:6:53	
+56.1	colui	(self)	
+56.4	si	56.1	
+57.5	tu	addressee:6:53	
+58.2:subj	vedi	addressee:6:53	
+58.3	là	(self)	
+58.5	anima	(self)	Sordello
+59.4	noi	speaker:6:53 addressee:6:53	
+60.1	quella	58.5	
+60.2	ne	speaker:6:53 addressee:6:53	
+61.1:subj	Venimmo	travellers	
+61.3	lei	58.5	
+61.5	anima	(self)	Sordello
+62.3:subj	stavi	61.5	
+64.1	Ella	61.5	
+64.3	ci	travellers	
+65.2:0	lasciavane	travellers	
+67.6	lei	61.5	
+68.2	ne	travellers	
+68.3:subj	mostrasse	61.5	
+69.2	quella	61.5	
+71.1	ci	travellers	
+71.6	duca	(self)	Virgilio
+speaker:6:72	Mantüa	71.6	
+addressee:6:72	Mantüa	61.5	
+72.4	ombra	(self)	Sordello
+72.7	sé	72.4	
+73.3	lui	71.6	
+73.8:subj	stava	72.4	
+speaker:6:74	O	72.4	
+addressee:6:74	O	74.3	
+74.3	Mantoano	(self)	Virgilio
+74.4	io	speaker:6:74	
+75.7	un	72.4 71.6	
+81.4	cittadin	(self)	Virgilio
+81.6	quivi	(self)	
+82.4	te	78.2	
+83.6	un	one:83.3	
+83.8	altro	83.6	
+84.2	quei	(self)	
+85.1:subj	Cerca	78.2	
+86.7:subj	guarda	85.1:subj	
+87.5	te	78.2	
+88.4	ti	78.2	
+90.2	esso	89.1	
+93.3:subj	intendi	91.2	
+93.7	ti	91.2	
+94.1:subj	guarda	93.3:subj	
+94.4	fiera	98.1	
+96.3:subj	ponesti	94.1:subj	
+98.1	costei	(self)	Italia
+102.5	successor	(self)	Enrico VII
+103.3	tu	97.2	
+103.7	padre	(self)	Rodolfo I d'Asburgo
+104.4	costà	(self)	
+106.1:subj	Vieni	97.2	
+107.4	uom	97.2	
+108.1	color	106.4 106.6	
+108.5	questi	107.1 107.3	
+109.1:subj	Vien	97.2	
+109.3:subj	vieni	109.1:subj	
+109.5:subj	vedi	109.1:subj	
+110.6:subj	cura	109.1:subj	
+111.2:subj	vedrai	109.1:subj	
+112.1:subj	Vieni	97.2	
+speaker:6:114	Cesare	112.6	
+addressee:6:114	Cesare	107.4	
+114.5	m'	speaker:6:114	
+114.6:subj	accompagne	107.4	
+115.1:subj	Vieni	107.4	
+115.7	s'	115.5	
+116.5	noi	115.5	
+116.7	ti	107.4	
+117.4:subj	vien	(clause)	
+118.4	m'	narrator	
+118.5:subj	è	(clause)	
+119.6	noi	(anyone)	
+121.2:subj	è	(clause)	
+122.4:subj	fai	118.8	
+127.5:subj	esser	127.1	
+128.6	ti	127.1	
+130.8:subj	scocca	130.3	
+132.3	popol	129.3	
+132.5	l'	130.3	
+134.3	popol	129.3	
+speaker:6:135	I'	134.3	
+addressee:6:135	I'	(anyone)	
+135.5	I'	speaker:6:135	
+136.2	ti	127.1	
+136.3:subj	fa	127.1	
+136.6	tu	127.1	
+137.1	tu	127.1	
+137.3	tu	127.1	
+137.7	tu	127.1	
+138.2	io	narrator	
+138.8:0	nol	138.5	
+142.3	te	127.1	
+144.3	quel	(self)	
+144.5	tu	127.1	
+145.6:subj	rimembre	127.1	
+147.2	tu	127.1	
+148.5:subj	ricordi	127.1	
+148.7:subj	vedi	148.5:subj	
+149.1:subj	vedrai	148.5:subj	
+149.2	te	127.1	
+149.5	quella	(self)	

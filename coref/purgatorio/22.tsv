@@ -1,0 +1,155 @@
+coord	word	target	name
+1.7	noi	travellers	
+2.2	angel	1.4	
+2.4	n'	travellers	
+3.1:0	avendomi	narrator	
+4.2	quei	(self)	
+5.2	n'	travellers	
+speaker:22:6	sitiunt	2.2	
+addressee:22:6	sitiunt	4.2	
+7.2	io	narrator	
+9.1:subj	seguiva	narrator	
+9.5	spiriti	10.2 25.3	
+speaker:22:10	Amore	10.2	
+addressee:22:10	Amore	25.3	
+13.7	noi	speaker:22:10 addressee:22:10	
+15.5	mi	speaker:22:10	
+16.4	te	addressee:22:10	
+16.6	quale	16.2	
+18.4	mi	speaker:22:10	
+19.2:0	dimmi	speaker:22:10	
+19.2:subj	dimmi	addressee:22:10	
+19.6	mi	speaker:22:10	
+19.7:subj	perdona	addressee:22:10	
+20.4	m'	speaker:22:10	
+21.5:0	meco	speaker:22:10	
+21.6:subj	ragiona	addressee:22:10	
+24.6:subj	fosti	addressee:22:10	
+26.7:subj	rispuose	25.3	
+speaker:22:27	Ogne	26.7:subj	
+addressee:22:27	Ogne	10.2	
+27.6	m'	speaker:22:27	
+31.6	m'	speaker:22:27	
+32.3	i'	speaker:22:27	
+33.6	io	speaker:22:27	
+34.2:subj	sappi	addressee:22:27	
+35.3	me	speaker:22:27	
+37.4:subj	fosse	(clause)	
+37.6	io	speaker:22:27	
+38.2	io	speaker:22:27	
+38.4	là	(self)	
+38.6	tu	addressee:22:27	
+speaker:22:40	Per	38.2	
+addressee:22:40	Per	40.8	
+40.5	tu	addressee:22:40	
+42.2:subj	sentirei	speaker:22:27	
+43.3:subj	accorsi	speaker:22:27	
+44.7:subj	pente'	speaker:22:27	
+45.3	quel	(clause)	
+49.2:subj	sappie	addressee:22:27	
+51.2	esso	50.5	
+51.4	qui	(self)	Quinto giro
+52.3	io	speaker:22:27	
+54.5	m'	speaker:22:27	
+54.7:subj	incontrato	(clause)	
+speaker:22:55	Or	57.3	
+addressee:22:55	Or	25.3	
+55.3	tu	addressee:22:55	
+speaker:22:58	per	57.3	
+addressee:22:58	per	25.3	
+58.2	quello	(self)	
+58.5:0	teco	addressee:22:58	
+58.6	lì	(clause)	
+59.2:subj	par	(clause)	
+59.4	ti	addressee:22:58	
+61.3:subj	è	(clause)	
+62.1	ti	addressee:22:58	
+62.5	tu	addressee:22:58	
+63.5	pescator	(self)	San Pietro
+64.2	elli	25.3	
+64.4	lui	57.3	
+speaker:22:64	Tu	64.2	
+addressee:22:64	Tu	64.4	
+64.5	Tu	addressee:22:64	
+64.7	m'	speaker:22:64	
+66.5	m'	speaker:22:64	
+67.1:subj	Facesti	addressee:22:64	
+67.3	quei	(self)	
+68.7	sé	67.3	
+69.3	sé	67.3	
+70.2:subj	dicesti	addressee:22:64	
+speaker:22:70	Secol	70.2:subj	
+addressee:22:70	Secol	(anyone)	
+73.2	te	addressee:22:64	
+73.4:subj	fui	speaker:22:64	
+73.6	te	addressee:22:64	
+74.3:subj	veggi	addressee:22:64	
+74.7	io	speaker:22:64	
+75.3:subj	stenderò	speaker:22:64	
+81.2	io	speaker:22:64	
+81.4:0	visitarli	80.5	
+82.1:0	Vennermi	speaker:22:64	
+82.1:subj	Vennermi	80.5	
+83.4	li	80.5	
+85.5	là	(self)	mondo dei vivi
+85.7	me	speaker:22:64	
+85.9:subj	stette	(clause)	
+86.1	io	speaker:22:64	
+86.2	li	80.5	
+87.4	me	speaker:22:64	
+88.4	io	speaker:22:64	
+89.5	io	speaker:22:64	
+93.2	mi	speaker:22:64	
+94.1	Tu	addressee:22:64	
+95.2	m'	speaker:22:64	
+95.6	io	speaker:22:64	
+96.5:subj	avem	speaker:22:64 addressee:22:64	
+97.1:0	dimmi	speaker:22:64	
+98.7	lo	(clause)	
+98.8:subj	sai	addressee:22:64	
+99.1:0	dimmi	speaker:22:64	
+99.3:subj	son	97.4 98.1 98.3 98.5	
+speaker:22:100	Costoro	speaker:22:101	
+addressee:22:100	Costoro	25.3	
+100.1	Costoro	99.3:subj	
+100.5	io	speaker:22:100	
+100.7	altri	(self)	
+101.3	duca	(self)	Virgilio
+speaker:22:101	siam	101.3	
+addressee:22:101	siam	addressee:22:100	
+102.7	altri	(anyone)	
+104.5	monte	(self)	Parnaso
+105.5	nutrice	102.3	
+105.7:0	seco	104.5	
+106.4:0	nosco	100.1 100.3 100.5 100.7	
+109.1	Quivi	103.3	
+111.6:subj	fue	111.2	
+112.2	quella	(self)	Isifile
+115.5	poeti	(self)	Virgilio; Stazio
+121.4	duca	(self)	Virgilio
+speaker:22:121	Io	121.4	
+addressee:22:121	Io	25.3	
+121.5	Io	speaker:22:121	
+122.5	ne	travellers	
+123.5:subj	far	travellers	
+124.5	lì	123.3	
+125.2:subj	prendemmo	travellers	
+126.6	anima	25.3	
+127.1	Elli	115.5	
+127.5	io	narrator	
+129.4	mi	narrator	
+131.4:subj	trovammo	travellers	
+134.6	quello	131.2	
+135.2	io	narrator	
+139.3	poeti	(self)	Virgilio; Stazio
+140.3	voce	(self)	
+speaker:22:141	Di	140.3	
+addressee:22:141	Di	139.3	
+141.5:subj	avrete	addressee:22:141	
+142.2:subj	disse	140.3	
+speaker:22:142	Più	142.2:subj	
+addressee:22:142	Più	139.3	
+144.9	voi	addressee:22:142	
+145.6	lor	145.3	
+153.3	elli	152.4	
+154.7:subj	aperto	(clause)	

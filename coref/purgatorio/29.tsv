@@ -1,0 +1,129 @@
+coord	word	target	name
+1.3	donna	(self)	
+2.1:subj	continüò	14.3	
+speaker:29:3	Beati	14.3	
+addressee:29:3	Beati	(anyone)	
+6.1	qual	one:4.3	
+6.4	qual	one:4.3	
+7.3:subj	mosse	14.3	
+8.6	io	narrator	
+8.9	lei	14.3	
+12.7:subj	rendei	narrator	
+14.3	donna	(self)	Matelda
+14.6	me	narrator	
+speaker:29:15	Frate	14.3	
+addressee:29:15	Frate	15.2	
+15.2	Frate	narrator	
+15.4:subj	guarda	addressee:29:15	
+15.6:subj	ascolta	addressee:29:15	
+18.5	mi	narrator	
+18.6:subj	mise	16.4	
+21.4:subj	dicea	narrator	
+speaker:29:21	Che	21.4:subj	
+addressee:29:21	Che	speaker:29:21	
+21.8	questa	16.4	
+24.1	mi	narrator	
+25.2	là	(self)	
+26.1	femmina	24.7	
+28.7:subj	stata	26.1	
+30.1:subj	sentite	narrator	
+31.2	io	narrator	
+34.3	noi	travellers	
+35.1	ci	travellers	
+38.6	voi	37.3	
+38.7:subj	soffersi	narrator	
+39.2	mi	narrator	
+39.5	io	narrator	
+39.7	vi	37.3	
+40.2:subj	convien	(clause)	
+40.6	me	narrator	
+41.3	m'	narrator	
+45.7	noi	travellers	
+45.9	loro	43.5	
+46.3	i'	narrator	
+46.8	lor	43.5	
+50.3	elli	43.5	
+speaker:29:51	Osanna	83.2	
+addressee:29:51	Osanna	(self)	Dio
+55.1	Io	narrator	
+56.5	esso	56.3	
+56.6	mi	narrator	
+58.2:subj	rendei	narrator	
+59.6	noi	travellers	
+60.3:subj	vinte	58.8	
+61.2	donna	14.3	
+61.3	mi	narrator	
+speaker:29:61	Perché	14.3	
+addressee:29:61	Perché	narrator	
+61.7:subj	ardi	addressee:29:61	
+63.8	lor	62.8	
+63.10:subj	guardi	addressee:29:61	
+64.3	io	narrator	
+64.7	lor	64.1	
+66.5	qua	(self)	mondo dei vivi
+67.2	acqua	(self)	Lete
+68.3	me	narrator	
+69.2	io	narrator	
+69.5	lei	67.2	
+70.2	io	narrator	
+71.5	mi	narrator	
+72.6:subj	diedi	narrator	
+73.2:subj	vidi	narrator	
+74.4	sé	73.4	
+75.5:subj	avean	73.4	
+76.3	lì	74.6	
+76.5:subj	rimanea	74.6	
+82.6	io	narrator	
+85.1	Tutti	83.2	
+speaker:29:85	Benedicta	85.1	
+addressee:29:85	Benedicta	(unknown)	
+89.4	me	narrator	
+92.3	lor	90.5	
+93.2	ciascun	92.5	
+94.1	Ognuno	92.5	
+96.2:subj	fosser	95.8	
+97.7:subj	spargo	narrator	
+98.6	mi	narrator	
+99.4	questa	(clause)	
+99.7:subj	esser	narrator	
+100.2:subj	leggi	98.2	
+100.5	li	92.5	
+101.2	li	92.5	
+101.3:subj	vide	100.3	
+103.2	quali	92.5	
+103.3	i	narrator	
+103.4:subj	troverai	98.2	
+104.2:subj	eran	92.5	
+104.3	quivi	(self)	
+105.3:0	meco	narrator	
+105.6	lui	100.3	
+106.5	lor	92.5	
+109.1	Esso	108.6	
+111.6:subj	facea	109.1	
+112.2:subj	salivan	109.10	
+112.6:subj	viste	112.2:subj	
+113.5:subj	avea	108.6	
+117.8	ello	115.5	
+118.1	quel	(self)	
+121.2	donne	(self)	Fede; Speranza; Carità
+127.3:subj	parëan	121.2	
+128.4	rossa	(self)	Carità
+128.9	questa	128.4	
+132.2	una	(self)	Prudenza
+132.4	lor	130.4	
+134.1:subj	vidi	narrator	
+136.2	un	one:134.3	Luca
+136.5	alcun	136.2	
+137.6	natura	(self)	Natura
+138.6	ell'	137.6	
+139.3	altro	one:134.3	San Paolo
+141.4	qua	(self)	
+141.7	mi	narrator	
+141.8:subj	fé	139.3	
+142.2:subj	vidi	narrator	
+142.3	quattro	(self)	
+143.5	tutti	(self)	
+143.7	vecchio	(self)	Giovanni Evangelista
+145.2	questi	134.3 142.3 143.7	
+151.6	me	narrator	
+154.2	ivi	151.9	

@@ -119,3 +119,51 @@ Read as the majority or the notes have it, though others read differently:
 quella ruina* and *qual se' tu* the row of *qual* points to the subject.
 
 Mistakes of the grammar found on the way: [patterns 59 to 63](../docs/history/morph/CORRECTIONS.md).
+
+## *Purgatorio* 1–33
+
+The 31 cantos drafted together (all but 8 and 14): 1,106 of 5,601 positions were wrong. Each canto was read in full beside the
+translation and notes of Okey and Oelsner. Serravalle was read afterwards for the sample and for about 200 lines with a name, a doubt or a corrected
+grammar. Unless something else is
+given, the basis is their translation of the lines named.
+
+| Pattern | Places | Basis |
+|---|---|---|
+| **One of two or more** taken for another, or left open | 5:64–84 Iacopo del Cassero, not Guido da Montefeltro; 7:4–52 Sordello and Virgilio, exchanged; 9:78–131 the angel at the gate, not Lucia; 11:74 *un* Oderisi; 23:131 *altro* Stazio | Oelsner, notes to 5:64, 11:79 |
+| **The speaker or listener of a quote** | 1:52 Virgilio, 1:85 to him; 13:32 a voice that names Oreste; 15:44, 58 Virgilio is spoken to; 17:68 the voice; 19:28 the *donna*, 19:76 Virgilio, 19:79 a soul not yet named; 20:19–25 Ugo Ciappetta; 24:8–19 Forese, not one of the shades; 24:37 Bonagiunta; 27:100 Lia; 29:3, 15, 61 Matelda; 30:73 and 33:23, 118 Beatrice, not Dante; 31:133 the three | the verse |
+| **Whom a call is for** | 21:19, 27:58 the travellers; 2:46, 10:60, 19:50 no one in particular; 20:116 Crasso; 29:85 is left open, Maria or Beatrice | the verse |
+| **A figure described, not named** | 5:69 *quel* Regno di Napoli, 5:77 *quel da Esti* Azzo VIII; 6:13–17 Benincasa, Guccio dei Tarlati, Gano; 7:96 *altri* Enrico VII, 7:103 *nasetto* Filippo III; 11:97 *uno* Guido Cavalcanti; 17:26 *crucifisso* Aman, 17:35 *regina* Amata; 18:121 Alberto della Scala, 18:124 Giuseppe; 20:79 Carlo II, 20:87 *vicario* Bonifacio VIII; 22:63 *pescator* San Pietro, 22:112 Isifile; 23:120 *suora* Luna; 26:120 Giraut de Bornelh; 29:136–143 Luca, San Paolo, Giovanni Evangelista | Oelsner, notes to these lines |
+| **Named only later** | 28:40 *donna* and 29:14, 32:28 Matelda, whom 33:119 names: the draft had her as nobody or as Beatrice; 27:98 *donna* Lia | the verse |
+| **A name for what has none** | 5:104 *quel d'inferno*; 22:140 a voice in the tree, not Maria; 24:104 *pomo*; 32:46 the tree, not Adamo; 32:119 *volpe*, not Eresia; 32:125 *aguglia*, not Grifone; 32:128 *voce*, not Gesù Cristo; 33:44 *fuia*, not Eva | the verse |
+| **Someone in a simile** taken for Dante or Virgilio | 15:16, 24:95 *cavalier*, 26:68 *montanaro*, 27:45 *fanciul*, 27:80 *pastor*, 27:82 *mandrïan*, 30:44 *fantolin* and *mamma*, 30:79 *madre*, *figlio* | the verse |
+| **We and you** | the travellers with Stazio in 21–28; 32:23 those who are left; 2:118 Virgilio, Dante and the souls; 25:103–106 the shades | the verse |
+| ***Noi* and *voi* of mankind**, and anyone | 4:6, 6:119, 10:96, 10:124, 11:105, 15:54, 16:67–105, 23:75, 23:81; *chi*, *qual*, *uom*: 3:54, 3:78, 11:126, 19:68, 25:15, 31:140, 33:107 | the verse |
+| **Nothing, or a clause** | *pare*, *conviene* and the like with a person as subject: 3:145, 10:79, 15:47, 18:111, 19:61, 20:148, 21:79, 22:54, 22:61, 25:109, 28:46, 30:135, 31:98; nouns that point to no figure: 1:16, 5:95, 16:98, 27:136, 31:13 | the verse |
+| **Groups that belong together** | one crowd in several words: 2:45–130 *spirti*, 3:58–100 *gente*, 5:1–60 *ombre*, 13:47–92 *ombre*, 18:89–140 *gente*, 23:14–113 *Ombre*, 24:4–73 *ombre*, 30:82–101 *angeli* | the verse |
+| **Nearest noun** instead of the one meant | 4:69–88 the *monte*, 13:81 the *cornice*, 18:62–66 the *virtù*, 18:81 the sun, 20:48 the *vendetta*, 21:78 the mountain, 28:70–75 the Lethe, 28:121–132 the water, 32:50–51 the tree, 33:84 the *veduta* | the verse |
+| **Places** | *qua*, *là*, *qui*: *mondo dei vivi* in 3:105, 6:23, 10:96, 13:22, 15:6, 19:96, 20:41, 22:85, 32:105; the terrace, the circle or the mountain in 11:31, 13:138, 15:6, 22:51; 23:83 Antipurgatorio; 1:62 the dark wood | the verse; Oelsner 23:83 |
+| **Persons no question asked about** | nouns for a figure: *poeta*, *maestro*, *padre*, *gente*, *spiriti*, *ombra*, *donna*, *angel* | the verse |
+
+`(unknown)` stands in two rows: 26:78 who cried *Regina*, one of Caesar's companions (Serravalle) whom no word of the verse
+names, and 29:85 whom the elders bless, Mary (Oelsner's argument), Mary or Beatrice (his note) or Beatrice (Serravalle).
+
+Read as Oelsner has it, though Serravalle reads differently:
+
+| Place | Read as | Serravalle |
+|---|---|---|
+| 7:103 *nasetto*, 7:109 *Padre* | Filippo III di Francia | Louis, his father |
+| 18:121 *tale* | Alberto della Scala | Mastino |
+| 19:84 *l'altro nascosto* | left without a name | the hidden speaker; Oelsner: "what else was concealed in the words" |
+| 21:64 *non lascia il talento* | the *talento* is the subject | the soul, which gives up its wish |
+| 24:37 *Gentucca* | a woman of Lucca | not a name |
+| 28:97 *da sé* | the mountain | the exhalations |
+| 29:134–143 two old men, the last one | Luca and San Paolo; Giovanni Evangelista | Peter and Paul; Bernard |
+| 29:149 *avria* | the *aspetto*, whoever looks on | "I", Dante |
+| 30:19 *Benedictus qui venis* | said to Beatrice | to the griffin |
+| 31:93 *dicea* | Matelda | Dante |
+
+11:97–99 follow Serravalle and the usual view: Cavalcanti, Guinizelli and Dante himself. Oelsner's argument has others.
+
+From 21:10 to 29 `travellers` takes in Stazio; after 30:49 it is Dante and Stazio.
+
+Mistakes of the grammar found on the way: [pattern 64](../docs/history/morph/CORRECTIONS.md).

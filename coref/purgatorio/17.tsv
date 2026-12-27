@@ -1,0 +1,155 @@
+coord	word	target	name
+1.1:subj	Ricorditi	1.2	
+2.1	ti	1.2	
+2.7:subj	vedessi	1.2	
+6.6	essi	4.4	
+8.6	io	narrator	
+11.3	maestro	(self)	Virgilio
+11.4:subj	usci'	narrator	
+13.4	ne	(anyone)	
+16.1	chi	17.2	
+16.3	te	13.2	
+16.8	ti	13.2	
+17.1:subj	Moveti	17.2	
+17.2	lume	(self)	
+18.2	sé	17.1:subj	
+18.8	lo	17.2	
+19.5	lei	(self)	
+22.2	qui	(clause)	
+23.3	sé	22.6	
+24.6	lei	22.6	
+26.2	crucifisso	(self)	Aman
+28.3	esso	26.2	
+29.3	sposa	29.1	
+32.1	sé	31.4	
+32.3	sé	31.4	
+33.8:subj	feo	32.9	
+34.6	fanciulla	(self)	Lavinia
+speaker:17:35	O	34.6	
+addressee:17:35	O	35.6	
+35.6	regina	(self)	Amata
+36.6:subj	esser	addressee:17:35	
+37.1:subj	Ancisa	addressee:17:35	
+37.2	t'	addressee:17:35	
+38.2	m'	speaker:17:35	
+38.4:subj	perduta	addressee:17:35	
+38.5	Io	speaker:17:35	
+38.7	essa	34.6	
+39.1	madre	35.6	
+42.6:subj	muoia	40.5	
+44.6	mi	narrator	
+45.4	quel	(self)	Sole
+46.1	I'	narrator	
+46.7	io	narrator	
+47.3	voce	(self)	Angelo
+speaker:17:47	Qui	47.3	
+addressee:17:47	Qui	travellers	
+47.5	Qui	(self)	
+48.6	mi	narrator	
+50.3	chi	(self)	Angelo
+51.8:subj	raffronta	49.5	
+54.5	quivi	47.5	
+speaker:17:55	Questo	64.5	
+addressee:17:55	Questo	narrator	
+55.1	Questo	(self)	Angelo
+56.5	ne	speaker:17:55 addressee:17:55	
+57.5	sé	55.1	
+58.2:subj	fa	50.3	
+58.4	noi	speaker:17:55 addressee:17:55	
+58.10:0	sego	58.7	
+59.2	quale	(self)	
+61.2:subj	accordiamo	speaker:17:55 addressee:17:55	
+62.1:subj	procacciam	61.2:subj	
+62.7:subj	abbui	63.8	
+63.5:subj	poria	(clause)	
+64.5	duca	(self)	Virgilio
+64.7	io	narrator	
+64.9	lui	64.5	
+66.4	io	narrator	
+68.2:0	ventarmi	narrator	
+speaker:17:68	Beati	47.3	
+addressee:17:68	Beati	(anyone)	
+70.4	noi	travellers	
+speaker:17:73	O	74.4:subj	
+addressee:17:73	O	73.2	
+73.7:subj	dilegue	addressee:17:73	
+74.2	me	narrator	
+74.4:subj	dicea	narrator	
+74.6	mi	narrator	
+74.7:subj	sentiva	narrator	
+76.1	Noi	travellers	
+79.2	io	narrator	
+79.7	io	narrator	
+81.5	maestro	(self)	Virgilio
+speaker:17:82	Dolce	79.2	
+addressee:17:82	Dolce	82.3	
+82.3	padre	(self)	Virgilio
+82.4:subj	dì	addressee:17:82	
+83.3	qui	80.5	
+83.7:subj	semo	speaker:17:82 addressee:17:82	
+85.2	elli	82.3	
+85.4	me	narrator	
+speaker:17:85	L'	85.2	
+addressee:17:85	L'	85.4	
+87.1	qui	80.5	
+88.5:subj	intendi	addressee:17:85	
+89.1:subj	volgi	addressee:17:85	
+89.5	me	speaker:17:85	
+89.7:subj	prenderai	addressee:17:85	
+speaker:17:91	Né	82.3	
+addressee:17:91	Né	addressee:17:92	
+92.2	el	speaker:17:92	
+speaker:17:92	figliuol	speaker:17:91	
+addressee:17:92	figliuol	92.3	
+92.3	figliuol	narrator	
+93.7	tu	addressee:17:92	
+93.8	'l	(clause)	
+97.3	elli	95.3	
+98.4	sé	97.3	
+99.1:subj	esser	95.3	
+100.6:subj	torce	97.3	
+101.6:subj	dee	97.3	
+101.7:subj	corre	97.3	
+102.3	fattore	(self)	Dio
+103.2:subj	comprender	addressee:17:92	
+104.4	voi	(self)	
+110.3	sé	110.5	
+110.5	alcuno	(anyone)	
+110.8	primo	(self)	Dio
+111.2	quello	110.8	
+112.1:subj	Resta	(clause)	
+112.5:subj	stimo	speaker:17:92	
+115.2	chi	(self)	
+116.1:subj	spera	115.2	
+116.6	questo	(clause)	
+116.7:subj	brama	115.2	
+117.2	el	115.6	
+118.2	chi	(self)	
+119.1:subj	teme	118.2	
+119.5	altri	113.9	
+120.3:subj	attrista	118.2	
+120.8:subj	ama	120.3:subj	
+121.3	chi	(self)	
+121.6:subj	par	(clause)	
+121.8:subj	aonti	121.3	
+122.4:subj	fa	121.8:subj	
+123.2	tal	121.3	
+123.8:subj	impronti	121.3	
+124.4	qua	(self)	
+125.4:subj	vo'	speaker:17:92	
+125.6	tu	addressee:17:92	
+125.9	altro	(self)	
+127.1	Ciascun	(anyone)	
+129.5	lui	127.4	
+129.6	ciascun	(anyone)	
+130.5	lui	127.4	
+130.7	vi	127.1	
+131.3	lui	127.4	
+132.4	ve	129.6	
+135.5	frutto	135.1	
+136.5	esso	133.2	
+137.4	noi	speaker:17:92 addressee:17:92	
+139.1:0	tacciolo	(clause)	
+139.1:subj	tacciolo	speaker:17:92	
+139.4	tu	addressee:17:92	
+139.6	te	addressee:17:92	

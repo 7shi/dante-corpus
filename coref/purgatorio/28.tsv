@@ -1,0 +1,142 @@
+coord	word	target	name
+4.4:subj	lasciai	narrator	
+8.3	sé	7.2	
+8.4	mi	narrator	
+19.8:subj	raccoglie	18.3	
+22.2	m'	narrator	
+23.8	io	narrator	
+24.5	io	narrator	
+25.5	mi	narrator	
+25.8	rio	(self)	Lete
+28.7	qua	(self)	mondo dei vivi
+29.4	sé	28.3	
+30.3	quella	25.8	
+31.1:subj	avvegna	(clause)	
+31.4:subj	mova	25.8	
+33.5	ivi	23.4	
+34.3:subj	ristetti	narrator	
+34.8:subj	passai	narrator	
+35.2	là	(self)	
+37.2	là	35.2	
+37.3	m'	narrator	
+37.7	elli	(clause)	
+40.2	donna	(self)	Matelda
+speaker:28:43	Deh	47.2	
+addressee:28:43	Deh	43.3	
+43.3	donna	40.2	
+44.4	i'	speaker:28:43	
+46.1:subj	vegnati	(clause)	
+47.2	io	narrator	
+47.4	lei	40.2	
+speaker:28:47	verso	speaker:28:43	
+addressee:28:47	verso	addressee:28:43	
+48.3	io	speaker:28:47	
+48.7	tu	addressee:28:47	
+49.1	Tu	addressee:28:47	
+49.2	mi	speaker:28:47	
+49.7	qual	50.1	
+51.2	madre	(self)	Cerere
+51.3	lei	50.1	
+51.5	ella	50.1	
+52.3:subj	volge	53.6	
+53.5	sé	53.6	
+53.6	donna	(self)	
+54.7:subj	mette	53.6	
+55.1:subj	volsesi	40.2	
+56.3	me	narrator	
+58.2:subj	fece	40.2	
+59.3	sé	40.2	
+60.3	me	narrator	
+61.3:subj	fu	40.2	
+61.4	là	(self)	
+63.6	mi	narrator	
+63.7:subj	fece	40.2	
+64.2:subj	credo	narrator	
+66.2	figlio	(self)	Cupido
+67.1	Ella	40.2	
+70.3	ci	narrator 40.2	
+71.3	là	(self)	
+72.2	freno	71.2	
+75.2	quel	70.6	
+75.4	me	narrator	
+75.9:subj	aperse	70.6	
+speaker:28:76	Voi	77.2	
+addressee:28:76	Voi	travellers	
+76.1	Voi	addressee:28:76	
+76.7	io	speaker:28:76	
+77.2	ella	40.2	
+speaker:28:77	in	77.2	
+addressee:28:77	in	travellers	
+79.2:0	tienvi	addressee:28:77	
+79.2:subj	tienvi	79.4	
+82.2	tu	narrator	
+82.7	mi	speaker:28:77	
+83.3	altro	(clause)	
+83.5:subj	udir	narrator	
+83.7	i'	speaker:28:77	
+84.7:subj	basti	(clause)	
+speaker:28:85A	L'	speaker:28:85B	
+addressee:28:85A	L'	83.7	
+85.4	io	narrator	
+speaker:28:85B	e	85.4	
+addressee:28:85B	e	addressee:28:85A	
+86.4	me	speaker:28:85B	
+87.4	io	speaker:28:85B	
+87.8	questa	(clause)	
+88.2	ella	83.7	
+speaker:28:88	Io	88.2	
+addressee:28:88	Io	narrator	
+88.3	Io	speaker:28:88	
+89.7	ti	addressee:28:88	
+90.6	ti	addressee:28:88	
+91.6	esso	91.3	
+91.8	sé	91.3	
+92.3	uom	(self)	Adamo
+93.5	lui	92.3	
+94.4	qui	92.10	
+94.5:subj	dimorò	92.3	
+96.1:subj	cambiò	94.5:subj	
+97.7	sé	101.2	
+100.3	uomo	92.3	
+101.2	monte	(self)	Purgatorio
+102.9:subj	serra	101.2	
+105.3	li	104.2	
+108.5	selva	(self)	Paradiso terrestre
+108.7:subj	è	108.5	
+110.8:subj	impregna	109.4	
+111.2	quella	110.7	
+112.4	terra	(self)	mondo dei vivi
+113.2	sé	112.4	
+115.4	là	112.4	
+116.2	questo	(clause)	
+119.2	tu	addressee:28:88	
+120.5	sé	118.6	
+120.8	là	112.4	
+121.2	acqua	(self)	Lete; Eunoè
+121.4:subj	vedi	addressee:28:88	
+126.2	ella	124.4	
+127.6:subj	discende	121.2	
+128.3	altrui	(anyone)	
+129.8	la	128.4	
+129.9:subj	rende	121.2	
+132.8:subj	gustato	121.2	
+133.5	esto	131.1	
+134.2:subj	avvegna	(clause)	
+135.5	io	speaker:28:88	
+135.8	ti	addressee:28:88	
+136.1:0	darotti	addressee:28:88	
+136.1:subj	darotti	speaker:28:88	
+137.2:subj	credo	speaker:28:88	
+137.7	ti	addressee:28:88	
+138.4:0	teco	addressee:28:88	
+138.6:subj	spazia	137.6	
+139.1	Quelli	(self)	
+141.5	loco	(self)	Paradiso terrestre
+142.1	Qui	141.5	
+143.1	qui	141.5	
+144.3	questo	141.5	
+144.6	ciascun	139.1	
+145.1	Io	narrator	
+146.3	poeti	(self)	Virgilio; Stazio
+147.1:subj	udito	146.3	
+148.5	donna	40.2	

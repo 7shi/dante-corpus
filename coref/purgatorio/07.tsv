@@ -1,0 +1,173 @@
+coord	word	target	name
+speaker:7:3	Voi	3.1	
+addressee:7:3	Voi	travellers	
+3.6	Voi	travellers	
+3.7	chi	travellers	
+speaker:7:4	Anzi	9.5	
+addressee:7:4	Anzi	3.1	
+7.1	Io	speaker:7:4	
+9.5	duca	(self)	Virgilio
+10.1	Qual	10.3	
+10.3	colui	(self)	
+10.5	cosa	(self)	
+10.7	sé	10.3	
+11.4	e'	10.3	
+speaker:7:12	Ella	10.3	
+addressee:7:12	Ella	(anyone)	
+12.6	Ella	10.5	
+13.3	quelli	3.1	
+14.5	lui	9.5	
+15.2:0	abbracciòl	9.5	
+15.3	là	(self)	
+speaker:7:16A	O	3.1	
+addressee:7:16A	O	16.2	
+16.5:subj	disse	3.1	
+speaker:7:16B	per	speaker:7:16A	
+addressee:7:16B	per	addressee:7:16A	
+17.1:subj	mostrò	16.2	
+18.7	io	speaker:7:16B	
+19.6	mi	speaker:7:16B	
+19.7	ti	addressee:7:16B	
+20.2	io	speaker:7:16B	
+21.1:0	dimmi	speaker:7:16B	
+21.1:subj	dimmi	addressee:7:16B	
+21.3:subj	vien	18.2	
+speaker:7:22	Per	18.2	
+addressee:7:22	Per	3.1	
+23.2	lui	speaker:7:23	
+speaker:7:23	son	speaker:7:22	
+addressee:7:23	son	addressee:7:22	
+23.4	io	speaker:7:23	
+23.6	qua	4.5	
+24.4	mi	speaker:7:23	
+24.8	lei	24.1	
+24.9:subj	vegno	speaker:7:23	
+25.9:subj	perduto	speaker:7:23	
+26.7	tu	addressee:7:23	
+27.6	me	speaker:7:23	
+28.1	Luogo	(self)	Limbo
+28.3	là	22.7	
+31.1	Quivi	28.1	
+31.3	io	speaker:7:23	
+34.1	quivi	28.1	
+34.3	io	speaker:7:23	
+34.5	quei	(self)	
+37.3	tu	addressee:7:23	
+38.1:subj	dà	addressee:7:23	
+38.2	noi	travellers	
+38.5:subj	venir	travellers	
+39.1	là	(self)	
+40.1:subj	Rispuose	3.1	
+speaker:7:40	Loco	3.1	
+addressee:7:40	Loco	9.5	
+40.5	c'	(self)	
+41.2	m'	speaker:7:40	
+42.3:subj	ir	speaker:7:40	
+42.7	mi	speaker:7:40	
+42.8	t'	addressee:7:40	
+42.9:subj	accosto	speaker:7:40	
+43.2:subj	vedi	addressee:7:40	
+46.1	Anime	83.4	
+46.5	qua	(self)	
+47.2	mi	speaker:7:40	
+47.3:subj	consenti	addressee:7:40	
+47.4	io	speaker:7:40	
+47.5	ti	addressee:7:40	
+47.8	esse	46.1	
+48.5	ti	addressee:7:40	
+48.6:subj	fier	46.1	
+speaker:7:49A	Com'	9.5	
+addressee:7:49A	Com'	3.1	
+49.5:subj	risposto	(clause)	
+speaker:7:49B	Chi	speaker:7:49A	
+addressee:7:49B	Chi	addressee:7:49A	
+49.6	Chi	(self)	
+50.5	elli	49.6	
+51.2	altrui	(anyone)	
+51.8:subj	potesse	49.6	
+speaker:7:53	Vedi	52.4	
+addressee:7:53	Vedi	9.5	
+53.2:subj	Vedi	addressee:7:53	
+54.2:subj	varcheresti	addressee:7:53	
+57.1	quella	56.4	
+58.5	lei	56.4	
+61.4	segnor	(self)	Virgilio
+speaker:7:62A	Menane	61.4	
+addressee:7:62A	Menane	52.4	
+62.1:0	Menane	travellers	
+62.1:subj	Menane	addressee:7:62A	
+speaker:7:62B	dunque	61.4	
+addressee:7:62B	dunque	52.4	
+62.4	là	(self)	
+62.6:subj	dici	addressee:7:62B	
+64.2:subj	allungati	67.6:subj	
+65.2	io	narrator	
+66.6	li	65.7	
+66.8	quici	(self)	mondo dei vivi
+speaker:7:67A	Colà	speaker:7:67B	
+addressee:7:67A	Colà	travellers	
+67.1	Colà	68.7	
+67.4	ombra	(self)	Sordello
+speaker:7:67B	n'	67.4	
+addressee:7:67B	n'	addressee:7:67A	
+67.6:subj	anderemo	speaker:7:67B addressee:7:67B	
+68.6	sé	68.3	
+69.2	là	68.7	
+69.6:subj	attenderemo	67.6:subj	
+71.2	ne	67.6:subj	
+72.1	là	(self)	
+77.2	ciascun	(self)	
+79.5	ivi	76.11	
+speaker:7:82	Salve	83.4	
+addressee:7:82	Salve	(self)	Maria Vergine
+83.5:subj	vidi	narrator	
+speaker:7:85	Prima	86.3	
+addressee:7:85	Prima	travellers	
+86.3	Mantoan	(self)	Sordello
+86.5	ci	travellers	
+speaker:7:87	tra	86.3	
+addressee:7:87	tra	travellers	
+87.2	color	83.4	
+87.4:subj	vogliate	addressee:7:87	
+87.6	io	speaker:7:87	
+87.7	vi	addressee:7:87	
+89.2	voi	addressee:7:87	
+89.4	tutti	83.4	
+90.7	essi	89.4	
+91.1	Colui	94.2	
+94.2	imperador	(self)	Rodolfo I d'Asburgo
+96.5	altri	(self)	Enrico VII
+96.7:subj	ricrea	95.6	
+97.2	altro	(self)	Ottocaro II di Boemia
+97.7	lui	94.2	
+101.7	figlio	101.5	
+103.3	nasetto	(self)	Filippo III di Francia
+104.3	colui	(self)	
+106.1:subj	guardate	addressee:7:87	
+106.2	là	(self)	
+106.4	si	103.3	
+106.5:subj	batte	106.4	
+107.2	altro	104.3	
+107.3:subj	vedete	addressee:7:87	
+109.1	Padre	103.3	
+109.3	suocero	104.3	
+111.8	li	103.3 104.3	
+112.1	Quel	(self)	
+113.3	colui	(self)	
+115.5	lui	125.7	
+116.6	lui	125.7	
+118.9	rede	119.1 119.3	
+122.5	questo	(clause)	
+123.1	quei	(self)	
+123.3	la	122.3	
+123.7	lui	26.5	
+123.9:subj	chiami	122.3	
+124.3	nasuto	(self)	Carlo I d'Angiò
+125.10	lui	124.3	
+129.3	marito	125.7	
+130.1:subj	Vedete	addressee:7:87	
+131.2	là	(self)	
+132.1	questi	131.4	
+133.1	Quel	134.6	
+133.6	costor	89.4	
+134.6	marchese	(self)	Guglielmo VII di Monferrato
