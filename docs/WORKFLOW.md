@@ -209,12 +209,13 @@ when the draft already exists. Review its readings before acceptance.
 
 #### Subjects of infinitives and gerunds
 
-`--stage subjects` asks who does what an infinitive or a gerund says, where the grammar leaves it open: 1,592 places in the
+`--stage subjects` asks who does what an infinitive or a gerund says, where the grammar leaves it open: 1,588 places in the
 poem. These questions are built from the coreference in the draft, so it is best corrected first. The choices are the figures it
-tells apart, and none depends on another answer. Answers are in `subjects.jsonl`. The rows (`117.2:subj`) are optional so far:
-the accepted annotations have none, and `dante-corpus check` accepts both.
+tells apart, and none depends on another answer. Answers are in `subjects.jsonl`. `dante-corpus check` accepts a draft
+without any of these rows (`117.2:subj`), but not with some of them missing. The accepted annotations must have them all.
 
-To try it on the accepted annotations, copy them to a working folder and correct nothing there:
+To try it on the accepted annotations, copy them to a working folder. The rows there hold corrections and are not overwritten, so a run
+ends by saying that they differ. The answers are stored all the same:
 
 ```bash
 mkdir -p tmp/subjects && cp -r annotations tmp/subjects/annotations
@@ -226,7 +227,7 @@ says which nouns are persons, and the [glossary](../resources/glossary/) gives t
 words that are a speaker's own. The glossary was made for the accepted corpus, so a draft of another text needs its own.
 
 A draft is raw material. Of the positions generated for this corpus 85% were right in *Inferno*, 80% in *Purgatorio* and 78% in
-*Paradiso*. All were then read against the verse and the commentaries.
+*Paradiso*, and of the subjects of infinitives and gerunds 90%. All were then read against the verse and the commentaries.
 
 [Stage](../experiments/coref/stage.py) · [Questions](../experiments/coref/questions.py) · [Subjects](../experiments/coref/subjects.py) · [Prompts](../experiments/coref/QUESTIONS.md) ·
 [Tests](../tests/test_coref_generation.py)

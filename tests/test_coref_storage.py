@@ -9,6 +9,7 @@ import pytest
 from dante_corpus import analysis, api, cli, editing, hashes, token_storage
 from dante_corpus.annotations import AnnotationStore
 from dante_corpus.coref.rows import Row, order_key, split_coord
+from experiments.coref.subjects import without_subjects
 
 
 def without_coref(model):
@@ -104,6 +105,18 @@ def test_accepted_rows_cannot_be_dropped_as_a_whole(store):
     session = editing.EditSession("inferno", 5, annotation_root=store.root)
     session.model = without_coref(session.model)
     assert session.preview().violations
+
+
+def test_the_subjects_of_infinitives_and_gerunds_are_needed(store, monkeypatch, capsys):
+    snapshot = store.read("inferno", 5)
+    session = editing.EditSession("inferno", 5, annotation_root=store.root)
+    session.model.set_coref("117.2:subj", None)
+    assert session.preview().violations == ("coref 117.2:subj: no row",)
+    store.write(without_subjects(snapshot.model), expected=snapshot.data)       # a draft gets them last
+    assert cli.main(["--annotation-root", str(store.root), "check", "inferno", "-c", "5"]) == 0
+    monkeypatch.setattr("dante_corpus._paths.ANNOTATIONS_DIR", store.root)
+    assert cli.main(["check", "inferno", "-c", "5"]) == 1
+    assert "no subjects of infinitives and gerunds" in capsys.readouterr().err
 
 
 def test_only_a_draft_may_be_without_coreference(store, monkeypatch, capsys):

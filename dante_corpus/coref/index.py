@@ -278,8 +278,7 @@ class CantoIndex:
 
     @cached_property
     def clause_subjects(self) -> tuple[tuple[int, int], ...]:
-        """Infinitives and gerunds that are predicates and whose subject the grammar does not give. The rows of these are
-        optional so far."""
+        """Infinitives and gerunds that are predicates and whose subject the grammar does not give."""
         found = []
         for sk in self.skel_tuples:
             pos = sk.line, sk.token

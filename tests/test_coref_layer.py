@@ -80,6 +80,8 @@ def test_errors(five):
         return " | ".join(check(changed_rows, frame)[0])
 
     assert "19.7: no row" in errors([r for r in rows if r.coord != "19.7"])
+    assert "117.2:subj: no such position" not in errors([*rows, Row("117.2:subj", "lagrimar", "narrator")])
+    assert "124.4:subj: no row" in errors([*rows, Row("117.2:subj", "lagrimar", "narrator")])     # all of them or none
     assert "more than one row" in errors([*rows, rows[0]])
     assert "no such position" in errors([*rows, Row("999.1", "x", "(self)")])
     assert "the word there is" in errors(changed(rows, "19.7", word="lui"))

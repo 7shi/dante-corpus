@@ -35,7 +35,8 @@ class Places:
                       for qc in frame.adapter.quote_contexts}
         self.required: set[Node] = {*frame.slots, *frame.places,
                                     *(f"{r}:{q}" for q in self.first for r in _ROLES)}
-        self.optional: set[Node] = {dc.Mention(*pos, "subj") for pos in frame.adapter.clause_subjects}
+        # Asked for once the others are there, so a draft may have none of them yet.
+        self.clauses: set[Node] = {dc.Mention(*pos, "subj") for pos in frame.adapter.clause_subjects}
 
     def order(self, node: Node) -> tuple:
         if isinstance(node, dc.Mention):
@@ -133,14 +134,15 @@ def check(rows: list[Row], frame: Frame, names: Iterable[str] = ()) -> tuple[lis
             node = node_of(r.coord)
         except ValueError:
             node = r.coord
-        if node not in places.required and node not in places.optional and not frame.is_noun(node):
+        if node not in places.required and node not in places.clauses and not frame.is_noun(node):
             errors.append(f"{r.coord}: no such position")
             continue
         known.append(node)
         if r.word != places.word(node):
             errors.append(f"{r.coord}: the word there is «{places.word(node)}», not «{r.word}»")
         errors += [f"{r.coord}: {why}" for why in _bad_target(r, places)]
-    errors += [f"{n}: no row" for n in sorted(places.required - set(known), key=places.order)]
+    needed = places.required | (places.clauses if places.clauses & set(known) else set())
+    errors += [f"{n}: no row" for n in sorted(needed - set(known), key=places.order)]
     if not errors and known != sorted(known, key=places.order):
         errors.append("the rows are not in reading order")
     if errors:
@@ -195,6 +197,12 @@ def _bad_target(row: Row, places: Places) -> list[str]:
 
 def frame_of(canticle: str, canto: int) -> Frame:
     return Frame(CantoIndex(canticle, canto))
+
+
+def lacks_clause_subjects(canto: dc.Canto) -> bool:
+    """Whether the subjects of infinitives and gerunds, which a draft gets last, are still to come."""
+    return {f"{line}.{token}:subj" for line, token in CantoIndex(canto.canticle, canto.number, canto).clause_subjects
+            }.isdisjoint(row.coord for row in canto.coref())
 
 
 def validate(canto: dc.Canto) -> list[str]:

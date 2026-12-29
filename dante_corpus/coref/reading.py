@@ -197,9 +197,9 @@ class Reading:
         return None if pos == predicate or len(lemma_parts) > 1 and "verb" in lemma_parts else dc.Mention(*pos)
 
     def arguments(self, predicate: SkelTuple) -> tuple[tuple[SkelArg, Referent | None], ...]:
-        """The arguments of a predicate with whom each means, those joined by *e* included. `None` for a clause, an
-        adjective, and a subject left out by an infinitive or gerund, which is not annotated. A noun said of the
-        subject (`attr`) describes it and has none either."""
+        """The arguments of a predicate with whom each means, those joined by *e* included. `None` for a clause and an
+        adjective. A noun said of the subject (`attr`) describes it and has none either. The subject an infinitive or
+        gerund leaves out is not an argument: ask `referent` for it (`117.2:subj`)."""
         pos = predicate.line, predicate.token
         item = self.index.skel_item_by_pos[pos]
         out = []

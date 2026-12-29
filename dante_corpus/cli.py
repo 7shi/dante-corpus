@@ -987,17 +987,21 @@ _CHECK_PROCESSES = 6
 def _check_canto(root: Path | None, name: str, number: int) -> tuple[tuple[str, ...], _glossary.Attested, bool]:
     """The problems of one canto, what the glossary owes it, and whether it has coreference."""
     from .annotations import AnnotationStore
+    from .coref.layer import lacks_clause_subjects
     from .editing import validate
 
     attested = _glossary.Attested()
     try:
         model = AnnotationStore(root).read(name, number).model
         problems = validate(model)
-        attested.add(api.Canto(name, number, model.source.lines(), model))
+        canto = api.Canto(name, number, model.source.lines(), model)
+        attested.add(canto)
     except (OSError, ValueError, Conflict) as exc:
         return (str(exc),), attested, True
     if not model.has_coref and root is None:
         problems += ("coref: no rows",)
+    elif root is None and not problems and lacks_clause_subjects(canto):
+        problems += ("coref: no subjects of infinitives and gerunds",)
     return problems, attested, model.has_coref
 
 

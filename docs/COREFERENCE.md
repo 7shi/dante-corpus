@@ -73,15 +73,16 @@ they are [fields of a token](TOKEN_STORAGE.md#coreference).
 
 Every pronoun, unexpressed subject, adverb of place and party has a row. A noun phrase has one only if it points to another word or
 gets a name. Relative pronouns and predicate nouns have none: `Canto.links()` gives them. The subject that an infinitive or
-gerund leaves out may have one (`117.2:subj`), but none is accepted yet ([plan](../PLAN.md#coreference)).
+gerund leaves out has a row (`117.2:subj`) where the grammar does not settle it: 1,588 in the poem. After *fare*, *vedere* and the like it is
+whoever does the act, even if the grammar has the noun as an object. A language without infinitives needs these rows, since it translates them with a clause.
 
 ## Checks
 
-Errors: a position without a row, a row without a position, a word that differs, a target that does not
-exist, a circle, two names for one figure. To be read, since they may be right: a target that disagrees in
+Errors: a position without a row (a draft may still lack all of those for infinitives and gerunds), a row without a position,
+a word that differs, a target that does not exist, a circle, two names for one figure. To be read, since they may be right: a target that disagrees in
 number or gender, a singular with several targets, a figure that speaks to itself, a name found nowhere else,
 `(unknown)`. Errors stop a save and `dante-corpus check`. What is to be read is listed by
-[`tools/review/coref.py`](../tools/review/coref.py): 597 rows, all looked at. A mistake that breaks no rule shows in neither,
+[`tools/review/coref.py`](../tools/review/coref.py): 599 rows, all looked at. A mistake that breaks no rule shows in neither,
 and neither does a noun that means a known figure and has no row.
 
 ## Generation

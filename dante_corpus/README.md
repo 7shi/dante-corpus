@@ -250,7 +250,9 @@ for predicate in c.skel():
 - **`Referent`** has `figures`, one or several: *noi* lists those it takes in, so whether the listener is among them can be seen from
   `c.parties()`. `others` is true if more are meant who are not named. Without figures, `status` says why: `clause` (what a clause says, or
   nothing), `anyone`, `anywhere` or `unknown`.
-- **`None`** is given for words that stand for nothing, and for the subject an infinitive or gerund leaves out, which is not annotated.
+- **`None`** is given for words that stand for nothing.
+- **Infinitives and gerunds**: `c.referent("117.2:subj")` says who does what *lagrimar* says. `arguments()` lists only what `skel()` has, where
+  these subjects are missing.
 - **A noun without a row** is taken to stand for itself. One that means someone known from elsewhere in the canto has a row: *quell' anime offense*
   (5:109) is Francesca and Paolo. These rows come from reading, not from a check, so one may still be missing.
 
