@@ -196,8 +196,8 @@
 {"line":28,"token":8,"word":"omo","lemma":"uomo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[28,5]},"np":[{"start":7,"end":8,"order":2}]}
 {"line":28,"token":9,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[28,10]}}
 {"line":28,"token":10,"word":"patto","lemma":"patto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[28,3]},"np":[{"start":9,"end":10,"order":3}]}
-{"line":29,"token":1,"word":"vittima","lemma":"vittima","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[29,2]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":29,"token":2,"word":"fassi","lemma":"fare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","case":["reflexive"],"dep":{"rel":"advcl","head":[26,9]},"np":[{"start":2,"end":2,"order":3,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[29,1]},{"role":"obl:di","target":[29,5]}]}
+{"line":29,"token":1,"word":"vittima","lemma":"vittima","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[29,2]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":29,"token":2,"word":"fassi","lemma":"fare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","case":["reflexive"],"dep":{"rel":"advcl","head":[26,9]},"np":[{"start":2,"end":2,"order":3,"text":"+si"}],"predicate":[{"role":"subj","target":[29,1]},{"role":"obl:di","target":[29,5]}]}
 {"line":29,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[29,5]}}
 {"line":29,"token":4,"word":"questo","lemma":"questo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[29,5]}}
 {"line":29,"token":5,"word":"tesoro","lemma":"tesoro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[29,2]},"np":[{"start":4,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
@@ -206,7 +206,7 @@
 {"line":30,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[30,4]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":30,"token":4,"word":"dico","lemma":"dire","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[29,5]},"predicate":[{"role":"subj","target":[30,3]},{"role":"obj","target":[30,2]}]}
 {"line":30,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[30,6]}}
-{"line":30,"token":6,"word":"fassi","lemma":"fare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","case":["reflexive"],"dep":{"rel":"conj","head":[29,2]},"np":[{"start":6,"end":6,"order":3,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[30,9]}]}
+{"line":30,"token":6,"word":"fassi","lemma":"fare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","case":["reflexive"],"dep":{"rel":"conj","head":[29,2]},"np":[{"start":6,"end":6,"order":3,"text":"+si"}],"predicate":[{"role":"subj","target":[29,1]},{"role":"obl:con","target":[30,9]}]}
 {"line":30,"token":7,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[30,9]}}
 {"line":30,"token":8,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[30,9]}}
 {"line":30,"token":9,"word":"atto","lemma":"atto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[30,6]},"np":[{"start":8,"end":9,"order":2}]}
@@ -346,8 +346,8 @@
 {"line":49,"token":5,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[49,6]}}
 {"line":49,"token":6,"word":"Ebrei","lemma":"ebreo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[50,3]},"np":[{"start":5,"end":6,"order":0}],"entities":[{"end":[49,6],"type":"demonym","category":"GROUP","canonical":"Ebrei","order":0}]}
 {"line":50,"token":1,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[50,3]}}
-{"line":50,"token":2,"word":"l'","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[50,3]}}
-{"line":50,"token":3,"word":"offerere","lemma":"offrire","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[49,2]},"predicate":[{"role":"obj","target":[50,2]},{"role":"obl:a","target":[49,6]}]}
+{"line":50,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[50,3]}}
+{"line":50,"token":3,"word":"offerere","lemma":"offrire","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[49,2]},"predicate":[{"role":"obl:a","target":[49,6]}]}
 {"line":50,"token":4,"word":"ancor","lemma":"ancora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[51,2]}}
 {"line":50,"token":5,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[51,2]}}
 {"line":50,"token":6,"word":"alcuna","lemma":"alcuno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[50,7]}}

@@ -734,7 +734,7 @@
 {"line":108,"token":4,"word":"suprema","lemma":"supremo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[108,3]}}
 {"line":108,"token":5,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[108,7]}}
 {"line":108,"token":6,"word":"lì","lemma":"lì","pos":"adverb","dep":{"rel":"advmod","head":[108,7]}}
-{"line":108,"token":7,"word":"entre","lemma":"entrare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"apocope","dep":{"rel":"advcl","head":[107,7]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":108,"token":7,"word":"entre","lemma":"entrare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"apocope","dep":{"rel":"advcl","head":[107,7]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":109,"token":1,"word":"Così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[110,2]}}
 {"line":109,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[109,4]}}
 {"line":109,"token":3,"word":"circulata","lemma":"circolato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[109,4]}}

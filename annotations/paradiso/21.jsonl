@@ -815,7 +815,7 @@
 {"line":114,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[114,4]}}
 {"line":114,"token":4,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[114,2]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[114,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":114,"token":5,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[114,6]}}
-{"line":114,"token":6,"word":"fe'","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[113,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[114,5]},{"role":"attr","target":[114,8]},{"role":"obl:a","target":[114,2]}]}
+{"line":114,"token":6,"word":"fe'","lemma":"fare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[113,4]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[114,5]},{"role":"attr","target":[114,8]},{"role":"obl:a","target":[114,2]}]}
 {"line":114,"token":7,"word":"sì","lemma":"sì","pos":"adverb","note":"intensive","dep":{"rel":"advmod","head":[114,8]}}
 {"line":114,"token":8,"word":"fermo","lemma":"fermo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[114,6]}}
 {"line":115,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[116,2]}}
@@ -827,7 +827,7 @@
 {"line":115,"token":7,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[115,8]}}
 {"line":115,"token":8,"word":"ulivi","lemma":"ulivo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[115,6]},"np":[{"start":8,"end":8,"order":2}]}
 {"line":116,"token":1,"word":"lievemente","lemma":"lievemente","pos":"adverb","dep":{"rel":"advmod","head":[116,2]}}
-{"line":116,"token":2,"word":"passava","lemma":"passare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[114,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[116,3]},{"role":"xcomp","target":[117,1]},{"role":"obl:con","target":[115,4]}]}
+{"line":116,"token":2,"word":"passava","lemma":"passare","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[114,6]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[116,3]},{"role":"xcomp","target":[117,1]},{"role":"obl:con","target":[115,4]}]}
 {"line":116,"token":3,"word":"caldi","lemma":"caldo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[116,2]},"np":[{"start":3,"end":5,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":116,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[116,5]}}
 {"line":116,"token":5,"word":"geli","lemma":"gelo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[116,3]},"np":[{"start":5,"end":5,"order":2}]}

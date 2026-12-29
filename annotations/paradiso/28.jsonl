@@ -948,7 +948,7 @@
 {"line":137,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[137,5]}}
 {"line":137,"token":5,"word":"voglio","lemma":"volere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[137,7]}]}
 {"line":137,"token":6,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[137,7]}}
-{"line":137,"token":7,"word":"ammiri","lemma":"ammirare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[137,5]},"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":137,"token":7,"word":"ammiri","lemma":"ammirare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[137,5]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":138,"token":1,"word":"ché","lemma":"ché","pos":"conjunction","dep":{"rel":"mark","head":[138,8]}}
 {"line":138,"token":2,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[138,4]},"np":[{"start":2,"end":6,"order":0}]}
 {"line":138,"token":3,"word":"'l","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[138,4]},"np":[{"start":3,"end":3,"order":1}]}

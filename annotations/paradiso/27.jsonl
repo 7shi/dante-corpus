@@ -233,10 +233,10 @@
 {"line":35,"token":7,"word":"ciel","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[35,8]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":35,"token":8,"word":"fue","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[35,4]},"predicate":[{"role":"subj","target":[35,3]},{"role":"obl:in","target":[35,7]}]}
 {"line":36,"token":1,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[36,2]},"checkpoint":true}
-{"line":36,"token":2,"word":"patì","lemma":"patire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[35,8]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[36,5]}]}
+{"line":36,"token":2,"word":"patì","lemma":"patire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[35,8]},"predicate":[{"role":"subj","target":[36,5]}]}
 {"line":36,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[36,5]},"entities":[{"end":[36,5],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":36,"token":4,"word":"supprema","lemma":"supremo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[36,5]}}
-{"line":36,"token":5,"word":"possanza","lemma":"possanza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[36,2]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
+{"line":36,"token":5,"word":"possanza","lemma":"possanza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[36,2]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
 {"line":37,"token":1,"word":"Poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[37,2]}}
 {"line":37,"token":2,"word":"procedetter","lemma":"procedere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[37,4]},{"role":"ccomp","target":[40,7]},{"role":"obl:con","target":[38,2]}]}
 {"line":37,"token":3,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[37,4]}}
@@ -370,9 +370,9 @@
 {"line":56,"token":8,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[56,9]}}
 {"line":56,"token":9,"word":"paschi","lemma":"pasco","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[56,2]},"np":[{"start":7,"end":9,"order":0},{"start":8,"end":9,"order":1}]}
 {"line":57,"token":1,"word":"o","lemma":"o","pos":"interjection","dep":{"rel":"mark","head":[57,2]},"checkpoint":true}
-{"line":57,"token":2,"word":"difesa","lemma":"difesa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[57,7]},"np":[{"start":2,"end":4,"order":0}],"entities":[{"end":[57,4],"type":"periphrasis","category":"GROUP","canonical":"Chiesa","order":0}]}
+{"line":57,"token":2,"word":"difesa","lemma":"difesa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[57,7]},"np":[{"start":2,"end":4,"order":0}]}
 {"line":57,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[57,4]}}
-{"line":57,"token":4,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[57,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[57,4],"type":"proper","category":"DEITY","canonical":"Dio","order":1}]}
+{"line":57,"token":4,"word":"Dio","lemma":"Dio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[57,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[57,4],"type":"proper","category":"DEITY","canonical":"Dio","order":0}]}
 {"line":57,"token":5,"word":"perché","lemma":"perché","pos":"adverb","dep":{"rel":"advmod","head":[57,7]}}
 {"line":57,"token":6,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[57,7]}}
 {"line":57,"token":7,"word":"giaci","lemma":"giacere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"parataxis","head":[56,2]},"predicate":[{"role":"subj","target":[0,0]}]}
@@ -495,14 +495,14 @@
 {"line":74,"token":3,"word":"fin","lemma":"fino","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[75,2]}}
 {"line":74,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[75,2]}}
 {"line":74,"token":5,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[74,6]}}
-{"line":74,"token":6,"word":"mezzo","lemma":"mezzo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[75,2]},"np":[{"start":5,"end":6,"order":0}]}
+{"line":74,"token":6,"word":"mezzo","lemma":"mezzo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[75,2]},"np":[{"start":5,"end":6,"order":0}]}
 {"line":74,"token":7,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[74,9]}}
 {"line":74,"token":8,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[74,9]}}
 {"line":74,"token":9,"word":"molto","lemma":"molto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[75,2]},"np":[{"start":8,"end":9,"order":1}]}
-{"line":75,"token":1,"word":"li","lemma":"li","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[75,2]}}
-{"line":75,"token":2,"word":"tolse","lemma":"togliere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[74,2]},"predicate":[{"role":"subj","target":[75,4]},{"role":"obj","target":[75,1]},{"role":"obl","target":[74,6]},{"role":"obl:per","target":[74,9]}]}
+{"line":75,"token":1,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[75,2]}}
+{"line":75,"token":2,"word":"tolse","lemma":"togliere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[74,2]},"predicate":[{"role":"subj","target":[74,6]},{"role":"obj","target":[75,4]},{"role":"iobj","target":[75,1]},{"role":"obl:per","target":[74,9]}]}
 {"line":75,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[75,4]}}
-{"line":75,"token":4,"word":"trapassar","lemma":"trapassare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[75,2]},"np":[{"start":3,"end":7,"order":0}]}
+{"line":75,"token":4,"word":"trapassar","lemma":"trapassare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[75,2]},"np":[{"start":3,"end":7,"order":0}]}
 {"line":75,"token":5,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[75,7]}}
 {"line":75,"token":6,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[75,7]}}
 {"line":75,"token":7,"word":"avanti","lemma":"avanti","pos":"adverb","dep":{"rel":"nmod","head":[75,4]},"np":[{"start":6,"end":7,"order":1}]}

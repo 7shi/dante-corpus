@@ -217,7 +217,7 @@
 {"line":32,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[32,3]}}
 {"line":32,"token":3,"word":"aguglie","lemma":"aguglia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[31,6]},"np":[{"start":2,"end":4,"order":0}]}
 {"line":32,"token":4,"word":"mortali","lemma":"mortale","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[32,3]}}
-{"line":32,"token":5,"word":"incominciommi","lemma":"incominciare+mi","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"enclitic","case":["reflexive"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":5,"end":5,"order":1,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[33,3]}]}
+{"line":32,"token":5,"word":"incominciommi","lemma":"incominciare+mi","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"enclitic","case":["dative"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":5,"end":5,"order":1,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[32,5]},{"role":"ccomp","target":[33,3]}]}
 {"line":33,"token":1,"word":"or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[33,3]}}
 {"line":33,"token":2,"word":"fisamente","lemma":"fisamente","pos":"adverb","dep":{"rel":"advmod","head":[33,3]}}
 {"line":33,"token":3,"word":"riguardar","lemma":"riguardare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"ccomp","head":[32,5]},"predicate":[{"role":"subj","target":[31,2]}]}
@@ -439,7 +439,7 @@
 {"line":65,"token":1,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[65,2]},"checkpoint":true}
 {"line":65,"token":2,"word":"ciel","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[64,5]},"np":[{"start":1,"end":5,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":65,"token":3,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[65,5]}}
-{"line":65,"token":4,"word":"giusto","lemma":"giusto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[65,5]},"entities":[{"end":[65,5],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}]}
+{"line":65,"token":4,"word":"giusto","lemma":"giusto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[65,5]}}
 {"line":65,"token":5,"word":"rege","lemma":"re","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[64,5]},"np":[{"start":3,"end":5,"order":2},{"start":4,"end":5,"order":3}]}
 {"line":65,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[66,5]}}
 {"line":65,"token":7,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[65,8]}}

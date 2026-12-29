@@ -177,7 +177,7 @@
 {"line":26,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[26,7]}}
 {"line":26,"token":7,"word":"fame","lemma":"fame","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[26,5]},"np":[{"start":7,"end":7,"order":0}]}
 {"line":27,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[27,2]}}
-{"line":27,"token":2,"word":"trovandoli","lemma":"trovare+li","pos":"verb+pronoun","mood":"gerund","note":"enclitic pronoun","case":["accusative"],"dep":{"rel":"advcl","head":[25,1]},"np":[{"start":2,"end":2,"order":0,"text":"+li"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[27,2]},{"role":"obj","target":[27,5]},{"role":"obl:in","target":[27,4]}]}
+{"line":27,"token":2,"word":"trovandoli","lemma":"trovare+li","pos":"verb+pronoun","mood":"gerund","note":"enclitic pronoun","case":["dative"],"dep":{"rel":"advcl","head":[25,1]},"np":[{"start":2,"end":2,"order":0,"text":"+li"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[27,2]},{"role":"obj","target":[27,5]},{"role":"obl:in","target":[27,4]}]}
 {"line":27,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[27,4]}}
 {"line":27,"token":4,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[27,2]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":27,"token":5,"word":"cibo","lemma":"cibo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[27,2]},"np":[{"start":5,"end":6,"order":2}]}

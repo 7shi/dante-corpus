@@ -565,7 +565,7 @@
 {"line":83,"token":7,"word":"avvien","lemma":"avvenire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[84,1]},"predicate":[{"role":"subj","target":[83,6]},{"role":"ccomp","target":[83,12]}]}
 {"line":83,"token":8,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[83,12]}}
 {"line":83,"token":9,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[83,12]},"np":[{"start":9,"end":9,"order":2}]}
-{"line":83,"token":10,"word":"l'","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"det","head":[83,11]}}
+{"line":83,"token":10,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[83,11]}}
 {"line":83,"token":11,"word":"altro","lemma":"altro","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[83,12]},"np":[{"start":10,"end":11,"order":3}]}
 {"line":83,"token":12,"word":"cassi","lemma":"cassare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[83,7]},"predicate":[{"role":"subj","target":[83,9]},{"role":"obj","target":[83,11]}]}
 {"line":84,"token":1,"word":"falsificato","lemma":"falsificato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[82,3]}}

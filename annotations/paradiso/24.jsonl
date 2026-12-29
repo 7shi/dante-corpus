@@ -538,7 +538,7 @@
 {"line":78,"token":4,"word":"argomento","lemma":"argomento","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[78,2]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":78,"token":5,"word":"tene","lemma":"tenere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[76,6]},"predicate":[{"role":"subj","target":[77,1]},{"role":"obj","target":[78,2]}]}
 {"line":79,"token":1,"word":"Allora","lemma":"allora","pos":"adverb","dep":{"rel":"advmod","head":[79,2]},"checkpoint":true}
-{"line":79,"token":2,"word":"udi'","lemma":"udire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[81,3]}]}
+{"line":79,"token":2,"word":"udi'","lemma":"udire","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[81,3]}]}
 {"line":79,"token":3,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[80,6]}}
 {"line":79,"token":4,"word":"quantunque","lemma":"quantunque","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj:pass","head":[80,6]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":79,"token":5,"word":"s'","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"elision","case":["reflexive"],"dep":{"rel":"expl","head":[79,6]}}
@@ -934,10 +934,10 @@
 {"line":134,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[134,3]}}
 {"line":134,"token":3,"word":"metafisice","lemma":"metafisico","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[134,1]}}
 {"line":134,"token":4,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[134,5]}}
-{"line":134,"token":5,"word":"dalmi","lemma":"dare+mi","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"contraction","case":["dative"],"dep":{"rel":"conj","head":[130,5]},"np":[{"start":5,"end":5,"order":1,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[135,3]},{"role":"iobj","target":[134,5]}]}
+{"line":134,"token":5,"word":"dalmi","lemma":"dare+mi","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"contraction","case":["dative"],"dep":{"rel":"conj","head":[133,6]},"np":[{"start":5,"end":5,"order":1,"text":"+mi"}],"predicate":[{"role":"subj","target":[135,3]},{"role":"iobj","target":[134,5]}]}
 {"line":135,"token":1,"word":"anche","lemma":"anche","pos":"adverb","dep":{"rel":"advmod","head":[134,5]}}
 {"line":135,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[135,3]}}
-{"line":135,"token":3,"word":"verità","lemma":"verità","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[134,5]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":3,"order":1}]}
+{"line":135,"token":3,"word":"verità","lemma":"verità","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[134,5]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":135,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[135,6]}}
 {"line":135,"token":5,"word":"quinci","lemma":"quinci","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[135,6]}}
 {"line":135,"token":6,"word":"piove","lemma":"piovere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[135,3]},"predicate":[{"role":"subj","target":[135,4]},{"role":"obl:per","target":[136,2]},{"role":"obl:per","target":[136,4]},{"role":"obl:per","target":[137,3]}]}

@@ -798,7 +798,7 @@
 {"line":114,"token":3,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["ablative"],"dep":{"rel":"nmod","head":[114,1]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":114,"token":4,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[114,6]}}
 {"line":114,"token":5,"word":"sù","lemma":"su","pos":"adverb","dep":{"rel":"advmod","head":[114,6]}}
-{"line":114,"token":6,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[114,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[114,8]}]}
+{"line":114,"token":6,"word":"fatto","lemma":"fare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[114,1]},"predicate":[{"role":"subj","target":[114,1]},{"role":"obj","target":[114,8]}]}
 {"line":114,"token":7,"word":"ha","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[114,6]}}
 {"line":114,"token":8,"word":"ritorno","lemma":"ritorno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[114,6]},"np":[{"start":8,"end":8,"order":2}]}
 {"line":115,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[116,4]},"checkpoint":true}
