@@ -75,7 +75,7 @@
 {"line":10,"token":7,"word":"pria","lemma":"prima","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[10,9]}}
 {"line":10,"token":8,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[10,9]}}
 {"line":10,"token":9,"word":"morde","lemma":"mordere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[10,5]},"predicate":[{"role":"subj","target":[11,4]}]}
-{"line":11,"token":1,"word":"anime","lemma":"anima","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"vocative","head":[10,5]},"np":[{"start":1,"end":2,"order":0}]}
+{"line":11,"token":1,"word":"anime","lemma":"anima","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"vocative","head":[10,5]},"coref":[{"target":["travellers"]}],"np":[{"start":1,"end":2,"order":0}]}
 {"line":11,"token":2,"word":"sante","lemma":"santo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[11,1]}}
 {"line":11,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[11,4]}}
 {"line":11,"token":4,"word":"foco","lemma":"fuoco","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[10,9]},"np":[{"start":3,"end":4,"order":1}]}
@@ -137,7 +137,7 @@
 {"line":19,"token":3,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["ablative"],"dep":{"rel":"obl","head":[19,1]},"coref":[{"target":["narrator"]}],"np":[{"start":3,"end":3,"order":0}]}
 {"line":19,"token":4,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[19,6]}}
 {"line":19,"token":5,"word":"buone","lemma":"buono","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[19,6]}}
-{"line":19,"token":6,"word":"scorte","lemma":"scorta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[19,1]},"np":[{"start":4,"end":6,"order":1}]}
+{"line":19,"token":6,"word":"scorte","lemma":"scorta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[19,1]},"coref":[{"target":["(self)"],"name":["Virgilio","Stazio"]}],"np":[{"start":4,"end":6,"order":1}]}
 {"line":20,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[20,4]},"checkpoint":true}
 {"line":20,"token":2,"word":"Virgilio","lemma":"Virgilio","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[20,4]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[20,2],"type":"proper","category":"PERSON","canonical":"Virgilio","order":0}]}
 {"line":20,"token":3,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[20,4]},"coref":[{"target":["narrator"]}],"np":[{"start":3,"end":3,"order":1}]}

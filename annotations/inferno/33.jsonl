@@ -790,7 +790,7 @@
 {"line":109,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[110,1]},"checkpoint":true}
 {"line":109,"token":2,"word":"un","lemma":"uno","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[110,1]},"coref":[{"target":["one:109.4"],"name":["Frate Alberigo"]}],"np":[{"start":2,"end":8,"order":0}]}
 {"line":109,"token":3,"word":"de'","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[109,4]}}
-{"line":109,"token":4,"word":"tristi","lemma":"triste","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[109,2]},"np":[{"start":4,"end":8,"order":1}]}
+{"line":109,"token":4,"word":"tristi","lemma":"triste","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[109,2]},"coref":[{"target":["92.4"]}],"np":[{"start":4,"end":8,"order":1}]}
 {"line":109,"token":5,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[109,8]}}
 {"line":109,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[109,8]},"entities":[{"end":[109,8],"type":"periphrasis","category":"PLACE","canonical":"Cocito","order":0}]}
 {"line":109,"token":7,"word":"fredda","lemma":"freddo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[109,8]}}

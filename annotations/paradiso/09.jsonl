@@ -46,7 +46,7 @@
 {"line":7,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[8,1]},"checkpoint":true}
 {"line":7,"token":2,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[8,1]}}
 {"line":7,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[7,4]}}
-{"line":7,"token":4,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[8,1]},"np":[{"start":3,"end":8,"order":0},{"start":3,"end":4,"order":1}]}
+{"line":7,"token":4,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[8,1]},"coref":[{"target":["(self)"],"name":["Carlo Martello"]}],"np":[{"start":3,"end":8,"order":0},{"start":3,"end":4,"order":1}]}
 {"line":7,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[7,7]}}
 {"line":7,"token":6,"word":"quel","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[7,7]}}
 {"line":7,"token":7,"word":"lume","lemma":"lume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[7,4]},"coref":[{"target":["1.4"]}],"np":[{"start":6,"end":8,"order":2},{"start":7,"end":8,"order":3}]}

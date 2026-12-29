@@ -153,7 +153,7 @@
 {"line":22,"token":1,"word":"Quest'","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[22,3]},"checkpoint":true}
 {"line":22,"token":2,"word":"ultima","lemma":"ultimo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[22,3]}}
 {"line":22,"token":3,"word":"preghiera","lemma":"preghiera","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[23,4]},"np":[{"start":1,"end":3,"order":0}]}
-{"line":22,"token":4,"word":"segnor","lemma":"signore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"vocative","head":[23,4]},"np":[{"start":4,"end":5,"order":1}]}
+{"line":22,"token":4,"word":"segnor","lemma":"signore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"vocative","head":[23,4]},"coref":[{"target":["(self)"],"name":["Dio"]}],"np":[{"start":4,"end":5,"order":1}]}
 {"line":22,"token":5,"word":"caro","lemma":"caro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[22,4]}}
 {"line":23,"token":1,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[23,4]}}
 {"line":23,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[23,4]}}
@@ -422,7 +422,7 @@
 {"line":58,"token":6,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[58,9]}}
 {"line":58,"token":7,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[58,9]}}
 {"line":58,"token":8,"word":"gran","lemma":"grande","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[58,9]}}
-{"line":58,"token":9,"word":"Tosco","lemma":"tosco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[58,5]},"np":[{"start":7,"end":9,"order":1},{"start":8,"end":9,"order":2},{"start":9,"end":9,"order":3}],"entities":[{"end":[58,9],"type":"demonym","category":"GROUP","canonical":"Toscani","order":1}]}
+{"line":58,"token":9,"word":"Tosco","lemma":"tosco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[58,5]},"coref":[{"target":["59.2"]}],"np":[{"start":7,"end":9,"order":1},{"start":8,"end":9,"order":2},{"start":9,"end":9,"order":3}],"entities":[{"end":[58,9],"type":"demonym","category":"GROUP","canonical":"Toscani","order":1}]}
 {"line":59,"token":1,"word":"Guiglielmo","lemma":"Guiglielmo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[59,5]},"np":[{"start":1,"end":1,"order":1}],"entities":[{"end":[59,2],"type":"proper","category":"PERSON","canonical":"Guiglielmo Aldobrandesco","order":0}],"checkpoint":true}
 {"line":59,"token":2,"word":"Aldobrandesco","lemma":"Aldobrandesco","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[59,1]},"coref":[{"target":["(self)"],"name":["Guiglielmo Aldobrandesco"]}],"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":2}]}
 {"line":59,"token":3,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[59,5]},"predicate":[{"role":"subj","target":[59,1]},{"role":"attr","target":[59,5]}]}

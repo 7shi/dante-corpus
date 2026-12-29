@@ -251,8 +251,8 @@ for predicate in c.skel():
   `c.parties()`. `others` is true if more are meant who are not named. Without figures, `status` says why: `clause` (what a clause says, or
   nothing), `anyone`, `anywhere` or `unknown`.
 - **`None`** is given for words that stand for nothing, and for the subject an infinitive or gerund leaves out, which is not annotated.
-- **A noun without a row** is taken to stand for itself. *Quell' anime offense* (5:109) has none, so it is a figure of its own here, though
-  Francesca and Paolo are meant.
+- **A noun without a row** is taken to stand for itself. One that means someone known from elsewhere in the canto has a row: *quell' anime offense*
+  (5:109) is Francesca and Paolo. These rows come from reading, not from a check, so one may still be missing.
 
 All this is derived from `c.coref()` and the other views when it is first asked for, in about a quarter of a second for a canto. A draft without
 coreference raises `ValueError`. The rows themselves are described under [token storage](../docs/TOKEN_STORAGE.md#coreference).

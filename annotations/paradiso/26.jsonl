@@ -8,7 +8,7 @@
 {"line":2,"token":1,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[2,4]}}
 {"line":2,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[2,4]}}
 {"line":2,"token":3,"word":"fulgida","lemma":"fulgido","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[2,4]}}
-{"line":2,"token":4,"word":"fiamma","lemma":"fiamma","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[3,1]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":4,"order":1}]}
+{"line":2,"token":4,"word":"fiamma","lemma":"fiamma","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[3,1]},"coref":[{"target":["(self)"],"name":["Giovanni Evangelista"]}],"np":[{"start":2,"end":7,"order":0},{"start":2,"end":4,"order":1}]}
 {"line":2,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[2,7]}}
 {"line":2,"token":6,"word":"lo","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[2,7]},"coref":[{"target":["1.6"]}],"np":[{"start":6,"end":6,"order":2}]}
 {"line":2,"token":7,"word":"spense","lemma":"spegnere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[2,4]},"predicate":[{"role":"subj","target":[2,5]},{"role":"obj","target":[2,6]}]}
@@ -566,7 +566,7 @@
 {"line":81,"token":1,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[81,4]}}
 {"line":81,"token":2,"word":"un","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[81,4]}}
 {"line":81,"token":3,"word":"quarto","lemma":"quarto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[81,4]}}
-{"line":81,"token":4,"word":"lume","lemma":"lume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[80,4]},"np":[{"start":2,"end":9,"order":0},{"start":2,"end":4,"order":1},{"start":3,"end":4,"order":2},{"start":4,"end":4,"order":3}]}
+{"line":81,"token":4,"word":"lume","lemma":"lume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[80,4]},"coref":[{"target":["(self)"],"name":["Adamo"]}],"np":[{"start":2,"end":9,"order":0},{"start":2,"end":4,"order":1},{"start":3,"end":4,"order":2},{"start":4,"end":4,"order":3}]}
 {"line":81,"token":5,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[81,7]}}
 {"line":81,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[81,7]},"coref":[{"target":["narrator"]}],"np":[{"start":6,"end":6,"order":4}]}
 {"line":81,"token":7,"word":"vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[81,4]},"predicate":[{"role":"subj","target":[81,6]},{"role":"obj","target":[81,5]},{"role":"obl:tra","target":[81,9]}]}
@@ -646,7 +646,7 @@
 {"line":92,"token":2,"word":"prodotto","lemma":"prodotto","pos":"adjective","gender":"m.","number":"sg.","note":"participle","dep":{"rel":"acl:relcl","head":[91,4]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":92,"token":3,"word":"fosti","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[92,2]},"predicate":[{"role":"subj","target":[91,5]},{"role":"attr","target":[92,2]}]}
 {"line":92,"token":4,"word":"o","lemma":"o","pos":"interjection","dep":{"rel":"mark","head":[92,5]}}
-{"line":92,"token":5,"word":"padre","lemma":"padre","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[94,6]},"np":[{"start":5,"end":6,"order":2},{"start":5,"end":5,"order":3}]}
+{"line":92,"token":5,"word":"padre","lemma":"padre","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[94,6]},"coref":[{"target":["(self)"],"name":["Adamo"]}],"np":[{"start":5,"end":6,"order":2},{"start":5,"end":5,"order":3}]}
 {"line":92,"token":6,"word":"antico","lemma":"antico","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[92,5]}}
 {"line":93,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[93,2]}}
 {"line":93,"token":2,"word":"cui","lemma":"cui","pos":"relative pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[93,6]},"np":[{"start":2,"end":2,"order":0}]}

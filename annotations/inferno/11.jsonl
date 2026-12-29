@@ -619,7 +619,7 @@
 {"line":88,"token":4,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[89,2]}}
 {"line":88,"token":5,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[88,7]}}
 {"line":88,"token":6,"word":"questi","lemma":"questo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[88,7]}}
-{"line":88,"token":7,"word":"felli","lemma":"fello","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[89,2]},"np":[{"start":6,"end":7,"order":1}]}
+{"line":88,"token":7,"word":"felli","lemma":"fello","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[89,2]},"coref":[{"target":["19.5"]}],"np":[{"start":6,"end":7,"order":1}]}
 {"line":89,"token":1,"word":"sien","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"aux","head":[89,2]}}
 {"line":89,"token":2,"word":"dipartiti","lemma":"dipartire","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","note":"past participle","dep":{"rel":"ccomp","head":[88,2]},"predicate":[{"role":"subj","target":[87,1]},{"role":"obl:da","target":[88,7]}]}
 {"line":89,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[90,5]}}

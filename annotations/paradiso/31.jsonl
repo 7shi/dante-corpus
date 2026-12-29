@@ -136,7 +136,7 @@
 {"line":19,"token":9,"word":"fiore","lemma":"fiore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[19,6]},"np":[{"start":5,"end":9,"order":2},{"start":8,"end":9,"order":4}]}
 {"line":20,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[20,3]}}
 {"line":20,"token":2,"word":"tanta","lemma":"tanto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[20,3]}}
-{"line":20,"token":3,"word":"moltitudine","lemma":"moltitudine","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[19,3]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":4,"order":2}]}
+{"line":20,"token":3,"word":"moltitudine","lemma":"moltitudine","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[19,3]},"coref":[{"target":["4.3"]}],"np":[{"start":2,"end":4,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":4,"order":2}]}
 {"line":20,"token":4,"word":"volante","lemma":"volante","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[20,3]}}
 {"line":21,"token":1,"word":"impediva","lemma":"impedire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[19,3]},{"role":"obj","target":[21,3]}]}
 {"line":21,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[21,3]}}

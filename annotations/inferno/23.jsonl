@@ -514,7 +514,7 @@
 {"line":70,"token":3,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[70,4]}}
 {"line":70,"token":4,"word":"peso","lemma":"peso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[71,1]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":70,"token":5,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[70,6]}}
-{"line":70,"token":6,"word":"gente","lemma":"gente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[71,1]},"np":[{"start":5,"end":7,"order":1}]}
+{"line":70,"token":6,"word":"gente","lemma":"gente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[71,1]},"coref":[{"target":["58.5"]}],"np":[{"start":5,"end":7,"order":1}]}
 {"line":70,"token":7,"word":"stanca","lemma":"stanco","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[70,6]}}
 {"line":71,"token":1,"word":"venìa","lemma":"venire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[68,3]},"predicate":[{"role":"subj","target":[70,6]},{"role":"obl:per","target":[70,4]}]}
 {"line":71,"token":2,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[71,3]}}
@@ -677,10 +677,10 @@
 {"line":91,"token":5,"word":"Tosco","lemma":"tosco","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[91,2]},"coref":[{"target":["addressee:23:91"]}],"np":[{"start":5,"end":5,"order":2}],"entities":[{"end":[91,5],"type":"demonym","category":"GROUP","canonical":"Toscani","order":0}]}
 {"line":91,"token":6,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[92,6]}}
 {"line":91,"token":7,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[91,8]}}
-{"line":91,"token":8,"word":"collegio","lemma":"collegio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[92,6]},"np":[{"start":8,"end":8,"order":3}]}
+{"line":91,"token":8,"word":"collegio","lemma":"collegio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[92,6]},"coref":[{"target":["58.5"]}],"np":[{"start":8,"end":8,"order":3}]}
 {"line":92,"token":1,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[92,3]}}
 {"line":92,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"elision","dep":{"rel":"det","head":[92,3]}}
-{"line":92,"token":3,"word":"ipocriti","lemma":"ipocrita","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[91,8]},"np":[{"start":2,"end":4,"order":0},{"start":3,"end":4,"order":1},{"start":3,"end":3,"order":2}]}
+{"line":92,"token":3,"word":"ipocriti","lemma":"ipocrita","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[91,8]},"coref":[{"target":["58.5"]}],"np":[{"start":2,"end":4,"order":0},{"start":3,"end":4,"order":1},{"start":3,"end":3,"order":2}]}
 {"line":92,"token":4,"word":"tristi","lemma":"triste","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[92,3]}}
 {"line":92,"token":5,"word":"se'","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[92,6]}}
 {"line":92,"token":6,"word":"venuto","lemma":"venire","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","note":"past participle","dep":{"rel":"acl:relcl","head":[91,5]},"predicate":[{"role":"subj","target":[91,6]},{"role":"obl:a","target":[91,8]}]}
@@ -1082,7 +1082,7 @@
 {"line":147,"token":2,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[147,7]},"coref":[{"target":["narrator"]}],"np":[{"start":2,"end":2,"order":0},{"start":2,"end":2,"order":1,"text":"+io"}]}
 {"line":147,"token":3,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[147,5]}}
 {"line":147,"token":4,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[147,5]}}
-{"line":147,"token":5,"word":"'ncarcati","lemma":"incaricato","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"obl","head":[147,7]},"np":[{"start":4,"end":5,"order":2}]}
+{"line":147,"token":5,"word":"'ncarcati","lemma":"incaricato","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"obl","head":[147,7]},"coref":[{"target":["58.5"]}],"np":[{"start":4,"end":5,"order":2}]}
 {"line":147,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[147,7]},"np":[{"start":6,"end":6,"order":3,"text":"+mi"}]}
 {"line":147,"token":7,"word":"parti'","lemma":"partire","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[145,8]},"predicate":[{"role":"subj","target":[147,2]},{"role":"obl:da","target":[147,5]},{"role":"obl:dietro","target":[148,4]}]}
 {"line":148,"token":1,"word":"dietro","lemma":"dietro","pos":"preposition","dep":{"rel":"case","head":[148,4]}}

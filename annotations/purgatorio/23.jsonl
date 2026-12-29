@@ -696,7 +696,7 @@
 {"line":96,"token":7,"word":"lasciai","lemma":"lasciare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[96,3]},"predicate":[{"role":"subj","target":[96,5]},{"role":"obj","target":[96,6]},{"role":"obl","target":[96,4]}]}
 {"line":97,"token":1,"word":"O","lemma":"o","pos":"interjection","dep":{"rel":"mark","head":[97,3]},"checkpoint":true}
 {"line":97,"token":2,"word":"dolce","lemma":"dolce","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[97,3]}}
-{"line":97,"token":3,"word":"frate","lemma":"frate","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[97,5]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
+{"line":97,"token":3,"word":"frate","lemma":"frate","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[97,5]},"coref":[{"target":["narrator"]}],"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":97,"token":4,"word":"che","lemma":"che","pos":"pronoun","number":"sg.","note":"interrogative","case":["accusative"],"dep":{"rel":"obj","head":[97,9]}}
 {"line":97,"token":5,"word":"vuo'","lemma":"volere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[97,6]},{"role":"ccomp","target":[97,9]}]}
 {"line":97,"token":6,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[97,5]},"coref":[{"target":["addressee:23:85"]}],"np":[{"start":6,"end":6,"order":2}]}
@@ -756,7 +756,7 @@
 {"line":106,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[108,4]},"checkpoint":true}
 {"line":106,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[106,6]}}
 {"line":106,"token":3,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[106,4]}}
-{"line":106,"token":4,"word":"svergognate","lemma":"svergognato","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[106,6]},"np":[{"start":3,"end":4,"order":0}]}
+{"line":106,"token":4,"word":"svergognate","lemma":"svergognato","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[106,6]},"coref":[{"target":["101.4"]}],"np":[{"start":3,"end":4,"order":0}]}
 {"line":106,"token":5,"word":"fosser","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"subjunctive","note":"apocope","dep":{"rel":"cop","head":[106,6]},"predicate":[{"role":"subj","target":[106,4]},{"role":"attr","target":[106,6]},{"role":"obl:di","target":[107,2]}]}
 {"line":106,"token":6,"word":"certe","lemma":"certo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"advcl","head":[108,4]}}
 {"line":107,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[107,2]}}
@@ -797,7 +797,7 @@
 {"line":111,"token":6,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[111,7]}}
 {"line":111,"token":7,"word":"nanna","lemma":"nanna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[111,5]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":112,"token":1,"word":"Deh","lemma":"deh","pos":"interjection","dep":{"rel":"discourse","head":[112,4]},"checkpoint":true}
-{"line":112,"token":2,"word":"frate","lemma":"frate","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[112,4]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":112,"token":2,"word":"frate","lemma":"frate","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[112,4]},"coref":[{"target":["narrator"]}],"np":[{"start":2,"end":2,"order":0}]}
 {"line":112,"token":3,"word":"or","lemma":"ora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[112,4]}}
 {"line":112,"token":4,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["addressee:23:85"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[112,10]}]}
 {"line":112,"token":5,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[112,10]}}

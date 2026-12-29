@@ -575,7 +575,7 @@
 {"line":81,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[81,8]}}
 {"line":81,"token":8,"word":"movieno","lemma":"muovere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[79,4]},"predicate":[{"role":"subj","target":[80,5]},{"role":"obl:in","target":[80,8]},{"role":"obl:sopra","target":[81,2]},{"role":"obl:in","target":[81,4]},{"role":"obl:a","target":[81,6]}]}
 {"line":82,"token":1,"word":"La","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[82,2]},"checkpoint":true}
-{"line":82,"token":2,"word":"miserella","lemma":"miserella","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[83,1]},"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
+{"line":82,"token":2,"word":"miserella","lemma":"miserella","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[83,1]},"coref":[{"target":["77.3"]}],"np":[{"start":1,"end":2,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":82,"token":3,"word":"intra","lemma":"intra","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[82,5]}}
 {"line":82,"token":4,"word":"tutti","lemma":"tutto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[82,5]}}
 {"line":82,"token":5,"word":"costoro","lemma":"costui","pos":"pronoun","gender":"m.","number":"pl.","case":["ablative"],"dep":{"rel":"obl","head":[83,1]},"coref":[{"target":["80.2"]}],"np":[{"start":4,"end":5,"order":2},{"start":5,"end":5,"order":3}]}

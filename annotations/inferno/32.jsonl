@@ -66,7 +66,7 @@
 {"line":9,"token":8,"word":"babbo","lemma":"babbo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[9,6]},"np":[{"start":8,"end":8,"order":4}]}
 {"line":10,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[10,4]}}
 {"line":10,"token":2,"word":"quelle","lemma":"quello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[10,3]}}
-{"line":10,"token":3,"word":"donne","lemma":"donna","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[10,4]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
+{"line":10,"token":3,"word":"donne","lemma":"donna","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[10,4]},"coref":[{"target":["(self)"],"name":["Muse"]}],"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":10,"token":4,"word":"aiutino","lemma":"aiutare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[10,3]},{"role":"obj","target":[10,7]}]}
 {"line":10,"token":5,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[10,7]}}
 {"line":10,"token":6,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[10,7]}}
@@ -118,7 +118,7 @@
 {"line":17,"token":2,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[17,3]}}
 {"line":17,"token":3,"word":"piè","lemma":"piede","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"obl","head":[16,3]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":5,"order":1},{"start":2,"end":3,"order":2},{"start":3,"end":8,"order":3},{"start":3,"end":5,"order":4},{"start":3,"end":3,"order":5}]}
 {"line":17,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[17,5]}}
-{"line":17,"token":5,"word":"gigante","lemma":"gigante","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[17,3]},"np":[{"start":5,"end":5,"order":6}]}
+{"line":17,"token":5,"word":"gigante","lemma":"gigante","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[17,3]},"coref":[{"target":["(self)"],"name":["Anteo"]}],"np":[{"start":5,"end":5,"order":6}]}
 {"line":17,"token":6,"word":"assai","lemma":"assai","pos":"adverb","dep":{"rel":"advmod","head":[17,7]}}
 {"line":17,"token":7,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[17,8]}}
 {"line":17,"token":8,"word":"bassi","lemma":"basso","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[17,3]}}

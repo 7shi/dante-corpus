@@ -173,7 +173,7 @@
 {"line":25,"token":2,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["dative"],"dep":{"rel":"obl","head":[24,3]},"coref":[{"target":["(self)"]}],"np":[{"start":2,"end":2,"order":0}]}
 {"line":25,"token":3,"word":"avesse","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"aux","head":[26,1]}}
 {"line":25,"token":4,"word":"quei","lemma":"quello","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[25,5]}}
-{"line":25,"token":5,"word":"lumi","lemma":"lume","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[26,1]},"np":[{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2}]}
+{"line":25,"token":5,"word":"lumi","lemma":"lume","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[26,1]},"coref":[{"target":["19.7"]}],"np":[{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2}]}
 {"line":25,"token":6,"word":"divini","lemma":"divino","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[25,5]}}
 {"line":26,"token":1,"word":"veduti","lemma":"vedere","pos":"verb","gender":"m.","number":"pl.","tense":"past","mood":"participle","note":"participle","dep":{"rel":"acl:relcl","head":[25,2]},"coref":[{"slot":"subj","target":["25.2"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[25,5]},{"role":"xcomp","target":[26,4]}]}
 {"line":26,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[26,3]}}

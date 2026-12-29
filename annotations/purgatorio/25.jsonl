@@ -250,7 +250,7 @@
 {"line":34,"token":4,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[34,5]}}
 {"line":34,"token":5,"word":"parole","lemma":"parola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[35,5]},"np":[{"start":4,"end":6,"order":0}]}
 {"line":34,"token":6,"word":"mie","lemma":"mio","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[34,5]}}
-{"line":35,"token":1,"word":"figlio","lemma":"figlio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[34,2]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":35,"token":1,"word":"figlio","lemma":"figlio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[34,2]},"coref":[{"target":["narrator"]}],"np":[{"start":1,"end":1,"order":0}]}
 {"line":35,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[35,3]}}
 {"line":35,"token":3,"word":"mente","lemma":"mente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[35,5]},"np":[{"start":2,"end":4,"order":1}]}
 {"line":35,"token":4,"word":"tua","lemma":"tuo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[35,3]}}
@@ -416,7 +416,7 @@
 {"line":58,"token":1,"word":"Or","lemma":"ora","pos":"adverb","dep":{"rel":"advmod","head":[58,3]},"checkpoint":true}
 {"line":58,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[58,3]}}
 {"line":58,"token":3,"word":"spiega","lemma":"spiegare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[59,2]}]}
-{"line":58,"token":4,"word":"figliuolo","lemma":"figliuolo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[58,3]},"np":[{"start":4,"end":4,"order":0}]}
+{"line":58,"token":4,"word":"figliuolo","lemma":"figliuolo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[58,3]},"coref":[{"target":["narrator"]}],"np":[{"start":4,"end":4,"order":0}]}
 {"line":58,"token":5,"word":"or","lemma":"ora","pos":"adverb","dep":{"rel":"advmod","head":[58,7]}}
 {"line":58,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[58,7]}}
 {"line":58,"token":7,"word":"distende","lemma":"distendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[58,3]},"predicate":[{"role":"subj","target":[59,2]}]}

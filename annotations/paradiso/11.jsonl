@@ -782,7 +782,7 @@
 {"line":115,"token":3,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[115,4]}}
 {"line":115,"token":4,"word":"grembo","lemma":"grembo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[116,1]},"np":[{"start":3,"end":4,"order":1}]}
 {"line":115,"token":5,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[115,6]}}
-{"line":115,"token":6,"word":"anima","lemma":"anima","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[116,1]},"np":[{"start":2,"end":7,"order":0},{"start":5,"end":7,"order":2}]}
+{"line":115,"token":6,"word":"anima","lemma":"anima","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[116,1]},"coref":[{"target":["(self)"],"name":["San Francesco"]}],"np":[{"start":2,"end":7,"order":0},{"start":5,"end":7,"order":2}]}
 {"line":115,"token":7,"word":"preclara","lemma":"preclaro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[115,6]}}
 {"line":116,"token":1,"word":"mover","lemma":"muovere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"conj","head":[113,1]},"predicate":[{"role":"subj","target":[115,6]},{"role":"obl:di","target":[115,4]}]}
 {"line":116,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[116,1]}}
@@ -866,7 +866,7 @@
 {"line":127,"token":2,"word":"quanto","lemma":"quanto","pos":"adverb","dep":{"rel":"advmod","head":[128,6]}}
 {"line":127,"token":3,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[127,5]}}
 {"line":127,"token":4,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[127,5]}}
-{"line":127,"token":5,"word":"pecore","lemma":"pecora","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[129,2]},"np":[{"start":3,"end":6,"order":0}]}
+{"line":127,"token":5,"word":"pecore","lemma":"pecora","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[129,2]},"coref":[{"target":["124.4"]}],"np":[{"start":3,"end":6,"order":0}]}
 {"line":127,"token":6,"word":"remote","lemma":"remoto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[127,5]}}
 {"line":128,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[128,2]}}
 {"line":128,"token":2,"word":"vagabunde","lemma":"vagabondo","pos":"adjective","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"conj","head":[127,6]}}

@@ -502,7 +502,7 @@
 {"line":72,"token":7,"word":"stassi","lemma":"stare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","case":["reflexive"],"dep":{"rel":"advcl","head":[71,6]},"np":[{"start":7,"end":7,"order":2,"text":"+si"}],"predicate":[{"role":"subj","target":[72,4]},{"role":"xcomp","target":[72,3]}]}
 {"line":73,"token":1,"word":"O","lemma":"o","pos":"interjection","dep":{"rel":"mark","head":[73,3]},"coref":[{"role":"speaker","quote":"3:73","target":["74.1"]},{"role":"addressee","quote":"3:73","target":["59.2"]}]}
 {"line":73,"token":2,"word":"ben","lemma":"bene","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[73,3]}}
-{"line":73,"token":3,"word":"finiti","lemma":"finito","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"vocative","head":[74,2]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":73,"token":3,"word":"finiti","lemma":"finito","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"vocative","head":[74,2]},"coref":[{"target":["58.7"]}],"np":[{"start":2,"end":3,"order":0}]}
 {"line":73,"token":4,"word":"o","lemma":"o","pos":"conjunction","dep":{"rel":"cc","head":[73,6]}}
 {"line":73,"token":5,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[73,7]}}
 {"line":73,"token":6,"word":"spiriti","lemma":"spirito","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[73,3]},"coref":[{"target":["58.7"]}],"np":[{"start":5,"end":7,"order":1},{"start":6,"end":7,"order":2}]}

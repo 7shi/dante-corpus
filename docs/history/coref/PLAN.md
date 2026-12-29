@@ -292,7 +292,7 @@ Steps, one commit each:
      `python -m experiments.coref.scoring` still reads them, a replay does not.
 3. **API and CLI** (done): `Canto.figures()`, `figure()`, `referent()`, `parties()` and `arguments()`, and the commands `text coref`,
    `figures`, `speech` and `skel --figures` ([reference](../../../dante_corpus/README.md#who-is-meant-corefreadingpy)). Tested on *Inf.* 1, 5 and 13.
-   Found on the way: nouns that mean a known figure but have no row, such as *quell' anime offense* (*Inf.* 5:109), stand for themselves.
+   Found on the way: nouns that mean a known figure but have no row, such as *quell' anime offense* (*Inf.* 5:109), stand for themselves. 262 have since been given a row ([corrections](CORRECTIONS.md#nouns-for-a-known-figure)).
    How many there are is not counted.
 4. **Documents and clearing up** (done): format and rules to [`docs/COREFERENCE.md`](../../COREFERENCE.md), history to this folder,
    the boundary in [`PLAN.md`](../../../PLAN.md#architectural-boundaries) redrawn, the tables compared once more and removed.

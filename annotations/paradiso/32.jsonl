@@ -393,7 +393,7 @@
 {"line":58,"token":2,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[60,7]}}
 {"line":58,"token":3,"word":"questa","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[58,5]}}
 {"line":58,"token":4,"word":"festinata","lemma":"festinato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[58,5]}}
-{"line":58,"token":5,"word":"gente","lemma":"gente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[60,7]},"np":[{"start":3,"end":5,"order":0}]}
+{"line":58,"token":5,"word":"gente","lemma":"gente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[60,7]},"coref":[{"target":["44.5"]}],"np":[{"start":3,"end":5,"order":0}]}
 {"line":59,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[59,3]}}
 {"line":59,"token":2,"word":"vera","lemma":"vero","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[59,3]}}
 {"line":59,"token":3,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[60,7]},"np":[{"start":2,"end":3,"order":0}]}

@@ -34,7 +34,7 @@ def test_speakers_and_addressees(cantos, number, quote, speaker, addressee):
     (1, "89.1:subj", "Virgilio"),                           # aiutami
     (5, "21.3", "Virgilio"),                                # 'l duca mio
     (5, "104.4", "Paolo Malatesta"), (5, "106.3", "Francesca da Rimini + Paolo Malatesta"),
-    (5, "7.1:subj", "Dante"),
+    (5, "7.1:subj", "Dante"), (5, "109.5", "Francesca da Rimini + Paolo Malatesta"), (5, "139.5", "Francesca da Rimini"),
     (13, "75.3", "Federico II"), (13, "139.4", "Dante and his company")])
 def test_positions(cantos, number, position, who):
     canto = cantos[number]

@@ -141,7 +141,7 @@
 {"line":20,"token":1,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[20,5]}}
 {"line":20,"token":2,"word":"assai","lemma":"assai","pos":"adverb","dep":{"rel":"advmod","head":[20,3]}}
 {"line":20,"token":3,"word":"illustri","lemma":"illustre","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[20,4]}}
-{"line":20,"token":4,"word":"spiriti","lemma":"spirito","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[20,5]},"np":[{"start":2,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
+{"line":20,"token":4,"word":"spiriti","lemma":"spirito","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[20,5]},"coref":[{"target":["23.4"]}],"np":[{"start":2,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":20,"token":5,"word":"vedrai","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"future","mood":"indicative","dep":{"rel":"advcl","head":[19,2]},"coref":[{"slot":"subj","target":["addressee:22:7"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[20,4]}]}
 {"line":21,"token":1,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[21,7]}}
 {"line":21,"token":2,"word":"com'","lemma":"come","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[21,4]}}
@@ -198,10 +198,10 @@
 {"line":28,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[28,7]}}
 {"line":28,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[28,7]}}
 {"line":28,"token":6,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[28,7]}}
-{"line":28,"token":7,"word":"luculenta","lemma":"luculento","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[28,3]},"np":[{"start":5,"end":7,"order":1}]}
+{"line":28,"token":7,"word":"luculenta","lemma":"luculento","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[28,3]},"coref":[{"target":["(self)"],"name":["San Benedetto"]}],"np":[{"start":5,"end":7,"order":1}]}
 {"line":29,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[29,3]}}
 {"line":29,"token":2,"word":"quelle","lemma":"quello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[29,3]}}
-{"line":29,"token":3,"word":"margherite","lemma":"margherita","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[28,3]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":29,"token":3,"word":"margherite","lemma":"margherita","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[28,3]},"coref":[{"target":["23.4"]}],"np":[{"start":2,"end":3,"order":0}]}
 {"line":29,"token":4,"word":"innanzi","lemma":"innanzi","pos":"adverb","dep":{"rel":"advmod","head":[29,5]}}
 {"line":29,"token":5,"word":"fessi","lemma":"fare+si","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"contraction","case":["reflexive"],"dep":{"rel":"conj","head":[25,2]},"np":[{"start":5,"end":5,"order":1,"text":"+si"}],"predicate":[{"role":"subj","target":[28,3]}]}
 {"line":30,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[30,2]}}
@@ -323,7 +323,7 @@
 {"line":45,"token":8,"word":"sedusse","lemma":"sedurre","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[45,4]},"predicate":[{"role":"subj","target":[45,5]},{"role":"obj","target":[45,7]}]}
 {"line":46,"token":1,"word":"Questi","lemma":"questo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[46,3]},"checkpoint":true}
 {"line":46,"token":2,"word":"altri","lemma":"altro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[46,3]}}
-{"line":46,"token":3,"word":"fuochi","lemma":"fuoco","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[46,5]},"np":[{"start":1,"end":5,"order":0},{"start":1,"end":3,"order":1},{"start":2,"end":5,"order":2},{"start":2,"end":3,"order":3},{"start":3,"end":5,"order":4},{"start":3,"end":3,"order":5}]}
+{"line":46,"token":3,"word":"fuochi","lemma":"fuoco","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[46,5]},"coref":[{"target":["23.4"]}],"np":[{"start":1,"end":5,"order":0},{"start":1,"end":3,"order":1},{"start":2,"end":5,"order":2},{"start":2,"end":3,"order":3},{"start":3,"end":5,"order":4},{"start":3,"end":3,"order":5}]}
 {"line":46,"token":4,"word":"tutti","lemma":"tutto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det","head":[46,3]}}
 {"line":46,"token":5,"word":"contemplanti","lemma":"contemplare","pos":"verb","number":"pl.","tense":"present","mood":"participle","note":"participle","dep":{"rel":"acl","head":[47,1]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[46,3]}]}
 {"line":47,"token":1,"word":"uomini","lemma":"uomo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[47,2]},"np":[{"start":1,"end":1,"order":0}]}
@@ -413,7 +413,7 @@
 {"line":58,"token":3,"word":"priego","lemma":"pregare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["speaker:22:52"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[58,2]}]}
 {"line":58,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[58,8]}}
 {"line":58,"token":5,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[58,8]},"coref":[{"target":["addressee:22:52"]}],"np":[{"start":5,"end":5,"order":0}]}
-{"line":58,"token":6,"word":"padre","lemma":"padre","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[58,8]},"np":[{"start":6,"end":6,"order":1}]}
+{"line":58,"token":6,"word":"padre","lemma":"padre","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[58,8]},"coref":[{"target":["(self)"],"name":["San Benedetto"]}],"np":[{"start":6,"end":6,"order":1}]}
 {"line":58,"token":7,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[58,8]},"coref":[{"target":["speaker:22:52"]}]}
 {"line":58,"token":8,"word":"accerta","lemma":"accertare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[58,3]},"predicate":[{"role":"subj","target":[58,5]},{"role":"obj","target":[58,7]},{"role":"ccomp","target":[59,4]}]}
 {"line":59,"token":1,"word":"s'","lemma":"se","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[59,4]}}
@@ -687,10 +687,10 @@
 {"line":97,"token":7,"word":"raccolse","lemma":"raccogliere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[97,3]},"coref":[{"slot":"subj","target":["97.3:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[98,3]}]}
 {"line":98,"token":1,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[98,3]}}
 {"line":98,"token":2,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[98,3]}}
-{"line":98,"token":3,"word":"collegio","lemma":"collegio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[97,7]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":3,"order":2}]}
+{"line":98,"token":3,"word":"collegio","lemma":"collegio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[97,7]},"coref":[{"target":["23.4"]}],"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":3,"order":2}]}
 {"line":98,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[98,8]}}
 {"line":98,"token":5,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[98,6]}}
-{"line":98,"token":6,"word":"collegio","lemma":"collegio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[98,8]},"np":[{"start":5,"end":6,"order":3},{"start":6,"end":6,"order":4}]}
+{"line":98,"token":6,"word":"collegio","lemma":"collegio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[98,8]},"coref":[{"target":["23.4"]}],"np":[{"start":5,"end":6,"order":3},{"start":6,"end":6,"order":4}]}
 {"line":98,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[98,8]},"np":[{"start":7,"end":7,"order":5}]}
 {"line":98,"token":8,"word":"strinse","lemma":"stringere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[97,3]},"predicate":[{"role":"subj","target":[98,6]}]}
 {"line":99,"token":1,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[99,8]}}

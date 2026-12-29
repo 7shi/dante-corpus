@@ -489,7 +489,7 @@
 {"line":66,"token":9,"word":"more","lemma":"morire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[64,2]},"predicate":[{"role":"subj","target":[66,8]}]}
 {"line":67,"token":1,"word":"Li","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[67,3]}}
 {"line":67,"token":2,"word":"altri","lemma":"altro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[67,3]}}
-{"line":67,"token":3,"word":"due","lemma":"due","pos":"numeral","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[67,5]},"np":[{"start":1,"end":3,"order":0}]}
+{"line":67,"token":3,"word":"due","lemma":"due","pos":"numeral","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[67,5]},"coref":[{"target":["(self)"],"name":["Buoso","Puccio Sciancato"]}],"np":[{"start":1,"end":3,"order":0}]}
 {"line":67,"token":4,"word":"'l","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[67,5]},"coref":[{"target":["68.3"]}],"np":[{"start":4,"end":4,"order":1}]}
 {"line":67,"token":5,"word":"riguardavano","lemma":"riguardare","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[67,3]},{"role":"obj","target":[67,4]}]}
 {"line":67,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[68,1]}}
@@ -528,7 +528,7 @@
 {"line":72,"token":4,"word":"ov'","lemma":"ove","pos":"adverb","note":"elision","dep":{"rel":"obl","head":[72,5]}}
 {"line":72,"token":5,"word":"eran","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[72,3]},"predicate":[{"role":"subj","target":[72,7]},{"role":"obl","target":[72,4]}]}
 {"line":72,"token":6,"word":"due","lemma":"due","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[72,7]}}
-{"line":72,"token":7,"word":"perduti","lemma":"perduto","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[72,5]},"np":[{"start":6,"end":7,"order":1}]}
+{"line":72,"token":7,"word":"perduti","lemma":"perduto","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[72,5]},"coref":[{"target":["(self)"],"name":["Agnel","Cianfa"]}],"np":[{"start":6,"end":7,"order":1}]}
 {"line":73,"token":1,"word":"Fersi","lemma":"fare+si","pos":"verb+pronoun","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"reflexive","case":["reflexive"],"dep":{"rel":"root","head":[0,0]},"np":[{"start":1,"end":1,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[73,3]},{"role":"obl:di","target":[73,7]}],"checkpoint":true}
 {"line":73,"token":2,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[73,3]}}
 {"line":73,"token":3,"word":"braccia","lemma":"braccio","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[73,1]},"np":[{"start":2,"end":4,"order":1}]}
@@ -1091,7 +1091,7 @@
 {"line":149,"token":5,"word":"sol","lemma":"solo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[149,3]}}
 {"line":149,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[149,8]}}
 {"line":149,"token":7,"word":"tre","lemma":"tre","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[149,8]}}
-{"line":149,"token":8,"word":"compagni","lemma":"compagno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[150,6]},"np":[{"start":7,"end":8,"order":1}]}
+{"line":149,"token":8,"word":"compagni","lemma":"compagno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[150,6]},"coref":[{"target":["35.3"]}],"np":[{"start":7,"end":8,"order":1}]}
 {"line":150,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[150,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":150,"token":2,"word":"venner","lemma":"venire","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[149,8]},"predicate":[{"role":"subj","target":[150,1]}]}
 {"line":150,"token":3,"word":"prima","lemma":"prima","pos":"adverb","dep":{"rel":"advmod","head":[150,2]}}

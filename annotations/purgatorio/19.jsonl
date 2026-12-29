@@ -209,9 +209,9 @@
 {"line":30,"token":5,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[30,4]}}
 {"line":30,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[30,8]}}
 {"line":30,"token":7,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[30,8]}}
-{"line":30,"token":8,"word":"onesta","lemma":"onesto","pos":"adjective","gender":"f.","number":"sg.","note":"substantive","dep":{"rel":"obl","head":[30,4]},"np":[{"start":7,"end":8,"order":3},{"start":8,"end":8,"order":4}]}
+{"line":30,"token":8,"word":"onesta","lemma":"onesto","pos":"adjective","gender":"f.","number":"sg.","note":"substantive","dep":{"rel":"obl","head":[30,4]},"coref":[{"target":["26.3"]}],"np":[{"start":7,"end":8,"order":3},{"start":8,"end":8,"order":4}]}
 {"line":31,"token":1,"word":"L'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[31,2]},"checkpoint":true}
-{"line":31,"token":2,"word":"altra","lemma":"altro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[31,3]},"np":[{"start":1,"end":2,"order":0}]}
+{"line":31,"token":2,"word":"altra","lemma":"altro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[31,3]},"coref":[{"target":["7.6"]}],"np":[{"start":1,"end":2,"order":0}]}
 {"line":31,"token":3,"word":"prendea","lemma":"prendere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["53.2"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[31,2]}]}
 {"line":31,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[31,7]}}
 {"line":31,"token":5,"word":"dinanzi","lemma":"dinanzi","pos":"adverb","dep":{"rel":"advmod","head":[31,7]}}
@@ -639,7 +639,7 @@
 {"line":89,"token":1,"word":"trassimi","lemma":"trarre+mi","pos":"verb+pronoun","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"enclitic","case":["reflexive"],"dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["narrator"]}],"np":[{"start":1,"end":1,"order":0,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:sopra","target":[89,4]}]}
 {"line":89,"token":2,"word":"sovra","lemma":"sopra","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[89,4]}}
 {"line":89,"token":3,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[89,4]}}
-{"line":89,"token":4,"word":"creatura","lemma":"creatura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[89,1]},"np":[{"start":3,"end":4,"order":1}]}
+{"line":89,"token":4,"word":"creatura","lemma":"creatura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[89,1]},"coref":[{"target":["(self)"],"name":["Adriano V"]}],"np":[{"start":3,"end":4,"order":1}]}
 {"line":90,"token":1,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[90,3]}}
 {"line":90,"token":2,"word":"cui","lemma":"cui","pos":"relative pronoun","gender":"f.","number":"pl.","case":["genitive"],"dep":{"rel":"nmod","head":[90,3]}}
 {"line":90,"token":3,"word":"parole","lemma":"parola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[90,5]},"np":[{"start":1,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
@@ -837,7 +837,7 @@
 {"line":116,"token":2,"word":"purgazion","lemma":"purgazione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[115,7]},"np":[{"start":2,"end":6,"order":0}]}
 {"line":116,"token":3,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[116,5]}}
 {"line":116,"token":4,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[116,5]}}
-{"line":116,"token":5,"word":"anime","lemma":"anima","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[116,2]},"np":[{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2}]}
+{"line":116,"token":5,"word":"anime","lemma":"anima","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[116,2]},"coref":[{"target":["71.2"]}],"np":[{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2}]}
 {"line":116,"token":6,"word":"converse","lemma":"converso","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[116,5]}}
 {"line":117,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[117,6]}}
 {"line":117,"token":2,"word":"nulla","lemma":"nullo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[117,3]}}

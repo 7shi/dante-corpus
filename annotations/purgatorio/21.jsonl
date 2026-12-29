@@ -453,7 +453,7 @@
 {"line":62,"token":5,"word":"mutar","lemma":"mutare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[62,3]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[62,6]}]}
 {"line":62,"token":6,"word":"convento","lemma":"convento","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[62,5]},"np":[{"start":6,"end":6,"order":0}]}
 {"line":63,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[63,2]}}
-{"line":63,"token":2,"word":"alma","lemma":"anima","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[63,3]},"np":[{"start":1,"end":2,"order":0}]}
+{"line":63,"token":2,"word":"alma","lemma":"anima","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[63,3]},"coref":[{"target":["58.4"]}],"np":[{"start":1,"end":2,"order":0}]}
 {"line":63,"token":3,"word":"sorprende","lemma":"sorprendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[61,5]},"predicate":[{"role":"subj","target":[62,1]},{"role":"obj","target":[63,2]}]}
 {"line":63,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[63,8]}}
 {"line":63,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[63,6]}}

@@ -226,7 +226,7 @@
 {"line":34,"token":1,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[36,8]}}
 {"line":34,"token":2,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[34,4]}}
 {"line":34,"token":3,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[34,4]}}
-{"line":34,"token":4,"word":"fuochi","lemma":"fuoco","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[36,8]},"np":[{"start":3,"end":8,"order":0},{"start":3,"end":4,"order":1}]}
+{"line":34,"token":4,"word":"fuochi","lemma":"fuoco","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[36,8]},"coref":[{"target":["10.6"]}],"np":[{"start":3,"end":8,"order":0},{"start":3,"end":4,"order":1}]}
 {"line":34,"token":5,"word":"ond'","lemma":"onde","pos":"relative pronoun","gender":"f.","number":"pl.","note":"elision","case":["ablative"],"dep":{"rel":"obl","head":[34,8]}}
 {"line":34,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[34,8]},"coref":[{"target":["speaker:20:33"]}],"np":[{"start":6,"end":6,"order":2}]}
 {"line":34,"token":7,"word":"figura","lemma":"figura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[34,8]},"np":[{"start":7,"end":7,"order":3}]}
@@ -468,7 +468,7 @@
 {"line":69,"token":3,"word":"quinta","lemma":"quinto","pos":"adjective","gender":"f.","number":"sg.","note":"ordinal","dep":{"rel":"ccomp","head":[67,2]},"np":[{"start":2,"end":7,"order":0}]}
 {"line":69,"token":4,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[69,6]}}
 {"line":69,"token":5,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[69,6]}}
-{"line":69,"token":6,"word":"luci","lemma":"luce","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[69,3]},"np":[{"start":5,"end":7,"order":1}]}
+{"line":69,"token":6,"word":"luci","lemma":"luce","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[69,3]},"coref":[{"target":["43.2"]}],"np":[{"start":5,"end":7,"order":1}]}
 {"line":69,"token":7,"word":"sante","lemma":"santo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[69,6]}}
 {"line":70,"token":1,"word":"Ora","lemma":"ora","pos":"adverb","dep":{"rel":"advmod","head":[70,2]},"checkpoint":true}
 {"line":70,"token":2,"word":"conosce","lemma":"conoscere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["68.2"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[70,5]}]}
@@ -688,7 +688,7 @@
 {"line":100,"token":5,"word":"ciglio","lemma":"ciglio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[100,3]},"np":[{"start":4,"end":5,"order":6},{"start":5,"end":5,"order":7}]}
 {"line":100,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[100,8]}}
 {"line":100,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[100,8]}}
-{"line":100,"token":8,"word":"quinta","lemma":"quinto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[100,3]},"np":[{"start":7,"end":8,"order":8},{"start":8,"end":8,"order":9}]}
+{"line":100,"token":8,"word":"quinta","lemma":"quinto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[100,3]},"coref":[{"target":["(self)"],"name":["Rifeo"]}],"np":[{"start":7,"end":8,"order":8},{"start":8,"end":8,"order":9}]}
 {"line":101,"token":1,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","note":"clitic","case":["accusative"],"dep":{"rel":"obj","head":[101,2]},"coref":[{"target":["addressee:20:88"]}]}
 {"line":101,"token":2,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[100,3]},{"role":"obj","target":[101,1]},{"role":"xcomp","target":[101,3]}]}
 {"line":101,"token":3,"word":"maravigliar","lemma":"meravigliare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[101,2]},"predicate":[{"role":"subj","target":[101,1]}]}
@@ -1012,7 +1012,7 @@
 {"line":146,"token":3,"word":"vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"ccomp","head":[145,8]},"predicate":[{"role":"subj","target":[146,2]},{"role":"obj","target":[146,6]}]}
 {"line":146,"token":4,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[146,6]}}
 {"line":146,"token":5,"word":"due","lemma":"due","pos":"numeral","gender":"f.","number":"pl.","dep":{"rel":"nummod","head":[146,6]}}
-{"line":146,"token":6,"word":"luci","lemma":"luce","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[146,3]},"np":[{"start":4,"end":7,"order":1},{"start":5,"end":7,"order":2},{"start":6,"end":7,"order":3},{"start":6,"end":6,"order":4}]}
+{"line":146,"token":6,"word":"luci","lemma":"luce","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[146,3]},"coref":[{"target":["(self)"],"name":["Traiano","Rifeo"]}],"np":[{"start":4,"end":7,"order":1},{"start":5,"end":7,"order":2},{"start":6,"end":7,"order":3},{"start":6,"end":6,"order":4}]}
 {"line":146,"token":7,"word":"benedette","lemma":"benedetto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[146,6]}}
 {"line":147,"token":1,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[147,7]}}
 {"line":147,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[147,7]}}

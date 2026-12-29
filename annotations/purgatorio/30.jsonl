@@ -553,7 +553,7 @@
 {"line":82,"token":3,"word":"tacque","lemma":"tacere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[82,1]}]}
 {"line":82,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[82,7]}}
 {"line":82,"token":5,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[82,6]}}
-{"line":82,"token":6,"word":"angeli","lemma":"angelo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[82,7]},"np":[{"start":5,"end":6,"order":1}]}
+{"line":82,"token":6,"word":"angeli","lemma":"angelo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[82,7]},"coref":[{"target":["18.1"]}],"np":[{"start":5,"end":6,"order":1}]}
 {"line":82,"token":7,"word":"cantaro","lemma":"cantare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[82,3]},"predicate":[{"role":"subj","target":[82,6]},{"role":"ccomp","target":[83,6]}]}
 {"line":83,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[83,2]},"checkpoint":true}
 {"line":83,"token":2,"word":"sùbito","lemma":"subito","pos":"adverb","dep":{"rel":"advmod","head":[82,7]}}

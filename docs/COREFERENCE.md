@@ -81,7 +81,8 @@ Errors: a position without a row, a row without a position, a word that differs,
 exist, a circle, two names for one figure. To be read, since they may be right: a target that disagrees in
 number or gender, a singular with several targets, a figure that speaks to itself, a name found nowhere else,
 `(unknown)`. Errors stop a save and `dante-corpus check`. What is to be read is listed by
-[`tools/review/coref.py`](../tools/review/coref.py): 508 rows, all looked at. A mistake that breaks no rule shows in neither.
+[`tools/review/coref.py`](../tools/review/coref.py): 597 rows, all looked at. A mistake that breaks no rule shows in neither,
+and neither does a noun that means a known figure and has no row.
 
 ## Generation
 

@@ -777,7 +777,7 @@
 {"line":107,"token":2,"word":"cui","lemma":"cui","pos":"relative pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[107,3]}}
 {"line":107,"token":3,"word":"morì","lemma":"morire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[106,4]},"predicate":[{"role":"subj","target":[107,6]},{"role":"obl:per","target":[107,2]},{"role":"obl:di","target":[108,7]}]}
 {"line":107,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[107,6]}}
-{"line":107,"token":5,"word":"vergine","lemma":"vergine","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[107,6]},"np":[{"start":5,"end":5,"order":2}]}
+{"line":107,"token":5,"word":"vergine","lemma":"vergine","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[107,6]},"coref":[{"target":["(self)"],"name":["Camilla"]}],"np":[{"start":5,"end":5,"order":2}]}
 {"line":107,"token":6,"word":"Cammilla","lemma":"Cammilla","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[107,3]},"np":[{"start":4,"end":6,"order":0},{"start":5,"end":6,"order":1},{"start":6,"end":6,"order":3}],"entities":[{"end":[107,6],"type":"proper","category":"PERSON","canonical":"Camilla","order":0}]}
 {"line":108,"token":1,"word":"Eurialo","lemma":"Eurialo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[107,6]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":5,"order":1},{"start":1,"end":1,"order":2}],"entities":[{"end":[108,1],"type":"proper","category":"PERSON","canonical":"Eurialo","order":0}],"checkpoint":true}
 {"line":108,"token":2,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[108,3]}}

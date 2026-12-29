@@ -300,7 +300,7 @@
 {"line":43,"token":5,"word":"persona","lemma":"persona","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[43,3]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":2}]}
 {"line":44,"token":1,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[44,3]}}
 {"line":44,"token":2,"word":"orribili","lemma":"orribile","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"amod","head":[44,3]}}
-{"line":44,"token":3,"word":"giganti","lemma":"gigante","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[43,1]},"np":[{"start":1,"end":3,"order":0}]}
+{"line":44,"token":3,"word":"giganti","lemma":"gigante","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[43,1]},"coref":[{"target":["31.7"]}],"np":[{"start":1,"end":3,"order":0}]}
 {"line":44,"token":4,"word":"cui","lemma":"cui","pos":"relative pronoun","gender":"m.","number":"pl.","case":["accusative"],"dep":{"rel":"obj","head":[44,5]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":44,"token":5,"word":"minaccia","lemma":"minacciare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[44,3]},"predicate":[{"role":"subj","target":[45,1]},{"role":"obj","target":[44,4]},{"role":"obl:di","target":[45,3]}]}
 {"line":45,"token":1,"word":"Giove","lemma":"Giove","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[44,5]},"np":[{"start":1,"end":3,"order":0}],"entities":[{"end":[45,1],"type":"proper","category":"DEITY","canonical":"Giove","order":0}],"checkpoint":true}

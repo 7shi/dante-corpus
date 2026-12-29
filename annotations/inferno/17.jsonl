@@ -322,7 +322,7 @@
 {"line":45,"token":2,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"advmod","head":[45,3]}}
 {"line":45,"token":3,"word":"sedea","lemma":"sedere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[45,1]},"predicate":[{"role":"subj","target":[45,5]}]}
 {"line":45,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[45,5]}}
-{"line":45,"token":5,"word":"gente","lemma":"gente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[45,3]},"np":[{"start":4,"end":6,"order":0}]}
+{"line":45,"token":5,"word":"gente","lemma":"gente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[45,3]},"coref":[{"target":["36.1"]}],"np":[{"start":4,"end":6,"order":0}]}
 {"line":45,"token":6,"word":"mesta","lemma":"mesto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[45,5]}}
 {"line":46,"token":1,"word":"Per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[46,3]},"checkpoint":true}
 {"line":46,"token":2,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[46,3]}}
@@ -565,7 +565,7 @@
 {"line":78,"token":4,"word":"dietro","lemma":"dietro","pos":"adverb","dep":{"rel":"obl","head":[78,1]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":78,"token":5,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[78,7]}}
 {"line":78,"token":6,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[78,7]}}
-{"line":78,"token":7,"word":"anime","lemma":"anima","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[78,1]},"np":[{"start":6,"end":8,"order":1},{"start":7,"end":8,"order":2}]}
+{"line":78,"token":7,"word":"anime","lemma":"anima","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[78,1]},"coref":[{"target":["36.1"]}],"np":[{"start":6,"end":8,"order":1},{"start":7,"end":8,"order":2}]}
 {"line":78,"token":8,"word":"lasse","lemma":"lasso","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[78,7]}}
 {"line":79,"token":1,"word":"Trova'","lemma":"trovare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["narrator"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[79,3]}]}
 {"line":79,"token":2,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[79,3]}}

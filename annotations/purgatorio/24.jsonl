@@ -142,7 +142,7 @@
 {"line":20,"token":3,"word":"Lucca","lemma":"Lucca","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[20,1]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":20,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[22,1]}}
 {"line":20,"token":5,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[20,6]}}
-{"line":20,"token":6,"word":"faccia","lemma":"faccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[22,1]},"np":[{"start":5,"end":6,"order":2}]}
+{"line":20,"token":6,"word":"faccia","lemma":"faccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[22,1]},"coref":[{"target":["(self)"],"name":["Martino IV"]}],"np":[{"start":5,"end":6,"order":2}]}
 {"line":21,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[21,2]}}
 {"line":21,"token":2,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"nmod","head":[20,6]},"coref":[{"target":["(self)"]}]}
 {"line":21,"token":3,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[21,4]}}
@@ -218,7 +218,7 @@
 {"line":30,"token":5,"word":"molte","lemma":"molto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[30,6]}}
 {"line":30,"token":6,"word":"genti","lemma":"gente","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[30,2]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":31,"token":1,"word":"Vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["narrator"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[31,3]}],"checkpoint":true}
-{"line":31,"token":2,"word":"messer","lemma":"messere","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[31,3]},"np":[{"start":2,"end":2,"order":1}]}
+{"line":31,"token":2,"word":"messer","lemma":"messere","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[31,3]},"coref":[{"target":["(self)"],"name":["Marchese"]}],"np":[{"start":2,"end":2,"order":1}]}
 {"line":31,"token":3,"word":"Marchese","lemma":"Marchese","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[31,1]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":2}],"entities":[{"end":[31,3],"type":"proper","category":"PERSON","canonical":"Marchese","order":0}]}
 {"line":31,"token":4,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[31,5]}}
 {"line":31,"token":5,"word":"ebbe","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[31,3]},"predicate":[{"role":"subj","target":[31,4]},{"role":"obj","target":[31,6]}]}
@@ -633,7 +633,7 @@
 {"line":84,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[84,8]}}
 {"line":84,"token":8,"word":"scolpa","lemma":"scolpare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[84,3]},"coref":[{"slot":"subj","target":["(anyone)"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[84,4]}]}
 {"line":85,"token":1,"word":"La","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[85,2]},"checkpoint":true}
-{"line":85,"token":2,"word":"bestia","lemma":"bestia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[85,6]},"np":[{"start":1,"end":2,"order":0}]}
+{"line":85,"token":2,"word":"bestia","lemma":"bestia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[85,6]},"coref":[{"target":["83.7"]}],"np":[{"start":1,"end":2,"order":0}]}
 {"line":85,"token":3,"word":"ad","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[85,5]}}
 {"line":85,"token":4,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","note":"archaic","dep":{"rel":"det","head":[85,5]}}
 {"line":85,"token":5,"word":"passo","lemma":"passo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[85,6]},"np":[{"start":4,"end":5,"order":1}]}

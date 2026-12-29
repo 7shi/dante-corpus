@@ -832,7 +832,7 @@
 {"line":115,"token":3,"word":"porte","lemma":"porta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[115,1]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":115,"token":4,"word":"que'","lemma":"quello","pos":"adjective","gender":"m.","number":"pl.","note":"elision","dep":{"rel":"det","head":[115,6]}}
 {"line":115,"token":5,"word":"nostri","lemma":"nostro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[115,6]}}
-{"line":115,"token":6,"word":"avversari","lemma":"avversario","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[115,1]},"np":[{"start":4,"end":6,"order":2},{"start":5,"end":6,"order":3}]}
+{"line":115,"token":6,"word":"avversari","lemma":"avversario","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[115,1]},"coref":[{"target":["82.5"]}],"np":[{"start":4,"end":6,"order":2},{"start":5,"end":6,"order":3}]}
 {"line":116,"token":1,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[116,2]}}
 {"line":116,"token":2,"word":"petto","lemma":"petto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[115,1]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":116,"token":3,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[116,5]}}

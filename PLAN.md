@@ -62,9 +62,7 @@ Work on it is in the branch `coref`, which is pushed when its pull request is ma
    how the rest is filled. A plain rule (the subject of the governing verb, or its object after *fare*, *vedere* and the like) agreed with
    the skeleton in 309 of 347 infinitives whose subject that gives, and has an answer for 643 of the 1,091 open infinitives of a first count.
    Once the rows are accepted, `check` requires them.
-2. **Nouns for a known figure without a row**, such as *quell' anime offense* (*Inf.* 5:109). They are taken to stand for themselves, and
-   no check notices. How many there are is not counted.
-3. **Pull request**, then `../dante-analyze` is adapted to the layer.
+2. **Pull request**, then `../dante-analyze` is adapted to the layer.
 
 Model runs are started by the maintainer. `experiments/coref/key/` is for scoring, and no question, rule or prompt is written from it.
 

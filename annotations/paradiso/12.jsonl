@@ -289,7 +289,7 @@
 {"line":41,"token":1,"word":"provide","lemma":"provvedere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[39,2]},"predicate":[{"role":"subj","target":[40,3]},{"role":"obl:a","target":[41,4]},{"role":"obl:per","target":[42,3]}]}
 {"line":41,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[41,4]}}
 {"line":41,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[41,4]}}
-{"line":41,"token":4,"word":"milizia","lemma":"milizia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[41,1]},"np":[{"start":3,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
+{"line":41,"token":4,"word":"milizia","lemma":"milizia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[41,1]},"coref":[{"target":["37.2"]}],"np":[{"start":3,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":41,"token":5,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[41,6]}}
 {"line":41,"token":6,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"acl:relcl","head":[41,4]},"predicate":[{"role":"subj","target":[41,5]},{"role":"obl:in","target":[41,8]}]}
 {"line":41,"token":7,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[41,8]}}
@@ -311,7 +311,7 @@
 {"line":43,"token":8,"word":"soccorse","lemma":"soccorrere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[39,2]},"predicate":[{"role":"subj","target":[37,2]},{"role":"obl:a","target":[43,7]},{"role":"obl:con","target":[44,3]}]}
 {"line":44,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[44,3]}}
 {"line":44,"token":2,"word":"due","lemma":"due","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[44,3]}}
-{"line":44,"token":3,"word":"campioni","lemma":"campione","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[43,8]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":44,"token":3,"word":"campioni","lemma":"campione","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[43,8]},"coref":[{"target":["(self)"],"name":["San Francesco","San Domenico"]}],"np":[{"start":2,"end":3,"order":0}]}
 {"line":44,"token":4,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[44,6]}}
 {"line":44,"token":5,"word":"cui","lemma":"cui","pos":"relative pronoun","gender":"m.","number":"sg.","case":["genitive"],"dep":{"rel":"nmod","head":[44,6]}}
 {"line":44,"token":6,"word":"fare","lemma":"fare","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[45,5]},"np":[{"start":5,"end":6,"order":1}]}
@@ -319,7 +319,7 @@
 {"line":44,"token":8,"word":"cui","lemma":"cui","pos":"relative pronoun","gender":"m.","number":"sg.","case":["genitive"],"dep":{"rel":"nmod","head":[44,9]}}
 {"line":44,"token":9,"word":"dire","lemma":"dire","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[45,5]},"np":[{"start":8,"end":9,"order":2}]}
 {"line":45,"token":1,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[45,2]}}
-{"line":45,"token":2,"word":"popol","lemma":"popolo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[45,5]},"np":[{"start":1,"end":3,"order":0}]}
+{"line":45,"token":2,"word":"popol","lemma":"popolo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[45,5]},"coref":[{"target":["37.2"]}],"np":[{"start":1,"end":3,"order":0}]}
 {"line":45,"token":3,"word":"disvïato","lemma":"disviato","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[45,2]}}
 {"line":45,"token":4,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[45,5]}}
 {"line":45,"token":5,"word":"raccorse","lemma":"raccorgersi","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[44,3]},"predicate":[{"role":"subj","target":[45,2]},{"role":"obl:a","target":[44,6]},{"role":"obl:a","target":[44,9]}]}
@@ -986,7 +986,7 @@
 {"line":143,"token":4,"word":"infiammata","lemma":"infiammato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[143,5]}}
 {"line":143,"token":5,"word":"cortesia","lemma":"cortesia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[143,2]},"np":[{"start":3,"end":5,"order":0}]}
 {"line":144,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[144,3]},"checkpoint":true}
-{"line":144,"token":2,"word":"fra","lemma":"frate","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[144,3]},"np":[{"start":2,"end":2,"order":2}]}
+{"line":144,"token":2,"word":"fra","lemma":"frate","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[144,3]},"coref":[{"target":["(self)"],"name":["Tommaso d'Aquino"]}],"np":[{"start":2,"end":2,"order":2}]}
 {"line":144,"token":3,"word":"Tommaso","lemma":"Tommaso","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[143,5]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":3,"order":1}],"entities":[{"end":[144,3],"type":"proper","category":"PERSON","canonical":"Tommaso d'Aquino","order":0}]}
 {"line":144,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[144,7]}}
 {"line":144,"token":5,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[144,7]}}

@@ -428,8 +428,8 @@
 {"line":59,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[59,7]}}
 {"line":59,"token":2,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[59,4]}}
 {"line":59,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[59,4]}}
-{"line":59,"token":4,"word":"schiera","lemma":"schiera","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[59,7]},"np":[{"start":3,"end":4,"order":0}]}
-{"line":59,"token":5,"word":"tre","lemma":"tre","pos":"numeral","number":"pl.","dep":{"rel":"nsubj","head":[59,7]},"np":[{"start":5,"end":5,"order":1}]}
+{"line":59,"token":4,"word":"schiera","lemma":"schiera","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[59,7]},"coref":[{"target":["56.2"]}],"np":[{"start":3,"end":4,"order":0}]}
+{"line":59,"token":5,"word":"tre","lemma":"tre","pos":"numeral","number":"pl.","dep":{"rel":"nsubj","head":[59,7]},"coref":[{"target":["67.8","71.4","72.4"]}],"np":[{"start":5,"end":5,"order":1}]}
 {"line":59,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[59,7]}}
 {"line":59,"token":7,"word":"dipartiro","lemma":"dipartire","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[58,4]},"predicate":[{"role":"subj","target":[59,5]},{"role":"obl:di","target":[59,4]},{"role":"obl:con","target":[60,2]}]}
 {"line":60,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[60,2]}}
@@ -555,7 +555,7 @@
 {"line":76,"token":3,"word":"appressammo","lemma":"appressare","pos":"verb","number":"pl.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[76,1]},{"role":"obl:a","target":[76,6]}]}
 {"line":76,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[76,6]}}
 {"line":76,"token":5,"word":"quelle","lemma":"quello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[76,6]}}
-{"line":76,"token":6,"word":"fiere","lemma":"fiera","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[76,3]},"np":[{"start":5,"end":7,"order":1}]}
+{"line":76,"token":6,"word":"fiere","lemma":"fiera","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[76,3]},"coref":[{"target":["59.5"]}],"np":[{"start":5,"end":7,"order":1}]}
 {"line":76,"token":7,"word":"isnelle","lemma":"snello","pos":"adjective","gender":"f.","number":"pl.","note":"archaic","dep":{"rel":"amod","head":[76,6]}}
 {"line":77,"token":1,"word":"Chirón","lemma":"Chirone","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[77,2]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[77,1],"type":"proper","category":"CREATURE","canonical":"Chirone","order":0}],"checkpoint":true}
 {"line":77,"token":2,"word":"prese","lemma":"prendere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[76,3]},"predicate":[{"role":"subj","target":[77,1]},{"role":"obj","target":[77,4]}]}

@@ -65,7 +65,7 @@
 {"line":10,"token":2,"word":"Beatrice","lemma":"Beatrice","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[10,1]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[10,2],"type":"proper","category":"PERSON","canonical":"Beatrice","order":0}]}
 {"line":10,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[11,2]}}
 {"line":10,"token":4,"word":"quelle","lemma":"quello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[10,5]}}
-{"line":10,"token":5,"word":"anime","lemma":"anima","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[11,2]},"np":[{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2}]}
+{"line":10,"token":5,"word":"anime","lemma":"anima","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[11,2]},"coref":[{"target":["1.2"]}],"np":[{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2}]}
 {"line":10,"token":6,"word":"liete","lemma":"lieto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[10,5]}}
 {"line":11,"token":1,"word":"si","lemma":"si","pos":"pronoun","number":"pl.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[11,2]}}
 {"line":11,"token":2,"word":"fero","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[10,1]},"predicate":[{"role":"subj","target":[10,5]},{"role":"obj","target":[11,3]},{"role":"obl:sopra","target":[11,6]}]}
@@ -106,7 +106,7 @@
 {"line":15,"token":7,"word":"voli","lemma":"volare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[14,2]},"predicate":[{"role":"subj","target":[15,5]}]}
 {"line":16,"token":1,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[18,2]}}
 {"line":16,"token":2,"word":"quelle","lemma":"quello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[16,3]}}
-{"line":16,"token":3,"word":"carole","lemma":"carola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[18,2]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":16,"token":3,"word":"carole","lemma":"carola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[18,2]},"coref":[{"target":["1.2"]}],"np":[{"start":2,"end":3,"order":0}]}
 {"line":16,"token":4,"word":"differente","lemma":"differentemente","pos":"adverb","note":"split word","dep":{"rel":"amod","head":[17,1]}}
 {"line":17,"token":1,"word":"mente","lemma":"differentemente","pos":"adverb","note":"split word","dep":{"rel":"advmod","head":[17,2]}}
 {"line":17,"token":2,"word":"danzando","lemma":"danzare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[18,2]},"predicate":[{"role":"","target":[0,0]}]}
@@ -208,7 +208,7 @@
 {"line":31,"token":1,"word":"Poscia","lemma":"poscia","pos":"adverb","dep":{"rel":"advmod","head":[31,2]},"checkpoint":true}
 {"line":31,"token":2,"word":"fermato","lemma":"fermato","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"acl","head":[31,4]},"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":31,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[31,4]}}
-{"line":31,"token":4,"word":"foco","lemma":"fuoco","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[32,5]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1}]}
+{"line":31,"token":4,"word":"foco","lemma":"fuoco","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[32,5]},"coref":[{"target":["(self)"],"name":["San Pietro"]}],"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1}]}
 {"line":31,"token":5,"word":"benedetto","lemma":"benedetto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[31,4]}}
 {"line":32,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[32,4]}}
 {"line":32,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[32,4]}}
@@ -373,7 +373,7 @@
 {"line":53,"token":8,"word":"fronte","lemma":"fronte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[53,6]},"np":[{"start":7,"end":8,"order":2}]}
 {"line":54,"token":1,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[54,3]}}
 {"line":54,"token":2,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[54,3]}}
-{"line":54,"token":3,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[53,6]},"np":[{"start":2,"end":3,"order":0}]}
+{"line":54,"token":3,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[53,6]},"coref":[{"target":["(self)"],"name":["San Pietro"]}],"np":[{"start":2,"end":3,"order":0}]}
 {"line":54,"token":4,"word":"onde","lemma":"onde","pos":"relative pronoun","case":["ablative"],"dep":{"rel":"obl","head":[54,5]}}
 {"line":54,"token":5,"word":"spirava","lemma":"spirare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"acl:relcl","head":[54,3]},"predicate":[{"role":"subj","target":[54,6]},{"role":"obl","target":[54,4]}]}
 {"line":54,"token":6,"word":"questo","lemma":"questo","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[54,5]},"coref":[{"target":["(clause)"]}],"np":[{"start":6,"end":6,"order":1}]}
@@ -560,7 +560,7 @@
 {"line":82,"token":2,"word":"spirò","lemma":"spirare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["62.3"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[82,5]}]}
 {"line":82,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[82,5]}}
 {"line":82,"token":4,"word":"quello","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[82,5]}}
-{"line":82,"token":5,"word":"amore","lemma":"amore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[82,2]},"np":[{"start":4,"end":6,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":6,"order":2}]}
+{"line":82,"token":5,"word":"amore","lemma":"amore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[82,2]},"coref":[{"target":["(self)"],"name":["San Pietro"]}],"np":[{"start":4,"end":6,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":6,"order":2}]}
 {"line":82,"token":6,"word":"acceso","lemma":"acceso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[82,5]}}
 {"line":83,"token":1,"word":"indi","lemma":"indi","pos":"adverb","dep":{"rel":"advmod","head":[83,2]}}
 {"line":83,"token":2,"word":"soggiunse","lemma":"soggiungere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[82,2]},"coref":[{"slot":"subj","target":["82.2:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[83,6]}]}
@@ -608,7 +608,7 @@
 {"line":88,"token":2,"word":"uscì","lemma":"uscire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["85.2:0"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[88,5]}]}
 {"line":88,"token":3,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[88,5]}}
 {"line":88,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[88,5]}}
-{"line":88,"token":5,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[88,2]},"np":[{"start":4,"end":6,"order":0}]}
+{"line":88,"token":5,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[88,2]},"coref":[{"target":["(self)"],"name":["San Pietro"]}],"np":[{"start":4,"end":6,"order":0}]}
 {"line":88,"token":6,"word":"profonda","lemma":"profondo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[88,5]}}
 {"line":89,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[89,3]}}
 {"line":89,"token":2,"word":"lì","lemma":"lì","pos":"adverb","dep":{"rel":"advmod","head":[89,3]},"coref":[{"target":["(self)"]}]}
@@ -861,7 +861,7 @@
 {"line":124,"token":2,"word":"santo","lemma":"santo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[124,3]}}
 {"line":124,"token":3,"word":"padre","lemma":"padre","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"vocative","head":[127,1]},"coref":[{"target":["(self)"],"name":["San Pietro"]}],"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":124,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[124,5]}}
-{"line":124,"token":5,"word":"spirito","lemma":"spirito","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[124,3]},"np":[{"start":5,"end":7,"order":2},{"start":5,"end":5,"order":3}]}
+{"line":124,"token":5,"word":"spirito","lemma":"spirito","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[124,3]},"coref":[{"target":["(self)"],"name":["San Pietro"]}],"np":[{"start":5,"end":7,"order":2},{"start":5,"end":5,"order":3}]}
 {"line":124,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[124,7]}}
 {"line":124,"token":7,"word":"vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[124,5]},"predicate":[{"role":"subj","target":[124,6]},{"role":"obj","target":[125,1]}]}
 {"line":125,"token":1,"word":"ciò","lemma":"ciò","pos":"pronoun","number":"sg.","note":"demonstrative","case":["accusative"],"dep":{"rel":"obj","head":[124,7]},"np":[{"start":1,"end":4,"order":0},{"start":1,"end":1,"order":1}]}
