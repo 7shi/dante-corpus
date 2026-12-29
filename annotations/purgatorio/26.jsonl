@@ -4,9 +4,9 @@
 {"line":1,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[1,6]}}
 {"line":1,"token":5,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[1,6]}}
 {"line":1,"token":6,"word":"orlo","lemma":"orlo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[2,3]},"np":[{"start":5,"end":6,"order":0}]}
-{"line":1,"token":7,"word":"uno","lemma":"uno","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[2,3]},"coref":[{"target":["travellers"]}],"np":[{"start":7,"end":7,"order":1}]}
+{"line":1,"token":7,"word":"uno","lemma":"uno","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[2,3]},"coref":[{"target":["one:travellers"]}],"np":[{"start":7,"end":7,"order":1}]}
 {"line":1,"token":8,"word":"innanzi","lemma":"innanzi","pos":"adverb","dep":{"rel":"case","head":[1,9]}}
-{"line":1,"token":9,"word":"altro","lemma":"altro","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[2,3]},"coref":[{"target":["travellers"]}],"np":[{"start":9,"end":9,"order":2}]}
+{"line":1,"token":9,"word":"altro","lemma":"altro","pos":"pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[2,3]},"coref":[{"target":["one:travellers"]}],"np":[{"start":9,"end":9,"order":2}]}
 {"line":2,"token":1,"word":"ce","lemma":"ci","pos":"pronoun","note":"reflexive","case":["locative"],"dep":{"rel":"expl","head":[2,3]},"checkpoint":true}
 {"line":2,"token":2,"word":"n'","lemma":"ne","pos":"pronoun","note":"elision","case":["ablative"],"dep":{"rel":"obl","head":[2,3]}}
 {"line":2,"token":3,"word":"andavamo","lemma":"andare","pos":"verb","number":"pl.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"advcl","head":[3,1]},"predicate":[{"role":"subj","target":[1,7]},{"role":"obl:per","target":[1,6]},{"role":"obl:innanzi","target":[1,9]},{"role":"obl","target":[2,1]},{"role":"obl","target":[2,2]}]}

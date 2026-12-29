@@ -10,7 +10,7 @@ from tools.skel import generate_rules_doc as docs
 
 def test_census_reports_actual_violations_and_removal_delta(monkeypatch):
     corpus = docs.CachedCorpus()
-    corpus.units.append(("inferno", 1, [1], ["Nel"], {}, {}, {}, {}, {}))
+    corpus.units.append(("inferno", 1, [1], ["Nel"], {}, {}, {}, {}, {}, {}))
 
     def validate(*args, **kwargs):
         if skel.RULES.is_enabled("V1"):
@@ -37,7 +37,7 @@ def test_census_reports_actual_violations_and_removal_delta(monkeypatch):
 
 def test_failed_census_restores_rule_switches(monkeypatch):
     corpus = docs.CachedCorpus()
-    corpus.units.append(("inferno", 1, [1], ["Nel"], {}, {}, {}, {}, {}))
+    corpus.units.append(("inferno", 1, [1], ["Nel"], {}, {}, {}, {}, {}, {}))
 
     def fail(*args, **kwargs):
         assert skel.RULES.is_enabled("D1")

@@ -102,7 +102,7 @@ class Figures:
         """`Virgilio`, `«cespuglio» (131)`, `one of «due» (115)`, `(clause)`."""
         end = self.end(coord)
         if end in (NARRATOR, TRAVELLERS):
-            return end
+            return end if not _seen else {NARRATOR: "Dante", TRAVELLERS: "Dante and his company"}[end]
         if names := self.names.get(end):
             return " / ".join(sorted(names))
         if end in _seen:

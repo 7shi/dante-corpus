@@ -127,7 +127,9 @@ def _check(model, original, full, *, coref=True):
                             and not skel.is_verb_pos(forms[row.arg_line][row.arg_token - 1].pos)):
                         issues.append(f"skel {row.line} [tag] duplicate nominal predicate {target}")
         check("skel", skel.validate_unit(nos, sources, predicates, subset(forms),
-                                         subset(spans), subset(edges), subset(cases)))
+                                         subset(spans), subset(edges), subset(cases),
+                                         skel.coref_subjects(
+                                             row for line in unit.lines for token in line.tokens for row in token.coref)))
     check("entity", entity.validate_entities(list(texts), list(texts.values()), mentions, forms, edges))
     # A draft of the grammar has no coreference yet. Positions depend on every other view, so
     # they are only looked at once the rest is sound.

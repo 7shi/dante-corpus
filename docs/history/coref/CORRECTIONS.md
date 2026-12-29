@@ -249,8 +249,8 @@ question. The one: *Purg.* 5:30 *fatene saggi*, where *ne* is "us", the two who 
 since it is read as a verb ([morphology 68](../morph/CORRECTIONS.md)).
 
 Two of the three are settled by the commentaries: *Purg.* 13:33 *gridando* is the other voice and not Oreste (Serravalle: *una alia, scilicet vox*), and *Par.* 20:35 *quelli*
-are only the lights of the eye (Wicksteed: "those with which the eye sparkleth"), not all those of 10. Open: *Purg.* 26:1 *uno innanzi altro* gives the whole company twice,
-not one of it, since `one:` takes a word and not `travellers`.
+are only the lights of the eye (Wicksteed: "those with which the eye sparkleth"), not all those of 10. The third, *Purg.* 26:1 *uno innanzi altro*, is
+two of the company, `one:travellers`, and no longer the whole of it twice.
 
 The tags of `../dante-analyze` for the three canticles, made verse by verse by a language model, were set against the rows (2026-12-30). Most of the
 differences are errors of the tags or another word for the same person. These rows were wrong:

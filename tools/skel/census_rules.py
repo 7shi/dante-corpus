@@ -30,6 +30,7 @@ class CachedCorpus:
                 dict[int, list],
                 dict[int, list],
                 dict[int, list],
+                dict[tuple[int, int], tuple[str, ...]],
             ]
         ] = []
 
@@ -40,6 +41,7 @@ class CachedCorpus:
                 data = canto.skel_rows()
                 morph_rows, np_rows = canto.morph(), canto.np_rows()
                 dep_rows, case_rows = canto.dep(), canto.case()
+                subjects = skel.coref_subjects(canto.coref())
                 lines = canto.lines()
                 text_by_no = {line.no: line.text for line in lines}
                 nos_all = [line.no for line in lines]
@@ -63,6 +65,7 @@ class CachedCorpus:
                             u_np,
                             u_dep,
                             u_case,
+                            subjects,
                         )
                     )
 
@@ -109,7 +112,7 @@ def run_census(corpus: CachedCorpus) -> Census:
 
 def _measure(corpus: CachedCorpus) -> Census:
     baseline: Counter[str] = Counter()
-    for canticle, number, unit, unit_texts, rows_by_line, morph_rows, np_rows, dep_rows, case_rows in corpus.units:
+    for canticle, number, unit, unit_texts, rows_by_line, morph_rows, np_rows, dep_rows, case_rows, subjects in corpus.units:
         RULES.set_context(canticle, number)
         v = skel.validate_unit(
             unit,
@@ -119,6 +122,7 @@ def _measure(corpus: CachedCorpus) -> Census:
             np_rows=np_rows,
             dep_rows=dep_rows,
             case_rows=case_rows,
+            coref_subjects=subjects,
         )
         baseline.update(issue.kind for issue in v)
     RULES.clear_context()
@@ -134,7 +138,7 @@ def _measure(corpus: CachedCorpus) -> Census:
         RULES.disable(rule.id)
 
         violations_on_removal = 0
-        for _, _, unit, unit_texts, rows_by_line, morph_rows, np_rows, dep_rows, case_rows in corpus.units:
+        for _, _, unit, unit_texts, rows_by_line, morph_rows, np_rows, dep_rows, case_rows, subjects in corpus.units:
             v = skel.validate_unit(
                 unit,
                 unit_texts,
@@ -143,6 +147,7 @@ def _measure(corpus: CachedCorpus) -> Census:
                 np_rows=np_rows,
                 dep_rows=dep_rows,
                 case_rows=case_rows,
+                coref_subjects=subjects,
             )
             violations_on_removal += len(v)
 

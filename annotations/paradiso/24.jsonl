@@ -519,7 +519,7 @@
 {"line":75,"token":2,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[75,5]}}
 {"line":75,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[75,4]}}
 {"line":75,"token":4,"word":"sustanza","lemma":"sostanza","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[75,6]},"np":[{"start":4,"end":4,"order":0}]}
-{"line":75,"token":5,"word":"prende","lemma":"prendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[73,6]},"predicate":[{"role":"subj","target":[73,3]},{"role":"obj","target":[75,6]}]}
+{"line":75,"token":5,"word":"prende","lemma":"prendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[73,6]},"coref":[{"slot":"subj","target":["73.9"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[75,6]}]}
 {"line":75,"token":6,"word":"intenza","lemma":"intenza","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[75,5]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":76,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[76,6]},"checkpoint":true}
 {"line":76,"token":2,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[76,4]}}

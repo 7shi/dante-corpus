@@ -63,7 +63,7 @@ they are [fields of a token](TOKEN_STORAGE.md#coreference).
 |---|---|
 | `119.3` | the word or position there, which may have a target of its own |
 | `speaker:13:35`, `addressee:13:35` | the party of a quote |
-| `one:115.3` | one of those meant by the word there. Two rows with this target are two of them: for the same one, point to its first row |
+| `one:115.3` | one of those meant by the word there. Two rows with this target are two of them: for the same one, point to its first row. `one:travellers` is one of the company |
 | `addressee:13:55 (others)` | the one spoken to, and others not named |
 | `narrator`, `travellers` | who tells the story; he and whoever travels with him: his guide, and Stazio from *Purg.* 21 on |
 | `(self)` | introduces its own figure (*color che*), or is named by `name` |
@@ -75,6 +75,10 @@ Every pronoun, unexpressed subject, adverb of place and party has a row. A noun 
 gets a name. Relative pronouns and predicate nouns have none: `Canto.links()` gives them. The subject that an infinitive or
 gerund leaves out has a row (`117.2:subj`) where the grammar does not settle it: 1,588 in the poem. After *fare*, *vedere* and the like it is
 whoever does the act, even if the grammar has the noun as an object. A language without infinitives needs these rows, since it translates them with a clause.
+
+A verb joined to another by *e* takes over its subject, and the [skeleton](../dante_corpus/skel/rules.py) names it. Where another is meant and the number does not
+show it, the skeleton leaves the subject out (`0.0`) and the row says who it is: *Purg.* 25:46–50 *l'uno e l'altro s'accoglie … e poi avviva*, where only *l'altro*
+gives life. A row that points to the subject of the verb before is an error there.
 
 ## Checks
 

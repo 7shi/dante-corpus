@@ -353,14 +353,14 @@
 {"line":49,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[49,4]}}
 {"line":49,"token":2,"word":"giunto","lemma":"giungere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[49,4]},"predicate":[{"role":"subj","target":[49,3]}]}
 {"line":49,"token":3,"word":"lui","lemma":"lui","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[49,2]},"coref":[{"target":["45.3"]}],"np":[{"start":3,"end":3,"order":0}]}
-{"line":49,"token":4,"word":"comincia","lemma":"cominciare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[46,3]},"predicate":[{"role":"subj","target":[46,5]},{"role":"xcomp","target":[49,6]}]}
+{"line":49,"token":4,"word":"comincia","lemma":"cominciare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[46,3]},"coref":[{"slot":"subj","target":["48.7:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[49,6]}]}
 {"line":49,"token":5,"word":"ad","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[49,6]}}
 {"line":49,"token":6,"word":"operare","lemma":"operare","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[49,4]},"coref":[{"slot":"subj","target":["48.7:subj"]}],"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":50,"token":1,"word":"coagulando","lemma":"coagulare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[49,6]},"coref":[{"slot":"subj","target":["48.7:subj"]}],"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":50,"token":2,"word":"prima","lemma":"prima","pos":"adverb","dep":{"rel":"advmod","head":[50,1]}}
 {"line":50,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[50,5]}}
 {"line":50,"token":4,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[50,5]}}
-{"line":50,"token":5,"word":"avviva","lemma":"avvivare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[46,3]},"predicate":[{"role":"subj","target":[46,5]},{"role":"obj","target":[51,1]}]}
+{"line":50,"token":5,"word":"avviva","lemma":"avvivare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[46,3]},"coref":[{"slot":"subj","target":["48.7:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[51,1]}]}
 {"line":51,"token":1,"word":"ciò","lemma":"ciò","pos":"pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[50,5]},"np":[{"start":1,"end":7,"order":0}]}
 {"line":51,"token":2,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[51,7]}}
 {"line":51,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[51,5]}}
