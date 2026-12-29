@@ -57,12 +57,13 @@ The layer is complete and part of `annotations/` ([description](docs/COREFERENCE
 Work on it is in the branch `coref`, which is pushed when its pull request is made. Open:
 
 1. **Subjects of infinitives and gerunds.** *Parlar* (*Inf.* 6:78) leaves its subject out. A language without infinitives needs it,
-   since it translates them with a clause. The grammar leaves 1,594 open. A model can be asked about them with
-   [`--stage subjects`](docs/WORKFLOW.md#subjects-of-infinitives-and-gerunds). Next: run it on a few cantos, read the answers beside the verse, and decide
-   how the rest is filled. A plain rule (the subject of the governing verb, or its object after *fare*, *vedere* and the like) agreed with
-   the skeleton in 309 of 347 infinitives whose subject that gives, and has an answer for 643 of the 1,091 open infinitives of a first count.
+   since it translates them with a clause. The grammar leaves 1,592 open. In a trial of [`--stage subjects`](docs/WORKFLOW.md#subjects-of-infinitives-and-gerunds)
+   on *Inf.* 5 and 10, *Purg.* 14 and *Par.* 11 the model was right in 68 of 73. A plain rule (the subject of the governing verb, or
+   its object after *fare*, *vedere* and the like) gave the same answer in 45, of which 44 were right. It differed in 5 and had no answer in 23, where the
+   model was wrong in 4. The questions stay as they are. Next: the model answers the other 96 cantos (1,520 places), then every answer on which the rule
+   differs or is silent is read beside the verse, a sample of the rest is, and the rows go into `annotations/`.
    Once the rows are accepted, `check` requires them.
-2. **Pull request**, then `../dante-analyze` is adapted to the layer.
+2. **Pull request**, when the maintainer asks for it, then `../dante-analyze` is adapted to the layer.
 
 Model runs are started by the maintainer. `experiments/coref/key/` is for scoring, and no question, rule or prompt is written from it.
 
