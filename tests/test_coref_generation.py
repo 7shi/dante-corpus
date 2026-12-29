@@ -16,6 +16,7 @@ from dante_corpus.harness import StubGenerate
 from experiments import generate
 from experiments.coref.drafting import draft
 from experiments.coref.questions import Questions, Reply, persons
+from experiments.coref.subjects import Subjects, positions, without_subjects
 
 
 def reply_to(messages):
@@ -39,7 +40,7 @@ def drafts(tmp_path):
         result = generate.execute(tmp_path, "inferno", number, action, "stub", budget=budget, stage=stage,
                                   generate=stub, stream=io.StringIO())
         calls[:] = stub.calls
-        return result["coref"]
+        return result["subjects" if stage == "subjects" else "coref"]
 
     seed(3)
     run.store, run.seed, run.calls = store, seed, calls
@@ -144,3 +145,53 @@ def test_no_answer_on_offer_fails_the_check(canticle, number):
         assert ("not to a place" in prompt) == ("person" in q.values)
     assert not questions.frame.conflicts
     assert check(draft(questions), questions.frame)[0] == []
+
+
+# --- Subjects of infinitives and gerunds ---------------------------------------------------
+
+def test_subjects_follow_the_coreference(drafts):
+    with pytest.raises(ValueError, match="No coreference yet"):
+        drafts("run", 3, stage="subjects")
+    drafts("run", 3)
+    before = drafts.store.read("inferno", 3).model.coref_rows()
+    part = drafts("run", 3, budget=2, stage="subjects")
+    assert part["answered"] == 2 < part["questions"] and "draft" not in part
+    done = drafts("run", 3, stage="subjects")
+    assert done["rows"] == done["questions"] == done["calls"] + 2
+    model = drafts.store.read("inferno", 3).model
+    assert len(model.coref_rows()) == len(before) + done["rows"] and not editing.validate(model)
+    assert without_subjects(model).coref_rows() == before
+    path = drafts.store.path("inferno", 3)
+    data = path.read_bytes()
+    assert drafts("replay", 3, stage="subjects")["calls"] == 0 and path.read_bytes() == data
+    assert drafts("replay", 3)["draft"] and path.read_bytes() == data       # the stage before leaves them alone
+
+    session = editing.EditSession("inferno", 3, annotation_root=drafts.store.root)
+    row = next(r for r in session.model.coref_rows() if r.coord in positions(api.canto(
+        "inferno", 3, annotation_root=drafts.store.root)) and r.target != "(anyone)")
+    session.model.set_coref(row.coord, "(anyone)")
+    session.save(session.preview())
+    with pytest.raises(Conflict, match="corrections"):
+        drafts("replay", 3, stage="subjects")
+
+
+def test_the_question_about_a_subject():
+    questions = {q.id: q for q in Subjects(api.canto("inferno", 5)).ask()}
+    trembling = questions["doer:117.2:subj"]                # a lagrimar mi fanno tristo e pio
+    text = trembling.prompt()
+    assert "«lagrimar»" in text and "[[lagrimar]]" in text and "object Dante" in text
+    assert any("Francesca da Rimini + Paolo Malatesta" in o.text for o in trembling.options)
+    assert any(o.text.endswith("Dante, who tells the story") for o in trembling.options)
+    assert "doer:62.4:subj" not in questions                # only infinitives and gerunds
+
+
+@pytest.mark.parametrize("canticle,number", [("inferno", 24), ("purgatorio", 3), ("paradiso", 7)])
+def test_no_subject_on_offer_fails_the_check(canticle, number):
+    chance, model = random.Random(number), analysis.load(canticle, number)
+    subjects = Subjects(api.canto(canticle, number))
+    for q in subjects.ask():
+        assert len({o.node for o in q.options}) == len({o.text for o in q.options}) == len(q.options)
+        subjects.answer(q, Reply(chance.choice(q.options).node, q.at[0]))
+    for coord, target in subjects.rows():
+        model.set_coref(coord, target)
+    assert subjects.rows() and not editing.validate(model)

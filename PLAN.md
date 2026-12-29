@@ -56,10 +56,12 @@ dependencies or churn to the frozen `token-v1` files:
 The layer is complete and part of `annotations/` ([description](docs/COREFERENCE.md), [history](docs/history/coref/README.md)).
 Work on it is in the branch `coref`, which is pushed when its pull request is made. Open:
 
-1. **Subjects of infinitives.** *Lagrimar* or *parlar* (*Inf.* 6:59, 78) leave their subject out, and it has no row. A language without
-   infinitives needs it, since it translates them with a clause. To be examined: how many there are, for how many the
-   grammar decides (the subject or object of the governing verb), and what is left to be asked or read. Gerunds and
-   participles are in the same position.
+1. **Subjects of infinitives and gerunds.** *Parlar* (*Inf.* 6:78) leaves its subject out. A language without infinitives needs it,
+   since it translates them with a clause. The grammar leaves 1,594 open. A model can be asked about them with
+   [`--stage subjects`](docs/WORKFLOW.md#subjects-of-infinitives-and-gerunds). Next: run it on a few cantos, read the answers beside the verse, and decide
+   how the rest is filled. A plain rule (the subject of the governing verb, or its object after *fare*, *vedere* and the like) agreed with
+   the skeleton in 309 of 347 infinitives whose subject that gives, and has an answer for 643 of the 1,091 open infinitives of a first count.
+   Once the rows are accepted, `check` requires them.
 2. **Nouns for a known figure without a row**, such as *quell' anime offense* (*Inf.* 5:109). They are taken to stand for themselves, and
    no check notices. How many there are is not counted.
 3. **Pull request**, then `../dante-analyze` is adapted to the layer.

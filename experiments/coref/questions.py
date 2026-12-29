@@ -71,7 +71,7 @@ class Option:
 @dataclass(frozen=True)
 class Question:
     id: str
-    kind: str                       # Reference | We | You | Speaker | Addressee | Place | Identity
+    kind: str                       # Reference | We | You | Speaker | Addressee | Place | Identity | Subject
     node: Node
     lines: tuple[int, int]          # verses shown
     at: tuple[int, int]             # verses the question is about
@@ -649,7 +649,7 @@ class Questions:
         return max(1, start), min(self.last, end)
 
     def _question(self, qid: str, kind: str, node: Node, lines, at, options, *, target: str,
-                  mark: tuple[int, int] | None = None, **values: Any) -> Question:
+                  mark: tuple[int, int] | None = None, facts: str | None = None, **values: Any) -> Question:
         verse = []
         for line in self.canto.lines()[lines[0] - 1:lines[1]]:
             text = line.text
@@ -662,7 +662,8 @@ class Questions:
         for g in self.adapter.glossary.foreign(*lines):
             if g.use == "own":
                 passage += f"\n\nLine {g.line} is not in Italian: «{g.text}» means \"{g.gloss_en}\"."
-        facts = "" if kind == "Identity" else self._facts(lines, at, node)
+        if facts is None:
+            facts = "" if kind == "Identity" else self._facts(lines, at, node)
         return Question(qid, kind, node, lines, at, tuple(options),
                         {"target": target, "facts": facts, "first": str(lines[0]), "last": str(lines[1]), **{k: str(v) for k, v in values.items()}},
                         passage)

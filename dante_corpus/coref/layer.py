@@ -35,6 +35,7 @@ class Places:
                       for qc in frame.adapter.quote_contexts}
         self.required: set[Node] = {*frame.slots, *frame.places,
                                     *(f"{r}:{q}" for q in self.first for r in _ROLES)}
+        self.optional: set[Node] = {dc.Mention(*pos, "subj") for pos in frame.adapter.clause_subjects}
 
     def order(self, node: Node) -> tuple:
         if isinstance(node, dc.Mention):
@@ -132,7 +133,7 @@ def check(rows: list[Row], frame: Frame, names: Iterable[str] = ()) -> tuple[lis
             node = node_of(r.coord)
         except ValueError:
             node = r.coord
-        if node not in places.required and not frame.is_noun(node):
+        if node not in places.required and node not in places.optional and not frame.is_noun(node):
             errors.append(f"{r.coord}: no such position")
             continue
         known.append(node)

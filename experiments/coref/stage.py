@@ -1,7 +1,8 @@
 """The last stage of a draft: who or what each word stands for.
 
 The grammar and the entities of a canto must be there. The open questions are put to a model, one per call, and once
-all are answered the rows go into the same file. `experiments/generate.py` runs this stage.
+all are answered the rows go into the same file. `experiments/generate.py` runs this stage, and after it another for the
+subjects of infinitives and gerunds (`subjects.py`), whose files are named `subjects`.
 
 `checkpoints/<canticle>/NN/coref.jsonl` holds the answers. It is written after each one, and the draft can be made from it
 again without a model. `coref.run.jsonl` and `coref.requests.jsonl` are logs for debugging that nothing reads back.
@@ -24,6 +25,7 @@ from dante_corpus.harness.statusline import HarnessStatusLine
 
 from .drafting import draft
 from .questions import PROMPTS_PATH, SCHEMA, Question, Questions, Reply, load_answers, parse_reply, persons, record
+from .subjects import Subjects, without_subjects
 
 PROMPTS = load_prompts(PROMPTS_PATH)
 STEPS = 3
@@ -31,6 +33,8 @@ STEPS = 3
 
 def step_of(question: Question) -> tuple[int, int]:
     """The questions go over a canto three times: in reading order, those asked again, and who the figures are."""
+    if question.kind == "Subject":
+        return 1, 1
     return 3 if question.kind == "Identity" else 2 if question.id.endswith(":wide") else 1, STEPS
 
 
@@ -66,7 +70,7 @@ class Work:
         return Questions(CantoIndex(self.canto.canticle, self.canto.number, self.canto),
                          lines=self.lines, before=self.before or ())
 
-    def replay(self) -> tuple[Questions, list[Question], int]:
+    def replay(self) -> tuple[Questions | Subjects, list[Question], int]:
         """The questions with the stored answers given, those left open, and how many came up."""
         questions, left, count = self.questions(), [], 0
         for q in questions.ask():
@@ -78,9 +82,14 @@ class Work:
         return questions, left, count
 
 
+class SubjectWork(Work):
+    def questions(self) -> Subjects:
+        return Subjects(self.canto)
+
+
 @dataclass
 class _State:
-    questions: Questions
+    questions: Questions | Subjects
     records: list[dict] = field(default_factory=list)
     ahead: dict[str, dict] = field(default_factory=dict)    # stored answers whose questions have not come up yet
 
@@ -195,6 +204,42 @@ def ask(work: Work, model: str, budget: int, attempts: int, *, generate=None, st
     return counted.calls
 
 
+def _go_through(work: Work, action: str, model: str | None, attempts: int, budget: int, how: dict
+                ) -> tuple[Questions | Subjects, dict, bool]:
+    """Plan, ask or replay the questions of one stage. The last value says whether there is an answer to each."""
+    calls = ask(work, model, budget, attempts, **how) if action == "run" and budget > 0 and work.replay()[1] else 0
+    questions, left, count = work.replay()
+    status = dict(questions=count, answered=count - len(left), calls=calls)
+    if action == "plan":
+        path = work.path.with_suffix(".prompts.txt")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("".join(f"=== {q.id}\n{q.prompt()}\n\n" for q in left), encoding="utf-8")
+        status["prompts"] = str(path)
+    return questions, status, action != "plan" and not left
+
+
+def execute_subjects(store: AnnotationStore, folder: Path, canticle: str, number: int, action: str,
+                     model: str | None = None, attempts: int = 3, budget: int = 3, **how) -> dict:
+    """The same for the subjects of infinitives and gerunds. The other rows must be there, and may have been corrected."""
+    snapshot = store.read(canticle, number)
+    draft = without_subjects(snapshot.model)
+    if not draft.has_coref:
+        raise ValueError(f"No coreference yet in {store.path(canticle, number)}")
+    work = SubjectWork(dc.Canto(canticle, number, draft.source.lines(), draft), folder / "subjects.jsonl")
+    questions, status, done = _go_through(work, action, model, attempts, budget, how)
+    if not done:
+        return status
+    for coord, target in questions.rows():
+        draft.set_coref(coord, target)
+    if problems := editing.validate(draft):
+        raise ValueError(str(problems[:12]))
+    if snapshot.model.coref_rows() == without_subjects(snapshot.model).coref_rows():
+        store.write(draft, expected=snapshot.data)
+    elif draft.coref_rows() != snapshot.model.coref_rows():
+        raise Conflict(f"{store.path(canticle, number)} has other subjects, which may hold corrections")
+    return dict(status, rows=len(questions.rows()), draft=str(store.path(canticle, number)))
+
+
 def execute(store: AnnotationStore, folder: Path, canticle: str, number: int, action: str, model: str | None = None,
             attempts: int = 3, budget: int = 3, **how) -> dict:
     """`plan` writes the questions that are open as things stand, `run` asks them, `replay` uses the answers there are.
@@ -205,15 +250,9 @@ def execute(store: AnnotationStore, folder: Path, canticle: str, number: int, ac
     earlier = number > 1 and store.path(canticle, number - 1).exists()
     work = Work(canto, folder / "coref.jsonl", persons(dc.canto(
         canticle, number - 1, annotation_root=store.root)) if earlier else None)
-    calls = ask(work, model, budget, attempts, **how) if action == "run" and budget > 0 and work.replay()[1] else 0
-    questions, left, count = work.replay()
-    status = dict(questions=count, answered=count - len(left), calls=calls, canto_before=work.before is not None)
-    if action == "plan":
-        path = folder / "coref.prompts.txt"
-        folder.mkdir(parents=True, exist_ok=True)
-        path.write_text("".join(f"=== {q.id}\n{q.prompt()}\n\n" for q in left), encoding="utf-8")
-        return dict(status, prompts=str(path))
-    if left:
+    questions, status, done = _go_through(work, action, model, attempts, budget, how)
+    status["canto_before"] = work.before is not None
+    if not done:
         return status
     for row in draft(questions):
         grammar.set_coref(row.coord, row.target, row.name)
@@ -221,6 +260,6 @@ def execute(store: AnnotationStore, folder: Path, canticle: str, number: int, ac
         raise ValueError(str(problems[:12]))
     if not snapshot.model.has_coref:
         store.write(grammar, expected=snapshot.data)
-    elif grammar.coref_rows() != snapshot.model.coref_rows():
+    elif grammar.coref_rows() != without_subjects(snapshot.model).coref_rows():
         raise Conflict(f"{store.path(canticle, number)} has other coreference, which may hold corrections")
     return dict(status, rows=len(grammar.coref_rows()), draft=str(store.path(canticle, number)))

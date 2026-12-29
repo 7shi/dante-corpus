@@ -73,7 +73,7 @@ they are [fields of a token](TOKEN_STORAGE.md#coreference).
 
 Every pronoun, unexpressed subject, adverb of place and party has a row. A noun phrase has one only if it points to another word or
 gets a name. Relative pronouns and predicate nouns have none: `Canto.links()` gives them. The subject that an infinitive or
-gerund leaves out has none either.
+gerund leaves out may have one (`117.2:subj`), but none is accepted yet ([plan](../PLAN.md#coreference)).
 
 ## Checks
 

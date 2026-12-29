@@ -393,7 +393,7 @@ class QuestionTest(unittest.TestCase):
     def test_prompts_are_read_as_the_harness_reads_them(self) -> None:
         prompts = load_prompts(PROMPTS_PATH)
         self.assertEqual({k: prompts[k] for k in PROMPTS}, PROMPTS)
-        self.assertEqual(8, len(PROMPTS))
+        self.assertEqual(9, len(PROMPTS))
 
     def test_quote_ids_with_a_letter(self) -> None:
         """Two quotes may start in one line (`34:20A`)."""

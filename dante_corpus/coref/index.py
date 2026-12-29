@@ -7,6 +7,7 @@ and impersonal verbs. It calls no model.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from functools import cached_property
 from typing import Iterable
 
 import dante_corpus as dc
@@ -274,6 +275,22 @@ class CantoIndex:
                     continue
                 for term in (arg.head, *arg.conjuncts):
                     self.skel_uses.setdefault((term.line, term.token), []).append((arg.role, it))
+
+    @cached_property
+    def clause_subjects(self) -> tuple[tuple[int, int], ...]:
+        """Infinitives and gerunds that are predicates and whose subject the grammar does not give. The rows of these are
+        optional so far."""
+        found = []
+        for sk in self.skel_tuples:
+            pos = sk.line, sk.token
+            subjects = [(a.line, a.token) for a in sk.args if a.role == "subj"]
+            if self._is_unread(pos) or pos in self.pro_drop_by_coord or any(p != (0, 0) for p in subjects):
+                continue
+            item = self.skel_item_by_pos[pos]
+            if item.mood in ("infinitive", "gerund") and (not subjects or dc_skel.implicit_subject_kind(
+                    sk, self.dep_idx, self.kids_idx, self.morph_idx, self.case_idx) == "nonfinite"):
+                found.append(pos)
+        return tuple(sorted(found))
 
     def _where_follows(self, pos: tuple[int, int]) -> bool:
         line, token = pos
