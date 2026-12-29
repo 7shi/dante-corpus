@@ -54,9 +54,11 @@ dependencies or churn to the frozen `token-v1` files:
 ## Coreference
 
 The layer is complete, with the subjects of infinitives and gerunds, and part of `annotations/` ([description](docs/COREFERENCE.md), [history](docs/history/coref/README.md)).
-Work on it is in the branch `coref`, which is pushed when its pull request is made. Open:
+Merged into `main` on 2026-12-30 ([pull request 3](https://github.com/7shi/dante-corpus/pull/3)). Next, in `../dante-analyze`:
 
-1. **Pull request**, when the maintainer asks for it, then `../dante-analyze` is adapted to the layer.
+1. **Adapt it to the layer.**
+2. **Knowledge graph** of a figure: what it does and undergoes, and in whose words. It is developed there. Whether a part that depends on form alone
+   (negation, mood, the quote a predicate stands in) moves here is decided when the need shows.
 
 Model runs are started by the maintainer. `experiments/coref/key/` is for scoring, and no question, rule or prompt is written from it.
 
