@@ -706,7 +706,7 @@
 {"line":102,"token":9,"word":"igne","lemma":"igne","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[102,3]},"np":[{"start":9,"end":9,"order":2}]}
 {"line":103,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[104,1]}}
 {"line":103,"token":2,"word":"quali","lemma":"quale","pos":"pronoun","number":"pl.","case":["accusative"],"dep":{"rel":"xcomp","head":[103,4]},"coref":[{"target":["92.5"]}],"np":[{"start":2,"end":2,"order":0}]}
-{"line":103,"token":3,"word":"i","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[103,4]},"coref":[{"target":["narrator"]}],"np":[{"start":3,"end":3,"order":1}]}
+{"line":103,"token":3,"word":"i","lemma":"li","pos":"pronoun","gender":"m.","number":"pl.","person":"3","note":"archaic","case":["accusative"],"dep":{"rel":"obj","head":[103,4]},"coref":[{"target":["92.5"]}],"np":[{"start":3,"end":3,"order":1}]}
 {"line":103,"token":4,"word":"troverai","lemma":"trovare","pos":"verb","number":"sg.","person":"2","tense":"future","mood":"indicative","dep":{"rel":"advcl","head":[104,1]},"coref":[{"slot":"subj","target":["98.2"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[103,3]},{"role":"attr","target":[103,2]},{"role":"obl:in","target":[103,8]}]}
 {"line":103,"token":5,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[103,8]}}
 {"line":103,"token":6,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[103,8]}}

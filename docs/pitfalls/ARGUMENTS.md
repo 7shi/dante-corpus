@@ -72,7 +72,7 @@ General · [Inf. 3:103.2](../../annotations/inferno/03.jsonl) · *Dio*
 
 **Review** — Trace the coordination before counting roles. Preserve separate mentions where warranted.
 
-[C:1](../history/case/CORRECTIONS.md) · [D:1,6](../history/dep/CORRECTIONS.md) · [S:1,2,24](../history/skel/CORRECTIONS.md)
+[C:1](../history/case/CORRECTIONS.md) · [D:1,6,55](../history/dep/CORRECTIONS.md) · [S:1,2,24](../history/skel/CORRECTIONS.md)
 
 ## PIT-013
 

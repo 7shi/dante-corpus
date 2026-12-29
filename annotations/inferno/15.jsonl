@@ -875,7 +875,7 @@
 {"line":121,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[121,3]}}
 {"line":121,"token":3,"word":"rivolse","lemma":"rivolgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["101.3"]}],"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":121,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[121,5]}}
-{"line":121,"token":5,"word":"parve","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[121,3]},"predicate":[{"role":"subj","target":[124,1]},{"role":"obl:di","target":[121,7]}]}
+{"line":121,"token":5,"word":"parve","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[121,3]},"coref":[{"slot":"subj","target":["121.3:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[121,7]}]}
 {"line":121,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[121,7]}}
 {"line":121,"token":7,"word":"coloro","lemma":"colui","pos":"pronoun","gender":"m.","number":"pl.","case":["genitive"],"dep":{"rel":"obl","head":[121,5]},"coref":[{"target":["(self)"]}],"np":[{"start":7,"end":7,"order":0}]}
 {"line":122,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[122,2]},"checkpoint":true}
@@ -889,10 +889,10 @@
 {"line":123,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[123,3]}}
 {"line":123,"token":3,"word":"campagna","lemma":"campagna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[122,2]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":123,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[123,5]}}
-{"line":123,"token":5,"word":"parve","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[121,3]},"predicate":[{"role":"subj","target":[124,1]},{"role":"obl:di","target":[123,7]}]}
+{"line":123,"token":5,"word":"parve","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[121,3]},"coref":[{"slot":"subj","target":["121.3:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[124,1]},{"role":"obl:di","target":[123,7]}]}
 {"line":123,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[123,7]}}
 {"line":123,"token":7,"word":"costoro","lemma":"costui","pos":"pronoun","gender":"m.","number":"pl.","case":["genitive"],"dep":{"rel":"obl","head":[123,5]},"coref":[{"target":["121.7"]}],"np":[{"start":7,"end":7,"order":1}]}
-{"line":124,"token":1,"word":"quelli","lemma":"quello","pos":"pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[123,5]},"coref":[{"target":["(self)"]}],"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}]}
+{"line":124,"token":1,"word":"quelli","lemma":"quello","pos":"pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"xcomp","head":[123,5]},"coref":[{"target":["(self)"]}],"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}]}
 {"line":124,"token":2,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[124,3]}}
 {"line":124,"token":3,"word":"vince","lemma":"vincere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[124,1]},"predicate":[{"role":"subj","target":[124,2]}]}
 {"line":124,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[124,7]}}

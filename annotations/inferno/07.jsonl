@@ -32,9 +32,9 @@
 {"line":5,"token":8,"word":"abbia","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[6,3]},"predicate":[{"role":"subj","target":[5,7]},{"role":"obj","target":[5,5]}]}
 {"line":6,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[6,3]}}
 {"line":6,"token":2,"word":"ci","lemma":"ci","pos":"pronoun","number":"pl.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[6,3]},"coref":[{"target":["speaker:7:4","addressee:7:4"]}],"np":[{"start":2,"end":2,"order":0}]}
-{"line":6,"token":3,"word":"torrà","lemma":"togliere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"advcl","head":[4,6]},"predicate":[{"role":"subj","target":[6,5]},{"role":"iobj","target":[6,2]}]}
+{"line":6,"token":3,"word":"torrà","lemma":"togliere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"advcl","head":[4,6]},"coref":[{"slot":"subj","target":["5.7"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[6,5]},{"role":"iobj","target":[6,2]}]}
 {"line":6,"token":4,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[6,5]}}
-{"line":6,"token":5,"word":"scender","lemma":"scendere","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[6,3]},"np":[{"start":4,"end":7,"order":1},{"start":4,"end":5,"order":2}]}
+{"line":6,"token":5,"word":"scender","lemma":"scendere","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[6,3]},"np":[{"start":4,"end":7,"order":1},{"start":4,"end":5,"order":2}]}
 {"line":6,"token":6,"word":"questa","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[6,7]}}
 {"line":6,"token":7,"word":"roccia","lemma":"roccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[6,5]},"np":[{"start":6,"end":7,"order":3}]}
 {"line":7,"token":1,"word":"Poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[7,3]},"checkpoint":true}

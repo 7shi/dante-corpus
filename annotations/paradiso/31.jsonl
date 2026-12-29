@@ -80,9 +80,9 @@
 {"line":12,"token":6,"word":"sempre","lemma":"sempre","pos":"adverb","dep":{"rel":"advmod","head":[12,7]}}
 {"line":12,"token":7,"word":"soggiorna","lemma":"soggiornare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[11,6]},"predicate":[{"role":"subj","target":[12,5]},{"role":"obl","target":[12,2]}]}
 {"line":13,"token":1,"word":"Le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[13,2]},"checkpoint":true}
-{"line":13,"token":2,"word":"facce","lemma":"faccia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[13,4]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1},{"start":2,"end":2,"order":2}]}
+{"line":13,"token":2,"word":"facce","lemma":"faccia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[13,4]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1},{"start":2,"end":2,"order":2}]}
 {"line":13,"token":3,"word":"tutte","lemma":"tutto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[13,2]}}
-{"line":13,"token":4,"word":"avean","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[13,2]},{"role":"obl:di","target":[13,6]}]}
+{"line":13,"token":4,"word":"avean","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["4.3"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[13,2]},{"role":"obl:di","target":[13,6]}]}
 {"line":13,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[13,6]}}
 {"line":13,"token":6,"word":"fiamma","lemma":"fiamma","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[13,4]},"np":[{"start":6,"end":7,"order":3},{"start":6,"end":6,"order":4}]}
 {"line":13,"token":7,"word":"viva","lemma":"vivo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[13,6]}}
@@ -380,8 +380,8 @@
 {"line":57,"token":5,"word":"mia","lemma":"mio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[57,4]}}
 {"line":57,"token":6,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"aux:pass","head":[57,7]}}
 {"line":57,"token":7,"word":"sospesa","lemma":"sospendere","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[56,7]},"predicate":[{"role":"subj","target":[57,4]},{"role":"obl:di","target":[57,2]}]}
-{"line":58,"token":1,"word":"Uno","lemma":"uno","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[58,2]},"coref":[{"target":["(self)"]}],"np":[{"start":1,"end":1,"order":0}]}
-{"line":58,"token":2,"word":"intendëa","lemma":"intendere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[58,1]}]}
+{"line":58,"token":1,"word":"Uno","lemma":"uno","pos":"pronoun","gender":"m.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[58,2]},"coref":[{"target":["(self)"]}],"np":[{"start":1,"end":1,"order":0}]}
+{"line":58,"token":2,"word":"intendëa","lemma":"intendere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["narrator"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[58,1]}]}
 {"line":58,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[58,6]}}
 {"line":58,"token":4,"word":"altro","lemma":"altro","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[58,6]},"coref":[{"target":["(self)"]}],"np":[{"start":4,"end":4,"order":1}]}
 {"line":58,"token":5,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[58,6]},"coref":[{"target":["narrator"]}]}

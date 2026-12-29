@@ -718,10 +718,10 @@
 {"line":101,"token":3,"word":"ombra","lemma":"ombra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[101,2]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":101,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[101,6]}}
 {"line":101,"token":5,"word":"quindi","lemma":"quindi","pos":"adverb","dep":{"rel":"advmod","head":[101,6]}}
-{"line":101,"token":6,"word":"organa","lemma":"organare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[101,2]},"predicate":[{"role":"subj","target":[102,2]},{"role":"obl:a","target":[102,6]}]}
+{"line":101,"token":6,"word":"organa","lemma":"organare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[101,2]},"coref":[{"slot":"subj","target":["101.2:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[102,2]},{"role":"obl:a","target":[102,6]}]}
 {"line":101,"token":7,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[101,6]}}
 {"line":102,"token":1,"word":"ciascun","lemma":"ciascuno","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"det","head":[102,2]}}
-{"line":102,"token":2,"word":"sentire","lemma":"sentire","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[101,6]},"np":[{"start":1,"end":2,"order":0}]}
+{"line":102,"token":2,"word":"sentire","lemma":"sentire","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[101,6]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":102,"token":3,"word":"infino","lemma":"infino","pos":"adverb","dep":{"rel":"advmod","head":[102,6]}}
 {"line":102,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[102,6]}}
 {"line":102,"token":5,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[102,6]}}

@@ -677,10 +677,10 @@
 {"line":94,"token":7,"word":"sentiero","lemma":"sentiero","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[94,4]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":95,"token":1,"word":"quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"advmod","head":[95,6]},"coref":[{"target":["94.4"]}]}
 {"line":95,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[95,3]}}
-{"line":95,"token":3,"word":"riposar","lemma":"riposare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[95,6]},"coref":[{"slot":"subj","target":["94.2:subj"]}],"predicate":[{"role":"","target":[0,0]}]}
+{"line":95,"token":3,"word":"riposar","lemma":"riposare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[95,6]},"coref":[{"slot":"subj","target":["94.2:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[95,5]}]}
 {"line":95,"token":4,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[95,5]}}
-{"line":95,"token":5,"word":"affanno","lemma":"affanno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[95,6]},"np":[{"start":2,"end":5,"order":0},{"start":4,"end":5,"order":1}]}
-{"line":95,"token":6,"word":"aspetta","lemma":"aspettare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[94,2]},"predicate":[{"role":"subj","target":[95,5]},{"role":"xcomp","target":[95,3]}]}
+{"line":95,"token":5,"word":"affanno","lemma":"affanno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[95,3]},"np":[{"start":2,"end":5,"order":0},{"start":4,"end":5,"order":1}]}
+{"line":95,"token":6,"word":"aspetta","lemma":"aspettare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"conj","head":[94,2]},"coref":[{"slot":"subj","target":["94.2:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[95,3]}]}
 {"line":96,"token":1,"word":"Più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[96,3]},"checkpoint":true}
 {"line":96,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[96,3]}}
 {"line":96,"token":3,"word":"rispondo","lemma":"rispondere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["speaker:4:88"]}],"predicate":[{"role":"subj","target":[0,0]}]}

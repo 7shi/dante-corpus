@@ -104,10 +104,10 @@
 {"line":16,"token":3,"word":"piena","lemma":"pieno","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[16,4]}}
 {"line":16,"token":4,"word":"letizia","lemma":"letizia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[17,2]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":16,"token":5,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[16,6]}}
-{"line":16,"token":6,"word":"ore","lemma":"ora","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[17,2]},"np":[{"start":5,"end":7,"order":1}]}
+{"line":16,"token":6,"word":"ore","lemma":"ora","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[17,2]},"np":[{"start":5,"end":7,"order":1}]}
 {"line":16,"token":7,"word":"prime","lemma":"primo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[16,6]}}
 {"line":17,"token":1,"word":"cantando","lemma":"cantare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[17,2]},"coref":[{"slot":"subj","target":["14.4"]}],"predicate":[{"role":"subj","target":[0,0]}]}
-{"line":17,"token":2,"word":"ricevieno","lemma":"ricevere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[16,6]},{"role":"obl:con","target":[16,4]},{"role":"obl:tra","target":[17,5]}]}
+{"line":17,"token":2,"word":"ricevieno","lemma":"ricevere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["14.4"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[16,6]},{"role":"obl:con","target":[16,4]},{"role":"obl:tra","target":[17,5]}]}
 {"line":17,"token":3,"word":"intra","lemma":"intra","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[17,5]}}
 {"line":17,"token":4,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[17,5]}}
 {"line":17,"token":5,"word":"foglie","lemma":"foglia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[17,2]},"np":[{"start":4,"end":5,"order":0}]}

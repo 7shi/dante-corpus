@@ -432,15 +432,15 @@
 {"line":59,"token":3,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[59,2]}}
 {"line":59,"token":4,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[59,6]}}
 {"line":59,"token":5,"word":"aguta","lemma":"acuto","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[59,6]}}
-{"line":59,"token":6,"word":"punta","lemma":"punta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[59,7]},"coref":[{"target":["(self)"],"name":["Guido da Montefeltro"]}],"np":[{"start":4,"end":6,"order":1}]}
-{"line":59,"token":7,"word":"mosse","lemma":"muovere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[59,6]},{"role":"obl:a","target":[59,2]},{"role":"obl:di","target":[60,2]}]}
+{"line":59,"token":6,"word":"punta","lemma":"punta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[59,7]},"coref":[{"target":["(self)"],"name":["Guido da Montefeltro"]}],"np":[{"start":4,"end":6,"order":1}]}
+{"line":59,"token":7,"word":"mosse","lemma":"muovere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["58.4"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[59,6]},{"role":"obl:a","target":[59,2]},{"role":"obl:di","target":[60,2]}]}
 {"line":60,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[60,2]}}
 {"line":60,"token":2,"word":"qua","lemma":"qua","pos":"adverb","dep":{"rel":"obl","head":[59,7]},"coref":[{"target":["(anywhere)"]}],"np":[{"start":2,"end":2,"order":0}]}
 {"line":60,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[60,4]}}
 {"line":60,"token":4,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"conj","head":[60,2]},"coref":[{"target":["(anywhere)"]}],"np":[{"start":4,"end":4,"order":1}]}
 {"line":60,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[60,7]}}
 {"line":60,"token":6,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[60,7]}}
-{"line":60,"token":7,"word":"diè","lemma":"dare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[59,7]},"predicate":[{"role":"subj","target":[59,6]},{"role":"obj","target":[60,9]},{"role":"ccomp","target":[63,3]}]}
+{"line":60,"token":7,"word":"diè","lemma":"dare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[59,7]},"coref":[{"slot":"subj","target":["58.4"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[60,9]},{"role":"ccomp","target":[63,3]}]}
 {"line":60,"token":8,"word":"cotal","lemma":"cotale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[60,9]}}
 {"line":60,"token":9,"word":"fiato","lemma":"fiato","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[60,7]},"np":[{"start":8,"end":9,"order":2}]}
 {"line":61,"token":1,"word":"S'","lemma":"se","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[61,3]},"coref":[{"role":"speaker","quote":"27:61","target":["59.6"]},{"role":"addressee","quote":"27:61","target":["narrator"]}]}

@@ -962,7 +962,7 @@
 {"line":138,"token":3,"word":"due","lemma":"due","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[138,4]}}
 {"line":138,"token":4,"word":"corone","lemma":"corona","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[138,1]},"np":[{"start":3,"end":4,"order":2},{"start":4,"end":4,"order":3}]}
 {"line":138,"token":5,"word":"han","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[138,6]}}
-{"line":138,"token":6,"word":"fatte","lemma":"fare","pos":"verb","gender":"f.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[137,5]},"predicate":[{"role":"subj","target":[137,6]},{"role":"obj","target":[138,1]},{"role":"attr","target":[138,7]}]}
+{"line":138,"token":6,"word":"fatte","lemma":"fare","pos":"verb","gender":"f.","number":"pl.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[137,2]},"predicate":[{"role":"subj","target":[137,6]},{"role":"obj","target":[138,1]},{"role":"attr","target":[138,7]}]}
 {"line":138,"token":7,"word":"bozze","lemma":"bozza","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"xcomp","head":[138,6]},"np":[{"start":7,"end":7,"order":4}]}
 {"line":139,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[140,3]},"checkpoint":true}
 {"line":139,"token":2,"word":"quel","lemma":"quello","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[140,3]},"coref":[{"target":["(self)"],"name":["Dionigi I di Portogallo","Acone V di Norvegia"]}],"np":[{"start":2,"end":7,"order":0}]}

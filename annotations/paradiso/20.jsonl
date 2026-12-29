@@ -231,7 +231,7 @@
 {"line":34,"token":6,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[34,8]},"coref":[{"target":["speaker:20:33"]}],"np":[{"start":6,"end":6,"order":2}]}
 {"line":34,"token":7,"word":"figura","lemma":"figura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[34,8]},"np":[{"start":7,"end":7,"order":3}]}
 {"line":34,"token":8,"word":"fommi","lemma":"fare+mi","pos":"verb+pronoun","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"contraction","case":["reflexive"],"dep":{"rel":"acl:relcl","head":[34,4]},"np":[{"start":8,"end":8,"order":4,"text":"+mi"}],"predicate":[{"role":"subj","target":[34,6]},{"role":"obj","target":[34,7]},{"role":"obl","target":[34,5]}]}
-{"line":35,"token":1,"word":"quelli","lemma":"quello","pos":"pronoun","gender":"m.","number":"pl.","case":["accusative"],"dep":{"rel":"appos","head":[34,4]},"coref":[{"target":["34.4"]}],"np":[{"start":1,"end":1,"order":0}]}
+{"line":35,"token":1,"word":"quelli","lemma":"quello","pos":"pronoun","gender":"m.","number":"pl.","case":["accusative"],"dep":{"rel":"appos","head":[34,4]},"coref":[{"target":["(self)"]}],"np":[{"start":1,"end":1,"order":0}]}
 {"line":35,"token":2,"word":"onde","lemma":"onde","pos":"relative pronoun","gender":"f.","number":"pl.","case":["ablative"],"dep":{"rel":"obl","head":[35,8]}}
 {"line":35,"token":3,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[35,4]}}
 {"line":35,"token":4,"word":"occhio","lemma":"occhio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[35,8]},"np":[{"start":3,"end":6,"order":1},{"start":3,"end":4,"order":2}]}
@@ -677,7 +677,7 @@
 {"line":98,"token":7,"word":"vinta","lemma":"vincere","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","note":"participle","dep":{"rel":"advcl","head":[98,2]},"coref":[{"slot":"subj","target":["96.5"]}],"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":99,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[99,3]}}
 {"line":99,"token":2,"word":"vinta","lemma":"vincere","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","note":"participle","dep":{"rel":"advcl","head":[99,3]},"predicate":[{"role":"subj","target":[0,0]}]}
-{"line":99,"token":3,"word":"vince","lemma":"vincere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[96,2]},"predicate":[{"role":"subj","target":[96,1]},{"role":"obl:con","target":[99,6]}]}
+{"line":99,"token":3,"word":"vince","lemma":"vincere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[98,7]},"coref":[{"slot":"subj","target":["98.7:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[99,6]}]}
 {"line":99,"token":4,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[99,6]}}
 {"line":99,"token":5,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[99,6]}}
 {"line":99,"token":6,"word":"beninanza","lemma":"beninanza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[99,3]},"np":[{"start":5,"end":6,"order":0},{"start":6,"end":6,"order":1}]}

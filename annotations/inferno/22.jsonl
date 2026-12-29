@@ -1009,14 +1009,14 @@
 {"line":143,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[143,6]}}
 {"line":143,"token":2,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[143,6]}}
 {"line":143,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[143,4]}}
-{"line":143,"token":4,"word":"levarsi","lemma":"levare+si","pos":"verb+pronoun","mood":"infinitive","note":"reflexive infinitive","case":["reflexive"],"dep":{"rel":"xcomp","head":[143,6]},"np":[{"start":4,"end":4,"order":1,"text":"+si"}],"predicate":[{"role":"subj","target":[142,3]}]}
-{"line":143,"token":5,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"cop","head":[143,6]},"predicate":[{"role":"subj","target":[142,3]},{"role":"attr","target":[143,6]},{"role":"xcomp","target":[143,4]}]}
+{"line":143,"token":4,"word":"levarsi","lemma":"levare+si","pos":"verb+pronoun","mood":"infinitive","note":"reflexive infinitive","case":["reflexive"],"dep":{"rel":"csubj","head":[143,6]},"coref":[{"slot":"subj","target":["140.6"]}],"np":[{"start":4,"end":4,"order":1,"text":"+si"}],"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":143,"token":5,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"cop","head":[143,6]},"predicate":[{"role":"subj","target":[143,4]},{"role":"attr","target":[143,6]}]}
 {"line":143,"token":6,"word":"neente","lemma":"niente","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"conj","head":[142,5]},"np":[{"start":6,"end":6,"order":0}]}
 {"line":144,"token":1,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[144,3]}}
 {"line":144,"token":2,"word":"avieno","lemma":"avere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"aux","head":[144,3]}}
-{"line":144,"token":3,"word":"inviscate","lemma":"inviscare","pos":"verb","gender":"f.","number":"pl.","tense":"past","mood":"participle","note":"past participle","dep":{"rel":"advcl","head":[143,6]},"predicate":[{"role":"subj","target":[144,5]}]}
+{"line":144,"token":3,"word":"inviscate","lemma":"inviscare","pos":"verb","gender":"f.","number":"pl.","tense":"past","mood":"participle","note":"past participle","dep":{"rel":"advcl","head":[143,6]},"coref":[{"slot":"subj","target":["140.6"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[144,5]}]}
 {"line":144,"token":4,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[144,5]}}
-{"line":144,"token":5,"word":"ali","lemma":"ala","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[144,3]},"np":[{"start":4,"end":6,"order":0}]}
+{"line":144,"token":5,"word":"ali","lemma":"ala","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[144,3]},"np":[{"start":4,"end":6,"order":0}]}
 {"line":144,"token":6,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[144,5]}}
 {"line":145,"token":1,"word":"Barbariccia","lemma":"Barbariccia","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[146,3]},"np":[{"start":1,"end":1,"order":0}],"entities":[{"end":[145,1],"type":"proper","category":"CREATURE","canonical":"Barbariccia","order":0}],"checkpoint":true}
 {"line":145,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[145,4]}}

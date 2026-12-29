@@ -89,8 +89,8 @@
 {"line":12,"token":2,"word":"riede","lemma":"riedere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["7.2"]}],"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":12,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[12,6]}}
 {"line":12,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[12,5]}}
-{"line":12,"token":5,"word":"speranza","lemma":"speranza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[12,6]},"np":[{"start":4,"end":5,"order":0},{"start":5,"end":5,"order":1}]}
-{"line":12,"token":6,"word":"ringavagna","lemma":"ringavagnare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[12,2]},"predicate":[{"role":"subj","target":[12,5]}]}
+{"line":12,"token":5,"word":"speranza","lemma":"speranza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[12,6]},"np":[{"start":4,"end":5,"order":0},{"start":5,"end":5,"order":1}]}
+{"line":12,"token":6,"word":"ringavagna","lemma":"ringavagnare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[12,2]},"coref":[{"slot":"subj","target":["12.2:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[12,5]}]}
 {"line":13,"token":1,"word":"veggendo","lemma":"vedere","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[12,2]},"coref":[{"slot":"subj","target":["7.2"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[13,5]}]}
 {"line":13,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[13,3]}}
 {"line":13,"token":3,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[13,5]},"np":[{"start":2,"end":3,"order":0}]}

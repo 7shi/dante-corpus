@@ -248,5 +248,19 @@ A sample of 102 positions, 34 for each canticle, was read by another reader with
 question. The one: *Purg.* 5:30 *fatene saggi*, where *ne* is "us", the two who speak, and not *vostra condizion*. *Inf.* 13:56 *gravi* has a clause as its subject
 since it is read as a verb ([morphology 68](../morph/CORRECTIONS.md)).
 
-Open: *Purg.* 13:33 *gridando* has Oreste, while the speaker of 13:32 is only a voice; *Purg.* 26:1 *uno innanzi altro* gives the whole company twice, not one of
-it; *Par.* 20:35 *quelli* has all the lights of 10, though those that form the eye are meant.
+Two of the three are settled by the commentaries: *Purg.* 13:33 *gridando* is the other voice and not Oreste (Serravalle: *una alia, scilicet vox*), and *Par.* 20:35 *quelli*
+are only the lights of the eye (Wicksteed: "those with which the eye sparkleth"), not all those of 10. Open: *Purg.* 26:1 *uno innanzi altro* gives the whole company twice,
+not one of it, since `one:` takes a word and not `travellers`.
+
+The tags of `../dante-analyze` for the three canticles, made verse by verse by a language model, were set against the rows (2026-12-30). Most of the
+differences are errors of the tags or another word for the same person. These rows were wrong:
+
+- **A pronoun or noun**: *Inf.* 19:86 *quel* the high priest Giasone, 20:46 *li* Tiresia, *Purg.* 2:116 *lui* Casella (it was Virgilio), 12:3 *'l* what is said (it was
+  Oderisi), 16:101 *ella* the people (it was their guide), 22:13 *noi* Virgilio and the others of Limbo (it was Virgilio and Stazio), 29:103 *i* the four animals,
+  *Par.* 13:45 *l'uno e l'altro* Adamo and Gesù Cristo.
+- **A subject inherited from the clause before**: *Inf.* 12:90 *è* Dante (it was Beatrice), 14:108–109 *è* the *veglio*, 15:121 and 123 *parve* Brunetto Latini, 25:33 *sentì* Caco,
+  31:143–145 *sposò*, *fece* and *levò* Anteo (it was Lucifero), *Par.* 11:105 *redissi* San Francesco, 12:63 *dotar* San Domenico and Fede, 13:19 *avrà* who listens,
+  30:38 *ricominciò* Beatrice.
+- **Checked against the commentaries**: the readings of the English translations and of Serravalle agree where they decide. *Purg.* 16:101 *ella* is the people for
+  Serravalle (*unde ipsa est avida*) and the guide for Okey ("whereof he is greedy"); the people are kept. *Purg.* 2:116 *lui* is named by neither.
+- **With the grammar**: [dependencies 55 and 56](../dep/CORRECTIONS.md), [morphology 70 and 71](../morph/CORRECTIONS.md).

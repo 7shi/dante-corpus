@@ -438,7 +438,7 @@
 {"line":62,"token":8,"word":"Fede","lemma":"fede","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[62,5]},"np":[{"start":7,"end":8,"order":2}],"entities":[{"end":[62,8],"type":"proper","category":"DEITY","canonical":"Fede","order":0}]}
 {"line":63,"token":1,"word":"u'","lemma":"ove","pos":"adverb","note":"elision","dep":{"rel":"advmod","head":[63,3]}}
 {"line":63,"token":2,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[63,3]}}
-{"line":63,"token":3,"word":"dotar","lemma":"dotare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[62,3]},"predicate":[{"role":"subj","target":[61,4]},{"role":"obl:di","target":[63,6]}]}
+{"line":63,"token":3,"word":"dotar","lemma":"dotare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[62,3]},"coref":[{"slot":"subj","target":["62.5","62.8"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[63,6]}]}
 {"line":63,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[63,6]}}
 {"line":63,"token":5,"word":"mutüa","lemma":"mutuo","pos":"adjective","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[63,6]}}
 {"line":63,"token":6,"word":"salute","lemma":"salute","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[63,3]},"np":[{"start":5,"end":6,"order":0}]}

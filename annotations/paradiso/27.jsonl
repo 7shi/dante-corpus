@@ -624,7 +624,7 @@
 {"line":90,"token":7,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[90,8]}}
 {"line":90,"token":8,"word":"ardea","lemma":"ardere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[88,2]},{"role":"xcomp","target":[89,7]}]}
 {"line":91,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[94,3]}}
-{"line":91,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[94,3]}}
+{"line":91,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[91,6]}}
 {"line":91,"token":3,"word":"natura","lemma":"natura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[91,6]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":91,"token":4,"word":"o","lemma":"o","pos":"conjunction","dep":{"rel":"cc","head":[91,5]}}
 {"line":91,"token":5,"word":"arte","lemma":"arte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[91,3]},"np":[{"start":5,"end":5,"order":1}]}
@@ -645,9 +645,9 @@
 {"line":93,"token":6,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[93,8]}}
 {"line":93,"token":7,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[93,8]}}
 {"line":93,"token":8,"word":"pitture","lemma":"pittura","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[93,2]},"np":[{"start":6,"end":8,"order":2},{"start":7,"end":8,"order":3},{"start":8,"end":8,"order":4}]}
-{"line":94,"token":1,"word":"tutte","lemma":"tutto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[94,2]},"np":[{"start":1,"end":1,"order":0}]}
-{"line":94,"token":2,"word":"adunate","lemma":"adunato","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"acl","head":[91,7]},"predicate":[{"role":"","target":[0,0]}]}
-{"line":94,"token":3,"word":"parrebber","lemma":"parere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"conditional","note":"apocope","dep":{"rel":"conj","head":[90,8]},"coref":[{"slot":"subj","target":["91.7"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[94,4]},{"role":"obl:verso","target":[95,3]}]}
+{"line":94,"token":1,"word":"tutte","lemma":"tutto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[94,3]},"coref":[{"target":["91.7"]}],"np":[{"start":1,"end":1,"order":0}]}
+{"line":94,"token":2,"word":"adunate","lemma":"adunato","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[94,1]}}
+{"line":94,"token":3,"word":"parrebber","lemma":"parere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"conditional","note":"apocope","dep":{"rel":"conj","head":[90,8]},"predicate":[{"role":"subj","target":[94,1]},{"role":"attr","target":[94,4]},{"role":"obl:verso","target":[95,3]}]}
 {"line":94,"token":4,"word":"nïente","lemma":"niente","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"xcomp","head":[94,3]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":95,"token":1,"word":"ver'","lemma":"verso","pos":"preposition","note":"apocope","dep":{"rel":"case","head":[95,3]}}
 {"line":95,"token":2,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[95,3]}}

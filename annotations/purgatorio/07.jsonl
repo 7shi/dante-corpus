@@ -579,9 +579,9 @@
 {"line":80,"token":5,"word":"mille","lemma":"mille","pos":"numeral","number":"pl.","dep":{"rel":"amod","head":[80,6]}}
 {"line":80,"token":6,"word":"odori","lemma":"odore","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nmod","head":[80,3]},"np":[{"start":5,"end":6,"order":2},{"start":6,"end":6,"order":3}]}
 {"line":81,"token":1,"word":"vi","lemma":"vi","pos":"pronoun","note":"locative","case":["locative"],"dep":{"rel":"obl","head":[81,2]}}
-{"line":81,"token":2,"word":"facea","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[79,6]},"predicate":[{"role":"subj","target":[81,4]},{"role":"obl","target":[81,1]}]}
+{"line":81,"token":2,"word":"facea","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[79,6]},"predicate":[{"role":"subj","target":[79,4]},{"role":"obj","target":[81,4]},{"role":"obl","target":[81,1]}]}
 {"line":81,"token":3,"word":"uno","lemma":"uno","pos":"article","gender":"m.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[81,4]}}
-{"line":81,"token":4,"word":"incognito","lemma":"incognito","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[81,2]},"np":[{"start":3,"end":6,"order":0},{"start":4,"end":6,"order":1},{"start":4,"end":4,"order":2}]}
+{"line":81,"token":4,"word":"incognito","lemma":"incognito","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[81,2]},"np":[{"start":3,"end":6,"order":0},{"start":4,"end":6,"order":1},{"start":4,"end":4,"order":2}]}
 {"line":81,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[81,6]}}
 {"line":81,"token":6,"word":"indistinto","lemma":"indistinto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[81,4]},"np":[{"start":6,"end":6,"order":3}]}
 {"line":82,"token":1,"word":"Salve","lemma":"salve","pos":"interjection","note":"FOREIGN","dep":{"rel":"flat","head":[82,2]},"coref":[{"role":"speaker","quote":"7:82","target":["83.4"]},{"role":"addressee","quote":"7:82","target":["(self)"],"name":["Maria Vergine"]}],"entities":[{"end":[82,2],"type":"proper","category":"WORK","canonical":"Salve Regina","order":0}],"checkpoint":true}

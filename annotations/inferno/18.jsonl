@@ -258,11 +258,11 @@
 {"line":36,"token":6,"word":"retro","lemma":"retro","pos":"adverb","dep":{"rel":"obl","head":[36,3]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":37,"token":1,"word":"Ahi","lemma":"ahi","pos":"interjection","dep":{"rel":"discourse","head":[37,3]},"checkpoint":true}
 {"line":37,"token":2,"word":"come","lemma":"come","pos":"adverb","dep":{"rel":"advmod","head":[37,3]}}
-{"line":37,"token":3,"word":"facean","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[37,7]},{"role":"xcomp","target":[37,5]}]}
-{"line":37,"token":4,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[37,5]},"coref":[{"target":["36.2"]}],"np":[{"start":4,"end":4,"order":0}]}
-{"line":37,"token":5,"word":"levar","lemma":"levare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[37,3]},"predicate":[{"role":"subj","target":[37,7]},{"role":"obj","target":[37,4]},{"role":"obl:a","target":[38,4]}]}
+{"line":37,"token":3,"word":"facean","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["35.2"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[37,4]},{"role":"xcomp","target":[37,5]}]}
+{"line":37,"token":4,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[37,3]},"coref":[{"target":["36.2"]}],"np":[{"start":4,"end":4,"order":0}]}
+{"line":37,"token":5,"word":"levar","lemma":"levare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[37,3]},"predicate":[{"role":"subj","target":[37,4]},{"role":"obj","target":[37,7]},{"role":"obl:a","target":[38,4]}]}
 {"line":37,"token":6,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[37,7]}}
-{"line":37,"token":7,"word":"berze","lemma":"berza","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[37,3]},"np":[{"start":6,"end":7,"order":1}]}
+{"line":37,"token":7,"word":"berze","lemma":"berza","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[37,5]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":38,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[38,4]}}
 {"line":38,"token":2,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[38,4]}}
 {"line":38,"token":3,"word":"prime","lemma":"primo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[38,4]}}

@@ -270,11 +270,11 @@
 {"line":39,"token":4,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[39,5]}}
 {"line":39,"token":5,"word":"cospetto","lemma":"cospetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[39,3]},"np":[{"start":5,"end":6,"order":0},{"start":5,"end":5,"order":1}]}
 {"line":39,"token":6,"word":"etterno","lemma":"eterno","pos":"adjective","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"amod","head":[39,5]}}
-{"line":40,"token":1,"word":"necessità","lemma":"necessità","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[40,5]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":40,"token":1,"word":"necessità","lemma":"necessità","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[40,5]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":40,"token":2,"word":"però","lemma":"però","pos":"conjunction","dep":{"rel":"advmod","head":[40,5]}}
 {"line":40,"token":3,"word":"quindi","lemma":"quindi","pos":"adverb","dep":{"rel":"advmod","head":[40,5]}}
 {"line":40,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[40,5]}}
-{"line":40,"token":5,"word":"prende","lemma":"prendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[39,3]},"predicate":[{"role":"subj","target":[40,1]},{"role":"obl:come","target":[42,1]}]}
+{"line":40,"token":5,"word":"prende","lemma":"prendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[39,3]},"predicate":[{"role":"subj","target":[37,2]},{"role":"obj","target":[40,1]},{"role":"obl:come","target":[42,1]}]}
 {"line":41,"token":1,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"advmod","head":[40,5]}}
 {"line":41,"token":2,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[40,5]}}
 {"line":41,"token":3,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[42,1]}}
