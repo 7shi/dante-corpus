@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from copy import deepcopy
 from dataclasses import dataclass, field, replace
 
 from . import api, case, dep, entity, morph, np, quotes, skel
@@ -101,6 +102,15 @@ class CantoAnalysis:
     def coref_rows(self) -> tuple[coref.Row, ...]:
         return tuple(row for unit in self.units for line in unit.lines for token in line.tokens
                      for row in token.coref)
+
+    def without_coref(self) -> CantoAnalysis:
+        """A copy that holds the grammar and the entities alone."""
+        model = deepcopy(self)
+        for unit in model.units:
+            for line in unit.lines:
+                for token in line.tokens:
+                    token.coref = ()
+        return model
 
     def set_coref(self, coord: str, target: str | None, name: str = "") -> None:
         """Set the row of a position (`13.7`, `7.2:subj`, `speaker:5:88`), or remove it with `None`."""

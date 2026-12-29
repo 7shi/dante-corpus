@@ -1,7 +1,6 @@
 """The frame, the questions and their scoring, with scripted answers and no model."""
 from __future__ import annotations
 
-import argparse
 import json
 import re
 import tempfile
@@ -10,19 +9,17 @@ from pathlib import Path
 from unittest import mock
 
 import dante_corpus as dc
-from coref import ask as ask_module
-from coref.ask import QuestionAdapter, log_paths
 from dante_corpus.harness import CorpusRunner, RunConfig, StubGenerate, load_prompts
 
-from dante_corpus.coref.answer_key import AnswerKey
+from dante_corpus.coref import frame as frame_module
 from dante_corpus.coref.frame import NARRATOR, Frame, parse_mention
 from dante_corpus.coref.index import CantoIndex
-from dante_corpus.coref.layer import draft
 from dante_corpus.coref.names import same_name
-from dante_corpus.coref.questions import (
-    NONE, PROMPTS, PROMPTS_PATH, Questions, Reply, answers_path, letter, load_answers, parse_reply,
-)
-from dante_corpus.coref.scoring import Scorer, key_reply, score
+from experiments.coref import questions as questions_module, stage
+from experiments.coref.answer_key import AnswerKey
+from experiments.coref.drafting import draft
+from experiments.coref.questions import NONE, PROMPTS, PROMPTS_PATH, Questions, Reply, letter, load_answers, parse_reply, persons
+from experiments.coref.scoring import Scorer, key_reply, score
 
 
 def adapter(number: int) -> CantoIndex:
@@ -43,7 +40,7 @@ class WhoTest(unittest.TestCase):
         self.assertTrue(self.questions._is_someone(dc.Mention(37, 6)))          # del duca
 
     def questions_of(self, canticle: str, number: int, answers: dict[str, str]) -> tuple[Questions, dict]:
-        live, asked = Questions(CantoIndex(canticle, number)), {}
+        live, asked = Questions(CantoIndex(canticle, number), before=persons(dc.canto(canticle, number - 1))), {}
         for q in live.ask():
             asked[q.id] = q
             if q.id in answers:
@@ -388,8 +385,8 @@ class QuestionTest(unittest.TestCase):
         self.assertGreaterEqual(asked["speaker:5:88"].lines[1], 107)
 
     def test_answer_key_never_reaches_a_prompt(self) -> None:
-        for module in ("frame", "questions"):
-            text = (Path(__file__).parents[1] / "dante_corpus" / "coref" / f"{module}.py").read_text(encoding="utf-8")
+        for module in (questions_module, stage, frame_module):
+            text = Path(module.__file__).read_text(encoding="utf-8")
             self.assertNotIn("answer_key", text)
             self.assertIsNone(re.search(r"import.*scoring", text))
 
@@ -435,6 +432,12 @@ class RunTest(unittest.TestCase):
 
     LINES = (82, 99)
 
+    def path_in(self, root: Path) -> Path:
+        return root / "coref.jsonl"
+
+    def adapter_at(self, root: Path) -> stage.QuestionAdapter:
+        return stage.QuestionAdapter(stage.Work(dc.canto("inferno", 1), self.path_in(root), lines=self.LINES))
+
     def scripted(self, root: Path, *, spoil: bool = False):
         scorer, state = Scorer(AnswerKey("inferno", 1)), {"spoil": spoil}
         live = Questions(adapter(1), lines=self.LINES)
@@ -454,7 +457,7 @@ class RunTest(unittest.TestCase):
         stub = StubGenerate(reply)
         with open("/dev/null", "w") as sink:
             report = CorpusRunner().run(
-                [("inferno", 1)], adapter=QuestionAdapter(root, lines=self.LINES),
+                [("inferno", 1)], adapter=self.adapter_at(root),
                 config=RunConfig(), generate=stub, stream=sink)
         return stub, report
 
@@ -464,7 +467,7 @@ class RunTest(unittest.TestCase):
             stub, report = self.scripted(root, spoil=True)
             self.assertTrue(report.gate_passed)
             self.assertIn("could not be parsed", stub.calls[1][-1]["content"])
-            path = answers_path(root, "inferno", 1)
+            path = self.path_in(root)
             stored = load_answers(path)
             self.assertEqual(len(stored), len(stub.calls) - 1)
             self.assertTrue(all(len(c) == 2 for c in stub.calls))
@@ -485,7 +488,7 @@ class RunTest(unittest.TestCase):
             path.write_text("\n".join(rows[:-1]) + "\n", encoding="utf-8")
             self.assertEqual(len(stored) - 1, len(load_answers(path)))
             changed = json.loads(rows[1])
-            self.assertEqual({"id", "kind", "at", "options", "answer", "line", "digest"}, set(changed))
+            self.assertEqual({"id", "kind", "at", "options", "answer", "line", "digest", "model"}, set(changed))
 
     def scripted_again(self, root: Path, calls: int) -> None:
         """Ask what is missing. The questions are found by their text, as only some come up."""
@@ -498,43 +501,22 @@ class RunTest(unittest.TestCase):
             live.answer(q, r)
         stub = StubGenerate(lambda messages: by_prompt[messages[-1]["content"]])
         with open("/dev/null", "w") as sink:
-            CorpusRunner().run([("inferno", 1)], adapter=QuestionAdapter(root, lines=self.LINES),
+            CorpusRunner().run([("inferno", 1)], adapter=self.adapter_at(root),
                                config=RunConfig(), generate=stub, stream=sink)
         self.assertEqual(calls, len(stub.calls))
 
     def test_a_stored_answer_that_is_refused_now_is_asked_again(self) -> None:
         _, asked = WhoTest().questions_of("purgatorio", 14, {"ref:61.1:subj": "58.4"})
         q = asked["who:58.4"]
-        self.assertFalse(ask_module.accepted(q, {"answer": "Arno", "line": 24}))
-        self.assertTrue(ask_module.accepted(q, {"answer": "Fulcieri da Calboli", "line": 58}))
+        self.assertIsNone(stage.settled(q, {"answer": "Arno", "line": 24, "digest": q.digest}))
+        good = {"answer": "Fulcieri da Calboli", "line": 58, "digest": q.digest}
+        self.assertEqual(Reply("Fulcieri da Calboli", 58), stage.settled(q, good))
+        self.assertIsNone(stage.settled(q, {**good, "digest": "another question"}))
 
     def test_the_three_passes_over_a_canto(self) -> None:
         for step, kind, qid in ((1, "Reference", "ref:77.2"), (2, "Reference", "ref:77.2:wide"),
                                 (3, "Identity", "who:9.3")):
-            self.assertEqual((step, 3), ask_module.step_of(mock.Mock(kind=kind, id=qid)))
-
-    def test_each_canto_has_its_own_logs(self) -> None:
-        def reply(messages: list[dict]) -> str:
-            text = messages[-1]["content"]
-            line = re.search(r"^(\d+) ", text, re.M).group(1)      # the first verse of the passage
-            return f"Answer: {'A' if 'one letter' in text else 'unknown'}\nLine: {line}"
-
-        def generate(*, request_log, **_):
-            request_log.write('{"record": "llm_request"}\n')
-            return StubGenerate(reply)
-
-        with tempfile.TemporaryDirectory() as folder, open("/dev/null", "w") as sink:
-            args = argparse.Namespace(out=Path(folder), lines=(82, 90), model="stub", started_at=None, step=None)
-            with mock.patch.object(ask_module, "llm7shi_generate", generate), \
-                    mock.patch.object(ask_module, "HarnessStatusLine", None), \
-                    mock.patch.object(ask_module.sys, "stderr", sink):
-                self.assertTrue(ask_module.ask(args, [("inferno", 1), ("inferno", 5)]))
-            for canto in (1, 5):
-                run_log, request_log = log_paths(Path(folder), "inferno", canto)
-                self.assertEqual(1, len(request_log.read_text(encoding="utf-8").splitlines()))
-                rows = [json.loads(x) for x in run_log.read_text(encoding="utf-8").splitlines()]
-                self.assertEqual({canto}, {r["canto"] for r in rows if "canto" in r})
-                self.assertTrue(load_answers(answers_path(Path(folder), "inferno", canto)))
+            self.assertEqual((step, 3), stage.step_of(mock.Mock(kind=kind, id=qid)))
 
 
 if __name__ == "__main__":

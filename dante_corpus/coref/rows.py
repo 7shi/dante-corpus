@@ -10,6 +10,10 @@ FIELDS = ("coord", "word", "target", "name")
 ROLES = ("speaker", "addressee")
 NAME_SEPARATOR = "; "
 
+# Targets that are no position. They stand alone, but for `OTHERS`, which goes with another.
+SELF, UNKNOWN, CLAUSE = "(self)", "(unknown)", "(clause)"
+ANYONE, ANYWHERE, OTHERS = "(anyone)", "(anywhere)", "(others)"
+
 
 @dataclass(frozen=True)
 class Row:

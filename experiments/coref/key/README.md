@@ -39,7 +39,7 @@ piace* at 5:94, *si tace* at 5:96). A row that cites none is not necessarily in 
 most are obvious. The maintainer has not confirmed the table yet.
 
 ```sh
-uv run python -m dante_corpus.coref.answer_key    # X3: the link rules against the key
+uv run python -m experiments.coref.answer_key    # X3: the link rules against the key
 uv run pytest tests/test_coref_key.py
 ```
 

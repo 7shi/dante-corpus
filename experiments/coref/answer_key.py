@@ -1,6 +1,6 @@
-"""Hand-made answers for scoring (`coref/key/`). For measurement only: no pass may read them.
+"""Hand-made answers for scoring (`key/`). For measurement only: no pass may read them.
 
-    uv run python -m dante_corpus.coref.answer_key        # score the link rules
+    uv run python -m experiments.coref.answer_key        # score the link rules
 """
 from __future__ import annotations
 
@@ -11,9 +11,7 @@ from pathlib import Path
 
 import dante_corpus as dc
 
-from .._paths import ROOT_DIR
-
-ANSWERS_DIR = ROOT_DIR / "coref" / "key"
+ANSWERS_DIR = Path(__file__).with_name("key")
 KINDS = ("pronoun", "subject", "phrase", "speaker", "addressee")
 CONFIDENCES = ("high", "medium", "disputed")
 

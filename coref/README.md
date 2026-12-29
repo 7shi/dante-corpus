@@ -10,8 +10,7 @@ read in full and corrected. The rows are now part of [`annotations/`](../docs/TO
 integration is finished. What comes next, and how to start, is in [`PLAN.md`](PLAN.md).
 
 ```bash
-make -C coref ask CANTO=10 MODEL=...     # asks the model; answers go to tmp/coref/answers/
-make -C coref draft CANTO=10             # coref/inferno/10.tsv from the answers; never replaces a table
+make -C experiments draft CANTO=10 STAGE=coref     # asks the model, for a draft in tmp/drafts/
 make -C coref check                      # errors, and how much there is to read (layer.py check --notes lists it)
 make -C coref show CANTO=10              # the verse, and who is meant
 ```
@@ -85,18 +84,22 @@ number or gender, a singular with several targets, a figure that speaks to itsel
 
 ## Generation
 
-Code in [`dante_corpus/coref/`](../dante_corpus/coref/), moved from `../dante-analyze`:
+[`experiments/generate.py`](../experiments/generate.py) makes a draft from the text, coreference included
+([how](../docs/WORKFLOW.md#coreference)).
 
 | Module | Content |
 |---|---|
+| [`dante_corpus/coref/`](../dante_corpus/coref/) | what checking and reading need |
+| `rows.py`, `layer.py` | the rows; the checks, and the figure each position ends in |
 | `index.py` | the positions of a canto, and what syntax fixes about each |
 | `frame.py` | joins positions into groups: quote parties, *Chi fosti*, calls, links, answers |
-| `questions.py` | the open questions, one judgement each, and the answer files. Prompts: [`QUESTIONS.md`](QUESTIONS.md) |
-| `layer.py` | the tables: drafting, reading, checking |
-| `answer_key.py`, `scoring.py` | answers against the key of *Inf.* 1 and 5 ([`key/`](key/README.md)). No pass may read it |
 | `names.py`, `tables.py` | comparing names; [`nouns.tsv`](../resources/coref/nouns.tsv) (person, creature, either) and who guides Dante |
+| [`experiments/coref/`](../experiments/coref/) | what only a draft needs |
+| `questions.py`, `stage.py` | the open questions, one judgement each ([prompts](../experiments/coref/QUESTIONS.md)); asking them and storing the answers |
+| `drafting.py` | rows from the answers |
+| `answer_key.py`, `scoring.py` | answers against the key of *Inf.* 1 and 5 ([`key/`](../experiments/coref/key/README.md)). No question, rule or prompt may be written from it |
 
-[`ask.py`](ask.py) runs the questions on the [harness](../docs/HARNESS.md), which the package itself does not import.
+The questions run on the [harness](../docs/HARNESS.md), which the package itself does not import.
 A question is answered with a letter (or a name, for a place) and the deciding line. Each is a call of its own, without a prose reading of
 the scene. Trials on *Inf.* 1 and 5 showed no gain from either a running conversation or a reading. Answers are the
 raw material of a draft and are not kept in the repository. Model runs are started by the maintainer.

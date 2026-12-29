@@ -6,7 +6,7 @@ left unanswered leaves its group open. One answered "not in this list" is put of
 as a figure of its own until the rest of the range is read, and is then asked about once more if
 there is anything new to choose; the options refused before are offered with the new ones.
 
-`coref/ask.py` puts them to a model, each in a call of its own.
+`stage.py` puts them to a model, each in a call of its own.
 """
 from __future__ import annotations
 
@@ -22,17 +22,17 @@ import dante_corpus as dc
 from dante_corpus import glossary as dc_glossary
 from dante_corpus import quotes as dc_quotes
 
-from .._paths import ROOT_DIR
-from .frame import NARRATOR, TRAVELLERS, Frame, Node, parse_mention
-from .index import CantoIndex, CaseSlotItem, ProDropItem
-from .names import ARTICLE, fold_key, name_parts, same_name
-from .tables import noun_kinds
+from dante_corpus.coref.frame import NARRATOR, TRAVELLERS, Frame, Node, parse_mention
+from dante_corpus.coref.index import CantoIndex, CaseSlotItem, ProDropItem
+from dante_corpus.coref.names import ARTICLE, fold_key, name_parts, same_name
+from dante_corpus.coref.rows import ANYONE, ANYWHERE, CLAUSE, SELF
+from dante_corpus.coref.tables import noun_kinds
 
-PROMPTS_PATH = ROOT_DIR / "coref" / "QUESTIONS.md"
+PROMPTS_PATH = Path(__file__).with_name("QUESTIONS.md")
 
 
 def _sections(path: Path) -> dict[str, str]:
-    """The prompts by heading. `dante_corpus` itself does not import the harness, which reads them alike."""
+    """The prompts by heading."""
     parts = re.split(r"^# (.+)$", path.read_text(encoding="utf-8"), flags=re.M)
     return {title.strip(): body.strip() for title, body in zip(parts[1::2], parts[2::2])}
 
@@ -40,8 +40,7 @@ def _sections(path: Path) -> dict[str, str]:
 PROMPTS = _sections(PROMPTS_PATH)
 SCHEMA = "answers-v1"
 CONTEXT, MARGIN = 9, 3
-NONE, CLAUSE, ANYONE = "(none)", "(clause)", "(anyone)"
-ANYWHERE, SELF = "(anywhere)", "(self)"
+NONE = "(none)"
 UNKNOWN_NAMES = frozenset({"unknown", "sconosciuto", "sconosciuta", "ignoto", "ignota"})
 
 _FIXED_OPTIONS = {
@@ -143,12 +142,9 @@ def _places() -> frozenset[str]:
     return frozenset(map(fold_key, _named("PLACE"))) - others
 
 
-@lru_cache(maxsize=None)
-def _persons(canticle: str, number: int) -> tuple[str, ...]:
+def persons(canto: dc.Canto) -> tuple[str, ...]:
     """The persons a canto names. A speaker may go on from the canto before."""
-    if number < 1:
-        return ()
-    return tuple(dict.fromkeys(e.canonical for e in dc.canto(canticle, number).entities() if e.category == "PERSON"))
+    return tuple(dict.fromkeys(e.canonical for e in canto.entities() if e.category == "PERSON"))
 
 
 def _node(text: str) -> Node:
@@ -156,8 +152,11 @@ def _node(text: str) -> Node:
 
 
 class Questions:
-    def __init__(self, adapter: CantoIndex, *, lines: tuple[int, int] | None = None):
+    def __init__(self, adapter: CantoIndex, *, lines: tuple[int, int] | None = None,
+                 before: tuple[str, ...] = ()):
+        """`before` are the `persons` of the canto before, if it is there to be read."""
         self.adapter = adapter
+        self.before = before
         self.canto = adapter.canto
         self.frame = Frame(adapter)
         last = self.canto.lines()[-1].no
@@ -619,18 +618,20 @@ class Questions:
         named = ", ".join(f"{n} ({line})" for n, line in names)
         members = frame.members(node)
         if any(isinstance(n, str) and n.startswith("speaker:") for n in members):
-            if before := [n for n in _persons(self.adapter.canticle, self.adapter.number - 1) if n not in dict(names)]:
+            if before := [n for n in self.before if n not in dict(names)]:
                 named += f"\nThe canto before names: {', '.join(before)}"
-        limits = {}         # what `parse_reply` sends back
+        limits, told = {}, []       # what `parse_reply` sends back, and how the question says so
         if any(isinstance(n, str) and n.startswith("one:") for n in members):
             limits["single"] = "yes"
+            told.append("They refer to one person: give a single name.")
         if any(frame.is_noun(m) and noun_kinds().get(self.adapter.morph_idx[m.pos].lemma) == "person"
                for m in frame.mentions(node)):
             limits["person"] = "yes"
+            told.append("They refer to a person, not to a place.")
         lines = (1, self.last)
         at = self._line(node)
         return self._question(f"who:{node}", "Identity", node, lines, (at, at), (),
-                              target="\n".join(rows[:12]), line=at,
+                              target="\n".join(rows[:12]), line=at, limits="".join(f"\n\n{x}" for x in told),
                               names=named, **limits)
 
     def _line(self, node: Node) -> int:
@@ -663,7 +664,7 @@ class Questions:
                 passage += f"\n\nLine {g.line} is not in Italian: «{g.text}» means \"{g.gloss_en}\"."
         facts = "" if kind == "Identity" else self._facts(lines, at, node)
         return Question(qid, kind, node, lines, at, tuple(options),
-                        {"target": target, "facts": facts, **{k: str(v) for k, v in values.items()}},
+                        {"target": target, "facts": facts, "first": str(lines[0]), "last": str(lines[1]), **{k: str(v) for k, v in values.items()}},
                         passage)
 
     def _facts(self, lines: tuple[int, int], at: tuple[int, int], node: Node) -> str:
@@ -723,10 +724,6 @@ def parse_reply(text: str, question: Question) -> tuple[Reply | None, str]:
 
 
 # --- Files -----------------------------------------------------------------------------
-
-def answers_path(root: Path, canticle: str, canto: int) -> Path:
-    return Path(root) / canticle / f"{canto:02}.jsonl"
-
 
 def load_answers(path: Path) -> dict[str, dict]:
     if not path.exists():

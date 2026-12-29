@@ -5,15 +5,16 @@ from dataclasses import replace
 
 import pytest
 
-from dante_corpus.coref.answer_key import AnswerKey
 from dante_corpus.coref.frame import parse_mention
 from dante_corpus.coref.index import CantoIndex
 from dante_corpus.coref.layer import (
-    LAYER_DIR, Figures, Places, Row, check, draft, frame_of, load, save,
+    LAYER_DIR, Figures, Places, Row, check, frame_of, load, save,
 )
-from dante_corpus.coref.questions import Questions, Reply
-from dante_corpus.coref.scoring import Scorer, key_reply
 from dante_corpus.coref.tables import guide, noun_kinds
+from experiments.coref.answer_key import AnswerKey
+from experiments.coref.drafting import draft
+from experiments.coref.questions import Questions, Reply
+from experiments.coref.scoring import Scorer, key_reply
 
 
 @pytest.fixture(scope="module")

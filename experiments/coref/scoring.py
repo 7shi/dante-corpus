@@ -1,12 +1,15 @@
-"""Score the answers of a run against `coref/key/`.
+"""Score the answers of a run against `key/`.
 
 Two scores: each answer by itself, and the figure each position has after joining. A high first
 and a low second score mean that errors spread along the chains.
+
+    uv run python -m experiments.coref.scoring tmp/drafts/checkpoints/inferno/05/coref.jsonl
 """
 from __future__ import annotations
 
 import json
 import re
+import sys
 from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -14,9 +17,11 @@ from pathlib import Path
 import dante_corpus as dc
 
 from .answer_key import Answer, AnswerKey
-from .frame import NARRATOR, TRAVELLERS, Frame, Node, parse_mention
-from .index import CantoIndex
-from .questions import ANYONE, CLAUSE, NONE, Question, Questions, Reply, load_answers
+from dante_corpus.coref.frame import NARRATOR, TRAVELLERS, Frame, Node, parse_mention
+from dante_corpus.coref.index import CantoIndex
+from dante_corpus.coref.rows import ANYONE, CLAUSE
+
+from .questions import NONE, Question, Questions, Reply, load_answers
 
 _PAIR = "Dante e Virgilio"
 
@@ -148,7 +153,7 @@ def score(path: Path, canticle: str, canto: int) -> Score:
     records = load_answers(path)
     header = json.loads(path.read_text(encoding="utf-8").split("\n", 1)[0])
     lines = tuple(header["lines"])
-    questions = Questions(CantoIndex(canticle, canto), lines=lines)
+    questions = Questions(CantoIndex(canticle, canto), lines=lines, before=tuple(header.get("before") or ()))
     scorer = Scorer(AnswerKey(canticle, canto))
     out = Score()
     for q in questions.ask():
@@ -174,3 +179,21 @@ def score(path: Path, canticle: str, canto: int) -> Score:
         if row:
             out.figures[scorer.figure(frame, node, row, questions.clauses, questions.anyone)] += 1
     return out
+
+
+def main() -> int:
+    for path in map(Path, sys.argv[1:]):
+        header = json.loads(path.read_text(encoding="utf-8").split("\n", 1)[0])
+        found, total = score(path, header["canticle"], header["canto"]), Counter()
+        for (_, state), n in found.answers.items():
+            total[state] += n
+        print(f"{header['canticle']} {header['canto']}: answers {total['right']} right, {total['wrong']} wrong, "
+              f"{total['unscored']} unscored; figures {found.figures['right']} right, "
+              f"{found.figures['wrong']} wrong, {found.figures['open']} open")
+        for x in found.wrong:
+            print(f"  wrong     {x}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

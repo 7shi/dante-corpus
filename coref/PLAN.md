@@ -6,7 +6,7 @@ how the work goes, what is still to be done, and when it is finished.
 **Now**: all 100 tables are generated, read in full and corrected. The samples are 98% ([*Inferno*](#inferno)), 99%
 ([*Purgatorio*](#purgatorio)) and 97% ([*Paradiso*](#paradiso)) right. The names agree [across
 cantos](#3-check-and-correction). The rows are in `annotations/`.
-Next is step 2 of the [integration](#4-integration).
+Next is step 3 of the [integration](#4-integration).
 
 ## Starting
 
@@ -20,7 +20,7 @@ ls tmp/coref/answers/*/          # what the maintainer has run so far (not in Gi
 ```
 
 Read, in this order: [`README.md`](README.md) (format, checks, modules), [`CORRECTIONS.md`](CORRECTIONS.md) (what drafts
-get wrong), [`QUESTIONS.md`](QUESTIONS.md) (what the model is asked). For changes of the grammar:
+get wrong), [`QUESTIONS.md`](../experiments/coref/QUESTIONS.md) (what the model is asked). For changes of the grammar:
 [`docs/EDITING.md`](../docs/EDITING.md).
 
 ### Working rules
@@ -30,7 +30,7 @@ get wrong), [`QUESTIONS.md`](QUESTIONS.md) (what the model is asked). For change
 - **`coref` is not pushed until the pull request is made.** `main` is published up to `b124e59`.
 - No switching of branches and no change of annotations or of `dante_corpus/coref/` while a model runs, since questions
   are built as it goes.
-- `coref/key/` is for scoring. No question, rule or prompt may be written from it.
+- `experiments/coref/key/` is for scoring. No question, rule or prompt may be written from it.
 - What an answer or a draft gets wrong is corrected in the table, not in the answer file.
 - A mistake of the grammar is corrected through `EditSession`, with a preview, and recorded in
   `docs/history/*/CORRECTIONS.md`. The other layers are not changed for any other reason before [step 4](#4-integration).
@@ -62,8 +62,8 @@ b124e59  main, published
   outside `coref/` is taken over.
 - If `main` moves on, it is merged into `coref`. After a change of `annotations/`, `dante-corpus check` shows the rows
   that no longer fit.
-- `../dante-analyze` (branch `rearchitecture`) imports `dante_corpus.coref`. Its assembly runs only while this
-  repository is on `coref`. Its redesign waits for this layer.
+- `../dante-analyze` (branch `rearchitecture`) imported the questions from `dante_corpus.coref`, so its assembly no longer
+  runs. Its redesign waits for this layer and is adapted to it.
 
 ## State (2026-12-29)
 
@@ -74,7 +74,7 @@ b124e59  main, published
 | *Purgatorio* | filled, read in full and corrected by hand; 99% right in the sample |
 | *Paradiso* | filled, read in full and corrected by hand; 97% right in the sample |
 | Check across cantos | done: 395 names compared, five rows corrected |
-| Answers of *Inf.* 1, 5, 10, 13 | in `tmp/coref/answers/inferno/`; only needed for `ask.py --score`, which compares 1 and 5 with the key |
+| Answers of *Inf.* 1, 5, 10, 13 | in `tmp/coref/answers/inferno/`; only needed for `python -m experiments.coref.scoring`, which compares 1 and 5 with the key |
 
 Known so far:
 
@@ -332,14 +332,13 @@ Steps, one commit each:
 
 1. **Storage** (done): the view `coref`, its hash, editing, `dante-corpus check`. Moved by
    [`tools/migration/coref.py`](../tools/migration/coref.py), which also compares the view with the tables here.
-2. **Generation**: `generate.py` goes on from grammar and entities to the questions, with `plan`, `run` and `replay`.
-   - Questions are built from the draft being made, not from the accepted annotations.
-   - A speaker may be named only in the canto before. That canto is used if the same working folder has it. Which was the
-     case is recorded, so that `replay` gives the same result.
-   - What a reply is sent back for is said in the question. About 145 of 9,800 were asked again: 115 for a line
+2. **Generation** (done): [`generate.py`](../experiments/generate.py) goes on from grammar and entities to the questions, with
+   `plan`, `run` and `replay` ([how it works](../docs/WORKFLOW.md#coreference)). The code is in `experiments/coref/`.
+   - What a reply is sent back for is now said in the question. About 145 of 9,800 were asked again: 115 for a line
      outside the verses shown, 27 for several names where one person is meant, 2 for the form, 1 for a place instead of a person.
-   - Tests: the whole path with prepared replies, and random answers that must never fail the check.
-   - The document says that the hand-made tables of names and nouns in `resources/` are used too.
+     The effect is not measured, and neither is a run with a model since the move.
+   - `make -C coref ask` and `draft`, named further up in this plan, are gone. The answers in `tmp/coref/answers/` belong to them:
+     `python -m experiments.coref.scoring` still reads them, a replay does not.
 3. **API and CLI**: who is meant at a position, every mention of a figure in a canto, the parties of a quote, `skel`
    arguments with their figures filled in. Tested on *Inf.* 1, 5 and 13.
 4. **Documents and clearing up**: format and rules move from here to `docs/`, history to `docs/history/coref/`; the

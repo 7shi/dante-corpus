@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import unittest
 
-from dante_corpus.coref.answer_key import CONFIDENCES, KINDS, AnswerKey, score_links
+from experiments.coref.answer_key import CONFIDENCES, KINDS, AnswerKey, score_links
 from dante_corpus.coref.index import CantoIndex
 
 

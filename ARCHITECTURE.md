@@ -111,6 +111,8 @@ arguments, while `subj` with target `[0, 0]` records an implicit subject.
    [Offline replay](docs/WORKFLOW.md#validation-and-generation)
    validates saved answers and can apply explicit edits. A complete validated
    canto can become a draft snapshot. Acceptance requires linguistic review.
+5. Ask [who or what each word stands for](docs/WORKFLOW.md#coreference) only after the grammar of the draft
+   is corrected. The positions and the choices offered are derived from it.
 
 New model-assisted tools use the [harness](docs/HARNESS.md). The
 [review driver](tools/review/driver.py) reads a complete unit, checks
