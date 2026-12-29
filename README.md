@@ -29,6 +29,7 @@ The accepted `annotations/` files are tracked in Git and survive a rebuild.
 uv run dante-corpus text lines paradiso 20:103-105
 uv run dante-corpus text skel paradiso 20:103-105
 uv run dante-corpus text entity inferno 1:74 --format json
+uv run dante-corpus text coref inferno 5:100-107
 uv run dante-corpus text proper-noun inferno 1 --format tsv
 uv run dante-corpus hash paradiso 20
 ```
@@ -59,7 +60,7 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
   model. Keep the draft directory separate from the accepted tree.
 - **Export for an older consumer.** Run
   `uv run python -m tools.migration.migrate export tmp/current-exports` with a
-  fresh destination. The six TSVs per canto are disposable views.
+  fresh destination. The seven TSVs per canto are disposable views.
 
 ## Repository guide
 
@@ -71,6 +72,7 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 | `tools/migration/` | [Offline TSV conversion and comparison](docs/history/migration/MIGRATION.md) |
 | `experiments/` | [Draft generation](docs/WORKFLOW.md), [evaluation scripts and historical results](experiments/README.md) |
 | `docs/rules/` | [Annotation conventions](docs/rules/ANNOTATION.md) and predicate rules in [English](docs/rules/RULES.md) and [Japanese](docs/rules/RULES-ja.md) |
+| `docs/COREFERENCE.md` | [Who or what each word stands for](docs/COREFERENCE.md), who speaks and to whom |
 | `docs/pitfalls/`, `docs/history/` | [Worked examples](docs/pitfalls/README.md) and [original decisions](docs/history/README.md) |
 | `resources/entity/` | Gazetteer, reviewed decisions and derived catalog |
 | `tools/` | [Passage review](tools/review/README.md), [verb](docs/CONJUGATION.md) and [nominal](docs/NOMINALS.md) form checks, skeleton review, rule census, dependency and entity utilities |

@@ -74,6 +74,7 @@ def test_every_layer_and_stage_document_is_swept():
         "PLAN.md",
         "docs/EDITING.md",
         "docs/PHRASE_BRACKETING.md",
+        "docs/COREFERENCE.md",
         "docs/WORKFLOW.md",
         "docs/TOKEN_STORAGE.md",
         "docs/history/migration/MIGRATION.md",

@@ -11,6 +11,8 @@ the choices behind those procedures.
 | How local are corrections in each format? | [Verse storage](STORAGE.md) and [token benchmark](TOKEN_BENCHMARK.md) |
 | What can be built from the source alone? | [Inferno 1 with and without dictionary hints](BOOTSTRAP.md) and [refinement](REFINE.md) |
 
+[`coref/`](coref/) holds the questions, the drafting of the answers and the scoring for [coreference](../docs/WORKFLOW.md#coreference).
+
 Run commands from the repository root. Reports named for `5d243c4` describe
 that snapshot. Later corrections can change counts and hashes, so a comparison
 against the current corpus can legitimately differ. Keep fresh results in

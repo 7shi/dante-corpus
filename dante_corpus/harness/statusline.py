@@ -74,6 +74,9 @@ else:
                 self._progress.update(self._task, line=self.lines[0], last=self.lines[1])
             return self
 
+        def relabel(self, label):
+            self._progress.update(self._task, description=label)
+
         def update(self, completed):
             if self.lines is None:
                 return super().update(completed)

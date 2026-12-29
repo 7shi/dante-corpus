@@ -1,15 +1,15 @@
 {
   "basis": {
-    "ambiguous": 19,
+    "ambiguous": 18,
     "neighbor": 4,
-    "unique": 43,
+    "unique": 44,
     "unseen": 28
   },
   "combined": {
     "actions": {
-      "confirm": 43,
+      "confirm": 44,
       "correct": 4,
-      "select": 18,
+      "select": 17,
       "supply": 29
     },
     "conflicts": [
@@ -106,49 +106,49 @@
         "proposed": 27
       },
       "lemma": {
-        "covered": 47,
+        "covered": 48,
         "eligible": 94,
-        "matched": 44,
-        "proposed": 47
+        "matched": 45,
+        "proposed": 48
       },
       "mood": {
-        "covered": 5,
+        "covered": 6,
         "eligible": 19,
+        "matched": 6,
+        "proposed": 7
+      },
+      "number": {
+        "covered": 33,
+        "eligible": 57,
+        "matched": 32,
+        "proposed": 33
+      },
+      "person": {
+        "covered": 5,
+        "eligible": 9,
         "matched": 5,
         "proposed": 6
       },
-      "number": {
-        "covered": 32,
-        "eligible": 57,
-        "matched": 31,
-        "proposed": 32
-      },
-      "person": {
-        "covered": 4,
-        "eligible": 9,
-        "matched": 4,
-        "proposed": 5
-      },
       "pos": {
-        "covered": 47,
+        "covered": 48,
         "eligible": 94,
-        "matched": 43,
-        "proposed": 47
+        "matched": 44,
+        "proposed": 48
       },
       "tense": {
-        "covered": 4,
+        "covered": 5,
         "eligible": 11,
-        "matched": 4,
-        "proposed": 5
+        "matched": 5,
+        "proposed": 6
       }
     }
   },
   "tokens": 94,
   "unique": {
     "actions": {
-      "confirm": 39,
+      "confirm": 40,
       "correct": 4,
-      "select": 22,
+      "select": 21,
       "supply": 29
     },
     "conflicts": [
@@ -245,40 +245,40 @@
         "proposed": 23
       },
       "lemma": {
-        "covered": 43,
+        "covered": 44,
         "eligible": 94,
-        "matched": 40,
-        "proposed": 43
+        "matched": 41,
+        "proposed": 44
       },
       "mood": {
-        "covered": 5,
+        "covered": 6,
         "eligible": 19,
+        "matched": 6,
+        "proposed": 7
+      },
+      "number": {
+        "covered": 29,
+        "eligible": 57,
+        "matched": 28,
+        "proposed": 29
+      },
+      "person": {
+        "covered": 5,
+        "eligible": 9,
         "matched": 5,
         "proposed": 6
       },
-      "number": {
-        "covered": 28,
-        "eligible": 57,
-        "matched": 27,
-        "proposed": 28
-      },
-      "person": {
-        "covered": 4,
-        "eligible": 9,
-        "matched": 4,
-        "proposed": 5
-      },
       "pos": {
-        "covered": 43,
+        "covered": 44,
         "eligible": 94,
-        "matched": 39,
-        "proposed": 43
+        "matched": 40,
+        "proposed": 44
       },
       "tense": {
-        "covered": 4,
+        "covered": 5,
         "eligible": 11,
-        "matched": 4,
-        "proposed": 5
+        "matched": 5,
+        "proposed": 6
       }
     }
   }

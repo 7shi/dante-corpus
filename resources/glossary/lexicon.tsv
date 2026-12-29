@@ -4629,6 +4629,7 @@ quanto	adjective	2	all, every
 quanto	adverb	1	how much, how many	
 quanto	adverb	2	as much as, as far as	
 quanto	noun	1	quantity, extent	
+quantunque	adverb	1	however, however much	
 quare	adverb	1	why	latinism
 quartana	noun	1	quartan fever	
 quarto	adjective	1	fourth	
@@ -5262,7 +5263,6 @@ scarso	adjective	2	stingy, grudging
 sceda	noun	1	grimace	archaic
 scegliere	verb	1	to choose, pick	verb:cognition
 scellerato	adjective	1	wicked, villainous	
-scelto	adjective	1	chosen, selected	
 scemare	verb	1	to diminish, to lessen	verb:change
 scemato	adjective	1	diminished, reduced	
 scemo	adjective	1	diminished, lacking, reduced	false_friend:stupid
@@ -6047,7 +6047,7 @@ tardi	adverb	2	slowly
 tardo	adjective	1	slow, sluggish	
 tardo	adjective	2	late	
 tardo	adverb	1	late, slowly	
-tartaro	adjective	1	Tartar	
+tartaro	noun	1	Tartar	
 tasca	noun	1	pouch, bag	archaic
 tastare	verb	1	to touch, feel	verb:contact
 tatto	noun	1	touch, sense of touch	
@@ -6321,7 +6321,7 @@ turbare	verb	1	to trouble, to disturb, to confuse	verb:change
 turbato	adjective	1	troubled, disturbed	
 turbo	noun	1	whirlwind, vortex	
 turbo	noun	2	turbid, murky	
-turco	adjective	1	Turkish, of Turks	
+turco	noun	1	Turk	
 turgere	verb	1	to swell	verb:change
 turgido	adjective	1	swollen, bulging	
 turpe	adjective	1	foul, base, shameful	

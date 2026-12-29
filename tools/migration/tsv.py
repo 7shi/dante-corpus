@@ -1,10 +1,24 @@
 """Import an explicit interchange tree for offline migration and comparison."""
 
+import csv
 from pathlib import Path
 
 from dante_corpus import api, case, dep, entity, morph, np, skel
 from dante_corpus._paths import tsv_path
+from dante_corpus.coref.rows import FIELDS, Row
 from dante_corpus.analysis import AnalysisLine, AnalysisUnit, CantoAnalysis, TokenAnalysis, _HEADERS
+
+
+def load_coref(path: Path) -> list[Row]:
+    with Path(path).open(encoding="utf-8", newline="") as f:
+        reader = csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)
+        if tuple(reader.fieldnames or ()) != FIELDS:
+            raise ValueError(f"{path}: the columns must be {', '.join(FIELDS)}")
+        rows = list(reader)
+    for number, row in enumerate(rows, start=2):
+        if None in row or None in row.values():
+            raise ValueError(f"{path}:{number}: needs {len(FIELDS)} columns")
+    return [Row(**row) for row in rows]
 
 
 def load_tsv(canticle: str, number: int, baseline: Path) -> CantoAnalysis:
@@ -39,9 +53,16 @@ def load_tsv(canticle: str, number: int, baseline: Path) -> CantoAnalysis:
         if width < len(_HEADERS["morph"]):
             widths[pos] = width
     analysis = CantoAnalysis(source, units, widths)
+    # Coreference came after the cutover. A tree from before it has no such tables.
+    table = tsv_path(canticle, number, baseline / "coref")
+    if table.exists():
+        for row in load_coref(table):
+            analysis.set_coref(row.coord, row.target, row.name)
     # The legacy readers intentionally accept some noncanonical encodings.
     # Reject anything we cannot reproduce before allowing edits to that canto.
     for name, data in analysis.export().items():
+        if name == "coref" and not table.exists():
+            continue
         if data != tsv_path(canticle, number, baseline / name).read_bytes():
             raise ValueError(f"Lossy {name} import for {canticle} {number}")
     return analysis

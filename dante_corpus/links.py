@@ -203,6 +203,11 @@ class Reference:
         stop = re.search(r"[.;!?]", "\n".join(rest))
         return stop is not None and stop[0] == "?"
 
+    def _is_own_name(self, host: Pos, pos: Pos) -> bool:
+        """Someone says their name. After `che` that is a statement as well."""
+        row = self.morph[pos]
+        return self.morph[host].pos == "proper noun" and (row.person, row.number) == ("1", "sg.")
+
     def _predicate_nouns(self):
         """io sarò tua guida. Only what is asserted: no negation, condition, wish, question
         or simile."""
@@ -211,11 +216,15 @@ class Reference:
             if (row.deprel != "cop" or pos not in self.preds or self.morph[pos].lemma != "essere"
                     or self.morph[host].pos not in ("noun", "proper noun")
                     or self.morph[pos].mood != "indicative"
-                    or any(k.deprel in ("case", "mark") or self.morph[k.line, k.token].lemma in _NOT_ASSERTED
-                           for p in (host, pos) for k in self.kids.get(p, ()))
                     or self._is_question(host)):
                 continue
             subject = self.subject(pos)
+            around = [k for p in (host, pos) for k in self.kids.get(p, ())]
+            if self._is_own_name(host, pos):    # sappi ch'io fui Guido del Duca
+                around = [k for k in around if k.deprel != "mark" or self.morph[k.line, k.token].lemma != "che"]
+            if any(k.deprel in ("case", "mark") or self.morph[k.line, k.token].lemma in _NOT_ASSERTED
+                   for k in around):
+                continue
             if subject and (subject.part or self.morph[subject.pos].lemma not in ("quale", "chi")
                             or self.morph[subject.pos].pos == "relative pronoun"):
                 yield Link(Mention(*host), subject, "predicate noun", FIXED)

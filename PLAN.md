@@ -41,10 +41,24 @@ dependencies or churn to the frozen `token-v1` files:
     *terra*, *villa*, *salute*), plus objective English entity names
     and one-line identifying glosses.
   - *Out of scope (downstream responsibilities)*: political/theological
-    allegory, scene segmentation, discourse coreference of pronouns/pro-drops/
-    role NPs, speaker/addressee resolution on ambiguous quotes, narrative
-    frames (`literal`/`reported`/`prophecy`/`simile`), knowledge graphs, and
+    allegory, scene segmentation, narrative frames
+    (`literal`/`reported`/`prophecy`/`simile`), knowledge graphs, and
     translation locks (`dante-analyze`).
+  - *In scope since 2026-12-29*: who or what pronouns, unexpressed subjects, adverbs of
+    place and names for a figure stand for, and the speaker and addressee of each quote
+    ([Coreference](docs/COREFERENCE.md)). It was a downstream responsibility before. The view
+    `coref` and its hash were added after the eight above, which did not change.
+
+---
+
+## Coreference
+
+The layer is complete, with the subjects of infinitives and gerunds, and part of `annotations/` ([description](docs/COREFERENCE.md), [history](docs/history/coref/README.md)).
+Work on it is in the branch `coref`, which is pushed when its pull request is made. Open:
+
+1. **Pull request**, when the maintainer asks for it, then `../dante-analyze` is adapted to the layer.
+
+Model runs are started by the maintainer. `experiments/coref/key/` is for scoring, and no question, rule or prompt is written from it.
 
 ---
 

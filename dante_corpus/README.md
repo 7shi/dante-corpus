@@ -1,6 +1,6 @@
 # dante_corpus
 
-The Python API and CLI read six views of the same accepted canto.
+The Python API and CLI read seven views of the same accepted canto.
 Queries run offline. Complete the [first checkout](../README.md#first-checkout)
 before using the examples. Prefix CLI commands with `uv run` outside
 the activated environment.
@@ -14,6 +14,9 @@ dante-corpus list cantos <canticle>
 
 dante-corpus text lines|tokens|morph|case|np|dep|phrase|skel|links|candidates|entity <canticle> <reference> [--format text|json]
 dante-corpus text morph <canticle> <reference> --gloss [--format text|json]
+dante-corpus text coref|speech <canticle> <reference> [--format text|json]
+dante-corpus text figures <canticle> <reference> [--name N] [--format text|json]
+dante-corpus text skel <canticle> <reference> --figures [--format text|json]
 dante-corpus text proper-noun <canticle> <reference> [--format text|json|tsv]
 dante-corpus text glossary <canticle> <reference> [--flag F] [--format text|json]
 dante-corpus glossary lookup <word>... [--places] [--format text|json]
@@ -37,6 +40,10 @@ dante-corpus text skel   inferno 1:67-78
 dante-corpus text links  inferno 1:100-106
 dante-corpus text candidates inferno 1:51
 dante-corpus text entity inferno 1:70-78 --format json
+dante-corpus text coref  inferno 5:100-107
+dante-corpus text speech inferno 13
+dante-corpus text figures inferno 5 --name "Francesca da Rimini"
+dante-corpus text skel   inferno 5:104-107 --figures
 dante-corpus text proper-noun inferno 1:67-74 --format tsv
 dante-corpus hash        inferno 1
 
@@ -53,7 +60,7 @@ dante-corpus glossary search --pos verb --flag archaic
 ```text
 src/       <canticle>/NN.txt    Italian source lines (one line per file line)
 quotes/    <canticle>.xml       Speech-quote tree (see quotes/README.md)
-annotations/ <canticle>/NN.jsonl  All six annotation views, one record per token
+annotations/ <canticle>/NN.jsonl  All annotation views, one record per token
 resources/glossary/ {entities,lexicon,foreign}.tsv  Glosses of names, words and foreign passages
 ```
 
@@ -102,6 +109,12 @@ c.links()    -> tuple[Link, ...]          # positions that syntax makes co-refer
 c.open_mentions(start=1, end=None) -> tuple[Mention, ...]  # pronouns and unexpressed subjects
 c.candidates(mention, lines=9) -> tuple[Candidate, ...]    # phrases it could refer to
 c.entities() -> tuple[EntityMention, ...]
+c.coref() -> tuple[CorefRow, ...]                             # the stored rows
+c.figures() -> tuple[Figure, ...]                             # who and what is meant, with every mention
+c.figure(name) -> Figure                                      # by name or id; KeyError if not there
+c.referent(position) -> Referent | None                       # who is meant at a position
+c.parties(quote) -> Parties                                   # speaker and addressee of a quote
+c.arguments(predicate) -> tuple[tuple[SkelArg, Referent | None], ...]    # of a tuple of c.skel()
 c.proper_nouns() -> tuple[EntityMention, ...]
 c.glossary() -> CantoGlossary             # glosses attested in this canto
 c.tokens(start=None, end=None) -> tuple[Token, ...]  # morphology and glosses of each token
@@ -201,7 +214,7 @@ reading and may be overridden.
 | :--- | :--- | :--- | :--- |
 | `relative` | fixed | *veltro* ... *che* (*Inf.* 1:101) | |
 | `apposition` | fixed | *Cerbero, fiera crudele* (6:13) | *corpi ... ciascuno*, *quasi rubin* |
-| `predicate noun` | fixed | *io sarò tua guida* (1:113) | negation, condition, question, simile, other moods |
+| `predicate noun` | fixed | *io sarò tua guida* (1:113) | negation, condition, question, simile, other moods, a clause with *che* unless someone says their name (*sappi ch'io fui Guido del Duca*, *Purg.* 14:81) |
 | `reflexive` | fixed on the verb, default deeper in the clause | *ciascuna s'abbica* (9:78); *discorde a sé* (*Par.* 8:140) | nonfinite clauses |
 | `shared subject` | default | *ha ... graffia* (*Inf.* 6:16-18) | impersonal verbs, clauses other than `conj` and `advcl`, disagreement in person or number |
 
@@ -215,6 +228,36 @@ pronouns of the same sentence and the nine verses before, in verse order. Each h
 `agreement` in gender, number and person: `True`, `False`, or `None` where a form does not show it.
 Phrases that disagree are kept, and no phrase is judged to be a person or not.
 A plural agrees with the head of a coordination.
+
+### Who is meant (`coref/reading.py`)
+
+```python
+c = canto("inferno", 5)
+str(c.referent("106.3"))                 # 'Francesca da Rimini + Paolo Malatesta': noi
+str(c.referent((105, 3, "subj")))        # 'Dante': the unexpressed subject of vedi
+speaker, addressee = c.parties("5:88")   # Francesca da Rimini, Dante
+c.figure("Francesca da Rimini").mentions # every place that means her, alone or with others
+for predicate in c.skel():
+    for arg, who in c.arguments(predicate):
+        print(predicate.word, arg.role, who)
+```
+
+- **Positions** are written `13.7` (a word), `7.2:subj` (the subject a verb leaves out), `59.2:0` (a pronoun fused into a word), and
+  `speaker:5:88` or `addressee:5:88` for a quote. A `Mention` or a tuple works too.
+- **`Figure`** has `id`, `name`, `label`, `mentions`, `speaks` and `addressed`. The `id` is the canonical name, which is the same in every
+  canto. The poet is `narrator` with the name *Dante*, and he and whoever goes with him are `travellers`. A figure without a name has a position for its
+  `id` (`131.4`), which means nothing outside the canto.
+- **`Referent`** has `figures`, one or several: *noi* lists those it takes in, so whether the listener is among them can be seen from
+  `c.parties()`. `others` is true if more are meant who are not named. Without figures, `status` says why: `clause` (what a clause says, or
+  nothing), `anyone`, `anywhere` or `unknown`.
+- **`None`** is given for words that stand for nothing.
+- **Infinitives and gerunds**: `c.referent("117.2:subj")` says who does what *lagrimar* says. `arguments()` lists only what `skel()` has, where
+  these subjects are missing.
+- **A noun without a row** is taken to stand for itself. One that means someone known from elsewhere in the canto has a row: *quell' anime offense*
+  (5:109) is Francesca and Paolo. These rows come from reading, not from a check, so one may still be missing.
+
+All this is derived from `c.coref()` and the other views when it is first asked for, in about a quarter of a second for a canto. A draft without
+coreference raises `ValueError`. The rows themselves are described under [token storage](../docs/TOKEN_STORAGE.md#coreference).
 
 ### Phrase Bracketing (`phrase.py`)
 

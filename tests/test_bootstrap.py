@@ -1,4 +1,5 @@
 from dataclasses import replace
+import io
 import json
 
 import pytest
@@ -119,7 +120,10 @@ def test_integrated_generation(tmp_path, monkeypatch, capsys):
     from dante_corpus.annotations import AnnotationStore, Conflict
     from experiments import generate
 
-    reference = pilot.analysis.load("inferno", 1)
+    from test_coref_generation import reply_to
+    from dante_corpus.harness import StubGenerate
+
+    reference = pilot.analysis.load("inferno", 1).without_coref()
     replies = iter(simulated_reply(unit) for unit in reference.units)
     monkeypatch.setattr(pilot.analysis, "load", lambda *_: pytest.fail("TSV read"))
     store = AnnotationStore(tmp_path / "annotations")
@@ -127,13 +131,19 @@ def test_integrated_generation(tmp_path, monkeypatch, capsys):
 
     def run(action, **kwargs):
         return generate.execute(tmp_path, "inferno", 1, action, "fake",
-                                send=lambda *_: (next(replies), {}), **kwargs)
+                                send=lambda *_: (next(replies), {}), generate=StubGenerate(reply_to),
+                                stream=io.StringIO(), **kwargs)
 
     assert run("run", budget=1)["validated"] == 1
-    assert run("replay")["validated"] == 1
+    assert run("replay")["coref"] == "waits for the grammar"
     assert not path.exists()
-    assert run("run", budget=100)["calls"] == len(reference.units) - 1
-    assert run("replay")["calls"] == 0
+    # The budget is for the whole run. What the grammar leaves of it goes to the questions.
+    result = run("run", budget=50)
+    assert result["calls"] == len(reference.units) - 1
+    assert 0 < result["coref"]["calls"] == 50 - result["calls"] and not generate.complete(result)
+    result = run("run", budget=1000)
+    assert result["calls"] == 0 < result["coref"]["calls"] and generate.complete(result)
+    assert run("replay")["coref"]["calls"] == 0
     args = ["--annotation-root", str(store.root), "check", "inferno", "-c"]
     assert cli.main(args + ["1"]) == 0
     assert cli.main(args + ["1-2"]) == 1
@@ -141,13 +151,14 @@ def test_integrated_generation(tmp_path, monkeypatch, capsys):
     snapshot = store.read("inferno", 1)
     token = snapshot.model.unit(1).token(1, 1)
     token.form = replace(token.form, note="Reviewed")
+    snapshot = replace(snapshot, model=snapshot.model.without_coref())
     edited = store.write(snapshot.model, expected=snapshot.data)
     with pytest.raises(Conflict):
         run("replay")
     assert path.read_bytes() == edited.data
     edits = tmp_path / "checkpoints/inferno/01/review-edits.json"
     edits.write_text('{"1.1":{"note":"Reviewed"}}')
-    assert run("replay")["calls"] == 0
+    assert run("replay")["calls"] == 0 and store.read("inferno", 1).model.has_coref
     with pytest.raises(ValueError, match="review edits"):
         run("run")
 

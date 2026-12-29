@@ -23,7 +23,7 @@ import hashlib
 import re
 import unicodedata
 from collections.abc import Iterable
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass, field, fields
 from functools import cached_property, lru_cache
 from pathlib import Path
 from typing import TYPE_CHECKING
@@ -507,6 +507,11 @@ class Attested:
                 self.lemmas.update(content_lemmas(form))
                 if is_foreign(form):
                     self.foreign.add((canto.canticle, canto.number, no, i))
+
+
+    def merge(self, other: "Attested") -> None:
+        for f in fields(self):
+            getattr(self, f.name).update(getattr(other, f.name))
 
 
 def _summarize(name: str, what: str, items: Iterable, pending: bool) -> list[Issue]:

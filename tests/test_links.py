@@ -17,6 +17,7 @@ def link(canticle, number, source, rule):
     (("inferno", 1, "102.2"), "101.8", "relative", FIXED),                 # veltro... che
     (("inferno", 6, "13.2"), "13.1", "apposition", FIXED),                 # Cerbero, fiera
     (("inferno", 1, "113.9"), "113.6", "predicate noun", FIXED),           # io sarò tua guida
+    (("purgatorio", 14, "81.6"), "81.4", "predicate noun", FIXED),         # ch'io fui Guido del Duca
     (("inferno", 9, "78.7"), "78.6", "reflexive", FIXED),                  # ciascuna s'abbica
     (("inferno", 7, "94.3"), "94.2", "reflexive", FIXED),                  # ella s'è beata
     (("paradiso", 8, "140.3"), "139.4", "reflexive", DEFAULT),             # discorde a sé
@@ -30,6 +31,7 @@ def test_rules(place, target, rule, status):
 @pytest.mark.parametrize("place, rule", [
     (("inferno", 1, "79.5"), "predicate noun"),            # Or se' tu quel Virgilio...?
     (("inferno", 18, "117.6"), "predicate noun"),          # s'era laico o cherco
+    (("paradiso", 13, "95.6"), "predicate noun"),          # ben veder ch'el fu re
     (("inferno", 13, "108.1"), "apposition"),              # i nostri corpi, ciascuno
     (("paradiso", 30, "66.2"), "apposition"),              # faville, quasi rubin
     (("paradiso", 10, "80.3"), "reflexive"),               # donne... ma che s'arrestin

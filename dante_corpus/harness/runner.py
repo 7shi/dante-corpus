@@ -104,6 +104,11 @@ class RunConfig:
     prompt_digest: str | None = None
 
 
+def _bar_label(canticle: str, canto: int, step: tuple[int, int] | None) -> str:
+    label = f"{canticle} {canto}"
+    return f"{label} ({step[0]}/{step[1]})" if step and step[1] > 1 else label
+
+
 class CorpusRunner:
     """Drives a `LayerAdapter` across any selection of `(canticle, canto)` targets."""
 
@@ -188,9 +193,7 @@ class CorpusRunner:
                     if ctx.nos and ctx.nos[-1] != len(ctx.nos)
                     else {}
                 )
-                label = f"{canticle} {canto}"
-                if config.step and config.step[1] > 1:
-                    label += " ({}/{})".format(*config.step)
+                label = _bar_label(canticle, canto, config.step)
                 bar = (
                     status_line.progress(len(ctx.nos), label=label, **part)
                     if status_line is not None
@@ -199,6 +202,8 @@ class CorpusRunner:
                 with bar as prog:
                     for unit in ctx.units:
                         if prog is not None:
+                            if unit.step:
+                                prog.relabel(_bar_label(canticle, canto, unit.step))
                             prog.update(unit.line_start)
 
                         if not config.force and unit.unit_id in ctx.settled_units:

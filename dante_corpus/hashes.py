@@ -12,9 +12,9 @@ from pathlib import Path
 
 from ._paths import QUOTES_DIR, SRC_DIR
 
-# `case`, `entity` and `quotes` are appended, not inserted: adding keys moves no existing
+# `case`, `entity`, `quotes` and `coref` are appended, not inserted: adding keys moves no existing
 # artifact's hash.
-LAYERS = ("text", "morph", "np", "dep", "skel", "case", "entity", "quotes")
+LAYERS = ("text", "morph", "np", "dep", "skel", "case", "entity", "quotes", "coref")
 
 ANNOTATION_VIEWS = frozenset(LAYERS) - {"text", "quotes"}
 

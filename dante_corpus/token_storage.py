@@ -4,6 +4,7 @@ import json
 from hashlib import sha256
 
 from . import analysis, case, dep, entity, morph, np, skel
+from .coref import rows as coref
 
 
 def _source(source):
@@ -15,6 +16,33 @@ def _span(text, offsets, start, end):
     if type(start) is not int or type(end) is not int or not 1 <= start <= end <= len(offsets):
         raise ValueError("Invalid nominal span")
     return text[offsets[start - 1][1]:offsets[end - 1][2]]
+
+
+def _coref_item(row, place):
+    """The coordinate of the token is not repeated: only the slot in it, or the quote it opens."""
+    where, part = coref.split_coord(row.coord)
+    if where is None:
+        role, _, quote = part.partition(":")
+        item = dict(role=role, quote=quote)
+    elif where == place:
+        item = dict(slot=part) if part else {}
+    else:
+        raise ValueError(f"Invalid coreference owner {row.coord}")
+    item["target"] = row.target.split(" ")
+    if row.name:
+        item["name"] = row.name.split(coref.NAME_SEPARATOR)
+    return item
+
+
+def _coref_row(item, no, i, word):
+    if "role" in item:
+        coord = f"{item['role']}:{item['quote']}"
+    else:
+        coord = f"{no}.{i}" + (f":{item['slot']}" if "slot" in item else "")
+    target, name = item["target"], item.get("name", [])
+    if not isinstance(target, list) or not isinstance(name, list):
+        raise ValueError("Invalid coreference row")
+    return coref.Row(coord, word, " ".join(target), coref.NAME_SEPARATOR.join(name))
 
 
 def _records(model, line, texts):
@@ -31,6 +59,8 @@ def _records(model, line, texts):
         row["dep"] = dict(rel=edge.deprel, head=[edge.head_line, edge.head_token])
         if (no, i) in model._widths:
             row["width"] = model._widths[no, i]
+        if token.coref:
+            row["coref"] = [_coref_item(item, (no, i)) for item in token.coref]
         records.append(row)
 
     def owner(i):
@@ -110,7 +140,8 @@ def _line(src, records, widths, texts):
         if not isinstance(edge["rel"], str):
             raise ValueError("Invalid dependency label")
         tokens.append(analysis.TokenAnalysis(
-            form, dep.DepRow(no, i, word, edge["rel"], *_pair(edge["head"])), pronoun))
+            form, dep.DepRow(no, i, word, edge["rel"], *_pair(edge["head"])), pronoun,
+            tuple(_coref_row(item, no, i, word) for item in row.get("coref", []))))
         for item in row.get("np", []):
             start, end = item["start"], item["end"]
             surface = _span(src.text, offsets, start, end)

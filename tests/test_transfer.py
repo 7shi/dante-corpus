@@ -64,7 +64,7 @@ def test_reviewed_reconstruction():
     results = transfer.evaluate()
     assert set(results) == {"purgatorio", "paradiso"}
     for scores in results.values():
-        assert scores["verified"] == {"cantos": 33, "files": 198}
+        assert scores["verified"] == {"cantos": 33, "files": 231}
         for layer in ("morph", "case", "dep"):
             counts = scores[layer]
             assert counts["total"] == counts["matched"] + counts["abstained"] + counts["conflict"]

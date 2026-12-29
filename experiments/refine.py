@@ -157,7 +157,8 @@ def validate(unit, stage, reply):
         apply_patch(candidate, stage, reply)
         source = api.Canto("inferno", 1, tuple(line.source for line in unit.lines))
         model = analysis.CantoAnalysis(source, (candidate,), {})
-        issues, reviews = editing._check(model, analysis.CantoAnalysis(source, (unit,), {}), True)
+        issues, reviews = editing._check(model, analysis.CantoAnalysis(source, (unit,), {}), True,
+                                         coref=False)
         if issues or reviews:
             raise ValueError(str((issues[:10], reviews)))
         model.export()

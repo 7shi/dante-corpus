@@ -29,7 +29,7 @@ The Entity Mention Layer captures token-addressed, multi-line capable entity men
   - Normalized Italian `canonical` names and a corpus-wide concordance (`resources/entity/index.tsv`).
 
 ### Explicit Non-Goals
-- `entity/` does **not** perform general noun-phrase linking (`np/` is not consumed) or open-ended discourse coreference resolution (e.g., linking bare pronouns `io`/`tu`/`lui` or pro-drop subjects across scenes). Those remain downstream responsibilities (see [`../PLAN.md`](../../../PLAN.md)).
+- `entity/` does **not** perform general noun-phrase linking (`np/` is not consumed) or open-ended discourse coreference resolution (e.g., linking bare pronouns `io`/`tu`/`lui` or pro-drop subjects across scenes). Those remain downstream responsibilities (see [`../PLAN.md`](../../../PLAN.md)). (2026-12-29: no longer a non-goal of the repository. It is a [layer of its own](../../COREFERENCE.md).)
 - `entity/` is independent of Layer 5 (`skel/`) at build time: neither layer's build or validation reads the other. `skel.arg_entity()` joins them at serve time only (see [`../skel/ARCHITECTURE.md`](../skel/ARCHITECTURE.md) §2).
 
 ### Scope Rules
@@ -37,7 +37,7 @@ These rules decide what counts as a mention; the LLM prompt ([`PROMPT.md`](PROMP
 
 | Case | Rule |
 | :--- | :--- |
-| Role nouns and deictic/anaphoric descriptions (`'l duca mio`, `la mia donna`, `'l poeta`, `quel di mezzo`, `l'idropico`; also capitalized vocatives and adjective phrases such as `Maestro`, `Lo buon maestro`, `santo padre`, `la benedetta fiamma`; a demonstrative + one word such as `quel da Lucca`, `quel di Spagna`) | Excluded: a periphrasis is a mention only if the span alone identifies its referent, without knowing the speaker or the scene (the coreference non-goal above) |
+| Role nouns and deictic/anaphoric descriptions (`'l duca mio`, `la mia donna`, `'l poeta`, `quel di mezzo`, `l'idropico`; also capitalized vocatives and adjective phrases such as `Maestro`, `Lo buon maestro`, `santo padre`, `la benedetta fiamma`; a demonstrative + one word such as `quel da Lucca`, `quel di Spagna`) | Excluded: a periphrasis is a mention only if the span alone identifies its referent, without knowing the speaker or the scene (the coreference non-goal above). Since 2026-12-29 the view [`coref`](../../COREFERENCE.md) names them |
 | Common cosmological nouns (`sole`, `luna`, `terra`, `cielo`, `mondo`) | `proper` / `ASTRONOMY` (or `PLACE` for `cielo`) only where the adopted data has them, which follows the `proper_noun/` seed the merge used; the current `proper_noun/` excludes these lowercase nouns (and `inferno`, `paradiso`, `purgatorio`, `limbo`), so a new `--bootstrap` would not seed them; periphrases of the Sun, Moon, or Earth and named planets, constellations, and heavens are mentions |
 | Expressions referring to two or more individuals (`tre donne benedette`, `li primi parenti`) | Excluded; named peoples, families, orders, and groups remain `GROUP` |
 | A demonym naming one person | Alone (`'l Mantoan`, `quel Greco`, `il Guasco`): excluded as a role noun. With other words (`gran Lombardo` → Bartolomeo della Scala): `periphrasis` / `PERSON` with that person's canonical |

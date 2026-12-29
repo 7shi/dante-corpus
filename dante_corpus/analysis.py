@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+from copy import deepcopy
 from dataclasses import dataclass, field, replace
 
-from . import api, case, dep, entity, morph, np, skel
+from . import api, case, dep, entity, morph, np, quotes, skel
+from .coref import rows as coref
 
 
 @dataclass
@@ -14,6 +16,7 @@ class TokenAnalysis:
     form: morph.MorphRow
     edge: dep.DepRow
     pronoun: case.CaseRow | None = None
+    coref: tuple[coref.Row, ...] = ()       # its own rows, after those of the quote it opens
 
     def attach(self, relation: str, head: tuple[int, int]) -> None:
         self.edge = replace(self.edge, deprel=relation, head_line=head[0], head_token=head[1])
@@ -62,6 +65,7 @@ _HEADERS = {name: module._TSV_HEADER for name, module in (
     ("morph", morph), ("case", case), ("dep", dep), ("np", np), ("skel", skel),
     ("entity", entity),
 )}
+_HEADERS["coref"] = coref.FIELDS
 
 
 def _tsv(values) -> str:
@@ -90,6 +94,39 @@ class CantoAnalysis:
         return tuple(mention for unit in self.units for item in unit.lines
                      for mention in item.mentions if mention.start_line <= line <= mention.end_line)
 
+    @property
+    def has_coref(self) -> bool:
+        """Every canto has positions that need a row, so a canto without rows is not annotated yet."""
+        return any(token.coref for unit in self.units for line in unit.lines for token in line.tokens)
+
+    def coref_rows(self) -> tuple[coref.Row, ...]:
+        return tuple(row for unit in self.units for line in unit.lines for token in line.tokens
+                     for row in token.coref)
+
+    def without_coref(self) -> CantoAnalysis:
+        """A copy that holds the grammar and the entities alone."""
+        model = deepcopy(self)
+        for unit in model.units:
+            for line in unit.lines:
+                for token in line.tokens:
+                    token.coref = ()
+        return model
+
+    def set_coref(self, coord: str, target: str | None, name: str = "") -> None:
+        """Set the row of a position (`13.7`, `7.2:subj`, `speaker:5:88`), or remove it with `None`."""
+        place, _ = coref.split_coord(coord)
+        if place is None:
+            quote = coord.partition(":")[2]
+            place = next((self.source.quote_tokens(span)[0] for span, _ in quotes.walk_quotes(self.source.quotes())
+                          if span.quote_id == quote), None)
+            if place is None:
+                raise KeyError(coord)
+        token = self.unit(place[0]).token(*place)
+        rows = [row for row in token.coref if row.coord != coord]
+        if target is not None:
+            rows.append(coref.Row(coord, token.form.word, target, name))
+        token.coref = tuple(sorted(rows, key=lambda row: coref.order_key(row.coord)))
+
     def export(self) -> dict[str, bytes]:
         """Serialize pending edits without sorting arguments or writing the checkout."""
         output = {name: [_tsv(header)] for name, header in _HEADERS.items()}
@@ -110,6 +147,10 @@ class CantoAnalysis:
                         if (pronoun.line, pronoun.token, pronoun.word) != (no, i, form.word):
                             raise ValueError(f"Misaligned case at {no}.{i}")
                         output["case"].append(_tsv((no, i, pronoun.word, pronoun.case)))
+                    for row in token.coref:
+                        if coref.split_coord(row.coord)[0] not in (None, (no, i)) or row.word != form.word:
+                            raise ValueError(f"Misaligned coreference at {no}.{i}")
+                        output["coref"].append(_tsv(getattr(row, key) for key in coref.FIELDS))
 
                 if not line.spans:
                     output["np"].append(_tsv((no, 0, 0, 0, "")))

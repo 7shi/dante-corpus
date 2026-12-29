@@ -111,6 +111,8 @@ arguments, while `subj` with target `[0, 0]` records an implicit subject.
    [Offline replay](docs/WORKFLOW.md#validation-and-generation)
    validates saved answers and can apply explicit edits. A complete validated
    canto can become a draft snapshot. Acceptance requires linguistic review.
+5. Ask [who or what each word stands for](docs/WORKFLOW.md#coreference) only after the grammar of the draft
+   is corrected. The positions and the choices offered are derived from it.
 
 New model-assisted tools use the [harness](docs/HARNESS.md). The
 [review driver](tools/review/driver.py) reads a complete unit, checks
@@ -148,10 +150,10 @@ intrinsic leading function words ([conventions](docs/rules/ANNOTATION.md#entity-
 
 ## Reads and derived views
 
-[api.canto](dante_corpus/api.py) pins the six views to one decoded
+[api.canto](dante_corpus/api.py) pins the annotation views to one decoded
 snapshot. Opening a new object reflects subsequent saves. An explicit
 `annotation_root` selects an isolated tree for that call. Missing or
-invalid snapshots fail without consulting old exports. All six views
+invalid snapshots fail without consulting old exports. All views
 share the same lifetime. The [TSV importer](tools/migration/tsv.py) accepts
 an explicit comparison tree for offline migration only. Text-only
 operations use `source_canto` or `ref` and can run before annotations exist.
@@ -168,12 +170,16 @@ surface forms by starting verse, retaining empty verses. Correct the
 entity mentions in an `EditSession`. The entity digest covers the inputs
 to this derived view.
 
+`Canto.figures()`, `referent()`, `parties()` and `arguments()` follow the stored [coreference](docs/COREFERENCE.md) to
+[who is meant](dante_corpus/README.md#who-is-meant-corefreadingpy). The rows name the word a position takes up. The figures
+are derived from them at read time, so a corrected row carries over to all that point to it.
+
 Skeleton queries group stored roles. Running the [derivation rules](dante_corpus/skel/derive.py)
 is a separate step used for comparison and correction. A reviewed
 predicate can legitimately differ from the mechanical proposal.
 
 [Hashes](dante_corpus/hashes.py) identify the logical content of each
-view. The six annotation digests use the deterministic TSV serialization
+view. The seven annotation digests use the deterministic TSV serialization
 of that snapshot, preserving compatibility with downstream consumers.
 Text uses the source file bytes. Speech uses the canto element of the
 canticle XML. A single file replacement can therefore leave several
@@ -254,7 +260,7 @@ predicate arguments and mentions. Resolve violations and inspect each
 protected choice before saving.
 
 The session recomputes the plan, verifies that the encoded candidate
-reproduces all six exports, and checks the original source and annotation
+reproduces all exports, and checks the original source and annotation
 bytes under a directory lock. A stale plan or concurrent edit blocks the
 save. The [transaction](dante_corpus/_transaction.py) uses atomic
 replacement and a synchronized journal on a local POSIX filesystem.

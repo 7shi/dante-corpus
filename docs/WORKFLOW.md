@@ -115,6 +115,7 @@ format corrections separate from linguistic decisions.
 | NP bounds or head | Span text, nesting, coverage and argument references |
 | Predicate or argument override | Agreement with the supporting syntax and any protected reading |
 | Entity bounds or identity | Surface, external head, scope and catalog consistency |
+| Which words are pronouns or leave out a subject, and links between them | [Coreference](COREFERENCE.md) rows of the clause, and those that point to them |
 
 Follow the [update policy](EDITING.md#update-policy) for derived
 predicate groups and clitics. Review ordinary NPs and entities explicitly.
@@ -149,11 +150,23 @@ The [generation runner](../experiments/generate.py) shares the original
 Inferno pilot request loop to preserve checkpoint behavior. Use the
 [harness](HARNESS.md) for new model tasks.
 
+A draft is made in three stages. The first gives the grammar and the entities, one parse unit per call. Once every
+unit is valid the second asks [who or what each word stands for](#coreference), one judgement per call, and adds the rows to the same file.
+The third does so for the [subjects of infinitives and gerunds](#subjects-of-infinitives-and-gerunds).
+
 ```bash
 uv run python -m experiments.generate plan paradiso 20 --out tmp/drafts
 uv run python -m experiments.generate run paradiso 20 --out tmp/drafts --model "$MODEL" --max-calls 3
 uv run python -m experiments.generate replay paradiso 20 --out tmp/drafts
 uv run dante-corpus --annotation-root tmp/drafts/annotations check paradiso -c 20
+```
+
+The same without the long command line, with calls enough for a whole canto:
+
+```bash
+make -C experiments draft CANTICLE=paradiso CANTO=20 STAGE=grammar
+make -C experiments draft CANTICLE=paradiso CANTO=20 STAGE=coref
+make -C experiments replay CANTICLE=paradiso CANTO=20
 ```
 
 Repeat `run` with the same model to continue. The default lifetime limit
@@ -176,6 +189,48 @@ Repeated identical output is safe. Different output cannot overwrite an
 existing draft. Open the [draft for editing](EDITING.md#editing-a-jsonl-copy)
 with `annotation_root=Path("tmp/drafts/annotations")`. Skip the copy step
 when the draft already exists. Review its readings before acceptance.
+
+### Coreference
+
+`--stage all`, the default, goes on to coreference as soon as the grammar is complete. It is better to stop after
+`--stage grammar`, to correct the draft with an [editing session](EDITING.md#editing-a-jsonl-copy), and to continue with
+`--stage coref`. The questions are built from the draft as it is then, and a misread subject leads to a wrong figure.
+
+- **Answers** are in `checkpoints/<canticle>/NN/coref.jsonl`, each with its model and a digest of the question. After a change
+  of the grammar only the questions that read differently are asked again. `coref.run.jsonl` and `coref.requests.jsonl` beside it
+  are logs that nothing reads back. Never run the same canto twice at once. Different cantos can run at the same time.
+- **`--max-calls`** counts all stages. A question that was begun may still be sent back and go over it by a call or two.
+- **`plan`** writes the questions open as things stand to `coref.prompts.txt`. Later ones depend on the answers.
+- **The canto before**: a speaker may be named only there. Its persons are offered if the same working folder has its draft when
+  the first question is asked. Whether it had is recorded with the answers and stays so, which makes a replay repeatable.
+  Draft the cantos in order, at least their grammar, or accept that these speakers are corrected by hand.
+- **Rows are written once every question is answered.** Coreference in the draft that differs is never overwritten, since it may
+  hold corrections. After a replay stops for that reason, edit the draft itself.
+
+#### Subjects of infinitives and gerunds
+
+`--stage subjects` asks who does what an infinitive or a gerund says, where the grammar leaves it open: 1,588 places in the
+poem. These questions are built from the coreference in the draft, so it is best corrected first. The choices are the figures it
+tells apart, and none depends on another answer. Answers are in `subjects.jsonl`. `dante-corpus check` accepts a draft
+without any of these rows (`117.2:subj`), but not with some of them missing. The accepted annotations must have them all.
+
+To try it on the accepted annotations, copy them to a working folder. The rows there hold corrections and are not overwritten, so a run
+ends by saying that they differ. The answers are stored all the same:
+
+```bash
+mkdir -p tmp/subjects && cp -r annotations tmp/subjects/annotations
+make -C experiments draft CANTICLE=inferno CANTO=5 STAGE=subjects OUT=tmp/subjects
+```
+
+**What is not from the source alone**: the questions use hand-made tables. [`resources/coref/nouns.tsv`](../resources/coref/nouns.tsv)
+says which nouns are persons, and the [glossary](../resources/glossary/) gives the names of places and peoples and the foreign
+words that are a speaker's own. The glossary was made for the accepted corpus, so a draft of another text needs its own.
+
+A draft is raw material. Of the positions generated for this corpus 85% were right in *Inferno*, 80% in *Purgatorio* and 78% in
+*Paradiso*, and of the subjects of infinitives and gerunds 90%. All were then read against the verse and the commentaries.
+
+[Stage](../experiments/coref/stage.py) · [Questions](../experiments/coref/questions.py) · [Subjects](../experiments/coref/subjects.py) · [Prompts](../experiments/coref/QUESTIONS.md) ·
+[Tests](../tests/test_coref_generation.py)
 
 See the [Inferno experiments](../experiments/BOOTSTRAP.md) and [refinement results](../experiments/REFINE.md)
 for evidence on dictionary hints and model review.

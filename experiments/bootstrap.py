@@ -317,7 +317,8 @@ def generate(source, folder, mode, model, limit, attempts, budget, send, plan,
             save(folder / "candidate.jsonl", data.decode())
         else:
             path = store.path(*identity)
-            if not path.exists() or store.read(*identity).data != data:
+            # Coreference is added to the draft afterwards. It is no change of what was made here.
+            if not path.exists() or token_storage.encode(store.read(*identity).model.without_coref()) != data:
                 store.write(candidate, expected=None)
             status["draft"] = str(path)
     return status

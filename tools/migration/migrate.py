@@ -12,7 +12,7 @@ from dante_corpus.annotations import AnnotationStore, relative_path
 
 from .tsv import load_tsv
 
-LAYERS = ("morph", "case", "dep", "np", "skel", "entity")
+LAYERS = ("morph", "case", "dep", "np", "skel", "entity", "coref")
 
 
 def addresses():
@@ -70,7 +70,10 @@ def verify(folder, baseline, *, record=False, export=None):
                 write_new(target, data)
                 data = target.read_bytes()
             digest = sha256(data).hexdigest()
-            if data != tsv_path(name, number, baseline / layer).read_bytes():
+            before = tsv_path(name, number, baseline / layer)
+            if layer == "coref" and not before.exists() and not model.has_coref:
+                continue                    # a tree from before the layer
+            if data != before.read_bytes():
                 raise ValueError(f"TSV or hash mismatch: {path} {layer}")
             entry[layer] = digest
             counts.update(tsvs=1, tsv_bytes=len(data))
