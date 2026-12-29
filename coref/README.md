@@ -5,8 +5,8 @@ speaker and addressee of every quote. It is built here, apart from `annotations/
 were ([entity](../docs/history/entity/README.md), [skel](../docs/history/skel/README.md)). Nothing reads it
 until it is generated and checked for all 100 cantos. How it fits with the other layers is settled after that.
 
-**Status (2026-12-28)**: the generator, the format and the checks work. All of *Inferno* and
-*Purgatorio* and *Paradiso* 11 and 17 are filled, read in full and corrected. What comes
+**Status (2026-12-29)**: the generator, the format and the checks work. All 100 cantos are filled,
+read in full and corrected. What comes
 next, and how to start, is in [`PLAN.md`](PLAN.md).
 
 ```bash

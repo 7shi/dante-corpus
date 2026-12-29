@@ -1,0 +1,103 @@
+coord	word	target	name
+3.4:subj	percosso	2.3	
+5.1	questo	(clause)	
+5.3	io	narrator	
+8.6	quel	8.3	
+9.6	lui	6.5	
+speaker:14:10	A	8.8	
+addressee:14:10	A	32.3	
+10.2	costui	narrator	
+10.6:0	nol	(clause)	
+10.7	vi	addressee:14:10	
+13.1:0	Diteli	narrator	
+13.1:subj	Diteli	addressee:14:10	
+14.5	voi	addressee:14:10	
+15.4	ell'	13.4	
+16.3:subj	rimane	13.4	
+16.4:subj	dite	addressee:14:10	
+17.2:subj	sarete	addressee:14:10	
+18.7	vi	addressee:14:10	
+18.8:subj	nòi	(clause)	
+20.4	quei	(self)	
+25.1	Qual	(anyone)	
+25.5	qui	(self)	mondo dei vivi
+25.7:subj	moia	25.1	
+26.3	colà	(self)	Paradiso
+26.7	quive	38.2	
+30.4	tutto	(self)	
+31.6	ciascuno	32.3	
+33.5:subj	saria	32.6	
+34.2	io	narrator	
+34.6	luce	(self)	Salomone
+35.5	voce	34.6	
+36.2	qual	35.5	
+36.6	angelo	(self)	Arcangelo Gabriele
+speaker:14:37	Quanto	35.5	
+addressee:14:37	Quanto	8.8	
+41.6	quella	41.4	
+42.2:subj	ha	41.6	
+46.7	ne	speaker:14:37 (others)	
+48.4	lui	47.6	
+48.6	ne	speaker:14:37 (others)	
+50.6	quella	49.3	
+51.6	esso	50.3	
+53.5	quella	52.6	
+55.6	ne	speaker:14:37 (others)	
+58.5:0	affaticarne	speaker:14:37 (others)	
+60.6:0	dilettarne	speaker:14:37 (others)	
+61.2	mi	narrator	
+speaker:14:62	Amme	62.7	
+addressee:14:62	Amme	(anyone)	
+63.3:subj	mostrar	62.7	
+64.5	lor	62.7	
+66.3:subj	fosser	65.7	
+68.5	quel	(self)	
+73.1:0	parvemi	narrator	
+73.2	lì	(self)	
+77.3:subj	fece	76.3	
+78.7:0	nol	76.3	
+80.1	mi	narrator	
+83.4:subj	vidimi	narrator	
+84.4	donna	(self)	Beatrice
+85.4	io	narrator	
+85.6	io	narrator	
+87.2	mi	narrator	
+89.8:subj	feci	narrator	
+90.1	qual	89.9	
+92.6	io	narrator	
+95.1	m'	narrator	
+96.2	io	narrator	
+speaker:14:96	O	96.2	
+addressee:14:96	O	96.5	
+96.8	li	95.7	
+103.1	Qui	(clause)	
+105.3	io	narrator	
+106.2	chi	(self)	
+107.2	mi	narrator	
+107.7	io	narrator	
+112.4	qui	(self)	mondo dei vivi
+120.2	tal	(self)	
+121.5	lì	101.1	
+121.6	m'	narrator	
+123.2	mi	narrator	
+124.4	io	narrator	
+124.6	elli	123.7	
+125.4	me	narrator	
+speaker:14:125A	Resurgi	121.3	
+addressee:14:125A	Resurgi	108.6	
+speaker:14:125B	Vinci	speaker:14:125A	
+addressee:14:125B	Vinci	addressee:14:125A	
+126.3	colui	(self)	
+127.1	Ïo	narrator	
+128.4	lì	(clause)	
+129.2	mi	narrator	
+133.2	chi	(self)	
+133.4:subj	avvede	133.2	
+135.3	io	narrator	
+135.7	lì	101.1	
+135.10	quelli	133.8	
+136.4	quel	(self)	
+136.6	io	narrator	
+136.7	m'	narrator	
+138.7	qui	(clause)	
+139.3:subj	fa	138.3	

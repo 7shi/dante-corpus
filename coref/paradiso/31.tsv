@@ -1,0 +1,117 @@
+coord	word	target	name
+2.1	mi	narrator	
+5.4	colui	(self)	
+5.6	la	4.3	
+6.5	la	4.3	
+9.1	là	(self)	
+12.1	là	(self)	
+16.2:subj	scendean	4.3	
+17.1:subj	porgevan	4.3	
+18.2	elli	4.3	
+24.4	le	22.3	
+29.6	li	26.3	
+30.1:subj	guarda	28.3	
+30.2	qua	(self)	mondo dei vivi
+33.4	figlio	(self)	Orsa Minore
+33.6	ella	32.5	
+37.1	ïo	narrator	
+41.3	esso	40.3	
+41.7	mi	narrator	
+41.8:subj	facea	(clause)	
+42.5:0	starmi	narrator	
+45.6	ello	44.2	
+47.2	ïo	narrator	
+49.1:subj	Vedëa	narrator	
+50.2	altrui	(self)	Dio
+55.2:subj	volgeami	narrator	
+56.5	donna	(self)	Beatrice
+58.1	Uno	(self)	
+58.4	altro	(self)	
+58.5	mi	narrator	
+59.1:subj	credea	narrator	
+59.5:subj	vidi	narrator	
+59.7	sene	(self)	San Bernardo
+61.1:subj	Diffuso	59.7	
+63.1	quale	62.5	
+speaker:31:64	Ov'	64.7	
+addressee:31:64	Ov'	59.7	
+64.4	ella	59.3	
+64.7	io	narrator	
+65.2	elli	59.7	
+speaker:31:65	A	65.2	
+addressee:31:65	A	narrator	
+66.3	me	speaker:31:65	
+68.4	tu	addressee:31:65	
+68.5	la	66.2	
+69.6	le	66.2	
+70.6:subj	levai	narrator	
+71.2:subj	vidi	narrator	
+71.3	lei	66.2	
+71.5	si	71.3	
+72.3	sé	66.2	
+74.3	alcun	(self)	
+75.1	qualunque	(anyone)	
+76.2	lì	73.3	
+77.3	mi	narrator	
+78.4	me	narrator	
+speaker:31:79	O	narrator	
+addressee:31:79	O	79.2	
+79.2	donna	(self)	Beatrice
+82.5	i'	speaker:31:79	
+84.1:subj	riconosco	speaker:31:79	
+85.1	Tu	addressee:31:79	
+85.2	m'	speaker:31:79	
+87.5:subj	avei	addressee:31:79	
+88.5	me	speaker:31:79	
+88.6:subj	custodi	addressee:31:79	
+89.7:subj	fatt'	addressee:31:79	
+90.3	te	addressee:31:79	
+91.4	quella	79.2	
+92.5:0	riguardommi	narrator	
+speaker:31:94	Acciò	94.4	
+addressee:31:94	Acciò	narrator	
+94.7	tu	addressee:31:94	
+speaker:31:95	il	94.4	
+addressee:31:95	il	narrator	
+96.7:0	mandommi	speaker:31:95	
+97.1:subj	vola	addressee:31:95	
+98.3	lui	97.7	
+98.4	t'	addressee:31:95	
+100.7	ïo	speaker:31:95	
+101.4	ne	speaker:31:95 addressee:31:95	
+102.3	i'	speaker:31:95	
+103.1	Qual	narrator	
+103.3	colui	(self)	
+106.8:subj	mostra	104.5	
+speaker:31:107	Segnor	103.3	
+addressee:31:107	Segnor	107.1	
+109.3	io	narrator	
+110.3	colui	(self)	San Bernardo
+speaker:31:112	Figliuol	59.7	
+addressee:31:112	Figliuol	speaker:31:64	
+112.1	Figliuol	addressee:31:112	
+113.2	elli	59.7	
+speaker:31:113	non	59.7	
+addressee:31:113	non	narrator	
+113.4	ti	addressee:31:113	
+114.5	qua	10.3	
+115.2:subj	guarda	addressee:31:113	
+116.3:subj	veggi	addressee:31:113	
+116.6	regina	(self)	Maria Vergine
+118.1	Io	narrator	
+120.2	quella	119.2	
+124.3	quivi	(self)	
+124.6:subj	aspetta	124.8	
+125.7:subj	infiamma	124.3	
+131.2	io	narrator	
+132.1	ciascun	131.3	
+133.1:subj	Vidi	narrator	
+133.3	lor	131.3	
+133.5	quivi	130.4	
+133.8	lor	131.3	
+134.3	bellezza	(self)	Maria Vergine
+136.3	io	narrator	
+137.5:subj	ardirei	narrator	
+139.3:subj	vide	139.1	
+141.8	lei	134.3	
+142.5:subj	fé	139.1	

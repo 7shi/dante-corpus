@@ -1,0 +1,108 @@
+coord	word	target	name
+1.2	colui	(self)	
+4.6	lui	1.2	
+6.6	una	1.2	
+7.6	mi	narrator	
+13.7	t'	13.3	
+14.2:subj	parevi	13.3	
+17.2	io	narrator	
+19.2	mi	narrator	
+26.5	aguglia	(self)	Aquila
+26.6:subj	salissi	26.2	
+27.6:subj	fosse	27.4	
+28.1:subj	Fecesi	26.2	
+28.3	quivi	27.4	
+28.6:subj	uscissi	28.1:subj	
+30.1	quali	29.8	
+30.6	io	narrator	
+30.7	le	29.8	
+speaker:20:31	La	26.5	
+addressee:20:31	La	narrator	
+31.4	me	speaker:20:31	
+32.5:0	incominciommi	addressee:20:33	
+32.5:subj	incominciommi	speaker:20:33	
+speaker:20:33	or	speaker:20:31	
+addressee:20:33	or	addressee:20:31	
+34.6	io	speaker:20:33	
+35.1	quelli	34.4	
+35.7	mi	speaker:20:33	
+36.1	e'	35.1	
+37.1	Colui	(self)	Davide
+41.4:subj	fu	40.7	
+43.2	cinque	(self)	Traiano; Ezechia; Costantino; Guglielmo II di Sicilia; Rifeo
+43.4	mi	speaker:20:33	
+44.1	colui	(self)	
+44.6	mi	speaker:20:33	
+49.2	quel	(self)	
+50.3:subj	ragiono	speaker:20:33	
+54.3	là	(self)	mondo dei vivi
+55.2	altro	(self)	Costantino
+55.9:0	meco	speaker:20:33	
+57.4	pastor	(self)	Papa
+59.6	li	55.2	
+60.1:subj	avvegna	(clause)	
+61.2	quel	(self)	Guglielmo II di Sicilia
+61.4:subj	vedi	addressee:20:33	
+66.4	il	(clause)	
+67.1	Chi	(self)	
+70.2:subj	conosce	68.2	
+70.5	quel	(self)	
+75.6	la	73.2	
+76.2	mi	narrator	
+78.3	qual	78.2	
+78.4	ell'	78.2	
+79.2:subj	avvegna	(clause)	
+79.4	io	narrator	
+80.1	lì	(self)	
+80.8	el	80.3	
+speaker:20:82	Che	narrator	
+addressee:20:82	Che	(self)	Aquila
+82.8	queste	69.6	
+83.1	mi	narrator	
+83.2:subj	pinse	79.7	
+84.3	io	narrator	
+86.4	mi	narrator	
+speaker:20:88	Io	86.3	
+addressee:20:88	Io	86.4	
+88.1	Io	speaker:20:88	
+88.4	tu	addressee:20:88	
+89.2	io	speaker:20:88	
+89.3	le	88.7	
+90.5:subj	credute	88.7	
+90.6:subj	sono	90.5:subj	
+91.1:subj	Fai	addressee:20:88	
+91.3	quei	(self)	
+93.5	altri	(anyone)	
+93.7	la	92.6	
+98.3	lei	96.5	
+98.7:subj	vinta	96.5	
+101.1	ti	addressee:20:88	
+101.6:subj	vedi	addressee:20:88	
+103.8:subj	credi	addressee:20:88	
+105.1	quel	one:104.3	Rifeo
+105.6	quel	one:104.3	Traiano
+106.3	una	100.3	
+109.3	spene	108.5	
+110.7:0	suscitarla	100.3	
+112.2	anima	(self)	Traiano
+113.7:subj	fu	112.2	
+114.3	lui	110.5	
+114.6:0	aiutarla	112.2	
+118.2	altra	(self)	Rifeo
+121.4	là	(self)	mondo dei vivi
+122.8	li	118.2	
+124.2	ei	118.2	
+124.5	quella	123.6	
+127.4	li	124.2	
+128.2	tu	addressee:20:88	
+133.2	voi	133.3	
+134.4	noi	69.6	
+136.2:0	ènne	134.4	
+138.2	quel	(self)	
+138.7	noi	69.6	
+140.2:0	farmi	narrator	
+141.2	mi	narrator	
+145.4	e'	139.4	
+145.7	mi	narrator	
+145.8:subj	ricorda	(clause)	
+146.2	io	narrator	

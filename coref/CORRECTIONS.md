@@ -167,3 +167,44 @@ Read as Oelsner has it, though Serravalle reads differently:
 From 21:10 to 29 `travellers` takes in Stazio; after 30:49 it is Dante and Stazio.
 
 Mistakes of the grammar found on the way: [pattern 64](../docs/history/morph/CORRECTIONS.md).
+
+## *Paradiso* 1–33
+
+The 31 cantos drafted together (all but 11 and 17): 906 of 4,027 positions were wrong. Each canto was read in full beside the
+translation of Wicksteed, the notes of Oelsner and Serravalle. Unless something else is given, the basis is Wicksteed's
+translation of the lines named.
+
+| Pattern | Places | Basis |
+|---|---|---|
+| **A soul taken for another**, and all it says | 8:31–138 Carlo Martello, not Giustiniano, whose light goes out at the end of 7; from 8:85 on he and Dante were also exchanged; 15:28–91 Cacciaguida, not Anchise, who is in the simile (25); 26:3–46 Giovanni Evangelista, not Adamo; 22:31–97 San Benedetto; 27:19 San Pietro; 31:112 San Bernardo; 33:1–41 San Bernardo, not Beatrice; 9:73–81 Folco, not Cunizza; 6:52–80 Augusto and the eagle, not Pompeo and Cesare | Oelsner, notes to 6:31–96, 8, 9; the verse |
+| **A light without its name** | 5:115 Giustiniano; 13:32 Tommaso d'Aquino; 14:34–36 Salomone; 9:37, 67 Folco; 10:109 Salomone, 10:125 Boezio (not a woman, though *anima* is feminine); 12:2 Tommaso d'Aquino; 15:20 Cacciaguida; 23:94 the angel Gabriel | Oelsner 10:109, 124 notes; Serravalle |
+| **The speaker or listener of a quote** | 5:122 Beatrice; 12:31 to Dante; 13:93 Dio, not Salomone; 14:10 to the spirits, not Beatrice; 21:51 and 23:46 Beatrice; 24:28 to Beatrice; 25:52 to San Giacomo; 25:73 to Dio; 5:19 to Dante, not to the *Cristiani* of a later line | the verse |
+| **The eagle of the Empire and of Jupiter** | 6:55–111 the sign is what acts, also under Cesare; 19:40, 19:103 and 20:31 it speaks, not one of the blessed or the Holy Spirit | Oelsner 6:31–96 note |
+| **A figure described, not named** | 4:13 Daniele; 6:136 Raimondo Berengario IV; 8:76 Roberto d'Angiò, 8:120 Aristotele; 9:29 Ezzelino III, 9:50 Rizzardo da Camino, 9:53 Alessandro Novello; 12:126 Matteo d'Acquasparta and Ubertino da Casale; 15:27 Enea; 16:14 the Dama di Malehaut, 16:56, 109, 132, 136 families and men of Florence; 19:125–140 the kings; 20:43, 55 Costantino; 26:38 Aristotele; 27:22 Bonifacio VIII; 28:138 San Paolo; 30:143 Clemente V, 30:144 Enrico VII; 31:106 Veronica | Oelsner, notes to these lines, or Serravalle |
+| **One of two** taken for the other | 20:105 Rifeo and Traiano; 12:34 *un*, *altro* San Domenico and San Francesco | Oelsner 20:103–105 note |
+| **A planet for another** | 2:76–77 Luna, not Saturno; 2:115–117 the fixed stars, not the Primo Mobile; 21:62, 72 Saturno; 22:143 Gemelli; 22:142–146 Sole and Saturno; 1:55 the earthly paradise | the verse |
+| **A name for what has none** | light, fountain, voice, seal and other things that stood for a person: about 120 rows taken away, as 1:137 *rivo*, 10:83 *raggio*, 24:91 *ploia*, 26:40 *voce*, 30:49 *luce*, 33:62 *visïone* | the verse |
+| **Someone in a simile** | 19:93 the young stork, 22:5 *figlio*, 25:19 *colombo*, 25:64 *discente*, 28:4 *doppiero*: not Dante, San Giacomo or Beatrice | the verse |
+| ***Noi* and *voi* of mankind**, and anyone | 2:37–43, 2:64, 8:120, 10:139, 13:72, 16:80, 19:83, 22:42, 23:3, 24:62, 29:37, 29:85, 30:2–20, 30:139 | the verse |
+| **We** of the blessed | 3:56–84, 9:62, 14:46–60, 21:70, 24:28, 33:10 the one who speaks and the others | the verse |
+| **Nothing, or a clause** | 3:9, 5:113, 8:93, 8:137, 12:43, 14:138, 18:9, 18:38, 20:66, 24:54, 25:108, 29:4, 33:80 | the verse |
+| **Nearest noun**, or God, for a thing | 3:86–87 *ella* the *volontade*, 7:71–73 what God makes, 13:76 *la* the light of the seal, 21:102 the *mente*, 22:57 the rose, 23:66 the shoulder, 27:75 *li* the *viso*, 33:104–105 the *luce* | the verse |
+
+`(unknown)` stands in 25:98, who sang *Sperent in te* above the travellers, and the pope of 18:130 *tu che sol per cancellare
+scrivi* has no name in the table.
+
+Read as Wicksteed and Oelsner have it, though Serravalle reads differently:
+
+| Place | Read as | Serravalle |
+|---|---|---|
+| 6:58, 6:61 *fé* | the eagle | Caesar, with the eagle |
+| 9:75 *di sé* | the wish itself | the will of God |
+| 13:76 *la* | the light of the seal | the matter |
+| 14:125 *Resurgi*, *Vinci* | said to Christ | said to Dante |
+| 14:135 *quelli* | the *suggelli*, the heavens | the eyes of Beatrice |
+| 23:108 *entre* | Mary | Christ |
+| 27:74 *'l mezzo* | the distance takes the power from the sight | the sight follows as far as the middle |
+
+16:56 *quel da Signa* is Fazio da Signa, whom Serravalle says the verse does not name.
+
+Mistakes of the grammar found on the way: [pattern 65](../docs/history/morph/CORRECTIONS.md).

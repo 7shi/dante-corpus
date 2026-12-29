@@ -1,0 +1,114 @@
+coord	word	target	name
+6.4	lui	3.5	
+6.5	chi	(self)	
+7.1:subj	Leva	7.3	
+8.1:0	meco	narrator	
+9.8	si	9.4	
+10.2	lì	8.7	
+10.3:subj	comincia	7.1:subj	
+11.3	maestro	(self)	Dio
+11.7	sé	11.3	
+11.8	l'	10.8	
+12.5	lei	10.8	
+13.1:subj	Vedi	7.3	
+15.6	li	14.6	
+16.5	lor	14.6	
+18.5	qua	15.4	
+22.2	ti	22.4	
+22.3:subj	riman	22.4	
+24.2:subj	esser	22.3:subj	
+25.1:subj	Messo	narrator	
+25.2	t'	22.4	
+25.7	te	22.4	
+25.8	ti	22.4	
+25.9:subj	ciba	22.4	
+26.3	sé	27.2	
+27.4	io	narrator	
+30.7	ne	(anyone)	
+33.7:subj	appresenta	28.2	
+34.2	io	narrator	
+34.5	lui	28.2	
+35.4	io	narrator	
+37.3	quella	37.2	
+40.5	sé	41.1	
+41.1	quel	(self)	
+41.8	io	narrator	
+43.2	io	narrator	
+44.2:0	nol	(clause)	
+44.3:subj	direi	narrator	
+44.7:subj	imaginasse	41.1	
+45.2:subj	creder	(anyone)	
+49.3	quivi	(self)	Sole
+50.7	la	49.6	
+51.3:subj	spira	50.4	
+51.6:subj	figlia	50.4	
+speaker:10:52	Ringrazia	52.2	
+addressee:10:52	Ringrazia	narrator	
+52.4:subj	Ringrazia	addressee:10:52	
+53.1:subj	ringrazia	addressee:10:52	
+54.2	t'	addressee:10:52	
+58.7	io	narrator	
+59.8	lui	56.7	
+60.3:subj	eclissò	59.6	
+61.2	le	60.2	
+61.3:subj	dispiacque	(clause)	
+61.8:subj	rise	60.2	
+64.1	Io	narrator	
+65.3	noi	travellers	
+65.7	sé	64.4	
+69.3:subj	ritenga	68.5	
+70.7	io	narrator	
+72.6:subj	trar	71.4	
+74.1	chi	(self)	
+74.7	là	72.8	
+77.3:subj	girati	76.6	
+77.6	noi	travellers	
+79.2	mi	narrator	
+81.7:subj	ricolte	79.1	
+82.5	un	one:76.6	Tommaso d'Aquino
+82.6:subj	senti'	narrator	
+speaker:10:82	Quando	82.5	
+addressee:10:82	Quando	narrator	
+85.3	te	addressee:10:82	
+86.2	ti	addressee:10:82	
+88.1	qual	(self)	
+88.2	ti	addressee:10:82	
+89.8:subj	fora	88.1	
+91.1	Tu	addressee:10:82	
+93.3	donna	(self)	Beatrice
+93.7	t'	addressee:10:82	
+94.1	Io	speaker:10:82	
+96.4:subj	impingua	(anyone)	
+97.1	Questi	98.7	
+97.3	m'	speaker:10:82	
+98.4:0	fummi	speaker:10:82	
+98.6	esso	98.7	
+99.5	io	speaker:10:82	
+100.7:subj	esser	addressee:10:82	
+101.7:subj	vien	addressee:10:82	
+105.4:subj	piace	(clause)	
+106.2	altro	107.2	
+109.3	luce	(self)	Salomone
+109.7	noi	76.6	
+111.1	là	110.8	
+115.2:subj	vedi	addressee:10:82	
+121.3	tu	addressee:10:82	
+123.7:subj	rimani	addressee:10:82	
+125.2	anima	(self)	Boezio
+126.4	chi	(self)	
+126.6	lei	125.2	
+126.8:subj	ode	126.4	
+127.4	ella	125.2	
+128.5	essa	125.2	
+130.1:subj	Vedi	addressee:10:82	
+133.1	Questi	(self)	Sigieri
+133.4	me	speaker:10:82	
+134.6	spirto	(self)	Sigieri
+135.4	li	134.6	
+136.1	essa	134.6	
+139.5	ne	(anyone)	
+141.4	sposo	(self)	Dio
+141.6	l'	140.6	
+141.7:subj	ami	141.4	
+145.3	ïo	narrator	
+148.3	colà	(self)	

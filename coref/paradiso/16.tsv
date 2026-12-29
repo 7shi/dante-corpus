@@ -1,0 +1,106 @@
+coord	word	target	name
+2.4	te	1.4	
+2.7:subj	fai	1.4	
+3.1	qua	(self)	mondo dei vivi
+4.4	mi	narrator	
+4.5:subj	sarà	(clause)	
+5.2	là	6.3	
+6.4	io	narrator	
+7.3	tu	1.4	
+8.6:subj	appon	(clause)	
+speaker:16:10	voi	narrator	
+addressee:16:10	voi	addressee:16:16	
+10.2	voi	addressee:16:10	
+14.3	quella	(self)	Dama di Malehaut
+16.1	Io	narrator	
+speaker:16:16	Voi	16.1	
+addressee:16:16	Voi	22.5	
+16.3	Voi	addressee:16:16	
+17.1	voi	addressee:16:16	
+17.2	mi	speaker:16:16	
+18.1	voi	addressee:16:16	
+18.2	mi	speaker:16:16	
+18.6	i'	speaker:16:16	
+18.10	io	speaker:16:16	
+20.6	sé	20.2	
+21.3:subj	sostener	20.2	
+21.7:subj	spezza	20.2	
+22.1:0	Ditemi	speaker:16:16	
+22.1:subj	Ditemi	addressee:16:16	
+22.5	primizia	(self)	Cacciaguida
+23.1	quai	23.5	
+23.7	quai	23.10	
+25.1:0	ditemi	speaker:16:16	
+25.1:subj	ditemi	22.1:subj	
+26.2:subj	era	25.4	
+26.5	chi	(self)	
+27.2	esso	25.4	
+29.6	io	narrator	
+30.1	luce	(self)	Cacciaguida
+31.8:subj	fé	30.1	
+34.1:0	dissemi	narrator	
+34.1:subj	dissemi	31.8:subj	
+speaker:16:34A	Da	34.1:subj	
+addressee:16:34A	Da	34.1:0	
+speaker:16:34B	Ave	(self)	Gabriele
+addressee:16:34B	Ave	(self)	Maria Vergine
+36.4	me	speaker:16:34A	
+36.6:subj	era	35.6	
+40.5	io	speaker:16:34A	
+42.2	quei	(self)	
+43.7	questo	(clause)	
+44.1	chi	43.5	
+44.2	ei	43.5	
+44.8	quivi	40.8	
+46.2	color	(self)	
+46.8	ivi	40.8	
+48.5	quei	(self)	
+53.4	io	speaker:16:34A	
+55.2:0	averle	53.2	
+56.2	villan	(self)	Baldo d'Aguglione
+56.6	quel	(self)	Fazio da Signa
+62.4:subj	vòlto	61.2	
+63.1	là	(self)	
+73.2	tu	addressee:16:34A	
+74.3:subj	ite	73.4 73.6	
+75.4	esse	73.4 73.6	
+77.2	ti	addressee:16:34A	
+80.3	voi	(anyone)	
+80.5:subj	celasi	79.7	
+86.3	io	speaker:16:34A	
+88.1	Io	speaker:16:34A	
+92.2	quel	(self)	
+92.6	quel	(self)	
+96.3:subj	fia	95.3	
+98.2	conte	(self)	Guido Guerra il Vecchio
+100.1	Quel	(self)	
+101.1:subj	regger	(anyone)	
+105.4	quei	(self)	
+109.2	quali	109.5	
+109.3	io	speaker:16:34A	
+109.5	quei	(self)	Uberti
+112.6	coloro	(self)	
+116.3	chi	(self)	
+116.7	chi	(self)	
+120.5	il	119.6	
+120.7	lor	115.3	
+124.1	Io	speaker:16:34A	
+125.5:subj	entrava	(anyone)	
+126.5	quei	(self)	
+127.1	Ciascun	(self)	
+130.2	esso	128.3	
+132.2	colui	(self)	Giano della Bella
+132.4	la	127.6	
+135.5:subj	fosser	133.3 133.5	
+136.2	casa	(self)	Amidei
+137.6	v'	86.8	
+139.3	essa	136.2	
+140.5:subj	fuggisti	140.2	
+143.3	t'	140.2	
+144.7:subj	venisti	140.2	
+145.2:subj	conveniesi	(clause)	
+148.8	esse	148.3	
+149.2	io	speaker:16:34A	
+150.3:subj	avea	149.3	
+150.6:subj	piangesse	149.3	
+151.5	io	speaker:16:34A	

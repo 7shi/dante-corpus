@@ -1,0 +1,111 @@
+coord	word	target	name
+3.1	quella	(self)	Beatrice
+5.2	colui	(self)	
+6.3	l'	4.5	
+6.4:subj	abbia	5.2	
+7.2	sé	5.2	
+8.1	li	5.2	
+8.8	el	7.8	
+9.2	esso	8.4	
+11.2	io	narrator	
+12.3:0	pigliarmi	narrator	
+13.3	io	narrator	
+15.7:subj	adocchi	(anyone)	
+16.2	punto	(self)	Dio
+16.3:subj	vidi	narrator	
+17.7	elli	16.6	
+20.5	esso	16.2	
+23.6	'l	23.1	
+24.5	'l	23.1	
+25.6	cerchio	(self)	Serafini
+26.7:subj	vinto	25.6	
+28.2	questo	25.6	
+29.2	quel	28.6	
+33.3:0	contenerlo	31.4	
+34.8	chiascheduno	34.6	
+35.7:subj	era	34.6	
+37.2	quello	(self)	
+39.1:subj	credo	narrator	
+39.6	lei	38.5	
+39.8:subj	invera	37.2	
+40.2	donna	(self)	Beatrice
+40.5	mi	narrator	
+speaker:28:41	Da	40.2	
+addressee:28:41	Da	narrator	
+41.6	punto	(self)	Dio
+43.1:subj	Mira	addressee:28:41	
+43.3	cerchio	(self)	Serafini
+43.6	li	41.6	
+44.2:subj	sappi	addressee:28:41	
+45.6	elli	43.3	
+46.2	io	narrator	
+46.4	lei	40.2	
+speaker:28:46	Se	46.2	
+addressee:28:46	Se	46.4	
+47.5	io	speaker:28:46	
+48.2	m'	speaker:28:46	
+48.6	m'	speaker:28:46	
+51.2	elle	50.3	
+55.2:0	convienmi	speaker:28:46	
+57.2	io	speaker:28:46	
+57.4	me	speaker:28:46	
+speaker:28:58	Se	40.2	
+addressee:28:58	Se	narrator	
+60.6:subj	fatto	58.9	
+61.3	donna	(self)	Beatrice
+speaker:28:61	Piglia	61.3	
+addressee:28:61	Piglia	narrator	
+61.7:subj	Piglia	addressee:28:61	
+62.3	io	speaker:28:61	
+62.4	ti	addressee:28:61	
+62.8:0	saziarti	addressee:28:61	
+62.8:subj	saziarti	addressee:28:61	
+63.4	esso	62.1	
+63.5	t'	addressee:28:61	
+63.6:subj	assottiglia	addressee:28:61	
+66.6	lor	64.2	
+69.2	elli	68.4	
+70.2	costui	(self)	
+71.4:0	seco	70.2	
+73.4	tu	addressee:28:61	
+75.5	t'	addressee:28:61	
+76.1	tu	addressee:28:61	
+81.6:subj	è	81.1	
+85.3	ïo	narrator	
+85.6	mi	narrator	
+86.2	donna	(self)	Beatrice
+90.2:subj	bolle	89.3	
+92.2:subj	eran	91.6	
+92.7	loro	91.6	
+94.1	Io	narrator	
+95.5	li	90.5	
+96.7:subj	fuoro	90.5	
+97.2	quella	(self)	Beatrice
+speaker:28:98	I	97.2	
+addressee:28:98	I	narrator	
+99.1	t'	addressee:28:98	
+103.3	amori	(self)	Troni
+103.6	li	98.7	
+105.6:subj	terminonno	103.3	
+106.3:subj	saper	addressee:28:98	
+106.5	tutti	(self)	
+109.4:subj	veder	(anyone)	
+115.3	ternaro	(self)	Dominazioni; Virtù; Potestà
+speaker:28:118	Osanna	115.3	
+addressee:28:118	Osanna	95.2	
+120.6:subj	interna	120.3	
+121.7	dee	(self)	Dominazioni; Virtù; Potestà
+132.2	li	131.4	
+132.7	io	speaker:28:98	
+133.4	lui	130.2	
+134.7:subj	aperse	135.7:subj	
+135.5	sé	135.7:subj	
+135.7:subj	rise	133.2	
+137.1	mortale	(self)	Dionigi l'Areopagita
+137.5:subj	voglio	speaker:28:98	
+137.7:subj	ammiri	addressee:28:98	
+138.2	chi	(self)	San Paolo
+138.3	'l	136.5	
+138.5	qua	135.3	
+138.7:0	gliel	137.1	
+138.7:1	gliel	136.5	

@@ -1,0 +1,148 @@
+coord	word	target	name
+1.2	sol	(self)	Beatrice
+1.7	mi	narrator	
+2.4	m'	narrator	
+4.2	io	narrator	
+5.1	me	narrator	
+8.2	sé	7.2	
+8.3	me	narrator	
+9.6	mi	narrator	
+9.7:subj	sovvenne	(clause)	
+16.3	io	narrator	
+17.3	io	narrator	
+18.8	omo	(self)	Narciso
+19.4	io	narrator	
+19.6	lor	16.5	
+20.1	quelle	16.5	
+21.4	cui	(self)	
+21.5:subj	fosser	20.4	
+21.8:subj	torsi	narrator	
+22.3:subj	vidi	narrator	
+22.5:0	ritorsili	21.7	
+22.5:subj	ritorsili	narrator	
+23.7	guida	(self)	Beatrice
+speaker:3:25	Non	26.2:subj	
+addressee:3:25	Non	26.1	
+25.5	io	speaker:3:25	
+26.1	mi	narrator	
+26.2:subj	disse	23.7	
+speaker:3:26	appresso	26.2:subj	
+addressee:3:26	appresso	26.1	
+28.2	te	addressee:3:26	
+29.6	tu	addressee:3:26	
+30.1	qui	(self)	Luna
+31.2:subj	parla	addressee:3:26	
+31.4	esse	29.2	
+31.6:subj	odi	addressee:3:26	
+31.8:subj	credi	addressee:3:26	
+32.6	le	29.2	
+33.2	sé	32.4	
+33.5	lor	29.2	
+34.2	io	narrator	
+speaker:3:37	O	34.2	
+addressee:3:37	O	37.4	
+40.2	mi	speaker:3:37	
+40.3:subj	fia	(clause)	
+40.5	mi	speaker:3:37	
+40.6:subj	contenti	addressee:3:37	
+42.2	ella	speaker:3:43	
+speaker:3:43	La	addressee:3:37	
+addressee:3:43	La	narrator	
+44.7	quella	(self)	
+45.5	sé	44.7	
+46.1	I'	speaker:3:43	
+47.7	sé	47.4	
+48.2	mi	speaker:3:43	
+48.3	ti	addressee:3:43	
+49.2:subj	riconoscerai	addressee:3:43	
+49.4	i'	speaker:3:43	
+50.3	qui	51.5	
+56.2	n'	speaker:3:43 (others)	
+58.2	io	narrator	
+58.4	lei	37.4	
+speaker:3:58	Ne'	58.2	
+addressee:3:58	Ne'	58.4	
+59.4:subj	so	speaker:3:58	
+60.2	vi	addressee:3:58 (others)	
+61.3:subj	fui	speaker:3:58	
+62.3	m'	speaker:3:58	
+62.7	tu	addressee:3:58	
+62.8	mi	speaker:3:58	
+63.4	m'	speaker:3:58	
+64.2:0	dimmi	speaker:3:58	
+64.2:subj	dimmi	addressee:3:58	
+64.3	voi	addressee:3:58 (others)	
+64.6	qui	50.3	
+65.2	voi	addressee:3:58 (others)	
+67.6:subj	sorrise	37.4	
+68.3	mi	narrator	
+68.4:subj	rispuose	67.6:subj	
+69.3:subj	parea	37.4	
+speaker:3:70	Frate	68.4:subj	
+addressee:3:70	Frate	68.3	
+70.1	Frate	addressee:3:70	
+72.2	quel	(self)	
+72.4:subj	avemo	65.2	
+72.7	altro	(self)	
+72.9	ci	65.2	
+73.2:subj	disïassimo	72.9	
+75.4	colui	(self)	
+75.6	qui	64.6	
+75.7	ne	72.9	
+76.2:subj	vedrai	addressee:3:70	
+77.6	qui	76.7	
+78.7:subj	rimiri	addressee:3:70	
+82.4	noi	(self)	
+84.4	re	(self)	Dio
+84.9	ne	82.4	
+86.1	ell'	85.5	
+86.7	tutto	87.1	
+87.3	ella	85.5	
+88.2	mi	narrator	
+91.4	elli	(clause)	
+93.2	quel	92.4	
+93.7	quel	91.8	
+94.3	io	narrator	
+95.4	lei	37.4	
+95.5	qual	95.8	
+96.3:subj	trasse	95.4	
+speaker:3:97	Perfetta	98.5:subj	
+addressee:3:97	Perfetta	98.4	
+98.4	mi	narrator	
+98.5:subj	disse	95.4	
+speaker:3:98	a	98.5:subj	
+addressee:3:98	a	98.4	
+99.6:subj	veste	(anyone)	
+99.8:subj	vela	99.6:subj	
+100.6:subj	vegghi	99.6:subj	
+100.8:subj	dorma	100.6:subj	
+101.3	sposo	(self)	Gesù Cristo
+103.4:0	seguirla	98.1	
+104.1:subj	fuggi'	speaker:3:98	
+104.7	mi	speaker:3:98	
+104.8:subj	chiusi	speaker:3:98	
+105.2:subj	promisi	speaker:3:98	
+105.8	setta	(self)	le Clarisse
+107.2	mi	speaker:3:98	
+108.4	qual	(self)	
+108.8:subj	fusi	108.7	
+109.4	splendor	(self)	Costanza d'Altavilla
+109.6	ti	addressee:3:98	
+112.3	io	speaker:3:98	
+112.6	me	speaker:3:98	
+112.8	sé	109.4	
+113.5	le	109.4	
+115.8:subj	rivolta	109.4	
+117.9:subj	disciolta	115.8:subj	
+118.1	Quest'	109.4	
+121.2:0	parlommi	narrator	
+121.2:subj	parlommi	37.4	
+121.5:subj	cominciò	121.2:subj	
+speaker:3:121	Ave	121.2:subj	
+addressee:3:121	Ave	(self)	Maria Vergine
+124.6	lei	121.2:subj	
+125.3:subj	fu	(clause)	
+125.6	la	121.2:subj	
+125.7:subj	perse	124.2	
+128.2	quella	127.3	
+130.3	mi	narrator	

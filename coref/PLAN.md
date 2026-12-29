@@ -3,16 +3,16 @@
 Read this first in a new session. [`README.md`](README.md) says what the layer is and how its files look; this file says
 how the work goes, what is still to be done, and when it is finished.
 
-**Now**: *Inferno* and *Purgatorio* are generated, read in full and corrected; with *Par.* 11 and 17, 69 tables are
-done. The samples are 98% ([*Inferno*](#inferno)) and 99% ([*Purgatorio*](#purgatorio)) right. The other 31 cantos of *Paradiso* are
-generated next.
+**Now**: all 100 tables are generated, read in full and corrected. The samples are 98% ([*Inferno*](#inferno)), 99%
+([*Purgatorio*](#purgatorio)) and 97% ([*Paradiso*](#paradiso)) right. Next is the check [across cantos](#3-check-and-correction),
+then the [integration](#4-integration).
 
 ## Starting
 
 ```bash
 git switch coref                 # never work on this layer in main
 uv sync
-make -C coref check              # 69 cantos, 0 errors, 394 rows to read, all looked at
+make -C coref check              # 100 cantos, 0 errors, 512 rows to read, all looked at
 uv run pytest -q tests/test_coref_*.py
 ls tmp/coref/answers/*/          # what the maintainer has run so far (not in Git)
 ```
@@ -63,15 +63,15 @@ b124e59  main, published
 - `../dante-analyze` (branch `rearchitecture`) imports `dante_corpus.coref`. Its assembly runs only while this
   repository is on `coref`. Its redesign waits for this layer.
 
-## State (2026-12-28)
+## State (2026-12-29)
 
 | Part | State |
 |---|---|
 | Rules, questions, format, checks | done |
 | *Inferno* | filled, read in full and corrected by hand; 98% right in the sample |
 | *Purgatorio* | filled, read in full and corrected by hand; 99% right in the sample |
-| *Par.* 11 and 17 | filled, read in full and corrected by hand |
-| The other 31 cantos of *Paradiso* | open |
+| *Paradiso* | filled, read in full and corrected by hand; 97% right in the sample |
+| Check across cantos | open |
 | Answers of *Inf.* 1, 5, 10, 13 | in `tmp/coref/answers/inferno/`; only needed for `ask.py --score`, which compares 1 and 5 with the key |
 
 Known so far:
@@ -254,7 +254,37 @@ drew and read it, first from the verse alone, which found the two below, then be
 | 7:123 *si chiami* | Dio, who gives it | the *probitate*, which is to be called his |
 | 20:136 *tutti* | anyone | the souls of the mountain |
 
-For *Paradiso*: 16:59 *noverca a Cesare* means the emperor, as in *Purg.* 6:92, and not Giulio Cesare as `entity` has it.
+### Paradiso
+
+The 31 cantos besides 11 and 17, read in full beside the translation of Wicksteed, the notes of Oelsner and Serravalle. Counted
+as for *Inferno*. Share right before correction:
+
+| Right | Cantos |
+|---|---|
+| 80 to 89% | 1, 3, 4, 7, 10, 18, 21, 24, 26, 27, 28, 31, 32 |
+| 75 to 79% | 2, 5, 19, 22, 25, 30 |
+| 70 to 74% | 9, 15, 16, 20, 23, 29, 33 |
+| under 70% | 6, 14 (67%), 13 (62%), 8 (60%), 12 (56%) |
+
+All together 77.5%, 906 of 4,027 positions wrong, by pattern in [`CORRECTIONS.md`](CORRECTIONS.md#paradiso-133). The souls are
+lights here, named late or only by the commentaries, so one wrong answer about a light reaches everything it says: Carlo Martello
+as Giustiniano in 8. In 12 and 13 much is only the form of the name or a light left without one. 38 places of the grammar and
+3 rows of `entity` were wrong, see [pattern 65](../docs/history/morph/CORRECTIONS.md) and the
+[entity corrections](../docs/history/entity/CORRECTIONS.md#3-post-adoption-review-december-2026).
+
+Sample of all 33 cantos after correction: 194 of 200 positions right, 97%; the true share is between about 94 and 99%. The same
+reader drew and read it from the verse, with the target in view, and opened the commentaries for the doubtful ones. The six, now corrected:
+
+| Place | Was | Is |
+|---|---|---|
+| 9:94 *mi*, 9:96 *io* | "his words", as speaker of 9:84 | Folco |
+| 14:10 *vi* | Tommaso d'Aquino | the spirits, to whom Beatrice speaks |
+| 19:40, the speaker | a soul in heaven | the eagle |
+| 20:35 *mi* | the murmur of the eagle | the eagle |
+| 27:75 *li* | the *sembianti* | Dante's sight; a dative in the grammar now |
+
+Four of them come from who speaks, so the speaker and listener of every quote of *Paradiso* were read once more. This found five
+more wrong: 8:44, 20:31 (the listener), 20:82, 21:113 (the listener) and 23:46.
 
 ## 3. Check and correction
 
@@ -290,8 +320,8 @@ Once all 100 tables are in, the layer becomes part of the corpus like the others
 ## Finished when
 
 - [x] pilot read, its numbers written down, decision taken
-- [ ] 100 tables, 0 errors, every canto read in full
-- [ ] sample of each canticle at about 95% (*Inferno* 98%, *Purgatorio* 99%)
+- [x] 100 tables, 0 errors, every canto read in full
+- [x] sample of each canticle at about 95% (*Inferno* 98%, *Purgatorio* 99%, *Paradiso* 97%)
 - [ ] integration done, `dante-corpus check` and all tests pass
 - [ ] tests here show that the figures, speakers and addressees of *Inf.* 1, 5 and 13 can be read through the API
 - [ ] branch pushed, pull request reviewed and merged
