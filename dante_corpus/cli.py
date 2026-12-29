@@ -1,6 +1,8 @@
 import argparse
 import json
+import os
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 from . import conjugation, declension, api
@@ -440,7 +442,7 @@ def build_parser() -> argparse.ArgumentParser:
                         help="Read glossary tables from a staged directory; check then accepts gaps")
     roots = parser.add_subparsers(dest="root", required=True)
 
-    check = roots.add_parser("check", help="Validate all six views of JSONL and any glossary tables")
+    check = roots.add_parser("check", help="Validate every view of the JSONL and any glossary tables")
     check.add_argument("canticle", nargs="?", choices=api.VALID_CANTICLES)
     check.add_argument("-c", "--cantos")
 
@@ -897,33 +899,53 @@ def _check_glossary(attested: _glossary.Attested, root: Path | None, complete: b
     return not errors
 
 
-def _handle_check(args: argparse.Namespace) -> int:
+_CHECK_PROCESSES = 6
+
+
+def _check_canto(root: Path | None, name: str, number: int) -> tuple[tuple[str, ...], _glossary.Attested, bool]:
+    """The problems of one canto, what the glossary owes it, and whether it has coreference."""
     from .annotations import AnnotationStore
     from .editing import validate
 
+    attested = _glossary.Attested()
+    try:
+        model = AnnotationStore(root).read(name, number).model
+        problems = validate(model)
+        attested.add(api.Canto(name, number, model.source.lines(), model))
+    except (OSError, ValueError, Conflict) as exc:
+        return (str(exc),), attested, True
+    if not model.has_coref and root is None:
+        problems += ("coref: no rows",)
+    return problems, attested, model.has_coref
+
+
+def _handle_check(args: argparse.Namespace) -> int:
     if args.cantos and not args.canticle:
         raise ValueError("-c requires a canticle")
-    store = AnnotationStore(args.annotation_root)
-    checked = failed = 0
+    targets = []
     attested = _glossary.Attested()
     for name in (args.canticle,) if args.canticle else api.VALID_CANTICLES:
         numbers = api.select_cantos(name, args.cantos)
         count = api.CANTO_COUNTS[name]
         if args.cantos is None and numbers != tuple(range(1, count + 1)):
             raise ValueError(f"Incomplete {name} source tree. Expected cantos 1-{count}. Run make.")
-        for number in numbers:
-            checked += 1
-            try:
-                model = store.read(name, number).model
-                problems = validate(model)
-                attested.add(api.Canto(name, number, model.source.lines(), model))
-            except (OSError, ValueError, Conflict) as exc:
-                problems = (str(exc),)
-            if problems:
-                failed += 1
-                for problem in problems:
-                    print(f"{name} {number}: {problem}", file=sys.stderr)
-    print(f"Checked {checked} cantos, {failed} failed")
+        targets += [(args.annotation_root, name, number) for number in numbers]
+    processes = min(_CHECK_PROCESSES, os.cpu_count() or 1, len(targets))
+    if processes > 1:
+        with ProcessPoolExecutor(processes) as pool:
+            results = list(pool.map(_check_canto, *zip(*targets)))
+    else:
+        results = [_check_canto(*target) for target in targets]
+    failed = without = 0
+    for (_, name, number), (problems, found, has_coref) in zip(targets, results):
+        attested.merge(found)
+        failed += bool(problems)
+        without += not has_coref
+        for problem in problems:
+            print(f"{name} {number}: {problem}", file=sys.stderr)
+    print(f"Checked {len(targets)} cantos, {failed} failed")
+    if without and args.annotation_root is not None:
+        print(f"Coreference: not yet in {without} cantos")
     # A row matching nothing is an error only once every canto has been read.
     complete = len(attested.texts) == sum(api.CANTO_COUNTS.values())
     glossary_ok = _check_glossary(attested, args.glossary_root, complete)

@@ -53,6 +53,8 @@ working tree only. Git operations remain separate.
   row values with `dataclasses.replace`, use `attach` for an edge, or use
   `set_case` to set the full case string. Passing `None` removes the case
   row in memory. A fused form still occupies a single coordinate.
+- **Coreference rows belong to their token.** `model.set_coref("7.2:subj", "4.2")` sets the row of a
+  position, also `speaker:5:88` or `addressee:5:88`. A third argument gives the name. `None` as the target removes the row.
 - **Accepted and derived values stay separate.** `unit.derive()` passes
   the current dependency, morphology and case data to the existing
   skeleton rules. Reconstruction tests found valid differences in subject selection,
@@ -97,6 +99,12 @@ pass `keep=plan.reviews` to `session.save(plan, keep=plan.reviews)`.
 This acknowledges only the listed decisions. Hard and soft validation
 failures still block saving. An empty proposal means removing the group.
 
+Which positions need a coreference row follows from the other views, so a change of the grammar can leave a row
+without a position or a position without a row. Rows are never changed on their own: the preview lists each as a violation
+(`coref 68.2:subj: no such position`) and saving is blocked until the rows are edited in the same session. This check
+runs once the other views have no violation. It does not notice a row that still fits but now means something else, so
+read the rows near a changed clause.
+
 The reconstruction experiments did not establish sufficiently reliable automatic
 rules for ordinary NP boundaries, ambiguous case values, independent
 subjects or entity identity. Those choices remain editable. Use
@@ -106,7 +114,7 @@ predicate decisions and mentions. Derived API views are rebuilt on read.
 ## Validation and recovery
 
 The session checks token ownership and export cell boundaries, then runs morphology,
-case, dependency, NP, NP-head, skeleton and entity checks. An invalid input
+case, dependency, NP, NP-head, skeleton, entity and coreference checks. An invalid input
 unit skips downstream derivation. Explicit skeleton sentinels and duplicate
 copula and nominal predicate pairs are rejected. Resolve all reported
 violations and preview again. Structural import or serialization errors can
@@ -151,7 +159,7 @@ replace only `tmp/edit-example/annotations/paradiso/20.jsonl`. The diff uses the
 `annotations/paradiso/20.jsonl` label even for an isolated copy.
 `plan.changed` identifies the affected views. The session revalidates the
 preview, checks explicit decisions to keep protected groups, serializes
-the refreshed candidate and verifies all six exports before writing.
+the refreshed candidate and verifies all exports before writing.
 Queries on `session.model.source` show the accepted snapshot while the
 editor's pending changes live on the model. Reacquire token references
 after a successful save.

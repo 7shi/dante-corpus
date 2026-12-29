@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import csv
 from collections import defaultdict, deque
-from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterable
 
@@ -20,29 +19,11 @@ from .frame import NARRATOR, SAME_NAME, TRAVELLERS, Frame, Node, parse_mention
 from .index import CantoIndex
 from .names import name_parts
 from .questions import ANYONE, ANYWHERE, CLAUSE, SELF, Questions
+from .rows import FIELDS, NAME_SEPARATOR as _SEPARATOR, ROLES as _ROLES, Row
 
 LAYER_DIR = ROOT_DIR / "coref"
-FIELDS = ("coord", "word", "target", "name")
 UNKNOWN, OTHERS = "(unknown)", "(others)"
 _ALONE = frozenset({SELF, UNKNOWN, ANYONE, ANYWHERE, CLAUSE})
-_ROLES = ("speaker", "addressee")
-_SEPARATOR = "; "
-
-
-@dataclass(frozen=True)
-class Row:
-    coord: str              # `13.7`, `7.2:subj`, `59.2:0`, `speaker:5:88`
-    word: str               # the word there; for a quote, its first
-    target: str             # see `coref/README.md`; several are separated by a space
-    name: str = ""          # who it is, where a name is known and `entity` does not give it here
-
-    @property
-    def targets(self) -> tuple[str, ...]:
-        return tuple(self.target.split())
-
-    @property
-    def names(self) -> tuple[str, ...]:
-        return tuple(filter(None, self.name.split(_SEPARATOR)))
 
 
 def layer_path(canticle: str, canto: int, root: Path = LAYER_DIR) -> Path:
@@ -351,3 +332,8 @@ def _bad_target(row: Row, places: Places) -> list[str]:
 
 def frame_of(canticle: str, canto: int) -> Frame:
     return Frame(CantoIndex(canticle, canto))
+
+
+def validate(canto: dc.Canto) -> list[str]:
+    """What cannot be right in the rows the annotations of a canto hold."""
+    return check(list(canto.coref()), Frame(CantoIndex(canto.canticle, canto.number, canto)))[0]

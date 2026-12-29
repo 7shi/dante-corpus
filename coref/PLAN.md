@@ -5,7 +5,8 @@ how the work goes, what is still to be done, and when it is finished.
 
 **Now**: all 100 tables are generated, read in full and corrected. The samples are 98% ([*Inferno*](#inferno)), 99%
 ([*Purgatorio*](#purgatorio)) and 97% ([*Paradiso*](#paradiso)) right. The names agree [across
-cantos](#3-check-and-correction). Next is the [integration](#4-integration).
+cantos](#3-check-and-correction). The rows are in `annotations/`.
+Next is step 2 of the [integration](#4-integration).
 
 ## Starting
 
@@ -13,6 +14,7 @@ cantos](#3-check-and-correction). Next is the [integration](#4-integration).
 git switch coref                 # never work on this layer in main
 uv sync
 make -C coref check              # 100 cantos, 0 errors, 508 rows to read, all looked at
+uv run python tools/migration/coref.py    # the rows in annotations/ equal the tables here
 uv run pytest -q tests/test_coref_*.py
 ls tmp/coref/answers/*/          # what the maintainer has run so far (not in Git)
 ```
@@ -58,7 +60,7 @@ b124e59  main, published
 - Commits are divided by purpose. A correction of the grammar found on the way goes into one commit with the rows of the
   tables that change because of it, apart from other work on the tables. If `main` needs one earlier, only its part
   outside `coref/` is taken over.
-- If `main` moves on, it is merged into `coref`. After a change of `annotations/`, `make -C coref check` shows the rows
+- If `main` moves on, it is merged into `coref`. After a change of `annotations/`, `dante-corpus check` shows the rows
   that no longer fit.
 - `../dante-analyze` (branch `rearchitecture`) imports `dante_corpus.coref`. Its assembly runs only while this
   repository is on `coref`. Its redesign waits for this layer.
@@ -309,19 +311,40 @@ and are listed.
 
 ## 4. Integration
 
-Once all 100 tables are in, the layer becomes part of the corpus like the others. This happens in the branch too.
+The layer becomes part of the corpus like the others: `annotations/` is the only copy, and `experiments/generate.py` makes a
+draft of that form from the text alone. Such a draft is not the corrected layer; 65 to 86% of its positions were right.
+The needs of this repository decide. `dante-analyze` is adapted to it afterwards.
 
-- **Storage**: `annotations/` as a view `coref`, with its hash, editing and `dante-corpus check`. Whether the tables
-  in `coref/` stay as a readable form or go is decided then.
-- **`entity`**: the type `role` for *'l maestro*, *mio segnor*. The check that reports role nouns as misplaced asks for it.
-- **API and CLI**: who is meant at a position, every mention of a figure in a canto, the parties of a quote; `skel`
-  arguments with their figures filled in.
-- **Scope**: the [boundary](../PLAN.md#architectural-boundaries) in `PLAN.md`, and the sentences in `docs/history/` that call
-  coreference a non-goal, with a note of the date.
-- **Documents**: format and rules move from here to `docs/`, history to `docs/history/coref/`.
-- **Generator**: what is only needed to draft leaves the package (`dante_corpus/coref/`) for `tools/`, unless
-  `dante-analyze` still uses it. The package itself may not import `dante_corpus.harness`
-  (`tests/test_harness_boundary.py`).
+Settled:
+
+- **Rows sit on tokens**: an unexpressed subject on its verb, speaker and addressee on the first word of the quote. No two
+  quotes share that word.
+- **Named nouns stay in `coref`**, and `entity` gets no type `role`: a second copy would have to be kept in step.
+- **The eight older hashes do not move.** `coref` is added at the end.
+- **A draft may lack coreference**, since the grammar is made first. The accepted tree may not.
+- **The package keeps what checks and reads.** Questions, answers, drafting and scoring go to `experiments/`.
+- **Choices that disagree in gender, number or person stay on offer**, with a remark. Of 4,175 questions with such a choice, 382
+  had the right answer only among them (*gente* with a plural verb, *ciascun* for one of four). Where the model took one, 259 of
+  321 were right. Choices that would be an *error* are not offered: random answers to all questions, twice over,
+  gave 200 drafts without an error.
+
+Steps, one commit each:
+
+1. **Storage** (done): the view `coref`, its hash, editing, `dante-corpus check`. Moved by
+   [`tools/migration/coref.py`](../tools/migration/coref.py), which also compares the view with the tables here.
+2. **Generation**: `generate.py` goes on from grammar and entities to the questions, with `plan`, `run` and `replay`.
+   - Questions are built from the draft being made, not from the accepted annotations.
+   - A speaker may be named only in the canto before. That canto is used if the same working folder has it. Which was the
+     case is recorded, so that `replay` gives the same result.
+   - What a reply is sent back for is said in the question. About 145 of 9,800 were asked again: 115 for a line
+     outside the verses shown, 27 for several names where one person is meant, 2 for the form, 1 for a place instead of a person.
+   - Tests: the whole path with prepared replies, and random answers that must never fail the check.
+   - The document says that the hand-made tables of names and nouns in `resources/` are used too.
+3. **API and CLI**: who is meant at a position, every mention of a figure in a canto, the parties of a quote, `skel`
+   arguments with their figures filled in. Tested on *Inf.* 1, 5 and 13.
+4. **Documents and clearing up**: format and rules move from here to `docs/`, history to `docs/history/coref/`; the
+   [boundary](../PLAN.md#architectural-boundaries) in `PLAN.md`, and the sentences in `docs/history/` that call coreference a
+   non-goal, are changed with a note of the date; the tables here are compared once more and removed.
 
 ## Finished when
 

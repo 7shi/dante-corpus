@@ -63,7 +63,7 @@ def _rebuild_tokens(line, rules, scores):
                             original.pronoun.case)
             pronoun = case.CaseRow(no, i + 1, form.word, value)
         edge = _select(scores["dep"], rules.edge(no, forms, i), original.edge)
-        result.append(analysis.TokenAnalysis(form, edge, pronoun))
+        result.append(analysis.TokenAnalysis(form, edge, pronoun, original.coref))
     return tuple(result)
 
 

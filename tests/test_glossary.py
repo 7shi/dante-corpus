@@ -8,7 +8,8 @@ import json
 
 import pytest
 
-from dante_corpus import _paths, api, canto, entity_glossary, foreign_glosses, glossary, hashes, lexicon
+from dante_corpus import _paths, analysis, api, canto, entity_glossary, foreign_glosses, glossary, hashes, lexicon
+from dante_corpus.annotations import AnnotationStore
 from dante_corpus.cli import main
 
 LAYERS = set(hashes.LAYERS)
@@ -337,10 +338,15 @@ def test_cli_text_glossary(root, capsys):
     assert data["foreign"][0]["text"] == "Tan m'abellis vostre cortes deman"
 
 
-def test_cli_without_tables(absent, capsys):
+def test_cli_without_tables(absent, tmp_path, capsys):
     assert main(["text", "glossary", "inferno", "1:1"]) == 1
     assert "no glossary tables" in capsys.readouterr().err
-    assert main(["check", "inferno", "-c", "1"]) == 0
+    # Which words are foreign decides what coreference has to say, so only a draft without it passes.
+    model = analysis.load("inferno", 1)
+    for row in model.coref_rows():
+        model.set_coref(row.coord, None)
+    AnnotationStore(tmp_path / "draft").write(model, expected=None)
+    assert main(["--annotation-root", str(tmp_path / "draft"), "check", "inferno", "-c", "1"]) == 0
     assert "Glossary: no tables yet, not checked" in capsys.readouterr().out
 
 

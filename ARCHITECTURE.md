@@ -148,10 +148,10 @@ intrinsic leading function words ([conventions](docs/rules/ANNOTATION.md#entity-
 
 ## Reads and derived views
 
-[api.canto](dante_corpus/api.py) pins the six views to one decoded
+[api.canto](dante_corpus/api.py) pins the annotation views to one decoded
 snapshot. Opening a new object reflects subsequent saves. An explicit
 `annotation_root` selects an isolated tree for that call. Missing or
-invalid snapshots fail without consulting old exports. All six views
+invalid snapshots fail without consulting old exports. All views
 share the same lifetime. The [TSV importer](tools/migration/tsv.py) accepts
 an explicit comparison tree for offline migration only. Text-only
 operations use `source_canto` or `ref` and can run before annotations exist.
@@ -173,7 +173,7 @@ is a separate step used for comparison and correction. A reviewed
 predicate can legitimately differ from the mechanical proposal.
 
 [Hashes](dante_corpus/hashes.py) identify the logical content of each
-view. The six annotation digests use the deterministic TSV serialization
+view. The seven annotation digests use the deterministic TSV serialization
 of that snapshot, preserving compatibility with downstream consumers.
 Text uses the source file bytes. Speech uses the canto element of the
 canticle XML. A single file replacement can therefore leave several
@@ -254,7 +254,7 @@ predicate arguments and mentions. Resolve violations and inspect each
 protected choice before saving.
 
 The session recomputes the plan, verifies that the encoded candidate
-reproduces all six exports, and checks the original source and annotation
+reproduces all exports, and checks the original source and annotation
 bytes under a directory lock. A stale plan or concurrent edit blocks the
 save. The [transaction](dante_corpus/_transaction.py) uses atomic
 replacement and a synchronized journal on a local POSIX filesystem.

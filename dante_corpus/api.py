@@ -21,11 +21,13 @@ from . import phrase as _phrase
 from . import quotes as _quote
 from . import skel as _skel
 from ._paths import SRC_DIR, QUOTES_DIR
+from .coref import rows as _coref
 from .tokenizer import token_spans
 
 MorphRow = _morph.MorphRow
 CaseRow = _case.CaseRow
 CaseSlot = _case.CaseSlot
+CorefRow = _coref.Row
 NPSpan = _np.NPSpan
 DepRow = _dep.DepRow
 SkelArg = _skel.SkelArg
@@ -110,10 +112,10 @@ class Canto:
                 yield line.source.no, line
 
     def has_layer(self, layer: str) -> bool:
-        """All annotation views belong to the same snapshot."""
+        """All annotation views belong to the same snapshot. Only a draft can be without `coref`."""
         if layer not in _hashes.ANNOTATION_VIEWS:
             raise ValueError(f"Unknown annotation layer: {layer}")
-        return self._snapshot is not None
+        return self._snapshot.has_coref if layer == "coref" else self._snapshot is not None
 
     def line(self, number: int) -> Line:
         if not 1 <= number <= len(self._lines):
@@ -243,6 +245,11 @@ class Canto:
         demonyms ordered by (start_line, start_token, end_line, end_token) (no model call)."""
         return _entity.assign_ids([m for _, line in self._rows() for m in line.mentions])
 
+    def coref(self) -> tuple[CorefRow, ...]:
+        """Accepted coreference: for each pronoun, unexpressed subject, adverb of place, party of a
+        quote and noun that points elsewhere, the word it takes up, in reading order (no model call)."""
+        return self._snapshot.coref_rows()
+
     def proper_nouns(self) -> tuple[EntityMention, ...]:
         """Return proper names and demonyms in source order with their original entity IDs."""
         return tuple(m for m in self.entities() if m.mention_type in ("proper", "demonym"))
@@ -258,7 +265,7 @@ class Canto:
         return _glossary.canto_tokens(self, start, start if end is None else end)
 
     def hashes(self) -> dict[str, str]:
-        """Content hashes (SHA-256) for this canto, keyed by view name (`text`/`morph`/`np`/`dep`/`skel`/`case`/`entity`/`quotes`; see `hashes.py`).
+        """Content hashes (SHA-256) for this canto, keyed by view name (`text`/`morph`/`np`/`dep`/`skel`/`case`/`entity`/`quotes`/`coref`; see `hashes.py`).
 
         `glossary` is added when glossary tables exist. It covers only the rows attested here."""
         result = _hashes.from_exports(self.canticle, self.number, self._snapshot.export())

@@ -59,7 +59,7 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
   model. Keep the draft directory separate from the accepted tree.
 - **Export for an older consumer.** Run
   `uv run python -m tools.migration.migrate export tmp/current-exports` with a
-  fresh destination. The six TSVs per canto are disposable views.
+  fresh destination. The seven TSVs per canto are disposable views.
 
 ## Repository guide
 

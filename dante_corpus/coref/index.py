@@ -144,10 +144,11 @@ class SkelItem:
 class CantoIndex:
     """The indexes of one canto that rules, questions and checks share."""
 
-    def __init__(self, canticle: str, number: int):
+    def __init__(self, canticle: str, number: int, canto: dc.Canto | None = None):
+        """`canto` stands for annotations other than the accepted ones."""
         self.canticle = canticle
         self.number = number
-        self.canto = dc.canto(canticle, number)
+        self.canto = dc.canto(canticle, number) if canto is None else canto
 
         self.morph = self.canto.morph()
         self.morph_idx = dc_skel.morph_index(self.morph)

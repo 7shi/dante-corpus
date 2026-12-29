@@ -163,7 +163,7 @@ The [audit](SKELETON_AUDIT.md) accounts for the difference between
 29 registered rules and 28 observed rules. The [predicate specification](rules/RULES.md)
 traces D4 and D7 together. The [comparison tests](../tests/test_skel.py)
 check an explicit role conflict and a separate preposition mismatch.
-The [storage contract](TOKEN_STORAGE.md) covers the six views.
+The [storage contract](TOKEN_STORAGE.md) covers all annotation views.
 
 Run `uv run pytest -q tests/test_knowledge_inventory.py` to check source
 coverage, registry links, example coordinates and named tests. This is

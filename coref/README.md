@@ -1,13 +1,13 @@
 # coref — who or what each word stands for (in preparation)
 
 A new layer: the referent of every pronoun, unexpressed subject and noun phrase for a figure, and the
-speaker and addressee of every quote. It is built here, apart from `annotations/`, as the earlier layers
-were ([entity](../docs/history/entity/README.md), [skel](../docs/history/skel/README.md)). Nothing reads it
-until it is generated and checked for all 100 cantos. How it fits with the other layers is settled after that.
+speaker and addressee of every quote. It was built here, apart from `annotations/`, as the earlier layers
+were ([entity](../docs/history/entity/README.md), [skel](../docs/history/skel/README.md)), and is being moved in.
 
 **Status (2026-12-29)**: the generator, the format and the checks work. All 100 cantos are filled,
-read in full and corrected. What comes
-next, and how to start, is in [`PLAN.md`](PLAN.md).
+read in full and corrected. The rows are now part of [`annotations/`](../docs/TOKEN_STORAGE.md#coreference) and are
+[edited there](../docs/EDITING.md). The tables here are the copy they were taken from: do not edit them. They go once the
+integration is finished. What comes next, and how to start, is in [`PLAN.md`](PLAN.md).
 
 ```bash
 make -C coref ask CANTO=10 MODEL=...     # asks the model; answers go to tmp/coref/answers/
@@ -35,7 +35,7 @@ to one person, but not without the scene. With coreference in scope the reason i
 | Pronoun, unexpressed subject | the word it takes up (coordinate) | new view `coref` |
 | Adverb of place (*qui*, *là*, *quivi*) | the place: a word (coordinate), or a name | new view `coref` |
 | Speaker, addressee of a quote | a word, or the party of another quote | new view `coref` |
-| Noun phrase for a figure that has a name (*maestro*, *mio segnor*) | the name | `entity`, new type `role` |
+| Noun phrase for a figure that has a name (*maestro*, *mio segnor*) | the name | new view `coref` |
 
 - **All positions are stored**, also those a rule settles, so that a correction is not lost when the rules run
   again ([token storage](../docs/TOKEN_STORAGE.md#record-contract)).
@@ -47,12 +47,12 @@ to one person, but not without the scene. With coreference in scope the reason i
 - **Several people**: a plural may have several targets (*due*, 13:115: Lano and Iacopo). `entity` keeps one name
   per row.
 - **Allegory stays out**: *la meretrice* (13:64) is not resolved to Envy.
-- **`role` is a type of its own.** `periphrasis` keeps its meaning: the span alone identifies the referent. The
-  check that now reports role nouns as misplaced will ask for the type `role` instead.
+- **`entity` gets no type `role`.** A mention there is identified by its span alone, and *'l maestro* is not. A second
+  copy of the 810 named nouns would also have to be kept in step.
 
 ## Format
 
-`coref/<canticle>/NN.tsv`, one row per position in reading order. It is edited by hand once it is drafted.
+`coref/<canticle>/NN.tsv`, one row per position in reading order. The view `coref` has the same columns.
 
 | Column | Content |
 |---|---|

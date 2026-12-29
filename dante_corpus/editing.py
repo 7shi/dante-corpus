@@ -8,7 +8,7 @@ from dataclasses import dataclass, replace
 from difflib import unified_diff
 from pathlib import Path
 
-from . import _transaction, analysis, case, dep, entity, hashes, morph, np, skel, token_storage
+from . import _transaction, analysis, api, case, dep, entity, hashes, morph, np, skel, token_storage
 from .annotations import AnnotationStore, relative_path
 from ._transaction import Conflict, recover
 from .skel.models import _row_sort_key
@@ -75,7 +75,8 @@ def _refresh(original, pending, reviews):
         _merge("np", no, left.spans, right.spans, clitics(left), clitics(right), mention_key, reviews)
 
 
-def _check(model, original, full):
+def _check(model, original, full, *, coref=True):
+    """`coref=False` is for the stages that build the grammar, one unit at a time."""
     issues, reviews = [], []
     forms, edges, cases, spans, texts = {}, {}, {}, {}, {}
     mentions = []
@@ -128,6 +129,13 @@ def _check(model, original, full):
         check("skel", skel.validate_unit(nos, sources, predicates, subset(forms),
                                          subset(spans), subset(edges), subset(cases)))
     check("entity", entity.validate_entities(list(texts), list(texts.values()), mentions, forms, edges))
+    # A draft of the grammar has no coreference yet. Positions depend on every other view, so
+    # they are only looked at once the rest is sound.
+    if coref and not issues and (model.has_coref or original.has_coref):
+        from .coref.layer import validate as coref_errors
+        source = model.source
+        issues.extend(f"coref {error}" for error in coref_errors(
+            api.Canto(source.canticle, source.number, source.lines(), model)))
     return tuple(issues), tuple(reviews)
 
 

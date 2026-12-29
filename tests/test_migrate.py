@@ -11,7 +11,7 @@ def snapshot(tmp_path, monkeypatch):
     migrate.export_tsv(baseline)
     folder = tmp_path / "stage"
     result = migrate.convert(folder, baseline)
-    assert result["cantos"] == 2 and result["tsvs"] == 12
+    assert result["cantos"] == 2 and result["tsvs"] == 14
     return folder, result, baseline
 
 
@@ -63,7 +63,7 @@ def test_export_current_tree(tmp_path, monkeypatch):
     monkeypatch.setattr(migrate, "addresses", lambda: [("inferno", 1)])
     monkeypatch.setattr(migrate, "load_tsv", lambda *_: pytest.fail("Legacy read"))
     target = tmp_path / "exports"
-    assert migrate.export_tsv(target)["tsvs"] == 6
+    assert migrate.export_tsv(target)["tsvs"] == 7
     for layer, data in analysis.load("inferno", 1).export().items():
         assert (target / layer / "inferno/01.tsv").read_bytes() == data
     with pytest.raises(FileExistsError):
