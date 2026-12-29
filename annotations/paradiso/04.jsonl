@@ -487,7 +487,7 @@
 {"line":72,"token":3,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["accusative"],"dep":{"rel":"obj","head":[72,4]},"coref":[{"target":["addressee:4:16"]}],"np":[{"start":3,"end":3,"order":0}]}
 {"line":72,"token":4,"word":"farò","lemma":"fare","pos":"verb","number":"sg.","person":"1","tense":"future","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["speaker:4:16"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[72,3]},{"role":"attr","target":[72,5]}]}
 {"line":72,"token":5,"word":"contento","lemma":"contento","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[72,4]}}
-{"line":73,"token":1,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[75,7]},"checkpoint":true}
+{"line":73,"token":1,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[73,3]},"checkpoint":true}
 {"line":73,"token":2,"word":"vïolenza","lemma":"violenza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[73,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":73,"token":3,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[75,7]},"predicate":[{"role":"subj","target":[73,2]},{"role":"ccomp","target":[74,2]}]}
 {"line":73,"token":4,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[74,2]}}

@@ -241,3 +241,12 @@ With *fare*, *vedere* and *udire* the row says who does the act, even where the 
 
 Rows changed with the grammar: *Inf.* 23:34 *compié* Virgilio, *Par.* 3:122 *vanio* Piccarda, 18:88 *Mostrarsi* the lights. *Par.* 6:1 *aquila*, a noun for a
 known figure, is the Aquila imperiale. Mistakes of the grammar found on the way: [morphology 67](../morph/CORRECTIONS.md), [dependencies 53](../dep/CORRECTIONS.md).
+
+## Found after the merge
+
+A sample of 102 positions, 34 for each canticle, was read by another reader with the verse alone (2026-12-30): 98 right, one wrong, three open to
+question. The one: *Purg.* 5:30 *fatene saggi*, where *ne* is "us", the two who speak, and not *vostra condizion*. *Inf.* 13:56 *gravi* has a clause as its subject
+since it is read as a verb ([morphology 68](../morph/CORRECTIONS.md)).
+
+Open: *Purg.* 13:33 *gridando* has Oreste, while the speaker of 13:32 is only a voice; *Purg.* 26:1 *uno innanzi altro* gives the whole company twice, not one of
+it; *Par.* 20:35 *quelli* has all the lights of 10, though those that form the eye are meant.
