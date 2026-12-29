@@ -3,6 +3,7 @@ import json
 import os
 import sys
 from concurrent.futures import ProcessPoolExecutor
+from dataclasses import replace
 from pathlib import Path
 
 from . import conjugation, declension, api
@@ -10,6 +11,7 @@ from ._transaction import Conflict
 from . import case as _case
 from . import dep as _dep
 from . import glossary as _glossary
+from . import quotes as _quotes
 from . import skel as _skel
 from .entity import ENTITY_CATEGORIES
 from .lookup import Glossary
@@ -210,6 +212,8 @@ def _skel_rows(
     entity_idx: dict[tuple[int, int], api.EntityMention] | None = None,
     props: "_PropsView | None" = None,
     case_idx: dict[tuple[int, int], str] | None = None,
+    figures: bool = False,
+    canto: api.Canto | None = None,
 ) -> str:
     resolved_case_idx = case_idx if case_idx is not None else (props.case_idx if props is not None else None)
     by_line: dict[int, list[api.SkelTuple]] = {}
@@ -235,7 +239,8 @@ def _skel_rows(
                 link = props.link_text(p)
                 if link:
                     out.append(f"        {'link':<8} {link}")
-            for arg in t.args:
+            meant = canto.arguments(t) if figures else [(arg, None) for arg in t.args]
+            for arg, referent in meant:
                 shown = _arg_repr(arg, np_idx, entity_idx, morph_idx, resolved_case_idx)
                 if children_idx is not None:
                     for c in _skel.arg_conjuncts(arg, children_idx, morph_idx, (t.line, t.token)):
@@ -246,7 +251,7 @@ def _skel_rows(
                     feats = _skel.pro_drop_features(t, morph_idx, children_idx)
                     if feats:
                         shown = f"∅ ({feats})"
-                out.append(f"        {arg.role:<8} {shown}")
+                out.append(f"        {arg.role:<8} {shown}" + (f" = {referent}" if referent else ""))
     return "\n".join(out)
 
 
@@ -482,6 +487,7 @@ def build_parser() -> argparse.ArgumentParser:
     text_skel = text_sub.add_parser("skel")
     text_skel.add_argument("canticle")
     text_skel.add_argument("reference", help="canto or canto:start-end")
+    text_skel.add_argument("--figures", action="store_true", help="add who is meant by each argument")
     _add_format_argument(text_skel, "text", "json", default="text")
     text_phrase = text_sub.add_parser("phrase")
     text_phrase.add_argument("canticle")
@@ -495,6 +501,15 @@ def build_parser() -> argparse.ArgumentParser:
     text_candidates.add_argument("canticle")
     text_candidates.add_argument("reference", help="canto or canto:start-end")
     for sub in (text_links, text_candidates):
+        _add_format_argument(sub, "text", "json", default="text")
+    text_coref = text_sub.add_parser(
+        "coref", help="Show who each pronoun, unexpressed subject, adverb of place and party of a quote is")
+    text_figures = text_sub.add_parser("figures", help="List who and what is meant, with every mention")
+    text_figures.add_argument("--name", help="only this figure, by its name or id, such as Virgilio or narrator")
+    text_speech = text_sub.add_parser("speech", help="Show who speaks each quote, and to whom")
+    for sub in (text_coref, text_figures, text_speech):
+        sub.add_argument("canticle")
+        sub.add_argument("reference", help="canto or canto:start-end")
         _add_format_argument(sub, "text", "json", default="text")
     text_entity = text_sub.add_parser("entity")
     text_entity.add_argument("canticle")
@@ -716,17 +731,26 @@ def _handle_text(args: argparse.Namespace) -> int:
         entity_idx = _skel.entity_head_index(canto.entities(), edges)
         props = _PropsView(canto, dep_idx, children_idx, morph_idx, case_idx)
         if args.format == "json":
-            _dump_json([
+            data = [
                 _skel_tuple_to_dict(
                     t, np_idx, dep_idx, morph_idx, children_idx, entity_idx, props, case_idx
                 )
                 for t in tuples
-            ])
+            ]
+            for t, record in zip(tuples, data if args.figures else ()):
+                for (_, referent), arg_record in zip(canto.arguments(t), record["args"]):
+                    if referent:
+                        arg_record["referent"] = referent.to_dict()
+            _dump_json(data)
         else:
             print(_skel_rows(
-                lines, tuples, np_idx, dep_idx, morph_idx, children_idx, entity_idx, props, case_idx
+                lines, tuples, np_idx, dep_idx, morph_idx, children_idx, entity_idx, props, case_idx,
+                figures=args.figures, canto=canto,
             ))
         return 0
+
+    if args.action in ("coref", "figures", "speech"):
+        return _handle_reference(args, canto, lines)
 
     if args.action in ("links", "candidates"):
         words = {(line.no, i): w for line in canto.lines() for i, w in enumerate(line.tokens, 1)}
@@ -780,6 +804,64 @@ def _handle_text(args: argparse.Namespace) -> int:
         return 0
 
     raise ValueError(f"unknown text action: {args.action}")
+
+
+def _handle_reference(args: argparse.Namespace, canto: api.Canto, lines: tuple[api.Line, ...]) -> int:
+    lo, hi = lines[0].no, lines[-1].no
+    spans = {span.quote_id: span for span, _ in _quotes.walk_quotes(canto.quotes())}
+    starts = {quote_id: canto.quote_tokens(span)[0][0] for quote_id, span in spans.items()}
+
+    if args.action == "coref":
+        by_line: dict[int, list] = {line.no: [] for line in lines}
+        for row in canto.coref():
+            role, _, rest = row.coord.partition(":")
+            no = starts[rest] if role in ("speaker", "addressee") else int(row.coord.partition(".")[0])
+            if no in by_line:
+                by_line[no].append((row, canto.referent(row.coord)))
+        if args.format == "json":
+            _dump_json([{"no": no, "rows": [
+                {"coord": r.coord, "word": r.word, "target": list(r.targets), "name": list(r.names),
+                 "referent": who.to_dict()} for r, who in rows]} for no, rows in by_line.items()])
+        else:
+            for line in lines:
+                print(f"{line.no}: {line.text}")
+                for r, who in by_line[line.no]:
+                    print(f"    {r.coord:<16} {r.word:<14} {who}")
+        return 0
+
+    if args.action == "speech":
+        found = [(span, canto.parties(span)) for span in spans.values() if span.start_line <= hi and span.end_line >= lo]
+        if args.format == "json":
+            _dump_json([{"id": s.quote_id, "start_line": s.start_line, "end_line": s.end_line,
+                         "speaker": p.speaker.to_dict(), "addressee": p.addressee.to_dict()} for s, p in found])
+        else:
+            for s, p in found:
+                print(f"{s.quote_id}  {s.start_line}-{s.end_line}  {p.speaker} -> {p.addressee}")
+        return 0
+
+    chosen = canto.figures()
+    if args.name:
+        try:
+            chosen = (canto.figure(args.name),)
+        except KeyError:
+            print(f"no such figure in {canto.canticle} {canto.number}: {args.name}", file=sys.stderr)
+            return 1
+    shown = []
+    for figure in chosen:
+        within = lambda quotes: tuple(q for q in quotes if spans[q].start_line <= hi and spans[q].end_line >= lo)
+        part = replace(figure, mentions=tuple(m for m in figure.mentions if lo <= m.line <= hi),
+                       speaks=within(figure.speaks), addressed=within(figure.addressed))
+        if part.mentions or part.speaks or part.addressed:
+            shown.append(part)
+    if args.format == "json":
+        _dump_json([figure.to_dict() for figure in shown])
+    else:
+        for figure in shown:
+            print(figure.label)
+            for title, items in (("mentions", figure.mentions), ("speaks", figure.speaks), ("spoken to", figure.addressed)):
+                if items:
+                    print(f"    {title:<10} {' '.join(map(str, items))}")
+    return 0
 
 
 def _handle_glossary(args: argparse.Namespace) -> int:

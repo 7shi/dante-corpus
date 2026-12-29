@@ -8,6 +8,7 @@ from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
     from .analysis import CantoAnalysis
+    from .coref.reading import Figure, Parties, Referent
 
 from . import case as _case
 from . import dep as _dep
@@ -249,6 +250,36 @@ class Canto:
         """Accepted coreference: for each pronoun, unexpressed subject, adverb of place, party of a
         quote and noun that points elsewhere, the word it takes up, in reading order (no model call)."""
         return self._snapshot.coref_rows()
+
+    @cached_property
+    def _reading(self):
+        from .coref.reading import Reading
+        return Reading(self)
+
+    def figures(self) -> tuple["Figure", ...]:
+        """Everyone and everything the pronouns, unexpressed subjects, names and quotes of the canto stand for, in the order of
+        first mention, each with all its mentions and quotes (derived from `coref()`, no model call)."""
+        return self._reading.figures()
+
+    def figure(self, name: str) -> "Figure":
+        """The figure with this name or id: `Virgilio`, `narrator`, `131.5`. Raises `KeyError` if the canto has none."""
+        for figure in self.figures():
+            if name in (figure.id, figure.name):
+                return figure
+        raise KeyError(name)
+
+    def referent(self, position: "Mention | tuple | str") -> "Referent | None":
+        """Who is meant at a position: `(13, 7)`, `(7, 2, "subj")`, `"7.2:subj"` or `"speaker:5:88"`. A relative pronoun means its
+        antecedent, a predicate noun the subject. `None` for a word that stands for nothing."""
+        return self._reading.referent(position)
+
+    def parties(self, quote: "QuoteSpan | str") -> "Parties":
+        """Speaker and addressee of a quote, given as a span or by its id."""
+        return self._reading.parties(quote)
+
+    def arguments(self, predicate: SkelTuple) -> tuple[tuple[SkelArg, "Referent | None"], ...]:
+        """The arguments of a predicate of `skel()`, each with who is meant."""
+        return self._reading.arguments(predicate)
 
     def proper_nouns(self) -> tuple[EntityMention, ...]:
         """Return proper names and demonyms in source order with their original entity IDs."""

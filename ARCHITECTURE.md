@@ -170,6 +170,10 @@ surface forms by starting verse, retaining empty verses. Correct the
 entity mentions in an `EditSession`. The entity digest covers the inputs
 to this derived view.
 
+`Canto.figures()`, `referent()`, `parties()` and `arguments()` follow the stored coreference to
+[who is meant](dante_corpus/README.md#who-is-meant-corefreadingpy). The rows name the word a position takes up. The figures
+are derived from them at read time, so a corrected row carries over to all that point to it.
+
 Skeleton queries group stored roles. Running the [derivation rules](dante_corpus/skel/derive.py)
 is a separate step used for comparison and correction. A reviewed
 predicate can legitimately differ from the mechanical proposal.

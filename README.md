@@ -29,6 +29,7 @@ The accepted `annotations/` files are tracked in Git and survive a rebuild.
 uv run dante-corpus text lines paradiso 20:103-105
 uv run dante-corpus text skel paradiso 20:103-105
 uv run dante-corpus text entity inferno 1:74 --format json
+uv run dante-corpus text coref inferno 5:100-107
 uv run dante-corpus text proper-noun inferno 1 --format tsv
 uv run dante-corpus hash paradiso 20
 ```

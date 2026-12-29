@@ -6,7 +6,7 @@ how the work goes, what is still to be done, and when it is finished.
 **Now**: all 100 tables are generated, read in full and corrected. The samples are 98% ([*Inferno*](#inferno)), 99%
 ([*Purgatorio*](#purgatorio)) and 97% ([*Paradiso*](#paradiso)) right. The names agree [across
 cantos](#3-check-and-correction). The rows are in `annotations/`.
-Next is step 3 of the [integration](#4-integration).
+Next is step 4 of the [integration](#4-integration).
 
 ## Starting
 
@@ -339,8 +339,10 @@ Steps, one commit each:
      The effect is not measured, and neither is a run with a model since the move.
    - `make -C coref ask` and `draft`, named further up in this plan, are gone. The answers in `tmp/coref/answers/` belong to them:
      `python -m experiments.coref.scoring` still reads them, a replay does not.
-3. **API and CLI**: who is meant at a position, every mention of a figure in a canto, the parties of a quote, `skel`
-   arguments with their figures filled in. Tested on *Inf.* 1, 5 and 13.
+3. **API and CLI** (done): `Canto.figures()`, `figure()`, `referent()`, `parties()` and `arguments()`, and the commands `text coref`,
+   `figures`, `speech` and `skel --figures` ([reference](../dante_corpus/README.md#who-is-meant-corefreadingpy)). Tested on *Inf.* 1, 5 and 13.
+   Found on the way: nouns that mean a known figure but have no row, such as *quell' anime offense* (*Inf.* 5:109), stand for themselves.
+   How many there are is not counted.
 4. **Documents and clearing up**: format and rules move from here to `docs/`, history to `docs/history/coref/`; the
    [boundary](../PLAN.md#architectural-boundaries) in `PLAN.md`, and the sentences in `docs/history/` that call coreference a
    non-goal, are changed with a note of the date; the tables here are compared once more and removed.
@@ -351,7 +353,7 @@ Steps, one commit each:
 - [x] 100 tables, 0 errors, every canto read in full
 - [x] sample of each canticle at about 95% (*Inferno* 98%, *Purgatorio* 99%, *Paradiso* 97%)
 - [ ] integration done, `dante-corpus check` and all tests pass
-- [ ] tests here show that the figures, speakers and addressees of *Inf.* 1, 5 and 13 can be read through the API
+- [x] tests here show that the figures, speakers and addressees of *Inf.* 1, 5 and 13 can be read through the API
 - [ ] branch pushed, pull request reviewed and merged
 
 After that the redesign of `dante-analyze` is reviewed (`../dante-analyze/REARCHITECTURE.md`). Nothing there is needed to
