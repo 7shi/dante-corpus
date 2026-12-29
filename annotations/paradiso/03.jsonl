@@ -882,12 +882,12 @@
 {"line":122,"token":2,"word":"cantando","lemma":"cantare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[121,5]},"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[121,6]}]}
 {"line":122,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[122,5]}}
 {"line":122,"token":4,"word":"cantando","lemma":"cantare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[122,5]},"predicate":[{"role":"subj","target":[0,0]}]}
-{"line":122,"token":5,"word":"vanio","lemma":"vanire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[121,5]},"predicate":[{"role":"subj","target":[123,5]},{"role":"obl:per","target":[123,3]}]}
-{"line":123,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[122,5]}}
+{"line":122,"token":5,"word":"vanio","lemma":"vanire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[121,5]},"coref":[{"slot":"subj","target":["121.2:subj"]}],"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":123,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[123,5]}}
 {"line":123,"token":2,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[123,3]}}
-{"line":123,"token":3,"word":"acqua","lemma":"acqua","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[122,5]},"np":[{"start":3,"end":4,"order":0},{"start":3,"end":3,"order":1}]}
+{"line":123,"token":3,"word":"acqua","lemma":"acqua","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[123,5]},"np":[{"start":3,"end":4,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":123,"token":4,"word":"cupa","lemma":"cupo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[123,3]}}
-{"line":123,"token":5,"word":"cosa","lemma":"cosa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[122,5]},"np":[{"start":5,"end":6,"order":2},{"start":5,"end":5,"order":3}]}
+{"line":123,"token":5,"word":"cosa","lemma":"cosa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"advcl","head":[122,5]},"np":[{"start":5,"end":6,"order":2},{"start":5,"end":5,"order":3}],"predicate":[{"role":"obl:per","target":[123,3]}]}
 {"line":123,"token":6,"word":"grave","lemma":"grave","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[123,5]}}
 {"line":124,"token":1,"word":"La","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[124,2]}}
 {"line":124,"token":2,"word":"vista","lemma":"vista","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[126,1]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1}]}

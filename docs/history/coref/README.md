@@ -8,7 +8,7 @@ The [current description](../../COREFERENCE.md) says what the layer is. This fol
 | [Corrections](CORRECTIONS.md) | what drafts got wrong, by pattern, with the places and the commentaries |
 | [Prompts](../../../experiments/coref/QUESTIONS.md) | what the model is asked, still in use |
 
-Mistakes of the grammar found on the way are patterns 59 to 65 of [morphology](../morph/CORRECTIONS.md), those of the names in the
+Mistakes of the grammar found on the way are patterns 59 to 67 of [morphology](../morph/CORRECTIONS.md) and 53 of the [dependencies](../dep/CORRECTIONS.md), those of the names in the
 [entity corrections](../entity/CORRECTIONS.md#3-post-adoption-review-december-2026).
 
 ## The tables
