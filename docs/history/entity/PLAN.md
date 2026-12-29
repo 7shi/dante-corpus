@@ -136,7 +136,7 @@ Spans are matched by `(start_line, start_token, end_line, end_token)`.
 
 #### (b) Over-extraction
 
-- **Anaphoric role nouns** as `periphrasis`: `lo duca mio`, `'l maestro`, `la mia donna`, `padre`, `il poeta`, `monte` … (Virgilio 265, Beatrice 82, Dante 28 among added periphrases). This conflicts with the non-goal "no open-ended discourse coreference" in `ARCHITECTURE.md` §1.
+- **Anaphoric role nouns** as `periphrasis`: `lo duca mio`, `'l maestro`, `la mia donna`, `padre`, `il poeta`, `monte` … (Virgilio 265, Beatrice 82, Dante 28 among added periphrases). This conflicts with the non-goal "no open-ended discourse coreference" in `ARCHITECTURE.md` §1. (2026-12-29: they are named in the view [`coref`](../../COREFERENCE.md), not in `entity`.)
 - **Common cosmological nouns** as `proper`: `sol`/`sole`, `terra`, `ciel`/`cielo`, `luna` (~140). Some `terra` rows mean "ground"; `ciel` is split between `Cielo` and `Paradiso`.
 - **Plain misreadings**: *Inf.* 20:9 `le letane` (litanies) → Lethe; *Inf.* 31:67 `Raphèl` (Nimrod's gibberish) → `DEITY`; *Par.* 7:3 `malacòth` → `GROUP`; `coverto`, `danar`, `capo`, `lasciolla` as entities; `cherci` (clergy) → Cerchi; *Inf.* 19:71 `li orsatti` → Bernesi (Orsini).
 

@@ -115,6 +115,7 @@ format corrections separate from linguistic decisions.
 | NP bounds or head | Span text, nesting, coverage and argument references |
 | Predicate or argument override | Agreement with the supporting syntax and any protected reading |
 | Entity bounds or identity | Surface, external head, scope and catalog consistency |
+| Which words are pronouns or leave out a subject, and links between them | [Coreference](COREFERENCE.md) rows of the clause, and those that point to them |
 
 Follow the [update policy](EDITING.md#update-policy) for derived
 predicate groups and clitics. Review ordinary NPs and entities explicitly.

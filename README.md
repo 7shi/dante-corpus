@@ -71,8 +71,8 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 | `dante_corpus/` | Readers, validators, linguistic rules, editing and CLI |
 | `tools/migration/` | [Offline TSV conversion and comparison](docs/history/migration/MIGRATION.md) |
 | `experiments/` | [Draft generation](docs/WORKFLOW.md), [evaluation scripts and historical results](experiments/README.md) |
-| `coref/` | [Coreference layer](coref/README.md): format, history and the tables it was moved from |
 | `docs/rules/` | [Annotation conventions](docs/rules/ANNOTATION.md) and predicate rules in [English](docs/rules/RULES.md) and [Japanese](docs/rules/RULES-ja.md) |
+| `docs/COREFERENCE.md` | [Who or what each word stands for](docs/COREFERENCE.md), who speaks and to whom |
 | `docs/pitfalls/`, `docs/history/` | [Worked examples](docs/pitfalls/README.md) and [original decisions](docs/history/README.md) |
 | `resources/entity/` | Gazetteer, reviewed decisions and derived catalog |
 | `tools/` | [Passage review](tools/review/README.md), [verb](docs/CONJUGATION.md) and [nominal](docs/NOMINALS.md) form checks, skeleton review, rule census, dependency and entity utilities |

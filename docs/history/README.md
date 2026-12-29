@@ -19,6 +19,7 @@ history. A later decision can supersede an earlier one.
 | Nominal spans | [P](np/CORRECTIONS.md) | [Notes](np/README.md) | [Archived](np/PROMPT.md) |
 | Predicate arguments | [S](skel/CORRECTIONS.md) | [Notes](skel/README.md) and [experiments](skel/HISTORY.md) | [Used by the review module](../../tools/skel/PROMPT.md) |
 | Entity mentions | [E](entity/CORRECTIONS.md) | [Notes](entity/README.md) | [Archived](entity/PROMPT.md) |
+| Coreference | [By pattern](coref/CORRECTIONS.md), without numbers | [Notes](coref/README.md) and [plan](coref/PLAN.md) | [In use](../../experiments/coref/QUESTIONS.md) |
 
 The original generation drivers and their paths are available at
 `541aca1`. Commands in the historical records may depend on those drivers

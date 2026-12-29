@@ -1,50 +1,20 @@
-"""The table of the layer: one row for each position, with the word it takes up.
+"""The rows of a canto as a whole: one for each position, with the word it takes up.
 
-`load()` and `save()` read and write `coref/<canticle>/NN.tsv`, `check()` finds what cannot be right and what is worth reading,
-and `Figures` follows the targets to the figure a position ends in.
+`check()` finds what cannot be right and what is worth reading, and `Figures` follows the targets to the figure a position ends in.
 """
 from __future__ import annotations
 
-import csv
 from collections import defaultdict
-from pathlib import Path
 from typing import Iterable
 
 import dante_corpus as dc
 
 from .. import links as _links
-from .._paths import ROOT_DIR
 from .frame import NARRATOR, TRAVELLERS, Frame, Node, parse_mention
 from .index import CantoIndex
-from .rows import ANYONE, ANYWHERE, CLAUSE, FIELDS, OTHERS, ROLES as _ROLES, SELF, UNKNOWN, Row
+from .rows import ANYONE, ANYWHERE, CLAUSE, OTHERS, ROLES as _ROLES, SELF, UNKNOWN, Row
 
-LAYER_DIR = ROOT_DIR / "coref"
 _ALONE = frozenset({SELF, UNKNOWN, ANYONE, ANYWHERE, CLAUSE})
-
-
-def layer_path(canticle: str, canto: int, root: Path = LAYER_DIR) -> Path:
-    return Path(root) / canticle / f"{canto:02}.tsv"
-
-
-def load(path: Path) -> list[Row]:
-    with Path(path).open(encoding="utf-8", newline="") as f:
-        reader = csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)
-        if tuple(reader.fieldnames or ()) != FIELDS:
-            raise ValueError(f"{path}: the columns must be {', '.join(FIELDS)}")
-        rows = list(reader)
-    for number, row in enumerate(rows, start=2):
-        if None in row or None in row.values():
-            raise ValueError(f"{path}:{number}: needs {len(FIELDS)} columns")
-    return [Row(**row) for row in rows]
-
-
-def save(path: Path, rows: Iterable[Row]) -> None:
-    path = Path(path)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temp = path.with_suffix(".tmp")
-    temp.write_text("".join("\t".join(x) + "\n" for x in (
-        FIELDS, *((r.coord, r.word, r.target, r.name) for r in rows))), encoding="utf-8")
-    temp.replace(path)
 
 
 def node_of(coord: str) -> Node:

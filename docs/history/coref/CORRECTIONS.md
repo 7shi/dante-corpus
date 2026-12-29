@@ -1,6 +1,6 @@
 # Corrections to the coreference tables
 
-What was changed by hand after drafting, by pattern. Sources are in `../dante-la-el/texts/`: Carlyle and Oelsner
+What was changed by hand after drafting, by pattern. "Tables" are the files of `coref/`, now the view `coref`. Sources are in `../dante-la-el/texts/`: Carlyle and Oelsner
 (English), Serravalle (Latin).
 
 | Pattern | Places | Basis |
@@ -115,10 +115,10 @@ Read as the majority or the notes have it, though others read differently:
 | 30:79 *una* | Guido da Romena | not said by Carlyle or Oelsner |
 
 *Tale* and *cotale* that stand for a person, and *quale* that stands alone, are pronouns in the grammar since
-[pattern 63](../docs/history/morph/CORRECTIONS.md), so each has a row: 19 were added to the finished tables. In *qual è
+[pattern 63](../morph/CORRECTIONS.md), so each has a row: 19 were added to the finished tables. In *qual è
 quella ruina* and *qual se' tu* the row of *qual* points to the subject.
 
-Mistakes of the grammar found on the way: [patterns 59 to 63](../docs/history/morph/CORRECTIONS.md).
+Mistakes of the grammar found on the way: [patterns 59 to 63](../morph/CORRECTIONS.md).
 
 ## *Purgatorio* 1–33
 
@@ -166,7 +166,7 @@ Read as Oelsner has it, though Serravalle reads differently:
 
 From 21:10 to 29 `travellers` takes in Stazio; after 30:49 it is Dante and Stazio.
 
-Mistakes of the grammar found on the way: [pattern 64](../docs/history/morph/CORRECTIONS.md).
+Mistakes of the grammar found on the way: [pattern 64](../morph/CORRECTIONS.md).
 
 ## *Paradiso* 1–33
 
@@ -207,4 +207,4 @@ Read as Wicksteed and Oelsner have it, though Serravalle reads differently:
 
 16:56 *quel da Signa* is Fazio da Signa, whom Serravalle says the verse does not name.
 
-Mistakes of the grammar found on the way: [pattern 65](../docs/history/morph/CORRECTIONS.md).
+Mistakes of the grammar found on the way: [pattern 65](../morph/CORRECTIONS.md).

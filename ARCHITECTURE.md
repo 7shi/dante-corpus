@@ -170,7 +170,7 @@ surface forms by starting verse, retaining empty verses. Correct the
 entity mentions in an `EditSession`. The entity digest covers the inputs
 to this derived view.
 
-`Canto.figures()`, `referent()`, `parties()` and `arguments()` follow the stored coreference to
+`Canto.figures()`, `referent()`, `parties()` and `arguments()` follow the stored [coreference](docs/COREFERENCE.md) to
 [who is meant](dante_corpus/README.md#who-is-meant-corefreadingpy). The rows name the word a position takes up. The figures
 are derived from them at read time, so a corrected row carries over to all that point to it.
 

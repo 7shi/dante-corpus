@@ -41,13 +41,30 @@ dependencies or churn to the frozen `token-v1` files:
     *terra*, *villa*, *salute*), plus objective English entity names
     and one-line identifying glosses.
   - *Out of scope (downstream responsibilities)*: political/theological
-    allegory, scene segmentation, discourse coreference of pronouns/pro-drops/
-    role NPs, speaker/addressee resolution on ambiguous quotes, narrative
-    frames (`literal`/`reported`/`prophecy`/`simile`), knowledge graphs, and
+    allegory, scene segmentation, narrative frames
+    (`literal`/`reported`/`prophecy`/`simile`), knowledge graphs, and
     translation locks (`dante-analyze`).
-  - *Changing*: coreference and the speakers and addressees of quotes are to become a layer
-    of this repository. It is prepared in [coref/](coref/README.md), and this boundary is
-    redrawn once the layer is generated and checked.
+  - *In scope since 2026-12-29*: who or what pronouns, unexpressed subjects, adverbs of
+    place and names for a figure stand for, and the speaker and addressee of each quote
+    ([Coreference](docs/COREFERENCE.md)). It was a downstream responsibility before. The view
+    `coref` and its hash were added after the eight above, which did not change.
+
+---
+
+## Coreference
+
+The layer is complete and part of `annotations/` ([description](docs/COREFERENCE.md), [history](docs/history/coref/README.md)).
+Work on it is in the branch `coref`, which is pushed when its pull request is made. Open:
+
+1. **Subjects of infinitives.** *Lagrimar* or *parlar* (*Inf.* 6:59, 78) leave their subject out, and it has no row. A language without
+   infinitives needs it, since it translates them with a clause. To be examined: how many there are, for how many the
+   grammar decides (the subject or object of the governing verb), and what is left to be asked or read. Gerunds and
+   participles are in the same position.
+2. **Nouns for a known figure without a row**, such as *quell' anime offense* (*Inf.* 5:109). They are taken to stand for themselves, and
+   no check notices. How many there are is not counted.
+3. **Pull request**, then `../dante-analyze` is adapted to the layer.
+
+Model runs are started by the maintainer. `experiments/coref/key/` is for scoring, and no question, rule or prompt is written from it.
 
 ---
 

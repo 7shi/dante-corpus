@@ -10,6 +10,9 @@ Choose [review context](../../docs/WORKFLOW.md#select-review-context) before
 running the driver. See the [harness guide](../../docs/HARNESS.md) for implementation
 requirements.
 
+For coreference, [`coref.py`](coref.py) lists the rows worth reading again, without a model
+(`uv run python tools/review/coref.py inferno -c 10 --list`).
+
 ## Preview offline
 
 Run from the repository root. The default passage is Paradiso 20.105.

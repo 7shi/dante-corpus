@@ -1,40 +1,8 @@
 # Plan of the coreference layer
 
-Read this first in a new session. [`README.md`](README.md) says what the layer is and how its files look; this file says
-how the work goes, what is still to be done, and when it is finished.
-
-**Now**: all 100 tables are generated, read in full and corrected. The samples are 98% ([*Inferno*](#inferno)), 99%
-([*Purgatorio*](#purgatorio)) and 97% ([*Paradiso*](#paradiso)) right. The names agree [across
-cantos](#3-check-and-correction). The rows are in `annotations/`.
-Next is step 4 of the [integration](#4-integration).
-
-## Starting
-
-```bash
-git switch coref                 # never work on this layer in main
-uv sync
-make -C coref check              # 100 cantos, 0 errors, 508 rows to read, all looked at
-uv run python tools/migration/coref.py    # the rows in annotations/ equal the tables here
-uv run pytest -q tests/test_coref_*.py
-ls tmp/coref/answers/*/          # what the maintainer has run so far (not in Git)
-```
-
-Read, in this order: [`README.md`](README.md) (format, checks, modules), [`CORRECTIONS.md`](CORRECTIONS.md) (what drafts
-get wrong), [`QUESTIONS.md`](../experiments/coref/QUESTIONS.md) (what the model is asked). For changes of the grammar:
-[`docs/EDITING.md`](../docs/EDITING.md).
-
-### Working rules
-
-- **Model runs are started by the maintainer.** Give the full command and wait. Checks without a model are free.
-- **Commit only when told**, naming the files. No `Co-Authored-By` line.
-- **`coref` is not pushed until the pull request is made.** `main` is published up to `b124e59`.
-- No switching of branches and no change of annotations or of `dante_corpus/coref/` while a model runs, since questions
-  are built as it goes.
-- `experiments/coref/key/` is for scoring. No question, rule or prompt may be written from it.
-- What an answer or a draft gets wrong is corrected in the table, not in the answer file.
-- A mistake of the grammar is corrected through `EditSession`, with a preview, and recorded in
-  `docs/history/*/CORRECTIONS.md`. The other layers are not changed for any other reason before [step 4](#4-integration).
-- `../dante-la-el` is only read. The maintainer decides about the outside of this repository.
+> **Historical record.** The work described here was done from 2026-12-25 to 2026-12-29. `coref/` with its tables, its `Makefile`
+> and `layer.py` is gone, and commands that name them no longer run. The rows are in `annotations/`. What the layer is, and the
+> tools of today, are in [Coreference](../../COREFERENCE.md). What is still open is in the [plan](../../../PLAN.md#coreference) of the repository.
 
 ### Commentaries
 
@@ -47,23 +15,6 @@ In `../dante-la-el/texts/`, one file per canto (`ls ... | grep canto-10`):
 | `en-purgatorio/` | Okey and Oelsner | *Purgatorio* |
 | `en-paradiso/` | Wicksteed and Oelsner | *Paradiso* |
 | `grc/` | Musurus, Greek verse; shows gender and number of a pronoun | *Inferno* |
-
-## Branch
-
-```text
-b124e59  main, published
-└ 80d9680  first commit of coref
-  └ ...    all work on the layer
-```
-
-- One pull request, made when the [conditions](#finished-when) are met. The branch is pushed only then.
-- Commits are divided by purpose. A correction of the grammar found on the way goes into one commit with the rows of the
-  tables that change because of it, apart from other work on the tables. If `main` needs one earlier, only its part
-  outside `coref/` is taken over.
-- If `main` moves on, it is merged into `coref`. After a change of `annotations/`, `dante-corpus check` shows the rows
-  that no longer fit.
-- `../dante-analyze` (branch `rearchitecture`) imported the questions from `dante_corpus.coref`, so its assembly no longer
-  runs. Its redesign waits for this layer and is adapted to it.
 
 ## State (2026-12-29)
 
@@ -120,7 +71,7 @@ figure is were wrong, and each spread over all positions of the figure:
 | Both names for one of two: such an answer is sent back | 11 | `questions.py` |
 | The Arno for a grandson: a place for a person is sent back | 7 | `questions.py` |
 | A call to someone else than the listener: such verbs are asked about, 9 in the whole poem | 2 | `frame.py` |
-| Wrong grammar: [pattern 61](../docs/history/morph/CORRECTIONS.md) | 4 | `annotations/` |
+| Wrong grammar: [pattern 61](../morph/CORRECTIONS.md) | 4 | `annotations/` |
 
 The other 57 are misread, or lack a name that only the commentaries give. Both cantos were then asked
 again where a question or a check had changed:
@@ -207,7 +158,7 @@ All together 85.2%, 768 of 5,189 positions wrong. What went wrong is listed by p
 - About 60 positions, mostly nouns that point to a figure, were not asked about (*fiera*, *scorta*, *anima*). They have
   to be looked for while reading.
 - *Tale* and *cotale* that stand for a person, and *quale* that stands alone, were adjectives in the grammar and had no
-  row. They are pronouns now ([pattern 63](../docs/history/morph/CORRECTIONS.md)), so the cantos to come are asked about them.
+  row. They are pronouns now ([pattern 63](../morph/CORRECTIONS.md)), so the cantos to come are asked about them.
 
 Sample of all 34 cantos after correction: 196 of 200 positions right, 98%; the true share is between about 95 and 99%.
 Wrong were 3 of 66 answered by a question and 1 of 113 settled by a rule, none of 21 that introduce or name a figure. The
@@ -246,7 +197,7 @@ read afterwards, for the sample and for about 200 lines with a name, a doubt or 
 All together 80.2%, 1,106 of 5,601 positions wrong, by pattern in [`CORRECTIONS.md`](CORRECTIONS.md#purgatorio-133). The
 lowest have one cause each, a wrong answer about a speaker or a figure that is described before it is named: Sordello and
 Virgilio exchanged in 7, *una donna soletta* without a name in 28. 30 places of the grammar and 6 rows of `entity` were wrong, see
-[pattern 64](../docs/history/morph/CORRECTIONS.md) and the [entity corrections](../docs/history/entity/CORRECTIONS.md#3-post-adoption-review-december-2026).
+[pattern 64](../morph/CORRECTIONS.md) and the [entity corrections](../entity/CORRECTIONS.md#3-post-adoption-review-december-2026).
 
 Sample of all 33 cantos after correction: 198 of 200 positions right, 99%; the true share is between about 96 and 100%. The same reader
 drew and read it, first from the verse alone, which found the two below, then beside Oelsner and Serravalle, which found no more. The two, now corrected:
@@ -271,8 +222,8 @@ as for *Inferno*. Share right before correction:
 All together 77.5%, 906 of 4,027 positions wrong, by pattern in [`CORRECTIONS.md`](CORRECTIONS.md#paradiso-133). The souls are
 lights here, named late or only by the commentaries, so one wrong answer about a light reaches everything it says: Carlo Martello
 as Giustiniano in 8. In 12 and 13 much is only the form of the name or a light left without one. 38 places of the grammar and
-3 rows of `entity` were wrong, see [pattern 65](../docs/history/morph/CORRECTIONS.md) and the
-[entity corrections](../docs/history/entity/CORRECTIONS.md#3-post-adoption-review-december-2026).
+3 rows of `entity` were wrong, see [pattern 65](../morph/CORRECTIONS.md) and the
+[entity corrections](../entity/CORRECTIONS.md#3-post-adoption-review-december-2026).
 
 Sample of all 33 cantos after correction: 194 of 200 positions right, 97%; the true share is between about 94 and 99%. The same
 reader drew and read it from the verse, with the target in view, and opened the commentaries for the doubtful ones. The six, now corrected:
@@ -331,30 +282,17 @@ Settled:
 Steps, one commit each:
 
 1. **Storage** (done): the view `coref`, its hash, editing, `dante-corpus check`. Moved by
-   [`tools/migration/coref.py`](../tools/migration/coref.py), which also compares the view with the tables here.
-2. **Generation** (done): [`generate.py`](../experiments/generate.py) goes on from grammar and entities to the questions, with
-   `plan`, `run` and `replay` ([how it works](../docs/WORKFLOW.md#coreference)). The code is in `experiments/coref/`.
+   `tools/migration/coref.py`, which also compared the view with the tables.
+2. **Generation** (done): [`generate.py`](../../../experiments/generate.py) goes on from grammar and entities to the questions, with
+   `plan`, `run` and `replay` ([how it works](../../WORKFLOW.md#coreference)). The code is in `experiments/coref/`.
    - What a reply is sent back for is now said in the question. About 145 of 9,800 were asked again: 115 for a line
      outside the verses shown, 27 for several names where one person is meant, 2 for the form, 1 for a place instead of a person.
      The effect is not measured, and neither is a run with a model since the move.
    - `make -C coref ask` and `draft`, named further up in this plan, are gone. The answers in `tmp/coref/answers/` belong to them:
      `python -m experiments.coref.scoring` still reads them, a replay does not.
 3. **API and CLI** (done): `Canto.figures()`, `figure()`, `referent()`, `parties()` and `arguments()`, and the commands `text coref`,
-   `figures`, `speech` and `skel --figures` ([reference](../dante_corpus/README.md#who-is-meant-corefreadingpy)). Tested on *Inf.* 1, 5 and 13.
+   `figures`, `speech` and `skel --figures` ([reference](../../../dante_corpus/README.md#who-is-meant-corefreadingpy)). Tested on *Inf.* 1, 5 and 13.
    Found on the way: nouns that mean a known figure but have no row, such as *quell' anime offense* (*Inf.* 5:109), stand for themselves.
    How many there are is not counted.
-4. **Documents and clearing up**: format and rules move from here to `docs/`, history to `docs/history/coref/`; the
-   [boundary](../PLAN.md#architectural-boundaries) in `PLAN.md`, and the sentences in `docs/history/` that call coreference a
-   non-goal, are changed with a note of the date; the tables here are compared once more and removed.
-
-## Finished when
-
-- [x] pilot read, its numbers written down, decision taken
-- [x] 100 tables, 0 errors, every canto read in full
-- [x] sample of each canticle at about 95% (*Inferno* 98%, *Purgatorio* 99%, *Paradiso* 97%)
-- [ ] integration done, `dante-corpus check` and all tests pass
-- [x] tests here show that the figures, speakers and addressees of *Inf.* 1, 5 and 13 can be read through the API
-- [ ] branch pushed, pull request reviewed and merged
-
-After that the redesign of `dante-analyze` is reviewed (`../dante-analyze/REARCHITECTURE.md`). Nothing there is needed to
-finish this layer.
+4. **Documents and clearing up** (done): format and rules to [`docs/COREFERENCE.md`](../../COREFERENCE.md), history to this folder,
+   the boundary in [`PLAN.md`](../../../PLAN.md#architectural-boundaries) redrawn, the tables compared once more and removed.

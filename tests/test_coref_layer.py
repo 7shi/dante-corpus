@@ -1,20 +1,21 @@
-"""The tables of the coreference layer: drafting from answers, reading, and checks."""
+"""The rows of the coreference layer: drafting from answers, reading, and checks."""
 from __future__ import annotations
 
 from dataclasses import replace
 
 import pytest
 
+import dante_corpus as dc
 from dante_corpus.coref.frame import parse_mention
 from dante_corpus.coref.index import CantoIndex
-from dante_corpus.coref.layer import (
-    LAYER_DIR, Figures, Places, Row, check, frame_of, load, save,
-)
+from dante_corpus.coref.layer import Figures, Places, Row, check, frame_of
+from dante_corpus.coref.rows import FIELDS
 from dante_corpus.coref.tables import guide, noun_kinds
 from experiments.coref.answer_key import AnswerKey
 from experiments.coref.drafting import draft
 from experiments.coref.questions import Questions, Reply
 from experiments.coref.scoring import Scorer, key_reply
+from tools.migration.tsv import load_coref
 
 
 @pytest.fixture(scope="module")
@@ -111,27 +112,28 @@ def test_what_should_be_read(five):
     assert "19.7 tu: not known" in notes
 
 
-def test_round_trip(five, tmp_path):
+def test_importing_a_table(five, tmp_path):
     rows, _ = five
-    save(tmp_path / "05.tsv", rows)
-    assert load(tmp_path / "05.tsv") == rows
+    (tmp_path / "05.tsv").write_text("".join("\t".join(x) + "\n" for x in (
+        FIELDS, *((r.coord, r.word, r.target, r.name) for r in rows))), encoding="utf-8")
+    assert load_coref(tmp_path / "05.tsv") == rows
     (tmp_path / "06.tsv").write_text("coord\tword\n1.1\tx\n", encoding="utf-8")
     with pytest.raises(ValueError):
-        load(tmp_path / "06.tsv")
+        load_coref(tmp_path / "06.tsv")
 
 
-@pytest.mark.parametrize("path", sorted(LAYER_DIR.glob("*/[0-9]*.tsv")), ids=lambda p: f"{p.parent.name}-{p.stem}")
-def test_stored_tables_have_no_errors(path):
-    assert check(load(path), frame_of(path.parent.name, int(path.stem)))[0] == []
+@pytest.mark.parametrize("canticle,number", [(c, n) for c in dc.canticles() for n in dc.cantos(c)])
+def test_accepted_rows_have_no_errors(canticle, number):
+    assert check(dc.canto(canticle, number).coref(), frame_of(canticle, number))[0] == []
 
 
 def test_stored_figures_agree_with_the_key():
-    """Francesca, Paolo and the guide in the table of Inferno 5; the two wasters in that of 13."""
-    five = Figures(load(LAYER_DIR / "inferno" / "05.tsv"), frame_of("inferno", 5))
+    """Francesca, Paolo and the guide in Inferno 5; the two wasters in 13."""
+    five = Figures(dc.canto("inferno", 5).coref(), frame_of("inferno", 5))
     assert five.describe("speaker:5:88") == "Francesca da Rimini"
     assert five.describe("104.4") == "Paolo Malatesta"
     assert five.describe("111.4") == "Virgilio"
-    thirteen = Figures(load(LAYER_DIR / "inferno" / "13.tsv"), frame_of("inferno", 13))
+    thirteen = Figures(dc.canto("inferno", 13).coref(), frame_of("inferno", 13))
     assert thirteen.describe("75.3") == "Federico II"
     assert thirteen.describe("speaker:13:118") == "Lano"
     assert thirteen.describe("128.2") == "Iacopo da Santo Andrea"
@@ -139,7 +141,7 @@ def test_stored_figures_agree_with_the_key():
 
 
 def test_the_two_souls_of_inferno_ten():
-    ten = Figures(load(LAYER_DIR / "inferno" / "10.tsv"), frame_of("inferno", 10))
+    ten = Figures(dc.canto("inferno", 10).coref(), frame_of("inferno", 10))
     assert ten.describe("speaker:10:22") == ten.describe("speaker:10:118") == "Farinata degli Uberti"
     assert ten.describe("speaker:10:58") == ten.describe("113.2") == "Cavalcante Cavalcanti"
     assert ten.describe("25.4") == "narrator"

@@ -51,7 +51,7 @@ Who or what a word stands for. *Inferno* 5.19.1 opens a quote and is a verb with
 (The other fields are left out.) A row about the word itself has no `slot`. `subj` is the unexpressed subject of a verb, a digit one
 of the pronouns fused into the word. `target` lists what it takes up: the coordinate of a word, the party of a quote, or a
 fixed value such as `narrator`, `(self)` or `(clause)`. `name` lists who that is where `entities` does not say it. The
-values are explained in the [description of the layer](../coref/README.md#format). The order is the parties of the quote,
+values are explained in the [description of the layer](COREFERENCE.md#format). The order is the parties of the quote,
 then the word, then its slots.
 
 The view has the columns `coord`, `word`, `target` and `name`. The coordinate is put together from the token and the slot
