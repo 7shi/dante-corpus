@@ -209,7 +209,7 @@ when the draft already exists. Review its readings before acceptance.
 
 #### Subjects of infinitives and gerunds
 
-`--stage subjects` asks who does what an infinitive or a gerund says, where the grammar leaves it open: 1,594 places in the
+`--stage subjects` asks who does what an infinitive or a gerund says, where the grammar leaves it open: 1,592 places in the
 poem. These questions are built from the coreference in the draft, so it is best corrected first. The choices are the figures it
 tells apart, and none depends on another answer. Answers are in `subjects.jsonl`. The rows (`117.2:subj`) are optional so far:
 the accepted annotations have none, and `dante-corpus check` accepts both.
