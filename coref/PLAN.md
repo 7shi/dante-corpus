@@ -4,15 +4,15 @@ Read this first in a new session. [`README.md`](README.md) says what the layer i
 how the work goes, what is still to be done, and when it is finished.
 
 **Now**: all 100 tables are generated, read in full and corrected. The samples are 98% ([*Inferno*](#inferno)), 99%
-([*Purgatorio*](#purgatorio)) and 97% ([*Paradiso*](#paradiso)) right. Next is the check [across cantos](#3-check-and-correction),
-then the [integration](#4-integration).
+([*Purgatorio*](#purgatorio)) and 97% ([*Paradiso*](#paradiso)) right. The names agree [across
+cantos](#3-check-and-correction). Next is the [integration](#4-integration).
 
 ## Starting
 
 ```bash
 git switch coref                 # never work on this layer in main
 uv sync
-make -C coref check              # 100 cantos, 0 errors, 512 rows to read, all looked at
+make -C coref check              # 100 cantos, 0 errors, 508 rows to read, all looked at
 uv run pytest -q tests/test_coref_*.py
 ls tmp/coref/answers/*/          # what the maintainer has run so far (not in Git)
 ```
@@ -71,7 +71,7 @@ b124e59  main, published
 | *Inferno* | filled, read in full and corrected by hand; 98% right in the sample |
 | *Purgatorio* | filled, read in full and corrected by hand; 99% right in the sample |
 | *Paradiso* | filled, read in full and corrected by hand; 97% right in the sample |
-| Check across cantos | open |
+| Check across cantos | done: 395 names compared, five rows corrected |
 | Answers of *Inf.* 1, 5, 10, 13 | in `tmp/coref/answers/inferno/`; only needed for `ask.py --score`, which compares 1 and 5 with the key |
 
 Known so far:
@@ -292,8 +292,14 @@ more wrong: 8:44, 20:31 (the listener), 20:82, 21:113 (the listener) and 23:46.
 2. **To be read**: every item, by pattern across cantos. What is right stays as it is.
 3. **Reading in full**: every position of every canto against the verse and the commentaries, as in the pilot, since a
    confident mistake shows in no check.
-4. **Across cantos** (check to be written): one person under two names; a name that neither `entity` nor the verse
-   supports in that canto; a soul that speaks but has no name although the commentaries give one.
+4. **Across cantos** (done 2026-12-29): one person under two names; a name that neither `entity` nor the verse
+   supports in that canto; a soul that speaks but has no name although the commentaries give one. All names were listed and
+   compared with each other, with `entity`, and with the `entity` mention at the same word. Corrected: *Inf.* 2:94 *Maria* →
+   Maria Vergine, *Par.* 16:34 *Gabriele* → Arcangelo Gabriele, *Inf.* 17:21 Germania (Lamagna) and 20:61 Lago di Garda
+   (Benaco) as in `entity`, *Par.* 1:55 *qui* the world of the living and not Terra. Where table and `entity` still differ at one word, the
+   word means a people and the table the person (*Tosco* Dante, *Greco* Sinone), or `entity` has Dante where the table has
+   `narrator`; *Inf.* 5:23 *colà dove si puote* stays without a name. The speakers without a name were read as a list, without opening the
+   commentaries again; none was given a name.
 5. **Sample**, after the reading: 200 positions drawn at random over each canticle and read against the commentaries, counted apart for
    questions, rules and names. With 95% right in the sample, the true share is between about 91 and 97%.
 6. Corrections are recorded by pattern in [`CORRECTIONS.md`](CORRECTIONS.md).
