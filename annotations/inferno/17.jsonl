@@ -335,7 +335,7 @@
 {"line":47,"token":2,"word":"qua","lemma":"qua","pos":"adverb","dep":{"rel":"obl","head":[47,5]},"coref":[{"target":["(anywhere)"]}]}
 {"line":47,"token":3,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[47,4]}}
 {"line":47,"token":4,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"obl","head":[47,5]},"coref":[{"target":["(anywhere)"]}]}
-{"line":47,"token":5,"word":"soccorrien","lemma":"soccorrere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[46,5]},"predicate":[{"role":"subj","target":[46,7]},{"role":"obl:di","target":[47,2]},{"role":"obl:di","target":[47,4]},{"role":"obl:con","target":[47,8]},{"role":"obl:a","target":[48,3]}]}
+{"line":47,"token":5,"word":"soccorrien","lemma":"soccorrere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[46,5]},"coref":[{"slot":"subj","target":["45.5"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[47,2]},{"role":"obl:di","target":[47,4]},{"role":"obl:con","target":[47,8]},{"role":"obl:a","target":[48,3]}]}
 {"line":47,"token":6,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[47,8]}}
 {"line":47,"token":7,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[47,8]}}
 {"line":47,"token":8,"word":"mani","lemma":"mano","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[47,5]},"np":[{"start":7,"end":8,"order":0}]}
@@ -754,13 +754,13 @@
 {"line":103,"token":5,"word":"petto","lemma":"petto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[103,3]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":103,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[103,7]}}
 {"line":103,"token":7,"word":"coda","lemma":"coda","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[103,8]},"np":[{"start":6,"end":8,"order":1}]}
-{"line":103,"token":8,"word":"rivolse","lemma":"rivolgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[101,8]},"predicate":[{"role":"subj","target":[103,5]},{"role":"obj","target":[103,7]}]}
+{"line":103,"token":8,"word":"rivolse","lemma":"rivolgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[101,8]},"coref":[{"slot":"subj","target":["97.3"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[103,7]}]}
 {"line":104,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[104,6]}}
 {"line":104,"token":2,"word":"quella","lemma":"quello","pos":"pronoun","gender":"f.","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[104,6]},"coref":[{"target":["103.7"]}],"np":[{"start":2,"end":3,"order":0}]}
 {"line":104,"token":3,"word":"tesa","lemma":"teso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[104,2]}}
 {"line":104,"token":4,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[104,5]}}
 {"line":104,"token":5,"word":"anguilla","lemma":"anguilla","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[104,6]},"np":[{"start":5,"end":5,"order":1}]}
-{"line":104,"token":6,"word":"mosse","lemma":"muovere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[101,8]},"predicate":[{"role":"subj","target":[103,5]},{"role":"obj","target":[104,2]},{"role":"obl:come","target":[104,5]}]}
+{"line":104,"token":6,"word":"mosse","lemma":"muovere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[101,8]},"coref":[{"slot":"subj","target":["97.3"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[104,2]},{"role":"obl:come","target":[104,5]}]}
 {"line":105,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[105,9]}}
 {"line":105,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[105,4]}}
 {"line":105,"token":3,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[105,4]}}
@@ -769,7 +769,7 @@
 {"line":105,"token":6,"word":"aere","lemma":"aere","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[105,9]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":105,"token":7,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[105,8]}}
 {"line":105,"token":8,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[105,9]},"coref":[{"target":["97.3"]}],"np":[{"start":8,"end":8,"order":2}]}
-{"line":105,"token":9,"word":"raccolse","lemma":"raccogliere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[101,8]},"predicate":[{"role":"subj","target":[103,5]},{"role":"obj","target":[105,6]},{"role":"obl:con","target":[105,4]},{"role":"obl:a","target":[105,8]}]}
+{"line":105,"token":9,"word":"raccolse","lemma":"raccogliere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[101,8]},"coref":[{"slot":"subj","target":["97.3"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[105,6]},{"role":"obl:con","target":[105,4]},{"role":"obl:a","target":[105,8]}]}
 {"line":106,"token":1,"word":"Maggior","lemma":"maggiore","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[106,2]}}
 {"line":106,"token":2,"word":"paura","lemma":"paura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[106,6]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":106,"token":3,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[106,4]}}

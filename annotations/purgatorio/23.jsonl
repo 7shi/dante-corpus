@@ -948,15 +948,15 @@
 {"line":131,"token":9,"word":"ombra","lemma":"ombra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[130,3]},"np":[{"start":8,"end":9,"order":1}]}
 {"line":132,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[132,2]}}
 {"line":132,"token":2,"word":"cuï","lemma":"cui","pos":"relative pronoun","gender":"m.","number":"sg.","note":"archaic","case":["ablative"],"dep":{"rel":"obl","head":[132,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":132,"token":3,"word":"scosse","lemma":"scuotere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[131,9]},"predicate":[{"role":"subj","target":[132,6]},{"role":"obj","target":[133,3]},{"role":"obl:per","target":[132,2]}]}
+{"line":132,"token":3,"word":"scosse","lemma":"scuotere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[131,9]},"predicate":[{"role":"subj","target":[133,3]},{"role":"obj","target":[132,6]},{"role":"obl:per","target":[132,2]}]}
 {"line":132,"token":4,"word":"dianzi","lemma":"dianzi","pos":"adverb","dep":{"rel":"advmod","head":[132,3]}}
 {"line":132,"token":5,"word":"ogne","lemma":"ogni","pos":"adjective","number":"sg.","note":"archaic","dep":{"rel":"det","head":[132,6]}}
-{"line":132,"token":6,"word":"pendice","lemma":"pendice","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[132,3]},"np":[{"start":5,"end":6,"order":1}]}
+{"line":132,"token":6,"word":"pendice","lemma":"pendice","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[132,3]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":133,"token":1,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[133,3]}}
 {"line":133,"token":2,"word":"vostro","lemma":"vostro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[133,3]}}
-{"line":133,"token":3,"word":"regno","lemma":"regno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[132,3]},"coref":[{"target":["(self)"],"name":["Purgatorio"]}],"np":[{"start":1,"end":3,"order":0}]}
+{"line":133,"token":3,"word":"regno","lemma":"regno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[132,3]},"coref":[{"target":["(self)"],"name":["Purgatorio"]}],"np":[{"start":1,"end":3,"order":0}]}
 {"line":133,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[133,8]}}
 {"line":133,"token":5,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[133,6]}}
 {"line":133,"token":6,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["ablative"],"dep":{"rel":"obl","head":[133,8]},"coref":[{"target":["133.3"]}],"np":[{"start":6,"end":6,"order":1}]}
 {"line":133,"token":7,"word":"lo","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"direct object","case":["accusative"],"dep":{"rel":"obj","head":[133,8]},"coref":[{"target":["131.6"]}]}
-{"line":133,"token":8,"word":"sgombra","lemma":"sgombrare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[131,9]},"predicate":[{"role":"subj","target":[133,4]},{"role":"obj","target":[133,7]},{"role":"obl:da","target":[133,6]}]}
+{"line":133,"token":8,"word":"sgombra","lemma":"sgombrare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[133,3]},"predicate":[{"role":"subj","target":[133,4]},{"role":"obj","target":[133,7]},{"role":"obl:da","target":[133,6]}]}

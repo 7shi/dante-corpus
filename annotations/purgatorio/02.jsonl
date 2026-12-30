@@ -233,7 +233,7 @@
 {"line":33,"token":8,"word":"lontani","lemma":"lontano","pos":"adjective","gender":"m.","number":"pl.","note":"archaic agreement","dep":{"rel":"amod","head":[33,6]}}
 {"line":34,"token":1,"word":"Vedi","lemma":"vedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["addressee:2:28"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[34,4]}],"checkpoint":true}
 {"line":34,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[34,4]}}
-{"line":34,"token":3,"word":"l'","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[34,4]},"coref":[{"target":["29.3"]}],"np":[{"start":3,"end":3,"order":0}]}
+{"line":34,"token":3,"word":"l'","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[34,4]},"coref":[{"target":["33.3"]}],"np":[{"start":3,"end":3,"order":0}]}
 {"line":34,"token":4,"word":"ha","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[34,1]},"coref":[{"slot":"subj","target":["29.3"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[34,3]},{"role":"attr","target":[34,5]},{"role":"obl:verso","target":[34,8]}]}
 {"line":34,"token":5,"word":"dritte","lemma":"diritto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"xcomp","head":[34,4]}}
 {"line":34,"token":6,"word":"verso","lemma":"verso","pos":"preposition","dep":{"rel":"case","head":[34,8]}}

@@ -707,13 +707,13 @@
 {"line":96,"token":8,"word":"scura","lemma":"scuro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advcl","head":[95,6]}}
 {"line":97,"token":1,"word":"Così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[97,3]},"checkpoint":true}
 {"line":97,"token":2,"word":"ha","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[97,3]}}
-{"line":97,"token":3,"word":"tolto","lemma":"togliere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[97,9]},{"role":"obj","target":[98,2]},{"role":"obl","target":[97,5]},{"role":"obl:a","target":[97,8]}]}
+{"line":97,"token":3,"word":"tolto","lemma":"togliere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[97,5]},{"role":"obj","target":[98,2]},{"role":"obl:a","target":[97,8]}]}
 {"line":97,"token":4,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[97,5]}}
-{"line":97,"token":5,"word":"uno","lemma":"uno","pos":"pronoun","gender":"m.","number":"sg.","case":["dative"],"dep":{"rel":"obl","head":[97,3]},"coref":[{"target":["(self)"],"name":["Guido Cavalcanti"]}],"np":[{"start":4,"end":5,"order":0}]}
+{"line":97,"token":5,"word":"uno","lemma":"uno","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[97,3]},"coref":[{"target":["(self)"],"name":["Guido Cavalcanti"]}],"np":[{"start":4,"end":5,"order":0}]}
 {"line":97,"token":6,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[97,8]}}
 {"line":97,"token":7,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[97,8]}}
 {"line":97,"token":8,"word":"altro","lemma":"altro","pos":"pronoun","gender":"m.","number":"sg.","case":["dative"],"dep":{"rel":"obl","head":[97,3]},"coref":[{"target":["97.9"]}],"np":[{"start":7,"end":8,"order":1}]}
-{"line":97,"token":9,"word":"Guido","lemma":"Guido","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[97,3]},"np":[{"start":9,"end":9,"order":2}],"entities":[{"end":[97,9],"type":"proper","category":"PERSON","canonical":"Guido Guinizzelli","order":0}]}
+{"line":97,"token":9,"word":"Guido","lemma":"Guido","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[97,8]},"np":[{"start":9,"end":9,"order":2}],"entities":[{"end":[97,9],"type":"proper","category":"PERSON","canonical":"Guido Guinizzelli","order":0}]}
 {"line":98,"token":1,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[98,2]}}
 {"line":98,"token":2,"word":"gloria","lemma":"gloria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[97,3]},"np":[{"start":1,"end":5,"order":0}]}
 {"line":98,"token":3,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[98,5]}}

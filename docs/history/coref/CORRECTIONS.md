@@ -264,3 +264,14 @@ differences are errors of the tags or another word for the same person. These ro
 - **Checked against the commentaries**: the readings of the English translations and of Serravalle agree where they decide. *Purg.* 16:101 *ella* is the people for
   Serravalle (*unde ipsa est avida*) and the guide for Okey ("whereof he is greedy"); the people are kept. *Purg.* 2:116 *lui* is named by neither.
 - **With the grammar**: [dependencies 55 and 56](../dep/CORRECTIONS.md), [morphology 70 and 71](../morph/CORRECTIONS.md).
+
+The relations and speakers that the v1 passes 07 and 08 of `../dante-analyze` drew from the poem were compared as well (2026-12-30). All 1,222 speakers of the
+quotations hold. These rows were wrong:
+
+- **A subject inherited from the clause before**: *Inf.* 17:47 *soccorrien* the people (it was *duolo*), 17:103–105 *rivolse*, *mosse* and *raccolse* Gerione (it was
+  *petto*), 21:117 *gite* Virgilio and Dante (it was Malacoda), *Purg.* 32:155 *rivolse* the *puttana sciolta* (it was the giant), *Par.* 11:92 *aperse* and *ebbe*
+  San Francesco (it was *viltà*), 12:43 *soccorse* God (it was the army), 13:92 *pensa* Dante (it was Salomone).
+- **Another subject**: *Inf.* 9:2 *veggendo* Dante, 22:36 *parve* Ciampolo, *Purg.* 12:33 *mirar* Apollo with Pallade and Marte, 14:83 *veduto avesse* Guido del Duca, who speaks.
+- **A pronoun or noun**: *Inf.* 8:13 *sé* the string of the bow, *Purg.* 2:34 *l'* the wings, *Par.* 3:18 *quel* the error and not Narciso, whose [entity
+  mention](../entity/CORRECTIONS.md) there is removed, 31:120 *quella* the other side of the sky.
+- **With the grammar**: [dependencies 57](../dep/CORRECTIONS.md), [morphology 72](../morph/CORRECTIONS.md).

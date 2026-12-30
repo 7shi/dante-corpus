@@ -257,11 +257,11 @@
 {"line":40,"token":1,"word":"E","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[43,10]},"checkpoint":true}
 {"line":40,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[40,6]}}
 {"line":40,"token":3,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[40,4]}}
-{"line":40,"token":4,"word":"stornei","lemma":"storno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[40,6]},"np":[{"start":3,"end":4,"order":0}]}
+{"line":40,"token":4,"word":"stornei","lemma":"storno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[40,6]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":40,"token":5,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"advmod","head":[40,6]}}
-{"line":40,"token":6,"word":"portan","lemma":"portare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[43,10]},"predicate":[{"role":"subj","target":[40,4]},{"role":"obj","target":[40,8]},{"role":"obl:in","target":[41,3]},{"role":"obl:a","target":[41,5]}]}
+{"line":40,"token":6,"word":"portan","lemma":"portare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[43,10]},"predicate":[{"role":"subj","target":[40,8]},{"role":"obj","target":[40,4]},{"role":"obl:in","target":[41,3]},{"role":"obl:a","target":[41,5]}]}
 {"line":40,"token":7,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[40,8]}}
-{"line":40,"token":8,"word":"ali","lemma":"ala","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[40,6]},"np":[{"start":7,"end":8,"order":1}]}
+{"line":40,"token":8,"word":"ali","lemma":"ala","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[40,6]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":41,"token":1,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[41,3]}}
 {"line":41,"token":2,"word":"freddo","lemma":"freddo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[41,3]}}
 {"line":41,"token":3,"word":"tempo","lemma":"tempo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[40,6]},"np":[{"start":2,"end":3,"order":0}]}

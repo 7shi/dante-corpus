@@ -535,9 +535,9 @@
 {"line":78,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[78,7]}}
 {"line":78,"token":7,"word":"nido","lemma":"nido","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[77,6]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":79,"token":1,"word":"maravigliando","lemma":"meravigliare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[79,2]},"coref":[{"slot":"subj","target":["79.2:0"]}],"predicate":[{"role":"","target":[0,0]}]}
-{"line":79,"token":2,"word":"tienvi","lemma":"tenere+vi","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"contraction","case":["accusative"],"dep":{"rel":"ccomp","head":[77,1]},"coref":[{"slot":"0","target":["addressee:28:77"]},{"slot":"subj","target":["79.4"]}],"np":[{"start":2,"end":2,"order":0,"text":"+vi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[79,2]},{"role":"obj","target":[79,4]},{"role":"obl:in","target":[77,5]}]}
+{"line":79,"token":2,"word":"tienvi","lemma":"tenere+vi","pos":"verb+pronoun","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"contraction","case":["accusative"],"dep":{"rel":"ccomp","head":[77,1]},"coref":[{"slot":"0","target":["addressee:28:77"]}],"np":[{"start":2,"end":2,"order":0,"text":"+vi"}],"predicate":[{"role":"subj","target":[79,4]},{"role":"obj","target":[79,2]},{"role":"obl:in","target":[77,5]}]}
 {"line":79,"token":3,"word":"alcun","lemma":"alcuno","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"det","head":[79,4]}}
-{"line":79,"token":4,"word":"sospetto","lemma":"sospetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[79,2]},"np":[{"start":3,"end":4,"order":1}]}
+{"line":79,"token":4,"word":"sospetto","lemma":"sospetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[79,2]},"np":[{"start":3,"end":4,"order":1}]}
 {"line":80,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[80,3]},"checkpoint":true}
 {"line":80,"token":2,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[80,3]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":80,"token":3,"word":"rende","lemma":"rendere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[79,2]},"predicate":[{"role":"subj","target":[80,5]},{"role":"obj","target":[80,2]}]}
@@ -851,12 +851,12 @@
 {"line":121,"token":6,"word":"surge","lemma":"sorgere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[121,2]},{"role":"obl:di","target":[121,8]},{"role":"obl:come","target":[123,2]}]}
 {"line":121,"token":7,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[121,8]}}
 {"line":121,"token":8,"word":"vena","lemma":"vena","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[121,6]},"np":[{"start":8,"end":8,"order":2}]}
-{"line":122,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[122,2]}}
-{"line":122,"token":2,"word":"ristori","lemma":"ristorare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[121,8]},"predicate":[{"role":"subj","target":[122,1]},{"role":"obj","target":[122,3]}]}
-{"line":122,"token":3,"word":"vapor","lemma":"vapore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[122,2]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":3,"order":1}]}
-{"line":122,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[122,6]}}
-{"line":122,"token":5,"word":"gel","lemma":"gelo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[122,6]},"np":[{"start":5,"end":5,"order":2}]}
-{"line":122,"token":6,"word":"converta","lemma":"convertire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[122,3]},"predicate":[{"role":"subj","target":[122,4]},{"role":"obj","target":[122,5]}]}
+{"line":122,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","case":["accusative"],"dep":{"rel":"obj","head":[122,2]}}
+{"line":122,"token":2,"word":"ristori","lemma":"ristorare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[121,8]},"predicate":[{"role":"subj","target":[122,3]},{"role":"obj","target":[122,1]}]}
+{"line":122,"token":3,"word":"vapor","lemma":"vapore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[122,2]},"np":[{"start":3,"end":6,"order":0},{"start":3,"end":3,"order":1}]}
+{"line":122,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","case":["accusative"],"dep":{"rel":"obj","head":[122,6]}}
+{"line":122,"token":5,"word":"gel","lemma":"gelo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[122,6]},"np":[{"start":5,"end":5,"order":2}]}
+{"line":122,"token":6,"word":"converta","lemma":"convertire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[122,3]},"predicate":[{"role":"subj","target":[122,5]},{"role":"obj","target":[122,4]}]}
 {"line":123,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"case","head":[123,2]}}
 {"line":123,"token":2,"word":"fiume","lemma":"fiume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[121,6]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":123,"token":3,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[123,4]}}

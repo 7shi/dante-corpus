@@ -213,10 +213,10 @@
 {"line":32,"token":5,"word":"pulita","lemma":"pulito","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[32,3]}}
 {"line":33,"token":1,"word":"quasi","lemma":"quasi","pos":"adverb","dep":{"rel":"advmod","head":[33,2]}}
 {"line":33,"token":2,"word":"adamante","lemma":"adamante","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[31,5]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":2,"order":1}]}
-{"line":33,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[33,6]},"np":[{"start":3,"end":3,"order":2}]}
+{"line":33,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["accusative"],"dep":{"rel":"obj","head":[33,6]},"np":[{"start":3,"end":3,"order":2}]}
 {"line":33,"token":4,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[33,5]}}
-{"line":33,"token":5,"word":"sol","lemma":"sole","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[33,6]},"np":[{"start":4,"end":5,"order":3}]}
-{"line":33,"token":6,"word":"ferisse","lemma":"ferire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[33,2]},"predicate":[{"role":"subj","target":[33,3]},{"role":"obj","target":[33,5]}]}
+{"line":33,"token":5,"word":"sol","lemma":"sole","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[33,6]},"np":[{"start":4,"end":5,"order":3}]}
+{"line":33,"token":6,"word":"ferisse","lemma":"ferire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[33,2]},"predicate":[{"role":"subj","target":[33,5]},{"role":"obj","target":[33,3]}]}
 {"line":34,"token":1,"word":"Per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[34,3]},"checkpoint":true}
 {"line":34,"token":2,"word":"entro","lemma":"entro","pos":"preposition","dep":{"rel":"fixed","head":[34,1]}}
 {"line":34,"token":3,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["ablative"],"dep":{"rel":"obl","head":[35,2]},"coref":[{"target":["34.6"]}],"np":[{"start":3,"end":3,"order":0}]}

@@ -245,9 +245,9 @@
 {"line":36,"token":3,"word":"sù","lemma":"su","pos":"adverb","dep":{"rel":"advmod","head":[36,2]}}
 {"line":36,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[36,6]}}
 {"line":36,"token":5,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"iobj","head":[36,6]},"coref":[{"target":["narrator"]}],"np":[{"start":5,"end":5,"order":1}]}
-{"line":36,"token":6,"word":"parve","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[36,2]},"predicate":[{"role":"subj","target":[36,8]},{"role":"iobj","target":[36,5]}]}
+{"line":36,"token":6,"word":"parve","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[36,2]},"coref":[{"slot":"subj","target":["36.2:0"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[36,5]},{"role":"attr","target":[36,8]}]}
 {"line":36,"token":7,"word":"una","lemma":"uno","pos":"article","gender":"f.","number":"sg.","note":"indefinite","dep":{"rel":"det","head":[36,8]}}
-{"line":36,"token":8,"word":"lontra","lemma":"lontra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[36,6]},"np":[{"start":7,"end":8,"order":2},{"start":8,"end":8,"order":3}]}
+{"line":36,"token":8,"word":"lontra","lemma":"lontra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[36,6]},"np":[{"start":7,"end":8,"order":2},{"start":8,"end":8,"order":3}]}
 {"line":37,"token":1,"word":"I'","lemma":"io","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[37,2]},"coref":[{"target":["narrator"]}],"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":37,"token":2,"word":"sapea","lemma":"sapere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[37,1]},{"role":"obj","target":[37,8]}]}
 {"line":37,"token":3,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[37,2]}}
@@ -618,10 +618,10 @@
 {"line":87,"token":4,"word":"picciol","lemma":"piccolo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[87,1]},"np":[{"start":4,"end":4,"order":1}]}
 {"line":87,"token":5,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[87,6]}}
 {"line":87,"token":6,"word":"sovrano","lemma":"sovrano","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[87,4]},"np":[{"start":6,"end":6,"order":2}]}
-{"line":88,"token":1,"word":"Usa","lemma":"usare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["88.4"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[88,4]}],"checkpoint":true}
-{"line":88,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[88,4]}}
-{"line":88,"token":3,"word":"esso","lemma":"esso","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"fixed","head":[88,2]},"coref":[{"target":["82.4"]}],"np":[{"start":3,"end":3,"order":0}]}
-{"line":88,"token":4,"word":"donno","lemma":"donno","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[88,1]},"coref":[{"target":["(self)"],"name":["Michel Zanche"]}],"np":[{"start":4,"end":6,"order":1}]}
+{"line":88,"token":1,"word":"Usa","lemma":"usare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[88,4]},{"role":"obl:con","target":[88,3]}],"checkpoint":true}
+{"line":88,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[88,3]}}
+{"line":88,"token":3,"word":"esso","lemma":"esso","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["ablative"],"dep":{"rel":"obl","head":[88,1]},"coref":[{"target":["82.4"]}],"np":[{"start":3,"end":3,"order":0}]}
+{"line":88,"token":4,"word":"donno","lemma":"donno","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[88,1]},"coref":[{"target":["(self)"],"name":["Michel Zanche"]}],"np":[{"start":4,"end":6,"order":1}]}
 {"line":88,"token":5,"word":"Michel","lemma":"Michele","pos":"proper noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"appos","head":[88,4]},"np":[{"start":5,"end":5,"order":3}],"entities":[{"end":[88,6],"type":"proper","category":"PERSON","canonical":"Michel Zanche","order":0}]}
 {"line":88,"token":6,"word":"Zanche","lemma":"Zanche","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[88,5]},"coref":[{"target":["(self)"],"name":["Michel Zanche"]}],"np":[{"start":5,"end":6,"order":2},{"start":6,"end":6,"order":4}]}
 {"line":89,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[89,2]},"checkpoint":true}

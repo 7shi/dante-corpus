@@ -120,7 +120,7 @@
 {"line":17,"token":8,"word":"contrario","lemma":"contrario","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[17,7]}}
 {"line":17,"token":9,"word":"corsi","lemma":"correre","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[16,2]},"predicate":[{"role":"subj","target":[17,3]},{"role":"obl:a","target":[17,7]},{"role":"obl:a","target":[18,2]}]}
 {"line":18,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[18,2]},"checkpoint":true}
-{"line":18,"token":2,"word":"quel","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","note":"RELCL_HEAD","dep":{"rel":"obl","head":[17,9]},"np":[{"start":2,"end":11,"order":0}],"entities":[{"end":[18,11],"type":"periphrasis","category":"PERSON","canonical":"Narciso","order":0}]}
+{"line":18,"token":2,"word":"quel","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","note":"RELCL_HEAD","dep":{"rel":"obl","head":[17,9]},"coref":[{"target":["17.7"]}],"np":[{"start":2,"end":11,"order":0}]}
 {"line":18,"token":3,"word":"ch'","lemma":"che","pos":"relative pronoun","number":"sg.","person":"3","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[18,4]}}
 {"line":18,"token":4,"word":"accese","lemma":"accendere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[18,2]},"predicate":[{"role":"subj","target":[18,3]},{"role":"obj","target":[18,5]},{"role":"obl:tra","target":[18,8]}]}
 {"line":18,"token":5,"word":"amor","lemma":"amore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[18,4]},"np":[{"start":5,"end":11,"order":1},{"start":5,"end":5,"order":2}]}

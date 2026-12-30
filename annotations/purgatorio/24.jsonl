@@ -142,7 +142,7 @@
 {"line":20,"token":3,"word":"Lucca","lemma":"Lucca","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[20,1]},"np":[{"start":3,"end":3,"order":1}]}
 {"line":20,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[22,1]}}
 {"line":20,"token":5,"word":"quella","lemma":"quello","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[20,6]}}
-{"line":20,"token":6,"word":"faccia","lemma":"faccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[22,1]},"coref":[{"target":["(self)"],"name":["Martino IV"]}],"np":[{"start":5,"end":6,"order":2}]}
+{"line":20,"token":6,"word":"faccia","lemma":"faccia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[22,1]},"coref":[{"target":["(self)"],"name":["Martino IV"]}],"np":[{"start":5,"end":6,"order":2}]}
 {"line":21,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[21,2]}}
 {"line":21,"token":2,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"nmod","head":[20,6]},"coref":[{"target":["(self)"]}]}
 {"line":21,"token":3,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[21,4]}}
@@ -152,19 +152,19 @@
 {"line":21,"token":7,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[21,8]}}
 {"line":21,"token":8,"word":"altre","lemma":"altro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[21,5]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":21,"token":9,"word":"trapunta","lemma":"trapungere","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl","head":[20,6]},"predicate":[{"role":"subj","target":[20,6]}]}
-{"line":22,"token":1,"word":"ebbe","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[19,7]},"predicate":[{"role":"subj","target":[22,4]},{"role":"obj","target":[20,6]},{"role":"obl:in","target":[22,8]}],"checkpoint":true}
+{"line":22,"token":1,"word":"ebbe","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[19,7]},"predicate":[{"role":"subj","target":[20,6]},{"role":"obj","target":[22,4]},{"role":"obl:in","target":[22,8]}],"checkpoint":true}
 {"line":22,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[22,4]}}
 {"line":22,"token":3,"word":"Santa","lemma":"santo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[22,4]},"entities":[{"end":[22,4],"type":"proper","category":"GROUP","canonical":"Chiesa","order":0}]}
-{"line":22,"token":4,"word":"Chiesa","lemma":"chiesa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[22,1]},"np":[{"start":2,"end":4,"order":0}]}
+{"line":22,"token":4,"word":"Chiesa","lemma":"chiesa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[22,1]},"np":[{"start":2,"end":4,"order":0}]}
 {"line":22,"token":5,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[22,8]}}
 {"line":22,"token":6,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[22,8]}}
 {"line":22,"token":7,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[22,8]}}
 {"line":22,"token":8,"word":"braccia","lemma":"braccio","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[22,1]},"np":[{"start":6,"end":8,"order":1}]}
 {"line":23,"token":1,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[23,2]},"checkpoint":true}
 {"line":23,"token":2,"word":"Torso","lemma":"torso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[23,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[23,2],"type":"proper","category":"PLACE","canonical":"Tours","order":0}]}
-{"line":23,"token":3,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[19,7]},"predicate":[{"role":"subj","target":[22,4]},{"role":"obl:da","target":[23,2]}]}
+{"line":23,"token":3,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[19,7]},"predicate":[{"role":"subj","target":[20,6]},{"role":"obl:da","target":[23,2]}]}
 {"line":23,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[23,5]}}
-{"line":23,"token":5,"word":"purga","lemma":"purgare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[19,7]},"predicate":[{"role":"subj","target":[22,4]},{"role":"obj","target":[24,2]},{"role":"obl:per","target":[23,7]}]}
+{"line":23,"token":5,"word":"purga","lemma":"purgare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[19,7]},"predicate":[{"role":"subj","target":[20,6]},{"role":"obj","target":[24,2]},{"role":"obl:per","target":[23,7]}]}
 {"line":23,"token":6,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[23,7]}}
 {"line":23,"token":7,"word":"digiuno","lemma":"digiuno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[23,5]},"np":[{"start":7,"end":7,"order":1}]}
 {"line":24,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[24,2]},"checkpoint":true}

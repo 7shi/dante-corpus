@@ -991,10 +991,10 @@
 {"line":142,"token":7,"word":"possa","lemma":"possa","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"nsubj","head":[142,6]},"np":[{"start":7,"end":7,"order":3}]}
 {"line":143,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[143,3]}}
 {"line":143,"token":2,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[143,3]}}
-{"line":143,"token":3,"word":"volgeva","lemma":"volgere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[142,6]},"predicate":[{"role":"subj","target":[143,6]},{"role":"obj","target":[145,2]},{"role":"obl:come","target":[144,3]}]}
+{"line":143,"token":3,"word":"volgeva","lemma":"volgere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[142,6]},"predicate":[{"role":"subj","target":[145,2]},{"role":"obj","target":[143,6]},{"role":"obl:come","target":[144,3]}]}
 {"line":143,"token":4,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[143,6]}}
 {"line":143,"token":5,"word":"mio","lemma":"mio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[143,6]}}
-{"line":143,"token":6,"word":"disio","lemma":"desiderio","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[143,3]},"np":[{"start":4,"end":6,"order":0},{"start":5,"end":6,"order":1},{"start":6,"end":6,"order":2}]}
+{"line":143,"token":6,"word":"disio","lemma":"desiderio","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[143,3]},"np":[{"start":4,"end":6,"order":0},{"start":5,"end":6,"order":1},{"start":6,"end":6,"order":2}]}
 {"line":143,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[143,9]}}
 {"line":143,"token":8,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[143,9]}}
 {"line":143,"token":9,"word":"velle","lemma":"volere","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"conj","head":[143,6]},"np":[{"start":8,"end":9,"order":3},{"start":9,"end":9,"order":4}]}
@@ -1006,7 +1006,7 @@
 {"line":144,"token":6,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux:pass","head":[144,7]}}
 {"line":144,"token":7,"word":"mossa","lemma":"muovere","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[144,3]},"predicate":[{"role":"subj","target":[144,4]}]}
 {"line":145,"token":1,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[145,2]},"entities":[{"end":[145,10],"type":"periphrasis","category":"DEITY","canonical":"Dio","order":0}],"checkpoint":true}
-{"line":145,"token":2,"word":"amor","lemma":"amore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[143,3]},"np":[{"start":1,"end":10,"order":0},{"start":1,"end":2,"order":1}]}
+{"line":145,"token":2,"word":"amor","lemma":"amore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[143,3]},"np":[{"start":1,"end":10,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":145,"token":3,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[145,4]}}
 {"line":145,"token":4,"word":"move","lemma":"muovere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[145,2]},"predicate":[{"role":"subj","target":[145,3]},{"role":"obj","target":[145,6]}]}
 {"line":145,"token":5,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[145,6]}}

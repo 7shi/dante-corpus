@@ -1089,7 +1089,7 @@
 {"line":154,"token":7,"word":"vagante","lemma":"vagante","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[154,5]}}
 {"line":155,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[155,2]},"checkpoint":true}
 {"line":155,"token":2,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"obl","head":[155,3]},"coref":[{"target":["narrator"]}],"np":[{"start":2,"end":2,"order":0}]}
-{"line":155,"token":3,"word":"rivolse","lemma":"rivolgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[156,2]},"predicate":[{"role":"subj","target":[155,6]},{"role":"obj","target":[154,4]},{"role":"obl:a","target":[155,2]}]}
+{"line":155,"token":3,"word":"rivolse","lemma":"rivolgere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[156,2]},"coref":[{"slot":"subj","target":["149.4"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[154,4]},{"role":"obl:a","target":[155,2]}]}
 {"line":155,"token":4,"word":"quel","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[155,6]},"entities":[{"end":[155,6],"type":"periphrasis","category":"CREATURE","canonical":"Gigante","order":0}]}
 {"line":155,"token":5,"word":"feroce","lemma":"feroce","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[155,6]}}
 {"line":155,"token":6,"word":"drudo","lemma":"drudo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[156,2]},"coref":[{"target":["152.8"]}],"np":[{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2},{"start":6,"end":6,"order":3}]}

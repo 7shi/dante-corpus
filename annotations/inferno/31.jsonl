@@ -882,10 +882,10 @@
 {"line":122,"token":6,"word":"vegna","lemma":"venire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"conj","head":[122,1]},"predicate":[{"role":"subj","target":[122,7]},{"role":"iobj","target":[122,5]}]}
 {"line":122,"token":7,"word":"schifo","lemma":"schifo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[122,6]},"np":[{"start":7,"end":7,"order":3}]}
 {"line":123,"token":1,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"mark","head":[123,5]},"checkpoint":true}
-{"line":123,"token":2,"word":"Cocito","lemma":"Cocito","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[123,5]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[123,2],"type":"proper","category":"PLACE","canonical":"Cocito","order":0}]}
+{"line":123,"token":2,"word":"Cocito","lemma":"Cocito","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[123,5]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[123,2],"type":"proper","category":"PLACE","canonical":"Cocito","order":0}]}
 {"line":123,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[123,4]}}
-{"line":123,"token":4,"word":"freddura","lemma":"freddura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[123,5]},"np":[{"start":3,"end":4,"order":1}]}
-{"line":123,"token":5,"word":"serra","lemma":"serrare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[122,1]},"predicate":[{"role":"subj","target":[123,2]},{"role":"obj","target":[123,4]}]}
+{"line":123,"token":4,"word":"freddura","lemma":"freddura","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[123,5]},"np":[{"start":3,"end":4,"order":1}]}
+{"line":123,"token":5,"word":"serra","lemma":"serrare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[122,1]},"predicate":[{"role":"subj","target":[123,4]},{"role":"obj","target":[123,2]}]}
 {"line":124,"token":1,"word":"Non","lemma":"non","pos":"adverb","note":"negation","dep":{"rel":"advmod","head":[124,3]},"checkpoint":true}
 {"line":124,"token":2,"word":"ci","lemma":"ci","pos":"pronoun","number":"pl.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[124,3]},"coref":[{"target":["travellers"]}]}
 {"line":124,"token":3,"word":"fare","lemma":"fare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["addressee:31:115"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[124,2]},{"role":"xcomp","target":[124,4]}]}

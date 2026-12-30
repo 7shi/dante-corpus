@@ -355,11 +355,11 @@
 {"line":48,"token":6,"word":"riserrolli","lemma":"riserrare+li","pos":"verb+pronoun","number":"sg.","person":"3","tense":"remote past","mood":"indicative","case":["accusative"],"dep":{"rel":"conj","head":[44,1]},"coref":[{"slot":"0","target":["46.2"]}],"np":[{"start":6,"end":6,"order":3,"text":"+li"}],"predicate":[{"role":"subj","target":[47,8]},{"role":"obj","target":[48,6]}]}
 {"line":49,"token":1,"word":"Con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[49,2]},"checkpoint":true}
 {"line":49,"token":2,"word":"legno","lemma":"legno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[49,7]},"np":[{"start":2,"end":2,"order":1}]}
-{"line":49,"token":3,"word":"legno","lemma":"legno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[49,4]},"np":[{"start":3,"end":3,"order":3}]}
-{"line":49,"token":4,"word":"spranga","lemma":"spranga","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[49,7]},"np":[{"start":2,"end":4,"order":0},{"start":3,"end":4,"order":2},{"start":4,"end":4,"order":4}]}
+{"line":49,"token":3,"word":"legno","lemma":"legno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[49,7]},"np":[{"start":3,"end":3,"order":3}]}
+{"line":49,"token":4,"word":"spranga","lemma":"spranga","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[49,7]},"np":[{"start":2,"end":4,"order":0},{"start":3,"end":4,"order":2},{"start":4,"end":4,"order":4}]}
 {"line":49,"token":5,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[49,7]}}
 {"line":49,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[49,7]}}
-{"line":49,"token":7,"word":"cinse","lemma":"cingere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["49.4"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[49,4]},{"role":"obl:con","target":[49,2]}]}
+{"line":49,"token":7,"word":"cinse","lemma":"cingere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[49,4]},{"role":"obj","target":[49,3]},{"role":"obl:con","target":[49,2]}]}
 {"line":50,"token":1,"word":"forte","lemma":"forte","pos":"adjective","number":"sg.","dep":{"rel":"amod","head":[49,4]}}
 {"line":50,"token":2,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[50,1]}}
 {"line":50,"token":3,"word":"ond'","lemma":"onde","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[51,1]}}

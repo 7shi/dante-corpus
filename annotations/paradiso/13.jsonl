@@ -651,7 +651,7 @@
 {"line":91,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[91,8]}}
 {"line":91,"token":7,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[91,8]}}
 {"line":91,"token":8,"word":"pare","lemma":"parere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[91,5]},"predicate":[{"role":"subj","target":[91,6]}]}
-{"line":92,"token":1,"word":"pensa","lemma":"pensare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[92,2]},{"role":"obj","target":[92,6]},{"role":"xcomp","target":[93,6]},{"role":"ccomp","target":[92,3]}]}
+{"line":92,"token":1,"word":"pensa","lemma":"pensare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["addressee:13:34"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[92,6]},{"role":"ccomp","target":[92,3]}]}
 {"line":92,"token":2,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[92,3]},"coref":[{"target":["(self)"],"name":["Salomone"]}],"np":[{"start":2,"end":3,"order":0},{"start":2,"end":2,"order":1}]}
 {"line":92,"token":3,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"ccomp","head":[92,1]},"predicate":[{"role":"subj","target":[92,2]}]}
 {"line":92,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[92,6]}}
@@ -659,13 +659,13 @@
 {"line":92,"token":6,"word":"cagion","lemma":"cagione","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[92,1]},"np":[{"start":5,"end":9,"order":2},{"start":5,"end":6,"order":3}]}
 {"line":92,"token":7,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[92,9]}}
 {"line":92,"token":8,"word":"'l","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[92,9]},"coref":[{"target":["92.2"]}],"np":[{"start":8,"end":8,"order":4}]}
-{"line":92,"token":9,"word":"mosse","lemma":"muovere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[92,6]},"predicate":[{"role":"subj","target":[92,7]},{"role":"obj","target":[92,8]}]}
+{"line":92,"token":9,"word":"mosse","lemma":"muovere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"acl:relcl","head":[92,6]},"predicate":[{"role":"subj","target":[92,7]},{"role":"obj","target":[92,8]},{"role":"xcomp","target":[93,6]}]}
 {"line":93,"token":1,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[93,3]}}
 {"line":93,"token":2,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"aux:pass","head":[93,3]}}
 {"line":93,"token":3,"word":"detto","lemma":"dire","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[92,1]},"coref":[{"slot":"subj","target":["(clause)"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[93,4]}]}
 {"line":93,"token":4,"word":"Chiedi","lemma":"chiedere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[93,3]},"coref":[{"role":"speaker","quote":"13:93","target":["(self)"],"name":["Dio"]},{"role":"addressee","quote":"13:93","target":["(self)"],"name":["Salomone"]},{"slot":"subj","target":["addressee:13:93"]}],"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":93,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[93,6]}}
-{"line":93,"token":6,"word":"dimandare","lemma":"dimandare","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[92,1]},"predicate":[{"role":"subj","target":[92,2]}]}
+{"line":93,"token":6,"word":"dimandare","lemma":"dimandare","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[92,9]},"coref":[{"slot":"subj","target":["92.2"]}],"predicate":[{"role":"","target":[0,0]}]}
 {"line":94,"token":1,"word":"Non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[94,3]}}
 {"line":94,"token":2,"word":"ho","lemma":"avere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[94,3]}}
 {"line":94,"token":3,"word":"parlato","lemma":"parlare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["speaker:13:34"]}],"predicate":[{"role":"subj","target":[0,0]}]}

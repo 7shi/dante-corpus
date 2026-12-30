@@ -485,9 +485,9 @@
 {"line":68,"token":3,"word":"gloria","lemma":"gloria","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[67,6]},"np":[{"start":1,"end":4,"order":0},{"start":2,"end":4,"order":1}]}
 {"line":68,"token":4,"word":"futura","lemma":"futuro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[68,3]}}
 {"line":68,"token":5,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[68,6]}}
-{"line":68,"token":6,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[68,7]},"np":[{"start":5,"end":6,"order":2}]}
-{"line":68,"token":7,"word":"produce","lemma":"produrre","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[67,6]},"predicate":[{"role":"subj","target":[68,6]},{"role":"obj","target":[69,1]}]}
-{"line":69,"token":1,"word":"grazia","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[68,7]},"np":[{"start":1,"end":5,"order":0},{"start":1,"end":2,"order":1}]}
+{"line":68,"token":6,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","note":"apocope","case":["accusative"],"dep":{"rel":"obj","head":[68,7]},"np":[{"start":5,"end":6,"order":2}]}
+{"line":68,"token":7,"word":"produce","lemma":"produrre","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[67,6]},"predicate":[{"role":"subj","target":[69,1]},{"role":"obj","target":[68,6]}]}
+{"line":69,"token":1,"word":"grazia","lemma":"grazia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[68,7]},"np":[{"start":1,"end":5,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":69,"token":2,"word":"divina","lemma":"divino","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[69,1]}}
 {"line":69,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[69,5]}}
 {"line":69,"token":4,"word":"precedente","lemma":"precedente","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[69,5]}}

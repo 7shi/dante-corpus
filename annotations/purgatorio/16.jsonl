@@ -877,8 +877,8 @@
 {"line":118,"token":4,"word":"indi","lemma":"indi","pos":"adverb","dep":{"rel":"advmod","head":[118,5]}}
 {"line":118,"token":5,"word":"passarsi","lemma":"passare+si","pos":"verb+pronoun","mood":"infinitive","note":"reflexive","case":["reflexive"],"dep":{"rel":"conj","head":[116,5]},"np":[{"start":5,"end":5,"order":0,"text":"+si"}],"predicate":[{"role":"subj","target":[116,2]},{"role":"obl:per","target":[119,5]}]}
 {"line":119,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[119,3]}}
-{"line":119,"token":2,"word":"qualunque","lemma":"qualunque","pos":"adjective","number":"sg.","dep":{"rel":"obj","head":[119,3]},"np":[{"start":2,"end":2,"order":0}]}
-{"line":119,"token":3,"word":"lasciasse","lemma":"lasciare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[118,5]},"coref":[{"slot":"subj","target":["119.2"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[119,2]}]}
+{"line":119,"token":2,"word":"qualunque","lemma":"qualunque","pos":"adjective","number":"sg.","dep":{"rel":"nsubj","head":[119,3]},"np":[{"start":2,"end":2,"order":0}]}
+{"line":119,"token":3,"word":"lasciasse","lemma":"lasciare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"advcl","head":[118,5]},"predicate":[{"role":"subj","target":[119,2]}]}
 {"line":119,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[119,5]}}
 {"line":119,"token":5,"word":"vergogna","lemma":"vergogna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[118,5]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":120,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"mark","head":[120,2]}}

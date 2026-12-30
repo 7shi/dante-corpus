@@ -178,7 +178,7 @@
 {"line":24,"token":9,"word":"regni","lemma":"regnare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"csubj","head":[24,6]},"predicate":[{"role":"subj","target":[24,8]}]}
 {"line":25,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"advmod","head":[29,5]},"checkpoint":true}
 {"line":25,"token":2,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[26,4]}}
-{"line":25,"token":3,"word":"lei","lemma":"lei","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"dislocated","head":[26,4]},"coref":[{"target":["(self)"]}],"np":[{"start":3,"end":8,"order":0},{"start":3,"end":3,"order":1}],"entities":[{"end":[25,8],"type":"periphrasis","category":"DEITY","canonical":"Lachesi","order":0}]}
+{"line":25,"token":3,"word":"lei","lemma":"lei","pos":"pronoun","gender":"f.","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[26,4]},"coref":[{"target":["(self)"]}],"np":[{"start":3,"end":8,"order":0},{"start":3,"end":3,"order":1}],"entities":[{"end":[25,8],"type":"periphrasis","category":"DEITY","canonical":"Lachesi","order":0}]}
 {"line":25,"token":4,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[25,8]},"np":[{"start":4,"end":8,"order":2}]}
 {"line":25,"token":5,"word":"dì","lemma":"dì","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[25,8]},"np":[{"start":5,"end":7,"order":3},{"start":5,"end":5,"order":4}]}
 {"line":25,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[25,7]}}
@@ -187,10 +187,10 @@
 {"line":26,"token":1,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[26,4]}}
 {"line":26,"token":2,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"archaic","case":["dative"],"dep":{"rel":"iobj","head":[26,4]},"coref":[{"target":["28.2"]}],"np":[{"start":2,"end":2,"order":0}]}
 {"line":26,"token":3,"word":"avea","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[26,4]}}
-{"line":26,"token":4,"word":"tratta","lemma":"trarre","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[29,5]},"predicate":[{"role":"subj","target":[26,7]},{"role":"iobj","target":[26,2]}]}
+{"line":26,"token":4,"word":"tratta","lemma":"trarre","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[29,5]},"predicate":[{"role":"subj","target":[25,3]},{"role":"obj","target":[26,7]},{"role":"iobj","target":[26,2]}]}
 {"line":26,"token":5,"word":"ancora","lemma":"ancora","pos":"adverb","dep":{"rel":"advmod","head":[26,4]}}
 {"line":26,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[26,7]}}
-{"line":26,"token":7,"word":"conocchia","lemma":"conocchia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[26,4]},"np":[{"start":6,"end":7,"order":1}]}
+{"line":26,"token":7,"word":"conocchia","lemma":"conocchia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[26,4]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":27,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","case":["accusative"],"dep":{"rel":"obj","head":[27,3]},"np":[{"start":1,"end":1,"order":0}],"checkpoint":true}
 {"line":27,"token":2,"word":"Cloto","lemma":"Cloto","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[27,3]},"np":[{"start":2,"end":2,"order":1}],"entities":[{"end":[27,2],"type":"proper","category":"DEITY","canonical":"Cloto","order":0}]}
 {"line":27,"token":3,"word":"impone","lemma":"imporre","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[26,7]},"predicate":[{"role":"subj","target":[27,2]},{"role":"obj","target":[27,1]},{"role":"obl:a","target":[27,5]}]}
