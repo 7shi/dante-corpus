@@ -565,11 +565,11 @@
 {"line":80,"token":8,"word":"grave","lemma":"grave","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"ccomp","head":[80,1]}}
 {"line":81,"token":1,"word":"infino","lemma":"infino","pos":"adverb","dep":{"rel":"advmod","head":[81,2]}}
 {"line":81,"token":2,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[81,3]}}
-{"line":81,"token":3,"word":"fiume","lemma":"fiume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[81,7]},"np":[{"start":3,"end":5,"order":0}]}
+{"line":81,"token":3,"word":"fiume","lemma":"fiume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[81,7]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":81,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[81,5]}}
-{"line":81,"token":5,"word":"parlar","lemma":"parlare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[81,3]},"np":[{"start":5,"end":5,"order":1}]}
+{"line":81,"token":5,"word":"parlar","lemma":"parlare","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[81,7]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":81,"token":6,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[81,7]},"np":[{"start":6,"end":6,"order":2}]}
-{"line":81,"token":7,"word":"trassi","lemma":"trarre","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["narrator"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[79,4]},{"role":"obl:a","target":[81,3]}]}
+{"line":81,"token":7,"word":"trassi","lemma":"trarre","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["narrator"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[79,4]},{"role":"obl:a","target":[81,3]},{"role":"obl:di","target":[81,5]}]}
 {"line":82,"token":1,"word":"Ed","lemma":"e","pos":"conjunction","note":"euphonic","dep":{"rel":"cc","head":[82,5]}}
 {"line":82,"token":2,"word":"ecco","lemma":"ecco","pos":"adverb","dep":{"rel":"advmod","head":[82,5]}}
 {"line":82,"token":3,"word":"verso","lemma":"verso","pos":"preposition","dep":{"rel":"case","head":[82,4]}}

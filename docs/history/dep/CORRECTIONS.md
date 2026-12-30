@@ -71,6 +71,7 @@ This document classifies those corrections by pattern with representative exampl
 | **59. *Questo* read as a subject (2026-12-30)** | 1 place, with its `case/`, `skel/` and `coref/` rows | Reading the edges of Virgilio in `../dante-analyze` | *Inf.* 2:115 *Poscia che m'ebbe ragionato questo*: `nsubj` → `obj`; Beatrice, left out, is the subject |
 | **60. A subject read as a call (2026-12-30)** | 1 place, with its `skel/` rows and the coreference of the subjects left out | Reading whom the poet calls upon in `../dante-analyze` | *Purg.* 28:52–54 *Come si volge ... donna che balli*: *donna* `vocative` of *volsesi* → `nsubj` of *volge* and *mette*, "as a lady turns who dances" |
 | **61. Clauses inside a picture (2026-12-30)** | 2 places, one with its `morph/`, `case/` and `skel/` rows and a coreference row less | Giving *non altrimenti* and *a guisa di* a context of their own in the [events](../../EVENTS.md) | *Par.* 28:90 *ferro disfavilla che bolle*: *che* conjunction → relative pronoun, *bolle* `advcl` → `acl:relcl` of *ferro*; what the iron is compared with is *come i cerchi sfavillaro*. *Purg.* 9:66 *poi che la verità li è discoperta* belongs to the doubter of the picture (*raccerta*), not to *mi cambia' io* |
+| **62. *del parlar mi trassi* (2026-12-30)** | 1 place, with its `np/` span and `skel/` row | Listing the places that the travellers reach | *Inf.* 3:81 *infino al fiume del parlar mi trassi*: *parlar* `nmod` of *fiume* → `obl` of *trassi*, "I kept from speaking until the river". There is no river of speech |
 
 ---
 
