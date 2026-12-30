@@ -351,3 +351,7 @@ Virgilio (*il tuo fedele* made Dante his). `quotes/` now has 2:98, Mary to Lucia
 
 *Inf.* 8:43–51 *mi cinse ... e disse: «Alma sdegnosa»*: the subject was Filippo Argenti, the last one named. It is Virgilio, who embraces Dante and speaks. Found
 by listing the quotes of the canto to cut it into scenes.
+
+*Inf.* 8:27 *sol quand' io fui dentro parve carca*: the subject was Virgilio, from *Lo duca mio* (8:25). It is the boat, *la barca* (8:25), which seemed laden only
+when Dante was in it. *carca* was a noun and is the adjective *carico*, as in the other verses. Found by reading the view by scene. A search for the same
+kind, a feminine predicate of a man or the reverse, gave no other.

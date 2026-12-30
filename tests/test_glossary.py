@@ -90,7 +90,7 @@ def test_the_corpus_needs_the_documented_number_of_rows(corpus):
     """The contract the exporter targets. Update the documented counts when annotations change."""
     assert len(corpus.texts) == 100
     counts = {pos: sum(p == pos for _, p in corpus.lemmas) for pos in glossary.CONTENT_POS}
-    assert counts == {"noun": 2794, "verb": 1666, "adjective": 1277, "adverb": 247}
+    assert counts == {"noun": 2793, "verb": 1666, "adjective": 1277, "adverb": 247}
     assert (len(corpus.entities), len(corpus.foreign)) == (1255, 257)
 
 
