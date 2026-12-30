@@ -206,7 +206,7 @@
 {"line":30,"token":2,"word":"pensier","lemma":"pensiero","pos":"noun","gender":"m.","number":"pl.","note":"apocope","dep":{"rel":"nsubj","head":[30,6]},"np":[{"start":1,"end":4,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":30,"token":3,"word":"c'","lemma":"che","pos":"relative pronoun","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[30,4]}}
 {"line":30,"token":4,"word":"hai","lemma":"avere","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[30,2]},"coref":[{"slot":"subj","target":["addressee:13:28"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[30,3]}]}
-{"line":30,"token":5,"word":"si","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[30,6]}}
+{"line":30,"token":5,"word":"si","lemma":"si","pos":"pronoun","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[30,6]}}
 {"line":30,"token":6,"word":"faran","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"future","mood":"indicative","note":"apocope","dep":{"rel":"ccomp","head":[28,2]},"predicate":[{"role":"subj","target":[30,2]},{"role":"attr","target":[30,8]}]}
 {"line":30,"token":7,"word":"tutti","lemma":"tutto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"advmod","head":[30,8]}}
 {"line":30,"token":8,"word":"monchi","lemma":"monco","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"xcomp","head":[30,6]}}
