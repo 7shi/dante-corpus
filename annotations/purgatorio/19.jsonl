@@ -473,7 +473,7 @@
 {"line":66,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[66,5]}}
 {"line":66,"token":5,"word":"pasto","lemma":"pasto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[66,3]},"np":[{"start":4,"end":9,"order":3},{"start":4,"end":5,"order":4},{"start":5,"end":9,"order":5},{"start":5,"end":5,"order":6}]}
 {"line":66,"token":6,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[66,9]}}
-{"line":66,"token":7,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[66,9]},"coref":[{"target":["62.5"]}]}
+{"line":66,"token":7,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[66,9]},"coref":[{"target":["65.5"]}]}
 {"line":66,"token":8,"word":"il","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"direct object","case":["accusative"],"dep":{"rel":"obj","head":[66,9]},"coref":[{"target":["64.3"]}],"np":[{"start":8,"end":8,"order":7}]}
 {"line":66,"token":9,"word":"tira","lemma":"tirare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[66,5]},"predicate":[{"role":"subj","target":[66,6]},{"role":"obj","target":[66,8]}]}
 {"line":67,"token":1,"word":"tal","lemma":"tale","pos":"adjective","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[67,3]},"np":[{"start":1,"end":1,"order":0}]}

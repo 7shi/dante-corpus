@@ -766,7 +766,7 @@
 {"line":106,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[107,1]}}
 {"line":106,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[107,1]}}
 {"line":106,"token":7,"word":"mesta","lemma":"mesto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[107,1]}}
-{"line":107,"token":1,"word":"selva","lemma":"selva","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[107,6]},"np":[{"start":1,"end":1,"order":0}]}
+{"line":107,"token":1,"word":"selva","lemma":"selva","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[107,6]},"coref":[{"target":["2.7"]}],"np":[{"start":1,"end":1,"order":0}]}
 {"line":107,"token":2,"word":"saranno","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"future","mood":"indicative","dep":{"rel":"aux:pass","head":[107,6]}}
 {"line":107,"token":3,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[107,5]}}
 {"line":107,"token":4,"word":"nostri","lemma":"nostro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[107,5]}}

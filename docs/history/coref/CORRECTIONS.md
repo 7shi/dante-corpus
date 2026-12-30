@@ -286,3 +286,19 @@ no figure (2026-12-30). Most of what differed was a class name of its own (*luss
 - **Not the same**: *Purg.* 29:152 *genti* are all who walk in the procession, no longer those of 64.
 - **Checked against the commentaries**: Okey on *Purg.* 29 (the elders of 64 and 83), Serravalle on *Inf.* 25:28 (*scilicet Centauris*) and *Par.* 20:127 (*scilicet
   virtutes theologice*).
+
+The settings of the v1 pass 09 of `../dante-analyze` and all 778 adverbs of place were read against the verse as well (2026-12-30). These rows were wrong:
+
+- **An adverb of place**: *Purg.* 16:57 *qui* the words of Marco, not all Purgatorio, since *altrove* is there too, 19:66 *là* the call of the falconer (it was the *logoro* of
+  the spheres, outside the simile), 27:32 *in qua* towards the speaker (it was Purgatorio), *Par.* 18:93 *QUI*, a [Latin relative](../morph/CORRECTIONS.md).
+- **The same place** by another word: *Inf.* 8:68 *città* and 9:104 *terra* Dite, 8:90 *regno* = 85 *regno* (Inferno), 13:107 *selva* = 2 *bosco*, 18:88 *isola* Lemno,
+  21:51 *pegola* = 17 *pegola*, 22:48 *regno* Navarra, 24:123 *gola* = 65 *fosso*, 28:53 *fosso* Nona Bolgia, 32:23 *lago* Cocito, *Purg.* 7:65 *monte* = 4 *monte*, 13:80 *cornice* =
+  4 *cornice*, 21:35 and 71 *monte* Purgatorio, 28:23 *selva* and 92 *loco* Paradiso terrestre, 28:70 *fiume* Lete, 32:158 *selva* = 31 *selva*, *Par.* 1:122 *ciel* Empireo, 9:95
+  *cielo* = 33 *stella*, 10:72 *regno* = 70 *corte* (Paradiso).
+- **A place that has a name elsewhere**: *Inf.* 24:65 *fosso* Settima bolgia, *Purg.* 4:129 and 10:1 *porta* Porta del Purgatorio, 6:104 *costà* Germania, 7:4, 22:123 and 30:74
+  *monte* Purgatorio, 22:103 *cinghio* Limbo, 32:31 *selva* Paradiso terrestre, *Par.* 4:38 *spera* Luna, 9:33 *stella* Venere, 16:6 and 22:7 *cielo* Paradiso; and the world of the living,
+  named so where an adverb means it: *Inf.* 8:46, *Purg.* 11:30, 16:58, 20:8, *Par.* 2:48, 10:15, 19:16, 21:100, 25:35, 27:140, 29:70.
+- **Checked against the commentaries**: Serravalle on *Purg.* 6:104 (Rodolfo and Alberto in *Alamania*) and 22:103 (*ubi sunt anime innocentium et illustrium virorum*), Okey on 19:66
+  ("turns at the call").
+
+A noun for a named place has a row only where an adverb points to it or it was found here. *La palude* (*Inf.* 9:31) is Stige and has none.

@@ -258,7 +258,7 @@
 {"line":37,"token":6,"word":"sortita","lemma":"sortire","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[37,3]},"predicate":[{"role":"subj","target":[38,3]}]}
 {"line":38,"token":1,"word":"sia","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"aux:pass","head":[37,6]}}
 {"line":38,"token":2,"word":"questa","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[38,3]}}
-{"line":38,"token":3,"word":"spera","lemma":"sfera","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj:pass","head":[37,6]},"np":[{"start":2,"end":4,"order":0},{"start":2,"end":3,"order":1}]}
+{"line":38,"token":3,"word":"spera","lemma":"sfera","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj:pass","head":[37,6]},"coref":[{"target":["(self)"],"name":["Luna"]}],"np":[{"start":2,"end":4,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":38,"token":4,"word":"lor","lemma":"loro","pos":"pronoun","number":"pl.","person":"3","note":"apocope","case":["dative"],"dep":{"rel":"nmod","head":[38,3]},"coref":[{"target":["32.3"]}],"np":[{"start":4,"end":4,"order":2}]}
 {"line":38,"token":5,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[38,7]}}
 {"line":38,"token":6,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[38,7]}}

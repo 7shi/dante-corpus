@@ -719,7 +719,7 @@
 {"line":100,"token":4,"word":"qui","lemma":"qui","pos":"adverb","dep":{"rel":"advmod","head":[100,5]},"coref":[{"target":["59.5"]}]}
 {"line":100,"token":5,"word":"luce","lemma":"lucere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[100,2]},"predicate":[{"role":"subj","target":[100,3]}]}
 {"line":100,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[100,7]}}
-{"line":100,"token":7,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[100,8]},"np":[{"start":7,"end":7,"order":1}]}
+{"line":100,"token":7,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[100,8]},"coref":[{"target":["(self)"],"name":["mondo dei vivi"]}],"np":[{"start":7,"end":7,"order":1}]}
 {"line":100,"token":8,"word":"fumma","lemma":"fumare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[100,2]},{"role":"obl:in","target":[100,7]}]}
 {"line":101,"token":1,"word":"onde","lemma":"onde","pos":"conjunction","dep":{"rel":"mark","head":[101,2]}}
 {"line":101,"token":2,"word":"riguarda","lemma":"riguardare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"advcl","head":[100,8]},"coref":[{"slot":"subj","target":["addressee:21:83"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[101,4]}]}

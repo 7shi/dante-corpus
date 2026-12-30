@@ -956,7 +956,7 @@
 {"line":140,"token":1,"word":"pensa","lemma":"pensare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[139,1]},{"role":"ccomp","target":[140,6]}]}
 {"line":140,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[140,6]}}
 {"line":140,"token":3,"word":"'n","lemma":"in","pos":"preposition","note":"elision","dep":{"rel":"case","head":[140,4]}}
-{"line":140,"token":4,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[140,6]},"np":[{"start":4,"end":4,"order":0}]}
+{"line":140,"token":4,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[140,6]},"coref":[{"target":["(self)"],"name":["mondo dei vivi"]}],"np":[{"start":4,"end":4,"order":0}]}
 {"line":140,"token":5,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[140,6]}}
 {"line":140,"token":6,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[140,1]},"predicate":[{"role":"subj","target":[140,7]},{"role":"obl:in","target":[140,4]}]}
 {"line":140,"token":7,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[140,6]},"coref":[{"target":["(self)"]}],"np":[{"start":7,"end":8,"order":1}]}

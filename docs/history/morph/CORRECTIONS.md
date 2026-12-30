@@ -82,6 +82,7 @@ This document classifies those corrections by pattern with representative exampl
 | **70. The pronoun *i* read as *io* (2026-12-30)** | 3 places | *Purg.* 29:103 found by comparing the tags of `../dante-analyze` with the coreference; the other two by a search for *i* with the lemma `io` | *Inf.* 11:12 *s'ausi un poco in prima il senso / al tristo fiato; e poi no i fia riguardo*: `gli`, dative; *Purg.* 29:103 *e quali i troverai* and 30:77 *veggendomi in esso, i trassi a l'erba*: `li`, accusative plural |
 | **71. Person and mood of a verb given the wrong subject (2026-12-30)** | 4 places | [Dependencies 55](../dep/CORRECTIONS.md) | *Purg.* 14:83 *veduto avesse*, 15:109 *vedea*, *Par.* 31:58 *intendëa*: third person → first; *Purg.* 4:95 *aspetta*: indicative → 2 sg. imperative |
 | **72. Words whose function was misread (2026-12-30)** | 3 places | [Dependencies 57](../dep/CORRECTIONS.md) | *Purg.* 26:70 *che* after *Non altrimenti*: relative pronoun → conjunction, 30:52 *quantunque* "all that": conjunction → relative pronoun, 31:100 *aprissi*: first person of the imperfect subjunctive → *aprì* with *si* |
+| **73. A Latin relative tagged as an adverb (2026-12-30)** | 1 place, with its `case/`, `dep/`, `skel/` and `coref/` rows | [Coreference](../coref/CORRECTIONS.md): it had a row as an adverb of place, pointing to Paradise | *Par.* 18:93 *QUI IUDICATIS TERRAM* "you who judge the earth": adverb → pronoun, nominative, subject of *IUDICATIS*, like *Purg.* 30:19 *qui venis* |
 
 ---
 

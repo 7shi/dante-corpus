@@ -362,7 +362,7 @@
 {"line":51,"token":2,"word":"far","lemma":"fare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"apocope","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["addressee:21:48"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[51,6]},{"role":"obl:sopra","target":[51,5]}]}
 {"line":51,"token":3,"word":"sopra","lemma":"sopra","pos":"preposition","dep":{"rel":"case","head":[51,5]}}
 {"line":51,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[51,5]}}
-{"line":51,"token":5,"word":"pegola","lemma":"pegola","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[51,2]},"np":[{"start":4,"end":5,"order":0}]}
+{"line":51,"token":5,"word":"pegola","lemma":"pegola","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[51,2]},"coref":[{"target":["17.5"]}],"np":[{"start":4,"end":5,"order":0}]}
 {"line":51,"token":6,"word":"soverchio","lemma":"soverchio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[51,2]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":52,"token":1,"word":"Poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[52,3]},"checkpoint":true}
 {"line":52,"token":2,"word":"l'","lemma":"lo","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[52,3]},"coref":[{"target":["35.3"]}]}

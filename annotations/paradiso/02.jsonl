@@ -315,7 +315,7 @@
 {"line":48,"token":2,"word":"qual","lemma":"quale","pos":"relative pronoun","gender":"m.","number":"sg.","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[48,8]},"np":[{"start":1,"end":2,"order":0}]}
 {"line":48,"token":3,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[48,5]}}
 {"line":48,"token":4,"word":"mortal","lemma":"mortale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[48,5]}}
-{"line":48,"token":5,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[48,8]},"np":[{"start":4,"end":5,"order":1}]}
+{"line":48,"token":5,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[48,8]},"coref":[{"target":["(self)"],"name":["mondo dei vivi"]}],"np":[{"start":4,"end":5,"order":1}]}
 {"line":48,"token":6,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[48,8]},"coref":[{"target":["speaker:2:46"]}],"np":[{"start":6,"end":6,"order":2}]}
 {"line":48,"token":7,"word":"ha","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[48,8]}}
 {"line":48,"token":8,"word":"remoto","lemma":"rimuovere","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"acl:relcl","head":[47,6]},"predicate":[{"role":"subj","target":[48,2]},{"role":"obj","target":[48,6]},{"role":"obl:da","target":[48,5]}]}

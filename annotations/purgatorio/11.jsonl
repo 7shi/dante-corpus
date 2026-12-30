@@ -209,7 +209,7 @@
 {"line":30,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[30,3]}}
 {"line":30,"token":3,"word":"caligine","lemma":"caligine","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[30,1]},"np":[{"start":2,"end":5,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":30,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[30,5]}}
-{"line":30,"token":5,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[30,3]},"np":[{"start":5,"end":5,"order":2}]}
+{"line":30,"token":5,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[30,3]},"coref":[{"target":["(self)"],"name":["mondo dei vivi"]}],"np":[{"start":5,"end":5,"order":2}]}
 {"line":31,"token":1,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[31,9]},"checkpoint":true}
 {"line":31,"token":2,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[31,3]}}
 {"line":31,"token":3,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"obl","head":[31,9]},"coref":[{"target":["(self)"],"name":["Purgatorio"]}]}

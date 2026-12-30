@@ -463,7 +463,7 @@
 {"line":70,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[73,2]},"checkpoint":true}
 {"line":70,"token":2,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[71,2]}}
 {"line":70,"token":3,"word":"'n","lemma":"in","pos":"preposition","note":"elision","dep":{"rel":"case","head":[70,4]}}
-{"line":70,"token":4,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[71,2]},"np":[{"start":4,"end":4,"order":0}]}
+{"line":70,"token":4,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[71,2]},"coref":[{"target":["(self)"],"name":["mondo dei vivi"]}],"np":[{"start":4,"end":4,"order":0}]}
 {"line":70,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[70,8]}}
 {"line":70,"token":6,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[70,8]}}
 {"line":70,"token":7,"word":"vostre","lemma":"vostro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[70,8]}}

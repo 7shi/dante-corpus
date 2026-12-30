@@ -757,7 +757,7 @@
 {"line":104,"token":5,"word":"piedi","lemma":"piede","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[104,3]},"np":[{"start":4,"end":5,"order":1}]}
 {"line":104,"token":6,"word":"inver'","lemma":"inverso","pos":"preposition","note":"contraction","dep":{"rel":"case","head":[104,8]}}
 {"line":104,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[104,8]}}
-{"line":104,"token":8,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[104,3]},"np":[{"start":7,"end":8,"order":2}]}
+{"line":104,"token":8,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[104,3]},"coref":[{"target":["32.4"]}],"np":[{"start":7,"end":8,"order":2}]}
 {"line":105,"token":1,"word":"sicuri","lemma":"sicuro","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"advcl","head":[104,3]},"predicate":[{"role":"subj","target":[104,2]},{"role":"obl:appresso","target":[105,4]}]}
 {"line":105,"token":2,"word":"appresso","lemma":"appresso","pos":"preposition","dep":{"rel":"case","head":[105,4]}}
 {"line":105,"token":3,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[105,4]}}

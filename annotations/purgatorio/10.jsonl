@@ -5,7 +5,7 @@
 {"line":1,"token":5,"word":"soglio","lemma":"soglio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[1,2]},"np":[{"start":4,"end":8,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":8,"order":2},{"start":5,"end":5,"order":3}]}
 {"line":1,"token":6,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[1,8]}}
 {"line":1,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[1,8]}}
-{"line":1,"token":8,"word":"porta","lemma":"porta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[1,5]},"np":[{"start":7,"end":8,"order":4},{"start":8,"end":8,"order":5}]}
+{"line":1,"token":8,"word":"porta","lemma":"porta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[1,5]},"coref":[{"target":["(self)"],"name":["Porta del Purgatorio"]}],"np":[{"start":7,"end":8,"order":4},{"start":8,"end":8,"order":5}]}
 {"line":2,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","case":["accusative"],"dep":{"rel":"obj","head":[2,8]}}
 {"line":2,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[2,4]}}
 {"line":2,"token":3,"word":"mal","lemma":"malo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[2,4]}}

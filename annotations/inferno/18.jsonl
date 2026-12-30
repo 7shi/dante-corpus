@@ -616,7 +616,7 @@
 {"line":88,"token":2,"word":"passò","lemma":"passare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[88,1]},{"role":"obl:per","target":[88,5]}]}
 {"line":88,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[88,5]}}
 {"line":88,"token":4,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"sg.","note":"elision","dep":{"rel":"det","head":[88,5]}}
-{"line":88,"token":5,"word":"isola","lemma":"isola","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[88,2]},"np":[{"start":4,"end":7,"order":2}]}
+{"line":88,"token":5,"word":"isola","lemma":"isola","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[88,2]},"coref":[{"target":["88.7"]}],"np":[{"start":4,"end":7,"order":2}]}
 {"line":88,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[88,7]}}
 {"line":88,"token":7,"word":"Lenno","lemma":"Lenno","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[88,5]},"np":[{"start":7,"end":7,"order":3}],"entities":[{"end":[88,7],"type":"proper","category":"PLACE","canonical":"Lemno","order":0}]}
 {"line":89,"token":1,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[90,7]}}

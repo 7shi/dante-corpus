@@ -569,7 +569,7 @@
 {"line":79,"token":6,"word":"banda","lemma":"banda","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[79,3]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":80,"token":1,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[80,3]}}
 {"line":80,"token":2,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[80,3]}}
-{"line":80,"token":3,"word":"cornice","lemma":"cornice","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[79,6]},"np":[{"start":2,"end":7,"order":0},{"start":2,"end":3,"order":1}]}
+{"line":80,"token":3,"word":"cornice","lemma":"cornice","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[79,6]},"coref":[{"target":["4.4"]}],"np":[{"start":2,"end":7,"order":0},{"start":2,"end":3,"order":1}]}
 {"line":80,"token":4,"word":"onde","lemma":"onde","pos":"relative pronoun","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[80,5]}}
 {"line":80,"token":5,"word":"cader","lemma":"cadere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"acl:relcl","head":[80,3]},"predicate":[{"role":"","target":[0,0]},{"role":"subj","target":[0,0]},{"role":"obl","target":[80,4]}]}
 {"line":80,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"impersonal","case":["reflexive"],"dep":{"rel":"expl","head":[80,5]}}

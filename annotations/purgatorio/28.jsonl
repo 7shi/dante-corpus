@@ -150,7 +150,7 @@
 {"line":23,"token":1,"word":"dentro","lemma":"dentro","pos":"adverb","dep":{"rel":"case","head":[23,4]}}
 {"line":23,"token":2,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[23,4]}}
 {"line":23,"token":3,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[23,4]}}
-{"line":23,"token":4,"word":"selva","lemma":"selva","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[22,4]},"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1}]}
+{"line":23,"token":4,"word":"selva","lemma":"selva","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[22,4]},"coref":[{"target":["2.3"]}],"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1}]}
 {"line":23,"token":5,"word":"antica","lemma":"antico","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[23,4]}}
 {"line":23,"token":6,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[22,4]}}
 {"line":23,"token":7,"word":"ch'","lemma":"che","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[24,3]}}
@@ -478,7 +478,7 @@
 {"line":70,"token":3,"word":"ci","lemma":"ci","pos":"pronoun","number":"pl.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[70,4]},"coref":[{"target":["narrator","40.2"]}]}
 {"line":70,"token":4,"word":"facea","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[70,6]},{"role":"obj","target":[70,3]},{"role":"attr","target":[70,7]},{"role":"obl","target":[70,2]}]}
 {"line":70,"token":5,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[70,6]}}
-{"line":70,"token":6,"word":"fiume","lemma":"fiume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[70,4]},"np":[{"start":5,"end":6,"order":1}]}
+{"line":70,"token":6,"word":"fiume","lemma":"fiume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[70,4]},"coref":[{"target":["25.8"]}],"np":[{"start":5,"end":6,"order":1}]}
 {"line":70,"token":7,"word":"lontani","lemma":"lontano","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"xcomp","head":[70,4]}}
 {"line":71,"token":1,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[73,6]},"checkpoint":true}
 {"line":71,"token":2,"word":"Elesponto","lemma":"Elesponto","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[73,6]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[71,2],"type":"proper","category":"PLACE","canonical":"Ellesponto","order":0}]}
@@ -636,7 +636,7 @@
 {"line":92,"token":7,"word":"bene","lemma":"bene","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[92,1]},"np":[{"start":7,"end":7,"order":3}]}
 {"line":92,"token":8,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[93,1]}}
 {"line":92,"token":9,"word":"questo","lemma":"questo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[92,10]}}
-{"line":92,"token":10,"word":"loco","lemma":"luogo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[93,1]},"np":[{"start":9,"end":10,"order":4},{"start":10,"end":10,"order":5}]}
+{"line":92,"token":10,"word":"loco","lemma":"luogo","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"obj","head":[93,1]},"coref":[{"target":["2.3"]}],"np":[{"start":9,"end":10,"order":4},{"start":10,"end":10,"order":5}]}
 {"line":93,"token":1,"word":"diede","lemma":"dare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[92,1]},"predicate":[{"role":"subj","target":[91,3]},{"role":"obj","target":[92,10]},{"role":"iobj","target":[93,5]},{"role":"obl:per","target":[93,3]}]}
 {"line":93,"token":2,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[93,3]}}
 {"line":93,"token":3,"word":"arr'","lemma":"arra","pos":"noun","gender":"f.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[93,1]},"np":[{"start":3,"end":3,"order":0}]}

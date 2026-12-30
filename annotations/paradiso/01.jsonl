@@ -840,7 +840,7 @@
 {"line":122,"token":3,"word":"lume","lemma":"lume","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[122,4]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":122,"token":4,"word":"fa","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[121,2]},{"role":"obj","target":[122,6]},{"role":"attr","target":[122,8]},{"role":"obl:di","target":[122,3]}]}
 {"line":122,"token":5,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[122,6]}}
-{"line":122,"token":6,"word":"ciel","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[122,4]},"np":[{"start":5,"end":6,"order":1}]}
+{"line":122,"token":6,"word":"ciel","lemma":"cielo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[122,4]},"coref":[{"target":["4.2"]}],"np":[{"start":5,"end":6,"order":1}]}
 {"line":122,"token":7,"word":"sempre","lemma":"sempre","pos":"adverb","dep":{"rel":"advmod","head":[122,8]}}
 {"line":122,"token":8,"word":"quïeto","lemma":"quieto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[122,4]}}
 {"line":123,"token":1,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[123,2]},"checkpoint":true}

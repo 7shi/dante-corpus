@@ -106,7 +106,7 @@
 {"line":15,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[15,2]}}
 {"line":15,"token":2,"word":"sodisfare","lemma":"soddisfare","pos":"verb","mood":"infinitive","note":"archaic","dep":{"rel":"advcl","head":[13,6]},"coref":[{"slot":"subj","target":["14.3"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[15,4]}]}
 {"line":15,"token":3,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[15,4]}}
-{"line":15,"token":4,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[15,2]},"np":[{"start":4,"end":7,"order":0},{"start":4,"end":4,"order":1}]}
+{"line":15,"token":4,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[15,2]},"coref":[{"target":["(self)"],"name":["mondo dei vivi"]}],"np":[{"start":4,"end":7,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":15,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[15,7]}}
 {"line":15,"token":6,"word":"li","lemma":"li","pos":"pronoun","gender":"m.","number":"pl.","person":"3","case":["accusative"],"dep":{"rel":"obj","head":[15,7]},"coref":[{"target":["14.6"]}],"np":[{"start":6,"end":6,"order":2}]}
 {"line":15,"token":7,"word":"chiama","lemma":"chiamare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[15,4]},"predicate":[{"role":"subj","target":[15,5]},{"role":"obj","target":[15,6]}]}
@@ -536,7 +536,7 @@
 {"line":72,"token":5,"word":"posson","lemma":"potere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[72,6]}}
 {"line":72,"token":6,"word":"trar","lemma":"trarre","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[71,2]},"coref":[{"slot":"subj","target":["71.4"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:di","target":[72,8]}]}
 {"line":72,"token":7,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[72,8]}}
-{"line":72,"token":8,"word":"regno","lemma":"regno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[72,6]},"np":[{"start":8,"end":8,"order":0}]}
+{"line":72,"token":8,"word":"regno","lemma":"regno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[72,6]},"coref":[{"target":["70.3"]}],"np":[{"start":8,"end":8,"order":0}]}
 {"line":73,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[73,7]}}
 {"line":73,"token":2,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[73,3]}}
 {"line":73,"token":3,"word":"canto","lemma":"canto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[73,7]},"np":[{"start":2,"end":6,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":3,"order":2}]}

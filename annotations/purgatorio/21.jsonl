@@ -253,7 +253,7 @@
 {"line":35,"token":1,"word":"diè","lemma":"dare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"ccomp","head":[34,2]},"predicate":[{"role":"subj","target":[35,4]},{"role":"obj","target":[34,8]}]}
 {"line":35,"token":2,"word":"dianzi","lemma":"dianzi","pos":"adverb","dep":{"rel":"advmod","head":[35,1]}}
 {"line":35,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[35,4]}}
-{"line":35,"token":4,"word":"monte","lemma":"monte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[35,1]},"np":[{"start":3,"end":4,"order":0}]}
+{"line":35,"token":4,"word":"monte","lemma":"monte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[35,1]},"coref":[{"target":["42.3"]}],"np":[{"start":3,"end":4,"order":0}]}
 {"line":35,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[36,1]}}
 {"line":35,"token":6,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[36,1]}}
 {"line":35,"token":7,"word":"tutto","lemma":"tutto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[35,9]}}
@@ -510,7 +510,7 @@
 {"line":71,"token":1,"word":"spiriti","lemma":"spirito","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"conj","head":[70,4]},"np":[{"start":1,"end":4,"order":0},{"start":1,"end":1,"order":1}]}
 {"line":71,"token":2,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[71,4]}}
 {"line":71,"token":3,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[71,4]}}
-{"line":71,"token":4,"word":"monte","lemma":"monte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[71,5]},"np":[{"start":3,"end":4,"order":2}]}
+{"line":71,"token":4,"word":"monte","lemma":"monte","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[71,5]},"coref":[{"target":["42.3"]}],"np":[{"start":3,"end":4,"order":2}]}
 {"line":71,"token":5,"word":"render","lemma":"rendere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[70,2]},"predicate":[{"role":"subj","target":[71,1]},{"role":"obj","target":[71,6]},{"role":"obl:per","target":[71,4]},{"role":"obl:a","target":[72,3]}]}
 {"line":71,"token":6,"word":"lode","lemma":"lode","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[71,5]},"np":[{"start":6,"end":6,"order":3}]}
 {"line":72,"token":1,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[72,3]},"checkpoint":true}
