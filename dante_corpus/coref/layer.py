@@ -14,7 +14,7 @@ from .frame import NARRATOR, TRAVELLERS, Frame, Node, parse_mention
 from .index import CantoIndex
 from .rows import ANYONE, ANYWHERE, CLAUSE, OTHERS, ROLES as _ROLES, SELF, UNKNOWN, Row
 
-POSSESSIVES = frozenset({"mio", "tuo", "suo", "nostro", "vostro", "loro"})
+POSSESSIVES = frozenset({"suo", "loro", "nostro", "vostro"})       # *mio* and *tuo* are the speaker's and the listener's
 _ALONE = frozenset({SELF, UNKNOWN, ANYONE, ANYWHERE, CLAUSE})
 
 
@@ -36,10 +36,10 @@ class Places:
                       for qc in frame.adapter.quote_contexts}
         self.required: set[Node] = {*frame.slots, *frame.places,
                                     *(f"{r}:{q}" for q in self.first for r in _ROLES)}
-        # They may have a row, which says whose: *suo* and *loro* do not show it, *mio* and *tuo* need none.
+        # Whose something is. Asked for once the others are there, so a draft may have none of them yet.
         self.possessives: set[Node] = {dc.Mention(*pos) for pos, m in frame.adapter.morph_idx.items()
                                        if m.lemma in POSSESSIVES and m.pos == "adjective"}
-        # Asked for once the others are there, so a draft may have none of them yet.
+        # The same for who does what an infinitive or a gerund says.
         self.clauses: set[Node] = {dc.Mention(*pos, "subj") for pos in frame.adapter.clause_subjects}
 
     def order(self, node: Node) -> tuple:
@@ -146,7 +146,7 @@ def check(rows: list[Row], frame: Frame, names: Iterable[str] = ()) -> tuple[lis
         if r.word != places.word(node):
             errors.append(f"{r.coord}: the word there is «{places.word(node)}», not «{r.word}»")
         errors += [f"{r.coord}: {why}" for why in _bad_target(r, places)]
-    needed = places.required | (places.clauses if places.clauses & set(known) else set())
+    needed = places.required.union(*(later for later in (places.clauses, places.possessives) if later & set(known)))
     errors += [f"{n}: no row" for n in sorted(needed - set(known), key=places.order)]
     if not errors and known != sorted(known, key=places.order):
         errors.append("the rows are not in reading order")

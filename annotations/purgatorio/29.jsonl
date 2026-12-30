@@ -6,7 +6,7 @@
 {"line":2,"token":2,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[2,3]}}
 {"line":2,"token":3,"word":"fin","lemma":"fine","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obl","head":[2,1]},"np":[{"start":3,"end":6,"order":0}]}
 {"line":2,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[2,6]}}
-{"line":2,"token":5,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[2,6]}}
+{"line":2,"token":5,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[2,6]},"coref":[{"target":["2.1:subj"]}]}
 {"line":2,"token":6,"word":"parole","lemma":"parola","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[2,3]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":3,"token":1,"word":"Beati","lemma":"beatus","pos":"adjective","gender":"m.","number":"pl.","note":"Latin, FOREIGN","dep":{"rel":"ccomp","head":[2,1]},"coref":[{"role":"speaker","quote":"29:3","target":["14.3"]},{"role":"addressee","quote":"29:3","target":["(anyone)"]}],"np":[{"start":1,"end":1,"order":0}],"predicate":[{"role":"subj","target":[3,3]}]}
 {"line":3,"token":2,"word":"quorum","lemma":"qui","pos":"pronoun","gender":"m.","number":"pl.","note":"Latin, FOREIGN","case":["genitive"],"dep":{"rel":"nmod","head":[3,5]}}
@@ -58,7 +58,7 @@
 {"line":10,"token":2,"word":"eran","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[10,3]},{"role":"obl:tra","target":[10,6]}]}
 {"line":10,"token":3,"word":"cento","lemma":"cento","pos":"numeral","number":"pl.","dep":{"rel":"nsubj","head":[10,2]},"width":6,"np":[{"start":3,"end":8,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":10,"token":4,"word":"tra","lemma":"tra","pos":"preposition","dep":{"rel":"case","head":[10,6]}}
-{"line":10,"token":5,"word":"suoi","lemma":"suo","pos":"adjective","gender":"m.","number":"pl.","note":"possessive","dep":{"rel":"det:poss","head":[10,6]}}
+{"line":10,"token":5,"word":"suoi","lemma":"suo","pos":"adjective","gender":"m.","number":"pl.","note":"possessive","dep":{"rel":"det:poss","head":[10,6]},"coref":[{"target":["8.9"]}]}
 {"line":10,"token":6,"word":"passi","lemma":"passo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[10,2]},"np":[{"start":5,"end":8,"order":2},{"start":5,"end":6,"order":3},{"start":6,"end":6,"order":4}]}
 {"line":10,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[10,8]}}
 {"line":10,"token":8,"word":"miei","lemma":"mio","pos":"adjective","gender":"m.","number":"pl.","note":"possessive","dep":{"rel":"conj","head":[10,6]},"np":[{"start":8,"end":8,"order":5}]}
@@ -79,7 +79,7 @@
 {"line":13,"token":2,"word":"ancor","lemma":"ancora","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[13,7]}}
 {"line":13,"token":3,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"cop","head":[13,7]},"predicate":[{"role":"subj","target":[13,6]},{"role":"attr","target":[13,7]}]}
 {"line":13,"token":4,"word":"così","lemma":"così","pos":"adverb","dep":{"rel":"advmod","head":[13,7]}}
-{"line":13,"token":5,"word":"nostra","lemma":"nostro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[13,6]}}
+{"line":13,"token":5,"word":"nostra","lemma":"nostro","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[13,6]},"coref":[{"target":["travellers"]}]}
 {"line":13,"token":6,"word":"via","lemma":"via","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[13,7]},"np":[{"start":5,"end":7,"order":0},{"start":5,"end":6,"order":1}]}
 {"line":13,"token":7,"word":"molta","lemma":"molto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"root","head":[0,0]}}
 {"line":14,"token":1,"word":"quando","lemma":"quando","pos":"conjunction","dep":{"rel":"mark","head":[14,8]}}
@@ -327,7 +327,7 @@
 {"line":48,"token":3,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[48,4]}}
 {"line":48,"token":4,"word":"distanza","lemma":"distanza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[48,2]},"np":[{"start":4,"end":4,"order":0}]}
 {"line":48,"token":5,"word":"alcun","lemma":"alcuno","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[48,7]}}
-{"line":48,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[48,7]}}
+{"line":48,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[48,7]},"coref":[{"target":["47.3"]}]}
 {"line":48,"token":7,"word":"atto","lemma":"atto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[48,2]},"np":[{"start":5,"end":7,"order":1},{"start":6,"end":7,"order":2},{"start":7,"end":7,"order":3}]}
 {"line":49,"token":1,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[49,2]}}
 {"line":49,"token":2,"word":"virtù","lemma":"virtù","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[50,6]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":2,"order":1}]}
@@ -366,7 +366,7 @@
 {"line":54,"token":2,"word":"mezza","lemma":"mezzo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[54,3]}}
 {"line":54,"token":3,"word":"notte","lemma":"notte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[53,7]},"np":[{"start":2,"end":3,"order":0}]}
 {"line":54,"token":4,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[54,7]}}
-{"line":54,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[54,7]}}
+{"line":54,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[54,7]},"coref":[{"target":["53.5"]}]}
 {"line":54,"token":6,"word":"mezzo","lemma":"mezzo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[54,7]}}
 {"line":54,"token":7,"word":"mese","lemma":"mese","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[54,3]},"np":[{"start":5,"end":7,"order":1}]}
 {"line":55,"token":1,"word":"Io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[55,3]},"coref":[{"target":["narrator"]}],"np":[{"start":1,"end":1,"order":0}]}
@@ -662,7 +662,7 @@
 {"line":96,"token":5,"word":"cotali","lemma":"cotale","pos":"adjective","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"conj","head":[95,3]},"np":[{"start":5,"end":5,"order":1}]}
 {"line":97,"token":1,"word":"A","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[97,2]}}
 {"line":97,"token":2,"word":"descriver","lemma":"descrivere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[97,7]},"coref":[{"slot":"subj","target":["97.7:subj"]}],"predicate":[{"role":"obj","target":[97,4]}]}
-{"line":97,"token":3,"word":"lor","lemma":"loro","pos":"adjective","number":"pl.","dep":{"rel":"det:poss","head":[97,4]}}
+{"line":97,"token":3,"word":"lor","lemma":"loro","pos":"adjective","number":"pl.","dep":{"rel":"det:poss","head":[97,4]},"coref":[{"target":["92.5"]}]}
 {"line":97,"token":4,"word":"forme","lemma":"forma","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[97,2]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":97,"token":5,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[97,7]}}
 {"line":97,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[97,7]}}
@@ -710,7 +710,7 @@
 {"line":103,"token":4,"word":"troverai","lemma":"trovare","pos":"verb","number":"sg.","person":"2","tense":"future","mood":"indicative","dep":{"rel":"advcl","head":[104,1]},"coref":[{"slot":"subj","target":["98.2"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[103,3]},{"role":"attr","target":[103,2]},{"role":"obl:in","target":[103,8]}]}
 {"line":103,"token":5,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[103,8]}}
 {"line":103,"token":6,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[103,8]}}
-{"line":103,"token":7,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[103,8]}}
+{"line":103,"token":7,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[103,8]},"coref":[{"target":["100.3"]}]}
 {"line":103,"token":8,"word":"carte","lemma":"carta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[103,4]},"np":[{"start":6,"end":8,"order":2},{"start":7,"end":8,"order":3}]}
 {"line":104,"token":1,"word":"tali","lemma":"tale","pos":"adjective","number":"pl.","dep":{"rel":"conj","head":[97,7]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":104,"token":2,"word":"eran","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[104,1]},"coref":[{"slot":"subj","target":["92.5"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"attr","target":[104,1]}]}

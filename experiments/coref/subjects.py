@@ -87,6 +87,23 @@ class Subjects:
         """Everyone and everything meant from nine verses before to the end of the sentence, the parties of the
         quote, and Dante. What `_own` gives is offered only if another word means it too."""
         near = mention.line
+        found, held = self._found(mention)
+        options = self._ranked(found, held, near)
+        first = []
+        quote = self.canto.enclosing_quote(mention.pos)
+        for node in (NARRATOR, *((f"speaker:{quote.quote_id}", f"addressee:{quote.quote_id}") if quote else ())):
+            who = self.reading.referent(node) if node != NARRATOR else None
+            key = (frozenset({NARRATOR}), False) if who is None else (frozenset(f.id for f in who.figures), who.others)
+            if key in held or who is not None and who.status:
+                continue
+            held[key] = who
+            first.append(Option(node, "Dante, who tells the story" if who is None or key[0] == {NARRATOR} else
+                                f"{who}, who {'speaks here' if node.startswith('speaker') else 'is spoken to here'}"))
+        return (*first, *options, *self._joined(found, set(held)), *self.fixed)
+
+    def _found(self, mention: dc.Mention) -> tuple[dict[tuple, list[dc.Mention]], dict[tuple, Referent]]:
+        """The words from nine verses before to the end of the sentence, by whom they mean."""
+        near = mention.line
         end = self.canto.enclosing_unit_range(near, near)[1]
         own = self._own(mention)
         found: dict[tuple, list[dc.Mention]] = {}
@@ -104,6 +121,10 @@ class Subjects:
             key = frozenset(f.id for f in referent.figures), referent.others
             found.setdefault(key, []).append(m)
             held[key] = referent
+        return found, held
+
+    def _ranked(self, found: dict[tuple, list[dc.Mention]], held: dict[tuple, Referent], near: int) -> list[Option]:
+        """One choice for each that is meant, in reading order, shown by the word nearest to the line."""
         ranked = []
         for key, mentions in found.items():
             shown = min(mentions, key=lambda m: (not self.frame.is_noun(m), m.line > near, abs(near - m.line), m))
@@ -112,17 +133,7 @@ class Subjects:
         for _, option in sorted(ranked, key=lambda x: x[0]):       # *di brano in brano*: the same word twice in a verse
             before = sum(o.text.startswith(option.text) for o in options)
             options.append(replace(option, text=f"{option.text}, number {before + 1} in the verse") if before else option)
-        first = []
-        quote = self.canto.enclosing_quote(mention.pos)
-        for node in (NARRATOR, *((f"speaker:{quote.quote_id}", f"addressee:{quote.quote_id}") if quote else ())):
-            who = self.reading.referent(node) if node != NARRATOR else None
-            key = (frozenset({NARRATOR}), False) if who is None else (frozenset(f.id for f in who.figures), who.others)
-            if key in held or who is not None and who.status:
-                continue
-            held[key] = who
-            first.append(Option(node, "Dante, who tells the story" if who is None or key[0] == {NARRATOR} else
-                                f"{who}, who {'speaks here' if node.startswith('speaker') else 'is spoken to here'}"))
-        return (*first, *options, *self._joined(found, set(held)), *self.fixed)
+        return options
 
     def _joined(self, found: dict[tuple, list[dc.Mention]], held: set[tuple]) -> list[Option]:
         """More choices made of several words."""

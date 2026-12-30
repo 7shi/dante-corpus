@@ -314,10 +314,32 @@ person or number changes:
 
 ## Possessives
 
-*Suo*, and *loro* where it is tagged as an adjective, had no rows, so nothing said whose a *figlio* or *fattore* is. The 73 that stand beside a noun for a figure were read in the verse and given one (2026-12-30).
+*Suo*, *nostro* and *vostro*, and *loro* where it is tagged as an adjective, had no rows, so nothing said whose something is. All 1,136 have one now (2026-12-30).
+
+The 73 *suo* and *loro* that stand beside a noun for a figure were read in the verse.
 Those that needed more than the nearest noun:
 
 - *Inf.* 13:33 *'l tronco suo* of the *pruno*, 17:132 *suo maestro* of the falcon, 29:41 *i suoi conversi* of the *chiostra*, *Purg.* 27:2 *il suo fattor* of the sun,
   named three verses later, *Par.* 21:26 *suo caro duce* of the *mondo*, 29:28 *suo sire* of the *effetto*.
 - *Purg.* 32:81 *maestro suo* is the master of all three disciples, as the Temple Classics have it ("their Master's raiment").
 - *Par.* 11:124 and 127 *pecuglio* and *pecore* are those of San Domenico.
+
+For the other 781 a model was asked (`gemma-4-31b-it`), and each answer was read in the verse. 700 named the right owner. The other 81, and the rows that now name
+*ciascun* or *chi* where the answer said "anyone":
+
+| Pattern | Places |
+|---|---|
+| **The nearest figure, or the speaker**, where the clause has another | *Inf.* 3:63 God, 9:3 Virgilio, 11:50 the *giron*, 11:108 *la gente*, 23:102 the *pesi*, 27:42 the eagle of Polenta, 27:59 the flame, 31:58 Nembrotto; *Purg.* 2:3 the *cerchio*, 4:20 *l'uom de la villa*, 7:127 the *pianta*, 7:135 Alessandria, 10:75 Gregorio, 11:12 *li uomini*, 13:87 *'l disio*, 20:65 the *sangue mio*, 22:5 the angel, 23:69 the *pianta*, 24:111 the *fantolini*, 26:70 *ciascun' ombra*, 28:60 *'l dolce suono*, 28:89 *ciò*, 31:21 the *voce*, 31:87 *qual*; *Par.* 2:120 the *distinzion*, 3:45 *quella*, 6:29 the *risposta*, 6:90 the *giustizia*, 6:111 Carlo, 7:81 God, 8:48 Carlo Martello, 9:135 the *Decretali*, 10:36 the *pensier*, 11:61 Francesco, 11:68 Caesar, 11:115 Povertà, 16:11 Rome, 16:37 Mars, 16:60 the *madre*, 16:102 Galigaio, 18:36 the *nube*, 18:45 the *occhio*, 21:15 the Lion, 22:13 the *grido*, 25:66 the *discente*, 27:37 San Pietro, 27:100 the *ciel*, 28:91 the *cerchi*, 29:16 God, 29:134 Daniele, 30:28 and 32 Beatrice, 31:9 the *schiera d'ape*, 31:140 Bernardo, 33:141 the *mente* |
+| **The likeness**: the ants, not the souls | *Purg.* 26:34–36 |
+| **Several owners**, of whom the answer had one or none | *Inf.* 10:13 the followers of Epicuro, 22:90 Gomita and Michel Zanche; *Par.* 4:31–33 with Maria, 7:8, 7:125, 13:28, 19:123, 23:57, 28:107, 33:88 |
+| ***Ciascun*, *chi*, *elli***, where the answer said "anyone" or gave the whole group | *Inf.* 6:98, 24:49, 33:45; *Purg.* 3:140, 12:6, 30:5, 30:14; *Par.* 5:55–56, 14:106, 15:119, 29:95 |
+| **No owner given, or anyone**, where the verse has one | *Inf.* 3:117 *augel*, 33:132 the *corpo*; *Purg.* 15:5 the sun, 21:28 Dante, 33:108 *novitate*; *Par.* 14:42 the *visïone* |
+
+*Inf.* 11:48 *sua bontade* is that of *natura* and 23:107 *sua pace* that of the city.
+
+**Checked against the commentaries**: Serravalle on *Inf.* 11:48 (*bonitatem: idest artem*), Oelsner on 23:107 ("to maintain its peace"), Okey on *Purg.* 7:127–135,
+Wicksteed on *Par.* 2:120, 6:29, 21:15 (Saturn "mingling with its power", the Lion's), 28:91 and 31:140.
+
+*Nostro* and *vostro*, 282, were read in the verse without a model. *Nostro* is mankind's in *nostra vita*, *l'emisperio nostro*, *'l nostro intelletto*, and *vostro* that of the
+living in *vostro mondo*, *vostra natura*: `(anyone)`, as for *noi* and *voi*. A soul that speaks for its city, order or heaven has `speaker:… (others)`. Reading them showed that
+*voi* in *Purg.* 18:23 and 27, beside *vostra apprensiva*, is mankind, not Dante.

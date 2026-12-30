@@ -41,7 +41,7 @@
 {"line":6,"token":2,"word":"può","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[6,4]}}
 {"line":6,"token":3,"word":"ciascun","lemma":"ciascuno","pos":"pronoun","gender":"m.","number":"sg.","note":"apocope","case":["nominative"],"dep":{"rel":"nsubj","head":[6,4]},"coref":[{"target":["(anyone)"]}],"np":[{"start":3,"end":3,"order":0}]}
 {"line":6,"token":4,"word":"pinger","lemma":"pingere","pos":"verb","mood":"infinitive","note":"archaic","dep":{"rel":"advcl","head":[5,4]},"predicate":[{"role":"subj","target":[6,3]},{"role":"obj","target":[6,6]}]}
-{"line":6,"token":5,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[6,6]}}
+{"line":6,"token":5,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[6,6]},"coref":[{"target":["6.3"]}]}
 {"line":6,"token":6,"word":"barca","lemma":"barca","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[6,4]},"np":[{"start":5,"end":6,"order":1}]}
 {"line":7,"token":1,"word":"dritto","lemma":"diritto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[7,6]}}
 {"line":7,"token":2,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[7,3]}}
@@ -490,7 +490,7 @@
 {"line":72,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[72,3]}}
 {"line":72,"token":3,"word":"veggiate","lemma":"vedere","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[71,6]},"coref":[{"slot":"subj","target":["71.6:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[72,7]}]}
 {"line":72,"token":4,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[72,7]}}
-{"line":72,"token":5,"word":"vostro","lemma":"vostro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[72,7]}}
+{"line":72,"token":5,"word":"vostro","lemma":"vostro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[72,7]},"coref":[{"target":["71.1"]}]}
 {"line":72,"token":6,"word":"mal","lemma":"malo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[72,7]}}
 {"line":72,"token":7,"word":"sentero","lemma":"sentiero","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[72,3]},"np":[{"start":4,"end":7,"order":0}]}
 {"line":73,"token":1,"word":"Più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[74,8]},"checkpoint":true}
@@ -583,7 +583,7 @@
 {"line":85,"token":2,"word":"era","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","dep":{"rel":"cop","head":[85,7]},"predicate":[{"role":"subj","target":[85,1]},{"role":"attr","target":[85,7]}]}
 {"line":85,"token":3,"word":"ben","lemma":"bene","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[85,7]}}
 {"line":85,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[85,6]}}
-{"line":85,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[85,6]}}
+{"line":85,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[85,6]},"coref":[{"target":["76.2"]}]}
 {"line":85,"token":6,"word":"ammonir","lemma":"ammonire","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nmod","head":[85,7]},"np":[{"start":5,"end":6,"order":2}]}
 {"line":85,"token":7,"word":"uso","lemma":"uso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"root","head":[0,0]},"np":[{"start":4,"end":7,"order":1},{"start":7,"end":7,"order":3}]}
 {"line":86,"token":1,"word":"pur","lemma":"pure","pos":"adverb","note":"apocope","dep":{"rel":"advmod","head":[86,4]}}
@@ -743,7 +743,7 @@
 {"line":109,"token":2,"word":"volgendo","lemma":"volgere","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[111,1]},"predicate":[{"role":"subj","target":[109,1]},{"role":"obj","target":[109,6]},{"role":"obl","target":[109,3]}]}
 {"line":109,"token":3,"word":"ivi","lemma":"ivi","pos":"adverb","dep":{"rel":"obl","head":[109,2]},"coref":[{"target":["106.5"]}]}
 {"line":109,"token":4,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[109,6]}}
-{"line":109,"token":5,"word":"nostre","lemma":"nostro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[109,6]}}
+{"line":109,"token":5,"word":"nostre","lemma":"nostro","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[109,6]},"coref":[{"target":["travellers"]}]}
 {"line":109,"token":6,"word":"persone","lemma":"persona","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[109,2]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":110,"token":1,"word":"Beati","lemma":"beato","pos":"adjective","gender":"m.","number":"pl.","note":"FOREIGN","dep":{"rel":"amod","head":[110,2]},"coref":[{"role":"speaker","quote":"12:110","target":["110.4"]},{"role":"addressee","quote":"12:110","target":["(anyone)"]}]}
 {"line":110,"token":2,"word":"pauperes","lemma":"pauper","pos":"noun","gender":"m.","number":"pl.","note":"Latin, FOREIGN","dep":{"rel":"obj","head":[111,1]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1}]}

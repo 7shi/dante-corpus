@@ -1,7 +1,9 @@
-"""Whose something is, where a verse says *suo* or *loro*. Asked when the other positions of a canto have their rows.
+"""Whose something is, where a verse says *suo*, *loro*, *nostro* or *vostro*. Asked when the other positions of a canto have
+their rows.
 
-These two agree with what is owned (*suo*) or do not change (*loro*), so the grammar does not show the owner. *Mio* and *tuo*
-need no question: they are the speaker's and the listener's. The choices are those of `subjects.py`.
+The first agrees with what is owned and the second does not change, so the grammar does not show the owner: the choices are
+those of `subjects.py`. The other two say that the speaker or the listener is among them, but not who else: the travellers,
+their city, or mankind. *Mio* and *tuo* need no question.
 """
 from __future__ import annotations
 
@@ -10,21 +12,32 @@ from typing import Iterator
 
 import dante_corpus as dc
 from dante_corpus.analysis import CantoAnalysis
-from dante_corpus.coref.frame import NARRATOR
+from dante_corpus.coref.frame import NARRATOR, TRAVELLERS
 from dante_corpus.coref.index import CantoIndex
-from dante_corpus.coref.rows import ANYONE
+from dante_corpus.coref.layer import POSSESSIVES
+from dante_corpus.coref.reading import Figure, Referent
+from dante_corpus.coref.rows import ANYONE, OTHERS
 
 from .questions import NONE, Option, Question
 from .subjects import Subjects
 
-LEMMAS = frozenset({"suo", "loro"})
+SHARED = frozenset({"nostro", "vostro"})
+_LABELS = {NARRATOR: "Dante", TRAVELLERS: "Dante and those who travel with him"}
+_MANKIND = Option(ANYONE, "people in general: mankind, the living, or whoever reads")
+
+_SAYS = {
+    "suo": "«{}» agrees with what is owned, so its gender and number say nothing about the owner.",
+    "loro": "«{}» says that there is more than one owner.",
+    "nostro": "«{}» says that the owners are more than one, and that whoever says it is among them.",
+    "vostro": "«{}» says that whoever is spoken to is among the owners, or is the only one, addressed with respect.",
+}
 
 
 def positions(canto: dc.Canto) -> list[str]:
-    """`56.3` for each *suo* and *loro* that is an adjective. As a pronoun it has a row already."""
+    """`56.3` for each of these words that is an adjective. As a pronoun it has a row already."""
     index = CantoIndex(canto.canticle, canto.number, canto)
     return [f"{line}.{token}" for (line, token), m in sorted(index.morph_idx.items())
-            if m.lemma in LEMMAS and m.pos == "adjective"]
+            if m.lemma in POSSESSIVES and m.pos == "adjective"]
 
 
 def without_possessives(model: CantoAnalysis) -> CantoAnalysis:
@@ -46,6 +59,45 @@ class Possessives(Subjects):
         for coord in positions(self.canto):
             yield self._question(dc.Mention(*map(int, coord.split("."))))
 
+    def _options(self, mention: dc.Mention) -> tuple[Option, ...]:
+        lemma = self.index.morph_idx[mention.pos].lemma
+        if lemma not in SHARED:
+            return super()._options(mention)
+        first, seen = [], set()
+        for node, text in self._companies(mention, lemma):
+            who = self._together(node)
+            key = frozenset(f.id for f in who.figures), who.others
+            if not who.status and key not in seen:
+                seen.add(key)
+                first.append(Option(node, text.format(who)))
+        found, held = self._found(mention)
+        groups = {key: words for key, words in found.items() if key not in seen and (
+            key[1] or len(key[0]) > 1 or any(self.frame.is_plural(m) for m in words))}
+        return (*first, *self._ranked(groups, held, mention.line), _MANKIND, self.fixed[-1])
+
+    def _companies(self, mention: dc.Mention, lemma: str) -> list[tuple[str, str]]:
+        """Those among whom the speaker (*nostro*) or the listener (*vostro*) is, as targets."""
+        quote = self.canto.enclosing_quote(mention.pos)
+        travellers = TRAVELLERS, "{}"
+        if quote is None:
+            return [travellers, (f"{NARRATOR} {OTHERS}", "{}, who are not named: his people, city or language")] if lemma == "nostro" else []
+        speaker, addressee = (f"{role}:{quote.quote_id}" for role in ("speaker", "addressee"))
+        if lemma == "vostro":
+            return [(addressee, "{}, who is spoken to here"),
+                    (f"{addressee} {OTHERS}", "{}, who are not named: the people, city or company of the one spoken to here")]
+        return [(f"{speaker} {addressee}", "{}: the one who speaks here and the one spoken to"),
+                (speaker, "{}, who speaks here"),
+                (f"{speaker} {OTHERS}", "{}, who are not named: the people, city or company of the one who speaks here"),
+                travellers]
+
+    def _together(self, target: str) -> Referent:
+        """Whom a target of one or more words means."""
+        found = [Referent((Figure(node, "", _LABELS[node]),)) if node in _LABELS else self.reading.referent(node)
+                 for node in target.split() if node != OTHERS]
+        figures = tuple(dict.fromkeys(f for who in found for f in who.figures))
+        status = "" if figures else next((who.status for who in found if who.status), "")
+        return Referent(figures, OTHERS in target.split() or any(who.others for who in found), status)
+
     def _joined(self, found: dict[tuple, list[dc.Mention]], held: set[tuple]) -> list[Option]:
         """Words joined by *e*, all of them together: *Guido o d'Alessandro o di lor frate*."""
         groups: dict[tuple[int, int], list[dc.Mention]] = {}
@@ -66,11 +118,12 @@ class Possessives(Subjects):
 
     def same(self, *targets: str) -> bool:
         """Whether two targets, each one or more words, mean the same figures."""
-        def figures(target: str) -> set[str]:
-            if target == NARRATOR or target.startswith("("):
-                return {target}
-            return {f.id for node in target.split() for f in self.reading.referent(node).figures}
-        one, other = map(figures, targets)
+        def whom(target: str) -> tuple[frozenset, bool, str]:
+            if target.startswith("("):
+                return frozenset(), False, target.strip("()")
+            who = self._together(target)
+            return frozenset(f.id for f in who.figures), who.others, who.status
+        one, other = map(whom, targets)
         return one == other
 
     def _question(self, mention: dc.Mention) -> Question:
@@ -93,8 +146,7 @@ class Possessives(Subjects):
         word = morph[mention.pos].word
         out = [f"What is owned: «{morph[owned].word}» ({owned[0]})." if owned else
                f"«{word}» stands without a noun."]
-        out.append(f"«{word}» says that there is more than one owner." if morph[mention.pos].lemma == "loro" else
-                   f"«{word}» agrees with what is owned, so its gender and number say nothing about the owner.")
+        out.append(_SAYS[morph[mention.pos].lemma].format(word))
         pos = owned or mention.pos
         while pos in self.index.dep_idx and pos not in self.predicates:
             row = self.index.dep_idx[pos]

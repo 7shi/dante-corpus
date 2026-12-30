@@ -2,7 +2,7 @@
 
 The grammar and the entities come first, one parse unit per call. Then come the questions of coreference,
 one judgement per call, which are built from the grammar in the draft, and last those about the subjects of infinitives and
-gerunds, which are built from the coreference. Whose *suo* and *loro* are is asked only with `--stage possessives`.
+gerunds, and whose something is (*suo*, *loro*, *nostro*, *vostro*), which are built from the coreference.
 """
 
 import argparse
@@ -67,17 +67,18 @@ def execute(root, canticle, number, action, model=None, limit=None, attempts=3, 
             return dict(result, coref="waits for the grammar")
     folder = root / "checkpoints" / relative_path(canticle, number).with_suffix("")
     budget -= result.get("calls", 0)
-    if stage == "possessives":
-        return {stage: coref.execute_possessives(store, folder, canticle, number, action, model, attempts, budget, **how)}
-    if stage != "subjects":
+    if stage not in coref.LATER:
         result = dict(result, coref=coref.execute(store, folder, canticle, number, action, model, attempts, budget, **how))
         if stage == "coref":
             return result
-        if "draft" not in result["coref"]:
-            return dict(result, subjects="waits for the coreference")
         budget -= result["coref"]["calls"]
-    return dict(result, subjects=coref.execute_subjects(store, folder, canticle, number, action, model, attempts,
-                                                        budget, **how))
+    for later in [stage] if stage in coref.LATER else coref.LATER:
+        if "draft" not in result.get("coref", {"draft": ""}):
+            result[later] = "waits for the coreference"
+            continue
+        result[later] = coref.execute_later(later, store, folder, canticle, number, action, model, attempts, budget, **how)
+        budget -= result[later]["calls"]
+    return result
 
 
 def complete(result):

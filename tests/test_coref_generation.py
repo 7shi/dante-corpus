@@ -198,28 +198,31 @@ def test_no_subject_on_offer_fails_the_check(canticle, number):
     assert subjects.rows() and not editing.validate(model)
 
 
-# --- Whose suo and loro are ----------------------------------------------------------------
+# --- Whose suo, loro, nostro and vostro are -------------------------------------------------
 
-def test_possessives_fill_what_is_missing(drafts):
+def test_possessives_go_on_from_the_rest(drafts):
     with pytest.raises(ValueError, match="No coreference yet"):
         drafts("run", 3, stage="possessives")
     drafts("run", 3)
     before = drafts.store.read("inferno", 3).model.coref_rows()
     done = drafts("run", 3, stage="possessives")
-    assert done["rows"] == done["questions"] == done["calls"] and done["held"] == 0
+    assert done["rows"] == done["questions"] == done["calls"]
     model = drafts.store.read("inferno", 3).model
     assert len(model.coref_rows()) == len(before) + done["rows"] and not editing.validate(model)
     assert without_possessives(model).coref_rows() == before
-    data = drafts.store.path("inferno", 3).read_bytes()
-    assert drafts("replay", 3)["draft"] and drafts.store.path("inferno", 3).read_bytes() == data
+    path = drafts.store.path("inferno", 3)
+    data = path.read_bytes()
+    drafts("run", 3, stage="subjects")                      # neither stage is in the way of the other
+    assert without_subjects(drafts.store.read("inferno", 3).model).coref_rows() == model.coref_rows()
+    assert drafts("replay", 3)["draft"] and drafts("replay", 3, stage="possessives")["calls"] == 0
 
+    path.write_bytes(data)
     session = editing.EditSession("inferno", 3, annotation_root=drafts.store.root)
     coord = next(r.coord for r in session.model.coref_rows() if r not in before)
-    session.model.set_coref(coord, "(anyone)")              # a correction stays, and the difference is told
+    session.model.set_coref(coord, "narrator")
     session.save(session.preview())
-    again = drafts("replay", 3, stage="possessives")
-    assert again["calls"] == 0 and list(again["differs"]) == [coord]
-    assert next(r.target for r in drafts.store.read("inferno", 3).model.coref_rows() if r.coord == coord) == "(anyone)"
+    with pytest.raises(Conflict, match="other possessives"):
+        drafts("replay", 3, stage="possessives")
 
 
 def test_the_question_about_an_owner():
@@ -230,7 +233,17 @@ def test_the_question_about_an_owner():
     assert canto.same("77.2 77.5", "77.5 77.2") and not canto.same("77.2", "77.5")
 
 
-@pytest.mark.parametrize("canticle,number", [("inferno", 14), ("purgatorio", 28), ("paradiso", 11)])
+def test_the_question_about_those_among_whom_the_speaker_is():
+    canto = Possessives(api.canto("inferno", 10))
+    questions = {q.id[6:]: q for q in canto.ask()}
+    temple = [o.node for o in questions["87.6"].options]    # tal orazion fa far nel nostro tempio
+    assert temple[:3] == ["speaker:10:85 addressee:10:85", "speaker:10:85", "speaker:10:85 (others)"]
+    assert temple[-2:] == ["(anyone)", "(none)"]
+    assert [o.node for o in questions["94.5"].options][:2] == ["addressee:10:94", "addressee:10:94 (others)"]
+    assert canto.same("speaker:10:85", "narrator") and not canto.same("speaker:10:85", "speaker:10:85 (others)")
+
+
+@pytest.mark.parametrize("canticle,number", [("inferno", 14), ("purgatorio", 28), ("paradiso", 11), ("paradiso", 3)])
 def test_no_owner_on_offer_fails_the_check(canticle, number):
     chance, model = random.Random(number), without_possessives(analysis.load(canticle, number))
     owners = Possessives(api.Canto(canticle, number, model.source.lines(), model))

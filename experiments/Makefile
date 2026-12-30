@@ -8,9 +8,9 @@ MAX_CALLS ?= 1000
 RUN = cd .. && uv run python -m experiments.generate
 ARGS = $(CANTICLE) $(CANTO) --out "$(OUT)" --stage $(STAGE)
 
-# A draft of one canto or several (CANTO=4,14 or 1-5) from the text: grammar, entities, coreference, subjects. Calls the model.
+# A draft of one canto or several (CANTO=4,14 or 1-5) from the text: grammar, entities, coreference, subjects, possessives. Calls the model.
 # What is already answered is not asked again. STAGE=coref goes on from a draft whose grammar was corrected,
-# STAGE=subjects (of infinitives and gerunds) and STAGE=possessives (whose suo and loro are) from one whose coreference is there.
+# STAGE=subjects (of infinitives and gerunds) and STAGE=possessives (whose suo, loro, nostro and vostro are) from one whose coreference is there.
 draft: canto
 	$(RUN) run $(ARGS) --model "$(MODEL)" --max-calls $(MAX_CALLS)
 

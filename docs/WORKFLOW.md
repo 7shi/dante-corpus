@@ -225,23 +225,19 @@ mkdir -p tmp/subjects && cp -r annotations tmp/subjects/annotations
 make -C experiments draft CANTICLE=inferno CANTO=5 STAGE=subjects OUT=tmp/subjects
 ```
 
-#### Whose *suo* and *loro* are
+#### Whose something is
 
-`--stage possessives` asks who or what owns, where *suo* or *loro* stands as an adjective: 854 places in the poem. It runs only when
-named, since these rows are optional and the accepted annotations have 73 of them so far. The choices are the figures near by, and
-words joined by *e* also together. Answers are in `possessives.jsonl`. Rows that are there stay; the result counts them as `held`, and
-`differs` lists those where the answer means someone else, which scores a run on what has been read already. Try it on a copy, as above:
-
-```bash
-make -C experiments draft CANTICLE=inferno CANTO=5 STAGE=possessives OUT=tmp/possessives
-```
+`--stage possessives` asks who or what owns, where *suo*, *loro*, *nostro* or *vostro* stands as an adjective: 1,136 places in the
+poem. For the first two the choices are the figures near by, and words joined by *e* also together. For the other two they are the
+companies the speaker or the listener may belong to: both of them, the travellers, their own people, mankind. Answers are in
+`possessives.jsonl`. As with the subjects, a draft has all of these rows or none, and those that are there are not overwritten.
 
 **What is not from the source alone**: the questions use hand-made tables. [`resources/coref/nouns.tsv`](../resources/coref/nouns.tsv)
 says which nouns are persons, and the [glossary](../resources/glossary/) gives the names of places and peoples and the foreign
 words that are a speaker's own. The glossary was made for the accepted corpus, so a draft of another text needs its own.
 
 A draft is raw material. Of the positions generated for this corpus 85% were right in *Inferno*, 80% in *Purgatorio* and 78% in
-*Paradiso*, and of the subjects of infinitives and gerunds 90%. All were then read against the verse and the commentaries.
+*Paradiso*, of the subjects of infinitives and gerunds 90%, and of the owners of *suo* and *loro* 90%. All were then read against the verse and the commentaries.
 
 [Stage](../experiments/coref/stage.py) · [Questions](../experiments/coref/questions.py) · [Subjects](../experiments/coref/subjects.py) · [Possessives](../experiments/coref/possessives.py) · [Prompts](../experiments/coref/QUESTIONS.md) ·
 [Tests](../tests/test_coref_generation.py)
