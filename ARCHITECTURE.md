@@ -194,8 +194,15 @@ poet tells it, a figure claims it, or it is denied, wished, supposed or likened.
 ([graph of figures](docs/GRAPH.md)), and `presence()` says who is on stage. None of them asks a model or is stored, so a corrected token shows in all three.
 
 A view belongs here if rules take it from the annotations alone and each of its statements can be checked in the verse. Reading it also
-finds mistakes in the annotations that no check reports: a wrong mood or subject shows as an act that nobody did. What needs a judgement about the
-work, such as where a scene ends, belongs to `dante-analyze`.
+finds mistakes in the annotations that no check reports: a wrong mood or subject shows as an act that nobody did.
+
+### Journey and scenes
+
+The [scenes package](dante_corpus/scenes/) follows the travellers through the events and cuts each canto where they come to another place or a main figure
+comes or goes. `Canto.journey()` and `Canto.scenes()` are computed like the views above, but [rules alone](docs/SCENES.md#how-far-the-rules-go) find only
+about 60% of the boundaries. The rest is a reader's judgement about the work, kept apart from the annotations as a list of
+[exceptions](docs/SCENES.md#exceptions) in `resources/scenes/`. Each quotes its verse, so that a changed text is noticed. Titles and summaries would be
+prose of a model, which no check can verify. They are an [example](examples/README.md) and not part of the corpus.
 
 ### Skeleton, hashes and glosses
 
@@ -410,6 +417,7 @@ projects.
 | 11. Extend the rules to nouns, adjectives, pronouns and contractions | [Nominal inflection](docs/NOMINALS.md) and [nominal check](tools/morph/check_nominals.py) |
 | 12. Store who or what each word stands for | [Coreference](docs/COREFERENCE.md) and [its history](docs/history/coref/README.md) |
 | 13. Derive events, the graph of figures and presence | [Events](docs/EVENTS.md), [graph](docs/GRAPH.md) and [the graph before them](docs/history/events/README.md) |
+| 14. Follow the journey and cut the scenes by rules with exceptions | [Scenes](docs/SCENES.md) and [the pipeline before them](docs/history/pipeline/README.md) |
 
 Commit `541aca1` preserves the original per-layer directories and
 drivers (use `git show 541aca1:ARCHITECTURE.md` for the earlier

@@ -24,6 +24,9 @@ history. A later decision can supersede an earlier one.
 Events, the graph of figures and presence are derived, not annotated. Their [notes](events/README.md) describe the graph made
 with a model before them and the comparison with it.
 
+The [scenes](../SCENES.md) are derived too. The [first analysis](pipeline/README.md), a pipeline of fifteen passes with a model, is what
+coreference, events and scenes replaced.
+
 The original generation drivers and their paths are available at
 `541aca1`. Commands in the historical records may depend on those drivers
 or on former TSV layouts. The [retirement record](migration/RETIREMENT.md)
