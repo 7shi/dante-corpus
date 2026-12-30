@@ -11,6 +11,8 @@ for running a passage review.
 The operator controls credentials and live model runs. Keep deterministic
 inventory, validation and document generation offline.
 
+The [examples](../examples/README.md) show a smaller driver, one call for each scene.
+
 A driver lives outside `dante_corpus/`. It supplies a `LayerAdapter` for
 the task and uses `CorpusRunner`, `add_harness_args` and `config_from_args`.
 The adapter may work with multiple annotation views in a single unit.

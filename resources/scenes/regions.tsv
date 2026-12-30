@@ -1,0 +1,75 @@
+canticle	canto	line	region	cohort	basis
+inferno	1	1	fuori dell'Inferno		1:2
+inferno	3	19	Antinferno	ignavi	3:36
+inferno	3	79	riva dell'Acheronte		3:78
+inferno	4	23	primo cerchio, Limbo	non battezzati	4:24, 4:34
+inferno	5	1	secondo cerchio	lussuriosi	5:38
+inferno	6	1	terzo cerchio	golosi	6:53
+inferno	7	16	quarto cerchio	avari e prodighi	7:16, 7:42
+inferno	7	103	quinto cerchio, Stige	iracondi e accidiosi	7:116, 7:123
+inferno	8	76	porta di Dite		8:68, 8:76
+inferno	9	106	sesto cerchio	eretici	9:127
+inferno	12	28	settimo cerchio, primo girone	violenti contro il prossimo	11:28, 12:47-48
+inferno	13	1	settimo cerchio, secondo girone	suicidi e scialacquatori	13:103, 13:120, 14:5
+inferno	14	4	settimo cerchio, terzo girone	bestemmiatori	14:5, 14:22
+inferno	15	13	settimo cerchio, terzo girone	sodomiti	11:50, 15:108
+inferno	16	94	settimo cerchio, orlo		16:114
+inferno	17	43	settimo cerchio, terzo girone	usurai	11:50, 17:45
+inferno	17	79	settimo cerchio, orlo		17:78
+inferno	17	91	tra il settimo e l'ottavo cerchio		17:91
+inferno	17	127	ottavo cerchio, Malebolge		18:1
+inferno	18	19	ottavo cerchio, prima bolgia	ruffiani e seduttori	18:24, 18:57, 18:96
+inferno	18	100	ottavo cerchio, seconda bolgia	adulatori	18:104, 18:125
+inferno	19	7	ottavo cerchio, terza bolgia	simoniaci	19:4, 19:7
+inferno	19	124	ottavo cerchio, quarta bolgia	indovini	20:14
+inferno	21	1	ottavo cerchio, quinta bolgia	barattieri	21:4, 21:41
+inferno	23	52	ottavo cerchio, sesta bolgia	ipocriti	23:92
+inferno	24	67	ottavo cerchio, settima bolgia	ladri	24:138
+inferno	26	25	ottavo cerchio, ottava bolgia	consiglieri fraudolenti	26:31, 27:116
+inferno	27	133	ottavo cerchio, nona bolgia	seminatori di scandalo e di scisma	27:136, 28:35
+inferno	29	40	ottavo cerchio, decima bolgia	falsari	29:57
+inferno	31	7	pozzo dei giganti	giganti	31:31-32
+inferno	31	142	nono cerchio, Cocito		31:142-143, 32:22
+inferno	32	16	nono cerchio, Caina	traditori dei parenti	32:58
+inferno	32	73	nono cerchio, Antenora	traditori della patria	32:88
+inferno	33	91	nono cerchio, Tolomea	traditori degli ospiti	33:124
+inferno	34	10	nono cerchio, Giudecca	traditori dei benefattori	34:11, 34:117
+inferno	34	76	centro della terra		34:110-111
+inferno	34	85	caverna dell'altro emisfero		34:98, 34:113
+inferno	34	139	superficie dell'altro emisfero		34:139
+purgatorio	1	1	antipurgatorio, spiaggia		1:100, 1:130
+purgatorio	3	46	antipurgatorio, piè del monte	scomunicati	3:46, 3:136-141
+purgatorio	4	19	antipurgatorio, salita		4:31-35
+purgatorio	4	97	antipurgatorio, balzo	pigri	4:103-105, 4:130-132
+purgatorio	5	22	antipurgatorio, costa	morti per forza	5:22, 5:52-57
+purgatorio	6	25	antipurgatorio, costa		6:25-26
+purgatorio	7	70	antipurgatorio, valletta dei principi	principi negligenti	7:70-72, 7:91-92, 8:98
+purgatorio	9	34	porta del purgatorio		9:51, 9:76
+purgatorio	10	7	scala alla prima cornice		10:7
+purgatorio	10	13	prima cornice	superbi	10:27, 11:29, 11:68, 11:88
+purgatorio	12	115	scala alla seconda cornice		12:115
+purgatorio	13	1	seconda cornice	invidiosi	13:4, 13:37-38
+purgatorio	15	37	scala alla terza cornice		15:36-37
+purgatorio	15	82	terza cornice	iracondi	15:83, 16:24
+purgatorio	17	64	scala alla quarta cornice		17:65
+purgatorio	17	76	quarta cornice	accidiosi	17:80, 17:85-87, 18:132
+purgatorio	19	52	scala alla quinta cornice		19:48, 19:68
+purgatorio	19	70	quinta cornice	avari e prodighi	19:70, 19:115, 22:49-54
+purgatorio	22	1	scala alla sesta cornice		22:2, 22:18
+purgatorio	22	115	sesta cornice	golosi	22:117, 23:64-65
+purgatorio	25	1	scala alla settima cornice		25:7-8
+purgatorio	25	109	settima cornice	lussuriosi	25:109, 26:82-87
+purgatorio	27	64	scala al paradiso terrestre		27:64
+purgatorio	27	124	paradiso terrestre		27:125, 28:92-94
+paradiso	1	43	paradiso terrestre		1:43-47, Purg. 33:145
+paradiso	1	76	sfera del fuoco		1:79-81, 1:91-93, 1:115
+paradiso	2	22	cielo della Luna	spiriti mancanti ai voti	2:30, 3:30, 3:55-57
+paradiso	5	88	cielo di Mercurio	spiriti attivi per onore e fama	5:93-96, 6:112-114
+paradiso	8	13	cielo di Venere	spiriti amanti	8:2-3, 8:13-15, 9:32-33, 9:95-96
+paradiso	10	28	cielo del Sole	sapienti	10:41, 10:49-51, 10:97-138
+paradiso	14	82	cielo di Marte	combattenti per la fede	14:83-87, 14:101, 15:139-148, 18:28-48
+paradiso	18	64	cielo di Giove	giusti	18:68-70, 18:91-96, 18:115-117
+paradiso	21	1	cielo di Saturno	contemplanti	21:13, 21:25-27, 21:117, 22:46-47
+paradiso	22	106	cielo delle stelle fisse, Gemelli		22:110-111, 22:152
+paradiso	27	97	Primo Mobile		27:99, 27:106-114
+paradiso	30	34	Empireo		30:38-39

@@ -17,6 +17,8 @@ dante-corpus text morph <canticle> <reference> --gloss [--format text|json]
 dante-corpus text coref|speech <canticle> <reference> [--format text|json]
 dante-corpus text figures <canticle> <reference> [--name N] [--format text|json]
 dante-corpus text events|graph|presence <canticle> <reference> [--figure F] [--format text|json]     # graph also: --things
+dante-corpus text scenes <canticle> <reference> [--all] [--format text|json]     # the scenes that hold these verses
+dante-corpus text journey <canticle> <canto> [--raw] [--format text|json]
 dante-corpus graph [--figure F] [--things] [--format text|json]     # the whole poem
 dante-corpus text skel <canticle> <reference> --figures [--format text|json]
 dante-corpus text proper-noun <canticle> <reference> [--format text|json|tsv]
@@ -48,6 +50,7 @@ dante-corpus text figures inferno 5 --name "Francesca da Rimini"
 dante-corpus text skel   inferno 5:104-107 --figures
 dante-corpus text events inferno 13:103-108
 dante-corpus text graph  inferno 5 --figure Francesca
+dante-corpus text scenes inferno 8:41
 dante-corpus text proper-noun inferno 1:67-74 --format tsv
 dante-corpus hash        inferno 1
 
@@ -123,6 +126,8 @@ c.arguments(predicate) -> tuple[tuple[SkelArg, Referent | None], ...]    # of a 
 c.events() -> Events                                          # predicates with figures and contexts
 c.graph(*, things=False) -> tuple[Edge, ...]                  # who does something that concerns whom
 c.presence() -> tuple[Presence, ...]                          # who is on stage, who is only spoken of
+c.journey(*, raw=False) -> Journey                            # places, comings and goings
+c.scenes(*, everything=False) -> tuple[SceneView, ...]        # place, figures and what happens, by scene
 c.proper_nouns() -> tuple[EntityMention, ...]
 c.glossary() -> CantoGlossary             # glosses attested in this canto
 c.tokens(start=None, end=None) -> tuple[Token, ...]  # morphology and glosses of each token
@@ -289,6 +294,23 @@ poem_graph()                                # all cantos, in about a quarter of 
 - **`to_dict()`** of events, edges and presences is what `--format json` prints.
 
 The rules, what was measured and what they miss are in [events](../docs/EVENTS.md) and the [graph of figures](../docs/GRAPH.md). They need coreference, as above.
+
+### Journey and scenes (`scenes/`)
+
+```python
+j = c.journey()
+j.place(41), j.moves, j.stays               # where the travellers are, how they got there, who is on stage from where to where
+for scene in c.scenes():
+    print(scene.first, scene.last, scene.place, scene.cast, scene.reasons)
+    for row in scene.happens:               # events and quotes as dicts, as in `--format json`
+        print(row["line"], row["kind"])
+
+from dante_corpus.scenes import exceptions, region_at
+region_at("inferno", 11, 50).cohort         # 'eretici'
+```
+
+Rules with a reader's exceptions laid over them; `raw=True` leaves out those of this canto. `to_dict()` and `str()` give what the commands print. The fields
+and the kinds of exception are described under [journey and scenes](../docs/SCENES.md).
 
 ### Phrase Bracketing (`phrase.py`)
 

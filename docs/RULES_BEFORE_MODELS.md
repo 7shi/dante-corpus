@@ -146,6 +146,11 @@ new verbs appear.
   collated with a reference grammar. They help because they are explicit,
   apply everywhere alike and can be corrected in one place.
 
+## Beyond morphology
+
+The same held for who is meant, who does what and where a scene ends. Those were first drawn from the text by a model and later by rules over
+the annotations. The [record of that pipeline](history/pipeline/README.md#lessons) has the lessons about asking a model.
+
 ## For another language
 
 Follow the same order. No analyzer or grammar has to be prepared in
