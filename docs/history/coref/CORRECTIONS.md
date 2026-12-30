@@ -346,3 +346,5 @@ living in *vostro mondo*, *vostra natura*: `(anyone)`, as for *noi* and *voi*. A
 
 *Inf.* 2:98–99 and 103–108, *disse:—Or ha bisogno il tuo fedele ...—*, stand between dashes and were not quotes, so that their words were Beatrice's to
 Virgilio (*il tuo fedele* made Dante his). `quotes/` now has 2:98, Mary to Lucia, and 2:103, Lucia to Beatrice.
+
+*Purg.* 6:75 *l'un l'altro abbracciava*: *l'altro*, which pointed to nobody, is Sordello and Virgilio like *l'un*.

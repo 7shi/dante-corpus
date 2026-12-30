@@ -545,7 +545,7 @@
 {"line":75,"token":6,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[75,7]}}
 {"line":75,"token":7,"word":"un","lemma":"uno","pos":"pronoun","gender":"m.","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[75,10]},"coref":[{"target":["72.4","71.6"]}],"np":[{"start":6,"end":7,"order":1}]}
 {"line":75,"token":8,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[75,9]}}
-{"line":75,"token":9,"word":"altro","lemma":"altro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[75,10]},"np":[{"start":8,"end":9,"order":2}]}
+{"line":75,"token":9,"word":"altro","lemma":"altro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[75,10]},"coref":[{"target":["72.4","71.6"]}],"np":[{"start":8,"end":9,"order":2}]}
 {"line":75,"token":10,"word":"abbracciava","lemma":"abbracciare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","dep":{"rel":"conj","head":[67,4]},"predicate":[{"role":"subj","target":[75,7]},{"role":"obj","target":[75,9]}]}
 {"line":76,"token":1,"word":"Ahi","lemma":"ahi","pos":"interjection","dep":{"rel":"vocative","head":[76,3]},"checkpoint":true}
 {"line":76,"token":2,"word":"serva","lemma":"servo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[76,3]}}
