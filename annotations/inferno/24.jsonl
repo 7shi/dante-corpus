@@ -540,7 +540,7 @@
 {"line":73,"token":3,"word":"altro","lemma":"altro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[73,4]}}
 {"line":73,"token":4,"word":"cinghio","lemma":"cinghio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[72,8]},"np":[{"start":2,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":73,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[73,6]}}
-{"line":73,"token":6,"word":"dismontiam","lemma":"dismontare","pos":"verb","number":"pl.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[72,8]},"predicate":[{"role":"subj","target":[72,7]},{"role":"obj","target":[73,8]}]}
+{"line":73,"token":6,"word":"dismontiam","lemma":"dismontare","pos":"verb","number":"pl.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"conj","head":[72,8]},"coref":[{"slot":"subj","target":["travellers"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[73,8]}]}
 {"line":73,"token":7,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[73,8]}}
 {"line":73,"token":8,"word":"muro","lemma":"muro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[73,6]},"np":[{"start":7,"end":8,"order":2},{"start":8,"end":8,"order":3}]}
 {"line":74,"token":1,"word":"ché","lemma":"ché","pos":"conjunction","note":"contraction","dep":{"rel":"mark","head":[75,3]}}
@@ -741,7 +741,7 @@
 {"line":101,"token":7,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[102,1]}}
 {"line":101,"token":8,"word":"cener","lemma":"cenere","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[102,4]},"np":[{"start":8,"end":9,"order":1},{"start":8,"end":8,"order":2}]}
 {"line":101,"token":9,"word":"tutto","lemma":"tutto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[101,8]}}
-{"line":102,"token":1,"word":"convenne","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[100,9]},"predicate":[{"role":"subj","target":[100,2]},{"role":"ccomp","target":[102,4]}]}
+{"line":102,"token":1,"word":"convenne","lemma":"convenire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[100,9]},"coref":[{"slot":"subj","target":["(clause)"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[102,4]}]}
 {"line":102,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[102,4]}}
 {"line":102,"token":3,"word":"cascando","lemma":"cascare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[102,4]},"coref":[{"slot":"subj","target":["101.8"]}],"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":102,"token":4,"word":"divenisse","lemma":"divenire","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"ccomp","head":[102,1]},"predicate":[{"role":"subj","target":[101,8]}]}

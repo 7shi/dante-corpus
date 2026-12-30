@@ -862,7 +862,7 @@
 {"line":117,"token":5,"word":"stanno","lemma":"stare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[116,7]},"predicate":[{"role":"subj","target":[117,4]},{"role":"attr","target":[117,6]}]}
 {"line":117,"token":6,"word":"freschi","lemma":"fresco","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"xcomp","head":[117,5]}}
 {"line":118,"token":1,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[118,3]}}
-{"line":118,"token":2,"word":"fossi","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","dep":{"rel":"aux:pass","head":[118,3]}}
+{"line":118,"token":2,"word":"fossi","lemma":"essere","pos":"verb","number":"sg.","person":"2","tense":"imperfect","mood":"subjunctive","dep":{"rel":"aux:pass","head":[118,3]}}
 {"line":118,"token":3,"word":"domandato","lemma":"domandare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[119,2]},"coref":[{"slot":"subj","target":["addressee:32:112B"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[118,7]}]}
 {"line":118,"token":4,"word":"Altri","lemma":"altro","pos":"pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"amod","head":[118,5]},"coref":[{"role":"speaker","quote":"32:118","target":["(anyone)"]},{"role":"addressee","quote":"32:118","target":["narrator"]},{"target":["117.4"]}],"np":[{"start":4,"end":4,"order":0}]}
 {"line":118,"token":5,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[118,7]},"coref":[{"target":["118.4"]}]}

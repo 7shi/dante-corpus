@@ -998,7 +998,7 @@
 {"line":136,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[136,5]}}
 {"line":136,"token":5,"word":"veder","lemma":"vedere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[136,1]},"coref":[{"slot":"subj","target":["136.1:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[136,7]}]}
 {"line":136,"token":6,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[136,7]},"coref":[{"target":["(self)"]}]}
-{"line":136,"token":7,"word":"fossi","lemma":"essere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"subjunctive","dep":{"rel":"ccomp","head":[136,5]},"predicate":[{"role":"subj","target":[136,6]}]}
+{"line":136,"token":7,"word":"fossi","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"ccomp","head":[136,5]},"predicate":[{"role":"subj","target":[136,6]}]}
 {"line":137,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[137,6]}}
 {"line":137,"token":2,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[137,6]}}
 {"line":137,"token":3,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[137,6]}}

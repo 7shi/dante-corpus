@@ -291,7 +291,7 @@
 {"line":40,"token":6,"word":"ei","lemma":"egli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"archaic","case":["nominative"],"dep":{"rel":"nsubj","head":[40,7]},"coref":[{"target":["(clause)"]}],"np":[{"start":6,"end":6,"order":2}]}
 {"line":40,"token":7,"word":"seguette","lemma":"seguire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[40,4]},"predicate":[{"role":"subj","target":[40,6]}]}
 {"line":41,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[41,3]}}
-{"line":41,"token":2,"word":"suol","lemma":"solere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[41,3]}}
+{"line":41,"token":2,"word":"suol","lemma":"solere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[41,3]}}
 {"line":41,"token":3,"word":"seguitar","lemma":"seguitare","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[40,7]},"coref":[{"slot":"subj","target":["(clause)"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[42,7]},{"role":"obl:per","target":[41,6]}]}
 {"line":41,"token":4,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[41,6]}}
 {"line":41,"token":5,"word":"alcun","lemma":"alcuno","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[41,6]}}

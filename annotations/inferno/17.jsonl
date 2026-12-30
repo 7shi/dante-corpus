@@ -64,7 +64,7 @@
 {"line":9,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[9,5]}}
 {"line":9,"token":5,"word":"riva","lemma":"riva","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[9,7]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":9,"token":6,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[9,7]}}
-{"line":9,"token":7,"word":"trasse","lemma":"trarre","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[8,2]},"predicate":[{"role":"subj","target":[8,6]},{"role":"obj","target":[9,9]},{"role":"obl:in","target":[9,5]}]}
+{"line":9,"token":7,"word":"trasse","lemma":"trarre","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[8,2]},"coref":[{"slot":"subj","target":["7.4"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[9,9]},{"role":"obl:in","target":[9,5]}]}
 {"line":9,"token":8,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[9,9]}}
 {"line":9,"token":9,"word":"coda","lemma":"coda","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[9,7]},"np":[{"start":8,"end":9,"order":1}]}
 {"line":10,"token":1,"word":"La","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[10,2]},"checkpoint":true}
@@ -294,7 +294,7 @@
 {"line":40,"token":6,"word":"corti","lemma":"corto","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"root","head":[0,0]}}
 {"line":41,"token":1,"word":"mentre","lemma":"mentre","pos":"conjunction","dep":{"rel":"mark","head":[41,3]}}
 {"line":41,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[41,3]}}
-{"line":41,"token":3,"word":"torni","lemma":"tornare","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[41,4]},"coref":[{"slot":"subj","target":["addressee:17:39"]}],"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":41,"token":3,"word":"torni","lemma":"tornare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[41,4]},"coref":[{"slot":"subj","target":["addressee:17:39"]}],"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":41,"token":4,"word":"parlerò","lemma":"parlare","pos":"verb","number":"sg.","person":"1","tense":"future","mood":"indicative","dep":{"rel":"conj","head":[40,6]},"coref":[{"slot":"subj","target":["speaker:17:39"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:con","target":[41,6]}]}
 {"line":41,"token":5,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[41,6]}}
 {"line":41,"token":6,"word":"questa","lemma":"questo","pos":"pronoun","gender":"f.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[41,4]},"coref":[{"target":["30.1"]}],"np":[{"start":6,"end":6,"order":0}]}

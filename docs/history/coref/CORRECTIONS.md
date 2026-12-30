@@ -302,3 +302,12 @@ The settings of the v1 pass 09 of `../dante-analyze` and all 778 adverbs of plac
   ("turns at the call").
 
 A noun for a named place has a row only where an adverb points to it or it was found here. *La palude* (*Inf.* 9:31) is Stige and has none.
+
+The person of each finite verb was compared with its subject over the whole poem (2026-12-30). A verb that takes its subject from the clause before had the wrong one where the
+person or number changes:
+
+- *Inf.* 17:9 *trasse* Gerione, not *la testa e 'l busto*, 24:73 *dismontiam* the travellers, not Virgilio alone, 24:102 *convenne* nobody, 26:110 *lasciai* Ulisse alone, *Par.* 9:32
+  *chiamata* and *refulgo* and 34 *indulgo* Cunizza, without Ezzelino.
+- *Inf.* 21:118 *Tra'ti avante* is said to Alichino and Calcabrina, not to Cagnazzo.
+- **Checked against the commentaries**: Oelsner on *Inf.* 24:73 ("let us dismount the wall") and 11:18 ("like those thou leavest"), Okey on *Purg.* 9:125 ("ere it unlocks") and 26:64,
+  Wicksteed on *Par.* 23:65.

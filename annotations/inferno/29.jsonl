@@ -782,7 +782,7 @@
 {"line":109,"token":3,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[109,4]}}
 {"line":109,"token":4,"word":"Arezzo","lemma":"Arezzo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[109,2]},"np":[{"start":4,"end":4,"order":1}],"entities":[{"end":[109,4],"type":"proper","category":"PLACE","canonical":"Arezzo","order":0}]}
 {"line":109,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[109,6]}}
-{"line":109,"token":6,"word":"Albero","lemma":"Albero","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[109,1]},"np":[{"start":6,"end":8,"order":2}],"entities":[{"end":[109,6],"type":"proper","category":"PERSON","canonical":"Albero","order":1}]}
+{"line":109,"token":6,"word":"Albero","lemma":"Albero","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[110,5]},"np":[{"start":6,"end":8,"order":2}],"entities":[{"end":[109,6],"type":"proper","category":"PERSON","canonical":"Albero","order":1}]}
 {"line":109,"token":7,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[109,8]}}
 {"line":109,"token":8,"word":"Siena","lemma":"Siena","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[109,6]},"np":[{"start":8,"end":8,"order":3}],"entities":[{"end":[109,8],"type":"proper","category":"PLACE","canonical":"Siena","order":2}]}
 {"line":110,"token":1,"word":"rispuose","lemma":"rispondere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[110,3]},{"role":"ccomp","target":[109,2]}]}

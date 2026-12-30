@@ -635,7 +635,7 @@
 {"line":90,"token":2,"word":"già","lemma":"già","pos":"adverb","dep":{"rel":"advmod","head":[90,5]}}
 {"line":90,"token":3,"word":"nuove","lemma":"nuovo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[90,4]}}
 {"line":90,"token":4,"word":"questioni","lemma":"questione","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[90,5]},"np":[{"start":3,"end":4,"order":0}]}
-{"line":90,"token":5,"word":"avea","lemma":"avere","pos":"verb","number":"sg.","person":"1","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[89,6]},"predicate":[{"role":"subj","target":[90,1]},{"role":"obj","target":[90,4]}]}
+{"line":90,"token":5,"word":"avea","lemma":"avere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"acl:relcl","head":[89,6]},"predicate":[{"role":"subj","target":[90,1]},{"role":"obj","target":[90,4]}]}
 {"line":90,"token":6,"word":"davante","lemma":"davanti","pos":"adverb","dep":{"rel":"advmod","head":[90,5]}}
 {"line":91,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[93,2]}}
 {"line":91,"token":2,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[93,2]}}

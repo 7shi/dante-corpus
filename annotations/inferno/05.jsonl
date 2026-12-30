@@ -643,11 +643,11 @@
 {"line":94,"token":8,"word":"vi","lemma":"vi","pos":"pronoun","number":"pl.","person":"2","note":"clitic","case":["dative"],"dep":{"rel":"iobj","head":[94,9]},"coref":[{"target":["travellers"]}],"np":[{"start":8,"end":8,"order":2}]}
 {"line":94,"token":9,"word":"piace","lemma":"piacere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[94,2]},"predicate":[{"role":"subj","target":[94,4]},{"role":"iobj","target":[94,8]}]}
 {"line":95,"token":1,"word":"noi","lemma":"noi","pos":"pronoun","number":"pl.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[95,2]},"coref":[{"target":["74.4"]}],"np":[{"start":1,"end":1,"order":0}]}
-{"line":95,"token":2,"word":"udiremo","lemma":"udire","pos":"verb","number":"pl.","person":"1","tense":"future","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[95,1]},{"role":"obl:di","target":[94,2]},{"role":"obl:a","target":[95,6]}]}
+{"line":95,"token":2,"word":"udiremo","lemma":"udire","pos":"verb","number":"pl.","person":"1","tense":"future","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[95,1]},{"role":"obl:di","target":[94,2]}]}
 {"line":95,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[95,4]}}
-{"line":95,"token":4,"word":"parleremo","lemma":"parlare","pos":"verb","number":"pl.","person":"1","tense":"future","mood":"indicative","dep":{"rel":"conj","head":[95,2]},"predicate":[{"role":"subj","target":[95,1]}]}
+{"line":95,"token":4,"word":"parleremo","lemma":"parlare","pos":"verb","number":"pl.","person":"1","tense":"future","mood":"indicative","dep":{"rel":"conj","head":[95,2]},"predicate":[{"role":"subj","target":[95,1]},{"role":"obl:a","target":[95,6]}]}
 {"line":95,"token":5,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[95,6]}}
-{"line":95,"token":6,"word":"voi","lemma":"voi","pos":"pronoun","number":"pl.","person":"2","case":["dative"],"dep":{"rel":"obl","head":[95,2]},"coref":[{"target":["travellers"]}],"np":[{"start":6,"end":6,"order":1}]}
+{"line":95,"token":6,"word":"voi","lemma":"voi","pos":"pronoun","number":"pl.","person":"2","case":["dative"],"dep":{"rel":"obl","head":[95,4]},"coref":[{"target":["travellers"]}],"np":[{"start":6,"end":6,"order":1}]}
 {"line":96,"token":1,"word":"mentre","lemma":"mentre","pos":"conjunction","dep":{"rel":"mark","head":[96,8]}}
 {"line":96,"token":2,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[96,8]}}
 {"line":96,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[96,4]}}

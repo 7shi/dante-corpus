@@ -427,7 +427,7 @@
 {"line":64,"token":6,"word":"tema","lemma":"tema","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[64,3]},"np":[{"start":4,"end":6,"order":1}]}
 {"line":65,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[65,3]}}
 {"line":65,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[65,3]}}
-{"line":65,"token":3,"word":"omero","lemma":"omero","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[64,2]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":4,"order":1}]}
+{"line":65,"token":3,"word":"omero","lemma":"omero","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[64,6]},"np":[{"start":2,"end":8,"order":0},{"start":2,"end":4,"order":1}]}
 {"line":65,"token":4,"word":"mortal","lemma":"mortale","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[65,3]}}
 {"line":65,"token":5,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","person":"3","case":["nominative"],"dep":{"rel":"nsubj","head":[65,8]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":65,"token":6,"word":"se","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[65,8]}}
