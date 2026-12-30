@@ -9,6 +9,7 @@ from typing import TYPE_CHECKING
 if TYPE_CHECKING:
     from .analysis import CantoAnalysis
     from .coref.reading import Figure, Parties, Referent
+    from .events import Edge, Events, Presence
 
 from . import case as _case
 from . import dep as _dep
@@ -280,6 +281,26 @@ class Canto:
     def arguments(self, predicate: SkelTuple) -> tuple[tuple[SkelArg, "Referent | None"], ...]:
         """The arguments of a predicate of `skel()`, each with who is meant."""
         return self._reading.arguments(predicate)
+
+    @cached_property
+    def _events(self):
+        from .events import Events
+        return Events(self)
+
+    def events(self) -> "Events":
+        """Every predicate with who is meant by its arguments and the contexts it holds in, beside the quotes as sayings, the nouns
+        that say what someone is to someone, and the poet's calls (derived, no model call)."""
+        return self._events
+
+    def graph(self, *, things: bool = False) -> tuple["Edge", ...]:
+        """Who does something that concerns whom, in reading order. `things` adds places and things."""
+        from .events.graph import graph
+        return tuple(graph(self._events, things))
+
+    def presence(self) -> tuple["Presence", ...]:
+        """Who is on stage and who is only spoken of, by verse, as far as grammar tells."""
+        from .events.presence import presence
+        return tuple(presence(self._events))
 
     def proper_nouns(self) -> tuple[EntityMention, ...]:
         """Return proper names and demonyms in source order with their original entity IDs."""

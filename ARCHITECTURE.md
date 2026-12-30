@@ -174,6 +174,10 @@ to this derived view.
 [who is meant](dante_corpus/README.md#who-is-meant-corefreadingpy). The rows name the word a position takes up. The figures
 are derived from them at read time, so a corrected row carries over to all that point to it.
 
+`Canto.events()`, `graph()` and `presence()` go one step further and say [who does what to whom](docs/EVENTS.md), in which contexts and on
+whose word. They belong here because rules take them from the annotations alone and each can be checked in the verse. What needs a
+judgement about the work, such as where a scene ends, belongs to `dante-analyze`.
+
 Skeleton queries group stored roles. Running the [derivation rules](dante_corpus/skel/derive.py)
 is a separate step used for comparison and correction. A reviewed
 predicate can legitimately differ from the mechanical proposal.
