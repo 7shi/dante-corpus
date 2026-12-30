@@ -126,7 +126,7 @@ Passage-specific · [Inf. 13:114.8](../../annotations/inferno/13.jsonl) · *stor
 
 **Review** — Check the object chain and its conjuncts. Preserve the reviewed citation when comparing control candidates.
 
-[M:35](../history/morph/CORRECTIONS.md) · [C:28](../history/case/CORRECTIONS.md) · [D:39,44](../history/dep/CORRECTIONS.md) · [S:34,39](../history/skel/CORRECTIONS.md)
+[M:35](../history/morph/CORRECTIONS.md) · [C:28](../history/case/CORRECTIONS.md) · [D:39,44,64](../history/dep/CORRECTIONS.md) · [S:34,39](../history/skel/CORRECTIONS.md)
 
 ## PIT-016
 
