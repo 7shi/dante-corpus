@@ -5,7 +5,10 @@ what in it. The analysis has been reviewed: where you would read a pronoun or a 
 
 - A title names what happens in this scene, in at most ten words. It does not interpret.
 - A summary is one sentence.
-- Write names in their Italian spelling, in Japanese too: Virgilio, not Virgil or ウェルギリウス.
+- Keep apart what happens and what somebody nearly does, wishes, offers or only says.
+- Write the names of the list in their Italian spelling, letter for letter, in the Japanese
+  lines too: Virgilio and Dante, never Virgil, ウェルギリウス or ダンテ. Translate all other Italian words.
+- Japanese titles are noun phrases, and Japanese summaries are in plain written style (である調).
 
 Answer with these four lines and nothing else:
 

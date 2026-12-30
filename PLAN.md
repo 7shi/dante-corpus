@@ -43,6 +43,8 @@ Nothing here blocks a user of the corpus. Mistakes found in reading are correcte
 - *Purg.* 13:36 *Amate da cui male aveste*, a quote without a listener in the verse, is taken for a command to the travellers.
 - *Né* before a subject (*Inf.* 26:94), *non ch'altri* and *non sanza* are handled in the events. They could move into the polarity of
   `skel.proposition()`, where other readers would profit.
+- **An infinitive without arguments is no event**, since `skel()` leaves it out: *per ritornar* (*Inf.* 1:36). This concerns 39 of the 429 infinitives that are
+  adverbial clauses; others were not counted.
 - The graph lists no nodes by themselves and gives none a kind. For a figure with a name it could come from the category of the entity.
 
 ### Scenes

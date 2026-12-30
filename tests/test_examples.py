@@ -28,6 +28,11 @@ def test_titles_are_kept_by_scene_and_not_asked_again(tmp_path):
     assert ask(Titles, tmp_path, [])[1] == []
 
 
+def test_a_name_in_other_letters_is_sent_back(tmp_path):
+    report, calls = ask(Titles, tmp_path, [TITLES.replace("A", "Dante").replace("B", "ダンテ"), TITLES.replace("A", "Dante").replace("B", "Dante"), TITLES])
+    assert report.gate_passed and len(calls) == 3 and "`title_ja:`" in calls[1][-1]["content"]
+
+
 def test_a_name_from_elsewhere_and_a_missing_line_are_sent_back(tmp_path):
     good = "en: [Virgilio] speaks.\nja: [Virgilio]が語る。"
     report, calls = ask(Digest, tmp_path, [good.replace("[Virgilio] speaks", "[Ulisse] speaks"), good, "en: [Dante] goes.", good])

@@ -17,7 +17,7 @@ class Digest(SceneAdapter):
     def validate(self, value, unit):
         allowed = names(unit.payload[0])
         wrong = {n: f for f in self.fields for n in NAME.findall(value[f]) if n not in allowed}
-        hard = [Violation(unit.line_start, "name", f"[{n}] in `{f}:` is not among the names.") for n, f in wrong.items()]
+        hard = [Violation(unit.line_start, "name", f"[{n}] in `{f}:` is not among the names. Copy a name from the list, in the same letters.") for n, f in wrong.items()]
         hard += [Violation(unit.line_start, "name", f"`{f}:` marks no name with brackets.") for f in self.fields if not NAME.search(value[f])]
         return hard, []
 
