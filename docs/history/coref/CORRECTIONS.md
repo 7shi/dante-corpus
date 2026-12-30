@@ -357,3 +357,5 @@ when Dante was in it. *carca* was a noun and is the adjective *carico*, as in th
 kind, a feminine predicate of a man or the reverse, gave no other.
 
 *Inf.* 22:32 *com' elli 'ncontra ch'una rana rimane*: *elli* was Ciampolo. It is the impersonal "as it happens that", `expl` of the clause.
+
+*Purg.* 8:56 *poi dimandò*: the subject, and the speaker of the question, was *Nullo bel salutar*. It is Nino Visconti.

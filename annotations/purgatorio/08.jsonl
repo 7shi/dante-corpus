@@ -390,8 +390,8 @@
 {"line":55,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[55,7]}}
 {"line":55,"token":7,"word":"tacque","lemma":"tacere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[55,3]},{"role":"obl:tra","target":[55,5]}]}
 {"line":56,"token":1,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[56,2]}}
-{"line":56,"token":2,"word":"dimandò","lemma":"dimandare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[55,7]},"predicate":[{"role":"subj","target":[55,3]},{"role":"ccomp","target":[56,4]}]}
-{"line":56,"token":3,"word":"Quant'","lemma":"quanto","pos":"adverb","note":"elision","dep":{"rel":"ccomp","head":[56,2]},"coref":[{"role":"speaker","quote":"8:56","target":["55.3"]},{"role":"addressee","quote":"8:56","target":["narrator"]}]}
+{"line":56,"token":2,"word":"dimandò","lemma":"dimandare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[55,7]},"coref":[{"slot":"subj","target":["53.1"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"ccomp","target":[56,4]}]}
+{"line":56,"token":3,"word":"Quant'","lemma":"quanto","pos":"adverb","note":"elision","dep":{"rel":"ccomp","head":[56,2]},"coref":[{"role":"speaker","quote":"8:56","target":["53.1"]},{"role":"addressee","quote":"8:56","target":["narrator"]}]}
 {"line":56,"token":4,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"cop","head":[56,3]},"predicate":[{"role":"subj","target":[56,7]},{"role":"attr","target":[56,3]}]}
 {"line":56,"token":5,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[56,7]}}
 {"line":56,"token":6,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[56,7]},"coref":[{"target":["addressee:8:56"]}],"np":[{"start":6,"end":6,"order":0}]}
