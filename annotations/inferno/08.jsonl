@@ -591,7 +591,7 @@
 {"line":82,"token":2,"word":"vidi","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[82,1]},{"role":"obj","target":[82,5]},{"role":"obl:in","target":[82,9]}]}
 {"line":82,"token":3,"word":"più","lemma":"più","pos":"adverb","dep":{"rel":"advmod","head":[82,5]}}
 {"line":82,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[82,5]}}
-{"line":82,"token":5,"word":"mille","lemma":"mille","pos":"numeral","gender":"m.","number":"pl.","note":"RELCL_HEAD","dep":{"rel":"obj","head":[82,2]},"np":[{"start":3,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
+{"line":82,"token":5,"word":"mille","lemma":"mille","pos":"numeral","gender":"m.","number":"pl.","note":"RELCL_HEAD","dep":{"rel":"obj","head":[82,2]},"coref":[{"target":["(self)"],"name":["Demoni"]}],"np":[{"start":3,"end":5,"order":1},{"start":5,"end":5,"order":2}]}
 {"line":82,"token":6,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[82,9]}}
 {"line":82,"token":7,"word":"su","lemma":"su","pos":"preposition","dep":{"rel":"fixed","head":[82,6]}}
 {"line":82,"token":8,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[82,9]}}

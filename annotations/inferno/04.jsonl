@@ -498,7 +498,7 @@
 {"line":73,"token":5,"word":"scïenzïa","lemma":"scienza","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[73,4]},"np":[{"start":5,"end":7,"order":3},{"start":5,"end":5,"order":4}]}
 {"line":73,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[73,7]}}
 {"line":73,"token":7,"word":"arte","lemma":"arte","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[73,5]},"np":[{"start":7,"end":7,"order":5}]}
-{"line":74,"token":1,"word":"questi","lemma":"questo","pos":"pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[74,2]},"coref":[{"target":["(self)"]}],"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}]}
+{"line":74,"token":1,"word":"questi","lemma":"questo","pos":"pronoun","gender":"m.","number":"pl.","case":["nominative"],"dep":{"rel":"nsubj","head":[74,2]},"coref":[{"target":["72.3"]}],"np":[{"start":1,"end":3,"order":0},{"start":1,"end":1,"order":1}]}
 {"line":74,"token":2,"word":"chi","lemma":"chi","pos":"pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"root","head":[0,0]},"coref":[{"target":["74.1"]}],"np":[{"start":2,"end":2,"order":2}]}
 {"line":74,"token":3,"word":"son","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"cop","head":[74,2]},"predicate":[{"role":"subj","target":[74,1]},{"role":"attr","target":[74,2]}]}
 {"line":74,"token":4,"word":"c'","lemma":"che","pos":"relative pronoun","note":"elision","case":["nominative"],"dep":{"rel":"nsubj","head":[74,5]}}

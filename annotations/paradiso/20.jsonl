@@ -882,7 +882,7 @@
 {"line":126,"token":5,"word":"perverse","lemma":"perverso","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[126,4]}}
 {"line":127,"token":1,"word":"Quelle","lemma":"quello","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[127,3]},"checkpoint":true}
 {"line":127,"token":2,"word":"tre","lemma":"tre","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[127,3]}}
-{"line":127,"token":3,"word":"donne","lemma":"donna","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[127,5]},"np":[{"start":1,"end":3,"order":0}]}
+{"line":127,"token":3,"word":"donne","lemma":"donna","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[127,5]},"coref":[{"target":["(self)"],"name":["Fede","Speranza","Carità"]}],"np":[{"start":1,"end":3,"order":0}]}
 {"line":127,"token":4,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","case":["dative"],"dep":{"rel":"iobj","head":[127,5]},"coref":[{"target":["124.2"]}],"np":[{"start":4,"end":4,"order":1}]}
 {"line":127,"token":5,"word":"fur","lemma":"essere","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[127,3]},{"role":"iobj","target":[127,4]},{"role":"obl:per","target":[127,7]},{"role":"obl","target":[129,1]}]}
 {"line":127,"token":6,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[127,7]}}
