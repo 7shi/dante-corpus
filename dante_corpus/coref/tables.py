@@ -20,4 +20,4 @@ def guide(canticle: str, canto: int) -> str:
     """Who goes with Dante: like the narrator's *io*, a convention of the work and not grammar."""
     if canticle == "inferno" or canticle == "purgatorio" and canto <= 30:
         return "Virgilio"
-    return "Beatrice" if canticle == "purgatorio" or canto <= 30 else "Bernardo di Chiaravalle"
+    return "Beatrice" if canticle == "purgatorio" or canto <= 31 else "San Bernardo"

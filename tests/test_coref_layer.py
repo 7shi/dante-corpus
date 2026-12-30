@@ -165,4 +165,4 @@ def test_tables():
     assert set(noun_kinds().values()) == {"person", "creature", "either"}
     assert [guide(*x) for x in (("inferno", 1), ("purgatorio", 30), ("purgatorio", 31), ("paradiso", 1),
                                 ("paradiso", 32))] == [
-        "Virgilio", "Virgilio", "Beatrice", "Beatrice", "Bernardo di Chiaravalle"]
+        "Virgilio", "Virgilio", "Beatrice", "Beatrice", "San Bernardo"]
