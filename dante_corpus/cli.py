@@ -447,7 +447,7 @@ def build_parser() -> argparse.ArgumentParser:
                         help="Read glossary tables from a staged directory; check then accepts gaps")
     roots = parser.add_subparsers(dest="root", required=True)
 
-    check = roots.add_parser("check", help="Validate every view of the JSONL and any glossary tables")
+    check = roots.add_parser("check", help="Validate every view of the JSONL, the glossary and the exceptions of the scenes")
     check.add_argument("canticle", nargs="?", choices=api.VALID_CANTICLES)
     check.add_argument("-c", "--cantos")
 
@@ -520,6 +520,16 @@ def build_parser() -> argparse.ArgumentParser:
         sub.add_argument("--figure", help="only what has a figure whose name holds this")
         _add_format_argument(sub, "text", "json", default="text")
     text_graph.add_argument("--things", action="store_true", help="also places and things")
+    text_journey = text_sub.add_parser("journey", help="Show where the travellers are in a canto, who comes and goes, and the scenes cut by it")
+    text_journey.add_argument("canticle")
+    text_journey.add_argument("reference", help="canto")
+    text_journey.add_argument("--raw", action="store_true", help="what the rules give, without exceptions for this canto")
+    text_scenes = text_sub.add_parser("scenes", help="Show the scenes that hold these verses: place, figures, and what happens")
+    text_scenes.add_argument("canticle")
+    text_scenes.add_argument("reference", help="canto or canto:start-end")
+    text_scenes.add_argument("--all", action="store_true", help="also events without a figure, such as the scenery")
+    for sub in (text_journey, text_scenes):
+        _add_format_argument(sub, "text", "json", default="text")
     text_entity = text_sub.add_parser("entity")
     text_entity.add_argument("canticle")
     text_entity.add_argument("reference", help="canto or canto:start-end")
@@ -768,6 +778,24 @@ def _handle_text(args: argparse.Namespace) -> int:
 
     if args.action in ("events", "graph", "presence"):
         return _handle_events(args, canto, lines)
+
+    if args.action == "journey":
+        if len(lines) != len(canto.lines()):
+            raise ValueError("journey takes a whole canto, without verses")
+        journey = canto.journey(raw=args.raw)
+        if args.format == "json":
+            _dump_json(journey.to_dict())
+        else:
+            print(journey)
+        return 0
+
+    if args.action == "scenes":
+        found = [s for s in canto.scenes(everything=args.all) if s.first <= lines[-1].no and lines[0].no <= s.last]
+        if args.format == "json":
+            _dump_json([s.to_dict() for s in found])
+        else:
+            print("\n\n".join(map(str, found)))
+        return 0
 
     if args.action in ("links", "candidates"):
         words = {(line.no, i): w for line in canto.lines() for i, w in enumerate(line.tokens, 1)}
@@ -1070,6 +1098,9 @@ def _check_canto(root: Path | None, name: str, number: int) -> tuple[tuple[str, 
         problems += ("coref: no rows",)
     elif root is None and not problems and lacks_clause_subjects(canto):
         problems += ("coref: no subjects of infinitives and gerunds",)
+    if root is None:
+        from .scenes.tables import stale
+        problems += stale(canto)
     return problems, attested, model.has_coref
 
 

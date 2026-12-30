@@ -10,6 +10,7 @@ if TYPE_CHECKING:
     from .analysis import CantoAnalysis
     from .coref.reading import Figure, Parties, Referent
     from .events import Edge, Events, Presence
+    from .scenes import Journey, SceneView
 
 from . import case as _case
 from . import dep as _dep
@@ -301,6 +302,25 @@ class Canto:
         """Who is on stage and who is only spoken of, by verse, as far as grammar tells."""
         from .events.presence import presence
         return tuple(presence(self._events))
+
+    @cached_property
+    def _journey(self):
+        from .scenes import Journey
+        return Journey(self)
+
+    def journey(self, *, raw: bool = False) -> "Journey":
+        """Where the travellers are and who comes and goes: rules, with a reader's exceptions laid over them (no model call).
+        `raw` leaves out those of this canto."""
+        if raw:
+            from .scenes import Journey
+            return Journey(self, ())
+        return self._journey
+
+    def scenes(self, *, everything: bool = False) -> tuple["SceneView", ...]:
+        """The scenes cut by the journey, each with its place, its figures and what happens. `everything` adds events
+        without a figure, such as the scenery."""
+        from .scenes.view import views
+        return views(self._journey, everything)
 
     def proper_nouns(self) -> tuple[EntityMention, ...]:
         """Return proper names and demonyms in source order with their original entity IDs."""
