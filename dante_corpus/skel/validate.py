@@ -107,8 +107,10 @@ def validate_unit(
     np_rows: dict[int, list[NPSpan]] | None = None,
     dep_rows: dict[int, list[DepRow]] | None = None,
     case_rows: dict[int, list[CaseRow]] | None = None,
+    coref_subjects: dict[tuple[int, int], tuple[str, ...]] | None = None,
 ) -> list[Violation]:
-    """Check `rows_by_line` for one parse unit."""
+    """Check `rows_by_line` for one parse unit. `coref_subjects` holds the targets of the subjects that
+    predicates leave out, by predicate: one may replace the subject of the verb before."""
     violations: list[Violation] = []
     token_lists = {no: _alpha_tokens(t) for no, t in zip(nos, texts)}
     valid_positions = {(no, i + 1) for no in nos for i in range(len(token_lists[no]))}
@@ -243,7 +245,7 @@ def validate_unit(
         }
         violations.extend(_classify_divergence(
             rows_by_line, derived, dep_index(dep_rows), morph_pos_by_position or {}, case_by_position,
-            morph_lemma_by_position, morph_rows, np_rows,
+            morph_lemma_by_position, morph_rows, np_rows, coref_subjects,
         ))
 
     return violations

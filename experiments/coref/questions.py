@@ -71,7 +71,7 @@ class Option:
 @dataclass(frozen=True)
 class Question:
     id: str
-    kind: str                       # Reference | We | You | Speaker | Addressee | Place | Identity | Subject
+    kind: str                       # Reference | We | You | Speaker | Addressee | Place | Identity | Subject | Possessor
     node: Node
     lines: tuple[int, int]          # verses shown
     at: tuple[int, int]             # verses the question is about

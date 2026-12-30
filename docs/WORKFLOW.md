@@ -169,6 +169,9 @@ make -C experiments draft CANTICLE=paradiso CANTO=20 STAGE=coref
 make -C experiments replay CANTICLE=paradiso CANTO=20
 ```
 
+`CANTO=4,14` or `CANTO=1-5` takes several cantos of a canticle, one after the other. `--max-calls` is then the limit for all of them together,
+and a canto that fails is reported without stopping the others.
+
 Repeat `run` with the same model to continue. The default lifetime limit
 is three attempts per unit. Raise it with `--attempts` if appropriate.
 Use `--units N` to select the first N units. Run and replay exit nonzero
@@ -222,14 +225,21 @@ mkdir -p tmp/subjects && cp -r annotations tmp/subjects/annotations
 make -C experiments draft CANTICLE=inferno CANTO=5 STAGE=subjects OUT=tmp/subjects
 ```
 
+#### Whose something is
+
+`--stage possessives` asks who or what owns, where *suo*, *loro*, *nostro* or *vostro* stands as an adjective: 1,136 places in the
+poem. For the first two the choices are the figures near by, and words joined by *e* also together. For the other two they are the
+companies the speaker or the listener may belong to: both of them, the travellers, their own people, mankind. Answers are in
+`possessives.jsonl`. As with the subjects, a draft has all of these rows or none, and those that are there are not overwritten.
+
 **What is not from the source alone**: the questions use hand-made tables. [`resources/coref/nouns.tsv`](../resources/coref/nouns.tsv)
 says which nouns are persons, and the [glossary](../resources/glossary/) gives the names of places and peoples and the foreign
 words that are a speaker's own. The glossary was made for the accepted corpus, so a draft of another text needs its own.
 
 A draft is raw material. Of the positions generated for this corpus 85% were right in *Inferno*, 80% in *Purgatorio* and 78% in
-*Paradiso*, and of the subjects of infinitives and gerunds 90%. All were then read against the verse and the commentaries.
+*Paradiso*, of the subjects of infinitives and gerunds 90%, and of the owners of *suo* and *loro* 90%. All were then read against the verse and the commentaries.
 
-[Stage](../experiments/coref/stage.py) · [Questions](../experiments/coref/questions.py) · [Subjects](../experiments/coref/subjects.py) · [Prompts](../experiments/coref/QUESTIONS.md) ·
+[Stage](../experiments/coref/stage.py) · [Questions](../experiments/coref/questions.py) · [Subjects](../experiments/coref/subjects.py) · [Possessives](../experiments/coref/possessives.py) · [Prompts](../experiments/coref/QUESTIONS.md) ·
 [Tests](../tests/test_coref_generation.py)
 
 See the [Inferno experiments](../experiments/BOOTSTRAP.md) and [refinement results](../experiments/REFINE.md)

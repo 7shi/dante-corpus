@@ -7,6 +7,7 @@ from pathlib import Path
 from .._paths import tsv_path as artifact_path
 
 from ..case import SLOT_SEP
+from ..coref.rows import split_coord
 from ..dep import DepRow
 from ..entity import EntityMention, mention_exits, mention_tokens
 from ..morph import FINITE_MOODS, MorphRow, is_verbal, read_table, strip_word_punct
@@ -21,6 +22,11 @@ from .models import (
     canon_header,
 )
 from .props import proposition
+
+
+def coref_subjects(rows) -> dict[tuple[int, int], tuple[str, ...]]:
+    """Predicate -> the targets of the subject it leaves out, from the rows of the coreference view."""
+    return {split_coord(row.coord)[0]: row.targets for row in rows if row.coord.endswith(":subj")}
 
 
 def _alpha_tokens(text: str) -> list[str]:

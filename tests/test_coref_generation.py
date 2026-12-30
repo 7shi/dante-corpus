@@ -16,6 +16,7 @@ from dante_corpus.harness import StubGenerate
 from experiments import generate
 from experiments.coref.drafting import draft
 from experiments.coref.questions import Questions, Reply, persons
+from experiments.coref.possessives import Possessives, without_possessives
 from experiments.coref.subjects import Subjects, positions, without_subjects
 
 
@@ -40,7 +41,7 @@ def drafts(tmp_path):
         result = generate.execute(tmp_path, "inferno", number, action, "stub", budget=budget, stage=stage,
                                   generate=stub, stream=io.StringIO())
         calls[:] = stub.calls
-        return result["subjects" if stage == "subjects" else "coref"]
+        return result[stage]
 
     seed(3)
     run.store, run.seed, run.calls = store, seed, calls
@@ -195,3 +196,79 @@ def test_no_subject_on_offer_fails_the_check(canticle, number):
     for coord, target in subjects.rows():
         model.set_coref(coord, target)
     assert subjects.rows() and not editing.validate(model)
+
+
+# --- Whose suo, loro, nostro and vostro are -------------------------------------------------
+
+def test_possessives_go_on_from_the_rest(drafts):
+    with pytest.raises(ValueError, match="No coreference yet"):
+        drafts("run", 3, stage="possessives")
+    drafts("run", 3)
+    before = drafts.store.read("inferno", 3).model.coref_rows()
+    done = drafts("run", 3, stage="possessives")
+    assert done["rows"] == done["questions"] == done["calls"]
+    model = drafts.store.read("inferno", 3).model
+    assert len(model.coref_rows()) == len(before) + done["rows"] and not editing.validate(model)
+    assert without_possessives(model).coref_rows() == before
+    path = drafts.store.path("inferno", 3)
+    data = path.read_bytes()
+    drafts("run", 3, stage="subjects")                      # neither stage is in the way of the other
+    assert without_subjects(drafts.store.read("inferno", 3).model).coref_rows() == model.coref_rows()
+    assert drafts("replay", 3)["draft"] and drafts("replay", 3, stage="possessives")["calls"] == 0
+
+    path.write_bytes(data)
+    session = editing.EditSession("inferno", 3, annotation_root=drafts.store.root)
+    coord = next(r.coord for r in session.model.coref_rows() if r not in before)
+    session.model.set_coref(coord, "narrator")
+    session.save(session.preview())
+    with pytest.raises(Conflict, match="other possessives"):
+        drafts("replay", 3, stage="possessives")
+
+
+def test_the_question_about_an_owner():
+    canto = Possessives(api.canto("inferno", 30))
+    brother = next(q for q in canto.ask() if q.id == "owner:77.8")      # di Guido o d'Alessandro o di lor frate
+    assert "[[lor]]" in brother.prompt() and "What is owned: «frate» (77)." in brother.prompt()
+    assert "77.2 77.5" in [o.node for o in brother.options] and "77.9" not in [o.node for o in brother.options]
+    assert canto.same("77.2 77.5", "77.5 77.2") and not canto.same("77.2", "77.5")
+
+
+def test_the_question_about_those_among_whom_the_speaker_is():
+    canto = Possessives(api.canto("inferno", 10))
+    questions = {q.id[6:]: q for q in canto.ask()}
+    temple = [o.node for o in questions["87.6"].options]    # tal orazion fa far nel nostro tempio
+    assert temple[:3] == ["speaker:10:85 addressee:10:85", "speaker:10:85", "speaker:10:85 (others)"]
+    assert temple[-2:] == ["(anyone)", "(none)"]
+    assert [o.node for o in questions["94.5"].options][:2] == ["addressee:10:94", "addressee:10:94 (others)"]
+    assert canto.same("speaker:10:85", "narrator") and not canto.same("speaker:10:85", "speaker:10:85 (others)")
+
+
+@pytest.mark.parametrize("canticle,number", [("inferno", 14), ("purgatorio", 28), ("paradiso", 11), ("paradiso", 3)])
+def test_no_owner_on_offer_fails_the_check(canticle, number):
+    chance, model = random.Random(number), without_possessives(analysis.load(canticle, number))
+    owners = Possessives(api.Canto(canticle, number, model.source.lines(), model))
+    for q in owners.ask():
+        assert len({o.node for o in q.options}) == len({o.text for o in q.options}) == len(q.options)
+        owners.answer(q, Reply(chance.choice(q.options).node, q.at[0]))
+    for coord, target in owners.rows():
+        model.set_coref(coord, target)
+    assert owners.rows() and not editing.validate(model)
+
+
+def test_several_cantos_share_the_limit_of_calls(monkeypatch, capsys, tmp_path):
+    seen = []
+
+    def execute(root, canticle, number, action, model, limit, attempts, budget, *, stage):
+        seen.append((number, budget))
+        if number == 5:
+            raise ValueError("no draft")
+        return {"possessives": {"calls": 4, "draft": "x"}}
+
+    monkeypatch.setattr(generate, "execute", execute)
+    run = ["run", "inferno", "4-6,14", "--out", str(tmp_path), "--model", "stub", "--max-calls", "6"]
+    assert generate.main(run) == 1                          # one of them failed, the others were made
+    assert seen == [(4, 6), (5, 2), (6, 2), (14, 0)]
+    out = capsys.readouterr()
+    assert out.err == "inferno 5: no draft\n" and out.out.count('"canto"') == 3
+    with pytest.raises(SystemExit):
+        generate.main(["plan", "inferno", "4,x", "--out", str(tmp_path)])

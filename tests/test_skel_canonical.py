@@ -82,6 +82,7 @@ def test_all_100_cantos_skel_zero_violations_and_no_duplicate_copula_pairs():
             np_map = {k: list(v) for k, v in c.np_rows().items()}
             ca_map = {k: list(v) for k, v in c.case().items()}
             s_map = {k: list(v) for k, v in c.skel_rows().items()}
+            subjects = skel.coref_subjects(c.coref())
 
             for unit in dep.sentence_groups(nos_all, texts_all, dep.MAX_UNIT_LINES):
                 u_texts = [text_by_no[n] for n in unit]
@@ -90,7 +91,7 @@ def test_all_100_cantos_skel_zero_violations_and_no_duplicate_copula_pairs():
                 u_np = {n: np_map[n] for n in unit if n in np_map}
                 u_dep = {n: d_map[n] for n in unit if n in d_map}
                 u_case = {n: ca_map[n] for n in unit if n in ca_map}
-                violations = skel.validate_unit(unit, u_texts, u_rows, u_morph, u_np, u_dep, u_case)
+                violations = skel.validate_unit(unit, u_texts, u_rows, u_morph, u_np, u_dep, u_case, subjects)
                 assert not violations, f"{canticle} {number} unit {unit}: {violations}"
 
             # Ensure 0 duplicate copula+nominal predicate pairs remain

@@ -2,7 +2,8 @@
 
 The grammar and the entities of a canto must be there. The open questions are put to a model, one per call, and once
 all are answered the rows go into the same file. `experiments/generate.py` runs this stage, and after it another for the
-subjects of infinitives and gerunds (`subjects.py`), whose files are named `subjects`.
+subjects of infinitives and gerunds (`subjects.py`), whose files are named `subjects`, and a last one for whose something is
+where the verse says *suo*, *loro*, *nostro* or *vostro* (`possessives.py`, files `possessives`).
 
 `checkpoints/<canticle>/NN/coref.jsonl` holds the answers. It is written after each one, and the draft can be made from it
 again without a model. `coref.run.jsonl` and `coref.requests.jsonl` are logs for debugging that nothing reads back.
@@ -24,6 +25,7 @@ from dante_corpus.harness.llm import llm7shi_generate
 from dante_corpus.harness.statusline import HarnessStatusLine
 
 from .drafting import draft
+from .possessives import Possessives, without_possessives
 from .questions import PROMPTS_PATH, SCHEMA, Question, Questions, Reply, load_answers, parse_reply, persons, record
 from .subjects import Subjects, without_subjects
 
@@ -33,7 +35,7 @@ STEPS = 3
 
 def step_of(question: Question) -> tuple[int, int]:
     """The questions go over a canto three times: in reading order, those asked again, and who the figures are."""
-    if question.kind == "Subject":
+    if question.kind in ("Subject", "Possessor"):
         return 1, 1
     return 3 if question.kind == "Identity" else 2 if question.id.endswith(":wide") else 1, STEPS
 
@@ -85,6 +87,14 @@ class Work:
 class SubjectWork(Work):
     def questions(self) -> Subjects:
         return Subjects(self.canto)
+
+
+class PossessiveWork(Work):
+    def questions(self) -> Possessives:
+        return Possessives(self.canto)
+
+
+LATER = {"subjects": (SubjectWork, without_subjects), "possessives": (PossessiveWork, without_possessives)}
 
 
 @dataclass
@@ -218,14 +228,16 @@ def _go_through(work: Work, action: str, model: str | None, attempts: int, budge
     return questions, status, action != "plan" and not left
 
 
-def execute_subjects(store: AnnotationStore, folder: Path, canticle: str, number: int, action: str,
-                     model: str | None = None, attempts: int = 3, budget: int = 3, **how) -> dict:
-    """The same for the subjects of infinitives and gerunds. The other rows must be there, and may have been corrected."""
+def execute_later(stage: str, store: AnnotationStore, folder: Path, canticle: str, number: int, action: str,
+                  model: str | None = None, attempts: int = 3, budget: int = 3, **how) -> dict:
+    """The same for `subjects` and `possessives`. The other rows must be there, and may have been corrected."""
+    kind, without = LATER[stage]
     snapshot = store.read(canticle, number)
-    draft = without_subjects(snapshot.model)
+    draft = without(snapshot.model)
     if not draft.has_coref:
         raise ValueError(f"No coreference yet in {store.path(canticle, number)}")
-    work = SubjectWork(dc.Canto(canticle, number, draft.source.lines(), draft), folder / "subjects.jsonl")
+    work = kind(dc.Canto(canticle, number, draft.source.lines(), draft), folder / f"{stage}.jsonl")
+    bare = draft.coref_rows()
     questions, status, done = _go_through(work, action, model, attempts, budget, how)
     if not done:
         return status
@@ -233,10 +245,10 @@ def execute_subjects(store: AnnotationStore, folder: Path, canticle: str, number
         draft.set_coref(coord, target)
     if problems := editing.validate(draft):
         raise ValueError(str(problems[:12]))
-    if snapshot.model.coref_rows() == without_subjects(snapshot.model).coref_rows():
+    if snapshot.model.coref_rows() == bare:
         store.write(draft, expected=snapshot.data)
     elif draft.coref_rows() != snapshot.model.coref_rows():
-        raise Conflict(f"{store.path(canticle, number)} has other subjects, which may hold corrections")
+        raise Conflict(f"{store.path(canticle, number)} has other {stage}, which may hold corrections")
     return dict(status, rows=len(questions.rows()), draft=str(store.path(canticle, number)))
 
 
@@ -260,6 +272,6 @@ def execute(store: AnnotationStore, folder: Path, canticle: str, number: int, ac
         raise ValueError(str(problems[:12]))
     if not snapshot.model.has_coref:
         store.write(grammar, expected=snapshot.data)
-    elif grammar.coref_rows() != without_subjects(snapshot.model).coref_rows():
+    elif grammar.coref_rows() != without_possessives(without_subjects(snapshot.model)).coref_rows():
         raise Conflict(f"{store.path(canticle, number)} has other coreference, which may hold corrections")
     return dict(status, rows=len(grammar.coref_rows()), draft=str(store.path(canticle, number)))

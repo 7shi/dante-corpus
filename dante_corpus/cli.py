@@ -511,6 +511,15 @@ def build_parser() -> argparse.ArgumentParser:
         sub.add_argument("canticle")
         sub.add_argument("reference", help="canto or canto:start-end")
         _add_format_argument(sub, "text", "json", default="text")
+    text_events = text_sub.add_parser("events", help="Show who does what to whom, in which contexts, and on whose word")
+    text_graph = text_sub.add_parser("graph", help="Show who does something that concerns whom")
+    text_presence = text_sub.add_parser("presence", help="Show who is on stage and who is only spoken of, by verse")
+    for sub in (text_events, text_graph, text_presence):
+        sub.add_argument("canticle")
+        sub.add_argument("reference", help="canto or canto:start-end")
+        sub.add_argument("--figure", help="only what has a figure whose name holds this")
+        _add_format_argument(sub, "text", "json", default="text")
+    text_graph.add_argument("--things", action="store_true", help="also places and things")
     text_entity = text_sub.add_parser("entity")
     text_entity.add_argument("canticle")
     text_entity.add_argument("reference", help="canto or canto:start-end")
@@ -525,6 +534,11 @@ def build_parser() -> argparse.ArgumentParser:
     glossary.add_argument("reference", help="canto or canto:start-end")
     glossary.add_argument("--flag", help="only senses with this flag, such as false_friend or verb:speech")
     _add_format_argument(glossary, "text", "json", default="text")
+
+    graph = roots.add_parser("graph", help="Show who does something that concerns whom in the whole poem")
+    graph.add_argument("--figure", help="only edges of a figure whose name holds this")
+    graph.add_argument("--things", action="store_true", help="also places and things")
+    _add_format_argument(graph, "text", "json", default="text")
 
     gloss = roots.add_parser("glossary", help="Look up words and names, or search their glosses")
     gloss_sub = gloss.add_subparsers(dest="action", required=True)
@@ -752,6 +766,9 @@ def _handle_text(args: argparse.Namespace) -> int:
     if args.action in ("coref", "figures", "speech"):
         return _handle_reference(args, canto, lines)
 
+    if args.action in ("events", "graph", "presence"):
+        return _handle_events(args, canto, lines)
+
     if args.action in ("links", "candidates"):
         words = {(line.no, i): w for line in canto.lines() for i, w in enumerate(line.tokens, 1)}
 
@@ -862,6 +879,57 @@ def _handle_reference(args: argparse.Namespace, canto: api.Canto, lines: tuple[a
                 if items:
                     print(f"    {title:<10} {' '.join(map(str, items))}")
     return 0
+
+
+def _handle_events(args: argparse.Namespace, canto: api.Canto, lines: tuple[api.Line, ...]) -> int:
+    lo, hi = lines[0].no, lines[-1].no
+    if args.action == "events":
+        found = [e for e in canto.events().in_order() if lo <= e.at[0] <= hi
+                 and (not args.figure or any(args.figure in f.label for f in e.figures))]
+        if args.format == "json":
+            _dump_json([e.to_dict() for e in found])
+            return 0
+        for line in lines:
+            here = [e for e in found if e.at[0] == line.no]
+            if here or not args.figure:
+                print(f"{line.no}: {line.text}")
+            for e in here:
+                print(f"    {e}")
+        return 0
+
+    if args.action == "graph":
+        return _show_graph(args, [e for e in canto.graph(things=args.things) if lo <= e.at[0] <= hi])
+
+    found = []
+    for p in canto.presence():
+        part = replace(p, shown=tuple(n for n in p.shown if lo <= n <= hi), mentioned=tuple(n for n in p.mentioned if lo <= n <= hi))
+        if (part.shown or part.mentioned) and (not args.figure or args.figure in p.figure.label):
+            found.append(part)
+    if args.format == "json":
+        _dump_json([p.to_dict() for p in found])
+    else:
+        for p in found:
+            print(p)
+    return 0
+
+
+def _show_graph(args: argparse.Namespace, edges: list) -> int:
+    """The edges of a canto, or with `args.root == "graph"` of the poem, where each line names its canto."""
+    from .events.graph import grouped
+
+    edges = [e for e in edges if not args.figure or e.has(args.figure)]
+    if args.format == "json":
+        _dump_json([e.to_dict() for e in edges])
+    else:
+        for e, text in grouped(edges):
+            print(f"{e.canticle} {e.canto}:{text}" if args.root == "graph" else text)
+    return 0
+
+
+def _handle_graph(args: argparse.Namespace) -> int:
+    from .events import poem_graph
+
+    return _show_graph(args, poem_graph(args.things, annotation_root=args.annotation_root))
 
 
 def _handle_glossary(args: argparse.Namespace) -> int:
@@ -1105,6 +1173,8 @@ def main(argv: list[str] | None = None) -> int:
             return _handle_list(args)
         if args.root == "text":
             return _handle_text(args)
+        if args.root == "graph":
+            return _handle_graph(args)
         if args.root == "nominal":
             return _handle_nominal(args)
         if args.root == "verb":

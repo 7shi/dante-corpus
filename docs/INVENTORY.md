@@ -11,14 +11,14 @@ entries can describe one edit. Counts from different passes overlap.
 
 | Key | Source | Indexed unit |
 | --- | --- | --- |
-| M | [Morphology](history/morph/CORRECTIONS.md) | Patterns 1–67 and canonicalization rows a–j |
+| M | [Morphology](history/morph/CORRECTIONS.md) | Patterns 1–75 and canonicalization rows a–j |
 | C | [Case](history/case/CORRECTIONS.md) | Patterns 1–38 |
-| D | [Dependencies](history/dep/CORRECTIONS.md) | Patterns 1–53 |
+| D | [Dependencies](history/dep/CORRECTIONS.md) | Patterns 1–60 |
 | P | [Noun phrases](history/np/CORRECTIONS.md) | Patterns 1–32 |
 | S | [Skeleton](history/skel/CORRECTIONS.md) | Sections 1–46, including the tables within sections 1–4 |
 | E | [Entities](history/entity/CORRECTIONS.md) | Sections 1–4, expanded below |
 
-The 32 topics cover 250 source entries at the granularity above. A section
+The 32 topics cover 265 source entries at the granularity above. A section
 can contain multiple tables and individual decisions.
 
 Each row groups related corrections. The passage is a starting point
@@ -39,7 +39,7 @@ The links to code below distinguish the two namespaces.
 | Topic | Records | Current review decision | Passage | Rules | Related test |
 | --- | --- | --- | --- | --- | --- |
 | Lexical ambiguity | M:1,4,9,16,17,18,20,22,23,24,25,31,33,34,36,39,41,47,48,49,j C:5,8,15,17,18,19,21,29,33,37 D:9,28 P:2,8,12,13,14,15,18,24,25,26,27,28,31 S:4,22 | Check apocope, tense and the surrounding clause before changing POS. Recheck pronoun slots, spans and predicate ownership together. | Purg. 33:36 | D1 D2 | np.validate_line_flags_a_finite_verb_head_but_not_an_infinitive |
-| Feature ownership | M:3,5,7,10,46,50,51,52,53,56,57,58,59,60,61,62,64,65,66,67,a,b,c,d,e,f,g,i C:7 P:6 | Match the features to the host. Preserve justified exception notes. A nonfinite host cannot inherit its clitic’s person. | Inf. 1:59 | — | morph.committed_fused_verbs_follow_the_host_head_rule |
+| Feature ownership | M:3,5,7,10,46,50,51,52,53,56,57,58,59,60,61,62,64,65,66,67,68,69,70,71,72,73,74,75,a,b,c,d,e,f,g,i C:7 P:6 | Match the features to the host. Preserve justified exception notes. A nonfinite host cannot inherit its clitic’s person. | Inf. 1:59 | — | morph.committed_fused_verbs_follow_the_host_head_rule |
 | Pronoun decomposition | M:2,8,43,44,45 C:4,9,14 D:20 P:4,7,9,20 | Use clitic-form lemmas and ordered case slots. Derive synthetic mentions only for the pronoun components of a fusion. | Inf. 10:23 | D10 V4 | np.clitic_mentions_names_only_the_pronoun_components |
 | Relative or connective | M:12,13,14,32,54,55,63 C:11,12,13,30,32 D:5,11,12,13,41 P:11 S:6,7,8,36 | Check whether the word fills a role inside its clause. Restore case scope for relative pronouns. Test the relative head separately. | Inf. 1:20 | D5 V2 | dep.validate_unit_flags_non_nominal_relcl_head |
 | Span alignment | M:5 P:1,2,3,5,18 S:22 | Match the actual occurrence of repeated words. Check the nominal head and documented exemptions before adding a span. | Par. 26:10 | N2 | dep.np_head_violations_flag_a_bare_infinitive_but_not_a_substantivized_one |
@@ -54,7 +54,7 @@ The links to code below distinguish the two namespaces.
 | Clitic valency | C:1,4,24,27,31 D:4,35,38,42 S:1,30,33,37 | Distinguish a recipient or experiencer from a reflexive or ethical dative. Check the lexical verb and each case slot. | Inf. 6:9 | D10 D11 D12 | dep.experiencer_dative_violations_want_iobj_on_verbs_of_seeming |
 | Reflexive subjects | M:6,19 C:16 D:23 S:16 | Separate reflexive voice from participants and impersonal si. Reject a subject citation on a reflexive clitic. | Inf. 32:66 | D11 V5 | skel.validate_unit_flags_subject_on_reflexive_clitic |
 | Auxiliary hosts | C:34 D:45 S:40,41 | Follow the auxiliary chain to the lexical predicate. Account for a fused participant even when its host is an auxiliary. | Inf. 23:36 | D9 D10 D12 | skel.derive_unit_d10_reads_a_clitic_fused_onto_an_aux |
-| Argument multiplicity | C:1 D:1,6 S:1,2,24 | Distinguish coordinated objects from multiple independent objects. Check the explicit slot evidence before accepting two roles at one address. | Inf. 3:103 | D7 V3 V4 | skel.dual_role_needs_the_lemma_and_the_annex_to_align |
+| Argument multiplicity | C:1 D:1,6,55,57,58,59,60 S:1,2,24 | Distinguish coordinated objects from multiple independent objects. Check the explicit slot evidence before accepting two roles at one address. | Inf. 3:103 | D7 V3 V4 | skel.dual_role_needs_the_lemma_and_the_annex_to_align |
 | Inversion and agreement | M:15,27,29,30 C:2,3,23,25,26 D:2,14,32,34,36,37,51,52 P:22,23 S:9,29,31,32 | Check person and number against the whole coordination. Distinguish distributive modifiers, postposed subjects, pro-drop and clausal subjects. | Purg. 22:35 | D13 D14 S1 S4 | skel.s1_refuses_a_subject_that_disagrees_with_the_verb |
 | Comparative and relative scope | C:24,25,27 D:35,36,38 S:30,31,33 | A pronoun’s case can reflect its own clause while the dependency reflects the matrix. Distinguish a compared phrase from a clause. | Inf. 5:107 | D8 N4 | dep.comparative_marker_violations_want_case_on_a_compared_phrase_with_no_verb |
 | Causees and control | M:35 C:28 D:39,44 S:34,39 | In a causative or perception construction check the matrix object before assigning a subject to the infinitive. Test a proposed controller against the actual chain. | Inf. 13:114 | D7 S2 | dep.causee_subject_violations_want_the_causee_as_the_matrix_object |
@@ -68,7 +68,7 @@ The links to code below distinguish the two namespaces.
 | --- | --- | --- | --- | --- | --- |
 | Copular promotion | M:38 D:47,49,50 S:1,43,45 | The dependency tree places cop on essere under the predicate. The skeleton promotes the copula and cites its complement as attr. Avoid duplicate tuples. | Inf. 1:67 | D3 D7 | dep.copula_head_violations_want_essere_as_the_cop_of_its_predicate |
 | Secondary predicates | M:40 D:49 S:45 | Encode the complement as dependency xcomp. Determine whether the complement is itself a predicate before assigning its skeleton role. | Inf. 2:33 | D4 D7 V1 | knowledge_inventory.secondary_predicate_contrast |
-| Participles and clauses | M:20,22,23,40,42 C:17,19,20 D:24,26,27,48,53 P:15,17 S:18,20,21,44 | Inspect arguments and markers before choosing amod or acl. Use advcl for a verbal adjunct. Check the modified noun as a possible subject. | Purg. 24:21 | D1 D2 S3 | skel.classify_divergence_adnominal_participle_subject_is_modified_noun |
+| Participles and clauses | M:20,22,23,40,42 C:17,19,20 D:24,26,27,48,53,54,56 P:15,17 S:18,20,21,44 | Inspect arguments and markers before choosing amod or acl. Use advcl for a verbal adjunct. Check the modified noun as a possible subject. | Purg. 24:21 | D1 D2 S3 | skel.classify_divergence_adnominal_participle_subject_is_modified_noun |
 | Infinitive boundaries | M:25 C:20 D:29,31,49 P:19 S:23,25 | Separate bare and substantivized infinitives before attaching mark or case. Decide complement type from control and context. | Purg. 1:19 | D1 D7 S2 | dep.infinitive_marker_violations_want_mark_on_a_bare_infinitive_and_case_on_an_articled_one |
 | Preposition stacks | M:28 C:24 D:3,18,35 P:21 S:1,30 | Keep a preposition on its nominal. Trace fixed or stacked elements before normalizing an oblique role. | Purg. 6:102 | D8 N3 N4 | skel.find_repairs_prep_stack_accepts_chained_preposition |
 | Coordination | D:15,16,19,33 S:10,11,13,28 | Attach conjuncts to the first member and cc to its own conjunct. Cite the head once and recover members for display. | Inf. 7:59 | D6 D13 N1 N2 S4 | skel.coordination_head_rule_dt_collapses_a_compound_onto_its_coordination_head |

@@ -3,7 +3,7 @@
 Like `morph/morph.py`, the script that *generates* an artifact lives in its own step directory
 (here `quotes/`), while the runtime reading stays in the package (`dante_corpus/api.py`, served
 via `Canto.quotes()` / `dante-corpus quote`). Generation is fully **deterministic**: it scans the
-normalized `src/<canticle>/NN.txt` for nested quotation delimiters (« » / ‘ ’ / “ ”), builds the
+normalized `src/<canticle>/NN.txt` for nested quotation delimiters (« » / ‘ ’ / “ ” / — —), builds the
 nested span tree, assigns stable ids, and freezes one `quotes/<canticle>.xml` per canticle. No
 model is involved.
 
@@ -20,6 +20,23 @@ from dante_corpus.tokenizer import has_alpha, tokenize
 
 OPENERS = {"«": "»", "‘": "’", "“": "”"}
 CLOSERS = {closer: opener for opener, closer in OPENERS.items()}
+# The third level of *Inferno* 2 has dashes: `disse:—Or ha bisogno ... raccomando—.` Other dashes are parentheses.
+DASH = "—"
+
+
+def _delimiter(line: str, col: int, stack: list[dict[str, object]]) -> str | None:
+    """Whether the character opens or closes a quote."""
+    ch = line[col]
+    if ch in OPENERS:
+        return "open"
+    if ch in CLOSERS:
+        return "close"
+    if ch == DASH:
+        if line[:col].endswith(":"):
+            return "open"
+        if stack and stack[-1]["opener"] == DASH and line[col + 1:].startswith("."):
+            return "close"
+    return None
 
 
 def build_tree(lines: list[str]) -> list[dict[str, object]]:
@@ -27,7 +44,8 @@ def build_tree(lines: list[str]) -> list[dict[str, object]]:
     stack: list[dict[str, object]] = []
     for ln, line in enumerate(lines, start=1):
         for col, ch in enumerate(line):
-            if ch in OPENERS:
+            delimiter = _delimiter(line, col, stack)
+            if delimiter == "open":
                 node: dict[str, object] = {
                     "opener": ch,
                     "sline": ln,
@@ -37,8 +55,8 @@ def build_tree(lines: list[str]) -> list[dict[str, object]]:
                 target = stack[-1]["children"] if stack else root
                 target.append(node)
                 stack.append(node)
-            elif ch in CLOSERS:
-                if not stack or stack[-1]["opener"] != CLOSERS[ch]:
+            elif delimiter == "close":
+                if not stack or stack[-1]["opener"] != CLOSERS.get(ch, ch):
                     raise ValueError(f"mismatched {ch!r} at line {ln}")
                 node = stack.pop()
                 node["eline"] = ln
@@ -111,7 +129,7 @@ def render(node: dict[str, object], depth: int) -> list[str]:
     sline = node["sline"]
     eline = node["eline"]
     line_attr = f"{sline}" if sline == eline else f"{sline}-{eline}"
-    marker = node["opener"] + OPENERS[node["opener"]]
+    marker = node["opener"] + OPENERS.get(node["opener"], node["opener"])
     col_attr = f'{node["scol"]}-{node["ecol"]}'
     attrs = f'id="{node["id"]}" line="{line_attr}" col="{col_attr}" marker="{_esc(marker)}"'
     if "head" in node:

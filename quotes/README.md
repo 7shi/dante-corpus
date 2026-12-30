@@ -15,6 +15,9 @@ builds the nested span tree, and assigns each span a stable id:
 - when several spans open on the **same line**, they take a suffix (`1:67A`, `1:67B`, …) plus a
   `head` attribute holding the shortest leading word prefix that disambiguates them.
 
+Two quotes stand between dashes, *Inf.* 2:98–99 and 103–108, words that Beatrice reports within what Virgilio reports. A
+dash after a colon opens a quote and a dash before a full stop closes it; every other dash is a parenthesis.
+
 The normalization in `src/` is what makes this reliable: it separates speech guillemets from
 elision apostrophes (standardized to U+0027) so the scan never confuses `l'altra` with a quote.
 

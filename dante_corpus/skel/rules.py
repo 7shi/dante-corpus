@@ -67,6 +67,16 @@ def _non_nominal(subj: tuple[int, int],
     return row is not None and row.deprel in _NON_NOMINAL_DEPRELS
 
 
+def _named_by_coref(
+    pos: tuple[int, int], inherited: tuple[int, int],
+    coref_subjects: "dict[tuple[int, int], tuple[str, ...]] | None",
+) -> bool:
+    """Whether the coreference gives a predicate another subject than the one it would inherit:
+    *l'uno e l'altro s'accoglie … e poi avviva*, where only *l'altro* gives life."""
+    targets = (coref_subjects or {}).get(pos, ())
+    return bool(targets) and f"{inherited[0]}.{inherited[1]}" not in targets
+
+
 def _apply_subj_authority(
     g: dict[tuple[int, int], str], d: dict[tuple[int, int], str],
     pos: tuple[int, int], derived_by_pred: dict[tuple[int, int], list[SkelRow]],
@@ -75,6 +85,7 @@ def _apply_subj_authority(
     morph_rows: dict[int, list[MorphRow]] | None = None,
     children_by_pos: "dict[tuple[int, int], list[DepRow]] | None" = None,
     np_spans_by_line: "dict[int, list[NPSpan]] | None" = None,
+    coref_subjects: "dict[tuple[int, int], tuple[str, ...]] | None" = None,
 ) -> None:
     """Mutate `g`/`d` in place: drop the subj arg where the subject rules make the slot
     LLM-authoritative (validated against a candidate set) rather than derive-authoritative (exact
@@ -121,6 +132,10 @@ def _apply_subj_authority(
                                      np_spans_by_line)
     elif given_by_pred is not None and _inherited_subject(pos, dep_index_by_pos):
         g_subj = _subj_arg(g)
+        if g_subj == (0, 0) and _named_by_coref(pos, d_subj, coref_subjects):
+            g.pop(g_subj, None)
+            d.pop(d_subj, None)
+            return
         if (g_subj is None or g_subj == d_subj
                 or _disagrees(g_subj, pos, morph_rows, children_by_pos)):
             return
@@ -221,6 +236,7 @@ def _classify_divergence(
     morph_lemma_by_position: dict[tuple[int, int], str] | None = None,
     morph_rows: dict[int, list[MorphRow]] | None = None,
     np_rows: dict[int, list[NPSpan]] | None = None,
+    coref_subjects: dict[tuple[int, int], tuple[str, ...]] | None = None,
 ) -> list[Violation]:
     violations: list[Violation] = []
     children_by_pos: dict[tuple[int, int], list[DepRow]] = {}
@@ -300,7 +316,7 @@ def _classify_divergence(
         d = by_arg(d_rows)
         if dep_index_by_pos is not None:
             _apply_subj_authority(g, d, pos, derived_by_pred, dep_index_by_pos, given_by_pred,
-                                  morph_rows, children_by_pos, np_rows)
+                                  morph_rows, children_by_pos, np_rows, coref_subjects)
             if RULES.is_enabled("N3"):
                 merged_prep: dict[tuple[int, int], str] = {}
                 for a, r in g.items():

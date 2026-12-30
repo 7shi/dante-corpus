@@ -14,6 +14,7 @@ from .frame import NARRATOR, TRAVELLERS, Frame, Node, parse_mention
 from .index import CantoIndex
 from .rows import ANYONE, ANYWHERE, CLAUSE, OTHERS, ROLES as _ROLES, SELF, UNKNOWN, Row
 
+POSSESSIVES = frozenset({"suo", "loro", "nostro", "vostro"})       # *mio* and *tuo* are the speaker's and the listener's
 _ALONE = frozenset({SELF, UNKNOWN, ANYONE, ANYWHERE, CLAUSE})
 
 
@@ -35,7 +36,10 @@ class Places:
                       for qc in frame.adapter.quote_contexts}
         self.required: set[Node] = {*frame.slots, *frame.places,
                                     *(f"{r}:{q}" for q in self.first for r in _ROLES)}
-        # Asked for once the others are there, so a draft may have none of them yet.
+        # Whose something is. Asked for once the others are there, so a draft may have none of them yet.
+        self.possessives: set[Node] = {dc.Mention(*pos) for pos, m in frame.adapter.morph_idx.items()
+                                       if m.lemma in POSSESSIVES and m.pos == "adjective"}
+        # The same for who does what an infinitive or a gerund says.
         self.clauses: set[Node] = {dc.Mention(*pos, "subj") for pos in frame.adapter.clause_subjects}
 
     def order(self, node: Node) -> tuple:
@@ -102,7 +106,7 @@ class Figures:
         """`Virgilio`, `«cespuglio» (131)`, `one of «due» (115)`, `(clause)`."""
         end = self.end(coord)
         if end in (NARRATOR, TRAVELLERS):
-            return end
+            return end if not _seen else {NARRATOR: "Dante", TRAVELLERS: "Dante and his company"}[end]
         if names := self.names.get(end):
             return " / ".join(sorted(names))
         if end in _seen:
@@ -134,14 +138,15 @@ def check(rows: list[Row], frame: Frame, names: Iterable[str] = ()) -> tuple[lis
             node = node_of(r.coord)
         except ValueError:
             node = r.coord
-        if node not in places.required and node not in places.clauses and not frame.is_noun(node):
+        if (node not in places.required and node not in places.clauses and node not in places.possessives
+                and not frame.is_noun(node)):
             errors.append(f"{r.coord}: no such position")
             continue
         known.append(node)
         if r.word != places.word(node):
             errors.append(f"{r.coord}: the word there is «{places.word(node)}», not «{r.word}»")
         errors += [f"{r.coord}: {why}" for why in _bad_target(r, places)]
-    needed = places.required | (places.clauses if places.clauses & set(known) else set())
+    needed = places.required.union(*(later for later in (places.clauses, places.possessives) if later & set(known)))
     errors += [f"{n}: no row" for n in sorted(needed - set(known), key=places.order)]
     if not errors and known != sorted(known, key=places.order):
         errors.append("the rows are not in reading order")
@@ -153,15 +158,16 @@ def check(rows: list[Row], frame: Frame, names: Iterable[str] = ()) -> tuple[lis
                for end, found in figures.names.items() if len(found) > 1]
     names, features = set(names), _links.Reference(frame.canto)
     for r, node in zip(rows, known):
+        owner = node in places.possessives      # *suo* agrees with what is owned
         if r.target == UNKNOWN:
             notes.append(f"{r.coord} {r.word}: not known")
         notes += [f"{r.coord} {r.word}: the name {n} is not used elsewhere" for n in r.names if names and n not in names]
-        if isinstance(node, dc.Mention) and len(r.targets) == 1 and r.target[:1].isdigit():
+        if isinstance(node, dc.Mention) and not owner and len(r.targets) == 1 and r.target[:1].isdigit():
             a, b = features.features(node), features.features(parse_mention(r.target))
             wrong = [f"{k} {a[k]} / {b[k]}" for k in ("gender", "number") if a[k] and b[k] and a[k] != b[k]]
             if wrong:
                 notes.append(f"{r.coord} {r.word} -> {r.target} {places.word(parse_mention(r.target))}: {', '.join(wrong)}")
-        elif isinstance(node, dc.Mention) and len(r.targets) > 1 and features.features(node)["number"] == "sg.":
+        elif isinstance(node, dc.Mention) and not owner and len(r.targets) > 1 and features.features(node)["number"] == "sg.":
             notes.append(f"{r.coord} {r.word}: singular, with several targets")
     for q in places.first:
         a, b = (figures.end(f"{role}:{q}") for role in _ROLES)

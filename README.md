@@ -2,8 +2,13 @@
 
 Query and edit the Italian text of Dante’s *Divina Commedia*. All 100
 cantos have reviewed annotations for morphology, pronoun case, dependency
-syntax, noun phrases, predicate arguments and entity mentions. Each canto
+syntax, noun phrases, predicate arguments, entity mentions and coreference:
+who or what each word stands for, and who speaks to whom. Each canto
 has one accepted [token file](annotations/inferno/01.jsonl).
+
+From these, rules derive further views without a model: phrases,
+[events](docs/EVENTS.md) with the contexts they hold in, a
+[graph of the figures](docs/GRAPH.md) of the poem, and who is on stage.
 
 ## First checkout
 
@@ -30,7 +35,10 @@ uv run dante-corpus text lines paradiso 20:103-105
 uv run dante-corpus text skel paradiso 20:103-105
 uv run dante-corpus text entity inferno 1:74 --format json
 uv run dante-corpus text coref inferno 5:100-107
+uv run dante-corpus text events inferno 13:103-108
+uv run dante-corpus text graph inferno 5 --figure Francesca
 uv run dante-corpus text proper-noun inferno 1 --format tsv
+uv run dante-corpus graph --figure Ulisse
 uv run dante-corpus hash paradiso 20
 ```
 
@@ -73,8 +81,9 @@ See the [CLI and Python reference](dante_corpus/README.md) for more views.
 | `experiments/` | [Draft generation](docs/WORKFLOW.md), [evaluation scripts and historical results](experiments/README.md) |
 | `docs/rules/` | [Annotation conventions](docs/rules/ANNOTATION.md) and predicate rules in [English](docs/rules/RULES.md) and [Japanese](docs/rules/RULES-ja.md) |
 | `docs/COREFERENCE.md` | [Who or what each word stands for](docs/COREFERENCE.md), who speaks and to whom |
+| `docs/EVENTS.md`, `docs/GRAPH.md` | [Who does what to whom](docs/EVENTS.md), in which contexts and on whose word, and the [graph of figures](docs/GRAPH.md) made from it |
 | `docs/pitfalls/`, `docs/history/` | [Worked examples](docs/pitfalls/README.md) and [original decisions](docs/history/README.md) |
-| `resources/entity/` | Gazetteer, reviewed decisions and derived catalog |
+| `resources/` | Hand-made or imported tables: `entity/` (gazetteer, reviewed decisions and derived catalog), `coref/` (which nouns are persons), `events/` (relation labels of verbs), `glossary/` ([glosses](dante_corpus/README.md#glossary-glossarypy) of names, words and foreign passages) |
 | `tools/` | [Passage review](tools/review/README.md), [verb](docs/CONJUGATION.md) and [nominal](docs/NOMINALS.md) form checks, skeleton review, rule census, dependency and entity utilities |
 
 [PLAN.md](PLAN.md) lists maintenance priorities.
@@ -106,7 +115,7 @@ contains the materialized source text and quote XML that the editable install wi
 
 ## Downstream Projects
 
-- [dante-analyze](https://github.com/7shi/dante-analyze) - The formalization / knowledge-graph layer. Runs local-LLM passes (scenes → markup → reading → bullets → tags) over the corpus to produce referent-resolved data and the per-scene context lock the translation consumes (see dante-dravidian `PLAN.md`). Companion project; not required just to run the translation pipeline.
+- [dante-analyze](https://github.com/7shi/dante-analyze) - The interpretation layer: the journey, scenes and other readings that rules alone cannot take from the text, and the per-scene context the translation consumes (see dante-dravidian `PLAN.md`). Companion project; not required just to run the translation pipeline.
 - [dante-dravidian](https://github.com/7shi/dante-dravidian) - A translation of Dante's Divine Comedy into Dravidian languages (Telugu, Tamil, Kannada, and Malayalam) using a structured 4-stage translation process powered by Large Language Models (LLMs).
 
 ## Related Previous Projects

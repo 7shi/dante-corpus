@@ -42,6 +42,8 @@ def without_subjects(model: CantoAnalysis) -> CantoAnalysis:
 class Subjects:
     """The questions of a canto. None depends on the answer to another."""
 
+    fixed = _FIXED
+
     def __init__(self, canto: dc.Canto):
         self.canto = canto
         self.reading = Reading(canto)
@@ -65,21 +67,45 @@ class Subjects:
     # --- One question ----------------------------------------------------------------
 
     def _question(self, mention: dc.Mention) -> Question:
+        return self._build(mention, f"doer:{mention}", "Subject")
+
+    def _build(self, mention: dc.Mention, qid: str, kind: str) -> Question:
         near = mention.line
         lines = self._text._passage_lines(near, near)
         word = self.canto.line(near).tokens[mention.token - 1]
         return self._text._question(
-            f"doer:{mention}", "Subject", mention, lines, (near, near), self._options(mention),
+            qid, kind, mention, lines, (near, near), self._options(mention),
             target=f"«{word}»", line=near, mark=mention.pos, syntax=self._syntax(mention),
             facts=self._speakers(lines))
 
+    def _own(self, mention: dc.Mention) -> set[tuple[int, int]]:
+        """What the verb takes as subject or object."""
+        return {(term.line, term.token) for arg in self.index.skel_item_by_pos[mention.pos].args
+                for term in (arg.head, *arg.conjuncts)}
+
     def _options(self, mention: dc.Mention) -> tuple[Option, ...]:
         """Everyone and everything meant from nine verses before to the end of the sentence, the parties of the
-        quote, and Dante. Those the verb takes as objects are offered only if another word means them too."""
+        quote, and Dante. What `_own` gives is offered only if another word means it too."""
+        near = mention.line
+        found, held = self._found(mention)
+        options = self._ranked(found, held, near)
+        first = []
+        quote = self.canto.enclosing_quote(mention.pos)
+        for node in (NARRATOR, *((f"speaker:{quote.quote_id}", f"addressee:{quote.quote_id}") if quote else ())):
+            who = self.reading.referent(node) if node != NARRATOR else None
+            key = (frozenset({NARRATOR}), False) if who is None else (frozenset(f.id for f in who.figures), who.others)
+            if key in held or who is not None and who.status:
+                continue
+            held[key] = who
+            first.append(Option(node, "Dante, who tells the story" if who is None or key[0] == {NARRATOR} else
+                                f"{who}, who {'speaks here' if node.startswith('speaker') else 'is spoken to here'}"))
+        return (*first, *options, *self._joined(found, set(held)), *self.fixed)
+
+    def _found(self, mention: dc.Mention) -> tuple[dict[tuple, list[dc.Mention]], dict[tuple, Referent]]:
+        """The words from nine verses before to the end of the sentence, by whom they mean."""
         near = mention.line
         end = self.canto.enclosing_unit_range(near, near)[1]
-        own = {(term.line, term.token) for arg in self.index.skel_item_by_pos[mention.pos].args
-               for term in (arg.head, *arg.conjuncts)}
+        own = self._own(mention)
         found: dict[tuple, list[dc.Mention]] = {}
         held: dict[tuple, Referent] = {}
         described = self.frame.descriptions
@@ -95,6 +121,10 @@ class Subjects:
             key = frozenset(f.id for f in referent.figures), referent.others
             found.setdefault(key, []).append(m)
             held[key] = referent
+        return found, held
+
+    def _ranked(self, found: dict[tuple, list[dc.Mention]], held: dict[tuple, Referent], near: int) -> list[Option]:
+        """One choice for each that is meant, in reading order, shown by the word nearest to the line."""
         ranked = []
         for key, mentions in found.items():
             shown = min(mentions, key=lambda m: (not self.frame.is_noun(m), m.line > near, abs(near - m.line), m))
@@ -103,17 +133,11 @@ class Subjects:
         for _, option in sorted(ranked, key=lambda x: x[0]):       # *di brano in brano*: the same word twice in a verse
             before = sum(o.text.startswith(option.text) for o in options)
             options.append(replace(option, text=f"{option.text}, number {before + 1} in the verse") if before else option)
-        first = []
-        quote = self.canto.enclosing_quote(mention.pos)
-        for node in (NARRATOR, *((f"speaker:{quote.quote_id}", f"addressee:{quote.quote_id}") if quote else ())):
-            who = self.reading.referent(node) if node != NARRATOR else None
-            key = (frozenset({NARRATOR}), False) if who is None else (frozenset(f.id for f in who.figures), who.others)
-            if key in held or who is not None and who.status:
-                continue
-            held[key] = who
-            first.append(Option(node, "Dante, who tells the story" if who is None or key[0] == {NARRATOR} else
-                                f"{who}, who {'speaks here' if node.startswith('speaker') else 'is spoken to here'}"))
-        return (*first, *options, *_FIXED)
+        return options
+
+    def _joined(self, found: dict[tuple, list[dc.Mention]], held: set[tuple]) -> list[Option]:
+        """More choices made of several words."""
+        return []
 
     def _describe(self, mention: dc.Mention, referent: Referent) -> str:
         """`«noi» (106): Francesca da Rimini + Paolo Malatesta`"""
@@ -126,18 +150,15 @@ class Subjects:
             return f"{text}: Dante and those who travel with him"
         return text if str(referent) == text else f"{text}: {referent}"
 
+    def _taking(self, pos: tuple[int, int], skip: tuple[str, ...] = ()) -> str:
+        """Who takes part in what a verb says."""
+        return ", ".join(f"{_ROLES[arg.role]} {who}" for arg, who in self.reading.arguments(self.predicates[pos])
+                         if arg.role in _ROLES and arg.role not in skip and who is not None and not who.status)
+
     def _syntax(self, mention: dc.Mention) -> str:
         """The objects of the verb, and the verb it hangs on with those who take part in that."""
-        def named(pos, skip=()):
-            predicate = self.predicates[pos]
-            out = []
-            for arg, who in self.reading.arguments(predicate):
-                if arg.role in _ROLES and arg.role not in skip and who is not None and not who.status:
-                    out.append(f"{_ROLES[arg.role]} {who}")
-            return ", ".join(out)
-
         out = []
-        if own := named(mention.pos, ("subj",)):
+        if own := self._taking(mention.pos, ("subj",)):
             out.append(f"It has: {own}.")
         pos = mention.pos
         for _ in range(4):              # past a verb joined by *e*, and nouns, to the verb that governs it
@@ -146,7 +167,7 @@ class Subjects:
             if pos not in self.index.dep_idx:
                 break
             word = self.index.morph_idx[pos].word
-            taking = named(pos) if pos in self.predicates else ""
+            taking = self._taking(pos) if pos in self.predicates else ""
             out.append(f"It {'depends on' if len(out) < 2 else 'goes back to'} «{word}» ({pos[0]})" + (f", with {taking}." if taking else "."))
             if row.deprel != "conj":
                 break
