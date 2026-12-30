@@ -614,7 +614,7 @@
 {"line":86,"token":2,"word":"questa","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","note":"demonstrative","dep":{"rel":"det","head":[86,3]}}
 {"line":86,"token":3,"word":"gioia","lemma":"gioia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[86,5]},"np":[{"start":2,"end":4,"order":0},{"start":3,"end":4,"order":1},{"start":3,"end":3,"order":2}]}
 {"line":86,"token":4,"word":"prezïosa","lemma":"prezioso","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[86,3]}}
-{"line":86,"token":5,"word":"ingemmi","lemma":"ingemmare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[85,7]},"predicate":[{"role":"subj","target":[86,1]},{"role":"obj","target":[86,3]}]}
+{"line":86,"token":5,"word":"ingemmi","lemma":"ingemmare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[85,7]},"predicate":[{"role":"subj","target":[86,1]},{"role":"obj","target":[86,3]}]}
 {"line":87,"token":1,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[87,3]}}
 {"line":87,"token":2,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","case":["accusative"],"dep":{"rel":"obj","head":[87,3]},"coref":[{"target":["speaker:15:73"]}],"np":[{"start":2,"end":2,"order":0}]}
 {"line":87,"token":3,"word":"facci","lemma":"fare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[85,2]},"coref":[{"slot":"subj","target":["addressee:15:73"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[87,2]},{"role":"xcomp","target":[87,7]}]}

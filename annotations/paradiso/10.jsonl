@@ -895,7 +895,7 @@
 {"line":121,"token":6,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[121,8]}}
 {"line":121,"token":7,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[121,8]}}
 {"line":121,"token":8,"word":"mente","lemma":"mente","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[121,5]},"np":[{"start":7,"end":8,"order":3}]}
-{"line":121,"token":9,"word":"trani","lemma":"tranare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[123,7]},"predicate":[{"role":"subj","target":[121,3]},{"role":"obj","target":[121,5]},{"role":"obl:di","target":[122,2]},{"role":"obl:dietro","target":[122,9]}]}
+{"line":121,"token":9,"word":"trani","lemma":"tranare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[123,7]},"predicate":[{"role":"subj","target":[121,3]},{"role":"obj","target":[121,5]},{"role":"obl:di","target":[122,2]},{"role":"obl:dietro","target":[122,9]}]}
 {"line":122,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[122,2]}}
 {"line":122,"token":2,"word":"luce","lemma":"luce","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[121,9]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":122,"token":3,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[122,4]}}

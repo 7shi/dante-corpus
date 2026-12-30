@@ -351,7 +351,7 @@
 {"line":52,"token":4,"word":"me","lemma":"me","pos":"pronoun","number":"sg.","person":"1","case":["dative"],"dep":{"rel":"obl","head":[52,2]},"coref":[{"target":["narrator"]}],"np":[{"start":4,"end":4,"order":1}]}
 {"line":52,"token":5,"word":"Vano","lemma":"vano","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[52,6]},"coref":[{"role":"speaker","quote":"7:52","target":["52.2"]},{"role":"addressee","quote":"7:52","target":["52.4"]}]}
 {"line":52,"token":6,"word":"pensiero","lemma":"pensiero","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[52,7]},"np":[{"start":5,"end":6,"order":2},{"start":6,"end":6,"order":3}]}
-{"line":52,"token":7,"word":"aduni","lemma":"adunare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[52,2]},"coref":[{"slot":"subj","target":["addressee:7:52"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[52,6]}]}
+{"line":52,"token":7,"word":"aduni","lemma":"adunare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[52,2]},"coref":[{"slot":"subj","target":["addressee:7:52"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[52,6]}]}
 {"line":53,"token":1,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[53,3]}}
 {"line":53,"token":2,"word":"sconoscente","lemma":"sconoscente","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[53,3]}}
 {"line":53,"token":3,"word":"vita","lemma":"vita","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[54,6]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":3,"order":1},{"start":3,"end":3,"order":2}]}

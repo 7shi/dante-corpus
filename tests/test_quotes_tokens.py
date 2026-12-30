@@ -82,6 +82,10 @@ def test_nested_quotes():
     assert c.enclosing_quote((58, 1)).quote_id == "2:58"
     assert (58, 1) in c.quote_tokens(outer)
     assert (58, 1) not in c.quote_tokens(outer, own=True)
+    # Beatrice reports Mary and Lucia between dashes, which are parentheses elsewhere.
+    assert depth["2:98"] == depth["2:103"] == depth["2:87"] + 1
+    assert c.enclosing_quote((99, 8)).quote_id == "2:98" and c.enclosing_quote((108, 9)).quote_id == "2:103"
+    assert {q.marker for q, _ in walk_quotes(canto("inferno", 21).quotes())} <= {"«»", "‘’", "“”"}
 
 
 def test_verbal_inquits():

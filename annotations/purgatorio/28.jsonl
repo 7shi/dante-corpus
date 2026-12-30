@@ -359,7 +359,7 @@
 {"line":53,"token":5,"word":"sé","lemma":"sé","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["ablative"],"dep":{"rel":"conj","head":[53,2]},"coref":[{"target":["53.6"]}],"np":[{"start":5,"end":5,"order":1}]}
 {"line":53,"token":6,"word":"donna","lemma":"donna","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"vocative","head":[55,1]},"coref":[{"target":["(self)"]}],"np":[{"start":6,"end":8,"order":2},{"start":6,"end":6,"order":3}]}
 {"line":53,"token":7,"word":"che","lemma":"che","pos":"relative pronoun","number":"sg.","case":["nominative"],"dep":{"rel":"nsubj","head":[53,8]}}
-{"line":53,"token":8,"word":"balli","lemma":"ballare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[53,6]},"predicate":[{"role":"subj","target":[53,7]}]}
+{"line":53,"token":8,"word":"balli","lemma":"ballare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[53,6]},"predicate":[{"role":"subj","target":[53,7]}]}
 {"line":54,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[54,7]}}
 {"line":54,"token":2,"word":"piede","lemma":"piede","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[54,7]},"np":[{"start":2,"end":2,"order":0}]}
 {"line":54,"token":3,"word":"innanzi","lemma":"innanzi","pos":"adverb","dep":{"rel":"case","head":[54,4]}}

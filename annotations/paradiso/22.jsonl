@@ -641,13 +641,13 @@
 {"line":90,"token":6,"word":"convento","lemma":"convento","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[88,2]},"np":[{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2}]}
 {"line":91,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[93,2]}}
 {"line":91,"token":2,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[91,3]}}
-{"line":91,"token":3,"word":"guardi","lemma":"guardare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[93,2]},"coref":[{"slot":"subj","target":["addressee:22:61"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[91,5]}]}
+{"line":91,"token":3,"word":"guardi","lemma":"guardare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[93,2]},"coref":[{"slot":"subj","target":["addressee:22:61"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[91,5]}]}
 {"line":91,"token":4,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[91,5]}}
 {"line":91,"token":5,"word":"principio","lemma":"principio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[91,3]},"np":[{"start":4,"end":7,"order":0},{"start":4,"end":5,"order":1},{"start":5,"end":7,"order":2},{"start":5,"end":5,"order":3}]}
 {"line":91,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[91,7]}}
 {"line":91,"token":7,"word":"ciascuno","lemma":"ciascuno","pos":"pronoun","gender":"m.","number":"sg.","case":["genitive"],"dep":{"rel":"nmod","head":[91,5]},"coref":[{"target":["88.1","89.2","90.2"]}],"np":[{"start":7,"end":7,"order":4}]}
 {"line":92,"token":1,"word":"poscia","lemma":"poscia","pos":"adverb","note":"archaic","dep":{"rel":"advmod","head":[92,2]}}
-{"line":92,"token":2,"word":"riguardi","lemma":"riguardare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[91,3]},"coref":[{"slot":"subj","target":["addressee:22:61"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[92,3]}]}
+{"line":92,"token":2,"word":"riguardi","lemma":"riguardare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[91,3]},"coref":[{"slot":"subj","target":["addressee:22:61"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[92,3]}]}
 {"line":92,"token":3,"word":"là","lemma":"là","pos":"adverb","note":"RELCL_HEAD","dep":{"rel":"obl","head":[92,2]},"coref":[{"target":["(self)"]}]}
 {"line":92,"token":4,"word":"dov'","lemma":"dove","pos":"adverb","note":"elision","dep":{"rel":"advmod","head":[92,6]}}
 {"line":92,"token":5,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux","head":[92,6]}}

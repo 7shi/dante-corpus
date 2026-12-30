@@ -669,7 +669,7 @@
 {"line":91,"token":9,"word":"regge","lemma":"reggere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[91,7]},"predicate":[{"role":"subj","target":[91,3]}]}
 {"line":92,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[92,3]}}
 {"line":92,"token":2,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[92,3]},"coref":[{"target":["addressee:1:87"]}],"np":[{"start":2,"end":2,"order":0}]}
-{"line":92,"token":3,"word":"di'","lemma":"dire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"apocope","dep":{"rel":"advcl","head":[92,6]},"predicate":[{"role":"subj","target":[92,2]}]}
+{"line":92,"token":3,"word":"di'","lemma":"dire","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[92,6]},"predicate":[{"role":"subj","target":[92,2]}]}
 {"line":92,"token":4,"word":"non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[92,6]}}
 {"line":92,"token":5,"word":"c'","lemma":"ci","pos":"pronoun","note":"elision","case":["locative"],"dep":{"rel":"expl","head":[92,6]}}
 {"line":92,"token":6,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[92,7]},{"role":"obl","target":[92,5]}]}

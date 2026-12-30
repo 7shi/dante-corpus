@@ -483,7 +483,7 @@
 {"line":71,"token":4,"word":"questa","lemma":"questo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det","head":[71,5]}}
 {"line":71,"token":5,"word":"veritate","lemma":"verità","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[71,2]},"np":[{"start":4,"end":5,"order":0}]}
 {"line":72,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[72,2]}}
-{"line":72,"token":2,"word":"disiri","lemma":"desiderare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","note":"archaic","dep":{"rel":"advcl","head":[72,4]},"coref":[{"slot":"subj","target":["addressee:4:16"]}],"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":72,"token":2,"word":"disiri","lemma":"desiderare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[72,4]},"coref":[{"slot":"subj","target":["addressee:4:16"]}],"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":72,"token":3,"word":"ti","lemma":"ti","pos":"pronoun","number":"sg.","person":"2","case":["accusative"],"dep":{"rel":"obj","head":[72,4]},"coref":[{"target":["addressee:4:16"]}],"np":[{"start":3,"end":3,"order":0}]}
 {"line":72,"token":4,"word":"farò","lemma":"fare","pos":"verb","number":"sg.","person":"1","tense":"future","mood":"indicative","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["speaker:4:16"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[72,3]},{"role":"attr","target":[72,5]}]}
 {"line":72,"token":5,"word":"contento","lemma":"contento","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[72,4]}}

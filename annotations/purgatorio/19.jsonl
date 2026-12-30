@@ -373,7 +373,7 @@
 {"line":52,"token":5,"word":"inver'","lemma":"inverso","pos":"preposition","note":"apocope","dep":{"rel":"case","head":[52,7]}}
 {"line":52,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[52,7]}}
 {"line":52,"token":7,"word":"terra","lemma":"terra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[52,8]},"np":[{"start":6,"end":7,"order":1}]}
-{"line":52,"token":8,"word":"guati","lemma":"guatare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[52,2]},"coref":[{"slot":"subj","target":["addressee:19:52"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[52,7]}]}
+{"line":52,"token":8,"word":"guati","lemma":"guatare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[52,2]},"coref":[{"slot":"subj","target":["addressee:19:52"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:in","target":[52,7]}]}
 {"line":53,"token":1,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[53,2]}}
 {"line":53,"token":2,"word":"guida","lemma":"guida","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj","head":[53,4]},"coref":[{"target":["(self)"],"name":["Virgilio"]}],"np":[{"start":1,"end":3,"order":0}]}
 {"line":53,"token":3,"word":"mia","lemma":"mio","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[53,2]}}

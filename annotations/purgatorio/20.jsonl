@@ -241,7 +241,7 @@
 {"line":36,"token":2,"word":"queste","lemma":"questo","pos":"adjective","gender":"f.","number":"pl.","note":"demonstrative","dep":{"rel":"det","head":[36,4]}}
 {"line":36,"token":3,"word":"degne","lemma":"degno","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[36,4]}}
 {"line":36,"token":4,"word":"lode","lemma":"lode","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[36,5]},"np":[{"start":2,"end":4,"order":1}]}
-{"line":36,"token":5,"word":"rinovelle","lemma":"rinnovellare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"ccomp","head":[35,1]},"predicate":[{"role":"subj","target":[36,1]},{"role":"obj","target":[36,4]}]}
+{"line":36,"token":5,"word":"rinovelle","lemma":"rinnovellare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"ccomp","head":[35,1]},"predicate":[{"role":"subj","target":[36,1]},{"role":"obj","target":[36,4]}]}
 {"line":37,"token":1,"word":"Non","lemma":"non","pos":"adverb","dep":{"rel":"advmod","head":[37,2]},"checkpoint":true}
 {"line":37,"token":2,"word":"fia","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"future","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[37,7]},{"role":"obl:senza","target":[37,4]}]}
 {"line":37,"token":3,"word":"sanza","lemma":"senza","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[37,4]}}

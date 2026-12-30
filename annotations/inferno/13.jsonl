@@ -194,7 +194,7 @@
 {"line":28,"token":4,"word":"maestro","lemma":"maestro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[28,2]},"coref":[{"target":["(self)"],"name":["Virgilio"]}],"np":[{"start":3,"end":4,"order":0}]}
 {"line":28,"token":5,"word":"Se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[28,7]},"coref":[{"role":"speaker","quote":"13:28","target":["28.4"]},{"role":"addressee","quote":"13:28","target":["narrator"]}]}
 {"line":28,"token":6,"word":"tu","lemma":"tu","pos":"pronoun","number":"sg.","person":"2","case":["nominative"],"dep":{"rel":"nsubj","head":[28,7]},"coref":[{"target":["addressee:13:28"]}],"np":[{"start":6,"end":6,"order":1}]}
-{"line":28,"token":7,"word":"tronchi","lemma":"troncare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[30,6]},"predicate":[{"role":"subj","target":[28,6]},{"role":"obj","target":[29,2]}]}
+{"line":28,"token":7,"word":"tronchi","lemma":"troncare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[30,6]},"predicate":[{"role":"subj","target":[28,6]},{"role":"obj","target":[29,2]}]}
 {"line":29,"token":1,"word":"qualche","lemma":"qualche","pos":"adjective","number":"sg.","dep":{"rel":"det","head":[29,2]}}
 {"line":29,"token":2,"word":"fraschetta","lemma":"fraschetta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[28,7]},"np":[{"start":1,"end":7,"order":0},{"start":1,"end":2,"order":1}]}
 {"line":29,"token":3,"word":"d'","lemma":"di","pos":"preposition","note":"elision","dep":{"rel":"case","head":[29,4]}}
@@ -983,7 +983,7 @@
 {"line":137,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[137,7]}}
 {"line":137,"token":6,"word":"tante","lemma":"tanto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det","head":[137,7]}}
 {"line":137,"token":7,"word":"punte","lemma":"punta","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obl","head":[138,1]},"np":[{"start":6,"end":7,"order":1}]}
-{"line":138,"token":1,"word":"soffi","lemma":"soffiare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"acl:relcl","head":[137,2]},"predicate":[{"role":"subj","target":[137,4]},{"role":"obj","target":[138,5]},{"role":"obl:per","target":[137,7]},{"role":"obl:con","target":[138,3]}]}
+{"line":138,"token":1,"word":"soffi","lemma":"soffiare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[137,2]},"predicate":[{"role":"subj","target":[137,4]},{"role":"obj","target":[138,5]},{"role":"obl:per","target":[137,7]},{"role":"obl:con","target":[138,3]}]}
 {"line":138,"token":2,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[138,3]}}
 {"line":138,"token":3,"word":"sangue","lemma":"sangue","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[138,1]},"np":[{"start":3,"end":4,"order":1}]}
 {"line":138,"token":4,"word":"doloroso","lemma":"doloroso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[138,5]}}

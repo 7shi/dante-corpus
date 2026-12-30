@@ -521,7 +521,7 @@
 {"line":73,"token":5,"word":"Medicina","lemma":"Medicina","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[73,3]},"np":[{"start":5,"end":5,"order":2}]}
 {"line":74,"token":1,"word":"se","lemma":"se","pos":"conjunction","dep":{"rel":"mark","head":[74,3]},"checkpoint":true}
 {"line":74,"token":2,"word":"mai","lemma":"mai","pos":"adverb","dep":{"rel":"advmod","head":[74,3]}}
-{"line":74,"token":3,"word":"torni","lemma":"tornare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[73,1]},"coref":[{"slot":"subj","target":["addressee:28:70"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[74,5]}]}
+{"line":74,"token":3,"word":"torni","lemma":"tornare","pos":"verb","number":"sg.","person":"2","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[73,1]},"coref":[{"slot":"subj","target":["addressee:28:70"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"xcomp","target":[74,5]}]}
 {"line":74,"token":4,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[74,5]}}
 {"line":74,"token":5,"word":"veder","lemma":"vedere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[74,3]},"coref":[{"slot":"subj","target":["74.3:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[74,8]}]}
 {"line":74,"token":6,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[74,8]},"entities":[{"end":[74,8],"type":"periphrasis","category":"PLACE","canonical":"Pianura padana","order":0}]}

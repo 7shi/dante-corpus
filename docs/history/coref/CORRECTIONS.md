@@ -343,3 +343,6 @@ Wicksteed on *Par.* 2:120, 6:29, 21:15 (Saturn "mingling with its power", the Li
 *Nostro* and *vostro*, 282, were read in the verse without a model. *Nostro* is mankind's in *nostra vita*, *l'emisperio nostro*, *'l nostro intelletto*, and *vostro* that of the
 living in *vostro mondo*, *vostra natura*: `(anyone)`, as for *noi* and *voi*. A soul that speaks for its city, order or heaven has `speaker:… (others)`. Reading them showed that
 *voi* in *Purg.* 18:23 and 27, beside *vostra apprensiva*, is mankind, not Dante.
+
+*Inf.* 2:98–99 and 103–108, *disse:—Or ha bisogno il tuo fedele ...—*, stand between dashes and were not quotes, so that their words were Beatrice's to
+Virgilio (*il tuo fedele* made Dante his). `quotes/` now has 2:98, Mary to Lucia, and 2:103, Lucia to Beatrice.
