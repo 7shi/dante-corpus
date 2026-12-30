@@ -274,7 +274,7 @@
 {"line":41,"token":3,"word":"m'","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[41,4]},"coref":[{"target":["narrator"]}]}
 {"line":41,"token":4,"word":"aiuti","lemma":"aiutare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[40,7]},"predicate":[{"role":"subj","target":[41,2]},{"role":"obj","target":[41,3]},{"role":"xcomp","target":[42,4]},{"role":"obl:con","target":[41,7]}]}
 {"line":41,"token":5,"word":"col","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[41,7]}}
-{"line":41,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[41,7]}}
+{"line":41,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[41,7]},"coref":[{"target":["41.2"]}]}
 {"line":41,"token":7,"word":"coro","lemma":"coro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[41,4]},"coref":[{"target":["37.3"]}],"np":[{"start":6,"end":7,"order":1}]}
 {"line":42,"token":1,"word":"forti","lemma":"forte","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"amod","head":[42,2]}}
 {"line":42,"token":2,"word":"cose","lemma":"cosa","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"obj","head":[42,5]},"np":[{"start":1,"end":2,"order":0}]}

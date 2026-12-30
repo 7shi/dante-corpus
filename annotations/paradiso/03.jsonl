@@ -752,7 +752,7 @@
 {"line":105,"token":4,"word":"via","lemma":"via","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[105,2]},"np":[{"start":3,"end":8,"order":0}]}
 {"line":105,"token":5,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[105,8]}}
 {"line":105,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[105,8]}}
-{"line":105,"token":7,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[105,8]}}
+{"line":105,"token":7,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[105,8]},"coref":[{"target":["98.1"]}]}
 {"line":105,"token":8,"word":"setta","lemma":"setta","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[105,4]},"coref":[{"target":["(self)"],"name":["le Clarisse"]}],"np":[{"start":6,"end":8,"order":1}]}
 {"line":106,"token":1,"word":"Uomini","lemma":"uomo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[107,3]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":106,"token":2,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[107,3]}}

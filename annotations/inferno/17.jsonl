@@ -966,7 +966,7 @@
 {"line":131,"token":7,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[131,8]}}
 {"line":131,"token":8,"word":"pone","lemma":"porre","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"conj","head":[130,1]},"predicate":[{"role":"subj","target":[127,3]},{"role":"obl:per","target":[131,3]},{"role":"obl:da","target":[131,6]},{"role":"obl:da","target":[132,3]}]}
 {"line":132,"token":1,"word":"dal","lemma":"da+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[132,3]}}
-{"line":132,"token":2,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[132,3]}}
+{"line":132,"token":2,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[132,3]},"coref":[{"target":["127.3"]}]}
 {"line":132,"token":3,"word":"maestro","lemma":"maestro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[131,8]},"coref":[{"target":["129.4"]}],"np":[{"start":2,"end":3,"order":0}]}
 {"line":132,"token":4,"word":"disdegnoso","lemma":"disdegnoso","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"advmod","head":[131,8]}}
 {"line":132,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[132,6]}}

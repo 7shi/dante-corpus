@@ -338,7 +338,7 @@
 {"line":50,"token":1,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[50,6]},"checkpoint":true}
 {"line":50,"token":2,"word":"Almeon","lemma":"Almeone","pos":"proper noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[50,6]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[50,2],"type":"proper","category":"PERSON","canonical":"Alcmeone","order":0}]}
 {"line":50,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"case","head":[50,5]}}
-{"line":50,"token":4,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[50,5]}}
+{"line":50,"token":4,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[50,5]},"coref":[{"target":["50.2"]}]}
 {"line":50,"token":5,"word":"madre","lemma":"madre","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[50,6]},"coref":[{"target":["(self)"],"name":["Erifile"]}],"np":[{"start":4,"end":5,"order":1}]}
 {"line":50,"token":6,"word":"fé","lemma":"fare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","note":"archaic","dep":{"rel":"advcl","head":[49,1]},"predicate":[{"role":"subj","target":[50,2]},{"role":"obj","target":[51,4]},{"role":"xcomp","target":[51,1]},{"role":"obl:a","target":[50,5]}]}
 {"line":50,"token":7,"word":"caro","lemma":"caro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[51,1]}}

@@ -1001,7 +1001,7 @@
 {"line":136,"token":4,"word":"trar","lemma":"trarre","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[138,2]},"coref":[{"slot":"subj","target":["135.5:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[136,6]}]}
 {"line":136,"token":5,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[136,6]}}
 {"line":136,"token":6,"word":"amico","lemma":"amico","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[136,4]},"np":[{"start":5,"end":9,"order":0},{"start":5,"end":7,"order":1}]}
-{"line":136,"token":7,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[136,6]}}
+{"line":136,"token":7,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[136,6]},"coref":[{"target":["133.2:subj"]}]}
 {"line":136,"token":8,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[136,9]}}
 {"line":136,"token":9,"word":"pena","lemma":"pena","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nmod","head":[136,6]},"np":[{"start":9,"end":9,"order":2}]}
 {"line":137,"token":1,"word":"ch'","lemma":"che","pos":"relative pronoun","note":"elision","case":["accusative"],"dep":{"rel":"obj","head":[137,3]},"checkpoint":true}

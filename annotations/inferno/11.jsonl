@@ -773,7 +773,7 @@
 {"line":110,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[110,8]}}
 {"line":110,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[110,8]}}
 {"line":110,"token":6,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[110,8]}}
-{"line":110,"token":7,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[110,8]}}
+{"line":110,"token":7,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[110,8]},"coref":[{"target":["110.3"]}]}
 {"line":110,"token":8,"word":"seguace","lemma":"seguace","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[110,3]},"coref":[{"target":["103.3"]}],"np":[{"start":6,"end":8,"order":2}]}
 {"line":111,"token":1,"word":"dispregia","lemma":"dispregiare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"conj","head":[107,5]},"predicate":[{"role":"subj","target":[108,1]},{"role":"obj","target":[110,3]},{"role":"obl:per","target":[110,2]}]}
 {"line":111,"token":2,"word":"poi","lemma":"poi","pos":"adverb","dep":{"rel":"advmod","head":[111,6]}}

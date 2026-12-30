@@ -582,7 +582,7 @@
 {"line":83,"token":3,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[83,4]}}
 {"line":83,"token":4,"word":"nemici","lemma":"nemico","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[83,2]},"np":[{"start":3,"end":7,"order":0},{"start":3,"end":4,"order":1},{"start":4,"end":7,"order":2}]}
 {"line":83,"token":5,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[83,7]}}
-{"line":83,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[83,7]}}
+{"line":83,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[83,7]},"coref":[{"target":["81.6"]}]}
 {"line":83,"token":7,"word":"donno","lemma":"donno","pos":"noun","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"nmod","head":[83,4]},"coref":[{"target":["(self)"],"name":["Nino Visconti"]}],"np":[{"start":6,"end":7,"order":3}]}
 {"line":83,"token":8,"word":"in","lemma":"in","pos":"preposition","dep":{"rel":"case","head":[83,9]}}
 {"line":83,"token":9,"word":"mano","lemma":"mano","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[83,2]},"np":[{"start":9,"end":9,"order":4}]}
@@ -972,7 +972,7 @@
 {"line":137,"token":3,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[137,4]}}
 {"line":137,"token":4,"word":"artigli","lemma":"artiglio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[137,2]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":137,"token":5,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[137,7]}}
-{"line":137,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[137,7]}}
+{"line":137,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[137,7]},"coref":[{"target":["133.2"]}]}
 {"line":137,"token":7,"word":"compagno","lemma":"compagno","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[137,2]},"coref":[{"target":["(self)"],"name":["Alichino"]}],"np":[{"start":6,"end":7,"order":1}]}
 {"line":138,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[138,8]}}
 {"line":138,"token":2,"word":"fu","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"aux:pass","head":[138,8]}}

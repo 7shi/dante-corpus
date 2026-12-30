@@ -1,6 +1,6 @@
 {"line":1,"token":1,"source":["token-v1","paradiso",10,"9376d2952a140f64a127228499c52e3599647d23791b6304006bde1cf865dca2"],"word":"Guardando","lemma":"guardare","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[5,4]},"predicate":[{"role":"subj","target":[3,5]},{"role":"obl:in","target":[1,4]},{"role":"obl:con","target":[1,7]}],"checkpoint":true}
 {"line":1,"token":2,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[1,4]}}
-{"line":1,"token":3,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[1,4]},"entities":[{"end":[1,4],"type":"periphrasis","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
+{"line":1,"token":3,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[1,4]},"coref":[{"target":["3.5"]}],"entities":[{"end":[1,4],"type":"periphrasis","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":1,"token":4,"word":"Figlio","lemma":"figlio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[1,1]},"np":[{"start":3,"end":4,"order":0},{"start":4,"end":4,"order":1}]}
 {"line":1,"token":5,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[1,7]}}
 {"line":1,"token":6,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[1,7]},"entities":[{"end":[1,7],"type":"periphrasis","category":"DEITY","canonical":"Spirito Santo","order":1}]}

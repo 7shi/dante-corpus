@@ -389,7 +389,7 @@
 {"line":55,"token":3,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[55,4]}}
 {"line":55,"token":4,"word":"cuoci","lemma":"cuoco","pos":"noun","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"nsubj","head":[56,1]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":55,"token":5,"word":"a'","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[55,7]}}
-{"line":55,"token":6,"word":"lor","lemma":"loro","pos":"adjective","number":"pl.","note":"apocope","dep":{"rel":"det:poss","head":[55,7]}}
+{"line":55,"token":6,"word":"lor","lemma":"loro","pos":"adjective","number":"pl.","note":"apocope","dep":{"rel":"det:poss","head":[55,7]},"coref":[{"target":["55.4"]}]}
 {"line":55,"token":7,"word":"vassalli","lemma":"vassallo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[56,1]},"np":[{"start":6,"end":7,"order":1}]}
 {"line":56,"token":1,"word":"fanno","lemma":"fare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[55,4]},{"role":"xcomp","target":[56,2]},{"role":"obl:a","target":[55,7]}]}
 {"line":56,"token":2,"word":"attuffare","lemma":"attuffare","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[56,1]},"coref":[{"slot":"subj","target":["55.7"]}],"predicate":[{"role":"obj","target":[57,2]},{"role":"obl:in","target":[56,4]},{"role":"obl:con","target":[57,5]}]}

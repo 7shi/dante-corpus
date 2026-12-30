@@ -1057,7 +1057,7 @@
 {"line":152,"token":2,"word":"giusto","lemma":"giusto","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[151,6]}}
 {"line":152,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[152,4]}}
 {"line":152,"token":4,"word":"popol","lemma":"popolo","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"obj","head":[151,4]},"coref":[{"target":["(self)"],"name":["Fiorentini"]}],"np":[{"start":2,"end":5,"order":0},{"start":3,"end":5,"order":1},{"start":4,"end":5,"order":2}]}
-{"line":152,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[152,4]}}
+{"line":152,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[152,4]},"coref":[{"target":["149.3"]}]}
 {"line":152,"token":6,"word":"tanto","lemma":"tanto","pos":"adverb","dep":{"rel":"advmod","head":[151,4]}}
 {"line":152,"token":7,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[153,6]}}
 {"line":152,"token":8,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[152,9]}}

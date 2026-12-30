@@ -546,7 +546,7 @@
 {"line":77,"token":5,"word":"Alessandro","lemma":"Alessandro","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[77,2]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[77,5],"type":"proper","category":"PERSON","canonical":"Alessandro da Romena","order":1}]}
 {"line":77,"token":6,"word":"o","lemma":"o","pos":"conjunction","dep":{"rel":"cc","head":[77,9]}}
 {"line":77,"token":7,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[77,9]}}
-{"line":77,"token":8,"word":"lor","lemma":"loro","pos":"adjective","number":"pl.","note":"apocope","dep":{"rel":"det:poss","head":[77,9]}}
+{"line":77,"token":8,"word":"lor","lemma":"loro","pos":"adjective","number":"pl.","note":"apocope","dep":{"rel":"det:poss","head":[77,9]},"coref":[{"target":["77.2","77.5"]}]}
 {"line":77,"token":9,"word":"frate","lemma":"frate","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[77,2]},"coref":[{"target":["(self)"],"name":["Aghinolfo da Romena"]}],"np":[{"start":8,"end":9,"order":2}]}
 {"line":78,"token":1,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"case","head":[78,2]},"checkpoint":true}
 {"line":78,"token":2,"word":"Fonte","lemma":"Fonte","pos":"proper noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[78,5]},"np":[{"start":2,"end":3,"order":0}],"entities":[{"end":[78,3],"type":"proper","category":"PLACE","canonical":"Fonte Branda","order":0}]}

@@ -15,7 +15,7 @@
 {"line":3,"token":3,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[3,4]}}
 {"line":3,"token":4,"word":"braccia","lemma":"braccio","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nmod","head":[3,1]},"np":[{"start":3,"end":8,"order":0},{"start":3,"end":4,"order":1}]}
 {"line":3,"token":5,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[3,8]}}
-{"line":3,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[3,8]}}
+{"line":3,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[3,8]},"coref":[{"target":["1.2"]}]}
 {"line":3,"token":7,"word":"dolce","lemma":"dolce","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[3,8]}}
 {"line":3,"token":8,"word":"amico","lemma":"amico","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[3,4]},"coref":[{"target":["(self)"],"name":["Titone"]}],"np":[{"start":6,"end":8,"order":2}]}
 {"line":4,"token":1,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[4,2]}}

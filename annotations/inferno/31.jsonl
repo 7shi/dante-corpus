@@ -32,7 +32,7 @@
 {"line":5,"token":2,"word":"Achille","lemma":"Achille","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[4,8]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[5,2],"type":"proper","category":"PERSON","canonical":"Achille","order":0}]}
 {"line":5,"token":3,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[5,6]}}
 {"line":5,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[5,6]}}
-{"line":5,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[5,6]}}
+{"line":5,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[5,6]},"coref":[{"target":["5.2"]}]}
 {"line":5,"token":6,"word":"padre","lemma":"padre","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[5,2]},"coref":[{"target":["(self)"],"name":["Peleo"]}],"np":[{"start":5,"end":6,"order":1}]}
 {"line":5,"token":7,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"cop","head":[5,8]},"coref":[{"slot":"subj","target":["4.8"]}],"predicate":[{"role":"attr","target":[5,8]}]}
 {"line":5,"token":8,"word":"cagione","lemma":"cagione","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"xcomp","head":[4,6]},"np":[{"start":8,"end":8,"order":2}]}

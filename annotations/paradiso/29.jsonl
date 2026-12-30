@@ -97,7 +97,7 @@
 {"line":14,"token":4,"word":"può","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[13,8]},"predicate":[{"role":"subj","target":[14,2]}]}
 {"line":14,"token":5,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[15,3]}}
 {"line":14,"token":6,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[15,3]}}
-{"line":14,"token":7,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[14,8]}}
+{"line":14,"token":7,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[14,8]},"coref":[{"target":["13.5"]}]}
 {"line":14,"token":8,"word":"splendore","lemma":"splendore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[15,3]},"np":[{"start":7,"end":8,"order":0},{"start":8,"end":8,"order":1}]}
 {"line":15,"token":1,"word":"potesse","lemma":"potere","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"aux","head":[15,3]}}
 {"line":15,"token":2,"word":"risplendendo","lemma":"risplendere","pos":"verb","mood":"gerund","dep":{"rel":"advcl","head":[15,3]},"coref":[{"slot":"subj","target":["14.8"]}],"predicate":[{"role":"subj","target":[0,0]}]}
@@ -190,7 +190,7 @@
 {"line":28,"token":3,"word":"triforme","lemma":"triforme","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[28,4]}}
 {"line":28,"token":4,"word":"effetto","lemma":"effetto","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[29,5]},"np":[{"start":2,"end":7,"order":0},{"start":3,"end":7,"order":1},{"start":4,"end":7,"order":2}]}
 {"line":28,"token":5,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[28,7]}}
-{"line":28,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[28,7]}}
+{"line":28,"token":6,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[28,7]},"coref":[{"target":["28.4"]}]}
 {"line":28,"token":7,"word":"sire","lemma":"sire","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[28,4]},"coref":[{"target":["(self)"],"name":["Dio"]}],"np":[{"start":6,"end":7,"order":3}]}
 {"line":29,"token":1,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[29,3]}}
 {"line":29,"token":2,"word":"l'","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[29,3]}}
@@ -735,7 +735,7 @@
 {"line":109,"token":2,"word":"disse","lemma":"dire","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[109,3]},{"role":"ccomp","target":[110,1]},{"role":"obl:a","target":[109,7]}]}
 {"line":109,"token":3,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[109,2]},"np":[{"start":3,"end":3,"order":0}],"entities":[{"end":[109,3],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":109,"token":4,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[109,7]}}
-{"line":109,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[109,7]}}
+{"line":109,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[109,7]},"coref":[{"target":["109.3"]}]}
 {"line":109,"token":6,"word":"primo","lemma":"primo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[109,7]}}
 {"line":109,"token":7,"word":"convento","lemma":"convento","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[109,2]},"coref":[{"target":["(self)"],"name":["Apostoli"]}],"np":[{"start":5,"end":7,"order":1},{"start":6,"end":7,"order":2},{"start":7,"end":7,"order":3}]}
 {"line":110,"token":1,"word":"Andate","lemma":"andare","pos":"verb","number":"pl.","person":"2","tense":"present","mood":"imperative","dep":{"rel":"ccomp","head":[109,2]},"coref":[{"role":"speaker","quote":"29:110","target":["109.3"]},{"role":"addressee","quote":"29:110","target":["109.7"]},{"slot":"subj","target":["addressee:29:110"]}],"predicate":[{"role":"subj","target":[0,0]}]}

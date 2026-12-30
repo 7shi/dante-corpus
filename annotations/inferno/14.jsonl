@@ -352,7 +352,7 @@
 {"line":52,"token":2,"word":"Giove","lemma":"Giove","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[52,3]},"np":[{"start":2,"end":2,"order":0}],"entities":[{"end":[52,2],"type":"proper","category":"DEITY","canonical":"Giove","order":0}]}
 {"line":52,"token":3,"word":"stanchi","lemma":"stancare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"advcl","head":[60,4]},"predicate":[{"role":"subj","target":[52,2]},{"role":"obj","target":[52,6]}]}
 {"line":52,"token":4,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[52,6]}}
-{"line":52,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","note":"possessive","dep":{"rel":"det:poss","head":[52,6]}}
+{"line":52,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","note":"possessive","dep":{"rel":"det:poss","head":[52,6]},"coref":[{"target":["52.2"]}]}
 {"line":52,"token":6,"word":"fabbro","lemma":"fabbro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[52,3]},"coref":[{"target":["(self)"],"name":["Vulcano"]}],"np":[{"start":4,"end":6,"order":1},{"start":5,"end":6,"order":2}]}
 {"line":52,"token":7,"word":"da","lemma":"da","pos":"preposition","dep":{"rel":"case","head":[52,8]}}
 {"line":52,"token":8,"word":"cui","lemma":"cui","pos":"relative pronoun","gender":"m.","number":"sg.","case":["ablative"],"dep":{"rel":"obl","head":[53,2]}}
@@ -711,7 +711,7 @@
 {"line":100,"token":6,"word":"cuna","lemma":"cuna","pos":"noun","gender":"f.","number":"sg.","note":"archaic","dep":{"rel":"obl","head":[100,3]},"np":[{"start":6,"end":7,"order":2}]}
 {"line":100,"token":7,"word":"fida","lemma":"fido","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[100,6]}}
 {"line":101,"token":1,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[101,3]}}
-{"line":101,"token":2,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[101,3]}}
+{"line":101,"token":2,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[101,3]},"coref":[{"target":["100.1"]}]}
 {"line":101,"token":3,"word":"figliuolo","lemma":"figliuolo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[100,6]},"coref":[{"target":["(self)"],"name":["Giove"]}],"np":[{"start":2,"end":3,"order":0}]}
 {"line":101,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[102,4]}}
 {"line":101,"token":5,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[101,6]}}

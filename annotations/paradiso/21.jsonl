@@ -178,7 +178,7 @@
 {"line":26,"token":2,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[26,3]}}
 {"line":26,"token":3,"word":"mondo","lemma":"mondo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[26,1]},"np":[{"start":2,"end":3,"order":0},{"start":3,"end":3,"order":1}]}
 {"line":26,"token":4,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[26,7]}}
-{"line":26,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","note":"possessive","dep":{"rel":"det:poss","head":[26,7]}}
+{"line":26,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","note":"possessive","dep":{"rel":"det:poss","head":[26,7]},"coref":[{"target":["26.3"]}]}
 {"line":26,"token":6,"word":"caro","lemma":"caro","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[26,7]},"entities":[{"end":[26,7],"type":"periphrasis","category":"DEITY","canonical":"Saturno","order":0}]}
 {"line":26,"token":7,"word":"duce","lemma":"duce","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nmod","head":[29,4]},"np":[{"start":4,"end":7,"order":2},{"start":5,"end":7,"order":3},{"start":6,"end":7,"order":4},{"start":7,"end":7,"order":5}]}
 {"line":27,"token":1,"word":"sotto","lemma":"sotto","pos":"preposition","dep":{"rel":"case","head":[27,2]}}

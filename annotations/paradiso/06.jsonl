@@ -767,7 +767,7 @@
 {"line":106,"token":7,"word":"novello","lemma":"novello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[106,6]}}
 {"line":107,"token":1,"word":"coi","lemma":"con+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[107,2]},"checkpoint":true}
 {"line":107,"token":2,"word":"Guelfi","lemma":"guelfo","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[106,4]},"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1}],"entities":[{"end":[107,2],"type":"demonym","category":"GROUP","canonical":"Guelfi","order":0}]}
-{"line":107,"token":3,"word":"suoi","lemma":"suo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[107,2]}}
+{"line":107,"token":3,"word":"suoi","lemma":"suo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[107,2]},"coref":[{"target":["106.6"]}]}
 {"line":107,"token":4,"word":"ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[107,5]}}
 {"line":107,"token":5,"word":"tema","lemma":"temere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"subjunctive","dep":{"rel":"conj","head":[103,1]},"predicate":[{"role":"subj","target":[106,6]},{"role":"obl:di","target":[107,8]}]}
 {"line":107,"token":6,"word":"de","lemma":"di","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[107,8]}}

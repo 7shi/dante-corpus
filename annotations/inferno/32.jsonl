@@ -411,7 +411,7 @@
 {"line":56,"token":6,"word":"dichina","lemma":"declinare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[56,2]},"predicate":[{"role":"subj","target":[56,4]}]}
 {"line":57,"token":1,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[57,2]},"checkpoint":true}
 {"line":57,"token":2,"word":"padre","lemma":"padre","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[57,8]},"coref":[{"target":["(self)"],"name":["Alberto degli Alberti"]}],"np":[{"start":2,"end":4,"order":0},{"start":2,"end":3,"order":1}]}
-{"line":57,"token":3,"word":"loro","lemma":"loro","pos":"adjective","gender":"m.","number":"sg.","note":"possessive","dep":{"rel":"det:poss","head":[57,2]}}
+{"line":57,"token":3,"word":"loro","lemma":"loro","pos":"adjective","gender":"m.","number":"sg.","note":"possessive","dep":{"rel":"det:poss","head":[57,2]},"coref":[{"target":["55.7"]}]}
 {"line":57,"token":4,"word":"Alberto","lemma":"Alberto","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"appos","head":[57,2]},"np":[{"start":4,"end":4,"order":2}],"entities":[{"end":[57,4],"type":"proper","category":"PERSON","canonical":"Alberto degli Alberti","order":0}]}
 {"line":57,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[57,7]}}
 {"line":57,"token":6,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[57,7]}}

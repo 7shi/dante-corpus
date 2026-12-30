@@ -8,7 +8,7 @@
 {"line":2,"token":1,"word":"là","lemma":"là","pos":"adverb","dep":{"rel":"advmod","head":[2,8]},"coref":[{"target":["(self)"]}]}
 {"line":2,"token":2,"word":"dove","lemma":"dove","pos":"adverb","dep":{"rel":"mark","head":[2,8]}}
 {"line":2,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[2,5]}}
-{"line":2,"token":4,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[2,5]}}
+{"line":2,"token":4,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[2,5]},"coref":[{"target":["5.4"]}]}
 {"line":2,"token":5,"word":"fattor","lemma":"fattore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[2,8]},"coref":[{"target":["(self)"],"name":["Gesù Cristo"]}],"np":[{"start":3,"end":5,"order":0}]}
 {"line":2,"token":6,"word":"lo","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"archaic","dep":{"rel":"det","head":[2,7]}}
 {"line":2,"token":7,"word":"sangue","lemma":"sangue","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obj","head":[2,8]},"np":[{"start":6,"end":7,"order":1}]}

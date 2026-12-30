@@ -885,7 +885,7 @@
 {"line":123,"token":6,"word":"avuta","lemma":"avere","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"xcomp","head":[123,2]},"coref":[{"slot":"subj","target":["121.2"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[123,7]}]}
 {"line":123,"token":7,"word":"possa","lemma":"possa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[123,6]},"np":[{"start":7,"end":7,"order":0}]}
 {"line":124,"token":1,"word":"perché","lemma":"perché","pos":"conjunction","dep":{"rel":"mark","head":[126,2]}}
-{"line":124,"token":2,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[124,3]}}
+{"line":124,"token":2,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[124,3]},"coref":[{"target":["121.2"]}]}
 {"line":124,"token":3,"word":"figlio","lemma":"figlio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[126,2]},"coref":[{"target":["(self)"],"name":["Giuseppe della Scala"]}],"np":[{"start":2,"end":3,"order":0}]}
 {"line":124,"token":4,"word":"mal","lemma":"malo","pos":"adjective","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"amod","head":[124,3]},"np":[{"start":4,"end":7,"order":1}]}
 {"line":124,"token":5,"word":"del","lemma":"di+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[124,6]}}

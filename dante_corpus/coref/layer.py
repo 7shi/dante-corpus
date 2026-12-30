@@ -14,6 +14,7 @@ from .frame import NARRATOR, TRAVELLERS, Frame, Node, parse_mention
 from .index import CantoIndex
 from .rows import ANYONE, ANYWHERE, CLAUSE, OTHERS, ROLES as _ROLES, SELF, UNKNOWN, Row
 
+POSSESSIVES = frozenset({"mio", "tuo", "suo", "nostro", "vostro", "loro"})
 _ALONE = frozenset({SELF, UNKNOWN, ANYONE, ANYWHERE, CLAUSE})
 
 
@@ -35,6 +36,9 @@ class Places:
                       for qc in frame.adapter.quote_contexts}
         self.required: set[Node] = {*frame.slots, *frame.places,
                                     *(f"{r}:{q}" for q in self.first for r in _ROLES)}
+        # They may have a row, which says whose: *suo* and *loro* do not show it, *mio* and *tuo* need none.
+        self.possessives: set[Node] = {dc.Mention(*pos) for pos, m in frame.adapter.morph_idx.items()
+                                       if m.lemma in POSSESSIVES and m.pos == "adjective"}
         # Asked for once the others are there, so a draft may have none of them yet.
         self.clauses: set[Node] = {dc.Mention(*pos, "subj") for pos in frame.adapter.clause_subjects}
 
@@ -134,7 +138,8 @@ def check(rows: list[Row], frame: Frame, names: Iterable[str] = ()) -> tuple[lis
             node = node_of(r.coord)
         except ValueError:
             node = r.coord
-        if node not in places.required and node not in places.clauses and not frame.is_noun(node):
+        if (node not in places.required and node not in places.clauses and node not in places.possessives
+                and not frame.is_noun(node)):
             errors.append(f"{r.coord}: no such position")
             continue
         known.append(node)
@@ -153,15 +158,16 @@ def check(rows: list[Row], frame: Frame, names: Iterable[str] = ()) -> tuple[lis
                for end, found in figures.names.items() if len(found) > 1]
     names, features = set(names), _links.Reference(frame.canto)
     for r, node in zip(rows, known):
+        owner = node in places.possessives      # *suo* agrees with what is owned
         if r.target == UNKNOWN:
             notes.append(f"{r.coord} {r.word}: not known")
         notes += [f"{r.coord} {r.word}: the name {n} is not used elsewhere" for n in r.names if names and n not in names]
-        if isinstance(node, dc.Mention) and len(r.targets) == 1 and r.target[:1].isdigit():
+        if isinstance(node, dc.Mention) and not owner and len(r.targets) == 1 and r.target[:1].isdigit():
             a, b = features.features(node), features.features(parse_mention(r.target))
             wrong = [f"{k} {a[k]} / {b[k]}" for k in ("gender", "number") if a[k] and b[k] and a[k] != b[k]]
             if wrong:
                 notes.append(f"{r.coord} {r.word} -> {r.target} {places.word(parse_mention(r.target))}: {', '.join(wrong)}")
-        elif isinstance(node, dc.Mention) and len(r.targets) > 1 and features.features(node)["number"] == "sg.":
+        elif isinstance(node, dc.Mention) and not owner and len(r.targets) > 1 and features.features(node)["number"] == "sg.":
             notes.append(f"{r.coord} {r.word}: singular, with several targets")
     for q in places.first:
         a, b = (figures.end(f"{role}:{q}") for role in _ROLES)

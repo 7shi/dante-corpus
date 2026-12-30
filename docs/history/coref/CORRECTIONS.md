@@ -311,3 +311,13 @@ person or number changes:
 - *Inf.* 21:118 *Tra'ti avante* is said to Alichino and Calcabrina, not to Cagnazzo.
 - **Checked against the commentaries**: Oelsner on *Inf.* 24:73 ("let us dismount the wall") and 11:18 ("like those thou leavest"), Okey on *Purg.* 9:125 ("ere it unlocks") and 26:64,
   Wicksteed on *Par.* 23:65.
+
+## Possessives
+
+*Suo*, and *loro* where it is tagged as an adjective, had no rows, so nothing said whose a *figlio* or *fattore* is. The 73 that stand beside a noun for a figure were read in the verse and given one (2026-12-30).
+Those that needed more than the nearest noun:
+
+- *Inf.* 13:33 *'l tronco suo* of the *pruno*, 17:132 *suo maestro* of the falcon, 29:41 *i suoi conversi* of the *chiostra*, *Purg.* 27:2 *il suo fattor* of the sun,
+  named three verses later, *Par.* 21:26 *suo caro duce* of the *mondo*, 29:28 *suo sire* of the *effetto*.
+- *Purg.* 32:81 *maestro suo* is the master of all three disciples, as the Temple Classics have it ("their Master's raiment").
+- *Par.* 11:124 and 127 *pecuglio* and *pecore* are those of San Domenico.

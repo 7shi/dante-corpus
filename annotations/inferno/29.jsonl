@@ -298,7 +298,7 @@
 {"line":41,"token":3,"word":"sì","lemma":"sì","pos":"adverb","dep":{"rel":"advmod","head":[42,2]}}
 {"line":41,"token":4,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[42,2]}}
 {"line":41,"token":5,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[41,7]}}
-{"line":41,"token":6,"word":"suoi","lemma":"suo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[41,7]}}
+{"line":41,"token":6,"word":"suoi","lemma":"suo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[41,7]},"coref":[{"target":["40.7"]}]}
 {"line":41,"token":7,"word":"conversi","lemma":"converso","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[42,2]},"coref":[{"target":["66.3"]}],"np":[{"start":5,"end":7,"order":1}]}
 {"line":42,"token":1,"word":"potean","lemma":"potere","pos":"verb","number":"pl.","person":"3","tense":"imperfect","mood":"indicative","note":"apocope","dep":{"rel":"aux","head":[42,2]}}
 {"line":42,"token":2,"word":"parere","lemma":"parere","pos":"verb","mood":"infinitive","dep":{"rel":"advcl","head":[40,3]},"predicate":[{"role":"subj","target":[41,7]},{"role":"obl:a","target":[42,5]}]}

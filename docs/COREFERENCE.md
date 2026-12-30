@@ -33,6 +33,7 @@ The [entity design](history/entity/ARCHITECTURE.md) first left coreference to la
 | Adverb of place (*qui*, *là*, *quivi*) | the place: a word (coordinate), or a name |
 | Speaker, addressee of a quote | a word, or the party of another quote |
 | Noun phrase for a figure that has a name (*maestro*, *mio segnor*) | the name |
+| Possessive (*suo*, *loro*) | whose: a word (coordinate). So far only beside a noun that stands for a figure: 73 of about 790 |
 
 - **All positions are stored**, also those a rule settles, so that a correction is not lost when the rules run
   again ([token storage](TOKEN_STORAGE.md#record-contract)).
@@ -72,7 +73,8 @@ they are [fields of a token](TOKEN_STORAGE.md#coreference).
 | `(unknown)` | not settled yet |
 
 Every pronoun, unexpressed subject, adverb of place and party has a row. A noun phrase has one only if it points to another word or
-gets a name. Relative pronouns and predicate nouns have none: `Canto.links()` gives them. The subject that an infinitive or
+gets a name. A possessive may have one: *mio* and *tuo* need none, since they are the speaker's and the listener's, and *suo* and *loro* have
+them as far as they were read. No gender or number is compared there, since *suo* agrees with what is owned. Relative pronouns and predicate nouns have none: `Canto.links()` gives them. The subject that an infinitive or
 gerund leaves out has a row (`117.2:subj`) where the grammar does not settle it: 1,588 in the poem. After *fare*, *vedere* and the like it is
 whoever does the act, even if the grammar has the noun as an object. A language without infinitives needs these rows, since it translates them with a clause.
 

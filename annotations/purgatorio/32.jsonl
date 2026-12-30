@@ -554,7 +554,7 @@
 {"line":81,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[81,6]}}
 {"line":81,"token":2,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[81,3]}}
 {"line":81,"token":3,"word":"maestro","lemma":"maestro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[81,6]},"coref":[{"target":["(self)"],"name":["Gesù Cristo"]}],"np":[{"start":3,"end":4,"order":0},{"start":3,"end":3,"order":1}]}
-{"line":81,"token":4,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[81,3]}}
+{"line":81,"token":4,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[81,3]},"coref":[{"target":["76.1","76.3","76.5"]}]}
 {"line":81,"token":5,"word":"cangiata","lemma":"cangiato","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[81,6]}}
 {"line":81,"token":6,"word":"stola","lemma":"stola","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"conj","head":[79,5]},"np":[{"start":5,"end":6,"order":2},{"start":6,"end":6,"order":3}]}
 {"line":82,"token":1,"word":"tal","lemma":"tale","pos":"adjective","number":"sg.","note":"apocope","dep":{"rel":"advmod","head":[82,2]}}

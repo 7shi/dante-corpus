@@ -251,7 +251,7 @@
 {"line":35,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[35,6]}}
 {"line":35,"token":2,"word":"contra","lemma":"contro","pos":"preposition","note":"archaic","dep":{"rel":"case","head":[35,5]}}
 {"line":35,"token":3,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[35,5]}}
-{"line":35,"token":4,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[35,5]}}
+{"line":35,"token":4,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[35,5]},"coref":[{"target":["34.2"]}]}
 {"line":35,"token":5,"word":"fattore","lemma":"fattore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[35,6]},"coref":[{"target":["(self)"],"name":["Dio"]}],"np":[{"start":3,"end":5,"order":0}]}
 {"line":35,"token":6,"word":"alzò","lemma":"alzare","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[36,5]},"coref":[{"slot":"subj","target":["34.2"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[35,8]},{"role":"obl:contro","target":[35,5]}]}
 {"line":35,"token":7,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[35,8]}}

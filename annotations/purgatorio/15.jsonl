@@ -797,7 +797,7 @@
 {"line":113,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[113,2]}}
 {"line":113,"token":2,"word":"perdonasse","lemma":"perdonare","pos":"verb","number":"sg.","person":"3","tense":"imperfect","mood":"subjunctive","dep":{"rel":"ccomp","head":[112,1]},"coref":[{"slot":"subj","target":["112.5"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[113,5]}]}
 {"line":113,"token":3,"word":"a'","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"pl.","note":"contraction","dep":{"rel":"case","head":[113,5]}}
-{"line":113,"token":4,"word":"suoi","lemma":"suo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[113,5]}}
+{"line":113,"token":4,"word":"suoi","lemma":"suo","pos":"adjective","gender":"m.","number":"pl.","dep":{"rel":"det:poss","head":[113,5]},"coref":[{"target":["107.4"]}]}
 {"line":113,"token":5,"word":"persecutori","lemma":"persecutore","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obl","head":[113,2]},"coref":[{"target":["106.3"]}],"np":[{"start":4,"end":5,"order":0}]}
 {"line":114,"token":1,"word":"con","lemma":"con","pos":"preposition","dep":{"rel":"case","head":[114,3]}}
 {"line":114,"token":2,"word":"quello","lemma":"quello","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det","head":[114,3]}}

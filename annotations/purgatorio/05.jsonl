@@ -248,7 +248,7 @@
 {"line":34,"token":2,"word":"per","lemma":"per","pos":"preposition","dep":{"rel":"mark","head":[34,3]}}
 {"line":34,"token":3,"word":"veder","lemma":"vedere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"advcl","head":[34,7]},"coref":[{"slot":"subj","target":["34.7:subj"]}],"predicate":[{"role":"obj","target":[34,6]}]}
 {"line":34,"token":4,"word":"la","lemma":"il","pos":"article","gender":"f.","number":"sg.","dep":{"rel":"det","head":[34,6]}}
-{"line":34,"token":5,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[34,6]}}
+{"line":34,"token":5,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[34,6]},"coref":[{"target":["33.5"]}]}
 {"line":34,"token":6,"word":"ombra","lemma":"ombra","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[34,3]},"coref":[{"target":["narrator"]}],"np":[{"start":4,"end":6,"order":0},{"start":5,"end":6,"order":1}]}
 {"line":34,"token":7,"word":"restaro","lemma":"restare","pos":"verb","number":"pl.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"advcl","head":[35,7]},"coref":[{"slot":"subj","target":["32.4"]}],"predicate":[{"role":"subj","target":[0,0]}]}
 {"line":35,"token":1,"word":"com'","lemma":"come","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[35,3]}}

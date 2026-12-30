@@ -686,7 +686,7 @@
 {"line":97,"token":6,"word":"si","lemma":"si","pos":"pronoun","number":"sg.","person":"3","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[97,7]},"np":[{"start":6,"end":6,"order":1}]}
 {"line":97,"token":7,"word":"raccolse","lemma":"raccogliere","pos":"verb","number":"sg.","person":"3","tense":"remote past","mood":"indicative","dep":{"rel":"conj","head":[97,3]},"coref":[{"slot":"subj","target":["97.3:subj"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl:a","target":[98,3]}]}
 {"line":98,"token":1,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[98,3]}}
-{"line":98,"token":2,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[98,3]}}
+{"line":98,"token":2,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[98,3]},"coref":[{"target":["97.3:subj"]}]}
 {"line":98,"token":3,"word":"collegio","lemma":"collegio","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[97,7]},"coref":[{"target":["23.4"]}],"np":[{"start":1,"end":3,"order":0},{"start":2,"end":3,"order":1},{"start":3,"end":3,"order":2}]}
 {"line":98,"token":4,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[98,8]}}
 {"line":98,"token":5,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[98,6]}}

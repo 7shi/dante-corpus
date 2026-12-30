@@ -584,7 +584,7 @@
 {"line":81,"token":2,"word":"fare","lemma":"fare","pos":"verb","mood":"infinitive","dep":{"rel":"xcomp","head":[79,6]},"coref":[{"slot":"subj","target":["79.2"]}],"predicate":[{"role":"obj","target":[81,7]},{"role":"iobj","target":[81,4]}]}
 {"line":81,"token":3,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[81,4]}}
 {"line":81,"token":4,"word":"cittadin","lemma":"cittadino","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"iobj","head":[81,2]},"coref":[{"target":["(self)"],"name":["Virgilio"]}],"np":[{"start":3,"end":5,"order":0},{"start":4,"end":5,"order":1}]}
-{"line":81,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[81,4]}}
+{"line":81,"token":5,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[81,4]},"coref":[{"target":["79.2"]}]}
 {"line":81,"token":6,"word":"quivi","lemma":"quivi","pos":"adverb","dep":{"rel":"advmod","head":[81,2]},"coref":[{"target":["(self)"]}]}
 {"line":81,"token":7,"word":"festa","lemma":"festa","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[81,2]},"np":[{"start":7,"end":7,"order":2}]}
 {"line":82,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[82,6]}}

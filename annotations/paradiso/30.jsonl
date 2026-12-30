@@ -149,7 +149,7 @@
 {"line":21,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[21,8]}}
 {"line":21,"token":2,"word":"solo","lemma":"solo","pos":"adverb","dep":{"rel":"advmod","head":[21,8]}}
 {"line":21,"token":3,"word":"il","lemma":"il","pos":"article","gender":"m.","number":"sg.","dep":{"rel":"det","head":[21,5]}}
-{"line":21,"token":4,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","note":"possessive","dep":{"rel":"det:poss","head":[21,5]}}
+{"line":21,"token":4,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","note":"possessive","dep":{"rel":"det:poss","head":[21,5]},"coref":[{"target":["19.2"]}]}
 {"line":21,"token":5,"word":"fattor","lemma":"fattore","pos":"noun","gender":"m.","number":"sg.","note":"apocope","dep":{"rel":"nsubj","head":[21,8]},"coref":[{"target":["(self)"],"name":["Dio"]}],"np":[{"start":3,"end":5,"order":0}]}
 {"line":21,"token":6,"word":"tutta","lemma":"tutto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"advmod","head":[21,8]}}
 {"line":21,"token":7,"word":"la","lemma":"la","pos":"pronoun","gender":"f.","number":"sg.","person":"3","note":"direct object","case":["accusative"],"dep":{"rel":"obj","head":[21,8]},"coref":[{"target":["19.2"]}],"np":[{"start":7,"end":7,"order":1}]}

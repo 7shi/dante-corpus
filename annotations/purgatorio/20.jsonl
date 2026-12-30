@@ -552,7 +552,7 @@
 {"line":79,"token":8,"word":"nave","lemma":"nave","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obl","head":[79,6]},"np":[{"start":7,"end":8,"order":1},{"start":8,"end":8,"order":2}]}
 {"line":80,"token":1,"word":"veggio","lemma":"vedere","pos":"verb","number":"sg.","person":"1","tense":"present","mood":"indicative","note":"archaic","dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"subj","target":["speaker:20:40"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[79,2]},{"role":"xcomp","target":[80,2]}]}
 {"line":80,"token":2,"word":"vender","lemma":"vendere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"xcomp","head":[80,1]},"coref":[{"slot":"subj","target":["79.2"]}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obj","target":[80,4]}]}
-{"line":80,"token":3,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[80,4]}}
+{"line":80,"token":3,"word":"sua","lemma":"suo","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"det:poss","head":[80,4]},"coref":[{"target":["79.2"]}]}
 {"line":80,"token":4,"word":"figlia","lemma":"figlia","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"obj","head":[80,2]},"coref":[{"target":["(self)"],"name":["Beatrice d'Angiò"]}],"np":[{"start":3,"end":4,"order":0}]}
 {"line":80,"token":5,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[80,6]}}
 {"line":80,"token":6,"word":"patteggiarne","lemma":"patteggiare+ne","pos":"verb+pronoun","mood":"infinitive","note":"contraction","case":["ablative"],"dep":{"rel":"conj","head":[80,2]},"coref":[{"slot":"subj","target":["79.2"]}],"np":[{"start":6,"end":6,"order":1,"text":"+ne"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"obl","target":[80,6]}]}
@@ -607,7 +607,7 @@
 {"line":87,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[87,7]},"checkpoint":true}
 {"line":87,"token":2,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[87,3]}}
 {"line":87,"token":3,"word":"vicario","lemma":"vicario","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[87,7]},"coref":[{"target":["(self)"],"name":["Bonifacio VIII"]}],"np":[{"start":3,"end":4,"order":0}]}
-{"line":87,"token":4,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[87,3]}}
+{"line":87,"token":4,"word":"suo","lemma":"suo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"det:poss","head":[87,3]},"coref":[{"target":["87.5"]}]}
 {"line":87,"token":5,"word":"Cristo","lemma":"Cristo","pos":"proper noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj:pass","head":[87,7]},"np":[{"start":5,"end":5,"order":1}],"entities":[{"end":[87,5],"type":"proper","category":"DEITY","canonical":"Gesù Cristo","order":0}]}
 {"line":87,"token":6,"word":"esser","lemma":"essere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"aux:pass","head":[87,7]}}
 {"line":87,"token":7,"word":"catto","lemma":"cattare","pos":"verb","gender":"m.","number":"sg.","tense":"past","mood":"participle","note":"archaic","dep":{"rel":"conj","head":[86,4]},"predicate":[{"role":"subj","target":[87,5]},{"role":"obl:in","target":[87,3]}]}

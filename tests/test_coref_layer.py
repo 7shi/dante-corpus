@@ -149,6 +149,16 @@ def test_the_two_souls_of_inferno_ten():
     assert ten.describe("25.4") == "narrator"
 
 
+def test_possessives_may_say_whose():
+    """*suo figlio* points to the father; a row there is optional, and no agreement is asked for."""
+    frame, rows = frame_of("purgatorio", 16), list(dc.canto("purgatorio", 16).coref())
+    assert next(r.target for r in rows if r.coord == "140.6") == "138.5"        # sua figlia, del buon Gherardo
+    errors, notes = check(rows, frame)
+    assert errors == [] and not [n for n in notes if n.startswith("140.6")]
+    assert check([r for r in rows if r.coord != "140.6"], frame)[0] == []
+    assert str(dc.canto("inferno", 4).referent("56.3")) == "Adamo"
+
+
 def test_tables():
     assert set(noun_kinds().values()) == {"person", "creature", "either"}
     assert [guide(*x) for x in (("inferno", 1), ("purgatorio", 30), ("purgatorio", 31), ("paradiso", 1),

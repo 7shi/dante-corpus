@@ -826,7 +826,7 @@
 {"line":116,"token":6,"word":"scoperta","lemma":"scoperto","pos":"adjective","gender":"f.","number":"sg.","dep":{"rel":"amod","head":[116,5]}}
 {"line":117,"token":1,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[117,4]}}
 {"line":117,"token":2,"word":"le","lemma":"il","pos":"article","gender":"f.","number":"pl.","dep":{"rel":"det","head":[117,4]}}
-{"line":117,"token":3,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[117,4]}}
+{"line":117,"token":3,"word":"sue","lemma":"suo","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"det:poss","head":[117,4]},"coref":[{"target":["115.3","115.8"]}]}
 {"line":117,"token":4,"word":"donne","lemma":"donna","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"conj","head":[115,3]},"np":[{"start":2,"end":9,"order":0},{"start":2,"end":4,"order":1}]}
 {"line":117,"token":5,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[117,6]}}
 {"line":117,"token":6,"word":"fuso","lemma":"fuso","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[115,2]},"np":[{"start":6,"end":6,"order":2}]}
