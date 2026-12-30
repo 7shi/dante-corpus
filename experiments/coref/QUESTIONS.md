@@ -114,3 +114,17 @@ It is the one who does what the verb says, or of whom it is said; with a passive
 Reply in this form, with one letter and the number of the line that decides it, one of the verses {first}–{last} shown above:
 Answer: <letter>
 Line: <number>
+
+# Possessor
+
+{passage}
+
+{facts}Question: in line {line}, whom or what does the possessive {target} refer to? In other words, whose is it?
+
+{syntax}
+
+{options}
+
+Reply in this form, with one letter and the number of the line that decides it, one of the verses {first}–{last} shown above:
+Answer: <letter>
+Line: <number>

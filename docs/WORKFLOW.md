@@ -169,6 +169,9 @@ make -C experiments draft CANTICLE=paradiso CANTO=20 STAGE=coref
 make -C experiments replay CANTICLE=paradiso CANTO=20
 ```
 
+`CANTO=4,14` or `CANTO=1-5` takes several cantos of a canticle, one after the other. `--max-calls` is then the limit for all of them together,
+and a canto that fails is reported without stopping the others.
+
 Repeat `run` with the same model to continue. The default lifetime limit
 is three attempts per unit. Raise it with `--attempts` if appropriate.
 Use `--units N` to select the first N units. Run and replay exit nonzero
@@ -222,6 +225,17 @@ mkdir -p tmp/subjects && cp -r annotations tmp/subjects/annotations
 make -C experiments draft CANTICLE=inferno CANTO=5 STAGE=subjects OUT=tmp/subjects
 ```
 
+#### Whose *suo* and *loro* are
+
+`--stage possessives` asks who or what owns, where *suo* or *loro* stands as an adjective: 854 places in the poem. It runs only when
+named, since these rows are optional and the accepted annotations have 73 of them so far. The choices are the figures near by, and
+words joined by *e* also together. Answers are in `possessives.jsonl`. Rows that are there stay; the result counts them as `held`, and
+`differs` lists those where the answer means someone else, which scores a run on what has been read already. Try it on a copy, as above:
+
+```bash
+make -C experiments draft CANTICLE=inferno CANTO=5 STAGE=possessives OUT=tmp/possessives
+```
+
 **What is not from the source alone**: the questions use hand-made tables. [`resources/coref/nouns.tsv`](../resources/coref/nouns.tsv)
 says which nouns are persons, and the [glossary](../resources/glossary/) gives the names of places and peoples and the foreign
 words that are a speaker's own. The glossary was made for the accepted corpus, so a draft of another text needs its own.
@@ -229,7 +243,7 @@ words that are a speaker's own. The glossary was made for the accepted corpus, s
 A draft is raw material. Of the positions generated for this corpus 85% were right in *Inferno*, 80% in *Purgatorio* and 78% in
 *Paradiso*, and of the subjects of infinitives and gerunds 90%. All were then read against the verse and the commentaries.
 
-[Stage](../experiments/coref/stage.py) · [Questions](../experiments/coref/questions.py) · [Subjects](../experiments/coref/subjects.py) · [Prompts](../experiments/coref/QUESTIONS.md) ·
+[Stage](../experiments/coref/stage.py) · [Questions](../experiments/coref/questions.py) · [Subjects](../experiments/coref/subjects.py) · [Possessives](../experiments/coref/possessives.py) · [Prompts](../experiments/coref/QUESTIONS.md) ·
 [Tests](../tests/test_coref_generation.py)
 
 See the [Inferno experiments](../experiments/BOOTSTRAP.md) and [refinement results](../experiments/REFINE.md)

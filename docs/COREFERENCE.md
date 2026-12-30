@@ -33,7 +33,7 @@ The [entity design](history/entity/ARCHITECTURE.md) first left coreference to la
 | Adverb of place (*qui*, *là*, *quivi*) | the place: a word (coordinate), or a name |
 | Speaker, addressee of a quote | a word, or the party of another quote |
 | Noun phrase for a figure that has a name (*maestro*, *mio segnor*) | the name |
-| Possessive (*suo*, *loro*) | whose: a word (coordinate). So far only beside a noun that stands for a figure: 73 of about 790 |
+| Possessive (*suo*, *loro*) | whose: a word (coordinate). So far only beside a noun that stands for a figure: 73 of 854 |
 
 - **All positions are stored**, also those a rule settles, so that a correction is not lost when the rules run
   again ([token storage](TOKEN_STORAGE.md#record-contract)).
