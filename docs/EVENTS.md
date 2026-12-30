@@ -87,37 +87,8 @@ their verses, two of the 50 are wrong: at *Par.* 16:33 and 17:34 *non* and *né*
 
 ## Graph of figures
 
-An edge has two figures, verb or noun, role, label if any, contexts, speaker and verse. There are 5,182:
-
-| Edge | Number | From |
-|---|---|---|
-| Verb with two of its arguments | 2,915, 1,303 of them with a label | `Event.pairs()` |
-| Who speaks to whom | 1,243 | `Events.sayings` |
-| Whom the poet calls upon | 51 | a vocative outside of any quote: *O muse*, `Events.calls` |
-| Who tells whom to do or not to do something | 693 | an imperative, in a quote or of the poet. Order, request or prayer is not told apart |
-| What someone is to someone | 280 | a noun with *di* or a possessive: *lo mio maestro*, *figliuol d'Anchise*, *Abèl suo figlio* |
-
-**Measured**: all 34 verb and speech edges of Francesca (*Inf.* 5) and Ulisse (*Inf.* 26) were read in the verse and held but for one label.
-So did 40 edges of nouns and 35 of imperatives drawn from the whole poem.
-Then all 985 edges of Virgilio but the quotes were read, and all 5,756 edges of an earlier graph made with a model were compared with these
-(`REARCHITECTURE.md` of `dante-analyze` at `51467aa` has the results).
-
-A figure with a name is one node in the whole poem. One without is a node of its canto. Where the travellers act together, each of them has an edge.
-Labels come from the hand-edited [`verbs.tsv`](../resources/events/verbs.tsv), which gives a verb one of 31 labels for its object (`obj`),
-indirect object (`to`), companion (`con`) or whom one is behind (`dietro`). A verb with more than one meaning (*prendere*, *fare*) is not in it, so its edge
-has no label. The lemma always remains. The labels are a convenience, not an annotation.
-
-Whose something is comes from `coref`, which says so for every *suo*, *loro*, *nostro* and *vostro* (1,136), also of things (*sua vista*):
-a translation needs it. With *mio* and *tuo* the speaker and the listener decide. Of a city or an order only the one who speaks for it is
-an owner in the graph, and mankind (*nostra vita*) has no edge.
-
-Missing are:
-
-- **Whom a verb is aimed at, if it does not say so**: *ei verranno*.
-- **What is known but not said**: that the *figlio* of *Inf.* 26:94 is the son of Ulisse.
-
-Where two clauses share a verb (*Beatrice in suso, e io in lei guardava*), the tree gives it two subjects, and every subject is paired
-with every object.
+`Event.pairs()` gives who does something that concerns whom. Together with sayings, commands, ties and calls these are the edges of the
+[graph of figures](GRAPH.md).
 
 ## Presence
 
@@ -141,4 +112,4 @@ are there but only spoken of (*Tesifón è nel mezzo*, *Inf.* 9:48).
 | `tables.py` | the relation labels |
 
 Examples read in the verse are in [`tests/test_events.py`](../tests/test_events.py). Rules made from a few cantos lose on the next one, so a new
-measurement needs a canto not used before. The rules were developed in `dante-analyze`, whose history up to `60876f0` has the steps.
+measurement needs a canto not used before. How the views came about, and the graph made with a model before them, is in their [history](history/events/README.md).

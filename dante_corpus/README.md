@@ -1,6 +1,6 @@
 # dante_corpus
 
-The Python API and CLI read seven views of the same accepted canto.
+The Python API and CLI read the views of one accepted canto: the annotations, and what is derived from them.
 Queries run offline. Complete the [first checkout](../README.md#first-checkout)
 before using the examples. Prefix CLI commands with `uv run` outside
 the activated environment.
@@ -288,7 +288,7 @@ poem_graph()                                # all cantos, in about a quarter of 
 - **`Edge.label`** is `None` where the verb table has none. `role` is that of `skel()`, or `addressee`, `vocative`, `imperative`, `prohibition`, `of`.
 - **`to_dict()`** of events, edges and presences is what `--format json` prints.
 
-The rules, what was measured and what they miss are in [events](../docs/EVENTS.md). They need coreference, as above.
+The rules, what was measured and what they miss are in [events](../docs/EVENTS.md) and the [graph of figures](../docs/GRAPH.md). They need coreference, as above.
 
 ### Phrase Bracketing (`phrase.py`)
 

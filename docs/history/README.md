@@ -21,6 +21,9 @@ history. A later decision can supersede an earlier one.
 | Entity mentions | [E](entity/CORRECTIONS.md) | [Notes](entity/README.md) | [Archived](entity/PROMPT.md) |
 | Coreference | [By pattern](coref/CORRECTIONS.md), without numbers | [Notes](coref/README.md) and [plan](coref/PLAN.md) | [In use](../../experiments/coref/QUESTIONS.md) |
 
+Events, the graph of figures and presence are derived, not annotated. Their [notes](events/README.md) describe the graph made
+with a model before them and the comparison with it.
+
 The original generation drivers and their paths are available at
 `541aca1`. Commands in the historical records may depend on those drivers
 or on former TSV layouts. The [retirement record](migration/RETIREMENT.md)

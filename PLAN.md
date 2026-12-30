@@ -41,24 +41,22 @@ dependencies or churn to the frozen `token-v1` files:
     *terra*, *villa*, *salute*), plus objective English entity names
     and one-line identifying glosses.
   - *Out of scope (downstream responsibilities)*: political/theological
-    allegory, scene segmentation, narrative frames
-    (`literal`/`reported`/`prophecy`/`simile`), knowledge graphs, and
-    translation locks (`dante-analyze`).
+    allegory, scene segmentation, the journey,
+    and translation locks (`dante-analyze`).
   - *In scope since 2026-12-29*: who or what pronouns, unexpressed subjects, adverbs of
     place and names for a figure stand for, and the speaker and addressee of each quote
     ([Coreference](docs/COREFERENCE.md)). It was a downstream responsibility before. The view
     `coref` and its hash were added after the eight above, which did not change.
+  - *In scope since 2026-12-30*: [events with their contexts](docs/EVENTS.md), the [graph of figures](docs/GRAPH.md) and presence, derived by rules
+    and not stored.
 
 ---
 
 ## Coreference
 
 The layer is complete, with the subjects of infinitives and gerunds, and part of `annotations/` ([description](docs/COREFERENCE.md), [history](docs/history/coref/README.md)).
-Merged into `main` on 2026-12-30 ([pull request 3](https://github.com/7shi/dante-corpus/pull/3)). Next, in `../dante-analyze`:
-
-1. **Adapt it to the layer.**
-2. **Knowledge graph** of a figure: what it does and undergoes, and in whose words. It is developed there. Whether a part that depends on form alone
-   (negation, mood, the quote a predicate stands in) moves here is decided when the need shows.
+Merged into `main` on 2026-12-30 ([pull request 3](https://github.com/7shi/dante-corpus/pull/3)). The graph of figures was made from
+it in `../dante-analyze` and moved here the same day. The journey, scenes and a view by scene follow there.
 
 Model runs are started by the maintainer. `experiments/coref/key/` is for scoring, and no question, rule or prompt is written from it.
 

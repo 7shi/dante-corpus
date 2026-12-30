@@ -52,6 +52,18 @@ annotations/<canticle>/NN.jsonl ──────────┤
                                    one JSONL file
 ```
 
+What the API and CLI serve is of two kinds. Each derived view uses those above it, and none is stored:
+
+```text
+stored    morphology, case, dependencies, spans, predicate arguments, entities, coreference
+             ▼
+derived   phrases, links, proposition attributes, figures and parties of quotes
+             ▼
+          events with their contexts
+             ▼
+          graph of figures, presence
+```
+
 The source text supplies spelling, verse boundaries and offsets.
 The [tokenizer](dante_corpus/tokenizer.py) distinguishes apostrophes from
 speech delimiters. Coordinates count alphabetic tokens from one within
@@ -136,6 +148,7 @@ against the source and verifies canonical serialization.
 | Inclusive spans within a verse | Nominal head | `np_rows()` or nested `np()` |
 | Ordered roles and argument addresses | Predicate | `skel_rows()` or grouped `skel()` |
 | Mention end, category, type and canonical name | First token of the mention | `entities()` or `proper_nouns()` |
+| Whom or what a word, an unexpressed subject or a party of a quote stands for | Token of the position, or first token of the quote | `coref()`, or `figures()`, `referent()` and `parties()` |
 
 The [in-memory model](docs/EDITING.md) groups aligned tokens
 into lines and analysis units. An address uses canticle, canto, verse and
@@ -174,9 +187,17 @@ to this derived view.
 [who is meant](dante_corpus/README.md#who-is-meant-corefreadingpy). The rows name the word a position takes up. The figures
 are derived from them at read time, so a corrected row carries over to all that point to it.
 
-`Canto.events()`, `graph()` and `presence()` go one step further and say [who does what to whom](docs/EVENTS.md), in which contexts and on
-whose word. They belong here because rules take them from the annotations alone and each can be checked in the verse. What needs a
-judgement about the work, such as where a scene ends, belongs to `dante-analyze`.
+### Events, graph of figures and presence
+
+The [events package](dante_corpus/events/) goes one step further. `Canto.events()` says [who does what to whom](docs/EVENTS.md), and whether the
+poet tells it, a figure claims it, or it is denied, wished, supposed or likened. `graph()` joins the figures by these events
+([graph of figures](docs/GRAPH.md)), and `presence()` says who is on stage. None of them asks a model or is stored, so a corrected token shows in all three.
+
+A view belongs here if rules take it from the annotations alone and each of its statements can be checked in the verse. Reading it also
+finds mistakes in the annotations that no check reports: a wrong mood or subject shows as an act that nobody did. What needs a judgement about the
+work, such as where a scene ends, belongs to `dante-analyze`.
+
+### Skeleton, hashes and glosses
 
 Skeleton queries group stored roles. Running the [derivation rules](dante_corpus/skel/derive.py)
 is a separate step used for comparison and correction. A reviewed
@@ -193,8 +214,8 @@ Glosses of names, lemmas and foreign spans belong in static tables under
 `resources/glossary/`, outside the token records. The
 [glossary reader](dante_corpus/glossary.py) checks them against the
 annotations and hashes only the rows attested in a canto, so rewording a
-gloss does not affect the grammatical digests. The tables are
-[not populated yet](PLAN.md).
+gloss does not affect the grammatical digests. They are made in `dante-la-el`
+and [copied here](dante_corpus/README.md#glossary-glossarypy).
 
 The [proposition reader](dante_corpus/skel/props.py) derives grammatical
 attributes and clause links at query time. Dependency `xcomp` and predicate
@@ -260,7 +281,7 @@ cannot establish how a reviewer reached that judgment. Inspect automatic
 changes in the JSONL diff alongside `changed`, `reviews` and `violations`.
 Review ordinary spans and entity boundaries manually. Validation covers
 token features, pronoun slots, dependency graphs, spans and heads,
-predicate arguments and mentions. Resolve violations and inspect each
+predicate arguments, mentions and [coreference](docs/COREFERENCE.md#checks). Resolve violations and inspect each
 protected choice before saving.
 
 The session recomputes the plan, verifies that the encoded candidate
@@ -387,6 +408,8 @@ projects.
 | 9. Derive proper nouns from reviewed entity mentions and retire the standalone seed | [Entity conventions](docs/rules/ANNOTATION.md#entity-mentions), [mention validator](dante_corpus/entity.py) and [API reference](dante_corpus/README.md) |
 | 10. Generate and analyze verb forms by rule, and check the annotations with them | [Verb inflection](docs/CONJUGATION.md), [verb check](tools/morph/check_verbs.py) and [lesson](docs/RULES_BEFORE_MODELS.md) |
 | 11. Extend the rules to nouns, adjectives, pronouns and contractions | [Nominal inflection](docs/NOMINALS.md) and [nominal check](tools/morph/check_nominals.py) |
+| 12. Store who or what each word stands for | [Coreference](docs/COREFERENCE.md) and [its history](docs/history/coref/README.md) |
+| 13. Derive events, the graph of figures and presence | [Events](docs/EVENTS.md), [graph](docs/GRAPH.md) and [the graph before them](docs/history/events/README.md) |
 
 Commit `541aca1` preserves the original per-layer directories and
 drivers (use `git show 541aca1:ARCHITECTURE.md` for the earlier
