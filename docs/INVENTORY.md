@@ -13,12 +13,12 @@ entries can describe one edit. Counts from different passes overlap.
 | --- | --- | --- |
 | M | [Morphology](history/morph/CORRECTIONS.md) | Patterns 1–76 and canonicalization rows a–j |
 | C | [Case](history/case/CORRECTIONS.md) | Patterns 1–38 |
-| D | [Dependencies](history/dep/CORRECTIONS.md) | Patterns 1–62 |
+| D | [Dependencies](history/dep/CORRECTIONS.md) | Patterns 1–63 |
 | P | [Noun phrases](history/np/CORRECTIONS.md) | Patterns 1–32 |
 | S | [Skeleton](history/skel/CORRECTIONS.md) | Sections 1–46, including the tables within sections 1–4 |
 | E | [Entities](history/entity/CORRECTIONS.md) | Sections 1–4, expanded below |
 
-The 32 topics cover 268 source entries at the granularity above. A section
+The 32 topics cover 269 source entries at the granularity above. A section
 can contain multiple tables and individual decisions.
 
 Each row groups related corrections. The passage is a starting point
@@ -84,7 +84,7 @@ The links to code below distinguish the two namespaces.
 | Mention boundaries | E:1,2,3 C:6 D:7,8 S:3 | Check trimming, overlap and the dependency exit before accepting a variant. A relative clause can continue the mention into the next verse. | Par. 13:40 | — | entity.validate_entities_reports_a_mention_with_two_dependency_heads |
 | Name or description | E:1,2,3,4 D:48 | Distinguish a role, vocative or demonstrative description from an identifying epithet. A syntactic title alone does not determine mention status. | Par. 6:10 | — | entity.is_role_noun_phrase |
 | Referent and category | E:1,2,3,4 | Resolve person, family, location or celestial referent in the scene. Preserve a disputed identity instead of expanding a name by frequency. | Inf. 19:17 | — | entity.entity_catalog |
-| Cross-view alignment | E:1,3 C:6 D:7,8,62 S:3 | Check whether a split exit indicates bad attachment, misplaced case or a truncated span. Recheck the affected arguments. | Purg. 11:109 | — | entity.expected_span_text_single_and_multiline |
+| Cross-view alignment | E:1,3 C:6 D:7,8,62,63 S:3 | Check whether a split exit indicates bad attachment, misplaced case or a truncated span. Recheck the affected arguments. | Purg. 11:109 | — | entity.expected_span_text_single_and_multiline |
 
 The entity history uses several independent tables. Use the row labels
 within each table to preserve their meaning.
