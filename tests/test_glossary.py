@@ -91,7 +91,7 @@ def test_the_corpus_needs_the_documented_number_of_rows(corpus):
     assert len(corpus.texts) == 100
     counts = {pos: sum(p == pos for _, p in corpus.lemmas) for pos in glossary.CONTENT_POS}
     assert counts == {"noun": 2794, "verb": 1666, "adjective": 1277, "adverb": 247}
-    assert (len(corpus.entities), len(corpus.foreign)) == (1256, 257)
+    assert (len(corpus.entities), len(corpus.foreign)) == (1255, 257)
 
 
 def test_complete_tables_pass_for_the_whole_corpus(tmp_path, corpus):

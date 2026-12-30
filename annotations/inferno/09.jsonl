@@ -277,7 +277,7 @@
 {"line":37,"token":6,"word":"dritte","lemma":"diritto","pos":"adjective","gender":"f.","number":"pl.","dep":{"rel":"acl:relcl","head":[36,4]}}
 {"line":37,"token":7,"word":"ratto","lemma":"ratto","pos":"adverb","dep":{"rel":"advmod","head":[37,6]}}
 {"line":38,"token":1,"word":"tre","lemma":"tre","pos":"numeral","number":"pl.","dep":{"rel":"nummod","head":[38,2]},"checkpoint":true}
-{"line":38,"token":2,"word":"furïe","lemma":"furia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[37,6]},"np":[{"start":1,"end":6,"order":0},{"start":1,"end":3,"order":1},{"start":1,"end":2,"order":2},{"start":2,"end":6,"order":3},{"start":2,"end":3,"order":4},{"start":2,"end":2,"order":5}],"entities":[{"end":[38,3],"type":"proper","category":"CREATURE","canonical":"Furie","order":0}]}
+{"line":38,"token":2,"word":"furïe","lemma":"furia","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[37,6]},"np":[{"start":1,"end":6,"order":0},{"start":1,"end":3,"order":1},{"start":1,"end":2,"order":2},{"start":2,"end":6,"order":3},{"start":2,"end":3,"order":4},{"start":2,"end":2,"order":5}],"entities":[{"end":[38,3],"type":"proper","category":"CREATURE","canonical":"Erinni","order":0}]}
 {"line":38,"token":3,"word":"infernal","lemma":"infernale","pos":"adjective","gender":"f.","number":"pl.","note":"apocope","dep":{"rel":"amod","head":[38,2]}}
 {"line":38,"token":4,"word":"di","lemma":"di","pos":"preposition","dep":{"rel":"case","head":[38,5]}}
 {"line":38,"token":5,"word":"sangue","lemma":"sangue","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[38,6]},"np":[{"start":5,"end":5,"order":6}]}

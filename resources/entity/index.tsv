@@ -415,7 +415,7 @@ Equatore celeste	ASTRONOMY	2	periphrasis,proper	Equatore | mezzo cerchio del mot
 Eraclito	PERSON	1	proper	Eraclito	i:4:138.2
 Ercole	PERSON	4	proper	Alcide | Ercule	i:25:32.5 i:26:108.2 i:31:132.2 pa:9:101.5
 Eremo di Camaldoli	PLACE	1	proper	Ermo	pu:5:96.4
-Erinni	CREATURE	1	proper	Erine	i:9:45.6
+Erinni	CREATURE	2	proper	Erine | furïe infernal	i:9:38.2-3 i:9:45.6
 Erisittone	PERSON	1	proper	Erisittone	pu:23:26.1
 Eritón	PERSON	1	proper	Eritón	i:9:23.4
 Esaù	PERSON	1	proper	Esaù	pa:8:130.4
@@ -502,7 +502,6 @@ Frate Alberigo	PERSON	3	periphrasis,proper	Alberigo | peggiore spirto di Romagna
 Frate Silvestro	PERSON	1	proper	Silvestro	pa:11:83.4
 Frati Gaudenti	GROUP	1	proper	Frati godenti	i:23:103.1-2
 Frisoni	GROUP	1	demonym	Frison	i:31:64.2
-Furie	CREATURE	1	proper	furïe infernal	i:9:38.2-3
 Gaddo	PERSON	1	proper	Gaddo	i:33:68.1
 Gaeta	PLACE	2	proper	Gaeta	i:26:92.9 pa:8:62.5
 Gaia	PERSON	1	proper	Gaia	pu:16:140.8
