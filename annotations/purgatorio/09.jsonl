@@ -472,7 +472,7 @@
 {"line":66,"token":4,"word":"verità","lemma":"verità","pos":"noun","gender":"f.","number":"sg.","dep":{"rel":"nsubj:pass","head":[66,7]},"np":[{"start":3,"end":4,"order":0}]}
 {"line":66,"token":5,"word":"li","lemma":"gli","pos":"pronoun","gender":"m.","number":"sg.","person":"3","note":"archaic","case":["dative"],"dep":{"rel":"iobj","head":[66,7]},"coref":[{"target":["64.4"]}]}
 {"line":66,"token":6,"word":"è","lemma":"essere","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"aux:pass","head":[66,7]}}
-{"line":66,"token":7,"word":"discoperta","lemma":"discoprire","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[67,2]},"predicate":[{"role":"subj","target":[66,4]},{"role":"iobj","target":[66,5]}]}
+{"line":66,"token":7,"word":"discoperta","lemma":"discoprire","pos":"verb","gender":"f.","number":"sg.","tense":"past","mood":"participle","dep":{"rel":"advcl","head":[64,9]},"predicate":[{"role":"subj","target":[66,4]},{"role":"iobj","target":[66,5]}]}
 {"line":67,"token":1,"word":"mi","lemma":"mi","pos":"pronoun","number":"sg.","person":"1","note":"reflexive","case":["reflexive"],"dep":{"rel":"expl","head":[67,2]},"np":[{"start":1,"end":1,"order":0}]}
 {"line":67,"token":2,"word":"cambia'","lemma":"cambiare","pos":"verb","number":"sg.","person":"1","tense":"remote past","mood":"indicative","note":"apocope","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[67,3]},{"role":"obl:a","target":[64,2]}]}
 {"line":67,"token":3,"word":"io","lemma":"io","pos":"pronoun","number":"sg.","person":"1","case":["nominative"],"dep":{"rel":"nsubj","head":[67,2]},"coref":[{"target":["narrator"]}],"np":[{"start":3,"end":3,"order":1}]}

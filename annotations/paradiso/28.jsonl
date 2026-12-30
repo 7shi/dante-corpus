@@ -637,8 +637,8 @@
 {"line":89,"token":2,"word":"altrimenti","lemma":"altrimenti","pos":"adverb","dep":{"rel":"advmod","head":[89,4]}}
 {"line":89,"token":3,"word":"ferro","lemma":"ferro","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[89,4]},"np":[{"start":3,"end":3,"order":0}]}
 {"line":89,"token":4,"word":"disfavilla","lemma":"disfavillare","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"root","head":[0,0]},"predicate":[{"role":"subj","target":[89,3]}]}
-{"line":90,"token":1,"word":"che","lemma":"che","pos":"conjunction","dep":{"rel":"mark","head":[90,2]}}
-{"line":90,"token":2,"word":"bolle","lemma":"bollire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"advcl","head":[89,4]},"coref":[{"slot":"subj","target":["89.3"]}],"predicate":[{"role":"subj","target":[0,0]}]}
+{"line":90,"token":1,"word":"che","lemma":"che","pos":"relative pronoun","case":["nominative"],"dep":{"rel":"nsubj","head":[90,2]}}
+{"line":90,"token":2,"word":"bolle","lemma":"bollire","pos":"verb","number":"sg.","person":"3","tense":"present","mood":"indicative","dep":{"rel":"acl:relcl","head":[89,3]},"predicate":[{"role":"subj","target":[90,1]}]}
 {"line":90,"token":3,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[90,6]}}
 {"line":90,"token":4,"word":"i","lemma":"il","pos":"article","gender":"m.","number":"pl.","dep":{"rel":"det","head":[90,5]}}
 {"line":90,"token":5,"word":"cerchi","lemma":"cerchio","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"nsubj","head":[90,6]},"np":[{"start":4,"end":5,"order":0},{"start":5,"end":5,"order":1}]}

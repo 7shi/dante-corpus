@@ -54,6 +54,16 @@ CONTEXTS = [
     ("inferno", 26, 116, "negar", "speech speech command negated"),
     ("purgatorio", 3, 79, "escon", "compared"),
     ("purgatorio", 3, 85, "vid'", ""),
+    ("purgatorio", 9, 38, "trafuggò", "compared"),                  # Non altrimenti Achille si riscosse
+    ("purgatorio", 9, 40, "scoss'", ""),                            # che mi scoss' io
+    ("purgatorio", 9, 65, "muta", "compared"),                      # A guisa d'uom che
+    ("purgatorio", 26, 74, "ricominciò", ""),                       # the story goes on after the picture
+    ("purgatorio", 28, 57, "avvalli", "compared"),                  # non altrimenti che vergine che
+    ("purgatorio", 31, 122, "raggiava", ""),                        # Come in lo specchio il sol, non altrimenti
+    ("inferno", 32, 130, "rose", "compared"),
+    ("paradiso", 28, 88, "restaro", ""),
+    ("paradiso", 28, 89, "disfavilla", "compared"),
+    ("paradiso", 30, 13, "stinse", ""),                             # al mio veder: the poet's own
 ]
 
 

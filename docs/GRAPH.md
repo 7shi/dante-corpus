@@ -17,8 +17,8 @@ uv run dante-corpus graph --figure Ulisse                         # the whole po
 
 A line gives the position, who does it, the lemma with the role and the label, whom it concerns, and the contexts.
 
-**An edge is not yet a fact.** The second line above says that he will *not* be parted from her. Of the 5,182 edges 3,183 are told by the poet or are
-acts of speech that he tells, 1,111 are claimed by a speaker, and the other 888 are denied, wished, supposed, commanded or part of a simile. Look at
+**An edge is not yet a fact.** The second line above says that he will *not* be parted from her. Of the 5,182 edges 3,178 are told by the poet or are
+acts of speech that he tells, 1,111 are claimed by a speaker, and the other 893 are denied, wished, supposed, commanded or part of a simile. Look at
 [`contexts`](#contexts) before counting edges.
 
 ## Nodes

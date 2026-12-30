@@ -37,7 +37,6 @@ Nothing here blocks a user of the corpus. Mistakes found in reading are correcte
 
 ### Events and graph
 
-- Measure the contexts on a canto of *Paradiso*, whose long periods of argument no rule was made from.
 - *Non* and *né* that deny how something is said, not that it is (*Par.* 16:33, 17:34).
 - *Purg.* 13:36 *Amate da cui male aveste*, a quote without a listener in the verse, is taken for a command to the travellers.
 - *Né* before a subject (*Inf.* 26:94), *non ch'altri* and *non sanza* are handled in the events. They could move into the polarity of

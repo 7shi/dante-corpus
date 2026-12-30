@@ -348,3 +348,6 @@ living in *vostro mondo*, *vostra natura*: `(anyone)`, as for *noi* and *voi*. A
 Virgilio (*il tuo fedele* made Dante his). `quotes/` now has 2:98, Mary to Lucia, and 2:103, Lucia to Beatrice.
 
 *Purg.* 6:75 *l'un l'altro abbracciava*: *l'altro*, which pointed to nobody, is Sordello and Virgilio like *l'un*.
+
+*Inf.* 8:43–51 *mi cinse ... e disse: «Alma sdegnosa»*: the subject was Filippo Argenti, the last one named. It is Virgilio, who embraces Dante and speaks. Found
+by listing the quotes of the canto to cut it into scenes.

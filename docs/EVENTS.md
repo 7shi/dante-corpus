@@ -46,7 +46,7 @@ happened (`told`). With speech alone, a figure says so (`claimed`).
 | `command`, `wish` | imperative, and *non* with an infinitive; subjunctive of a main clause |
 | `aim` | *per*, *a*, *perché*, *acciò che*, *sì che* where the mood leaves open whether it comes about |
 | `content` | a clause that completes a verb, with the verb and **whose** view it is: its subject, or the *mi* of *mi piace*. Not after *fare*, *vedere*, *cominciare* and the like, which say that it is done |
-| `compared` | the picture of a simile: *come*, *quale*, *quanto*. Not *come* for "how", "when", "the more", nor *come vedi* |
+| `compared` | the picture of a simile: *come*, *quale*, *quanto*, *a guisa di*, *altrimenti che*. After *non altrimenti* the clause itself, and what follows with *che* is the fact (*Purg.* 9:34–40). Not *come* for "how", "when", "the more", nor *come vedi* |
 
 How they pass on:
 
@@ -55,25 +55,26 @@ How they pass on:
 - Clauses of time, place and reason in the indicative are taken for granted: *quando li alti versi scrissi* is not part of
   the condition beside it.
 
-**Measured** by reading each event in its verse, without commentary. Both cantos were read before any rule was made from them:
+**Measured** by reading each event in its verse, without commentary. Each canto was read before any rule was made from them:
 
 | Canto | Events | Wrong contexts | Right |
 |---|---|---|---|
 | *Inf.* 26, after rules from *Inf.* 1, 5 and 13 | 177 | 21, of which 14 in two similes | 88% |
 | *Purg.* 3, after rules from *Inf.* 26 | 185 | 9 | 95% |
+| *Par.* 22, after all rules above | 186 | 10 | 95% |
 
-*Purg.* 3 meets the aim, but it is one canto and one reader. *Paradiso*, with its long periods of argument, has not been
-measured.
+The last two meet the aim of 95%, but each is one canto and one reader. *Par.* 22 has wrong, among others, a sworn wish taken for a condition (*S'io torni mai*, 106), a
+verb left out of a condition (*e io ridendo*, 11) and *come* for "how" beside another clause (150).
 
 | | Events | Told by the poet | Said, and claimed as true | In other contexts |
 |---|---|---|---|---|
-| *Inferno* | 6,072 | 2,179 | 1,876 | 2,017 |
-| *Purgatorio* | 6,098 | 2,146 | 1,853 | 2,099 |
-| *Paradiso* | 5,473 | 1,437 | 2,125 | 1,911 |
+| *Inferno* | 6,072 | 2,167 | 1,886 | 2,019 |
+| *Purgatorio* | 6,100 | 2,133 | 1,857 | 2,110 |
+| *Paradiso* | 5,473 | 1,436 | 2,129 | 1,908 |
 
 A third of all events are neither told nor claimed.
 
-Of the 1,222 quotes, 1,119 are told by the poet, 53 are claimed by a speaker and 50 stand in other contexts, such as *come dicesse*. Read in
+Of the 1,224 quotes, 1,119 are told by the poet, 55 are claimed by a speaker and 50 stand in other contexts, such as *come dicesse*. Read in
 their verses, two of the 50 are wrong: at *Par.* 16:33 and 17:34 *non* and *né* deny how it is said, not that it is.
 
 ## What the rules miss

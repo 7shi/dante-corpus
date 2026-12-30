@@ -377,8 +377,38 @@ class Events:
         return False
 
     def _under_come(self, p: Pos) -> bool:
-        return any(self._lemma((k.line, k.token)) in _COMPARING and k.deprel in ("case", "mark")
-                   for k in self._kids.get(p, ()))
+        """After *come*, *a guisa di* or *altrimenti che*."""
+        before = {self._lemma((k.line, k.token)) for k in self._kids.get(p, ()) if k.deprel in ("case", "mark")}
+        if before & _COMPARING or self._lemma(p) == "guisa" and "a" in before:
+            return True
+        up = self._dep[p].head_line, self._dep[p].head_token
+        than = any(k.deprel == "case" and self._lemma((k.line, k.token)) == "che" for k in self._kids.get(p, ()))
+        return than and up in self._dep and (self._lemma(up) == "altrimenti" or any(
+            self._lemma((k.line, k.token)) == "altrimenti" for k in self._kids.get(up, ())))
+
+    def _likened(self, p: Pos) -> Pos | None:
+        """What the picture of *non altrimenti* is compared with: *che mi scoss' io*."""
+        return min(((k.line, k.token) for k in self._kids.get(self._host(p), ()) if k.deprel == "advcl" and (k.line, k.token) > p
+                    and any(self._lemma((m.line, m.token)) in ("che", "come") and m.deprel == "mark"
+                            for m in self._kids.get((k.line, k.token), ()))), default=None)
+
+    def _not_otherwise(self, p: Pos) -> Pos | None:
+        """*Non altrimenti Achille si riscosse ..., che mi scoss' io*: the clause is the picture, and what it is compared with
+        follows after *che* or *come*. Not where the picture came first, nor where the clause is about the poet himself
+        (*Non altrimenti il trïunfo ... al mio veder si stinse*). Gives the place of *altrimenti*."""
+        host = self._host(p)
+        kids = [(k.line, k.token) for k in self._kids.get(host, ())]
+        kids += [(d.line, d.token) for k in self._kids.get(host, ()) if k.deprel == "xcomp" and (k.line, k.token) not in self._pred
+                 for d in self._kids.get((k.line, k.token), ())]            # *Non altrimenti stupido si turba*
+        here = [k for k in kids if self._lemma(k) == "altrimenti" and self._lemma((k[0], k[1] - 1)) == "non"]
+        if not here or self._form[p].relation.startswith("acl") or self._taken_up(p) or any(
+                self._under_come(k) for k in (*(k for k in kids if k < here[0] or k[0] == here[0][0] and self._dep[k].deprel == "obl"),
+                                              *((d.line, d.token) for d in self._kids.get(here[0], ())))):
+            return None
+        mine = any(self._lemma((d.line, d.token)) == "mio" and self._quote(p) is None for k in kids
+                   for d in self._kids.get(k, ()))
+        poet = any(f.id in ("narrator", "travellers") for _, who in self.canto.arguments(self._skel[p]) if who for f in who.figures)
+        return None if mine or poet else here[0]
 
     # --- The tree --------------------------------------------------------------------
 
@@ -467,7 +497,7 @@ class Events:
         form, kids = self._form[p], self._kids.get(self._host(p), ())
         for n in form.negators:         # *che Prato, non ch'altri, t'agogna*: "let alone others"
             after = n[0], n[1] + 1
-            if self._lemma(n) == "non" and after in self._morph and self._lemma(after) == "senza":
+            if self._lemma(n) == "non" and after in self._morph and self._lemma(after) in ("senza", "altrimenti"):
                 continue                # *non sanza virtù ... cerchi*
             if not (self._lemma(n) == "non" and after in self._morph and self._lemma(after) == "che"
                     and any((k.line, k.token) == after and k.deprel == "mark" for k in kids)):
@@ -496,12 +526,16 @@ class Events:
             return self._in_phrase(p, up)
         if relation in ("conj", "parataxis"):
             above = self.outer(g)
+            if self._not_otherwise(g) and (fact := self._likened(g)) and p > fact:      # the story goes on
+                above = tuple(c for c in above if c.kind != COMPARED)
             if form.mood in ("imperative", "conditional") and form.mood != self._form[g].mood:
                 above = tuple(c for c in above if c.kind in _KEPT)              # *Se ... ti piaccia ..., e dinne*
             elif "ma" in marks and above and above[-1].kind == NEGATED:
                 above = above[:-1]                                              # *non a viver ..., ma per seguir*
             return above + self._link(p, marks)
         if relation == "advcl":
+            if (start := self._not_otherwise(g)) and (p < start or self._likened(g) == self._host(p)):
+                return tuple(c for c in self.outer(g) if c.kind != COMPARED)
             above, link = self.outer(g), self._link(p, marks)
             if form.mood == "indicative" and not link:      # *quando li alti versi scrissi*, whatever it stands beside
                 above = tuple(c for c in above if c.kind in _KEPT)
@@ -544,6 +578,8 @@ class Events:
         """*come* before a clause, unless it means "when" or "as is the case", or the clause is what the picture is
         compared with."""
         form, host = self._form[p], self._host(p)
+        if self._not_otherwise(p):
+            return (Context(COMPARED, p),)
         if form.relation.startswith("advcl"):
             marks = marks | {self._lemma((k.line, k.token)) for k in self._kids.get(host, ()) if k.deprel == "advmod"
                              and self._lemma((k.line, k.token)) == "come"}
@@ -579,7 +615,7 @@ class Events:
         """*Come d'un stizzo verde ..., sì de la scheggia rotta usciva*: from *come* to *sì*, of one verb."""
         kids = [(k.line, k.token) for k in self._kids.get(self._host(p), ())]
         start = next((k for k in sorted(kids) if self._lemma(k) in _COMPARING), None)
-        end = next((k for k in sorted(kids) if start and k > start and self._lemma(k) in _ANSWERING), None)
+        end = next((k for k in sorted(kids) if start and k > start and self._lemma(k) in _ANSWERING | {"altrimenti"}), None)
         return (start, end) if start and end else None
 
     def _in_phrase(self, p: Pos, up: Pos) -> tuple[Context, ...]:
