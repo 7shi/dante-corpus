@@ -46,6 +46,12 @@ class Stage(CantoIndex):
         *Costui* for someone already spoken of does not point (*Par.* 6:79)."""
         pos = self.entity_head_at.get(pos, pos)
         lemma = self._lemma
+        first = pos
+        while self.dep_idx[first].deprel == "conj" and (self.dep_idx[first].head_line, self.dep_idx[first].head_token) in self.dep_idx:
+            first = self.dep_idx[first].head_line, self.dep_idx[first].head_token
+        if first != pos and self.dep_idx[first].deprel == "obj" and self._tells_to_look(         # *Vedi Parìs, Tristano*
+                (self.dep_idx[first].head_line, self.dep_idx[first].head_token)):
+            return True
         this_one = lemma(pos) in POINTING_LEMMAS or any(
             lemma((k.line, k.token)) in POINTING_LEMMAS for k in self.kids_idx.get(pos, ()))
         if this_one and not self._named_before(pos):
@@ -98,8 +104,23 @@ class Stage(CantoIndex):
             dep = self.dep_idx[pos]                                         # *Forse tu credi che qui sia ...*
             supposed = dep.deprel in ("ccomp", "advcl") and (
                 self.canto.enclosing_quote((dep.head_line, dep.head_token)) == self.canto.enclosing_quote(pos))
-            if any(("advmod", w) in lemmas for w in HERE_LEMMAS) and tenses <= {"present", ""} and not supposed:
+            here = any(("advmod", w) in lemmas for w in HERE_LEMMAS) or any(       # *La divina giustizia di qua punge*
+                k.deprel == "nmod" and self._lemma((k.line, k.token)) in HERE_LEMMAS for s in subjects for k in self.kids_idx.get(s, ()))
+            if here and tenses <= {"present", ""} and not supposed:
                 found.update(p for s in subjects for p in self._joined(s))
+                found.update(q for v in self._joined(pos) for k in self.kids_idx.get(v, ())             # *punge quell' Attila*
+                             if k.deprel in ("obj", "iobj") for q in self._joined((k.line, k.token)))
+            verb = self.morph_idx[pos]
+            if verb.mood == "subjunctive" and verb.tense == "present" and verb.person == "3" and dep.deprel in ("root", "conj", "parataxis"):
+                found.update(p for s in subjects for p in self._joined(s) if self._is_creature(p))    # *Libicocco vegn' oltre*
+            present = [p for p in [pos, *((k.line, k.token) for k in kids if k.deprel == "cop")]
+                       if self._lemma(p) == "essere" and self.morph_idx[p].tense == "present" and self.morph_idx[p].person == "3"
+                       and self.morph_idx[p].mood == "indicative"]
+            if present and not supposed and pos in self.entity_head_ref and all(self.morph_idx[s].pos == "pronoun" for s in subjects):
+                found.update([pos, *subjects])                              # *Ell' è Semiramìs*
+            if present == [pos] and not supposed and not any(
+                    k.deprel in ("xcomp", "obl", "acl") or self._lemma((k.line, k.token)) in ("ove", "dove") for k in kids):
+                found.update(p for s in subjects if s > pos and s in self.entity_head_ref for p in self._joined(s))              # *poi è Cleopatràs*
             named = [pos, *((k.line, k.token) for k in kids if k.deprel.split(":")[0] in ("obj", "xcomp", "nsubj"))]
             if any(map(self._is_that_one, [*subjects, *named])) and (
                     any(k.deprel == "cop" for k in kids) or self._lemma(pos) in NAMING_LEMMAS):
@@ -107,6 +128,9 @@ class Stage(CantoIndex):
                 if names:
                     found.update([*names, *subjects])
         return frozenset(found)
+
+    def _is_creature(self, pos: Pos) -> bool:
+        return pos in self.entity_head_ref and self.entity_head_ref[pos].category == "CREATURE"
 
     def _joined(self, pos: Pos) -> list[Pos]:
         return [pos, *(p for k in self.kids_idx.get(pos, ()) if k.deprel == "conj" for p in self._joined((k.line, k.token)))]

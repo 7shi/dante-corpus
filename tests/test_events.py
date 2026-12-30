@@ -113,7 +113,7 @@ class EventsTest(unittest.TestCase):
             s = next(s for s in canto(canticle, number).sayings if s.quote_id == quote_id)
             return [(p.doer.name, p.label, p.other.name) for p in s.pairs()], " ".join(c.kind for c in s.contexts)
         self.assertEqual(([("Dante", "speaks-to", "Francesca da Rimini")], ""), saying("inferno", 5, "5:116"))
-        self.assertEqual(([("Dante", "speaks-to", "Virgilio")], "compared"), saying("purgatorio", 15, "15:82"))
+        self.assertEqual(([("Dante", "speaks-to", "Virgilio")], "aim"), saying("purgatorio", 15, "15:82"))      # Com' io voleva dicer: he did not
         self.assertIn("negated", saying("paradiso", 29, "29:110")[1])       # Non disse Cristo
         self.assertIn("condition", saying("inferno", 32, "32:118")[1])      # Se fossi domandato
         for s in canto("inferno", 32).sayings:
@@ -127,6 +127,23 @@ class EventsTest(unittest.TestCase):
 
     def test_labels(self) -> None:
         self.assertLessEqual(set(verb_labels().values()), LABELS)
+
+    def test_what_someone_does_in_fact_is_no_picture(self) -> None:
+        for number, line, token in ((22, 29, 4), (17, 58, 7)):          # come s'appressava Barbariccia; com' io ... vegno
+            self.assertNotIn("compared", [c.kind for c in canto("inferno", number).at(line, token).contexts])
+        for number, line, token in ((17, 130, 1), (22, 33, 4)):         # Come 'l falcon ... discende; una rana rimane
+            self.assertIn("compared", [c.kind for c in canto("inferno", number).at(line, token).contexts])
+
+    def test_souls_pointed_out_by_name_are_shown(self) -> None:
+        def shown_at(canticle: str, number: int, line: int) -> set[str]:
+            return {p.figure.label for p in presence(canto(canticle, number)) if line in p.shown}
+
+        self.assertIn("Semiramide", shown_at("inferno", 5, 58))
+        self.assertIn("Cleopatra", shown_at("inferno", 5, 63))
+        self.assertIn("Tristano", shown_at("inferno", 5, 67))
+        self.assertIn("Sesto", shown_at("inferno", 12, 135))
+        self.assertIn("Libicocco", shown_at("inferno", 21, 121))
+        self.assertNotIn("Lizio", shown_at("purgatorio", 14, 97))       # Ov' è 'l buon Lizio
 
     def test_presence(self) -> None:
         five = {p.figure.name: p for p in presence(canto("inferno", 5)) if p.figure.name}

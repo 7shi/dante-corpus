@@ -355,3 +355,5 @@ by listing the quotes of the canto to cut it into scenes.
 *Inf.* 8:27 *sol quand' io fui dentro parve carca*: the subject was Virgilio, from *Lo duca mio* (8:25). It is the boat, *la barca* (8:25), which seemed laden only
 when Dante was in it. *carca* was a noun and is the adjective *carico*, as in the other verses. Found by reading the view by scene. A search for the same
 kind, a feminine predicate of a man or the reverse, gave no other.
+
+*Inf.* 22:32 *com' elli 'ncontra ch'una rana rimane*: *elli* was Ciampolo. It is the impersonal "as it happens that", `expl` of the clause.

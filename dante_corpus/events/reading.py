@@ -559,6 +559,8 @@ class Events:
             return (Context(CONDITION, p),)
         if found := self._compared(p, marks):
             return found
+        if "come" in marks and form.modal == "volere" and form.relation.startswith("advcl"):
+            return (Context(AIM, p),)                            # *Com' io voleva dicer*: wanted, not done
         if "senza" in marks or "sanza" in marks:
             return (Context(NEGATED, p),)
         if form.relation.startswith("advcl"):
@@ -599,7 +601,8 @@ class Events:
         return ()
 
     def _as_it_is(self, p: Pos) -> bool:
-        """*come vedi*, *come fa* of the same subject, *sì tosto come*."""
+        """*come vedi*, *come fa* of the same subject, *sì tosto come*, and what someone of the canto does in fact:
+        *come s'appressava Barbariccia*, *com' io voleva dicer*."""
         form = self._form[p]
         if form.mood != "indicative" or form.governor is None:
             return False
@@ -609,6 +612,9 @@ class Events:
         if self._lemma(p) in _WITNESSED and self._morph[p].person in ("1", "2"):
             return True
         one, other = self._subject(p), self._subject(g)
+        if form.relation.startswith("advcl") and one and any(
+                f.id in ("narrator", "travellers") or f.name and (f.speaks or f.addressed) for f in one.figures):
+            return True
         return bool(self._lemma(p) == "fare" and one and other and set(one.figures) & set(other.figures))
 
     def _taken_up(self, p: Pos) -> tuple[Pos, Pos] | None:

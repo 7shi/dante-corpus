@@ -1,7 +1,7 @@
 """Who is on stage, by verse, as far as grammar tells. No model is asked and nothing is stored.
 
 A figure is **shown** where the narration has it outside a simile, where it speaks or is spoken to, and where a speaker
-points at it: *Vedi Parìs*, *quell' altro ... è Opizzo da Esti*, *Rabano è qui*. What a speaker says of someone who is
+points at it: *Vedi Parìs*, *quell' altro ... è Opizzo da Esti*, *Rabano è qui*, *Ell' è Semiramìs*. What a speaker says of someone who is
 there shows that figure too: the travellers at any time, others close to a verse that shows them otherwise. A figure is only
 **mentioned** where a quote refers to it otherwise; the parties of a quote within a quote are told of, too, and calling upon
 someone who is not there (*O Padre nostro*) does not bring them. Where a figure leaves is seldom said, so only the verses

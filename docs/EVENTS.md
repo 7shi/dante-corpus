@@ -46,7 +46,7 @@ happened (`told`). With speech alone, a figure says so (`claimed`).
 | `command`, `wish` | imperative, and *non* with an infinitive; subjunctive of a main clause |
 | `aim` | *per*, *a*, *perché*, *acciò che*, *sì che* where the mood leaves open whether it comes about |
 | `content` | a clause that completes a verb, with the verb and **whose** view it is: its subject, or the *mi* of *mi piace*. Not after *fare*, *vedere*, *cominciare* and the like, which say that it is done |
-| `compared` | the picture of a simile: *come*, *quale*, *quanto*, *a guisa di*, *altrimenti che*. After *non altrimenti* the clause itself, and what follows with *che* is the fact (*Purg.* 9:34–40). Not *come* for "how", "when", "the more", nor *come vedi* |
+| `compared` | the picture of a simile: *come*, *quale*, *quanto*, *a guisa di*, *altrimenti che*. After *non altrimenti* the clause itself, and what follows with *che* is the fact (*Purg.* 9:34–40). Not *come* for "how", "when", "the more", nor *come vedi*, nor what someone of the canto does in fact: *come s'appressava Barbariccia* |
 
 How they pass on:
 
@@ -94,7 +94,8 @@ their verses, two of the 50 are wrong: at *Par.* 16:33 and 17:34 *non* and *né*
 ## Presence
 
 A figure is **shown** where the narration has it outside a simile, where it speaks or is spoken to, and where a speaker points at
-it: *Vedi Parìs*, *quell' altro ... è Opizzo da Esti*, *Rabano è qui*. It is only **mentioned** where a quote refers to it otherwise.
+it: *Vedi Parìs, Tristano*, *quell' altro ... è Opizzo da Esti*, *Ell' è Semiramìs*, *quivi è Alessandro*, *di qua punge quell' Attila*, *Rabano è qui*, or
+orders a devil about: *Libicocco vegn' oltre*. It is only **mentioned** where a quote refers to it otherwise.
 Where a figure leaves is seldom said, so only the verses that show it are given, no entrances or exits.
 
 **Measured** against the verdicts of a model in `dante-analyze`: of 4,284 on a figure in a scene, 3,807 agree. Of the others, 60 were
