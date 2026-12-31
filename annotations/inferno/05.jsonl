@@ -258,8 +258,8 @@
 {"line":40,"token":2,"word":"come","lemma":"come","pos":"conjunction","dep":{"rel":"mark","head":[40,6]}}
 {"line":40,"token":3,"word":"li","lemma":"il","pos":"article","gender":"m.","number":"pl.","note":"archaic","dep":{"rel":"det","head":[40,4]}}
 {"line":40,"token":4,"word":"stornei","lemma":"storno","pos":"noun","gender":"m.","number":"pl.","dep":{"rel":"obj","head":[40,6]},"np":[{"start":3,"end":4,"order":0}]}
-{"line":40,"token":5,"word":"ne","lemma":"in","pos":"preposition","note":"archaic","dep":{"rel":"advmod","head":[40,6]}}
-{"line":40,"token":6,"word":"portan","lemma":"portare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[43,10]},"predicate":[{"role":"subj","target":[40,8]},{"role":"obj","target":[40,4]},{"role":"obl:in","target":[41,3]},{"role":"obl:a","target":[41,5]}]}
+{"line":40,"token":5,"word":"ne","lemma":"ne","pos":"pronoun","note":"archaic","case":["ablative"],"dep":{"rel":"expl","head":[40,6]}}
+{"line":40,"token":6,"word":"portan","lemma":"portare","pos":"verb","number":"pl.","person":"3","tense":"present","mood":"indicative","note":"apocope","dep":{"rel":"advcl","head":[43,10]},"predicate":[{"role":"subj","target":[40,8]},{"role":"obj","target":[40,4]},{"role":"obl","target":[40,5]},{"role":"obl:in","target":[41,3]},{"role":"obl:a","target":[41,5]}]}
 {"line":40,"token":7,"word":"l'","lemma":"il","pos":"article","gender":"f.","number":"pl.","note":"elision","dep":{"rel":"det","head":[40,8]}}
 {"line":40,"token":8,"word":"ali","lemma":"ala","pos":"noun","gender":"f.","number":"pl.","dep":{"rel":"nsubj","head":[40,6]},"np":[{"start":7,"end":8,"order":1}]}
 {"line":41,"token":1,"word":"nel","lemma":"in+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[41,3]}}
@@ -798,7 +798,7 @@
 {"line":117,"token":5,"word":"tristo","lemma":"tristo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"xcomp","head":[117,4]}}
 {"line":117,"token":6,"word":"e","lemma":"e","pos":"conjunction","dep":{"rel":"cc","head":[117,7]}}
 {"line":117,"token":7,"word":"pio","lemma":"pio","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"conj","head":[117,5]}}
-{"line":118,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"advmod","head":[118,2]},"checkpoint":true}
+{"line":118,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[118,2]},"checkpoint":true}
 {"line":118,"token":2,"word":"dimmi","lemma":"dire+mi","pos":"verb+pronoun","number":"sg.","person":"2","tense":"present","mood":"imperative","note":"contraction","case":["dative"],"dep":{"rel":"root","head":[0,0]},"coref":[{"slot":"0","target":["speaker:5:116"]},{"slot":"subj","target":["addressee:5:116"]}],"np":[{"start":2,"end":2,"order":0,"text":"+mi"}],"predicate":[{"role":"subj","target":[0,0]},{"role":"iobj","target":[118,2]},{"role":"ccomp","target":[119,5]}]}
 {"line":118,"token":3,"word":"al","lemma":"a+il","pos":"preposition+article","gender":"m.","number":"sg.","note":"contraction","dep":{"rel":"case","head":[118,4]}}
 {"line":118,"token":4,"word":"tempo","lemma":"tempo","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"obl","head":[119,5]},"np":[{"start":4,"end":8,"order":1}]}
@@ -837,7 +837,7 @@
 {"line":123,"token":6,"word":"'l","lemma":"il","pos":"article","gender":"m.","number":"sg.","note":"elision","dep":{"rel":"det","head":[123,8]}}
 {"line":123,"token":7,"word":"tuo","lemma":"tuo","pos":"adjective","gender":"m.","number":"sg.","dep":{"rel":"amod","head":[123,8]}}
 {"line":123,"token":8,"word":"dottore","lemma":"dottore","pos":"noun","gender":"m.","number":"sg.","dep":{"rel":"nsubj","head":[123,5]},"coref":[{"target":["(self)"],"name":["Virgilio"]}],"np":[{"start":6,"end":8,"order":2}]}
-{"line":124,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"advmod","head":[126,1]},"checkpoint":true}
+{"line":124,"token":1,"word":"Ma","lemma":"ma","pos":"conjunction","dep":{"rel":"cc","head":[126,1]},"checkpoint":true}
 {"line":124,"token":2,"word":"s'","lemma":"se","pos":"conjunction","note":"elision","dep":{"rel":"mark","head":[125,5]}}
 {"line":124,"token":3,"word":"a","lemma":"a","pos":"preposition","dep":{"rel":"mark","head":[124,4]}}
 {"line":124,"token":4,"word":"conoscer","lemma":"conoscere","pos":"verb","mood":"infinitive","note":"apocope","dep":{"rel":"acl","head":[125,7]},"coref":[{"slot":"subj","target":["121.4"]}],"predicate":[{"role":"obj","target":[124,7]}]}
