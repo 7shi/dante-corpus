@@ -108,7 +108,7 @@ General · [Inf. 7:59.5](../../annotations/inferno/07.jsonl) · *posti*
 
 **Review** — Follow the conjunction to the correct member. Compare each subject and oblique separately.
 
-[D:15,16,19,33](../history/dep/CORRECTIONS.md) · [S:10,11,13,28](../history/skel/CORRECTIONS.md)
+[D:15,16,19,33,65](../history/dep/CORRECTIONS.md) · [S:10,11,13,28](../history/skel/CORRECTIONS.md)
 
 ## PIT-025
 
