@@ -374,10 +374,27 @@ def cantos(canticle: str) -> tuple[int, ...]:
     return tuple(int(path.stem) for path in paths)
 
 
+CANTICLE_SPEC_HELP = "canticle(s): inferno, purgatorio, paradiso, comma-separated, or all (default: all)"
+
 # The one `-c` help string every build driver shows, so the selection syntax is documented
 # identically in `morph.py --help` and `skel.py --help`.
-CANTO_SPEC_HELP = ("limit to these cantos: N, N-M, N- (from N on), -M (up to M), "
-                   "or a comma-separated mix, e.g. 12- / -20 / 11-20 / 1,5,7 / 1,3-5,11-")
+CANTO_SPEC_HELP = ("limit to these cantos: all, N, N-M, N- (from N on), -M (up to M), "
+                   "or a comma-separated mix, e.g. all / 12- / -20 / 11-20 / 1,5,7 / 1,3-5,11-")
+
+
+def select_canticles(spec: str | None) -> tuple[str, ...]:
+    """The canticles a spec selects: `all` (or `None`) for all three, or a comma-separated list."""
+    if spec is None or spec.strip().lower() == "all":
+        return VALID_CANTICLES
+    chosen: list[str] = []
+    for item in spec.split(","):
+        name = item.strip().lower()
+        if not name:
+            raise ValueError(f"empty canticle in {spec!r}")
+        if name == "all":
+            return VALID_CANTICLES
+        chosen.append(_check_canticle(name))
+    return tuple(dict.fromkeys(chosen))
 
 
 def parse_canto_spec(spec: str) -> tuple[tuple[int | None, int | None], ...]:
@@ -417,10 +434,10 @@ def parse_canto_spec(spec: str) -> tuple[tuple[int | None, int | None], ...]:
 
 def select_cantos(canticle: str, spec: str | None) -> tuple[int, ...]:
     """The cantos of `canticle` a `-c` spec selects, in canto order; all of them when `spec` is
-    `None`. Raises `ValueError` for an unparsable spec, or for one that matches no canto at all —
-    a selection that would silently do nothing is a typo, not a no-op run."""
+    `None` or `'all'`. Raises `ValueError` for an unparsable spec, or for one that matches no canto
+    at all — a selection that would silently do nothing is a typo, not a no-op run."""
     available = cantos(canticle)
-    if spec is None:
+    if spec is None or spec.strip().lower() == "all":
         return available
     ranges = parse_canto_spec(spec)
     selected = tuple(

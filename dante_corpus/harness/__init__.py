@@ -19,6 +19,8 @@ The review task reads complete units and writes independent checkpoints.
 - `cli.py` — standard CLI flags (`add_harness_args`, `config_from_args`).
 - `prompts.py` — `load_prompts()` for L1-heading-sectioned `PROMPT.md` files
   with automatic SHA-256 `prompt_digest` recording.
+- `fields.py` — `parse_fields()` and `FieldAdapter` for `label: text` answers
+  persisted as one JSONL row per unit.
 - `testing.py` — `StubGenerate` for deterministic, zero-network testing.
 
 Boundary rule: **nothing under `dante_corpus/harness/` may import anything else
@@ -28,6 +30,7 @@ from `dante_corpus`** (`tests/test_harness_boundary.py` enforces this).
 from __future__ import annotations
 
 from .cli import add_harness_args, config_from_args
+from .fields import FieldAdapter, parse_fields
 from .llm import DEFAULT_MODEL, USAGE_PREFIXES, llm7shi_generate, request_context, token_usage
 from .log import JsonlLog, is_log_complete, load_log
 from .loop import (
@@ -62,6 +65,7 @@ __all__ = [
     "AttemptRecord",
     "CantoContext",
     "CorpusRunner",
+    "FieldAdapter",
     "HarnessStatusLine",
     "JsonlLog",
     "LayerAdapter",
@@ -80,6 +84,7 @@ __all__ = [
     "llm7shi_generate",
     "load_log",
     "load_prompts",
+    "parse_fields",
     "progress_separator",
     "progress_subseparator",
     "prompt_digest",

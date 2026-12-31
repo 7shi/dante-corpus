@@ -12,6 +12,7 @@ from .journey import Journey, Scene
 from .tables import region_at
 
 Row = dict[str, object]
+_NOBODY = frozenset({"-", "(anyone)", "Dante and his company"})
 
 
 @dataclass(frozen=True)
@@ -32,6 +33,16 @@ class SceneView:
     happens: tuple[Row, ...]
     similes: tuple[tuple[int, int], ...]        # verses told as a likeness, which are no events
     turns: tuple[tuple[int, str], ...]          # where a long scene could be divided
+
+    @property
+    def names(self) -> tuple[str, ...]:
+        """The names a retelling of the scene may use: its figures, its place, and whoever takes part in what is told or said."""
+        found = [*self.company, *self.cast, *self.others, *self.aside, *self.mentioned, self.place]
+        for row in self.happens:
+            found += [row.get("speaker", "-"), row.get("addressee", "-")]
+            for event in (row, *row.get("claims", ())):
+                found += [name for a in event.get("args", ()) if a["role"] not in ("attr", "xcomp") for name in a["who"].split(" + ")]
+        return tuple(dict.fromkeys(n for n in found if n and n not in _NOBODY and "«" not in n))
 
     def to_dict(self) -> Row:
         lists = {k: list(getattr(self, k)) for k in ("company", "cast", "others", "aside", "mentioned", "happens")}

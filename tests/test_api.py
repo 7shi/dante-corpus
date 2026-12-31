@@ -60,11 +60,22 @@ def test_parse_canto_spec_rejects_malformed_input(spec):
         api.parse_canto_spec(spec)
 
 
+def test_select_canticles_supports_all_and_comma_lists():
+    assert api.select_canticles(None) == ("inferno", "purgatorio", "paradiso")
+    assert api.select_canticles("all") == ("inferno", "purgatorio", "paradiso")
+    assert api.select_canticles("inferno,purgatorio") == ("inferno", "purgatorio")
+    assert api.select_canticles("paradiso, inferno, paradiso") == ("paradiso", "inferno")
+    for bad in ("", "inferno,", "limbo"):
+        with pytest.raises(ValueError):
+            api.select_canticles(bad)
+
+
 def test_select_cantos_filters_and_orders_by_canto_number():
     assert api.select_cantos("inferno", "33-") == (33, 34)
     assert api.select_cantos("inferno", "-3") == (1, 2, 3)
     assert api.select_cantos("inferno", "5,1,3-4") == (1, 3, 4, 5)
     assert api.select_cantos("inferno", None) == api.cantos("inferno")
+    assert api.select_cantos("inferno", "all") == api.cantos("inferno")
 
 
 def test_select_cantos_clamps_an_open_range_to_what_exists():
