@@ -28,7 +28,7 @@ from `dante_corpus`** (`tests/test_harness_boundary.py` enforces this).
 from __future__ import annotations
 
 from .cli import add_harness_args, config_from_args
-from .llm import DEFAULT_MODEL, llm7shi_generate, request_context, token_usage
+from .llm import DEFAULT_MODEL, USAGE_PREFIXES, llm7shi_generate, request_context, token_usage
 from .log import JsonlLog, is_log_complete, load_log
 from .loop import (
     DEFAULT_MAX_TURNS,
@@ -58,6 +58,7 @@ __all__ = [
     "DEFAULT_MODEL",
     "SAMPLE_VIOLATIONS",
     "SLOW_TURN_SECONDS",
+    "USAGE_PREFIXES",
     "AttemptRecord",
     "CantoContext",
     "CorpusRunner",

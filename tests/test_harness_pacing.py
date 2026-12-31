@@ -198,3 +198,47 @@ def test_adapter_logs_context_and_paced_fields(fake_llm, tmp_path, capsys):
     assert [r["messages"] for r in requests] == [5, 7]
 
 
+def test_save_usage_tracks_openai_and_gpt_across_resets(monkeypatch, tmp_path):
+    import io
+    import llm7shi
+    import llm7shi.usage as usage_mod
+
+    usage_file = tmp_path / "usage.txt"
+
+    class UsageClient:
+        def __init__(self, **_kwargs):
+            self.history = []
+            self.usages = []
+
+        def set_system_prompt(self, _text):
+            pass
+
+        def __call__(self, _content):
+            self.usages.append(usage_mod.Usage(raw={"prompt_tokens": 10, "completion_tokens": 5}))
+            return type("Resp", (), {"text": "ok", "thoughts": ""})()
+
+    monkeypatch.setattr(llm7shi, "Client", UsageClient)
+    monkeypatch.setattr(usage_mod, "find_usage_file", lambda: usage_file)
+
+    # Tracked model: survives reset() and appends to the shared usage file.
+    out = io.StringIO()
+    gen = llm7shi_generate("openai:gpt-5-mini", file=out)
+    gen([{"role": "user", "content": "a"}])
+    gen.reset()
+    gen([{"role": "user", "content": "b"}])
+    gen.save_usage(out)
+    assert usage_file.exists()
+    assert "openai:gpt-5-mini" in usage_file.read_text(encoding="utf-8")
+    assert "--- Total Usage ---" in out.getvalue()
+
+    # Non-tracked model (ollama): prints total usage without touching the file.
+    before = usage_file.read_text(encoding="utf-8")
+    out2 = io.StringIO()
+    gen2 = llm7shi_generate("ollama:m", file=out2)
+    gen2([{"role": "user", "content": "a"}])
+    gen2.save_usage(out2)
+    assert usage_file.read_text(encoding="utf-8") == before
+    assert "--- Total Usage ---" in out2.getvalue()
+
+
+

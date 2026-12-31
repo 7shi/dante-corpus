@@ -28,12 +28,14 @@ from datetime import datetime, timezone
 
 __all__ = [
     "DEFAULT_MODEL",
+    "USAGE_PREFIXES",
     "llm7shi_generate",
     "request_context",
     "token_usage",
 ]
 
-DEFAULT_MODEL = "ollama:gemma4:31b-it-qat"  # model.mk default: Gemma 4 31B QAT via Ollama
+DEFAULT_MODEL = "ollama:gemma4:31b-it-qat"
+USAGE_PREFIXES = ("openai:", "gpt-")  # model.mk default: Gemma 4 31B QAT via Ollama
 
 
 # sets it around the session loop; outside a session it reads as None.
@@ -230,6 +232,7 @@ def llm7shi_generate(
         "attempts": {},
         "last_send_start": None,
         "cap_hits": 0,  # cumulative should_retry hits on max_length (S3.10)
+        "usages": [],
     }
 
     def _attempt(session, position: int) -> int:
@@ -347,7 +350,11 @@ def llm7shi_generate(
         )
         began = time.monotonic()
         cap_hits_before = state["cap_hits"]
-        response = client(view[-1]["content"])
+        usages_before = len(getattr(client, "usages", ()))
+        try:
+            response = client(view[-1]["content"])
+        finally:
+            state["usages"].extend(getattr(client, "usages", ())[usages_before:])
         text = response.text
         _log(
             {
@@ -398,5 +405,26 @@ def llm7shi_generate(
         state["attempts"] = {}
         state["cap_hits"] = 0
 
+    def save_usage(stream=None) -> None:
+        """Record accumulated usages for tracked providers and print run/day totals."""
+        usages = state["usages"]
+        if not usages:
+            return
+        state["usages"] = []
+        total = sum(usages)
+        out = (sys.stderr if file is None else file) if stream is None else stream
+        usage_path = None
+        if model.startswith(USAGE_PREFIXES):
+            from llm7shi.usage import append_usage, find_usage_file, print_today_totals
+
+            usage_path = find_usage_file()
+            append_usage(total, model, usage_path)
+        print(f"\n--- Total Usage ---\n{total}", file=out, flush=True)
+        if usage_path is not None:
+            print(file=out, flush=True)
+            print_today_totals(usage_path, models=[model], file=out)
+        print(file=out, flush=True)
+
     generate.reset = reset
+    generate.save_usage = save_usage
     return generate

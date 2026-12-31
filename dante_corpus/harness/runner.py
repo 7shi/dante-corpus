@@ -155,11 +155,11 @@ class CorpusRunner:
             # The log is write-only here: what to skip comes from the artifacts alone.
             log = JsonlLog(config.log_path, append=config.log_append)
 
+        live_generate = generate
         try:
             if log is not None:
                 log.open()
 
-            live_generate = generate
             if live_generate is None and not config.dry_run:
                 from .llm import llm7shi_generate
 
@@ -286,6 +286,9 @@ class CorpusRunner:
         finally:
             if log is not None:
                 log.close()
+            save_usage = getattr(live_generate, "save_usage", None)
+            if callable(save_usage):
+                save_usage(out_stream)
 
         if log is not None and not config.dry_run:
             print(f"records written to {log.path}", file=out_stream, flush=True)
